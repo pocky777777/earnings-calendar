@@ -257,6 +257,24 @@
       "manual_reason": "自動取得プログラムからのアクセスを会社のサイトが断っているため、manual_dates.json に手で書く（2026-11-23 確認）"
     },
     {
+      "id": "ANT",
+      "name": "アンソロピック",
+      "name_en": "Anthropic",
+      "market": "US",
+      "role": "leader",
+      "category": "AIの買い手",
+      "lang": "en",
+      "tz": "America/Los_Angeles",
+      "ir_url": "https://www.anthropic.com/news",
+      "sources": [
+        {
+          "url": "https://www.anthropic.com/news"
+        }
+      ],
+      "manual": true,
+      "manual_reason": "2026-11-19 に上場したばかりでIRページがまだ整っておらず、自動取得を断っている可能性もあるため、manual_dates.json に手で書く（2026-12-04 追加）"
+    },
+    {
       "id": "DELL",
       "name": "デル",
       "name_en": "Dell Technologies",
