@@ -23,6 +23,14 @@
       "tz": "Europe/Amsterdam",
       "label": "Q4 2026",
       "source": "https://investor.asml.com/"
+    },
+    {
+      "company": "ORCL",
+      "date": "2026-12-14",
+      "time": "16:00",
+      "tz": "America/Chicago",
+      "label": "Q2 FY2027",
+      "source": "https://investor.oracle.com/investor-news/news-details/2026/Oracle-Sets-the-Date-for-its-Second-Quarter-Fiscal-Year-2027-Earnings-Announcement/default.aspx"
     }
   ]
 }
