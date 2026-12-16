@@ -57,12 +57,21 @@ def place(ev: dict) -> date:
     return date.fromisoformat((ev.get("jst") or ev["date"])[:10])
 
 
+def jst_time(ev: dict) -> str:
+    """日本時間の時刻。会社が時刻を出していないときは、いつもの時刻から出した目安なので「頃（例年）」と添える。"""
+    t = (ev.get("jst") or "")[11:16]
+    if not t:
+        return ""
+    t = str(int(t[:2])) + t[2:]
+    return f"{t}頃（例年の時刻）" if ev.get("jst_guess") else t
+
+
 def when_text(ev: dict, company: dict) -> str:
     """「2027年1月27日（水）15:30」のような表示。米国株は日本時間を書き、現地の日付も添える。"""
     if ev.get("approx"):
         return esc(ev["approx"])
     d = place(ev)
-    t = (ev.get("jst") or "")[11:16]
+    t = jst_time(ev)
     s = jp_date(d) + (f" {t}" if t else "")
     if company["market"] == "US":
         local = date.fromisoformat(ev["date"])
@@ -149,9 +158,9 @@ def company_page(c: dict, events: list[dict], peers: list[tuple[dict, dict | Non
     if nxt:
         head_date = nxt.get("approx") or jp_date(place(nxt)).split("（")[0]
         state = "時期のみ発表" if nxt.get("approx") else STATUS[nxt["status"]][0]
-        t = (nxt.get("jst") or "")[11:16] if not nxt.get("approx") else ""
+        t = jst_time(nxt) if not nxt.get("approx") else ""
         if us:
-            # 時刻が分かっているときだけ日本時間の日付になる（place() を参照）。分からないときは現地の日付。
+            # 日付は日本時間（時刻が出ていなければいつもの発表時刻から出した日本の日付。place() を参照）
             tz = "・日本時間" if nxt.get("jst") else ""
             title = f"{name}（{code}）の決算発表日｜次回は{head_date}（{state}{tz}）｜米国株 決算スケジュール"
             when = f"日本時間で{head_date} {t}" if t else f"現地の日付で{head_date}"

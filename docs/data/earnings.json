@@ -19,6 +19,7 @@
       "role": "leader",
       "category": "AI半導体",
       "tz": "America/Los_Angeles",
+      "usual_time": "13:20",
       "ir_url": "https://investor.nvidia.com/"
     },
     {
@@ -29,6 +30,7 @@
       "role": "leader",
       "category": "AI半導体",
       "tz": "America/Los_Angeles",
+      "usual_time": "13:15",
       "ir_url": "https://ir.amd.com/"
     },
     {
@@ -39,6 +41,7 @@
       "role": "leader",
       "category": "AI半導体",
       "tz": "America/New_York",
+      "usual_time": "16:15",
       "ir_url": "https://investors.broadcom.com/",
       "manual": true
     },
@@ -50,6 +53,7 @@
       "role": "leader",
       "category": "AI半導体",
       "tz": "Asia/Taipei",
+      "usual_time": "14:00",
       "ir_url": "https://investor.tsmc.com/english"
     },
     {
@@ -60,6 +64,7 @@
       "role": "leader",
       "category": "製造装置",
       "tz": "Europe/Amsterdam",
+      "usual_time": "07:00",
       "ir_url": "https://investor.asml.com/",
       "manual": true
     },
@@ -71,6 +76,7 @@
       "role": "leader",
       "category": "製造装置",
       "tz": "America/Los_Angeles",
+      "usual_time": "13:00",
       "ir_url": "https://ir.appliedmaterials.com/",
       "manual": true
     },
@@ -82,6 +88,7 @@
       "role": "leader",
       "category": "製造装置",
       "tz": "America/Los_Angeles",
+      "usual_time": "13:00",
       "ir_url": "https://investor.lamresearch.com/"
     },
     {
@@ -92,6 +99,7 @@
       "role": "leader",
       "category": "製造装置",
       "tz": "America/Los_Angeles",
+      "usual_time": "13:00",
       "ir_url": "https://ir.kla.com/"
     },
     {
@@ -102,6 +110,7 @@
       "role": "leader",
       "category": "メモリ・素材",
       "tz": "America/New_York",
+      "usual_time": "16:00",
       "ir_url": "https://investors.micron.com/"
     },
     {
@@ -112,6 +121,7 @@
       "role": "leader",
       "category": "AIの買い手",
       "tz": "America/Los_Angeles",
+      "usual_time": "13:00",
       "ir_url": "https://www.microsoft.com/en-us/investor"
     },
     {
@@ -122,6 +132,7 @@
       "role": "leader",
       "category": "AIの買い手",
       "tz": "America/Los_Angeles",
+      "usual_time": "13:00",
       "ir_url": "https://abc.xyz/investor/"
     },
     {
@@ -132,6 +143,7 @@
       "role": "leader",
       "category": "AIの買い手",
       "tz": "America/Los_Angeles",
+      "usual_time": "13:00",
       "ir_url": "https://investor.atmeta.com/",
       "manual": true
     },
@@ -143,6 +155,7 @@
       "role": "leader",
       "category": "AIの買い手",
       "tz": "America/Los_Angeles",
+      "usual_time": "13:00",
       "ir_url": "https://ir.aboutamazon.com/"
     },
     {
@@ -153,6 +166,7 @@
       "role": "leader",
       "category": "AIの買い手",
       "tz": "America/Chicago",
+      "usual_time": "15:00",
       "ir_url": "https://investor.oracle.com/",
       "manual": true
     },
@@ -175,6 +189,7 @@
       "role": "leader",
       "category": "AIサーバー・ネットワーク",
       "tz": "America/Chicago",
+      "usual_time": "15:05",
       "ir_url": "https://investors.delltechnologies.com/"
     },
     {
@@ -185,6 +200,7 @@
       "role": "leader",
       "category": "AIサーバー・ネットワーク",
       "tz": "America/Los_Angeles",
+      "usual_time": "13:05",
       "ir_url": "https://investors.arista.com/"
     },
     {
@@ -195,6 +211,7 @@
       "role": "leader",
       "category": "AIサーバー・ネットワーク",
       "tz": "America/Los_Angeles",
+      "usual_time": "13:00",
       "ir_url": "https://investor.marvell.com/"
     },
     {
@@ -205,6 +222,7 @@
       "role": "leader",
       "category": "光・電線",
       "tz": "America/New_York",
+      "usual_time": "16:00",
       "ir_url": "https://ir.coherent.com/"
     },
     {
@@ -215,6 +233,7 @@
       "role": "leader",
       "category": "電力・冷却",
       "tz": "America/New_York",
+      "usual_time": "07:00",
       "ir_url": "https://investors.vertiv.com/"
     },
     {
@@ -225,6 +244,7 @@
       "role": "leader",
       "category": "メモリ・素材",
       "tz": "Asia/Seoul",
+      "usual_time": "08:00",
       "ir_url": "https://news.skhynix.com/en/category/ir/"
     },
     {
@@ -235,6 +255,7 @@
       "role": "leader",
       "category": "メモリ・素材",
       "tz": "America/Los_Angeles",
+      "usual_time": "13:00",
       "ir_url": "https://investor.sandisk.com/"
     },
     {
@@ -245,6 +266,7 @@
       "role": "leader",
       "category": "製造装置",
       "tz": "America/New_York",
+      "usual_time": "16:00",
       "ir_url": "https://investors.teradyne.com/"
     },
     {
@@ -255,6 +277,7 @@
       "role": "leader",
       "category": "AIサーバー・ネットワーク",
       "tz": "America/Los_Angeles",
+      "usual_time": "13:00",
       "ir_url": "https://investors.credosemi.com/"
     },
     {
@@ -603,7 +626,8 @@
       "approx": null,
       "source": "https://investors.vertiv.com/events-presentations/events-presentations/default.aspx",
       "checked_at": "2026-11-25T21:45:41Z",
-      "jst": null
+      "jst": "2025-10-22T20:00",
+      "jst_guess": true
     },
     {
       "company": "4063",
@@ -711,7 +735,8 @@
       "approx": null,
       "source": "https://ir.aboutamazon.com/events/default.aspx",
       "checked_at": "2026-12-03T15:06:48Z",
-      "jst": null
+      "jst": "2025-10-31T05:00",
+      "jst_guess": true
     },
     {
       "company": "5802",
@@ -952,7 +977,8 @@
       "approx": null,
       "source": "https://investor.tsmc.com/english/financial-calendar",
       "checked_at": "2026-12-15T10:07:48Z",
-      "jst": null
+      "jst": "2026-01-15T15:00",
+      "jst_guess": true
     },
     {
       "company": "6146",
@@ -1036,7 +1062,8 @@
       "approx": null,
       "source": "https://investor.sandisk.com/news-events/events",
       "checked_at": "2026-12-16T05:59:41Z",
-      "jst": null
+      "jst": "2026-01-30T06:00",
+      "jst_guess": true
     },
     {
       "company": "3778",
@@ -1180,7 +1207,8 @@
       "approx": null,
       "source": "https://ir.aboutamazon.com/events/default.aspx",
       "checked_at": "2026-12-16T05:59:41Z",
-      "jst": null
+      "jst": "2026-02-06T06:00",
+      "jst_guess": true
     },
     {
       "company": "6315",
@@ -1277,7 +1305,8 @@
       "approx": null,
       "source": "https://investors.vertiv.com/events-presentations/events-presentations/default.aspx",
       "checked_at": "2026-12-16T05:59:41Z",
-      "jst": null
+      "jst": "2026-02-11T21:00",
+      "jst_guess": true
     },
     {
       "company": "285A",
@@ -1325,7 +1354,8 @@
       "approx": null,
       "source": "https://investors.arista.com/Communications/Press-Releases-and-Events/default.aspx",
       "checked_at": "2026-12-16T05:59:41Z",
-      "jst": null
+      "jst": "2026-02-13T06:05",
+      "jst_guess": true
     },
     {
       "company": "6361",
@@ -1374,7 +1404,8 @@
       "approx": null,
       "source": "https://investors.credosemi.com/news-events/events/default.aspx",
       "checked_at": "2026-12-16T05:59:41Z",
-      "jst": null
+      "jst": "2026-03-03T06:00",
+      "jst_guess": true
     },
     {
       "company": "MU",
@@ -1386,7 +1417,8 @@
       "approx": null,
       "source": "https://investors.micron.com/events-and-presentations/default.aspx",
       "checked_at": "2026-12-16T05:59:41Z",
-      "jst": null
+      "jst": "2026-03-19T05:00",
+      "jst_guess": true
     },
     {
       "company": "CRDO",
@@ -1398,7 +1430,8 @@
       "approx": null,
       "source": "https://investors.credosemi.com/news-events/events/default.aspx",
       "checked_at": "2026-12-16T05:59:41Z",
-      "jst": null
+      "jst": "2026-04-15T05:00",
+      "jst_guess": true
     },
     {
       "company": "TSM",
@@ -1410,7 +1443,8 @@
       "approx": null,
       "source": "https://investor.tsmc.com/english/financial-calendar",
       "checked_at": "2026-12-15T10:07:48Z",
-      "jst": null
+      "jst": "2026-04-16T15:00",
+      "jst_guess": true
     },
     {
       "company": "6146",
@@ -1446,7 +1480,8 @@
       "approx": null,
       "source": "https://news.skhynix.com/en/category/ir/",
       "checked_at": "2026-11-22T17:34:32Z",
-      "jst": null
+      "jst": "2026-04-22T08:00",
+      "jst_guess": true
     },
     {
       "company": "VRT",
@@ -1458,7 +1493,8 @@
       "approx": null,
       "source": "https://investors.vertiv.com/events-presentations/events-presentations/default.aspx",
       "checked_at": "2026-12-16T05:59:41Z",
-      "jst": null
+      "jst": "2026-04-22T20:00",
+      "jst_guess": true
     },
     {
       "company": "SKHY",
@@ -1470,7 +1506,8 @@
       "approx": null,
       "source": "https://news.skhynix.com/en/q1-2026-earnings-conference-call-invitation/",
       "checked_at": "2026-12-16T05:59:41Z",
-      "jst": null
+      "jst": "2026-04-23T08:00",
+      "jst_guess": true
     },
     {
       "company": "6723",
@@ -1579,7 +1616,8 @@
       "approx": null,
       "source": "https://ir.aboutamazon.com/events/default.aspx",
       "checked_at": "2026-12-16T05:59:41Z",
-      "jst": null
+      "jst": "2026-04-30T05:00",
+      "jst_guess": true
     },
     {
       "company": "6920",
@@ -1628,7 +1666,8 @@
       "approx": null,
       "source": "https://investor.sandisk.com/news-events/events",
       "checked_at": "2026-12-16T05:59:41Z",
-      "jst": null
+      "jst": "2026-05-01T05:00",
+      "jst_guess": true
     },
     {
       "company": "ANET",
@@ -1640,7 +1679,8 @@
       "approx": null,
       "source": "https://investors.arista.com/Communications/Press-Releases-and-Events/default.aspx",
       "checked_at": "2026-12-16T05:59:41Z",
-      "jst": null
+      "jst": "2026-05-06T05:05",
+      "jst_guess": true
     },
     {
       "company": "COHR",
@@ -1905,7 +1945,8 @@
       "approx": null,
       "source": "https://investors.credosemi.com/news-events/events/default.aspx",
       "checked_at": "2026-12-16T05:59:41Z",
-      "jst": null
+      "jst": "2026-06-02T05:00",
+      "jst_guess": true
     },
     {
       "company": "TSM",
@@ -1917,7 +1958,8 @@
       "approx": null,
       "source": "https://investor.tsmc.com/english/financial-calendar",
       "checked_at": "2026-12-15T10:07:48Z",
-      "jst": null
+      "jst": "2026-07-16T15:00",
+      "jst_guess": true
     },
     {
       "company": "GOOGL",
@@ -2062,7 +2104,8 @@
       "approx": null,
       "source": "https://news.skhynix.com/en/q2-2026-earnings-conference-call-invitation/",
       "checked_at": "2026-12-16T05:59:41Z",
-      "jst": null
+      "jst": "2026-07-29T08:00",
+      "jst_guess": true
     },
     {
       "company": "TER",
@@ -2086,7 +2129,8 @@
       "approx": null,
       "source": "https://investors.vertiv.com/events-presentations/events-presentations/default.aspx",
       "checked_at": "2026-12-16T05:59:41Z",
-      "jst": null
+      "jst": "2026-07-29T20:00",
+      "jst_guess": true
     },
     {
       "company": "6504",
@@ -2123,7 +2167,8 @@
       "approx": null,
       "source": "https://ir.aboutamazon.com/events/default.aspx",
       "checked_at": "2026-12-16T05:59:41Z",
-      "jst": null
+      "jst": "2026-07-31T05:00",
+      "jst_guess": true
     },
     {
       "company": "285A",
@@ -2231,7 +2276,8 @@
       "approx": null,
       "source": "https://investors.arista.com/Communications/Press-Releases-and-Events/default.aspx",
       "checked_at": "2026-12-16T05:59:41Z",
-      "jst": null
+      "jst": "2026-08-05T05:05",
+      "jst_guess": true
     },
     {
       "company": "3110",
@@ -2411,7 +2457,8 @@
       "approx": null,
       "source": "https://ir.appliedmaterials.com/events-and-presentations",
       "checked_at": "2026-11-21T11:19:47Z",
-      "jst": null
+      "jst": "2026-08-14T05:00",
+      "jst_guess": true
     },
     {
       "company": "6361",
@@ -2460,7 +2507,8 @@
       "approx": null,
       "source": "https://investors.credosemi.com/news-events/events/default.aspx",
       "checked_at": "2026-12-16T05:59:41Z",
-      "jst": null
+      "jst": "2026-09-02T05:00",
+      "jst_guess": true
     },
     {
       "company": "DELL",
@@ -2496,7 +2544,8 @@
       "approx": null,
       "source": "https://investors.micron.com/events-and-presentations/default.aspx",
       "checked_at": "2026-12-16T05:59:41Z",
-      "jst": null
+      "jst": "2026-10-01T05:00",
+      "jst_guess": true
     },
     {
       "company": "ASML",
@@ -2508,7 +2557,8 @@
       "approx": null,
       "source": "https://investor.asml.com/quarterly-results",
       "checked_at": "2026-11-21T11:19:47Z",
-      "jst": null
+      "jst": "2026-10-14T14:00",
+      "jst_guess": true
     },
     {
       "company": "TSM",
@@ -2520,7 +2570,8 @@
       "approx": null,
       "source": "https://investor.tsmc.com/english/financial-calendar",
       "checked_at": "2026-12-15T10:07:48Z",
-      "jst": null
+      "jst": "2026-10-15T15:00",
+      "jst_guess": true
     },
     {
       "company": "LRCX",
@@ -2653,7 +2704,8 @@
       "approx": null,
       "source": "https://www.microsoft.com/en-us/investor",
       "checked_at": "2026-12-16T05:59:41Z",
-      "jst": null
+      "jst": "2026-10-29T05:00",
+      "jst_guess": true
     },
     {
       "company": "SKHY",
@@ -2665,7 +2717,8 @@
       "approx": null,
       "source": "https://news.skhynix.com/en/q3-2026-earnings-conference-call-invitation/",
       "checked_at": "2026-12-16T05:59:41Z",
-      "jst": null
+      "jst": "2026-10-28T08:00",
+      "jst_guess": true
     },
     {
       "company": "TER",
@@ -2689,7 +2742,8 @@
       "approx": null,
       "source": "https://investors.vertiv.com/events-presentations/events-presentations/default.aspx",
       "checked_at": "2026-12-16T05:59:41Z",
-      "jst": null
+      "jst": "2026-10-28T20:00",
+      "jst_guess": true
     },
     {
       "company": "4062",
@@ -2737,7 +2791,8 @@
       "approx": null,
       "source": "https://ir.aboutamazon.com/events/default.aspx",
       "checked_at": "2026-12-16T05:59:41Z",
-      "jst": null
+      "jst": "2026-10-30T05:00",
+      "jst_guess": true
     },
     {
       "company": "SNDK",
@@ -2869,7 +2924,8 @@
       "approx": null,
       "source": "https://investors.arista.com/Communications/Press-Releases-and-Events/default.aspx",
       "checked_at": "2026-12-16T05:59:41Z",
-      "jst": null
+      "jst": "2026-11-04T06:05",
+      "jst_guess": true
     },
     {
       "company": "7729",
@@ -3049,7 +3105,8 @@
       "approx": null,
       "source": "https://ir.appliedmaterials.com/events-and-presentations",
       "checked_at": "2026-11-21T11:19:47Z",
-      "jst": null
+      "jst": "2026-11-13T06:00",
+      "jst_guess": true
     },
     {
       "company": "6361",
@@ -3098,7 +3155,8 @@
       "approx": null,
       "source": "https://investors.credosemi.com/news-events/events/default.aspx",
       "checked_at": "2026-12-16T05:59:41Z",
-      "jst": null
+      "jst": "2026-12-02T06:00",
+      "jst_guess": true
     },
     {
       "company": "MRVL",
@@ -3146,31 +3204,34 @@
       "approx": null,
       "source": "https://investors.micron.com/events-and-presentations/default.aspx",
       "checked_at": "2026-12-16T05:59:41Z",
-      "jst": null
+      "jst": "2026-12-18T06:00",
+      "jst_guess": true
     },
     {
       "company": "TSM",
       "date": "2027-01-14",
       "time": null,
       "tz": "Asia/Taipei",
-      "jst": null,
+      "jst": "2027-01-14T15:00",
       "label": null,
       "status": "estimated",
       "basis": "前年同期（2026-01-15）と同じ時期と推定",
       "source": "https://investor.tsmc.com/english",
-      "checked_at": null
+      "checked_at": null,
+      "jst_guess": true
     },
     {
       "company": "META",
       "date": "2027-01-20",
       "time": null,
       "tz": "America/Los_Angeles",
-      "jst": null,
+      "jst": "2027-01-21T06:00",
       "label": null,
       "status": "estimated",
       "basis": "前回の決算から約3か月ごとと推定",
       "source": "https://investor.atmeta.com/",
-      "checked_at": null
+      "checked_at": null,
+      "jst_guess": true
     },
     {
       "company": "7735",
@@ -3218,79 +3279,86 @@
       "approx": null,
       "source": "https://investor.asml.com/",
       "checked_at": "2026-12-16T05:59:41Z",
-      "jst": null
+      "jst": "2027-01-27T15:00",
+      "jst_guess": true
     },
     {
       "company": "GOOGL",
       "date": "2027-01-27",
       "time": null,
       "tz": "America/Los_Angeles",
-      "jst": null,
+      "jst": "2027-01-28T06:00",
       "label": null,
       "status": "estimated",
       "basis": "前回の決算から約3か月ごとと推定",
       "source": "https://abc.xyz/investor/",
-      "checked_at": null
+      "checked_at": null,
+      "jst_guess": true
     },
     {
       "company": "KLAC",
       "date": "2027-01-27",
       "time": null,
       "tz": "America/Los_Angeles",
-      "jst": null,
+      "jst": "2027-01-28T06:00",
       "label": null,
       "status": "estimated",
       "basis": "前回の決算から約3か月ごとと推定",
       "source": "https://ir.kla.com/",
-      "checked_at": null
+      "checked_at": null,
+      "jst_guess": true
     },
     {
       "company": "LRCX",
       "date": "2027-01-27",
       "time": null,
       "tz": "America/Los_Angeles",
-      "jst": null,
+      "jst": "2027-01-28T06:00",
       "label": null,
       "status": "estimated",
       "basis": "前年同期（2026-01-28）と同じ時期と推定",
       "source": "https://investor.lamresearch.com/",
-      "checked_at": null
+      "checked_at": null,
+      "jst_guess": true
     },
     {
       "company": "MSFT",
       "date": "2027-01-27",
       "time": null,
       "tz": "America/Los_Angeles",
-      "jst": null,
+      "jst": "2027-01-28T06:00",
       "label": null,
       "status": "estimated",
       "basis": "前回の決算から約3か月ごとと推定",
       "source": "https://www.microsoft.com/en-us/investor",
-      "checked_at": null
+      "checked_at": null,
+      "jst_guess": true
     },
     {
       "company": "SKHY",
       "date": "2027-01-27",
       "time": null,
       "tz": "Asia/Seoul",
-      "jst": null,
+      "jst": "2027-01-27T08:00",
       "label": null,
       "status": "estimated",
       "basis": "前回の決算から約3か月ごとと推定",
       "source": "https://news.skhynix.com/en/category/ir/",
-      "checked_at": null
+      "checked_at": null,
+      "jst_guess": true
     },
     {
       "company": "TER",
       "date": "2027-01-27",
       "time": null,
       "tz": "America/New_York",
-      "jst": null,
+      "jst": "2027-01-28T06:00",
       "label": null,
       "status": "estimated",
       "basis": "前回の決算から約3か月ごとと推定",
       "source": "https://investors.teradyne.com/",
-      "checked_at": null
+      "checked_at": null,
+      "jst_guess": true
     },
     {
       "company": "6146",
@@ -3345,12 +3413,13 @@
       "date": "2027-01-28",
       "time": null,
       "tz": "America/Los_Angeles",
-      "jst": null,
+      "jst": "2027-01-29T06:00",
       "label": null,
       "status": "estimated",
       "basis": "前年同期（2026-01-29）と同じ時期と推定",
       "source": "https://investor.sandisk.com/",
-      "checked_at": null
+      "checked_at": null,
+      "jst_guess": true
     },
     {
       "company": "3778",
@@ -3441,24 +3510,26 @@
       "date": "2027-02-02",
       "time": null,
       "tz": "America/Los_Angeles",
-      "jst": null,
+      "jst": "2027-02-03T06:15",
       "label": null,
       "status": "estimated",
       "basis": "前回の決算から約3か月ごとと推定",
       "source": "https://ir.amd.com/",
-      "checked_at": null
+      "checked_at": null,
+      "jst_guess": true
     },
     {
       "company": "COHR",
       "date": "2027-02-03",
       "time": null,
       "tz": "America/New_York",
-      "jst": null,
+      "jst": "2027-02-04T06:00",
       "label": null,
       "status": "estimated",
       "basis": "前年同期（2026-02-04）と同じ時期と推定",
       "source": "https://ir.coherent.com/",
-      "checked_at": null
+      "checked_at": null,
+      "jst_guess": true
     },
     {
       "company": "2802",
@@ -3501,12 +3572,13 @@
       "date": "2027-02-04",
       "time": null,
       "tz": "America/Los_Angeles",
-      "jst": null,
+      "jst": "2027-02-05T06:00",
       "label": null,
       "status": "estimated",
       "basis": "前年同期（2026-02-05）と同じ時期と推定",
       "source": "https://ir.aboutamazon.com/",
-      "checked_at": null
+      "checked_at": null,
+      "jst_guess": true
     },
     {
       "company": "5805",
@@ -3645,36 +3717,39 @@
       "date": "2027-02-10",
       "time": null,
       "tz": "America/New_York",
-      "jst": null,
+      "jst": "2027-02-10T21:00",
       "label": null,
       "status": "estimated",
       "basis": "前年同期（2026-02-11）と同じ時期と推定",
       "source": "https://investors.vertiv.com/",
-      "checked_at": null
+      "checked_at": null,
+      "jst_guess": true
     },
     {
       "company": "AMAT",
       "date": "2027-02-11",
       "time": null,
       "tz": "America/Los_Angeles",
-      "jst": null,
+      "jst": "2027-02-12T06:00",
       "label": null,
       "status": "estimated",
       "basis": "前回の決算から約3か月ごとと推定",
       "source": "https://ir.appliedmaterials.com/",
-      "checked_at": null
+      "checked_at": null,
+      "jst_guess": true
     },
     {
       "company": "ANET",
       "date": "2027-02-11",
       "time": null,
       "tz": "America/Los_Angeles",
-      "jst": null,
+      "jst": "2027-02-12T06:05",
       "label": null,
       "status": "estimated",
       "basis": "前年同期（2026-02-12）と同じ時期と推定",
       "source": "https://investors.arista.com/",
-      "checked_at": null
+      "checked_at": null,
+      "jst_guess": true
     },
     {
       "company": "6361",
@@ -3729,72 +3804,78 @@
       "date": "2027-02-23",
       "time": null,
       "tz": "America/Chicago",
-      "jst": null,
+      "jst": "2027-02-24T06:05",
       "label": null,
       "status": "estimated",
       "basis": "前回の決算から約3か月ごとと推定",
       "source": "https://investors.delltechnologies.com/",
-      "checked_at": null
+      "checked_at": null,
+      "jst_guess": true
     },
     {
       "company": "NVDA",
       "date": "2027-02-24",
       "time": null,
       "tz": "America/Los_Angeles",
-      "jst": null,
+      "jst": "2027-02-25T06:20",
       "label": null,
       "status": "estimated",
       "basis": "前年同期（2026-02-25）と同じ時期と推定",
       "source": "https://investor.nvidia.com/",
-      "checked_at": null
+      "checked_at": null,
+      "jst_guess": true
     },
     {
       "company": "CRDO",
       "date": "2027-03-01",
       "time": null,
       "tz": "America/Los_Angeles",
-      "jst": null,
+      "jst": "2027-03-02T06:00",
       "label": null,
       "status": "estimated",
       "basis": "前年同期（2026-03-02）と同じ時期と推定",
       "source": "https://investors.credosemi.com/",
-      "checked_at": null
+      "checked_at": null,
+      "jst_guess": true
     },
     {
       "company": "MRVL",
       "date": "2027-03-02",
       "time": null,
       "tz": "America/Los_Angeles",
-      "jst": null,
+      "jst": "2027-03-03T06:00",
       "label": null,
       "status": "estimated",
       "basis": "前回の決算から約3か月ごとと推定",
       "source": "https://investor.marvell.com/",
-      "checked_at": null
+      "checked_at": null,
+      "jst_guess": true
     },
     {
       "company": "AVGO",
       "date": "2027-03-10",
       "time": null,
       "tz": "America/New_York",
-      "jst": null,
+      "jst": "2027-03-11T06:15",
       "label": null,
       "status": "estimated",
       "basis": "前回の決算から約3か月ごとと推定",
       "source": "https://investors.broadcom.com/",
-      "checked_at": null
+      "checked_at": null,
+      "jst_guess": true
     },
     {
       "company": "ORCL",
       "date": "2027-03-15",
       "time": null,
       "tz": "America/Chicago",
-      "jst": null,
+      "jst": "2027-03-16T05:00",
       "label": null,
       "status": "estimated",
       "basis": "前回の決算から約3か月ごとと推定",
       "source": "https://investor.oracle.com/",
-      "checked_at": null
+      "checked_at": null,
+      "jst_guess": true
     }
   ],
   "status": {

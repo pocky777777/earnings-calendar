@@ -89,6 +89,20 @@ def to_jst(d: str, t: str | None, tz: str) -> str | None:
     return local.astimezone(JST).strftime("%Y-%m-%dT%H:%M")
 
 
+def set_jst(ev: dict, company: dict) -> None:
+    """予定に日本時間（jst）を付ける。サイトは日付も時刻もすべて日本時間で表示するため。
+    - 時刻が発表されていればそれを日本時間に直す
+    - 海外の会社で時刻が出ていなければ、いつもの発表時刻（companies.json の usual_time）で直し、
+      jst_guess を立てる（米国の引け後の決算は日本では翌朝になるので、現地の日付のままだと1日ずれる）
+    - 「1月下旬」のような時期だけの予定と、日本の会社で時刻が無いものは jst なし（日付はそのまま日本の日付）"""
+    ev.pop("jst_guess", None)
+    ev["jst"] = to_jst(ev["date"], ev.get("time"), ev.get("tz") or company["tz"])
+    if ev["jst"] or ev.get("approx") or not company.get("usual_time"):
+        return
+    ev["jst"] = to_jst(ev["date"], company["usual_time"], company["tz"])
+    ev["jst_guess"] = True
+
+
 def merge(events: list[dict], company: dict, cands: list[Candidate], today: date, now: str) -> list[dict]:
     """1社分の取得結果を既存のイベントに混ぜる。
     - 過去の日付は「実績(done)」として履歴に残す（消さない）
@@ -123,7 +137,7 @@ def merge(events: list[dict], company: dict, cands: list[Candidate], today: date
     for ev in by_date.values():
         if ev["status"] == "confirmed" and date.fromisoformat(ev["date"]) < today:
             ev["status"] = "done"
-        ev["jst"] = to_jst(ev["date"], ev.get("time"), ev.get("tz") or tz)
+        set_jst(ev, company)
 
     return others + sorted(by_date.values(), key=lambda e: e["date"])
 
@@ -160,11 +174,13 @@ def estimate(events: list[dict], company: dict, today: date) -> list[dict]:
     moved = business_day_on_or_before(target, company.get("market", "JP"))
     if moved != target and moved >= today:
         target, basis = moved, basis + "（休日を避けて前の営業日に）"
-    events.append({
+    ev = {
         "company": cid, "date": target.isoformat(), "time": None, "tz": company["tz"], "jst": None,
         "label": None, "status": "estimated", "basis": basis, "source": company["ir_url"],
         "checked_at": None,
-    })
+    }
+    set_jst(ev, company)
+    events.append(ev)
     return events
 
 
@@ -230,6 +246,10 @@ def run(dry_run: bool = False, today: date | None = None) -> int:
     # 設定から外した会社のデータは残さない
     ids = {c["id"] for c in config["companies"]}
     events = [e for e in events if e["company"] in ids]
+    # 取得に失敗した会社の前回の予定や、昔の書式の予定にも、日本時間を付け直す
+    by_id = {c["id"]: c for c in config["companies"]}
+    for ev in events:
+        set_jst(ev, by_id[ev["company"]])
     status = {k: v for k, v in status.items() if k in ids}
 
     out = {

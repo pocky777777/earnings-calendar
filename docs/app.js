@@ -106,9 +106,11 @@
   };
 
   // ---------- 予定の扱い ----------
-  // カレンダーに置く日付: 時刻が分かっていれば日本時間の日付、無ければ現地の日付
+  // カレンダーに置く日付と時刻は、すべて日本時間。
+  // 海外の会社で時刻が出ていない予定は、いつもの発表時刻から日本時間に直してある（jst_guess。米国の引け後なら日本の翌朝）
   const placeDate = (ev) => (ev.jst ? ev.jst.slice(0, 10) : ev.date);
-  const timeOf = (ev) => (ev.jst ? ev.jst.slice(11, 16) : null);
+  const timeOf = (ev) => (ev.jst ? ev.jst.slice(11, 16).replace(/^0/, "") : null);
+  const timeLabel = (ev) => { const t = timeOf(ev); return t && ev.jst_guess ? `${t}頃（例年）` : t; };
   const approxShort = (ev) => ev.approx.replace(/^\d+月/, "");
   const badgeOf = (ev) =>
     ev.status === "done" ? ["発表済み", "b-done"]
@@ -122,7 +124,7 @@
   };
   const whenText = (ev) => {
     if (ev.approx) return ev.approx;
-    const t = timeOf(ev);
+    const t = timeLabel(ev);
     return `${fmtDate(placeDate(ev))}${t ? " " + t : ""}`;
   };
 
@@ -135,7 +137,7 @@
     const by = {};
     for (const ev of state.data.events) if (visible(ev)) (by[placeDate(ev)] ||= []).push(ev);
     const rank = (e) => (e.status === "done" ? 2 : e.status === "estimated" ? 1 : 0);
-    for (const k in by) by[k].sort((a, b) => rank(a) - rank(b) || (timeOf(a) || "99").localeCompare(timeOf(b) || "99"));
+    for (const k in by) by[k].sort((a, b) => rank(a) - rank(b) || ((a.jst || "").slice(11) || "99").localeCompare((b.jst || "").slice(11) || "99"));
     return by;
   };
   const nextEventOf = (cid, today) => state.data.events
@@ -197,8 +199,8 @@
   // 銘柄1行（週間・月間の右の一覧）
   function eventRow(ev, { withCategory = true } = {}) {
     const c = state.companies[ev.company];
-    const t = timeOf(ev);
-    const sub = [withCategory ? c.category : null, t ? `${t}${c.market === "US" ? "（日本時間）" : ""}` : null].filter(Boolean).join(" ・ ");
+    const t = timeLabel(ev);
+    const sub = [withCategory ? c.category : null, t].filter(Boolean).join(" ・ ");
     return el("li", {}, el("button", { type: "button", class: "row", onclick: () => openDetail(ev) },
       el("div", { class: "row-main" },
         el("div", { class: "row-title" },
@@ -465,8 +467,9 @@
     if (ev.approx) {
       rows.push(["時期", `${ev.approx}（日付はまだ発表されていません）`]);
     } else {
-      rows.push(["現地の日付", `${fmtDate(ev.date)}${ev.time ? " " + ev.time : ""}${c.market === "US" ? "（現地時間）" : ""}`]);
-      if (c.market === "US") rows.push(["日本時間", ev.jst ? `${fmtDate(ev.jst)} ${timeOf(ev)}頃` : "時刻未発表"]);
+      const t = timeOf(ev);
+      rows.push(["日本時間", `${fmtDate(placeDate(ev))}${t ? ` ${t}頃` : ""}${ev.jst_guess ? "（会社は時刻を未発表。例年の発表時刻から）" : ""}`]);
+      if (c.market === "US") rows.push(["現地の日付", `${fmtDate(ev.date)}${ev.time ? " " + ev.time : ""}（現地時間）`]);
     }
     if (ev.basis) rows.push(["推定の根拠", ev.basis]);
     rows.push(["カテゴリ", `${c.category}・${c.role === "leader" ? "けん引役" : "関連株"}`]);

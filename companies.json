@@ -1,5 +1,5 @@
 {
-  "_comment": "掲載する会社の設定。sources は上から順に試し、決算日が取れた時点で止まる。render: JavaScriptで表示するページはブラウザで表示してから読む。follow: 一覧ページ内でリンク文字が一致する記事（新しい順に最大3件）も読む。date_line: 日付だけの行が項目名の前(before)か後(after)か。各社のページは2026-11に実際に開いて確認済み。",
+  "_comment": "掲載する会社の設定。sources は上から順に試し、決算日が取れた時点で止まる。render: JavaScriptで表示するページはブラウザで表示してから読む。follow: 一覧ページ内でリンク文字が一致する記事（新しい順に最大3件）も読む。date_line: 日付だけの行が項目名の前(before)か後(after)か。各社のページは2026-11に実際に開いて確認済み。usual_time: 海外の会社がいつも発表する現地の時刻（会社のtzで）。発表時刻が出ていない予定も、この時刻で日本時間の日付に直して置く（米国の引け後なら日本の翌朝）。",
   "categories": [
     "AI半導体",
     "製造装置",
@@ -20,6 +20,7 @@
       "category": "AI半導体",
       "lang": "en",
       "tz": "America/Los_Angeles",
+      "usual_time": "13:20",
       "ir_url": "https://investor.nvidia.com/",
       "sources": [
         {
@@ -37,6 +38,7 @@
       "category": "AI半導体",
       "lang": "en",
       "tz": "America/Los_Angeles",
+      "usual_time": "13:15",
       "ir_url": "https://ir.amd.com/",
       "sources": [
         {
@@ -53,6 +55,7 @@
       "category": "AI半導体",
       "lang": "en",
       "tz": "America/New_York",
+      "usual_time": "16:15",
       "ir_url": "https://investors.broadcom.com/",
       "sources": [
         {
@@ -71,6 +74,7 @@
       "category": "AI半導体",
       "lang": "en",
       "tz": "Asia/Taipei",
+      "usual_time": "14:00",
       "ir_url": "https://investor.tsmc.com/english",
       "sources": [
         {
@@ -88,6 +92,7 @@
       "category": "製造装置",
       "lang": "en",
       "tz": "Europe/Amsterdam",
+      "usual_time": "07:00",
       "ir_url": "https://investor.asml.com/",
       "sources": [
         {
@@ -106,6 +111,7 @@
       "category": "製造装置",
       "lang": "en",
       "tz": "America/Los_Angeles",
+      "usual_time": "13:00",
       "ir_url": "https://ir.appliedmaterials.com/",
       "sources": [
         {
@@ -124,6 +130,7 @@
       "category": "製造装置",
       "lang": "en",
       "tz": "America/Los_Angeles",
+      "usual_time": "13:00",
       "ir_url": "https://investor.lamresearch.com/",
       "sources": [
         {
@@ -141,6 +148,7 @@
       "category": "製造装置",
       "lang": "en",
       "tz": "America/Los_Angeles",
+      "usual_time": "13:00",
       "ir_url": "https://ir.kla.com/",
       "sources": [
         {
@@ -157,6 +165,7 @@
       "category": "メモリ・素材",
       "lang": "en",
       "tz": "America/New_York",
+      "usual_time": "16:00",
       "ir_url": "https://investors.micron.com/",
       "sources": [
         {
@@ -174,6 +183,7 @@
       "category": "AIの買い手",
       "lang": "en",
       "tz": "America/Los_Angeles",
+      "usual_time": "13:00",
       "ir_url": "https://www.microsoft.com/en-us/investor",
       "sources": [
         {
@@ -191,6 +201,7 @@
       "category": "AIの買い手",
       "lang": "en",
       "tz": "America/Los_Angeles",
+      "usual_time": "13:00",
       "ir_url": "https://abc.xyz/investor/",
       "sources": [
         {
@@ -209,6 +220,7 @@
       "category": "AIの買い手",
       "lang": "en",
       "tz": "America/Los_Angeles",
+      "usual_time": "13:00",
       "ir_url": "https://investor.atmeta.com/",
       "sources": [
         {
@@ -228,6 +240,7 @@
       "category": "AIの買い手",
       "lang": "en",
       "tz": "America/Los_Angeles",
+      "usual_time": "13:00",
       "ir_url": "https://ir.aboutamazon.com/",
       "sources": [
         {
@@ -246,6 +259,7 @@
       "category": "AIの買い手",
       "lang": "en",
       "tz": "America/Chicago",
+      "usual_time": "15:00",
       "ir_url": "https://investor.oracle.com/",
       "sources": [
         {
@@ -283,6 +297,7 @@
       "category": "AIサーバー・ネットワーク",
       "lang": "en",
       "tz": "America/Chicago",
+      "usual_time": "15:05",
       "ir_url": "https://investors.delltechnologies.com/",
       "sources": [
         {
@@ -299,6 +314,7 @@
       "category": "AIサーバー・ネットワーク",
       "lang": "en",
       "tz": "America/Los_Angeles",
+      "usual_time": "13:05",
       "ir_url": "https://investors.arista.com/",
       "sources": [
         {
@@ -316,6 +332,7 @@
       "category": "AIサーバー・ネットワーク",
       "lang": "en",
       "tz": "America/Los_Angeles",
+      "usual_time": "13:00",
       "ir_url": "https://investor.marvell.com/",
       "sources": [
         {
@@ -332,6 +349,7 @@
       "category": "光・電線",
       "lang": "en",
       "tz": "America/New_York",
+      "usual_time": "16:00",
       "ir_url": "https://ir.coherent.com/",
       "sources": [
         {
@@ -349,6 +367,7 @@
       "category": "電力・冷却",
       "lang": "en",
       "tz": "America/New_York",
+      "usual_time": "07:00",
       "ir_url": "https://investors.vertiv.com/",
       "sources": [
         {
@@ -366,6 +385,7 @@
       "category": "メモリ・素材",
       "lang": "en",
       "tz": "Asia/Seoul",
+      "usual_time": "08:00",
       "ir_url": "https://news.skhynix.com/en/category/ir/",
       "sources": [
         {
@@ -383,6 +403,7 @@
       "category": "メモリ・素材",
       "lang": "en",
       "tz": "America/Los_Angeles",
+      "usual_time": "13:00",
       "ir_url": "https://investor.sandisk.com/",
       "sources": [
         {
@@ -400,6 +421,7 @@
       "category": "製造装置",
       "lang": "en",
       "tz": "America/New_York",
+      "usual_time": "16:00",
       "ir_url": "https://investors.teradyne.com/",
       "sources": [
         {
@@ -416,6 +438,7 @@
       "category": "AIサーバー・ネットワーク",
       "lang": "en",
       "tz": "America/Los_Angeles",
+      "usual_time": "13:00",
       "ir_url": "https://investors.credosemi.com/",
       "sources": [
         {

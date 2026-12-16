@@ -37,7 +37,7 @@ def test_build_writes_company_pages_index_and_sitemap(tmp_path):
     assert "2026年10月28日（水）" in adv            # 過去の決算
     assert 'href="7735.html"' in adv and "1月下旬" in adv   # 同じ分野の会社へのリンク
     nv = (out / "NVDA.html").read_text(encoding="utf-8")
-    assert "2027年2月25日（木） 07:00（日本時間）" in nv
+    assert "2027年2月25日（木） 7:00（日本時間）" in nv
     assert "現地 2月24日 14:00" in nv
     assert "（確定・日本時間）" in nv and "米国株 決算スケジュール" in nv and "NVIDIA・NVDA" in nv
     sc = (out / "7735.html").read_text(encoding="utf-8")
