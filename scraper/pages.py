@@ -22,6 +22,7 @@ OUT = DOCS / "c"
 SITE = "https://pocky777777.github.io/earnings-calendar/"
 BRAND = "ひとくち決算カレンダー"
 YOUTUBE = "https://www.youtube.com/@hitokuchi_kessan"
+ANALYSIS = "https://claude.ai/artifact/DJkHWzc3LVTn6HLE9SoQKw"   # 決算の解説（毎週更新のartifact版）
 JST = ZoneInfo("Asia/Tokyo")
 DOW = "月火水木金土日"
 
@@ -139,6 +140,7 @@ def page_shell(title: str, description: str, canonical: str, body: str, depth: s
     <div class="wrap">
       <p>日付は各社のIRページから毎晩自動で取得しています（一部の会社は会社の発表を確認して手入力）。会社の都合で変わることがあるので、最終確認は出典でお願いします。投資の助言ではありません。</p>
       <p><a href="{YOUTUBE}" target="_blank" rel="noopener">YouTube「ひとくち決算」</a>で、決算から見る値動きを短い動画で解説しています。</p>
+      <p>決算の中身と日本株への影響は<a href="{ANALYSIS}" target="_blank" rel="noopener">決算の解説ページ</a>にまとめています（毎週月曜更新）。</p>
     </div>
   </footer>
 </body>
