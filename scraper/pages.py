@@ -116,6 +116,7 @@ def page_shell(title: str, description: str, canonical: str, body: str, depth: s
   <meta property="og:locale" content="ja_JP">
   <meta name="twitter:card" content="summary_large_image">
   <link rel="stylesheet" href="{depth}style.css">
+  <script src="{depth}analytics.js" defer></script>
 </head>
 <body>
   <header class="site-header">
