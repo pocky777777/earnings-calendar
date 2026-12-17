@@ -10,7 +10,7 @@
  * どちらか片方だけ書けばよい（両方書くと両方に送る）。
  */
 (function () {
-  var GA_ID = "";
+  var GA_ID = "G-L8KWGCDQ6C";
   var GOATCOUNTER = "";
 
   // 手元のPCで開いたとき（file:// や localhost）は数えない
