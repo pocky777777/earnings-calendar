@@ -1,5 +1,5 @@
 {
-  "_comment": "掲載する会社の設定。sources は上から順に試し、決算日が取れた時点で止まる。render: JavaScriptで表示するページはブラウザで表示してから読む。follow: 一覧ページ内でリンク文字が一致する記事（新しい順に最大3件）も読む。date_line: 日付だけの行が項目名の前(before)か後(after)か。各社のページは2026-11に実際に開いて確認済み。usual_time: 海外の会社がいつも発表する現地の時刻（会社のtzで）。発表時刻が出ていない予定も、この時刻で日本時間の日付に直して置く（米国の引け後なら日本の翌朝）。",
+  "_comment": "掲載する会社の設定。sources は上から順に試し、決算日が取れた時点で止まる。render: JavaScriptで表示するページはブラウザで表示してから読む。follow: 一覧ページ内でリンク文字が一致する記事（新しい順に最大3件）も読む。date_line: 日付だけの行が項目名の前(before)か後(after)か。各社のページは2026-11に実際に開いて確認済み。usual_time: 海外の会社がいつも発表する現地の時刻（会社のtzで）。発表時刻が出ていない予定も、この時刻で日本時間の日付に直して置く（米国の引け後なら日本の翌朝）。 market: JP=日本株 / US=米国株 / INTL=海外株（米国・日本以外の会社。米国ADRで取引できる会社も含む）。",
   "categories": [
     "AI半導体",
     "製造装置",
@@ -69,7 +69,7 @@
       "id": "TSM",
       "name": "TSMC",
       "name_en": "Taiwan Semiconductor (ADR)",
-      "market": "US",
+      "market": "INTL",
       "role": "leader",
       "category": "AI半導体",
       "lang": "en",
@@ -87,7 +87,7 @@
       "id": "ASML",
       "name": "ASML",
       "name_en": "ASML Holding (ADR)",
-      "market": "US",
+      "market": "INTL",
       "role": "leader",
       "category": "製造装置",
       "lang": "en",
@@ -380,7 +380,7 @@
       "id": "SKHY",
       "name": "SKハイニックス",
       "name_en": "SK hynix (ADR)",
-      "market": "US",
+      "market": "INTL",
       "role": "leader",
       "category": "メモリ・素材",
       "lang": "en",
@@ -450,6 +450,234 @@
           "render": true
         }
       ]
+    },
+    {
+      "id": "BABA",
+      "name": "アリババ",
+      "name_en": "Alibaba Group",
+      "market": "INTL",
+      "role": "leader",
+      "category": "AIの買い手",
+      "lang": "en",
+      "tz": "Asia/Hong_Kong",
+      "usual_time": "18:30",
+      "ir_url": "https://www.alibabagroup.com/en-US/ir-home",
+      "sources": [
+        {
+          "url": "https://www.alibabagroup.com/en-US/ir-home"
+        }
+      ],
+      "manual": true,
+      "manual_reason": "会社のIRサイトが海外のサイトで、日付の書き方も会社ごとに違うため、manual_dates.json に手で書く（2026-12-17 追加）"
+    },
+    {
+      "id": "0700.HK",
+      "name": "テンセント",
+      "name_en": "Tencent Holdings",
+      "market": "INTL",
+      "role": "leader",
+      "category": "AIの買い手",
+      "lang": "en",
+      "tz": "Asia/Hong_Kong",
+      "usual_time": "16:30",
+      "ir_url": "https://www.tencent.com/en-us/investors.html",
+      "sources": [
+        {
+          "url": "https://www.tencent.com/en-us/investors.html"
+        }
+      ],
+      "manual": true,
+      "manual_reason": "会社のIRサイトが海外のサイトで、日付の書き方も会社ごとに違うため、manual_dates.json に手で書く（2026-12-17 追加）"
+    },
+    {
+      "id": "BIDU",
+      "name": "バイドゥ",
+      "name_en": "Baidu",
+      "market": "INTL",
+      "role": "leader",
+      "category": "AIの買い手",
+      "lang": "en",
+      "tz": "Asia/Shanghai",
+      "usual_time": "17:30",
+      "ir_url": "https://ir.baidu.com/",
+      "sources": [
+        {
+          "url": "https://ir.baidu.com/"
+        }
+      ],
+      "manual": true,
+      "manual_reason": "会社のIRサイトが海外のサイトで、日付の書き方も会社ごとに違うため、manual_dates.json に手で書く（2026-12-17 追加）"
+    },
+    {
+      "id": "0981.HK",
+      "name": "SMIC",
+      "name_en": "Semiconductor Manufacturing International",
+      "market": "INTL",
+      "role": "leader",
+      "category": "AI半導体",
+      "lang": "en",
+      "tz": "Asia/Hong_Kong",
+      "usual_time": "17:30",
+      "ir_url": "https://www.smics.com/en/site/company_financialSummary",
+      "sources": [
+        {
+          "url": "https://www.smics.com/en/site/company_financialSummary"
+        }
+      ],
+      "manual": true,
+      "manual_reason": "会社のIRサイトが海外のサイトで、日付の書き方も会社ごとに違うため、manual_dates.json に手で書く（2026-12-17 追加）"
+    },
+    {
+      "id": "2454.TW",
+      "name": "メディアテック",
+      "name_en": "MediaTek",
+      "market": "INTL",
+      "role": "leader",
+      "category": "AI半導体",
+      "lang": "en",
+      "tz": "Asia/Taipei",
+      "usual_time": "14:00",
+      "ir_url": "https://www.mediatek.com/investor-relations",
+      "sources": [
+        {
+          "url": "https://www.mediatek.com/investor-relations"
+        }
+      ],
+      "manual": true,
+      "manual_reason": "会社のIRサイトが海外のサイトで、日付の書き方も会社ごとに違うため、manual_dates.json に手で書く（2026-12-17 追加）"
+    },
+    {
+      "id": "ARM",
+      "name": "アーム",
+      "name_en": "Arm Holdings",
+      "market": "INTL",
+      "role": "leader",
+      "category": "AI半導体",
+      "lang": "en",
+      "tz": "America/New_York",
+      "usual_time": "16:05",
+      "ir_url": "https://investors.arm.com/",
+      "sources": [
+        {
+          "url": "https://investors.arm.com/"
+        }
+      ],
+      "manual": true,
+      "manual_reason": "会社のIRサイトが海外のサイトで、日付の書き方も会社ごとに違うため、manual_dates.json に手で書く（2026-12-17 追加）"
+    },
+    {
+      "id": "2317.TW",
+      "name": "鴻海精密工業（フォックスコン）",
+      "name_en": "Hon Hai Precision Industry (Foxconn)",
+      "market": "INTL",
+      "role": "leader",
+      "category": "AIサーバー・ネットワーク",
+      "lang": "en",
+      "tz": "Asia/Taipei",
+      "usual_time": "14:30",
+      "ir_url": "https://www.honhai.com/en-us/investor-relations",
+      "sources": [
+        {
+          "url": "https://www.honhai.com/en-us/investor-relations"
+        }
+      ],
+      "manual": true,
+      "manual_reason": "会社のIRサイトが海外のサイトで、日付の書き方も会社ごとに違うため、manual_dates.json に手で書く（2026-12-17 追加）"
+    },
+    {
+      "id": "005930.KS",
+      "name": "サムスン電子",
+      "name_en": "Samsung Electronics",
+      "market": "INTL",
+      "role": "leader",
+      "category": "メモリ・素材",
+      "lang": "en",
+      "tz": "Asia/Seoul",
+      "usual_time": "08:00",
+      "ir_url": "https://www.samsung.com/global/ir/",
+      "sources": [
+        {
+          "url": "https://www.samsung.com/global/ir/"
+        }
+      ],
+      "manual": true,
+      "manual_reason": "会社のIRサイトが海外のサイトで、日付の書き方も会社ごとに違うため、manual_dates.json に手で書く（2026-12-17 追加）"
+    },
+    {
+      "id": "ASM",
+      "name": "ASMインターナショナル",
+      "name_en": "ASM International",
+      "market": "INTL",
+      "role": "leader",
+      "category": "製造装置",
+      "lang": "en",
+      "tz": "Europe/Amsterdam",
+      "usual_time": "18:00",
+      "ir_url": "https://www.asm.com/investors",
+      "sources": [
+        {
+          "url": "https://www.asm.com/investors"
+        }
+      ],
+      "manual": true,
+      "manual_reason": "会社のIRサイトが海外のサイトで、日付の書き方も会社ごとに違うため、manual_dates.json に手で書く（2026-12-17 追加）"
+    },
+    {
+      "id": "BESI",
+      "name": "BEセミコンダクター（Besi）",
+      "name_en": "BE Semiconductor Industries",
+      "market": "INTL",
+      "role": "leader",
+      "category": "製造装置",
+      "lang": "en",
+      "tz": "Europe/Amsterdam",
+      "usual_time": "07:00",
+      "ir_url": "https://www.besi.com/investor-relations/financial-calendar/",
+      "sources": [
+        {
+          "url": "https://www.besi.com/investor-relations/financial-calendar/"
+        }
+      ],
+      "manual": true,
+      "manual_reason": "会社のIRサイトが海外のサイトで、日付の書き方も会社ごとに違うため、manual_dates.json に手で書く（2026-12-17 追加）"
+    },
+    {
+      "id": "IFX",
+      "name": "インフィニオン",
+      "name_en": "Infineon Technologies",
+      "market": "INTL",
+      "role": "leader",
+      "category": "電力・冷却",
+      "lang": "en",
+      "tz": "Europe/Berlin",
+      "usual_time": "07:00",
+      "ir_url": "https://www.infineon.com/about/investor",
+      "sources": [
+        {
+          "url": "https://www.infineon.com/about/investor"
+        }
+      ],
+      "manual": true,
+      "manual_reason": "会社のIRサイトが海外のサイトで、日付の書き方も会社ごとに違うため、manual_dates.json に手で書く（2026-12-17 追加）"
+    },
+    {
+      "id": "SU",
+      "name": "シュナイダーエレクトリック",
+      "name_en": "Schneider Electric",
+      "market": "INTL",
+      "role": "leader",
+      "category": "電力・冷却",
+      "lang": "en",
+      "tz": "Europe/Paris",
+      "usual_time": "07:00",
+      "ir_url": "https://www.se.com/ww/en/about-us/investor-relations/financial-results.jsp",
+      "sources": [
+        {
+          "url": "https://www.se.com/ww/en/about-us/investor-relations/financial-results.jsp"
+        }
+      ],
+      "manual": true,
+      "manual_reason": "会社のIRサイトが海外のサイトで、日付の書き方も会社ごとに違うため、manual_dates.json に手で書く（2026-12-17 追加）"
     },
     {
       "id": "8035",

@@ -49,7 +49,7 @@
       "id": "TSM",
       "name": "TSMC",
       "name_en": "Taiwan Semiconductor (ADR)",
-      "market": "US",
+      "market": "INTL",
       "role": "leader",
       "category": "AI半導体",
       "tz": "Asia/Taipei",
@@ -60,7 +60,7 @@
       "id": "ASML",
       "name": "ASML",
       "name_en": "ASML Holding (ADR)",
-      "market": "US",
+      "market": "INTL",
       "role": "leader",
       "category": "製造装置",
       "tz": "Europe/Amsterdam",
@@ -240,7 +240,7 @@
       "id": "SKHY",
       "name": "SKハイニックス",
       "name_en": "SK hynix (ADR)",
-      "market": "US",
+      "market": "INTL",
       "role": "leader",
       "category": "メモリ・素材",
       "tz": "Asia/Seoul",
@@ -279,6 +279,150 @@
       "tz": "America/Los_Angeles",
       "usual_time": "13:00",
       "ir_url": "https://investors.credosemi.com/"
+    },
+    {
+      "id": "BABA",
+      "name": "アリババ",
+      "name_en": "Alibaba Group",
+      "market": "INTL",
+      "role": "leader",
+      "category": "AIの買い手",
+      "tz": "Asia/Hong_Kong",
+      "usual_time": "18:30",
+      "ir_url": "https://www.alibabagroup.com/en-US/ir-home",
+      "manual": true
+    },
+    {
+      "id": "0700.HK",
+      "name": "テンセント",
+      "name_en": "Tencent Holdings",
+      "market": "INTL",
+      "role": "leader",
+      "category": "AIの買い手",
+      "tz": "Asia/Hong_Kong",
+      "usual_time": "16:30",
+      "ir_url": "https://www.tencent.com/en-us/investors.html",
+      "manual": true
+    },
+    {
+      "id": "BIDU",
+      "name": "バイドゥ",
+      "name_en": "Baidu",
+      "market": "INTL",
+      "role": "leader",
+      "category": "AIの買い手",
+      "tz": "Asia/Shanghai",
+      "usual_time": "17:30",
+      "ir_url": "https://ir.baidu.com/",
+      "manual": true
+    },
+    {
+      "id": "0981.HK",
+      "name": "SMIC",
+      "name_en": "Semiconductor Manufacturing International",
+      "market": "INTL",
+      "role": "leader",
+      "category": "AI半導体",
+      "tz": "Asia/Hong_Kong",
+      "usual_time": "17:30",
+      "ir_url": "https://www.smics.com/en/site/company_financialSummary",
+      "manual": true
+    },
+    {
+      "id": "2454.TW",
+      "name": "メディアテック",
+      "name_en": "MediaTek",
+      "market": "INTL",
+      "role": "leader",
+      "category": "AI半導体",
+      "tz": "Asia/Taipei",
+      "usual_time": "14:00",
+      "ir_url": "https://www.mediatek.com/investor-relations",
+      "manual": true
+    },
+    {
+      "id": "ARM",
+      "name": "アーム",
+      "name_en": "Arm Holdings",
+      "market": "INTL",
+      "role": "leader",
+      "category": "AI半導体",
+      "tz": "America/New_York",
+      "usual_time": "16:05",
+      "ir_url": "https://investors.arm.com/",
+      "manual": true
+    },
+    {
+      "id": "2317.TW",
+      "name": "鴻海精密工業（フォックスコン）",
+      "name_en": "Hon Hai Precision Industry (Foxconn)",
+      "market": "INTL",
+      "role": "leader",
+      "category": "AIサーバー・ネットワーク",
+      "tz": "Asia/Taipei",
+      "usual_time": "14:30",
+      "ir_url": "https://www.honhai.com/en-us/investor-relations",
+      "manual": true
+    },
+    {
+      "id": "005930.KS",
+      "name": "サムスン電子",
+      "name_en": "Samsung Electronics",
+      "market": "INTL",
+      "role": "leader",
+      "category": "メモリ・素材",
+      "tz": "Asia/Seoul",
+      "usual_time": "08:00",
+      "ir_url": "https://www.samsung.com/global/ir/",
+      "manual": true
+    },
+    {
+      "id": "ASM",
+      "name": "ASMインターナショナル",
+      "name_en": "ASM International",
+      "market": "INTL",
+      "role": "leader",
+      "category": "製造装置",
+      "tz": "Europe/Amsterdam",
+      "usual_time": "18:00",
+      "ir_url": "https://www.asm.com/investors",
+      "manual": true
+    },
+    {
+      "id": "BESI",
+      "name": "BEセミコンダクター（Besi）",
+      "name_en": "BE Semiconductor Industries",
+      "market": "INTL",
+      "role": "leader",
+      "category": "製造装置",
+      "tz": "Europe/Amsterdam",
+      "usual_time": "07:00",
+      "ir_url": "https://www.besi.com/investor-relations/financial-calendar/",
+      "manual": true
+    },
+    {
+      "id": "IFX",
+      "name": "インフィニオン",
+      "name_en": "Infineon Technologies",
+      "market": "INTL",
+      "role": "leader",
+      "category": "電力・冷却",
+      "tz": "Europe/Berlin",
+      "usual_time": "07:00",
+      "ir_url": "https://www.infineon.com/about/investor",
+      "manual": true
+    },
+    {
+      "id": "SU",
+      "name": "シュナイダーエレクトリック",
+      "name_en": "Schneider Electric",
+      "market": "INTL",
+      "role": "leader",
+      "category": "電力・冷却",
+      "tz": "Europe/Paris",
+      "usual_time": "07:00",
+      "ir_url": "https://www.se.com/ww/en/about-us/investor-relations/financial-results.jsp",
+      "manual": true
     },
     {
       "id": "8035",
@@ -1029,6 +1173,19 @@
       "jst": "2026-01-29T07:00"
     },
     {
+      "company": "005930.KS",
+      "date": "2026-01-29",
+      "time": null,
+      "tz": "Asia/Seoul",
+      "label": "Q4 2025",
+      "status": "done",
+      "approx": null,
+      "source": "https://news.samsung.com/global/samsung-electronics-announces-fourth-quarter-and-fy-2025-results",
+      "checked_at": "2026-12-17T13:06:01Z",
+      "jst": "2026-01-29T08:00",
+      "jst_guess": true
+    },
+    {
       "company": "6501",
       "date": "2026-01-29",
       "time": null,
@@ -1150,6 +1307,32 @@
       "jst": "2026-02-03T15:00"
     },
     {
+      "company": "2454.TW",
+      "date": "2026-02-04",
+      "time": null,
+      "tz": "Asia/Taipei",
+      "label": "Q4 2025",
+      "status": "done",
+      "approx": null,
+      "source": "https://www.mediatek.com/hubfs/MediaTek%20Assets/Pdfs/Quarterly%20Earnings%20Release/2025/Quarterly%20Earnings%20Release-2025Q4/Press%20Release.pdf?hsLang=en",
+      "checked_at": "2026-12-17T13:06:01Z",
+      "jst": "2026-02-04T15:00",
+      "jst_guess": true
+    },
+    {
+      "company": "ARM",
+      "date": "2026-02-04",
+      "time": null,
+      "tz": "America/New_York",
+      "label": "Q3 FY2026",
+      "status": "done",
+      "approx": null,
+      "source": "https://newsroom.arm.com/news/arm-q3-fye26-results",
+      "checked_at": "2026-12-17T13:06:01Z",
+      "jst": "2026-02-05T06:05",
+      "jst_guess": true
+    },
+    {
       "company": "COHR",
       "date": "2026-02-04",
       "time": "16:30",
@@ -1160,6 +1343,19 @@
       "source": "https://ir.coherent.com/news-events/events",
       "checked_at": "2026-12-16T05:59:41Z",
       "jst": "2026-02-05T06:30"
+    },
+    {
+      "company": "IFX",
+      "date": "2026-02-04",
+      "time": null,
+      "tz": "Europe/Berlin",
+      "label": "Q1 FY2026",
+      "status": "done",
+      "approx": null,
+      "source": "https://www.infineon.com/about/investor",
+      "checked_at": "2026-12-17T13:06:01Z",
+      "jst": "2026-02-04T15:00",
+      "jst_guess": true
     },
     {
       "company": "2802",
@@ -1284,6 +1480,19 @@
       "jst": null
     },
     {
+      "company": "0981.HK",
+      "date": "2026-02-10",
+      "time": null,
+      "tz": "Asia/Hong_Kong",
+      "label": "Q4 2025",
+      "status": "done",
+      "approx": null,
+      "source": "https://www.trendforce.com/news/2026/02/11/news-smic-posts-record-9-3b-in-2025-sales-7nm-yields-reportedly-weigh-on-margins/",
+      "checked_at": "2026-12-17T13:06:01Z",
+      "jst": "2026-02-10T18:30",
+      "jst_guess": true
+    },
+    {
       "company": "3436",
       "date": "2026-02-10",
       "time": null,
@@ -1382,6 +1591,19 @@
       "jst": null
     },
     {
+      "company": "BESI",
+      "date": "2026-02-19",
+      "time": null,
+      "tz": "Europe/Amsterdam",
+      "label": "Q4 2025",
+      "status": "done",
+      "approx": null,
+      "source": "https://www.besi.com/investor-relations/financial-calendar/details/besis-2025-fourth-quarter-and-full-year-results/",
+      "checked_at": "2026-12-17T13:06:01Z",
+      "jst": "2026-02-19T15:00",
+      "jst_guess": true
+    },
+    {
       "company": "NVDA",
       "date": "2026-02-25",
       "time": "14:00",
@@ -1393,6 +1615,32 @@
       "checked_at": "2026-11-22T17:34:32Z",
       "seed": true,
       "approx": null
+    },
+    {
+      "company": "BIDU",
+      "date": "2026-02-26",
+      "time": null,
+      "tz": "Asia/Shanghai",
+      "label": "Q4 2025",
+      "status": "done",
+      "approx": null,
+      "source": "https://baidu.gcs-web.com/news-releases/news-release-details/baidu-report-fourth-quarter-and-fiscal-year-2025-financial",
+      "checked_at": "2026-12-17T13:06:01Z",
+      "jst": "2026-02-26T18:30",
+      "jst_guess": true
+    },
+    {
+      "company": "SU",
+      "date": "2026-02-26",
+      "time": null,
+      "tz": "Europe/Paris",
+      "label": "FY2025",
+      "status": "done",
+      "approx": null,
+      "source": "https://www.se.com/ww/en/about-us/investor-relations/financial-results.jsp",
+      "checked_at": "2026-12-17T13:06:01Z",
+      "jst": "2026-02-26T15:00",
+      "jst_guess": true
     },
     {
       "company": "CRDO",
@@ -1408,6 +1656,45 @@
       "jst_guess": true
     },
     {
+      "company": "ASM",
+      "date": "2026-03-03",
+      "time": null,
+      "tz": "Europe/Amsterdam",
+      "label": "Q4 2025",
+      "status": "done",
+      "approx": null,
+      "source": "https://www.globenewswire.com/news-release/2026/03/03/3248697/0/en/asm-reports-q4-and-full-year-2025-results.html",
+      "checked_at": "2026-12-17T13:06:01Z",
+      "jst": "2026-03-04T02:00",
+      "jst_guess": true
+    },
+    {
+      "company": "2317.TW",
+      "date": "2026-03-16",
+      "time": null,
+      "tz": "Asia/Taipei",
+      "label": "2025年 第4四半期・通期",
+      "status": "done",
+      "approx": null,
+      "source": "https://focustaiwan.tw/business/202603160019",
+      "checked_at": "2026-12-17T13:06:01Z",
+      "jst": "2026-03-16T15:30",
+      "jst_guess": true
+    },
+    {
+      "company": "0700.HK",
+      "date": "2026-03-18",
+      "time": null,
+      "tz": "Asia/Hong_Kong",
+      "label": "2025年 第4四半期・通期",
+      "status": "done",
+      "approx": null,
+      "source": "https://www1.hkexnews.hk/listedco/listconews/sehk/2026/0318/2026031800388.pdf",
+      "checked_at": "2026-12-17T13:06:01Z",
+      "jst": "2026-03-18T17:30",
+      "jst_guess": true
+    },
+    {
       "company": "MU",
       "date": "2026-03-18",
       "time": null,
@@ -1418,6 +1705,19 @@
       "source": "https://investors.micron.com/events-and-presentations/default.aspx",
       "checked_at": "2026-12-16T21:08:39Z",
       "jst": "2026-03-19T05:00",
+      "jst_guess": true
+    },
+    {
+      "company": "BABA",
+      "date": "2026-03-19",
+      "time": null,
+      "tz": "Asia/Hong_Kong",
+      "label": "Dec quarter 2025",
+      "status": "done",
+      "approx": null,
+      "source": "https://home.alibabagroup.com/en-US/document-1966595975967408128",
+      "checked_at": "2026-12-17T13:06:01Z",
+      "jst": "2026-03-19T19:30",
       "jst_guess": true
     },
     {
@@ -2610,6 +2910,19 @@
       "jst": "2026-10-22T16:00"
     },
     {
+      "company": "BESI",
+      "date": "2026-10-22",
+      "time": null,
+      "tz": "Europe/Amsterdam",
+      "label": "Q3 2026",
+      "status": "done",
+      "approx": null,
+      "source": "https://www.besi.com/investor-relations/financial-calendar/",
+      "checked_at": "2026-12-17T13:06:01Z",
+      "jst": "2026-10-22T14:00",
+      "jst_guess": true
+    },
+    {
       "company": "4063",
       "date": "2026-10-27",
       "time": null,
@@ -2746,6 +3059,19 @@
       "jst_guess": true
     },
     {
+      "company": "005930.KS",
+      "date": "2026-10-29",
+      "time": null,
+      "tz": "Asia/Seoul",
+      "label": "Q3 2026",
+      "status": "done",
+      "approx": null,
+      "source": "https://news.samsung.com/global/samsung-electronics-announces-third-quarter-2026-results",
+      "checked_at": "2026-12-17T13:06:01Z",
+      "jst": "2026-10-29T08:00",
+      "jst_guess": true
+    },
+    {
       "company": "4062",
       "date": "2026-10-29",
       "time": "15:20",
@@ -2805,6 +3131,19 @@
       "source": "https://investor.sandisk.com/news-events/events",
       "checked_at": "2026-12-16T05:59:41Z",
       "jst": "2026-10-30T05:30"
+    },
+    {
+      "company": "2454.TW",
+      "date": "2026-10-30",
+      "time": null,
+      "tz": "Asia/Taipei",
+      "label": "Q3 2026",
+      "status": "done",
+      "approx": null,
+      "source": "https://focustaiwan.tw/business/202610310007",
+      "checked_at": "2026-12-17T13:06:01Z",
+      "jst": "2026-10-30T15:00",
+      "jst_guess": true
     },
     {
       "company": "285A",
@@ -2940,6 +3279,19 @@
       "jst": null
     },
     {
+      "company": "ARM",
+      "date": "2026-11-04",
+      "time": null,
+      "tz": "America/New_York",
+      "label": "Q2 FY2027",
+      "status": "done",
+      "approx": null,
+      "source": "https://newsroom.arm.com/news/arm-announces-earnings-release-date-for-second-quarter-fiscal-year-ending-2027",
+      "checked_at": "2026-12-17T13:06:01Z",
+      "jst": "2026-11-05T06:05",
+      "jst_guess": true
+    },
+    {
       "company": "COHR",
       "date": "2026-11-04",
       "time": "16:30",
@@ -3048,6 +3400,19 @@
       "jst": null
     },
     {
+      "company": "IFX",
+      "date": "2026-11-10",
+      "time": null,
+      "tz": "Europe/Berlin",
+      "label": "Q4 FY2026",
+      "status": "done",
+      "approx": null,
+      "source": "https://www.infineon.com/assets/row/public/documents/corporate/press/2026/infpr202611-025e.pdf",
+      "checked_at": "2026-12-17T13:06:01Z",
+      "jst": "2026-11-10T15:00",
+      "jst_guess": true
+    },
+    {
       "company": "3436",
       "date": "2026-11-11",
       "time": "15:30",
@@ -3082,6 +3447,19 @@
       "source": "https://www.swcc.co.jp/jpn/ir/meeting/calendar.html",
       "checked_at": "2026-12-16T21:08:39Z",
       "jst": null
+    },
+    {
+      "company": "0981.HK",
+      "date": "2026-11-12",
+      "time": null,
+      "tz": "Asia/Hong_Kong",
+      "label": "Q3 2026",
+      "status": "done",
+      "approx": null,
+      "source": "https://www.newsquawk.com/headlines/smic-981-hk-q3-2026-usd-revenue-391bln-prev-3bln-yy-net-income-4284mln-exp-423mln",
+      "checked_at": "2026-12-17T13:06:01Z",
+      "jst": "2026-11-12T18:30",
+      "jst_guess": true
     },
     {
       "company": "6871",
@@ -3121,6 +3499,19 @@
       "jst": "2026-11-13T15:30"
     },
     {
+      "company": "BIDU",
+      "date": "2026-11-16",
+      "time": null,
+      "tz": "Asia/Shanghai",
+      "label": "Q3 2026",
+      "status": "done",
+      "approx": null,
+      "source": "https://finviz.com/news/408464/baidu-to-report-third-quarter-2026-financial-results-on-november-16-2026",
+      "checked_at": "2026-12-17T13:06:01Z",
+      "jst": "2026-11-16T18:30",
+      "jst_guess": true
+    },
+    {
       "company": "NVDA",
       "date": "2026-11-17",
       "time": "14:00",
@@ -3132,6 +3523,19 @@
       "checked_at": "2026-12-16T21:08:39Z",
       "seed": true,
       "approx": null
+    },
+    {
+      "company": "BABA",
+      "date": "2026-11-19",
+      "time": null,
+      "tz": "Asia/Hong_Kong",
+      "label": "Sep quarter 2026",
+      "status": "done",
+      "approx": null,
+      "source": "https://investingnews.com/alibaba-group-will-announce-september-quarter-2026-results-on-november-19-2026/",
+      "checked_at": "2026-12-17T13:06:01Z",
+      "jst": "2026-11-19T19:30",
+      "jst_guess": true
     },
     {
       "company": "DELL",
@@ -3361,6 +3765,19 @@
       "jst_guess": true
     },
     {
+      "company": "005930.KS",
+      "date": "2027-01-28",
+      "time": null,
+      "tz": "Asia/Seoul",
+      "jst": "2027-01-28T08:00",
+      "label": null,
+      "status": "estimated",
+      "basis": "前年同期（2026-01-29）と同じ時期と推定",
+      "source": "https://www.samsung.com/global/ir/",
+      "checked_at": null,
+      "jst_guess": true
+    },
+    {
       "company": "6146",
       "date": "2027-01-28",
       "time": "16:00",
@@ -3519,6 +3936,32 @@
       "jst_guess": true
     },
     {
+      "company": "2454.TW",
+      "date": "2027-02-03",
+      "time": null,
+      "tz": "Asia/Taipei",
+      "jst": "2027-02-03T15:00",
+      "label": null,
+      "status": "estimated",
+      "basis": "前年同期（2026-02-04）と同じ時期と推定",
+      "source": "https://www.mediatek.com/investor-relations",
+      "checked_at": null,
+      "jst_guess": true
+    },
+    {
+      "company": "ARM",
+      "date": "2027-02-03",
+      "time": null,
+      "tz": "America/New_York",
+      "jst": "2027-02-04T06:05",
+      "label": null,
+      "status": "estimated",
+      "basis": "前年同期（2026-02-04）と同じ時期と推定",
+      "source": "https://investors.arm.com/",
+      "checked_at": null,
+      "jst_guess": true
+    },
+    {
       "company": "COHR",
       "date": "2027-02-03",
       "time": null,
@@ -3529,6 +3972,19 @@
       "basis": "前年同期（2026-02-04）と同じ時期と推定",
       "source": "https://ir.coherent.com/",
       "checked_at": null,
+      "jst_guess": true
+    },
+    {
+      "company": "IFX",
+      "date": "2027-02-03",
+      "time": null,
+      "tz": "Europe/Berlin",
+      "label": "Q1 FY2027",
+      "status": "confirmed",
+      "approx": null,
+      "source": "https://www.infineon.com/assets/row/public/documents/corporate/press/2026/infpr202611-025e.pdf",
+      "checked_at": "2026-12-17T13:06:01Z",
+      "jst": "2027-02-03T15:00",
       "jst_guess": true
     },
     {
@@ -3651,6 +4107,19 @@
       "basis": "前年同期（2026-02-09）と同じ時期と推定",
       "source": "https://www.fujikura.co.jp/ir/",
       "checked_at": null
+    },
+    {
+      "company": "0981.HK",
+      "date": "2027-02-09",
+      "time": null,
+      "tz": "Asia/Hong_Kong",
+      "jst": "2027-02-09T18:30",
+      "label": null,
+      "status": "estimated",
+      "basis": "前年同期（2026-02-10）と同じ時期と推定",
+      "source": "https://www.smics.com/en/site/company_financialSummary",
+      "checked_at": null,
+      "jst_guess": true
     },
     {
       "company": "3436",
@@ -3800,6 +4269,19 @@
       "jst": null
     },
     {
+      "company": "BABA",
+      "date": "2027-02-18",
+      "time": null,
+      "tz": "Asia/Hong_Kong",
+      "jst": "2027-02-18T19:30",
+      "label": null,
+      "status": "estimated",
+      "basis": "前回の決算から約3か月ごとと推定",
+      "source": "https://www.alibabagroup.com/en-US/ir-home",
+      "checked_at": null,
+      "jst_guess": true
+    },
+    {
       "company": "DELL",
       "date": "2027-02-23",
       "time": null,
@@ -3826,6 +4308,44 @@
       "jst_guess": true
     },
     {
+      "company": "BESI",
+      "date": "2027-02-25",
+      "time": "07:00",
+      "tz": "Europe/Amsterdam",
+      "label": "Q4 2026",
+      "status": "confirmed",
+      "approx": null,
+      "source": "https://www.besi.com/investor-relations/financial-calendar/",
+      "checked_at": "2026-12-17T13:06:01Z",
+      "jst": "2027-02-25T15:00"
+    },
+    {
+      "company": "BIDU",
+      "date": "2027-02-25",
+      "time": null,
+      "tz": "Asia/Shanghai",
+      "jst": "2027-02-25T18:30",
+      "label": null,
+      "status": "estimated",
+      "basis": "前年同期（2026-02-26）と同じ時期と推定",
+      "source": "https://ir.baidu.com/",
+      "checked_at": null,
+      "jst_guess": true
+    },
+    {
+      "company": "SU",
+      "date": "2027-02-25",
+      "time": null,
+      "tz": "Europe/Paris",
+      "jst": "2027-02-25T15:00",
+      "label": null,
+      "status": "estimated",
+      "basis": "前年同期（2026-02-26）と同じ時期と推定",
+      "source": "https://www.se.com/ww/en/about-us/investor-relations/financial-results.jsp",
+      "checked_at": null,
+      "jst_guess": true
+    },
+    {
       "company": "CRDO",
       "date": "2027-03-01",
       "time": null,
@@ -3835,6 +4355,19 @@
       "status": "estimated",
       "basis": "前年同期（2026-03-02）と同じ時期と推定",
       "source": "https://investors.credosemi.com/",
+      "checked_at": null,
+      "jst_guess": true
+    },
+    {
+      "company": "ASM",
+      "date": "2027-03-02",
+      "time": null,
+      "tz": "Europe/Amsterdam",
+      "jst": "2027-03-03T02:00",
+      "label": null,
+      "status": "estimated",
+      "basis": "前年同期（2026-03-03）と同じ時期と推定",
+      "source": "https://www.asm.com/investors",
       "checked_at": null,
       "jst_guess": true
     },
@@ -3865,6 +4398,19 @@
       "jst_guess": true
     },
     {
+      "company": "2317.TW",
+      "date": "2027-03-15",
+      "time": null,
+      "tz": "Asia/Taipei",
+      "jst": "2027-03-15T15:30",
+      "label": null,
+      "status": "estimated",
+      "basis": "前年同期（2026-03-16）と同じ時期と推定",
+      "source": "https://www.honhai.com/en-us/investor-relations",
+      "checked_at": null,
+      "jst_guess": true
+    },
+    {
       "company": "ORCL",
       "date": "2027-03-15",
       "time": null,
@@ -3874,6 +4420,19 @@
       "status": "estimated",
       "basis": "前回の決算から約3か月ごとと推定",
       "source": "https://investor.oracle.com/",
+      "checked_at": null,
+      "jst_guess": true
+    },
+    {
+      "company": "0700.HK",
+      "date": "2027-03-17",
+      "time": null,
+      "tz": "Asia/Hong_Kong",
+      "jst": "2027-03-17T17:30",
+      "label": null,
+      "status": "estimated",
+      "basis": "前年同期（2026-03-18）と同じ時期と推定",
+      "source": "https://www.tencent.com/en-us/investors.html",
       "checked_at": null,
       "jst_guess": true
     }
@@ -4265,6 +4824,90 @@
       "manual": true,
       "checked_at": "2026-12-16T21:08:39Z",
       "message": "手入力（manual_dates.json）0件",
+      "last_success": null
+    },
+    "BABA": {
+      "ok": true,
+      "manual": true,
+      "checked_at": "2026-12-17T13:06:01Z",
+      "message": "手入力（manual_dates.json）2件",
+      "last_success": null
+    },
+    "0700.HK": {
+      "ok": true,
+      "manual": true,
+      "checked_at": "2026-12-17T13:06:01Z",
+      "message": "手入力（manual_dates.json）1件",
+      "last_success": null
+    },
+    "BIDU": {
+      "ok": true,
+      "manual": true,
+      "checked_at": "2026-12-17T13:06:01Z",
+      "message": "手入力（manual_dates.json）2件",
+      "last_success": null
+    },
+    "0981.HK": {
+      "ok": true,
+      "manual": true,
+      "checked_at": "2026-12-17T13:06:01Z",
+      "message": "手入力（manual_dates.json）2件",
+      "last_success": null
+    },
+    "2454.TW": {
+      "ok": true,
+      "manual": true,
+      "checked_at": "2026-12-17T13:06:01Z",
+      "message": "手入力（manual_dates.json）2件",
+      "last_success": null
+    },
+    "ARM": {
+      "ok": true,
+      "manual": true,
+      "checked_at": "2026-12-17T13:06:01Z",
+      "message": "手入力（manual_dates.json）2件",
+      "last_success": null
+    },
+    "2317.TW": {
+      "ok": true,
+      "manual": true,
+      "checked_at": "2026-12-17T13:06:01Z",
+      "message": "手入力（manual_dates.json）1件",
+      "last_success": null
+    },
+    "005930.KS": {
+      "ok": true,
+      "manual": true,
+      "checked_at": "2026-12-17T13:06:01Z",
+      "message": "手入力（manual_dates.json）2件",
+      "last_success": null
+    },
+    "ASM": {
+      "ok": true,
+      "manual": true,
+      "checked_at": "2026-12-17T13:06:01Z",
+      "message": "手入力（manual_dates.json）1件",
+      "last_success": null
+    },
+    "BESI": {
+      "ok": true,
+      "manual": true,
+      "checked_at": "2026-12-17T13:06:01Z",
+      "message": "手入力（manual_dates.json）3件",
+      "last_success": null
+    },
+    "IFX": {
+      "ok": true,
+      "manual": true,
+      "checked_at": "2026-12-17T13:06:01Z",
+      "message": "手入力（manual_dates.json）3件",
+      "last_success": null
+    },
+    "SU": {
+      "ok": true,
+      "manual": true,
+      "checked_at": "2026-12-17T13:06:01Z",
+      "message": "手入力（manual_dates.json）1件",
       "last_success": null
     }
   }

@@ -37,6 +37,9 @@ CAT_DESC = {
     "基板・電子部品": "チップを載せる基板と、その材料・部品の会社です。",
 }
 
+# 市場の表示名。INTL は米国・日本以外（中国・台湾・韓国・欧州など）の会社
+MARKET_NAME = {"JP": "日本株", "US": "米国株", "INTL": "海外株"}
+
 STATUS = {
     "confirmed": ("確定", "b-conf", "会社が発表した日付です。"),
     "estimated": ("予想", "b-est", "会社がまだ日程を出していないため、過去の発表日から出した目安です。会社が発表すると自動で置き換わります。"),
@@ -67,13 +70,13 @@ def jst_time(ev: dict) -> str:
 
 
 def when_text(ev: dict, company: dict) -> str:
-    """「2027年1月27日（水）15:30」のような表示。米国株は日本時間を書き、現地の日付も添える。"""
+    """「2027年1月27日（水）15:30」のような表示。海外の会社は日本時間を書き、現地の日付も添える。"""
     if ev.get("approx"):
         return esc(ev["approx"])
     d = place(ev)
     t = jst_time(ev)
     s = jp_date(d) + (f" {t}" if t else "")
-    if company["market"] == "US":
+    if company["market"] != "JP":
         local = date.fromisoformat(ev["date"])
         s += "（日本時間）" if t else ""
         s += f"<br><span class=\"muted small\">現地 {local.month}月{local.day}日{(' ' + ev['time']) if ev.get('time') else ''}</span>"
@@ -148,11 +151,11 @@ def company_page(c: dict, events: list[dict], peers: list[tuple[dict, dict | Non
     name = c["name"]
     nxt = next_event(events, today)
     past = sorted([e for e in events if e["status"] == "done" or place(e) < today], key=place, reverse=True)
-    market = "米国株" if c["market"] == "US" else "日本株"
+    market = MARKET_NAME.get(c["market"], "日本株")
 
     # 検索結果で目に入るのはタイトルの前半（約30字）なので、「会社名・決算発表日・次回の日付」を先頭に置く。
     # 米国株は「米国株」「日本時間」で探す人が多いので、その言葉をタイトルと説明に入れる。
-    us = c["market"] == "US"
+    us = c["market"] != "JP"   # 米国株と海外株（中国・台湾・韓国・欧州など）
     en = c.get("name_en") or ""
     alias = f"{en}・{code}" if us and en and en != name else code
     if nxt:
@@ -162,16 +165,16 @@ def company_page(c: dict, events: list[dict], peers: list[tuple[dict, dict | Non
         if us:
             # 日付は日本時間（時刻が出ていなければいつもの発表時刻から出した日本の日付。place() を参照）
             tz = "・日本時間" if nxt.get("jst") else ""
-            title = f"{name}（{code}）の決算発表日｜次回は{head_date}（{state}{tz}）｜米国株 決算スケジュール"
+            title = f"{name}（{code}）の決算発表日｜次回は{head_date}（{state}{tz}）｜{market} 決算スケジュール"
             when = f"日本時間で{head_date} {t}" if t else f"現地の日付で{head_date}"
             desc = (f"{name}（{alias}）の次回の決算発表日は{when}（{state}）。"
-                    f"米国株・{c['category']}の決算スケジュールを、過去の発表日や同じ分野の会社の予定と一緒にまとめています。毎晩更新。")
+                    f"{market}・{c['category']}の決算スケジュールを、過去の発表日や同じ分野の会社の予定と一緒にまとめています。毎晩更新。")
         else:
             title = f"{name}（{code}）の決算発表日｜次回は{head_date}（{state}）｜{BRAND}"
             desc = (f"{name}（{code}）の次回の決算発表日は{head_date}{(' ' + t) if t else ''}（{state}）。"
                     f"{c['category']}の{market}。過去の決算発表日と、同じ分野の会社の予定もまとめています。毎晩更新。")
     else:
-        title = f"{name}（{code}）の決算発表日｜{'米国株 決算スケジュール' if us else BRAND}"
+        title = f"{name}（{code}）の決算発表日｜{market + ' 決算スケジュール' if us else BRAND}"
         desc = f"{name}（{alias}）の決算発表日。{c['category']}の{market}。"
 
     # 次回の決算
@@ -260,12 +263,12 @@ def index_page(data: dict, nexts: dict[str, dict | None], generated: str) -> str
       </section>""")
     body = f"""    <nav class="crumbs small"><a href="../">カレンダー</a> › 会社一覧</nav>
     <h1>会社ごとの決算発表日</h1>
-    <p class="lead">AI半導体・データセンター関連の日米{len(data["companies"])}社の、次回の決算発表日の一覧です（{esc(generated)} 時点）。</p>
+    <p class="lead">AI半導体・データセンター関連の日米と海外{len(data["companies"])}社の、次回の決算発表日の一覧です（{esc(generated)} 時点）。</p>
     <div class="index-grid">{"".join(groups)}
     </div>"""
     n = len(data["companies"])
-    return page_shell(f"米国株・日本株の決算スケジュール 会社別一覧（AI半導体・データセンター{n}社）｜{BRAND}",
-                      f"エヌビディアやマイクロンなど米国株と、東京エレクトロンやアドバンテストなど日本株、AI半導体・データセンター関連{n}社の決算発表日を会社ごとにまとめています。米国株は日本時間で表示。",
+    return page_shell(f"米国株・日本株・海外株の決算スケジュール 会社別一覧（AI半導体・データセンター{n}社）｜{BRAND}",
+                      f"エヌビディアやマイクロンなど米国株と、東京エレクトロンやアドバンテストなど日本株、アリババやサムスンなど海外株、AI半導体・データセンター関連{n}社の決算発表日を会社ごとにまとめています。海外の会社も日本時間で表示。",
                       f"{SITE}c/", body)
 
 

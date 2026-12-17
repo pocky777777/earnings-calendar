@@ -31,6 +31,139 @@
       "tz": "America/Chicago",
       "label": "Q2 FY2027",
       "source": "https://investor.oracle.com/investor-news/news-details/2026/Oracle-Sets-the-Date-for-its-Second-Quarter-Fiscal-Year-2027-Earnings-Announcement/default.aspx"
+    },
+    {
+      "company": "BABA",
+      "date": "2026-03-19",
+      "label": "Dec quarter 2025",
+      "source": "https://home.alibabagroup.com/en-US/document-1966595975967408128"
+    },
+    {
+      "company": "BABA",
+      "date": "2026-11-19",
+      "label": "Sep quarter 2026",
+      "source": "https://investingnews.com/alibaba-group-will-announce-september-quarter-2026-results-on-november-19-2026/"
+    },
+    {
+      "company": "0700.HK",
+      "date": "2026-03-18",
+      "label": "2025年 第4四半期・通期",
+      "source": "https://www1.hkexnews.hk/listedco/listconews/sehk/2026/0318/2026031800388.pdf"
+    },
+    {
+      "company": "BIDU",
+      "date": "2026-02-26",
+      "label": "Q4 2025",
+      "source": "https://baidu.gcs-web.com/news-releases/news-release-details/baidu-report-fourth-quarter-and-fiscal-year-2025-financial"
+    },
+    {
+      "company": "BIDU",
+      "date": "2026-11-16",
+      "label": "Q3 2026",
+      "source": "https://finviz.com/news/408464/baidu-to-report-third-quarter-2026-financial-results-on-november-16-2026"
+    },
+    {
+      "company": "0981.HK",
+      "date": "2026-02-10",
+      "label": "Q4 2025",
+      "source": "https://www.trendforce.com/news/2026/02/11/news-smic-posts-record-9-3b-in-2025-sales-7nm-yields-reportedly-weigh-on-margins/"
+    },
+    {
+      "company": "0981.HK",
+      "date": "2026-11-12",
+      "label": "Q3 2026",
+      "source": "https://www.newsquawk.com/headlines/smic-981-hk-q3-2026-usd-revenue-391bln-prev-3bln-yy-net-income-4284mln-exp-423mln"
+    },
+    {
+      "company": "2454.TW",
+      "date": "2026-02-04",
+      "label": "Q4 2025",
+      "source": "https://www.mediatek.com/hubfs/MediaTek%20Assets/Pdfs/Quarterly%20Earnings%20Release/2025/Quarterly%20Earnings%20Release-2025Q4/Press%20Release.pdf?hsLang=en"
+    },
+    {
+      "company": "2454.TW",
+      "date": "2026-10-30",
+      "label": "Q3 2026",
+      "source": "https://focustaiwan.tw/business/202610310007"
+    },
+    {
+      "company": "ARM",
+      "date": "2026-02-04",
+      "label": "Q3 FY2026",
+      "source": "https://newsroom.arm.com/news/arm-q3-fye26-results"
+    },
+    {
+      "company": "ARM",
+      "date": "2026-11-04",
+      "label": "Q2 FY2027",
+      "source": "https://newsroom.arm.com/news/arm-announces-earnings-release-date-for-second-quarter-fiscal-year-ending-2027"
+    },
+    {
+      "company": "2317.TW",
+      "date": "2026-03-16",
+      "label": "2025年 第4四半期・通期",
+      "source": "https://focustaiwan.tw/business/202603160019"
+    },
+    {
+      "company": "005930.KS",
+      "date": "2026-01-29",
+      "label": "Q4 2025",
+      "source": "https://news.samsung.com/global/samsung-electronics-announces-fourth-quarter-and-fy-2025-results"
+    },
+    {
+      "company": "005930.KS",
+      "date": "2026-10-29",
+      "label": "Q3 2026",
+      "source": "https://news.samsung.com/global/samsung-electronics-announces-third-quarter-2026-results"
+    },
+    {
+      "company": "ASM",
+      "date": "2026-03-03",
+      "label": "Q4 2025",
+      "source": "https://www.globenewswire.com/news-release/2026/03/03/3248697/0/en/asm-reports-q4-and-full-year-2025-results.html"
+    },
+    {
+      "company": "BESI",
+      "date": "2026-02-19",
+      "label": "Q4 2025",
+      "source": "https://www.besi.com/investor-relations/financial-calendar/details/besis-2025-fourth-quarter-and-full-year-results/"
+    },
+    {
+      "company": "BESI",
+      "date": "2026-10-22",
+      "label": "Q3 2026",
+      "source": "https://www.besi.com/investor-relations/financial-calendar/"
+    },
+    {
+      "company": "BESI",
+      "date": "2027-02-25",
+      "time": "07:00",
+      "label": "Q4 2026",
+      "source": "https://www.besi.com/investor-relations/financial-calendar/"
+    },
+    {
+      "company": "IFX",
+      "date": "2026-02-04",
+      "label": "Q1 FY2026",
+      "source": "https://www.infineon.com/about/investor"
+    },
+    {
+      "company": "IFX",
+      "date": "2026-11-10",
+      "label": "Q4 FY2026",
+      "source": "https://www.infineon.com/assets/row/public/documents/corporate/press/2026/infpr202611-025e.pdf"
+    },
+    {
+      "company": "IFX",
+      "date": "2027-02-03",
+      "label": "Q1 FY2027",
+      "source": "https://www.infineon.com/assets/row/public/documents/corporate/press/2026/infpr202611-025e.pdf"
+    },
+    {
+      "company": "SU",
+      "date": "2026-02-26",
+      "label": "FY2025",
+      "source": "https://www.se.com/ww/en/about-us/investor-relations/financial-results.jsp"
     }
   ]
 }

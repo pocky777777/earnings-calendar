@@ -64,7 +64,7 @@
     data: null,
     companies: {},
     view: "week",
-    market: "all",            // all / JP / US
+    market: "all",            // all / JP / US / INTL（米日以外の海外）
     categories: new Set(),    // 空なら全分野
     weekStart: null,          // 表示中の週の月曜日
     month: null,              // 表示中の月の1日
@@ -128,6 +128,11 @@
     return `${fmtDate(placeDate(ev))}${t ? " " + t : ""}`;
   };
 
+  // 市場の表示名。INTL は米国・日本以外（中国・台湾・韓国・欧州など）の会社
+  const MARKET_LABEL = { JP: "日本", US: "米国", INTL: "海外" };
+  const marketLabel = (c) => MARKET_LABEL[c.market] || c.market;
+  const codeClass = (c) => `code ${c.market === "JP" ? "" : "us"}`;
+
   const companyVisible = (c, marketOnly = false) =>
     !!c && (state.market === "all" || state.market === c.market) &&
     (marketOnly || !state.categories.size || state.categories.has(c.category));
@@ -153,7 +158,7 @@
   function loadFilters() {
     try {
       const s = JSON.parse(localStorage.getItem(STORE_KEY) || "null");
-      if (["all", "JP", "US"].includes(s?.m)) state.market = s.m;
+      if (["all", "JP", "US", "INTL"].includes(s?.m)) state.market = s.m;
       if (Array.isArray(s?.c)) state.categories = new Set(s.c.filter((c) => state.data.categories.includes(c)));
     } catch { /* 読めなければ初期値のまま */ }
   }
@@ -168,7 +173,7 @@
       const marketOnly = box.hasAttribute("data-market-only");
       const markets = el("div", { class: "filter-group", role: "group", "aria-label": "市場" },
         el("span", { class: "filter-label" }, "市場"),
-        ...[["all", "すべて"], ["JP", "日本株"], ["US", "米国株"]].map(([k, label]) =>
+        ...[["all", "すべて"], ["JP", "日本株"], ["US", "米国株"], ["INTL", "海外株"]].map(([k, label]) =>
           pillButton(label, state.market === k, () => { state.market = k; saveFilters(); renderView(); })));
       const parts = [markets];
       if (!marketOnly) {
@@ -204,18 +209,18 @@
     return el("li", {}, el("button", { type: "button", class: "row", onclick: () => openDetail(ev) },
       el("div", { class: "row-main" },
         el("div", { class: "row-title" },
-          el("span", { class: `code ${c.market === "US" ? "us" : ""}` }, c.id),
+          el("span", { class: codeClass(c) }, c.id),
           el("span", { class: "name" }, c.name)),
         sub ? el("div", { class: "row-sub" }, sub) : null),
       badge(ev)));
   }
 
   function groupedRows(evs) {
-    const jp = evs.filter((e) => state.companies[e.company].market === "JP");
-    const us = evs.filter((e) => state.companies[e.company].market === "US");
     const out = [];
-    if (jp.length) out.push(el("div", { class: "group-label" }, "日本株"), el("ul", { class: "row-list" }, jp.map((e) => eventRow(e))));
-    if (us.length) out.push(el("div", { class: "group-label" }, "米国株"), el("ul", { class: "row-list" }, us.map((e) => eventRow(e))));
+    for (const [m, label] of [["JP", "日本株"], ["US", "米国株"], ["INTL", "海外株"]]) {
+      const list = evs.filter((e) => state.companies[e.company].market === m);
+      if (list.length) out.push(el("div", { class: "group-label" }, label), el("ul", { class: "row-list" }, list.map((e) => eventRow(e))));
+    }
     return out;
   }
 
@@ -424,9 +429,9 @@
       return el(ev ? "button" : "div", attrs,
         el("div", { class: "tl-date" }, ev ? (ev.approx || md(parse(placeDate(ev)))) : "未定"),
         el("div", { class: "row-main" },
-          el("div", { class: "row-title" }, el("span", { class: `code ${c.market === "US" ? "us" : ""}` }, c.id), el("span", { class: "name" }, c.name)),
+          el("div", { class: "row-title" }, el("span", { class: codeClass(c) }, c.id), el("span", { class: "name" }, c.name)),
           cat ? null : el("div", { class: "row-sub" }, c.category)),
-        el("div", { class: "small" }, c.market === "US" ? "米国" : "日本"),
+        el("div", { class: "small" }, marketLabel(c)),
         el("div", {}, ev ? badge(ev) : "—"),
         el("div", { class: "tl-track-wrap" }, track));
     });
@@ -451,7 +456,7 @@
       return el("tr", {},
         el("td", { class: "mono" }, c.id),
         el("td", {}, el("a", { href: `c/${encodeURIComponent(c.id)}.html` }, c.name)),
-        el("td", {}, c.market === "US" ? "米国" : "日本"),
+        el("td", {}, marketLabel(c)),
         el("td", {}, `${c.category}${c.role === "leader" ? "（けん引役）" : ""}`),
         el("td", {}, next ? [whenText(next), " ", badge(next)] : "—"),
         el("td", {}, okCell),
@@ -469,7 +474,7 @@
     } else {
       const t = timeOf(ev);
       rows.push(["日本時間", `${fmtDate(placeDate(ev))}${t ? ` ${t}頃` : ""}${ev.jst_guess ? "（会社は時刻を未発表。例年の発表時刻から）" : ""}`]);
-      if (c.market === "US") rows.push(["現地の日付", `${fmtDate(ev.date)}${ev.time ? " " + ev.time : ""}（現地時間）`]);
+      if (c.market !== "JP") rows.push(["現地の日付", `${fmtDate(ev.date)}${ev.time ? " " + ev.time : ""}（現地時間）`]);
     }
     if (ev.basis) rows.push(["推定の根拠", ev.basis]);
     rows.push(["カテゴリ", `${c.category}・${c.role === "leader" ? "けん引役" : "関連株"}`]);
@@ -477,7 +482,7 @@
       ev.status === "estimated" ? "IRページで確認する" : "出典を開く")]);
     rows.push(["くわしく", el("a", { href: `c/${encodeURIComponent(c.id)}.html` }, `${c.name}の決算発表日の一覧`)]);
     $("detail-body").replaceChildren(
-      el("p", { class: "eyebrow" }, `${c.id} ・ ${c.name_en} ・ ${c.market === "US" ? "米国" : "日本"}`),
+      el("p", { class: "eyebrow" }, `${c.id} ・ ${c.name_en} ・ ${marketLabel(c)}`),
       el("h3", { id: "detail-title" }, c.name, " ", badge(ev)),
       el("dl", {}, rows.flatMap(([k, v]) => [el("dt", {}, k), el("dd", {}, v)])));
     $("detail").showModal();
