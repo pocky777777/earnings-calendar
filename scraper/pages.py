@@ -18,6 +18,7 @@ from zoneinfo import ZoneInfo
 ROOT = Path(__file__).resolve().parent.parent
 DOCS = ROOT / "docs"
 DATA = DOCS / "data" / "earnings.json"
+RESULTS = DOCS / "data" / "results.json"   # 発表済みの決算への株価の反応（scraper/results.py が作る）
 OUT = DOCS / "c"
 SITE = "https://pocky777777.github.io/earnings-calendar/"
 BRAND = "ひとくち決算カレンダー"
@@ -91,6 +92,38 @@ def badge(ev: dict) -> str:
     return f'<span class="badge {cls}">{label}</span>'
 
 
+VERDICT = {"good": ("好感", "b-up"), "bad": ("失望", "b-down"), "flat": ("反応小", "b-flat")}
+EPS_TEXT = {"beat": "予想を上回る", "miss": "予想を下回る", "inline": "予想どおり"}
+
+
+def pct(x: float) -> str:
+    return f"{x * 100:+.1f}%"
+
+
+def result_badge(r: dict) -> str:
+    label, cls = VERDICT[r["verdict"]]
+    arrow = "▲" if r["change"] > 0 else "▼" if r["change"] < 0 else ""
+    return f'<span class="badge {cls}">{label} {arrow}{abs(r["change"]) * 100:.1f}%</span>'
+
+
+def reaction_summary(name: str, rs: list[dict]) -> str:
+    """過去の決算のあとの値動きを1〜2文で。rs は新しい順。"""
+    if not rs:
+        return ""
+    n = len(rs)
+    up = sum(r["change"] > 0 for r in rs)
+    avg = sum(abs(r["change"]) for r in rs) / n
+    big = max(rs, key=lambda r: abs(r["change"]))
+    bd = date.fromisoformat(big["react_date"])
+    s = (f"{name}の株価は、直近{n}回の決算発表のあと{up}回上がり、{n - up}回下がりました。"
+         f"上げ下げの大きさは平均{avg * 100:.1f}%で、いちばん大きく動いたのは{bd.year}年{bd.month}月{bd.day}日の{pct(big['change'])}です。")
+    beats = [r for r in rs if r.get("eps")]
+    if beats:
+        b = sum(r["eps"] == "beat" for r in beats)
+        s += f"1株利益は{len(beats)}回のうち{b}回で市場予想を上回りました。"
+    return s
+
+
 def next_event(events: list[dict], today: date) -> dict | None:
     future = [e for e in events if e["status"] != "done" and place(e) >= today]
     return min(future, key=place) if future else None
@@ -149,12 +182,18 @@ def page_shell(title: str, description: str, canonical: str, body: str, depth: s
 """
 
 
-def company_page(c: dict, events: list[dict], peers: list[tuple[dict, dict | None]], today: date, generated: str) -> str:
+def company_page(c: dict, events: list[dict], peers: list[tuple[dict, dict | None]], today: date, generated: str,
+                 results: dict | None = None) -> str:
+    results = results or {}
     code = c["id"]
     name = c["name"]
     nxt = next_event(events, today)
     past = sorted([e for e in events if e["status"] == "done" or place(e) < today], key=place, reverse=True)
     market = MARKET_NAME.get(c["market"], "日本株")
+    res = {e["date"]: results[f"{code}|{e['date']}"] for e in past if f"{code}|{e['date']}" in results}
+    recent = [res[e["date"]] for e in past if e["date"] in res][:8]
+    summary = reaction_summary(name, recent)
+    move = f"過去の決算では株価が平均{sum(abs(r['change']) for r in recent) / len(recent) * 100:.1f}%動いています。" if len(recent) >= 2 else ""
 
     # 検索結果で目に入るのはタイトルの前半（約30字）なので、「会社名・決算発表日・次回の日付」を先頭に置く。
     # 米国株は「米国株」「日本時間」で探す人が多いので、その言葉をタイトルと説明に入れる。
@@ -171,11 +210,11 @@ def company_page(c: dict, events: list[dict], peers: list[tuple[dict, dict | Non
             title = f"{name}（{code}）の決算発表日｜次回は{head_date}（{state}{tz}）｜{market} 決算スケジュール"
             when = f"日本時間で{head_date} {t}" if t else f"現地の日付で{head_date}"
             desc = (f"{name}（{alias}）の次回の決算発表日は{when}（{state}）。"
-                    f"{market}・{c['category']}の決算スケジュールを、過去の発表日や同じ分野の会社の予定と一緒にまとめています。毎晩更新。")
+                    f"{move}{market}・{c['category']}の決算スケジュールを、過去の発表日と株価の反応、同じ分野の会社の予定と一緒にまとめています。毎晩更新。")
         else:
             title = f"{name}（{code}）の決算発表日｜次回は{head_date}（{state}）｜{BRAND}"
             desc = (f"{name}（{code}）の次回の決算発表日は{head_date}{(' ' + t) if t else ''}（{state}）。"
-                    f"{c['category']}の{market}。過去の決算発表日と、同じ分野の会社の予定もまとめています。毎晩更新。")
+                    f"{move}{c['category']}の{market}。過去の決算発表日と株価の反応、同じ分野の会社の予定もまとめています。毎晩更新。")
     else:
         title = f"{name}（{code}）の決算発表日｜{market + ' 決算スケジュール' if us else BRAND}"
         desc = f"{name}（{alias}）の決算発表日。{c['category']}の{market}。"
@@ -186,6 +225,10 @@ def company_page(c: dict, events: list[dict], peers: list[tuple[dict, dict | Non
         if nxt.get("approx"):
             note = "会社が時期だけを発表しています。日付が決まると自動で置き換わります。"
         basis = f'<p class="muted small">推定の根拠：{esc(nxt["basis"])}</p>' if nxt.get("basis") else ""
+        if recent:
+            r0 = recent[0]
+            basis += (f'<p class="small">前回の決算のあとの株価：{result_badge(r0)}'
+                      f'{("（1株利益は" + EPS_TEXT[r0["eps"]] + "）") if r0.get("eps") else ""}</p>')
         src_label = "IRページで確認する" if nxt["status"] == "estimated" else "出典（会社の発表）"
         next_html = f"""
       <section class="panel next-box" aria-labelledby="next-h">
@@ -202,16 +245,27 @@ def company_page(c: dict, events: list[dict], peers: list[tuple[dict, dict | Non
         next_html = """
       <section class="panel next-box"><div class="next-body"><p>次回の決算発表日はまだ分かっていません。</p></div></section>"""
 
+    def reaction_cell(e: dict) -> str:
+        r = res.get(e["date"])
+        if not r:
+            return "—"
+        b, a = date.fromisoformat(r["base_date"]), date.fromisoformat(r["react_date"])
+        return f'{result_badge(r)}<br><span class="muted small">{b.month}/{b.day}→{a.month}/{a.day}の終値</span>'
+
     rows = "".join(
         f"<tr><td>{jp_date(place(e))}</td><td>{esc(e.get('label') or '—')}</td>"
+        f"<td>{reaction_cell(e)}</td>"
+        f"<td>{EPS_TEXT[res[e['date']]['eps']] if res.get(e['date'], {}).get('eps') else '—'}</td>"
         f"<td>{('<a href=\"' + esc(e['source']) + '\" target=\"_blank\" rel=\"noopener\">出典</a>') if e.get('source') else '—'}</td></tr>"
         for e in past[:8]
     )
+    summary_html = f'<p class="note-body">{esc(summary)}</p>' if summary else ""
     past_html = f"""
       <section class="panel" aria-labelledby="past-h">
-        <div class="panel-head"><h2 id="past-h">過去の決算発表日</h2></div>
-        <div class="scroll-x"><table class="status-table"><thead><tr><th>発表日</th><th>決算</th><th>出典</th></tr></thead>
-        <tbody>{rows or '<tr><td colspan="3">まだ記録がありません</td></tr>'}</tbody></table></div>
+        <div class="panel-head"><h2 id="past-h">過去の決算と株価の反応</h2></div>{summary_html}
+        <div class="scroll-x"><table class="status-table"><thead><tr><th>発表日</th><th>決算</th><th>発表後の株価</th><th>1株利益（市場予想比）</th><th>出典</th></tr></thead>
+        <tbody>{rows or '<tr><td colspan="5">まだ記録がありません</td></tr>'}</tbody></table></div>
+        <p class="note">発表後の株価は、発表の直前の終値から発表を織り込んだ最初の終値までの値動きです。+3%以上を「好感」、-3%以下を「失望」としています。株価と市場予想は Yahoo Finance のデータから計算しています。</p>
       </section>"""
 
     peer_rows = "".join(
@@ -227,6 +281,10 @@ def company_page(c: dict, events: list[dict], peers: list[tuple[dict, dict | Non
 {past_html}
       </div>
       <aside class="company-side">
+        <section class="panel" aria-labelledby="about-h">
+          <div class="panel-head"><h2 id="about-h">{esc(name)}について</h2></div>
+          <div class="next-body"><p>{esc(c.get("about") or "")}</p></div>
+        </section>
         <section class="panel" aria-labelledby="cat-h">
           <div class="panel-head"><h2 id="cat-h">{esc(c["category"])}</h2></div>
           <div class="next-body">
@@ -281,7 +339,7 @@ def sitemap(company_ids: list[str], lastmod: str) -> str:
     return f'<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n{items}\n</urlset>\n'
 
 
-def build(data: dict, today: date, out: Path = OUT, docs: Path = DOCS) -> list[Path]:
+def build(data: dict, today: date, out: Path = OUT, docs: Path = DOCS, results: dict | None = None) -> list[Path]:
     out.mkdir(parents=True, exist_ok=True)
     gen_at = data.get("generated_at")
     if gen_at:
@@ -300,7 +358,7 @@ def build(data: dict, today: date, out: Path = OUT, docs: Path = DOCS) -> list[P
         peers = [(p, nexts[p["id"]]) for p in data["companies"] if p["category"] == c["category"] and p["id"] != c["id"]]
         peers.sort(key=lambda pe: place(pe[1]) if pe[1] else date.max)
         path = out / f"{c['id']}.html"
-        path.write_text(company_page(c, by_company.get(c["id"], []), peers, today, generated), encoding="utf-8")
+        path.write_text(company_page(c, by_company.get(c["id"], []), peers, today, generated, results), encoding="utf-8")
         written.append(path)
         ids.append(c["id"])
     (out / "index.html").write_text(index_page(data, nexts, generated), encoding="utf-8")
@@ -316,7 +374,8 @@ def build(data: dict, today: date, out: Path = OUT, docs: Path = DOCS) -> list[P
 def main() -> int:
     data = json.loads(DATA.read_text(encoding="utf-8"))
     today = datetime.now(JST).date()
-    written = build(data, today)
+    results = json.loads(RESULTS.read_text(encoding="utf-8")).get("results", {}) if RESULTS.exists() else {}
+    written = build(data, today, results=results)
     print(f"会社ごとのページを書き出しました: {len(written)} ファイル")
     return 0
 

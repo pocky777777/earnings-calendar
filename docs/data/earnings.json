@@ -20,7 +20,8 @@
       "category": "AI半導体",
       "tz": "America/Los_Angeles",
       "usual_time": "13:20",
-      "ir_url": "https://investor.nvidia.com/"
+      "ir_url": "https://investor.nvidia.com/",
+      "about": "AI向けGPUで世界最大の会社。データセンター向けの売上が業績の大半を占め、決算はAI関連株全体の方向を決めるといわれます。"
     },
     {
       "id": "AMD",
@@ -31,7 +32,8 @@
       "category": "AI半導体",
       "tz": "America/Los_Angeles",
       "usual_time": "13:15",
-      "ir_url": "https://ir.amd.com/"
+      "ir_url": "https://ir.amd.com/",
+      "about": "パソコン・サーバー用のCPUと、エヌビディアを追うAI向けGPU（Instinct）を手がけます。データセンター部門の伸びが注目点です。"
     },
     {
       "id": "AVGO",
@@ -43,7 +45,8 @@
       "tz": "America/New_York",
       "usual_time": "16:15",
       "ir_url": "https://investors.broadcom.com/",
-      "manual": true
+      "manual": true,
+      "about": "通信用の半導体と、グーグルなど大手IT向けの専用AIチップ（カスタムASIC）を設計する会社。ソフトウェア事業も持ちます。"
     },
     {
       "id": "TSM",
@@ -54,7 +57,9 @@
       "category": "AI半導体",
       "tz": "Asia/Taipei",
       "usual_time": "14:00",
-      "ir_url": "https://investor.tsmc.com/english"
+      "ir_url": "https://investor.tsmc.com/english",
+      "quote": "2330.TW",
+      "about": "世界最大の半導体受託製造（ファウンドリ）。エヌビディアやアップルのチップを作っており、月次売上も毎月発表されます。"
     },
     {
       "id": "ASML",
@@ -66,7 +71,9 @@
       "tz": "Europe/Amsterdam",
       "usual_time": "07:00",
       "ir_url": "https://investor.asml.com/",
-      "manual": true
+      "manual": true,
+      "quote": "ASML.AS",
+      "about": "最先端チップに欠かせないEUV露光装置を世界で唯一作る会社。受注額が半導体投資の先行きの目安になります。"
     },
     {
       "id": "AMAT",
@@ -78,7 +85,8 @@
       "tz": "America/Los_Angeles",
       "usual_time": "13:00",
       "ir_url": "https://ir.appliedmaterials.com/",
-      "manual": true
+      "manual": true,
+      "about": "成膜・エッチングなど幅広い工程の装置を持つ、世界最大級の半導体製造装置メーカーです。"
     },
     {
       "id": "LRCX",
@@ -89,7 +97,8 @@
       "category": "製造装置",
       "tz": "America/Los_Angeles",
       "usual_time": "13:00",
-      "ir_url": "https://investor.lamresearch.com/"
+      "ir_url": "https://investor.lamresearch.com/",
+      "about": "エッチング・成膜装置に強い製造装置メーカー。メモリ向けの比率が高く、メモリ投資の動きが業績に出やすい会社です。"
     },
     {
       "id": "KLAC",
@@ -100,7 +109,8 @@
       "category": "製造装置",
       "tz": "America/Los_Angeles",
       "usual_time": "13:00",
-      "ir_url": "https://ir.kla.com/"
+      "ir_url": "https://ir.kla.com/",
+      "about": "チップの欠陥を見つける検査・計測装置で首位の製造装置メーカー。レーザーテックなど日本の検査装置株と比べて見られます。"
     },
     {
       "id": "MU",
@@ -111,7 +121,8 @@
       "category": "メモリ・素材",
       "tz": "America/New_York",
       "usual_time": "16:00",
-      "ir_url": "https://investors.micron.com/"
+      "ir_url": "https://investors.micron.com/",
+      "about": "DRAMとNANDの米国大手。AI向けの広帯域メモリ（HBM）の動向が業績を左右し、日本のメモリ関連株にも影響します。"
     },
     {
       "id": "MSFT",
@@ -122,7 +133,8 @@
       "category": "AIの買い手",
       "tz": "America/Los_Angeles",
       "usual_time": "13:00",
-      "ir_url": "https://www.microsoft.com/en-us/investor"
+      "ir_url": "https://www.microsoft.com/en-us/investor",
+      "about": "クラウド（Azure）でAIの計算基盤を提供する会社。データセンターへの設備投資の額が、半導体や電力関連の需要の目安になります。"
     },
     {
       "id": "GOOGL",
@@ -133,7 +145,8 @@
       "category": "AIの買い手",
       "tz": "America/Los_Angeles",
       "usual_time": "13:00",
-      "ir_url": "https://abc.xyz/investor/"
+      "ir_url": "https://abc.xyz/investor/",
+      "about": "グーグルの親会社。クラウドと自社AIチップ（TPU）に大きく投資しており、設備投資の見通しが注目されます。"
     },
     {
       "id": "META",
@@ -145,7 +158,8 @@
       "tz": "America/Los_Angeles",
       "usual_time": "13:00",
       "ir_url": "https://investor.atmeta.com/",
-      "manual": true
+      "manual": true,
+      "about": "フェイスブックやインスタグラムの会社。AIへの設備投資を大きく増やしていて、その計画がAI関連株を動かします。"
     },
     {
       "id": "AMZN",
@@ -156,7 +170,8 @@
       "category": "AIの買い手",
       "tz": "America/Los_Angeles",
       "usual_time": "13:00",
-      "ir_url": "https://ir.aboutamazon.com/"
+      "ir_url": "https://ir.aboutamazon.com/",
+      "about": "世界最大のクラウド（AWS）を持つ会社。自社AIチップも作っており、AWSの伸びと設備投資が注目点です。"
     },
     {
       "id": "ORCL",
@@ -168,7 +183,8 @@
       "tz": "America/Chicago",
       "usual_time": "15:00",
       "ir_url": "https://investor.oracle.com/",
-      "manual": true
+      "manual": true,
+      "about": "データベースの会社から、AI向けクラウドの大型契約で急成長。受注残高（RPO）の数字が注目されます。"
     },
     {
       "id": "ANT",
@@ -179,7 +195,9 @@
       "category": "AIの買い手",
       "tz": "America/Los_Angeles",
       "ir_url": "https://www.anthropic.com/news",
-      "manual": true
+      "manual": true,
+      "quote": null,
+      "about": "AI「Claude」を開発する会社。2026年11月に上場しました。計算資源への投資が、半導体やデータセンター関連の需要につながります。"
     },
     {
       "id": "DELL",
@@ -190,7 +208,8 @@
       "category": "AIサーバー・ネットワーク",
       "tz": "America/Chicago",
       "usual_time": "15:05",
-      "ir_url": "https://investors.delltechnologies.com/"
+      "ir_url": "https://investors.delltechnologies.com/",
+      "about": "パソコンとサーバーの大手。エヌビディアのGPUを積んだAIサーバーの受注と出荷が伸びています。"
     },
     {
       "id": "ANET",
@@ -201,7 +220,8 @@
       "category": "AIサーバー・ネットワーク",
       "tz": "America/Los_Angeles",
       "usual_time": "13:05",
-      "ir_url": "https://investors.arista.com/"
+      "ir_url": "https://investors.arista.com/",
+      "about": "データセンター向けの高速ネットワーク機器（スイッチ）の会社。AIのサーバー同士をつなぐ需要で成長しています。"
     },
     {
       "id": "MRVL",
@@ -212,7 +232,8 @@
       "category": "AIサーバー・ネットワーク",
       "tz": "America/Los_Angeles",
       "usual_time": "13:00",
-      "ir_url": "https://investor.marvell.com/"
+      "ir_url": "https://investor.marvell.com/",
+      "about": "データ通信用の半導体と、大手IT向けの専用チップを設計する会社。光通信の部品にも強みがあります。"
     },
     {
       "id": "COHR",
@@ -223,7 +244,8 @@
       "category": "光・電線",
       "tz": "America/New_York",
       "usual_time": "16:00",
-      "ir_url": "https://ir.coherent.com/"
+      "ir_url": "https://ir.coherent.com/",
+      "about": "光通信の部品（光トランシーバー）とレーザーの会社。AIデータセンター内の光の配線の需要を受けます。"
     },
     {
       "id": "VRT",
@@ -234,7 +256,8 @@
       "category": "電力・冷却",
       "tz": "America/New_York",
       "usual_time": "07:00",
-      "ir_url": "https://investors.vertiv.com/"
+      "ir_url": "https://investors.vertiv.com/",
+      "about": "データセンターの電源と冷却装置の大手。AIサーバーの発熱が増えるほど、液冷などの需要が伸びます。"
     },
     {
       "id": "SKHY",
@@ -245,7 +268,9 @@
       "category": "メモリ・素材",
       "tz": "Asia/Seoul",
       "usual_time": "08:00",
-      "ir_url": "https://news.skhynix.com/en/category/ir/"
+      "ir_url": "https://news.skhynix.com/en/category/ir/",
+      "quote": "000660.KS",
+      "about": "韓国のメモリ大手。AI向けの広帯域メモリ（HBM）で先行し、エヌビディアの主な調達先です。"
     },
     {
       "id": "SNDK",
@@ -256,7 +281,8 @@
       "category": "メモリ・素材",
       "tz": "America/Los_Angeles",
       "usual_time": "13:00",
-      "ir_url": "https://investor.sandisk.com/"
+      "ir_url": "https://investor.sandisk.com/",
+      "about": "NAND型フラッシュメモリとSSDの会社。2025年にウエスタンデジタルから分かれて上場し、キオクシアと工場を共同で運営しています。"
     },
     {
       "id": "TER",
@@ -267,7 +293,8 @@
       "category": "製造装置",
       "tz": "America/New_York",
       "usual_time": "16:00",
-      "ir_url": "https://investors.teradyne.com/"
+      "ir_url": "https://investors.teradyne.com/",
+      "about": "半導体の検査装置（テスター）の米国大手。アドバンテストの競合で、AIチップ向けのテストの需要が注目されます。"
     },
     {
       "id": "CRDO",
@@ -278,7 +305,8 @@
       "category": "AIサーバー・ネットワーク",
       "tz": "America/Los_Angeles",
       "usual_time": "13:00",
-      "ir_url": "https://investors.credosemi.com/"
+      "ir_url": "https://investors.credosemi.com/",
+      "about": "データセンター内の高速な接続用チップとケーブル（AEC）の会社。AIサーバーの増加で急成長しています。"
     },
     {
       "id": "BABA",
@@ -290,7 +318,9 @@
       "tz": "Asia/Hong_Kong",
       "usual_time": "18:30",
       "ir_url": "https://www.alibabagroup.com/en-US/ir-home",
-      "manual": true
+      "manual": true,
+      "quote": "9988.HK",
+      "about": "中国のネット通販とクラウドの最大手。中国のAI投資の動きを見るうえで代表的な会社です。"
     },
     {
       "id": "0700.HK",
@@ -302,7 +332,8 @@
       "tz": "Asia/Hong_Kong",
       "usual_time": "16:30",
       "ir_url": "https://www.tencent.com/en-us/investors.html",
-      "manual": true
+      "manual": true,
+      "about": "中国のSNS（WeChat）とゲームの大手。自社のAIモデルとデータセンターにも投資しています。"
     },
     {
       "id": "BIDU",
@@ -314,7 +345,9 @@
       "tz": "Asia/Shanghai",
       "usual_time": "17:30",
       "ir_url": "https://ir.baidu.com/",
-      "manual": true
+      "manual": true,
+      "quote": "9888.HK",
+      "about": "中国の検索最大手で、AIモデル「ERNIE」と自動運転に力を入れています。"
     },
     {
       "id": "0981.HK",
@@ -326,7 +359,8 @@
       "tz": "Asia/Hong_Kong",
       "usual_time": "17:30",
       "ir_url": "https://www.smics.com/en/site/company_financialSummary",
-      "manual": true
+      "manual": true,
+      "about": "中国最大の半導体受託製造（ファウンドリ）。中国の半導体の自給の動きを映す会社です。"
     },
     {
       "id": "2454.TW",
@@ -338,7 +372,8 @@
       "tz": "Asia/Taipei",
       "usual_time": "14:00",
       "ir_url": "https://www.mediatek.com/investor-relations",
-      "manual": true
+      "manual": true,
+      "about": "台湾のスマホ向け半導体の大手。大手IT向けの専用AIチップにも事業を広げています。"
     },
     {
       "id": "ARM",
@@ -350,7 +385,8 @@
       "tz": "America/New_York",
       "usual_time": "16:05",
       "ir_url": "https://investors.arm.com/",
-      "manual": true
+      "manual": true,
+      "about": "スマホなどのチップの設計図（CPUの設計）を貸す英国の会社。ソフトバンクグループが大株主です。"
     },
     {
       "id": "2317.TW",
@@ -362,7 +398,8 @@
       "tz": "Asia/Taipei",
       "usual_time": "14:30",
       "ir_url": "https://www.honhai.com/en-us/investor-relations",
-      "manual": true
+      "manual": true,
+      "about": "世界最大の電子機器の受託製造。iPhoneの組み立てに加え、AIサーバーの組み立てが大きく伸びています。"
     },
     {
       "id": "005930.KS",
@@ -374,7 +411,8 @@
       "tz": "Asia/Seoul",
       "usual_time": "08:00",
       "ir_url": "https://www.samsung.com/global/ir/",
-      "manual": true
+      "manual": true,
+      "about": "韓国の総合電機。メモリで世界大手で、HBMの巻き返しと受託製造の行方が注目されます。決算の前に速報値を出します。"
     },
     {
       "id": "ASM",
@@ -386,7 +424,9 @@
       "tz": "Europe/Amsterdam",
       "usual_time": "18:00",
       "ir_url": "https://www.asm.com/investors",
-      "manual": true
+      "manual": true,
+      "quote": "ASM.AS",
+      "about": "オランダの製造装置メーカー。原子層成膜（ALD）装置で首位で、最先端チップ向けの需要が伸びています。"
     },
     {
       "id": "BESI",
@@ -398,7 +438,9 @@
       "tz": "Europe/Amsterdam",
       "usual_time": "07:00",
       "ir_url": "https://www.besi.com/investor-relations/financial-calendar/",
-      "manual": true
+      "manual": true,
+      "quote": "BESI.AS",
+      "about": "オランダの製造装置メーカー。チップを積み重ねる「ハイブリッドボンディング」装置で注目されています。"
     },
     {
       "id": "IFX",
@@ -410,7 +452,9 @@
       "tz": "Europe/Berlin",
       "usual_time": "07:00",
       "ir_url": "https://www.infineon.com/about/investor",
-      "manual": true
+      "manual": true,
+      "quote": "IFX.DE",
+      "about": "ドイツのパワー半導体の大手。自動車向けに加え、AIデータセンターの電源向けが伸びています。"
     },
     {
       "id": "SU",
@@ -422,7 +466,9 @@
       "tz": "Europe/Paris",
       "usual_time": "07:00",
       "ir_url": "https://www.se.com/ww/en/about-us/investor-relations/financial-results.jsp",
-      "manual": true
+      "manual": true,
+      "quote": "SU.PA",
+      "about": "フランスの電気設備の大手。データセンターの配電と冷却の設備を手がけます。"
     },
     {
       "id": "8035",
@@ -432,7 +478,8 @@
       "role": "related",
       "category": "製造装置",
       "tz": "Asia/Tokyo",
-      "ir_url": "https://www.tel.co.jp/ir/"
+      "ir_url": "https://www.tel.co.jp/ir/",
+      "about": "日本最大の半導体製造装置メーカー。成膜・エッチング・洗浄などの装置を持ち、日経平均への影響も大きい会社です。"
     },
     {
       "id": "6857",
@@ -442,7 +489,8 @@
       "role": "related",
       "category": "製造装置",
       "tz": "Asia/Tokyo",
-      "ir_url": "https://www.advantest.com/ja/investors/"
+      "ir_url": "https://www.advantest.com/ja/investors/",
+      "about": "半導体テスターで世界首位。AIチップの検査の需要で業績が伸び、エヌビディアの決算と一緒に動きやすい銘柄です。"
     },
     {
       "id": "6920",
@@ -452,7 +500,8 @@
       "role": "related",
       "category": "製造装置",
       "tz": "Asia/Tokyo",
-      "ir_url": "https://www.lasertec.co.jp/ir/"
+      "ir_url": "https://www.lasertec.co.jp/ir/",
+      "about": "マスク（回路の原版）の欠陥検査装置の会社。EUV向けの検査装置をほぼ独占しています。"
     },
     {
       "id": "6146",
@@ -462,7 +511,8 @@
       "role": "related",
       "category": "製造装置",
       "tz": "Asia/Tokyo",
-      "ir_url": "https://www.disco.co.jp/jp/ir/"
+      "ir_url": "https://www.disco.co.jp/jp/ir/",
+      "about": "ウエハーを切る・削る・磨く装置で世界首位。HBMなどの積み重ねの工程で需要が伸びています。"
     },
     {
       "id": "7735",
@@ -472,7 +522,8 @@
       "role": "related",
       "category": "製造装置",
       "tz": "Asia/Tokyo",
-      "ir_url": "https://www.screen.co.jp/ir/"
+      "ir_url": "https://www.screen.co.jp/ir/",
+      "about": "ウエハーの洗浄装置で世界首位の製造装置メーカーです。"
     },
     {
       "id": "6525",
@@ -482,7 +533,8 @@
       "role": "related",
       "category": "製造装置",
       "tz": "Asia/Tokyo",
-      "ir_url": "https://www.kokusai-electric.com/ir/"
+      "ir_url": "https://www.kokusai-electric.com/ir/",
+      "about": "成膜装置（バッチ式）の大手。2023年に上場し、メモリ向けの比率が高い会社です。"
     },
     {
       "id": "9984",
@@ -492,7 +544,8 @@
       "role": "related",
       "category": "AI半導体",
       "tz": "Asia/Tokyo",
-      "ir_url": "https://group.softbank/ir"
+      "ir_url": "https://group.softbank/ir",
+      "about": "投資会社。英アームの大株主で、AIへの大型投資を進めています。保有株の値動きが株価に大きく響きます。"
     },
     {
       "id": "6526",
@@ -502,7 +555,8 @@
       "role": "related",
       "category": "AI半導体",
       "tz": "Asia/Tokyo",
-      "ir_url": "https://www.socionext.com/jp/ir/"
+      "ir_url": "https://www.socionext.com/jp/ir/",
+      "about": "大手IT向けの専用チップ（カスタムSoC）を設計する会社です。"
     },
     {
       "id": "6723",
@@ -512,7 +566,8 @@
       "role": "related",
       "category": "AI半導体",
       "tz": "Asia/Tokyo",
-      "ir_url": "https://www.renesas.com/ja/about/investor-relations"
+      "ir_url": "https://www.renesas.com/ja/about/investor-relations",
+      "about": "自動車・産業向けのマイコンの大手。データセンターの電源向けの半導体も手がけます。"
     },
     {
       "id": "285A",
@@ -522,7 +577,8 @@
       "role": "related",
       "category": "メモリ・素材",
       "tz": "Asia/Tokyo",
-      "ir_url": "https://www.kioxia-holdings.com/ja-jp/ir.html"
+      "ir_url": "https://www.kioxia-holdings.com/ja-jp/ir.html",
+      "about": "NANDフラッシュメモリの日本大手（旧東芝メモリ）。2024年に上場し、サンディスクと工場を共同で運営しています。"
     },
     {
       "id": "4063",
@@ -532,7 +588,8 @@
       "role": "related",
       "category": "メモリ・素材",
       "tz": "Asia/Tokyo",
-      "ir_url": "https://www.shinetsu.co.jp/jp/ir/"
+      "ir_url": "https://www.shinetsu.co.jp/jp/ir/",
+      "about": "半導体の材料になるシリコンウエハーで世界首位。塩化ビニル樹脂でも世界大手です。"
     },
     {
       "id": "3436",
@@ -542,7 +599,8 @@
       "role": "related",
       "category": "メモリ・素材",
       "tz": "Asia/Tokyo",
-      "ir_url": "https://www.sumcosi.com/ir/"
+      "ir_url": "https://www.sumcosi.com/ir/",
+      "about": "シリコンウエハーで世界2位。半導体の量の動きが業績に出やすい会社です。"
     },
     {
       "id": "5803",
@@ -552,7 +610,8 @@
       "role": "related",
       "category": "光・電線",
       "tz": "Asia/Tokyo",
-      "ir_url": "https://www.fujikura.co.jp/ir/"
+      "ir_url": "https://www.fujikura.co.jp/ir/",
+      "about": "光ファイバーとケーブルの大手。米国のデータセンター向けの需要で業績が大きく伸びました。"
     },
     {
       "id": "5801",
@@ -562,7 +621,8 @@
       "role": "related",
       "category": "光・電線",
       "tz": "Asia/Tokyo",
-      "ir_url": "https://www.furukawaelectric.com/ir/"
+      "ir_url": "https://www.furukawaelectric.com/ir/",
+      "about": "光ファイバーと電線の大手。データセンター向けの光部品も手がけます。"
     },
     {
       "id": "5802",
@@ -572,7 +632,8 @@
       "role": "related",
       "category": "光・電線",
       "tz": "Asia/Tokyo",
-      "ir_url": "https://sumitomoelectric.com/jp/ir"
+      "ir_url": "https://sumitomoelectric.com/jp/ir",
+      "about": "電線の国内最大手。光ファイバーや自動車向けのワイヤーハーネスも作っています。"
     },
     {
       "id": "4062",
@@ -582,7 +643,8 @@
       "role": "related",
       "category": "基板・電子部品",
       "tz": "Asia/Tokyo",
-      "ir_url": "https://www.ibiden.co.jp/ir/"
+      "ir_url": "https://www.ibiden.co.jp/ir/",
+      "about": "AIチップなどを載せるパッケージ基板の大手。エヌビディア向けの高性能な基板が主力です。"
     },
     {
       "id": "2802",
@@ -592,7 +654,8 @@
       "role": "related",
       "category": "基板・電子部品",
       "tz": "Asia/Tokyo",
-      "ir_url": "https://www.ajinomoto.co.jp/company/jp/ir/"
+      "ir_url": "https://www.ajinomoto.co.jp/company/jp/ir/",
+      "about": "調味料の会社ですが、パッケージ基板に使う絶縁フィルム（ABF）でほぼ世界のシェアを持っています。"
     },
     {
       "id": "6981",
@@ -602,7 +665,8 @@
       "role": "related",
       "category": "基板・電子部品",
       "tz": "Asia/Tokyo",
-      "ir_url": "https://corporate.murata.com/ja-jp/ir"
+      "ir_url": "https://corporate.murata.com/ja-jp/ir",
+      "about": "コンデンサー（MLCC）で世界首位の電子部品メーカー。AIサーバーには大量のコンデンサーが使われます。"
     },
     {
       "id": "6501",
@@ -612,7 +676,8 @@
       "role": "related",
       "category": "電力・冷却",
       "tz": "Asia/Tokyo",
-      "ir_url": "https://www.hitachi.com/ja-jp/ir/"
+      "ir_url": "https://www.hitachi.com/ja-jp/ir/",
+      "about": "電力の送電・変電設備とITの大手。データセンターの電力インフラの需要を受けます。"
     },
     {
       "id": "3110",
@@ -622,7 +687,8 @@
       "role": "related",
       "category": "基板・電子部品",
       "tz": "Asia/Tokyo",
-      "ir_url": "https://www.nittobo.co.jp/ir/"
+      "ir_url": "https://www.nittobo.co.jp/ir/",
+      "about": "ガラス繊維の会社。高性能な基板に使う特殊なガラスクロスで高いシェアを持っています。"
     },
     {
       "id": "6762",
@@ -633,7 +699,8 @@
       "category": "基板・電子部品",
       "tz": "Asia/Tokyo",
       "ir_url": "https://www.tdk.com/ja/ir/",
-      "manual": true
+      "manual": true,
+      "about": "電子部品と電池の大手。スマホ用の小型電池やセンサーに強みがあります。"
     },
     {
       "id": "7729",
@@ -643,7 +710,8 @@
       "role": "related",
       "category": "製造装置",
       "tz": "Asia/Tokyo",
-      "ir_url": "https://www.accretech.com/jp/ir/"
+      "ir_url": "https://www.accretech.com/jp/ir/",
+      "about": "半導体の検査・加工装置と精密測定機の会社です。"
     },
     {
       "id": "6361",
@@ -654,7 +722,8 @@
       "category": "製造装置",
       "tz": "Asia/Tokyo",
       "ir_url": "https://www.ebara.com/jp-ja/ir/",
-      "manual": true
+      "manual": true,
+      "about": "ポンプの大手で、ウエハーを平らに磨くCMP装置も作っています。"
     },
     {
       "id": "6315",
@@ -664,7 +733,8 @@
       "role": "related",
       "category": "製造装置",
       "tz": "Asia/Tokyo",
-      "ir_url": "https://www.towajapan.co.jp/jp/ir/"
+      "ir_url": "https://www.towajapan.co.jp/jp/ir/",
+      "about": "チップを樹脂で包むモールディング装置で首位。HBM向けの需要が注目されています。"
     },
     {
       "id": "6871",
@@ -674,7 +744,8 @@
       "role": "related",
       "category": "製造装置",
       "tz": "Asia/Tokyo",
-      "ir_url": "https://www.mjc.co.jp/ir/"
+      "ir_url": "https://www.mjc.co.jp/ir/",
+      "about": "チップの電気的な検査に使うプローブカードの大手。HBMなどメモリ向けが主力です。"
     },
     {
       "id": "4004",
@@ -684,7 +755,8 @@
       "role": "related",
       "category": "メモリ・素材",
       "tz": "Asia/Tokyo",
-      "ir_url": "https://www.resonac.com/jp/ir/"
+      "ir_url": "https://www.resonac.com/jp/ir/",
+      "about": "化学大手。半導体の後工程の材料（封止材や基板の材料）を多く手がけています。"
     },
     {
       "id": "4186",
@@ -694,7 +766,8 @@
       "role": "related",
       "category": "メモリ・素材",
       "tz": "Asia/Tokyo",
-      "ir_url": "https://www.tok.co.jp/ir"
+      "ir_url": "https://www.tok.co.jp/ir",
+      "about": "回路を描く感光材（フォトレジスト）の大手。EUV向けでも高いシェアを持っています。"
     },
     {
       "id": "5016",
@@ -704,7 +777,8 @@
       "role": "related",
       "category": "メモリ・素材",
       "tz": "Asia/Tokyo",
-      "ir_url": "https://www.jx-nmm.com/ir/"
+      "ir_url": "https://www.jx-nmm.com/ir/",
+      "about": "銅などの非鉄金属の会社。半導体用のスパッタリングターゲット（成膜材料）で世界首位です。"
     },
     {
       "id": "5805",
@@ -714,7 +788,8 @@
       "role": "related",
       "category": "光・電線",
       "tz": "Asia/Tokyo",
-      "ir_url": "https://www.swcc.co.jp/jpn/ir/"
+      "ir_url": "https://www.swcc.co.jp/jpn/ir/",
+      "about": "電線の大手（旧昭和電線）。データセンター向けの電力ケーブルの需要を受けます。"
     },
     {
       "id": "6503",
@@ -724,7 +799,8 @@
       "role": "related",
       "category": "電力・冷却",
       "tz": "Asia/Tokyo",
-      "ir_url": "https://www.mitsubishielectric.co.jp/investors/"
+      "ir_url": "https://www.mitsubishielectric.co.jp/investors/",
+      "about": "総合電機。電力の設備やパワー半導体を手がけ、データセンター向けの需要を受けます。"
     },
     {
       "id": "6504",
@@ -734,7 +810,8 @@
       "role": "related",
       "category": "電力・冷却",
       "tz": "Asia/Tokyo",
-      "ir_url": "https://www.fujielectric.co.jp/ir/"
+      "ir_url": "https://www.fujielectric.co.jp/ir/",
+      "about": "パワー半導体と電源装置の会社。データセンターの電源設備の需要を受けます。"
     },
     {
       "id": "3778",
@@ -744,7 +821,8 @@
       "role": "related",
       "category": "AIの買い手",
       "tz": "Asia/Tokyo",
-      "ir_url": "https://www.sakura.ad.jp/corporate/ir/"
+      "ir_url": "https://www.sakura.ad.jp/corporate/ir/",
+      "about": "国内のクラウド会社。政府の支援を受けて、エヌビディアのGPUを使ったAI向けクラウドを広げています。"
     }
   ],
   "events": [

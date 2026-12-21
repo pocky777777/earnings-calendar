@@ -1,5 +1,5 @@
 {
-  "_comment": "掲載する会社の設定。sources は上から順に試し、決算日が取れた時点で止まる。render: JavaScriptで表示するページはブラウザで表示してから読む。follow: 一覧ページ内でリンク文字が一致する記事（新しい順に最大3件）も読む。date_line: 日付だけの行が項目名の前(before)か後(after)か。各社のページは2026-11に実際に開いて確認済み。usual_time: 海外の会社がいつも発表する現地の時刻（会社のtzで）。発表時刻が出ていない予定も、この時刻で日本時間の日付に直して置く（米国の引け後なら日本の翌朝）。 market: JP=日本株 / US=米国株 / INTL=海外株（米国・日本以外の会社。米国ADRで取引できる会社も含む）。",
+  "_comment": "掲載する会社の設定。sources は上から順に試し、決算日が取れた時点で止まる。render: JavaScriptで表示するページはブラウザで表示してから読む。follow: 一覧ページ内でリンク文字が一致する記事（新しい順に最大3件）も読む。date_line: 日付だけの行が項目名の前(before)か後(after)か。各社のページは2026-11に実際に開いて確認済み。usual_time: 海外の会社がいつも発表する現地の時刻（会社のtzで）。発表時刻が出ていない予定も、この時刻で日本時間の日付に直して置く（米国の引け後なら日本の翌朝）。 market: JP=日本株 / US=米国株 / INTL=海外株（米国・日本以外の会社。米国ADRで取引できる会社も含む）。 quote: 株価を取る Yahoo Finance の銘柄コード（省略時は日本株=コード.T、それ以外=id。null は取らない）。about: 会社ページに出す短い紹介。",
   "categories": [
     "AI半導体",
     "製造装置",
@@ -27,7 +27,8 @@
           "url": "https://nvidianews.nvidia.com/news?q=Sets%20Conference%20Call",
           "follow": "Sets Conference Call"
         }
-      ]
+      ],
+      "about": "AI向けGPUで世界最大の会社。データセンター向けの売上が業績の大半を占め、決算はAI関連株全体の方向を決めるといわれます。"
     },
     {
       "id": "AMD",
@@ -44,7 +45,8 @@
         {
           "url": "https://ir.amd.com/news-events/ir-calendar"
         }
-      ]
+      ],
+      "about": "パソコン・サーバー用のCPUと、エヌビディアを追うAI向けGPU（Instinct）を手がけます。データセンター部門の伸びが注目点です。"
     },
     {
       "id": "AVGO",
@@ -63,7 +65,8 @@
         }
       ],
       "manual": true,
-      "manual_reason": "自動取得プログラムからのアクセスを会社のサイトが断っているため、manual_dates.json に手で書く（2026-11-23 確認）"
+      "manual_reason": "自動取得プログラムからのアクセスを会社のサイトが断っているため、manual_dates.json に手で書く（2026-11-23 確認）",
+      "about": "通信用の半導体と、グーグルなど大手IT向けの専用AIチップ（カスタムASIC）を設計する会社。ソフトウェア事業も持ちます。"
     },
     {
       "id": "TSM",
@@ -81,7 +84,9 @@
           "url": "https://investor.tsmc.com/english/financial-calendar",
           "render": true
         }
-      ]
+      ],
+      "quote": "2330.TW",
+      "about": "世界最大の半導体受託製造（ファウンドリ）。エヌビディアやアップルのチップを作っており、月次売上も毎月発表されます。"
     },
     {
       "id": "ASML",
@@ -100,7 +105,9 @@
         }
       ],
       "manual": true,
-      "manual_reason": "自動取得プログラムからのアクセスを会社のサイトが断っているため、manual_dates.json に手で書く（2026-11-23 確認）"
+      "manual_reason": "自動取得プログラムからのアクセスを会社のサイトが断っているため、manual_dates.json に手で書く（2026-11-23 確認）",
+      "quote": "ASML.AS",
+      "about": "最先端チップに欠かせないEUV露光装置を世界で唯一作る会社。受注額が半導体投資の先行きの目安になります。"
     },
     {
       "id": "AMAT",
@@ -119,7 +126,8 @@
         }
       ],
       "manual": true,
-      "manual_reason": "自動取得プログラムからのアクセスを会社のサイトが断っているため、manual_dates.json に手で書く（2026-11-23 確認）"
+      "manual_reason": "自動取得プログラムからのアクセスを会社のサイトが断っているため、manual_dates.json に手で書く（2026-11-23 確認）",
+      "about": "成膜・エッチングなど幅広い工程の装置を持つ、世界最大級の半導体製造装置メーカーです。"
     },
     {
       "id": "LRCX",
@@ -137,7 +145,8 @@
           "url": "https://investor.lamresearch.com/events/",
           "date_line": "after"
         }
-      ]
+      ],
+      "about": "エッチング・成膜装置に強い製造装置メーカー。メモリ向けの比率が高く、メモリ投資の動きが業績に出やすい会社です。"
     },
     {
       "id": "KLAC",
@@ -154,7 +163,8 @@
         {
           "url": "https://ir.kla.com/news-events/ir-calendar"
         }
-      ]
+      ],
+      "about": "チップの欠陥を見つける検査・計測装置で首位の製造装置メーカー。レーザーテックなど日本の検査装置株と比べて見られます。"
     },
     {
       "id": "MU",
@@ -172,7 +182,8 @@
           "url": "https://investors.micron.com/events-and-presentations/default.aspx",
           "render": true
         }
-      ]
+      ],
+      "about": "DRAMとNANDの米国大手。AI向けの広帯域メモリ（HBM）の動向が業績を左右し、日本のメモリ関連株にも影響します。"
     },
     {
       "id": "MSFT",
@@ -190,7 +201,8 @@
           "url": "https://www.microsoft.com/en-us/investor",
           "date_line": "after"
         }
-      ]
+      ],
+      "about": "クラウド（Azure）でAIの計算基盤を提供する会社。データセンターへの設備投資の額が、半導体や電力関連の需要の目安になります。"
     },
     {
       "id": "GOOGL",
@@ -209,7 +221,8 @@
           "render": true,
           "follow": "Announces Date of"
         }
-      ]
+      ],
+      "about": "グーグルの親会社。クラウドと自社AIチップ（TPU）に大きく投資しており、設備投資の見通しが注目されます。"
     },
     {
       "id": "META",
@@ -229,7 +242,8 @@
         }
       ],
       "manual": true,
-      "manual_reason": "自動取得プログラムからのアクセスを会社のサイトが断っているため、manual_dates.json に手で書く（2026-11-23 確認）"
+      "manual_reason": "自動取得プログラムからのアクセスを会社のサイトが断っているため、manual_dates.json に手で書く（2026-11-23 確認）",
+      "about": "フェイスブックやインスタグラムの会社。AIへの設備投資を大きく増やしていて、その計画がAI関連株を動かします。"
     },
     {
       "id": "AMZN",
@@ -248,7 +262,8 @@
           "render": true,
           "date_line": "after"
         }
-      ]
+      ],
+      "about": "世界最大のクラウド（AWS）を持つ会社。自社AIチップも作っており、AWSの伸びと設備投資が注目点です。"
     },
     {
       "id": "ORCL",
@@ -268,7 +283,8 @@
         }
       ],
       "manual": true,
-      "manual_reason": "自動取得プログラムからのアクセスを会社のサイトが断っているため、manual_dates.json に手で書く（2026-11-23 確認）"
+      "manual_reason": "自動取得プログラムからのアクセスを会社のサイトが断っているため、manual_dates.json に手で書く（2026-11-23 確認）",
+      "about": "データベースの会社から、AI向けクラウドの大型契約で急成長。受注残高（RPO）の数字が注目されます。"
     },
     {
       "id": "ANT",
@@ -286,7 +302,9 @@
         }
       ],
       "manual": true,
-      "manual_reason": "2026-11-19 に上場したばかりでIRページがまだ整っておらず、自動取得を断っている可能性もあるため、manual_dates.json に手で書く（2026-12-04 追加）"
+      "manual_reason": "2026-11-19 に上場したばかりでIRページがまだ整っておらず、自動取得を断っている可能性もあるため、manual_dates.json に手で書く（2026-12-04 追加）",
+      "quote": null,
+      "about": "AI「Claude」を開発する会社。2026年11月に上場しました。計算資源への投資が、半導体やデータセンター関連の需要につながります。"
     },
     {
       "id": "DELL",
@@ -303,7 +321,8 @@
         {
           "url": "https://investors.delltechnologies.com/news-events/events"
         }
-      ]
+      ],
+      "about": "パソコンとサーバーの大手。エヌビディアのGPUを積んだAIサーバーの受注と出荷が伸びています。"
     },
     {
       "id": "ANET",
@@ -321,7 +340,8 @@
           "url": "https://investors.arista.com/Communications/Press-Releases-and-Events/default.aspx",
           "render": true
         }
-      ]
+      ],
+      "about": "データセンター向けの高速ネットワーク機器（スイッチ）の会社。AIのサーバー同士をつなぐ需要で成長しています。"
     },
     {
       "id": "MRVL",
@@ -338,7 +358,8 @@
         {
           "url": "https://investor.marvell.com/news-events/ir-calendar"
         }
-      ]
+      ],
+      "about": "データ通信用の半導体と、大手IT向けの専用チップを設計する会社。光通信の部品にも強みがあります。"
     },
     {
       "id": "COHR",
@@ -356,7 +377,8 @@
           "url": "https://ir.coherent.com/news-events/events",
           "date_line": "after"
         }
-      ]
+      ],
+      "about": "光通信の部品（光トランシーバー）とレーザーの会社。AIデータセンター内の光の配線の需要を受けます。"
     },
     {
       "id": "VRT",
@@ -374,7 +396,8 @@
           "url": "https://investors.vertiv.com/events-presentations/events-presentations/default.aspx",
           "render": true
         }
-      ]
+      ],
+      "about": "データセンターの電源と冷却装置の大手。AIサーバーの発熱が増えるほど、液冷などの需要が伸びます。"
     },
     {
       "id": "SKHY",
@@ -392,7 +415,9 @@
           "url": "https://news.skhynix.com/en/category/ir/",
           "follow": "Earnings Conference Call Invitation"
         }
-      ]
+      ],
+      "quote": "000660.KS",
+      "about": "韓国のメモリ大手。AI向けの広帯域メモリ（HBM）で先行し、エヌビディアの主な調達先です。"
     },
     {
       "id": "SNDK",
@@ -410,7 +435,8 @@
           "url": "https://investor.sandisk.com/news-events/events",
           "date_line": "after"
         }
-      ]
+      ],
+      "about": "NAND型フラッシュメモリとSSDの会社。2025年にウエスタンデジタルから分かれて上場し、キオクシアと工場を共同で運営しています。"
     },
     {
       "id": "TER",
@@ -427,7 +453,8 @@
         {
           "url": "https://investors.teradyne.com/news-events/ir-calendar"
         }
-      ]
+      ],
+      "about": "半導体の検査装置（テスター）の米国大手。アドバンテストの競合で、AIチップ向けのテストの需要が注目されます。"
     },
     {
       "id": "CRDO",
@@ -449,7 +476,8 @@
           "url": "https://investors.credosemi.com/news-events/events/default.aspx",
           "render": true
         }
-      ]
+      ],
+      "about": "データセンター内の高速な接続用チップとケーブル（AEC）の会社。AIサーバーの増加で急成長しています。"
     },
     {
       "id": "BABA",
@@ -468,7 +496,9 @@
         }
       ],
       "manual": true,
-      "manual_reason": "会社のIRサイトが海外のサイトで、日付の書き方も会社ごとに違うため、manual_dates.json に手で書く（2026-12-17 追加）"
+      "manual_reason": "会社のIRサイトが海外のサイトで、日付の書き方も会社ごとに違うため、manual_dates.json に手で書く（2026-12-17 追加）",
+      "quote": "9988.HK",
+      "about": "中国のネット通販とクラウドの最大手。中国のAI投資の動きを見るうえで代表的な会社です。"
     },
     {
       "id": "0700.HK",
@@ -487,7 +517,8 @@
         }
       ],
       "manual": true,
-      "manual_reason": "会社のIRサイトが海外のサイトで、日付の書き方も会社ごとに違うため、manual_dates.json に手で書く（2026-12-17 追加）"
+      "manual_reason": "会社のIRサイトが海外のサイトで、日付の書き方も会社ごとに違うため、manual_dates.json に手で書く（2026-12-17 追加）",
+      "about": "中国のSNS（WeChat）とゲームの大手。自社のAIモデルとデータセンターにも投資しています。"
     },
     {
       "id": "BIDU",
@@ -506,7 +537,9 @@
         }
       ],
       "manual": true,
-      "manual_reason": "会社のIRサイトが海外のサイトで、日付の書き方も会社ごとに違うため、manual_dates.json に手で書く（2026-12-17 追加）"
+      "manual_reason": "会社のIRサイトが海外のサイトで、日付の書き方も会社ごとに違うため、manual_dates.json に手で書く（2026-12-17 追加）",
+      "quote": "9888.HK",
+      "about": "中国の検索最大手で、AIモデル「ERNIE」と自動運転に力を入れています。"
     },
     {
       "id": "0981.HK",
@@ -525,7 +558,8 @@
         }
       ],
       "manual": true,
-      "manual_reason": "会社のIRサイトが海外のサイトで、日付の書き方も会社ごとに違うため、manual_dates.json に手で書く（2026-12-17 追加）"
+      "manual_reason": "会社のIRサイトが海外のサイトで、日付の書き方も会社ごとに違うため、manual_dates.json に手で書く（2026-12-17 追加）",
+      "about": "中国最大の半導体受託製造（ファウンドリ）。中国の半導体の自給の動きを映す会社です。"
     },
     {
       "id": "2454.TW",
@@ -544,7 +578,8 @@
         }
       ],
       "manual": true,
-      "manual_reason": "会社のIRサイトが海外のサイトで、日付の書き方も会社ごとに違うため、manual_dates.json に手で書く（2026-12-17 追加）"
+      "manual_reason": "会社のIRサイトが海外のサイトで、日付の書き方も会社ごとに違うため、manual_dates.json に手で書く（2026-12-17 追加）",
+      "about": "台湾のスマホ向け半導体の大手。大手IT向けの専用AIチップにも事業を広げています。"
     },
     {
       "id": "ARM",
@@ -563,7 +598,8 @@
         }
       ],
       "manual": true,
-      "manual_reason": "会社のIRサイトが海外のサイトで、日付の書き方も会社ごとに違うため、manual_dates.json に手で書く（2026-12-17 追加）"
+      "manual_reason": "会社のIRサイトが海外のサイトで、日付の書き方も会社ごとに違うため、manual_dates.json に手で書く（2026-12-17 追加）",
+      "about": "スマホなどのチップの設計図（CPUの設計）を貸す英国の会社。ソフトバンクグループが大株主です。"
     },
     {
       "id": "2317.TW",
@@ -582,7 +618,8 @@
         }
       ],
       "manual": true,
-      "manual_reason": "会社のIRサイトが海外のサイトで、日付の書き方も会社ごとに違うため、manual_dates.json に手で書く（2026-12-17 追加）"
+      "manual_reason": "会社のIRサイトが海外のサイトで、日付の書き方も会社ごとに違うため、manual_dates.json に手で書く（2026-12-17 追加）",
+      "about": "世界最大の電子機器の受託製造。iPhoneの組み立てに加え、AIサーバーの組み立てが大きく伸びています。"
     },
     {
       "id": "005930.KS",
@@ -601,7 +638,8 @@
         }
       ],
       "manual": true,
-      "manual_reason": "会社のIRサイトが海外のサイトで、日付の書き方も会社ごとに違うため、manual_dates.json に手で書く（2026-12-17 追加）"
+      "manual_reason": "会社のIRサイトが海外のサイトで、日付の書き方も会社ごとに違うため、manual_dates.json に手で書く（2026-12-17 追加）",
+      "about": "韓国の総合電機。メモリで世界大手で、HBMの巻き返しと受託製造の行方が注目されます。決算の前に速報値を出します。"
     },
     {
       "id": "ASM",
@@ -620,7 +658,9 @@
         }
       ],
       "manual": true,
-      "manual_reason": "会社のIRサイトが海外のサイトで、日付の書き方も会社ごとに違うため、manual_dates.json に手で書く（2026-12-17 追加）"
+      "manual_reason": "会社のIRサイトが海外のサイトで、日付の書き方も会社ごとに違うため、manual_dates.json に手で書く（2026-12-17 追加）",
+      "quote": "ASM.AS",
+      "about": "オランダの製造装置メーカー。原子層成膜（ALD）装置で首位で、最先端チップ向けの需要が伸びています。"
     },
     {
       "id": "BESI",
@@ -639,7 +679,9 @@
         }
       ],
       "manual": true,
-      "manual_reason": "会社のIRサイトが海外のサイトで、日付の書き方も会社ごとに違うため、manual_dates.json に手で書く（2026-12-17 追加）"
+      "manual_reason": "会社のIRサイトが海外のサイトで、日付の書き方も会社ごとに違うため、manual_dates.json に手で書く（2026-12-17 追加）",
+      "quote": "BESI.AS",
+      "about": "オランダの製造装置メーカー。チップを積み重ねる「ハイブリッドボンディング」装置で注目されています。"
     },
     {
       "id": "IFX",
@@ -658,7 +700,9 @@
         }
       ],
       "manual": true,
-      "manual_reason": "会社のIRサイトが海外のサイトで、日付の書き方も会社ごとに違うため、manual_dates.json に手で書く（2026-12-17 追加）"
+      "manual_reason": "会社のIRサイトが海外のサイトで、日付の書き方も会社ごとに違うため、manual_dates.json に手で書く（2026-12-17 追加）",
+      "quote": "IFX.DE",
+      "about": "ドイツのパワー半導体の大手。自動車向けに加え、AIデータセンターの電源向けが伸びています。"
     },
     {
       "id": "SU",
@@ -677,7 +721,9 @@
         }
       ],
       "manual": true,
-      "manual_reason": "会社のIRサイトが海外のサイトで、日付の書き方も会社ごとに違うため、manual_dates.json に手で書く（2026-12-17 追加）"
+      "manual_reason": "会社のIRサイトが海外のサイトで、日付の書き方も会社ごとに違うため、manual_dates.json に手で書く（2026-12-17 追加）",
+      "quote": "SU.PA",
+      "about": "フランスの電気設備の大手。データセンターの配電と冷却の設備を手がけます。"
     },
     {
       "id": "8035",
@@ -693,7 +739,8 @@
         {
           "url": "https://www.tel.co.jp/ir/calendar/"
         }
-      ]
+      ],
+      "about": "日本最大の半導体製造装置メーカー。成膜・エッチング・洗浄などの装置を持ち、日経平均への影響も大きい会社です。"
     },
     {
       "id": "6857",
@@ -709,7 +756,8 @@
         {
           "url": "https://www.advantest.com/ja/investors/ir-calendar/"
         }
-      ]
+      ],
+      "about": "半導体テスターで世界首位。AIチップの検査の需要で業績が伸び、エヌビディアの決算と一緒に動きやすい銘柄です。"
     },
     {
       "id": "6920",
@@ -726,7 +774,8 @@
           "url": "https://www.lasertec.co.jp/ir/calendar.html",
           "render": true
         }
-      ]
+      ],
+      "about": "マスク（回路の原版）の欠陥検査装置の会社。EUV向けの検査装置をほぼ独占しています。"
     },
     {
       "id": "6146",
@@ -742,7 +791,8 @@
         {
           "url": "https://www.disco.co.jp/jp/ir/calendar/"
         }
-      ]
+      ],
+      "about": "ウエハーを切る・削る・磨く装置で世界首位。HBMなどの積み重ねの工程で需要が伸びています。"
     },
     {
       "id": "7735",
@@ -758,7 +808,8 @@
         {
           "url": "https://www.screen.co.jp/ir/calendar"
         }
-      ]
+      ],
+      "about": "ウエハーの洗浄装置で世界首位の製造装置メーカーです。"
     },
     {
       "id": "6525",
@@ -775,7 +826,8 @@
           "url": "https://www.kokusai-electric.com/ir/calendar",
           "render": true
         }
-      ]
+      ],
+      "about": "成膜装置（バッチ式）の大手。2023年に上場し、メモリ向けの比率が高い会社です。"
     },
     {
       "id": "9984",
@@ -791,7 +843,8 @@
         {
           "url": "https://group.softbank/ir/calendar"
         }
-      ]
+      ],
+      "about": "投資会社。英アームの大株主で、AIへの大型投資を進めています。保有株の値動きが株価に大きく響きます。"
     },
     {
       "id": "6526",
@@ -808,7 +861,8 @@
           "url": "https://www.socionext.com/jp/ir/calendar.html",
           "tls_legacy": true
         }
-      ]
+      ],
+      "about": "大手IT向けの専用チップ（カスタムSoC）を設計する会社です。"
     },
     {
       "id": "6723",
@@ -824,7 +878,8 @@
         {
           "url": "https://www.renesas.com/ja/about/investor-relations/events/financial-calendar"
         }
-      ]
+      ],
+      "about": "自動車・産業向けのマイコンの大手。データセンターの電源向けの半導体も手がけます。"
     },
     {
       "id": "285A",
@@ -840,7 +895,8 @@
         {
           "url": "https://www.kioxia-holdings.com/ja-jp/ir/calendar.html"
         }
-      ]
+      ],
+      "about": "NANDフラッシュメモリの日本大手（旧東芝メモリ）。2024年に上場し、サンディスクと工場を共同で運営しています。"
     },
     {
       "id": "4063",
@@ -856,7 +912,8 @@
         {
           "url": "https://www.shinetsu.co.jp/jp/ir/ir-calendar/"
         }
-      ]
+      ],
+      "about": "半導体の材料になるシリコンウエハーで世界首位。塩化ビニル樹脂でも世界大手です。"
     },
     {
       "id": "3436",
@@ -873,7 +930,8 @@
           "url": "https://www.sumcosi.com/ir/event/calendar.html",
           "render": true
         }
-      ]
+      ],
+      "about": "シリコンウエハーで世界2位。半導体の量の動きが業績に出やすい会社です。"
     },
     {
       "id": "5803",
@@ -890,7 +948,8 @@
           "url": "https://www.fujikura.co.jp/ir/ir-calendar/",
           "render": true
         }
-      ]
+      ],
+      "about": "光ファイバーとケーブルの大手。米国のデータセンター向けの需要で業績が大きく伸びました。"
     },
     {
       "id": "5801",
@@ -906,7 +965,8 @@
         {
           "url": "https://www.furukawaelectric.com/ir/stock/event.html"
         }
-      ]
+      ],
+      "about": "光ファイバーと電線の大手。データセンター向けの光部品も手がけます。"
     },
     {
       "id": "5802",
@@ -922,7 +982,8 @@
         {
           "url": "https://sumitomoelectric.com/jp/ir/calendar"
         }
-      ]
+      ],
+      "about": "電線の国内最大手。光ファイバーや自動車向けのワイヤーハーネスも作っています。"
     },
     {
       "id": "4062",
@@ -938,7 +999,8 @@
         {
           "url": "https://www.ibiden.co.jp/ir/calendar/index.html"
         }
-      ]
+      ],
+      "about": "AIチップなどを載せるパッケージ基板の大手。エヌビディア向けの高性能な基板が主力です。"
     },
     {
       "id": "2802",
@@ -954,7 +1016,8 @@
         {
           "url": "https://www.ajinomoto.co.jp/company/jp/ir/event/ircalendar.html"
         }
-      ]
+      ],
+      "about": "調味料の会社ですが、パッケージ基板に使う絶縁フィルム（ABF）でほぼ世界のシェアを持っています。"
     },
     {
       "id": "6981",
@@ -970,7 +1033,8 @@
         {
           "url": "https://corporate.murata.com/ja-jp/ir/calendar"
         }
-      ]
+      ],
+      "about": "コンデンサー（MLCC）で世界首位の電子部品メーカー。AIサーバーには大量のコンデンサーが使われます。"
     },
     {
       "id": "6501",
@@ -986,7 +1050,8 @@
         {
           "url": "https://www.hitachi.com/ja-jp/ir/library/fr/"
         }
-      ]
+      ],
+      "about": "電力の送電・変電設備とITの大手。データセンターの電力インフラの需要を受けます。"
     },
     {
       "id": "3110",
@@ -1002,7 +1067,8 @@
         {
           "url": "https://www.nittobo.co.jp/ir/calender.htm"
         }
-      ]
+      ],
+      "about": "ガラス繊維の会社。高性能な基板に使う特殊なガラスクロスで高いシェアを持っています。"
     },
     {
       "id": "6762",
@@ -1020,7 +1086,8 @@
         }
       ],
       "manual": true,
-      "manual_reason": "自動取得プログラムからのアクセスを会社のサイトが断っているため、manual_dates.json に手で書く（2026-11-23 確認）"
+      "manual_reason": "自動取得プログラムからのアクセスを会社のサイトが断っているため、manual_dates.json に手で書く（2026-11-23 確認）",
+      "about": "電子部品と電池の大手。スマホ用の小型電池やセンサーに強みがあります。"
     },
     {
       "id": "7729",
@@ -1036,7 +1103,8 @@
         {
           "url": "https://www.accretech.com/jp/ir/calendar.html"
         }
-      ]
+      ],
+      "about": "半導体の検査・加工装置と精密測定機の会社です。"
     },
     {
       "id": "6361",
@@ -1054,7 +1122,8 @@
         }
       ],
       "manual": true,
-      "manual_reason": "自動取得プログラムからのアクセスを会社のサイトが断っているため、manual_dates.json に手で書く（2026-11-23 確認）"
+      "manual_reason": "自動取得プログラムからのアクセスを会社のサイトが断っているため、manual_dates.json に手で書く（2026-11-23 確認）",
+      "about": "ポンプの大手で、ウエハーを平らに磨くCMP装置も作っています。"
     },
     {
       "id": "6315",
@@ -1070,7 +1139,8 @@
         {
           "url": "https://www.towajapan.co.jp/jp/ir/calender/"
         }
-      ]
+      ],
+      "about": "チップを樹脂で包むモールディング装置で首位。HBM向けの需要が注目されています。"
     },
     {
       "id": "6871",
@@ -1086,7 +1156,8 @@
         {
           "url": "https://www.mjc.co.jp/ir/ir_calendar/"
         }
-      ]
+      ],
+      "about": "チップの電気的な検査に使うプローブカードの大手。HBMなどメモリ向けが主力です。"
     },
     {
       "id": "4004",
@@ -1102,7 +1173,8 @@
         {
           "url": "https://www.resonac.com/jp/ir"
         }
-      ]
+      ],
+      "about": "化学大手。半導体の後工程の材料（封止材や基板の材料）を多く手がけています。"
     },
     {
       "id": "4186",
@@ -1118,7 +1190,8 @@
         {
           "url": "https://www.tok.co.jp/ir/calender"
         }
-      ]
+      ],
+      "about": "回路を描く感光材（フォトレジスト）の大手。EUV向けでも高いシェアを持っています。"
     },
     {
       "id": "5016",
@@ -1134,7 +1207,8 @@
         {
           "url": "https://www.jx-nmm.com/ir/calendar.html"
         }
-      ]
+      ],
+      "about": "銅などの非鉄金属の会社。半導体用のスパッタリングターゲット（成膜材料）で世界首位です。"
     },
     {
       "id": "5805",
@@ -1150,7 +1224,8 @@
         {
           "url": "https://www.swcc.co.jp/jpn/ir/meeting/calendar.html"
         }
-      ]
+      ],
+      "about": "電線の大手（旧昭和電線）。データセンター向けの電力ケーブルの需要を受けます。"
     },
     {
       "id": "6503",
@@ -1166,7 +1241,8 @@
         {
           "url": "https://www.mitsubishielectric.co.jp/investors/"
         }
-      ]
+      ],
+      "about": "総合電機。電力の設備やパワー半導体を手がけ、データセンター向けの需要を受けます。"
     },
     {
       "id": "6504",
@@ -1182,7 +1258,8 @@
         {
           "url": "https://www.fujielectric.co.jp/ir/other/index12.html"
         }
-      ]
+      ],
+      "about": "パワー半導体と電源装置の会社。データセンターの電源設備の需要を受けます。"
     },
     {
       "id": "3778",
@@ -1198,7 +1275,8 @@
         {
           "url": "https://www.sakura.ad.jp/corporate/ir/calendar"
         }
-      ]
+      ],
+      "about": "国内のクラウド会社。政府の支援を受けて、エヌビディアのGPUを使ったAI向けクラウドを広げています。"
     }
   ]
 }

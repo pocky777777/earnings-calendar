@@ -112,11 +112,20 @@
   const timeOf = (ev) => (ev.jst ? ev.jst.slice(11, 16).replace(/^0/, "") : null);
   const timeLabel = (ev) => { const t = timeOf(ev); return t && ev.jst_guess ? `${t}頃（例年）` : t; };
   const approxShort = (ev) => ev.approx.replace(/^\d+月/, "");
-  const badgeOf = (ev) =>
-    ev.status === "done" ? ["発表済み", "b-done"]
+  // 発表済みの決算への株価の反応（docs/data/results.json）。+3%以上=好感、-3%以下=失望
+  const resultOf = (ev) => (ev.status === "done" ? state.results?.[`${ev.company}|${ev.date}`] : null);
+  const VERDICT = { good: ["好感", "b-up"], bad: ["失望", "b-down"], flat: ["反応小", "b-flat"] };
+  const EPS_TEXT = { beat: "市場予想を上回る", miss: "市場予想を下回る", inline: "市場予想どおり" };
+  const moveText = (r) => `${r.change > 0 ? "▲" : r.change < 0 ? "▼" : ""}${Math.abs(r.change * 100).toFixed(1)}%`;
+  const pctText = (x) => `${x > 0 ? "+" : ""}${(x * 100).toFixed(1)}%`;
+  const badgeOf = (ev) => {
+    const r = resultOf(ev);
+    if (r) return [`${VERDICT[r.verdict][0]} ${moveText(r)}`, VERDICT[r.verdict][1]];
+    return ev.status === "done" ? ["発表済み", "b-done"]
       : ev.approx ? [approxShort(ev), "b-approx"]
       : ev.status === "confirmed" ? ["確定", "b-conf"]
       : ["予想", "b-est"];
+  };
   const badge = (ev) => { const [t, c] = badgeOf(ev); return el("span", { class: `badge ${c}` }, t); };
   const statusText = (ev) => {
     if (ev.status === "confirmed" && ev.approx) return `${ev.approx}（会社発表・日付は未定）`;
@@ -196,7 +205,8 @@
         el("span", {}, el("span", { class: "badge b-conf" }, "確定"), "会社が発表した日付"),
         el("span", {}, el("span", { class: "badge b-est" }, "予想"), "前年同期から推定（会社発表で自動置換）"),
         el("span", {}, el("span", { class: "badge b-approx" }, "下旬"), "時期のみ発表"),
-        el("span", {}, el("span", { class: "badge b-done" }, "発表済み")),
+        el("span", {}, el("span", { class: "badge b-up" }, "好感 ▲"), el("span", { class: "badge b-down" }, "失望 ▼"), "発表済み：発表後の株価が±3%以上動いた"),
+        el("span", {}, el("span", { class: "badge b-flat" }, "反応小"), "動きが±3%未満"),
       );
     }
   }
@@ -341,7 +351,9 @@
         el("div", { class: "cell-top" }, el("span", { class: "cell-num" }, d.getDate()), evs.length ? el("span", { class: "count" }, evs.length) : null),
         ...evs.slice(0, 3).map((ev) => {
           const kind = ev.status === "done" ? "done" : ev.approx ? "approx" : ev.status === "confirmed" ? "conf" : "";
-          return el("div", { class: `cell-name ${kind}` }, state.companies[ev.company].name);
+          const r = resultOf(ev);
+          const mark = r && r.verdict !== "flat" ? el("span", { class: `mv ${r.verdict}` }, r.verdict === "good" ? "▲" : "▼") : null;
+          return el("div", { class: `cell-name ${kind}` }, mark, state.companies[ev.company].name);
         }),
         evs.length > 3 ? el("div", { class: "cell-more" }, `ほか${evs.length - 3}社`) : null));
     }
@@ -477,6 +489,12 @@
       if (c.market !== "JP") rows.push(["現地の日付", `${fmtDate(ev.date)}${ev.time ? " " + ev.time : ""}（現地時間）`]);
     }
     if (ev.basis) rows.push(["推定の根拠", ev.basis]);
+    const r = resultOf(ev);
+    if (r) {
+      const md = (s) => `${+s.slice(5, 7)}/${+s.slice(8, 10)}`;
+      rows.push(["発表後の株価", `${pctText(r.change)}（${VERDICT[r.verdict][0]}。${md(r.base_date)}→${md(r.react_date)}の終値、現地）`]);
+      if (r.eps) rows.push(["1株利益", `${EPS_TEXT[r.eps]}（${r.eps_surprise > 0 ? "+" : ""}${r.eps_surprise}%）`]);
+    }
     rows.push(["カテゴリ", `${c.category}・${c.role === "leader" ? "けん引役" : "関連株"}`]);
     rows.push(["出典", el("a", { href: ev.source || c.ir_url, target: "_blank", rel: "noopener" },
       ev.status === "estimated" ? "IRページで確認する" : "出典を開く")]);
@@ -512,9 +530,18 @@
     return res.json();
   }
 
+  // 株価の反応は読めなくてもカレンダーは出す
+  async function loadResults() {
+    if (window.__RESULTS_DATA__) return window.__RESULTS_DATA__.results || {};
+    try {
+      const res = await fetch("data/results.json", { cache: "no-cache" });
+      return res.ok ? (await res.json()).results || {} : {};
+    } catch { return {}; }
+  }
+
   async function main() {
     try {
-      state.data = await load();
+      [state.data, state.results] = await Promise.all([load(), loadResults()]);
     } catch (e) {
       $("loading").textContent = e.message;
       return;
