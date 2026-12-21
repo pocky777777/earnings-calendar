@@ -1903,60 +1903,6 @@
    "change": -0.0046,
    "verdict": "flat"
   },
-  "6594|2025-01-23": {
-   "company": "6594",
-   "date": "2025-01-23",
-   "symbol": "6594.T",
-   "base_date": "2025-01-23",
-   "react_date": "2025-01-24",
-   "change": -0.0316,
-   "verdict": "bad"
-  },
-  "6594|2025-04-24": {
-   "company": "6594",
-   "date": "2025-04-24",
-   "symbol": "6594.T",
-   "base_date": "2025-04-24",
-   "react_date": "2025-04-25",
-   "change": 0.1248,
-   "verdict": "good"
-  },
-  "6594|2025-07-24": {
-   "company": "6594",
-   "date": "2025-07-24",
-   "symbol": "6594.T",
-   "base_date": "2025-07-24",
-   "react_date": "2025-07-25",
-   "change": 0.0131,
-   "verdict": "flat"
-  },
-  "6594|2025-11-14": {
-   "company": "6594",
-   "date": "2025-11-14",
-   "symbol": "6594.T",
-   "base_date": "2025-11-14",
-   "react_date": "2025-11-17",
-   "change": -0.081,
-   "verdict": "bad"
-  },
-  "6594|2026-07-15": {
-   "company": "6594",
-   "date": "2026-07-15",
-   "symbol": "6594.T",
-   "base_date": "2026-07-15",
-   "react_date": "2026-07-16",
-   "change": -0.0164,
-   "verdict": "flat"
-  },
-  "6594|2026-09-30": {
-   "company": "6594",
-   "date": "2026-09-30",
-   "symbol": "6594.T",
-   "base_date": "2026-09-30",
-   "react_date": "2026-10-01",
-   "change": -0.1083,
-   "verdict": "bad"
-  },
   "6723|2025-02-06": {
    "company": "6723",
    "date": "2025-02-06",

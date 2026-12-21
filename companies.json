@@ -1394,34 +1394,6 @@
       "lang": "ja",
       "manual": true,
       "manual_reason": "2026-12-22 追加。IRページの自動取得はまだ設定していないため、会社が日付を出したら manual_dates.json に書く。それまでは過去の発表日（Yahoo Finance の記録）から推定する"
-    },
-    {
-      "id": "6594",
-      "name": "ニデック",
-      "name_en": "Nidec",
-      "market": "JP",
-      "role": "related",
-      "category": "電力・冷却",
-      "tz": "Asia/Tokyo",
-      "ir_url": "https://www.nidec.com/jp/ir/",
-      "about": "モーターの大手。AIサーバー向けの水冷の部品（冷却液を回すポンプなど）にも力を入れています。",
-      "lang": "ja",
-      "manual": true,
-      "manual_reason": "2026-12-22 追加。IRページの自動取得はまだ設定していないため、会社が日付を出したら manual_dates.json に書く。それまでは過去の発表日（Yahoo Finance の記録）から推定する"
-    },
-    {
-      "id": "6855",
-      "name": "日本電子材料",
-      "name_en": "Japan Electronic Materials",
-      "market": "JP",
-      "role": "related",
-      "category": "製造装置",
-      "tz": "Asia/Tokyo",
-      "ir_url": "https://www.jem-net.co.jp/ir/",
-      "about": "チップの検査に使うプローブカードの会社。メモリ向けが主力で、HBMの需要の恩恵を受けます。",
-      "lang": "ja",
-      "manual": true,
-      "manual_reason": "2026-12-22 追加。IRページの自動取得はまだ設定していないため、会社が日付を出したら manual_dates.json に書く。それまでは過去の発表日（Yahoo Finance の記録）から推定する"
     }
   ]
 }

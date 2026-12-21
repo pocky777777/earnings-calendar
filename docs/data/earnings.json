@@ -924,30 +924,6 @@
       "ir_url": "https://www.ferrotec.co.jp/ir/",
       "about": "半導体の製造装置に使う部品（真空シール・石英・セラミックス）と、ウエハーの再生などを手がけます。",
       "manual": true
-    },
-    {
-      "id": "6594",
-      "name": "ニデック",
-      "name_en": "Nidec",
-      "market": "JP",
-      "role": "related",
-      "category": "電力・冷却",
-      "tz": "Asia/Tokyo",
-      "ir_url": "https://www.nidec.com/jp/ir/",
-      "about": "モーターの大手。AIサーバー向けの水冷の部品（冷却液を回すポンプなど）にも力を入れています。",
-      "manual": true
-    },
-    {
-      "id": "6855",
-      "name": "日本電子材料",
-      "name_en": "Japan Electronic Materials",
-      "market": "JP",
-      "role": "related",
-      "category": "製造装置",
-      "tz": "Asia/Tokyo",
-      "ir_url": "https://www.jem-net.co.jp/ir/",
-      "about": "チップの検査に使うプローブカードの会社。メモリ向けが主力で、HBMの需要の恩恵を受けます。",
-      "manual": true
     }
   ],
   "events": [
@@ -978,19 +954,6 @@
       "jst": "2025-01-22T21:00",
       "backfill": "yahoo",
       "jst_guess": true
-    },
-    {
-      "company": "6594",
-      "date": "2025-01-23",
-      "time": null,
-      "tz": "Asia/Tokyo",
-      "label": null,
-      "status": "done",
-      "approx": null,
-      "source": "https://www.nidec.com/jp/ir/",
-      "checked_at": "2026-12-21T17:32:00Z",
-      "jst": null,
-      "backfill": "yahoo"
     },
     {
       "company": "SKHY",
@@ -1931,19 +1894,6 @@
       "jst_guess": true
     },
     {
-      "company": "6594",
-      "date": "2025-04-24",
-      "time": null,
-      "tz": "Asia/Tokyo",
-      "label": null,
-      "status": "done",
-      "approx": null,
-      "source": "https://www.nidec.com/jp/ir/",
-      "checked_at": "2026-12-21T17:32:00Z",
-      "jst": null,
-      "backfill": "yahoo"
-    },
-    {
       "company": "6723",
       "date": "2025-04-24",
       "time": null,
@@ -2836,19 +2786,6 @@
       "approx": null,
       "source": "https://www.shinetsu.co.jp/jp/ir/",
       "checked_at": "2026-12-21T17:24:10Z",
-      "jst": null,
-      "backfill": "yahoo"
-    },
-    {
-      "company": "6594",
-      "date": "2025-07-24",
-      "time": null,
-      "tz": "Asia/Tokyo",
-      "label": null,
-      "status": "done",
-      "approx": null,
-      "source": "https://www.nidec.com/jp/ir/",
-      "checked_at": "2026-12-21T17:32:00Z",
       "jst": null,
       "backfill": "yahoo"
     },
@@ -4471,19 +4408,6 @@
       "jst": "2025-11-14T15:30",
       "backfill": "yahoo",
       "jst_guess": true
-    },
-    {
-      "company": "6594",
-      "date": "2025-11-14",
-      "time": null,
-      "tz": "Asia/Tokyo",
-      "label": null,
-      "status": "done",
-      "approx": null,
-      "source": "https://www.nidec.com/jp/ir/",
-      "checked_at": "2026-12-21T17:32:00Z",
-      "jst": null,
-      "backfill": "yahoo"
     },
     {
       "company": "BIDU",
@@ -6535,19 +6459,6 @@
       "jst_guess": true
     },
     {
-      "company": "6594",
-      "date": "2026-07-15",
-      "time": null,
-      "tz": "Asia/Tokyo",
-      "label": null,
-      "status": "done",
-      "approx": null,
-      "source": "https://www.nidec.com/jp/ir/",
-      "checked_at": "2026-12-21T17:32:00Z",
-      "jst": null,
-      "backfill": "yahoo"
-    },
-    {
       "company": "TSM",
       "date": "2026-07-16",
       "time": null,
@@ -7436,19 +7347,6 @@
       "source": "https://investor.oracle.com/events-and-presentations/default.aspx",
       "checked_at": "2026-11-21T11:19:47Z",
       "jst": "2026-09-11T06:00"
-    },
-    {
-      "company": "6594",
-      "date": "2026-09-30",
-      "time": null,
-      "tz": "Asia/Tokyo",
-      "label": null,
-      "status": "done",
-      "approx": null,
-      "source": "https://www.nidec.com/jp/ir/",
-      "checked_at": "2026-12-21T17:32:00Z",
-      "jst": null,
-      "backfill": "yahoo"
     },
     {
       "company": "MU",
@@ -8376,18 +8274,6 @@
       "checked_at": "2026-12-21T17:33:55Z",
       "jst": "2026-12-18T06:00",
       "jst_guess": true
-    },
-    {
-      "company": "6594",
-      "date": "2026-12-30",
-      "time": null,
-      "tz": "Asia/Tokyo",
-      "jst": null,
-      "label": null,
-      "status": "estimated",
-      "basis": "前回の決算から約3か月ごとと推定",
-      "source": "https://www.nidec.com/jp/ir/",
-      "checked_at": null
     },
     {
       "company": "TSM",
@@ -9863,20 +9749,6 @@
       "last_success": null
     },
     "6890": {
-      "ok": true,
-      "manual": true,
-      "checked_at": "2026-12-21T17:33:55Z",
-      "message": "手入力（manual_dates.json）0件",
-      "last_success": null
-    },
-    "6594": {
-      "ok": true,
-      "manual": true,
-      "checked_at": "2026-12-21T17:33:55Z",
-      "message": "手入力（manual_dates.json）0件",
-      "last_success": null
-    },
-    "6855": {
       "ok": true,
       "manual": true,
       "checked_at": "2026-12-21T17:33:55Z",
