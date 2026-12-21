@@ -24,6 +24,7 @@ SITE = "https://pocky777777.github.io/earnings-calendar/"
 BRAND = "ひとくち決算カレンダー"
 YOUTUBE = "https://www.youtube.com/@hitokuchi_kessan"
 ANALYSIS = "https://claude.ai/artifact/DJkHWzc3LVTn6HLE9SoQKw"   # 決算の解説（毎週更新のartifact版）
+ASSET_V = "20261222a"   # style.css を変えたら上げる（ブラウザの古いキャッシュを使わせないため。docs/index.html も同じ値に）
 JST = ZoneInfo("Asia/Tokyo")
 DOW = "月火水木金土日"
 
@@ -148,7 +149,7 @@ def page_shell(title: str, description: str, canonical: str, body: str, depth: s
   <meta property="og:image" content="{SITE}og.png">
   <meta property="og:locale" content="ja_JP">
   <meta name="twitter:card" content="summary_large_image">
-  <link rel="stylesheet" href="{depth}style.css">
+  <link rel="stylesheet" href="{depth}style.css?v={ASSET_V}">
   <script src="{depth}analytics.js" defer></script>
 </head>
 <body>
