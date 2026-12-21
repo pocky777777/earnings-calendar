@@ -3,8 +3,8 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>米国株・日本株・海外株の決算スケジュール｜AI・半導体・データセンター関連68社｜ひとくち決算カレンダー</title>
-  <meta name="description" content="エヌビディア・ブロードコム・マイクロンなど米国株と、東京エレクトロン・アドバンテストなど日本株、アリババ・サムスン電子・TSMCなど海外株、AI・半導体・データセンター関連68社の決算スケジュール。海外の会社の決算発表日も日本時間で表示し、各社のIRページから毎晩自動更新。週間・月間・業界マップで確認できます。">
+  <title>米国株・日本株・海外株の決算スケジュール｜AI・半導体・データセンター関連78社｜ひとくち決算カレンダー</title>
+  <meta name="description" content="エヌビディア・ブロードコム・マイクロンなど米国株と、東京エレクトロン・アドバンテストなど日本株、アリババ・サムスン電子・TSMCなど海外株、AI・半導体・データセンター関連78社の決算スケジュール。海外の会社の決算発表日も日本時間で表示し、各社のIRページから毎晩自動更新。週間・月間・業界マップで確認できます。">
   <link rel="canonical" href="https://pocky777777.github.io/earnings-calendar/">
   <link rel="icon" href="favicon.svg" type="image/svg+xml">
   <meta name="theme-color" content="#12306e">
@@ -13,15 +13,15 @@
   <!-- SNSでURLを共有したときのカード -->
   <meta property="og:type" content="website">
   <meta property="og:site_name" content="ひとくち決算カレンダー">
-  <meta property="og:title" content="米国株・日本株・海外株の決算スケジュール｜AI・半導体・データセンター関連68社｜ひとくち決算カレンダー">
-  <meta property="og:description" content="エヌビディアなど米国株と日本株、中国・台湾・韓国・欧州の海外株、AI・半導体・データセンター関連68社の決算スケジュール。海外の会社も日本時間で表示、毎晩自動更新。">
+  <meta property="og:title" content="米国株・日本株・海外株の決算スケジュール｜AI・半導体・データセンター関連78社｜ひとくち決算カレンダー">
+  <meta property="og:description" content="エヌビディアなど米国株と日本株、中国・台湾・韓国・欧州の海外株、AI・半導体・データセンター関連78社の決算スケジュール。海外の会社も日本時間で表示、毎晩自動更新。">
   <meta property="og:url" content="https://pocky777777.github.io/earnings-calendar/">
   <meta property="og:image" content="https://pocky777777.github.io/earnings-calendar/og.png">
   <meta property="og:image:width" content="1200">
   <meta property="og:image:height" content="630">
   <meta property="og:locale" content="ja_JP">
   <meta name="twitter:card" content="summary_large_image">
-  <link rel="stylesheet" href="style.css?v=20261222b">
+  <link rel="stylesheet" href="style.css?v=20261222c">
   <script src="analytics.js" defer></script>
   <script type="application/ld+json">
   {"@context": "https://schema.org", "@type": "WebSite", "name": "ひとくち決算カレンダー",
@@ -60,6 +60,8 @@
       <p>終わった決算の中身と株価の反応、日本株への影響は「決算の解説ページ」にまとめています（毎週月曜更新）。</p>
       <a class="btn" href="https://claude.ai/artifact/DJkHWzc3LVTn6HLE9SoQKw" target="_blank" rel="noopener">決算の解説を見る</a>
     </aside>
+
+    <div class="search panel" id="search"></div>
 
     <!-- 週間 -->
     <section id="view-week" class="view" hidden aria-label="週間">
@@ -164,16 +166,17 @@
     <div class="wrap">
       <h2>ひとくち決算カレンダーについて</h2>
       <ul>
-        <li>エヌビディア、ブロードコム、マイクロンなどの米国株と、東京エレクトロン、アドバンテストなどの日本株、TSMC、サムスン電子、アリババ、テンセントなど中国・台湾・韓国・欧州の海外株を合わせた、AI・半導体・データセンター関連68社の決算スケジュールです。海外の会社の決算発表日も日本時間で表示しています。</li>
+        <li>エヌビディア、ブロードコム、マイクロンなどの米国株と、東京エレクトロン、アドバンテストなどの日本株、TSMC、サムスン電子、アリババ、テンセントなど中国・台湾・韓国・欧州の海外株を合わせた、AI・半導体・データセンター関連78社の決算スケジュールです。海外の会社の決算発表日も日本時間で表示しています。</li>
         <li>日付は各社のIRページ（出典リンク先）から毎晩自動で取得しています。会社の都合で日程が変わることがあるので、最終確認は出典でお願いします。</li>
         <li>「予想」は、会社がまだ日程を出していない場合に、前年同期の発表日などから出した目安です。会社が日付を出すと自動で置き換わります。「1月下旬」のように時期だけ発表されている場合はその時期を表示します。</li>
         <li>投資の助言ではありません。</li>
       </ul>
       <p>YouTube「<a href="https://www.youtube.com/@hitokuchi_kessan" target="_blank" rel="noopener">ひとくち決算</a>」で、決算書から読み解く値動きを短い動画で解説しています。</p>
+      <p>カレンダーアプリで購読：<a href="calendar.ics">全社の決算予定（.ics）</a>（GoogleカレンダーやiPhoneの「照会するカレンダー」にこのURLを追加すると、毎晩の更新が自動で反映されます）。気になる会社だけ入れたいときは、銘柄の詳細や一覧の☆を押して「★の予定をカレンダーアプリへ」を使ってください。</p>
       <p><a href="c/">会社ごとの決算発表日</a> ・ <a href="week.html">今週の決算発表スケジュール</a> ・ <a href="ranking.html">決算後の株価の反応ランキング</a> ・ <a href="https://github.com/pocky777777/earnings-calendar">ソースコード（GitHub）</a></p>
     </div>
   </footer>
 
-  <script src="app.js?v=20261222b"></script>
+  <script src="app.js?v=20261222c"></script>
 </body>
 </html>

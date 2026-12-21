@@ -260,6 +260,16 @@ dialog dd { margin: 0; }
 .faq dt { font-weight: 700; margin-top: 10px; }
 .faq dd { margin: 4px 0 0; color: var(--ink-2); line-height: 1.8; }
 
+/* 検索・お気に入り・カレンダー */
+.search { display: flex; flex-wrap: wrap; align-items: center; gap: 8px; padding: 10px 12px; margin-bottom: 16px; }
+.search input { flex: 1 1 220px; min-height: 40px; padding: 6px 12px; font: inherit; border: 1px solid #c9d1dd; border-radius: 6px; }
+.fav { background: none; border: 0; padding: 0 2px; font-size: 18px; line-height: 1; color: #9aa6b8; vertical-align: -1px; }
+.fav.on { color: #e8a317; }
+.ghost, .linklike { background: none; border: 0; color: var(--blue); text-decoration: underline; padding: 6px 4px; font-size: 13px; }
+.cal-links { display: inline-flex; flex-wrap: wrap; gap: 4px 12px; align-items: center; }
+.cal-links .linklike { padding: 0; font-size: inherit; }
+.cell-marks { display: inline-flex; gap: 1px; }
+
 /* ---------- スマホ（幅640px以下） ---------- */
 @media (max-width: 640px) {
   body { font-size: 15px; }
@@ -289,6 +299,7 @@ dialog dd { margin: 0; }
   .cell { min-height: 54px; padding: 4px 3px; gap: 2px; }
   .cell-top { flex-direction: column; align-items: center; gap: 2px; }
   .cell-name, .cell-more { display: none; }
+  .search { margin-bottom: 10px; }
   .cell .count { font-size: 10px; padding: 0 6px; }
   #day-title { font-size: 18px; }
   /* 会社ページの表 */

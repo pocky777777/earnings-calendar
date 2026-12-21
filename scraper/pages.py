@@ -24,7 +24,7 @@ SITE = "https://pocky777777.github.io/earnings-calendar/"
 BRAND = "ひとくち決算カレンダー"
 YOUTUBE = "https://www.youtube.com/@hitokuchi_kessan"
 ANALYSIS = "https://claude.ai/artifact/DJkHWzc3LVTn6HLE9SoQKw"   # 決算の解説（毎週更新のartifact版）
-ASSET_V = "20261222b"   # style.css を変えたら上げる（ブラウザの古いキャッシュを使わせないため。docs/index.html も同じ値に）
+ASSET_V = "20261222c"   # style.css を変えたら上げる（ブラウザの古いキャッシュを使わせないため。docs/index.html も同じ値に）
 JST = ZoneInfo("Asia/Tokyo")
 DOW = "月火水木金土日"
 
@@ -478,6 +478,30 @@ def ranking_page(data: dict, results: dict, today: date, generated: str) -> str:
     return page_shell(title, desc, f"{SITE}ranking.html", page, depth="")
 
 
+def calendar_ics(data: dict, today: date) -> str:
+    """カレンダーアプリで購読できる決算予定（docs/calendar.ics）。日本時間の日付の終日予定にする。"""
+    comp = {c["id"]: c for c in data["companies"]}
+    stamp = datetime.now(JST).astimezone(ZoneInfo("UTC")).strftime("%Y%m%dT%H%M%SZ")
+    lines = ["BEGIN:VCALENDAR", "VERSION:2.0", "PRODID:-//hitokuchi-kessan//earnings-calendar//JA", "CALSCALE:GREGORIAN",
+             "X-WR-CALNAME:ひとくち決算カレンダー（AI半導体・データセンター）", "X-WR-TIMEZONE:Asia/Tokyo",
+             "REFRESH-INTERVAL;VALUE=DURATION:PT12H"]
+    since = today - timedelta(days=30)
+    for e in sorted(data["events"], key=lambda e: (place(e), e["company"])):
+        if e["company"] not in comp or e.get("approx") or place(e) < since:
+            continue
+        c = comp[e["company"]]
+        d = place(e)
+        t = (e.get("jst") or "")[11:16]
+        state = {"confirmed": "", "estimated": "［予想］", "done": "［発表済み］"}[e["status"]]
+        summary = f"{c['name']}（{c['id']}）決算{(' ' + t.lstrip('0') + ('頃' if e.get('jst_guess') else '')) if t else ''}{state}"
+        summary = summary.replace("\\", "\\\\").replace(";", "\\;").replace(",", "\\,")
+        lines += ["BEGIN:VEVENT", f"UID:{c['id']}-{e['date']}@hitokuchi-kessan", f"DTSTAMP:{stamp}",
+                  f"DTSTART;VALUE=DATE:{d:%Y%m%d}", f"DTEND;VALUE=DATE:{d + timedelta(days=1):%Y%m%d}",
+                  f"SUMMARY:{summary}", f"URL:{SITE}c/{c['id']}.html", "END:VEVENT"]
+    lines.append("END:VCALENDAR")
+    return "\r\n".join(lines) + "\r\n"
+
+
 def index_page(data: dict, nexts: dict[str, dict | None], generated: str) -> str:
     groups = []
     for cat in data["categories"]:
@@ -538,6 +562,7 @@ def build(data: dict, today: date, out: Path = OUT, docs: Path = DOCS, results: 
     for old in out.glob("*.html"):
         if old.stem not in ids and old.name != "index.html":
             old.unlink()
+    (docs / "calendar.ics").write_text(calendar_ics(data, today), encoding="utf-8", newline="")
     (docs / "week.html").write_text(week_page(data, results or {}, today, generated), encoding="utf-8")
     (docs / "ranking.html").write_text(ranking_page(data, results or {}, today, generated), encoding="utf-8")
     written += [docs / "week.html", docs / "ranking.html"]

@@ -5,6 +5,7 @@
 
   const DOW = ["日", "月", "火", "水", "木", "金", "土"];
   const STORE_KEY = "earnings-calendar-filters-v2";
+  const FAV_KEY = "earnings-calendar-favorites";
   const VIEWS = ["week", "month", "map", "list"];
   // 毎年同じ日の祝日（月間カレンダーで赤くするだけの用途）
   const FIXED_HOLIDAYS = ["01-01", "02-11", "02-23", "04-29", "05-03", "05-04", "05-05", "08-11", "11-03", "11-23"];
@@ -70,6 +71,8 @@
     month: null,              // 表示中の月の1日
     selDay: null,             // 月間で選んだ日（YYYY-MM-DD）
     mapCat: "製造装置",        // null ならすべてのカテゴリ
+    favs: new Set(),          // お気に入り（★）の会社
+    favOnly: false,           // お気に入りだけ表示
   };
 
   // ---------- 小さな道具 ----------
@@ -143,7 +146,7 @@
   const codeClass = (c) => `code ${c.market === "JP" ? "" : "us"}`;
 
   const companyVisible = (c, marketOnly = false) =>
-    !!c && (state.market === "all" || state.market === c.market) &&
+    !!c && (!state.favOnly || state.favs.has(c.id)) && (state.market === "all" || state.market === c.market) &&
     (marketOnly || !state.categories.size || state.categories.has(c.category));
   const visible = (ev) => companyVisible(state.companies[ev.company]);
 
@@ -172,6 +175,81 @@
     } catch { /* 読めなければ初期値のまま */ }
   }
 
+  // ---------- お気に入り（★） ----------
+  function loadFavs() {
+    try { state.favs = new Set(JSON.parse(localStorage.getItem(FAV_KEY) || "[]")); } catch { state.favs = new Set(); }
+  }
+  function toggleFav(id) {
+    state.favs.has(id) ? state.favs.delete(id) : state.favs.add(id);
+    if (!state.favs.size) state.favOnly = false;
+    try { localStorage.setItem(FAV_KEY, JSON.stringify([...state.favs])); } catch { /* 保存できない環境では何もしない */ }
+  }
+  function favButton(c, after) {
+    const on = state.favs.has(c.id);
+    return el("button", {
+      type: "button", class: `fav ${on ? "on" : ""}`, "aria-pressed": String(on),
+      "aria-label": on ? `${c.name}をお気に入りから外す` : `${c.name}をお気に入りに入れる`,
+      title: on ? "お気に入りから外す" : "お気に入りに入れる（★だけの表示や、カレンダーへの書き出しに使えます）",
+      onclick: (e) => { e.stopPropagation(); toggleFav(c.id); after?.(); },
+    }, on ? "★" : "☆");
+  }
+
+  // ---------- カレンダーアプリへの書き出し ----------
+  const icsDate = (s) => s.replace(/-/g, "");
+  const nextDay = (s) => ymd(addDays(parse(s), 1));
+  function eventTitle(ev) {
+    const c = state.companies[ev.company];
+    const t = timeOf(ev);
+    return `${c.name}（${c.id}）決算${t ? " " + t + (ev.jst_guess ? "頃" : "") : ""}${ev.status === "estimated" ? "［予想］" : ""}`;
+  }
+  function googleCalendarUrl(ev) {
+    const d = placeDate(ev);
+    const q = new URLSearchParams({
+      action: "TEMPLATE", text: eventTitle(ev), dates: `${icsDate(d)}/${icsDate(nextDay(d))}`,
+      details: `ひとくち決算カレンダー ${location.origin}${location.pathname.replace(/[^/]*$/, "")}c/${encodeURIComponent(ev.company)}.html（日付は日本時間）`,
+    });
+    return `https://calendar.google.com/calendar/render?${q}`;
+  }
+  function downloadIcs(evs, filename) {
+    const esc = (t) => t.replace(/[\\;,]/g, (m) => "\\" + m);
+    const stamp = new Date().toISOString().replace(/[-:]/g, "").replace(/\.\d+/, "");
+    const lines = ["BEGIN:VCALENDAR", "VERSION:2.0", "PRODID:-//hitokuchi-kessan//earnings-calendar//JA", "CALSCALE:GREGORIAN"];
+    for (const ev of evs) {
+      const d = placeDate(ev);
+      lines.push("BEGIN:VEVENT", `UID:${ev.company}-${ev.date}@hitokuchi-kessan`, `DTSTAMP:${stamp}`,
+        `DTSTART;VALUE=DATE:${icsDate(d)}`, `DTEND;VALUE=DATE:${icsDate(nextDay(d))}`,
+        `SUMMARY:${esc(eventTitle(ev))}`, "END:VEVENT");
+    }
+    lines.push("END:VCALENDAR");
+    const a = el("a", { href: URL.createObjectURL(new Blob([lines.join("\r\n")], { type: "text/calendar" })), download: filename });
+    document.body.append(a); a.click(); a.remove();
+  }
+  const upcoming = (filter) => state.data.events
+    .filter((e) => e.status !== "done" && !e.approx && parse(placeDate(e)) >= todayJST() && filter(e))
+    .sort((a, b) => placeDate(a).localeCompare(placeDate(b)));
+
+  // ---------- 会社の検索 ----------
+  function renderSearch() {
+    const box = $("search");
+    if (!box || box.dataset.ready) return;
+    box.dataset.ready = "1";
+    const list = el("datalist", { id: "company-names" },
+      state.data.companies.map((c) => el("option", { value: `${c.name}（${c.id}）` })));
+    const input = el("input", { type: "search", id: "search-input", placeholder: "会社名・コードで探す（例：フジクラ、NVDA）", list: "company-names", "aria-label": "会社を探す", autocomplete: "off" });
+    const find = () => {
+      const q = input.value.trim().toLowerCase().replace(/[（）()\s]/g, "");
+      if (!q) return;
+      const hit = state.data.companies.find((c) => `${c.name}${c.id}`.toLowerCase().replace(/[（）()\s]/g, "") === q)
+        || state.data.companies.find((c) => [c.name, c.id, c.name_en || ""].some((x) => x.toLowerCase().replace(/\s/g, "").includes(q)));
+      if (hit) location.href = `c/${encodeURIComponent(hit.id)}.html`;
+      else $("search-msg").textContent = "見つかりませんでした。会社一覧から探してください。";
+    };
+    input.addEventListener("change", find);
+    input.addEventListener("keydown", (e) => { if (e.key === "Enter") find(); });
+    box.replaceChildren(input, list, el("button", { type: "button", class: "btn", onclick: find }, "探す"),
+      el("span", { id: "search-msg", class: "muted small", role: "status" }));
+  }
+
   // ---------- 共通の部品 ----------
   function pillButton(label, pressed, onclick) {
     return el("button", { type: "button", "aria-pressed": String(pressed), onclick }, label);
@@ -185,6 +263,12 @@
         ...[["all", "すべて"], ["JP", "日本株"], ["US", "米国株"], ["INTL", "海外株"]].map(([k, label]) =>
           pillButton(label, state.market === k, () => { state.market = k; saveFilters(); renderView(); })));
       const parts = [markets];
+      if (state.favs.size) {
+        parts.push(el("div", { class: "filter-group", role: "group", "aria-label": "お気に入り" },
+          el("span", { class: "filter-label" }, "お気に入り"),
+          pillButton(`★だけ表示（${state.favs.size}社）`, state.favOnly, () => { state.favOnly = !state.favOnly; renderView(); }),
+          el("button", { type: "button", class: "ghost", onclick: () => downloadIcs(upcoming((e) => state.favs.has(e.company)), "earnings-favorites.ics") }, "★の予定をカレンダーアプリへ")));
+      }
       if (!marketOnly) {
         parts.push(el("div", { class: "filter-group", role: "group", "aria-label": "カテゴリ" },
           el("span", { class: "filter-label" }, "カテゴリ"),
@@ -220,7 +304,7 @@
       el("div", { class: "row-main" },
         el("div", { class: "row-title" },
           el("span", { class: codeClass(c) }, c.id),
-          el("span", { class: "name" }, c.name)),
+          el("span", { class: "name" }, state.favs.has(c.id) ? "★ " : "", c.name)),
         sub ? el("div", { class: "row-sub" }, sub) : null),
       badge(ev)));
   }
@@ -346,9 +430,13 @@
       cells.push(el("button", {
         type: "button", class: cls, role: "gridcell",
         "aria-label": `${mdw(d)} ${evs.length}社`,
-        onclick: () => { state.selDay = key; if (other) state.month = new Date(d.getFullYear(), d.getMonth(), 1); renderMonth(); },
+        onclick: () => {
+          state.selDay = key; if (other) state.month = new Date(d.getFullYear(), d.getMonth(), 1); renderMonth();
+          if (window.innerWidth <= 640 && evs.length) $("day-title").scrollIntoView({ behavior: "smooth", block: "start" });
+        },
       },
-        el("div", { class: "cell-top" }, el("span", { class: "cell-num" }, d.getDate()), evs.length ? el("span", { class: "count" }, evs.length) : null),
+        el("div", { class: "cell-top" }, el("span", { class: "cell-num" }, d.getDate()), evs.length ? el("span", { class: "count" }, evs.length) : null,
+          evs.some((e) => resultOf(e)) ? el("span", { class: "cell-marks" }, evs.map(resultOf).filter((r) => r && r.verdict !== "flat").slice(0, 3).map((r) => el("span", { class: `mv ${r.verdict}` }, r.verdict === "good" ? "▲" : "▼"))) : null),
         ...evs.slice(0, 3).map((ev) => {
           const kind = ev.status === "done" ? "done" : ev.approx ? "approx" : ev.status === "confirmed" ? "conf" : "";
           const r = resultOf(ev);
@@ -467,7 +555,7 @@
         : el("span", { class: "na", title: st.message || "" }, "未実行");
       return el("tr", {},
         el("td", { class: "mono" }, c.id),
-        el("td", {}, el("a", { href: `c/${encodeURIComponent(c.id)}.html` }, c.name)),
+        el("td", {}, favButton(c, renderList), " ", el("a", { href: `c/${encodeURIComponent(c.id)}.html` }, c.name)),
         el("td", {}, marketLabel(c)),
         el("td", {}, `${c.category}${c.role === "leader" ? "（けん引役）" : ""}`),
         el("td", {}, next ? [whenText(next), " ", badge(next)] : "—"),
@@ -498,12 +586,17 @@
     rows.push(["カテゴリ", `${c.category}・${c.role === "leader" ? "けん引役" : "関連株"}`]);
     rows.push(["出典", el("a", { href: ev.source || c.ir_url, target: "_blank", rel: "noopener" },
       ev.status === "estimated" ? "IRページで確認する" : "出典を開く")]);
-    rows.push(["くわしく", el("a", { href: `c/${encodeURIComponent(c.id)}.html` }, `${c.name}の決算発表日の一覧`)]);
+    rows.push(["くわしく", el("a", { href: `c/${encodeURIComponent(c.id)}.html` }, `${c.name}の決算発表日と過去の株価の反応`)]);
+    if (ev.status !== "done" && !ev.approx) {
+      rows.push(["予定に入れる", el("span", { class: "cal-links" },
+        el("a", { href: googleCalendarUrl(ev), target: "_blank", rel: "noopener" }, "Googleカレンダー"),
+        el("button", { type: "button", class: "linklike", onclick: () => downloadIcs([ev], `earnings-${ev.company}-${placeDate(ev)}.ics`) }, "iPhone・Outlook（.ics）"))]);
+    }
     $("detail-body").replaceChildren(
       el("p", { class: "eyebrow" }, `${c.id} ・ ${c.name_en} ・ ${marketLabel(c)}`),
-      el("h3", { id: "detail-title" }, c.name, " ", badge(ev)),
+      el("h3", { id: "detail-title" }, favButton(c, () => { openDetail(ev); renderView(); }), " ", c.name, " ", badge(ev)),
       el("dl", {}, rows.flatMap(([k, v]) => [el("dt", {}, k), el("dd", {}, v)])));
-    $("detail").showModal();
+    if (!$("detail").open) $("detail").showModal();
   }
 
   // ---------- 画面の切り替え ----------
@@ -552,6 +645,8 @@
     if (state.mapCat && !state.data.categories.includes(state.mapCat)) state.mapCat = state.data.categories[0];
     $("brand-sub").textContent = `AI半導体・データセンター関連 ${state.data.companies.length}社`;
     loadFilters();
+    loadFavs();
+    renderSearch();
     renderLegends();
 
     const t = todayJST();
