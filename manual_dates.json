@@ -164,6 +164,21 @@
       "date": "2026-02-26",
       "label": "FY2025",
       "source": "https://www.se.com/ww/en/about-us/investor-relations/financial-results.jsp"
+    },
+    {
+      "company": "ASM",
+      "date": "2027-02-23",
+      "time": "18:00",
+      "tz": "Europe/Amsterdam",
+      "label": "Q4 2026",
+      "source": "https://www.asm.com/calendar"
+    },
+    {
+      "company": "SU",
+      "date": "2027-02-18",
+      "tz": "Europe/Paris",
+      "label": "FY2026",
+      "source": "https://www.se.com/ww/en/about-us/investor-relations/financial-results.jsp"
     }
   ]
 }
