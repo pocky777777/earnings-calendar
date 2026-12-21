@@ -12,6 +12,9 @@ on:
 permissions:
   contents: write
 
+concurrency:
+  group: data-update   # 過去の決算日を補う処理と同時に書き込まない
+
 jobs:
   test:
     runs-on: ubuntu-latest

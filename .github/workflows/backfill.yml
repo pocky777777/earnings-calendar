@@ -1,0 +1,36 @@
+name: 過去の決算日を補う
+
+# 過去の発表日が少ない会社に、Yahoo Finance の記録から過去の決算日を足す（scraper/backfill.py）。
+# 手動で動かすだけ（Actions 画面の「Run workflow」）。毎晩の更新とは別。
+on:
+  workflow_dispatch: {}
+
+permissions:
+  contents: write
+
+concurrency:
+  group: data-update   # 毎晩の更新と同時に書き込まない
+
+jobs:
+  backfill:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with: { python-version: "3.12" }
+      - run: pip install -r requirements.txt
+      - name: 過去の決算日を足す
+        run: python -m scraper.backfill
+      - name: 発表後の株価の反応を集める
+        run: python -m scraper.results
+        continue-on-error: true
+      - name: 会社ごとのページを作り直す
+        run: python -m scraper.pages
+      - name: コミット
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add docs/data/earnings.json docs/data/results.json docs/c docs/sitemap.xml
+          git diff --cached --quiet || git commit -m "過去の決算日を補う $(date -u +%Y-%m-%d)"
+          git pull --rebase
+          git push
