@@ -11,7 +11,7 @@ from __future__ import annotations
 
 import html
 import json
-from datetime import date, datetime
+from datetime import date, datetime, timedelta
 from pathlib import Path
 from zoneinfo import ZoneInfo
 
@@ -163,6 +163,8 @@ def page_shell(title: str, description: str, canonical: str, body: str, depth: s
         <a href="{depth}#month">月間</a>
         <a href="{depth}#map">業界マップ</a>
         <a href="{depth}c/">会社一覧</a>
+        <a href="{depth}week.html">今週の決算</a>
+        <a href="{depth}ranking.html">株価の反応</a>
         <a href="{YOUTUBE}" class="yt-link" target="_blank" rel="noopener">YouTube</a>
       </nav>
     </div>
@@ -307,6 +309,141 @@ def company_page(c: dict, events: list[dict], peers: list[tuple[dict, dict | Non
     return page_shell(title, desc, f"{SITE}c/{code}.html", body)
 
 
+MARKET_SHORT = {"JP": "日本", "US": "米国", "INTL": "海外"}
+
+
+def week_start(d: date) -> date:
+    return d - timedelta(days=d.weekday())
+
+
+def md(d: date) -> str:
+    return f"{d.month}月{d.day}日"
+
+
+def week_page(data: dict, results: dict, today: date, generated: str) -> str:
+    """今週・来週の決算発表と、先週の決算への株価の反応をまとめたページ（docs/week.html）。"""
+    comp = {c["id"]: c for c in data["companies"]}
+    ws = week_start(today)
+    weeks = [("先週", ws - timedelta(days=7)), ("今週", ws), ("来週", ws + timedelta(days=7))]
+
+    def prev_reaction(cid: str, before: date) -> dict | None:
+        rs = [r for k, r in results.items() if r["company"] == cid and date.fromisoformat(r["react_date"]) < before]
+        return max(rs, key=lambda r: r["react_date"]) if rs else None
+
+    def avg_move(cid: str) -> str:
+        rs = [r for r in results.values() if r["company"] == cid]
+        return f"平均±{sum(abs(r['change']) for r in rs) / len(rs) * 100:.1f}%" if len(rs) >= 2 else ""
+
+    sections, counts = [], {}
+    for label, start in weeks:
+        end = start + timedelta(days=6)
+        evs = [e for e in data["events"] if start <= place(e) <= end and e["company"] in comp and not (e.get("approx") and e["status"] != "done")]
+        evs.sort(key=lambda e: (place(e), (e.get("jst") or "")[11:16] or "99", e["company"]))
+        counts[label] = len(evs)
+        days = []
+        for i in range(7):
+            d = start + timedelta(days=i)
+            todays = [e for e in evs if place(e) == d]
+            if not todays:
+                continue
+            items = []
+            for e in todays:
+                c = comp[e["company"]]
+                r = results.get(f"{e['company']}|{e['date']}") if e["status"] == "done" else None
+                t = jst_time(e)
+                extra = ""
+                if r:
+                    extra = result_badge(r)
+                else:
+                    pr = prev_reaction(e["company"], d)
+                    am = avg_move(e["company"])
+                    bits = [f"前回 {pct(pr['change'])}" if pr else "", am]
+                    extra = badge(e) + (f' <span class="muted small">{esc("・".join(b for b in bits if b))}</span>' if any(bits) else "")
+                items.append(
+                    f'<li><a href="c/{esc(c["id"])}.html">{esc(c["name"])}</a>'
+                    f'<span class="muted small">（{MARKET_SHORT.get(c["market"], "")}・{esc(c["category"])}{("・" + t) if t else ""}）</span>'
+                    f'<span class="wk-extra">{extra}</span></li>')
+            days.append(f'<h3 class="wk-day">{jp_date(d)}</h3><ul class="peer-list wk-list">{"".join(items)}</ul>')
+        body = "".join(days) or '<p class="next-body muted">この週の決算発表の予定はありません。</p>'
+        note = "発表済みの決算には、発表後の株価の反応を付けています。" if label == "先週" else "「前回」は前回の決算のあとの株価の反応、「平均」は過去の決算での値動きの大きさです。"
+        sections.append(f"""
+      <section class="panel" aria-labelledby="wk-{start.isoformat()}">
+        <div class="panel-head"><h2 id="wk-{start.isoformat()}">{label}の決算（{md(start)}〜{md(end)}）</h2><span class="muted small">{len(evs)}社</span></div>
+        <div class="wk-body">{body}</div>
+        <p class="note">{note}</p>
+      </section>""")
+    this_end = ws + timedelta(days=6)
+    title = f"今週の決算発表スケジュール（{md(ws)}〜{md(this_end)}）｜米国株・日本株 AI半導体関連｜{BRAND}"
+    names = [comp[e["company"]]["name"] for e in data["events"] if ws <= place(e) <= this_end and e["company"] in comp][:6]
+    desc = (f"{md(ws)}〜{md(this_end)}の決算発表予定（日本時間）。"
+            + (f"{'、'.join(names)}など{counts['今週']}社。" if names else "")
+            + "米国株・日本株・海外株のAI半導体・データセンター関連の決算スケジュールと、前回の決算での株価の反応をまとめています。毎晩更新。")
+    page = f"""    <nav class="crumbs small"><a href="./">カレンダー</a> › 今週の決算</nav>
+    <h1>今週の決算発表スケジュール</h1>
+    <p class="lead">AI半導体・データセンター関連の日米と海外{len(comp)}社のうち、{md(ws)}〜{md(this_end)}に決算を発表する会社です。日付と時刻は日本時間（{esc(generated)} 時点）。</p>
+    <div class="company-main">{"".join(sections[1:2] + sections[2:] + sections[:1])}
+    </div>"""
+    return page_shell(title, desc, f"{SITE}week.html", page, depth="")
+
+
+def ranking_page(data: dict, results: dict, today: date, generated: str) -> str:
+    """決算のあとの株価の反応のランキング（docs/ranking.html）。"""
+    comp = {c["id"]: c for c in data["companies"]}
+    rs = [r for r in results.values() if r["company"] in comp]
+    since = today - timedelta(days=120)
+    recent = [r for r in rs if date.fromisoformat(r["react_date"]) >= since]
+
+    def row(r: dict, i: int) -> str:
+        c = comp[r["company"]]
+        d = date.fromisoformat(r["react_date"])
+        eps = EPS_TEXT.get(r.get("eps"), "—")
+        return (f'<tr><td>{i}</td><td><a href="c/{esc(c["id"])}.html">{esc(c["name"])}</a>'
+                f'<span class="muted small">（{MARKET_SHORT.get(c["market"], "")}）</span></td>'
+                f'<td>{result_badge(r)}</td><td>{d.year}/{d.month}/{d.day}</td><td>{eps}</td></tr>')
+
+    def table(items: list[dict]) -> str:
+        rows = "".join(row(r, i + 1) for i, r in enumerate(items))
+        return (f'<div class="scroll-x"><table class="status-table rank-table"><thead><tr><th>順位</th><th>会社</th><th>発表後の株価</th>'
+                f'<th>反応した日</th><th>1株利益（予想比）</th></tr></thead><tbody>{rows or "<tr><td colspan=5>まだありません</td></tr>"}</tbody></table></div>')
+
+    ups = sorted(recent, key=lambda r: -r["change"])[:10]
+    downs = sorted(recent, key=lambda r: r["change"])[:10]
+    by_c: dict[str, list[dict]] = {}
+    for r in rs:
+        by_c.setdefault(r["company"], []).append(r)
+    vol = sorted(((cid, sum(abs(x["change"]) for x in v) / len(v), len(v), sum(x["change"] > 0 for x in v))
+                  for cid, v in by_c.items() if len(v) >= 3), key=lambda t: -t[1])[:20]
+    vol_rows = "".join(
+        f'<tr><td>{i + 1}</td><td><a href="c/{esc(cid)}.html">{esc(comp[cid]["name"])}</a>'
+        f'<span class="muted small">（{MARKET_SHORT.get(comp[cid]["market"], "")}・{esc(comp[cid]["category"])}）</span></td>'
+        f'<td>±{a * 100:.1f}%</td><td>{n}回中{u}回</td></tr>'
+        for i, (cid, a, n, u) in enumerate(vol))
+    top = ups[0] if ups else None
+    title = f"決算後の株価の反応ランキング｜上がった・下がった銘柄と決算で動きやすい銘柄｜{BRAND}"
+    desc = ("AI半導体・データセンター関連の米国株・日本株・海外株で、決算発表のあとに株価が大きく上がった・下がった銘柄のランキング（直近4か月）と、決算で値動きが大きい銘柄のランキング。"
+            + (f"直近の上昇1位は{comp[top['company']]['name']}（{pct(top['change'])}）。" if top else "") + "毎晩更新。")
+    page = f"""    <nav class="crumbs small"><a href="./">カレンダー</a> › 決算後の株価の反応</nav>
+    <h1>決算後の株価の反応ランキング</h1>
+    <p class="lead">決算発表の直前の終値から、発表を織り込んだ最初の終値までの値動きです（{md(since)}以降の決算、{esc(generated)} 時点）。</p>
+    <div class="company-main">
+      <section class="panel" aria-labelledby="up-h">
+        <div class="panel-head"><h2 id="up-h">決算のあと上がった銘柄</h2></div>
+        {table(ups)}
+      </section>
+      <section class="panel" aria-labelledby="down-h">
+        <div class="panel-head"><h2 id="down-h">決算のあと下がった銘柄</h2></div>
+        {table(downs)}
+      </section>
+      <section class="panel" aria-labelledby="vol-h">
+        <div class="panel-head"><h2 id="vol-h">決算で動きやすい銘柄（平均の値動きの大きさ）</h2></div>
+        <div class="scroll-x"><table class="status-table rank-table"><thead><tr><th>順位</th><th>会社</th><th>平均の値動き</th><th>上がった回数</th></tr></thead>
+        <tbody>{vol_rows or "<tr><td colspan=4>まだありません</td></tr>"}</tbody></table></div>
+        <p class="note">過去3回以上の決算の記録がある会社だけを並べています。決算をまたいで株を持つときの値動きの目安になります。株価と市場予想は Yahoo Finance のデータから計算しています。投資の助言ではありません。</p>
+      </section>
+    </div>"""
+    return page_shell(title, desc, f"{SITE}ranking.html", page, depth="")
+
+
 def index_page(data: dict, nexts: dict[str, dict | None], generated: str) -> str:
     groups = []
     for cat in data["categories"]:
@@ -334,7 +471,7 @@ def index_page(data: dict, nexts: dict[str, dict | None], generated: str) -> str
 
 
 def sitemap(company_ids: list[str], lastmod: str) -> str:
-    urls = [SITE, f"{SITE}c/"] + [f"{SITE}c/{cid}.html" for cid in company_ids]
+    urls = [SITE, f"{SITE}c/", f"{SITE}week.html", f"{SITE}ranking.html"] + [f"{SITE}c/{cid}.html" for cid in company_ids]
     items = "\n".join(f"  <url>\n    <loc>{esc(u)}</loc>\n    <lastmod>{lastmod}</lastmod>\n  </url>" for u in urls)
     return f'<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n{items}\n</urlset>\n'
 
@@ -367,6 +504,9 @@ def build(data: dict, today: date, out: Path = OUT, docs: Path = DOCS, results: 
     for old in out.glob("*.html"):
         if old.stem not in ids and old.name != "index.html":
             old.unlink()
+    (docs / "week.html").write_text(week_page(data, results or {}, today, generated), encoding="utf-8")
+    (docs / "ranking.html").write_text(ranking_page(data, results or {}, today, generated), encoding="utf-8")
+    written += [docs / "week.html", docs / "ranking.html"]
     (docs / "sitemap.xml").write_text(sitemap(ids, today.isoformat()), encoding="utf-8")
     return written
 

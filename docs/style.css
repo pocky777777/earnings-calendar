@@ -247,3 +247,11 @@ dialog dd { margin: 0; }
 .index-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(320px, 1fr)); gap: 16px; align-items: start; }
 .company-link { color: inherit; text-decoration: none; }
 .company-link:hover { text-decoration: underline; }
+
+/* 今週の決算・ランキングのページ */
+.wk-body { padding: 4px 0 0; }
+.wk-day { margin: 0; padding: 10px 16px 4px; font-size: 13px; color: var(--navy); background: var(--sub); border-top: 1px solid var(--line-2); }
+.wk-list li { flex-wrap: wrap; }
+.wk-list li > a { font-weight: 700; }
+.wk-extra { margin-left: auto; white-space: nowrap; }
+.rank-table { min-width: 0; }
