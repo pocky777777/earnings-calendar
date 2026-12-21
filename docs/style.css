@@ -256,6 +256,10 @@ dialog dd { margin: 0; }
 .wk-extra { margin-left: auto; white-space: nowrap; }
 .rank-table { min-width: 0; }
 
+.faq { margin: 0; padding: 4px 16px 12px; }
+.faq dt { font-weight: 700; margin-top: 10px; }
+.faq dd { margin: 4px 0 0; color: var(--ink-2); line-height: 1.8; }
+
 /* ---------- スマホ（幅640px以下） ---------- */
 @media (max-width: 640px) {
   body { font-size: 15px; }

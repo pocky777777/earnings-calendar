@@ -32,7 +32,7 @@ def test_build_writes_company_pages_index_and_sitemap(tmp_path):
     out = tmp_path / "c"
     build(DATA, TODAY, out=out, docs=tmp_path)
     adv = (out / "6857.html").read_text(encoding="utf-8")
-    assert "<title>アドバンテスト（6857）の決算発表日｜次回は2027年1月27日（予想）" in adv
+    assert "<title>アドバンテスト（6857）の決算発表日はいつ？次回は2027年1月27日（予想）" in adv
     assert "推定の根拠：前年同期" in adv
     assert "2026年10月28日（水）" in adv            # 過去の決算
     assert 'href="7735.html"' in adv and "1月下旬" in adv   # 同じ分野の会社へのリンク

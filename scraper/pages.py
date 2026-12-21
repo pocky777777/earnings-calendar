@@ -24,7 +24,7 @@ SITE = "https://pocky777777.github.io/earnings-calendar/"
 BRAND = "ひとくち決算カレンダー"
 YOUTUBE = "https://www.youtube.com/@hitokuchi_kessan"
 ANALYSIS = "https://claude.ai/artifact/DJkHWzc3LVTn6HLE9SoQKw"   # 決算の解説（毎週更新のartifact版）
-ASSET_V = "20261222a"   # style.css を変えたら上げる（ブラウザの古いキャッシュを使わせないため。docs/index.html も同じ値に）
+ASSET_V = "20261222b"   # style.css を変えたら上げる（ブラウザの古いキャッシュを使わせないため。docs/index.html も同じ値に）
 JST = ZoneInfo("Asia/Tokyo")
 DOW = "月火水木金土日"
 
@@ -130,7 +130,8 @@ def next_event(events: list[dict], today: date) -> dict | None:
     return min(future, key=place) if future else None
 
 
-def page_shell(title: str, description: str, canonical: str, body: str, depth: str = "../") -> str:
+def page_shell(title: str, description: str, canonical: str, body: str, depth: str = "../", jsonld: list | None = None) -> str:
+    ld = "".join(f'\n  <script type="application/ld+json">{json.dumps(x, ensure_ascii=False)}</script>' for x in (jsonld or []))
     return f"""<!DOCTYPE html>
 <html lang="ja">
 <head>
@@ -150,7 +151,7 @@ def page_shell(title: str, description: str, canonical: str, body: str, depth: s
   <meta property="og:locale" content="ja_JP">
   <meta name="twitter:card" content="summary_large_image">
   <link rel="stylesheet" href="{depth}style.css?v={ASSET_V}">
-  <script src="{depth}analytics.js" defer></script>
+  <script src="{depth}analytics.js" defer></script>{ld}
 </head>
 <body>
   <header class="site-header">
@@ -210,12 +211,12 @@ def company_page(c: dict, events: list[dict], peers: list[tuple[dict, dict | Non
         if us:
             # 日付は日本時間（時刻が出ていなければいつもの発表時刻から出した日本の日付。place() を参照）
             tz = "・日本時間" if nxt.get("jst") else ""
-            title = f"{name}（{code}）の決算発表日｜次回は{head_date}（{state}{tz}）｜{market} 決算スケジュール"
+            title = f"{name}（{code}）の決算発表日はいつ？次回は{head_date}（{state}{tz}）｜{market} 決算スケジュールと株価の反応"
             when = f"日本時間で{head_date} {t}" if t else f"現地の日付で{head_date}"
             desc = (f"{name}（{alias}）の次回の決算発表日は{when}（{state}）。"
                     f"{move}{market}・{c['category']}の決算スケジュールを、過去の発表日と株価の反応、同じ分野の会社の予定と一緒にまとめています。毎晩更新。")
         else:
-            title = f"{name}（{code}）の決算発表日｜次回は{head_date}（{state}）｜{BRAND}"
+            title = f"{name}（{code}）の決算発表日はいつ？次回は{head_date}（{state}）｜決算後の株価の反応｜{BRAND}"
             desc = (f"{name}（{code}）の次回の決算発表日は{head_date}{(' ' + t) if t else ''}（{state}）。"
                     f"{move}{c['category']}の{market}。過去の決算発表日と株価の反応、同じ分野の会社の予定もまとめています。毎晩更新。")
     else:
@@ -271,6 +272,35 @@ def company_page(c: dict, events: list[dict], peers: list[tuple[dict, dict | Non
         <p class="note">発表後の株価は、発表の直前の終値から発表を織り込んだ最初の終値までの値動きです。+3%以上を「好感」、-3%以下を「失望」としています。株価と市場予想は Yahoo Finance のデータから計算しています。</p>
       </section>"""
 
+    # よくある質問（検索結果に出やすい「いつ？」「何時？」「株価は？」の形。構造化データにも同じ内容を入れる）
+    faq: list[tuple[str, str]] = []
+    if nxt:
+        nd = nxt.get("approx") or jp_date(place(nxt))
+        faq.append((f"{name}の次の決算発表日はいつですか？",
+                    f"{nd}の予定です（{'時期のみ発表' if nxt.get('approx') else STATUS[nxt['status']][0]}）。{'会社がまだ日程を出していないため、前年同期から推定した目安です。' if nxt['status'] == 'estimated' else ''}"))
+        tt = jst_time(nxt) if not nxt.get("approx") else ""
+        if tt:
+            faq.append((f"{name}の決算発表は何時ですか？",
+                        f"日本時間の{tt}です。" + ("米国の取引時間の後の発表なので、日本では朝になります。" if c["market"] == "US" and tt[:2].rstrip(":").isdigit() and int(tt.split(":")[0]) < 9 else "")))
+    if recent:
+        faq.append((f"{name}の株価は決算のあとどう動きますか？", summary))
+    faq_html = "".join(f"<dt>{esc(q)}</dt><dd>{esc(a)}</dd>" for q, a in faq)
+    faq_block = f"""
+      <section class="panel" aria-labelledby="faq-h">
+        <div class="panel-head"><h2 id="faq-h">よくある質問</h2></div>
+        <dl class="faq">{faq_html}</dl>
+      </section>""" if faq else ""
+    jsonld = [{
+        "@context": "https://schema.org", "@type": "BreadcrumbList",
+        "itemListElement": [
+            {"@type": "ListItem", "position": 1, "name": "カレンダー", "item": SITE},
+            {"@type": "ListItem", "position": 2, "name": "会社一覧", "item": f"{SITE}c/"},
+            {"@type": "ListItem", "position": 3, "name": f"{name}の決算発表日", "item": f"{SITE}c/{code}.html"},
+        ]}]
+    if faq:
+        jsonld.append({"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [
+            {"@type": "Question", "name": q, "acceptedAnswer": {"@type": "Answer", "text": a}} for q, a in faq]})
+
     peer_rows = "".join(
         f'<li><a href="{esc(p["id"])}.html">{esc(p["name"])}</a>'
         f'<span class="muted small">{(" " + (e.get("approx") or jp_date(place(e)))) if e else " 未定"}</span></li>'
@@ -282,6 +312,7 @@ def company_page(c: dict, events: list[dict], peers: list[tuple[dict, dict | Non
     <div class="company-grid">
       <div class="company-main">{next_html}
 {past_html}
+{faq_block}
       </div>
       <aside class="company-side">
         <section class="panel" aria-labelledby="about-h">
@@ -301,13 +332,15 @@ def company_page(c: dict, events: list[dict], peers: list[tuple[dict, dict | Non
         </section>
         <section class="panel">
           <div class="next-body">
+            <p class="small"><a href="../week.html">今週の決算発表スケジュール</a></p>
+            <p class="small"><a href="../ranking.html">決算後の株価の反応ランキング</a></p>
             <p class="small"><a href="{esc(c["ir_url"])}" target="_blank" rel="noopener">{esc(name)}のIRページ</a></p>
             <p class="small muted">このページの更新：{esc(generated)}（日本時間）</p>
           </div>
         </section>
       </aside>
     </div>"""
-    return page_shell(title, desc, f"{SITE}c/{code}.html", body)
+    return page_shell(title, desc, f"{SITE}c/{code}.html", body, jsonld=jsonld)
 
 
 MARKET_SHORT = {"JP": "日本", "US": "米国", "INTL": "海外"}
