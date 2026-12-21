@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-21T17:24:43Z",
+ "generated_at": "2026-12-21T17:32:03Z",
  "thresholds": {
   "good": 0.03,
   "bad": -0.03
@@ -1021,6 +1021,78 @@
    "change": 0.0464,
    "verdict": "good"
   },
+  "5706|2025-02-12": {
+   "company": "5706",
+   "date": "2025-02-12",
+   "symbol": "5706.T",
+   "base_date": "2025-02-12",
+   "react_date": "2025-02-13",
+   "change": -0.0198,
+   "verdict": "flat"
+  },
+  "5706|2025-05-13": {
+   "company": "5706",
+   "date": "2025-05-13",
+   "symbol": "5706.T",
+   "base_date": "2025-05-13",
+   "react_date": "2025-05-14",
+   "change": 0.0745,
+   "verdict": "good"
+  },
+  "5706|2025-08-08": {
+   "company": "5706",
+   "date": "2025-08-08",
+   "symbol": "5706.T",
+   "base_date": "2025-08-08",
+   "react_date": "2025-08-12",
+   "change": 0.1289,
+   "verdict": "good"
+  },
+  "5706|2025-11-11": {
+   "company": "5706",
+   "date": "2025-11-11",
+   "symbol": "5706.T",
+   "base_date": "2025-11-11",
+   "react_date": "2025-11-12",
+   "change": 0.2327,
+   "verdict": "good"
+  },
+  "5706|2026-02-13": {
+   "company": "5706",
+   "date": "2026-02-13",
+   "symbol": "5706.T",
+   "base_date": "2026-02-13",
+   "react_date": "2026-02-16",
+   "change": 0.0686,
+   "verdict": "good"
+  },
+  "5706|2026-05-13": {
+   "company": "5706",
+   "date": "2026-05-13",
+   "symbol": "5706.T",
+   "base_date": "2026-05-13",
+   "react_date": "2026-05-14",
+   "change": -0.0772,
+   "verdict": "bad"
+  },
+  "5706|2026-08-07": {
+   "company": "5706",
+   "date": "2026-08-07",
+   "symbol": "5706.T",
+   "base_date": "2026-08-07",
+   "react_date": "2026-08-10",
+   "change": -0.1355,
+   "verdict": "bad"
+  },
+  "5706|2026-11-10": {
+   "company": "5706",
+   "date": "2026-11-10",
+   "symbol": "5706.T",
+   "base_date": "2026-11-10",
+   "react_date": "2026-11-11",
+   "change": -0.0474,
+   "verdict": "bad"
+  },
   "5801|2025-02-12": {
    "company": "5801",
    "date": "2025-02-12",
@@ -1831,6 +1903,60 @@
    "change": -0.0046,
    "verdict": "flat"
   },
+  "6594|2025-01-23": {
+   "company": "6594",
+   "date": "2025-01-23",
+   "symbol": "6594.T",
+   "base_date": "2025-01-23",
+   "react_date": "2025-01-24",
+   "change": -0.0316,
+   "verdict": "bad"
+  },
+  "6594|2025-04-24": {
+   "company": "6594",
+   "date": "2025-04-24",
+   "symbol": "6594.T",
+   "base_date": "2025-04-24",
+   "react_date": "2025-04-25",
+   "change": 0.1248,
+   "verdict": "good"
+  },
+  "6594|2025-07-24": {
+   "company": "6594",
+   "date": "2025-07-24",
+   "symbol": "6594.T",
+   "base_date": "2025-07-24",
+   "react_date": "2025-07-25",
+   "change": 0.0131,
+   "verdict": "flat"
+  },
+  "6594|2025-11-14": {
+   "company": "6594",
+   "date": "2025-11-14",
+   "symbol": "6594.T",
+   "base_date": "2025-11-14",
+   "react_date": "2025-11-17",
+   "change": -0.081,
+   "verdict": "bad"
+  },
+  "6594|2026-07-15": {
+   "company": "6594",
+   "date": "2026-07-15",
+   "symbol": "6594.T",
+   "base_date": "2026-07-15",
+   "react_date": "2026-07-16",
+   "change": -0.0164,
+   "verdict": "flat"
+  },
+  "6594|2026-09-30": {
+   "company": "6594",
+   "date": "2026-09-30",
+   "symbol": "6594.T",
+   "base_date": "2026-09-30",
+   "react_date": "2026-10-01",
+   "change": -0.1083,
+   "verdict": "bad"
+  },
   "6723|2025-02-06": {
    "company": "6723",
    "date": "2025-02-06",
@@ -2091,6 +2217,24 @@
    "react_date": "2026-11-13",
    "change": 0.0564,
    "verdict": "good"
+  },
+  "6890|2025-02-14": {
+   "company": "6890",
+   "date": "2025-02-14",
+   "symbol": "6890.T",
+   "base_date": "2025-02-14",
+   "react_date": "2025-02-17",
+   "change": -0.0819,
+   "verdict": "bad"
+  },
+  "6890|2026-11-16": {
+   "company": "6890",
+   "date": "2026-11-16",
+   "symbol": "6890.T",
+   "base_date": "2026-11-16",
+   "react_date": "2026-11-17",
+   "change": 0.0219,
+   "verdict": "flat"
   },
   "6920|2025-01-31": {
    "company": "6920",
@@ -2380,6 +2524,78 @@
    "change": -0.1896,
    "verdict": "bad"
   },
+  "7741|2025-02-03": {
+   "company": "7741",
+   "date": "2025-02-03",
+   "symbol": "7741.T",
+   "base_date": "2025-02-03",
+   "react_date": "2025-02-04",
+   "change": -0.0143,
+   "verdict": "flat"
+  },
+  "7741|2025-05-01": {
+   "company": "7741",
+   "date": "2025-05-01",
+   "symbol": "7741.T",
+   "base_date": "2025-05-01",
+   "react_date": "2025-05-02",
+   "change": 0.0285,
+   "verdict": "flat"
+  },
+  "7741|2025-08-01": {
+   "company": "7741",
+   "date": "2025-08-01",
+   "symbol": "7741.T",
+   "base_date": "2025-08-01",
+   "react_date": "2025-08-04",
+   "change": 0.0323,
+   "verdict": "good"
+  },
+  "7741|2025-10-31": {
+   "company": "7741",
+   "date": "2025-10-31",
+   "symbol": "7741.T",
+   "base_date": "2025-10-31",
+   "react_date": "2025-11-04",
+   "change": 0.0022,
+   "verdict": "flat"
+  },
+  "7741|2026-01-30": {
+   "company": "7741",
+   "date": "2026-01-30",
+   "symbol": "7741.T",
+   "base_date": "2026-01-30",
+   "react_date": "2026-02-02",
+   "change": -0.0021,
+   "verdict": "flat"
+  },
+  "7741|2026-04-30": {
+   "company": "7741",
+   "date": "2026-04-30",
+   "symbol": "7741.T",
+   "base_date": "2026-04-30",
+   "react_date": "2026-05-01",
+   "change": -0.0436,
+   "verdict": "bad"
+  },
+  "7741|2026-07-31": {
+   "company": "7741",
+   "date": "2026-07-31",
+   "symbol": "7741.T",
+   "base_date": "2026-07-31",
+   "react_date": "2026-08-03",
+   "change": 0.0237,
+   "verdict": "flat"
+  },
+  "7741|2026-10-30": {
+   "company": "7741",
+   "date": "2026-10-30",
+   "symbol": "7741.T",
+   "base_date": "2026-10-30",
+   "react_date": "2026-11-02",
+   "change": -0.0548,
+   "verdict": "bad"
+  },
   "8035|2025-02-06": {
    "company": "8035",
    "date": "2025-02-06",
@@ -2523,6 +2739,94 @@
    "react_date": "2026-11-11",
    "change": -0.0044,
    "verdict": "flat"
+  },
+  "ALAB|2025-02-10": {
+   "company": "ALAB",
+   "date": "2025-02-10",
+   "symbol": "ALAB",
+   "base_date": "2025-02-10",
+   "react_date": "2025-02-11",
+   "change": -0.1089,
+   "verdict": "bad",
+   "eps_surprise": 42.8,
+   "eps": "beat"
+  },
+  "ALAB|2025-05-06": {
+   "company": "ALAB",
+   "date": "2025-05-06",
+   "symbol": "ALAB",
+   "base_date": "2025-05-06",
+   "react_date": "2025-05-07",
+   "change": -0.0038,
+   "verdict": "flat",
+   "eps_surprise": 16.3,
+   "eps": "beat"
+  },
+  "ALAB|2025-08-05": {
+   "company": "ALAB",
+   "date": "2025-08-05",
+   "symbol": "ALAB",
+   "base_date": "2025-08-05",
+   "react_date": "2025-08-06",
+   "change": 0.2866,
+   "verdict": "good",
+   "eps_surprise": 35.7,
+   "eps": "beat"
+  },
+  "ALAB|2025-11-04": {
+   "company": "ALAB",
+   "date": "2025-11-04",
+   "symbol": "ALAB",
+   "base_date": "2025-11-04",
+   "react_date": "2025-11-05",
+   "change": 0.0147,
+   "verdict": "flat",
+   "eps_surprise": 25.6,
+   "eps": "beat"
+  },
+  "ALAB|2026-02-10": {
+   "company": "ALAB",
+   "date": "2026-02-10",
+   "symbol": "ALAB",
+   "base_date": "2026-02-10",
+   "react_date": "2026-02-11",
+   "change": -0.2141,
+   "verdict": "bad",
+   "eps_surprise": 12.6,
+   "eps": "beat"
+  },
+  "ALAB|2026-05-05": {
+   "company": "ALAB",
+   "date": "2026-05-05",
+   "symbol": "ALAB",
+   "base_date": "2026-05-05",
+   "react_date": "2026-05-06",
+   "change": -0.0083,
+   "verdict": "flat",
+   "eps_surprise": 13.5,
+   "eps": "beat"
+  },
+  "ALAB|2026-08-04": {
+   "company": "ALAB",
+   "date": "2026-08-04",
+   "symbol": "ALAB",
+   "base_date": "2026-08-04",
+   "react_date": "2026-08-05",
+   "change": -0.1196,
+   "verdict": "bad",
+   "eps_surprise": 15.6,
+   "eps": "beat"
+  },
+  "ALAB|2026-11-03": {
+   "company": "ALAB",
+   "date": "2026-11-03",
+   "symbol": "ALAB",
+   "base_date": "2026-11-03",
+   "react_date": "2026-11-04",
+   "change": -0.0443,
+   "verdict": "bad",
+   "eps_surprise": 10.7,
+   "eps": "beat"
   },
   "AMAT|2025-02-13": {
    "company": "AMAT",
@@ -3666,6 +3970,83 @@
    "eps_surprise": 6.0,
    "eps": "beat"
   },
+  "CRWV|2025-05-14": {
+   "company": "CRWV",
+   "date": "2025-05-14",
+   "symbol": "CRWV",
+   "base_date": "2025-05-14",
+   "react_date": "2025-05-15",
+   "change": -0.0251,
+   "verdict": "flat",
+   "eps_surprise": -538.4,
+   "eps": "miss"
+  },
+  "CRWV|2025-08-12": {
+   "company": "CRWV",
+   "date": "2025-08-12",
+   "symbol": "CRWV",
+   "base_date": "2025-08-12",
+   "react_date": "2025-08-13",
+   "change": -0.2083,
+   "verdict": "bad",
+   "eps_surprise": -21.7,
+   "eps": "miss"
+  },
+  "CRWV|2025-11-10": {
+   "company": "CRWV",
+   "date": "2025-11-10",
+   "symbol": "CRWV",
+   "base_date": "2025-11-10",
+   "react_date": "2025-11-11",
+   "change": -0.1631,
+   "verdict": "bad",
+   "eps_surprise": 54.4,
+   "eps": "beat"
+  },
+  "CRWV|2026-02-26": {
+   "company": "CRWV",
+   "date": "2026-02-26",
+   "symbol": "CRWV",
+   "base_date": "2026-02-26",
+   "react_date": "2026-02-27",
+   "change": -0.1851,
+   "verdict": "bad",
+   "eps_surprise": -30.0,
+   "eps": "miss"
+  },
+  "CRWV|2026-05-07": {
+   "company": "CRWV",
+   "date": "2026-05-07",
+   "symbol": "CRWV",
+   "base_date": "2026-05-07",
+   "react_date": "2026-05-08",
+   "change": -0.114,
+   "verdict": "bad",
+   "eps_surprise": -22.4,
+   "eps": "miss"
+  },
+  "CRWV|2026-08-11": {
+   "company": "CRWV",
+   "date": "2026-08-11",
+   "symbol": "CRWV",
+   "base_date": "2026-08-11",
+   "react_date": "2026-08-12",
+   "change": 0.1928,
+   "verdict": "good",
+   "eps_surprise": 22.4,
+   "eps": "beat"
+  },
+  "CRWV|2026-11-10": {
+   "company": "CRWV",
+   "date": "2026-11-10",
+   "symbol": "CRWV",
+   "base_date": "2026-11-10",
+   "react_date": "2026-11-11",
+   "change": 0.2471,
+   "verdict": "good",
+   "eps_surprise": 18.2,
+   "eps": "beat"
+  },
   "DELL|2025-02-27": {
    "company": "DELL",
    "date": "2025-02-27",
@@ -3752,6 +4133,94 @@
    "change": 0.006,
    "verdict": "flat",
    "eps_surprise": 43.5,
+   "eps": "beat"
+  },
+  "GEV|2025-01-22": {
+   "company": "GEV",
+   "date": "2025-01-22",
+   "symbol": "GEV",
+   "base_date": "2025-01-21",
+   "react_date": "2025-01-22",
+   "change": 0.0267,
+   "verdict": "flat",
+   "eps_surprise": -44.0,
+   "eps": "miss"
+  },
+  "GEV|2025-04-23": {
+   "company": "GEV",
+   "date": "2025-04-23",
+   "symbol": "GEV",
+   "base_date": "2025-04-22",
+   "react_date": "2025-04-23",
+   "change": 0.0307,
+   "verdict": "good",
+   "eps_surprise": 49.1,
+   "eps": "beat"
+  },
+  "GEV|2025-07-23": {
+   "company": "GEV",
+   "date": "2025-07-23",
+   "symbol": "GEV",
+   "base_date": "2025-07-22",
+   "react_date": "2025-07-23",
+   "change": 0.1458,
+   "verdict": "good",
+   "eps_surprise": 13.4,
+   "eps": "beat"
+  },
+  "GEV|2025-10-22": {
+   "company": "GEV",
+   "date": "2025-10-22",
+   "symbol": "GEV",
+   "base_date": "2025-10-21",
+   "react_date": "2025-10-22",
+   "change": -0.0159,
+   "verdict": "flat",
+   "eps_surprise": -11.7,
+   "eps": "miss"
+  },
+  "GEV|2026-01-28": {
+   "company": "GEV",
+   "date": "2026-01-28",
+   "symbol": "GEV",
+   "base_date": "2026-01-27",
+   "react_date": "2026-01-28",
+   "change": 0.0273,
+   "verdict": "flat",
+   "eps_surprise": 310.9,
+   "eps": "beat"
+  },
+  "GEV|2026-04-22": {
+   "company": "GEV",
+   "date": "2026-04-22",
+   "symbol": "GEV",
+   "base_date": "2026-04-21",
+   "react_date": "2026-04-22",
+   "change": 0.1375,
+   "verdict": "good",
+   "eps_surprise": 20.4,
+   "eps": "beat"
+  },
+  "GEV|2026-07-22": {
+   "company": "GEV",
+   "date": "2026-07-22",
+   "symbol": "GEV",
+   "base_date": "2026-07-21",
+   "react_date": "2026-07-22",
+   "change": -0.0869,
+   "verdict": "bad",
+   "eps_surprise": -22.4,
+   "eps": "miss"
+  },
+  "GEV|2026-10-28": {
+   "company": "GEV",
+   "date": "2026-10-28",
+   "symbol": "GEV",
+   "base_date": "2026-10-27",
+   "react_date": "2026-10-28",
+   "change": -0.019,
+   "verdict": "flat",
+   "eps_surprise": 19.9,
    "eps": "beat"
   },
   "GOOGL|2025-02-04": {
@@ -3929,6 +4398,94 @@
    "verdict": "flat",
    "eps_surprise": -4.2,
    "eps": "miss"
+  },
+  "INTC|2025-01-30": {
+   "company": "INTC",
+   "date": "2025-01-30",
+   "symbol": "INTC",
+   "base_date": "2025-01-30",
+   "react_date": "2025-01-31",
+   "change": -0.029,
+   "verdict": "flat",
+   "eps_surprise": 8.7,
+   "eps": "beat"
+  },
+  "INTC|2025-04-24": {
+   "company": "INTC",
+   "date": "2025-04-24",
+   "symbol": "INTC",
+   "base_date": "2025-04-24",
+   "react_date": "2025-04-25",
+   "change": -0.067,
+   "verdict": "bad",
+   "eps_surprise": 2769.8,
+   "eps": "beat"
+  },
+  "INTC|2025-07-24": {
+   "company": "INTC",
+   "date": "2025-07-24",
+   "symbol": "INTC",
+   "base_date": "2025-07-24",
+   "react_date": "2025-07-25",
+   "change": -0.0853,
+   "verdict": "bad",
+   "eps_surprise": -1169.5,
+   "eps": "miss"
+  },
+  "INTC|2025-10-23": {
+   "company": "INTC",
+   "date": "2025-10-23",
+   "symbol": "INTC",
+   "base_date": "2025-10-23",
+   "react_date": "2025-10-24",
+   "change": 0.0031,
+   "verdict": "flat",
+   "eps_surprise": 3162.4,
+   "eps": "beat"
+  },
+  "INTC|2026-01-22": {
+   "company": "INTC",
+   "date": "2026-01-22",
+   "symbol": "INTC",
+   "base_date": "2026-01-22",
+   "react_date": "2026-01-23",
+   "change": -0.1703,
+   "verdict": "bad",
+   "eps_surprise": 81.5,
+   "eps": "beat"
+  },
+  "INTC|2026-04-23": {
+   "company": "INTC",
+   "date": "2026-04-23",
+   "symbol": "INTC",
+   "base_date": "2026-04-23",
+   "react_date": "2026-04-24",
+   "change": 0.236,
+   "verdict": "good",
+   "eps_surprise": 2108.7,
+   "eps": "beat"
+  },
+  "INTC|2026-07-23": {
+   "company": "INTC",
+   "date": "2026-07-23",
+   "symbol": "INTC",
+   "base_date": "2026-07-23",
+   "react_date": "2026-07-24",
+   "change": -0.0789,
+   "verdict": "bad",
+   "eps_surprise": 94.6,
+   "eps": "beat"
+  },
+  "INTC|2026-10-29": {
+   "company": "INTC",
+   "date": "2026-10-29",
+   "symbol": "INTC",
+   "base_date": "2026-10-29",
+   "react_date": "2026-10-30",
+   "change": -0.2858,
+   "verdict": "bad",
+   "eps_surprise": 30.3,
+   "eps": "beat"
   },
   "KLAC|2025-01-30": {
    "company": "KLAC",
@@ -4732,6 +5289,94 @@
    "verdict": "good",
    "eps_surprise": -36.8,
    "eps": "miss"
+  },
+  "SMCI|2025-02-25": {
+   "company": "SMCI",
+   "date": "2025-02-25",
+   "symbol": "SMCI",
+   "base_date": "2025-02-25",
+   "react_date": "2025-02-26",
+   "change": 0.1223,
+   "verdict": "good",
+   "eps_surprise": 1.9,
+   "eps": "beat"
+  },
+  "SMCI|2025-05-06": {
+   "company": "SMCI",
+   "date": "2025-05-06",
+   "symbol": "SMCI",
+   "base_date": "2025-05-06",
+   "react_date": "2025-05-07",
+   "change": -0.014,
+   "verdict": "flat",
+   "eps_surprise": 3.8,
+   "eps": "beat"
+  },
+  "SMCI|2025-08-05": {
+   "company": "SMCI",
+   "date": "2025-08-05",
+   "symbol": "SMCI",
+   "base_date": "2025-08-05",
+   "react_date": "2025-08-06",
+   "change": -0.1829,
+   "verdict": "bad",
+   "eps_surprise": -6.6,
+   "eps": "miss"
+  },
+  "SMCI|2025-11-04": {
+   "company": "SMCI",
+   "date": "2025-11-04",
+   "symbol": "SMCI",
+   "base_date": "2025-11-04",
+   "react_date": "2025-11-05",
+   "change": -0.1133,
+   "verdict": "bad",
+   "eps_surprise": -10.1,
+   "eps": "miss"
+  },
+  "SMCI|2026-02-03": {
+   "company": "SMCI",
+   "date": "2026-02-03",
+   "symbol": "SMCI",
+   "base_date": "2026-02-03",
+   "react_date": "2026-02-04",
+   "change": 0.1378,
+   "verdict": "good",
+   "eps_surprise": 41.4,
+   "eps": "beat"
+  },
+  "SMCI|2026-05-05": {
+   "company": "SMCI",
+   "date": "2026-05-05",
+   "symbol": "SMCI",
+   "base_date": "2026-05-05",
+   "react_date": "2026-05-06",
+   "change": 0.2454,
+   "verdict": "good",
+   "eps_surprise": 34.5,
+   "eps": "beat"
+  },
+  "SMCI|2026-08-11": {
+   "company": "SMCI",
+   "date": "2026-08-11",
+   "symbol": "SMCI",
+   "base_date": "2026-08-11",
+   "react_date": "2026-08-12",
+   "change": 0.1902,
+   "verdict": "good",
+   "eps_surprise": 77.5,
+   "eps": "beat"
+  },
+  "SMCI|2026-11-03": {
+   "company": "SMCI",
+   "date": "2026-11-03",
+   "symbol": "SMCI",
+   "base_date": "2026-11-03",
+   "react_date": "2026-11-04",
+   "change": -0.057,
+   "verdict": "bad",
+   "eps_surprise": 46.6,
+   "eps": "beat"
   },
   "SNDK|2025-05-07": {
    "company": "SNDK",
