@@ -1,38 +1,65 @@
 {
- "updated_at": "2026-12-22T08:43:50Z",
+ "updated_at": "2026-12-22T21:43:40Z",
  "points": [
   {
-   "title": "日経平均は4日ぶりに反落、半導体株が下げを主導",
-   "body": "22日の日経平均は425円安い6万1013円で取引を終えました。米国の半導体輸出規制法案が重しとなり、アドバンテストと東京エレクトロンの2社だけで指数を約374円押し下げました。ソフトバンクGやイビデンも下げた一方、自動車や医薬品の株は堅調で、東証株価指数（TOPIX）は上がっています。",
+   "title": "米国の半導体株が大幅安、ナスダックは1.1%下落",
+   "body": "22日の米国株は、対中半導体輸出規制の法案が議会を通ったことを受けて半導体株が売られました。主な半導体株の指数（SOX）は4.6%下げ、AMDは5.8%安、エヌビディアは4.6%安でした。製造装置のラムリサーチやアプライド・マテリアルズも5%を超える下げです。ダウ平均はほぼ横ばいでした。",
    "companies": [
-    "6857",
-    "8035",
-    "9984",
-    "4062"
+    "NVDA",
+    "AMD",
+    "LRCX",
+    "AMAT",
+    "KLAC"
    ],
    "links": [
     {
-     "source": "財経新聞",
-     "url": "https://www.zaikei.co.jp/article/20261222/883757.html"
+     "source": "WPTF（AP）",
+     "url": "https://www.wptf.com/2026/12/22/the-closing-bell-tech-stocks-fall-and-help-break-wall-streets-4-day-winning-streak/"
+    },
+    {
+     "source": "MLQ.ai",
+     "url": "https://mlq.ai/news/chip-stocks-sink-56-as-export-bill-nears-trump-amd-and-lam-drop-7/"
     }
    ]
   },
   {
-   "title": "ASML、米国の輸出規制法案で半導体不足が悪化するおそれと警告",
-   "body": "オランダの製造装置大手ASMLが、米議会を通った法案は世界の半導体不足を悪化させかねないと述べました。2027年に生産能力を増やす計画は変えていません。法案は、日本やオランダなどの同盟国に150日以内に中国向けの規制をそろえるよう迫る内容とされ、日本の装置メーカーにも関わります。中国は対抗措置を取る構えで、トランプ大統領の署名はまだ確認されていません。",
+   "title": "S&P、エヌビディアの信用格付けを1段階引き下げ",
+   "body": "格付け会社S&Pグローバルが、エヌビディアの長期格付けを「AA」から「AAマイナス」に下げ、見通しも「ネガティブ」のままにしました。輸出規制に違反した可能性をめぐる調査が続くなか、経営陣の監督体制に不備があったとみています。違反はこれまで確認されておらず、財務の基盤は引き続き強いとしています。",
    "companies": [
-    "ASML",
-    "8035",
-    "7735"
+    "NVDA"
    ],
    "links": [
     {
-     "source": "Free Malaysia Today（AFP）",
-     "url": "https://www.freemalaysiatoday.com/category/business/2026/12/22/us-chip-restrictions-could-disrupt-global-supplies"
-    },
+     "source": "ニューズウィーク日本版（ロイター）",
+     "url": "https://www.newsweekjapan.jp/articles/-/344187"
+    }
+   ]
+  },
+  {
+   "title": "EUとオランダ、米国の半導体装置規制に反発",
+   "body": "米議会を通った、中国向けの製造装置の販売や保守を制限する法案に、EUのコスタ大統領とオランダのイェッテン首相がそろって反対を示しました。ASMLは、すぐに事業は変わらないものの、中国での保守の仕事が弱まるおそれがあるとしています。法案が法律になるには、トランプ大統領の署名が必要です。",
+   "companies": [
+    "ASML"
+   ],
+   "links": [
     {
-     "source": "The Next Web",
-     "url": "https://thenextweb.com/news/netherlands-match-act-us-chip-export-controls"
+     "source": "WSLS（AP）",
+     "url": "https://www.wsls.com/business/2026/12/22/european-union-and-the-netherlands-push-back-on-new-us-chip-restrictions-in-latest-trade-dispute/"
+    }
+   ]
+  },
+  {
+   "title": "インテルのAI半導体、中国大手3社から大口の購入約束か",
+   "body": "アリババ、バイトダンス、テンセントの3社が、インテルのAI向けGPU「Crescent Island」を200万個以上、160億〜220億ドル分買う約束をしたとロイターが伝えました。まだ確定した注文ではなく、量産は2027年4〜6月期の見込みです。米国の輸出規制や中国側の輸入制限で、計画が変わる可能性もあります。",
+   "companies": [
+    "INTC",
+    "BABA",
+    "0700.HK"
+   ],
+   "links": [
+    {
+     "source": "Tom's Hardware",
+     "url": "https://www.tomshardware.com/tech-industry/artificial-intelligence/intel-reportedly-lands-up-to-usd22-billion-in-crescent-island-ai-gpu-commitments-from-chinese-cloud-giants-alibaba-bytedance-and-tencent-said-to-want-over-two-million-accelerators"
     }
    ]
   }
