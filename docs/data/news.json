@@ -1,7 +1,7 @@
 {
  "cursor": {
-  "en": "2026-12-22T03:45:00Z",
-  "ja": "2026-12-22T03:30:00Z"
+  "en": "2026-12-22T08:45:00Z",
+  "ja": "2026-12-22T08:30:00Z"
  },
  "items": [
   {
@@ -1198,7 +1198,9 @@
    "topic": "規制・政策",
    "companies": [],
    "seen": "2026-12-22T00:45:00Z",
-   "others": []
+   "others": [
+    "The Business Times"
+   ]
   },
   {
    "title": "Nvidia scandal propels Congress to crack down on chip exports",
@@ -1310,7 +1312,378 @@
    "companies": [],
    "seen": "2026-12-22T02:15:00Z",
    "others": []
+  },
+  {
+   "title": "趣味データの置き場問題、みんなはどうしてる？ 筆者は読み出し最大2000MB/秒の「サンディスク エクストリーム ポータブルSSD」で解決 (1/3)",
+   "url": "https://ascii.jp/elem/000/004/462/4462349/",
+   "source": "ASCII.jp",
+   "lang": "ja",
+   "topic": "製品・企業",
+   "companies": [
+    "SNDK"
+   ],
+   "seen": "2026-12-22T04:00:00Z",
+   "others": []
+  },
+  {
+   "title": "Toray, Advanced Echem to set up Taiwan joint venture for semiconductor polyimide",
+   "url": "https://www.digitimes.com/news/a20261222PD210/materials-taiwan-joint-venture-aemc-manufacturing.html",
+   "source": "DIGITIMES",
+   "lang": "en",
+   "topic": "製品・企業",
+   "companies": [],
+   "seen": "2026-12-22T04:45:00Z",
+   "others": []
+  },
+  {
+   "title": "US chip export bill turns foundry capacity into a legal test for H200 sales to China",
+   "url": "https://www.digitimes.com/news/a20261222VL209/capacity-sales-chips-2026-nvidia.html",
+   "source": "DIGITIMES",
+   "lang": "en",
+   "topic": "規制・政策",
+   "companies": [],
+   "seen": "2026-12-22T04:45:00Z",
+   "others": []
+  },
+  {
+   "title": "Best Precision accelerates semiconductor pivot with new factory slated for late 2027",
+   "url": "https://www.digitimes.com/news/a20261222PD222/best-precision-industrial-2027-revenue-demand-business.html",
+   "source": "DIGITIMES",
+   "lang": "en",
+   "topic": "製品・企業",
+   "companies": [],
+   "seen": "2026-12-22T04:45:00Z",
+   "others": []
+  },
+  {
+   "title": "EU and Netherlands reject US chip tool rules as Japan and South Korea weigh exposure",
+   "url": "https://www.digitimes.com/news/a20261222VL205/usa-equipment-exports-regulation-eu-netherlands-business.html",
+   "source": "DIGITIMES",
+   "lang": "en",
+   "topic": "製品・企業",
+   "companies": [],
+   "seen": "2026-12-22T04:45:00Z",
+   "others": []
+  },
+  {
+   "title": "Japan projects additional data center power demand to exceed 20GW by FY35",
+   "url": "https://www.digitimes.com/news/a20261222VL206/demand-data-center-2035-electricity-data.html",
+   "source": "DIGITIMES",
+   "lang": "en",
+   "topic": "データセンター・電力",
+   "companies": [],
+   "seen": "2026-12-22T04:45:00Z",
+   "others": []
+  },
+  {
+   "title": "TSMC reassures China's automotive chipmakers, targets N3A cooperation in 2027",
+   "url": "https://www.digitimes.com/news/a20261222PD218/tsmc-china-automotive-chipmakers-production-2027.html",
+   "source": "DIGITIMES",
+   "lang": "en",
+   "topic": "製造・装置",
+   "companies": [
+    "TSM"
+   ],
+   "seen": "2026-12-22T04:45:00Z",
+   "others": []
+  },
+  {
+   "title": "US Congress sends chip export-control package to Trump, putting allied toolmakers on a 150-day clock",
+   "url": "https://www.digitimes.com/news/a20261222VL200/chips-sales-exports-netherlands.html",
+   "source": "DIGITIMES",
+   "lang": "en",
+   "topic": "規制・政策",
+   "companies": [],
+   "seen": "2026-12-22T04:45:00Z",
+   "others": []
+  },
+  {
+   "title": "\"I let you down\": Huang apologizes to Nvidia staff in year-end memo",
+   "url": "https://www.digitimes.com/news/a20261222VL204/nvidia-jensen-huang-ceo-security-recovery.html",
+   "source": "DIGITIMES",
+   "lang": "en",
+   "topic": "製品・企業",
+   "companies": [
+    "NVDA"
+   ],
+   "seen": "2026-12-22T04:45:00Z",
+   "others": []
+  },
+  {
+   "title": "Will Chinese memory makers put Huawei first to replace Nvidia? MediaTek, Novatek still fear shortages",
+   "url": "https://www.digitimes.com/news/a20261222PD212/nvidia-huawei-mediatek-novatek-chips.html",
+   "source": "DIGITIMES",
+   "lang": "en",
+   "topic": "メモリ",
+   "companies": [
+    "NVDA",
+    "2454.TW"
+   ],
+   "seen": "2026-12-22T04:45:00Z",
+   "others": []
+  },
+  {
+   "title": "Hybrid bonding may see wider adoption in HBF ahead of HBM",
+   "url": "https://www.digitimes.com/news/a20261222PD219/hbm-hybrid-bonding-adoption-manufacturing.html",
+   "source": "DIGITIMES",
+   "lang": "en",
+   "topic": "メモリ",
+   "companies": [],
+   "seen": "2026-12-22T04:45:00Z",
+   "others": []
+  },
+  {
+   "title": "Swancor aims for 2027 mass production of CCL materials to tap AI server demand",
+   "url": "https://www.digitimes.com/news/a20261222PD207/swancor-materials-production-2027-demand.html",
+   "source": "DIGITIMES",
+   "lang": "en",
+   "topic": "製造・装置",
+   "companies": [],
+   "seen": "2026-12-22T04:45:00Z",
+   "others": []
+  },
+  {
+   "title": "AI chip testing is so short of probe card parts that customers are hunting for their own",
+   "url": "https://www.digitimes.com/news/a20261222PD213/probe-card-ai-chip-testing-capacity.html",
+   "source": "DIGITIMES",
+   "lang": "en",
+   "topic": "製品・企業",
+   "companies": [],
+   "seen": "2026-12-22T04:45:00Z",
+   "others": []
+  },
+  {
+   "title": "US expands EDA export controls, clouding SMIC's backside power plans",
+   "url": "https://www.digitimes.com/news/a20261221PD235/smic-eda-2026-design-technology.html",
+   "source": "DIGITIMES",
+   "lang": "en",
+   "topic": "規制・政策",
+   "companies": [
+    "0981.HK"
+   ],
+   "seen": "2026-12-22T04:45:00Z",
+   "others": []
+  },
+  {
+   "title": "Gujarat launches Semiconductor Policy 2.0 to pull chip supply chain into its fab, packaging clusters",
+   "url": "https://www.digitimes.com/news/a20261222VL203/fab-packaging-design-materials-policy.html",
+   "source": "DIGITIMES",
+   "lang": "en",
+   "topic": "製造・装置",
+   "companies": [],
+   "seen": "2026-12-22T04:45:00Z",
+   "others": []
+  },
+  {
+   "title": "France's Alatyr targets orbital data center by 2030 to compete with US rivals",
+   "url": "https://www.digitimes.com/news/a20261222PD214/data-center-2030-startup-commercial-data.html",
+   "source": "DIGITIMES",
+   "lang": "en",
+   "topic": "データセンター・電力",
+   "companies": [],
+   "seen": "2026-12-22T04:45:00Z",
+   "others": []
+  },
+  {
+   "title": "Why are China and the EU unhappy about a US law to restrict chip exports – and will Trump veto it?",
+   "url": "https://www.theguardian.com/us-news/2026/dec/22/explainer-us-export-controls-bill-trump-china-eu-unhappy",
+   "source": "The Guardian",
+   "lang": "en",
+   "topic": "規制・政策",
+   "companies": [],
+   "seen": "2026-12-22T05:00:00Z",
+   "others": []
+  },
+  {
+   "title": "World's top capacitor maker Murata races to meet AI data centre demand, CEO says",
+   "url": "https://www.businesstimes.com.sg/startups-tech/technology/worlds-top-capacitor-maker-murata-races-meet-ai-data-centre-demand-ceo-says",
+   "source": "The Business Times",
+   "lang": "en",
+   "topic": "データセンター・電力",
+   "companies": [
+    "6981"
+   ],
+   "seen": "2026-12-22T05:30:00Z",
+   "others": []
+  },
+  {
+   "title": "Industry minister sees resilient US memory chip demand despite AI concerns",
+   "url": "https://www.koreatimes.co.kr/business/tech-science/20261222/industry-minister-sees-resilient-us-memory-chip-demand-despite-ai-concerns",
+   "source": "The Korea Times",
+   "lang": "en",
+   "topic": "メモリ",
+   "companies": [],
+   "seen": "2026-12-22T05:30:00Z",
+   "others": []
+  },
+  {
+   "title": "Asian tech stocks slump as US passes AI chip export control bill",
+   "url": "https://asia.nikkei.com/business/markets/asian-tech-stocks-slump-as-us-passes-ai-chip-export-control-bill",
+   "source": "Nikkei Asia",
+   "lang": "en",
+   "topic": "規制・政策",
+   "companies": [],
+   "seen": "2026-12-22T05:45:00Z",
+   "others": []
+  },
+  {
+   "title": "東証、午前終値は６万１４８９円 半導体安、米株高は追い風",
+   "url": "https://www.chunichi.co.jp:443/article/1356681",
+   "source": "中日新聞",
+   "lang": "ja",
+   "topic": "株価・決算",
+   "companies": [],
+   "seen": "2026-12-22T06:30:00Z",
+   "others": []
+  },
+  {
+   "title": "Samsung chip division employees to receive 100 pct bonus in H2",
+   "url": "https://www.koreaherald.com/article/10977445",
+   "source": "The Korea Herald",
+   "lang": "en",
+   "topic": "製品・企業",
+   "companies": [
+    "005930.KS"
+   ],
+   "seen": "2026-12-22T07:00:00Z",
+   "others": []
+  },
+  {
+   "title": "東証大引け 日経平均は4日ぶり反落 半導体に売り 自動車は買い",
+   "url": "https://www.nikkei.com/article/DGXZQOFL225DC0S6A221C2000000/",
+   "source": "日本経済新聞",
+   "lang": "ja",
+   "topic": "株価・決算",
+   "companies": [],
+   "seen": "2026-12-22T07:15:00Z",
+   "others": []
+  },
+  {
+   "title": "US$200 million Nvidia chip heist exposes growing weak link in AI supply chain",
+   "url": "https://www.businesstimes.com.sg/startups-tech/technology/us200-million-nvidia-chip-heist-exposes-growing-weak-link-ai-supply-chain",
+   "source": "The Business Times",
+   "lang": "en",
+   "topic": "製品・企業",
+   "companies": [
+    "NVDA"
+   ],
+   "seen": "2026-12-22T07:45:00Z",
+   "others": []
+  },
+  {
+   "title": "US tightens AI chip controls, lenders to turn cautious on data center financing",
+   "url": "https://www.digitimes.com/news/a20261222PD203/financing-government-taiwan-investment-chips.html",
+   "source": "DIGITIMES",
+   "lang": "en",
+   "topic": "データセンター・電力",
+   "companies": [],
+   "seen": "2026-12-22T08:30:00Z",
+   "others": []
+  },
+  {
+   "title": "Vying for open chiplet ground: MediaTek, Egis back US chiplet startup TYLsemi",
+   "url": "https://www.digitimes.com/news/a20261222PD230/mediatek-startup-technology-investment-2026.html",
+   "source": "DIGITIMES",
+   "lang": "en",
+   "topic": "製品・企業",
+   "companies": [
+    "2454.TW"
+   ],
+   "seen": "2026-12-22T08:30:00Z",
+   "others": []
+  },
+  {
+   "title": "ASML: U.S. chip export bill could worsen shortages, spur Chinese rivals",
+   "url": "https://www.cnbc.com/2026/12/22/asml-us-export-chip-rules-match-act-china.html",
+   "source": "CNBC",
+   "lang": "en",
+   "topic": "規制・政策",
+   "companies": [
+    "ASML"
+   ],
+   "seen": "2026-12-22T08:30:00Z",
+   "others": []
+  },
+  {
+   "title": "GlobalWafers nearly sells out 2027 capacity as Micron invests US$500 million",
+   "url": "https://www.digitimes.com/news/a20261222PD200/globalwafers-capacity-micron-demand-2027.html",
+   "source": "DIGITIMES",
+   "lang": "en",
+   "topic": "メモリ",
+   "companies": [
+    "MU"
+   ],
+   "seen": "2026-12-22T08:30:00Z",
+   "others": []
+  },
+  {
+   "title": "Explainer: Trump's next chip decision, and what it means for Nvidia, TSMC, Taiwan's ODMs, and China",
+   "url": "https://www.digitimes.com/news/a20261222VL214/usa-china-export-restrictions-chips-donald-trump-nvidia-taiwan-tsmc.html",
+   "source": "DIGITIMES",
+   "lang": "en",
+   "topic": "規制・政策",
+   "companies": [
+    "NVDA",
+    "TSM"
+   ],
+   "seen": "2026-12-22T08:30:00Z",
+   "others": []
+  },
+  {
+   "title": "Samsung unveils optical engine to challenge TSMC",
+   "url": "https://www.digitimes.com/news/a20261222VL217/samsung-tsmc-photonics-data-silicon.html",
+   "source": "DIGITIMES",
+   "lang": "en",
+   "topic": "製造・装置",
+   "companies": [
+    "TSM",
+    "005930.KS"
+   ],
+   "seen": "2026-12-22T08:30:00Z",
+   "others": []
+  },
+  {
+   "title": "Taiwan's CMMT, East Tender swap shares to chase AI chip packaging demand",
+   "url": "https://www.digitimes.com/news/a20261222PD221/materials-packaging-cmmt-polarizer-production.html",
+   "source": "DIGITIMES",
+   "lang": "en",
+   "topic": "株価・決算",
+   "companies": [],
+   "seen": "2026-12-22T08:30:00Z",
+   "others": []
+  },
+  {
+   "title": "SK Hynix bets on AI storage despite NAND glut fears",
+   "url": "https://www.digitimes.com/news/a20261222VL216/sk-hynix-nand-data-production-nand-flash.html",
+   "source": "DIGITIMES",
+   "lang": "en",
+   "topic": "メモリ",
+   "companies": [
+    "SKHY"
+   ],
+   "seen": "2026-12-22T08:30:00Z",
+   "others": []
+  },
+  {
+   "title": "Malaysia tells data center operators to screen clients after US blacklists nine Malaysia-linked entities",
+   "url": "https://www.digitimes.com/news/a20261222VL221/data-center-cloud-chips-business-entity-list.html",
+   "source": "DIGITIMES",
+   "lang": "en",
+   "topic": "規制・政策",
+   "companies": [],
+   "seen": "2026-12-22T08:30:00Z",
+   "others": []
+  },
+  {
+   "title": "経済プラス：半導体の輸出規制法案が米議会通過 日欧企業に影響も",
+   "url": "https://mainichi.jp/articles/20261222/k00/00m/020/195000c",
+   "source": "毎日新聞",
+   "lang": "ja",
+   "topic": "規制・政策",
+   "companies": [],
+   "seen": "2026-12-22T08:30:00Z",
+   "others": []
   }
  ],
- "generated_at": "2026-12-22T03:35:30Z"
+ "generated_at": "2026-12-22T08:44:07Z"
 }
