@@ -1,7 +1,7 @@
 {
  "cursor": {
-  "en": "2026-12-22T14:30:00Z",
-  "ja": "2026-12-22T14:15:00Z"
+  "en": "2026-12-22T14:45:00Z",
+  "ja": "2026-12-22T14:30:00Z"
  },
  "items": [
   {
@@ -1977,7 +1977,29 @@
    "companies": [],
    "seen": "2026-12-22T14:00:00Z",
    "others": []
+  },
+  {
+   "title": "China threatens countermeasures over US chip Bill, but analysts say Beijing may bide its time",
+   "url": "https://www.straitstimes.com/asia/china-threatens-countermeasures-over-us-chip-bill-but-analysts-say-beijing-may-bide-its-time",
+   "source": "The Straits Times",
+   "lang": "en",
+   "topic": "規制・政策",
+   "companies": [],
+   "seen": "2026-12-22T14:45:00Z",
+   "others": []
+  },
+  {
+   "title": "Why Singapore is a billing hub for MNCs like Nvidia",
+   "url": "https://www.straitstimes.com/business/askst-why-is-singapore-a-booking-and-billing-hub-for-global-companies-like-nvidia",
+   "source": "The Straits Times",
+   "lang": "en",
+   "topic": "製品・企業",
+   "companies": [
+    "NVDA"
+   ],
+   "seen": "2026-12-22T14:45:00Z",
+   "others": []
   }
  ],
- "generated_at": "2026-12-22T14:25:22Z"
+ "generated_at": "2026-12-22T14:46:03Z"
 }
