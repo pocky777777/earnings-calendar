@@ -4,3 +4,4 @@ playwright>=1.45
 yfinance>=0.2.50   # 決算のあとの株価の反応（scraper/results.py）
 tzdata  # Windows には時刻帯のデータが入っていないため（zoneinfo が使う）
 json5>=0.9   # 決算の解説の取り込み（scraper/analysis.py）
+pillow>=10   # 共有したときの画像（scraper/og.py）

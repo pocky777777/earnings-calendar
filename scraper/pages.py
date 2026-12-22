@@ -28,6 +28,7 @@ ANALYSIS = DOCS / "data" / "analysis.json"   # 決算の解説（毎週月曜に
 ASSET_V = "20261222l"   # style.css を変えたら上げる（ブラウザの古いキャッシュを使わせないため。docs/index.html も同じ値に）
 JST = ZoneInfo("Asia/Tokyo")
 DOW = "月火水木金土日"
+OG_DEFAULT = f"{SITE}og.png?v=2"   # 共有したときの画像。会社と今週の決算のページは scraper/og.py が専用の画像を作る
 
 # 業界マップと同じ分野の説明（docs/app.js の CAT_INFO と合わせる）
 CAT_DESC = {
@@ -139,7 +140,8 @@ def next_event(events: list[dict], today: date) -> dict | None:
     return min(future, key=place) if future else None
 
 
-def page_shell(title: str, description: str, canonical: str, body: str, depth: str = "../", jsonld: list | None = None) -> str:
+def page_shell(title: str, description: str, canonical: str, body: str, depth: str = "../", jsonld: list | None = None,
+               image: str | None = None) -> str:
     depth = depth or "./"   # 空のままだと「#month」がカレンダーではなく今のページの中を指し、押しても動かない
     path = canonical.removeprefix(SITE)
 
@@ -165,7 +167,9 @@ def page_shell(title: str, description: str, canonical: str, body: str, depth: s
   <meta property="og:title" content="{esc(title)}">
   <meta property="og:description" content="{esc(description)}">
   <meta property="og:url" content="{esc(canonical)}">
-  <meta property="og:image" content="{SITE}og.png">
+  <meta property="og:image" content="{esc(image or OG_DEFAULT)}">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
   <meta property="og:locale" content="ja_JP">
   <meta name="twitter:card" content="summary_large_image">
   <link rel="stylesheet" href="{depth}style.css?v={ASSET_V}">
@@ -208,7 +212,7 @@ def page_shell(title: str, description: str, canonical: str, body: str, depth: s
 
 
 def company_page(c: dict, events: list[dict], peers: list[tuple[dict, dict | None]], today: date, generated: str,
-                 results: dict | None = None, analysis: dict | None = None) -> str:
+                 results: dict | None = None, analysis: dict | None = None, image: str | None = None) -> str:
     results = results or {}
     code = c["id"]
     name = c["name"]
@@ -361,7 +365,7 @@ def company_page(c: dict, events: list[dict], peers: list[tuple[dict, dict | Non
         </section>
       </aside>
     </div>"""
-    return page_shell(title, desc, f"{SITE}c/{code}.html", body, jsonld=jsonld)
+    return page_shell(title, desc, f"{SITE}c/{code}.html", body, jsonld=jsonld, image=image)
 
 
 def analysis_date(item: dict) -> str:
@@ -450,7 +454,7 @@ def md(d: date) -> str:
     return f"{d.month}月{d.day}日"
 
 
-def week_page(data: dict, results: dict, today: date, generated: str) -> str:
+def week_page(data: dict, results: dict, today: date, generated: str, image: str | None = None) -> str:
     """今週・来週の決算発表と、先週の決算が市場予想を上回ったかをまとめたページ（docs/week.html）。"""
     comp = {c["id"]: c for c in data["companies"]}
     ws = week_start(today)
@@ -513,7 +517,7 @@ def week_page(data: dict, results: dict, today: date, generated: str) -> str:
     <p class="lead">AI半導体・データセンター関連の日米と海外{len(comp)}社のうち、{md(ws)}〜{md(this_end)}に決算を発表する会社です。日付と時刻は日本時間（{esc(generated)} 時点）。</p>
     <div class="company-main">{"".join(sections[1:2] + sections[2:] + sections[:1])}
     </div>"""
-    return page_shell(title, desc, f"{SITE}week.html", page, depth="")
+    return page_shell(title, desc, f"{SITE}week.html", page, depth="", image=image)
 
 
 def ranking_page(data: dict, results: dict, today: date, generated: str) -> str:
@@ -624,6 +628,46 @@ def index_page(data: dict, nexts: dict[str, dict | None], generated: str) -> str
                       f"{SITE}c/", body)
 
 
+def company_card(c: dict, nxt: dict | None) -> dict:
+    """会社のページを共有したときの画像に入れる文字（scraper/og.py の draw）。"""
+    if not nxt:
+        badge_text, lines = "", ["日程はまだ未定です"]
+    elif nxt.get("approx"):
+        badge_text, lines = "時期のみ", [f"{place(nxt).year}年{nxt['approx']}"]
+    else:
+        t = jst_time(nxt)
+        badge_text, lines = STATUS[nxt["status"]][0], [jp_date(place(nxt))]
+        if t:
+            lines.append(f"日本時間 {t}")
+        elif c["market"] != "JP":
+            lines.append("現地の日付")
+    return {"top": f"{c['id']} ・ {MARKET_NAME.get(c['market'], '日本株')} ・ {c['category']}", "title": c["name"],
+            "label": "次回の決算発表日", "badge": badge_text, "lines": lines, "brand": BRAND}
+
+
+def week_card(data: dict, today: date) -> dict:
+    """今週の決算のページを共有したときの画像に入れる文字。"""
+    names = {c["id"]: c["name"] for c in data["companies"]}
+    ws = week_start(today)
+    we = ws + timedelta(days=6)
+    evs = [e for e in data["events"] if e["company"] in names and ws <= place(e) <= we and not (e.get("approx") and e["status"] != "done")]
+    evs.sort(key=lambda e: (place(e), e["company"]))
+    who = [re.split("（", names[e["company"]])[0] for e in evs]
+    lines = [f"{len(who)}社が発表", "・".join(who[:4]) + (" ほか" if len(who) > 4 else "")] if who else ["発表の予定はありません"]
+    return {"top": "AI半導体・データセンター関連", "title": "今週の決算発表", "label": f"{md(ws)}〜{md(we)}", "badge": "",
+            "lines": lines, "brand": BRAND}
+
+
+def share_image(out: Path, name: str, spec: dict) -> str | None:
+    """共有用の画像を作って URL を返す。作れなくても決算日の更新は止めず、共通の画像で代える。"""
+    try:
+        from scraper import og   # ニュースの更新は Pillow を入れずにこのファイルを読むので、使うときだけ読み込む
+        return f"{SITE}c/og/{name}.png?v={og.write(out / 'og' / f'{name}.png', spec)}"
+    except Exception as e:
+        print(f"共有用の画像を作れませんでした（共通の画像を使います）: {name}: {e!r}")
+        return None
+
+
 def sitemap(company_ids: list[str], lastmod: str, extra: tuple[str, ...] = ()) -> str:
     urls = [SITE, f"{SITE}c/", f"{SITE}week.html", f"{SITE}ranking.html", f"{SITE}news.html"] + [f"{SITE}{x}" for x in extra] + [f"{SITE}c/{cid}.html" for cid in company_ids]
     items = "\n".join(f"  <url>\n    <loc>{esc(u)}</loc>\n    <lastmod>{lastmod}</lastmod>\n  </url>" for u in urls)
@@ -650,7 +694,8 @@ def build(data: dict, today: date, out: Path = OUT, docs: Path = DOCS, results: 
         peers = [(p, nexts[p["id"]]) for p in data["companies"] if p["category"] == c["category"] and p["id"] != c["id"]]
         peers.sort(key=lambda pe: place(pe[1]) if pe[1] else date.max)
         path = out / f"{c['id']}.html"
-        path.write_text(company_page(c, by_company.get(c["id"], []), peers, today, generated, results, analysis), encoding="utf-8")
+        path.write_text(company_page(c, by_company.get(c["id"], []), peers, today, generated, results, analysis,
+                                     share_image(out, c["id"], company_card(c, nexts[c["id"]]))), encoding="utf-8")
         written.append(path)
         ids.append(c["id"])
     (out / "index.html").write_text(index_page(data, nexts, generated), encoding="utf-8")
@@ -659,8 +704,12 @@ def build(data: dict, today: date, out: Path = OUT, docs: Path = DOCS, results: 
     for old in out.glob("*.html"):
         if old.stem not in ids and old.name != "index.html":
             old.unlink()
+    for old in (out / "og").glob("*.png"):
+        if old.stem not in ids and old.stem != "week":
+            old.unlink()
     (docs / "calendar.ics").write_text(calendar_ics(data, today), encoding="utf-8", newline="")
-    (docs / "week.html").write_text(week_page(data, results or {}, today, generated), encoding="utf-8")
+    (docs / "week.html").write_text(week_page(data, results or {}, today, generated,
+                                               share_image(out, "week", week_card(data, today))), encoding="utf-8")
     (docs / "ranking.html").write_text(ranking_page(data, results or {}, today, generated), encoding="utf-8")
     written += [docs / "week.html", docs / "ranking.html"]
     if analysis:

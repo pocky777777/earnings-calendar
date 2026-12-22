@@ -80,3 +80,32 @@ def test_menu_marks_the_current_page():
                        "ranking.html": "株価の反応", "c/": "会社一覧", "c/NVDA.html": "会社一覧"}.items():
         h = page_shell("題", "説明", SITE + path, "", depth="../" if path.startswith("c/") else "")
         assert re.findall(r'<a [^>]*aria-current="\w+">([^<]+)</a>', h) == [name]
+
+
+def test_share_images(tmp_path):
+    """会社ごとに共有用の画像を作り、中身が変わらなければ書き直さない。"""
+    import re
+
+    from PIL import Image
+
+    from scraper.pages import company_card, next_event, week_card
+    out = tmp_path / "c"
+    (out / "og").mkdir(parents=True)
+    (out / "og" / "GONE.png").write_bytes(b"x")
+    build(DATA, TODAY, out=out, docs=tmp_path)
+    page = (out / "NVDA.html").read_text(encoding="utf-8")
+    assert re.search(r'og:image" content="https://[^"]+/c/og/NVDA\.png\?v=[0-9a-f]{10}"', page)
+    assert Image.open(out / "og" / "NVDA.png").size == (1200, 630)
+    assert not (out / "og" / "GONE.png").exists()
+    before = (out / "og" / "NVDA.png").stat().st_mtime_ns
+    build(DATA, TODAY, out=out, docs=tmp_path)
+    assert (out / "og" / "NVDA.png").stat().st_mtime_ns == before
+
+    def card(cid):
+        c = next(c for c in DATA["companies"] if c["id"] == cid)
+        return company_card(c, next_event([e for e in DATA["events"] if e["company"] == cid], TODAY))
+    assert card("NVDA")["lines"] == ["2027年2月25日（木）", "日本時間 7:00"] and card("NVDA")["badge"] == "確定"
+    assert card("6857")["lines"] == ["2027年1月27日（水）"] and card("6857")["badge"] == "予想"
+    assert card("7735")["lines"] == ["2027年1月下旬"] and card("7735")["badge"] == "時期のみ"
+    assert week_card(DATA, TODAY)["lines"] == ["発表の予定はありません"]
+    assert week_card(DATA, date(2026, 10, 28))["lines"] == ["1社が発表", "アドバンテスト"]
