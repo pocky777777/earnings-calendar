@@ -61,7 +61,7 @@ GitHub Actions（毎晩 21:17 JST）
 - 載せるのは見出し・媒体名・元記事へのリンクだけ。営利目的のリンクを断っている媒体は `news_config.json` の `ja_exclude_domains` で外します。
 - 英語は `en_sources` に書いた媒体だけ、日本語は外した媒体以外のすべてが対象です。話題と会社名は見出しの言葉から付けます。
 - 配信記事などほぼ同じ見出しは1本にまとめ、「ほか○媒体」と表示します。
-- 「今日のポイント」（`docs/data/digest.json`）と英語の見出しの日本語訳（`docs/data/news_ja.json`）は、Claude の定期タスクが1日2回書きます。`python -m scraper.digest --check` で形を点検します。
+- 「今日のポイント」（`docs/data/digest.json`）と英語の見出しの日本語訳（`docs/data/news_ja.json`）、重要度（`docs/data/news_importance.json`）は、Claude の定期タスクが1日2回書きます。`python -m scraper.digest --check` で形を点検します。
 
 ## 設計で判断したこと
 

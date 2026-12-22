@@ -29,6 +29,8 @@ COMPANIES = ROOT / "companies.json"
 STORE = DOCS / "data" / "news.json"
 DIGEST = DOCS / "data" / "digest.json"   # 今日のポイント（scraper/digest.py を参照）
 TRANS = DOCS / "data" / "news_ja.json"   # 英語の見出しの日本語訳 {URL: 訳}
+IMPORTANCE = DOCS / "data" / "news_importance.json"   # 見出しの重要度 {URL: 3（大）・2（中）・1（小）}
+IMP_NAME = {3: "大", 2: "中", 1: "小"}
 PAGE = DOCS / "news.html"
 
 BASE = "https://storage.googleapis.com/data.gdeltproject.org/gdeltv2/"   # data.gdeltproject.org の実体（https で読める）
@@ -280,8 +282,10 @@ def digest_html(digest: dict, comp: dict[str, str], now: datetime) -> str:
       </section>"""
 
 
-def news_page(store: dict, companies: list[dict], digest: dict | None = None, trans: dict | None = None) -> str:
+def news_page(store: dict, companies: list[dict], digest: dict | None = None, trans: dict | None = None,
+              importance: dict | None = None) -> str:
     trans = trans or {}
+    importance = importance or {}
     comp = {c["id"]: c["name"] for c in companies}
     gen = _t(store["generated_at"]).astimezone(JST)
     items = sorted(store["items"], key=lambda i: i["seen"], reverse=True)
@@ -295,9 +299,11 @@ def news_page(store: dict, companies: list[dict], digest: dict | None = None, tr
         ja = trans.get(i["url"]) if i["lang"] == "en" else None
         attr = ' lang="en"' if i["lang"] == "en" and not ja else ""
         orig = f'<div class="news-orig" lang="en">{esc(i["title"])}</div>' if ja else ""
-        return (f'<li data-topic="{esc(i["topic"])}" data-lang="{i["lang"]}">'
+        imp = importance.get(i["url"], 0)
+        imp_html = f'<span class="badge imp-{imp}">重要度 {IMP_NAME[imp]}</span>' if imp in IMP_NAME else ""
+        return (f'<li data-topic="{esc(i["topic"])}" data-lang="{i["lang"]}" data-imp="{imp}">'
                 f'<a class="news-title"{attr} href="{esc(i["url"])}" target="_blank" rel="noopener">{esc(ja or i["title"])}</a>{orig}'
-                f'<div class="news-meta"><time datetime="{esc(i["seen"])}">{_hm(t)}</time><span>{esc(i["source"])}</span>{others}{lang}'
+                f'<div class="news-meta">{imp_html}<time datetime="{esc(i["seen"])}">{_hm(t)}</time><span>{esc(i["source"])}</span>{others}{lang}'
                 f'<span class="badge b-done">{esc(i["topic"])}</span>{chips}</div></li>')
 
     # この24時間のまとめ
@@ -325,6 +331,7 @@ def news_page(store: dict, companies: list[dict], digest: dict | None = None, tr
     buttons = "".join(f'<button type="button" data-topic="{esc(t)}" aria-pressed="false">{esc(t)}</button>' for t in TOPIC_ORDER)
     filters = f"""
       <div class="filters panel" id="news-filters" hidden>
+        <div class="filter-group" role="group" aria-label="重要度"><span class="filter-label">重要度</span><button type="button" data-imp="0" aria-pressed="true">すべて</button><button type="button" data-imp="3" aria-pressed="false">大だけ</button><button type="button" data-imp="2" aria-pressed="false">中以上</button></div>
         <div class="filter-group" role="group" aria-label="話題"><span class="filter-label">話題</span><button type="button" data-topic="" aria-pressed="true">すべて</button>{buttons}</div>
         <div class="filter-group" role="group" aria-label="言語"><span class="filter-label">言語</span><button type="button" data-lang="" aria-pressed="true">すべて</button><button type="button" data-lang="ja" aria-pressed="false">日本語</button><button type="button" data-lang="en" aria-pressed="false">英語</button></div>
       </div>
@@ -338,9 +345,9 @@ def news_page(store: dict, companies: list[dict], digest: dict | None = None, tr
     <h1>AI半導体ニュース</h1>
     <p class="lead">国内外の媒体から、AI半導体とデータセンターに関する見出しを2時間ごとに集めています。最終更新は{when}（日本時間）、新しいものから7日分まで残します。会社名を押すと決算発表日のページが開きます。</p>
     <div class="company-main">{digest_html(digest or {}, comp, _t(store["generated_at"]))}{summary}{filters}{day_html}
-      <p class="note">見出しを押すと元の記事が開きます（会員限定の記事もあります）。時刻は記事が見つかった日本時間で、公開から少し遅れることがあります。話題と会社名は見出しの言葉から自動で付けているので、まちがうことがあります。英語の見出しの日本語訳はAI（Claude）によるもので、1日2回まとめて付けます。ニュースのデータは <a href="https://www.gdeltproject.org/" target="_blank" rel="noopener">The GDELT Project</a> を利用しています。</p>
+      <p class="note">見出しを押すと元の記事が開きます（会員限定の記事もあります）。時刻は記事が見つかった日本時間で、公開から少し遅れることがあります。話題と会社名は見出しの言葉から自動で付けているので、まちがうことがあります。英語の見出しの日本語訳と重要度はAI（Claude）が1日2回まとめて付けます。重要度は「大」が業界全体や多くの銘柄に関わるもの、「中」が個別の会社に関わるもの、「小」が背景や読み物などの目安です。まだ付いていない新しい見出しは「すべて」のときだけ表示します。ニュースのデータは <a href="https://www.gdeltproject.org/" target="_blank" rel="noopener">The GDELT Project</a> を利用しています。</p>
     </div>
-    <script src="news.js?v=1" defer></script>"""
+    <script src="news.js?v=2" defer></script>"""
     return page_shell(title, desc, f"{SITE}news.html", body, depth="")
 
 
@@ -365,7 +372,8 @@ def main(argv: list[str]) -> int:
         store["items"] = [i for i in merge(store["items"], new) if now - _t(i["seen"]) <= KEEP]
         store["generated_at"] = now.strftime("%Y-%m-%dT%H:%M:%SZ")
         STORE.write_text(json.dumps(store, ensure_ascii=False, indent=1) + "\n", encoding="utf-8")
-    PAGE.write_text(news_page(store, companies, load_json(DIGEST, {}), load_json(TRANS, {})), encoding="utf-8")
+    PAGE.write_text(news_page(store, companies, load_json(DIGEST, {}), load_json(TRANS, {}),
+                              load_json(IMPORTANCE, {})), encoding="utf-8")
     print(f"ニュース {len(store['items'])}本のページを書き出しました")
     return 0
 

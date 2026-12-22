@@ -328,3 +328,6 @@ dialog dd { margin: 0; }
 .digest h3 { margin: 0 0 4px; font-size: 16px; line-height: 1.5; color: var(--navy); }
 .digest h3::before { content: counter(d) ". "; color: var(--orange); }
 .digest p { margin: 0; line-height: 1.8; }
+.imp-3 { color: #fff; background: var(--orange); font-weight: 700; }
+.imp-2 { color: var(--amber-ink); background: var(--amber-bg); }
+.imp-1 { color: var(--muted); background: var(--line-2); }

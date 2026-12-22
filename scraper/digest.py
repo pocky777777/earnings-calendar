@@ -1,11 +1,12 @@
-"""「今日のポイント」（docs/data/digest.json）と見出しの日本語訳（docs/data/news_ja.json）の下ごしらえと点検。
+"""「今日のポイント」（docs/data/digest.json）、見出しの日本語訳（docs/data/news_ja.json）、
+重要度（docs/data/news_importance.json）の下ごしらえと点検。
 
-2つのファイルは Claude の定期タスクが1日2回書く。ページにするのは scraper/news.py。
+3つのファイルは Claude の定期タスクが1日2回書く。ページにするのは scraper/news.py。
 ニュースの見出し（news.json）は GitHub Actions が2時間ごとに書くので、ぶつからないようファイルを分けている。
 
 使い方:
-    python -m scraper.digest --todo    # まだ訳していない見出しと、直近24時間の見出しを出す
-    python -m scraper.digest --check   # 形を点検し、一覧から消えた見出しの訳を取り除く
+    python -m scraper.digest --todo    # まだ訳・重要度が付いていない見出しと、直近24時間の見出しを出す
+    python -m scraper.digest --check   # 形を点検し、一覧から消えた見出しの訳・重要度を取り除く
 """
 from __future__ import annotations
 
@@ -14,12 +15,12 @@ import re
 import sys
 from datetime import datetime, timedelta, timezone
 
-from scraper.news import COMPANIES, DIGEST, STORE, TRANS, _t, load_json
+from scraper.news import COMPANIES, DIGEST, IMP_NAME, IMPORTANCE, STORE, TRANS, _t, load_json
 
 JA = re.compile(r"[ぁ-んァ-ヶ一-龠]")
 
 
-def problems(digest: dict, trans: dict, ids: set[str]) -> list[str]:
+def problems(digest: dict, trans: dict, ids: set[str], importance: dict | None = None) -> list[str]:
     out = []
     try:
         if _t(digest["updated_at"]) > datetime.now(timezone.utc) + timedelta(minutes=5):
@@ -40,17 +41,23 @@ def problems(digest: dict, trans: dict, ids: set[str]) -> list[str]:
         if not links or any(not x.get("source") or not re.match(r"https?://", x.get("url", "")) for x in links):
             out.append(f"{n}件目: links に媒体名とURLが要ります")
     out += [f"日本語になっていない訳: {u}" for u, t in trans.items() if not JA.search(t)]
+    out += [f"重要度は 3・2・1 のどれかにしてください: {u}" for u, v in (importance or {}).items() if v not in IMP_NAME]
     return out
 
 
 def main(argv: list[str]) -> int:
     items = load_json(STORE, {"items": []})["items"]
     trans = load_json(TRANS, {})
+    importance = load_json(IMPORTANCE, {})
     if "--todo" in argv:
         now = datetime.now(timezone.utc)
         print("## 訳していない見出し")
         for i in items:
             if i["lang"] == "en" and i["url"] not in trans:
+                print(json.dumps({"url": i["url"], "title": i["title"]}, ensure_ascii=False))
+        print("## 重要度が付いていない見出し")
+        for i in items:
+            if i["url"] not in importance:
                 print(json.dumps({"url": i["url"], "title": i["title"]}, ensure_ascii=False))
         print("## 直近24時間の見出し")
         for i in sorted(items, key=lambda i: i["seen"], reverse=True):
@@ -59,15 +66,18 @@ def main(argv: list[str]) -> int:
         return 0
     urls = {i["url"] for i in items}
     trans = {u: t for u, t in trans.items() if u in urls}
+    importance = {u: v for u, v in importance.items() if u in urls}
     companies = json.loads(COMPANIES.read_text(encoding="utf-8"))
     companies = companies if isinstance(companies, list) else companies["companies"]
-    bad = problems(load_json(DIGEST, {}), trans, {c["id"] for c in companies})
+    bad = problems(load_json(DIGEST, {}), trans, {c["id"] for c in companies}, importance)
     if bad:
         print("\n".join(bad))
         return 1
     TRANS.write_text(json.dumps(trans, ensure_ascii=False, indent=1) + "\n", encoding="utf-8")
+    IMPORTANCE.write_text(json.dumps(importance, ensure_ascii=False, indent=1) + "\n", encoding="utf-8")
     left = sum(i["lang"] == "en" and i["url"] not in trans for i in items)
-    print(f"点検OK。訳 {len(trans)}本、まだ訳していない見出し {left}本")
+    print(f"点検OK。訳 {len(trans)}本、まだ訳していない見出し {left}本、"
+          f"重要度なし {sum(i['url'] not in importance for i in items)}本")
     return 0
 
 

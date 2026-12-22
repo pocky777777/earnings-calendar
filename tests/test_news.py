@@ -147,3 +147,13 @@ def test_digest_check():
     assert problems(ok, {"https://a/1": "English"}, {"NVDA"})
     assert problems(ok, {}, {"AMD"})
     assert problems(dict(ok, points=[]), {}, {"NVDA"})
+
+
+def test_importance():
+    from scraper.digest import problems
+    a = dict(_item("半導体の大きなニュースです", "NHK", "https://a/1"), others=[])
+    b = dict(_item("半導体のまだ判定していない話", "NHK", "https://a/2"), others=[])
+    h = news_page({"generated_at": "2026-12-22T04:00:00Z", "items": [a, b]}, [], importance={"https://a/1": 3})
+    assert 'data-imp="3"' in h and '<span class="badge imp-3">重要度 大</span>' in h
+    assert 'data-imp="0"><a' in h   # 未判定はバッジなし
+    assert any("重要度" in p for p in problems({}, {}, set(), {"https://a/1": 5}))
