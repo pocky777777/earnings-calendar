@@ -113,10 +113,10 @@ def compute(ev: dict, company: dict, symbol: str, closes: dict[date, float], eps
                 "change": round(closes[react] / closes[base] - 1, 4)}
     if eps is None:
         return out if "change" in out else None
-    # 市場予想との比較（発表日の前後3日以内の記録を使う）
+    # 市場予想との比較（いちばん近い記録を使う。Yahoo の発表日は数日ずれることがあり、次の四半期とは約90日離れているので10日まで許す）
     d = when.date() if isinstance(when, datetime) else when
     gap = lambda e: min(abs((e["date"] - date.fromisoformat(ev["date"])).days), abs((e["date"] - d).days))
-    near = min((e for e in eps if gap(e) <= 3), key=gap, default=None)
+    near = min((e for e in eps if gap(e) <= 10), key=gap, default=None)
     out["eps"] = None
     if near:
         a, f = near["actual"], near["estimate"]

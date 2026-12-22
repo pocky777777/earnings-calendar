@@ -590,8 +590,7 @@
    "symbol": "285A.T",
    "base_date": "2026-10-30",
    "react_date": "2026-11-02",
-   "change": -0.1578,
-   "eps": null
+   "change": -0.1578
   },
   "3110|2025-02-06": {
    "company": "3110",
@@ -621,8 +620,7 @@
    "symbol": "3110.T",
    "base_date": "2025-11-06",
    "react_date": "2025-11-07",
-   "change": 0.1812,
-   "eps": null
+   "change": 0.1812
   },
   "3110|2026-02-05": {
    "company": "3110",
@@ -652,8 +650,7 @@
    "symbol": "3110.T",
    "base_date": "2026-08-05",
    "react_date": "2026-08-06",
-   "change": -0.1792,
-   "eps": null
+   "change": -0.1792
   },
   "3110|2026-11-05": {
    "company": "3110",
@@ -760,8 +757,7 @@
    "symbol": "3778.T",
    "base_date": "2026-01-30",
    "react_date": "2026-02-02",
-   "change": 0.026,
-   "eps": null
+   "change": 0.026
   },
   "3778|2026-04-27": {
    "company": "3778",
@@ -813,8 +809,7 @@
    "symbol": "4004.T",
    "base_date": "2026-11-11",
    "react_date": "2026-11-12",
-   "change": 0.1248,
-   "eps": null
+   "change": 0.1248
   },
   "4062|2025-02-04": {
    "company": "4062",
@@ -1053,8 +1048,7 @@
    "symbol": "4186.T",
    "base_date": "2026-05-11",
    "react_date": "2026-05-12",
-   "change": 0.0183,
-   "eps": null
+   "change": 0.0183
   },
   "4186|2026-08-06": {
    "company": "4186",
@@ -1117,8 +1111,7 @@
    "symbol": "5016.T",
    "base_date": "2026-08-06",
    "react_date": "2026-08-07",
-   "change": -0.0618,
-   "eps": null
+   "change": -0.0618
   },
   "5016|2026-11-09": {
    "company": "5016",
@@ -2160,8 +2153,7 @@
    "symbol": "6526.T",
    "base_date": "2025-10-31",
    "react_date": "2025-11-04",
-   "change": -0.2005,
-   "eps": null
+   "change": -0.2005
   },
   "6526|2026-01-30": {
    "company": "6526",
@@ -2169,8 +2161,7 @@
    "symbol": "6526.T",
    "base_date": "2026-01-30",
    "react_date": "2026-02-02",
-   "change": 0.0121,
-   "eps": null
+   "change": 0.0121
   },
   "6526|2026-04-28": {
    "company": "6526",
@@ -2178,8 +2169,7 @@
    "symbol": "6526.T",
    "base_date": "2026-04-28",
    "react_date": "2026-04-30",
-   "change": -0.0749,
-   "eps": null
+   "change": -0.0749
   },
   "6526|2026-07-29": {
    "company": "6526",
@@ -2187,8 +2177,7 @@
    "symbol": "6526.T",
    "base_date": "2026-07-29",
    "react_date": "2026-07-30",
-   "change": -0.064,
-   "eps": null
+   "change": -0.064
   },
   "6526|2026-10-28": {
    "company": "6526",
@@ -2196,8 +2185,7 @@
    "symbol": "6526.T",
    "base_date": "2026-10-28",
    "react_date": "2026-10-29",
-   "change": -0.0046,
-   "eps": null
+   "change": -0.0046
   },
   "6723|2025-02-06": {
    "company": "6723",
@@ -2469,8 +2457,7 @@
    "symbol": "6871.T",
    "base_date": "2025-11-11",
    "react_date": "2025-11-12",
-   "change": -0.1469,
-   "eps": null
+   "change": -0.1469
   },
   "6871|2026-02-13": {
    "company": "6871",
@@ -2478,8 +2465,7 @@
    "symbol": "6871.T",
    "base_date": "2026-02-13",
    "react_date": "2026-02-16",
-   "change": 0.1714,
-   "eps": null
+   "change": 0.1714
   },
   "6871|2026-05-13": {
    "company": "6871",
@@ -2487,8 +2473,7 @@
    "symbol": "6871.T",
    "base_date": "2026-05-13",
    "react_date": "2026-05-14",
-   "change": 0.1428,
-   "eps": null
+   "change": 0.1428
   },
   "6871|2026-08-12": {
    "company": "6871",
@@ -2496,8 +2481,7 @@
    "symbol": "6871.T",
    "base_date": "2026-08-12",
    "react_date": "2026-08-13",
-   "change": 0.0366,
-   "eps": null
+   "change": 0.0366
   },
   "6871|2026-11-12": {
    "company": "6871",
@@ -2505,8 +2489,7 @@
    "symbol": "6871.T",
    "base_date": "2026-11-12",
    "react_date": "2026-11-13",
-   "change": 0.0564,
-   "eps": null
+   "change": 0.0564
   },
   "6890|2025-02-14": {
    "company": "6890",
@@ -2525,8 +2508,7 @@
    "symbol": "6890.T",
    "base_date": "2026-11-16",
    "react_date": "2026-11-17",
-   "change": 0.0219,
-   "eps": null
+   "change": 0.0219
   },
   "6920|2025-01-31": {
    "company": "6920",
@@ -3909,8 +3891,7 @@
    "symbol": "AVGO",
    "base_date": "2026-09-02",
    "react_date": "2026-09-03",
-   "change": -0.0274,
-   "eps": null
+   "change": -0.0274
   },
   "AVGO|2026-12-09": {
    "company": "AVGO",
@@ -4336,8 +4317,7 @@
    "symbol": "CRDO",
    "base_date": "2026-04-14",
    "react_date": "2026-04-15",
-   "change": 0.0554,
-   "eps": null
+   "change": 0.0554
   },
   "CRDO|2026-06-01": {
    "company": "CRDO",
@@ -4818,8 +4798,7 @@
    "symbol": "INTC",
    "base_date": "2025-04-24",
    "react_date": "2025-04-25",
-   "change": -0.067,
-   "eps": null
+   "change": -0.067
   },
   "INTC|2025-07-24": {
    "company": "INTC",
@@ -5795,8 +5774,7 @@
    "symbol": "SNDK",
    "base_date": "2025-08-14",
    "react_date": "2025-08-15",
-   "change": -0.0458,
-   "eps": null
+   "change": -0.0458
   },
   "SNDK|2025-11-06": {
    "company": "SNDK",
@@ -5859,8 +5837,7 @@
    "symbol": "SU.PA",
    "base_date": "2026-02-25",
    "react_date": "2026-02-26",
-   "change": 0.03,
-   "eps": null
+   "change": 0.03
   },
   "TER|2025-01-29": {
    "company": "TER",
