@@ -60,3 +60,13 @@ def test_page_text_is_escaped(tmp_path):
     data = {**DATA, "companies": [{**DATA["companies"][0], "name": "A<b>&C"}] + DATA["companies"][1:]}
     build(data, TODAY, out=tmp_path / "c", docs=tmp_path)
     assert "A&lt;b&gt;&amp;C" in (tmp_path / "c" / "6857.html").read_text(encoding="utf-8")
+
+
+def test_menu_links_leave_the_current_page():
+    """トップ直下のページ（news.html など）のメニューから、カレンダーの各表示へ移れること。"""
+    from scraper.pages import page_shell
+    for depth in ("", "../"):
+        h = page_shell("題", "説明", "https://example.com/", "", depth=depth)
+        for view in ("month", "week", "map"):
+            assert f'href="{depth or "./"}#{view}"' in h
+        assert 'href="#' not in h and 'href=""' not in h

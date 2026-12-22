@@ -140,6 +140,7 @@ def next_event(events: list[dict], today: date) -> dict | None:
 
 
 def page_shell(title: str, description: str, canonical: str, body: str, depth: str = "../", jsonld: list | None = None) -> str:
+    depth = depth or "./"   # 空のままだと「#month」がカレンダーではなく今のページの中を指し、押しても動かない
     ld = "".join(f'\n  <script type="application/ld+json">{json.dumps(x, ensure_ascii=False)}</script>' for x in (jsonld or []))
     return f"""<!DOCTYPE html>
 <html lang="ja">
