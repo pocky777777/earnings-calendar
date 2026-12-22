@@ -40,7 +40,7 @@ GitHub Actions（毎晩 21:17 JST）
 
 ## 画面
 
-ライブラリを使わないHTML・CSS・JavaScriptだけで作っています。URLの `#week` `#month` `#map` `#list` で4つの表示を切り替えます。
+ライブラリを使わないHTML・CSS・JavaScriptだけで作っています。URLの `#week` `#month` `#map` `#list` で4つの表示を切り替えます。何も付けずに開くと月間が出ます。
 
 ### 会社ごとのページ（検索から来てもらうため）
 

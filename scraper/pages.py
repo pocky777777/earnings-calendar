@@ -161,8 +161,8 @@ def page_shell(title: str, description: str, canonical: str, body: str, depth: s
         <span class="brand-sub">AI半導体・データセンター関連の決算予定日</span>
       </a>
       <nav class="tabs" aria-label="ページの移動">
-        <a href="{depth}#week">週間</a>
         <a href="{depth}#month">月間</a>
+        <a href="{depth}#week">週間</a>
         <a href="{depth}#map">業界マップ</a>
         <a href="{depth}c/">会社一覧</a>
         <a href="{depth}week.html">今週の決算</a>

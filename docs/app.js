@@ -64,7 +64,7 @@
   const state = {
     data: null,
     companies: {},
-    view: "week",
+    view: "month",
     market: "all",            // all / JP / US / INTL（米日以外の海外）
     categories: new Set(),    // 空なら全分野
     weekStart: null,          // 表示中の週の月曜日
@@ -612,7 +612,7 @@
 
   function route() {
     const v = location.hash.replace("#", "");
-    state.view = VIEWS.includes(v) ? v : "week";
+    state.view = VIEWS.includes(v) ? v : "month";
     renderView();
   }
 
