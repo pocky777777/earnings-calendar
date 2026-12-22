@@ -1,7 +1,7 @@
 {
  "cursor": {
-  "en": "2026-12-22T08:45:00Z",
-  "ja": "2026-12-22T08:30:00Z"
+  "en": "2026-12-22T14:30:00Z",
+  "ja": "2026-12-22T14:15:00Z"
  },
  "items": [
   {
@@ -1683,7 +1683,301 @@
    "companies": [],
    "seen": "2026-12-22T08:30:00Z",
    "others": []
+  },
+  {
+   "title": "Intel wins major China AI chip commitments as Nvidia falters",
+   "url": "https://www.businesstimes.com.sg/international/intel-wins-major-china-ai-chip-commitments-nvidia-falters",
+   "source": "The Business Times",
+   "lang": "en",
+   "topic": "製品・企業",
+   "companies": [
+    "NVDA",
+    "INTC"
+   ],
+   "seen": "2026-12-22T09:15:00Z",
+   "others": []
+  },
+  {
+   "title": "Malaysia's safe-bet status under threat from political strains, US chip curbs",
+   "url": "https://www.businesstimes.com.sg/international/malaysias-safe-bet-status-under-threat-political-strains-us-chip-curbs",
+   "source": "The Business Times",
+   "lang": "en",
+   "topic": "規制・政策",
+   "companies": [],
+   "seen": "2026-12-22T09:15:00Z",
+   "others": []
+  },
+  {
+   "title": "China slams US 'frenzy' of chip curbs, vows countermeasures",
+   "url": "https://www.businesstimes.com.sg/international/china-slams-us-frenzy-chip-curbs-vows-countermeasures",
+   "source": "The Business Times",
+   "lang": "en",
+   "topic": "規制・政策",
+   "companies": [],
+   "seen": "2026-12-22T09:15:00Z",
+   "others": []
+  },
+  {
+   "title": "LPDIMM Memory Integrates LPDDR5 DRAM on Pluggable SODIMM Sticks, Brings 20% Lower Cost & 60% Power Reduction While Offering Similar or Better Performance",
+   "url": "https://wccftech.com/lpdimm-memory-lpddr5-dram-pluggable-sodimm-sticks-lower-cost-better-performance/",
+   "source": "Wccftech",
+   "lang": "en",
+   "topic": "メモリ",
+   "companies": [],
+   "seen": "2026-12-22T09:15:00Z",
+   "others": []
+  },
+  {
+   "title": "「国際ルール無視し悪質」 中国が米の先端半導体輸出規制強化法案に反発、対抗措置を示唆",
+   "url": "https://www.sankei.com/article/20261222-CZTXRSRTPVMFHFIK6TOKOMPMVU/",
+   "source": "産経新聞",
+   "lang": "ja",
+   "topic": "規制・政策",
+   "companies": [],
+   "seen": "2026-12-22T09:45:00Z",
+   "others": []
+  },
+  {
+   "title": "次世代半導体向け材料を共同研究 山口大学と産総研などが連携協定",
+   "url": "https://www.nikkei.com/article/DGXZQOCC226PX0S6A221C2000000/",
+   "source": "日本経済新聞",
+   "lang": "ja",
+   "topic": "製品・企業",
+   "companies": [],
+   "seen": "2026-12-22T09:45:00Z",
+   "others": []
+  },
+  {
+   "title": "China threatens countermeasures over US chip export bill",
+   "url": "https://www.straitstimes.com/asia/east-asia/china-calls-new-us-chip-export-restrictions-egregious",
+   "source": "The Straits Times",
+   "lang": "en",
+   "topic": "規制・政策",
+   "companies": [],
+   "seen": "2026-12-22T10:15:00Z",
+   "others": [
+    "CNA"
+   ]
+  },
+  {
+   "title": "Samsung, SK hynix face tougher fight to sustain China operations",
+   "url": "https://www.koreatimes.co.kr/business/tech-science/20261222/samsung-sk-hynix-face-tougher-fight-to-sustain-china-operations",
+   "source": "The Korea Times",
+   "lang": "en",
+   "topic": "メモリ",
+   "companies": [
+    "SKHY",
+    "005930.KS"
+   ],
+   "seen": "2026-12-22T10:30:00Z",
+   "others": []
+  },
+  {
+   "title": "Korea targets 3% potential growth with push into AI, semiconductors",
+   "url": "https://www.koreatimes.co.kr/economy/20261222/korea-targets-3-potential-growth-with-push-into-ai-semiconductors",
+   "source": "The Korea Times",
+   "lang": "en",
+   "topic": "製品・企業",
+   "companies": [],
+   "seen": "2026-12-22T10:30:00Z",
+   "others": []
+  },
+  {
+   "title": "Taiwan firms to comply with new US chip export rules, ministry says",
+   "url": "https://www.taipeitimes.com/News/front/archives/2026/12/22/2003869924",
+   "source": "Taipei Times",
+   "lang": "en",
+   "topic": "規制・政策",
+   "companies": [],
+   "seen": "2026-12-22T10:30:00Z",
+   "others": [
+    "Focus Taiwan"
+   ]
+  },
+  {
+   "title": "US chip crackdown tests China trade truce ahead of Jan. 10 deadline",
+   "url": "https://asia.nikkei.com/politics/international-relations/us-china-tensions/us-chip-crackdown-tests-china-trade-truce-ahead-of-jan.-10-deadline",
+   "source": "Nikkei Asia",
+   "lang": "en",
+   "topic": "製品・企業",
+   "companies": [],
+   "seen": "2026-12-22T10:45:00Z",
+   "others": []
+  },
+  {
+   "title": "BBIX、地域分散クラウド「OCF」の拠点に「ケーブルメディアワイワイ・旭化成ネットワークス 延岡データセンター」を追加",
+   "url": "https://cloud.watch.impress.co.jp/docs/news/2166820.html",
+   "source": "Impress Watch",
+   "lang": "ja",
+   "topic": "データセンター・電力",
+   "companies": [],
+   "seen": "2026-12-22T11:00:00Z",
+   "others": []
+  },
+  {
+   "title": "経済プラス：日蘭を「狙い撃ち」に 米国の半導体輸出規制強化、「着火剤」は",
+   "url": "https://mainichi.jp/articles/20261222/k00/00m/020/302000c",
+   "source": "毎日新聞",
+   "lang": "ja",
+   "topic": "規制・政策",
+   "companies": [],
+   "seen": "2026-12-22T11:30:00Z",
+   "others": []
+  },
+  {
+   "title": "AI export curbs hit global chip stocks, spark diplomatic pushback",
+   "url": "https://www.cnbc.com/2026/12/22/briefing-room-chip-stocks-export-curbs.html",
+   "source": "CNBC",
+   "lang": "en",
+   "topic": "規制・政策",
+   "companies": [],
+   "seen": "2026-12-22T12:00:00Z",
+   "others": []
+  },
+  {
+   "title": "Congress unanimously passes three-bill China AI chip crackdown — package targets ASML chipmaking tools, adds smuggling safeguards, and curbs Trump's license power",
+   "url": "https://www.tomshardware.com/tech-industry/artificial-intelligence/congress-unanimously-passes-three-bill-china-ai-chip-crackdown-package-targets-asml-chipmaking-tools-adds-smuggling-safeguards-and-curbs-trumps-license-power",
+   "source": "Tom's Hardware",
+   "lang": "en",
+   "topic": "規制・政策",
+   "companies": [
+    "ASML"
+   ],
+   "seen": "2026-12-22T12:00:00Z",
+   "others": []
+  },
+  {
+   "title": "Trump administration 'places profits over national interests', says Democrat after House votes to limit AI chip exports – US politics live",
+   "url": "https://www.theguardian.com/us-news/live/2026/dec/22/ai-chip-export-controls-china-trump-eisenkot-meeting-israel-red-cross-latest-news-updates",
+   "source": "The Guardian",
+   "lang": "en",
+   "topic": "規制・政策",
+   "companies": [],
+   "seen": "2026-12-22T12:15:00Z",
+   "others": []
+  },
+  {
+   "title": "Taiex ends down as U.S. House passes chip export control bill",
+   "url": "https://focustaiwan.tw:443/business/202612220015",
+   "source": "Focus Taiwan",
+   "lang": "en",
+   "topic": "規制・政策",
+   "companies": [],
+   "seen": "2026-12-22T12:15:00Z",
+   "others": []
+  },
+  {
+   "title": "US Congress passes chip export control bill; Taiwan says foundries will comply",
+   "url": "https://www.digitimes.com/news/a20261222PD235/moea-taiwan-chips-design-ai-chip.html",
+   "source": "DIGITIMES",
+   "lang": "en",
+   "topic": "規制・政策",
+   "companies": [],
+   "seen": "2026-12-22T12:30:00Z",
+   "others": []
+  },
+  {
+   "title": "DIGITIMES Insight: Nvidia high-end cloud GPU forecast down by 500,000 units under BIS rules, financing strain",
+   "url": "https://www.digitimes.com/news/a20261218PD217/digitimes-nvidia-gpu-forecast-high-end.html",
+   "source": "DIGITIMES",
+   "lang": "en",
+   "topic": "製品・企業",
+   "companies": [
+    "NVDA"
+   ],
+   "seen": "2026-12-22T12:30:00Z",
+   "others": []
+  },
+  {
+   "title": "ASML to continue expansion plans despite new US Bill on China sales",
+   "url": "https://www.businesstimes.com.sg/international/asml-continue-expansion-plans-despite-new-us-bill-china-sales",
+   "source": "The Business Times",
+   "lang": "en",
+   "topic": "規制・政策",
+   "companies": [
+    "ASML"
+   ],
+   "seen": "2026-12-22T12:30:00Z",
+   "others": []
+  },
+  {
+   "title": "Samsung, SK Hynix face US export license deadline for China fabs",
+   "url": "https://www.digitimes.com/news/a20261222VL226/sk-hynix-samsung-nand-equipment-plant.html",
+   "source": "DIGITIMES",
+   "lang": "en",
+   "topic": "メモリ",
+   "companies": [
+    "SKHY",
+    "005930.KS"
+   ],
+   "seen": "2026-12-22T12:30:00Z",
+   "others": []
+  },
+  {
+   "title": "EU and the Netherlands push back on new US chip restrictions in latest trade dispute",
+   "url": "https://www.businesstimes.com.sg/international/eu-and-netherlands-push-back-new-us-chip-restrictions-latest-trade-dispute",
+   "source": "The Business Times",
+   "lang": "en",
+   "topic": "規制・政策",
+   "companies": [],
+   "seen": "2026-12-22T12:30:00Z",
+   "others": []
+  },
+  {
+   "title": "Samsung announces the chip that'll power some Galaxy S27 phones.",
+   "url": "https://www.theverge.com/gadgets/1060814/samsung-announces-the-chip-thatll-power-some-galaxy-s27-phones",
+   "source": "The Verge",
+   "lang": "en",
+   "topic": "製品・企業",
+   "companies": [
+    "005930.KS"
+   ],
+   "seen": "2026-12-22T12:45:00Z",
+   "others": []
+  },
+  {
+   "title": "米半導体輸出規制を批判 「不必要で賢明ではない」―オランダ首相：時事ドットコム",
+   "url": "https://www.jiji.com/jc/article?k=2026122201116&g=int",
+   "source": "時事通信",
+   "lang": "ja",
+   "topic": "規制・政策",
+   "companies": [],
+   "seen": "2026-12-22T12:45:00Z",
+   "others": []
+  },
+  {
+   "title": "経済プラス：インパクト大の米国半導体輸出規制、日欧メーカーへの影響は？",
+   "url": "https://mainichi.jp/articles/20261222/k00/00m/020/370000c",
+   "source": "毎日新聞",
+   "lang": "ja",
+   "topic": "規制・政策",
+   "companies": [],
+   "seen": "2026-12-22T12:45:00Z",
+   "others": []
+  },
+  {
+   "title": "Stocks making the biggest moves premarket Tuesday: Nvidia, AMD, Qualcomm, FMC, Amrize",
+   "url": "https://www.cnbc.com/2026/12/22/stocks-making-the-biggest-moves-premarket-tuesday-nvidia-amd-qualcomm-fmc-amrize.html",
+   "source": "CNBC",
+   "lang": "en",
+   "topic": "株価・決算",
+   "companies": [
+    "NVDA",
+    "AMD"
+   ],
+   "seen": "2026-12-22T13:30:00Z",
+   "others": []
+  },
+  {
+   "title": "Exynos 2700 Goes Official With New SbS Packaging To Reduce Throttling, 10-Core CPU That's 19% Faster Than Exynos 2600, 33% Faster Xclipse 970 GPU",
+   "url": "https://wccftech.com/samsung-announces-2nm-exynos-2700-and-4nm-exynos-modem-2700/",
+   "source": "Wccftech",
+   "lang": "en",
+   "topic": "製造・装置",
+   "companies": [],
+   "seen": "2026-12-22T14:00:00Z",
+   "others": []
   }
  ],
- "generated_at": "2026-12-22T08:44:07Z"
+ "generated_at": "2026-12-22T14:25:22Z"
 }
