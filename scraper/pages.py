@@ -25,7 +25,7 @@ SITE = "https://pocky777777.github.io/earnings-calendar/"
 BRAND = "ひとくち決算カレンダー"
 YOUTUBE = "https://www.youtube.com/@hitokuchi_kessan"
 ANALYSIS = DOCS / "data" / "analysis.json"   # 決算の解説（毎週月曜に更新。scraper/analysis.py が作る）
-ASSET_V = "20261222j"   # style.css を変えたら上げる（ブラウザの古いキャッシュを使わせないため。docs/index.html も同じ値に）
+ASSET_V = "20261222k"   # style.css を変えたら上げる（ブラウザの古いキャッシュを使わせないため。docs/index.html も同じ値に）
 JST = ZoneInfo("Asia/Tokyo")
 DOW = "月火水木金土日"
 

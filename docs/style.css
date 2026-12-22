@@ -314,6 +314,16 @@ dialog dd { margin: 0; }
 .news-list { list-style: none; margin: 0; padding: 0; }
 .news-list li { padding: 10px 16px; border-bottom: 1px solid var(--line-2); }
 .news-list li:last-child { border-bottom: 0; }
+.news-list li:not([hidden]) { display: flex; gap: 12px; align-items: flex-start; }
+.news-img { flex: none; margin-top: 3px; }
+.news-img img { display: block; width: 96px; height: 64px; object-fit: cover; border: 1px solid var(--line-2); border-radius: 6px; background: var(--line-2); }
+.news-list li[data-imp="3"] .news-img img { width: 132px; height: 88px; }
+.news-text { flex: 1; min-width: 0; }
+.news-credits ul { margin: 6px 0 0; padding-left: 1.2em; }
+@media (max-width: 600px) {
+  .news-img img { width: 84px; height: 56px; }
+  .news-list li[data-imp="3"] .news-img img { width: 108px; height: 72px; }
+}
 .news-title { font-size: 15px; font-weight: 700; line-height: 1.5; text-decoration: none; overflow-wrap: anywhere; }
 .news-title:hover { text-decoration: underline; }
 .news-title:visited { color: #5a4a8a; }

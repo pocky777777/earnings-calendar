@@ -1,0 +1,92 @@
+"""ニュースの見出しに添えるイメージ画像を、見出しの言葉から選ぶ。
+
+画像は docs/img/news/ に置いた、Wikimedia Commons の CC0・パブリックドメインの写真だけを使う
+（作者と元のページは credits.json）。記事の写真は著作権があるので使わない。
+足すときは、名前.webp（288×192）を置き、credits.json と下の表に名前を書く。
+人物の顔がはっきり分かる写真や、記事と関係のない会社のロゴが目立つ写真は入れない。
+"""
+from __future__ import annotations
+
+import hashlib
+import json
+import re
+from pathlib import Path
+
+DIR = Path(__file__).resolve().parent.parent / "docs" / "img" / "news"
+
+CHIP = "die1 die2 die3 die4 cpu board1 board2 wafer1 wafer2"
+
+# 上から順に見て、最初に当たった行の画像から選ぶ（細かい話題ほど上に置く）
+RULES = [(re.compile(p, re.I), v.split()) for p, v in [
+    (r"軌道上|衛星|宇宙データ|orbital|satellite", "satellite"),
+    (r"原発|原子力|nuclear", "nuclear"),
+    (r"再生可能|再エネ|風力|太陽光|renewable|wind power|solar", "wind"),
+    (r"コンデンサ|capacitor", "capacitor"),
+    (r"光エンジン|光通信|光ファイバ|フォトニクス|photonic|optical|fiber", "fiber network"),
+    (r"電力|電気代|発電|送電|VDC|power grid|electricity|gas plant|power demand", "power1 power2 substation"),
+    (r"冷却|排熱|水が出ない|cooling|water", "cooling dcsite"),
+    (r"日経平均|東証|東京株|Nikkei", "tokyo1 chart1 tokyo2 chart2"),
+    (r"米国株|ダウ(?!ン)|ナスダック|ウォール街|Wall Street|Nasdaq|\bDow\b", "newyork chart1 chart2"),
+    (r"株価|半導体株|ハイテク株|関連株|大きく動いた株|ETF|投資家|取引に注目|市場、|stocks?\b|shares|investors", "chart1 chart2 newyork"),
+    (r"SSD|NAND|HBF|ストレージ|キオクシア|サンディスク|storage", "ssd board2"),
+    (r"ウエハ|ウェーハ|wafer", "wafer1 wafer2 fab2"),
+    (r"HBM|(?<![a-z])DRAM(?![a-z])|メモリ|memory", "ram1 ram2 seoul die3 wafer1"),
+    (r"上院|下院|米議会|米議員|米国の法律|法案|Senate|(?<!White )House |Congress|lawmaker", "capitol gavel capitol port die4 ship whitehouse capitol wafer2"),
+    (r"トランプ|大統領|ホワイトハウス|商務長官|Trump|White House|Lutnick", "whitehouse capitol"),
+    (r"エンティティ|制裁|密輸|横流し|盗難|調査|捜査|提訴|訴訟|裁判|entity list|smuggl|sanction|lawsuit|probes? into", "gavel port ship die1"),
+    (r"シンガポール|Singapore", "singapore port"),
+    (r"輸出規制|半導体規制|輸出を?制限|export (control|curb|rule)", "port ship gavel die1 capitol"),
+    (r"データセンター|data cent(er|re)", "dc1 dc2 dc3 dcsite network"),
+    (r"欧州|(?<![a-z])EU(?![a-z])|オランダ|ASML|Europe|Dutch", "eu fab2 wafer1"),
+    (r"インド(?!ネシア)|India\b", "india wafer2 fab1"),
+    (r"サーバー|スーパーコンピュータ|server", "dc1 dc2 dc3 network"),
+    (r"ロボット|フィジカルAI|robot", "robot1 robot2"),
+    (r"台湾|TSMC|ウィストロン|クアンタ|エイスース|メディアテック|Taiwan|MediaTek", "taiwan1 taiwan2 wafer1 fab1"),
+    (r"韓国|サムスン|SKハイニックス|Korea|Samsung|SK hynix", "seoul korea die3"),
+    (r"中国|ファーウェイ|China|Chinese|Huawei|Beijing", "china shanghai beijing die2"),
+    (r"ラピダス|地価|Rapidus", "fab1 wafer1 fab2"),
+    (r"利益|決算|売上|賞与|出資|融資|億ドル|買収|earnings|revenue|profit|billion", "coins dollar chart2"),
+    (r"工場|装置|製造|パッケージ|材料|検査|fab\b|factory|packaging|foundry", "fab1 fab2 wafer1 robot2 wafer2 robot1"),
+    (r"iPhone|アップル|スマホ|インスタグラム|smartphone|Apple", "phone laptop"),
+    (r"エージェント|OpenAI|モデル|ソフト|agent|model|software", "light1 light2 laptop"),
+    (r"GPU|グラフィック", "gpu1 die4 board1"),
+    (r"エヌビディア|フアン|NVIDIA|Jensen|Huang", "gpu2 siliconvalley die4 dc3 board1"),
+    (r"日本|東京|Japan", "tokyo1 tokyo2 diet"),
+]]
+
+# どの行にも当たらないときは話題ごと
+TOPICS = {k: v.split() for k, v in {
+    "規制・政策": "gavel port ship die1",
+    "株価・決算": "chart1 chart2 coins",
+    "メモリ": "ram1 ram2 die3",
+    "データセンター・電力": "dc1 dc2 dc3 network power1",
+    "製造・装置": "fab1 fab2 wafer1 wafer2",
+    "製品・企業": CHIP,
+}.items()}
+KEEP_APART = 6   # 直近のこの本数で使った画像は、ほかに候補があれば避ける
+
+
+def credits() -> dict:
+    return json.loads((DIR / "credits.json").read_text(encoding="utf-8"))
+
+
+def candidates(title: str, topic: str) -> list[str]:
+    for pat, names in RULES:
+        if pat.search(title):
+            return names
+    return TOPICS.get(topic) or CHIP.split()
+
+
+def assign(items: list[dict], trans: dict) -> dict[str, str]:
+    """見出しのURL→画像の名前。古い順に決めるので、新しい見出しが増えても前の画像は変わりにくい。"""
+    out: dict[str, str] = {}
+    recent: list[str] = []
+    for i in sorted(items, key=lambda i: (i["seen"], i["url"])):
+        names = candidates(f'{trans.get(i["url"], "")} {i["title"]}', i["topic"])
+        start = int(hashlib.md5(i["url"].encode()).hexdigest(), 16) % len(names)
+        order = names[start:] + names[:start]
+        # 使っていないもの → 使ったのがいちばん前のもの、の順に選ぶ
+        pick = min(order, key=lambda n: recent[::-1].index(n) * -1 if n in recent else -KEEP_APART - 1)
+        out[i["url"]] = pick
+        recent = (recent + [pick])[-KEEP_APART:]
+    return out

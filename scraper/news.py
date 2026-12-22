@@ -22,6 +22,7 @@ from datetime import datetime, timedelta, timezone
 from pathlib import Path
 from urllib.parse import urlparse
 
+from scraper import news_images
 from scraper.pages import BRAND, DOCS, JST, ROOT, SITE, esc, jp_date, page_shell
 
 CONFIG = ROOT / "news_config.json"
@@ -289,6 +290,7 @@ def news_page(store: dict, companies: list[dict], digest: dict | None = None, tr
     comp = {c["id"]: c["name"] for c in companies}
     gen = _t(store["generated_at"]).astimezone(JST)
     items = sorted(store["items"], key=lambda i: i["seen"], reverse=True)
+    images = news_images.assign(items, trans)
     recent = [i for i in items if _t(store["generated_at"]) - _t(i["seen"]) <= timedelta(hours=24)]
 
     def li(i: dict) -> str:
@@ -302,9 +304,10 @@ def news_page(store: dict, companies: list[dict], digest: dict | None = None, tr
         imp = importance.get(i["url"], 0)
         imp_html = f'<span class="badge imp-{imp}">重要度 {IMP_NAME[imp]}</span>' if imp in IMP_NAME else ""
         return (f'<li data-topic="{esc(i["topic"])}" data-lang="{i["lang"]}" data-imp="{imp}">'
-                f'<a class="news-title"{attr} href="{esc(i["url"])}" target="_blank" rel="noopener">{esc(ja or i["title"])}</a>{orig}'
+                f'<a class="news-img" href="{esc(i["url"])}" target="_blank" rel="noopener" tabindex="-1" aria-hidden="true"><img src="img/news/{images[i["url"]]}.webp" width="96" height="64" alt="" loading="lazy" decoding="async"></a>'
+                f'<div class="news-text"><a class="news-title"{attr} href="{esc(i["url"])}" target="_blank" rel="noopener">{esc(ja or i["title"])}</a>{orig}'
                 f'<div class="news-meta">{imp_html}<time datetime="{esc(i["seen"])}">{_hm(t)}</time><span>{esc(i["source"])}</span>{others}{lang}'
-                f'<span class="badge b-done">{esc(i["topic"])}</span>{chips}</div></li>')
+                f'<span class="badge b-done">{esc(i["topic"])}</span>{chips}</div></div></li>')
 
     # この24時間のまとめ
     topics = Counter(i["topic"] for i in recent)
@@ -337,6 +340,8 @@ def news_page(store: dict, companies: list[dict], digest: dict | None = None, tr
       </div>
       <p class="panel next-body muted" id="news-empty" hidden>この条件のニュースはありません。</p>"""
 
+    credit_html = "".join(f'<li><a href="{esc(c["source"])}" target="_blank" rel="noopener">{esc(c["title"])}</a>（{esc(c["author"])}、{esc(c["license"])}）</li>'
+                          for c in news_images.credits().values())
     when = f"{gen.year}年{gen.month}月{gen.day}日 {_hm(gen)}"
     title = f"AI半導体ニュースまとめ（{gen.month}月{gen.day}日更新）｜エヌビディア・TSMC・メモリ・データセンター｜{BRAND}"
     desc = ("AI半導体とデータセンターのニュースの見出しを、国内外の媒体から2時間ごとに自動で集めています。1日2回の「今日のポイント」と英語の見出しの日本語訳つき。"
@@ -346,6 +351,7 @@ def news_page(store: dict, companies: list[dict], digest: dict | None = None, tr
     <p class="lead">国内外の媒体から、AI半導体とデータセンターに関する見出しを2時間ごとに集めています。最終更新は{when}（日本時間）、新しいものから7日分まで残します。会社名を押すと決算発表日のページが開きます。</p>
     <div class="company-main">{digest_html(digest or {}, comp, _t(store["generated_at"]))}{summary}{filters}{day_html}
       <p class="note">見出しを押すと元の記事が開きます（会員限定の記事もあります）。時刻は記事が見つかった日本時間で、公開から少し遅れることがあります。話題と会社名は見出しの言葉から自動で付けているので、まちがうことがあります。英語の見出しの日本語訳と重要度はAI（Claude）が1日2回まとめて付けます。重要度は「大」が業界全体や多くの銘柄に関わるもの、「中」が個別の会社に関わるもの、「小」が背景や読み物などの目安です。まだ付いていない新しい見出しは「すべて」のときだけ表示します。ニュースのデータは <a href="https://www.gdeltproject.org/" target="_blank" rel="noopener">The GDELT Project</a> を利用しています。</p>
+      <details class="note news-credits"><summary>見出しの横の写真について</summary><p>内容に合わせて自動で選んだイメージ画像で、記事の写真ではありません。写っている製品・建物・場所が、その記事のものとは限りません。すべて Wikimedia Commons の、自由に使える写真（CC0・パブリックドメイン）を小さく切り抜いて使っています。</p><ul>{credit_html}</ul></details>
     </div>
     <script src="news.js?v=2" defer></script>"""
     return page_shell(title, desc, f"{SITE}news.html", body, depth="")
