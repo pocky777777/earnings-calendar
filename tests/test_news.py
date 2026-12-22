@@ -1,0 +1,125 @@
+"""AI半導体ニュース（scraper/news.py）のテスト。ネットワークは使わない。"""
+from datetime import datetime, timezone
+
+import pytest
+
+from scraper import news
+from scraper.news import Rules, clean_title, load_config, merge, news_page, parse_gkg
+
+RULES = Rules(load_config())
+SEEN = datetime(2026, 12, 22, 3, 0, tzinfo=timezone.utc)
+
+
+def pick(title, domain="nikkei.com", lang="ja", url="https://example.com/a"):
+    return RULES.pick(lang, domain, url, title)
+
+
+def row(title, domain="nikkei.com", url="https://example.com/a", lang="srclc:jpn;eng:GT-JPN 1.0", extra=""):
+    c = [""] * 27
+    c[3], c[4], c[25], c[26] = domain, url, lang, f"<PAGE_TITLE>{title}</PAGE_TITLE>{extra}"
+    return "\t".join(c) + "\n"
+
+
+def test_config_ids_exist():
+    import json
+    ids = {c["id"] for c in _companies(json.loads(news.COMPANIES.read_text(encoding="utf-8")))}
+    cfg = load_config()
+    assert set(cfg["company_aliases"]) == ids
+    assert set(cfg["chip_companies"]) <= ids
+
+
+def _companies(d):
+    return d if isinstance(d, list) else d["companies"]
+
+
+@pytest.mark.parametrize("title,topic", [
+    ("米議会、半導体法案が通過 対中輸出防止へ規制強化", "規制・政策"),
+    ("日経平均株価が反落 半導体関連株に売り先行", "株価・決算"),
+    ("キオクシア、NANDの新製品を発表しました", "メモリ"),
+    ("AIデータセンターの電力をどう確保するか", "データセンター・電力"),
+    ("エヌビディアに株主提案、取締役会改革を要求", "製品・企業"),
+])
+def test_topics(title, topic):
+    assert pick(title)["topic"] == topic
+
+
+@pytest.mark.parametrize("title", [
+    "懇親会後ディスコに連行、市長にパワハラ認定",
+    "HBM ICテスターマーケットリサーチ：年平均成長率（CAGR）8.76％",
+    "NVIDIA GeForce RTX 5090搭載ゲーミングPCが発売",
+    "日立製作所、新しい鉄道車両を公開しました",
+])
+def test_unrelated_is_dropped(title):
+    assert pick(title) is None
+
+
+def test_sources():
+    assert pick("半導体の新工場が稼働を始めました", "eetimes.itmedia.co.jp") is None   # 営利目的のリンクを断っている
+    assert pick("Nvidia unveils new AI chip for servers", "unknown.com", "en") is None
+    assert pick("Nvidia unveils new AI chip for servers", "cnbc.com", "en")["companies"] == ["NVDA"]
+    assert pick("半導体の新工場が稼働を始めました", url="javascript:alert(1)") is None
+    assert pick("半導体の新工場が稼働を始めました", url="https://x.jp/prwire/1") is None
+
+
+def test_company_names_do_not_match_inside_words():
+    assert RULES.companies("Oklahoma metal chips") == []
+    assert RULES.companies("メタルの半導体") == []
+    assert RULES.companies("メタ、半導体を自社開発") == ["META"]
+
+
+def test_clean_title():
+    assert clean_title("米議会、半導体法案が通過　対中輸出防止へ規制強化：中日新聞Web") == "米議会、半導体法案が通過 対中輸出防止へ規制強化"
+    assert clean_title("米議会、半導体法案が通過 対中輸出防止へ規制強化:主要:福島民友新聞社") == "米議会、半導体法案が通過 対中輸出防止へ規制強化"
+    assert clean_title("米議会、半導体法案が通過 対中輸出防止へ規制強化｜山形新聞") == "米議会、半導体法案が通過 対中輸出防止へ規制強化"
+
+
+def test_parse_reads_japanese_and_skips_old():
+    lines = [row("&#x534A;&#x5C0E;&#x4F53;の新工場が稼働を始めました"),
+             row("半導体の話ですが韓国語の記事です", lang="srclc:kor"),
+             row("半導体の古い記事があとから見つかった", extra="<PAGE_PRECISEPUBTIMESTAMP>20261201000000</PAGE_PRECISEPUBTIMESTAMP>")]
+    got = parse_gkg(lines, "ja", SEEN, RULES)
+    assert [g["title"] for g in got] == ["半導体の新工場が稼働を始めました"]
+    assert got[0]["seen"] == "2026-12-22T03:00:00Z"
+
+
+def _item(title, source, url, seen="2026-12-22T03:00:00Z"):
+    return {"title": title, "url": url, "source": source, "lang": "ja", "topic": "規制・政策", "companies": [], "seen": seen}
+
+
+def test_merge_same_story_and_rerun():
+    a = _item("米議会、半導体法案が通過 対中輸出防止へ規制強化", "中日新聞", "https://a/1")
+    b = _item("米議会、半導体法案が通過　対中輸出防止へ規制強化", "山形新聞", "https://b/1", "2026-12-22T04:00:00Z")
+    c = _item("ラピダス、北海道の工場で試作を開始", "北海道新聞", "https://c/1")
+    got = merge([], [a, b, c])
+    assert len(got) == 2
+    assert next(g for g in got if g["url"] == "https://a/1")["others"] == ["山形新聞"]
+    assert merge(got, [a, b, c]) == got
+
+
+def test_fetch_stops_before_failed_file(monkeypatch):
+    """読めないファイルがあれば手前までで止め、次回そこから読み直す。"""
+    class R:
+        status_code = 200
+        text = "1 x http://data.gdeltproject.org/gdeltv2/20261222030000.gkg.csv.zip"
+
+    def fake(url):
+        if url.endswith("lastupdate.txt"):
+            return R()
+        if "20261222023000" in url:
+            raise RuntimeError("HTTP 500")
+        r = R()
+        r.status_code = 404
+        return r
+    monkeypatch.setattr(news, "_get", fake)
+    _, cursor = news.fetch_feed("en", "2026-12-22T02:00:00Z", SEEN, RULES)
+    assert cursor == "2026-12-22T02:15:00Z"
+
+
+def test_page_escapes_and_links():
+    store = {"generated_at": "2026-12-22T04:00:00Z", "items": [
+        dict(_item("<script>半導体", "日本経済新聞", "https://a/1?x=1&y=2"), companies=["NVDA"], others=["中日新聞"])]}
+    h = news_page(store, [{"id": "NVDA", "name": "エヌビディア"}])
+    assert "&lt;script&gt;半導体" in h and "<script>半導体" not in h
+    assert 'href="c/NVDA.html"' in h and "ほか1媒体" in h
+    assert "2026年12月22日（火）" in h and ">12:00<" in h   # 日本時間
+    assert "gdeltproject.org" in h   # 出典の表示は利用の条件

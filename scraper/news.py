@@ -1,0 +1,345 @@
+"""AI半導体のニュースの見出しを集めて docs/data/news.json に残し、docs/news.html を作る。
+
+出どころは GDELT プロジェクト（https://www.gdeltproject.org/）の公開データ。世界のニュースを15分ごとに
+まとめたファイルで、出典を示せば商用でも無料で使える。Google ニュースのRSSは個人の利用に限られるので使わない。
+載せるのは見出し・媒体名・元記事へのリンクだけで、本文や要約は載せない。
+
+使い方:
+    python -m scraper.news            # 前回の続きから取り込み、ページを作る
+    python -m scraper.news --no-fetch # 取り込まず、いまの news.json からページだけ作り直す
+"""
+from __future__ import annotations
+
+import html
+import io
+import json
+import re
+import sys
+import zipfile
+from collections import Counter
+from concurrent.futures import ThreadPoolExecutor
+from datetime import datetime, timedelta, timezone
+from pathlib import Path
+from urllib.parse import urlparse
+
+from scraper.pages import BRAND, DOCS, JST, ROOT, SITE, esc, jp_date, page_shell
+
+CONFIG = ROOT / "news_config.json"
+COMPANIES = ROOT / "companies.json"
+STORE = DOCS / "data" / "news.json"
+PAGE = DOCS / "news.html"
+
+BASE = "https://storage.googleapis.com/data.gdeltproject.org/gdeltv2/"   # data.gdeltproject.org の実体（https で読める）
+FEEDS = {   # 名前: (最新ファイルの案内, ファイル名の終わり)。translation は英語以外のニュース
+    "en": ("lastupdate.txt", ".gkg.csv.zip"),
+    "ja": ("lastupdate-translation.txt", ".translation.gkg.csv.zip"),
+}
+STEP = timedelta(minutes=15)
+LOOKBACK = timedelta(hours=48)   # 初回と、長く止まっていたときにさかのぼる長さ
+KEEP = timedelta(days=7)
+TS = "%Y%m%d%H%M%S"
+
+# ---------- どの見出しを載せるか ----------
+CORE_JA = re.compile(r"半導体|データセンター|HBM|DRAM|NAND|GPU(?!S)|ラピダス|Rapidus|AIチップ|AIサーバー|先端パッケージ|露光装置|ファウンドリ", re.I)
+CORE_EN = re.compile(r"\bsemiconductors?\b|\bchips?\b|\bchip-?mak|\bHBM\d*\b|\bDRAM\b|\bNAND\b|\bGPUs?\b|\bdata cent(?:er|re)s?\b|\bfoundry\b|\bAI (?:server|accelerator)s?\b", re.I)
+NOISE = re.compile(
+    # 調査会社の宣伝・通販・ゲーム機器・食べ物のチップなど
+    r"市場規模|市場調査|市場動向|マーケットリサーチ|年平均成長率|CAGR|意識調査|キャンペーン|発売記念|ゲーミング|グラボ|グラフィックボード|"
+    r"GeForce|Radeon|\bRTX\b|\bDLSS\b|\bFSR\b|\bgam(?:e|es|er|ers|ing)\b|laptop|modder|\bGPU monitor|\d+% off|\bdeals?\b.*\b(?:off|save|sold out)\b|"
+    r"recipe|chipotle|potato|chocolate|poker|casino|Price, Quote|Jim Cramer|horoscope|NVIDIA drivers?\b", re.I)
+PR_URL = re.compile(r"/(?:prwire|pr|release|releases|press_release|pressrelease)/", re.I)
+
+TOPICS = [   # 上から順に、最初に当てはまったものにする
+    ("規制・政策", re.compile(r"規制|輸出管理|法案|制裁|関税|議会|上院|下院|商務長官|補助金|密輸|流用|トランプ|"
+                          r"\bexport(?:s|ed)?[ -](?:control|curb|restrict|ban|law|bill|legislation|polic|rule|to China)|\bbills?\b|senat|congress|lawmaker|\bcurbs?\b|restrict|tariff|sanction|entity list|blacklist|smuggl|legislation|Trump|\bban\b|MATCH Act", re.I)),
+    ("株価・決算", re.compile(r"株(?!主)|日経平均|決算|業績|増益|減益|最高益|上方修正|下方修正|"
+                          r"\bstocks?\b|\bshares?\b|wall street|earnings|profits?\b|revenue|investors?\b|sell-?off|rally|\bETFs?\b|markets?\b shrug", re.I)),
+    ("メモリ", re.compile(r"HBM|DRAM|NAND|メモリ|キオクシア|ハイニックス|マイクロン|\bmemory\b|hynix|micron|kioxia", re.I)),
+    ("データセンター・電力", re.compile(r"データセンター|電力|冷却|data cent(?:er|re)|\bpower grid|cooling|energy", re.I)),
+    ("製造・装置", re.compile(r"TSMC|ファウンドリ|工場|製造装置|量産|パッケージ|ラピダス|Rapidus|露光|foundry|\bfabs?\b|packaging|wafer|equipment|\bASML\b|lithograph|manufactur|production", re.I)),
+]
+OTHER_TOPIC = "製品・企業"
+TOPIC_ORDER = [t for t, _ in TOPICS] + [OTHER_TOPIC]
+
+
+def load_config() -> dict:
+    return json.loads(CONFIG.read_text(encoding="utf-8"))
+
+
+def _alias_regex(alias: str) -> re.Pattern:
+    # 英数字の名前は前後が英数字でないときだけ（KLA が OKLAHOMA に当たらないように）
+    a = re.escape(alias)
+    if re.fullmatch(r"[\x20-\x7e]+", alias):
+        flags = 0 if len(alias) <= 5 else re.I   # 短い名前（Meta, Intel, Dell など）は大文字小文字も合わせる
+        return re.compile(rf"(?<![A-Za-z0-9]){a}(?![A-Za-z0-9])", flags)
+    if alias == "メタ":
+        return re.compile(r"(?<![ァ-ヶー])メタ(?![ァ-ヶー])")
+    return re.compile(a)
+
+
+class Rules:
+    def __init__(self, cfg: dict):
+        self.cfg = cfg
+        self.aliases = {cid: [_alias_regex(a) for a in al] for cid, al in cfg["company_aliases"].items()}
+        self.chip = set(cfg["chip_companies"])
+
+    def companies(self, title: str) -> list[str]:
+        found = [cid for cid, rs in self.aliases.items() if any(r.search(title) for r in rs)]
+        # 「ディスコ」は踊る場所のことが多いので、会社の話と分かるときだけ
+        if "6146" in found and "DISCO Corp" not in title and not re.search(r"半導体|製造装置|株|決算|東京エレクトロン|アドバンテスト", title):
+            found.remove("6146")
+        return found
+
+    def source(self, lang: str, domain: str) -> str | None:
+        """載せてよい媒体なら表示名、載せないなら None。"""
+        def lookup(table: dict) -> str | None:
+            return next((v for k, v in table.items() if domain == k or domain.endswith("." + k)), None)
+        if lang == "en":   # 英語は数が多く質もばらつくので、決めた媒体だけ
+            return lookup(self.cfg["en_sources"])
+        if lookup(self.cfg["ja_exclude_domains"]):
+            return None
+        return lookup(self.cfg["ja_names"]) or domain
+
+    def pick(self, lang: str, domain: str, url: str, title: str) -> dict | None:
+        if not re.match(r"https?://", url) or PR_URL.search(urlparse(url).path):
+            return None
+        name = self.source(lang, domain)
+        if not name:
+            return None
+        title = clean_title(title)
+        if len(title) < 10 or NOISE.search(title):
+            return None
+        comps = self.companies(title)
+        if not (CORE_JA if lang == "ja" else CORE_EN).search(title) and not self.chip & set(comps):
+            return None
+        topic = next((t for t, r in TOPICS if r.search(title)), OTHER_TOPIC)
+        return {"title": title, "url": url, "source": name, "lang": lang, "topic": topic, "companies": comps}
+
+
+_SITE_WORD = r"(?:新聞|ニュース|Web|デジタル|オンライン|ワイヤー|日報|新報|ONLINE|NEWS)"
+
+
+def clean_title(t: str) -> str:
+    """「見出し：中日新聞Web」「見出し | 岩手日報ONLINE」のような、うしろの媒体名を取る。"""
+    t = re.sub(r"\s+", " ", html.unescape(t).replace("\u3000", " ")).strip()
+    t = re.sub(r"^ASCII\.jp[：:]\s*", "", t)
+    head = re.split(r"\s*[|｜]\s*", t)[0]
+    if len(head) >= 10:
+        t = head
+    while True:
+        s = re.sub(rf"\s*[：:][^：:]*{_SITE_WORD}[^：:]*$|[：:](?:主要|全国|経済)$", "", t)
+        s = re.sub(rf"\s+-\s+[^-]*(?:{_SITE_WORD}|The [A-Z][\w ]*Times|CNBC|Reuters|Bloomberg)[^-]*$", "", s)
+        if s == t or len(s) < 10:
+            return t
+        t = s
+
+
+# ---------- 同じニュースをまとめる ----------
+def _grams(t: str) -> set[str]:
+    if re.search(r"[ぁ-んァ-ヶ一-龠]", t):
+        s = re.sub(r"[\W_]+", "", t.lower())
+        return {s[i:i + 2] for i in range(len(s) - 1)}
+    return set(re.findall(r"[a-z0-9]+", t.lower())) - {"the", "a", "an", "to", "of", "in", "on", "for", "and", "as", "s", "with", "by"}
+
+
+def similar(a: set[str], b: set[str]) -> bool:
+    return bool(a and b) and len(a & b) / len(a | b) >= 0.6
+
+
+def merge(items: list[dict], new: list[dict]) -> list[dict]:
+    """新しい見出しを足す。配信記事などほぼ同じ見出しは、最初に見つけた1本にまとめて媒体名を others に残す。"""
+    items = [dict(i, others=list(i.get("others", []))) for i in items]
+    grams = [_grams(i["title"]) for i in items]
+    urls = {i["url"] for i in items}
+    for n in sorted(new, key=lambda n: n["seen"]):
+        if n["url"] in urls:
+            continue
+        urls.add(n["url"])
+        g = _grams(n["title"])
+        same = next((i for i, h in zip(items, grams) if i["lang"] == n["lang"] and similar(g, h)
+                     and abs(_t(n["seen"]) - _t(i["seen"])) <= timedelta(days=3)), None)
+        if same is None:
+            items.append(dict(n, others=[]))
+            grams.append(g)
+        elif n["source"] != same["source"] and n["source"] not in same["others"]:
+            same["others"].append(n["source"])
+    return items
+
+
+# ---------- 取り込み ----------
+def _t(iso: str) -> datetime:
+    return datetime.fromisoformat(iso.replace("Z", "+00:00"))
+
+
+def parse_gkg(lines, lang: str, seen: datetime, rules: Rules) -> list[dict]:
+    out = []
+    for line in lines:
+        if lang == "ja" and "srclc:jpn" not in line:
+            continue
+        m = re.search(r"<PAGE_TITLE>(.*?)</PAGE_TITLE>", line)
+        if not m:
+            continue
+        col = line.split("\t")
+        if len(col) < 27:
+            continue
+        p = re.search(r"<PAGE_PRECISEPUBTIMESTAMP>(\d{14})<", line)
+        if p:
+            try:   # 古い記事があとから拾われることがあるので外す
+                if seen - datetime.strptime(p[1], TS).replace(tzinfo=timezone.utc) > timedelta(days=3):
+                    continue
+            except ValueError:
+                pass
+        item = rules.pick(lang, col[3].lower(), col[4], html.unescape(m[1]))
+        if item:
+            out.append(dict(item, seen=seen.strftime("%Y-%m-%dT%H:%M:%SZ")))
+    return out
+
+
+def _get(url: str):
+    import requests
+    last = None
+    for _ in range(3):
+        try:
+            r = requests.get(url, timeout=60)
+            if r.status_code in (200, 404):
+                return r
+            last = RuntimeError(f"HTTP {r.status_code}: {url}")
+        except requests.RequestException as e:
+            last = e
+    raise last
+
+
+def fetch_feed(lang: str, cursor: str | None, now: datetime, rules: Rules) -> tuple[list[dict], str | None]:
+    """cursor（前回最後に読んだ時刻）の次から最新までを読む。読めないファイルがあれば、その手前までで止めて次回に回す。"""
+    guide, suffix = FEEDS[lang]
+    r = _get(BASE + guide)
+    m = re.search(r"/(\d{14})\S*gkg\.csv\.zip", r.text) if r.status_code == 200 else None
+    if not m:
+        raise RuntimeError(f"{guide} を読めませんでした")
+    latest = datetime.strptime(m[1], TS).replace(tzinfo=timezone.utc)
+    start = now - LOOKBACK
+    start -= timedelta(minutes=start.minute % 15, seconds=start.second, microseconds=start.microsecond)
+    if cursor:
+        start = max(start, _t(cursor) + STEP)
+    times = []
+    while start <= latest:
+        times.append(start)
+        start += STEP
+
+    def one(t: datetime):
+        try:
+            r = _get(BASE + t.strftime(TS) + suffix)
+            if r.status_code == 404:   # GDELT 側でその回のファイルが無い
+                return []
+            z = zipfile.ZipFile(io.BytesIO(r.content))
+            with z.open(z.namelist()[0]) as f:
+                return parse_gkg(io.TextIOWrapper(f, "utf-8", errors="replace"), lang, t, rules)
+        except Exception as e:   # 1つの失敗で全体は止めない
+            print(f"[NG] {lang} {t:%Y-%m-%d %H:%M} {e}")
+            return None
+
+    found: list[dict] = []
+    with ThreadPoolExecutor(4) as ex:
+        for t, items in zip(times, ex.map(one, times)):
+            if items is None:
+                break
+            found += items
+            cursor = t.strftime("%Y-%m-%dT%H:%M:%SZ")
+    print(f"[OK] {lang}: {len(times)}ファイル、{len(found)}本")
+    return found, cursor
+
+
+# ---------- ページ ----------
+def _hm(t: datetime) -> str:
+    return f"{t.hour}:{t.minute:02d}"
+
+
+def news_page(store: dict, companies: list[dict]) -> str:
+    comp = {c["id"]: c["name"] for c in companies}
+    gen = _t(store["generated_at"]).astimezone(JST)
+    items = sorted(store["items"], key=lambda i: i["seen"], reverse=True)
+    recent = [i for i in items if _t(store["generated_at"]) - _t(i["seen"]) <= timedelta(hours=24)]
+
+    def li(i: dict) -> str:
+        t = _t(i["seen"]).astimezone(JST)
+        chips = "".join(f'<a class="news-co" href="c/{esc(c)}.html">{esc(comp[c])}</a>' for c in i["companies"] if c in comp)
+        others = f'<span class="muted small" title="{esc("、".join(i["others"]))}">ほか{len(i["others"])}媒体</span>' if i["others"] else ""
+        lang = '<span class="badge b-est">英語</span>' if i["lang"] == "en" else ""
+        attr = ' lang="en"' if i["lang"] == "en" else ""
+        return (f'<li data-topic="{esc(i["topic"])}" data-lang="{i["lang"]}">'
+                f'<a class="news-title"{attr} href="{esc(i["url"])}" target="_blank" rel="noopener">{esc(i["title"])}</a>'
+                f'<div class="news-meta"><time datetime="{esc(i["seen"])}">{_hm(t)}</time><span>{esc(i["source"])}</span>{others}{lang}'
+                f'<span class="badge b-done">{esc(i["topic"])}</span>{chips}</div></li>')
+
+    # この24時間のまとめ
+    topics = Counter(i["topic"] for i in recent)
+    cos = Counter(c for i in recent for c in i["companies"] if c in comp).most_common(8)
+    big = sorted((i for i in recent if i["others"]), key=lambda i: -len(i["others"]))[:5]
+    t_txt = "、".join(f"{t} {topics[t]}本" for t in TOPIC_ORDER if topics[t]) or "まだありません"
+    co_html = "".join(f'<a class="news-co" href="c/{esc(c)}.html">{esc(comp[c])} {n}本</a>' for c, n in cos)
+    big_html = f'<h3 class="wk-day">複数の媒体が伝えたニュース</h3><ul class="news-list">{"".join(li(i) for i in big)}</ul>' if big else ""
+    summary = f"""
+      <section class="panel" aria-labelledby="sum-h">
+        <div class="panel-head"><h2 id="sum-h">この24時間のまとめ</h2><span class="muted small">{len(recent)}本</span></div>
+        <div class="next-body"><p>{esc(t_txt)}</p>{f'<p class="news-cos"><span class="muted small">よく出た会社</span>{co_html}</p>' if co_html else ""}</div>{big_html}
+      </section>"""
+
+    days: dict = {}
+    for i in items:
+        days.setdefault(_t(i["seen"]).astimezone(JST).date(), []).append(i)
+    day_html = "".join(f"""
+      <section class="panel news-day" aria-labelledby="d-{d}">
+        <div class="panel-head"><h2 id="d-{d}">{jp_date(d)}</h2><span class="muted small"><span class="news-count">{len(v)}</span>本</span></div>
+        <ul class="news-list">{"".join(li(i) for i in v)}</ul>
+      </section>""" for d, v in days.items()) or '<section class="panel"><p class="next-body muted">まだニュースがありません。</p></section>'
+
+    buttons = "".join(f'<button type="button" data-topic="{esc(t)}" aria-pressed="false">{esc(t)}</button>' for t in TOPIC_ORDER)
+    filters = f"""
+      <div class="filters panel" id="news-filters" hidden>
+        <div class="filter-group" role="group" aria-label="話題"><span class="filter-label">話題</span><button type="button" data-topic="" aria-pressed="true">すべて</button>{buttons}</div>
+        <div class="filter-group" role="group" aria-label="言語"><span class="filter-label">言語</span><button type="button" data-lang="" aria-pressed="true">すべて</button><button type="button" data-lang="ja" aria-pressed="false">日本語</button><button type="button" data-lang="en" aria-pressed="false">英語</button></div>
+      </div>
+      <p class="panel next-body muted" id="news-empty" hidden>この条件のニュースはありません。</p>"""
+
+    when = f"{gen.year}年{gen.month}月{gen.day}日 {_hm(gen)}"
+    title = f"AI半導体ニュースまとめ（{gen.month}月{gen.day}日更新）｜エヌビディア・TSMC・メモリ・データセンター｜{BRAND}"
+    desc = ("AI半導体とデータセンターのニュースの見出しを、国内外の媒体から2時間ごとに自動で集めています。"
+            "輸出規制、株価・決算、メモリ、製造装置などの話題ごとに絞り込め、関連する会社の決算発表日も確認できます。")
+    body = f"""    <nav class="crumbs small"><a href="./">カレンダー</a> › AI半導体ニュース</nav>
+    <h1>AI半導体ニュース</h1>
+    <p class="lead">国内外の媒体から、AI半導体とデータセンターに関する見出しを2時間ごとに集めています。最終更新は{when}（日本時間）、新しいものから7日分まで残します。会社名を押すと決算発表日のページが開きます。</p>
+    <div class="company-main">{summary}{filters}{day_html}
+      <p class="note">見出しを押すと元の記事が開きます（会員限定の記事もあります）。時刻は記事が見つかった日本時間で、公開から少し遅れることがあります。話題と会社名は見出しの言葉から自動で付けているので、まちがうことがあります。ニュースのデータは <a href="https://www.gdeltproject.org/" target="_blank" rel="noopener">The GDELT Project</a> を利用しています。</p>
+    </div>
+    <script src="news.js?v=1" defer></script>"""
+    return page_shell(title, desc, f"{SITE}news.html", body, depth="")
+
+
+def main(argv: list[str]) -> int:
+    rules = Rules(load_config())
+    store = json.loads(STORE.read_text(encoding="utf-8")) if STORE.exists() else {"cursor": {}, "items": []}
+    companies = json.loads(COMPANIES.read_text(encoding="utf-8"))
+    companies = companies if isinstance(companies, list) else companies["companies"]
+    if "--no-fetch" not in argv:
+        now = datetime.now(timezone.utc)
+        new: list[dict] = []
+        ok = 0
+        for lang in FEEDS:
+            try:
+                found, store["cursor"][lang] = fetch_feed(lang, store["cursor"].get(lang), now, rules)
+                new += found
+                ok += 1
+            except Exception as e:
+                print(f"[NG] {lang}: {e}")
+        if not ok:
+            return 1   # どちらも読めなければ前回のページを残し、Actions を失敗にして気づけるようにする
+        store["items"] = [i for i in merge(store["items"], new) if now - _t(i["seen"]) <= KEEP]
+        store["generated_at"] = now.strftime("%Y-%m-%dT%H:%M:%SZ")
+        STORE.write_text(json.dumps(store, ensure_ascii=False, indent=1) + "\n", encoding="utf-8")
+    PAGE.write_text(news_page(store, companies), encoding="utf-8")
+    print(f"ニュース {len(store['items'])}本のページを書き出しました")
+    return 0
+
+
+if __name__ == "__main__":
+    raise SystemExit(main(sys.argv[1:]))

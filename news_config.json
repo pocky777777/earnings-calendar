@@ -1,0 +1,51 @@
+{
+  "_説明": "AI半導体ニュース（scraper/news.py）の設定。媒体を足す・外すときはここだけを直す。",
+  "ja_exclude_domains": {
+    "itmedia.co.jp": "利用規約で営利目的のリンクを断っているため"
+  },
+  "ja_names": {
+    "nikkei.com": "日本経済新聞", "asahi.com": "朝日新聞", "mainichi.jp": "毎日新聞", "yomiuri.co.jp": "読売新聞",
+    "sankei.com": "産経新聞", "tokyo-np.co.jp": "東京新聞", "chunichi.co.jp": "中日新聞", "kyodo.co.jp": "共同通信",
+    "47news.jp": "47NEWS", "jiji.com": "時事通信", "nhk.or.jp": "NHK", "impress.co.jp": "Impress Watch", "cnet.com": "CNET Japan",
+    "ascii.jp": "ASCII.jp", "newsweekjapan.jp": "ニューズウィーク日本版", "reuters.com": "ロイター", "bloomberg.co.jp": "ブルームバーグ",
+    "mynavi.jp": "マイナビニュース", "toyokeizai.net": "東洋経済オンライン", "diamond.jp": "ダイヤモンド・オンライン",
+    "minyu-net.com": "福島民友新聞", "yamagata-np.jp": "山形新聞", "hokkoku.co.jp": "北國新聞", "sakigake.jp": "秋田魁新報",
+    "oita-press.co.jp": "大分合同新聞", "373news.com": "南日本新聞", "kumanichi.com": "熊本日日新聞", "hokkaido-np.co.jp": "北海道新聞",
+    "chibanippo.co.jp": "千葉日報", "iwate-np.co.jp": "岩手日報", "nishinippon.co.jp": "西日本新聞",
+    "japan.focustaiwan.tw": "フォーカス台湾", "gizmodo.jp": "ギズモード・ジャパン", "afpbb.com": "AFPBB News"
+  },
+  "en_sources": {
+    "reuters.com": "Reuters", "bloomberg.com": "Bloomberg", "cnbc.com": "CNBC", "ft.com": "Financial Times", "wsj.com": "WSJ",
+    "marketwatch.com": "MarketWatch", "investors.com": "Investor's Business Daily", "nikkei.com": "Nikkei Asia",
+    "digitimes.com": "DIGITIMES", "trendforce.com": "TrendForce", "tomshardware.com": "Tom's Hardware", "theregister.com": "The Register",
+    "eetimes.com": "EE Times", "semiengineering.com": "Semiconductor Engineering", "servethehome.com": "ServeTheHome",
+    "hpcwire.com": "HPCwire", "datacenterdynamics.com": "DCD", "techcrunch.com": "TechCrunch", "arstechnica.com": "Ars Technica",
+    "theverge.com": "The Verge", "wired.com": "WIRED", "engadget.com": "Engadget", "techradar.com": "TechRadar", "wccftech.com": "Wccftech",
+    "bbc.com": "BBC", "bbc.co.uk": "BBC", "theguardian.com": "The Guardian", "scmp.com": "South China Morning Post",
+    "taipeitimes.com": "Taipei Times", "focustaiwan.tw": "Focus Taiwan", "koreaherald.com": "The Korea Herald",
+    "koreatimes.co.kr": "The Korea Times", "yna.co.kr": "Yonhap", "channelnewsasia.com": "CNA",
+    "businesstimes.com.sg": "The Business Times", "straitstimes.com": "The Straits Times"
+  },
+  "company_aliases": {
+    "NVDA": ["エヌビディア", "エヌヴィディア", "NVIDIA"], "AMD": ["AMD"], "AVGO": ["ブロードコム", "Broadcom"], "TSM": ["TSMC", "台湾積体電路製造"],
+    "ASML": ["ASML"], "AMAT": ["アプライド・マテリアルズ", "アプライドマテリアルズ", "Applied Materials"], "LRCX": ["ラムリサーチ", "ラム・リサーチ", "Lam Research"],
+    "KLAC": ["KLA"], "MU": ["マイクロン", "Micron"], "MSFT": ["マイクロソフト", "Microsoft"], "GOOGL": ["アルファベット", "グーグル", "Google", "Alphabet"],
+    "META": ["メタ", "Meta"], "AMZN": ["アマゾン", "Amazon", "AWS"], "ORCL": ["オラクル", "Oracle"], "ANT": ["アンソロピック", "Anthropic"],
+    "DELL": ["デル・テクノロジーズ", "Dell"], "ANET": ["アリスタ", "Arista"], "MRVL": ["マーベル・テクノロジー", "Marvell"], "COHR": ["コヒレント", "Coherent"],
+    "VRT": ["ヴァーティブ", "バーティブ", "Vertiv"], "SKHY": ["SKハイニックス", "SK hynix"], "SNDK": ["サンディスク", "SanDisk"], "TER": ["テラダイン", "Teradyne"],
+    "CRDO": ["Credo Technology"], "BABA": ["アリババ", "Alibaba"], "0700.HK": ["テンセント", "Tencent"], "BIDU": ["バイドゥ", "百度", "Baidu"],
+    "0981.HK": ["SMIC", "中芯国際"], "2454.TW": ["メディアテック", "MediaTek"], "ARM": ["アーム・ホールディングス", "英アーム", "Arm Holdings"],
+    "2317.TW": ["鴻海", "フォックスコン", "Foxconn", "Hon Hai"], "005930.KS": ["サムスン", "Samsung"], "ASM": ["ASM International"], "BESI": ["Besi", "BE Semiconductor"],
+    "IFX": ["インフィニオン", "Infineon"], "SU": ["シュナイダーエレクトリック", "Schneider Electric"],
+    "8035": ["東京エレクトロン", "Tokyo Electron"], "6857": ["アドバンテスト", "Advantest"], "6920": ["レーザーテック", "Lasertec"], "6146": ["ディスコ", "DISCO Corp"],
+    "7735": ["SCREENホールディングス", "SCREEN HD", "Screen Holdings"], "6525": ["KOKUSAI ELECTRIC"], "9984": ["ソフトバンクグループ", "ソフトバンクG", "SoftBank"],
+    "6526": ["ソシオネクスト", "Socionext"], "6723": ["ルネサス", "Renesas"], "285A": ["キオクシア", "Kioxia"], "4063": ["信越化学", "Shin-Etsu"], "3436": ["SUMCO"],
+    "5803": ["フジクラ", "Fujikura"], "5801": ["古河電工", "古河電気工業", "Furukawa Electric"], "5802": ["住友電工", "住友電気工業", "Sumitomo Electric"],
+    "4062": ["イビデン", "Ibiden"], "2802": ["味の素", "Ajinomoto"], "6981": ["村田製作所", "Murata"], "6501": ["日立製作所", "Hitachi"], "3110": ["日東紡", "Nittobo"],
+    "6762": ["TDK"], "7729": ["東京精密"], "6361": ["荏原製作所", "Ebara"], "6315": ["TOWA"], "6871": ["日本マイクロニクス"], "4004": ["レゾナック", "Resonac"],
+    "4186": ["東京応化"], "5016": ["JX金属"], "5805": ["SWCC"], "6503": ["三菱電機", "Mitsubishi Electric"], "6504": ["富士電機", "Fuji Electric"],
+    "3778": ["さくらインターネット"], "SMCI": ["スーパーマイクロ", "スーパー・マイクロ", "Super Micro", "Supermicro"], "INTC": ["インテル", "Intel"],
+    "ALAB": ["Astera Labs"], "CRWV": ["コアウィーブ", "CoreWeave"], "GEV": ["GEベルノバ", "GE Vernova"], "7741": ["HOYA"], "5706": ["三井金属"], "6890": ["フェローテック", "Ferrotec"]
+  },
+  "chip_companies": ["NVDA", "AVGO", "TSM", "ASML", "AMAT", "LRCX", "MU", "SKHY", "SNDK", "0981.HK", "2454.TW", "8035", "6857", "6920", "6525", "6526", "6723", "285A", "3436", "4062", "6871", "CRWV", "ALAB"]
+}

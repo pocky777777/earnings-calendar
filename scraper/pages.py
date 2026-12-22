@@ -24,7 +24,7 @@ SITE = "https://pocky777777.github.io/earnings-calendar/"
 BRAND = "ひとくち決算カレンダー"
 YOUTUBE = "https://www.youtube.com/@hitokuchi_kessan"
 ANALYSIS = "https://claude.ai/artifact/DJkHWzc3LVTn6HLE9SoQKw"   # 決算の解説（毎週更新のartifact版）
-ASSET_V = "20261222c"   # style.css を変えたら上げる（ブラウザの古いキャッシュを使わせないため。docs/index.html も同じ値に）
+ASSET_V = "20261222e"   # style.css を変えたら上げる（ブラウザの古いキャッシュを使わせないため。docs/index.html も同じ値に）
 JST = ZoneInfo("Asia/Tokyo")
 DOW = "月火水木金土日"
 
@@ -164,6 +164,7 @@ def page_shell(title: str, description: str, canonical: str, body: str, depth: s
         <a href="{depth}#month">月間</a>
         <a href="{depth}#week">週間</a>
         <a href="{depth}#map">業界マップ</a>
+        <a href="{depth}news.html">AI半導体ニュース</a>
         <a href="{depth}c/">会社一覧</a>
         <a href="{depth}week.html">今週の決算</a>
         <a href="{depth}ranking.html">株価の反応</a>
@@ -529,7 +530,7 @@ def index_page(data: dict, nexts: dict[str, dict | None], generated: str) -> str
 
 
 def sitemap(company_ids: list[str], lastmod: str) -> str:
-    urls = [SITE, f"{SITE}c/", f"{SITE}week.html", f"{SITE}ranking.html"] + [f"{SITE}c/{cid}.html" for cid in company_ids]
+    urls = [SITE, f"{SITE}c/", f"{SITE}week.html", f"{SITE}ranking.html", f"{SITE}news.html"] + [f"{SITE}c/{cid}.html" for cid in company_ids]
     items = "\n".join(f"  <url>\n    <loc>{esc(u)}</loc>\n    <lastmod>{lastmod}</lastmod>\n  </url>" for u in urls)
     return f'<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n{items}\n</urlset>\n'
 

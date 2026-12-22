@@ -1,0 +1,33 @@
+name: AI半導体ニュースの更新
+
+on:
+  schedule:
+    # 2時間ごと（1日12回）。GitHub の混雑で遅れることがある。抜けた分は次の回がまとめて取り込む。
+    - cron: "43 */2 * * *"
+  workflow_dispatch: {}
+
+permissions:
+  contents: write
+
+concurrency:
+  group: news-update
+
+jobs:
+  news:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with: { python-version: "3.12" }
+      - run: pip install requests tzdata
+      - name: 見出しを取り込んでページを作る
+        run: python -m scraper.news
+      - name: 変わっていたらコミット（GitHub Pages が自動で更新される）
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add docs/data/news.json docs/news.html
+          git diff --cached --quiet || git commit -m "AI半導体ニュースを更新 $(date -u +'%Y-%m-%d %H:%M') UTC"
+          git pull --rebase
+          git push
