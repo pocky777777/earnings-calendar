@@ -25,7 +25,7 @@ SITE = "https://pocky777777.github.io/earnings-calendar/"
 BRAND = "ひとくち決算カレンダー"
 YOUTUBE = "https://www.youtube.com/@hitokuchi_kessan"
 ANALYSIS = DOCS / "data" / "analysis.json"   # 決算の解説（毎週月曜に更新。scraper/analysis.py が作る）
-ASSET_V = "20261222l"   # style.css を変えたら上げる（ブラウザの古いキャッシュを使わせないため。docs/index.html も同じ値に）
+ASSET_V = "20261222n"   # style.css を変えたら上げる（ブラウザの古いキャッシュを使わせないため。docs/index.html も同じ値に）
 JST = ZoneInfo("Asia/Tokyo")
 DOW = "月火水木金土日"
 OG_DEFAULT = f"{SITE}og.png?v=2"   # 共有したときの画像。会社と今週の決算のページは scraper/og.py が専用の画像を作る
@@ -146,10 +146,11 @@ def page_shell(title: str, description: str, canonical: str, body: str, depth: s
     path = canonical.removeprefix(SITE)
 
     def cur(link: str) -> str:
-        """メニューの、今いるページの項目に付ける印（青い下線）。会社ごとのページは「会社一覧」の中として示す。"""
+        """メニューの、今いるページの項目に付ける印（青い下線）。会社ごとのページは「会社一覧」、日ごとのニュースは「AI半導体ニュース」の中として示す。"""
         if path == link:
             return ' aria-current="page"'
-        return ' aria-current="true"' if link == "c/" and path.startswith("c/") else ""
+        inside = {"c/": "c/", "news.html": "news/"}.get(link)
+        return ' aria-current="true"' if inside and path.startswith(inside) else ""
 
     ld = "".join(f'\n  <script type="application/ld+json">{json.dumps(x, ensure_ascii=False)}</script>' for x in (jsonld or []))
     return f"""<!DOCTYPE html>
@@ -668,9 +669,18 @@ def share_image(out: Path, name: str, spec: dict) -> str | None:
         return None
 
 
-def sitemap(company_ids: list[str], lastmod: str, extra: tuple[str, ...] = ()) -> str:
+def news_urls(docs: Path = DOCS) -> str:
+    """サイトマップに載せる、日ごとのニュースのページ（scraper/news_archive.py が作る）。"""
+    days = sorted(p.stem for p in (docs / "news").glob("????-??-??.html"))
+    if not days:
+        return ""
+    return "\n".join(f"  <url>\n    <loc>{SITE}news/{x}</loc>\n    <lastmod>{d}</lastmod>\n  </url>"
+                     for x, d in [("", days[-1])] + [(f"{d}.html", d) for d in days])
+
+
+def sitemap(company_ids: list[str], lastmod: str, extra: tuple[str, ...] = (), news: str = "") -> str:
     urls = [SITE, f"{SITE}c/", f"{SITE}week.html", f"{SITE}ranking.html", f"{SITE}news.html"] + [f"{SITE}{x}" for x in extra] + [f"{SITE}c/{cid}.html" for cid in company_ids]
-    items = "\n".join(f"  <url>\n    <loc>{esc(u)}</loc>\n    <lastmod>{lastmod}</lastmod>\n  </url>" for u in urls)
+    items = "\n".join(f"  <url>\n    <loc>{esc(u)}</loc>\n    <lastmod>{lastmod}</lastmod>\n  </url>" for u in urls) + (f"\n{news}" if news else "")
     return f'<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n{items}\n</urlset>\n'
 
 
@@ -715,7 +725,7 @@ def build(data: dict, today: date, out: Path = OUT, docs: Path = DOCS, results: 
     if analysis:
         (docs / "analysis.html").write_text(analysis_page(analysis), encoding="utf-8")
         written.append(docs / "analysis.html")
-    (docs / "sitemap.xml").write_text(sitemap(ids, today.isoformat(), ("analysis.html",) if analysis else ()), encoding="utf-8")
+    (docs / "sitemap.xml").write_text(sitemap(ids, today.isoformat(), ("analysis.html",) if analysis else (), news_urls(docs)), encoding="utf-8")
     return written
 
 

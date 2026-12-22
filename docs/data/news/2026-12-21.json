@@ -1,0 +1,963 @@
+{
+ "date": "2026-12-21",
+ "items": [
+  {
+   "title": "I Saw the Wacky Huawei AI Machine Taking on Nvidia. It Just Might (Eventually) Work",
+   "url": "https://www.wired.com/story/huaweis-plan-to-beat-nvidia-atlas-950/",
+   "source": "WIRED",
+   "lang": "en",
+   "topic": "製品・企業",
+   "companies": [
+    "NVDA"
+   ],
+   "seen": "2026-12-21T14:30:00Z",
+   "others": [],
+   "ja": "エヌビディアに挑むファーウェイの風変わりなAIマシンを見た いずれは通用するかもしれない",
+   "imp": 1
+  },
+  {
+   "title": "Why People Hate Data Centers This Time Around",
+   "url": "https://www.wired.com/story/expired-tired-wired-why-people-hate-data-centers/",
+   "source": "WIRED",
+   "lang": "en",
+   "topic": "データセンター・電力",
+   "companies": [],
+   "seen": "2026-12-21T14:30:00Z",
+   "others": [],
+   "ja": "今回、人々がデータセンターを嫌う理由",
+   "imp": 1
+  },
+  {
+   "title": "Stocks with big moves premarket Monday: CoreWeave, Anthropic, Nike & more",
+   "url": "https://www.cnbc.com/2026/12/21/stocks-with-big-moves-premarket-monday-coreweave-anthropic-nike-more.html",
+   "source": "CNBC",
+   "lang": "en",
+   "topic": "株価・決算",
+   "companies": [
+    "ANT",
+    "CRWV"
+   ],
+   "seen": "2026-12-21T14:15:00Z",
+   "others": [],
+   "ja": "月曜の取引開始前に大きく動いた株：コアウィーブ、アンソロピック、ナイキなど",
+   "imp": 1
+  },
+  {
+   "title": "Monday big Wall Street calls from stocks like Nvidia",
+   "url": "https://www.cnbc.com/2026/12/21/monday-big-wall-street-calls-from-stocks-like-nvidia.html",
+   "source": "CNBC",
+   "lang": "en",
+   "topic": "株価・決算",
+   "companies": [
+    "NVDA"
+   ],
+   "seen": "2026-12-21T14:15:00Z",
+   "others": [],
+   "ja": "月曜のウォール街の主な投資判断：エヌビディアなど",
+   "imp": 1
+  },
+  {
+   "title": "China's HBM Restrictions Weren't Enough For The U.S. As It Now Targets Its Rival's In-House DRAM Goals With Stricter Controls On TSV & Hybrid Bonding Tools",
+   "url": "https://wccftech.com/us-targets-china-dram-tsv-hybrid-bonding-tools/",
+   "source": "Wccftech",
+   "lang": "en",
+   "topic": "規制・政策",
+   "companies": [],
+   "seen": "2026-12-21T14:00:00Z",
+   "others": [],
+   "ja": "米国、中国のDRAM自社生産も標的に TSVとハイブリッド接合の装置の規制を強化",
+   "imp": 3
+  },
+  {
+   "title": "TSMC Reportedly Leveraging Its SoIC 3D Packaging Expertise To Pursue New Memory Foundry Model That Stacks Custom DRAM & SRAM Directly Onto AI Chips",
+   "url": "https://wccftech.com/tsmc-soic-3d-packaging-memory-foundry-ai-chips/",
+   "source": "Wccftech",
+   "lang": "en",
+   "topic": "メモリ",
+   "companies": [
+    "TSM"
+   ],
+   "seen": "2026-12-21T14:00:00Z",
+   "others": [],
+   "ja": "TSMC、立体パッケージ技術SoICを使いAI半導体に専用メモリを直接重ねる新事業を検討か",
+   "imp": 2
+  },
+  {
+   "title": "大分県と台湾の財団法人、経済交流で覚書 半導体や観光など幅広い分野対象",
+   "url": "https://www.oita-press.co.jp/1010000000/2026/12/21/JDC2026122101295",
+   "source": "大分合同新聞",
+   "lang": "ja",
+   "topic": "製品・企業",
+   "companies": [],
+   "seen": "2026-12-21T13:30:00Z",
+   "others": [],
+   "imp": 1
+  },
+  {
+   "title": "Stock Market Today: Dow Rises As Nvidia Stock Continues To Rally; Anthropic Falls",
+   "url": "https://www.investors.com:443/market-trend/stock-market-today/dow-jones-sp500-nasdaq-nvidia-stock-nvda-anthropic-ant-stock/",
+   "source": "Investor's Business Daily",
+   "lang": "en",
+   "topic": "株価・決算",
+   "companies": [
+    "NVDA",
+    "ANT"
+   ],
+   "seen": "2026-12-21T13:30:00Z",
+   "others": [],
+   "ja": "米国株：ダウ上昇、エヌビディアが続伸 アンソロピックは下落",
+   "imp": 1
+  },
+  {
+   "title": "Senate Unanimously Passes Bill To Curb AI Chip Exports Amid China Concerns",
+   "url": "https://www.engadget.com/2352041/senate-unanimously-passes-bill-to-curb-ai-chip-exports-amid-china-concerns/",
+   "source": "Engadget",
+   "lang": "en",
+   "topic": "規制・政策",
+   "companies": [],
+   "seen": "2026-12-21T13:15:00Z",
+   "others": [],
+   "ja": "米上院、中国への懸念からAI半導体の輸出を抑える法案を全会一致で可決",
+   "imp": 2
+  },
+  {
+   "title": "Samsung's US HBM push stops short of DRAM fab",
+   "url": "https://www.digitimes.com/news/a20261221VL221/samsung-usa-investment-dram-hbm-fab.html",
+   "source": "DIGITIMES",
+   "lang": "en",
+   "topic": "メモリ",
+   "companies": [
+    "005930.KS"
+   ],
+   "seen": "2026-12-21T13:15:00Z",
+   "others": [],
+   "ja": "サムスンの米国でのHBM計画、DRAM工場の建設には踏み込まず",
+   "imp": 2
+  },
+  {
+   "title": "AI trade in focus as Senate passes bill to tighten chip export controls",
+   "url": "https://www.cnbc.com/2026/12/21/briefing-room-chip-exports-nvidia.html",
+   "source": "CNBC",
+   "lang": "en",
+   "topic": "規制・政策",
+   "companies": [],
+   "seen": "2026-12-21T13:15:00Z",
+   "others": [],
+   "ja": "米上院の半導体輸出規制の可決で、AI関連の取引に注目",
+   "imp": 1
+  },
+  {
+   "title": "\"The answer is no\": What comes next after Americans voted against data centers?",
+   "url": "https://arstechnica.com/tech-policy/2026/12/the-answer-is-no-what-comes-next-after-americans-voted-against-data-centers/",
+   "source": "Ars Technica",
+   "lang": "en",
+   "topic": "データセンター・電力",
+   "companies": [],
+   "seen": "2026-12-21T13:15:00Z",
+   "others": [],
+   "ja": "「答えはノー」 米国の有権者がデータセンターに反対、次に起きること",
+   "imp": 1
+  },
+  {
+   "title": "South Carolina county approves three new AI data centers despite its own ban — 'You sold us out,' outgoing council members face backlash as 65 MW threshold clears projects",
+   "url": "https://www.tomshardware.com/tech-industry/data-centers/south-carolina-county-approves-three-new-ai-data-centers-despite-its-own-ban-outgoing-council-members-face-backlash-as-65-mw-threshold-clears-projects",
+   "source": "Tom's Hardware",
+   "lang": "en",
+   "topic": "規制・政策",
+   "companies": [],
+   "seen": "2026-12-21T12:30:00Z",
+   "others": [],
+   "ja": "サウスカロライナ州の郡、自ら決めた禁止措置をよそにAIデータセンター3件を承認 住民が反発",
+   "imp": 1
+  },
+  {
+   "title": "House to vote on bill to tighten export controls on advanced chips after Nvidia scandal – US politics live",
+   "url": "https://www.theguardian.com/us-news/live/2026/dec/21/house-vote-chips-nvidia-huang-schumer-warren-booker-trump-china-ai-security-latest-news-updates",
+   "source": "The Guardian",
+   "lang": "en",
+   "topic": "規制・政策",
+   "companies": [
+    "NVDA"
+   ],
+   "seen": "2026-12-21T12:30:00Z",
+   "others": [],
+   "ja": "米下院、エヌビディア問題を受けた先端半導体の輸出規制強化法案を採決へ 米政治速報",
+   "imp": 1
+  },
+  {
+   "title": "GlobalWafers shareholders approve sale of bonds to Micron",
+   "url": "https://focustaiwan.tw/business/202612210022",
+   "source": "Focus Taiwan",
+   "lang": "en",
+   "topic": "メモリ",
+   "companies": [
+    "MU"
+   ],
+   "seen": "2026-12-21T12:30:00Z",
+   "others": [],
+   "ja": "グローバルウェーハズの株主、マイクロンへの社債発行を承認",
+   "imp": 1
+  },
+  {
+   "title": "U.S. Senate passes overnight chip export control package targeting China — five-act measure aims to block Nvidia Blackwell GPUs, restrict chipmaking tool servicing, and add chip tracking",
+   "url": "https://www.tomshardware.com/tech-industry/policy/u-s-senate-passes-overnight-chip-export-control-package-targeting-china-five-act-measure-aims-to-block-nvidia-blackwell-gpus-restrict-chipmaking-tool-servicing-and-add-chip-tracking",
+   "source": "Tom's Hardware",
+   "lang": "en",
+   "topic": "規制・政策",
+   "companies": [
+    "NVDA"
+   ],
+   "seen": "2026-12-21T12:00:00Z",
+   "others": [],
+   "ja": "米上院、対中半導体輸出規制の法案を夜通しで可決 エヌビディアのBlackwellの遮断、装置の保守制限、半導体の追跡など5本立て",
+   "imp": 2
+  },
+  {
+   "title": "China threatens 'measures' against US laws to restrict AI chip exports",
+   "url": "https://www.bbc.co.uk/news/articles/cqp88nw0nxyyo",
+   "source": "BBC",
+   "lang": "en",
+   "topic": "規制・政策",
+   "companies": [],
+   "seen": "2026-12-21T12:00:00Z",
+   "others": [],
+   "ja": "中国、AI半導体の輸出を制限する米国の法律に「対抗措置」を示唆",
+   "imp": 3
+  },
+  {
+   "title": "Trump's 'made in China' comments on Taiwanese chips raise questions about US policy",
+   "url": "https://www.koreaherald.com/article/10976433",
+   "source": "The Korea Herald",
+   "lang": "en",
+   "topic": "規制・政策",
+   "companies": [],
+   "seen": "2026-12-21T11:30:00Z",
+   "others": [
+    "CNA"
+   ],
+   "ja": "トランプ氏の台湾製半導体「中国製」発言、米国の政策に疑問を呼ぶ",
+   "imp": 1
+  },
+  {
+   "title": "総統府「完全な誤り」 トランプ氏、台湾製半導体を「中国製」と発言",
+   "url": "https://japan.focustaiwan.tw/politics/202612210003",
+   "source": "フォーカス台湾",
+   "lang": "ja",
+   "topic": "規制・政策",
+   "companies": [],
+   "seen": "2026-12-21T10:15:00Z",
+   "others": [],
+   "imp": 1
+  },
+  {
+   "title": "Chinese chip players seek Japan expansion despite risks on both sides",
+   "url": "https://asia.nikkei.com/politics/international-relations/japan-china-tensions/chinese-chip-players-seek-japan-expansion-despite-risks-on-both-sides",
+   "source": "Nikkei Asia",
+   "lang": "en",
+   "topic": "製品・企業",
+   "companies": [],
+   "seen": "2026-12-21T10:15:00Z",
+   "others": [],
+   "ja": "中国の半導体企業、双方にリスクを抱えながらも日本での拡大をねらう",
+   "imp": 2
+  },
+  {
+   "title": "US chip export bill tightens controls on Asia",
+   "url": "https://www.straitstimes.com/world/united-states/new-us-chip-export-bill-will-tighten-the-screws-on-south-east-asia",
+   "source": "The Straits Times",
+   "lang": "en",
+   "topic": "規制・政策",
+   "companies": [],
+   "seen": "2026-12-21T10:00:00Z",
+   "others": [],
+   "ja": "米国の半導体輸出法案、アジアへの規制を強める",
+   "imp": 2
+  },
+  {
+   "title": "Samsung, SK Hynix chip spending to hit record US$90 billion in 2026",
+   "url": "https://www.digitimes.com/news/a20261221VL219/samsung-sk-hynix-2026-investment-equipment.html",
+   "source": "DIGITIMES",
+   "lang": "en",
+   "topic": "メモリ",
+   "companies": [
+    "SKHY",
+    "005930.KS"
+   ],
+   "seen": "2026-12-21T10:00:00Z",
+   "others": [],
+   "ja": "サムスンとSKハイニックスの半導体投資、2026年は過去最高の900億ドルへ",
+   "imp": 3
+  },
+  {
+   "title": "Ooredoo reportedly pauses Indonesia data center deal amid US chip curbs",
+   "url": "https://www.digitimes.com/news/a20261221VL217/data-center-telecom-data-chips.html",
+   "source": "DIGITIMES",
+   "lang": "en",
+   "topic": "規制・政策",
+   "companies": [],
+   "seen": "2026-12-21T10:00:00Z",
+   "others": [],
+   "ja": "オーレドゥー、米国の半導体規制でインドネシアのデータセンター案件を中断か",
+   "imp": 1
+  },
+  {
+   "title": "Thailand to restart data center pipeline under new screening rules",
+   "url": "https://www.digitimes.com/news/a20261221VL215/data-center-investment-government-infrastructure-data.html",
+   "source": "DIGITIMES",
+   "lang": "en",
+   "topic": "データセンター・電力",
+   "companies": [],
+   "seen": "2026-12-21T10:00:00Z",
+   "others": [],
+   "ja": "タイ、新しい審査ルールでデータセンター計画を再開へ",
+   "imp": 1
+  },
+  {
+   "title": "Amkor opens Songdo test facility to pair with Gwangju advanced packaging for AI chips",
+   "url": "https://www.digitimes.com/news/a20261221VL212/amkor-packaging-chips-testing-production.html",
+   "source": "DIGITIMES",
+   "lang": "en",
+   "topic": "製造・装置",
+   "companies": [],
+   "seen": "2026-12-21T10:00:00Z",
+   "others": [],
+   "ja": "アムコー、韓国・松島に検査拠点を開設 光州の先端パッケージと組みAI半導体に対応",
+   "imp": 2
+  },
+  {
+   "title": "Singapore appoints inspector to probe Megaspeed as city-state fights to keep US AI chip access",
+   "url": "https://www.digitimes.com/news/a20261221VL211/chips-investigation-semiconductors-nvidia-business.html",
+   "source": "DIGITIMES",
+   "lang": "en",
+   "topic": "製品・企業",
+   "companies": [],
+   "seen": "2026-12-21T10:00:00Z",
+   "others": [],
+   "ja": "シンガポール、メガスピードの調査官を任命 米国製AI半導体の調達維持をめざす",
+   "imp": 2
+  },
+  {
+   "title": "US entity list adds 3 Japanese AI firms, including Nvidia-backed Ubitus",
+   "url": "https://www.digitimes.com/news/a20261221PD228/ubitus-entity-list-nvidia-taiwan-chips.html",
+   "source": "DIGITIMES",
+   "lang": "en",
+   "topic": "規制・政策",
+   "companies": [
+    "NVDA"
+   ],
+   "seen": "2026-12-21T10:00:00Z",
+   "others": [],
+   "ja": "米エンティティー・リストに日本のAI企業3社 エヌビディアが出資するユビタスも",
+   "imp": 3
+  },
+  {
+   "title": "Samsung, SK Hynix could post US$800 billion combined profit in 2027 profit",
+   "url": "https://www.digitimes.com/news/a20261218VL229/samsung-sk-hynix-dram-operating-profit-2027.html",
+   "source": "DIGITIMES",
+   "lang": "en",
+   "topic": "株価・決算",
+   "companies": [
+    "SKHY",
+    "005930.KS"
+   ],
+   "seen": "2026-12-21T10:00:00Z",
+   "others": [],
+   "ja": "サムスンとSKハイニックス、2027年の利益は合計8000億ドルに達する可能性",
+   "imp": 3
+  },
+  {
+   "title": "DIGITIMES Insight: Apple set to lead adoption of TSMC's Angstrom-era processes from 2028",
+   "url": "https://www.digitimes.com/news/a20261218PD210.html",
+   "source": "DIGITIMES",
+   "lang": "en",
+   "topic": "製造・装置",
+   "companies": [
+    "TSM"
+   ],
+   "seen": "2026-12-21T10:00:00Z",
+   "others": [],
+   "ja": "アップル、2028年からTSMCのオングストローム世代の製造技術をいち早く採用か DIGITIMES分析",
+   "imp": 2
+  },
+  {
+   "title": "Intel CEO Lip-Bu Tan Says One Customer Has Committed Nearly $2.2 Billion To Crescent Island GPUs, With A Second Hyperscaler Expected To Follow",
+   "url": "https://wccftech.com/intel-ceo-one-customer-has-committed-nearly-2-2-billion-to-crescent-island-gpus/",
+   "source": "Wccftech",
+   "lang": "en",
+   "topic": "製品・企業",
+   "companies": [
+    "INTC"
+   ],
+   "seen": "2026-12-21T09:15:00Z",
+   "others": [],
+   "ja": "インテルCEO「1社がCrescent Island GPUに約22億ドルを約束」 2社目の大手クラウドも続く見込み",
+   "imp": 2
+  },
+  {
+   "title": "Nscale's data centre for Anthropic damaged before pause, report says",
+   "url": "https://www.businesstimes.com.sg/international/nscales-data-centre-anthropic-damaged-pause-report-says",
+   "source": "The Business Times",
+   "lang": "en",
+   "topic": "データセンター・電力",
+   "companies": [
+    "ANT"
+   ],
+   "seen": "2026-12-21T08:45:00Z",
+   "others": [],
+   "ja": "エヌスケールのアンソロピック向けデータセンター、中断前に損傷か 報道",
+   "imp": 1
+  },
+  {
+   "title": "What to know about the Singapore-based firms hit by fresh US chip restrictions",
+   "url": "https://www.channelnewsasia.com/singapore/us-chips-restrictions-singapore-companies-6728841",
+   "source": "CNA",
+   "lang": "en",
+   "topic": "規制・政策",
+   "companies": [],
+   "seen": "2026-12-21T08:30:00Z",
+   "others": [],
+   "ja": "米国の新たな半導体規制の対象になったシンガポール拠点の企業とは",
+   "imp": 1
+  },
+  {
+   "title": "Markets shrug off US export control legislation on chip sales to China – business live",
+   "url": "https://www.theguardian.com/business/live/2026/dec/21/stock-markets-us-clampdown-chip-exports-china-nvidia-latest-news-updates",
+   "source": "The Guardian",
+   "lang": "en",
+   "topic": "規制・政策",
+   "companies": [],
+   "seen": "2026-12-21T07:45:00Z",
+   "others": [],
+   "ja": "市場、対中半導体の輸出規制法案に反応薄 ビジネス速報",
+   "imp": 2
+  },
+  {
+   "title": "How 'first of a kind' UK factory is leading the way on flexible semiconductors",
+   "url": "https://www.theguardian.com/business/2026/dec/21/pragmatic-semiconductor-flexible-chips-durham-tech-wearables",
+   "source": "The Guardian",
+   "lang": "en",
+   "topic": "製品・企業",
+   "companies": [],
+   "seen": "2026-12-21T07:45:00Z",
+   "others": [],
+   "ja": "英国の「世界初」の工場、曲がる半導体で先行",
+   "imp": 1
+  },
+  {
+   "title": "「水が出ない」インドネシアの島 怒りの矛先はAIデータセンターへ",
+   "url": "https://www.asahi.com/articles/ASVDL2VGZVDLUHBI00JM.html",
+   "source": "朝日新聞",
+   "lang": "ja",
+   "topic": "データセンター・電力",
+   "companies": [],
+   "seen": "2026-12-21T07:00:00Z",
+   "others": [],
+   "imp": 1
+  },
+  {
+   "title": "Samsung set to retake DRAM lead as China's CXMT gains ground",
+   "url": "https://www.digitimes.com/news/a20261221VL210/samsung-dram-cxmt-revenue-sk-hynix.html",
+   "source": "DIGITIMES",
+   "lang": "en",
+   "topic": "メモリ",
+   "companies": [
+    "005930.KS"
+   ],
+   "seen": "2026-12-21T06:15:00Z",
+   "others": [],
+   "ja": "サムスン、DRAMの首位奪還へ 中国CXMTも追い上げ",
+   "imp": 2
+  },
+  {
+   "title": "LG Electronics reportedly designing Instagram video chip for Meta in custom silicon push",
+   "url": "https://www.digitimes.com/news/a20261221VL207/meta-lg-electronics-lg-xr-chips.html",
+   "source": "DIGITIMES",
+   "lang": "en",
+   "topic": "製品・企業",
+   "companies": [
+    "META"
+   ],
+   "seen": "2026-12-21T06:15:00Z",
+   "others": [],
+   "ja": "LG電子、メタ向けにインスタグラム動画用の半導体を設計か",
+   "imp": 1
+  },
+  {
+   "title": "Qualcomm expects global job cuts to affect 5% of ex-Alphawave staff in data center unit",
+   "url": "https://www.digitimes.com/news/a20261221VL206/qualcomm-data-center-business-staff-acquisition.html",
+   "source": "DIGITIMES",
+   "lang": "en",
+   "topic": "データセンター・電力",
+   "companies": [],
+   "seen": "2026-12-21T06:15:00Z",
+   "others": [],
+   "ja": "クアルコム、世界的な人員削減でデータセンター部門の旧アルファウェーブ社員の5%に影響と見込む",
+   "imp": 1
+  },
+  {
+   "title": "India says two chip materials makers have committed to local manufacturing",
+   "url": "https://www.digitimes.com/news/a20261221VL205/materials-manufacturing-government-plant-semicon.html",
+   "source": "DIGITIMES",
+   "lang": "en",
+   "topic": "製造・装置",
+   "companies": [],
+   "seen": "2026-12-21T06:15:00Z",
+   "others": [],
+   "ja": "インド政府「半導体材料メーカー2社が国内生産を約束」",
+   "imp": 1
+  },
+  {
+   "title": "SpaceX's three potential AI chip paths: Taiwan's ASIC firms eye independent development",
+   "url": "https://www.digitimes.com/news/a20261221PD211/spacex-development-asic-design-tesla.html",
+   "source": "DIGITIMES",
+   "lang": "en",
+   "topic": "製品・企業",
+   "companies": [],
+   "seen": "2026-12-21T06:15:00Z",
+   "others": [],
+   "ja": "スペースXのAI半導体、考えられる3つの道 台湾の設計会社は自社開発に注目",
+   "imp": 1
+  },
+  {
+   "title": "Asus inventory hits record high as it bets on AI servers, physical AI",
+   "url": "https://www.digitimes.com/news/a20261221PD209/asus-inventory-revenue-2027-business.html",
+   "source": "DIGITIMES",
+   "lang": "en",
+   "topic": "製品・企業",
+   "companies": [],
+   "seen": "2026-12-21T06:15:00Z",
+   "others": [],
+   "ja": "エイスースの在庫が過去最高に AIサーバーとフィジカルAIに注力",
+   "imp": 2
+  },
+  {
+   "title": "Asus chairman defends Jensen Huang, denies Nvidia halted supplies",
+   "url": "https://www.digitimes.com/news/a20261221PD206/asus-nvidia-chairman-jensen-huang-market.html",
+   "source": "DIGITIMES",
+   "lang": "en",
+   "topic": "製品・企業",
+   "companies": [
+    "NVDA"
+   ],
+   "seen": "2026-12-21T06:15:00Z",
+   "others": [],
+   "ja": "エイスースの会長、ジェンスン・フアン氏を擁護 エヌビディアの供給停止は否定",
+   "imp": 1
+  },
+  {
+   "title": "Tata backs photomask localization, but India may need overseas foundry demand",
+   "url": "https://www.digitimes.com/news/a20261220VL200/india-photomask-manufacturing-localization-production.html",
+   "source": "DIGITIMES",
+   "lang": "en",
+   "topic": "製造・装置",
+   "companies": [],
+   "seen": "2026-12-21T06:15:00Z",
+   "others": [],
+   "ja": "タタ、フォトマスクの国産化を後押し ただしインドには海外の製造受託の需要が必要か",
+   "imp": 1
+  },
+  {
+   "title": "Samsung, SK Hynix face shortage of Japanese chip equipment parts",
+   "url": "https://www.digitimes.com/news/a20261218VL227/samsung-equipment-sk-hynix-production-2026.html",
+   "source": "DIGITIMES",
+   "lang": "en",
+   "topic": "メモリ",
+   "companies": [
+    "SKHY",
+    "005930.KS"
+   ],
+   "seen": "2026-12-21T06:15:00Z",
+   "others": [],
+   "ja": "サムスンとSKハイニックス、日本製の半導体装置部品の不足に直面",
+   "imp": 2
+  },
+  {
+   "title": "Commentary: China's rare-earth leverage could complicate TSMC's US expansion under MATCH Act",
+   "url": "https://www.digitimes.com/news/a20261218PD230/semiconductors-equipment-usa-china-rare-earth-asml-tsmc.html",
+   "source": "DIGITIMES",
+   "lang": "en",
+   "topic": "規制・政策",
+   "companies": [
+    "TSM"
+   ],
+   "seen": "2026-12-21T06:15:00Z",
+   "others": [],
+   "ja": "論評：中国のレアアースの切り札、MATCH法のもとでTSMCの米国拡大を難しくする可能性",
+   "imp": 2
+  },
+  {
+   "title": "Samsung forecast to overtake SK hynix in global HBM market in 2027",
+   "url": "https://www.koreatimes.co.kr/business/companies/20261221/samsung-forecast-to-overtake-sk-hynix-in-global-hbm-market-in-2027",
+   "source": "The Korea Times",
+   "lang": "en",
+   "topic": "メモリ",
+   "companies": [
+    "SKHY",
+    "005930.KS"
+   ],
+   "seen": "2026-12-21T06:00:00Z",
+   "others": [],
+   "ja": "サムスン、2027年に世界のHBM市場でSKハイニックスを逆転する見通し",
+   "imp": 2
+  },
+  {
+   "title": "デジタルダイナミック、秋田県大仙市にAIデータセンター「秋田大曲AIDC（仮称）」を2028年7月開設",
+   "url": "https://cloud.watch.impress.co.jp/docs/news/2166492.html",
+   "source": "Impress Watch",
+   "lang": "ja",
+   "topic": "データセンター・電力",
+   "companies": [],
+   "seen": "2026-12-21T06:00:00Z",
+   "others": [],
+   "imp": 1
+  },
+  {
+   "title": "S'pore prepared to consider new laws against abuse of advanced chip export controls",
+   "url": "https://www.straitstimes.com/singapore/spore-prepared-to-consider-new-laws-to-protect-its-reputation-amid-megaspeed-saga",
+   "source": "The Straits Times",
+   "lang": "en",
+   "topic": "規制・政策",
+   "companies": [],
+   "seen": "2026-12-21T05:15:00Z",
+   "others": [],
+   "ja": "シンガポール、先端半導体の輸出規制の悪用を防ぐ新法を検討する用意",
+   "imp": 2
+  },
+  {
+   "title": "Inaccurate to conflate Singapore with Nvidia AI chip smuggling: Minister",
+   "url": "https://www.straitstimes.com/singapore/nvidia-ai-chips-booked-in-spore-shipped-from-us-to-other-countries-shanmugam",
+   "source": "The Straits Times",
+   "lang": "en",
+   "topic": "規制・政策",
+   "companies": [
+    "NVDA"
+   ],
+   "seen": "2026-12-21T05:15:00Z",
+   "others": [],
+   "ja": "「シンガポールをエヌビディア製AI半導体の密輸と結びつけるのは不正確」 担当大臣",
+   "imp": 1
+  },
+  {
+   "title": "Nvidia customer Megaspeed could face further action in Singapore",
+   "url": "https://www.cnbc.com/2026/12/21/nvidia-megaspeed-action-singapore.html",
+   "source": "CNBC",
+   "lang": "en",
+   "topic": "製品・企業",
+   "companies": [
+    "NVDA"
+   ],
+   "seen": "2026-12-21T03:15:00Z",
+   "others": [],
+   "ja": "エヌビディアの顧客メガスピード、シンガポールでさらなる措置の可能性",
+   "imp": 2
+  },
+  {
+   "title": "Singapore to keep building AI capabilities beyond chips amid new US rules: Josephine Teo",
+   "url": "https://www.channelnewsasia.com/singapore/ai-chips-us-rules-josephine-teo-6725176",
+   "source": "CNA",
+   "lang": "en",
+   "topic": "製品・企業",
+   "companies": [],
+   "seen": "2026-12-21T03:00:00Z",
+   "others": [],
+   "ja": "シンガポール、米国の新規制のなか半導体以外でもAIの力を伸ばす方針 テオ大臣",
+   "imp": 1
+  },
+  {
+   "title": "Nvidia is letting Amazon take up to a year to pay for its AI chips — so why is it being so flexible when other companies like Meta only get 90 days?",
+   "url": "https://www.techradar.com/pro/nvidia-is-letting-amazon-take-up-to-a-year-to-pay-for-its-ai-chips-so-why-is-it-being-so-flexible-when-other-companies-like-meta-only-get-90-days",
+   "source": "TechRadar",
+   "lang": "en",
+   "topic": "製品・企業",
+   "companies": [
+    "NVDA",
+    "META",
+    "AMZN"
+   ],
+   "seen": "2026-12-21T02:00:00Z",
+   "others": [],
+   "ja": "エヌビディア、アマゾンにAI半導体の支払いを最長1年猶予 メタなどは90日なのになぜ柔軟なのか",
+   "imp": 2
+  },
+  {
+   "title": "India opens Semicon 2.0 design funding, aims for 40% of global chip design workforce by 2032",
+   "url": "https://www.digitimes.com/news/a20261221VL204/design-funding-workforce-semicon-chips.html",
+   "source": "DIGITIMES",
+   "lang": "en",
+   "topic": "製品・企業",
+   "companies": [],
+   "seen": "2026-12-21T02:00:00Z",
+   "others": [],
+   "ja": "インド、半導体支援策「Semicon 2.0」の設計向け資金の受付を開始 2032年に世界の設計人材の40%を目標",
+   "imp": 1
+  },
+  {
+   "title": "US Senate passes chip export control package, putting Nvidia's foreign sales and allied toolmakers in the frame",
+   "url": "https://www.digitimes.com/news/a20261221VL202/nvidia-sales-chips-equipment.html",
+   "source": "DIGITIMES",
+   "lang": "en",
+   "topic": "規制・政策",
+   "companies": [
+    "NVDA"
+   ],
+   "seen": "2026-12-21T02:00:00Z",
+   "others": [],
+   "ja": "米上院が半導体の輸出規制法案を可決 エヌビディアの海外販売と同盟国の装置メーカーに影響",
+   "imp": 3
+  },
+  {
+   "title": "Wistron expands AI server footprint with NT$22.3B investment",
+   "url": "https://www.digitimes.com/news/a20261221PD201/wistron-plant-capacity-production-mexico.html",
+   "source": "DIGITIMES",
+   "lang": "en",
+   "topic": "製品・企業",
+   "companies": [],
+   "seen": "2026-12-21T02:00:00Z",
+   "others": [],
+   "ja": "ウィストロン、223億台湾ドルを投じてAIサーバーの生産を拡大",
+   "imp": 2
+  },
+  {
+   "title": "Mistral's new models developed with Nvidia lead open-weight rankings outside China",
+   "url": "https://www.digitimes.com/news/a20261221PD200/mistral-ai-startup-nvidia-cost-cybersecurity.html",
+   "source": "DIGITIMES",
+   "lang": "en",
+   "topic": "製品・企業",
+   "companies": [
+    "NVDA"
+   ],
+   "seen": "2026-12-21T02:00:00Z",
+   "others": [],
+   "ja": "ミストラルがエヌビディアと開発した新モデル、中国以外の公開モデルで首位",
+   "imp": 1
+  },
+  {
+   "title": "India roundup: India draws US trade, Nvidia and Hyundai commitments, but skilled labor stays scarce",
+   "url": "https://www.digitimes.com/news/a20261218VL213/nvidia-hyundai-infrastructure-iphone-apple.html",
+   "source": "DIGITIMES",
+   "lang": "en",
+   "topic": "製品・企業",
+   "companies": [
+    "NVDA"
+   ],
+   "seen": "2026-12-21T02:00:00Z",
+   "others": [],
+   "ja": "インドまとめ：米国との貿易やエヌビディア・現代自動車の投資を呼び込むも、熟練人材は不足",
+   "imp": 1
+  },
+  {
+   "title": "Micron Taoyuan labor talks fail again over labor peace clause",
+   "url": "https://www.digitimes.com/news/a20261218PD239/labor-micron-management.html",
+   "source": "DIGITIMES",
+   "lang": "en",
+   "topic": "メモリ",
+   "companies": [
+    "MU"
+   ],
+   "seen": "2026-12-21T02:00:00Z",
+   "others": [],
+   "ja": "マイクロン桃園工場の労使交渉がまた決裂 労使平和条項で対立",
+   "imp": 1
+  },
+  {
+   "title": "米上院、半導体規制法案を可決 エヌビディア問題受け",
+   "url": "https://www.chunichi.co.jp:443/article/1356100",
+   "source": "中日新聞",
+   "lang": "ja",
+   "topic": "規制・政策",
+   "companies": [
+    "NVDA"
+   ],
+   "seen": "2026-12-21T01:45:00Z",
+   "others": [],
+   "imp": 2
+  },
+  {
+   "title": "米共和党議員、商務長官に疑義 エヌビディア巡り調査継続",
+   "url": "https://www.chunichi.co.jp:443/article/1356095",
+   "source": "中日新聞",
+   "lang": "ja",
+   "topic": "規制・政策",
+   "companies": [
+    "NVDA"
+   ],
+   "seen": "2026-12-21T01:45:00Z",
+   "others": [],
+   "imp": 1
+  },
+  {
+   "title": "US Senate passes export-control bill amid Nvidia concerns",
+   "url": "https://www.theguardian.com/us-news/2026/dec/20/senate-passes-chip-export-control-bill-nvidia",
+   "source": "The Guardian",
+   "lang": "en",
+   "topic": "規制・政策",
+   "companies": [
+    "NVDA"
+   ],
+   "seen": "2026-12-21T01:00:00Z",
+   "others": [
+    "Nikkei Asia",
+    "CNA"
+   ],
+   "ja": "米上院、エヌビディアへの懸念のなか輸出規制法案を可決",
+   "imp": 2
+  },
+  {
+   "title": "Exports up 83.5% in first 20 days of Dec. on strong chip demand",
+   "url": "https://www.koreaherald.com/article/10975513",
+   "source": "The Korea Herald",
+   "lang": "en",
+   "topic": "製品・企業",
+   "companies": [],
+   "seen": "2026-12-21T01:00:00Z",
+   "others": [],
+   "ja": "韓国の12月1〜20日の輸出、83.5%増 半導体の需要が好調",
+   "imp": 3
+  },
+  {
+   "title": "米、日本企業3社を輸出規制の対象に AI半導体の流出に関与と判断",
+   "url": "https://japan.cnet.com/article/35256682/",
+   "source": "CNET Japan",
+   "lang": "ja",
+   "topic": "規制・政策",
+   "companies": [],
+   "seen": "2026-12-21T01:00:00Z",
+   "others": [],
+   "imp": 3
+  },
+  {
+   "title": "US blacklists Megaspeed's Indonesian unit and 46 others amid Nvidia chip crackdown",
+   "url": "https://www.businesstimes.com.sg/international/global/us-blacklists-megaspeeds-indonesian-unit-and-46-others-amid-nvidia-chip-crackdown",
+   "source": "The Business Times",
+   "lang": "en",
+   "topic": "規制・政策",
+   "companies": [
+    "NVDA"
+   ],
+   "seen": "2026-12-21T00:15:00Z",
+   "others": [],
+   "ja": "米国、メガスピードのインドネシア部門など47の企業・団体を規制対象に エヌビディア製半導体の取り締まり",
+   "imp": 3
+  },
+  {
+   "title": "US Commerce Secretary Lutnick faces fresh Republican criticism over Nvidia chips",
+   "url": "https://www.businesstimes.com.sg/companies-markets/lutnick-faces-fresh-republican-criticism-over-nvidia-chips",
+   "source": "The Business Times",
+   "lang": "en",
+   "topic": "製品・企業",
+   "companies": [
+    "NVDA"
+   ],
+   "seen": "2026-12-21T00:15:00Z",
+   "others": [],
+   "ja": "ラトニック米商務長官、エヌビディア製半導体をめぐり共和党から新たな批判",
+   "imp": 1
+  },
+  {
+   "title": "AI chip export controls pass US Senate in measure aimed at China",
+   "url": "https://www.businesstimes.com.sg/companies-markets/ai-chip-export-controls-pass-us-senate-measure-aimed-china",
+   "source": "The Business Times",
+   "lang": "en",
+   "topic": "規制・政策",
+   "companies": [],
+   "seen": "2026-12-21T00:15:00Z",
+   "others": [],
+   "ja": "AI半導体の輸出規制が米上院を通過、中国が念頭",
+   "imp": 2
+  },
+  {
+   "title": "US Senator Josh Hawley proposes nationwide moratorium on AI data centers until help can be given to American families who 'bear the burden of high utility bills'",
+   "url": "https://www.techradar.com/pro/us-senator-josh-hawley-proposes-nationwide-moratorium-on-ai-data-centers-until-help-can-be-given-to-american-families-who-bear-the-burden-of-high-utility-bills",
+   "source": "TechRadar",
+   "lang": "en",
+   "topic": "規制・政策",
+   "companies": [],
+   "seen": "2026-12-20T22:00:00Z",
+   "others": [],
+   "ja": "米ホーリー上院議員、AIデータセンター建設の全国的な一時停止を提案 電気代に苦しむ家庭への支援を求める",
+   "imp": 2
+  },
+  {
+   "title": "US Senate passes new chip export controls",
+   "url": "https://techcrunch.com/2026/12/20/us-senate-passes-new-chip-export-controls/",
+   "source": "TechCrunch",
+   "lang": "en",
+   "topic": "規制・政策",
+   "companies": [],
+   "seen": "2026-12-20T22:00:00Z",
+   "others": [
+    "The Straits Times"
+   ],
+   "ja": "米上院、新たな半導体輸出規制を可決",
+   "imp": 2
+  },
+  {
+   "title": "SpaceX's Colossus 2 AI data center is releasing 19 times more pollution than expected — and a NASA satellite just caught the plume from orbit",
+   "url": "https://www.techradar.com/pro/one-ai-data-center-belonging-to-spacex-produced-enough-pollution-to-be-seen-from-space",
+   "source": "TechRadar",
+   "lang": "en",
+   "topic": "データセンター・電力",
+   "companies": [],
+   "seen": "2026-12-20T21:15:00Z",
+   "others": [],
+   "ja": "スペースXのAIデータセンター「Colossus 2」、汚染物質の排出が想定の19倍 NASAの衛星が煙を観測",
+   "imp": 1
+  },
+  {
+   "title": "Anthropic is taking on $125 million a year in junk-bond interest for a $5.25 billion Kentucky AI data center — an unusual deal as landlords struggle to raise cash",
+   "url": "https://www.techradar.com/pro/anthropic-is-offering-to-pay-the-interest-on-a-data-center-landlords-usd5-25-billion-debt-financing",
+   "source": "TechRadar",
+   "lang": "en",
+   "topic": "データセンター・電力",
+   "companies": [
+    "ANT"
+   ],
+   "seen": "2026-12-20T21:15:00Z",
+   "others": [],
+   "ja": "アンソロピック、52.5億ドルのケンタッキー州AIデータセンターで年1.25億ドルの利息を負担へ 異例の契約",
+   "imp": 2
+  },
+  {
+   "title": "Senate approves chip export control bills amid Nvidia scandal",
+   "url": "https://www.cnbc.com/2026/12/20/senate-passed-chip-export-control-bills-nvidia-scandal-china.html",
+   "source": "CNBC",
+   "lang": "en",
+   "topic": "規制・政策",
+   "companies": [
+    "NVDA"
+   ],
+   "seen": "2026-12-20T18:15:00Z",
+   "others": [],
+   "ja": "米上院、エヌビディア問題のさなかに半導体の輸出規制法案を可決",
+   "imp": 2
+  },
+  {
+   "title": "US blacklists three Nvidia-backed Japanese AI firms for chip smuggling, adds them to Entity List — move comes amid scrutiny of Nvidia, Commerce Sec. Lutnick for chip smuggling",
+   "url": "https://www.tomshardware.com/tech-industry/policy/us-blacklists-three-nvidia-backed-japanese-ai-firms-for-chip-smuggling-adds-them-to-entity-list-move-comes-amid-scrutiny-of-nvidia-commerce-sec-lutnick-for-chip-smuggling",
+   "source": "Tom's Hardware",
+   "lang": "en",
+   "topic": "規制・政策",
+   "companies": [
+    "NVDA"
+   ],
+   "seen": "2026-12-20T17:15:00Z",
+   "others": [],
+   "ja": "米国、エヌビディアが出資する日本のAI企業3社を半導体の密輸でエンティティー・リストに追加",
+   "imp": 3
+  },
+  {
+   "title": "AMD runs DeepSeek's massive 763-billion-parameter AI model on a single 192GB Ryzen chip by keeping a 135GB lookup table on the SSD — hits up to 32 tokens per second with a drafter",
+   "url": "https://www.tomshardware.com/tech-industry/artificial-intelligence/amd-runs-deepseeks-massive-763-billion-parameter-flash-ai-model-on-a-single-192gb-ryzen-chip-by-keeping-a-135gb-lookup-table-on-the-ssd-hits-up-to-32-tokens-per-second-with-a-drafter",
+   "source": "Tom's Hardware",
+   "lang": "en",
+   "topic": "製品・企業",
+   "companies": [
+    "AMD"
+   ],
+   "seen": "2026-12-20T16:45:00Z",
+   "others": [],
+   "ja": "AMD、7630億パラメーターのDeepSeekのAIモデルをメモリ192GBのRyzen 1個で動作 135GBの参照表をSSDに置く工夫",
+   "imp": 1
+  }
+ ]
+}

@@ -66,6 +66,11 @@ GitHub Actions（毎晩 21:17 JST）
 - 英語は `en_sources` に書いた媒体だけ、日本語は外した媒体以外のすべてが対象です。話題と会社名は見出しの言葉から付けます。
 - 配信記事などほぼ同じ見出しは1本にまとめ、「ほか○媒体」と表示します。
 - 「今日のポイント」（`docs/data/digest.json`）と英語の見出しの日本語訳（`docs/data/news_ja.json`）、重要度（`docs/data/news_importance.json`）は、Claude の定期タスクが1日2回書きます。`python -m scraper.digest --check` で形を点検します。
+- その日が終わると `docs/news/日付.html` ができ、期限なしで残ります（`scraper/news_archive.py`）。もとのデータは `docs/data/news/日付.json` で、見出し・訳・重要度と、その日の最後の「今日のポイント」が入ります。
+
+### 自動更新の時刻（scraper/clock.py）
+
+GitHub の予約実行は数時間遅れたり飛んだりするため、`scraper/clock.py` が更新の古さを見て、ニュースは約2時間おき、決算は日本時間の6時半すぎと17時半すぎに動かします。見張りは `news.yml` の最後と、約1時間ごとの `clock.yml` に入ります。`clock.yml` は、リポジトリの Settings → Environments に `hourly-clock` を作り、Wait timer を60分にすると動き始めます。
 
 ## 設計で判断したこと
 

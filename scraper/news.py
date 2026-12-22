@@ -18,7 +18,7 @@ import sys
 import zipfile
 from collections import Counter
 from concurrent.futures import ThreadPoolExecutor
-from datetime import datetime, timedelta, timezone
+from datetime import date, datetime, timedelta, timezone
 from pathlib import Path
 from urllib.parse import urlparse
 
@@ -263,28 +263,69 @@ def _hm(t: datetime) -> str:
     return f"{t.hour}:{t.minute:02d}"
 
 
-def digest_html(digest: dict, comp: dict[str, str], now: datetime) -> str:
-    """今日のポイント。2日より古いものは「今日」と言えないので出さない。"""
-    if not digest.get("points") or now - _t(digest["updated_at"]) > timedelta(hours=48):
+def digest_panel(digest: dict, comp: dict[str, str], heading: str, root: str = "") -> str:
+    if not digest.get("points"):
         return ""
     t = _t(digest["updated_at"]).astimezone(JST)
     lis = ""
     for p in digest["points"]:
-        chips = "".join(f'<a class="news-co" href="c/{esc(c)}.html">{esc(comp[c])}</a>' for c in p.get("companies", []) if c in comp)
+        chips = "".join(f'<a class="news-co" href="{root}c/{esc(c)}.html">{esc(comp[c])}</a>' for c in p.get("companies", []) if c in comp)
         links = "、".join(f'<a href="{esc(x["url"])}" target="_blank" rel="noopener">{esc(x["source"])}</a>'
                          for x in p["links"] if re.match(r"https?://", x["url"]))
         lis += (f'<li><h3>{esc(p["title"])}</h3><p>{esc(p["body"])}</p>'
                 f'<div class="news-meta"><span>元の記事：{links}</span>{chips}</div></li>')
     return f"""
       <section class="panel" aria-labelledby="digest-h">
-        <div class="panel-head"><h2 id="digest-h">今日のポイント</h2><span class="muted small">{t.month}月{t.day}日 {_hm(t)} 時点</span></div>
+        <div class="panel-head"><h2 id="digest-h">{esc(heading)}</h2><span class="muted small">{t.month}月{t.day}日 {_hm(t)} 時点</span></div>
         <ol class="digest">{lis}</ol>
         <p class="note">報道をもとにAI（Claude）が書いた短いまとめです。まちがいがあり得るので、大事なことは元の記事で確かめてください。投資の助言ではありません。</p>
       </section>"""
 
 
+def digest_html(digest: dict, comp: dict[str, str], now: datetime) -> str:
+    """今日のポイント。2日より古いものは「今日」と言えないので出さない。"""
+    if not digest.get("points") or now - _t(digest["updated_at"]) > timedelta(hours=48):
+        return ""
+    return digest_panel(digest, comp, "今日のポイント")
+
+
+def news_li(i: dict, comp: dict[str, str], ja: str | None, imp: int, image: str, root: str = "") -> str:
+    """見出し1本。root はサイトのトップまでの道のり（日ごとのページでは "../"）。"""
+    t = _t(i["seen"]).astimezone(JST)
+    chips = "".join(f'<a class="news-co" href="{root}c/{esc(c)}.html">{esc(comp[c])}</a>' for c in i["companies"] if c in comp)
+    others = f'<span class="muted small" title="{esc("、".join(i["others"]))}">ほか{len(i["others"])}媒体</span>' if i["others"] else ""
+    lang = '<span class="badge b-est">英語</span>' if i["lang"] == "en" else ""
+    ja = ja if i["lang"] == "en" else None
+    attr = ' lang="en"' if i["lang"] == "en" and not ja else ""
+    orig = f'<div class="news-orig" lang="en">{esc(i["title"])}</div>' if ja else ""
+    imp_html = f'<span class="badge imp-{imp}">重要度 {IMP_NAME[imp]}</span>' if imp in IMP_NAME else ""
+    return (f'<li data-topic="{esc(i["topic"])}" data-lang="{i["lang"]}" data-imp="{imp}">'
+            f'<a class="news-img" href="{esc(i["url"])}" target="_blank" rel="noopener" tabindex="-1" aria-hidden="true"><img src="{root}img/news/{image}.webp" width="96" height="64" alt="" loading="lazy" decoding="async"></a>'
+            f'<div class="news-text"><a class="news-title"{attr} href="{esc(i["url"])}" target="_blank" rel="noopener">{esc(ja or i["title"])}</a>{orig}'
+            f'<div class="news-meta">{imp_html}<time datetime="{esc(i["seen"])}">{_hm(t)}</time><span>{esc(i["source"])}</span>{others}{lang}'
+            f'<span class="badge b-done">{esc(i["topic"])}</span>{chips}</div></div></li>')
+
+
+def filters_html() -> str:
+    buttons = "".join(f'<button type="button" data-topic="{esc(t)}" aria-pressed="false">{esc(t)}</button>' for t in TOPIC_ORDER)
+    return f"""
+      <div class="filters panel" id="news-filters" hidden>
+        <div class="filter-group" role="group" aria-label="重要度"><span class="filter-label">重要度</span><button type="button" data-imp="0" aria-pressed="true">すべて</button><button type="button" data-imp="3" aria-pressed="false">大だけ</button><button type="button" data-imp="2" aria-pressed="false">中以上</button></div>
+        <div class="filter-group" role="group" aria-label="話題"><span class="filter-label">話題</span><button type="button" data-topic="" aria-pressed="true">すべて</button>{buttons}</div>
+        <div class="filter-group" role="group" aria-label="言語"><span class="filter-label">言語</span><button type="button" data-lang="" aria-pressed="true">すべて</button><button type="button" data-lang="ja" aria-pressed="false">日本語</button><button type="button" data-lang="en" aria-pressed="false">英語</button></div>
+      </div>
+      <p class="panel next-body muted" id="news-empty" hidden>この条件のニュースはありません。</p>"""
+
+
+def notes_html() -> str:
+    credit_html = "".join(f'<li><a href="{esc(c["source"])}" target="_blank" rel="noopener">{esc(c["title"])}</a>（{esc(c["author"])}、{esc(c["license"])}）</li>'
+                          for c in news_images.credits().values())
+    return f"""      <p class="note">見出しを押すと元の記事が開きます（会員限定の記事もあります）。時刻は記事が見つかった日本時間で、公開から少し遅れることがあります。話題と会社名は見出しの言葉から自動で付けているので、まちがうことがあります。英語の見出しの日本語訳と重要度はAI（Claude）が1日2回まとめて付けます。重要度は「大」が業界全体や多くの銘柄に関わるもの、「中」が個別の会社に関わるもの、「小」が背景や読み物などの目安です。まだ付いていない新しい見出しは「すべて」のときだけ表示します。ニュースのデータは <a href="https://www.gdeltproject.org/" target="_blank" rel="noopener">The GDELT Project</a> を利用しています。</p>
+      <details class="note news-credits"><summary>見出しの横の写真について</summary><p>内容に合わせて自動で選んだイメージ画像で、記事の写真ではありません。写っている製品・建物・場所が、その記事のものとは限りません。すべて Wikimedia Commons の、自由に使える写真（CC0・パブリックドメイン）を小さく切り抜いて使っています。</p><ul>{credit_html}</ul></details>"""
+
+
 def news_page(store: dict, companies: list[dict], digest: dict | None = None, trans: dict | None = None,
-              importance: dict | None = None) -> str:
+              importance: dict | None = None, archived: list[date] | tuple = ()) -> str:
     trans = trans or {}
     importance = importance or {}
     comp = {c["id"]: c["name"] for c in companies}
@@ -294,20 +335,7 @@ def news_page(store: dict, companies: list[dict], digest: dict | None = None, tr
     recent = [i for i in items if _t(store["generated_at"]) - _t(i["seen"]) <= timedelta(hours=24)]
 
     def li(i: dict) -> str:
-        t = _t(i["seen"]).astimezone(JST)
-        chips = "".join(f'<a class="news-co" href="c/{esc(c)}.html">{esc(comp[c])}</a>' for c in i["companies"] if c in comp)
-        others = f'<span class="muted small" title="{esc("、".join(i["others"]))}">ほか{len(i["others"])}媒体</span>' if i["others"] else ""
-        lang = '<span class="badge b-est">英語</span>' if i["lang"] == "en" else ""
-        ja = trans.get(i["url"]) if i["lang"] == "en" else None
-        attr = ' lang="en"' if i["lang"] == "en" and not ja else ""
-        orig = f'<div class="news-orig" lang="en">{esc(i["title"])}</div>' if ja else ""
-        imp = importance.get(i["url"], 0)
-        imp_html = f'<span class="badge imp-{imp}">重要度 {IMP_NAME[imp]}</span>' if imp in IMP_NAME else ""
-        return (f'<li data-topic="{esc(i["topic"])}" data-lang="{i["lang"]}" data-imp="{imp}">'
-                f'<a class="news-img" href="{esc(i["url"])}" target="_blank" rel="noopener" tabindex="-1" aria-hidden="true"><img src="img/news/{images[i["url"]]}.webp" width="96" height="64" alt="" loading="lazy" decoding="async"></a>'
-                f'<div class="news-text"><a class="news-title"{attr} href="{esc(i["url"])}" target="_blank" rel="noopener">{esc(ja or i["title"])}</a>{orig}'
-                f'<div class="news-meta">{imp_html}<time datetime="{esc(i["seen"])}">{_hm(t)}</time><span>{esc(i["source"])}</span>{others}{lang}'
-                f'<span class="badge b-done">{esc(i["topic"])}</span>{chips}</div></div></li>')
+        return news_li(i, comp, trans.get(i["url"]), importance.get(i["url"], 0), images[i["url"]])
 
     # この24時間のまとめ
     topics = Counter(i["topic"] for i in recent)
@@ -327,31 +355,24 @@ def news_page(store: dict, companies: list[dict], digest: dict | None = None, tr
         days.setdefault(_t(i["seen"]).astimezone(JST).date(), []).append(i)
     day_html = "".join(f"""
       <section class="panel news-day" aria-labelledby="d-{d}">
-        <div class="panel-head"><h2 id="d-{d}">{jp_date(d)}</h2><span class="muted small"><span class="news-count">{len(v)}</span>本</span></div>
+        <div class="panel-head"><h2 id="d-{d}">{jp_date(d)}</h2><span class="muted small"><span class="news-count">{len(v)}</span>本{f'・<a href="news/{d}.html">この日のページ</a>' if d in archived else ""}</span></div>
         <ul class="news-list">{"".join(li(i) for i in v)}</ul>
       </section>""" for d, v in days.items()) or '<section class="panel"><p class="next-body muted">まだニュースがありません。</p></section>'
 
-    buttons = "".join(f'<button type="button" data-topic="{esc(t)}" aria-pressed="false">{esc(t)}</button>' for t in TOPIC_ORDER)
-    filters = f"""
-      <div class="filters panel" id="news-filters" hidden>
-        <div class="filter-group" role="group" aria-label="重要度"><span class="filter-label">重要度</span><button type="button" data-imp="0" aria-pressed="true">すべて</button><button type="button" data-imp="3" aria-pressed="false">大だけ</button><button type="button" data-imp="2" aria-pressed="false">中以上</button></div>
-        <div class="filter-group" role="group" aria-label="話題"><span class="filter-label">話題</span><button type="button" data-topic="" aria-pressed="true">すべて</button>{buttons}</div>
-        <div class="filter-group" role="group" aria-label="言語"><span class="filter-label">言語</span><button type="button" data-lang="" aria-pressed="true">すべて</button><button type="button" data-lang="ja" aria-pressed="false">日本語</button><button type="button" data-lang="en" aria-pressed="false">英語</button></div>
-      </div>
-      <p class="panel next-body muted" id="news-empty" hidden>この条件のニュースはありません。</p>"""
-
-    credit_html = "".join(f'<li><a href="{esc(c["source"])}" target="_blank" rel="noopener">{esc(c["title"])}</a>（{esc(c["author"])}、{esc(c["license"])}）</li>'
-                          for c in news_images.credits().values())
+    archive_html = f"""
+      <section class="panel" aria-labelledby="arc-h">
+        <div class="panel-head"><h2 id="arc-h">過去のニュース</h2><a class="small" href="news/">日付の一覧</a></div>
+        <p class="next-body news-cos">{"".join(f'<a class="news-co" href="news/{d}.html">{d.month}月{d.day}日</a>' for d in archived[:14])}</p>
+      </section>""" if archived else ""
     when = f"{gen.year}年{gen.month}月{gen.day}日 {_hm(gen)}"
     title = f"AI半導体ニュースまとめ（{gen.month}月{gen.day}日更新）｜エヌビディア・TSMC・メモリ・データセンター｜{BRAND}"
     desc = ("AI半導体とデータセンターのニュースの見出しを、国内外の媒体から2時間ごとに自動で集めています。1日2回の「今日のポイント」と英語の見出しの日本語訳つき。"
             "輸出規制、株価・決算、メモリ、製造装置などの話題ごとに絞り込め、関連する会社の決算発表日も確認できます。")
     body = f"""    <nav class="crumbs small"><a href="./">カレンダー</a> › AI半導体ニュース</nav>
     <h1>AI半導体ニュース</h1>
-    <p class="lead">国内外の媒体から、AI半導体とデータセンターに関する見出しを2時間ごとに集めています。最終更新は{when}（日本時間）、新しいものから7日分まで残します。会社名を押すと決算発表日のページが開きます。</p>
-    <div class="company-main">{digest_html(digest or {}, comp, _t(store["generated_at"]))}{summary}{filters}{day_html}
-      <p class="note">見出しを押すと元の記事が開きます（会員限定の記事もあります）。時刻は記事が見つかった日本時間で、公開から少し遅れることがあります。話題と会社名は見出しの言葉から自動で付けているので、まちがうことがあります。英語の見出しの日本語訳と重要度はAI（Claude）が1日2回まとめて付けます。重要度は「大」が業界全体や多くの銘柄に関わるもの、「中」が個別の会社に関わるもの、「小」が背景や読み物などの目安です。まだ付いていない新しい見出しは「すべて」のときだけ表示します。ニュースのデータは <a href="https://www.gdeltproject.org/" target="_blank" rel="noopener">The GDELT Project</a> を利用しています。</p>
-      <details class="note news-credits"><summary>見出しの横の写真について</summary><p>内容に合わせて自動で選んだイメージ画像で、記事の写真ではありません。写っている製品・建物・場所が、その記事のものとは限りません。すべて Wikimedia Commons の、自由に使える写真（CC0・パブリックドメイン）を小さく切り抜いて使っています。</p><ul>{credit_html}</ul></details>
+    <p class="lead">国内外の媒体から、AI半導体とデータセンターに関する見出しを2時間ごとに集めています。最終更新は{when}（日本時間）、このページには新しいものから7日分を載せ、それより前は<a href="news/">日ごとのページ</a>に残します。会社名を押すと決算発表日のページが開きます。</p>
+    <div class="company-main">{digest_html(digest or {}, comp, _t(store["generated_at"]))}{summary}{filters_html()}{day_html}{archive_html}
+{notes_html()}
     </div>
     <script src="news.js?v=2" defer></script>"""
     return page_shell(title, desc, f"{SITE}news.html", body, depth="")
@@ -378,8 +399,10 @@ def main(argv: list[str]) -> int:
         store["items"] = [i for i in merge(store["items"], new) if now - _t(i["seen"]) <= KEEP]
         store["generated_at"] = now.strftime("%Y-%m-%dT%H:%M:%SZ")
         STORE.write_text(json.dumps(store, ensure_ascii=False, indent=1) + "\n", encoding="utf-8")
-    PAGE.write_text(news_page(store, companies, load_json(DIGEST, {}), load_json(TRANS, {}),
-                              load_json(IMPORTANCE, {})), encoding="utf-8")
+    from scraper import news_archive   # news_archive もこのファイルを使うので、ここで読み込む
+    digest, trans, importance = load_json(DIGEST, {}), load_json(TRANS, {}), load_json(IMPORTANCE, {})
+    days = news_archive.update(store, companies, digest, trans, importance, KEEP)
+    PAGE.write_text(news_page(store, companies, digest, trans, importance, days), encoding="utf-8")
     print(f"ニュース {len(store['items'])}本のページを書き出しました")
     return 0
 

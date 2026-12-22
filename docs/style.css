@@ -371,3 +371,11 @@ dl.an-impact { display: block; margin: 0 0 12px; }
 .an-card { scroll-margin-top: 12px; }
 .an-card h3 { margin: 0; font-size: 17px; }
 .an-toc li > a { min-width: 0; }
+
+/* 日ごとのニュース（docs/news/） */
+.news-pager { display: flex; justify-content: space-between; gap: 12px; font-size: 14px; }
+.news-index { list-style: none; margin: 0; padding: 0; }
+.news-index li { padding: 12px 16px; border-bottom: 1px solid var(--line-2); }
+.news-index li:last-child { border-bottom: 0; }
+.news-index a { font-weight: 700; margin-right: 10px; }
+.news-index p { margin: 4px 0 0; font-size: 14px; line-height: 1.7; }

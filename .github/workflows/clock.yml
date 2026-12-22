@@ -1,0 +1,26 @@
+name: 自動更新の時計
+
+# GitHub の予約実行（schedule）は何時間も遅れるので、その代わりに約1時間ごとに自分をもう一度動かし、
+# ニュースと決算の更新が古くなっていたら動かす（scraper/clock.py）。
+# 1時間の待ちは Environment「hourly-clock」の Wait timer（60分）が受け持つ。待っているあいだ、計算機は使わない。
+# 止めたいときは、この画面で「Disable workflow」を選ぶ。止まっていれば news.yml が動いたときに自動で再開する。
+on:
+  workflow_dispatch: {}
+
+permissions:
+  contents: read
+  actions: write
+
+concurrency:
+  group: clock
+
+jobs:
+  tick:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    environment: hourly-clock
+    steps:
+      - uses: actions/checkout@v4
+      - run: python3 -m scraper.clock
+        env:
+          GITHUB_TOKEN: ${{ github.token }}
