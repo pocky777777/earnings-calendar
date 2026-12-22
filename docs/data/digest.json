@@ -1,67 +1,38 @@
 {
- "updated_at": "2026-12-22T03:32:27Z",
+ "updated_at": "2026-12-22T08:43:50Z",
  "points": [
   {
-   "title": "米議会、AI半導体の輸出規制を強める法案を可決",
-   "body": "米下院が21日、上院に続いて法案を331対0で可決し、トランプ大統領の署名を待つ段階になりました。中国などへの先端AI半導体の販売に許可を求め、製造装置の販売や保守も制限する内容です。同盟国にも同じような装置の規制を求めるため、日本の製造装置メーカーの中国向けの売上に影響が出る可能性があります。",
+   "title": "日経平均は4日ぶりに反落、半導体株が下げを主導",
+   "body": "22日の日経平均は425円安い6万1013円で取引を終えました。米国の半導体輸出規制法案が重しとなり、アドバンテストと東京エレクトロンの2社だけで指数を約374円押し下げました。ソフトバンクGやイビデンも下げた一方、自動車や医薬品の株は堅調で、東証株価指数（TOPIX）は上がっています。",
    "companies": [
-    "NVDA",
+    "6857",
     "8035",
-    "7735",
-    "6525"
+    "9984",
+    "4062"
    ],
    "links": [
     {
-     "source": "アルジャジーラ",
-     "url": "https://www.aljazeera.com/news/2026/12/21/us-house-votes-to-tighten-ai-chip-exports-to-china-amid-nvidia-scandal"
+     "source": "財経新聞",
+     "url": "https://www.zaikei.co.jp/article/20261222/883757.html"
+    }
+   ]
+  },
+  {
+   "title": "ASML、米国の輸出規制法案で半導体不足が悪化するおそれと警告",
+   "body": "オランダの製造装置大手ASMLが、米議会を通った法案は世界の半導体不足を悪化させかねないと述べました。2027年に生産能力を増やす計画は変えていません。法案は、日本やオランダなどの同盟国に150日以内に中国向けの規制をそろえるよう迫る内容とされ、日本の装置メーカーにも関わります。中国は対抗措置を取る構えで、トランプ大統領の署名はまだ確認されていません。",
+   "companies": [
+    "ASML",
+    "8035",
+    "7735"
+   ],
+   "links": [
+    {
+     "source": "Free Malaysia Today（AFP）",
+     "url": "https://www.freemalaysiatoday.com/category/business/2026/12/22/us-chip-restrictions-could-disrupt-global-supplies"
     },
     {
-     "source": "The Korea Times",
-     "url": "https://www.koreatimes.co.kr/world/20261222/us-house-approves-broad-chips-export-control-legislation-sends-bill-to-trump"
-    }
-   ]
-  },
-  {
-   "title": "米商務省、日本のAI関連3社を規制対象に追加",
-   "body": "米商務省が、AI半導体の横流しに関わったとして、ユビタス、ビジュアルテクノロジー、NHPソリューションの東京の3社を規制対象のリストに加えました。同時に加わったのは合わせて47の企業・団体です。3社はエヌビディアの先端半導体などを手に入れにくくなります。どの取引が問題だったかは公表されていません。",
-   "companies": [
-    "NVDA"
-   ],
-   "links": [
-    {
-     "source": "Tom's Hardware",
-     "url": "https://www.tomshardware.com/tech-industry/policy/us-blacklists-three-nvidia-backed-japanese-ai-firms-for-chip-smuggling-adds-them-to-entity-list-move-comes-amid-scrutiny-of-nvidia-commerce-sec-lutnick-for-chip-smuggling"
-    },
-    {
-     "source": "The Business Times",
-     "url": "https://www.businesstimes.com.sg/international/global/us-blacklists-megaspeeds-indonesian-unit-and-46-others-amid-nvidia-chip-crackdown"
-    }
-   ]
-  },
-  {
-   "title": "韓国の半導体輸出、12月1〜20日は前年の3倍以上",
-   "body": "韓国の12月1〜20日の輸出は、前の年の同じ時期より83.5%増えて789億ドルでした。このうち半導体は237.3%増の392.7億ドルで、全体のほぼ半分を占めます。サムスン電子とSKハイニックスが強いメモリの需要が、12月も続いていることを示す数字です。",
-   "companies": [
-    "005930.KS",
-    "SKHY"
-   ],
-   "links": [
-    {
-     "source": "The Korea Herald",
-     "url": "https://www.koreaherald.com/article/10975513"
-    }
-   ]
-  },
-  {
-   "title": "キオクシア、データセンター向けSSDの組み立てを自社に",
-   "body": "キオクシアが、東芝のフィリピン子会社が手がけるデータセンター・企業向けSSDの製造事業を買い取ることで合意しました。金額は非公表で、日経アジアは300億円以上と推定しています。完了は2027年11月の予定です。組み立ての拠点を自社で持つのがねらいで、メモリそのものの生産が増えるわけではありません。",
-   "companies": [
-    "285A"
-   ],
-   "links": [
-    {
-     "source": "Tom's Hardware",
-     "url": "https://www.tomshardware.com/pc-components/ssds/kioxia-to-buy-the-toshiba-business-that-assembles-its-data-center-ssds-as-ai-demand-grows-toshiba-keeps-hard-drives-and-aims-to-nearly-double-production-capacity"
+     "source": "The Next Web",
+     "url": "https://thenextweb.com/news/netherlands-match-act-us-chip-export-controls"
     }
    ]
   }
