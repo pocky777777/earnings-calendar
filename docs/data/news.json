@@ -1,7 +1,7 @@
 {
  "cursor": {
-  "en": "2026-12-22T21:00:00Z",
-  "ja": "2026-12-22T20:45:00Z"
+  "en": "2026-12-22T21:45:00Z",
+  "ja": "2026-12-22T21:30:00Z"
  },
  "items": [
   {
@@ -2258,7 +2258,68 @@
    "companies": [],
    "seen": "2026-12-22T20:15:00Z",
    "others": []
+  },
+  {
+   "title": "米エヌビディアを１段階格下げ Ｓ＆Ｐ、内部統制に不備",
+   "url": "https://373news.com/news/national/detail/2026122301000035/",
+   "source": "南日本新聞",
+   "lang": "ja",
+   "topic": "製品・企業",
+   "companies": [
+    "NVDA"
+   ],
+   "seen": "2026-12-22T21:00:00Z",
+   "others": [
+    "中日新聞"
+   ]
+  },
+  {
+   "title": "Congressional Christmas crackdown on Chinese chip sales may as well have been an empty box",
+   "url": "https://www.theregister.com/public-sector/2026/12/22/congressional-christmas-crackdown-on-chinese-chip-sales-may-as-well-have-been-an-empty-box/5318211",
+   "source": "The Register",
+   "lang": "en",
+   "topic": "規制・政策",
+   "companies": [],
+   "seen": "2026-12-22T21:15:00Z",
+   "others": []
+  },
+  {
+   "title": "This Nvidia ETF is up about 40% in the quarter. Think twice before you hop in",
+   "url": "https://www.cnbc.com/2026/12/22/nvidia-inverse-etf-performance-and-risks.html",
+   "source": "CNBC",
+   "lang": "en",
+   "topic": "株価・決算",
+   "companies": [
+    "NVDA"
+   ],
+   "seen": "2026-12-22T21:15:00Z",
+   "others": []
+  },
+  {
+   "title": "Another setback for Nvidia — plus, what to make of Meta's latest move in AI",
+   "url": "https://www.cnbc.com/investingclub/2026/12/22/another-setback-for-nvidia-plus-what-to-make-of-metas-latest-move-in-ai.html",
+   "source": "CNBC",
+   "lang": "en",
+   "topic": "製品・企業",
+   "companies": [
+    "NVDA",
+    "META"
+   ],
+   "seen": "2026-12-22T21:15:00Z",
+   "others": []
+  },
+  {
+   "title": "Intel'd Lip-Bu Tan reveals US$2.2B AI GPU commitment",
+   "url": "https://www.digitimes.com/news/a20261222PD227/intel-ceo-market-production-nvidia.html",
+   "source": "DIGITIMES",
+   "lang": "en",
+   "topic": "製品・企業",
+   "companies": [
+    "INTC"
+   ],
+   "seen": "2026-12-22T21:15:00Z",
+   "others": []
   }
  ],
- "generated_at": "2026-12-22T20:53:24Z"
+ "generated_at": "2026-12-22T21:44:08Z"
 }

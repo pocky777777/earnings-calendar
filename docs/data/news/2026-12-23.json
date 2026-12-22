@@ -2,6 +2,76 @@
  "date": "2026-12-23",
  "items": [
   {
+   "title": "Congressional Christmas crackdown on Chinese chip sales may as well have been an empty box",
+   "url": "https://www.theregister.com/public-sector/2026/12/22/congressional-christmas-crackdown-on-chinese-chip-sales-may-as-well-have-been-an-empty-box/5318211",
+   "source": "The Register",
+   "lang": "en",
+   "topic": "規制・政策",
+   "companies": [],
+   "seen": "2026-12-22T21:15:00Z",
+   "others": [],
+   "ja": "米議会の対中半導体規制、クリスマスの「空箱」も同然か（論評）",
+   "imp": 1
+  },
+  {
+   "title": "Intel'd Lip-Bu Tan reveals US$2.2B AI GPU commitment",
+   "url": "https://www.digitimes.com/news/a20261222PD227/intel-ceo-market-production-nvidia.html",
+   "source": "DIGITIMES",
+   "lang": "en",
+   "topic": "製品・企業",
+   "companies": [
+    "INTC"
+   ],
+   "seen": "2026-12-22T21:15:00Z",
+   "others": [],
+   "ja": "インテルのリップブー・タンCEO、AI向けGPUで22億ドルの購入約束を明かす",
+   "imp": 2
+  },
+  {
+   "title": "Another setback for Nvidia — plus, what to make of Meta's latest move in AI",
+   "url": "https://www.cnbc.com/investingclub/2026/12/22/another-setback-for-nvidia-plus-what-to-make-of-metas-latest-move-in-ai.html",
+   "source": "CNBC",
+   "lang": "en",
+   "topic": "製品・企業",
+   "companies": [
+    "NVDA",
+    "META"
+   ],
+   "seen": "2026-12-22T21:15:00Z",
+   "others": [],
+   "ja": "エヌビディアにまた逆風 メタのAIでの新たな動きも読み解く",
+   "imp": 1
+  },
+  {
+   "title": "This Nvidia ETF is up about 40% in the quarter. Think twice before you hop in",
+   "url": "https://www.cnbc.com/2026/12/22/nvidia-inverse-etf-performance-and-risks.html",
+   "source": "CNBC",
+   "lang": "en",
+   "topic": "株価・決算",
+   "companies": [
+    "NVDA"
+   ],
+   "seen": "2026-12-22T21:15:00Z",
+   "others": [],
+   "ja": "エヌビディアの下落で利益が出るETF、この四半期に約40%上昇 飛びつく前に注意",
+   "imp": 1
+  },
+  {
+   "title": "米エヌビディアを１段階格下げ Ｓ＆Ｐ、内部統制に不備",
+   "url": "https://373news.com/news/national/detail/2026122301000035/",
+   "source": "南日本新聞",
+   "lang": "ja",
+   "topic": "製品・企業",
+   "companies": [
+    "NVDA"
+   ],
+   "seen": "2026-12-22T21:00:00Z",
+   "others": [
+    "中日新聞"
+   ],
+   "imp": 2
+  },
+  {
    "title": "Rare Earth Stocks Jump As China Vows Payback For Chip Controls",
    "url": "https://www.investors.com/news/rare-earth-stocks-jump-china-vows-payback-congress-chip-controls/",
    "source": "Investor's Business Daily",
@@ -9,7 +79,9 @@
    "topic": "株価・決算",
    "companies": [],
    "seen": "2026-12-22T20:15:00Z",
-   "others": []
+   "others": [],
+   "ja": "レアアース関連株が急伸 中国が半導体規制への報復を表明",
+   "imp": 2
   },
   {
    "title": "Nvidia is trading at a steep discount. I'm not passing up this opportunity",
@@ -21,7 +93,9 @@
     "NVDA"
    ],
    "seen": "2026-12-22T20:00:00Z",
-   "others": []
+   "others": [],
+   "ja": "エヌビディア株は大幅に割安、この機会は見送らない（論評）",
+   "imp": 1
   },
   {
    "title": "AI chip export bill: Why, when, and how China may choose to retaliate",
@@ -31,7 +105,9 @@
    "topic": "規制・政策",
    "companies": [],
    "seen": "2026-12-22T20:00:00Z",
-   "others": []
+   "others": [],
+   "ja": "AI半導体の輸出法案：中国が報復に動く理由と時期、方法",
+   "imp": 1
   },
   {
    "title": "S&P downgrades Nvidia one notch amid governance concerns, export scrutiny",
@@ -43,7 +119,9 @@
     "NVDA"
    ],
    "seen": "2026-12-22T20:00:00Z",
-   "others": []
+   "others": [],
+   "ja": "S&P、エヌビディアを1段階格下げ 企業統治への懸念と輸出をめぐる調査で",
+   "imp": 2
   },
   {
    "title": "エヌビディア「ＡＡマイナス」に1段階格下げ、経営監督に不備＝Ｓ＆Ｐ",
@@ -55,7 +133,8 @@
     "NVDA"
    ],
    "seen": "2026-12-22T19:30:00Z",
-   "others": []
+   "others": [],
+   "imp": 2
   },
   {
    "title": "米レアアース関連株が軒並み高 半導体輸出規制で中国が対抗措置の思惑",
@@ -65,7 +144,8 @@
    "topic": "規制・政策",
    "companies": [],
    "seen": "2026-12-22T19:00:00Z",
-   "others": []
+   "others": [],
+   "imp": 2
   },
   {
    "title": "Silicon Valley's Most Well-Connected Chip CEO Is Expanding His Empire",
@@ -75,7 +155,9 @@
    "topic": "製品・企業",
    "companies": [],
    "seen": "2026-12-22T18:45:00Z",
-   "others": []
+   "others": [],
+   "ja": "シリコンバレーで最も人脈の広い半導体CEO、事業の幅を拡大",
+   "imp": 1
   },
   {
    "title": "Nvidia credit rating cut by S&P because of 'potential export-control violations' and 'executive oversight'",
@@ -87,7 +169,9 @@
     "NVDA"
    ],
    "seen": "2026-12-22T17:45:00Z",
-   "others": []
+   "others": [],
+   "ja": "S&P、エヌビディアの信用格付けを引き下げ 「輸出規制違反の可能性」と「経営陣の監督」を理由に",
+   "imp": 3
   },
   {
    "title": "S&P 500, Nasdaq open lower as chip export-control bill hits AI trade",
@@ -97,7 +181,9 @@
    "topic": "規制・政策",
    "companies": [],
    "seen": "2026-12-22T17:30:00Z",
-   "others": []
+   "others": [],
+   "ja": "S&P500とナスダックが下げて始まる 半導体輸出規制法案がAI関連の取引に打撃",
+   "imp": 2
   },
   {
    "title": "Reactions to new US chip curbs mixed",
@@ -107,7 +193,9 @@
    "topic": "規制・政策",
    "companies": [],
    "seen": "2026-12-22T17:15:00Z",
-   "others": []
+   "others": [],
+   "ja": "米国の新たな半導体規制への反応、賛否が分かれる",
+   "imp": 1
   },
   {
    "title": "Baird's favorite stocks for 2027 include chip and data center plays that could more than double",
@@ -117,7 +205,9 @@
    "topic": "株価・決算",
    "companies": [],
    "seen": "2026-12-22T17:15:00Z",
-   "others": []
+   "others": [],
+   "ja": "ベアードが選ぶ2027年の注目株 半導体やデータセンター関連も",
+   "imp": 1
   },
   {
    "title": "ASML and EU condemn new US bans on chipmaking equipment for China — warn servicing curbs could worsen chip shortages and put IP at risk",
@@ -129,7 +219,9 @@
     "ASML"
    ],
    "seen": "2026-12-22T16:45:00Z",
-   "others": []
+   "others": [],
+   "ja": "ASMLとEU、米国の対中半導体製造装置の新たな禁止を非難 保守の制限が半導体不足を悪化させ知的財産も危険にさらすと警告",
+   "imp": 2
   },
   {
    "title": "Amazon goes nuclear with deal for 12 small modular reactors for AI data centers — up to 960 MW project is Amazon's third nuclear deal toward its 5 GW goal",
@@ -141,7 +233,9 @@
     "AMZN"
    ],
    "seen": "2026-12-22T16:45:00Z",
-   "others": []
+   "others": [],
+   "ja": "アマゾン、AIデータセンター向けに小型原子炉12基の契約 最大960MW、5GWの目標に向けた3件目の原子力契約",
+   "imp": 2
   },
   {
    "title": "Intel reportedly lands up to $22 billion in Crescent Island AI GPU commitments from Chinese cloud giants — Alibaba, ByteDance, and Tencent said to want over two million accelerators",
@@ -155,7 +249,9 @@
     "INTC"
    ],
    "seen": "2026-12-22T16:45:00Z",
-   "others": []
+   "others": [],
+   "ja": "インテル、中国クラウド大手からAI向けGPU「Crescent Island」で最大220億ドルの購入約束か アリババなど3社が200万個超を希望",
+   "imp": 3
   },
   {
    "title": "Custom AI chips projected to outsell AI GPUs for the first time in 2027, report claims — Nvidia and Google to consume 71.9% of global HBM memory demand",
@@ -168,7 +264,9 @@
     "GOOGL"
    ],
    "seen": "2026-12-22T16:45:00Z",
-   "others": []
+   "others": [],
+   "ja": "独自開発のAI半導体、2027年に初めてAI向けGPUの販売を上回る見通し エヌビディアとグーグルで世界のHBM需要の71.9%",
+   "imp": 2
   },
   {
    "title": "Phison brings NSA-grade post-quantum cryptography to consumer E28 and E37T PCIe 5.0 SSD controllers — PCIe 6.0 X3 enterprise chip gets it out of the gate",
@@ -178,7 +276,9 @@
    "topic": "製品・企業",
    "companies": [],
    "seen": "2026-12-22T16:45:00Z",
-   "others": []
+   "others": [],
+   "ja": "ファイソン、一般向けPCIe 5.0 SSD用コントローラーE28とE37Tに耐量子暗号を搭載 企業向けPCIe 6.0のX3は当初から対応",
+   "imp": 1
   },
   {
    "title": "Samsung taps Cubixel for HBM inspection tools",
@@ -190,7 +290,9 @@
     "005930.KS"
    ],
    "seen": "2026-12-22T16:45:00Z",
-   "others": []
+   "others": [],
+   "ja": "サムスン、HBMの検査装置にCubixelを採用",
+   "imp": 2
   },
   {
    "title": "MiniMax partners with four China-based EDA firms after M4 completes 55nm AI accelerator design",
@@ -200,7 +302,9 @@
    "topic": "製品・企業",
    "companies": [],
    "seen": "2026-12-22T16:45:00Z",
-   "others": []
+   "others": [],
+   "ja": "MiniMax、中国の設計ソフト4社と提携 「M4」が55nmのAI半導体の設計を完了",
+   "imp": 1
   },
   {
    "title": "PARTNER CONTENT: Memory-centric design helps AI data centers work smarter, not harder",
@@ -210,7 +314,9 @@
    "topic": "メモリ",
    "companies": [],
    "seen": "2026-12-22T16:30:00Z",
-   "others": []
+   "others": [],
+   "ja": "【広告企画】メモリ中心の設計でAIデータセンターを効率よく",
+   "imp": 1
   },
   {
    "title": "NYダウ一進一退で始まる 半導体輸出規制、NVIDIAが一時5%安",
@@ -222,7 +328,8 @@
     "NVDA"
    ],
    "seen": "2026-12-22T16:00:00Z",
-   "others": []
+   "others": [],
+   "imp": 2
   },
   {
    "title": "ＥＵ、米半導体規制に対抗示唆 オランダ首相も批判：時事ドットコム",
@@ -232,7 +339,8 @@
    "topic": "規制・政策",
    "companies": [],
    "seen": "2026-12-22T15:45:00Z",
-   "others": []
+   "others": [],
+   "imp": 2
   },
   {
    "title": "Chip Stocks Fall As Congress Approves Tougher China Export Rules",
@@ -242,7 +350,9 @@
    "topic": "規制・政策",
    "companies": [],
    "seen": "2026-12-22T15:30:00Z",
-   "others": []
+   "others": [],
+   "ja": "米議会が中国向け輸出規制の強化を承認し、半導体株が下落",
+   "imp": 2
   },
   {
    "title": "Stock Market Today: Nasdaq Slides On New AI Export Controls; Nvidia, AMD, Anthropic Sell Off",
@@ -256,7 +366,76 @@
     "ANT"
    ],
    "seen": "2026-12-22T15:30:00Z",
-   "others": []
+   "others": [],
+   "ja": "米国株：新たなAI輸出規制でナスダックが下落 エヌビディア、AMD、アンソロピックに売り",
+   "imp": 3
   }
- ]
+ ],
+ "digest": {
+  "updated_at": "2026-12-22T21:43:40Z",
+  "points": [
+   {
+    "title": "米国の半導体株が大幅安、ナスダックは1.1%下落",
+    "body": "22日の米国株は、対中半導体輸出規制の法案が議会を通ったことを受けて半導体株が売られました。主な半導体株の指数（SOX）は4.6%下げ、AMDは5.8%安、エヌビディアは4.6%安でした。製造装置のラムリサーチやアプライド・マテリアルズも5%を超える下げです。ダウ平均はほぼ横ばいでした。",
+    "companies": [
+     "NVDA",
+     "AMD",
+     "LRCX",
+     "AMAT",
+     "KLAC"
+    ],
+    "links": [
+     {
+      "source": "WPTF（AP）",
+      "url": "https://www.wptf.com/2026/12/22/the-closing-bell-tech-stocks-fall-and-help-break-wall-streets-4-day-winning-streak/"
+     },
+     {
+      "source": "MLQ.ai",
+      "url": "https://mlq.ai/news/chip-stocks-sink-56-as-export-bill-nears-trump-amd-and-lam-drop-7/"
+     }
+    ]
+   },
+   {
+    "title": "S&P、エヌビディアの信用格付けを1段階引き下げ",
+    "body": "格付け会社S&Pグローバルが、エヌビディアの長期格付けを「AA」から「AAマイナス」に下げ、見通しも「ネガティブ」のままにしました。輸出規制に違反した可能性をめぐる調査が続くなか、経営陣の監督体制に不備があったとみています。違反はこれまで確認されておらず、財務の基盤は引き続き強いとしています。",
+    "companies": [
+     "NVDA"
+    ],
+    "links": [
+     {
+      "source": "ニューズウィーク日本版（ロイター）",
+      "url": "https://www.newsweekjapan.jp/articles/-/344187"
+     }
+    ]
+   },
+   {
+    "title": "EUとオランダ、米国の半導体装置規制に反発",
+    "body": "米議会を通った、中国向けの製造装置の販売や保守を制限する法案に、EUのコスタ大統領とオランダのイェッテン首相がそろって反対を示しました。ASMLは、すぐに事業は変わらないものの、中国での保守の仕事が弱まるおそれがあるとしています。法案が法律になるには、トランプ大統領の署名が必要です。",
+    "companies": [
+     "ASML"
+    ],
+    "links": [
+     {
+      "source": "WSLS（AP）",
+      "url": "https://www.wsls.com/business/2026/12/22/european-union-and-the-netherlands-push-back-on-new-us-chip-restrictions-in-latest-trade-dispute/"
+     }
+    ]
+   },
+   {
+    "title": "インテルのAI半導体、中国大手3社から大口の購入約束か",
+    "body": "アリババ、バイトダンス、テンセントの3社が、インテルのAI向けGPU「Crescent Island」を200万個以上、160億〜220億ドル分買う約束をしたとロイターが伝えました。まだ確定した注文ではなく、量産は2027年4〜6月期の見込みです。米国の輸出規制や中国側の輸入制限で、計画が変わる可能性もあります。",
+    "companies": [
+     "INTC",
+     "BABA",
+     "0700.HK"
+    ],
+    "links": [
+     {
+      "source": "Tom's Hardware",
+      "url": "https://www.tomshardware.com/tech-industry/artificial-intelligence/intel-reportedly-lands-up-to-usd22-billion-in-crescent-island-ai-gpu-commitments-from-chinese-cloud-giants-alibaba-bytedance-and-tencent-said-to-want-over-two-million-accelerators"
+     }
+    ]
+   }
+  ]
+ }
 }
