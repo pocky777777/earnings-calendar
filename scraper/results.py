@@ -1,13 +1,14 @@
-"""発表済みの決算について「株価がどう反応したか」と「市場予想を上回ったか」を集める。
+"""発表済みの決算について「市場予想を上回ったか」と「株価がどう動いたか」を集める。
 
 カレンダーで好決算かどうかをひと目で分かるようにするためのデータで、docs/data/results.json に書く。
 
-- 株価の反応: 発表の直前の終値から、発表を織り込んだ最初の終値までの値動き（%）。
+- 市場予想との比較: 1株利益（EPS）の実績が市場予想を上回ったか。上回れば「好決算」とする。
+  予想が取れない決算は判定しない（株価の動きで代わりに決めることはしない）。
+- 株価の動き: 発表の直前の終値から、発表を織り込んだ最初の終値までの値動き（%）。
     ・取引時間の前に発表 → 前日の終値 → 当日の終値
     ・取引時間の後に発表（時刻が分からないときもこちら）→ 当日の終値 → 翌営業日の終値
     ・取引時間中に発表 → 前日の終値 → 翌営業日の終値（発表後の動きを1日分すべて含めるため）
-  +3%以上を「好感」、-3%以下を「失望」、その間を「反応小」とする。
-- 市場予想との比較: 1株利益（EPS）の実績が市場予想を上回ったか（取れる会社だけ。主に米国株）。
+  数字だけを事実として残し、良し悪しは付けない。
 
 株価と予想は Yahoo Finance から yfinance で取る。取れなかった会社は前回の結果をそのまま残す。
 
@@ -28,9 +29,8 @@ CONFIG = ROOT / "companies.json"
 DATA = ROOT / "docs" / "data" / "earnings.json"
 OUT = ROOT / "docs" / "data" / "results.json"
 
-GOOD = 0.03    # +3%以上で「好感」
-BAD = -0.03    # -3%以下で「失望」
 LOOKBACK_DAYS = 730   # これより古い決算は取り直さない
+EPS_RETRY_DAYS = 14   # 予想との比較は発表から遅れて載ることがあるので、この日数のあいだは取り直す
 
 # 取引所ごとの時刻帯と取引時間（現地）。Yahoo の銘柄コードの末尾で見分ける。
 EXCHANGES = {
@@ -93,10 +93,6 @@ def reaction_days(when: datetime | date, symbol: str, days: list[date]) -> tuple
     return base, react
 
 
-def verdict(change: float) -> str:
-    return "good" if change >= GOOD else "bad" if change <= BAD else "flat"
-
-
 def settled(react: date, symbol: str, now: datetime) -> bool:
     """反応を見る日の取引が終わっているか（取引中の値を使わないため）。"""
     tz, _, cl = exchange_of(symbol)
@@ -104,33 +100,28 @@ def settled(react: date, symbol: str, now: datetime) -> bool:
     return react < local.date() or (react == local.date() and local.time() >= (datetime.combine(react, cl) + timedelta(minutes=30)).time())
 
 
-def compute(ev: dict, company: dict, symbol: str, closes: dict[date, float], eps: list[dict], now: datetime) -> dict | None:
+def compute(ev: dict, company: dict, symbol: str, closes: dict[date, float], eps: list[dict] | None, now: datetime) -> dict | None:
+    """株価の動き（change）と予想との比較（eps）。どちらもまだなら None。
+    eps が None（取得に失敗）なら "eps" を書かず、次回また取りに行く。空のリストなら "eps": None（予想なし）。"""
     days = sorted(closes)
     when = announced_at(ev, company)
+    out = {"company": ev["company"], "date": ev["date"], "symbol": symbol}
     pair = reaction_days(when, symbol, days)
-    if not pair:
-        return None
-    base, react = pair
-    if not settled(react, symbol, now):
-        return None
-    change = closes[react] / closes[base] - 1
-    out = {
-        "company": ev["company"],
-        "date": ev["date"],
-        "symbol": symbol,
-        "base_date": base.isoformat(),
-        "react_date": react.isoformat(),
-        "change": round(change, 4),
-        "verdict": verdict(change),
-    }
+    if pair and settled(pair[1], symbol, now):
+        base, react = pair
+        out |= {"base_date": base.isoformat(), "react_date": react.isoformat(),
+                "change": round(closes[react] / closes[base] - 1, 4)}
+    if eps is None:
+        return out if "change" in out else None
     # 市場予想との比較（発表日の前後3日以内の記録を使う）
     d = when.date() if isinstance(when, datetime) else when
-    near = [e for e in eps if abs((e["date"] - date.fromisoformat(ev["date"])).days) <= 3 or abs((e["date"] - d).days) <= 3]
-    if near and near[0].get("surprise") is not None:
-        s = near[0]["surprise"]
-        out["eps_surprise"] = round(s, 1)
-        out["eps"] = "beat" if s > 0 else "miss" if s < 0 else "inline"
-    return out
+    gap = lambda e: min(abs((e["date"] - date.fromisoformat(ev["date"])).days), abs((e["date"] - d).days))
+    near = min((e for e in eps if gap(e) <= 3), key=gap, default=None)
+    out["eps"] = None
+    if near:
+        a, f = near["actual"], near["estimate"]
+        out |= {"eps": "beat" if a > f else "miss" if a < f else "inline", "eps_actual": a, "eps_estimate": f}
+    return out if "change" in out or out["eps"] else None
 
 
 # ---------- Yahoo Finance から取る ----------
@@ -142,29 +133,40 @@ def fetch_closes(symbol: str) -> dict[date, float]:
     return {ts.date(): float(v) for ts, v in df["Close"].dropna().items()}
 
 
-def fetch_eps(symbol: str) -> list[dict]:
+def fetch_eps(symbol: str) -> list[dict] | None:
     import math
     import yfinance as yf
     try:
         df = yf.Ticker(symbol).get_earnings_dates(limit=16)
-    except Exception as e:  # 予想は取れなくても株価の反応だけで出す
+    except Exception as e:  # 予想は取れなくても株価の動きだけ残す。次回また取りに行く
         print(f"  {symbol}: 予想の取得に失敗 {e}", file=sys.stderr)
-        return []
+        return None
     if df is None or df.empty:
         return []
     out = []
     for ts, row in df.iterrows():
-        s = row.get("Surprise(%)")
-        if s is None or (isinstance(s, float) and math.isnan(s)):
+        a, f = row.get("Reported EPS"), row.get("EPS Estimate")
+        if a is None or f is None or math.isnan(a) or math.isnan(f):
             continue
-        out.append({"date": ts.date(), "surprise": float(s)})
+        out.append({"date": ts.date(), "actual": round(float(a), 2), "estimate": round(float(f), 2)})
     return out
 
 
 def run(data: dict, companies: list[dict], previous: dict, now: datetime,
         fetch_closes=fetch_closes, fetch_eps=fetch_eps, pause: float = 1.0) -> dict:
     by_id = {c["id"]: c for c in companies}
-    results = dict(previous.get("results", {}))
+    # verdict（株価で決めた好感・失望）は 2026-12-22 にやめたので、古いデータからも消す
+    results = {k: {x: y for x, y in v.items() if x not in ("verdict", "eps_surprise")} for k, v in previous.get("results", {}).items()}
+
+    def finished(key: str, day: str) -> bool:
+        """もう取りに行かなくてよいか。"""
+        r = results.get(key)
+        if not r or "change" not in r or "eps" not in r:
+            return False
+        if r["eps"]:
+            return "eps_actual" in r
+        return now.date() - date.fromisoformat(day) > timedelta(days=EPS_RETRY_DAYS)
+
     since = now.date() - timedelta(days=LOOKBACK_DAYS)
     todo: dict[str, list[dict]] = {}
     for ev in data["events"]:
@@ -178,8 +180,8 @@ def run(data: dict, companies: list[dict], previous: dict, now: datetime,
         symbol = quote_symbol(c)
         if not symbol:
             continue
-        # 一度出た結果は変わらないので、まだ結果のない決算がある会社だけ取りに行く
-        if all(f"{cid}|{e['date']}" in results for e in evs):
+        # 一度出た結果は変わらないので、まだ結果のそろっていない決算がある会社だけ取りに行く
+        if all(finished(f"{cid}|{e['date']}", e["date"]) for e in evs):
             continue
         try:
             closes = fetch_closes(symbol)
@@ -189,24 +191,23 @@ def run(data: dict, companies: list[dict], previous: dict, now: datetime,
         if not closes:
             print(f"  {cid} ({symbol}): 株価がありません", file=sys.stderr)
             continue
-        eps = fetch_eps(symbol) if c["market"] != "JP" else []
+        eps = fetch_eps(symbol)
         n = 0
         for ev in evs:
             key = f"{cid}|{ev['date']}"
-            if key in results:
+            if finished(key, ev["date"]):
                 continue
             r = compute(ev, c, symbol, closes, eps, now)
             if r:
-                results[key] = r
+                results[key] = results.get(key, {}) | r
                 n += 1
-        print(f"  {cid} ({symbol}): {n}件追加")
+        print(f"  {cid} ({symbol}): {n}件更新")
         time.sleep(pause)
 
     # 発表済みの一覧から消えた決算（日付の訂正など）は消す
     results = {k: v for k, v in sorted(results.items()) if k in done_keys}
     return {
         "generated_at": now.astimezone(timezone.utc).strftime("%Y-%m-%dT%H:%M:%SZ"),
-        "thresholds": {"good": GOOD, "bad": BAD},
         "results": results,
     }
 

@@ -62,7 +62,7 @@ h2 { font-size: 18px; margin: 0; }
 .b-est { color: #4a5568; border: 1px dashed #7a8596; padding: 0 5px; }
 .b-approx { color: var(--amber-ink); background: var(--amber-bg); font-weight: 700; }
 .b-done { color: var(--muted); background: var(--line-2); }
-/* 発表済みの決算への株価の反応（日本の慣習に合わせて上げ=赤、下げ=青） */
+/* 発表済みの決算が市場予想を上回ったか（日本の株価の慣習に合わせて、上回る=赤、下回る=青） */
 .b-up { color: #fff; background: #d23c3c; font-weight: 700; }
 .b-down { color: #fff; background: #2b62c4; font-weight: 700; }
 .b-flat { color: var(--ink-2); background: var(--line-2); }

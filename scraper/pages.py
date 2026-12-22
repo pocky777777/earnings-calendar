@@ -24,7 +24,7 @@ SITE = "https://pocky777777.github.io/earnings-calendar/"
 BRAND = "ひとくち決算カレンダー"
 YOUTUBE = "https://www.youtube.com/@hitokuchi_kessan"
 ANALYSIS = "https://claude.ai/artifact/DJkHWzc3LVTn6HLE9SoQKw"   # 決算の解説（毎週更新のartifact版）
-ASSET_V = "20261222g"   # style.css を変えたら上げる（ブラウザの古いキャッシュを使わせないため。docs/index.html も同じ値に）
+ASSET_V = "20261222h"   # style.css を変えたら上げる（ブラウザの古いキャッシュを使わせないため。docs/index.html も同じ値に）
 JST = ZoneInfo("Asia/Tokyo")
 DOW = "月火水木金土日"
 
@@ -93,7 +93,8 @@ def badge(ev: dict) -> str:
     return f'<span class="badge {cls}">{label}</span>'
 
 
-VERDICT = {"good": ("好感", "b-up"), "bad": ("失望", "b-down"), "flat": ("反応小", "b-flat")}
+# 1株利益が市場予想を上回れば「好決算」。予想が取れない決算は判定しない（株価の動きでは決めない）
+VERDICT = {"beat": ("好決算 ▲", "b-up"), "miss": ("予想未達 ▼", "b-down"), "inline": ("予想どおり", "b-flat")}
 EPS_TEXT = {"beat": "予想を上回る", "miss": "予想を下回る", "inline": "予想どおり"}
 
 
@@ -102,13 +103,21 @@ def pct(x: float) -> str:
 
 
 def result_badge(r: dict) -> str:
-    label, cls = VERDICT[r["verdict"]]
-    arrow = "▲" if r["change"] > 0 else "▼" if r["change"] < 0 else ""
-    return f'<span class="badge {cls}">{label} {arrow}{abs(r["change"]) * 100:.1f}%</span>'
+    label, cls = VERDICT[r["eps"]] if r.get("eps") else ("発表済み", "b-done")
+    return f'<span class="badge {cls}">{label}</span>'
+
+
+def eps_cell(r: dict | None) -> str:
+    if not r or not r.get("eps"):
+        return '<span class="muted small">予想のデータなし</span>'
+    nums = f'<br><span class="muted small">実績 {r["eps_actual"]}／予想 {r["eps_estimate"]}</span>' if r.get("eps_actual") is not None else ""
+    return result_badge(r) + nums
 
 
 def reaction_summary(name: str, rs: list[dict]) -> str:
-    """過去の決算のあとの値動きを1〜2文で。rs は新しい順。"""
+    """過去の決算のあとの値動きと、予想を上回った回数を1〜3文で。rs は新しい順。"""
+    beats = [r for r in rs if r.get("eps")]
+    rs = [r for r in rs if "change" in r]
     if not rs:
         return ""
     n = len(rs)
@@ -118,7 +127,6 @@ def reaction_summary(name: str, rs: list[dict]) -> str:
     bd = date.fromisoformat(big["react_date"])
     s = (f"{name}の株価は、直近{n}回の決算発表のあと{up}回上がり、{n - up}回下がりました。"
          f"上げ下げの大きさは平均{avg * 100:.1f}%で、いちばん大きく動いたのは{bd.year}年{bd.month}月{bd.day}日の{pct(big['change'])}です。")
-    beats = [r for r in rs if r.get("eps")]
     if beats:
         b = sum(r["eps"] == "beat" for r in beats)
         s += f"1株利益は{len(beats)}回のうち{b}回で市場予想を上回りました。"
@@ -197,8 +205,9 @@ def company_page(c: dict, events: list[dict], peers: list[tuple[dict, dict | Non
     market = MARKET_NAME.get(c["market"], "日本株")
     res = {e["date"]: results[f"{code}|{e['date']}"] for e in past if f"{code}|{e['date']}" in results}
     recent = [res[e["date"]] for e in past if e["date"] in res][:8]
+    moved = [r for r in recent if "change" in r]
     summary = reaction_summary(name, recent)
-    move = f"過去の決算では株価が平均{sum(abs(r['change']) for r in recent) / len(recent) * 100:.1f}%動いています。" if len(recent) >= 2 else ""
+    move = f"過去の決算では株価が平均{sum(abs(r['change']) for r in moved) / len(moved) * 100:.1f}%動いています。" if len(moved) >= 2 else ""
 
     # 検索結果で目に入るのはタイトルの前半（約30字）なので、「会社名・決算発表日・次回の日付」を先頭に置く。
     # 米国株は「米国株」「日本時間」で探す人が多いので、その言葉をタイトルと説明に入れる。
@@ -232,8 +241,8 @@ def company_page(c: dict, events: list[dict], peers: list[tuple[dict, dict | Non
         basis = f'<p class="muted small">推定の根拠：{esc(nxt["basis"])}</p>' if nxt.get("basis") else ""
         if recent:
             r0 = recent[0]
-            basis += (f'<p class="small">前回の決算のあとの株価：{result_badge(r0)}'
-                      f'{("（1株利益は" + EPS_TEXT[r0["eps"]] + "）") if r0.get("eps") else ""}</p>')
+            if r0.get("eps"):
+                basis += f'<p class="small">前回の決算：{result_badge(r0)}（1株利益が市場{EPS_TEXT[r0["eps"]]}）</p>'
         src_label = "IRページで確認する" if nxt["status"] == "estimated" else "出典（会社の発表）"
         next_html = f"""
       <section class="panel next-box" aria-labelledby="next-h">
@@ -252,15 +261,14 @@ def company_page(c: dict, events: list[dict], peers: list[tuple[dict, dict | Non
 
     def reaction_cell(e: dict) -> str:
         r = res.get(e["date"])
-        if not r:
+        if not r or "change" not in r:
             return "—"
         b, a = date.fromisoformat(r["base_date"]), date.fromisoformat(r["react_date"])
-        return f'{result_badge(r)}<br><span class="muted small">{b.month}/{b.day}→{a.month}/{a.day}の終値</span>'
+        return f'{pct(r["change"])}<br><span class="muted small">{b.month}/{b.day}→{a.month}/{a.day}の終値</span>'
 
     rows = "".join(
         f"<tr><td>{jp_date(place(e))}</td><td>{esc(e.get('label') or '—')}</td>"
-        f"<td>{reaction_cell(e)}</td>"
-        f"<td>{EPS_TEXT[res[e['date']]['eps']] if res.get(e['date'], {}).get('eps') else '—'}</td>"
+        f"<td>{eps_cell(res.get(e['date']))}</td><td>{reaction_cell(e)}</td>"
         f"<td>{('<a href=\"' + esc(e['source']) + '\" target=\"_blank\" rel=\"noopener\">出典</a>') if e.get('source') else '—'}</td></tr>"
         for e in past[:8]
     )
@@ -268,9 +276,9 @@ def company_page(c: dict, events: list[dict], peers: list[tuple[dict, dict | Non
     past_html = f"""
       <section class="panel" aria-labelledby="past-h">
         <div class="panel-head"><h2 id="past-h">過去の決算と株価の反応</h2></div>{summary_html}
-        <div class="scroll-x"><table class="status-table"><thead><tr><th>発表日</th><th>決算</th><th>発表後の株価</th><th>1株利益（市場予想比）</th><th>出典</th></tr></thead>
+        <div class="scroll-x"><table class="status-table"><thead><tr><th>発表日</th><th>決算</th><th>1株利益と市場予想</th><th>発表後の株価</th><th>出典</th></tr></thead>
         <tbody>{rows or '<tr><td colspan="5">まだ記録がありません</td></tr>'}</tbody></table></div>
-        <p class="note">発表後の株価は、発表の直前の終値から発表を織り込んだ最初の終値までの値動きです。+3%以上を「好感」、-3%以下を「失望」としています。株価と市場予想は Yahoo Finance のデータから計算しています。</p>
+        <p class="note">「好決算」は1株利益の実績が市場予想を上回った決算、「予想未達」は下回った決算です。予想のデータがない決算は判定していません。1株利益は現地通貨で、一時的な損益を含むことがあります。発表後の株価は、発表の直前の終値から発表を織り込んだ最初の終値までの値動きです。株価と市場予想は Yahoo Finance のデータによります。</p>
       </section>"""
 
     # よくある質問（検索結果に出やすい「いつ？」「何時？」「株価は？」の形。構造化データにも同じ内容を入れる）
@@ -356,17 +364,17 @@ def md(d: date) -> str:
 
 
 def week_page(data: dict, results: dict, today: date, generated: str) -> str:
-    """今週・来週の決算発表と、先週の決算への株価の反応をまとめたページ（docs/week.html）。"""
+    """今週・来週の決算発表と、先週の決算が市場予想を上回ったかをまとめたページ（docs/week.html）。"""
     comp = {c["id"]: c for c in data["companies"]}
     ws = week_start(today)
     weeks = [("先週", ws - timedelta(days=7)), ("今週", ws), ("来週", ws + timedelta(days=7))]
 
     def prev_reaction(cid: str, before: date) -> dict | None:
-        rs = [r for k, r in results.items() if r["company"] == cid and date.fromisoformat(r["react_date"]) < before]
-        return max(rs, key=lambda r: r["react_date"]) if rs else None
+        rs = [r for k, r in results.items() if r["company"] == cid and date.fromisoformat(r["date"]) < before]
+        return max(rs, key=lambda r: r["date"]) if rs else None
 
     def avg_move(cid: str) -> str:
-        rs = [r for r in results.values() if r["company"] == cid]
+        rs = [r for r in results.values() if r["company"] == cid and "change" in r]
         return f"平均±{sum(abs(r['change']) for r in rs) / len(rs) * 100:.1f}%" if len(rs) >= 2 else ""
 
     sections, counts = [], {}
@@ -392,7 +400,7 @@ def week_page(data: dict, results: dict, today: date, generated: str) -> str:
                 else:
                     pr = prev_reaction(e["company"], d)
                     am = avg_move(e["company"])
-                    bits = [f"前回 {pct(pr['change'])}" if pr else "", am]
+                    bits = [f"前回は{VERDICT[pr['eps']][0].split()[0]}" if pr and pr.get("eps") else "", am]
                     extra = badge(e) + (f' <span class="muted small">{esc("・".join(b for b in bits if b))}</span>' if any(bits) else "")
                 items.append(
                     f'<li><a href="c/{esc(c["id"])}.html">{esc(c["name"])}</a>'
@@ -400,7 +408,7 @@ def week_page(data: dict, results: dict, today: date, generated: str) -> str:
                     f'<span class="wk-extra">{extra}</span></li>')
             days.append(f'<h3 class="wk-day">{jp_date(d)}</h3><ul class="peer-list wk-list">{"".join(items)}</ul>')
         body = "".join(days) or '<p class="next-body muted">この週の決算発表の予定はありません。</p>'
-        note = "発表済みの決算には、発表後の株価の反応を付けています。" if label == "先週" else "「前回」は前回の決算のあとの株価の反応、「平均」は過去の決算での値動きの大きさです。"
+        note = "「好決算」は1株利益が市場予想を上回った決算、「予想未達」は下回った決算です。予想のデータがないものは「発表済み」とだけ表示します。" if label == "先週" else "「前回」は前回の1株利益が市場予想を上回ったかどうか、「平均」は過去の決算での値動きの大きさです。"
         sections.append(f"""
       <section class="panel" aria-labelledby="wk-{start.isoformat()}">
         <div class="panel-head"><h2 id="wk-{start.isoformat()}">{label}の決算（{md(start)}〜{md(end)}）</h2><span class="muted small">{len(evs)}社</span></div>
@@ -412,7 +420,7 @@ def week_page(data: dict, results: dict, today: date, generated: str) -> str:
     names = [comp[e["company"]]["name"] for e in data["events"] if ws <= place(e) <= this_end and e["company"] in comp][:6]
     desc = (f"{md(ws)}〜{md(this_end)}の決算発表予定（日本時間）。"
             + (f"{'、'.join(names)}など{counts['今週']}社。" if names else "")
-            + "米国株・日本株・海外株のAI半導体・データセンター関連の決算スケジュールと、前回の決算での株価の反応をまとめています。毎晩更新。")
+            + "米国株・日本株・海外株のAI半導体・データセンター関連の決算スケジュールと、前回の決算が市場予想を上回ったかをまとめています。毎晩更新。")
     page = f"""    <nav class="crumbs small"><a href="./">カレンダー</a> › 今週の決算</nav>
     <h1>今週の決算発表スケジュール</h1>
     <p class="lead">AI半導体・データセンター関連の日米と海外{len(comp)}社のうち、{md(ws)}〜{md(this_end)}に決算を発表する会社です。日付と時刻は日本時間（{esc(generated)} 時点）。</p>
@@ -424,7 +432,7 @@ def week_page(data: dict, results: dict, today: date, generated: str) -> str:
 def ranking_page(data: dict, results: dict, today: date, generated: str) -> str:
     """決算のあとの株価の反応のランキング（docs/ranking.html）。"""
     comp = {c["id"]: c for c in data["companies"]}
-    rs = [r for r in results.values() if r["company"] in comp]
+    rs = [r for r in results.values() if r["company"] in comp and "change" in r]
     since = today - timedelta(days=120)
     recent = [r for r in rs if date.fromisoformat(r["react_date"]) >= since]
 
@@ -434,7 +442,7 @@ def ranking_page(data: dict, results: dict, today: date, generated: str) -> str:
         eps = EPS_TEXT.get(r.get("eps"), "—")
         return (f'<tr><td>{i}</td><td><a href="c/{esc(c["id"])}.html">{esc(c["name"])}</a>'
                 f'<span class="muted small">（{MARKET_SHORT.get(c["market"], "")}）</span></td>'
-                f'<td>{result_badge(r)}</td><td>{d.year}/{d.month}/{d.day}</td><td>{eps}</td></tr>')
+                f'<td>{pct(r["change"])}</td><td>{d.year}/{d.month}/{d.day}</td><td>{eps}</td></tr>')
 
     def table(items: list[dict]) -> str:
         rows = "".join(row(r, i + 1) for i, r in enumerate(items))

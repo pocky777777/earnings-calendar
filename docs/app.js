@@ -115,15 +115,16 @@
   const timeOf = (ev) => (ev.jst ? ev.jst.slice(11, 16).replace(/^0/, "") : null);
   const timeLabel = (ev) => { const t = timeOf(ev); return t && ev.jst_guess ? `${t}頃（例年）` : t; };
   const approxShort = (ev) => ev.approx.replace(/^\d+月/, "");
-  // 発表済みの決算への株価の反応（docs/data/results.json）。+3%以上=好感、-3%以下=失望
+  // 発表済みの決算の結果（docs/data/results.json）。1株利益が市場予想を上回れば「好決算」。
+  // 予想が取れない決算は判定せず「発表済み」とだけ出す（株価の動きでは決めない）
   const resultOf = (ev) => (ev.status === "done" ? state.results?.[`${ev.company}|${ev.date}`] : null);
-  const VERDICT = { good: ["好感", "b-up"], bad: ["失望", "b-down"], flat: ["反応小", "b-flat"] };
+  const VERDICT = { beat: ["好決算 ▲", "b-up"], miss: ["予想未達 ▼", "b-down"], inline: ["予想どおり", "b-flat"] };
   const EPS_TEXT = { beat: "市場予想を上回る", miss: "市場予想を下回る", inline: "市場予想どおり" };
-  const moveText = (r) => `${r.change > 0 ? "▲" : r.change < 0 ? "▼" : ""}${Math.abs(r.change * 100).toFixed(1)}%`;
+  const epsMark = (r) => (r?.eps === "beat" ? el("span", { class: "mv good" }, "▲") : r?.eps === "miss" ? el("span", { class: "mv bad" }, "▼") : null);
   const pctText = (x) => `${x > 0 ? "+" : ""}${(x * 100).toFixed(1)}%`;
   const badgeOf = (ev) => {
     const r = resultOf(ev);
-    if (r) return [`${VERDICT[r.verdict][0]} ${moveText(r)}`, VERDICT[r.verdict][1]];
+    if (r?.eps) return VERDICT[r.eps];
     return ev.status === "done" ? ["発表済み", "b-done"]
       : ev.approx ? [approxShort(ev), "b-approx"]
       : ev.status === "confirmed" ? ["確定", "b-conf"]
@@ -289,8 +290,8 @@
         el("span", {}, el("span", { class: "badge b-conf" }, "確定"), "会社が発表した日付"),
         el("span", {}, el("span", { class: "badge b-est" }, "予想"), "前年同期から推定（会社発表で自動置換）"),
         el("span", {}, el("span", { class: "badge b-approx" }, "下旬"), "時期のみ発表"),
-        el("span", {}, el("span", { class: "badge b-up" }, "好感 ▲"), el("span", { class: "badge b-down" }, "失望 ▼"), "発表済み：発表後の株価が±3%以上動いた"),
-        el("span", {}, el("span", { class: "badge b-flat" }, "反応小"), "動きが±3%未満"),
+        el("span", {}, el("span", { class: "badge b-up" }, "好決算 ▲"), el("span", { class: "badge b-down" }, "予想未達 ▼"), "1株利益が市場予想を上回った／下回った"),
+        el("span", {}, el("span", { class: "badge b-done" }, "発表済み"), "市場予想のデータがなく、判定していない"),
       );
     }
   }
@@ -436,12 +437,10 @@
         },
       },
         el("div", { class: "cell-top" }, el("span", { class: "cell-num" }, d.getDate()), evs.length ? el("span", { class: "count" }, evs.length) : null,
-          evs.some((e) => resultOf(e)) ? el("span", { class: "cell-marks" }, evs.map(resultOf).filter((r) => r && r.verdict !== "flat").slice(0, 3).map((r) => el("span", { class: `mv ${r.verdict}` }, r.verdict === "good" ? "▲" : "▼"))) : null),
+          evs.some((e) => epsMark(resultOf(e))) ? el("span", { class: "cell-marks" }, evs.map((e) => epsMark(resultOf(e))).filter(Boolean).slice(0, 3)) : null),
         ...evs.slice(0, 3).map((ev) => {
           const kind = ev.status === "done" ? "done" : ev.approx ? "approx" : ev.status === "confirmed" ? "conf" : "";
-          const r = resultOf(ev);
-          const mark = r && r.verdict !== "flat" ? el("span", { class: `mv ${r.verdict}` }, r.verdict === "good" ? "▲" : "▼") : null;
-          return el("div", { class: `cell-name ${kind}` }, mark, state.companies[ev.company].name);
+          return el("div", { class: `cell-name ${kind}` }, epsMark(resultOf(ev)), state.companies[ev.company].name);
         }),
         evs.length > 3 ? el("div", { class: "cell-more" }, `ほか${evs.length - 3}社`) : null));
     }
@@ -578,15 +577,18 @@
     }
     if (ev.basis) rows.push(["推定の根拠", ev.basis]);
     const r = resultOf(ev);
-    if (r) {
+    if (ev.status === "done") {
+      rows.push(["市場予想との比較", r?.eps ? `1株利益が${EPS_TEXT[r.eps]}` : "市場予想のデータがないため、判定していません"]);
+      if (r?.eps_actual != null) rows.push(["1株利益", `実績 ${r.eps_actual} ／ 市場予想 ${r.eps_estimate}（現地通貨）`]);
+    }
+    if (r?.change != null) {
       const md = (s) => `${+s.slice(5, 7)}/${+s.slice(8, 10)}`;
-      rows.push(["発表後の株価", `${pctText(r.change)}（${VERDICT[r.verdict][0]}。${md(r.base_date)}→${md(r.react_date)}の終値、現地）`]);
-      if (r.eps) rows.push(["1株利益", `${EPS_TEXT[r.eps]}（${r.eps_surprise > 0 ? "+" : ""}${r.eps_surprise}%）`]);
+      rows.push(["発表後の株価", `${pctText(r.change)}（${md(r.base_date)}→${md(r.react_date)}の終値、現地）`]);
     }
     rows.push(["カテゴリ", `${c.category}・${c.role === "leader" ? "けん引役" : "関連株"}`]);
     rows.push(["出典", el("a", { href: ev.source || c.ir_url, target: "_blank", rel: "noopener" },
       ev.status === "estimated" ? "IRページで確認する" : "出典を開く")]);
-    rows.push(["くわしく", el("a", { href: `c/${encodeURIComponent(c.id)}.html` }, `${c.name}の決算発表日と過去の株価の反応`)]);
+    rows.push(["くわしく", el("a", { href: `c/${encodeURIComponent(c.id)}.html` }, `${c.name}の決算発表日と過去の決算`)]);
     if (ev.status !== "done" && !ev.approx) {
       rows.push(["予定に入れる", el("span", { class: "cal-links" },
         el("a", { href: googleCalendarUrl(ev), target: "_blank", rel: "noopener" }, "Googleカレンダー"),
