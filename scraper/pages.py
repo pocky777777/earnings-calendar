@@ -25,7 +25,7 @@ SITE = "https://pocky777777.github.io/earnings-calendar/"
 BRAND = "ひとくち決算カレンダー"
 YOUTUBE = "https://www.youtube.com/@hitokuchi_kessan"
 ANALYSIS = DOCS / "data" / "analysis.json"   # 決算の解説（毎週月曜に更新。scraper/analysis.py が作る）
-ASSET_V = "20261222k"   # style.css を変えたら上げる（ブラウザの古いキャッシュを使わせないため。docs/index.html も同じ値に）
+ASSET_V = "20261222l"   # style.css を変えたら上げる（ブラウザの古いキャッシュを使わせないため。docs/index.html も同じ値に）
 JST = ZoneInfo("Asia/Tokyo")
 DOW = "月火水木金土日"
 
@@ -141,6 +141,14 @@ def next_event(events: list[dict], today: date) -> dict | None:
 
 def page_shell(title: str, description: str, canonical: str, body: str, depth: str = "../", jsonld: list | None = None) -> str:
     depth = depth or "./"   # 空のままだと「#month」がカレンダーではなく今のページの中を指し、押しても動かない
+    path = canonical.removeprefix(SITE)
+
+    def cur(link: str) -> str:
+        """メニューの、今いるページの項目に付ける印（青い下線）。会社ごとのページは「会社一覧」の中として示す。"""
+        if path == link:
+            return ' aria-current="page"'
+        return ' aria-current="true"' if link == "c/" and path.startswith("c/") else ""
+
     ld = "".join(f'\n  <script type="application/ld+json">{json.dumps(x, ensure_ascii=False)}</script>' for x in (jsonld or []))
     return f"""<!DOCTYPE html>
 <html lang="ja">
@@ -174,13 +182,14 @@ def page_shell(title: str, description: str, canonical: str, body: str, depth: s
         <a href="{depth}#month">月間</a>
         <a href="{depth}#week">週間</a>
         <a href="{depth}#map">業界マップ</a>
-        <a href="{depth}analysis.html">決算の解説</a>
-        <a href="{depth}news.html">AI半導体ニュース</a>
-        <a href="{depth}c/">会社一覧</a>
-        <a href="{depth}week.html">今週の決算</a>
-        <a href="{depth}ranking.html">株価の反応</a>
+        <a href="{depth}analysis.html"{cur("analysis.html")}>決算の解説</a>
+        <a href="{depth}news.html"{cur("news.html")}>AI半導体ニュース</a>
+        <a href="{depth}c/"{cur("c/")}>会社一覧</a>
+        <a href="{depth}week.html"{cur("week.html")}>今週の決算</a>
+        <a href="{depth}ranking.html"{cur("ranking.html")}>株価の反応</a>
         <a href="{YOUTUBE}" class="yt-link" target="_blank" rel="noopener">YouTube</a>
       </nav>
+      <script>(function (n) {{ var a = n.querySelector("[aria-current]"); if (a) n.scrollLeft = a.offsetLeft - n.offsetLeft - (n.clientWidth - a.offsetWidth) / 2; }})(document.querySelector(".tabs"));</script>
     </div>
   </header>
   <main class="wrap main company-page">

@@ -40,7 +40,7 @@ h2 { font-size: 18px; margin: 0; }
 .brand-sub { font-size: 12px; color: var(--muted); }
 .tabs { display: flex; gap: 20px; overflow-x: auto; }
 .tabs a { color: var(--muted); text-decoration: none; padding: 12px 0 10px; border-bottom: 2px solid transparent; white-space: nowrap; }
-.tabs a[aria-current="page"] { color: var(--blue); font-weight: 700; border-bottom-color: var(--blue); }
+.tabs a[aria-current] { color: var(--blue); font-weight: 700; border-bottom-color: var(--blue); }
 
 .main { padding-top: 20px; padding-bottom: 48px; }
 .view { display: flex; flex-direction: column; gap: 16px; }
