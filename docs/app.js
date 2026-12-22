@@ -119,7 +119,7 @@
   // 予想が取れない決算は判定せず「発表済み」とだけ出す（株価の動きでは決めない）
   const resultOf = (ev) => (ev.status === "done" ? state.results?.[`${ev.company}|${ev.date}`] : null);
   const VERDICT = { beat: ["好決算 ▲", "b-up"], miss: ["予想未達 ▼", "b-down"], inline: ["予想どおり", "b-flat"] };
-  const EPS_TEXT = { beat: "市場予想を上回る", miss: "市場予想を下回る", inline: "市場予想どおり" };
+  const EPS_TEXT = { beat: "市場予想を上回りました（好決算）", miss: "市場予想を下回りました", inline: "市場予想どおりでした" };
   const epsMark = (r) => (r?.eps === "beat" ? el("span", { class: "mv good" }, "▲") : r?.eps === "miss" ? el("span", { class: "mv bad" }, "▼") : null);
   const pctText = (x) => `${x > 0 ? "+" : ""}${(x * 100).toFixed(1)}%`;
   const badgeOf = (ev) => {
