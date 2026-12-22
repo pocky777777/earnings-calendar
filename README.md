@@ -53,6 +53,10 @@ GitHub Actions（毎晩 21:17 JST）
 
 確定（会社発表）・予想（前年同期から推定）・時期のみ（上旬・中旬・下旬）・発表済みを、どの画面でも同じバッジで区別しています。市場とカテゴリの絞り込みはブラウザに保存され、次に開いたときも残ります。
 
+### 決算の解説（docs/analysis.html）
+
+日本株に影響が大きい決算の中身・株価の反応・影響しやすい日本株を、カレンダーの「決算解説を見る」（ダイアログ）、会社ページ、`docs/analysis.html` に載せます。データは `docs/data/analysis.json` の1つだけです。原稿（週次更新のHTML）を保存して `python -m scraper.analysis 保存したHTML`、続けて `python -m scraper.pages` で反映します。
+
 ### AI半導体ニュース（docs/news.html）
 
 `.github/workflows/news.yml` が2時間ごとに `python -m scraper.news` を動かし、直近7日分の見出しをまとめます。

@@ -331,3 +331,33 @@ dialog dd { margin: 0; }
 .imp-3 { color: #fff; background: var(--orange); font-weight: 700; }
 .imp-2 { color: var(--amber-ink); background: var(--amber-bg); }
 .imp-1 { color: var(--muted); background: var(--line-2); }
+
+/* 決算の解説（カレンダーのダイアログ・会社ページ・analysis.html で共通） */
+.row-analysis { display: block; width: calc(100% - 24px); min-height: 36px; margin: 6px 12px 10px; padding: 4px 12px; text-align: center; font-size: 13px; font-weight: 700; color: var(--blue); background: #eef3ff; border: 1px solid #c5d3f6; border-radius: 6px; }
+.row-analysis:hover { background: #e0e9ff; }
+.btn-analysis { display: block; width: 100%; min-height: 44px; margin: 0 0 14px; font-weight: 700; color: #fff; background: var(--blue); border: 0; border-radius: 6px; }
+.btn-analysis:hover { background: #163a9c; }
+dialog.wide { width: min(680px, calc(100vw - 24px)); }
+#detail-title { padding-right: 32px; }
+.analysis h4 { margin: 16px 0 4px; font-size: 13px; color: var(--navy); }
+.analysis p { margin: 0 0 8px; line-height: 1.8; }
+.analysis ul { margin: 0; padding-left: 1.3em; line-height: 1.8; }
+.an-boxes { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 230px), 1fr)); gap: 10px; }
+.an-box { padding: 10px 12px; border: 1px solid var(--line); border-radius: 8px; background: var(--sub); }
+.an-box p { margin: 2px 0 0; font-size: 13px; line-height: 1.7; }
+.an-box b { font-size: 16px; }
+.an-cap { display: block; font-size: 11px; color: var(--muted); }
+.an-box.good { background: #fdf0ef; border-color: #f0c6c3; }
+.an-box.good b { color: #b92f2f; }
+.an-box.bad { background: #eef3fc; border-color: #c3d3f0; }
+.an-box.bad b { color: #2b62c4; }
+.an-box.mixed { background: #fdf6ea; border-color: #ecd9b4; }
+.an-box.mixed b { color: var(--amber-ink); }
+dl.an-impact { display: block; margin: 0 0 12px; }
+.an-impact dt { font-size: 14px; font-weight: 700; color: var(--ink); }
+.an-impact dd { margin: 0 0 8px; font-size: 13px; color: var(--ink-2); }
+.an-actions { display: flex; flex-wrap: wrap; gap: 8px; margin-top: 12px; }
+.an-actions .btn { text-decoration: none; }
+.an-card { scroll-margin-top: 12px; }
+.an-card h3 { margin: 0; font-size: 17px; }
+.an-toc li > a { min-width: 0; }

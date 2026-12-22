@@ -47,7 +47,7 @@ jobs:
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add docs/data/earnings.json docs/data/results.json docs/c docs/week.html docs/ranking.html docs/calendar.ics docs/sitemap.xml
+          git add docs/data/earnings.json docs/data/results.json docs/c docs/analysis.html docs/week.html docs/ranking.html docs/calendar.ics docs/sitemap.xml
           git diff --cached --quiet || git commit -m "決算予定日を更新 $(date -u +%Y-%m-%d)"
           git pull --rebase   # 間にニュースの更新が入っていることがある
           git push

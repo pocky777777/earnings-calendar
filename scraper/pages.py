@@ -11,6 +11,7 @@ from __future__ import annotations
 
 import html
 import json
+import re
 from datetime import date, datetime, timedelta
 from pathlib import Path
 from zoneinfo import ZoneInfo
@@ -23,8 +24,8 @@ OUT = DOCS / "c"
 SITE = "https://pocky777777.github.io/earnings-calendar/"
 BRAND = "ひとくち決算カレンダー"
 YOUTUBE = "https://www.youtube.com/@hitokuchi_kessan"
-ANALYSIS = "https://claude.ai/artifact/DJkHWzc3LVTn6HLE9SoQKw"   # 決算の解説（毎週更新のartifact版）
-ASSET_V = "20261222h"   # style.css を変えたら上げる（ブラウザの古いキャッシュを使わせないため。docs/index.html も同じ値に）
+ANALYSIS = DOCS / "data" / "analysis.json"   # 決算の解説（毎週月曜に更新。scraper/analysis.py が作る）
+ASSET_V = "20261222j"   # style.css を変えたら上げる（ブラウザの古いキャッシュを使わせないため。docs/index.html も同じ値に）
 JST = ZoneInfo("Asia/Tokyo")
 DOW = "月火水木金土日"
 
@@ -172,6 +173,7 @@ def page_shell(title: str, description: str, canonical: str, body: str, depth: s
         <a href="{depth}#month">月間</a>
         <a href="{depth}#week">週間</a>
         <a href="{depth}#map">業界マップ</a>
+        <a href="{depth}analysis.html">決算の解説</a>
         <a href="{depth}news.html">AI半導体ニュース</a>
         <a href="{depth}c/">会社一覧</a>
         <a href="{depth}week.html">今週の決算</a>
@@ -187,7 +189,7 @@ def page_shell(title: str, description: str, canonical: str, body: str, depth: s
     <div class="wrap">
       <p>日付は各社のIRページから毎晩自動で取得しています（一部の会社は会社の発表を確認して手入力）。会社の都合で変わることがあるので、最終確認は出典でお願いします。投資の助言ではありません。</p>
       <p><a href="{YOUTUBE}" target="_blank" rel="noopener">YouTube「ひとくち決算」</a>で、決算から見る値動きを短い動画で解説しています。</p>
-      <p>決算の中身と日本株への影響は<a href="{ANALYSIS}" target="_blank" rel="noopener">決算の解説ページ</a>にまとめています（毎週月曜更新）。</p>
+      <p>決算の中身と日本株への影響は<a href="{depth}analysis.html">決算の解説ページ</a>にまとめています（毎週月曜更新）。</p>
     </div>
   </footer>
 </body>
@@ -196,7 +198,7 @@ def page_shell(title: str, description: str, canonical: str, body: str, depth: s
 
 
 def company_page(c: dict, events: list[dict], peers: list[tuple[dict, dict | None]], today: date, generated: str,
-                 results: dict | None = None) -> str:
+                 results: dict | None = None, analysis: dict | None = None) -> str:
     results = results or {}
     code = c["id"]
     name = c["name"]
@@ -320,7 +322,7 @@ def company_page(c: dict, events: list[dict], peers: list[tuple[dict, dict | Non
     <p class="lead">{esc(c["name_en"])} ・ {market} ・ {esc(c["category"])}{"（業界をけん引する会社）" if c.get("role") == "leader" else ""}</p>
     <div class="company-grid">
       <div class="company-main">{next_html}
-{past_html}
+{company_analysis(c, analysis)}{past_html}
 {faq_block}
       </div>
       <aside class="company-side">
@@ -350,6 +352,81 @@ def company_page(c: dict, events: list[dict], peers: list[tuple[dict, dict | Non
       </aside>
     </div>"""
     return page_shell(title, desc, f"{SITE}c/{code}.html", body, jsonld=jsonld)
+
+
+def analysis_date(item: dict) -> str:
+    return jp_date(date.fromisoformat(item["date"])) if item.get("date") else "日付未定"
+
+
+def analysis_body(item: dict, depth: str) -> str:
+    """解説1件の中身。docs/app.js の openAnalysis と同じ並びにする。"""
+    def box(title: str, g: dict) -> str:
+        return (f'<div class="an-box {esc(g["grade"])}"><span class="an-cap">{title}</span>'
+                f'<b>{esc(g["label"])}</b><p>{esc(g["text"])}</p></div>')
+
+    def name(n: dict) -> str:
+        return f'<a href="{depth}c/{esc(n["id"])}.html">{esc(n["name"])}</a>' if n.get("id") else esc(n["name"])
+
+    boxes = (f'<div class="an-boxes">{box("決算の中身", item["verdict"])}{box("株価の反応", item["reaction"])}</div>'
+             if item.get("verdict") else "")
+    result = f'<h4>結果のくわしい数字</h4><p>{esc(item["result"])}</p>' if item.get("result") else ""
+    watch = "".join(f"<li>{esc(w)}</li>" for w in item["watch"])
+    impact = "".join(f'<dt>{"・".join(name(n) for n in x["names"])}</dt><dd>{esc(x["reason"])}</dd>' for x in item["impact"])
+    return (f'<div class="analysis">{boxes}{result}<h4>{"見られていた点" if item["done"] else "注目する点"}</h4><ul>{watch}</ul>'
+            f'<h4>主に影響しやすい日本株</h4><dl class="an-impact">{impact}</dl></div>')
+
+
+def company_analysis(c: dict, analysis: dict | None) -> str:
+    """会社ページに載せる、いちばん新しい決算の解説。"""
+    items = [i for i in (analysis or {}).get("items", []) if i["done"] and i["kind"] == "earnings" and c["id"] in i["companies"]]
+    if not items:
+        return ""
+    item = max(items, key=lambda i: i["date"])
+    return f"""
+      <section class="panel" aria-labelledby="an-h">
+        <div class="panel-head"><h2 id="an-h">前回の決算の解説</h2><span class="muted small">{esc(item["name"])}</span></div>
+        <div class="next-body">{analysis_body(item, "../")}
+          <p class="small"><a href="../analysis.html#{esc(item["id"])}">ほかの決算の解説と出典</a></p>
+        </div>
+      </section>"""
+
+
+def analysis_page(analysis: dict) -> str:
+    """決算の解説の一覧（docs/analysis.html）。終わった決算は新しい順、これからの決算は近い順。"""
+    done = sorted((i for i in analysis["items"] if i["done"]), key=lambda i: i["date"], reverse=True)
+    ahead = sorted((i for i in analysis["items"] if not i["done"]), key=lambda i: i["date"] or "9999")
+    updated = jp_date(date.fromisoformat(analysis["updated"])).split("（")[0]
+
+    def card(i: dict) -> str:
+        return f"""
+      <section class="panel an-card" id="{esc(i["id"])}">
+        <div class="panel-head"><h3>{esc(i["name"])}</h3><span class="muted small">{analysis_date(i)}</span></div>
+        <div class="next-body"><p class="muted small">{esc(i["when"])}</p>{analysis_body(i, "")}</div>
+      </section>"""
+
+    def toc(items: list[dict]) -> str:
+        return "".join(f'<li><a href="#{esc(i["id"])}">{esc(i["name"])}</a><span class="muted small">{analysis_date(i)}</span></li>' for i in items)
+
+    sources = "・".join(f'<a href="{esc(s["url"])}" target="_blank" rel="noopener">{esc(s["name"])}</a>' for s in analysis["sources"])
+    names = "、".join(re.split("（", i["name"])[0] for i in done[:4])
+    title = f"決算の解説｜{names}の決算の中身・株価の反応・日本株への影響｜{BRAND}"
+    desc = f"{names}など、AI半導体・データセンター関連の決算の中身と株価の反応、影響しやすい日本株を1件ずつ解説。毎週月曜更新（{updated}時点）。"
+    body = f"""    <nav class="crumbs small"><a href="./">カレンダー</a> › 決算の解説</nav>
+    <h1>決算の解説</h1>
+    <p class="lead">日本株に影響が大きい決算の中身と株価の反応をまとめています。{updated}時点の情報で、毎週月曜に更新します。このページの日付は、日本株が反応する日です（米国の引け後や、アジア・欧州の午後の発表は日本の翌営業日になるため、カレンダーと1日ほどずれることがあります）。</p>
+    <div class="company-grid">
+      <div class="company-main">
+        <h2 id="done">終わった決算</h2>{"".join(card(i) for i in done)}
+        <h2 id="ahead">これからの決算の見どころ</h2>{"".join(card(i) for i in ahead)}
+        <section class="panel"><p class="note">日本株への影響は、取引のつながりや同じ需要を見ているかから「動きやすい」銘柄を挙げたもので、必ずそう動くという意味ではありません。その日は相場全体も動くので、決算だけが値動きの理由とは限りません。投資の助言ではありません。</p>
+        <details class="note"><summary>出典（{len(analysis["sources"])}件）</summary><p>{sources}</p></details></section>
+      </div>
+      <aside class="company-side">
+        <section class="panel"><div class="panel-head"><h2>終わった決算</h2></div><ul class="peer-list an-toc">{toc(done)}</ul></section>
+        <section class="panel"><div class="panel-head"><h2>これからの決算</h2></div><ul class="peer-list an-toc">{toc(ahead)}</ul></section>
+      </aside>
+    </div>"""
+    return page_shell(title, desc, f"{SITE}analysis.html", body, depth="")
 
 
 MARKET_SHORT = {"JP": "日本", "US": "米国", "INTL": "海外"}
@@ -537,13 +614,14 @@ def index_page(data: dict, nexts: dict[str, dict | None], generated: str) -> str
                       f"{SITE}c/", body)
 
 
-def sitemap(company_ids: list[str], lastmod: str) -> str:
-    urls = [SITE, f"{SITE}c/", f"{SITE}week.html", f"{SITE}ranking.html", f"{SITE}news.html"] + [f"{SITE}c/{cid}.html" for cid in company_ids]
+def sitemap(company_ids: list[str], lastmod: str, extra: tuple[str, ...] = ()) -> str:
+    urls = [SITE, f"{SITE}c/", f"{SITE}week.html", f"{SITE}ranking.html", f"{SITE}news.html"] + [f"{SITE}{x}" for x in extra] + [f"{SITE}c/{cid}.html" for cid in company_ids]
     items = "\n".join(f"  <url>\n    <loc>{esc(u)}</loc>\n    <lastmod>{lastmod}</lastmod>\n  </url>" for u in urls)
     return f'<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n{items}\n</urlset>\n'
 
 
-def build(data: dict, today: date, out: Path = OUT, docs: Path = DOCS, results: dict | None = None) -> list[Path]:
+def build(data: dict, today: date, out: Path = OUT, docs: Path = DOCS, results: dict | None = None,
+          analysis: dict | None = None) -> list[Path]:
     out.mkdir(parents=True, exist_ok=True)
     gen_at = data.get("generated_at")
     if gen_at:
@@ -562,7 +640,7 @@ def build(data: dict, today: date, out: Path = OUT, docs: Path = DOCS, results: 
         peers = [(p, nexts[p["id"]]) for p in data["companies"] if p["category"] == c["category"] and p["id"] != c["id"]]
         peers.sort(key=lambda pe: place(pe[1]) if pe[1] else date.max)
         path = out / f"{c['id']}.html"
-        path.write_text(company_page(c, by_company.get(c["id"], []), peers, today, generated, results), encoding="utf-8")
+        path.write_text(company_page(c, by_company.get(c["id"], []), peers, today, generated, results, analysis), encoding="utf-8")
         written.append(path)
         ids.append(c["id"])
     (out / "index.html").write_text(index_page(data, nexts, generated), encoding="utf-8")
@@ -575,7 +653,10 @@ def build(data: dict, today: date, out: Path = OUT, docs: Path = DOCS, results: 
     (docs / "week.html").write_text(week_page(data, results or {}, today, generated), encoding="utf-8")
     (docs / "ranking.html").write_text(ranking_page(data, results or {}, today, generated), encoding="utf-8")
     written += [docs / "week.html", docs / "ranking.html"]
-    (docs / "sitemap.xml").write_text(sitemap(ids, today.isoformat()), encoding="utf-8")
+    if analysis:
+        (docs / "analysis.html").write_text(analysis_page(analysis), encoding="utf-8")
+        written.append(docs / "analysis.html")
+    (docs / "sitemap.xml").write_text(sitemap(ids, today.isoformat(), ("analysis.html",) if analysis else ()), encoding="utf-8")
     return written
 
 
@@ -583,7 +664,8 @@ def main() -> int:
     data = json.loads(DATA.read_text(encoding="utf-8"))
     today = datetime.now(JST).date()
     results = json.loads(RESULTS.read_text(encoding="utf-8")).get("results", {}) if RESULTS.exists() else {}
-    written = build(data, today, results=results)
+    analysis = json.loads(ANALYSIS.read_text(encoding="utf-8")) if ANALYSIS.exists() else None
+    written = build(data, today, results=results, analysis=analysis)
     print(f"会社ごとのページを書き出しました: {len(written)} ファイル")
     return 0
 

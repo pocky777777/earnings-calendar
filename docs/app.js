@@ -118,6 +118,16 @@
   // 発表済みの決算の結果（docs/data/results.json）。1株利益が市場予想を上回れば「好決算」。
   // 予想が取れない決算は判定せず「発表済み」とだけ出す（株価の動きでは決めない）
   const resultOf = (ev) => (ev.status === "done" ? state.results?.[`${ev.company}|${ev.date}`] : null);
+  // 決算の解説（docs/data/analysis.json。毎週月曜に更新）。会社が同じで、日付がいちばん近い決算に結び付ける。
+  // 解説の日付は「日本株が反応する日」なので数日ずれる。予定はまだ動くので広めに見る
+  const analysisOf = (ev) => {
+    const gap = (a) => Math.abs(daysBetween(parse(a.date), parse(placeDate(ev))));
+    const done = ev.status === "done";
+    return (state.analysis?.items || [])
+      .filter((a) => a.kind === "earnings" && a.date && a.done === done && a.companies.includes(ev.company) && gap(a) <= (done ? 4 : 14))
+      .sort((a, b) => gap(a) - gap(b))[0] || null;
+  };
+  const analysisLabel = (a) => (a.done ? "決算解説を見る" : "決算の見どころを見る");
   const VERDICT = { beat: ["好決算 ▲", "b-up"], miss: ["予想未達 ▼", "b-down"], inline: ["予想どおり", "b-flat"] };
   const EPS_TEXT = { beat: "市場予想を上回りました（好決算）", miss: "市場予想を下回りました", inline: "市場予想どおりでした" };
   const epsMark = (r) => (r?.eps === "beat" ? el("span", { class: "mv good" }, "▲") : r?.eps === "miss" ? el("span", { class: "mv bad" }, "▼") : null);
@@ -300,6 +310,7 @@
   function eventRow(ev, { withCategory = true } = {}) {
     const c = state.companies[ev.company];
     const t = timeLabel(ev);
+    const a = analysisOf(ev);
     const sub = [withCategory ? c.category : null, t].filter(Boolean).join(" ・ ");
     return el("li", {}, el("button", { type: "button", class: "row", onclick: () => openDetail(ev) },
       el("div", { class: "row-main" },
@@ -307,7 +318,11 @@
           el("span", { class: codeClass(c) }, c.id),
           el("span", { class: "name" }, state.favs.has(c.id) ? "★ " : "", c.name)),
         sub ? el("div", { class: "row-sub" }, sub) : null),
-      badge(ev)));
+      badge(ev)),
+      a ? el("button", {
+        type: "button", class: "row-analysis", "aria-label": `${c.name}の${analysisLabel(a)}`,
+        onclick: () => openAnalysis(ev, a),
+      }, `${analysisLabel(a)} ›`) : null);
   }
 
   function groupedRows(evs) {
@@ -594,11 +609,41 @@
         el("a", { href: googleCalendarUrl(ev), target: "_blank", rel: "noopener" }, "Googleカレンダー"),
         el("button", { type: "button", class: "linklike", onclick: () => downloadIcs([ev], `earnings-${ev.company}-${placeDate(ev)}.ics`) }, "iPhone・Outlook（.ics）"))]);
     }
+    const a = analysisOf(ev);
+    $("detail").classList.remove("wide");
     $("detail-body").replaceChildren(
       el("p", { class: "eyebrow" }, `${c.id} ・ ${c.name_en} ・ ${marketLabel(c)}`),
       el("h3", { id: "detail-title" }, favButton(c, () => { openDetail(ev); renderView(); }), " ", c.name, " ", badge(ev)),
+      a ? el("button", { type: "button", class: "btn-analysis", onclick: () => openAnalysis(ev, a) }, analysisLabel(a)) : "",
       el("dl", {}, rows.flatMap(([k, v]) => [el("dt", {}, k), el("dd", {}, v)])));
     if (!$("detail").open) $("detail").showModal();
+  }
+
+  // 決算の解説を、同じダイアログの中に出す
+  function openAnalysis(ev, a) {
+    const c = state.companies[ev.company];
+    const box = (title, g) => el("div", { class: `an-box ${g.grade}` }, el("span", { class: "an-cap" }, title), el("b", {}, g.label), el("p", {}, g.text));
+    const [y, m, d] = state.analysis.updated.split("-").map(Number);
+    $("detail").classList.add("wide");
+    $("detail-body").replaceChildren(
+      el("p", { class: "eyebrow" }, `${c.id} ・ ${whenText(ev)}（日本時間）`),
+      el("h3", { id: "detail-title" }, `${a.name}${a.done ? "の決算解説" : "の決算の見どころ"}`),
+      el("div", { class: "analysis" },
+        a.verdict ? el("div", { class: "an-boxes" }, box("決算の中身", a.verdict), box("株価の反応", a.reaction)) : null,
+        a.result ? [el("h4", {}, "結果のくわしい数字"), el("p", {}, a.result)] : null,
+        el("h4", {}, a.done ? "見られていた点" : "注目する点"),
+        el("ul", {}, a.watch.map((w) => el("li", {}, w))),
+        el("h4", {}, "主に影響しやすい日本株"),
+        el("dl", { class: "an-impact" }, a.impact.flatMap((x) => [
+          el("dt", {}, x.names.flatMap((n, i) => [i ? "・" : null, n.id ? el("a", { href: `c/${encodeURIComponent(n.id)}.html` }, n.name) : n.name])),
+          el("dd", {}, x.reason)])),
+        el("p", { class: "muted small" }, `${y}年${m}月${d}日時点の解説です。影響しやすい日本株は、取引のつながりなどから挙げたもので、必ずそう動くという意味ではありません。投資の助言ではありません。`)),
+      el("div", { class: "an-actions" },
+        el("button", { type: "button", class: "btn", onclick: () => openDetail(ev) }, "← 発表日・1株利益"),
+        el("a", { class: "btn", href: `analysis.html#${a.id}` }, "ほかの解説と出典"),
+        el("button", { type: "button", class: "btn", onclick: () => $("detail").close() }, "閉じる")));
+    if (!$("detail").open) $("detail").showModal();
+    $("detail").scrollTop = 0;
   }
 
   // ---------- 画面の切り替え ----------
@@ -634,9 +679,18 @@
     } catch { return {}; }
   }
 
+  // 解説も、読めなければボタンを出さないだけにする
+  async function loadAnalysis() {
+    if (window.__ANALYSIS_DATA__) return window.__ANALYSIS_DATA__;
+    try {
+      const res = await fetch("data/analysis.json", { cache: "no-cache" });
+      return res.ok ? await res.json() : null;
+    } catch { return null; }
+  }
+
   async function main() {
     try {
-      [state.data, state.results] = await Promise.all([load(), loadResults()]);
+      [state.data, state.results, state.analysis] = await Promise.all([load(), loadResults(), loadAnalysis()]);
     } catch (e) {
       $("loading").textContent = e.message;
       return;
