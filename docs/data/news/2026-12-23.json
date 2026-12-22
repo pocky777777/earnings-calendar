@@ -2,6 +2,75 @@
  "date": "2026-12-23",
  "items": [
   {
+   "title": "Nvidia forms interim team to keep firm running in a crisis, CEO Huang says",
+   "url": "https://www.channelnewsasia.com/world/nvidia-jensen-huang-interim-team-crisis-6732626",
+   "source": "CNA",
+   "lang": "en",
+   "topic": "製品・企業",
+   "companies": [
+    "NVDA"
+   ],
+   "seen": "2026-12-23T00:00:00Z",
+   "others": []
+  },
+  {
+   "title": "Dow Jones Futures: Market Falls From Key Levels As Nvidia, Anthropic, AI Stocks Tumble; Fed Inflation Data Due",
+   "url": "https://www.investors.com/market-trend/stock-market-today/dow-jones-futures-market-falls-nvidia-anthropic-ai-stocks-tumble-fed-inflation-data/",
+   "source": "Investor's Business Daily",
+   "lang": "en",
+   "topic": "株価・決算",
+   "companies": [
+    "NVDA",
+    "ANT"
+   ],
+   "seen": "2026-12-22T23:00:00Z",
+   "others": []
+  },
+  {
+   "title": "Trump noncommittal on AI chip export bill",
+   "url": "https://www.cnbc.com/2026/12/22/trump-ai-chip-export-controls-bill-china-nvidia.html",
+   "source": "CNBC",
+   "lang": "en",
+   "topic": "規制・政策",
+   "companies": [],
+   "seen": "2026-12-22T22:45:00Z",
+   "others": []
+  },
+  {
+   "title": "Chip stocks fall on US bill to tighten China exports",
+   "url": "https://www.channelnewsasia.com/world/stocks-wall-street-chips-china-export-us-nvidia-6732706",
+   "source": "CNA",
+   "lang": "en",
+   "topic": "規制・政策",
+   "companies": [],
+   "seen": "2026-12-22T22:45:00Z",
+   "others": []
+  },
+  {
+   "title": "Nvidia CEO Huang details compliance overhaul to rebuild trust, curb export leaks",
+   "url": "https://www.channelnewsasia.com/world/nvidia-ceo-huang-details-compliance-overhaul-rebuild-trust-curb-export-leaks-6732626",
+   "source": "CNA",
+   "lang": "en",
+   "topic": "規制・政策",
+   "companies": [
+    "NVDA"
+   ],
+   "seen": "2026-12-22T22:45:00Z",
+   "others": []
+  },
+  {
+   "title": "【松坂桃李×井上和】 『イビデン』新TVCM2種類・12/30(水)全国放映スタート！ 井上「(ライブ)会場や配信で応援してくださる皆さんの存在が大きな支え」",
+   "url": "https://www.j-cast.com/news/provider/biznews365/bb3effdadd98e9941aeb21352e228041",
+   "source": "j-cast.com",
+   "lang": "ja",
+   "topic": "製品・企業",
+   "companies": [
+    "4062"
+   ],
+   "seen": "2026-12-22T22:30:00Z",
+   "others": []
+  },
+  {
    "title": "Congressional Christmas crackdown on Chinese chip sales may as well have been an empty box",
    "url": "https://www.theregister.com/public-sector/2026/12/22/congressional-christmas-crackdown-on-chinese-chip-sales-may-as-well-have-been-an-empty-box/5318211",
    "source": "The Register",
@@ -67,7 +136,11 @@
    ],
    "seen": "2026-12-22T21:00:00Z",
    "others": [
-    "中日新聞"
+    "中日新聞",
+    "福島民友新聞",
+    "shikoku-np.co.jp",
+    "秋田魁新報",
+    "toonippo.co.jp"
    ],
    "imp": 2
   },
