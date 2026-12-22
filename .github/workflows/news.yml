@@ -5,6 +5,9 @@ on:
     # 2時間ごと（1日12回）。GitHub の混雑で遅れることがある。抜けた分は次の回がまとめて取り込む。
     - cron: "43 */2 * * *"
   workflow_dispatch: {}
+  push:   # 今日のポイント・日本語訳が届いたら、すぐページに反映する
+    branches: [main]
+    paths: ["docs/data/digest.json", "docs/data/news_ja.json"]
 
 permissions:
   contents: write

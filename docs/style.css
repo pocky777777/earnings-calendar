@@ -322,3 +322,9 @@ dialog dd { margin: 0; }
 .news-co { display: inline-block; font-size: 12px; line-height: 1.5; padding: 1px 8px; border: 1px solid #c9d1dd; border-radius: 999px; color: var(--navy); text-decoration: none; white-space: nowrap; }
 .news-co:hover { background: var(--orange-soft); border-color: var(--orange); }
 .news-cos { display: flex; flex-wrap: wrap; align-items: center; gap: 6px; }
+.news-orig { font-size: 12px; color: var(--muted); line-height: 1.5; overflow-wrap: anywhere; }
+.digest { list-style: none; margin: 0; padding: 0; counter-reset: d; }
+.digest li { padding: 14px 16px; border-bottom: 1px solid var(--line-2); counter-increment: d; }
+.digest h3 { margin: 0 0 4px; font-size: 16px; line-height: 1.5; color: var(--navy); }
+.digest h3::before { content: counter(d) ". "; color: var(--orange); }
+.digest p { margin: 0; line-height: 1.8; }

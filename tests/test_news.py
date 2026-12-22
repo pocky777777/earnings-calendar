@@ -123,3 +123,27 @@ def test_page_escapes_and_links():
     assert 'href="c/NVDA.html"' in h and "ほか1媒体" in h
     assert "2026年12月22日（火）" in h and ">12:00<" in h   # 日本時間
     assert "gdeltproject.org" in h   # 出典の表示は利用の条件
+
+
+def test_translation_and_digest_on_page():
+    en = dict(_item("Nvidia unveils new AI chip", "CNBC", "https://a/1"), lang="en", others=[])
+    store = {"generated_at": "2026-12-22T04:00:00Z", "items": [en]}
+    digest = {"updated_at": "2026-12-22T03:00:00Z", "points": [
+        {"title": "新しいAI半導体", "body": "<b>本文</b>", "companies": ["NVDA"], "links": [{"source": "CNBC", "url": "https://a/1"}]}]}
+    comps = [{"id": "NVDA", "name": "エヌビディア"}]
+    h = news_page(store, comps, digest, {"https://a/1": "エヌビディアが新しいAI半導体を発表"})
+    assert ">エヌビディアが新しいAI半導体を発表</a>" in h
+    assert '<div class="news-orig" lang="en">Nvidia unveils new AI chip</div>' in h
+    assert "今日のポイント" in h and "&lt;b&gt;本文" in h
+    old = dict(digest, updated_at="2026-12-19T03:00:00Z")
+    assert 'id="digest-h"' not in news_page(store, comps, old, {})   # 古いまとめは出さない
+
+
+def test_digest_check():
+    from scraper.digest import problems
+    ok = {"updated_at": "2026-12-22T03:00:00Z", "points": [
+        {"title": "題", "body": "あ" * 60, "companies": ["NVDA"], "links": [{"source": "CNBC", "url": "https://a/1"}]}]}
+    assert problems(ok, {"https://a/1": "日本語の訳"}, {"NVDA"}) == []
+    assert problems(ok, {"https://a/1": "English"}, {"NVDA"})
+    assert problems(ok, {}, {"AMD"})
+    assert problems(dict(ok, points=[]), {}, {"NVDA"})

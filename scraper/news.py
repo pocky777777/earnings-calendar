@@ -27,6 +27,8 @@ from scraper.pages import BRAND, DOCS, JST, ROOT, SITE, esc, jp_date, page_shell
 CONFIG = ROOT / "news_config.json"
 COMPANIES = ROOT / "companies.json"
 STORE = DOCS / "data" / "news.json"
+DIGEST = DOCS / "data" / "digest.json"   # 今日のポイント（scraper/digest.py を参照）
+TRANS = DOCS / "data" / "news_ja.json"   # 英語の見出しの日本語訳 {URL: 訳}
 PAGE = DOCS / "news.html"
 
 BASE = "https://storage.googleapis.com/data.gdeltproject.org/gdeltv2/"   # data.gdeltproject.org の実体（https で読める）
@@ -60,6 +62,10 @@ TOPICS = [   # 上から順に、最初に当てはまったものにする
 ]
 OTHER_TOPIC = "製品・企業"
 TOPIC_ORDER = [t for t, _ in TOPICS] + [OTHER_TOPIC]
+
+
+def load_json(path: Path, default):
+    return json.loads(path.read_text(encoding="utf-8")) if path.exists() else default
 
 
 def load_config() -> dict:
@@ -254,7 +260,28 @@ def _hm(t: datetime) -> str:
     return f"{t.hour}:{t.minute:02d}"
 
 
-def news_page(store: dict, companies: list[dict]) -> str:
+def digest_html(digest: dict, comp: dict[str, str], now: datetime) -> str:
+    """今日のポイント。2日より古いものは「今日」と言えないので出さない。"""
+    if not digest.get("points") or now - _t(digest["updated_at"]) > timedelta(hours=48):
+        return ""
+    t = _t(digest["updated_at"]).astimezone(JST)
+    lis = ""
+    for p in digest["points"]:
+        chips = "".join(f'<a class="news-co" href="c/{esc(c)}.html">{esc(comp[c])}</a>' for c in p.get("companies", []) if c in comp)
+        links = "、".join(f'<a href="{esc(x["url"])}" target="_blank" rel="noopener">{esc(x["source"])}</a>'
+                         for x in p["links"] if re.match(r"https?://", x["url"]))
+        lis += (f'<li><h3>{esc(p["title"])}</h3><p>{esc(p["body"])}</p>'
+                f'<div class="news-meta"><span>元の記事：{links}</span>{chips}</div></li>')
+    return f"""
+      <section class="panel" aria-labelledby="digest-h">
+        <div class="panel-head"><h2 id="digest-h">今日のポイント</h2><span class="muted small">{t.month}月{t.day}日 {_hm(t)} 時点</span></div>
+        <ol class="digest">{lis}</ol>
+        <p class="note">報道をもとにAI（Claude）が書いた短いまとめです。まちがいがあり得るので、大事なことは元の記事で確かめてください。投資の助言ではありません。</p>
+      </section>"""
+
+
+def news_page(store: dict, companies: list[dict], digest: dict | None = None, trans: dict | None = None) -> str:
+    trans = trans or {}
     comp = {c["id"]: c["name"] for c in companies}
     gen = _t(store["generated_at"]).astimezone(JST)
     items = sorted(store["items"], key=lambda i: i["seen"], reverse=True)
@@ -265,9 +292,11 @@ def news_page(store: dict, companies: list[dict]) -> str:
         chips = "".join(f'<a class="news-co" href="c/{esc(c)}.html">{esc(comp[c])}</a>' for c in i["companies"] if c in comp)
         others = f'<span class="muted small" title="{esc("、".join(i["others"]))}">ほか{len(i["others"])}媒体</span>' if i["others"] else ""
         lang = '<span class="badge b-est">英語</span>' if i["lang"] == "en" else ""
-        attr = ' lang="en"' if i["lang"] == "en" else ""
+        ja = trans.get(i["url"]) if i["lang"] == "en" else None
+        attr = ' lang="en"' if i["lang"] == "en" and not ja else ""
+        orig = f'<div class="news-orig" lang="en">{esc(i["title"])}</div>' if ja else ""
         return (f'<li data-topic="{esc(i["topic"])}" data-lang="{i["lang"]}">'
-                f'<a class="news-title"{attr} href="{esc(i["url"])}" target="_blank" rel="noopener">{esc(i["title"])}</a>'
+                f'<a class="news-title"{attr} href="{esc(i["url"])}" target="_blank" rel="noopener">{esc(ja or i["title"])}</a>{orig}'
                 f'<div class="news-meta"><time datetime="{esc(i["seen"])}">{_hm(t)}</time><span>{esc(i["source"])}</span>{others}{lang}'
                 f'<span class="badge b-done">{esc(i["topic"])}</span>{chips}</div></li>')
 
@@ -303,13 +332,13 @@ def news_page(store: dict, companies: list[dict]) -> str:
 
     when = f"{gen.year}年{gen.month}月{gen.day}日 {_hm(gen)}"
     title = f"AI半導体ニュースまとめ（{gen.month}月{gen.day}日更新）｜エヌビディア・TSMC・メモリ・データセンター｜{BRAND}"
-    desc = ("AI半導体とデータセンターのニュースの見出しを、国内外の媒体から2時間ごとに自動で集めています。"
+    desc = ("AI半導体とデータセンターのニュースの見出しを、国内外の媒体から2時間ごとに自動で集めています。1日2回の「今日のポイント」と英語の見出しの日本語訳つき。"
             "輸出規制、株価・決算、メモリ、製造装置などの話題ごとに絞り込め、関連する会社の決算発表日も確認できます。")
     body = f"""    <nav class="crumbs small"><a href="./">カレンダー</a> › AI半導体ニュース</nav>
     <h1>AI半導体ニュース</h1>
     <p class="lead">国内外の媒体から、AI半導体とデータセンターに関する見出しを2時間ごとに集めています。最終更新は{when}（日本時間）、新しいものから7日分まで残します。会社名を押すと決算発表日のページが開きます。</p>
-    <div class="company-main">{summary}{filters}{day_html}
-      <p class="note">見出しを押すと元の記事が開きます（会員限定の記事もあります）。時刻は記事が見つかった日本時間で、公開から少し遅れることがあります。話題と会社名は見出しの言葉から自動で付けているので、まちがうことがあります。ニュースのデータは <a href="https://www.gdeltproject.org/" target="_blank" rel="noopener">The GDELT Project</a> を利用しています。</p>
+    <div class="company-main">{digest_html(digest or {}, comp, _t(store["generated_at"]))}{summary}{filters}{day_html}
+      <p class="note">見出しを押すと元の記事が開きます（会員限定の記事もあります）。時刻は記事が見つかった日本時間で、公開から少し遅れることがあります。話題と会社名は見出しの言葉から自動で付けているので、まちがうことがあります。英語の見出しの日本語訳はAI（Claude）によるもので、1日2回まとめて付けます。ニュースのデータは <a href="https://www.gdeltproject.org/" target="_blank" rel="noopener">The GDELT Project</a> を利用しています。</p>
     </div>
     <script src="news.js?v=1" defer></script>"""
     return page_shell(title, desc, f"{SITE}news.html", body, depth="")
@@ -336,7 +365,7 @@ def main(argv: list[str]) -> int:
         store["items"] = [i for i in merge(store["items"], new) if now - _t(i["seen"]) <= KEEP]
         store["generated_at"] = now.strftime("%Y-%m-%dT%H:%M:%SZ")
         STORE.write_text(json.dumps(store, ensure_ascii=False, indent=1) + "\n", encoding="utf-8")
-    PAGE.write_text(news_page(store, companies), encoding="utf-8")
+    PAGE.write_text(news_page(store, companies, load_json(DIGEST, {}), load_json(TRANS, {})), encoding="utf-8")
     print(f"ニュース {len(store['items'])}本のページを書き出しました")
     return 0
 
