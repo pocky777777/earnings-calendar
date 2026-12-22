@@ -25,7 +25,7 @@ SITE = "https://pocky777777.github.io/earnings-calendar/"
 BRAND = "ひとくち決算カレンダー"
 YOUTUBE = "https://www.youtube.com/@hitokuchi_kessan"
 ANALYSIS = DOCS / "data" / "analysis.json"   # 決算の解説（毎週月曜に更新。scraper/analysis.py が作る）
-ASSET_V = "20261222n"   # style.css を変えたら上げる（ブラウザの古いキャッシュを使わせないため。docs/index.html も同じ値に）
+ASSET_V = "20261223a"   # style.css を変えたら上げる（ブラウザの古いキャッシュを使わせないため。docs/index.html も同じ値に）
 JST = ZoneInfo("Asia/Tokyo")
 DOW = "月火水木金土日"
 OG_DEFAULT = f"{SITE}og.png?v=2"   # 共有したときの画像。会社と今週の決算のページは scraper/og.py が専用の画像を作る
@@ -213,7 +213,8 @@ def page_shell(title: str, description: str, canonical: str, body: str, depth: s
 
 
 def company_page(c: dict, events: list[dict], peers: list[tuple[dict, dict | None]], today: date, generated: str,
-                 results: dict | None = None, analysis: dict | None = None, image: str | None = None) -> str:
+                 results: dict | None = None, analysis: dict | None = None, image: str | None = None,
+                 flash: dict | None = None) -> str:
     results = results or {}
     code = c["id"]
     name = c["name"]
@@ -337,7 +338,7 @@ def company_page(c: dict, events: list[dict], peers: list[tuple[dict, dict | Non
     <p class="lead">{esc(c["name_en"])} ・ {market} ・ {esc(c["category"])}{"（業界をけん引する会社）" if c.get("role") == "leader" else ""}</p>
     <div class="company-grid">
       <div class="company-main">{next_html}
-{company_analysis(c, analysis)}{past_html}
+{company_analysis(c, analysis, flash)}{past_html}
 {faq_block}
       </div>
       <aside class="company-side">
@@ -391,22 +392,34 @@ def analysis_body(item: dict, depth: str) -> str:
             f'<h4>主に影響しやすい日本株</h4><dl class="an-impact">{impact}</dl></div>')
 
 
-def company_analysis(c: dict, analysis: dict | None) -> str:
+def company_analysis(c: dict, analysis: dict | None, flash: dict | None = None) -> str:
     """会社ページに載せる、いちばん新しい決算の解説。"""
     items = [i for i in (analysis or {}).get("items", []) if i["done"] and i["kind"] == "earnings" and c["id"] in i["companies"]]
     if not items:
         return ""
     item = max(items, key=lambda i: i["date"])
+    link = f'<a href="../flash/{esc(flash["company"])}-{esc(flash["date"])}.html">グラフで見る決算速報</a> ・ ' if flash else ""
     return f"""
       <section class="panel" aria-labelledby="an-h">
         <div class="panel-head"><h2 id="an-h">前回の決算の解説</h2><span class="muted small">{esc(item["name"])}</span></div>
         <div class="next-body">{analysis_body(item, "../")}
-          <p class="small"><a href="../analysis.html#{esc(item["id"])}">ほかの決算の解説と出典</a></p>
+          <p class="small">{link}<a href="../analysis.html#{esc(item["id"])}">ほかの決算の解説と出典</a></p>
         </div>
       </section>"""
 
 
-def analysis_page(analysis: dict) -> str:
+def flash_list(flashes: list[dict], names: dict[str, str]) -> str:
+    """決算の解説ページのいちばん上に置く、決算速報の一覧（新しい順に8件）。"""
+    if not flashes:
+        return ""
+    lis = "".join(
+        f'<li><a href="flash/{esc(f["company"])}-{esc(f["date"])}.html">{esc(names[f["company"]])}：{esc("、".join(h.rstrip("、。") for h in f["headline"]))}</a>'
+        f'<span class="muted small">{jp_date(date.fromisoformat(f["published"]))}</span></li>' for f in flashes[:8])
+    return f"""
+        <section class="panel" aria-labelledby="flash-h"><div class="panel-head"><h2 id="flash-h">決算速報</h2><span class="muted small">発表の翌朝に、市場予想との比較をグラフで</span></div><ul class="peer-list">{lis}</ul></section>"""
+
+
+def analysis_page(analysis: dict, flashes: list[dict] = (), company_names: dict[str, str] | None = None) -> str:
     """決算の解説の一覧（docs/analysis.html）。終わった決算は新しい順、これからの決算は近い順。"""
     done = sorted((i for i in analysis["items"] if i["done"]), key=lambda i: i["date"], reverse=True)
     ahead = sorted((i for i in analysis["items"] if not i["done"]), key=lambda i: i["date"] or "9999")
@@ -430,7 +443,7 @@ def analysis_page(analysis: dict) -> str:
     <h1>決算の解説</h1>
     <p class="lead">日本株に影響が大きい決算の中身と株価の反応をまとめています。{updated}時点の情報で、毎週月曜に更新します。このページの日付は、日本株が反応する日です（米国の引け後や、アジア・欧州の午後の発表は日本の翌営業日になるため、カレンダーと1日ほどずれることがあります）。</p>
     <div class="company-grid">
-      <div class="company-main">
+      <div class="company-main">{flash_list(flashes, company_names or {})}
         <h2 id="done">終わった決算</h2>{"".join(card(i) for i in done)}
         <h2 id="ahead">これからの決算の見どころ</h2>{"".join(card(i) for i in ahead)}
         <section class="panel"><p class="note">日本株への影響は、取引のつながりや同じ需要を見ているかから「動きやすい」銘柄を挙げたもので、必ずそう動くという意味ではありません。その日は相場全体も動くので、決算だけが値動きの理由とは限りません。投資の助言ではありません。</p>
@@ -698,14 +711,17 @@ def build(data: dict, today: date, out: Path = OUT, docs: Path = DOCS, results: 
         by_company.setdefault(e["company"], []).append(e)
     nexts = {c["id"]: next_event(by_company.get(c["id"], []), today) for c in data["companies"]}
 
-    written = []
+    from scraper import flash   # flash.py もこのファイルの部品を使うので、ここで読む
+    flashes = flash.build(data, results or {}, docs)
+    latest_flash = {f["company"]: f for f in reversed(flashes)}
+    written = [docs / "flash" / f"{flash.key(f)}.html" for f in flashes]
     ids = []
     for c in data["companies"]:
         peers = [(p, nexts[p["id"]]) for p in data["companies"] if p["category"] == c["category"] and p["id"] != c["id"]]
         peers.sort(key=lambda pe: place(pe[1]) if pe[1] else date.max)
         path = out / f"{c['id']}.html"
         path.write_text(company_page(c, by_company.get(c["id"], []), peers, today, generated, results, analysis,
-                                     share_image(out, c["id"], company_card(c, nexts[c["id"]]))), encoding="utf-8")
+                                     share_image(out, c["id"], company_card(c, nexts[c["id"]])), latest_flash.get(c["id"])), encoding="utf-8")
         written.append(path)
         ids.append(c["id"])
     (out / "index.html").write_text(index_page(data, nexts, generated), encoding="utf-8")
@@ -723,9 +739,9 @@ def build(data: dict, today: date, out: Path = OUT, docs: Path = DOCS, results: 
     (docs / "ranking.html").write_text(ranking_page(data, results or {}, today, generated), encoding="utf-8")
     written += [docs / "week.html", docs / "ranking.html"]
     if analysis:
-        (docs / "analysis.html").write_text(analysis_page(analysis), encoding="utf-8")
+        (docs / "analysis.html").write_text(analysis_page(analysis, flashes, {c["id"]: c["name"] for c in data["companies"]}), encoding="utf-8")
         written.append(docs / "analysis.html")
-    (docs / "sitemap.xml").write_text(sitemap(ids, today.isoformat(), ("analysis.html",) if analysis else (), news_urls(docs)), encoding="utf-8")
+    (docs / "sitemap.xml").write_text(sitemap(ids, today.isoformat(), (("analysis.html",) if analysis else ()) + tuple(f"flash/{f['company']}-{f['date']}.html" for f in flashes), news_urls(docs)), encoding="utf-8")
     return written
 
 

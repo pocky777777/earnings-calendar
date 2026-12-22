@@ -127,6 +127,8 @@
       .filter((a) => a.kind === "earnings" && a.date && a.done === done && a.companies.includes(ev.company) && gap(a) <= (done ? 4 : 14))
       .sort((a, b) => gap(a) - gap(b))[0] || null;
   };
+  // 発表の朝に出した決算速報のページ（docs/data/flash.json）。あれば「決算解説を見る」はそのページを開く
+  const flashOf = (ev) => state.flash?.[`${ev.company}|${ev.date}`] || null;
   const analysisLabel = (a) => (a.done ? "決算解説を見る" : "決算の見どころを見る");
   const VERDICT = { beat: ["好決算 ▲", "b-up"], miss: ["予想未達 ▼", "b-down"], inline: ["予想どおり", "b-flat"] };
   const EPS_TEXT = { beat: "市場予想を上回りました（好決算）", miss: "市場予想を下回りました", inline: "市場予想どおりでした" };
@@ -311,6 +313,7 @@
     const c = state.companies[ev.company];
     const t = timeLabel(ev);
     const a = analysisOf(ev);
+    const flash = flashOf(ev);
     const sub = [withCategory ? c.category : null, t].filter(Boolean).join(" ・ ");
     return el("li", {}, el("button", { type: "button", class: "row", onclick: () => openDetail(ev) },
       el("div", { class: "row-main" },
@@ -319,7 +322,8 @@
           el("span", { class: "name" }, state.favs.has(c.id) ? "★ " : "", c.name)),
         sub ? el("div", { class: "row-sub" }, sub) : null),
       badge(ev)),
-      a ? el("button", {
+      flash ? el("a", { class: "row-analysis", href: flash, "aria-label": `${c.name}の決算解説を見る` }, "決算解説を見る ›")
+        : a ? el("button", {
         type: "button", class: "row-analysis", "aria-label": `${c.name}の${analysisLabel(a)}`,
         onclick: () => openAnalysis(ev, a),
       }, `${analysisLabel(a)} ›`) : null);
@@ -614,7 +618,8 @@
     $("detail-body").replaceChildren(
       el("p", { class: "eyebrow" }, `${c.id} ・ ${c.name_en} ・ ${marketLabel(c)}`),
       el("h3", { id: "detail-title" }, favButton(c, () => { openDetail(ev); renderView(); }), " ", c.name, " ", badge(ev)),
-      a ? el("button", { type: "button", class: "btn-analysis", onclick: () => openAnalysis(ev, a) }, analysisLabel(a)) : "",
+      flashOf(ev) ? el("a", { class: "btn-analysis", href: flashOf(ev) }, "決算解説を見る")
+        : a ? el("button", { type: "button", class: "btn-analysis", onclick: () => openAnalysis(ev, a) }, analysisLabel(a)) : "",
       el("dl", {}, rows.flatMap(([k, v]) => [el("dt", {}, k), el("dd", {}, v)])));
     if (!$("detail").open) $("detail").showModal();
   }
@@ -688,9 +693,17 @@
     } catch { return null; }
   }
 
+  async function loadFlash() {
+    if (window.__FLASH_DATA__) return window.__FLASH_DATA__;
+    try {
+      const res = await fetch("data/flash.json", { cache: "no-cache" });
+      return res.ok ? await res.json() : {};
+    } catch { return {}; }
+  }
+
   async function main() {
     try {
-      [state.data, state.results, state.analysis] = await Promise.all([load(), loadResults(), loadAnalysis()]);
+      [state.data, state.results, state.analysis, state.flash] = await Promise.all([load(), loadResults(), loadAnalysis(), loadFlash()]);
     } catch (e) {
       $("loading").textContent = e.message;
       return;

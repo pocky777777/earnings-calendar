@@ -57,6 +57,10 @@ GitHub Actions（毎晩 21:17 JST）
 
 日本株に影響が大きい決算の中身・株価の反応・影響しやすい日本株を、カレンダーの「決算解説を見る」（ダイアログ）、会社ページ、`docs/analysis.html` に載せます。データは `docs/data/analysis.json` の1つだけです。原稿（週次更新のHTML）を保存して `python -m scraper.analysis 保存したHTML`、続けて `python -m scraper.pages` で反映します。
 
+### 決算速報（docs/flash/）
+
+発表の翌朝に出すページです。原稿は `docs/data/flash/<会社>-<発表日>.json` に数字と短い文だけを書き、`python -m scraper.flash --check` で点検、`python -m scraper.pages` でページにします。◎○△×は、売上・1株利益・次の売上見通しのうち市場予想を上回った数で決まります。翌日の終値は、毎晩の `results.json` に入ると自動で反映されます。
+
 ### AI半導体ニュース（docs/news.html）
 
 `.github/workflows/news.yml` が2時間ごとに `python -m scraper.news` を動かし、直近7日分の見出しをまとめます。

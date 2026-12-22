@@ -379,3 +379,6 @@ dl.an-impact { display: block; margin: 0 0 12px; }
 .news-index li:last-child { border-bottom: 0; }
 .news-index a { font-weight: 700; margin-right: 10px; }
 .news-index p { margin: 4px 0 0; font-size: 14px; line-height: 1.7; }
+/* 決算速報のページへのリンク（ボタンと同じ見た目にする） */
+a.row-analysis, a.btn-analysis { display: flex; align-items: center; justify-content: center; text-decoration: none; }
+a.btn-analysis, a.btn-analysis:hover { color: #fff; }
