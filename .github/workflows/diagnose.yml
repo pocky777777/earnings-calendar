@@ -1,13 +1,8 @@
 name: 取得元の診断
-
-# 自動取得できない会社について、どの取得元なら GitHub から読めるかを試す。
-# データは更新しない。Actions 画面から手動で実行し、結果は実行画面の Summary に表で出る。
 on:
   workflow_dispatch: {}
-
 permissions:
   contents: read
-
 jobs:
   diagnose:
     runs-on: ubuntu-latest
@@ -15,8 +10,18 @@ jobs:
       - uses: actions/checkout@v4
       - uses: actions/setup-python@v5
         with: { python-version: "3.12" }
-      - run: pip install -r requirements.txt
-      - name: JavaScriptで表示するページ用のブラウザを入れる
-        run: python -m playwright install --with-deps chromium
-      - name: 候補の取得元を順に試す
-        run: python -m scripts.diagnose
+      - run: pip install -r requirements.txt lxml
+      - run: |
+          python - <<'P'
+          import json, time, yfinance as yf
+          for c in json.load(open("companies.json"))["companies"]:
+              if c["market"] != "JP": continue
+              s = c["id"] + ".T"
+              try:
+                  d = yf.Ticker(s).get_earnings_dates(limit=12)
+                  r = [] if d is None else [(str(i.date()), None if e != e else float(e), None if a != a else float(a), None if p != p else float(p)) for i, e, a, p in zip(d.index, d["EPS Estimate"], d["Reported EPS"], d["Surprise(%)"])]
+                  print("ROW", c["id"], c["name"], sum(x[3] is not None for x in r), r[:5])
+              except Exception as e:
+                  print("ROW", c["id"], "ERR", repr(e)[:120])
+              time.sleep(0.5)
+          P
