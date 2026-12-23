@@ -18,35 +18,47 @@
   <meta property="og:image:height" content="630">
   <meta property="og:locale" content="ja_JP">
   <meta name="twitter:card" content="summary_large_image">
-  <link rel="stylesheet" href="../style.css?v=20261223y">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Zen+Kaku+Gothic+New:wght@400;700&amp;display=swap">
+  <link rel="stylesheet" href="../style.css?v=20261223z">
   <script src="../analytics.js" defer></script>
-  <script src="../movers.js?v=20261223y" defer></script>
+  <script src="../site.js?v=20261223z" defer></script>
+  <script src="../movers.js?v=20261223z" defer></script>
   <script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "カレンダー", "item": "https://hitokuchi-kessan.com/"}, {"@type": "ListItem", "position": 2, "name": "会社一覧", "item": "https://hitokuchi-kessan.com/c/"}, {"@type": "ListItem", "position": 3, "name": "ヤマハ発動機の決算発表日", "item": "https://hitokuchi-kessan.com/c/7272.html"}]}</script>
   <script type="application/ld+json">{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "ヤマハ発動機の次の決算発表日はいつですか？", "acceptedAnswer": {"@type": "Answer", "text": "2027年2月12日（金）の予定です（予想）。会社の発表をまだ確かめられていないため、前年同期の発表日をもとにした目安です。"}}, {"@type": "Question", "name": "ヤマハ発動機の決算発表は何時ですか？", "acceptedAnswer": {"@type": "Answer", "text": "日本時間の13:00頃（例年の時刻）です。"}}, {"@type": "Question", "name": "ヤマハ発動機の株価は決算のあとどう動きますか？", "acceptedAnswer": {"@type": "Answer", "text": "ヤマハ発動機の株価は、直近8回の決算発表のあと4回上がり、4回下がりました。上げ下げの大きさは平均9.2%で、いちばん大きく動いたのは2026年8月5日の+35.5%です。1株利益は8回のうち4回で市場予想を上回りました。"}}]}</script>
 </head>
 <body>
   <header class="site-header">
     <div class="wrap header-row">
-      <a class="brand" href="../robot.html">
-        <span class="brand-name">ひとくち決算カレンダー</span>
-        <span class="brand-sub">フィジカルAI関連の決算予定日</span>
-      </a>
-      <nav class="tabs" aria-label="ページの移動">
-        <a href="../robot.html#month">月間</a>
-        <a href="../robot.html#week">週間</a>
-        <a href="../my.html">★マイ銘柄</a>
-        <a href="../robot.html#map">業界マップ</a>
+      <a class="brand" href="../robot.html"><span class="brand-name">ひとくち決算カレンダー</span></a>
+      <div class="head-btns">
+        <button type="button" data-opens="search" aria-expanded="false" aria-controls="search">探す</button>
+        <button type="button" data-opens="site-menu" aria-expanded="false" aria-controls="site-menu">メニュー</button>
+      </div>
+      <nav class="tabs" id="site-menu" aria-label="メニュー">
+        <a href="../robot.html#month">カレンダー</a>
+        <a href="../my.html">マイ銘柄</a>
         <a href="../robot-analysis.html">決算の解説</a>
-        <a href="../robot-news.html">フィジカルAIニュース</a>
-        <a href="../c/robot.html" aria-current="true">会社一覧</a>
-        <a href="../robot-week.html">今週の決算</a>
-        <a href="../robot-ranking.html">株価の反応</a>
-        <a href="https://www.youtube.com/@hitokuchi_kessan" class="yt-link" target="_blank" rel="noopener">YouTube</a>
+        <a href="../robot-news.html">ニュース</a>
+        <button type="button" class="more-btn" data-opens="more-list" aria-expanded="false" aria-controls="more-list">もっと見る</button>
+        <div class="more-list" id="more-list">
+          <a href="../robot.html#week">近日の決算予定</a>
+          <a href="../robot.html#map">業界マップ</a>
+          <a href="../c/robot.html" aria-current="true">会社一覧</a>
+          <a href="../robot-week.html">今週の決算</a>
+          <a href="../robot-ranking.html">株価の反応</a>
+          <a href="https://www.youtube.com/@hitokuchi_kessan" class="yt-link" target="_blank" rel="noopener">YouTube</a>
+        </div>
       </nav>
-      <script>(function (n) { var a = n.querySelector("[aria-current]"); if (a) n.scrollLeft = a.offsetLeft - n.offsetLeft - (n.clientWidth - a.offsetWidth) / 2; })(document.querySelector(".tabs"));</script>
+      <form class="search" id="search" role="search">
+        <input type="search" id="search-input" list="company-names" placeholder="会社名・コードで探す…" aria-label="会社を探す" autocomplete="off">
+        <datalist id="company-names"></datalist>
+        <span class="search-msg" id="search-msg" role="status"></span>
+      </form>
     </div>
     <nav class="industries" aria-label="業種の切り替え">
-      <div class="wrap"><span>業種</span>
+      <div class="wrap">
         <a href="../c/" data-industry-link="chip">半導体・AI</a>
         <a href="../c/car.html" data-industry-link="car">自動運転</a>
         <a href="../c/robot.html" data-industry-link="robot" aria-current="true">フィジカルAI</a>
@@ -64,7 +76,7 @@
     <p class="answer">ヤマハ発動機の次の決算発表日は、2027年2月12日（金） 13:00頃（例年の時刻）の予定です（予想）。過去の決算では株価が平均9.2%動いています。</p>
     <p class="lead">Yamaha Motor ・ 日本株 ・ ロボットをつくる（業界をけん引する会社）</p>
     <p class="co-fav" data-fav="7272" hidden></p>
-    <script src="../fav.js?v=20261223y"></script>
+    <script src="../fav.js?v=20261223z"></script>
     <div class="company-grid">
       <div class="company-main">
       <section class="panel next-box" aria-labelledby="next-h">

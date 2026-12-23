@@ -1,0 +1,64 @@
+// 全ページ共通の上の帯: スマホの「探す」「メニュー」、「もっと見る」、会社の検索。
+(() => {
+  "use strict";
+  const base = new URL(".", document.currentScript.src);
+  const $ = (id) => document.getElementById(id);
+
+  // ---------- 開け閉め ----------
+  const panels = [...document.querySelectorAll("[data-opens]")].map((b) => [b, $(b.dataset.opens)]);
+  const set = (button, panel, open) => {
+    button.setAttribute("aria-expanded", String(open));
+    panel.classList.toggle("open", open);
+  };
+  const closeAll = () => panels.forEach(([b, p]) => set(b, p, false));
+  for (const [button, panel] of panels) {
+    button.addEventListener("click", () => {
+      const open = button.getAttribute("aria-expanded") !== "true";
+      closeAll();
+      set(button, panel, open);
+      if (open) panel.querySelector("input")?.focus();
+    });
+  }
+  document.addEventListener("click", (e) => {
+    // 帯の外を押したとき、メニューの行き先を押したとき（同じページの中の移動もある）は閉じる
+    if (!e.target.closest(".header-row") || e.target.closest(".tabs a")) closeAll();
+  });
+  document.addEventListener("keydown", (e) => {
+    if (e.key !== "Escape") return;
+    const opened = panels.find(([b]) => b.getAttribute("aria-expanded") === "true");
+    closeAll();
+    opened?.[0].focus();
+  });
+
+  // ---------- 会社の検索 ----------
+  // 全業種の会社から探す。一覧は、検索の欄に触れたときに初めて読む
+  const form = $("search");
+  if (!form) return;
+  const input = $("search-input");
+  const msg = $("search-msg");
+  const plain = (s) => s.toLowerCase().replace(/[（）()\s]/g, "");
+  let companies = null;
+  const load = () => (companies ||= fetch(new URL("data/my.json", base), { cache: "no-cache" })
+    .then((r) => { if (!r.ok) throw new Error(r.status); return r.json(); })
+    .then((d) => {
+      $("company-names").replaceChildren(...d.companies.map((c) => new Option("", `${c.name}（${c.id}）`)));
+      return d.companies;
+    })
+    .catch(() => { companies = null; return null; }));
+  input.addEventListener("focus", load);
+  input.addEventListener("input", () => { msg.textContent = ""; });
+  const find = async () => {
+    const q = plain(input.value);
+    if (!q) return;
+    const list = await load();
+    if (!list) { msg.textContent = "会社の一覧を読み込めませんでした。もう一度お試しください。"; return; }
+    const hit = list.find((c) => plain(c.name + c.id) === q)
+      || list.find((c) => plain(c.id) === q || plain(c.name) === q)
+      || list.find((c) => [c.name, c.id, c.en || ""].some((x) => plain(x).includes(q)));
+    if (hit) location.href = new URL(`c/${encodeURIComponent(hit.id)}.html`, base);
+    else msg.textContent = "見つかりませんでした。別の名前かコードで探してください。";
+  };
+  form.addEventListener("submit", (e) => { e.preventDefault(); find(); });
+  // 候補を選んだら、そのまま会社のページへ
+  input.addEventListener("change", () => { if (/（.+）$/.test(input.value)) find(); });
+})();

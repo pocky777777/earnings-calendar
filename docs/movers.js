@@ -1,5 +1,5 @@
 // いま動いている業種。data/movers.json（scraper/movers.py が作る）を読み、
-// 業種の切り替えに小さな印を付け、カレンダーのページでは上に最大3つを並べる。読めないとき・古いときは何も出さない。
+// 業種の切り替えに数字を付け、カレンダーのページでは下に最大3つを並べる。読めないとき・古いときは何も出さない。
 (async () => {
   "use strict";
   const base = new URL(".", document.currentScript.src);
@@ -30,11 +30,15 @@
     const a = document.querySelector(`[data-industry-link="${r.id}"]`);
     if (!a) continue;
     const up = r.diff > 0;
-    const mark = el("i", `mv-mark ${up ? "up" : "down"}`, up ? "▲" : "▼");
-    mark.title = `いま動いている業種（市場平均より${pct(r.diff)}）`;
-    mark.setAttribute("role", "img");
-    mark.setAttribute("aria-label", up ? "市場平均より上がっている" : "市場平均より下がっている");
+    const mark = el("small", `mv-mark ${up ? "up" : "down"}`, `${up ? "▲" : "▼"}${pct(r.diff)}`);
+    mark.title = "いま動いている業種（直近5営業日の、市場平均との差）";
     a.append(mark);
+  }
+  // 数字の分だけ並びが長くなるので、今の業種が見えるところまで動かし直す（スマホ）
+  const cur = document.querySelector(".industries [aria-current]");
+  if (cur) {
+    const strip = cur.parentElement;
+    strip.scrollLeft = cur.offsetLeft - strip.offsetLeft - (strip.clientWidth - cur.offsetWidth) / 2;
   }
   if (!box) return;
 

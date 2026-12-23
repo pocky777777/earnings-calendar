@@ -10,8 +10,11 @@
   const OPEN_KEY = "earnings-calendar-filters-open";   // 絞り込みを開いたままにするか
   const FAV_KEY = "earnings-calendar-favorites";
   const VIEWS = ["week", "month", "map", "list"];
-  // 毎年同じ日の祝日（月間カレンダーで赤くするだけの用途）
   const FIXED_HOLIDAYS = ["01-01", "02-11", "02-23", "04-29", "05-03", "05-04", "05-05", "08-11", "11-03", "11-23"];
+  const CAL_WEEKS = 8;      // 月間に並べる週の数
+  const CELL_MAX = 5;       // 月間の1日に出す名前の数（これを超えたら1つ減らして「ほかN社」）
+  const DAY_MAX = 7;        // 週間の1日に最初から出す会社の数
+  const LIST_DAYS = 12;     // 週間に最初から出す日の数
 
   // 業界マップ: サプライチェーンの段階と、各分野の説明・イラスト
   const CAR_STAGES = [
@@ -231,9 +234,10 @@
     view: "month",
     market: "all",            // all / JP / US / INTL（米日以外の海外）
     categories: new Set(),    // 空なら全分野
-    weekStart: null,          // 表示中の週の月曜日
-    month: null,              // 表示中の月の1日
-    selDay: null,             // 月間で選んだ日（YYYY-MM-DD）
+    calStart: null,           // 月間の最初の日（日曜日）
+    listStart: null,          // 週間の最初の日
+    listDays: LIST_DAYS,      // 週間に出す日の数（「この先の予定」で増える）
+    selDay: null,             // 月間で開いている日（YYYY-MM-DD）
     mapCat: "製造装置",        // null ならすべてのカテゴリ
     favs: new Set(),          // お気に入り（★）の会社
     favOnly: false,           // お気に入りだけ表示
@@ -258,8 +262,7 @@
   const mdw = (d) => `${md(d)}（${DOW[d.getDay()]}）`;
   const fmtDate = (s) => mdw(parse(s));
   const mondayOf = (d) => addDays(d, -((d.getDay() + 6) % 7));
-  // 「今週」: 土日に見たときは、これから来る次の週を今週として扱う
-  const currentWeekStart = () => { const t = todayJST(); return t.getDay() % 6 === 0 ? mondayOf(addDays(t, 2)) : mondayOf(t); };
+  const sundayOf = (d) => addDays(d, -d.getDay());
   const daysBetween = (a, b) => Math.round((b - a) / 86400000);
   const el = (tag, attrs = {}, ...children) => {
     const n = document.createElement(tag);
@@ -275,12 +278,26 @@
     return n;
   };
 
+  // 日本の祝日（カレンダーの数字を赤くするため）。決まった日・第N月曜・春分と秋分・振替休日
+  const nthMonday = (d, m, n) => d.getMonth() + 1 === m && d.getDay() === 1 && Math.ceil(d.getDate() / 7) === n;
+  const equinox = (y, base) => Math.floor(base + 0.242194 * (y - 1980) - Math.floor((y - 1980) / 4));
+  const namedHoliday = (d) => FIXED_HOLIDAYS.includes(ymd(d).slice(5))
+    || nthMonday(d, 1, 2) || nthMonday(d, 7, 3) || nthMonday(d, 9, 3) || nthMonday(d, 10, 2)
+    || (d.getMonth() === 2 && d.getDate() === equinox(d.getFullYear(), 20.8431))
+    || (d.getMonth() === 8 && d.getDate() === equinox(d.getFullYear(), 23.2488));
+  const isHoliday = (d) => {
+    if (namedHoliday(d)) return true;
+    for (let p = addDays(d, -1); namedHoliday(p); p = addDays(p, -1)) if (p.getDay() === 0) return true;
+    return false;
+  };
+
   // ---------- 予定の扱い ----------
   // カレンダーに置く日付と時刻は、すべて日本時間。
   // 海外の会社で時刻が出ていない予定は、いつもの発表時刻から日本時間に直してある（jst_guess。米国の引け後なら日本の翌朝）
   const placeDate = (ev) => (ev.jst ? ev.jst.slice(0, 10) : ev.date);
   const timeOf = (ev) => (ev.jst ? ev.jst.slice(11, 16).replace(/^0/, "") : null);
   const timeLabel = (ev) => { const t = timeOf(ev); return t && ev.jst_guess ? `${t}頃（例年）` : t; };
+  const shortTime = (ev) => { const t = timeOf(ev); return t && ev.jst_guess ? `${t}頃` : t; };
   const approxShort = (ev) => ev.approx.replace(/^\d+月/, "");
   // 発表済みの決算の結果（docs/data/results.json）。1株利益が市場予想を上回れば「好決算」。
   // 予想が取れない決算は判定せず「発表済み」とだけ出す（株価の動きでは決めない）
@@ -333,8 +350,7 @@
   const eventsByDay = () => {
     const by = {};
     for (const ev of state.data.events) if (showEarnings() && visible(ev)) (by[placeDate(ev)] ||= []).push(ev);
-    const rank = (e) => (e.status === "done" ? 2 : e.status === "estimated" ? 1 : 0);
-    for (const k in by) by[k].sort((a, b) => rank(a) - rank(b) || ((a.jst || "").slice(11) || "99").localeCompare((b.jst || "").slice(11) || "99"));
+    for (const k in by) by[k].sort((a, b) => ((a.jst || "").slice(11) || "99").localeCompare((b.jst || "").slice(11) || "99"));
     return by;
   };
   // 決算以外の予定（申請・審査の期限・承認・治験の結果・学会）。日付が出ているものは day、時期だけのものは start〜end を持つ
@@ -422,28 +438,6 @@
     document.body.append(a); a.click(); a.remove();
   }
 
-  // ---------- 会社の検索 ----------
-  function renderSearch() {
-    const box = $("search");
-    if (!box || box.dataset.ready) return;
-    box.dataset.ready = "1";
-    const list = el("datalist", { id: "company-names" },
-      state.data.companies.map((c) => el("option", { value: `${c.name}（${c.id}）` })));
-    const input = el("input", { type: "search", id: "search-input", placeholder: `会社名・コードで探す（例：${{ car: "トヨタ、TSLA", robot: "ファナック、TSLA", bio: "中外製薬、LLY", ent: "任天堂、NFLX", space: "三菱重工、SPCX", energy: "関西電力、CEG" }[INDUSTRY] || "フジクラ、NVDA"}）`, list: "company-names", "aria-label": "会社を探す", autocomplete: "off" });
-    const find = () => {
-      const q = input.value.trim().toLowerCase().replace(/[（）()\s]/g, "");
-      if (!q) return;
-      const hit = state.data.companies.find((c) => `${c.name}${c.id}`.toLowerCase().replace(/[（）()\s]/g, "") === q)
-        || state.data.companies.find((c) => [c.name, c.id, c.name_en || ""].some((x) => x.toLowerCase().replace(/\s/g, "").includes(q)));
-      if (hit) location.href = `c/${encodeURIComponent(hit.id)}.html`;
-      else $("search-msg").textContent = "見つかりませんでした。会社一覧から探してください。";
-    };
-    input.addEventListener("change", find);
-    input.addEventListener("keydown", (e) => { if (e.key === "Enter") find(); });
-    box.replaceChildren(input, list, el("button", { type: "button", class: "btn", onclick: find }, "探す"),
-      el("span", { id: "search-msg", class: "muted small", role: "status" }));
-  }
-
   // ---------- 共通の部品 ----------
   function pillButton(label, pressed, onclick) {
     return el("button", { type: "button", "aria-pressed": String(pressed), onclick }, label);
@@ -470,38 +464,37 @@
     return on;
   }
 
-  function filterBar(box, marketOnly) {
+  // かけている絞り込みを並べる。1つもなければ何も出さない
+  function filterBar(marketOnly) {
     const on = activeFilters(marketOnly);
+    if (!on.length) return null;
     const redo = (undo) => { undo(); saveFilters(); renderView(); };
-    return el("div", { class: "filter-bar" },
-      el("button", {
-        type: "button", class: "filter-toggle", "aria-expanded": String(state.filtersOpen),
-        onclick: (e) => {
-          state.filtersOpen = !state.filtersOpen;
-          try { localStorage.setItem(OPEN_KEY, state.filtersOpen ? "1" : ""); } catch { /* 保存できない環境では何もしない */ }
-          renderFilters();
-          box.querySelector(".filter-toggle").focus();
-        },
-      }, "絞り込み"),
-      on.length
-        ? el("div", { class: "filter-chips" },
-          ...on.map(([label, undo]) => el("button", { type: "button", class: "chip", "aria-label": `${label}の絞り込みを外す`, onclick: () => redo(undo) }, `${label} ×`)),
-          on.length > 1 ? el("button", { type: "button", class: "ghost", onclick: () => redo(() => on.forEach(([, undo]) => undo())) }, "すべて外す") : "")
-        : el("span", { class: "muted small" }, "すべて表示中"));
+    return el("div", { class: "filter-chips" },
+      ...on.map(([label, undo]) => el("button", { type: "button", class: "chip", "aria-label": `${label}の絞り込みを外す`, onclick: () => redo(undo) }, `${label} ×`)),
+      on.length > 1 ? el("button", { type: "button", class: "ghost", onclick: () => redo(() => on.forEach(([, undo]) => undo())) }, "すべて外す") : null);
+  }
+
+  function toggleFilters() {
+    state.filtersOpen = !state.filtersOpen;
+    try { localStorage.setItem(OPEN_KEY, state.filtersOpen ? "1" : ""); } catch { /* 保存できない環境では何もしない */ }
+    renderFilters();
   }
 
   function renderFilters() {
+    for (const b of $$("[data-filter-toggle]")) b.setAttribute("aria-expanded", String(!!state.filtersOpen));
     for (const box of $$("[data-filters]")) {
       const marketOnly = box.hasAttribute("data-market-only");
+      const bar = filterBar(marketOnly);
+      box.hidden = !bar && !state.filtersOpen;
       if (!state.filtersOpen) {
-        box.replaceChildren(filterBar(box, marketOnly));
+        box.replaceChildren(...(bar ? [bar] : []));
         continue;
       }
       const markets = el("div", { class: "filter-group", role: "group", "aria-label": "市場" },
         el("span", { class: "filter-label" }, "市場"),
         ...MARKETS.map(([k, label]) =>
           pillButton(label, state.market === k, () => { state.market = k; saveFilters(); renderView(); })));
-      const parts = [filterBar(box, marketOnly), markets];
+      const parts = [bar, markets].filter(Boolean);
       const mine = state.data.companies.filter((c) => state.favs.has(c.id)).length;   // ★は全業種で共通なので、この業種の分だけ数える
       if (state.favs.size) {
         parts.push(el("div", { class: "filter-group", role: "group", "aria-label": "お気に入り" },
@@ -533,11 +526,12 @@
     for (const box of $$("[data-legend]")) {
       const open = box.querySelector("details")?.open;
       box.replaceChildren(el("details", open ? { open: "" } : {},
-        el("summary", {}, "印と色の見方"),
+        el("summary", {}, "印と日付の見方"),
         el("div", { class: "legend-items" },
           el("span", {}, el("span", { class: "badge b-conf" }, "確定"), "会社が発表した日付"),
           el("span", {}, el("span", { class: "badge b-est" }, "予想"), "前年同期や Yahoo Finance の予定日から（会社の発表で自動置換）"),
-          el("span", {}, el("span", { class: "badge b-approx" }, "下旬"), "時期のみ発表"),
+          el("span", {}, el("span", { class: "badge b-approx" }, "下旬"), "時期のみ発表。日付は目安の位置に置いています"),
+          el("span", {}, el("b", {}, "6:00頃"), "会社は時刻を出していないため、例年の発表時刻から"),
           el("span", {}, el("span", { class: "badge b-up" }, "好決算 ▲"), el("span", { class: "badge b-down" }, "予想未達 ▼"), "1株利益が市場予想を上回った／下回った"),
           el("span", {}, el("span", { class: "badge b-done" }, "発表済み"), "市場予想のデータがなく、判定していない"),
           state.milestones.length ? el("span", {}, el("span", { class: "badge b-ms" }, MS_WORDS.badge), MS_WORDS.legend) : "",
@@ -561,213 +555,293 @@
         s.page ? el("a", { href: s.page }, "くわしい解説") : el("a", { href: s.source, target: "_blank", rel: "noopener" }, `出典（${s.source_name}）`)) : null);
   }
 
-  // 銘柄1行（週間・月間の右の一覧）
-  function eventRow(ev, { withCategory = true } = {}) {
+  // 予定1行（週間の一覧と、月間で開いた日で共通）: 時刻｜会社｜分野｜確定・予想
+  function eventLine(ev) {
     const c = state.companies[ev.company];
-    const t = timeLabel(ev);
     const a = analysisOf(ev);
     const flash = flashOf(ev);
-    const sub = [withCategory ? c.category : null, t].filter(Boolean).join(" ・ ");
-    return el("li", {}, el("button", { type: "button", class: "row", onclick: () => openDetail(ev) },
-      el("div", { class: "row-main" },
-        el("div", { class: "row-title" },
-          el("span", { class: codeClass(c) }, c.id),
-          el("span", { class: "name" }, state.favs.has(c.id) ? "★ " : "", c.name)),
-        sub ? el("div", { class: "row-sub" }, sub) : null),
-      badge(ev), stageCell(c)),
-      flash ? el("a", { class: "row-analysis", href: flash, "aria-label": `${c.name}の決算解説を見る` }, "決算解説を見る ›")
-        : a ? el("button", {
-        type: "button", class: "row-analysis", "aria-label": `${c.name}の${analysisLabel(a)}`,
-        onclick: () => openAnalysis(ev, a),
-      }, `${analysisLabel(a)} ›`) : null);
+    const time = shortTime(ev);
+    const link = flash ? el("a", { class: "ev-link", href: flash, "aria-label": `${c.name}の決算解説を見る` }, "決算解説を見る")
+      : a ? el("button", { type: "button", class: "ev-link", "aria-label": `${c.name}の${analysisLabel(a)}`, onclick: () => openAnalysis(ev, a) }, analysisLabel(a)) : null;
+    return el("li", { class: "ev" },
+      el("button", { type: "button", class: "ev-row", onclick: () => openDetail(ev) },
+        el("span", { class: `ev-time ${time ? "" : "none"}` }, time || (ev.status === "done" ? "" : ev.approx ? "日は未定" : "未定")),
+        el("span", { class: "ev-name" }, state.favs.has(c.id) ? "★ " : "", c.name, el("span", { class: "ev-code" }, c.id)),
+        el("span", { class: "ev-cat" }, c.category),
+        ev.status === "done" || ev.approx ? badge(ev) : el("span", { class: `ev-state ${ev.status === "confirmed" ? "firm" : ""}` }, badgeOf(ev)[0])),
+      stageOf(c) || link ? el("div", { class: "ev-more" }, stageCell(c), link) : null);
   }
 
   // 決算以外の予定1行
-  function milestoneRow(m) {
-    const who = milestoneWho(m);
-    return el("li", {}, el("button", { type: "button", class: "row", onclick: () => openMilestone(m) },
-      el("div", { class: "row-main" },
-        el("div", { class: "row-title" }, el("span", { class: "name wrap-name" }, m.title)),
-        el("div", { class: "row-sub" }, [who, m.day ? null : m.approx, m.state === "done" && m.result ? m.result : m.state === "check" ? "結果を確認中" : null].filter(Boolean).join(" ・ "))),
-      el("span", { class: `badge ${m.state === "plan" ? "b-ms" : "b-done"}` }, m.kind_name)));
+  function milestoneLine(m, { withDay = false } = {}) {
+    const note = [milestoneWho(m), m.day ? null : m.approx, m.state === "done" && m.result ? m.result : m.state === "check" ? "結果を確認中" : null].filter(Boolean).join(" ・ ");
+    return el("li", { class: "ev" }, el("button", { type: "button", class: "ev-row ev-ms", onclick: () => openMilestone(m) },
+      el("span", { class: "ev-time" }, withDay ? el("b", {}, md(parse(m.day)), " ") : null, el("span", { class: `badge ${m.state === "plan" ? "b-ms" : "b-done"}` }, m.kind_name)),
+      el("span", { class: "ev-name" }, m.title, note ? el("span", { class: "ev-note" }, note) : null)));
   }
 
-  function groupedRows(evs, ms = []) {
-    const out = [];
-    if (ms.length) out.push(el("div", { class: "group-label" }, MS_WORDS.group), el("ul", { class: "row-list" }, ms.map(milestoneRow)));
-    for (const [m, label] of [["JP", "日本株"], ["US", "米国株"], ["INTL", "海外株"]]) {
-      const list = evs.filter((e) => state.companies[e.company].market === m);
-      if (list.length) out.push(el("div", { class: "group-label" }, label), el("ul", { class: "row-list" }, list.map((e) => eventRow(e))));
-    }
-    return out;
+  // 件数の言い方。「9社」「決算以外1件」「9社、ほか1件」
+  const countText = (evs, ms) => (ms.length ? (evs.length ? `${evs.length}社、ほか${ms.length}件` : `${ms.length}件`) : `${evs.length}社`);
+
+  // これから最初に決算がある日と、その日の会社（時期だけの発表は、日が決まっていないので数えない）
+  function nextEarnings(by) {
+    const today = ymd(todayJST());
+    const upcoming = (k) => by[k].filter((e) => e.status !== "done" && !e.approx);
+    const key = Object.keys(by).filter((k) => k >= today && upcoming(k).length).sort()[0];
+    return key ? { key, evs: upcoming(key), left: daysBetween(todayJST(), parse(key)) } : null;
+  }
+  const leftText = (n) => (n === 0 ? "今日" : `あと${n}日`);
+
+  function renderNext(next) {
+    const box = $("next");
+    box.hidden = !next;
+    if (!next) return;
+    const ev = next.evs[0];
+    const t = shortTime(ev);
+    box.replaceChildren(el("button", { type: "button", class: "next-card", onclick: () => openDetail(ev) },
+      el("span", {}, next.left === 0 ? "次の決算は今日" : `次の決算まで あと${next.left}日`),
+      el("b", {}, state.companies[ev.company].name),
+      el("span", {}, `${mdw(parse(next.key))}${t ? t : ""}・${badgeOf(ev)[0]}`),
+      next.evs.length > 1 ? el("span", {}, `この日はほかに${next.evs.length - 1}社`) : null));
   }
 
-  // ---------- 週間 ----------
-  function renderNext() {
-    const today = todayJST();
-    const list = state.data.events
-      .filter((e) => e.status === "confirmed" && !e.approx && visible(e) && parse(placeDate(e)) >= today)
-      .sort((a, b) => (a.jst || a.date).localeCompare(b.jst || b.date))
-      .slice(0, 4);
-    const ol = $("next");
-    if (!list.length) {
-      ol.replaceChildren(el("li", { class: "empty" }, "条件に合う確定済みの予定がありません"));
-      return;
+  // 発表が終わった会社の結果と、そのあとの株価（左右に伸びる棒）
+  function renderResults() {
+    const all = state.data.events.filter((e) => visible(e) && resultOf(e)?.change != null)
+      .sort((a, b) => placeDate(b).localeCompare(placeDate(a)));
+    const month = all[0] && placeDate(all[0]).slice(0, 7);
+    const list = all.filter((e) => placeDate(e).startsWith(month));
+    const shown = list.slice(0, 6);
+    const scale = Math.max(0.1, ...shown.map((e) => Math.abs(resultOf(e).change)));
+    const judged = list.filter((e) => resultOf(e).eps);
+    const beat = judged.filter((e) => resultOf(e).eps === "beat").length;
+    const note = [
+      judged.length < 3 ? null
+        : beat === judged.length && beat === list.length && beat > 1 ? `${beat}社とも1株利益は市場予想を上回りました。`
+        : `1株利益が市場予想を上回ったのは、${judged.length}社のうち${beat}社です。`,
+      list.length > shown.length ? `新しい順に${shown.length}社を出しています。` : null].filter(Boolean).join("");
+    for (const box of $$("[data-results]")) {
+      box.hidden = !shown.length;
+      if (!shown.length) continue;
+      box.querySelector("h2").textContent = `${+month.slice(5)}月の結果と、発表後の株価`;
+      box.querySelector(".results-note").textContent = note;
+      box.querySelector("ul").replaceChildren(...shown.map((ev) => {
+        const v = resultOf(ev).change;
+        const dir = v < 0 ? "down" : "up";
+        return el("li", {}, el("button", { type: "button", class: "react", onclick: () => openDetail(ev) },
+          el("span", { class: "react-day" }, md(parse(placeDate(ev)))),
+          el("b", { class: "react-name" }, state.companies[ev.company].name),
+          el("span", { class: "react-bar", "aria-hidden": "true" }, el("i", { class: dir, style: `width: ${(Math.abs(v) / scale) * 50}%` })),
+          el("b", { class: `react-pct ${dir}` }, pctText(v).replace("-", "−"))));
+      }));
     }
-    ol.replaceChildren(...list.map((ev) => {
-      const c = state.companies[ev.company];
-      const days = daysBetween(today, parse(placeDate(ev)));
-      return el("li", {}, el("button", { type: "button", class: "next-card", onclick: () => openDetail(ev) },
-        el("div", { class: "next-top" },
-          el("span", { class: "mono small muted" }, c.id),
-          el("span", { class: "next-days" }, days === 0 ? "今日" : `あと${days}日`)),
-        el("div", { class: "next-name" }, c.name),
-        el("div", { class: "next-when" }, whenText(ev), el("span", { class: "badge b-conf" }, "確定"))));
-    }));
   }
 
-  function renderWeekTabs(by, byMs) {
-    const base = currentWeekStart();
-    const tabs = [];
-    for (let i = 0; i < 12; i++) {
-      const mon = addDays(base, i * 7);
-      let n = 0;
-      for (let k = 0; k < 7; k++) n += (by[ymd(addDays(mon, k))] || []).length + (byMs[ymd(addDays(mon, k))] || []).length;
-      tabs.push(el("button", {
-        type: "button",
-        "aria-pressed": String(ymd(mon) === ymd(state.weekStart)),
-        onclick: () => { state.weekStart = mon; renderWeek(); },
-      }, el("b", {}, i === 0 ? `今週 ${md(mon)}〜` : `${md(mon)}〜`), el("span", {}, `${n}件`)));
+  // ---------- 週間（近日の決算予定） ----------
+  const listEnd = () => new Date(state.listStart.getFullYear(), state.listStart.getMonth() + 3, 0);   // 2か月先の月末まで
+
+  // 社数の見出し。3週間に半分以上が集まるときは、それを言う
+  function chartTitle(by, end) {
+    const today = ymd(state.listStart) === ymd(todayJST());
+    const ids = (from, to) => {
+      const s = new Set();
+      for (let d = from; d <= to; d = addDays(d, 1)) for (const e of by[ymd(d)] || []) s.add(e.company);
+      return s.size;
+    };
+    const all = ids(state.listStart, end);
+    const range = `${today ? "" : `${md(state.listStart)}から`}${end.getMonth() + 1}月末まで`;
+    let best = [0, null];
+    for (let m = mondayOf(state.listStart); m <= end; m = addDays(m, 7)) {
+      const n = ids(m < state.listStart ? state.listStart : m, addDays(m, 18) > end ? end : addDays(m, 18));
+      if (n > best[0]) best = [n, m];
     }
-    $("week-tabs").replaceChildren(...tabs);
+    if (!all) return `${range}、決算の予定はありません`;
+    return all >= 10 && best[0] >= all / 2 && best[1] >= state.listStart
+      ? `${range}の${all}社のうち、${best[0]}社が${md(best[1])}からの3週間に集中` : `${range}に、${all}社の決算`;
+  }
+
+  function renderChart(by, next) {
+    const end = listEnd();
+    const days = [];
+    for (let d = state.listStart; d <= end; d = addDays(d, 1)) {
+      const n = (by[ymd(d)] || []).length;
+      if (d.getDay() % 6 || n) days.push([ymd(d), n]);   // 土日は、決算がある日だけ
+    }
+    const max = Math.max(0, ...days.map(([, n]) => n));
+    const peak = days.findIndex(([, n]) => n === max);
+    $("chart-title").textContent = chartTitle(by, end);
+    $("chart-box").hidden = !max;
+    if (!max) return;
+    $("chart").setAttribute("aria-label", `営業日ごとの決算の社数。いちばん多いのは${fmtDate(days[peak][0])}の${max}社`);
+    $("chart").replaceChildren(...days.map(([k, n], i) => el("div", { class: `bar ${n ? "" : "zero"} ${k === next?.key ? "next" : ""} ${i === peak ? "peak" : ""}`, "data-day": n ? k : null },
+      el("i", { style: n ? `height: ${(n / max) * 100}%` : null }, n ? el("span", {}, n) : null))));
+    // 目盛りは、始まり・終わり・次の決算・いちばん多い日。近すぎるものは出さない
+    const nextAt = days.findIndex(([k]) => k === next?.key);
+    const start = days[0][0] === ymd(todayJST()) ? "今日" : md(parse(days[0][0]));
+    const ticks = [[0, start], [days.length - 1, md(parse(days[days.length - 1][0]))]];
+    for (const i of [nextAt, peak]) {
+      if (i > 0 && ticks.every(([j]) => Math.abs(i - j) / days.length > 0.13)) ticks.push([i, md(parse(days[i][0])), i === nextAt ? state.companies[next.evs[0].company].name : null]);
+    }
+    $("chart-ticks").replaceChildren(...ticks.map(([i, label, name]) => el("span", {
+      class: i === 0 ? "first" : i === days.length - 1 ? "last" : "", style: `left: ${((i + 0.5) / days.length) * 100}%`,
+    }, label, name ? el("span", { class: "tick-name" }, ` ${name}`) : null)));
+  }
+
+  // 棒は細いので、押した場所にいちばん近い決算の日へ進む
+  function jumpFromChart(e) {
+    const mid = (b) => { const r = b.getBoundingClientRect(); return Math.abs((r.left + r.right) / 2 - e.clientX); };
+    const bar = [...$("chart").querySelectorAll("[data-day]")].sort((a, b) => mid(a) - mid(b))[0];
+    if (!bar) return;
+    if (!document.getElementById(`d-${bar.dataset.day}`)) { state.listDays = Infinity; renderWeek(); }
+    const row = $(`d-${bar.dataset.day}`);
+    const calm = window.matchMedia("(prefers-reduced-motion: reduce)").matches;
+    row.scrollIntoView({ behavior: calm ? "auto" : "smooth", block: "start" });
+    row.focus({ preventScroll: true });
+  }
+
+  function dayBlock(key, evs, ms, next) {
+    const d = parse(key);
+    const isNext = key === next?.key;
+    const lines = [...ms.map((m) => milestoneLine(m)), ...evs.map(eventLine)];
+    const ul = el("ul", { class: "ev-list" }, lines.length > DAY_MAX + 1 ? lines.slice(0, DAY_MAX) : lines);
+    if (lines.length > DAY_MAX + 1) {
+      const rest = lines.slice(DAY_MAX);
+      const more = el("li", {}, el("button", { type: "button", class: "text-btn", onclick: () => { more.replaceWith(...rest); rest[0].querySelector("button").focus(); } },
+        `ほか${rest.length}${evs.length > DAY_MAX - ms.length && ms.length <= DAY_MAX ? "社" : "件"}を見る`));
+      ul.append(more);
+    }
+    return el("section", { class: `day ${isNext ? "is-next" : ""}`, id: `d-${key}`, tabindex: "-1", "aria-label": `${mdw(d)} ${countText(evs, ms)}` },
+      el("div", { class: "day-head" }, el("h3", { class: isHoliday(d) || d.getDay() === 0 ? "sun" : "" }, md(d)),
+        el("p", {}, el("span", {}, `${DOW[d.getDay()]}曜`), " ", isNext ? el("span", {}, leftText(next.left)) : null, " ", el("span", {}, countText(evs, ms)))),
+      ul);
   }
 
   function renderWeek() {
     const by = eventsByDay();
     const byMs = milestonesByDay();
-    renderNext();
-    renderWeekTabs(by, byMs);
-    const mon = state.weekStart;
-    const today = ymd(todayJST());
-    const days = [];
-    for (let k = 0; k < 7; k++) {
-      const d = addDays(mon, k);
-      const evs = by[ymd(d)] || [];
-      const ms = byMs[ymd(d)] || [];
-      if (k >= 5 && !evs.length && !ms.length) continue; // 土日は予定があるときだけ出す
-      days.push([d, evs, ms]);
+    const next = nextEarnings(by);
+    const base = ymd(state.listStart) === ymd(todayJST());
+    const from = ymd(state.listStart), to = ymd(listEnd());
+    // 何日も続く催しは、始まりの日（もう始まっていれば最初の日）にだけ出す
+    const msOf = (k) => (byMs[k] || []).filter((m) => m.day === k || k === from);
+    const keys = [...new Set([...Object.keys(by), ...Object.keys(byMs)])].filter((k) => k >= from && k <= to && (by[k] || msOf(k).length)).sort();
+    $("week-title").textContent = base ? "近日の決算予定" : `${md(state.listStart)}からの決算`;
+    renderChart(by, next);
+    const none = state.milestones.length && state.show !== "earnings" ? "予定はありません" : "決算はありません";
+    const out = [];
+    let prev = addDays(state.listStart, -1);
+    for (const k of keys.slice(0, state.listDays)) {
+      const gap = daysBetween(prev, parse(k)) - 1;
+      const a = addDays(prev, 1);
+      if (gap >= 4) out.push(el("p", { class: "day-gap" }, `${ymd(a) === ymd(todayJST()) ? "今日" : md(a)}から${md(addDays(parse(k), -1))}まで、${none}`));
+      out.push(dayBlock(k, by[k] || [], msOf(k), next));
+      prev = parse(k);
     }
-    const last = days[days.length - 1][0];
-    $("week-title").textContent =
-      `${mon.getFullYear()}年${mon.getMonth() + 1}月${mon.getDate()}日（月）〜 ${last.getMonth() !== mon.getMonth() ? last.getMonth() + 1 + "月" : ""}${last.getDate()}日（${DOW[last.getDay()]}）`;
-    $("week-board").replaceChildren(...days.map(([d, evs, ms]) => el("div", {
-      class: `week-day ${ymd(d) === today ? "is-today" : ""} ${d.getDay() % 6 === 0 ? "weekend" : ""}`,
-    },
-      el("div", { class: "week-day-head" }, el("span", {}, mdw(d)), evs.length + ms.length ? el("span", { class: "count" }, evs.length + ms.length) : null),
-      el("div", { class: "week-day-body" }, evs.length + ms.length ? groupedRows(evs, ms) : el("div", { class: "empty small" }, "予定なし")))));
+    if (!keys.length) out.push(el("p", { class: "day-gap" }, "条件に合う予定がありません。絞り込みを外すか、→ で先へ進んでください。"));
+    const rest = keys.slice(state.listDays);
+    if (rest.length) {
+      out.push(el("button", { type: "button", class: "btn btn-wide", onclick: () => { state.listDays = Infinity; renderWeek(); $(`d-${rest[0]}`).focus({ preventScroll: true }); } },
+        `${md(parse(rest[0]))}から先の予定も見る（${rest.length}日分）`));
+    }
+    $("day-rows").replaceChildren(...out);
+    renderResults();
   }
 
-  // ---------- 月間 ----------
-  function renderMonthTabs(by, byMs) {
-    const t = todayJST();
-    const tabs = [];
-    for (let i = 0; i < 4; i++) {
-      const m = new Date(t.getFullYear(), t.getMonth() + i, 1);
-      const key = ymd(m).slice(0, 7);
-      const n = [by, byMs].flatMap(Object.entries).filter(([k]) => k.startsWith(key)).reduce((s, [, v]) => s + v.length, 0);
-      const label = i === 0 || m.getMonth() === 0 ? `${m.getFullYear()}年${m.getMonth() + 1}月` : `${m.getMonth() + 1}月`;
-      tabs.push(el("button", {
-        type: "button",
-        "aria-pressed": String(key === ymd(state.month).slice(0, 7)),
-        onclick: () => setMonth(m),
-      }, el("b", {}, label), el("span", {}, `${n}件`)));
-    }
-    $("month-tabs").replaceChildren(...tabs);
-  }
-
-  function setMonth(m) {
-    state.month = new Date(m.getFullYear(), m.getMonth(), 1);
-    const key = ymd(state.month).slice(0, 7);
-    const today = ymd(todayJST());
-    if (today.startsWith(key)) state.selDay = today;
-    else {
-      const by = { ...eventsByDay(), ...milestonesByDay() };
-      state.selDay = Object.keys(by).filter((k) => k.startsWith(key)).sort()[0] || `${key}-01`;
-    }
-    renderMonth();
+  // ---------- 月間（8週間のカレンダー） ----------
+  function calendarCell(d, evs, ms, first) {
+    const key = ymd(d);
+    const n = evs.length + ms.length;
+    const open = state.selDay === key;
+    const toggle = () => {
+      state.selDay = open ? null : key;
+      renderMonth();
+      document.querySelector(`[data-date="${key}"]`)?.focus({ preventScroll: true });
+      $("cal-open")?.scrollIntoView({ block: "nearest" });
+    };
+    const chips = [
+      ...ms.map((m) => el("button", { type: "button", class: `cal-name ${m.state === "plan" ? "ms" : "done"}`, title: m.title, onclick: () => openMilestone(m) }, m.short || m.title)),
+      ...evs.map((ev) => el("button", {
+        type: "button", class: `cal-name ${ev.status === "done" ? "done" : ev.approx ? "approx" : ev.status === "confirmed" ? "firm" : ""}`,
+        title: `${state.companies[ev.company].name}（${badgeOf(ev)[0]}）`, onclick: () => openDetail(ev),
+      }, epsMark(resultOf(ev)), state.favs.has(ev.company) ? "★" : "", state.companies[ev.company].name))];
+    const shown = chips.length > CELL_MAX ? CELL_MAX - 1 : chips.length;
+    const t = Math.min(evs.length / 10, 1);
+    const cls = ["cal-cell", d.getDay() === 0 || isHoliday(d) ? "sun" : d.getDay() === 6 ? "sat" : "", key === ymd(todayJST()) && "today", n && "has", open && "open"].filter(Boolean).join(" ");
+    const num = el("span", { class: "cal-num" }, first || d.getDate() === 1 ? md(d) : d.getDate());
+    return el("div", { class: cls },
+      n ? el("button", { type: "button", class: "cal-date", "data-date": key, "aria-expanded": String(open), "aria-label": `${mdw(d)} ${countText(evs, ms)}`, onclick: toggle }, num,
+        el("span", { class: "cal-counts" },
+          evs.length ? el("span", { class: `cal-count ${t >= 0.7 ? "dense" : ""}`, style: `--t: ${t >= 0.7 ? 0.85 : 0.1 + 0.6 * t}` }, evs.length) : null,
+          ms.length ? el("span", { class: "cal-count ms" }, ms.length) : null))
+        : el("div", { class: "cal-date" }, num),
+      n ? el("div", { class: "cal-names" }, chips.slice(0, shown),
+        chips.length > shown ? el("button", { type: "button", class: "cal-rest", onclick: toggle }, `ほか${chips.length - shown}${ms.length > shown ? "件" : "社"}`) : null) : null);
   }
 
   function renderMonth() {
     const by = eventsByDay();
     const byMs = milestonesByDay();
-    renderMonthTabs(by, byMs);
-    const first = state.month;
-    $("month-title").textContent = `${first.getFullYear()}年${first.getMonth() + 1}月`;
-    const today = ymd(todayJST());
-    const cells = DOW.map((d, i) => el("div", { class: `dow ${i === 0 ? "sun" : i === 6 ? "sat" : ""}`, role: "columnheader" }, d));
-    const start = addDays(first, -first.getDay());
-    for (let i = 0; i < 42; i++) {
-      const d = addDays(start, i);
-      if (i === 35 && d.getMonth() !== first.getMonth()) break; // 5週で収まる月は6週目を描かない
-      const key = ymd(d);
-      const evs = by[key] || [];
-      const ms = byMs[key] || [];
-      const n = evs.length + ms.length;
-      const other = d.getMonth() !== first.getMonth();
-      const cls = ["cell", other && "other", key === today && "is-today", key === state.selDay && "selected",
-        d.getDay() === 0 && "sun", d.getDay() === 6 && "sat", FIXED_HOLIDAYS.includes(key.slice(5)) && "holiday"].filter(Boolean).join(" ");
-      cells.push(el("button", {
-        type: "button", class: cls, role: "gridcell",
-        "aria-label": `${mdw(d)} ${evs.length}社${ms.length ? `、${MS_WORDS.count}${ms.length}件` : ""}`,
-        onclick: () => {
-          state.selDay = key; if (other) state.month = new Date(d.getFullYear(), d.getMonth(), 1); renderMonth();
-          if (window.innerWidth <= 640 && n) $("day-title").scrollIntoView({ behavior: "smooth", block: "start" });
-        },
-      },
-        el("div", { class: "cell-top" }, el("span", { class: "cell-num" }, d.getDate()), n ? el("span", { class: `count ${ms.length ? "has-ms" : ""}` }, n) : null,
-          evs.some((e) => epsMark(resultOf(e))) ? el("span", { class: "cell-marks" }, evs.map((e) => epsMark(resultOf(e))).filter(Boolean).slice(0, 3)) : null),
-        ...ms.slice(0, 2).map((m) => el("div", { class: `cell-name ${m.state === "plan" ? "ms" : "done"}`, title: m.title }, m.short || m.title)),
-        ...evs.slice(0, 3 - Math.min(ms.length, 2)).map((ev) => {
-          const kind = ev.status === "done" ? "done" : ev.approx ? "approx" : ev.status === "confirmed" ? "conf" : "";
-          return el("div", { class: `cell-name ${kind}` }, epsMark(resultOf(ev)), state.companies[ev.company].name);
-        }),
-        n > 3 || ms.length > 2 ? el("div", { class: "cell-more" }, ms.length ? `ほか${n - Math.min(ms.length, 2) - Math.min(evs.length, 3 - Math.min(ms.length, 2))}件` : `ほか${n - 3}社`) : null));
+    const today = todayJST();
+    const start = state.calStart;
+    const end = addDays(start, CAL_WEEKS * 7 - 1);
+    $("month-title").textContent = ymd(start) === ymd(sundayOf(today)) ? `これから${CAL_WEEKS}週間` : `${md(start)}から${md(end)}まで`;
+    const rows = [el("div", { class: "cal-head", "aria-hidden": "true" }, DOW.map((d, i) => el("div", { class: i === 0 ? "sun" : i === 6 ? "sat" : "" }, d)))];
+    for (let w = 0; w < CAL_WEEKS; w++) {
+      const week = [...Array(7)].map((_, k) => addDays(start, w * 7 + k));
+      const busy = week.some((d) => by[ymd(d)] || byMs[ymd(d)]);
+      rows.push(el("div", { class: `cal-week ${busy ? "" : "quiet"}` }, week.map((d, k) => calendarCell(d, by[ymd(d)] || [], byMs[ymd(d)] || [], k === 0))));
+      const sel = week.map(ymd).find((k) => k === state.selDay && (by[k] || byMs[k]));
+      if (sel) {
+        const evs = by[sel] || [], ms = byMs[sel] || [];
+        rows.push(el("section", { class: "cal-open", id: "cal-open", "aria-label": `${fmtDate(sel)}の予定` },
+          el("div", { class: "cal-open-head" }, el("h3", {}, `${fmtDate(sel)} ${countText(evs, ms)}`),
+            el("button", { type: "button", class: "text-btn", onclick: () => { state.selDay = null; renderMonth(); document.querySelector(`[data-date="${sel}"]`)?.focus(); } }, "閉じる")),
+          el("ul", { class: "ev-list" }, ms.map((m) => milestoneLine(m)), evs.map(eventLine))));
+      }
     }
-    $("month-grid").replaceChildren(...cells);
-
-    const sel = state.selDay ? parse(state.selDay) : first;
-    const list = by[ymd(sel)] || [];
-    const msList = byMs[ymd(sel)] || [];
-    $("day-title").replaceChildren(...[mdw(sel), list.length || msList.length ? el("span", { class: "count" }, msList.length ? `${list.length + msList.length}件` : `${list.length}社`) : null].filter(Boolean));
-    $("day-list").replaceChildren(...(list.length || msList.length ? groupedRows(list, msList) : [el("li", { class: "empty" }, state.milestones.length ? "この日の予定はありません" : "この日の決算予定はありません")]));
-    renderMonthMilestones(first);
+    $("calendar").replaceChildren(...rows);
+    $("key-ms").hidden = !state.milestones.length;
+    renderNext(nextEarnings(by));
+    renderResults();
+    renderMonthMilestones(start, end);
   }
 
-  // その月にかかる申請・承認・治験の予定（日付が決まっていないものも）
-  function renderMonthMilestones(first) {
+  // 出ている8週間にかかる申請・承認・治験などの予定（日付が決まっていないものも）
+  function renderMonthMilestones(start, end) {
     if (!state.milestones.length) return;
     let box = $("month-milestones");
     if (!box) {
-      box = el("section", { class: "panel", id: "month-milestones", "aria-labelledby": "ms-title" });
-      document.querySelector(".month-layout").after(box);
+      box = el("section", { id: "month-milestones", "aria-labelledby": "ms-title" });
+      document.querySelector("#view-month .cal-layout").after(box);
     }
-    const a = ymd(first), b = ymd(new Date(first.getFullYear(), first.getMonth() + 1, 0));
+    const a = ymd(start), b = ymd(end);
     const list = state.milestones.filter((m) => m.start <= b && m.end >= a && milestoneVisible(m));
     const dated = list.filter((m) => m.day);
     const rough = list.filter((m) => !m.day);
     box.hidden = state.show === "earnings";
     box.replaceChildren(
-      el("div", { class: "panel-head" },
-        el("h2", { id: "ms-title" }, `${first.getMonth() + 1}月の${MS_WORDS.month}`),
-        el("a", { class: "small", href: `${INDUSTRY}-pipeline.html` }, "すべての予定を見る")),
+      el("div", { class: "section-head" },
+        el("h2", { id: "ms-title" }, `この${CAL_WEEKS}週間の${MS_WORDS.month}`),
+        el("a", { href: `${INDUSTRY}-pipeline.html` }, "すべての予定を見る")),
       ...(list.length ? [
-        dated.length ? [el("div", { class: "group-label" }, "日付が出ているもの"), el("ul", { class: "row-list" }, dated.map((m) => {
-          const li = milestoneRow(m);
-          li.querySelector(".row-title").prepend(el("span", { class: "ms-day" }, md(parse(m.day))));
-          return li;
-        }))] : [],
-        rough.length ? [el("div", { class: "group-label" }, "時期だけ出ているもの（カレンダーの日付には入りません）"), el("ul", { class: "row-list" }, rough.map(milestoneRow))] : [],
-      ].flat() : [el("p", { class: "empty" }, "この月の予定はありません")]));
+        dated.length ? [el("h3", {}, "日付が出ているもの"), el("ul", { class: "ev-list" }, dated.map((m) => milestoneLine(m, { withDay: true })))] : [],
+        rough.length ? [el("h3", {}, "時期だけ出ているもの（カレンダーの日付には入りません）"), el("ul", { class: "ev-list" }, rough.map((m) => milestoneLine(m)))] : [],
+      ].flat() : [el("p", { class: "muted" }, "この期間の予定はありません")]));
+  }
+
+  // ← 今日 →。月間は4週間ずつ、週間は1週間ずつ動く
+  function go(step) {
+    const today = todayJST();
+    if (state.view === "month") {
+      state.calStart = step ? addDays(state.calStart, step * 28) : sundayOf(today);
+      state.selDay = null;
+      renderMonth();
+      return;
+    }
+    const mon = mondayOf(state.listStart);
+    state.listStart = !step ? today : step < 0 && ymd(mon) !== ymd(state.listStart) ? mon : addDays(mon, step * 7);
+    state.listDays = LIST_DAYS;
+    renderWeek();
   }
 
   // ---------- 業界マップ ----------
@@ -987,7 +1061,7 @@
   function renderView() {
     for (const v of VIEWS) $(`view-${v}`).hidden = v !== state.view;
     for (const a of $$(".tabs a")) {
-      if (a.dataset.view === state.view) a.setAttribute("aria-current", "page");
+      if (a.dataset.view?.split(" ").includes(state.view)) a.setAttribute("aria-current", "page");
       else a.removeAttribute("aria-current");
     }
     renderFilters();
@@ -1090,28 +1164,13 @@
     $("brand-sub").textContent = `${state.label || "AI半導体・データセンター関連"} ${state.data.companies.length}社`;
     loadFilters();
     loadFavs();
-    renderSearch();
     renderLegends();
 
-    const t = todayJST();
-    state.weekStart = currentWeekStart();
-    state.month = new Date(t.getFullYear(), t.getMonth(), 1);
-    state.selDay = ymd(t);
-    // 今月の決算が1つもなければ、次の決算がある月と日を開く
-    const thisMonth = ymd(t).slice(0, 7);
-    const days = [...state.data.events.map(placeDate), ...state.milestones.map((m) => m.day).filter(Boolean)].sort();
-    const next = days.find((d) => d > ymd(t));
-    if (next && !days.some((d) => d.startsWith(thisMonth))) {
-      state.month = parse(next.slice(0, 7) + "-01");
-      state.selDay = next;
-    }
-
-    $("week-prev").addEventListener("click", () => { state.weekStart = addDays(state.weekStart, -7); renderWeek(); });
-    $("week-next").addEventListener("click", () => { state.weekStart = addDays(state.weekStart, 7); renderWeek(); });
-    $("week-today").addEventListener("click", () => { state.weekStart = currentWeekStart(); renderWeek(); });
-    $("month-prev").addEventListener("click", () => setMonth(new Date(state.month.getFullYear(), state.month.getMonth() - 1, 1)));
-    $("month-next").addEventListener("click", () => setMonth(new Date(state.month.getFullYear(), state.month.getMonth() + 1, 1)));
-    $("month-today").addEventListener("click", () => setMonth(todayJST()));
+    state.calStart = sundayOf(todayJST());
+    state.listStart = todayJST();
+    for (const b of $$("[data-filter-toggle]")) b.addEventListener("click", toggleFilters);
+    for (const b of $$("[data-go]")) b.addEventListener("click", () => go(Number(b.dataset.go)));
+    $("chart").addEventListener("click", jumpFromChart);
 
     window.addEventListener("hashchange", route);
     route();

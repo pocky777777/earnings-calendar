@@ -76,7 +76,7 @@ def test_menu_marks_the_current_page():
     """カレンダー以外のページでも、メニューに今いるページの印が1つだけ付くこと。"""
     import re
     from scraper.pages import SITE, page_shell
-    for path, name in {"analysis.html": "決算の解説", "news.html": "AI半導体ニュース", "week.html": "今週の決算",
+    for path, name in {"analysis.html": "決算の解説", "news.html": "ニュース", "week.html": "今週の決算",
                        "ranking.html": "株価の反応", "c/": "会社一覧", "c/NVDA.html": "会社一覧"}.items():
         h = page_shell("題", "説明", SITE + path, "", depth="../" if path.startswith("c/") else "")
         tabs = h[h.index('<nav class="tabs"'):h.index("</nav>")]
@@ -118,3 +118,15 @@ def test_site_address_is_the_same_everywhere():
     assert f'<link rel="canonical" href="{SITE}">' in (DOCS / "index.html").read_text(encoding="utf-8")
     assert f"Sitemap: {SITE}sitemap.xml" in (DOCS / "robots.txt").read_text(encoding="utf-8")
     assert (DOCS / "CNAME").read_text(encoding="utf-8").strip() == SITE.split("/")[2]
+
+
+def test_index_has_the_parts_app_js_uses():
+    """app.js が名前で探す部品が index.html にあり、読み込むファイルの版が pages.py とそろっていること。"""
+    import re
+
+    from scraper.pages import ASSET_V, DOCS
+    index, app = ((DOCS / f).read_text(encoding="utf-8") for f in ("index.html", "app.js"))
+    made = {"month-milestones", "stage-guide", "ms-title", "detail-title", "cal-open"}   # app.js が自分で作るもの
+    for name in set(re.findall(r'\$\("([a-z-]+)"\)', app)) - made:
+        assert f'id="{name}"' in index, name
+    assert set(re.findall(r"\.(?:js|css)\?v=(\w+)\"", index)) == {ASSET_V}

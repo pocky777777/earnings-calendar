@@ -29,7 +29,7 @@ BRAND = "ひとくち決算カレンダー"
 YOUTUBE = "https://www.youtube.com/@hitokuchi_kessan"
 ANALYSIS = DOCS / "data" / "analysis.json"   # 決算の解説（毎週月曜に更新。scraper/analysis.py が作る）
 MORE = DOCS / "data" / "analysis_more.json"   # 半導体以外の業種の決算の解説 {業種: {updated, items, sources}}。形は analysis.json と同じ
-ASSET_V = "20261223y"   # style.css を変えたら上げる（ブラウザの古いキャッシュを使わせないため。docs/index.html も同じ値に）
+ASSET_V = "20261223z"   # style.css を変えたら上げる（ブラウザの古いキャッシュを使わせないため。docs/index.html も同じ値に）
 JST = ZoneInfo("Asia/Tokyo")
 DOW = "月火水木金土日"
 OG_DEFAULT = f"{SITE}og.png?v=2"   # 共有したときの画像。会社と今週の決算のページは scraper/og.py が専用の画像を作る
@@ -212,7 +212,7 @@ def industry_switch(path: str, industry: str, depth: str) -> str:
                     for i, n in INDUSTRY_NAV.items())
     return f"""
     <nav class="industries" aria-label="業種の切り替え">
-      <div class="wrap"><span>業種</span>{links}
+      <div class="wrap">{links}
       </div>
       <script>(function (n) {{ var a = n.querySelector("[aria-current]"); if (a) n.scrollLeft = a.offsetLeft - n.offsetLeft - (n.clientWidth - a.offsetWidth) / 2; }})(document.querySelector(".industries .wrap"));</script>
     </nav>"""
@@ -259,30 +259,42 @@ def page_shell(title: str, description: str, canonical: str, body: str, depth: s
   <meta property="og:image:height" content="630">
   <meta property="og:locale" content="ja_JP">
   <meta name="twitter:card" content="summary_large_image">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Zen+Kaku+Gothic+New:wght@400;700&amp;display=swap">
   <link rel="stylesheet" href="{depth}style.css?v={ASSET_V}">
   <script src="{depth}analytics.js" defer></script>
+  <script src="{depth}site.js?v={ASSET_V}" defer></script>
   <script src="{depth}movers.js?v={ASSET_V}" defer></script>{ld}
 </head>
 <body>
   <header class="site-header">
     <div class="wrap header-row">
-      <a class="brand" href="{home}">
-        <span class="brand-name">{BRAND}</span>
-        <span class="brand-sub">{"全業種" if whole else nav["brand"]}の決算予定日</span>
-      </a>
-      <nav class="tabs" aria-label="ページの移動">
-        <a href="{home}#month">月間</a>
-        <a href="{home}#week">週間</a>
-        <a href="{depth}my.html"{' aria-current="page"' if path == "my.html" else ""}>★マイ銘柄</a>
-        <a href="{home}#map">業界マップ</a>
-{f"        {item('pipeline.html', nav['pipeline'])}" + chr(10) if "pipeline" in nav else ""}{f"        {item('guide.html', nav['guide'])}" + chr(10) if "guide" in nav else ""}        {item("analysis.html", "決算の解説")}
-        {item("news.html", nav["news"])}
-        {item("c/", "会社一覧")}
-        {item("week.html", "今週の決算")}
-        {item("ranking.html", "株価の反応")}
-        <a href="{YOUTUBE}" class="yt-link" target="_blank" rel="noopener">YouTube</a>
+      <a class="brand" href="{home}"><span class="brand-name">{BRAND}</span></a>
+      <div class="head-btns">
+        <button type="button" data-opens="search" aria-expanded="false" aria-controls="search">探す</button>
+        <button type="button" data-opens="site-menu" aria-expanded="false" aria-controls="site-menu">メニュー</button>
+      </div>
+      <nav class="tabs" id="site-menu" aria-label="メニュー">
+        <a href="{home}#month">カレンダー</a>
+        <a href="{depth}my.html"{' aria-current="page"' if path == "my.html" else ""}>マイ銘柄</a>
+        {item("analysis.html", "決算の解説")}
+        {item("news.html", "ニュース")}
+        <button type="button" class="more-btn" data-opens="more-list" aria-expanded="false" aria-controls="more-list">もっと見る</button>
+        <div class="more-list" id="more-list">
+{f"          {item('pipeline.html', nav['pipeline'])}" + chr(10) if "pipeline" in nav else ""}{f"          {item('guide.html', nav['guide'])}" + chr(10) if "guide" in nav else ""}          <a href="{home}#week">近日の決算予定</a>
+          <a href="{home}#map">業界マップ</a>
+          {item("c/", "会社一覧")}
+          {item("week.html", "今週の決算")}
+          {item("ranking.html", "株価の反応")}
+          <a href="{YOUTUBE}" class="yt-link" target="_blank" rel="noopener">YouTube</a>
+        </div>
       </nav>
-      <script>(function (n) {{ var a = n.querySelector("[aria-current]"); if (a) n.scrollLeft = a.offsetLeft - n.offsetLeft - (n.clientWidth - a.offsetWidth) / 2; }})(document.querySelector(".tabs"));</script>
+      <form class="search" id="search" role="search">
+        <input type="search" id="search-input" list="company-names" placeholder="会社名・コードで探す…" aria-label="会社を探す" autocomplete="off">
+        <datalist id="company-names"></datalist>
+        <span class="search-msg" id="search-msg" role="status"></span>
+      </form>
     </div>{switch}
   </header>
   <main class="wrap main company-page">
@@ -1161,6 +1173,8 @@ def privacy_page() -> str:
     <section class="panel note-body">
       <h2>アクセス解析について</h2>
       <p>当サイトでは、Googleによるアクセス解析ツール「Googleアナリティクス」を使っています。Googleアナリティクスは、Cookieを使って閲覧の情報を集めます。集めた情報は個人を特定するものではなく、Googleのプライバシーポリシーに基づいて管理されます。Cookieはブラウザの設定で無効にできます。詳しくは<a href="https://policies.google.com/technologies/partner-sites?hl=ja" target="_blank" rel="noopener">Googleのポリシーと規約</a>をご覧ください。</p>
+      <h2>文字の書体について</h2>
+      <p>当サイトの文字は、Googleの書体配信「Google Fonts」を使って表示しています。ページを開くと、書体を受け取るためにお使いのブラウザがGoogleのサーバーに接続し、IPアドレスなどが送られます。</p>
       <h2>広告について</h2>
       <p>当サイトでは、第三者配信の広告サービス（Googleアドセンスなど）を利用することがあります。広告配信事業者は、利用者の興味に合わせた広告を表示するためにCookieを使うことがあります。パーソナライズ広告は<a href="https://adssettings.google.com/" target="_blank" rel="noopener">Googleの広告設定</a>で無効にできます。</p>
       <h2>お気に入り（★）について</h2>
@@ -1170,7 +1184,7 @@ def privacy_page() -> str:
       <h2>著作権・リンクについて</h2>
       <p>当サイトの文章や画像の無断転載はご遠慮ください。リンクはご自由にどうぞ。各社の名称・ロゴは各社の商標です。</p>
       <h2>改定</h2>
-      <p>このポリシーは、必要に応じて見直すことがあります。（{POLICY_DATE} 制定）</p>
+      <p>このポリシーは、必要に応じて見直すことがあります。（{POLICY_DATE} 制定・改定）</p>
       <p class="small muted"><a href="about.html">運営者情報・お問い合わせ</a></p>
     </section>"""
     return page_shell(f"プライバシーポリシー・免責事項｜{BRAND}", f"{BRAND}のプライバシーポリシー（アクセス解析・広告・Cookie）と免責事項です。",
@@ -1263,8 +1277,9 @@ def industry_page(index: str, ind: dict, n: int, image: str | None = None) -> st
     nav = INDUSTRY_NAV[ind["id"]]
     if "pipeline" in nav:   # 決算以外の予定も出す業種
         index = index.replace(f'<body data-industry="{ind["id"]}">', f'<body data-industry="{ind["id"]}" data-milestones>')
-        guide = f'        <a href="{nav["pre"]}guide.html">{nav["guide"]}</a>\n' if "guide" in nav else ""
-        index = index.replace('        <a href="analysis.html">決算の解説</a>\n', f'        <a href="{nav["pre"]}pipeline.html">{nav["pipeline"]}</a>\n{guide}        <a href="analysis.html">決算の解説</a>\n', 1)
+        guide = f'          <a href="{nav["pre"]}guide.html">{nav["guide"]}</a>\n' if "guide" in nav else ""
+        first = '        <div class="more-list" id="more-list">\n'
+        index = index.replace(first, f'{first}          <a href="{nav["pre"]}pipeline.html">{nav["pipeline"]}</a>\n{guide}', 1)
     index = index.replace('<a href="news.html">AI半導体ニュース', f'<a href="news.html">{nav["news"]}')
     index = re.sub(r'href="(analysis|news|week|ranking)\.html"', rf'href="{nav["pre"]}\1.html"', index)
     index = index.replace('href="c/"', f'href="{nav["list"]}"')
