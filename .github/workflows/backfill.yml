@@ -24,14 +24,5 @@ jobs:
       - name: 発表後の株価の反応を集める
         run: python -m scraper.results
         continue-on-error: true
-      - name: 会社ごとのページを作り直す
-        run: python -m scraper.pages
-      - name: コミット
-        run: |
-          git config user.name "github-actions[bot]"
-          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add docs/data/earnings.json docs/data/results.json docs/data/flash.json docs/c docs/flash docs/*.html docs/*.ics docs/sitemap.xml   # 業種を足しても直さなくてよいよう、まとめて指定する
-          git diff --cached --quiet || git commit -m "過去の決算日を補う $(date -u +%Y-%m-%d)"
-          # ほかの更新と同時になったら、取り込み直してもう一度送る
-          for i in 1 2 3 4 5; do git pull --rebase && git push && exit 0; sleep 5; done
-          exit 1
+      - name: ページを作り直し、変わっていたらコミット
+        run: bash scripts/push_data.sh "過去の決算日を補う $(date -u +%Y-%m-%d)"

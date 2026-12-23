@@ -1,0 +1,28 @@
+#!/usr/bin/env bash
+# 取り直したデータをページにして main に送る（update.yml と backfill.yml から呼ぶ）。
+# 動いているあいだに main が進んでいても、作り直せるファイルどうしがぶつからないように、
+# 最新の main の上に取り直したデータだけを置き、ページはそこで作り直す。
+# 使い方: bash scripts/push_data.sh "コミットの説明"
+set -euo pipefail
+main() {   # 途中でこのファイル自身も最新に入れ替わるので、先に全部読ませる
+data="docs/data/earnings.json docs/data/results.json"
+keep=$(mktemp -d)
+cp $data "$keep/"
+git config user.name "github-actions[bot]"
+git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+for i in 1 2 3 4 5; do
+  git fetch -q origin main
+  git reset -q --hard origin/main
+  cp "$keep/earnings.json" "$keep/results.json" docs/data/
+  python -m scraper.update --offline > /dev/null   # 途中で足された会社と手入力の日付を反映する
+  python -m scraper.pages
+  # 業種を足しても直さなくてよいよう、まとめて指定する
+  git add $data docs/data/flash.json docs/c docs/flash docs/*.html docs/*.ics docs/sitemap.xml
+  if git diff --cached --quiet; then echo "変わったところはありません"; exit 0; fi
+  git commit -q -m "$1"
+  if git push origin HEAD:main; then exit 0; fi
+  sleep 5
+done
+exit 1
+}
+main "$@"
