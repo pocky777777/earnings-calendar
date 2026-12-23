@@ -34,8 +34,9 @@ jobs:
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
           git add docs/data/news.json docs/data/news docs/news.html docs/news docs/sitemap.xml
           git diff --cached --quiet || git commit -m "AI半導体ニュースを更新 $(date -u +'%Y-%m-%d %H:%M') UTC"
-          git pull --rebase
-          git push
+          # ほかの更新と同時になったら、取り込み直してもう一度送る
+          for i in 1 2 3 4 5; do git pull --rebase && git push && exit 0; sleep 5; done
+          exit 1
       - name: 決算の更新などが遅れていたら動かす
         if: always()
         continue-on-error: true

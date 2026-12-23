@@ -1514,6 +1514,8 @@
           "url": "https://ir.tesla.com/"
         }
       ],
+      "manual": true,
+      "manual_reason": "自動取得プログラムからのアクセスを会社のサイトが断っているため、manual_dates.json に手で書く（2026-12-23 確認）",
       "about": "電気自動車の大手。無人タクシー（ロボタクシー）と自動運転ソフトの進み具合が、決算のたびに注目されます。"
     },
     {
@@ -1534,6 +1536,8 @@
           "render": true
         }
       ],
+      "manual": true,
+      "manual_reason": "ニュース一覧の日付が決算日ではなく記事の掲載日なので、manual_dates.json に手で書く（2026-12-23 確認）",
       "about": "配車アプリの世界大手。自動運転の会社と組み、アプリから無人タクシーを呼べる地域を広げています。"
     },
     {
@@ -1554,6 +1558,8 @@
           "follow": "Announces Timing"
         }
       ],
+      "manual": true,
+      "manual_reason": "自動取得プログラムからのアクセスを会社のサイトが断っているため、manual_dates.json に手で書く（2026-12-23 確認）",
       "about": "運転支援用のカメラと画像処理チップの大手。世界の自動車メーカーに納めています。"
     },
     {
@@ -1575,6 +1581,8 @@
           "follow": "Schedules .*Earnings"
         }
       ],
+      "manual": true,
+      "manual_reason": "ニュース一覧から決算日を読み取れないため、manual_dates.json に手で書く（2026-12-23 確認）",
       "about": "スマホ用半導体の大手。車の画面や運転支援を動かす車載向けの半導体を伸ばしています。"
     },
     {
@@ -1594,6 +1602,8 @@
           "url": "https://investors.nxp.com/events/"
         }
       ],
+      "manual": true,
+      "manual_reason": "自動取得プログラムからのアクセスを会社のサイトが断っているため、manual_dates.json に手で書く（2026-12-23 確認）",
       "about": "車載半導体の大手。レーダーや車のネットワーク向けに強く、自動車の生産の先行きを映します。"
     },
     {
@@ -1612,6 +1622,8 @@
           "url": "https://www.denso.com/jp/ja/about-us/investors/"
         }
       ],
+      "manual": true,
+      "manual_reason": "自動取得プログラムからのアクセスを会社のサイトが断っているため、manual_dates.json に手で書く（2026-12-23 確認）",
       "about": "自動車部品の世界大手。運転支援用のセンサーや車載コンピューターを手がけます。"
     },
     {
@@ -1668,6 +1680,8 @@
           "url": "https://www.aisantec.co.jp/ir/calender/"
         }
       ],
+      "manual": true,
+      "manual_reason": "IRカレンダーに決算ではない日付が混ざるため、manual_dates.json に手で書く（2026-12-23 確認）",
       "about": "測量ソフトの会社。自動運転に使う高精度の3次元地図や、実証実験の支援を手がけます。"
     }
   ]

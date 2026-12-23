@@ -57,6 +57,10 @@ GitHub Actions（毎晩 21:17 JST）
 
 日本株に影響が大きい決算の中身・株価の反応・影響しやすい日本株を、カレンダーの「決算解説を見る」（ダイアログ）、会社ページ、`docs/analysis.html` に載せます。データは `docs/data/analysis.json` の1つだけです。原稿（週次更新のHTML）を保存して `python -m scraper.analysis 保存したHTML`、続けて `python -m scraper.pages` で反映します。
 
+### 業種の切り替え（docs/car.html など）
+
+業種は `companies.json` の `industries` で決めます。会社の `industry`（省略時は半導体・AI）が主な業種、`also` はほかの業種のページにも出すときの分野です。`docs/car.html` は `docs/index.html` から `scraper/pages.py` が作るので、直接は直しません。会社を足したら `python -m scraper.update --offline` と `python -m scraper.pages` を実行し、push のあと GitHub の「過去の決算日を補う」を動かします。
+
 ### 決算速報（docs/flash/）
 
 発表の翌朝に出すページです。原稿は `docs/data/flash/<会社>-<発表日>.json` に数字と短い文だけを書き、`python -m scraper.flash --check` で点検、`python -m scraper.pages` でページにします。◎○△×は、売上・1株利益・次の売上見通しのうち市場予想を上回った数で決まります。翌日の終値は、毎晩の `results.json` に入ると自動で反映されます。
