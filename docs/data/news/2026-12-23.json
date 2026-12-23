@@ -2,6 +2,70 @@
  "date": "2026-12-23",
  "items": [
   {
+   "title": "台湾株、米半導体規制への懸念で大幅安 ＴＳＭＣ3.7％安",
+   "url": "https://www.newsweekjapan.jp/articles/-/344299",
+   "source": "ニューズウィーク日本版",
+   "lang": "ja",
+   "topic": "規制・政策",
+   "companies": [],
+   "seen": "2026-12-23T09:45:00Z",
+   "others": []
+  },
+  {
+   "title": "中国、レアアース規制強化検討 米半導体規制に報復",
+   "url": "https://www.newsweekjapan.jp/articles/-/344296",
+   "source": "ニューズウィーク日本版",
+   "lang": "ja",
+   "topic": "規制・政策",
+   "companies": [],
+   "seen": "2026-12-23T09:45:00Z",
+   "others": []
+  },
+  {
+   "title": "「記憶にございません」300連発……ハニトラ騒動のエヌビディアCEOが15時間の尋問で語ったこと【パックンの風刺画解説】",
+   "url": "https://www.newsweekjapan.jp/articles/-/344113",
+   "source": "ニューズウィーク日本版",
+   "lang": "ja",
+   "topic": "製品・企業",
+   "companies": [
+    "NVDA"
+   ],
+   "seen": "2026-12-23T09:45:00Z",
+   "others": []
+  },
+  {
+   "title": "KOSPI shrugs off Wall Street slump as Korean chip stocks stabilize",
+   "url": "https://www.koreatimes.co.kr/economy/20261223/kospi-shrugs-off-wall-street-slump-as-korean-chip-stocks-stabilize",
+   "source": "The Korea Times",
+   "lang": "en",
+   "topic": "株価・決算",
+   "companies": [],
+   "seen": "2026-12-23T09:45:00Z",
+   "others": []
+  },
+  {
+   "title": "Korea's per capita GDP poised to hit $50,000 in 2027 amid chip boom",
+   "url": "https://www.koreatimes.co.kr/economy/20261223/koreas-per-capita-gdp-poised-to-hit-50000-in-2027-amid-chip-boom",
+   "source": "The Korea Times",
+   "lang": "en",
+   "topic": "製品・企業",
+   "companies": [],
+   "seen": "2026-12-23T09:45:00Z",
+   "others": []
+  },
+  {
+   "title": "NVIDIA App Bug Seemingly Re-Indexes Thousands Of Screenshots At Startup, Causing High CPU Usage And Increased SSD Writes For 40 Minutes",
+   "url": "https://wccftech.com/nvidia-overlay-screenshot-bug-triggers-full-gallery-reindex/",
+   "source": "Wccftech",
+   "lang": "en",
+   "topic": "製品・企業",
+   "companies": [
+    "NVDA"
+   ],
+   "seen": "2026-12-23T09:15:00Z",
+   "others": []
+  },
+  {
    "title": "九州・沖縄の27年度経済成長率1.1% 消費回復と半導体投資がけん引",
    "url": "https://www.nikkei.com/article/DGXZQOJC232DL0T21C26A2000000/",
    "source": "日本経済新聞",

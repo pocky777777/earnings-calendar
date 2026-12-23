@@ -2,6 +2,16 @@
  "date": "2026-12-23",
  "items": [
   {
+   "title": "Green Hill Solar Farm approval to be quashed by government",
+   "url": "https://www.bbc.co.uk/news/articles/cmgeey2y7458o",
+   "source": "BBC",
+   "lang": "en",
+   "topic": "再エネ・蓄電池",
+   "companies": [],
+   "seen": "2026-12-23T10:00:00Z",
+   "others": []
+  },
+  {
    "title": "Tech fears overshadow Santa Rally; oil price falls as Trump says 'no immediate plan' to attack Iran – business live",
    "url": "https://www.theguardian.com/business/live/2026/dec/23/santa-rally-stock-markets-oil-price-trump-iran-latest-news-updates",
    "source": "The Guardian",
@@ -32,7 +42,9 @@
    "topic": "原子力・核融合",
    "companies": [],
    "seen": "2026-12-23T07:45:00Z",
-   "others": [],
+   "others": [
+    "agara.co.jp"
+   ],
    "imp": 1
   },
   {
