@@ -1,7 +1,7 @@
 {
  "cursor": {
-  "en": "2026-12-23T19:00:00Z",
-  "ja": "2026-12-23T18:45:00Z"
+  "en": "2026-12-23T21:00:00Z",
+  "ja": "2026-12-23T20:45:00Z"
  },
  "items": [
   {
@@ -667,7 +667,43 @@
    ],
    "seen": "2026-12-23T18:30:00Z",
    "others": []
+  },
+  {
+   "title": "SpaceX cites unauthorized Starlink drone use in Ukraine",
+   "url": "https://www.cnbc.com/2026/12/23/spacex-starlink-ukraine-drone-use.html",
+   "source": "CNBC",
+   "lang": "en",
+   "topic": "衛星・月・宇宙開発",
+   "companies": [
+    "SPCX"
+   ],
+   "seen": "2026-12-23T19:15:00Z",
+   "others": []
+  },
+  {
+   "title": "SpaceX just made a historic double catch. Here's what analysts are saying",
+   "url": "https://www.cnbc.com/2026/12/23/spacex-historic-double-catch-analyst-reaction.html",
+   "source": "CNBC",
+   "lang": "en",
+   "topic": "製品・企業",
+   "companies": [
+    "SPCX"
+   ],
+   "seen": "2026-12-23T19:15:00Z",
+   "others": []
+  },
+  {
+   "title": "SpaceX says it slowed Starlink in Ukraine over unauthorized drone use",
+   "url": "https://www.theguardian.com/science/2026/dec/23/spacex-starlink-ukraine-drone-use",
+   "source": "The Guardian",
+   "lang": "en",
+   "topic": "衛星・月・宇宙開発",
+   "companies": [
+    "SPCX"
+   ],
+   "seen": "2026-12-23T20:15:00Z",
+   "others": []
   }
  ],
- "generated_at": "2026-12-23T19:00:42Z"
+ "generated_at": "2026-12-23T21:01:09Z"
 }
