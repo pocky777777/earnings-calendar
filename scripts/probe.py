@@ -9,7 +9,7 @@ from scraper import fetch
 from scraper.extract import extract_candidates,html_to_lines
 from scraper.schedule import extract_schedule
 today=datetime.now().date()
-for l in Path("scripts/cand.txt").read_text().splitlines():
+for l in (["SKYD x"] if sys.argv[1]=="0" else []):
     i,u=l.split()
     sym=i+".T" if re.fullmatch(r"\d{4}|\d{3}[A-Z]",i) else i
     r={"id":i}
@@ -27,7 +27,7 @@ for l in Path("scripts/cand.txt").read_text().splitlines():
     except Exception as e: r["err"]=str(e)[:100]
     print("Y "+json.dumps(r,ensure_ascii=False),flush=True)
 if len(sys.argv)>1:
-  for l in Path("scripts/cand.txt").read_text().splitlines():
+  for l in Path("scripts/cand.txt").read_text().splitlines()[int(sys.argv[1])::8]:
     i,u=l.split()
     if len(u)<12: continue
     jp=bool(re.fullmatch(r"\d{4}|\d{3}[A-Z]",i)); seen=set(); out=[]
