@@ -9,7 +9,7 @@ permissions:
   contents: write
 
 concurrency:
-  group: probe   # 毎晩の更新と同時に書き込まない
+  group: probe-robot   # 毎晩の更新と同時に書き込まない
 
 jobs:
   backfill:
@@ -25,7 +25,6 @@ jobs:
           cp scripts/ir.json /tmp/ir.json; rm -rf probe_out; mkdir probe_out
           for k in 0 1 2 3; do timeout 800 python -m scripts.probe_ir $k 4 > probe_out/irlog$k.txt 2>&1 & done
           timeout 800 python -m scripts.probe_yf > probe_out/yflog.txt 2>&1 &
-          timeout 850 python -m scripts.probe_car > probe_out/carlog.txt 2>&1 &
           wait
       - if: always()
         run: |
