@@ -1,0 +1,25 @@
+name: probe
+on: { push: { branches: [probe-movers] } }
+permissions: { contents: write }
+jobs:
+  p:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with: { python-version: "3.12" }
+      - run: pip install -r requirements.txt
+      - run: python -m scraper.movers
+      - run: |
+          python - <<'P'
+          import json
+          from scraper.movers import *
+          c=json.load(open('companies.json'))
+          s={x for y in c['companies'] if (x:=quote_symbol(y))}
+          b=fetch_bars(sorted(s|{benchmark_of(x) for x in s}),'1y')
+          print(len(s),len(b),sorted(s-set(b)))
+          json.dump({k:{d.isoformat():[round(p,4),round(t)] for d,(p,t) in v.items()} for k,v in b.items()},open('probe_bars.json','w'))
+          P
+      - run: |
+          git config user.name probe; git config user.email 41898282+github-actions[bot]@users.noreply.github.com
+          git add -f probe_bars.json docs/data/movers.json; git commit -qm probe; git push origin HEAD:refs/heads/probe-movers-out
