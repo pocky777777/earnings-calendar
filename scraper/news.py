@@ -108,6 +108,33 @@ BIO_TOPICS = [
     ("株価・決算", TOPICS[1][1]),
 ]
 
+# エンタメのニュース。芸能ニュースや試合の結果、攻略記事まで入ると広すぎるので、会社の名前か「お金の動き」の言葉がある見出しに絞る
+_ENT_CO_JA = (r"任天堂|ニンテンドー|ソニーグループ|ソニーＧ|ソニーG|プレイステーション|コナミ|カプコン|スクウェア|スクエニ|コーエーテクモ|ネクソン|セガサミー|(?<![ァ-ヶー])セガ(?![ァ-ヶー])|サイバーエージェント|DeNA(?!ベイ)|ディー・エヌ・エー|"
+              r"バンダイナムコ|バンナム|サンリオ|タカラトミー|東映アニメ|KADOKAWA|ブシロード|ホロライブ|にじさんじ|ANYCOLOR|円谷プロ|ポップマート|"
+              r"(?<!東)東宝(?!歌舞伎)|松竹|フジ・?メディア|フジテレビ|U-NEXT|WOWOW|ネットフリックス|Netflix|ディズニー|オリエンタルランド|パラマウント|スカイダンス|ワーナー|コムキャスト|"
+              r"エイベックス|アミューズ(?!メント)|ラウンドワン|第一興商|GENDA|スポティファイ|Spotify|ライブ・?ネーション|ユニバーサル・?ミュージック|HYBE|ハイブ(?!リッド)|テンセント|ネットイース|ロブロックス|Roblox|テイクツー|クラフトン|ユービーアイ")
+_ENT_BIZ_JA = (r"決算|業績|増益|減益|最高益|上方修正|下方修正|株価|株式|(?<!興行)売上|興行収入|興収|買収|出資|提携|値上げ|会員数|加入者|累計.{0,12}(?:万本|万台|億)|販売(?:台数|本数|計画|目標|が)|海外展開|市場|輸出|"
+               r"訴訟|提訴|著作権|海賊版|規制|人員削減|リストラ|早期退職|上場|撤退|新社長|社長交代|投資|IP事業|知的財産|配信権|発売延期|発売日")
+ENT_JA = re.compile(rf"(?=.*(?:{_ENT_CO_JA}|ゲーム(?:会社|業界|大手|市場|産業|事業)|アニメ(?:制作|業界|市場|産業|会社|海外)|コンテンツ産業|映画(?:会社|業界|市場|産業|興行)|動画配信|音楽(?:業界|市場|配信|産業)|VTuber))(?=.*(?:{_ENT_BIZ_JA}))|GTA ?(?:6|VI)|Switch ?2(?=.*(?:万台|値上げ|価格|販売))|コンテンツ産業|アニメ産業", re.I)
+_ENT_CO_EN = (r"\bNintendo\b|\bPlayStation\b|\bSony\b|\bTake-Two\b|\bRoblox\b|\bUbisoft\b|\bKrafton\b|\bCapcom\b|\bKonami\b|\bSquare Enix\b|\bBandai Namco\b|\bSega\b|\bNexon\b|\bNetEase\b|\bSanrio\b|\bPop Mart\b|\bHasbro\b|\bMattel\b|"
+              r"\bNetflix\b|\bDisney\b|\bSkydance\b|\bParamount\b|\bWarner (?:Bros|Music)|\bComcast\b|\bLionsgate\b|\bRoku\b|\bAMC Entertainment\b|\bCinemark\b|\bIMAX\b|\bSpotify\b|\bLive Nation\b|\bTicketmaster\b|\bUniversal Music\b|\bHYBE\b|\bTencent Music\b|"
+              r"\b(?:video ?games?|gaming|streaming|box office|Hollywood|movie theaters?|theme parks?|anime|K-?pop|music) (?:industry|giant|maker|makers|company|companies|stocks?|market|business|studios?|service|services|sales|revenue)")
+_ENT_BIZ_EN = (r"earnings|profits?\b|revenue|\bsales\b|\bshares?\b|\bstocks?\b|forecast|outlook|subscribers?|bookings|box office|\bacqui|\bmerger|\bdeal\b|takeover|\bbid\b|\bbuy(?:s|out|ing)?\b|layoffs?|job cuts|lawsuit|\bsue[sd]?\b|antitrust|regulat|"
+               r"price (?:hike|increase|rise)|raises? prices|tariff|\bbillion\b|\bmillion\b|\bCEO\b|\bIPO\b|invest|license|copyright")
+ENT_EN = re.compile(rf"(?=.*(?:{_ENT_CO_EN}))(?=.*(?:{_ENT_BIZ_EN}))|\bGTA (?:6|VI)\b|\bGrand Theft Auto VI\b|\bSwitch 2\b(?=.*(?:million|price|sales|sold))", re.I)
+ENT_NOISE = re.compile(r"攻略|レビュー|予告(?:編|映像)|試写|プレゼント|ランキング|占い|イメージセンサー|センサー事業|競馬|野球|ベイスターズ|サッカー|ディズニー(?:コラボ|デザイン|グッズ)|コラボ(?:カフェ|商品|グッズ)|福袋|お得|セール|求人|"
+                       r"\breview\b|\btrailer\b|\brecap\b|how to watch|\bquiz\b|\bbest (?:movies|shows|games)\b|\bwhat to (?:watch|stream)|\bCyber Monday\b|\bBlack Friday\b|\bcoupon|gift (?:guide|ideas)|Sony (?:camera|headphones|Bravia)|image sensor|class action|law firm|shareholder alert", re.I)
+ENT_PR = re.compile(r"市場規模|市場調査|市場動向|マーケットリサーチ|年平均成長率|CAGR|意識調査|キャンペーン|発売記念|\d+% off|\bdeals?\b.*\b(?:off|save|sold out)\b|casino|Price, Quote|Jim Cramer|horoscope", re.I)
+ENT_TOPICS = [
+    ("買収・再編", re.compile(r"買収|統合|合併|出資|提携|上場|人員削減|リストラ|早期退職|\bacqui|\bmerger|takeover|\bbid\b|\bbuyout|layoffs?|job cuts|\bIPO\b", re.I)),
+    ("規制・権利", re.compile(r"規制|著作権|海賊版|訴訟|提訴|独占禁止|lawsuit|\bsue[sd]?\b|antitrust|copyright|regulat|tariff|senat|congress", re.I)),
+    ("ゲーム", re.compile(r"ゲーム|任天堂|Switch|プレイステーション|プレステ|カプコン|コナミ|スクエニ|スクウェア|セガ|ネクソン|GTA|\bgam(?:e|es|ing)\b|Nintendo|PlayStation|Xbox|Take-Two|Roblox|Ubisoft|Krafton|Capcom|Sega\b", re.I)),
+    ("アニメ・キャラクター", re.compile(r"アニメ|漫画|マンガ|キャラクター|サンリオ|バンダイ|バンナム|タカラトミー|KADOKAWA|VTuber|ホロライブ|にじさんじ|ポップマート|anime|manga|Sanrio|Pop Mart|Labubu|Hasbro|Mattel|\btoys?\b", re.I)),
+    ("音楽・ライブ", re.compile(r"音楽|ライブ|コンサート|HYBE|エイベックス|スポティファイ|カラオケ|\bmusic\b|concert|Spotify|Live Nation|Ticketmaster|K-?pop|\bHYBE\b|\btour\b", re.I)),
+    ("映画・テレビ・配信", re.compile(r"映画|興収|興行|テレビ|放送|配信|東宝|松竹|ディズニー|ネットフリックス|Netflix|Disney|movie|\bfilm|box office|streaming|Hollywood|Paramount|Skydance|Warner|Comcast|Roku", re.I)),
+    ("株価・決算", TOPICS[1][1]),
+]
+
 # 半導体・AI 以外の業種のニュースのページ。ファイルは、見出しが news_業種.json、今日のポイントが digest_業種.json、
 # 日ごとの記録が data/news_業種/ と 業種-news/ にある（業種の名前は companies.json の industries の id）
 # noise（任意）に当たる見出しは載せない
@@ -123,6 +150,10 @@ INDUSTRY_NEWS = {
     "bio": {
         "ja": BIO_JA, "en": BIO_EN, "noise": BIO_NOISE, "topics": BIO_TOPICS, "about": "新薬の承認や治験、製薬会社とバイオ企業",
         "title": "新薬の承認・治験・製薬会社", "examples": "承認・審査、治験、株価・決算",
+    },
+    "ent": {
+        "ja": ENT_JA, "en": ENT_EN, "noise": ENT_NOISE, "topics": ENT_TOPICS, "about": "ゲーム、アニメ、映画、音楽の会社の業績や買収",
+        "title": "ゲーム・アニメ・映画・音楽の会社", "examples": "ゲーム、アニメ・キャラクター、買収・再編",
     },
 }
 
@@ -189,10 +220,12 @@ class Rules:
         if not name:
             return None
         title = clean_title(title)
-        if len(title) < 10 or NOISE.search(title):
+        own = INDUSTRY_NEWS.get(self.industry)
+        # どの業種でも外す言葉には「ゲーム」もあるので、エンタメでは PR と調査会社の宣伝だけを外す
+        if len(title) < 10 or (ENT_PR if self.industry == "ent" else NOISE).search(title):
             return None
         comps = self.companies(title)
-        if own := INDUSTRY_NEWS.get(self.industry):
+        if own:
             if not own[lang].search(title) or ("noise" in own and own["noise"].search(title)):
                 return None
             topics = own["topics"]

@@ -76,7 +76,27 @@
     "PRAX": ["プラクシス", "Praxis Precision"], "VKTX": ["バイキング・セラピューティクス", "Viking Therapeutics"], "CRSP": ["クリスパー・セラピューティクス", "CRISPR Therapeutics"], "NTLA": ["インテリア・セラピューティクス", "Intellia"], "RXRX": ["リカージョン", "Recursion Pharma"],
     "ARGX": ["アルジェニクス", "argenx"], "BNTX": ["ビオンテック", "BioNTech"], "4901": ["富士フイルム", "富士フィルム", "Fujifilm"], "5201": ["AGC", "旭硝子"], "2183": ["リニカル", "Linical"],
     "LONN.SW": ["ロンザ", "Lonza"], "207940.KS": ["サムスンバイオロジクス", "サムスンバイオ", "Samsung Biologics"], "2269.HK": ["薬明生物", "ウーシー・バイオ", "WuXi Biologics"], "TMO": ["サーモフィッシャー", "Thermo Fisher"], "DHR": ["ダナハー", "Danaher", "Cytiva"],
-    "WST": ["ウエスト・ファーマ", "West Pharmaceutical"], "CRL": ["チャールズ・リバー", "チャールズリバー", "Charles River Lab"], "IQV": ["IQVIA", "アイキュービア"]
+    "WST": ["ウエスト・ファーマ", "West Pharmaceutical"], "CRL": ["チャールズ・リバー", "チャールズリバー", "Charles River Lab"], "IQV": ["IQVIA", "アイキュービア"],
+    "7974": ["任天堂", "Nintendo"], "9766": ["コナミ", "Konami"], "9697": ["カプコン", "Capcom"], "9684": ["スクウェア・エニックス", "スクエニ", "Square Enix"], "3635": ["コーエーテクモ", "Koei Tecmo"],
+    "3659": ["ネクソン", "Nexon"], "6460": ["セガ", "SEGA", "Sega Sammy"], "2432": ["ディー・エヌ・エー", "DeNA"], "3632": ["グリーHD", "グリーホールディングス", "GREE Holdings"], "4751": ["サイバーエージェント", "Cygames", "CyberAgent"],
+    "2121": ["MIXI", "ミクシィ"], "3765": ["ガンホー", "GungHo"], "3668": ["コロプラ", "COLOPL"], "3656": ["KLab"], "7844": ["マーベラス"],
+    "3903": ["gumi"], "4393": ["バンク・オブ・イノベーション"], "3723": ["日本ファルコム", "Falcom"], "3851": ["日本一ソフトウェア", "Nippon Ichi Software"], "3657": ["ポールトゥウィン"],
+    "TTWO": ["テイクツー", "テイクトゥー", "Take-Two", "Rockstar Games"], "RBLX": ["ロブロックス", "Roblox"], "U": ["ユニティ・ソフトウェア", "Unity Software"], "PLTK": ["Playtika"], "NTES": ["ネットイース", "網易", "NetEase"],
+    "SE": ["Sea Limited", "Garena", "ガレナ"], "BILI": ["ビリビリ", "Bilibili"], "259960.KS": ["クラフトン", "Krafton"], "036570.KS": ["NCSOFT", "エヌシーソフト", "NCsoft"], "251270.KS": ["ネットマーブル", "Netmarble"],
+    "263750.KQ": ["パールアビス", "Pearl Abyss"], "462870.KS": ["シフトアップ", "Shift Up", "SHIFT UP"], "UBI.PA": ["ユービーアイ", "Ubisoft"], "CDR.WA": ["CDプロジェクト", "CD Projekt"], "EMBRAC-B.ST": ["エンブレイサー", "Embracer"],
+    "7832": ["バンダイナムコ", "バンナム", "Bandai Namco"], "8136": ["サンリオ", "Sanrio"], "7867": ["タカラトミー", "Takara Tomy"], "4816": ["東映アニメーション", "Toei Animation"], "9468": ["KADOKAWA", "カドカワ", "フロム・ソフトウェア", "FromSoftware"],
+    "3791": ["IGポート", "プロダクション・アイジー", "Production I.G"], "7552": ["ハピネット"], "7803": ["ブシロード", "Bushiroad"], "2767": ["円谷フィールズ", "円谷プロ"], "5253": ["カバー株式会社", "ホロライブ", "hololive"],
+    "5032": ["ANYCOLOR", "にじさんじ", "NIJISANJI"], "9467": ["アルファポリス"], "3678": ["メディアドゥ"], "HAS": ["ハズブロ", "Hasbro"], "MAT": ["マテル", "Mattel"],
+    "WBTN": ["ウェブトゥーン", "WEBTOON Entertainment"], "9992.HK": ["ポップマート", "Pop Mart"], "0772.HK": ["China Literature", "閲文集団"], "9602": ["東宝", "TOHO"], "9605": ["東映"],
+    "9601": ["松竹", "Shochiku"], "4676": ["フジ・メディア", "フジテレビ", "Fuji Media"], "9401": ["TBSホールディングス", "TBSHD", "TBS Holdings"], "9404": ["日本テレビ", "日テレ", "Nippon TV"], "9409": ["テレビ朝日", "TV Asahi"],
+    "9413": ["テレビ東京", "テレ東", "TV Tokyo"], "9418": ["U-NEXT"], "4839": ["WOWOW"], "NFLX": ["ネットフリックス", "Netflix"], "DIS": ["ディズニー", "Disney"],
+    "SKYD": ["スカイダンス", "パラマウント", "Skydance", "Paramount", "ワーナー・ブラザース", "Warner Bros"], "CMCSA": ["コムキャスト", "NBCユニバーサル", "Comcast", "NBCUniversal"], "VSNT": ["Versant"], "FOXA": ["Fox Corp", "ロク買収"], "LION": ["ライオンズゲート", "Lionsgate"],
+    "IMAX": ["IMAX"], "AMC": ["AMCエンターテインメント", "AMC Entertainment"], "CNK": ["シネマーク", "Cinemark"], "IQ": ["愛奇芸", "iQIYI"], "035760.KQ": ["CJ ENM"],
+    "4661": ["オリエンタルランド", "東京ディズニー", "Oriental Land"], "7860": ["エイベックス", "Avex"], "4301": ["アミューズ（", "株式会社アミューズ"], "4680": ["ラウンドワン", "Round One"], "4337": ["ぴあ株式会社", "チケットぴあ"],
+    "7458": ["第一興商"], "2157": ["コシダカ", "まねきねこ"], "9166": ["GENDA", "GiGO"], "4343": ["イオンファンタジー"], "7951": ["ヤマハ株", "ヤマハ（7951", "Yamaha Corp"],
+    "SPOT": ["スポティファイ", "Spotify"], "LYV": ["ライブ・ネーション", "ライブネーション", "Live Nation", "Ticketmaster"], "WMG": ["ワーナー・ミュージック", "Warner Music"], "TKO": ["TKO Group", "WWE"], "SPHR": ["Sphere Entertainment"],
+    "MSGE": ["Madison Square Garden"], "SIRI": ["シリウスXM", "SiriusXM", "Sirius XM"], "FUN": ["シックス・フラッグス", "Six Flags"], "UMG.AS": ["ユニバーサル・ミュージック", "ユニバーサルミュージック", "Universal Music"], "EVD.DE": ["CTS Eventim"],
+    "TME": ["テンセント・ミュージック", "Tencent Music"], "352820.KS": ["HYBE", "ハイブ", "BTS"], "041510.KQ": ["SMエンターテインメント", "SM Entertainment"], "035900.KQ": ["JYP"], "122870.KQ": ["YGエンターテインメント", "YG Entertainment"]
   },
   "chip_companies": ["NVDA", "AVGO", "TSM", "ASML", "AMAT", "LRCX", "MU", "SKHY", "SNDK", "0981.HK", "2454.TW", "8035", "6857", "6920", "6525", "6526", "6723", "285A", "3436", "4062", "6871", "CRWV", "ALAB"]
 }

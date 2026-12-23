@@ -95,6 +95,17 @@ def test_bio_news_rules():
     assert pick("トヨタ自動車、新型SUVを来春に発売すると発表") is None
 
 
+def test_ent_news_rules():
+    from scraper.news import Rules, load_config
+    r = Rules(load_config(), "ent")
+    pick = lambda t, lang="ja": r.pick(lang, "nikkei.com" if lang == "ja" else "reuters.com", "https://example.com/a", t)
+    got = pick("任天堂、スイッチ2の販売が計画を上回る")
+    assert got and got["topic"] == "ゲーム" and got["companies"] == ["7974"]
+    assert pick("Netflix raises prices as streaming competition grows", "en")["companies"] == ["NFLX"]
+    assert pick("東京エレクトロン、新型の製造装置を発表") is None
+    assert pick("トヨタ自動車、新型SUVを来春に発売すると発表") is None
+
+
 def test_every_industry_has_the_same_depth():
     """どの業種にも、解説・ニュースの決まりがそろっていて、解説に出てくる会社はサイトにある。"""
     from datetime import date

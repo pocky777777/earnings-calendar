@@ -62,6 +62,18 @@
         "バイオベンチャー",
         "製造の受託・装置"
       ]
+    },
+    {
+      "id": "ent",
+      "name": "エンタメ",
+      "page": "ent.html",
+      "label": "ゲーム・アニメ・映画・音楽関連",
+      "categories": [
+        "ゲーム会社",
+        "アニメ・キャラクター",
+        "映画・テレビ・配信",
+        "音楽・ライブ・レジャー"
+      ]
     }
   ],
   "companies": [
@@ -263,7 +275,10 @@
           "date_line": "after"
         }
       ],
-      "about": "クラウド（Azure）でAIの計算基盤を提供する会社。データセンターへの設備投資の額が、半導体や電力関連の需要の目安になります。"
+      "about": "クラウド（Azure）でAIの計算基盤を提供する会社。データセンターへの設備投資の額が、半導体や電力関連の需要の目安になります。",
+      "also": {
+        "ent": "ゲーム会社"
+      }
     },
     {
       "id": "GOOGL",
@@ -286,7 +301,8 @@
       "about": "グーグルの親会社。クラウドと自社AIチップ（TPU）に大きく投資しており、設備投資の見通しが注目されます。",
       "also": {
         "car": "自動運転サービス",
-        "robot": "ロボットの頭脳と目"
+        "robot": "ロボットの頭脳と目",
+        "ent": "映画・テレビ・配信"
       }
     },
     {
@@ -331,7 +347,8 @@
       "about": "世界最大のクラウド（AWS）を持つ会社。自社AIチップも作っており、AWSの伸びと設備投資が注目点です。傘下のズークスが米国で無人タクシーを手がけます。",
       "also": {
         "car": "自動運転サービス",
-        "robot": "工場・物流の自動化"
+        "robot": "工場・物流の自動化",
+        "ent": "映画・テレビ・配信"
       }
     },
     {
@@ -591,7 +608,10 @@
           "next_only": true
         }
       ],
-      "about": "中国のSNS（WeChat）とゲームの大手。自社のAIモデルとデータセンターにも投資しています。"
+      "about": "中国のSNS（WeChat）とゲームの大手。自社のAIモデルとデータセンターにも投資しています。",
+      "also": {
+        "ent": "ゲーム会社"
+      }
     },
     {
       "id": "BIDU",
@@ -1770,7 +1790,8 @@
       "manual_reason": "会社のサイトが自動取得を断っているか、予定のページから決算日を機械で読めないため、Yahoo Finance の確定日と、週2回の確認（manual_dates.json）で補う（2026-12-23 確認）",
       "about": "画像センサーの世界大手。車の目になる車載カメラ向けにも広げています。",
       "also": {
-        "robot": "ロボットの頭脳と目"
+        "robot": "ロボットの頭脳と目",
+        "ent": "ゲーム会社"
       }
     },
     {
@@ -5803,6 +5824,2039 @@
         }
       ],
       "about": "治験の受託で世界最大級。治験の受注から、製薬会社の開発の勢いが分かります。"
+    },
+    {
+      "id": "7974",
+      "name": "任天堂",
+      "name_en": "Nintendo",
+      "market": "JP",
+      "role": "leader",
+      "industry": "ent",
+      "category": "ゲーム会社",
+      "lang": "ja",
+      "tz": "Asia/Tokyo",
+      "ir_url": "https://www.nintendo.co.jp/ir/events/index.html",
+      "sources": [
+        {
+          "url": "https://www.nintendo.co.jp/ir/schedule/index.html",
+          "next_only": true
+        }
+      ],
+      "about": "「マリオ」「ポケモン」などの人気作を持つゲーム大手。ゲーム機のSwitch 2が何台売れたかと、ソフトの売れ行きが決算の見どころです。"
+    },
+    {
+      "id": "9766",
+      "name": "コナミグループ",
+      "name_en": "Konami Group",
+      "market": "JP",
+      "role": "leader",
+      "industry": "ent",
+      "category": "ゲーム会社",
+      "lang": "ja",
+      "tz": "Asia/Tokyo",
+      "ir_url": "https://www.konami.com/ir/ja/",
+      "sources": [
+        {
+          "url": "https://www.konami.com/ir/ja/calendar/",
+          "render": true,
+          "next_only": true
+        }
+      ],
+      "about": "「eFootball」「遊戯王」「パワプロ」などを長く運営するゲーム会社。スポーツクラブやカジノ向けの機器も手がけます。"
+    },
+    {
+      "id": "9697",
+      "name": "カプコン",
+      "name_en": "Capcom",
+      "market": "JP",
+      "role": "leader",
+      "industry": "ent",
+      "category": "ゲーム会社",
+      "lang": "ja",
+      "tz": "Asia/Tokyo",
+      "ir_url": "https://www.capcom.co.jp/ir/",
+      "sources": [
+        {
+          "url": "https://www.capcom.co.jp/ir/"
+        }
+      ],
+      "manual": true,
+      "manual_reason": "会社のサイトが自動取得を断っているか、予定のページから決算日を機械で読めないため、Yahoo Finance の確定日と、週2回の確認（manual_dates.json）で補う（2026-12-23 確認）",
+      "about": "「モンスターハンター」「バイオハザード」「ストリートファイター」の会社。発売から時間がたったソフトも世界で売れ続けるのが強みです。"
+    },
+    {
+      "id": "9684",
+      "name": "スクウェア・エニックスHD",
+      "name_en": "Square Enix Holdings",
+      "market": "JP",
+      "role": "leader",
+      "industry": "ent",
+      "category": "ゲーム会社",
+      "lang": "ja",
+      "tz": "Asia/Tokyo",
+      "ir_url": "https://www.hd.square-enix.com/jpn/ir/",
+      "sources": [
+        {
+          "url": "https://www.hd.square-enix.com/jpn/ir/calendar.html",
+          "next_only": true
+        }
+      ],
+      "about": "「ドラゴンクエスト」「ファイナルファンタジー」の会社。漫画の出版や、ゲームセンターのタイトーも持っています。"
+    },
+    {
+      "id": "3635",
+      "name": "コーエーテクモHD",
+      "name_en": "Koei Tecmo Holdings",
+      "market": "JP",
+      "role": "leader",
+      "industry": "ent",
+      "category": "ゲーム会社",
+      "lang": "ja",
+      "tz": "Asia/Tokyo",
+      "ir_url": "https://www.koeitecmo.co.jp/ir/",
+      "sources": [
+        {
+          "url": "https://www.koeitecmo.co.jp/ir/calendar/",
+          "next_only": true
+        }
+      ],
+      "about": "「信長の野望」「三國志」「無双」シリーズの会社。他社の人気作と組んだゲームづくりでも知られます。"
+    },
+    {
+      "id": "3659",
+      "name": "ネクソン",
+      "name_en": "Nexon",
+      "market": "JP",
+      "role": "leader",
+      "industry": "ent",
+      "category": "ゲーム会社",
+      "lang": "ja",
+      "tz": "Asia/Tokyo",
+      "ir_url": "https://ir.nexon.co.jp/",
+      "sources": [
+        {
+          "url": "https://ir.nexon.co.jp/ir/events-interviews/",
+          "render": true,
+          "style": "calendar",
+          "next_only": true
+        }
+      ],
+      "about": "「メイプルストーリー」など長く続くオンラインゲームの会社。東京に上場し、売上の多くは韓国と中国から来ます。撃ち合いのゲーム「ARC Raiders」が新しい柱です。"
+    },
+    {
+      "id": "6460",
+      "name": "セガサミーHD",
+      "name_en": "Sega Sammy Holdings",
+      "market": "JP",
+      "role": "leader",
+      "industry": "ent",
+      "category": "ゲーム会社",
+      "lang": "ja",
+      "tz": "Asia/Tokyo",
+      "ir_url": "https://www.segasammy.co.jp/ja/ir/",
+      "sources": [
+        {
+          "url": "https://www.segasammy.co.jp/ja/ir/ir_schedule/",
+          "next_only": true
+        }
+      ],
+      "about": "「ソニック」「龍が如く」「ペルソナ」のセガと、パチスロ機のサミーを持つ会社です。"
+    },
+    {
+      "id": "2432",
+      "name": "ディー・エヌ・エー",
+      "name_en": "DeNA",
+      "market": "JP",
+      "role": "leader",
+      "industry": "ent",
+      "category": "ゲーム会社",
+      "lang": "ja",
+      "tz": "Asia/Tokyo",
+      "ir_url": "https://dena.com/jp/ir/",
+      "sources": [
+        {
+          "url": "https://dena.com/jp/ir/"
+        }
+      ],
+      "manual": true,
+      "manual_reason": "会社のサイトが自動取得を断っているか、予定のページから決算日を機械で読めないため、Yahoo Finance の確定日と、週2回の確認（manual_dates.json）で補う（2026-12-23 確認）",
+      "about": "スマホゲームの会社。「Pokémon Trading Card Game Pocket」の開発に関わり、横浜DeNAベイスターズも運営しています。"
+    },
+    {
+      "id": "3632",
+      "name": "グリーHD",
+      "name_en": "GREE Holdings",
+      "market": "JP",
+      "role": "leader",
+      "industry": "ent",
+      "category": "ゲーム会社",
+      "lang": "ja",
+      "tz": "Asia/Tokyo",
+      "ir_url": "https://hd.gree.net/jp/ja/ir/",
+      "sources": [
+        {
+          "url": "https://hd.gree.net/jp/ja/ir/calendar.html",
+          "render": true,
+          "next_only": true
+        }
+      ],
+      "about": "スマホゲームの草分け。ゲームのほか、アニメやVTuber、投資の事業も持っています。"
+    },
+    {
+      "id": "4751",
+      "name": "サイバーエージェント",
+      "name_en": "CyberAgent",
+      "market": "JP",
+      "role": "leader",
+      "industry": "ent",
+      "category": "ゲーム会社",
+      "lang": "ja",
+      "tz": "Asia/Tokyo",
+      "ir_url": "https://www.cyberagent.co.jp/ir/",
+      "sources": [
+        {
+          "url": "https://www.cyberagent.co.jp/ir/calendar/",
+          "next_only": true
+        }
+      ],
+      "about": "「ウマ娘 プリティーダービー」のCygamesを傘下に持つ会社。ネット広告と、動画配信の「ABEMA」も大きな事業です。"
+    },
+    {
+      "id": "2121",
+      "name": "MIXI",
+      "name_en": "MIXI",
+      "market": "JP",
+      "role": "leader",
+      "industry": "ent",
+      "category": "ゲーム会社",
+      "lang": "ja",
+      "tz": "Asia/Tokyo",
+      "ir_url": "https://mixi.co.jp/ir/",
+      "sources": [
+        {
+          "url": "https://mixi.co.jp/ir/"
+        }
+      ],
+      "manual": true,
+      "manual_reason": "会社のサイトが自動取得を断っているか、予定のページから決算日を機械で読めないため、Yahoo Finance の確定日と、週2回の確認（manual_dates.json）で補う（2026-12-23 確認）",
+      "about": "「モンスターストライク」が主力。競輪などの車券を買えるアプリや、写真共有の「みてね」も育てています。"
+    },
+    {
+      "id": "3765",
+      "name": "ガンホー・オンライン・エンターテイメント",
+      "name_en": "GungHo Online Entertainment",
+      "market": "JP",
+      "role": "leader",
+      "industry": "ent",
+      "category": "ゲーム会社",
+      "lang": "ja",
+      "tz": "Asia/Tokyo",
+      "ir_url": "https://www.gungho.co.jp/ir/",
+      "sources": [
+        {
+          "url": "https://www.gungho.co.jp/ir/"
+        }
+      ],
+      "manual": true,
+      "manual_reason": "会社のサイトが自動取得を断っているか、予定のページから決算日を機械で読めないため、Yahoo Finance の確定日と、週2回の確認（manual_dates.json）で補う（2026-12-23 確認）",
+      "about": "「パズル&ドラゴンズ」の会社。子会社の「ラグナロクオンライン」はアジアで人気があります。"
+    },
+    {
+      "id": "3668",
+      "name": "コロプラ",
+      "name_en": "COLOPL",
+      "market": "JP",
+      "role": "leader",
+      "industry": "ent",
+      "category": "ゲーム会社",
+      "lang": "ja",
+      "tz": "Asia/Tokyo",
+      "ir_url": "https://colopl.co.jp/ir/",
+      "sources": [
+        {
+          "url": "https://colopl.co.jp/ir/calendar/",
+          "next_only": true
+        }
+      ],
+      "about": "「白猫プロジェクト」や位置情報を使ったゲームで知られるスマホゲーム会社です。"
+    },
+    {
+      "id": "3656",
+      "name": "KLab",
+      "name_en": "KLab",
+      "market": "JP",
+      "role": "leader",
+      "industry": "ent",
+      "category": "ゲーム会社",
+      "lang": "ja",
+      "tz": "Asia/Tokyo",
+      "ir_url": "https://www.klab.com/jp/ir/",
+      "sources": [
+        {
+          "url": "https://www.klab.com/jp/ir/calendar/",
+          "render": true,
+          "next_only": true
+        }
+      ],
+      "about": "「キャプテン翼」「BLEACH」など、人気漫画を題材にしたスマホゲームの会社です。"
+    },
+    {
+      "id": "7844",
+      "name": "マーベラス",
+      "name_en": "Marvelous",
+      "market": "JP",
+      "role": "leader",
+      "industry": "ent",
+      "category": "ゲーム会社",
+      "lang": "ja",
+      "tz": "Asia/Tokyo",
+      "ir_url": "https://corp.marv.jp/ir/",
+      "sources": [
+        {
+          "url": "https://corp.marv.jp/schedule.html",
+          "next_only": true
+        }
+      ],
+      "about": "「牧場物語」などの家庭用ゲームと、ゲームセンターの機器、アニメや舞台の制作を手がけます。"
+    },
+    {
+      "id": "3903",
+      "name": "gumi",
+      "name_en": "gumi",
+      "market": "JP",
+      "role": "leader",
+      "industry": "ent",
+      "category": "ゲーム会社",
+      "lang": "ja",
+      "tz": "Asia/Tokyo",
+      "ir_url": "https://gu3.co.jp/ir/",
+      "sources": [
+        {
+          "url": "https://gu3.co.jp/ir/calendar/",
+          "render": true,
+          "next_only": true
+        }
+      ],
+      "about": "スマホゲームの会社。ブロックチェーンを使った事業や暗号資産にも力を入れています。"
+    },
+    {
+      "id": "4393",
+      "name": "バンク・オブ・イノベーション",
+      "name_en": "Bank of Innovation",
+      "market": "JP",
+      "role": "leader",
+      "industry": "ent",
+      "category": "ゲーム会社",
+      "lang": "ja",
+      "tz": "Asia/Tokyo",
+      "ir_url": "https://boi.jp/ir/",
+      "sources": [
+        {
+          "url": "https://boi.jp/ir/other/ircalendar/",
+          "next_only": true
+        }
+      ],
+      "about": "「メメントモリ」で知られるスマホゲーム会社。1本の売れ行きで業績が大きく動きます。"
+    },
+    {
+      "id": "3723",
+      "name": "日本ファルコム",
+      "name_en": "Nihon Falcom",
+      "market": "JP",
+      "role": "leader",
+      "industry": "ent",
+      "category": "ゲーム会社",
+      "lang": "ja",
+      "tz": "Asia/Tokyo",
+      "ir_url": "https://www.falcom.co.jp/ir/",
+      "sources": [
+        {
+          "url": "https://www.falcom.co.jp/ir/",
+          "next_only": true
+        }
+      ],
+      "about": "「イース」「軌跡」シリーズを作り続ける老舗のゲーム会社。9月期決算です。"
+    },
+    {
+      "id": "3851",
+      "name": "日本一ソフトウェア",
+      "name_en": "Nippon Ichi Software",
+      "market": "JP",
+      "role": "leader",
+      "industry": "ent",
+      "category": "ゲーム会社",
+      "lang": "ja",
+      "tz": "Asia/Tokyo",
+      "ir_url": "https://nippon1.co.jp/ir/index.html",
+      "sources": [
+        {
+          "url": "https://nippon1.co.jp/",
+          "next_only": true
+        }
+      ],
+      "about": "「魔界戦記ディスガイア」の会社。岐阜県に本社があります。"
+    },
+    {
+      "id": "3657",
+      "name": "ポールトゥウィンHD",
+      "name_en": "Poletowin Pitcrew Holdings",
+      "market": "JP",
+      "role": "leader",
+      "industry": "ent",
+      "category": "ゲーム会社",
+      "lang": "ja",
+      "tz": "Asia/Tokyo",
+      "ir_url": "https://www.phd.inc/ir/",
+      "sources": [
+        {
+          "url": "https://www.phd.inc/ir/calendar/",
+          "render": true,
+          "next_only": true
+        }
+      ],
+      "about": "ゲームの不具合を見つける検査（デバッグ）の大手。海外でもゲームの翻訳や音声の制作を請け負います。"
+    },
+    {
+      "id": "TTWO",
+      "name": "テイクツー・インタラクティブ",
+      "name_en": "Take-Two Interactive",
+      "market": "US",
+      "role": "leader",
+      "industry": "ent",
+      "category": "ゲーム会社",
+      "lang": "en",
+      "tz": "America/New_York",
+      "usual_time": "16:05",
+      "ir_url": "https://www.take2games.com/ir/",
+      "sources": [
+        {
+          "url": "https://www.take2games.com/ir/"
+        }
+      ],
+      "manual": true,
+      "manual_reason": "会社のサイトが自動取得を断っているか、予定のページから決算日を機械で読めないため、Yahoo Finance の確定日と、週2回の確認（manual_dates.json）で補う（2026-12-23 確認）",
+      "about": "「グランド・セフト・オート」の会社。13年ぶりの新作「GTA VI」を2026年11月19日に発売しました。"
+    },
+    {
+      "id": "RBLX",
+      "name": "ロブロックス",
+      "name_en": "Roblox",
+      "market": "US",
+      "role": "leader",
+      "industry": "ent",
+      "category": "ゲーム会社",
+      "lang": "en",
+      "tz": "America/New_York",
+      "usual_time": "16:05",
+      "ir_url": "https://ir.roblox.com/",
+      "sources": [
+        {
+          "url": "https://ir.roblox.com/"
+        }
+      ],
+      "manual": true,
+      "manual_reason": "会社のサイトが自動取得を断っているか、予定のページから決算日を機械で読めないため、Yahoo Finance の確定日と、週2回の確認（manual_dates.json）で補う（2026-12-23 確認）",
+      "about": "利用者が作ったゲームで遊ぶサービス「Roblox」の会社。毎日遊ぶ人の数と、ゲーム内のお金の売上（ブッキング）が注目されます。"
+    },
+    {
+      "id": "U",
+      "name": "ユニティ・ソフトウェア",
+      "name_en": "Unity Software",
+      "market": "US",
+      "role": "leader",
+      "industry": "ent",
+      "category": "ゲーム会社",
+      "lang": "en",
+      "tz": "America/New_York",
+      "usual_time": "07:00",
+      "ir_url": "https://investors.unity.com/",
+      "sources": [
+        {
+          "url": "https://investors.unity.com/"
+        }
+      ],
+      "manual": true,
+      "manual_reason": "会社のサイトが自動取得を断っているか、予定のページから決算日を機械で読めないため、Yahoo Finance の確定日と、週2回の確認（manual_dates.json）で補う（2026-12-23 確認）",
+      "about": "ゲームを作るための道具「Unity」の会社。スマホゲーム向けの広告も大きな収入です。"
+    },
+    {
+      "id": "PLTK",
+      "name": "プレイティカ",
+      "name_en": "Playtika",
+      "market": "INTL",
+      "role": "leader",
+      "industry": "ent",
+      "category": "ゲーム会社",
+      "lang": "en",
+      "tz": "America/New_York",
+      "usual_time": "07:00",
+      "ir_url": "https://investors.playtika.com/",
+      "sources": [
+        {
+          "url": "https://investors.playtika.com/"
+        }
+      ],
+      "manual": true,
+      "manual_reason": "会社のサイトが自動取得を断っているか、予定のページから決算日を機械で読めないため、Yahoo Finance の確定日と、週2回の確認（manual_dates.json）で補う（2026-12-23 確認）",
+      "about": "イスラエルのスマホゲーム会社。スロットやビンゴなど、長く遊ばれるゲームを多く持ちます。米ナスダックに上場しています。"
+    },
+    {
+      "id": "NTES",
+      "name": "ネットイース",
+      "name_en": "NetEase",
+      "market": "INTL",
+      "role": "leader",
+      "industry": "ent",
+      "category": "ゲーム会社",
+      "lang": "en",
+      "tz": "America/New_York",
+      "usual_time": "04:30",
+      "ir_url": "https://ir.netease.com/",
+      "sources": [
+        {
+          "url": "https://ir.netease.com/"
+        }
+      ],
+      "manual": true,
+      "manual_reason": "会社のサイトが自動取得を断っているか、予定のページから決算日を機械で読めないため、Yahoo Finance の確定日と、週2回の確認（manual_dates.json）で補う（2026-12-23 確認）",
+      "about": "テンセントに次ぐ中国のゲーム大手。音楽配信も手がけ、米国と香港に上場しています。"
+    },
+    {
+      "id": "SE",
+      "name": "シー",
+      "name_en": "Sea Limited",
+      "market": "INTL",
+      "role": "leader",
+      "industry": "ent",
+      "category": "ゲーム会社",
+      "lang": "en",
+      "tz": "America/New_York",
+      "usual_time": "06:30",
+      "ir_url": "https://www.sea.com/investor/home",
+      "sources": [
+        {
+          "url": "https://www.sea.com/investor/home"
+        }
+      ],
+      "manual": true,
+      "manual_reason": "会社のサイトが自動取得を断っているか、予定のページから決算日を機械で読めないため、Yahoo Finance の確定日と、週2回の確認（manual_dates.json）で補う（2026-12-23 確認）",
+      "about": "シンガポールの会社。「Free Fire」のゲーム部門と、東南アジア最大級の通販「Shopee」を持ちます。"
+    },
+    {
+      "id": "BILI",
+      "name": "ビリビリ",
+      "name_en": "Bilibili",
+      "market": "INTL",
+      "role": "leader",
+      "industry": "ent",
+      "category": "ゲーム会社",
+      "lang": "en",
+      "tz": "America/New_York",
+      "usual_time": "05:00",
+      "ir_url": "https://ir.bilibili.com/",
+      "sources": [
+        {
+          "url": "https://ir.bilibili.com/"
+        }
+      ],
+      "manual": true,
+      "manual_reason": "会社のサイトが自動取得を断っているか、予定のページから決算日を機械で読めないため、Yahoo Finance の確定日と、週2回の確認（manual_dates.json）で補う（2026-12-23 確認）",
+      "about": "中国の若者に人気の動画サイト。アニメに強く、ゲームの運営も収益の柱です。"
+    },
+    {
+      "id": "259960.KS",
+      "name": "クラフトン",
+      "name_en": "Krafton",
+      "market": "INTL",
+      "role": "leader",
+      "industry": "ent",
+      "category": "ゲーム会社",
+      "lang": "en",
+      "tz": "Asia/Seoul",
+      "usual_time": "15:40",
+      "ir_url": "https://www.krafton.com/en/ir/",
+      "sources": [
+        {
+          "url": "https://www.krafton.com/en/ir/"
+        }
+      ],
+      "manual": true,
+      "manual_reason": "会社のサイトが自動取得を断っているか、予定のページから決算日を機械で読めないため、Yahoo Finance の確定日と、週2回の確認（manual_dates.json）で補う（2026-12-23 確認）",
+      "backfill": false,
+      "about": "「PUBG」の韓国の会社。インドでも人気があり、韓国のゲーム会社では時価総額が最大級です。"
+    },
+    {
+      "id": "036570.KS",
+      "name": "NC",
+      "name_en": "NC Corporation",
+      "market": "INTL",
+      "role": "leader",
+      "industry": "ent",
+      "category": "ゲーム会社",
+      "lang": "en",
+      "tz": "Asia/Seoul",
+      "usual_time": "15:40",
+      "ir_url": "https://about.ncsoft.com/en/ir/",
+      "sources": [
+        {
+          "url": "https://about.ncsoft.com/en/ir/"
+        }
+      ],
+      "manual": true,
+      "manual_reason": "会社のサイトが自動取得を断っているか、予定のページから決算日を機械で読めないため、Yahoo Finance の確定日と、週2回の確認（manual_dates.json）で補う（2026-12-23 確認）",
+      "backfill": false,
+      "about": "「リネージュ」シリーズで知られる韓国のオンラインゲーム大手です。"
+    },
+    {
+      "id": "251270.KS",
+      "name": "ネットマーブル",
+      "name_en": "Netmarble",
+      "market": "INTL",
+      "role": "leader",
+      "industry": "ent",
+      "category": "ゲーム会社",
+      "lang": "en",
+      "tz": "Asia/Seoul",
+      "usual_time": "15:40",
+      "ir_url": "https://company.netmarble.com/en/ir",
+      "sources": [
+        {
+          "url": "https://company.netmarble.com/en/ir"
+        }
+      ],
+      "manual": true,
+      "manual_reason": "会社のサイトが自動取得を断っているか、予定のページから決算日を機械で読めないため、Yahoo Finance の確定日と、週2回の確認（manual_dates.json）で補う（2026-12-23 確認）",
+      "backfill": false,
+      "about": "「七つの大罪」「俺だけレベルアップな件」など、漫画を題材にしたスマホゲームに強い韓国の会社です。"
+    },
+    {
+      "id": "263750.KQ",
+      "name": "パールアビス",
+      "name_en": "Pearl Abyss",
+      "market": "INTL",
+      "role": "leader",
+      "industry": "ent",
+      "category": "ゲーム会社",
+      "lang": "en",
+      "tz": "Asia/Seoul",
+      "usual_time": "08:30",
+      "ir_url": "https://www.pearlabyss.com/en-US/IR",
+      "sources": [
+        {
+          "url": "https://www.pearlabyss.com/en-US/IR"
+        }
+      ],
+      "manual": true,
+      "manual_reason": "会社のサイトが自動取得を断っているか、予定のページから決算日を機械で読めないため、Yahoo Finance の確定日と、週2回の確認（manual_dates.json）で補う（2026-12-23 確認）",
+      "backfill": false,
+      "about": "「黒い砂漠」と「紅の砂漠」を作った韓国のゲーム会社。自社のゲームエンジンが強みです。"
+    },
+    {
+      "id": "462870.KS",
+      "name": "シフトアップ",
+      "name_en": "Shift Up",
+      "market": "INTL",
+      "role": "leader",
+      "industry": "ent",
+      "category": "ゲーム会社",
+      "lang": "en",
+      "tz": "Asia/Seoul",
+      "usual_time": "15:40",
+      "ir_url": "https://www.shiftup.co.kr/",
+      "sources": [
+        {
+          "url": "https://www.shiftup.co.kr/"
+        }
+      ],
+      "manual": true,
+      "manual_reason": "会社のサイトが自動取得を断っているか、予定のページから決算日を機械で読めないため、Yahoo Finance の確定日と、週2回の確認（manual_dates.json）で補う（2026-12-23 確認）",
+      "backfill": false,
+      "about": "「勝利の女神：NIKKE」と「Stellar Blade」の韓国のゲーム会社です。"
+    },
+    {
+      "id": "UBI.PA",
+      "name": "ユービーアイソフト",
+      "name_en": "Ubisoft",
+      "market": "INTL",
+      "role": "leader",
+      "industry": "ent",
+      "category": "ゲーム会社",
+      "lang": "en",
+      "tz": "Europe/Paris",
+      "usual_time": "17:45",
+      "ir_url": "https://www.ubisoft.com/en-us/company/about-us/investors",
+      "sources": [
+        {
+          "url": "https://www.ubisoft.com/en-us/company/about-us/investors"
+        }
+      ],
+      "manual": true,
+      "manual_reason": "会社のサイトが自動取得を断っているか、予定のページから決算日を機械で読めないため、Yahoo Finance の確定日と、週2回の確認（manual_dates.json）で補う（2026-12-23 確認）",
+      "about": "「アサシン クリード」のフランスのゲーム会社。赤字が続き、テンセントの出資を受けて立て直しを進めています。"
+    },
+    {
+      "id": "CDR.WA",
+      "name": "CDプロジェクト",
+      "name_en": "CD Projekt",
+      "market": "INTL",
+      "role": "leader",
+      "industry": "ent",
+      "category": "ゲーム会社",
+      "lang": "en",
+      "tz": "Europe/Warsaw",
+      "usual_time": "17:30",
+      "ir_url": "https://www.cdprojekt.com/en/investors/",
+      "sources": [
+        {
+          "url": "https://www.cdprojekt.com/en/investors/"
+        }
+      ],
+      "manual": true,
+      "manual_reason": "会社のサイトが自動取得を断っているか、予定のページから決算日を機械で読めないため、Yahoo Finance の確定日と、週2回の確認（manual_dates.json）で補う（2026-12-23 確認）",
+      "about": "「ウィッチャー」「サイバーパンク2077」のポーランドのゲーム会社。次の「ウィッチャー4」を開発中です。"
+    },
+    {
+      "id": "EMBRAC-B.ST",
+      "name": "エンブレイサー・グループ",
+      "name_en": "Embracer Group",
+      "market": "INTL",
+      "role": "leader",
+      "industry": "ent",
+      "category": "ゲーム会社",
+      "lang": "en",
+      "tz": "Europe/Stockholm",
+      "usual_time": "07:00",
+      "ir_url": "https://embracer.com/investors/",
+      "sources": [
+        {
+          "url": "https://embracer.com/investors/"
+        }
+      ],
+      "manual": true,
+      "manual_reason": "会社のサイトが自動取得を断っているか、予定のページから決算日を機械で読めないため、Yahoo Finance の確定日と、週2回の確認（manual_dates.json）で補う（2026-12-23 確認）",
+      "about": "スウェーデンのゲーム会社。「トゥームレイダー」のほか、「ロード・オブ・ザ・リング」の権利を持っています。"
+    },
+    {
+      "id": "7832",
+      "name": "バンダイナムコHD",
+      "name_en": "Bandai Namco Holdings",
+      "market": "JP",
+      "role": "leader",
+      "industry": "ent",
+      "category": "アニメ・キャラクター",
+      "lang": "ja",
+      "tz": "Asia/Tokyo",
+      "usual_time": "11:30",
+      "ir_url": "https://www.bandainamco.co.jp/ir/index.html",
+      "sources": [
+        {
+          "url": "https://www.bandainamco.co.jp/ir/index.html",
+          "next_only": true
+        }
+      ],
+      "about": "「ガンダム」「ワンピース」「ドラゴンボール」などのおもちゃ、ゲーム、映像を手がける大手。人気作を多くの商品に広げるのが強みです。"
+    },
+    {
+      "id": "8136",
+      "name": "サンリオ",
+      "name_en": "Sanrio",
+      "market": "JP",
+      "role": "leader",
+      "industry": "ent",
+      "category": "アニメ・キャラクター",
+      "lang": "ja",
+      "tz": "Asia/Tokyo",
+      "ir_url": "https://corporate.sanrio.co.jp/ir/",
+      "sources": [
+        {
+          "url": "https://corporate.sanrio.co.jp/ir/"
+        }
+      ],
+      "manual": true,
+      "manual_reason": "会社のサイトが自動取得を断っているか、予定のページから決算日を機械で読めないため、Yahoo Finance の確定日と、週2回の確認（manual_dates.json）で補う（2026-12-23 確認）",
+      "about": "「ハローキティ」「シナモロール」などのキャラクターの会社。海外の会社に使用権を貸す収入が利益を大きく伸ばしました。"
+    },
+    {
+      "id": "7867",
+      "name": "タカラトミー",
+      "name_en": "Tomy",
+      "market": "JP",
+      "role": "leader",
+      "industry": "ent",
+      "category": "アニメ・キャラクター",
+      "lang": "ja",
+      "tz": "Asia/Tokyo",
+      "ir_url": "https://www.takaratomy.co.jp/ir/",
+      "sources": [
+        {
+          "url": "https://www.takaratomy.co.jp/ir/etc/calendar.html",
+          "next_only": true
+        }
+      ],
+      "about": "「トミカ」「リカちゃん」「ベイブレード」のおもちゃ大手。大人向けの商品とアジアでの販売が伸びています。"
+    },
+    {
+      "id": "4816",
+      "name": "東映アニメーション",
+      "name_en": "Toei Animation",
+      "market": "JP",
+      "role": "leader",
+      "industry": "ent",
+      "category": "アニメ・キャラクター",
+      "lang": "ja",
+      "tz": "Asia/Tokyo",
+      "ir_url": "https://corp.toei-anim.co.jp/ja/ir.html",
+      "sources": [
+        {
+          "url": "https://corp.toei-anim.co.jp/ja/ir.html",
+          "next_only": true
+        }
+      ],
+      "about": "「ワンピース」「ドラゴンボール」「プリキュア」を作るアニメ制作の最大手。海外での配信や商品化の権利が稼ぎ頭です。"
+    },
+    {
+      "id": "9468",
+      "name": "KADOKAWA",
+      "name_en": "Kadokawa",
+      "market": "JP",
+      "role": "leader",
+      "industry": "ent",
+      "category": "アニメ・キャラクター",
+      "lang": "ja",
+      "tz": "Asia/Tokyo",
+      "ir_url": "https://group.kadokawa.co.jp/ir/",
+      "sources": [
+        {
+          "url": "https://group.kadokawa.co.jp/ir/calendar/",
+          "next_only": true
+        }
+      ],
+      "about": "漫画やライトノベルの出版から、アニメ、ゲームまで手がける会社。「ELDEN RING」のフロム・ソフトウェアを傘下に持ち、ソニーグループが大株主です。"
+    },
+    {
+      "id": "3791",
+      "name": "IGポート",
+      "name_en": "IG Port",
+      "market": "JP",
+      "role": "leader",
+      "industry": "ent",
+      "category": "アニメ・キャラクター",
+      "lang": "ja",
+      "tz": "Asia/Tokyo",
+      "ir_url": "https://www.igport.co.jp/ir/",
+      "sources": [
+        {
+          "url": "https://www.igport.co.jp/ir/library/calendar/",
+          "render": true,
+          "next_only": true
+        }
+      ],
+      "about": "「攻殻機動隊」などのアニメ制作会社プロダクション・アイジーと、WIT STUDIOを傘下に持つ会社。5月期決算です。"
+    },
+    {
+      "id": "7552",
+      "name": "ハピネット",
+      "name_en": "Happinet",
+      "market": "JP",
+      "role": "leader",
+      "industry": "ent",
+      "category": "アニメ・キャラクター",
+      "lang": "ja",
+      "tz": "Asia/Tokyo",
+      "ir_url": "https://www.happinet.co.jp/ir/",
+      "sources": [
+        {
+          "url": "https://www.happinet.co.jp/ir/calendar.html",
+          "render": true,
+          "next_only": true
+        }
+      ],
+      "about": "おもちゃとゲームソフトの卸売りの大手。カプセルトイやカードゲームの流行が業績に表れやすい会社です。"
+    },
+    {
+      "id": "7803",
+      "name": "ブシロード",
+      "name_en": "Bushiroad",
+      "market": "JP",
+      "role": "leader",
+      "industry": "ent",
+      "category": "アニメ・キャラクター",
+      "lang": "ja",
+      "tz": "Asia/Tokyo",
+      "ir_url": "https://bushiroad.co.jp/ir",
+      "sources": [
+        {
+          "url": "https://bushiroad.co.jp/ir/calendar",
+          "render": true,
+          "next_only": true
+        }
+      ],
+      "about": "「ヴァンガード」「ヴァイスシュヴァルツ」などのカードゲームと、「BanG Dream!」の会社。新日本プロレスも持っています。"
+    },
+    {
+      "id": "2767",
+      "name": "円谷フィールズHD",
+      "name_en": "Tsuburaya Fields Holdings",
+      "market": "JP",
+      "role": "leader",
+      "industry": "ent",
+      "category": "アニメ・キャラクター",
+      "lang": "ja",
+      "tz": "Asia/Tokyo",
+      "ir_url": "https://www.tsuburaya-fields.co.jp/ir/j/",
+      "sources": [
+        {
+          "url": "https://www.tsuburaya-fields.co.jp/ir/j/",
+          "next_only": true
+        }
+      ],
+      "about": "「ウルトラマン」の円谷プロダクションと、パチンコ・パチスロ機の販売会社を持つ会社です。"
+    },
+    {
+      "id": "5253",
+      "name": "カバー",
+      "name_en": "COVER",
+      "market": "JP",
+      "role": "leader",
+      "industry": "ent",
+      "category": "アニメ・キャラクター",
+      "lang": "ja",
+      "tz": "Asia/Tokyo",
+      "ir_url": "https://cover-corp.com/ir",
+      "sources": [
+        {
+          "url": "https://cover-corp.com/ir/calendar",
+          "next_only": true
+        }
+      ],
+      "about": "VTuberの事務所「ホロライブプロダクション」の会社。グッズ、ライブ、ゲームへの使用権が収益の柱です。"
+    },
+    {
+      "id": "5032",
+      "name": "ANYCOLOR",
+      "name_en": "ANYCOLOR",
+      "market": "JP",
+      "role": "leader",
+      "industry": "ent",
+      "category": "アニメ・キャラクター",
+      "lang": "ja",
+      "tz": "Asia/Tokyo",
+      "ir_url": "https://www.anycolor.co.jp/ir",
+      "sources": [
+        {
+          "url": "https://www.anycolor.co.jp/ir/calendar",
+          "render": true,
+          "next_only": true
+        }
+      ],
+      "about": "VTuberの事務所「にじさんじ」の会社。グッズの売れ行きが業績を左右します。4月期決算です。"
+    },
+    {
+      "id": "9467",
+      "name": "アルファポリス",
+      "name_en": "AlphaPolis",
+      "market": "JP",
+      "role": "leader",
+      "industry": "ent",
+      "category": "アニメ・キャラクター",
+      "lang": "ja",
+      "tz": "Asia/Tokyo",
+      "ir_url": "https://www.alphapolis.co.jp/company/ir",
+      "sources": [
+        {
+          "url": "https://www.alphapolis.co.jp/company/ir"
+        }
+      ],
+      "manual": true,
+      "manual_reason": "会社のサイトが自動取得を断っているか、予定のページから決算日を機械で読めないため、Yahoo Finance の確定日と、週2回の確認（manual_dates.json）で補う（2026-12-23 確認）",
+      "about": "ネットに投稿された小説を本や漫画にする出版社。電子書籍の売上が中心です。"
+    },
+    {
+      "id": "3678",
+      "name": "メディアドゥ",
+      "name_en": "MEDIA DO",
+      "market": "JP",
+      "role": "leader",
+      "industry": "ent",
+      "category": "アニメ・キャラクター",
+      "lang": "ja",
+      "tz": "Asia/Tokyo",
+      "ir_url": "https://mediado.jp/ir/",
+      "sources": [
+        {
+          "url": "https://mediado.jp/ir/calendar/",
+          "style": "calendar",
+          "next_only": true
+        }
+      ],
+      "about": "電子書籍の取次で国内最大手。漫画の配信が増えると売上が伸びます。2月期決算です。"
+    },
+    {
+      "id": "HAS",
+      "name": "ハズブロ",
+      "name_en": "Hasbro",
+      "market": "US",
+      "role": "leader",
+      "industry": "ent",
+      "category": "アニメ・キャラクター",
+      "lang": "en",
+      "tz": "America/New_York",
+      "usual_time": "06:30",
+      "ir_url": "https://investor.hasbro.com/",
+      "sources": [
+        {
+          "url": "https://investor.hasbro.com/"
+        }
+      ],
+      "manual": true,
+      "manual_reason": "会社のサイトが自動取得を断っているか、予定のページから決算日を機械で読めないため、Yahoo Finance の確定日と、週2回の確認（manual_dates.json）で補う（2026-12-23 確認）",
+      "about": "カードゲーム「マジック:ザ・ギャザリング」と「トランスフォーマー」の会社。おもちゃより、カードとゲームが利益の中心です。"
+    },
+    {
+      "id": "MAT",
+      "name": "マテル",
+      "name_en": "Mattel",
+      "market": "US",
+      "role": "leader",
+      "industry": "ent",
+      "category": "アニメ・キャラクター",
+      "lang": "en",
+      "tz": "America/New_York",
+      "usual_time": "16:05",
+      "ir_url": "https://investors.mattel.com/",
+      "sources": [
+        {
+          "url": "https://investors.mattel.com/"
+        }
+      ],
+      "manual": true,
+      "manual_reason": "会社のサイトが自動取得を断っているか、予定のページから決算日を機械で読めないため、Yahoo Finance の確定日と、週2回の確認（manual_dates.json）で補う（2026-12-23 確認）",
+      "about": "「バービー」「ホットウィール」の米おもちゃ大手。自社のおもちゃを題材にした映画づくりも進めています。"
+    },
+    {
+      "id": "WBTN",
+      "name": "ウェブトゥーン",
+      "name_en": "WEBTOON Entertainment",
+      "market": "US",
+      "role": "leader",
+      "industry": "ent",
+      "category": "アニメ・キャラクター",
+      "lang": "en",
+      "tz": "America/New_York",
+      "usual_time": "16:05",
+      "ir_url": "https://ir.webtoon.com/",
+      "sources": [
+        {
+          "url": "https://ir.webtoon.com/"
+        }
+      ],
+      "manual": true,
+      "manual_reason": "会社のサイトが自動取得を断っているか、予定のページから決算日を機械で読めないため、Yahoo Finance の確定日と、週2回の確認（manual_dates.json）で補う（2026-12-23 確認）",
+      "about": "縦読み漫画の世界大手。日本の「LINEマンガ」も傘下にあり、韓国のネイバーが親会社です。"
+    },
+    {
+      "id": "9992.HK",
+      "name": "ポップマート",
+      "name_en": "Pop Mart",
+      "market": "INTL",
+      "role": "leader",
+      "industry": "ent",
+      "category": "アニメ・キャラクター",
+      "lang": "en",
+      "tz": "Asia/Hong_Kong",
+      "ir_url": "https://www.popmart.com/",
+      "sources": [
+        {
+          "url": "https://www.popmart.com/"
+        }
+      ],
+      "manual": true,
+      "manual_reason": "会社のサイトが自動取得を断っているか、予定のページから決算日を機械で読めないため、Yahoo Finance の確定日と、週2回の確認（manual_dates.json）で補う（2026-12-23 確認）",
+      "about": "「ラブブ」で知られる中国のおもちゃ会社。中身が見えない箱で売るフィギュアが世界で流行しました。"
+    },
+    {
+      "id": "0772.HK",
+      "name": "チャイナ・リテラチャー",
+      "name_en": "China Literature",
+      "market": "INTL",
+      "role": "leader",
+      "industry": "ent",
+      "category": "アニメ・キャラクター",
+      "lang": "en",
+      "tz": "Asia/Hong_Kong",
+      "ir_url": "https://ir.yuewen.com/",
+      "sources": [
+        {
+          "url": "https://ir.yuewen.com/"
+        }
+      ],
+      "manual": true,
+      "manual_reason": "会社のサイトが自動取得を断っているか、予定のページから決算日を機械で読めないため、Yahoo Finance の確定日と、週2回の確認（manual_dates.json）で補う（2026-12-23 確認）",
+      "about": "テンセント系の中国のネット小説の最大手。人気の小説をドラマやアニメ、グッズに広げています。"
+    },
+    {
+      "id": "9602",
+      "name": "東宝",
+      "name_en": "Toho",
+      "market": "JP",
+      "role": "leader",
+      "industry": "ent",
+      "category": "映画・テレビ・配信",
+      "lang": "ja",
+      "tz": "Asia/Tokyo",
+      "ir_url": "https://www.toho.co.jp/company/ir",
+      "sources": [
+        {
+          "url": "https://www.toho.co.jp/ir/calendar/",
+          "next_only": true
+        }
+      ],
+      "about": "映画の配給と映画館で国内最大手。「ゴジラ」のほか、「呪術廻戦」などのアニメも手がけます。2月期決算です。"
+    },
+    {
+      "id": "9605",
+      "name": "東映",
+      "name_en": "Toei",
+      "market": "JP",
+      "role": "leader",
+      "industry": "ent",
+      "category": "映画・テレビ・配信",
+      "lang": "ja",
+      "tz": "Asia/Tokyo",
+      "ir_url": "https://www.toei.co.jp/company/ir/",
+      "sources": [
+        {
+          "url": "https://www.toei.co.jp/company/ir/"
+        }
+      ],
+      "manual": true,
+      "manual_reason": "会社のサイトが自動取得を断っているか、予定のページから決算日を機械で読めないため、Yahoo Finance の確定日と、週2回の確認（manual_dates.json）で補う（2026-12-23 確認）",
+      "about": "映画会社の大手。「仮面ライダー」「スーパー戦隊」の権利を持ち、東映アニメーションが子会社です。"
+    },
+    {
+      "id": "9601",
+      "name": "松竹",
+      "name_en": "Shochiku",
+      "market": "JP",
+      "role": "leader",
+      "industry": "ent",
+      "category": "映画・テレビ・配信",
+      "lang": "ja",
+      "tz": "Asia/Tokyo",
+      "ir_url": "https://www.shochiku.co.jp/company/ir/",
+      "sources": [
+        {
+          "url": "https://www.shochiku.co.jp/company/ir/"
+        }
+      ],
+      "manual": true,
+      "manual_reason": "会社のサイトが自動取得を断っているか、予定のページから決算日を機械で読めないため、Yahoo Finance の確定日と、週2回の確認（manual_dates.json）で補う（2026-12-23 確認）",
+      "about": "歌舞伎の興行と映画の会社。東銀座の歌舞伎座などの不動産も持っています。2月期決算です。"
+    },
+    {
+      "id": "4676",
+      "name": "フジ・メディアHD",
+      "name_en": "Fuji Media Holdings",
+      "market": "JP",
+      "role": "leader",
+      "industry": "ent",
+      "category": "映画・テレビ・配信",
+      "lang": "ja",
+      "tz": "Asia/Tokyo",
+      "ir_url": "https://www.fujimediahd.co.jp/ir/",
+      "sources": [
+        {
+          "url": "https://www.fujimediahd.co.jp/ir/calendar.html",
+          "next_only": true
+        }
+      ],
+      "about": "フジテレビの親会社。放送の広告収入のほか、都市開発やホテルが利益を支えています。"
+    },
+    {
+      "id": "9401",
+      "name": "TBSホールディングス",
+      "name_en": "TBS Holdings",
+      "market": "JP",
+      "role": "leader",
+      "industry": "ent",
+      "category": "映画・テレビ・配信",
+      "lang": "ja",
+      "tz": "Asia/Tokyo",
+      "ir_url": "https://www.tbsholdings.co.jp/ir/",
+      "sources": [
+        {
+          "url": "https://www.tbsholdings.co.jp/ir/calendar/",
+          "next_only": true
+        }
+      ],
+      "about": "TBSテレビの親会社。赤坂の不動産と、多く持っている他社の株も注目されます。"
+    },
+    {
+      "id": "9404",
+      "name": "日本テレビHD",
+      "name_en": "Nippon Television Holdings",
+      "market": "JP",
+      "role": "leader",
+      "industry": "ent",
+      "category": "映画・テレビ・配信",
+      "lang": "ja",
+      "tz": "Asia/Tokyo",
+      "ir_url": "https://www.ntvhd.co.jp/ir/",
+      "sources": [
+        {
+          "url": "https://www.ntvhd.co.jp/ir/"
+        }
+      ],
+      "manual": true,
+      "manual_reason": "会社のサイトが自動取得を断っているか、予定のページから決算日を機械で読めないため、Yahoo Finance の確定日と、週2回の確認（manual_dates.json）で補う（2026-12-23 確認）",
+      "about": "日本テレビの親会社。動画配信の「Hulu」（日本）と、スタジオジブリを傘下に持ちます。"
+    },
+    {
+      "id": "9409",
+      "name": "テレビ朝日HD",
+      "name_en": "TV Asahi Holdings",
+      "market": "JP",
+      "role": "leader",
+      "industry": "ent",
+      "category": "映画・テレビ・配信",
+      "lang": "ja",
+      "tz": "Asia/Tokyo",
+      "ir_url": "https://www.tv-asahihd.co.jp/ir/",
+      "sources": [
+        {
+          "url": "https://www.tv-asahihd.co.jp/ir/"
+        }
+      ],
+      "manual": true,
+      "manual_reason": "会社のサイトが自動取得を断っているか、予定のページから決算日を機械で読めないため、Yahoo Finance の確定日と、週2回の確認（manual_dates.json）で補う（2026-12-23 確認）",
+      "about": "テレビ朝日の親会社。「ドラえもん」などのアニメの権利を持ち、ネット配信の「ABEMA」に出資しています。"
+    },
+    {
+      "id": "9413",
+      "name": "テレビ東京HD",
+      "name_en": "TV TOKYO Holdings",
+      "market": "JP",
+      "role": "leader",
+      "industry": "ent",
+      "category": "映画・テレビ・配信",
+      "lang": "ja",
+      "tz": "Asia/Tokyo",
+      "ir_url": "https://www.txhd.co.jp/ir/",
+      "sources": [
+        {
+          "url": "https://www.txhd.co.jp/ir/calendar/",
+          "render": true,
+          "next_only": true
+        }
+      ],
+      "about": "テレビ東京の親会社。「NARUTO」などのアニメを中国や北米に売る収入が、利益の柱になっています。"
+    },
+    {
+      "id": "9418",
+      "name": "U-NEXT HOLDINGS",
+      "name_en": "U-NEXT HOLDINGS",
+      "market": "JP",
+      "role": "leader",
+      "industry": "ent",
+      "category": "映画・テレビ・配信",
+      "lang": "ja",
+      "tz": "Asia/Tokyo",
+      "ir_url": "https://unext-hd.co.jp/ir/",
+      "sources": [
+        {
+          "url": "https://unext-hd.co.jp/ir/schedule.html",
+          "render": true,
+          "next_only": true
+        }
+      ],
+      "about": "動画配信「U-NEXT」の会社。店舗向けの音楽配信（USEN）や電気の販売も手がけます。8月期決算です。"
+    },
+    {
+      "id": "4839",
+      "name": "WOWOW",
+      "name_en": "WOWOW",
+      "market": "JP",
+      "role": "leader",
+      "industry": "ent",
+      "category": "映画・テレビ・配信",
+      "lang": "ja",
+      "tz": "Asia/Tokyo",
+      "ir_url": "https://corporate.wowow.co.jp/ir/",
+      "sources": [
+        {
+          "url": "https://corporate.wowow.co.jp/ir/calendar/",
+          "next_only": true
+        }
+      ],
+      "about": "有料放送の会社。スポーツや音楽ライブの中継に強く、加入者の数が決算の見どころです。"
+    },
+    {
+      "id": "NFLX",
+      "name": "ネットフリックス",
+      "name_en": "Netflix",
+      "market": "US",
+      "role": "leader",
+      "industry": "ent",
+      "category": "映画・テレビ・配信",
+      "lang": "en",
+      "tz": "America/Los_Angeles",
+      "usual_time": "13:00",
+      "ir_url": "https://ir.netflix.net/",
+      "sources": [
+        {
+          "url": "https://ir.netflix.net/investor-news-and-events/investor-events/default.aspx",
+          "render": true,
+          "style": "calendar",
+          "next_only": true
+        }
+      ],
+      "about": "世界最大の動画配信サービス。米国の大手企業の中で決算が早く、エンタメ株の決算シーズンの始まりになります。"
+    },
+    {
+      "id": "DIS",
+      "name": "ウォルト・ディズニー",
+      "name_en": "Walt Disney",
+      "market": "US",
+      "role": "leader",
+      "industry": "ent",
+      "category": "映画・テレビ・配信",
+      "lang": "en",
+      "tz": "America/New_York",
+      "usual_time": "06:45",
+      "ir_url": "https://thewaltdisneycompany.com/investor-relations/",
+      "sources": [
+        {
+          "url": "https://investors.thewaltdisneycompany.com/events-and-presentations/default.aspx",
+          "render": true,
+          "next_only": true
+        }
+      ],
+      "about": "映画、テーマパーク、動画配信「Disney+」の世界大手。9月期決算で、テーマパークと配信が利益の柱です。"
+    },
+    {
+      "id": "SKYD",
+      "name": "スカイダンス",
+      "name_en": "Skydance",
+      "market": "US",
+      "role": "leader",
+      "industry": "ent",
+      "category": "映画・テレビ・配信",
+      "lang": "en",
+      "tz": "America/New_York",
+      "usual_time": "16:05",
+      "ir_url": "https://ir.skydance.com/",
+      "sources": [
+        {
+          "url": "https://ir.skydance.com/"
+        }
+      ],
+      "manual": true,
+      "manual_reason": "会社のサイトが自動取得を断っているか、予定のページから決算日を機械で読めないため、Yahoo Finance の確定日と、週2回の確認（manual_dates.json）で補う（2026-12-23 確認）",
+      "about": "旧パラマウント・スカイダンス。2026年10月6日にワーナー・ブラザース・ディスカバリーの買収を終え、いまの名前になりました。「HBO」「パラマウント+」などを持ちます。"
+    },
+    {
+      "id": "CMCSA",
+      "name": "コムキャスト",
+      "name_en": "Comcast",
+      "market": "US",
+      "role": "leader",
+      "industry": "ent",
+      "category": "映画・テレビ・配信",
+      "lang": "en",
+      "tz": "America/New_York",
+      "usual_time": "07:00",
+      "ir_url": "https://www.cmcsa.com/",
+      "sources": [
+        {
+          "url": "https://www.cmcsa.com/"
+        }
+      ],
+      "manual": true,
+      "manual_reason": "会社のサイトが自動取得を断っているか、予定のページから決算日を機械で読めないため、Yahoo Finance の確定日と、週2回の確認（manual_dates.json）で補う（2026-12-23 確認）",
+      "about": "米国のケーブルテレビとネット回線の大手。「ユニバーサル」の映画とテーマパーク、NBCテレビも持っています。NBCユニバーサルとSkyは2027年に別の上場会社として分ける予定です。"
+    },
+    {
+      "id": "VSNT",
+      "name": "ヴァーサント・メディア",
+      "name_en": "Versant Media",
+      "market": "US",
+      "role": "leader",
+      "industry": "ent",
+      "category": "映画・テレビ・配信",
+      "lang": "en",
+      "tz": "America/New_York",
+      "usual_time": "07:00",
+      "ir_url": "https://investors.versantmedia.com/",
+      "sources": [
+        {
+          "url": "https://investors.versantmedia.com/"
+        }
+      ],
+      "manual": true,
+      "manual_reason": "会社のサイトが自動取得を断っているか、予定のページから決算日を機械で読めないため、Yahoo Finance の確定日と、週2回の確認（manual_dates.json）で補う（2026-12-23 確認）",
+      "about": "コムキャストから2026年1月に分かれた会社。CNBCなどのケーブルテレビのチャンネルを運営しています。"
+    },
+    {
+      "id": "FOXA",
+      "name": "フォックス",
+      "name_en": "Fox",
+      "market": "US",
+      "role": "leader",
+      "industry": "ent",
+      "category": "映画・テレビ・配信",
+      "lang": "en",
+      "tz": "America/New_York",
+      "usual_time": "08:00",
+      "ir_url": "https://investor.foxcorporation.com/",
+      "sources": [
+        {
+          "url": "https://investor.foxcorporation.com/"
+        }
+      ],
+      "manual": true,
+      "manual_reason": "会社のサイトが自動取得を断っているか、予定のページから決算日を機械で読めないため、Yahoo Finance の確定日と、週2回の確認（manual_dates.json）で補う（2026-12-23 確認）",
+      "about": "FOXニュースとFOXスポーツの会社。スポーツ中継と政治の広告で売上が動きます。2026年11月には動画配信のロクを買収しました。"
+    },
+    {
+      "id": "LION",
+      "name": "ライオンズゲート・スタジオ",
+      "name_en": "Lionsgate Studios",
+      "market": "US",
+      "role": "leader",
+      "industry": "ent",
+      "category": "映画・テレビ・配信",
+      "lang": "en",
+      "tz": "America/New_York",
+      "usual_time": "16:05",
+      "ir_url": "https://investors.lionsgate.com/",
+      "sources": [
+        {
+          "url": "https://investors.lionsgate.com/"
+        }
+      ],
+      "manual": true,
+      "manual_reason": "会社のサイトが自動取得を断っているか、予定のページから決算日を機械で読めないため、Yahoo Finance の確定日と、週2回の確認（manual_dates.json）で補う（2026-12-23 確認）",
+      "about": "「ジョン・ウィック」「ハンガー・ゲーム」の映画会社。買収の話が何度も出ています。"
+    },
+    {
+      "id": "IMAX",
+      "name": "アイマックス",
+      "name_en": "IMAX",
+      "market": "US",
+      "role": "leader",
+      "industry": "ent",
+      "category": "映画・テレビ・配信",
+      "lang": "en",
+      "tz": "America/New_York",
+      "usual_time": "07:00",
+      "ir_url": "https://investors.imax.com/",
+      "sources": [
+        {
+          "url": "https://investors.imax.com/"
+        }
+      ],
+      "manual": true,
+      "manual_reason": "会社のサイトが自動取得を断っているか、予定のページから決算日を機械で読めないため、Yahoo Finance の確定日と、週2回の確認（manual_dates.json）で補う（2026-12-23 確認）",
+      "about": "大きなスクリーンの映画館「IMAX」の技術と作品の会社。大作映画のヒットが売上に直結します。"
+    },
+    {
+      "id": "AMC",
+      "name": "AMCエンターテインメント",
+      "name_en": "AMC Entertainment",
+      "market": "US",
+      "role": "leader",
+      "industry": "ent",
+      "category": "映画・テレビ・配信",
+      "lang": "en",
+      "tz": "America/New_York",
+      "usual_time": "16:05",
+      "ir_url": "https://investor.amctheatres.com/",
+      "sources": [
+        {
+          "url": "https://investor.amctheatres.com/"
+        }
+      ],
+      "manual": true,
+      "manual_reason": "会社のサイトが自動取得を断っているか、予定のページから決算日を機械で読めないため、Yahoo Finance の確定日と、週2回の確認（manual_dates.json）で補う（2026-12-23 確認）",
+      "about": "世界最大の映画館チェーン。借金が多く、個人投資家の売買で株価が大きく動くことで知られます。"
+    },
+    {
+      "id": "CNK",
+      "name": "シネマーク",
+      "name_en": "Cinemark",
+      "market": "US",
+      "role": "leader",
+      "industry": "ent",
+      "category": "映画・テレビ・配信",
+      "lang": "en",
+      "tz": "America/New_York",
+      "usual_time": "07:00",
+      "ir_url": "https://ir.cinemark.com/",
+      "sources": [
+        {
+          "url": "https://ir.cinemark.com/"
+        }
+      ],
+      "manual": true,
+      "manual_reason": "会社のサイトが自動取得を断っているか、予定のページから決算日を機械で読めないため、Yahoo Finance の確定日と、週2回の確認（manual_dates.json）で補う（2026-12-23 確認）",
+      "about": "米国と中南米の映画館チェーンの大手です。"
+    },
+    {
+      "id": "IQ",
+      "name": "アイチーイー（愛奇芸）",
+      "name_en": "iQIYI",
+      "market": "INTL",
+      "role": "leader",
+      "industry": "ent",
+      "category": "映画・テレビ・配信",
+      "lang": "en",
+      "tz": "America/New_York",
+      "usual_time": "05:00",
+      "ir_url": "https://ir.iqiyi.com/",
+      "sources": [
+        {
+          "url": "https://ir.iqiyi.com/"
+        }
+      ],
+      "manual": true,
+      "manual_reason": "会社のサイトが自動取得を断っているか、予定のページから決算日を機械で読めないため、Yahoo Finance の確定日と、週2回の確認（manual_dates.json）で補う（2026-12-23 確認）",
+      "about": "中国の動画配信の大手で、バイドゥの子会社。ドラマのヒットで会員数が動きます。"
+    },
+    {
+      "id": "035760.KQ",
+      "name": "CJ ENM",
+      "name_en": "CJ ENM",
+      "market": "INTL",
+      "role": "leader",
+      "industry": "ent",
+      "category": "映画・テレビ・配信",
+      "lang": "en",
+      "tz": "Asia/Seoul",
+      "ir_url": "https://www.cjenm.com/en/investors/",
+      "sources": [
+        {
+          "url": "https://www.cjenm.com/en/investors/"
+        }
+      ],
+      "manual": true,
+      "manual_reason": "会社のサイトが自動取得を断っているか、予定のページから決算日を機械で読めないため、Yahoo Finance の確定日と、週2回の確認（manual_dates.json）で補う（2026-12-23 確認）",
+      "backfill": false,
+      "about": "映画「パラサイト」で知られる韓国の映像・音楽の大手。動画配信「TVING」とテレビ通販も持っています。"
+    },
+    {
+      "id": "4661",
+      "name": "オリエンタルランド",
+      "name_en": "Oriental Land",
+      "market": "JP",
+      "role": "leader",
+      "industry": "ent",
+      "category": "音楽・ライブ・レジャー",
+      "lang": "ja",
+      "tz": "Asia/Tokyo",
+      "ir_url": "https://www.olc.co.jp/ja/ir.html",
+      "sources": [
+        {
+          "url": "https://www.olc.co.jp/ja/ir.html"
+        }
+      ],
+      "manual": true,
+      "manual_reason": "会社のサイトが自動取得を断っているか、予定のページから決算日を機械で読めないため、Yahoo Finance の確定日と、週2回の確認（manual_dates.json）で補う（2026-12-23 確認）",
+      "about": "東京ディズニーランドと東京ディズニーシーを運営する会社。入園者の数と、1人あたりの売上が決算の見どころです。"
+    },
+    {
+      "id": "7860",
+      "name": "エイベックス",
+      "name_en": "Avex",
+      "market": "JP",
+      "role": "leader",
+      "industry": "ent",
+      "category": "音楽・ライブ・レジャー",
+      "lang": "ja",
+      "tz": "Asia/Tokyo",
+      "ir_url": "https://avex.com/jp/ja/ir/",
+      "sources": [
+        {
+          "url": "https://avex.com/jp/ja/ir/",
+          "render": true,
+          "next_only": true
+        }
+      ],
+      "about": "音楽の大手。ライブ、アニメの制作、アーティストの海外展開も手がけます。"
+    },
+    {
+      "id": "4301",
+      "name": "アミューズ",
+      "name_en": "Amuse",
+      "market": "JP",
+      "role": "leader",
+      "industry": "ent",
+      "category": "音楽・ライブ・レジャー",
+      "lang": "ja",
+      "tz": "Asia/Tokyo",
+      "ir_url": "https://ir.amuse.co.jp/",
+      "sources": [
+        {
+          "url": "https://ir.amuse.co.jp/"
+        }
+      ],
+      "manual": true,
+      "manual_reason": "会社のサイトが自動取得を断っているか、予定のページから決算日を機械で読めないため、Yahoo Finance の確定日と、週2回の確認（manual_dates.json）で補う（2026-12-23 確認）",
+      "about": "サザンオールスターズや福山雅治が所属する芸能事務所。大きなライブのある年に売上が増えます。"
+    },
+    {
+      "id": "4680",
+      "name": "ラウンドワン",
+      "name_en": "ROUND ONE",
+      "market": "JP",
+      "role": "leader",
+      "industry": "ent",
+      "category": "音楽・ライブ・レジャー",
+      "lang": "ja",
+      "tz": "Asia/Tokyo",
+      "usual_time": "11:30",
+      "ir_url": "https://www.round1-group.co.jp/ir/",
+      "sources": [
+        {
+          "url": "https://www.round1-group.co.jp/ir/",
+          "style": "calendar",
+          "next_only": true
+        }
+      ],
+      "about": "ボウリング、ゲームセンター、カラオケの複合施設の会社。米国の店舗が成長を引っ張っています。"
+    },
+    {
+      "id": "4337",
+      "name": "ぴあ",
+      "name_en": "PIA",
+      "market": "JP",
+      "role": "leader",
+      "industry": "ent",
+      "category": "音楽・ライブ・レジャー",
+      "lang": "ja",
+      "tz": "Asia/Tokyo",
+      "ir_url": "https://corporate.pia.jp/ir/",
+      "sources": [
+        {
+          "url": "https://corporate.pia.jp/ir/",
+          "next_only": true
+        }
+      ],
+      "about": "チケット販売の大手。ライブやスポーツの入場者が増えると売上が伸びます。横浜に自社のコンサート会場も持っています。"
+    },
+    {
+      "id": "7458",
+      "name": "第一興商",
+      "name_en": "DAIICHIKOSHO",
+      "market": "JP",
+      "role": "leader",
+      "industry": "ent",
+      "category": "音楽・ライブ・レジャー",
+      "lang": "ja",
+      "tz": "Asia/Tokyo",
+      "ir_url": "https://www.daiichikosho.co.jp/ir/",
+      "sources": [
+        {
+          "url": "https://www.daiichikosho.co.jp/ir/"
+        }
+      ],
+      "manual": true,
+      "manual_reason": "会社のサイトが自動取得を断っているか、予定のページから決算日を機械で読めないため、Yahoo Finance の確定日と、週2回の確認（manual_dates.json）で補う（2026-12-23 確認）",
+      "about": "カラオケ「DAM」の最大手。「ビッグエコー」の店舗も運営しています。"
+    },
+    {
+      "id": "2157",
+      "name": "コシダカHD",
+      "name_en": "KOSHIDAKA Holdings",
+      "market": "JP",
+      "role": "leader",
+      "industry": "ent",
+      "category": "音楽・ライブ・レジャー",
+      "lang": "ja",
+      "tz": "Asia/Tokyo",
+      "ir_url": "https://www.koshidakaholdings.co.jp/ja/ir.html",
+      "sources": [
+        {
+          "url": "https://www.koshidakaholdings.co.jp/ja/ir/calendar.html",
+          "next_only": true
+        }
+      ],
+      "about": "「カラオケまねきねこ」の会社。国内で店を増やし続けています。8月期決算です。"
+    },
+    {
+      "id": "9166",
+      "name": "GENDA",
+      "name_en": "GENDA",
+      "market": "JP",
+      "role": "leader",
+      "industry": "ent",
+      "category": "音楽・ライブ・レジャー",
+      "lang": "ja",
+      "tz": "Asia/Tokyo",
+      "ir_url": "https://genda.jp/ir/",
+      "sources": [
+        {
+          "url": "https://genda.jp/ir/calendar/",
+          "next_only": true
+        }
+      ],
+      "about": "ゲームセンター「GiGO」とカラオケの会社。買収を重ねて大きくなり、北米にも広げています。1月期決算です。"
+    },
+    {
+      "id": "4343",
+      "name": "イオンファンタジー",
+      "name_en": "AEON Fantasy",
+      "market": "JP",
+      "role": "leader",
+      "industry": "ent",
+      "category": "音楽・ライブ・レジャー",
+      "lang": "ja",
+      "tz": "Asia/Tokyo",
+      "ir_url": "https://www.aeonfantasy.jp/ir/",
+      "sources": [
+        {
+          "url": "https://www.aeonfantasy.jp/ir/"
+        }
+      ],
+      "manual": true,
+      "manual_reason": "会社のサイトが自動取得を断っているか、予定のページから決算日を機械で読めないため、Yahoo Finance の確定日と、週2回の確認（manual_dates.json）で補う（2026-12-23 確認）",
+      "about": "ショッピングモールの中のゲームセンター「モーリーファンタジー」の会社。東南アジアにも店があります。2月期決算です。"
+    },
+    {
+      "id": "7951",
+      "name": "ヤマハ",
+      "name_en": "Yamaha",
+      "market": "JP",
+      "role": "leader",
+      "industry": "ent",
+      "category": "音楽・ライブ・レジャー",
+      "lang": "ja",
+      "tz": "Asia/Tokyo",
+      "ir_url": "https://www.yamaha.com/ja/ir/",
+      "sources": [
+        {
+          "url": "https://www.yamaha.com/ja/ir/",
+          "next_only": true
+        }
+      ],
+      "about": "ピアノや電子楽器、音響機器の世界最大手。中国でのピアノの売れ行きが業績を左右してきました。"
+    },
+    {
+      "id": "SPOT",
+      "name": "スポティファイ",
+      "name_en": "Spotify",
+      "market": "INTL",
+      "role": "leader",
+      "industry": "ent",
+      "category": "音楽・ライブ・レジャー",
+      "lang": "en",
+      "tz": "America/New_York",
+      "usual_time": "06:00",
+      "ir_url": "https://investors.spotify.com/",
+      "sources": [
+        {
+          "url": "https://investors.spotify.com/"
+        }
+      ],
+      "manual": true,
+      "manual_reason": "会社のサイトが自動取得を断っているか、予定のページから決算日を機械で読めないため、Yahoo Finance の確定日と、週2回の確認（manual_dates.json）で補う（2026-12-23 確認）",
+      "about": "スウェーデン生まれの音楽配信の世界最大手。米ニューヨークに上場し、有料会員の数と値上げの効果が注目されます。"
+    },
+    {
+      "id": "LYV",
+      "name": "ライブ・ネーション",
+      "name_en": "Live Nation Entertainment",
+      "market": "US",
+      "role": "leader",
+      "industry": "ent",
+      "category": "音楽・ライブ・レジャー",
+      "lang": "en",
+      "tz": "America/New_York",
+      "usual_time": "16:05",
+      "ir_url": "https://investors.livenationentertainment.com/",
+      "sources": [
+        {
+          "url": "https://investors.livenationentertainment.com/"
+        }
+      ],
+      "manual": true,
+      "manual_reason": "会社のサイトが自動取得を断っているか、予定のページから決算日を機械で読めないため、Yahoo Finance の確定日と、週2回の確認（manual_dates.json）で補う（2026-12-23 確認）",
+      "about": "コンサートの開催で世界最大手。チケット販売の「チケットマスター」も持っています。"
+    },
+    {
+      "id": "WMG",
+      "name": "ワーナー・ミュージック・グループ",
+      "name_en": "Warner Music Group",
+      "market": "US",
+      "role": "leader",
+      "industry": "ent",
+      "category": "音楽・ライブ・レジャー",
+      "lang": "en",
+      "tz": "America/New_York",
+      "usual_time": "08:00",
+      "ir_url": "https://investors.wmg.com/",
+      "sources": [
+        {
+          "url": "https://investors.wmg.com/"
+        }
+      ],
+      "manual": true,
+      "manual_reason": "会社のサイトが自動取得を断っているか、予定のページから決算日を機械で読めないため、Yahoo Finance の確定日と、週2回の確認（manual_dates.json）で補う（2026-12-23 確認）",
+      "about": "世界3大レコード会社の1つ。エド・シーランやブルーノ・マーズが所属します。映画のワーナーとは別の会社です。"
+    },
+    {
+      "id": "TKO",
+      "name": "TKOグループ",
+      "name_en": "TKO Group",
+      "market": "US",
+      "role": "leader",
+      "industry": "ent",
+      "category": "音楽・ライブ・レジャー",
+      "lang": "en",
+      "tz": "America/New_York",
+      "usual_time": "16:05",
+      "ir_url": "https://investor.tkogrp.com/",
+      "sources": [
+        {
+          "url": "https://investor.tkogrp.com/"
+        }
+      ],
+      "manual": true,
+      "manual_reason": "会社のサイトが自動取得を断っているか、予定のページから決算日を機械で読めないため、Yahoo Finance の確定日と、週2回の確認（manual_dates.json）で補う（2026-12-23 確認）",
+      "about": "格闘技のUFCとプロレスのWWEの会社。放映権の契約が大きな収入です。"
+    },
+    {
+      "id": "SPHR",
+      "name": "スフィア・エンターテインメント",
+      "name_en": "Sphere Entertainment",
+      "market": "US",
+      "role": "leader",
+      "industry": "ent",
+      "category": "音楽・ライブ・レジャー",
+      "lang": "en",
+      "tz": "America/New_York",
+      "usual_time": "08:00",
+      "ir_url": "https://investor.sphereentertainmentco.com/",
+      "sources": [
+        {
+          "url": "https://investor.sphereentertainmentco.com/"
+        }
+      ],
+      "manual": true,
+      "manual_reason": "会社のサイトが自動取得を断っているか、予定のページから決算日を機械で読めないため、Yahoo Finance の確定日と、週2回の確認（manual_dates.json）で補う（2026-12-23 確認）",
+      "about": "ラスベガスの球体型の劇場「スフィア」の会社。ライブと映像の興行が収益の柱です。"
+    },
+    {
+      "id": "MSGE",
+      "name": "マディソン・スクエア・ガーデン",
+      "name_en": "Madison Square Garden Entertainment",
+      "market": "US",
+      "role": "leader",
+      "industry": "ent",
+      "category": "音楽・ライブ・レジャー",
+      "lang": "en",
+      "tz": "America/New_York",
+      "usual_time": "08:00",
+      "ir_url": "https://investor.msgentertainment.com/",
+      "sources": [
+        {
+          "url": "https://investor.msgentertainment.com/"
+        }
+      ],
+      "manual": true,
+      "manual_reason": "会社のサイトが自動取得を断っているか、予定のページから決算日を機械で読めないため、Yahoo Finance の確定日と、週2回の確認（manual_dates.json）で補う（2026-12-23 確認）",
+      "about": "ニューヨークの会場「マディソン・スクエア・ガーデン」を運営し、コンサートや公演を開く会社です。"
+    },
+    {
+      "id": "SIRI",
+      "name": "シリウスXM",
+      "name_en": "Sirius XM",
+      "market": "US",
+      "role": "leader",
+      "industry": "ent",
+      "category": "音楽・ライブ・レジャー",
+      "lang": "en",
+      "tz": "America/New_York",
+      "usual_time": "07:00",
+      "ir_url": "https://investor.siriusxm.com/",
+      "sources": [
+        {
+          "url": "https://investor.siriusxm.com/"
+        }
+      ],
+      "manual": true,
+      "manual_reason": "会社のサイトが自動取得を断っているか、予定のページから決算日を機械で読めないため、Yahoo Finance の確定日と、週2回の確認（manual_dates.json）で補う（2026-12-23 確認）",
+      "about": "車で聴く有料の衛星ラジオの大手。ポッドキャストの広告も伸ばしています。"
+    },
+    {
+      "id": "FUN",
+      "name": "シックス・フラッグス",
+      "name_en": "Six Flags Entertainment",
+      "market": "US",
+      "role": "leader",
+      "industry": "ent",
+      "category": "音楽・ライブ・レジャー",
+      "lang": "en",
+      "tz": "America/New_York",
+      "usual_time": "07:00",
+      "ir_url": "https://investors.sixflags.com/",
+      "sources": [
+        {
+          "url": "https://investors.sixflags.com/"
+        }
+      ],
+      "manual": true,
+      "manual_reason": "会社のサイトが自動取得を断っているか、予定のページから決算日を機械で読めないため、Yahoo Finance の確定日と、週2回の確認（manual_dates.json）で補う（2026-12-23 確認）",
+      "about": "北米最大級の遊園地の会社。2024年にシーダー・フェアと合併し、夏の入園者数で業績が決まります。"
+    },
+    {
+      "id": "UMG.AS",
+      "name": "ユニバーサル・ミュージック・グループ",
+      "name_en": "Universal Music Group",
+      "market": "INTL",
+      "role": "leader",
+      "industry": "ent",
+      "category": "音楽・ライブ・レジャー",
+      "lang": "en",
+      "tz": "Europe/Amsterdam",
+      "usual_time": "17:45",
+      "ir_url": "https://investors.universalmusic.com/",
+      "sources": [
+        {
+          "url": "https://investors.universalmusic.com/"
+        }
+      ],
+      "manual": true,
+      "manual_reason": "会社のサイトが自動取得を断っているか、予定のページから決算日を機械で読めないため、Yahoo Finance の確定日と、週2回の確認（manual_dates.json）で補う（2026-12-23 確認）",
+      "about": "世界最大のレコード会社。テイラー・スウィフトなどが所属し、日本のアーティストも多く抱えます。オランダに上場しています。"
+    },
+    {
+      "id": "EVD.DE",
+      "name": "CTSイベンティム",
+      "name_en": "CTS Eventim",
+      "market": "INTL",
+      "role": "leader",
+      "industry": "ent",
+      "category": "音楽・ライブ・レジャー",
+      "lang": "en",
+      "tz": "Europe/Berlin",
+      "usual_time": "07:30",
+      "ir_url": "https://corporate.eventim.de/en/investor-relations/",
+      "sources": [
+        {
+          "url": "https://corporate.eventim.de/en/investor-relations/"
+        }
+      ],
+      "manual": true,
+      "manual_reason": "会社のサイトが自動取得を断っているか、予定のページから決算日を機械で読めないため、Yahoo Finance の確定日と、週2回の確認（manual_dates.json）で補う（2026-12-23 確認）",
+      "about": "欧州最大のチケット販売とコンサートの会社。ドイツに上場しています。"
+    },
+    {
+      "id": "TME",
+      "name": "テンセント・ミュージック",
+      "name_en": "Tencent Music",
+      "market": "INTL",
+      "role": "leader",
+      "industry": "ent",
+      "category": "音楽・ライブ・レジャー",
+      "lang": "en",
+      "tz": "America/New_York",
+      "usual_time": "05:00",
+      "ir_url": "https://ir.tencentmusic.com/",
+      "sources": [
+        {
+          "url": "https://ir.tencentmusic.com/"
+        }
+      ],
+      "manual": true,
+      "manual_reason": "会社のサイトが自動取得を断っているか、予定のページから決算日を機械で読めないため、Yahoo Finance の確定日と、週2回の確認（manual_dates.json）で補う（2026-12-23 確認）",
+      "about": "「QQ音楽」などを持つ中国の音楽配信の最大手。米国と香港に上場しています。"
+    },
+    {
+      "id": "352820.KS",
+      "name": "HYBE",
+      "name_en": "HYBE",
+      "market": "INTL",
+      "role": "leader",
+      "industry": "ent",
+      "category": "音楽・ライブ・レジャー",
+      "lang": "en",
+      "tz": "Asia/Seoul",
+      "usual_time": "15:40",
+      "ir_url": "https://hybecorp.com/eng/ir/",
+      "sources": [
+        {
+          "url": "https://hybecorp.com/eng/ir/"
+        }
+      ],
+      "manual": true,
+      "manual_reason": "会社のサイトが自動取得を断っているか、予定のページから決算日を機械で読めないため、Yahoo Finance の確定日と、週2回の確認（manual_dates.json）で補う（2026-12-23 確認）",
+      "backfill": false,
+      "about": "BTSやSEVENTEENが所属する韓国の芸能事務所の最大手。BTSの世界ツアーが2027年前半まで続きます。"
+    },
+    {
+      "id": "041510.KQ",
+      "name": "SMエンターテインメント",
+      "name_en": "SM Entertainment",
+      "market": "INTL",
+      "role": "leader",
+      "industry": "ent",
+      "category": "音楽・ライブ・レジャー",
+      "lang": "en",
+      "tz": "Asia/Seoul",
+      "ir_url": "https://www.smentertainment.com/ir/",
+      "sources": [
+        {
+          "url": "https://www.smentertainment.com/ir/"
+        }
+      ],
+      "manual": true,
+      "manual_reason": "会社のサイトが自動取得を断っているか、予定のページから決算日を機械で読めないため、Yahoo Finance の確定日と、週2回の確認（manual_dates.json）で補う（2026-12-23 確認）",
+      "backfill": false,
+      "about": "aespaやNCT、東方神起が所属する韓国の芸能事務所。カカオが大株主です。"
+    },
+    {
+      "id": "035900.KQ",
+      "name": "JYPエンターテインメント",
+      "name_en": "JYP Entertainment",
+      "market": "INTL",
+      "role": "leader",
+      "industry": "ent",
+      "category": "音楽・ライブ・レジャー",
+      "lang": "en",
+      "tz": "Asia/Seoul",
+      "usual_time": "15:40",
+      "ir_url": "https://www.jype.com/",
+      "sources": [
+        {
+          "url": "https://www.jype.com/"
+        }
+      ],
+      "manual": true,
+      "manual_reason": "会社のサイトが自動取得を断っているか、予定のページから決算日を機械で読めないため、Yahoo Finance の確定日と、週2回の確認（manual_dates.json）で補う（2026-12-23 確認）",
+      "backfill": false,
+      "about": "TWICEやStray Kids、日本のNiziUが所属する韓国の芸能事務所です。"
+    },
+    {
+      "id": "122870.KQ",
+      "name": "YGエンターテインメント",
+      "name_en": "YG Entertainment",
+      "market": "INTL",
+      "role": "leader",
+      "industry": "ent",
+      "category": "音楽・ライブ・レジャー",
+      "lang": "en",
+      "tz": "Asia/Seoul",
+      "usual_time": "15:40",
+      "ir_url": "https://www.yg-life.com/",
+      "sources": [
+        {
+          "url": "https://www.yg-life.com/"
+        }
+      ],
+      "manual": true,
+      "manual_reason": "会社のサイトが自動取得を断っているか、予定のページから決算日を機械で読めないため、Yahoo Finance の確定日と、週2回の確認（manual_dates.json）で補う（2026-12-23 確認）",
+      "backfill": false,
+      "about": "BLACKPINKやBABYMONSTERが所属する韓国の芸能事務所です。"
     }
   ]
 }

@@ -101,6 +101,18 @@ INDUSTRY_TABLES = {
         (r"工場|製造|受託|plant|manufactur|factory", "bio_reactor bio_vial"),
         (r"治験|臨床|\btrials?\b|\bphase\b|\bstud(?:y|ies)\b", "bio_tube1 bio_tube2 bio_tube3 bio_lab3"),
     ]], {}, "bio_lab3 bio_lab4 bio_tube1 bio_tube2 bio_tube3 bio_reactor bio_protein".split()),
+    "ent": ([(re.compile(p, re.I), v.split()) for p, v in [
+        (r"株(?!式会社)|決算|ETF|投資家|stocks?\b|shares|investors|earnings", "chart1 chart2 newyork coins"),
+        (r"提訴|訴訟|裁判|著作権|海賊版|規制|法案|lawsuit|\bsue[sd]?\b|copyright|antitrust|\bbills?\b", "gavel capitol"),
+        (r"買収|統合|再編|\bacqui|\bmerger|takeover", "dollar coins ent_reel"),
+        (r"ディズニーランド|ディズニーシー|テーマパーク|遊園地|theme park|amusement park|Six Flags|\bparks\b", "ent_wheel1 ent_wheel2 ent_fire"),
+        (r"ゲームセンター|クレーンゲーム|アーケード|arcade", "ent_arcade ent_akiba1"),
+        (r"ゲーム|スイッチ|Switch|プレイステーション|PlayStation|Xbox|Steam|\bgam(?:e|es|ing|ers?)\b|任天堂|Nintendo|Roblox", "ent_pad ent_keys ent_arcade ent_akiba2"),
+        (r"アニメ|漫画|マンガ|キャラクター|グッズ|玩具|おもちゃ|VTuber|anime|manga|\btoys?\b", "ent_akiba1 ent_akiba2 ent_mic"),
+        (r"ライブ|コンサート|ツアー|フェス|チケット|concert|\btours?\b|festival|ticket|Live Nation", "ent_live1 ent_live2 ent_live3 ent_hall ent_fire"),
+        (r"音楽|楽曲|レコード|歌手|ストリーミング再生|music|\bsongs?\b|album|Spotify|record label", "ent_record ent_studio ent_piano ent_mixer ent_mic"),
+        (r"映画|興行|劇場|配信|ドラマ|テレビ|放送|movie|film|box office|cinema|theater|streaming|Netflix|Disney|\bTV\b", "ent_reel ent_hall ent_mixer"),
+    ]], {}, "ent_reel ent_pad ent_live1 ent_akiba1 ent_record ent_wheel1".split()),
 }
 
 

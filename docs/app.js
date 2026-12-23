@@ -29,7 +29,12 @@
     { step: "② 育てて売る", cats: ["国内の製薬大手", "海外の製薬大手"], grow: 2 },
     { step: "③ つくる・支える", cats: ["製造の受託・装置"], grow: 1 },
   ];
-  const STAGES = { car: CAR_STAGES, robot: ROBOT_STAGES, bio: BIO_STAGES }[INDUSTRY] || [
+  const ENT_STAGES = [
+    { step: "① 生み出す", cats: ["アニメ・キャラクター"], grow: 1 },
+    { step: "② 遊ぶ・見る", cats: ["ゲーム会社", "映画・テレビ・配信"], grow: 2 },
+    { step: "③ 出かけて楽しむ", cats: ["音楽・ライブ・レジャー"], grow: 1 },
+  ];
+  const STAGES = { car: CAR_STAGES, robot: ROBOT_STAGES, bio: BIO_STAGES, ent: ENT_STAGES }[INDUSTRY] || [
     { step: "① 買う", cats: ["AIの買い手"], grow: 1 },
     { step: "② つなぐ・動かす", cats: ["AIサーバー・ネットワーク", "光・電線", "電力・冷却"], grow: 3 },
     { step: "③ 頭脳と記憶", cats: ["AI半導体", "メモリ・素材"], grow: 2 },
@@ -37,6 +42,26 @@
   ];
   const SVG_HEAD = '<svg width="56" height="56" viewBox="0 0 64 64" fill="none" stroke="#12306e" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">';
   const CAT_INFO = {
+    "ゲーム会社": {
+      short: "ゲーム会社", sub: "家庭用・スマホなど",
+      desc: "家庭用ゲームとスマホゲームの会社。新作の発売日と最初の売れ行きで、株価が大きく動きます。",
+      icon: '<path d="M20 20h24a14 14 0 0 1 13 19l-2 6a6 6 0 0 1-11 1l-3-6H23l-3 6a6 6 0 0 1-11-1l-2-6a14 14 0 0 1 13-19z" fill="#eaf0ff"/><path d="M21 26v8M17 30h8"/><circle cx="41" cy="33" r="2.4" fill="#e8711a" stroke="none"/><circle cx="46" cy="28" r="2.4" fill="#e8711a" stroke="none"/>',
+    },
+    "アニメ・キャラクター": {
+      short: "アニメ・キャラクター", sub: "漫画・グッズなど",
+      desc: "作品とキャラクターを生み出す会社。人気が出ると、グッズ、ゲーム、海外への使用権で長く稼げます。",
+      icon: '<path d="M14 26L16 8l12 8h8l12-8 2 18" fill="#eaf0ff"/><circle cx="32" cy="34" r="20" fill="#eaf0ff"/><circle cx="25" cy="33" r="2.2" fill="#12306e" stroke="none"/><circle cx="39" cy="33" r="2.2" fill="#12306e" stroke="none"/><ellipse cx="32" cy="40" rx="3" ry="2.2" fill="#e8711a" stroke="none"/><path d="M6 36h8M50 36h8"/>',
+    },
+    "映画・テレビ・配信": {
+      short: "映画・テレビ・配信", sub: "",
+      desc: "映画会社、テレビ局、動画配信の会社。ヒット作の有無、会員の数、広告の売上が決算を左右します。",
+      icon: '<rect x="8" y="24" width="48" height="30" rx="3" fill="#eaf0ff"/><path d="M8 24l46-12 2 8L10 32M20 21l5 8M32 18l5 8M44 15l5 8"/><path d="M27 34l12 6-12 7z" fill="#e8711a" stroke="none"/>',
+    },
+    "音楽・ライブ・レジャー": {
+      short: "音楽・ライブ・レジャー", sub: "テーマパークも",
+      desc: "音楽、ライブ、カラオケ、テーマパークの会社。入場者の数と、1人が使う金額が見どころです。",
+      icon: '<path d="M24 46V14l28-6v32" fill="#eaf0ff"/><path d="M24 22l28-6"/><ellipse cx="18" cy="46" rx="7" ry="5.5" fill="#e8711a" stroke="none"/><ellipse cx="46" cy="40" rx="7" ry="5.5" fill="#e8711a" stroke="none"/>',
+    },
     "国内の製薬大手": {
       short: "国内の製薬大手", sub: "",
       desc: "日本の製薬会社。いまの主力薬の売れ行きと、次の薬の承認や治験の結果で株価が動きます。",
@@ -347,7 +372,7 @@
     box.dataset.ready = "1";
     const list = el("datalist", { id: "company-names" },
       state.data.companies.map((c) => el("option", { value: `${c.name}（${c.id}）` })));
-    const input = el("input", { type: "search", id: "search-input", placeholder: `会社名・コードで探す（例：${{ car: "トヨタ、TSLA", robot: "ファナック、TSLA", bio: "中外製薬、LLY" }[INDUSTRY] || "フジクラ、NVDA"}）`, list: "company-names", "aria-label": "会社を探す", autocomplete: "off" });
+    const input = el("input", { type: "search", id: "search-input", placeholder: `会社名・コードで探す（例：${{ car: "トヨタ、TSLA", robot: "ファナック、TSLA", bio: "中外製薬、LLY", ent: "任天堂、NFLX" }[INDUSTRY] || "フジクラ、NVDA"}）`, list: "company-names", "aria-label": "会社を探す", autocomplete: "off" });
     const find = () => {
       const q = input.value.trim().toLowerCase().replace(/[（）()\s]/g, "");
       if (!q) return;

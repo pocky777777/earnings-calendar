@@ -46,6 +46,7 @@ EXCHANGES = {
     ".SZ": ("Asia/Shanghai", "09:30", "15:00"),
     ".SW": ("Europe/Zurich", "09:00", "17:30"),
     ".OL": ("Europe/Oslo", "09:00", "16:20"),
+    ".WA": ("Europe/Warsaw", "09:00", "17:00"),
     ".ST": ("Europe/Stockholm", "09:00", "17:30"),
     "": ("America/New_York", "09:30", "16:00"),
 }
