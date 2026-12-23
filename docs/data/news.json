@@ -1,7 +1,7 @@
 {
  "cursor": {
-  "en": "2026-12-23T00:00:00Z",
-  "ja": "2026-12-22T23:45:00Z"
+  "en": "2026-12-23T02:00:00Z",
+  "ja": "2026-12-23T01:45:00Z"
  },
  "items": [
   {
@@ -2274,7 +2274,9 @@
     "福島民友新聞",
     "shikoku-np.co.jp",
     "秋田魁新報",
-    "toonippo.co.jp"
+    "toonippo.co.jp",
+    "北國新聞",
+    "山形新聞"
    ]
   },
   {
@@ -2334,7 +2336,9 @@
     "4062"
    ],
    "seen": "2026-12-22T22:30:00Z",
-   "others": []
+   "others": [
+    "j-town.net"
+   ]
   },
   {
    "title": "Nvidia CEO Huang details compliance overhaul to rebuild trust, curb export leaks",
@@ -2391,8 +2395,162 @@
     "NVDA"
    ],
    "seen": "2026-12-23T00:00:00Z",
+   "others": [
+    "Nikkei Asia"
+   ]
+  },
+  {
+   "title": "Drops for Nvidia, other chip stocks threaten Wall Street's 4-day winning streak",
+   "url": "https://www.koreatimes.co.kr/world/20261223/drops-for-nvidia-other-chip-stocks-threaten-wall-streets-4-day-winning-streak",
+   "source": "The Korea Times",
+   "lang": "en",
+   "topic": "株価・決算",
+   "companies": [
+    "NVDA"
+   ],
+   "seen": "2026-12-23T00:15:00Z",
+   "others": []
+  },
+  {
+   "title": "Major chip-gear makers facing revenue risks from tighter US curbs on China",
+   "url": "https://www.straitstimes.com/world/united-states/major-chip-gear-makers-facing-revenue-risks-from-tighter-us-curbs-on-china",
+   "source": "The Straits Times",
+   "lang": "en",
+   "topic": "規制・政策",
+   "companies": [],
+   "seen": "2026-12-23T00:30:00Z",
+   "others": []
+  },
+  {
+   "title": "US chips powered Iranian drones that attacked American forces",
+   "url": "https://www.straitstimes.com/world/united-states/us-chips-powered-iranian-drones-that-attacked-american-forces",
+   "source": "The Straits Times",
+   "lang": "en",
+   "topic": "製品・企業",
+   "companies": [],
+   "seen": "2026-12-23T00:30:00Z",
+   "others": []
+  },
+  {
+   "title": "US chip Bill threatens suppliers and allies",
+   "url": "https://www.straitstimes.com/world/united-states/new-us-chip-bill-threatens-to-widen-tech-war-pain-to-suppliers-allies",
+   "source": "The Straits Times",
+   "lang": "en",
+   "topic": "規制・政策",
+   "companies": [],
+   "seen": "2026-12-23T00:30:00Z",
+   "others": []
+  },
+  {
+   "title": "Trump leaves veto open for chip export curb Bill",
+   "url": "https://www.straitstimes.com/world/united-states/trump-leaves-veto-open-for-chip-export-curb-bill",
+   "source": "The Straits Times",
+   "lang": "en",
+   "topic": "規制・政策",
+   "companies": [],
+   "seen": "2026-12-23T00:30:00Z",
+   "others": []
+  },
+  {
+   "title": "Toronto just froze major data center construction in a 22–2 vote — halting new AI sites to check power and water limits for up to two years",
+   "url": "https://www.techradar.com/pro/one-of-north-americas-busiest-cities-pauses-ai-data-center-building-for-two-now-could-toronto-councils-landslide-decision-change-opinions-across-the-world",
+   "source": "TechRadar",
+   "lang": "en",
+   "topic": "データセンター・電力",
+   "companies": [],
+   "seen": "2026-12-23T01:00:00Z",
+   "others": []
+  },
+  {
+   "title": "モルゲンロット、AIデータセンター全体のCO2排出量削減に向けたプラットフォームの開発・実証を開始",
+   "url": "https://cloud.watch.impress.co.jp/docs/news/2166851.html",
+   "source": "Impress Watch",
+   "lang": "ja",
+   "topic": "データセンター・電力",
+   "companies": [],
+   "seen": "2026-12-23T01:15:00Z",
+   "others": []
+  },
+  {
+   "title": "CNA Now: US tech stocks down as Bill on chip export restrictions passes, plus other news as it happens",
+   "url": "https://www.channelnewsasia.com/singapore/cna-now-dec-23-live-blog-6731266",
+   "source": "CNA",
+   "lang": "en",
+   "topic": "規制・政策",
+   "companies": [],
+   "seen": "2026-12-23T01:45:00Z",
+   "others": []
+  },
+  {
+   "title": "Alliance Material posts 72% gross margin in semiconductor materials",
+   "url": "https://www.digitimes.com/news/a20261222PD240/materials-gross-margin-packaging-revenue-2026.html",
+   "source": "DIGITIMES",
+   "lang": "en",
+   "topic": "製品・企業",
+   "companies": [],
+   "seen": "2026-12-23T02:00:00Z",
+   "others": []
+  },
+  {
+   "title": "Nvidia to rent, not sell, chips where end use is in doubt, Jensen Huang says",
+   "url": "https://www.digitimes.com/news/a20261223VL200/nvidia-infrastructure-ceo-jensen-huang-technology.html",
+   "source": "DIGITIMES",
+   "lang": "en",
+   "topic": "製品・企業",
+   "companies": [
+    "NVDA"
+   ],
+   "seen": "2026-12-23T02:00:00Z",
+   "others": []
+  },
+  {
+   "title": "AI inference expands semiconductor opportunities beyond GPUs",
+   "url": "https://www.digitimes.com/news/a20261222PD202/pwc-ai-inference-data-center-2026-2030.html",
+   "source": "DIGITIMES",
+   "lang": "en",
+   "topic": "製品・企業",
+   "companies": [],
+   "seen": "2026-12-23T02:00:00Z",
+   "others": []
+  },
+  {
+   "title": "Intel reportedly taps TSMC for more Nova Lake chips",
+   "url": "https://www.digitimes.com/news/a20261222VL227/intel-tsmc-manufacturing-taiwan-demand.html",
+   "source": "DIGITIMES",
+   "lang": "en",
+   "topic": "製造・装置",
+   "companies": [
+    "TSM",
+    "INTC"
+   ],
+   "seen": "2026-12-23T02:00:00Z",
+   "others": []
+  },
+  {
+   "title": "Working Nvidia servers reportedly smuggled into China as scrap amid tightening US chip curbs",
+   "url": "https://www.digitimes.com/news/a20261223VL204/nvidia-chips-2025.html",
+   "source": "DIGITIMES",
+   "lang": "en",
+   "topic": "規制・政策",
+   "companies": [
+    "NVDA"
+   ],
+   "seen": "2026-12-23T02:00:00Z",
+   "others": []
+  },
+  {
+   "title": "Intel reportedly lines up China AI chip commitments as Nvidia's shipments stall",
+   "url": "https://www.digitimes.com/news/a20261223VL201/intel-nvidia-shipments-profit-chips.html",
+   "source": "DIGITIMES",
+   "lang": "en",
+   "topic": "製品・企業",
+   "companies": [
+    "NVDA",
+    "INTC"
+   ],
+   "seen": "2026-12-23T02:00:00Z",
    "others": []
   }
  ],
- "generated_at": "2026-12-22T23:54:50Z"
+ "generated_at": "2026-12-23T01:55:04Z"
 }
