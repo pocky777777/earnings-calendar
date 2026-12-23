@@ -1264,6 +1264,20 @@
       "jst_guess": true
     },
     {
+      "company": "TSLA",
+      "date": "2025-01-29",
+      "time": null,
+      "tz": "America/Chicago",
+      "label": null,
+      "status": "done",
+      "approx": null,
+      "source": "https://ir.tesla.com/",
+      "checked_at": "2026-12-23T01:48:25Z",
+      "jst": "2025-01-30T06:05",
+      "backfill": "yahoo",
+      "jst_guess": true
+    },
+    {
       "company": "6504",
       "date": "2025-01-30",
       "time": null,
@@ -1273,6 +1287,19 @@
       "approx": null,
       "source": "https://www.fujielectric.co.jp/ir/",
       "checked_at": "2026-12-21T17:24:40Z",
+      "jst": null,
+      "backfill": "yahoo"
+    },
+    {
+      "company": "7276",
+      "date": "2025-01-30",
+      "time": null,
+      "tz": "Asia/Tokyo",
+      "label": null,
+      "status": "done",
+      "approx": null,
+      "source": "https://www.koito.co.jp/ir/",
+      "checked_at": "2026-12-23T01:48:35Z",
       "jst": null,
       "backfill": "yahoo"
     },
@@ -1301,6 +1328,20 @@
       "source": "https://ir.kla.com/",
       "checked_at": "2026-12-21T17:23:14Z",
       "jst": "2025-01-31T06:00",
+      "backfill": "yahoo",
+      "jst_guess": true
+    },
+    {
+      "company": "MBLY",
+      "date": "2025-01-30",
+      "time": null,
+      "tz": "America/New_York",
+      "label": null,
+      "status": "done",
+      "approx": null,
+      "source": "https://ir.mobileye.com/",
+      "checked_at": "2026-12-23T01:48:28Z",
+      "jst": "2025-01-30T21:00",
       "backfill": "yahoo",
       "jst_guess": true
     },
@@ -1341,6 +1382,19 @@
       "approx": null,
       "source": "https://www.tdk.com/ja/ir/",
       "checked_at": "2026-12-21T17:24:25Z",
+      "jst": null,
+      "backfill": "yahoo"
+    },
+    {
+      "company": "6902",
+      "date": "2025-01-31",
+      "time": null,
+      "tz": "Asia/Tokyo",
+      "label": null,
+      "status": "done",
+      "approx": null,
+      "source": "https://www.denso.com/jp/ja/about-us/investors/",
+      "checked_at": "2026-12-23T01:48:32Z",
       "jst": null,
       "backfill": "yahoo"
     },
@@ -1408,6 +1462,20 @@
       "checked_at": "2026-12-21T17:31:56Z",
       "jst": null,
       "backfill": "yahoo"
+    },
+    {
+      "company": "NXPI",
+      "date": "2025-02-03",
+      "time": null,
+      "tz": "America/New_York",
+      "label": null,
+      "status": "done",
+      "approx": null,
+      "source": "https://investors.nxp.com/",
+      "checked_at": "2026-12-23T01:48:31Z",
+      "jst": "2025-02-04T06:05",
+      "backfill": "yahoo",
+      "jst_guess": true
     },
     {
       "company": "4062",
@@ -1504,6 +1572,19 @@
       "jst_guess": true
     },
     {
+      "company": "7203",
+      "date": "2025-02-05",
+      "time": null,
+      "tz": "Asia/Tokyo",
+      "label": null,
+      "status": "done",
+      "approx": null,
+      "source": "https://global.toyota/jp/ir/",
+      "checked_at": "2026-12-23T01:48:20Z",
+      "jst": null,
+      "backfill": "yahoo"
+    },
+    {
       "company": "ARM",
       "date": "2025-02-05",
       "time": null,
@@ -1528,6 +1609,34 @@
       "source": "https://ir.coherent.com/",
       "checked_at": "2026-12-21T17:23:29Z",
       "jst": "2025-02-06T06:00",
+      "backfill": "yahoo",
+      "jst_guess": true
+    },
+    {
+      "company": "QCOM",
+      "date": "2025-02-05",
+      "time": null,
+      "tz": "America/Los_Angeles",
+      "label": null,
+      "status": "done",
+      "approx": null,
+      "source": "https://investor.qualcomm.com/",
+      "checked_at": "2026-12-23T01:48:29Z",
+      "jst": "2025-02-06T06:00",
+      "backfill": "yahoo",
+      "jst_guess": true
+    },
+    {
+      "company": "UBER",
+      "date": "2025-02-05",
+      "time": null,
+      "tz": "America/New_York",
+      "label": null,
+      "status": "done",
+      "approx": null,
+      "source": "https://investor.uber.com/",
+      "checked_at": "2026-12-23T01:48:26Z",
+      "jst": "2025-02-05T20:55",
       "backfill": "yahoo",
       "jst_guess": true
     },
@@ -1756,6 +1865,45 @@
       "jst": "2025-02-12T21:00",
       "backfill": "yahoo",
       "jst_guess": true
+    },
+    {
+      "company": "6758",
+      "date": "2025-02-13",
+      "time": null,
+      "tz": "Asia/Tokyo",
+      "label": null,
+      "status": "done",
+      "approx": null,
+      "source": "https://www.sony.com/ja/SonyInfo/IR/",
+      "checked_at": "2026-12-23T01:48:34Z",
+      "jst": null,
+      "backfill": "yahoo"
+    },
+    {
+      "company": "7201",
+      "date": "2025-02-13",
+      "time": null,
+      "tz": "Asia/Tokyo",
+      "label": null,
+      "status": "done",
+      "approx": null,
+      "source": "https://www.nissan-global.com/JP/IR/",
+      "checked_at": "2026-12-23T01:48:23Z",
+      "jst": null,
+      "backfill": "yahoo"
+    },
+    {
+      "company": "7267",
+      "date": "2025-02-13",
+      "time": null,
+      "tz": "Asia/Tokyo",
+      "label": null,
+      "status": "done",
+      "approx": null,
+      "source": "https://global.honda/jp/investors/",
+      "checked_at": "2026-12-23T01:48:22Z",
+      "jst": null,
+      "backfill": "yahoo"
     },
     {
       "company": "AMAT",
@@ -2036,6 +2184,20 @@
       "jst_guess": true
     },
     {
+      "company": "TSLA",
+      "date": "2025-04-22",
+      "time": null,
+      "tz": "America/Chicago",
+      "label": null,
+      "status": "done",
+      "approx": null,
+      "source": "https://ir.tesla.com/",
+      "checked_at": "2026-12-23T01:48:25Z",
+      "jst": "2025-04-23T05:05",
+      "backfill": "yahoo",
+      "jst_guess": true
+    },
+    {
       "company": "BESI",
       "date": "2025-04-23",
       "time": null,
@@ -2105,6 +2267,19 @@
       "backfill": "yahoo"
     },
     {
+      "company": "7276",
+      "date": "2025-04-24",
+      "time": null,
+      "tz": "Asia/Tokyo",
+      "label": null,
+      "status": "done",
+      "approx": null,
+      "source": "https://www.koito.co.jp/ir/",
+      "checked_at": "2026-12-23T01:48:35Z",
+      "jst": null,
+      "backfill": "yahoo"
+    },
+    {
       "company": "GOOGL",
       "date": "2025-04-24",
       "time": null,
@@ -2129,6 +2304,20 @@
       "source": "https://www.intc.com/",
       "checked_at": "2026-12-21T17:31:50Z",
       "jst": "2025-04-25T05:01",
+      "backfill": "yahoo",
+      "jst_guess": true
+    },
+    {
+      "company": "MBLY",
+      "date": "2025-04-24",
+      "time": null,
+      "tz": "America/New_York",
+      "label": null,
+      "status": "done",
+      "approx": null,
+      "source": "https://ir.mobileye.com/",
+      "checked_at": "2026-12-23T01:48:28Z",
+      "jst": "2025-04-24T20:00",
       "backfill": "yahoo",
       "jst_guess": true
     },
@@ -2186,6 +2375,19 @@
       "backfill": "yahoo"
     },
     {
+      "company": "6902",
+      "date": "2025-04-25",
+      "time": null,
+      "tz": "Asia/Tokyo",
+      "label": null,
+      "status": "done",
+      "approx": null,
+      "source": "https://www.denso.com/jp/ja/about-us/investors/",
+      "checked_at": "2026-12-23T01:48:32Z",
+      "jst": null,
+      "backfill": "yahoo"
+    },
+    {
       "company": "6501",
       "date": "2025-04-28",
       "time": null,
@@ -2236,6 +2438,20 @@
       "checked_at": "2026-12-21T17:23:59Z",
       "jst": null,
       "backfill": "yahoo"
+    },
+    {
+      "company": "NXPI",
+      "date": "2025-04-28",
+      "time": null,
+      "tz": "America/New_York",
+      "label": null,
+      "status": "done",
+      "approx": null,
+      "source": "https://investors.nxp.com/",
+      "checked_at": "2026-12-23T01:48:31Z",
+      "jst": "2025-04-29T05:05",
+      "backfill": "yahoo",
+      "jst_guess": true
     },
     {
       "company": "TER",
@@ -2357,6 +2573,20 @@
       "approx": null,
       "source": "https://www.microsoft.com/en-us/investor",
       "checked_at": "2026-12-21T17:23:17Z",
+      "jst": "2025-05-01T05:00",
+      "backfill": "yahoo",
+      "jst_guess": true
+    },
+    {
+      "company": "QCOM",
+      "date": "2025-04-30",
+      "time": null,
+      "tz": "America/Los_Angeles",
+      "label": null,
+      "status": "done",
+      "approx": null,
+      "source": "https://investor.qualcomm.com/",
+      "checked_at": "2026-12-23T01:48:29Z",
       "jst": "2025-05-01T05:00",
       "backfill": "yahoo",
       "jst_guess": true
@@ -2487,6 +2717,20 @@
       "jst_guess": true
     },
     {
+      "company": "UBER",
+      "date": "2025-05-07",
+      "time": null,
+      "tz": "America/New_York",
+      "label": null,
+      "status": "done",
+      "approx": null,
+      "source": "https://investor.uber.com/",
+      "checked_at": "2026-12-23T01:48:26Z",
+      "jst": "2025-05-07T19:55",
+      "backfill": "yahoo",
+      "jst_guess": true
+    },
+    {
       "company": "0981.HK",
       "date": "2025-05-08",
       "time": null,
@@ -2536,6 +2780,19 @@
       "approx": null,
       "source": "https://www.ibiden.co.jp/ir/",
       "checked_at": "2026-12-21T17:24:17Z",
+      "jst": null,
+      "backfill": "yahoo"
+    },
+    {
+      "company": "7203",
+      "date": "2025-05-08",
+      "time": null,
+      "tz": "Asia/Tokyo",
+      "label": null,
+      "status": "done",
+      "approx": null,
+      "source": "https://global.toyota/jp/ir/",
+      "checked_at": "2026-12-23T01:48:20Z",
       "jst": null,
       "backfill": "yahoo"
     },
@@ -2697,6 +2954,32 @@
       "backfill": "yahoo"
     },
     {
+      "company": "7201",
+      "date": "2025-05-13",
+      "time": null,
+      "tz": "Asia/Tokyo",
+      "label": null,
+      "status": "done",
+      "approx": null,
+      "source": "https://www.nissan-global.com/JP/IR/",
+      "checked_at": "2026-12-23T01:48:23Z",
+      "jst": null,
+      "backfill": "yahoo"
+    },
+    {
+      "company": "7267",
+      "date": "2025-05-13",
+      "time": null,
+      "tz": "Asia/Tokyo",
+      "label": null,
+      "status": "done",
+      "approx": null,
+      "source": "https://global.honda/jp/investors/",
+      "checked_at": "2026-12-23T01:48:22Z",
+      "jst": null,
+      "backfill": "yahoo"
+    },
+    {
       "company": "9984",
       "date": "2025-05-13",
       "time": null,
@@ -2736,6 +3019,19 @@
       "jst": "2025-05-14T15:30",
       "backfill": "yahoo",
       "jst_guess": true
+    },
+    {
+      "company": "6758",
+      "date": "2025-05-14",
+      "time": null,
+      "tz": "Asia/Tokyo",
+      "label": null,
+      "status": "done",
+      "approx": null,
+      "source": "https://www.sony.com/ja/SonyInfo/IR/",
+      "checked_at": "2026-12-23T01:48:34Z",
+      "jst": null,
+      "backfill": "yahoo"
     },
     {
       "company": "CRWV",
@@ -2933,6 +3229,20 @@
       "jst_guess": true
     },
     {
+      "company": "NXPI",
+      "date": "2025-07-21",
+      "time": null,
+      "tz": "America/New_York",
+      "label": null,
+      "status": "done",
+      "approx": null,
+      "source": "https://investors.nxp.com/",
+      "checked_at": "2026-12-23T01:48:31Z",
+      "jst": "2025-07-22T05:05",
+      "backfill": "yahoo",
+      "jst_guess": true
+    },
+    {
       "company": "ASM",
       "date": "2025-07-22",
       "time": null,
@@ -2975,6 +3285,20 @@
       "jst_guess": true
     },
     {
+      "company": "TSLA",
+      "date": "2025-07-23",
+      "time": null,
+      "tz": "America/Chicago",
+      "label": null,
+      "status": "done",
+      "approx": null,
+      "source": "https://ir.tesla.com/",
+      "checked_at": "2026-12-23T01:48:25Z",
+      "jst": "2025-07-24T05:05",
+      "backfill": "yahoo",
+      "jst_guess": true
+    },
+    {
       "company": "4063",
       "date": "2025-07-24",
       "time": null,
@@ -3012,6 +3336,20 @@
       "source": "https://www.intc.com/",
       "checked_at": "2026-12-21T17:31:50Z",
       "jst": "2025-07-25T05:01",
+      "backfill": "yahoo",
+      "jst_guess": true
+    },
+    {
+      "company": "MBLY",
+      "date": "2025-07-24",
+      "time": null,
+      "tz": "America/New_York",
+      "label": null,
+      "status": "done",
+      "approx": null,
+      "source": "https://ir.mobileye.com/",
+      "checked_at": "2026-12-23T01:48:28Z",
+      "jst": "2025-07-24T20:00",
       "backfill": "yahoo",
       "jst_guess": true
     },
@@ -3069,6 +3407,19 @@
       "backfill": "yahoo"
     },
     {
+      "company": "7276",
+      "date": "2025-07-29",
+      "time": null,
+      "tz": "Asia/Tokyo",
+      "label": null,
+      "status": "done",
+      "approx": null,
+      "source": "https://www.koito.co.jp/ir/",
+      "checked_at": "2026-12-23T01:48:35Z",
+      "jst": null,
+      "backfill": "yahoo"
+    },
+    {
       "company": "TER",
       "date": "2025-07-29",
       "time": null,
@@ -3106,6 +3457,19 @@
       "approx": null,
       "source": "https://corporate.murata.com/ja-jp/ir",
       "checked_at": "2026-12-21T17:24:20Z",
+      "jst": null,
+      "backfill": "yahoo"
+    },
+    {
+      "company": "7201",
+      "date": "2025-07-30",
+      "time": null,
+      "tz": "Asia/Tokyo",
+      "label": null,
+      "status": "done",
+      "approx": null,
+      "source": "https://www.nissan-global.com/JP/IR/",
+      "checked_at": "2026-12-23T01:48:23Z",
       "jst": null,
       "backfill": "yahoo"
     },
@@ -3161,6 +3525,20 @@
       "approx": null,
       "source": "https://www.microsoft.com/en-us/investor",
       "checked_at": "2026-12-21T17:23:17Z",
+      "jst": "2025-07-31T05:00",
+      "backfill": "yahoo",
+      "jst_guess": true
+    },
+    {
+      "company": "QCOM",
+      "date": "2025-07-30",
+      "time": null,
+      "tz": "America/Los_Angeles",
+      "label": null,
+      "status": "done",
+      "approx": null,
+      "source": "https://investor.qualcomm.com/",
+      "checked_at": "2026-12-23T01:48:29Z",
       "jst": "2025-07-31T05:00",
       "backfill": "yahoo",
       "jst_guess": true
@@ -3242,6 +3620,19 @@
       "approx": null,
       "source": "https://www.fujielectric.co.jp/ir/",
       "checked_at": "2026-12-21T17:24:40Z",
+      "jst": null,
+      "backfill": "yahoo"
+    },
+    {
+      "company": "6902",
+      "date": "2025-07-31",
+      "time": null,
+      "tz": "Asia/Tokyo",
+      "label": null,
+      "status": "done",
+      "approx": null,
+      "source": "https://www.denso.com/jp/ja/about-us/investors/",
+      "checked_at": "2026-12-23T01:48:32Z",
       "jst": null,
       "backfill": "yahoo"
     },
@@ -3435,6 +3826,33 @@
       "backfill": "yahoo"
     },
     {
+      "company": "7267",
+      "date": "2025-08-06",
+      "time": null,
+      "tz": "Asia/Tokyo",
+      "label": null,
+      "status": "done",
+      "approx": null,
+      "source": "https://global.honda/jp/investors/",
+      "checked_at": "2026-12-23T01:48:22Z",
+      "jst": null,
+      "backfill": "yahoo"
+    },
+    {
+      "company": "UBER",
+      "date": "2025-08-06",
+      "time": null,
+      "tz": "America/New_York",
+      "label": null,
+      "status": "done",
+      "approx": null,
+      "source": "https://investor.uber.com/",
+      "checked_at": "2026-12-23T01:48:26Z",
+      "jst": "2025-08-06T19:55",
+      "backfill": "yahoo",
+      "jst_guess": true
+    },
+    {
       "company": "0981.HK",
       "date": "2025-08-07",
       "time": null,
@@ -3514,6 +3932,19 @@
       "backfill": "yahoo"
     },
     {
+      "company": "6758",
+      "date": "2025-08-07",
+      "time": null,
+      "tz": "Asia/Tokyo",
+      "label": null,
+      "status": "done",
+      "approx": null,
+      "source": "https://www.sony.com/ja/SonyInfo/IR/",
+      "checked_at": "2026-12-23T01:48:34Z",
+      "jst": null,
+      "backfill": "yahoo"
+    },
+    {
       "company": "6920",
       "date": "2025-08-07",
       "time": null,
@@ -3523,6 +3954,19 @@
       "approx": null,
       "source": "https://www.lasertec.co.jp/ir/",
       "checked_at": "2026-12-21T17:23:59Z",
+      "jst": null,
+      "backfill": "yahoo"
+    },
+    {
+      "company": "7203",
+      "date": "2025-08-07",
+      "time": null,
+      "tz": "Asia/Tokyo",
+      "label": null,
+      "status": "done",
+      "approx": null,
+      "source": "https://global.toyota/jp/ir/",
+      "checked_at": "2026-12-23T01:48:20Z",
       "jst": null,
       "backfill": "yahoo"
     },
@@ -3843,6 +4287,20 @@
       "jst": "2025-10-23T06:00"
     },
     {
+      "company": "TSLA",
+      "date": "2025-10-22",
+      "time": null,
+      "tz": "America/Chicago",
+      "label": null,
+      "status": "done",
+      "approx": null,
+      "source": "https://ir.tesla.com/",
+      "checked_at": "2026-12-23T01:48:25Z",
+      "jst": "2025-10-23T05:05",
+      "backfill": "yahoo",
+      "jst_guess": true
+    },
+    {
       "company": "VRT",
       "date": "2025-10-22",
       "time": null,
@@ -3884,6 +4342,20 @@
       "jst_guess": true
     },
     {
+      "company": "MBLY",
+      "date": "2025-10-23",
+      "time": null,
+      "tz": "America/New_York",
+      "label": null,
+      "status": "done",
+      "approx": null,
+      "source": "https://ir.mobileye.com/",
+      "checked_at": "2026-12-23T01:48:28Z",
+      "jst": "2025-10-23T20:00",
+      "backfill": "yahoo",
+      "jst_guess": true
+    },
+    {
       "company": "4063",
       "date": "2025-10-24",
       "time": null,
@@ -3896,6 +4368,20 @@
       "jst": null
     },
     {
+      "company": "NXPI",
+      "date": "2025-10-27",
+      "time": null,
+      "tz": "America/New_York",
+      "label": null,
+      "status": "done",
+      "approx": null,
+      "source": "https://investors.nxp.com/",
+      "checked_at": "2026-12-23T01:48:31Z",
+      "jst": "2025-10-28T05:05",
+      "backfill": "yahoo",
+      "jst_guess": true
+    },
+    {
       "company": "6857",
       "date": "2025-10-28",
       "time": null,
@@ -3906,6 +4392,19 @@
       "checked_at": "2026-12-02T10:58:38Z",
       "jst": null,
       "approx": null
+    },
+    {
+      "company": "7276",
+      "date": "2025-10-28",
+      "time": null,
+      "tz": "Asia/Tokyo",
+      "label": null,
+      "status": "done",
+      "approx": null,
+      "source": "https://www.koito.co.jp/ir/",
+      "checked_at": "2026-12-23T01:48:35Z",
+      "jst": null,
+      "backfill": "yahoo"
     },
     {
       "company": "ASM",
@@ -4168,6 +4667,19 @@
       "jst": "2025-10-31T15:30"
     },
     {
+      "company": "6902",
+      "date": "2025-10-31",
+      "time": null,
+      "tz": "Asia/Tokyo",
+      "label": null,
+      "status": "done",
+      "approx": null,
+      "source": "https://www.denso.com/jp/ja/about-us/investors/",
+      "checked_at": "2026-12-23T01:48:32Z",
+      "jst": null,
+      "backfill": "yahoo"
+    },
+    {
       "company": "6920",
       "date": "2025-10-31",
       "time": null,
@@ -4298,6 +4810,33 @@
       "jst_guess": true
     },
     {
+      "company": "UBER",
+      "date": "2025-11-04",
+      "time": null,
+      "tz": "America/New_York",
+      "label": null,
+      "status": "done",
+      "approx": null,
+      "source": "https://investor.uber.com/",
+      "checked_at": "2026-12-23T01:48:26Z",
+      "jst": "2025-11-04T20:55",
+      "backfill": "yahoo",
+      "jst_guess": true
+    },
+    {
+      "company": "7203",
+      "date": "2025-11-05",
+      "time": null,
+      "tz": "Asia/Tokyo",
+      "label": null,
+      "status": "done",
+      "approx": null,
+      "source": "https://global.toyota/jp/ir/",
+      "checked_at": "2026-12-23T01:48:20Z",
+      "jst": null,
+      "backfill": "yahoo"
+    },
+    {
       "company": "ARM",
       "date": "2025-11-05",
       "time": null,
@@ -4326,6 +4865,20 @@
       "jst_guess": true
     },
     {
+      "company": "QCOM",
+      "date": "2025-11-05",
+      "time": null,
+      "tz": "America/Los_Angeles",
+      "label": null,
+      "status": "done",
+      "approx": null,
+      "source": "https://investor.qualcomm.com/",
+      "checked_at": "2026-12-23T01:48:29Z",
+      "jst": "2025-11-06T06:00",
+      "backfill": "yahoo",
+      "jst_guess": true
+    },
+    {
       "company": "2802",
       "date": "2025-11-06",
       "time": "15:30",
@@ -4348,6 +4901,19 @@
       "source": "https://www.nittobo.co.jp/ir/calender.htm",
       "checked_at": "2026-12-11T05:56:01Z",
       "jst": null
+    },
+    {
+      "company": "7201",
+      "date": "2025-11-06",
+      "time": null,
+      "tz": "Asia/Tokyo",
+      "label": null,
+      "status": "done",
+      "approx": null,
+      "source": "https://www.nissan-global.com/JP/IR/",
+      "checked_at": "2026-12-23T01:48:23Z",
+      "jst": null,
+      "backfill": "yahoo"
     },
     {
       "company": "SNDK",
@@ -4387,6 +4953,19 @@
       "source": "https://www.towajapan.co.jp/jp/ir/calender/",
       "checked_at": "2026-12-12T05:56:14Z",
       "jst": null
+    },
+    {
+      "company": "7267",
+      "date": "2025-11-07",
+      "time": null,
+      "tz": "Asia/Tokyo",
+      "label": null,
+      "status": "done",
+      "approx": null,
+      "source": "https://global.honda/jp/investors/",
+      "checked_at": "2026-12-23T01:48:22Z",
+      "jst": null,
+      "backfill": "yahoo"
     },
     {
       "company": "5801",
@@ -4476,6 +5055,19 @@
       "source": "https://www.kokusai-electric.com/ir/calendar",
       "checked_at": "2026-12-16T05:59:41Z",
       "jst": null
+    },
+    {
+      "company": "6758",
+      "date": "2025-11-11",
+      "time": null,
+      "tz": "Asia/Tokyo",
+      "label": null,
+      "status": "done",
+      "approx": null,
+      "source": "https://www.sony.com/ja/SonyInfo/IR/",
+      "checked_at": "2026-12-23T01:48:34Z",
+      "jst": null,
+      "backfill": "yahoo"
     },
     {
       "company": "6871",
@@ -4772,6 +5364,20 @@
       "jst_guess": true
     },
     {
+      "company": "MBLY",
+      "date": "2026-01-22",
+      "time": null,
+      "tz": "America/New_York",
+      "label": null,
+      "status": "done",
+      "approx": null,
+      "source": "https://ir.mobileye.com/",
+      "checked_at": "2026-12-23T01:48:28Z",
+      "jst": "2026-01-22T21:00",
+      "backfill": "yahoo",
+      "jst_guess": true
+    },
+    {
       "company": "4063",
       "date": "2026-01-27",
       "time": null,
@@ -4860,6 +5466,20 @@
       "source": "https://www.microsoft.com/en-us/investor",
       "checked_at": "2026-12-21T17:23:17Z",
       "jst": "2026-01-29T06:00",
+      "backfill": "yahoo",
+      "jst_guess": true
+    },
+    {
+      "company": "TSLA",
+      "date": "2026-01-28",
+      "time": null,
+      "tz": "America/Chicago",
+      "label": null,
+      "status": "done",
+      "approx": null,
+      "source": "https://ir.tesla.com/",
+      "checked_at": "2026-12-23T01:48:25Z",
+      "jst": "2026-01-29T06:05",
       "backfill": "yahoo",
       "jst_guess": true
     },
@@ -4978,6 +5598,19 @@
       "jst": null
     },
     {
+      "company": "7276",
+      "date": "2026-01-30",
+      "time": null,
+      "tz": "Asia/Tokyo",
+      "label": null,
+      "status": "done",
+      "approx": null,
+      "source": "https://www.koito.co.jp/ir/",
+      "checked_at": "2026-12-23T01:48:35Z",
+      "jst": null,
+      "backfill": "yahoo"
+    },
+    {
       "company": "7735",
       "date": "2026-01-30",
       "time": null,
@@ -5028,6 +5661,20 @@
       "jst": "2026-02-02T14:00"
     },
     {
+      "company": "NXPI",
+      "date": "2026-02-02",
+      "time": null,
+      "tz": "America/New_York",
+      "label": null,
+      "status": "done",
+      "approx": null,
+      "source": "https://investors.nxp.com/",
+      "checked_at": "2026-12-23T01:48:31Z",
+      "jst": "2026-02-03T06:05",
+      "backfill": "yahoo",
+      "jst_guess": true
+    },
+    {
       "company": "TER",
       "date": "2026-02-02",
       "time": null,
@@ -5075,6 +5722,19 @@
       "approx": null,
       "source": "https://www.mitsubishielectric.co.jp/investors/",
       "checked_at": "2026-12-21T17:24:39Z",
+      "jst": null,
+      "backfill": "yahoo"
+    },
+    {
+      "company": "6902",
+      "date": "2026-02-03",
+      "time": null,
+      "tz": "Asia/Tokyo",
+      "label": null,
+      "status": "done",
+      "approx": null,
+      "source": "https://www.denso.com/jp/ja/about-us/investors/",
+      "checked_at": "2026-12-23T01:48:32Z",
       "jst": null,
       "backfill": "yahoo"
     },
@@ -5172,6 +5832,34 @@
       "jst_guess": true
     },
     {
+      "company": "QCOM",
+      "date": "2026-02-04",
+      "time": null,
+      "tz": "America/Los_Angeles",
+      "label": null,
+      "status": "done",
+      "approx": null,
+      "source": "https://investor.qualcomm.com/",
+      "checked_at": "2026-12-23T01:48:29Z",
+      "jst": "2026-02-05T06:00",
+      "backfill": "yahoo",
+      "jst_guess": true
+    },
+    {
+      "company": "UBER",
+      "date": "2026-02-04",
+      "time": null,
+      "tz": "America/New_York",
+      "label": null,
+      "status": "done",
+      "approx": null,
+      "source": "https://investor.uber.com/",
+      "checked_at": "2026-12-23T01:48:26Z",
+      "jst": "2026-02-04T20:55",
+      "backfill": "yahoo",
+      "jst_guess": true
+    },
+    {
       "company": "2802",
       "date": "2026-02-05",
       "time": "15:30",
@@ -5208,6 +5896,19 @@
       "jst": null
     },
     {
+      "company": "6758",
+      "date": "2026-02-05",
+      "time": null,
+      "tz": "Asia/Tokyo",
+      "label": null,
+      "status": "done",
+      "approx": null,
+      "source": "https://www.sony.com/ja/SonyInfo/IR/",
+      "checked_at": "2026-12-23T01:48:34Z",
+      "jst": null,
+      "backfill": "yahoo"
+    },
+    {
       "company": "AMZN",
       "date": "2026-02-05",
       "time": null,
@@ -5231,6 +5932,19 @@
       "source": "https://www.towajapan.co.jp/jp/ir/calender/",
       "checked_at": "2026-12-22T21:45:32Z",
       "jst": null
+    },
+    {
+      "company": "7203",
+      "date": "2026-02-06",
+      "time": null,
+      "tz": "Asia/Tokyo",
+      "label": null,
+      "status": "done",
+      "approx": null,
+      "source": "https://global.toyota/jp/ir/",
+      "checked_at": "2026-12-23T01:48:20Z",
+      "jst": null,
+      "backfill": "yahoo"
     },
     {
       "company": "7729",
@@ -5345,6 +6059,19 @@
       "backfill": "yahoo"
     },
     {
+      "company": "7267",
+      "date": "2026-02-10",
+      "time": null,
+      "tz": "Asia/Tokyo",
+      "label": null,
+      "status": "done",
+      "approx": null,
+      "source": "https://global.honda/jp/investors/",
+      "checked_at": "2026-12-23T01:48:22Z",
+      "jst": null,
+      "backfill": "yahoo"
+    },
+    {
       "company": "ALAB",
       "date": "2026-02-10",
       "time": null,
@@ -5394,6 +6121,19 @@
       "source": "https://www.kokusai-electric.com/ir/calendar",
       "checked_at": "2026-12-22T21:45:32Z",
       "jst": null
+    },
+    {
+      "company": "7201",
+      "date": "2026-02-12",
+      "time": null,
+      "tz": "Asia/Tokyo",
+      "label": null,
+      "status": "done",
+      "approx": null,
+      "source": "https://www.nissan-global.com/JP/IR/",
+      "checked_at": "2026-12-23T01:48:23Z",
+      "jst": null,
+      "backfill": "yahoo"
     },
     {
       "company": "9984",
@@ -5790,6 +6530,20 @@
       "jst_guess": true
     },
     {
+      "company": "TSLA",
+      "date": "2026-04-22",
+      "time": null,
+      "tz": "America/Chicago",
+      "label": null,
+      "status": "done",
+      "approx": null,
+      "source": "https://ir.tesla.com/",
+      "checked_at": "2026-12-23T01:48:25Z",
+      "jst": "2026-04-23T05:05",
+      "backfill": "yahoo",
+      "jst_guess": true
+    },
+    {
       "company": "VRT",
       "date": "2026-04-22",
       "time": null,
@@ -5827,6 +6581,20 @@
       "source": "https://www.intc.com/",
       "checked_at": "2026-12-21T17:31:50Z",
       "jst": "2026-04-24T05:01",
+      "backfill": "yahoo",
+      "jst_guess": true
+    },
+    {
+      "company": "MBLY",
+      "date": "2026-04-23",
+      "time": null,
+      "tz": "America/New_York",
+      "label": null,
+      "status": "done",
+      "approx": null,
+      "source": "https://ir.mobileye.com/",
+      "checked_at": "2026-12-23T01:48:28Z",
+      "jst": "2026-04-23T20:00",
       "backfill": "yahoo",
       "jst_guess": true
     },
@@ -5954,6 +6722,33 @@
       "jst": "2026-04-28T15:30"
     },
     {
+      "company": "6902",
+      "date": "2026-04-28",
+      "time": null,
+      "tz": "Asia/Tokyo",
+      "label": null,
+      "status": "done",
+      "approx": null,
+      "source": "https://www.denso.com/jp/ja/about-us/investors/",
+      "checked_at": "2026-12-23T01:48:32Z",
+      "jst": null,
+      "backfill": "yahoo"
+    },
+    {
+      "company": "NXPI",
+      "date": "2026-04-28",
+      "time": null,
+      "tz": "America/New_York",
+      "label": null,
+      "status": "done",
+      "approx": null,
+      "source": "https://investors.nxp.com/",
+      "checked_at": "2026-12-23T01:48:31Z",
+      "jst": "2026-04-29T05:05",
+      "backfill": "yahoo",
+      "jst_guess": true
+    },
+    {
       "company": "TER",
       "date": "2026-04-28",
       "time": null,
@@ -6032,6 +6827,20 @@
       "approx": null,
       "source": "https://www.microsoft.com/en-us/investor",
       "checked_at": "2026-12-21T17:23:17Z",
+      "jst": "2026-04-30T05:00",
+      "backfill": "yahoo",
+      "jst_guess": true
+    },
+    {
+      "company": "QCOM",
+      "date": "2026-04-29",
+      "time": null,
+      "tz": "America/Los_Angeles",
+      "label": null,
+      "status": "done",
+      "approx": null,
+      "source": "https://investor.qualcomm.com/",
+      "checked_at": "2026-12-23T01:48:29Z",
       "jst": "2026-04-30T05:00",
       "backfill": "yahoo",
       "jst_guess": true
@@ -6223,6 +7032,20 @@
       "jst_guess": true
     },
     {
+      "company": "UBER",
+      "date": "2026-05-06",
+      "time": null,
+      "tz": "America/New_York",
+      "label": null,
+      "status": "done",
+      "approx": null,
+      "source": "https://investor.uber.com/",
+      "checked_at": "2026-12-23T01:48:26Z",
+      "jst": "2026-05-06T19:55",
+      "backfill": "yahoo",
+      "jst_guess": true
+    },
+    {
       "company": "2802",
       "date": "2026-05-07",
       "time": "15:30",
@@ -6247,6 +7070,32 @@
       "jst": "2026-05-08T05:05",
       "backfill": "yahoo",
       "jst_guess": true
+    },
+    {
+      "company": "6758",
+      "date": "2026-05-08",
+      "time": null,
+      "tz": "Asia/Tokyo",
+      "label": null,
+      "status": "done",
+      "approx": null,
+      "source": "https://www.sony.com/ja/SonyInfo/IR/",
+      "checked_at": "2026-12-23T01:48:34Z",
+      "jst": null,
+      "backfill": "yahoo"
+    },
+    {
+      "company": "7203",
+      "date": "2026-05-08",
+      "time": null,
+      "tz": "Asia/Tokyo",
+      "label": null,
+      "status": "done",
+      "approx": null,
+      "source": "https://global.toyota/jp/ir/",
+      "checked_at": "2026-12-23T01:48:20Z",
+      "jst": null,
+      "backfill": "yahoo"
     },
     {
       "company": "4062",
@@ -6397,6 +7246,32 @@
       "jst": null
     },
     {
+      "company": "7201",
+      "date": "2026-05-13",
+      "time": null,
+      "tz": "Asia/Tokyo",
+      "label": null,
+      "status": "done",
+      "approx": null,
+      "source": "https://www.nissan-global.com/JP/IR/",
+      "checked_at": "2026-12-23T01:48:23Z",
+      "jst": null,
+      "backfill": "yahoo"
+    },
+    {
+      "company": "7276",
+      "date": "2026-05-13",
+      "time": null,
+      "tz": "Asia/Tokyo",
+      "label": null,
+      "status": "done",
+      "approx": null,
+      "source": "https://www.koito.co.jp/ir/",
+      "checked_at": "2026-12-23T01:48:35Z",
+      "jst": null,
+      "backfill": "yahoo"
+    },
+    {
       "company": "7729",
       "date": "2026-05-13",
       "time": null,
@@ -6497,6 +7372,19 @@
       "source": "https://www.swcc.co.jp/jpn/ir/meeting/calendar.html",
       "checked_at": "2026-12-22T21:45:32Z",
       "jst": null
+    },
+    {
+      "company": "7267",
+      "date": "2026-05-14",
+      "time": null,
+      "tz": "Asia/Tokyo",
+      "label": null,
+      "status": "done",
+      "approx": null,
+      "source": "https://global.honda/jp/investors/",
+      "checked_at": "2026-12-23T01:48:22Z",
+      "jst": null,
+      "backfill": "yahoo"
     },
     {
       "company": "AMAT",
@@ -6696,6 +7584,20 @@
       "jst": "2026-07-23T05:30"
     },
     {
+      "company": "TSLA",
+      "date": "2026-07-22",
+      "time": null,
+      "tz": "America/Chicago",
+      "label": null,
+      "status": "done",
+      "approx": null,
+      "source": "https://ir.tesla.com/",
+      "checked_at": "2026-12-23T01:48:25Z",
+      "jst": "2026-07-23T05:05",
+      "backfill": "yahoo",
+      "jst_guess": true
+    },
+    {
       "company": "6146",
       "date": "2026-07-23",
       "time": "16:00",
@@ -6732,6 +7634,20 @@
       "source": "https://www.intc.com/",
       "checked_at": "2026-12-21T17:31:50Z",
       "jst": "2026-07-24T05:01",
+      "backfill": "yahoo",
+      "jst_guess": true
+    },
+    {
+      "company": "MBLY",
+      "date": "2026-07-23",
+      "time": null,
+      "tz": "America/New_York",
+      "label": null,
+      "status": "done",
+      "approx": null,
+      "source": "https://ir.mobileye.com/",
+      "checked_at": "2026-12-23T01:48:28Z",
+      "jst": "2026-07-23T20:00",
       "backfill": "yahoo",
       "jst_guess": true
     },
@@ -6796,6 +7712,20 @@
       "source": "https://ir.kla.com/news-events/ir-calendar",
       "checked_at": "2026-12-22T21:45:32Z",
       "jst": "2026-07-29T06:00"
+    },
+    {
+      "company": "NXPI",
+      "date": "2026-07-28",
+      "time": null,
+      "tz": "America/New_York",
+      "label": null,
+      "status": "done",
+      "approx": null,
+      "source": "https://investors.nxp.com/",
+      "checked_at": "2026-12-23T01:48:31Z",
+      "jst": "2026-07-29T05:05",
+      "backfill": "yahoo",
+      "jst_guess": true
     },
     {
       "company": "6501",
@@ -6882,6 +7812,20 @@
       "approx": null,
       "source": "https://www.microsoft.com/en-us/investor",
       "checked_at": "2026-12-21T17:23:17Z",
+      "jst": "2026-07-30T05:00",
+      "backfill": "yahoo",
+      "jst_guess": true
+    },
+    {
+      "company": "QCOM",
+      "date": "2026-07-29",
+      "time": null,
+      "tz": "America/Los_Angeles",
+      "label": null,
+      "status": "done",
+      "approx": null,
+      "source": "https://investor.qualcomm.com/",
+      "checked_at": "2026-12-23T01:48:29Z",
       "jst": "2026-07-30T05:00",
       "backfill": "yahoo",
       "jst_guess": true
@@ -7040,6 +7984,19 @@
       "jst": null
     },
     {
+      "company": "6758",
+      "date": "2026-07-31",
+      "time": null,
+      "tz": "Asia/Tokyo",
+      "label": null,
+      "status": "done",
+      "approx": null,
+      "source": "https://www.sony.com/ja/SonyInfo/IR/",
+      "checked_at": "2026-12-23T01:48:34Z",
+      "jst": null,
+      "backfill": "yahoo"
+    },
+    {
       "company": "6762",
       "date": "2026-07-31",
       "time": "15:30",
@@ -7050,6 +8007,19 @@
       "source": "https://www.tdk.com/ja/ir/ir_events/calendar/index.html",
       "checked_at": "2026-11-21T11:19:47Z",
       "jst": "2026-07-31T15:30"
+    },
+    {
+      "company": "6902",
+      "date": "2026-07-31",
+      "time": null,
+      "tz": "Asia/Tokyo",
+      "label": null,
+      "status": "done",
+      "approx": null,
+      "source": "https://www.denso.com/jp/ja/about-us/investors/",
+      "checked_at": "2026-12-23T01:48:32Z",
+      "jst": null,
+      "backfill": "yahoo"
     },
     {
       "company": "6981",
@@ -7077,6 +8047,19 @@
       "backfill": "yahoo"
     },
     {
+      "company": "7201",
+      "date": "2026-08-03",
+      "time": null,
+      "tz": "Asia/Tokyo",
+      "label": null,
+      "status": "done",
+      "approx": null,
+      "source": "https://www.nissan-global.com/JP/IR/",
+      "checked_at": "2026-12-23T01:48:23Z",
+      "jst": null,
+      "backfill": "yahoo"
+    },
+    {
       "company": "4062",
       "date": "2026-08-04",
       "time": "15:40",
@@ -7087,6 +8070,19 @@
       "source": "https://www.ibiden.co.jp/ir/calendar/index.html",
       "checked_at": "2026-12-22T21:45:32Z",
       "jst": "2026-08-04T15:40"
+    },
+    {
+      "company": "7203",
+      "date": "2026-08-04",
+      "time": null,
+      "tz": "Asia/Tokyo",
+      "label": null,
+      "status": "done",
+      "approx": null,
+      "source": "https://global.toyota/jp/ir/",
+      "checked_at": "2026-12-23T01:48:20Z",
+      "jst": null,
+      "backfill": "yahoo"
     },
     {
       "company": "7729",
@@ -7152,6 +8148,19 @@
       "jst": null
     },
     {
+      "company": "7267",
+      "date": "2026-08-05",
+      "time": null,
+      "tz": "Asia/Tokyo",
+      "label": null,
+      "status": "done",
+      "approx": null,
+      "source": "https://global.honda/jp/investors/",
+      "checked_at": "2026-12-23T01:48:22Z",
+      "jst": null,
+      "backfill": "yahoo"
+    },
+    {
       "company": "IFX",
       "date": "2026-08-05",
       "time": null,
@@ -7176,6 +8185,20 @@
       "source": "https://investor.sandisk.com/news-events/events",
       "checked_at": "2026-12-21T21:08:36Z",
       "jst": "2026-08-06T05:30"
+    },
+    {
+      "company": "UBER",
+      "date": "2026-08-05",
+      "time": null,
+      "tz": "America/New_York",
+      "label": null,
+      "status": "done",
+      "approx": null,
+      "source": "https://investor.uber.com/",
+      "checked_at": "2026-12-23T01:48:26Z",
+      "jst": "2026-08-05T19:55",
+      "backfill": "yahoo",
+      "jst_guess": true
     },
     {
       "company": "2802",
@@ -7610,6 +8633,20 @@
       "jst": "2026-10-22T05:30"
     },
     {
+      "company": "TSLA",
+      "date": "2026-10-21",
+      "time": null,
+      "tz": "America/Chicago",
+      "label": null,
+      "status": "done",
+      "approx": null,
+      "source": "https://ir.tesla.com/",
+      "checked_at": "2026-12-23T01:48:25Z",
+      "jst": "2026-10-22T05:05",
+      "backfill": "yahoo",
+      "jst_guess": true
+    },
+    {
       "company": "6146",
       "date": "2026-10-22",
       "time": "16:00",
@@ -7645,6 +8682,20 @@
       "source": "https://www.shinetsu.co.jp/jp/ir/ir-calendar/",
       "checked_at": "2026-12-22T21:45:32Z",
       "jst": null
+    },
+    {
+      "company": "NXPI",
+      "date": "2026-10-27",
+      "time": null,
+      "tz": "America/New_York",
+      "label": null,
+      "status": "done",
+      "approx": null,
+      "source": "https://investors.nxp.com/",
+      "checked_at": "2026-12-23T01:48:31Z",
+      "jst": "2026-10-28T05:05",
+      "backfill": "yahoo",
+      "jst_guess": true
     },
     {
       "company": "3778",
@@ -7834,6 +8885,19 @@
       "jst": null
     },
     {
+      "company": "6902",
+      "date": "2026-10-29",
+      "time": null,
+      "tz": "Asia/Tokyo",
+      "label": null,
+      "status": "done",
+      "approx": null,
+      "source": "https://www.denso.com/jp/ja/about-us/investors/",
+      "checked_at": "2026-12-23T01:48:32Z",
+      "jst": null,
+      "backfill": "yahoo"
+    },
+    {
       "company": "AMZN",
       "date": "2026-10-29",
       "time": null,
@@ -7857,6 +8921,20 @@
       "source": "https://www.intc.com/",
       "checked_at": "2026-12-21T17:31:50Z",
       "jst": "2026-10-30T05:01",
+      "backfill": "yahoo",
+      "jst_guess": true
+    },
+    {
+      "company": "MBLY",
+      "date": "2026-10-29",
+      "time": null,
+      "tz": "America/New_York",
+      "label": null,
+      "status": "done",
+      "approx": null,
+      "source": "https://ir.mobileye.com/",
+      "checked_at": "2026-12-23T01:48:28Z",
+      "jst": "2026-10-29T20:00",
       "backfill": "yahoo",
       "jst_guess": true
     },
@@ -8085,6 +9163,34 @@
       "jst": "2026-11-05T06:30"
     },
     {
+      "company": "QCOM",
+      "date": "2026-11-04",
+      "time": null,
+      "tz": "America/Los_Angeles",
+      "label": null,
+      "status": "done",
+      "approx": null,
+      "source": "https://investor.qualcomm.com/",
+      "checked_at": "2026-12-23T01:48:29Z",
+      "jst": "2026-11-05T06:00",
+      "backfill": "yahoo",
+      "jst_guess": true
+    },
+    {
+      "company": "UBER",
+      "date": "2026-11-04",
+      "time": null,
+      "tz": "America/New_York",
+      "label": null,
+      "status": "done",
+      "approx": null,
+      "source": "https://investor.uber.com/",
+      "checked_at": "2026-12-23T01:48:26Z",
+      "jst": "2026-11-04T20:55",
+      "backfill": "yahoo",
+      "jst_guess": true
+    },
+    {
       "company": "3110",
       "date": "2026-11-05",
       "time": null,
@@ -8095,6 +9201,32 @@
       "source": "https://www.nittobo.co.jp/ir/calender.htm",
       "checked_at": "2026-12-22T21:45:32Z",
       "jst": null
+    },
+    {
+      "company": "6758",
+      "date": "2026-11-05",
+      "time": null,
+      "tz": "Asia/Tokyo",
+      "label": null,
+      "status": "done",
+      "approx": null,
+      "source": "https://www.sony.com/ja/SonyInfo/IR/",
+      "checked_at": "2026-12-23T01:48:34Z",
+      "jst": null,
+      "backfill": "yahoo"
+    },
+    {
+      "company": "7203",
+      "date": "2026-11-05",
+      "time": null,
+      "tz": "Asia/Tokyo",
+      "label": null,
+      "status": "done",
+      "approx": null,
+      "source": "https://global.toyota/jp/ir/",
+      "checked_at": "2026-12-23T01:48:20Z",
+      "jst": null,
+      "backfill": "yahoo"
     },
     {
       "company": "6315",
@@ -8195,6 +9327,19 @@
       "jst": "2026-11-10T14:00"
     },
     {
+      "company": "7267",
+      "date": "2026-11-10",
+      "time": null,
+      "tz": "Asia/Tokyo",
+      "label": null,
+      "status": "done",
+      "approx": null,
+      "source": "https://global.honda/jp/investors/",
+      "checked_at": "2026-12-23T01:48:22Z",
+      "jst": null,
+      "backfill": "yahoo"
+    },
+    {
       "company": "9984",
       "date": "2026-11-10",
       "time": null,
@@ -8268,6 +9413,19 @@
       "source": "https://www.swcc.co.jp/jpn/ir/meeting/calendar.html",
       "checked_at": "2026-12-22T21:45:32Z",
       "jst": null
+    },
+    {
+      "company": "7201",
+      "date": "2026-11-11",
+      "time": null,
+      "tz": "Asia/Tokyo",
+      "label": null,
+      "status": "done",
+      "approx": null,
+      "source": "https://www.nissan-global.com/JP/IR/",
+      "checked_at": "2026-12-23T01:48:23Z",
+      "jst": null,
+      "backfill": "yahoo"
     },
     {
       "company": "0981.HK",
