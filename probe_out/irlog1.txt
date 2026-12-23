@@ -1,0 +1,14 @@
+/home/runner/work/earnings-calendar/earnings-calendar/scripts/probe_ir.py:22: SyntaxWarning: invalid escape sequence '\d'
+  if re.search('robots|404|403|40\d',str(e)): break
+4568 [('https://www.daiichisankyo.co.jp/investors/', False, [('2027-04-27', None, True, '2026年度')])]
+4507 [('https://www.shionogi.com/jp/ja/investors/ir-calendar.html', False, [('2026-01-30', None, True, '2025年度第3四半期'), ('2026-05-12', None, True, '2025年度'), ('2026-08-03', '15:30', True, '2026年度第1四半期'), ('2026-10-29', '13:00', True, '2026年度第2四半期'), ('2027-02-05', '16:30', True, '2026年度第3四半期'), ('2027-05-10', '15:30', True, '2026年度')])]
+4506 [('https://www.sumitomo-pharma.co.jp/ir/', False, [('2026-11-02', None, True, '2026年度'), ('2027-01-29', '15:30', True, '2027年3月期 第3四半期')])]
+4569 [('https://www.kyorin-pharm.co.jp/ir/vision_110/performance.shtml', True, 'https://www.kyorin-pharm.co.jp/ir/vision_110/performance.shtml: 決算の日付が見つかりません')]
+4587 [('https://www.peptidream.com/ir/calendar/', False, [('2026-02-16', None, True, '2025年12月期'), ('2026-05-13', None, True, '2026年12月期 第1四半期'), ('2026-08-12', None, True, '2026年12月期 第2四半期'), ('2026-11-11', None, True, '2026年12月期 第3四半期'), ('2027-02-15', None, True, '2026年12月期')])]
+4593 [('https://www.healios.co.jp/ir/securities/', True, 'https://www.healios.co.jp/ir/securities/: 決算の日付が見つかりません')]
+4594 [('https://www.brightpathbio.com/ir/disclosure.html', True, 'https://www.brightpathbio.com/ir/disclosure.html: 決算の日付が見つかりません')]
+4582 [('https://www.symbiopharma.com/ir/ir-calendar.html', False, [('2026-02-06', None, True, '2024年12月期'), ('2026-05-08', None, True, '2025年12月期第1四半期'), ('2026-07-31', None, True, '2025年12月期中間'), ('2026-10-29', None, True, '2026年12月期第3四半期'), ('2027-02-05', None, True, '2025年12月期'), ('2027-02-12', None, True, '2026年12月期')])]
+4892 [('https://www.cyfusebio.com/ir/news/', True, [('2026-08-14', None, False, '2026年12月期第２四半期'), ('2026-11-13', None, False, '2026年12月期 第３四半期')])]
+4579 [('https://www.raqualia.co.jp/', True, '表示できませんでした: Page.goto: net::ERR_NAME_NOT_RESOLVED at https://www.raqualia.co.jp/\nCall log:')]
+5201 [('https://www.agc.com/ir/', False, [('2026-11-05', '13:00', True, '第3四半期'), ('2027-02-05', '13:00', True, None)])]
+6869 [('https://www.sysmex.co.jp/ir/news.html', True, 'https://www.sysmex.co.jp/ir/news.html: 決算の日付が見つかりません')]

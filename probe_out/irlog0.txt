@@ -1,0 +1,15 @@
+/home/runner/work/earnings-calendar/earnings-calendar/scripts/probe_ir.py:22: SyntaxWarning: invalid escape sequence '\d'
+  if re.search('robots|404|403|40\d',str(e)): break
+4502 [('https://www.takeda.com/', True, 'https://www.takeda.com/: 決算の日付が見つかりません')]
+4523 [('https://www.eisai.co.jp/', False, 'HTTP 403: https://www.eisai.co.jp/')]
+4528 [('https://www.ono-pharma.com/ja/ir/', False, [('2026-02-02', None, True, '2026年3月期 第3四半期')])]
+4521 [('https://www.kaken.co.jp/invest/stock/', True, 'https://www.kaken.co.jp/invest/stock/: 決算の日付が見つかりません')]
+219A [('https://heartseed.jp/ir/stock/overview/index.html', True, 'https://heartseed.jp/ir/stock/overview/index.html: 決算の日付が見つかりません')]
+4599 [('https://stemrim.com/investors/ir_library/', False, [('2026-12-09', None, False, '2027年７月期 第１四半期')])]
+4563 [('https://www.anges.co.jp/ir/governance', True, 'https://www.anges.co.jp/ir/governance: 決算の日付が見つかりません')]
+4575 [('https://www.canbas.co.jp/ir/policy/', True, 'https://www.canbas.co.jp/ir/policy/: 決算の日付が見つかりません')]
+4894 [('https://cuorips.co.jp/irrelation/irlibrary/', True, [('2026-08-13', None, False, '2027年3月期 第1四半期'), ('2026-11-13', None, False, '2027年3月期 第2四半期')])]
+2160 [('https://www.gnipharma.com/ir/calendar/', False, [('2026-02-13', None, True, '2025年12月期'), ('2026-05-15', None, True, '2026年12月期 第1四半期'), ('2026-08-15', None, True, '第２四半期'), ('2026-11-15', None, True, '第3四半期'), ('2027-02-15', None, True, '2026年12月期'), ('2027-05-15', None, True, '第１四半期')])]
+4901 [('https://ir.fujifilm.com/ja/investors/ir-calendar.html', False, [('2026-02-05', '14:00', True, '2026年3月期 第3四半期'), ('2026-05-12', '14:00', True, '2026年3月期'), ('2026-08-06', '15:30', True, '2027年3月期 第1四半期'), ('2026-11-09', '15:30', True, '2027年3月期 第2四半期'), ('2027-02-04', '15:30', True, '2027年3月期 第3四半期')])]
+2183 [('https://www.linical.com/investors/ir-news', True, 'https://www.linical.com/investors/ir-news: 決算の日付が見つかりません')]
+2413 [('https://corporate.m3.com/news', True, 'https://corporate.m3.com/news: 決算の日付が見つかりません')]

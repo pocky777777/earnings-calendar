@@ -1,0 +1,14 @@
+/home/runner/work/earnings-calendar/earnings-calendar/scripts/probe_ir.py:22: SyntaxWarning: invalid escape sequence '\d'
+  if re.search('robots|404|403|40\d',str(e)): break
+4503 [('https://www.astellas.com/en/investors/ir-library', True, 'https://www.astellas.com/en/investors/ir-library: 決算の日付が見つかりません')]
+4151 [('https://ir.kyowakirin.com/ja/library/events.html', True, 'https://ir.kyowakirin.com/ja/library/events.html: 決算の日付が見つかりません')]
+4516 [('https://www.nippon-shinyaku.co.jp/ir/calendar/calendar2018/', True, 'https://www.nippon-shinyaku.co.jp/ir/calendar/calendar2018/: 決算の日付が見つかりません')]
+4588 [('https://www.oncolys.com/jp/ir/ir-calendar.html', True, [('2027-05-07', None, True, '2027年12月期 第1四半期')])]
+4565 [('https://www.nxera.life/library/', False, 'HTTP 404: https://www.nxera.life/library/')]
+4884 [('https://www.kringle-pharma.com/ir_info/library/financial_statements/', True, [('2026-02-09', None, False, '2026年9月期第1四半期'), ('2026-05-11', None, False, '2026年9月期第2四半期'), ('2026-08-10', None, False, '2026年9月期第3四半期'), ('2026-11-11', None, False, '2026年9月期')])]
+4572 [('https://www.carnabio.com/japanese/ir/2026.html', False, 'HTTP 404: https://www.carnabio.com/japanese/ir/2026.html')]
+4893 [('https://www.noile-immune.com/ir/highlight/', True, 'https://www.noile-immune.com/ir/highlight/: 決算の日付が見つかりません')]
+206A [('https://prismbiolab.com/ir/', True, [('2026-11-13', None, False, '2026年９月期'), ('2026-12-03', None, True, '2026年９月期')])]
+7096 [('https://stemcell.co.jp/corporate/ir/policy/governance.php', False, 'HTTP 404: https://stemcell.co.jp/corporate/ir/policy/governance.php')]
+4974 [('https://ir.takara-bio.co.jp/', True, '表示できませんでした: Page.goto: net::ERR_NAME_NOT_RESOLVED at https://ir.takara-bio.co.jp/\nCall log')]
+8086 [('https://www.nipro.co.jp/ir/financial/', True, 'https://www.nipro.co.jp/ir/financial/: 決算の日付が見つかりません')]

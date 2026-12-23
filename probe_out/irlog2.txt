@@ -1,0 +1,14 @@
+/home/runner/work/earnings-calendar/earnings-calendar/scripts/probe_ir.py:22: SyntaxWarning: invalid escape sequence '\d'
+  if re.search('robots|404|403|40\d',str(e)): break
+4519 [('https://www.chugai-pharm.co.jp/ir/', False, [('2026-10-27', None, True, '2026年12月期第3四半期'), ('2026-10-28', None, False, '2026年12月期第3四半期'), ('2026-10-30', None, False, None), ('2027-01-28', '17:00', True, '2026年12月期')])]
+4578 [('https://www.otsuka.com/jp/ir/calendar/', False, [('2026-02-13', None, True, '2025年12月期'), ('2026-04-28', None, True, '2026年12月期 第1四半期'), ('2026-07-31', None, True, '2026年12月期 第2四半期'), ('2026-10-30', None, True, '2026年12月期 第3四半期'), ('2027-02-12', '13:30', True, '2026年12月期')])]
+4536 [('https://www.santen.com/ja/ir/stock/calendar', False, [('2026-02-05', None, True, '2026年3月期 第3四半期'), ('2026-05-12', None, True, '2026年3月期'), ('2026-08-06', None, True, '2027年3月期 第1四半期'), ('2026-11-05', None, True, '2027年3月期 第2四半期'), ('2027-02-09', None, True, '2027年3月期 第3四半期'), ('2027-05-11', None, True, '2027年3月期')])]
+4552 [('https://www.jcrpharm.co.jp/ir/library/', True, 'https://www.jcrpharm.co.jp/ir/library/: 決算の日付が見つかりません')]
+4592 [('https://www.sanbio.com/ir/faq_contract/', True, 'https://www.sanbio.com/ir/faq_contract/: 決算の日付が見つかりません')]
+4883 [('https://www.modalistx.com/', True, 'https://www.modalistx.com/: 決算の日付が見つかりません')]
+4583 [('https://www.chiome.co.jp/ir/governance/', True, 'https://www.chiome.co.jp/ir/governance/: 決算の日付が見つかりません')]
+4576 [('https://www.dwti.co.jp/ir/', True, [('2026-01-01', None, True, None), ('2026-08-19', None, True, '2026年12月期 第2四半期'), ('2027-02-12', '15:30', True, '2026年12月期 通期')])]
+190A [('https://www.chordiatherapeutics.com/ja/ir/calendar.html', False, [('2026-01-14', None, True, '2026年8月期 第1四半期'), ('2026-04-14', None, True, '2026年8月期 第2四半期'), ('2026-07-15', None, True, '2026年8月期 第3四半期'), ('2026-10-15', None, True, '2026年8月期 通期'), ('2027-01-14', None, True, '2027年8月期 第1四半期'), ('2027-04-14', None, True, '2027年8月期 第2四半期')])]
+4564 [('https://www.oncotherapy.co.jp/', True, 'https://www.oncotherapy.co.jp/: 決算の日付が見つかりません')]
+2395 [('https://www.snbl.co.jp/', True, 'https://www.snbl.co.jp/: 決算の日付が見つかりません')]
+6376 [('https://www.nikkiso.co.jp/', True, 'https://www.nikkiso.co.jp/: 決算の日付が見つかりません')]
