@@ -2,6 +2,40 @@
  "date": "2026-12-23",
  "items": [
   {
+   "title": "サムスン、GPU性能が最大33％向上した「Exynos 2700」発表 日本版Galaxy S27にも搭載か",
+   "url": "https://ascii.jp/elem/000/004/463/4463446/",
+   "source": "ASCII.jp",
+   "lang": "ja",
+   "topic": "製品・企業",
+   "companies": [
+    "005930.KS"
+   ],
+   "seen": "2026-12-23T05:45:00Z",
+   "others": []
+  },
+  {
+   "title": "イラン無人機に米企業の半導体 エヌビディア製、攻撃利用",
+   "url": "https://www.chunichi.co.jp:443/article/1357145",
+   "source": "中日新聞",
+   "lang": "ja",
+   "topic": "製品・企業",
+   "companies": [
+    "NVDA"
+   ],
+   "seen": "2026-12-23T05:00:00Z",
+   "others": []
+  },
+  {
+   "title": "浜岡原発の審査凍結、データセンター立地に影 電源余力みえにくく",
+   "url": "https://www.nikkei.com/article/DGXZQOUA21ADW0R21C26A2000000/",
+   "source": "日本経済新聞",
+   "lang": "ja",
+   "topic": "データセンター・電力",
+   "companies": [],
+   "seen": "2026-12-23T04:00:00Z",
+   "others": []
+  },
+  {
    "title": "東証前引け 日経平均は続落 671円安、AI・半導体に売り",
    "url": "https://www.nikkei.com/article/DGXZQOFL2323P0T21C26A2000000/",
    "source": "日本経済新聞",
@@ -235,7 +269,9 @@
    "topic": "規制・政策",
    "companies": [],
    "seen": "2026-12-23T00:30:00Z",
-   "others": []
+   "others": [
+    "CNA"
+   ]
   },
   {
    "title": "US chip Bill threatens suppliers and allies",
