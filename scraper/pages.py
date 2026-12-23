@@ -917,11 +917,11 @@ def about_page() -> str:
     <section class="panel note-body">
       <h2>このサイトについて</h2>
       <table class="rank-table">
-        <tr><th>サイト名</th><td>{BRAND}</td></tr>
-        <tr><th>URL</th><td><a href="{SITE}">{SITE}</a></td></tr>
-        <tr><th>運営</th><td>ひとくち決算（<a href="{YOUTUBE}" target="_blank" rel="noopener">YouTubeチャンネル</a>）</td></tr>
-        <tr><th>内容</th><td>AI・半導体、自動運転、フィジカルAI（ロボット）、創薬の関連企業について、決算発表日と発表後の株価の動きを日本時間でまとめた無料のカレンダーです。</td></tr>
-        <tr><th>更新</th><td>毎晩、各社のIRページなどから日程を取り直して自動で更新しています。</td></tr>
+        <tr><th style="white-space:nowrap">サイト名</th><td>{BRAND}</td></tr>
+        <tr><th style="white-space:nowrap">URL</th><td><a href="{SITE}">{SITE}</a></td></tr>
+        <tr><th style="white-space:nowrap">運営</th><td>ひとくち決算（<a href="{YOUTUBE}" target="_blank" rel="noopener">YouTubeチャンネル</a>）</td></tr>
+        <tr><th style="white-space:nowrap">内容</th><td>AI・半導体、自動運転、フィジカルAI（ロボット）、創薬の関連企業について、決算発表日と発表後の株価の動きを日本時間でまとめた無料のカレンダーです。</td></tr>
+        <tr><th style="white-space:nowrap">更新</th><td>毎晩、各社のIRページなどから日程を取り直して自動で更新しています。</td></tr>
       </table>
       <h2>作った理由</h2>
       <p>証券会社などの決算カレンダーは、業種ごとに絞り込みにくく、海外の会社の発表が日本時間で何日の何時なのかも分かりにくいと感じていました。気になる分野の決算だけを、日本時間でまとめて見られるようにしたのがこのサイトです。</p>
