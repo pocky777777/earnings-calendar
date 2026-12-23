@@ -1,6 +1,42 @@
 {
- "generated_at": "2026-12-23T02:39:43Z",
+ "generated_at": "2026-12-23T02:55:48Z",
  "results": {
+  "005380.KS|2026-01-29": {
+   "company": "005380.KS",
+   "date": "2026-01-29",
+   "symbol": "005380.KS",
+   "base_date": "2026-01-28",
+   "react_date": "2026-01-30",
+   "change": 0.0152,
+   "eps": null
+  },
+  "005380.KS|2026-04-23": {
+   "company": "005380.KS",
+   "date": "2026-04-23",
+   "symbol": "005380.KS",
+   "base_date": "2026-04-22",
+   "react_date": "2026-04-24",
+   "change": -0.0518,
+   "eps": null
+  },
+  "005380.KS|2026-07-23": {
+   "company": "005380.KS",
+   "date": "2026-07-23",
+   "symbol": "005380.KS",
+   "base_date": "2026-07-22",
+   "react_date": "2026-07-24",
+   "change": -0.0407,
+   "eps": null
+  },
+  "005380.KS|2026-10-29": {
+   "company": "005380.KS",
+   "date": "2026-10-29",
+   "symbol": "005380.KS",
+   "base_date": "2026-10-28",
+   "react_date": "2026-10-30",
+   "change": -0.0473,
+   "eps": null
+  },
   "005930.KS|2025-01-31": {
    "company": "005930.KS",
    "date": "2025-01-31",
@@ -88,6 +124,42 @@
    "eps": "miss",
    "eps_actual": 11462.0,
    "eps_estimate": 13710.03
+  },
+  "011070.KS|2026-01-26": {
+   "company": "011070.KS",
+   "date": "2026-01-26",
+   "symbol": "011070.KS",
+   "base_date": "2026-01-23",
+   "react_date": "2026-01-27",
+   "change": -0.0704,
+   "eps": null
+  },
+  "011070.KS|2026-04-27": {
+   "company": "011070.KS",
+   "date": "2026-04-27",
+   "symbol": "011070.KS",
+   "base_date": "2026-04-24",
+   "react_date": "2026-04-28",
+   "change": 0.0646,
+   "eps": null
+  },
+  "011070.KS|2026-07-27": {
+   "company": "011070.KS",
+   "date": "2026-07-27",
+   "symbol": "011070.KS",
+   "base_date": "2026-07-24",
+   "react_date": "2026-07-28",
+   "change": -0.1776,
+   "eps": null
+  },
+  "011070.KS|2026-10-27": {
+   "company": "011070.KS",
+   "date": "2026-10-27",
+   "symbol": "011070.KS",
+   "base_date": "2026-10-26",
+   "react_date": "2026-10-28",
+   "change": 0.0027,
+   "eps": null
   },
   "012330.KS|2026-01-28": {
    "company": "012330.KS",
@@ -477,6 +549,24 @@
    "eps_actual": 17.5,
    "eps_estimate": 16.06
   },
+  "2533.HK|2026-03-31": {
+   "company": "2533.HK",
+   "date": "2026-03-31",
+   "symbol": "2533.HK",
+   "base_date": "2026-03-31",
+   "react_date": "2026-04-01",
+   "change": -0.0251,
+   "eps": null
+  },
+  "2533.HK|2026-08-31": {
+   "company": "2533.HK",
+   "date": "2026-08-31",
+   "symbol": "2533.HK",
+   "base_date": "2026-08-31",
+   "react_date": "2026-09-01",
+   "change": 0.1321,
+   "eps": null
+  },
   "2802|2025-02-03": {
    "company": "2802",
    "date": "2025-02-03",
@@ -703,6 +793,105 @@
    "eps": "miss",
    "eps_actual": -89.73,
    "eps_estimate": 30.54
+  },
+  "3132|2025-02-03": {
+   "company": "3132",
+   "date": "2025-02-03",
+   "symbol": "3132.T",
+   "base_date": "2025-02-03",
+   "react_date": "2025-02-04",
+   "change": -0.0612,
+   "eps": null
+  },
+  "3132|2025-05-07": {
+   "company": "3132",
+   "date": "2025-05-07",
+   "symbol": "3132.T",
+   "base_date": "2025-05-07",
+   "react_date": "2025-05-08",
+   "change": -0.0565,
+   "eps": null
+  },
+  "3132|2025-07-28": {
+   "company": "3132",
+   "date": "2025-07-28",
+   "symbol": "3132.T",
+   "base_date": "2025-07-28",
+   "react_date": "2025-07-29",
+   "change": 0.0211,
+   "eps": null
+  },
+  "3132|2025-10-27": {
+   "company": "3132",
+   "date": "2025-10-27",
+   "symbol": "3132.T",
+   "base_date": "2025-10-27",
+   "react_date": "2025-10-28",
+   "change": 0.0042,
+   "eps": null
+  },
+  "3132|2026-02-02": {
+   "company": "3132",
+   "date": "2026-02-02",
+   "symbol": "3132.T",
+   "base_date": "2026-02-02",
+   "react_date": "2026-02-03",
+   "change": 0.0554,
+   "eps": null
+  },
+  "3132|2026-05-11": {
+   "company": "3132",
+   "date": "2026-05-11",
+   "symbol": "3132.T",
+   "base_date": "2026-05-11",
+   "react_date": "2026-05-12",
+   "change": -0.0029,
+   "eps": null
+  },
+  "3132|2026-07-27": {
+   "company": "3132",
+   "date": "2026-07-27",
+   "symbol": "3132.T",
+   "base_date": "2026-07-27",
+   "react_date": "2026-07-28",
+   "change": -0.1389,
+   "eps": null
+  },
+  "3132|2026-11-02": {
+   "company": "3132",
+   "date": "2026-11-02",
+   "symbol": "3132.T",
+   "base_date": "2026-11-02",
+   "react_date": "2026-11-04",
+   "change": -0.0761,
+   "eps": null
+  },
+  "336A|2026-05-14": {
+   "company": "336A",
+   "date": "2026-05-14",
+   "symbol": "336A.T",
+   "base_date": "2026-05-14",
+   "react_date": "2026-05-15",
+   "change": 0.0889,
+   "eps": null
+  },
+  "336A|2026-08-07": {
+   "company": "336A",
+   "date": "2026-08-07",
+   "symbol": "336A.T",
+   "base_date": "2026-08-07",
+   "react_date": "2026-08-10",
+   "change": -0.1023,
+   "eps": null
+  },
+  "336A|2026-11-12": {
+   "company": "336A",
+   "date": "2026-11-12",
+   "symbol": "336A.T",
+   "base_date": "2026-11-12",
+   "react_date": "2026-11-13",
+   "change": 0.2188,
+   "eps": null
   },
   "3436|2025-02-07": {
    "company": "3436",
@@ -1116,6 +1305,60 @@
    "eps_actual": 97.78,
    "eps_estimate": 77.25
   },
+  "4420|2025-11-14": {
+   "company": "4420",
+   "date": "2025-11-14",
+   "symbol": "4420.T",
+   "base_date": "2025-11-14",
+   "react_date": "2025-11-17",
+   "change": -0.1025,
+   "eps": null
+  },
+  "4420|2026-02-13": {
+   "company": "4420",
+   "date": "2026-02-13",
+   "symbol": "4420.T",
+   "base_date": "2026-02-13",
+   "react_date": "2026-02-16",
+   "change": 0.0488,
+   "eps": null
+  },
+  "4420|2026-11-12": {
+   "company": "4420",
+   "date": "2026-11-12",
+   "symbol": "4420.T",
+   "base_date": "2026-11-12",
+   "react_date": "2026-11-13",
+   "change": -0.0049,
+   "eps": null
+  },
+  "4440|2025-10-14": {
+   "company": "4440",
+   "date": "2025-10-14",
+   "symbol": "4440.T",
+   "base_date": "2025-10-14",
+   "react_date": "2025-10-15",
+   "change": 0.0036,
+   "eps": null
+  },
+  "4440|2026-01-09": {
+   "company": "4440",
+   "date": "2026-01-09",
+   "symbol": "4440.T",
+   "base_date": "2026-01-09",
+   "react_date": "2026-01-13",
+   "change": 0.0561,
+   "eps": null
+  },
+  "4440|2026-10-09": {
+   "company": "4440",
+   "date": "2026-10-09",
+   "symbol": "4440.T",
+   "base_date": "2026-10-09",
+   "react_date": "2026-10-13",
+   "change": -0.0534,
+   "eps": null
+  },
   "4667|2026-02-12": {
    "company": "4667",
    "date": "2026-02-12",
@@ -1195,6 +1438,39 @@
    "eps": "beat",
    "eps_actual": 50.07,
    "eps_estimate": 45.07
+  },
+  "543A|2026-05-14": {
+   "company": "543A",
+   "date": "2026-05-14",
+   "symbol": "543A.T",
+   "base_date": "2026-05-14",
+   "react_date": "2026-05-15",
+   "change": 0.0863,
+   "eps": "beat",
+   "eps_actual": 92.21,
+   "eps_estimate": 39.39
+  },
+  "543A|2026-08-12": {
+   "company": "543A",
+   "date": "2026-08-12",
+   "symbol": "543A.T",
+   "base_date": "2026-08-12",
+   "react_date": "2026-08-13",
+   "change": 0.0037,
+   "eps": "beat",
+   "eps_actual": 91.22,
+   "eps_estimate": 13.6
+  },
+  "543A|2026-11-10": {
+   "company": "543A",
+   "date": "2026-11-10",
+   "symbol": "543A.T",
+   "base_date": "2026-11-10",
+   "react_date": "2026-11-11",
+   "change": 0.0561,
+   "eps": "beat",
+   "eps_actual": 6.89,
+   "eps_estimate": 5.78
   },
   "5706|2025-02-12": {
    "company": "5706",
@@ -1636,6 +1912,33 @@
    "eps_actual": 62.15,
    "eps_estimate": 33.99
   },
+  "581A|2026-07-14": {
+   "company": "581A",
+   "date": "2026-07-14",
+   "symbol": "581A.T",
+   "base_date": "2026-07-14",
+   "react_date": "2026-07-15",
+   "change": 0.2041,
+   "eps": null
+  },
+  "593A|2026-08-14": {
+   "company": "593A",
+   "date": "2026-08-14",
+   "symbol": "593A.T",
+   "base_date": "2026-08-14",
+   "react_date": "2026-08-17",
+   "change": -0.0461,
+   "eps": null
+  },
+  "593A|2026-11-13": {
+   "company": "593A",
+   "date": "2026-11-13",
+   "symbol": "593A.T",
+   "base_date": "2026-11-13",
+   "react_date": "2026-11-16",
+   "change": 0.0379,
+   "eps": null
+  },
   "6146|2025-10-29": {
    "company": "6146",
    "date": "2025-10-29",
@@ -1701,6 +2004,50 @@
    "eps": "miss",
    "eps_actual": 425.33,
    "eps_estimate": 459.93
+  },
+  "6301|2026-01-30": {
+   "company": "6301",
+   "date": "2026-01-30",
+   "symbol": "6301.T",
+   "base_date": "2026-01-30",
+   "react_date": "2026-02-02",
+   "change": 0.0479,
+   "eps": "beat",
+   "eps_actual": 104.02,
+   "eps_estimate": 96.83
+  },
+  "6301|2026-04-28": {
+   "company": "6301",
+   "date": "2026-04-28",
+   "symbol": "6301.T",
+   "base_date": "2026-04-28",
+   "react_date": "2026-04-30",
+   "change": -0.0436,
+   "eps": "beat",
+   "eps_actual": 118.08,
+   "eps_estimate": 109.53
+  },
+  "6301|2026-07-29": {
+   "company": "6301",
+   "date": "2026-07-29",
+   "symbol": "6301.T",
+   "base_date": "2026-07-29",
+   "react_date": "2026-07-30",
+   "change": -0.0245,
+   "eps": "beat",
+   "eps_actual": 107.2,
+   "eps_estimate": 96.05
+  },
+  "6301|2026-10-29": {
+   "company": "6301",
+   "date": "2026-10-29",
+   "symbol": "6301.T",
+   "base_date": "2026-10-29",
+   "react_date": "2026-10-30",
+   "change": -0.0187,
+   "eps": "miss",
+   "eps_actual": 107.86,
+   "eps_estimate": 115.0
   },
   "6315|2025-02-06": {
    "company": "6315",
@@ -1866,6 +2213,17 @@
    "eps": "beat",
    "eps_actual": 83.13,
    "eps_estimate": 64.48
+  },
+  "6473|2026-10-29": {
+   "company": "6473",
+   "date": "2026-10-29",
+   "symbol": "6473.T",
+   "base_date": "2026-10-29",
+   "react_date": "2026-10-30",
+   "change": -0.0339,
+   "eps": "miss",
+   "eps_actual": 24.87,
+   "eps_estimate": 27.36
   },
   "6501|2025-01-31": {
    "company": "6501",
@@ -2857,6 +3215,50 @@
    "eps_actual": 119.72,
    "eps_estimate": 229.84
   },
+  "6971|2026-02-02": {
+   "company": "6971",
+   "date": "2026-02-02",
+   "symbol": "6971.T",
+   "base_date": "2026-02-02",
+   "react_date": "2026-02-03",
+   "change": 0.1133,
+   "eps": "beat",
+   "eps_actual": 30.97,
+   "eps_estimate": 21.71
+  },
+  "6971|2026-04-30": {
+   "company": "6971",
+   "date": "2026-04-30",
+   "symbol": "6971.T",
+   "base_date": "2026-04-30",
+   "react_date": "2026-05-01",
+   "change": 0.0133,
+   "eps": "beat",
+   "eps_actual": 32.12,
+   "eps_estimate": 12.08
+  },
+  "6971|2026-07-30": {
+   "company": "6971",
+   "date": "2026-07-30",
+   "symbol": "6971.T",
+   "base_date": "2026-07-30",
+   "react_date": "2026-07-31",
+   "change": 0.0397,
+   "eps": "beat",
+   "eps_actual": 46.2,
+   "eps_estimate": 26.38
+  },
+  "6971|2026-11-02": {
+   "company": "6971",
+   "date": "2026-11-02",
+   "symbol": "6971.T",
+   "base_date": "2026-11-02",
+   "react_date": "2026-11-04",
+   "change": -0.074,
+   "eps": "miss",
+   "eps_actual": 10.53,
+   "eps_estimate": 25.65
+  },
   "6981|2025-02-03": {
    "company": "6981",
    "date": "2025-02-03",
@@ -3121,6 +3523,39 @@
    "eps_actual": 65.28,
    "eps_estimate": 56.38
   },
+  "7259|2026-04-28": {
+   "company": "7259",
+   "date": "2026-04-28",
+   "symbol": "7259.T",
+   "base_date": "2026-04-28",
+   "react_date": "2026-04-30",
+   "change": 0.0796,
+   "eps": "beat",
+   "eps_actual": 88.03,
+   "eps_estimate": 50.17
+  },
+  "7259|2026-07-31": {
+   "company": "7259",
+   "date": "2026-07-31",
+   "symbol": "7259.T",
+   "base_date": "2026-07-31",
+   "react_date": "2026-08-03",
+   "change": -0.0362,
+   "eps": "beat",
+   "eps_actual": 44.48,
+   "eps_estimate": 43.16
+  },
+  "7259|2026-10-29": {
+   "company": "7259",
+   "date": "2026-10-29",
+   "symbol": "7259.T",
+   "base_date": "2026-10-29",
+   "react_date": "2026-10-30",
+   "change": 0.0198,
+   "eps": "miss",
+   "eps_actual": 25.75,
+   "eps_estimate": 44.05
+  },
   "7267|2025-02-13": {
    "company": "7267",
    "date": "2025-02-13",
@@ -3208,6 +3643,50 @@
    "eps": "miss",
    "eps_actual": 16.91,
    "eps_estimate": 50.28
+  },
+  "7270|2026-02-06": {
+   "company": "7270",
+   "date": "2026-02-06",
+   "symbol": "7270.T",
+   "base_date": "2026-02-06",
+   "react_date": "2026-02-09",
+   "change": -0.0892,
+   "eps": "miss",
+   "eps_actual": -9.52,
+   "eps_estimate": 96.23
+  },
+  "7270|2026-05-15": {
+   "company": "7270",
+   "date": "2026-05-15",
+   "symbol": "7270.T",
+   "base_date": "2026-05-15",
+   "react_date": "2026-05-18",
+   "change": -0.0711,
+   "eps": "miss",
+   "eps_actual": 11.12,
+   "eps_estimate": 57.81
+  },
+  "7270|2026-08-05": {
+   "company": "7270",
+   "date": "2026-08-05",
+   "symbol": "7270.T",
+   "base_date": "2026-08-05",
+   "react_date": "2026-08-06",
+   "change": 0.016,
+   "eps": "miss",
+   "eps_actual": 69.02,
+   "eps_estimate": 97.33
+  },
+  "7270|2026-11-10": {
+   "company": "7270",
+   "date": "2026-11-10",
+   "symbol": "7270.T",
+   "base_date": "2026-11-10",
+   "react_date": "2026-11-11",
+   "change": -0.0303,
+   "eps": "beat",
+   "eps_actual": 75.63,
+   "eps_estimate": 62.03
   },
   "7276|2025-01-30": {
    "company": "7276",
@@ -3644,6 +4123,144 @@
    "eps": "beat",
    "eps_actual": 93.86,
    "eps_estimate": 85.01
+  },
+  "9432|2026-08-06": {
+   "company": "9432",
+   "date": "2026-08-06",
+   "symbol": "9432.T",
+   "base_date": "2026-08-06",
+   "react_date": "2026-08-07",
+   "change": 0.0259,
+   "eps": "beat",
+   "eps_actual": 3.38,
+   "eps_estimate": 3.07
+  },
+  "9432|2026-11-04": {
+   "company": "9432",
+   "date": "2026-11-04",
+   "symbol": "9432.T",
+   "base_date": "2026-11-04",
+   "react_date": "2026-11-05",
+   "change": 0.0055,
+   "eps": "miss",
+   "eps_actual": 2.77,
+   "eps_estimate": 3.31
+  },
+  "9434|2026-02-09": {
+   "company": "9434",
+   "date": "2026-02-09",
+   "symbol": "9434.T",
+   "base_date": "2026-02-09",
+   "react_date": "2026-02-10",
+   "change": -0.0052,
+   "eps": "beat",
+   "eps_actual": 2.82,
+   "eps_estimate": 2.7
+  },
+  "9434|2026-05-11": {
+   "company": "9434",
+   "date": "2026-05-11",
+   "symbol": "9434.T",
+   "base_date": "2026-05-11",
+   "react_date": "2026-05-12",
+   "change": -0.0113,
+   "eps": "miss",
+   "eps_actual": 1.31,
+   "eps_estimate": 1.6
+  },
+  "9434|2026-08-04": {
+   "company": "9434",
+   "date": "2026-08-04",
+   "symbol": "9434.T",
+   "base_date": "2026-08-04",
+   "react_date": "2026-08-05",
+   "change": 0.0472,
+   "eps": "beat",
+   "eps_actual": 3.09,
+   "eps_estimate": 2.82
+  },
+  "9434|2026-11-09": {
+   "company": "9434",
+   "date": "2026-11-09",
+   "symbol": "9434.T",
+   "base_date": "2026-11-09",
+   "react_date": "2026-11-10",
+   "change": -0.0193,
+   "eps": "beat",
+   "eps_actual": 4.43,
+   "eps_estimate": 3.89
+  },
+  "9474|2026-01-30": {
+   "company": "9474",
+   "date": "2026-01-30",
+   "symbol": "9474.T",
+   "base_date": "2026-01-30",
+   "react_date": "2026-02-02",
+   "change": -0.0324,
+   "eps": null
+  },
+  "9474|2026-04-27": {
+   "company": "9474",
+   "date": "2026-04-27",
+   "symbol": "9474.T",
+   "base_date": "2026-04-27",
+   "react_date": "2026-04-28",
+   "change": -0.0011,
+   "eps": null
+  },
+  "9474|2026-07-29": {
+   "company": "9474",
+   "date": "2026-07-29",
+   "symbol": "9474.T",
+   "base_date": "2026-07-29",
+   "react_date": "2026-07-30",
+   "change": -0.0418,
+   "eps": null
+  },
+  "9474|2026-10-29": {
+   "company": "9474",
+   "date": "2026-10-29",
+   "symbol": "9474.T",
+   "base_date": "2026-10-29",
+   "react_date": "2026-10-30",
+   "change": 0.0241,
+   "eps": null
+  },
+  "9660.HK|2025-03-21": {
+   "company": "9660.HK",
+   "date": "2025-03-21",
+   "symbol": "9660.HK",
+   "base_date": "2025-03-21",
+   "react_date": "2025-03-24",
+   "change": -0.0264,
+   "eps": null
+  },
+  "9660.HK|2025-08-27": {
+   "company": "9660.HK",
+   "date": "2025-08-27",
+   "symbol": "9660.HK",
+   "base_date": "2025-08-27",
+   "react_date": "2025-08-28",
+   "change": 0.1474,
+   "eps": null
+  },
+  "9660.HK|2026-03-19": {
+   "company": "9660.HK",
+   "date": "2026-03-19",
+   "symbol": "9660.HK",
+   "base_date": "2026-03-19",
+   "react_date": "2026-03-20",
+   "change": 0.0124,
+   "eps": null
+  },
+  "9660.HK|2026-08-31": {
+   "company": "9660.HK",
+   "date": "2026-08-31",
+   "symbol": "9660.HK",
+   "base_date": "2026-08-31",
+   "react_date": "2026-09-01",
+   "change": -0.0265,
+   "eps": null
   },
   "9984|2025-02-12": {
    "company": "9984",
@@ -4740,6 +5357,17 @@
    "eps": "miss",
    "eps_actual": 1.01,
    "eps_estimate": 1.39
+  },
+  "BB|2026-12-17": {
+   "company": "BB",
+   "date": "2026-12-17",
+   "symbol": "BB",
+   "base_date": "2026-12-17",
+   "react_date": "2026-12-18",
+   "change": 0.0863,
+   "eps": "beat",
+   "eps_actual": 0.09,
+   "eps_estimate": 0.05
   },
   "BESI|2025-02-20": {
    "company": "BESI",
