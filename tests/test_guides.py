@@ -1,0 +1,51 @@
+"""銘柄ごとのくわしい解説（drug_guides.json → docs/drug/）。"""
+import json
+
+from scraper import guides
+from scraper.pages import ROOT, company_plans, plan_text, section_of, section_url
+
+COMPANIES = json.loads((ROOT / "companies.json").read_text(encoding="utf-8"))["companies"]
+NAMES = {c["id"]: c["name"] for c in COMPANIES}
+
+
+def test_guides_are_well_formed():
+    assert guides.problems(guides.load(), set(NAMES)) == []
+
+
+def test_guess_needs_a_reason():
+    g = json.loads(json.dumps(guides.load()[0]))
+    g["when"][0] = ["2027年", "申請", "", "guess"]
+    assert guides.problems([g], set(NAMES))
+
+
+def test_page_separates_guesses_from_announcements():
+    items = guides.load()
+    g = next(x for x in items if x["id"] == "219A")
+    html = guides.guide_page(g, items, NAMES, None)
+    assert html.count("推測の理由：") == sum(w[3] == "guess" for w in g["when"]) > 0
+    assert "ハートシードの治験・承認はいつ？" in html and "HS-001の効果は？" in html and "オンコリスとの比較" in html
+    assert "投資の助言ではありません" in html and '"FAQPage"' in html
+
+
+def test_build_removes_old_pages(tmp_path):
+    (tmp_path / "drug").mkdir()
+    (tmp_path / "drug" / "OLD.html").write_text("x")
+    made = guides.build(guides.load(), NAMES, {}, tmp_path)
+    assert not (tmp_path / "drug" / "OLD.html").exists()
+    assert all((tmp_path / p).exists() for p in made) and "bio-guide.html" in made
+
+
+def test_menu_place():
+    assert section_of("drug/219A.html", "bio") == "guide.html"
+    assert section_url("guide.html", "car") == "car.html"
+
+
+def test_company_page_links_to_guide():
+    c = next(x for x in COMPANIES if x["id"] == "4588")
+    g = next(x for x in guides.load() if x["id"] == "4588")
+    assert "../drug/4588.html" in company_plans(c, [], "bio", g)
+    assert company_plans(c, [], "bio") == ""
+
+
+def test_plan_text():
+    assert plan_text([{"approx": "2027年内", "title": "薬の承認"}]) == "2027年内に「薬の承認」"

@@ -404,3 +404,23 @@ a.btn-analysis, a.btn-analysis:hover { color: #fff; }
 .ms-sub { font-size: 14px; margin: 14px 0 0; }
 .wk-body .ms-list { padding: 0 16px; }
 #month-milestones { margin-top: 16px; }
+
+/* 銘柄ごとのくわしい解説（docs/drug/） */
+.guide .next-body p { line-height: 1.85; }
+.guide .next-body > .ms-list, .guide .next-body > .faq { margin: 0; padding: 0; }
+.guide .status-table th, .guide .status-table td { white-space: normal; }
+.guide .guide-versus, .guide .guide-effect { min-width: 0; }
+.guide-versus { width: 100%; table-layout: fixed; }
+.guide-versus th[scope="row"] { font-weight: 400; }
+.guide-versus thead th:first-child { width: 24%; }
+.guide .next-body > ul:not(.ms-list) { padding-left: 20px; line-height: 1.85; }
+.guide-facts { display: grid; grid-template-columns: 112px minmax(0, 1fr); gap: 8px 12px; margin: 0; }
+.guide-facts dt { color: var(--muted); }
+.guide-facts dd { margin: 0; font-weight: 700; }
+.guide-table { min-width: 980px; }
+.guide-table th[scope="row"] { min-width: 132px; }
+.guide-table .is-here { background: var(--orange-soft); }
+.guide-effect { width: 100%; }
+.guide-effect th[scope="row"] { width: 46%; text-align: left; font-weight: 400; }
+.guide-effect td { font-weight: 700; }
+.guide-calc { padding: 10px 14px; background: var(--sub); border-left: 4px solid var(--navy); font-weight: 700; }

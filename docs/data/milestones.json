@@ -653,6 +653,27 @@
    "state": "plan"
   },
   {
+   "id": "data-chordia",
+   "industry": "bio",
+   "companies": [
+    "190A"
+   ],
+   "kind": "data",
+   "title": "rogocekib、白血病の飲み薬の治験で第2相に進むかの判断",
+   "short": "rogocekibの第2相への判断",
+   "note": "結果そのものではなく、次の段階に進むかを決める時期の目標です。",
+   "approx": "2027年の中ごろ",
+   "from": "2027-05-01",
+   "to": "2027-08-31",
+   "source_name": "コーディアの決算説明会",
+   "source": "https://finance.logmi.jp/articles/385957",
+   "checked": "2026-12-23",
+   "kind_name": "治験の結果",
+   "start": "2027-05-01",
+   "end": "2027-08-31",
+   "state": "plan"
+  },
+  {
    "id": "data-heartseed",
    "industry": "bio",
    "companies": [
@@ -948,6 +969,27 @@
    "start": "2027-11-05",
    "until": "2027-11-08",
    "end": "2027-11-08",
+   "state": "plan"
+  },
+  {
+   "id": "data-canbas",
+   "industry": "bio",
+   "companies": [
+    "4575"
+   ],
+   "kind": "data",
+   "title": "CBP501、膵臓がんの薬の欧州の第3相が終わる時期",
+   "short": "CBP501の第3相の終わり",
+   "note": "会社の見込みです。患者の集まり方などで大きく変わることがあります。",
+   "approx": "2029年前半",
+   "from": "2029-01-01",
+   "to": "2029-06-30",
+   "source_name": "キャンバスのブログ",
+   "source": "https://www.canbas.co.jp/post-4016/",
+   "checked": "2026-12-23",
+   "kind_name": "治験の結果",
+   "start": "2029-01-01",
+   "end": "2029-06-30",
    "state": "plan"
   }
  ]
