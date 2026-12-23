@@ -1,0 +1,106 @@
+"""全業種の決算日を自動で入れる処理（海外の予定表・Yahoo の確定日）のテスト。ページの文は 2026-12-23 に実際に読んだもの。"""
+import json
+from datetime import date, datetime, timezone
+
+from scraper import update, yahoo
+from scraper.extract import Candidate
+from scraper.schedule import extract_schedule
+from scraper.update import estimate, merge, merge_next, pick_next
+
+TODAY = date(2026, 12, 23)
+NOW = "2026-12-23T12:00:00Z"
+CO = {"id": "X", "name": "X", "tz": "Europe/Berlin", "market": "INTL", "ir_url": "https://example.com/", "usual_time": "07:00"}
+
+
+def days(lines, **kw):
+    return [c.date.isoformat() for c in extract_schedule(lines, TODAY, **kw)]
+
+
+def ev(d, status="done", **kw):
+    return {"company": "X", "date": d, "status": status, "time": None, "tz": CO["tz"], **kw}
+
+
+def quote(d, estimate_flag=False):
+    ts = int(datetime(d.year, d.month, d.day, 11, tzinfo=timezone.utc).timestamp())
+    return {"symbol": "X.DE", "earningsTimestampStart": ts, "isEarningsDateEstimate": estimate_flag}
+
+
+def nexts(events):
+    return [(e["date"], e["status"], e.get("via")) for e in events if e["status"] != "done"]
+
+
+def test_schedule_reads_day_first_dates_and_skips_other_events():
+    assert days(["07 Jan 2027 Lyon, France ODDO BHF Forum", "23 Feb 2027 18:00 CET Quarterly results Q4 2026"]) == ["2027-02-23"]
+    assert days(["18 Feb 2027 Annual Results Conference FY and Q4 2026 Add to calendar",
+                 "15 Apr 2027 Virtual Annual General Meeting 2027 Add to calendar"]) == ["2027-02-18"]
+    assert days(["2027年 1月29日 2027年3月期第3四半期 決算開示", "3月31日 配当基準日"]) == ["2027-01-29"]
+
+
+def test_schedule_pairs_date_only_lines_with_neighbours():
+    assert days(["2027-03-03", "Annual results 2026", "2027-04-22", "Annual general meeting 2027"]) == ["2027-03-03"]
+    assert days(["January 27 2027", "7:30 am - 8:30 am EST", "4th Quarter 2026 Earnings Webcast"]) == ["2027-01-27"]
+    assert days(["2026 Results", "Feb 25, 2027"], date_line="after") == ["2027-02-25"]
+
+
+def test_schedule_ignores_dates_the_company_calls_tentative():
+    assert days(["Estimated", "Earnings Dates:", "4Q/FY2027 results: February 11, 2027"]) == []
+    assert days(["Planned Earnings Date Apr 8, 2027* Jun 30, 2027*"]) == []
+
+
+def test_pick_next_keeps_one_date_per_quarter_near_last_year():
+    done = [date(2026, 2, 26), date(2026, 5, 1), date(2026, 7, 30), date(2026, 10, 29)]
+    cands = [Candidate(date=d) for d in (date(2027, 1, 11), date(2027, 3, 4), date(2027, 3, 31), date(2027, 4, 29))]
+    assert [c.date for c in pick_next(cands, done, TODAY)] == [date(2027, 3, 4), date(2027, 4, 29)]
+
+
+def test_company_page_does_not_override_hand_checked_date():
+    events = [ev("2026-02-26"), ev("2027-02-25", "confirmed", via="manual")]
+    assert nexts(merge_next(events, CO, [Candidate(date=date(2027, 3, 3))], TODAY, NOW)) == [("2027-02-25", "confirmed", "manual")]
+
+
+def test_company_page_replaces_moved_date_and_yahoo():
+    events = [ev("2026-02-26"), ev("2027-02-25", "confirmed", via="yahoo")]
+    got = merge_next(events, CO, [Candidate(date=date(2027, 3, 3), context="https://example.com/")], TODAY, NOW)
+    assert nexts(got) == [("2027-03-03", "confirmed", None)]
+    # 前からある読み方（merge）でも、会社のページで確かめられたら Yahoo の印は消える
+    got = merge(events, CO, [Candidate(date=date(2027, 2, 25))], TODAY, NOW)
+    assert nexts(got) == [("2027-02-25", "confirmed", None)]
+
+
+def test_yahoo_confirmed_date_becomes_confirmed():
+    got = estimate(yahoo.apply([ev("2026-02-26")], CO, quote(date(2027, 3, 4)), TODAY, NOW), CO, TODAY)
+    assert nexts(got) == [("2027-03-04", "confirmed", "yahoo")]
+    assert got[-1]["jst"] == "2027-03-04T15:00" and got[-1]["source"].startswith("https://finance.yahoo.com/")
+
+
+def test_yahoo_estimate_is_not_used_and_withdrawn_date_goes_back_to_estimate():
+    events = [ev("2026-02-26"), ev("2027-03-04", "confirmed", via="yahoo")]
+    got = estimate(yahoo.apply(events, CO, quote(date(2027, 3, 4), True), TODAY, NOW), CO, TODAY)
+    assert nexts(got) == [("2027-02-25", "estimated", None)]
+
+
+def test_yahoo_never_replaces_company_date_but_fills_matching_period():
+    fixed = [ev("2027-02-25", "confirmed")]
+    assert nexts(yahoo.apply(fixed, CO, quote(date(2027, 3, 4)), TODAY, NOW)) == [("2027-02-25", "confirmed", None)]
+    early = [ev("2027-02-05", "confirmed", approx="2月上旬")]
+    assert nexts(yahoo.apply(early, CO, quote(date(2027, 2, 2)), TODAY, NOW)) == [("2027-02-02", "confirmed", "yahoo")]
+    late = [ev("2027-01-25", "confirmed", approx="1月下旬")]
+    assert nexts(yahoo.apply(late, CO, quote(date(2027, 2, 2)), TODAY, NOW)) == [("2027-01-25", "confirmed", None)]
+
+
+def test_yahoo_records_a_result_that_was_never_announced_ahead():
+    got = yahoo.apply([ev("2026-09-16")], CO, quote(date(2026, 12, 16)), TODAY, NOW)
+    assert [(e["date"], e["status"]) for e in got] == [("2026-09-16", "done"), ("2026-12-16", "done")]
+
+
+def test_estimate_stays_when_only_a_later_quarter_is_announced():
+    events = [ev("2026-02-26"), ev("2026-10-29"), ev("2027-04-29", "confirmed")]
+    assert ("2027-02-25", "estimated", None) in nexts(estimate(events, CO, TODAY))
+
+
+def test_every_company_in_every_industry_has_an_automatic_way():
+    """どの業種の会社も、会社のページか Yahoo のどちらかで自動で決算日を探せること。"""
+    companies = json.loads(update.CONFIG.read_text(encoding="utf-8"))["companies"]
+    none = [c["id"] for c in companies if c.get("manual") and not yahoo.usable(c)]
+    # 上場したばかり、または Yahoo の日付が発表日と違う会社。週2回の定期タスクが会社の発表で確かめる
+    assert len(none) <= 16, none

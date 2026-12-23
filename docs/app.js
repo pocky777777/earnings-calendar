@@ -224,6 +224,7 @@
   const badge = (ev) => { const [t, c] = badgeOf(ev); return el("span", { class: `badge ${c}` }, t); };
   const statusText = (ev) => {
     if (ev.status === "confirmed" && ev.approx) return `${ev.approx}（会社発表・日付は未定）`;
+    if (ev.status === "confirmed" && ev.via === "yahoo") return "確定（Yahoo Finance の決算予定日）";
     return { confirmed: "確定（会社発表）", estimated: "予想（前年同期などから推定）", done: "発表済み" }[ev.status];
   };
   const whenText = (ev) => {
@@ -400,7 +401,7 @@
   function renderLegends() {
     for (const box of $$("[data-legend]")) {
       box.replaceChildren(
-        el("span", {}, el("span", { class: "badge b-conf" }, "確定"), "会社が発表した日付"),
+        el("span", {}, el("span", { class: "badge b-conf" }, "確定"), "決まった日付（会社の発表か、Yahoo Finance の確定日）"),
         el("span", {}, el("span", { class: "badge b-est" }, "予想"), "前年同期から推定（会社発表で自動置換）"),
         el("span", {}, el("span", { class: "badge b-approx" }, "下旬"), "時期のみ発表"),
         el("span", {}, el("span", { class: "badge b-up" }, "好決算 ▲"), el("span", { class: "badge b-down" }, "予想未達 ▼"), "1株利益が市場予想を上回った／下回った"),
@@ -715,10 +716,9 @@
     const body = state.data.companies.filter((c) => companyVisible(c)).map((c) => {
       const st = state.data.status?.[c.id] || {};
       const next = nextEventOf(c.id, today);
-      const okCell = st.manual ? el("span", { class: "na", title: "会社のサイトが自動取得を断っているため、会社の発表を見て手で入力しています" }, "手入力")
-        : st.ok === true ? el("span", { class: "ok", title: st.message || "" }, "成功")
+      const okCell = st.ok === true ? el("span", { class: "ok", title: st.message || "" }, st.source ? "成功" : "成功（Yahoo）")
         : st.ok === false ? el("span", { class: "ng", title: st.message || "" }, "失敗（前回の値を表示中）")
-        : el("span", { class: "na", title: st.message || "" }, "未実行");
+        : el("span", { class: "na", title: st.message || "" }, st.checked_at ? "週2回確認" : "未実行");
       return el("tr", {},
         el("td", { class: "mono" }, c.id),
         el("td", {}, favButton(c, renderList), " ", el("a", { href: `c/${encodeURIComponent(c.id)}.html` }, c.name)),

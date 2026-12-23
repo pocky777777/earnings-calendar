@@ -33,7 +33,7 @@ def test_repository_manual_file_is_valid():
     from scraper.update import CONFIG, MANUAL
     ids = {c["id"]: c for c in json.loads(CONFIG.read_text(encoding="utf-8"))["companies"]}
     for cid, cands in load_manual(MANUAL).items():
-        assert ids[cid].get("manual"), f"{cid} は companies.json で manual になっていない"
+        assert cid in ids, f"{cid} は companies.json にない"
         assert all(c.context.startswith("https://") for c in cands), "出典URLが必要"
 
 

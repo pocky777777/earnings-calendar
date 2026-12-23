@@ -126,7 +126,7 @@
         }
       ],
       "manual": true,
-      "manual_reason": "自動取得プログラムからのアクセスを会社のサイトが断っているため、manual_dates.json に手で書く（2026-11-23 確認）",
+      "manual_reason": "会社のサイトが自動取得を断っているか、予定のページから決算日を機械で読めないため、Yahoo Finance の確定日と、週2回の確認（manual_dates.json）で補う（2026-12-23 確認）",
       "about": "通信用の半導体と、グーグルなど大手IT向けの専用AIチップ（カスタムASIC）を設計する会社。ソフトウェア事業も持ちます。"
     },
     {
@@ -166,7 +166,7 @@
         }
       ],
       "manual": true,
-      "manual_reason": "自動取得プログラムからのアクセスを会社のサイトが断っているため、manual_dates.json に手で書く（2026-11-23 確認）",
+      "manual_reason": "会社のサイトが自動取得を断っているか、予定のページから決算日を機械で読めないため、Yahoo Finance の確定日と、週2回の確認（manual_dates.json）で補う（2026-12-23 確認）",
       "quote": "ASML.AS",
       "about": "最先端チップに欠かせないEUV露光装置を世界で唯一作る会社。受注額が半導体投資の先行きの目安になります。"
     },
@@ -187,7 +187,7 @@
         }
       ],
       "manual": true,
-      "manual_reason": "自動取得プログラムからのアクセスを会社のサイトが断っているため、manual_dates.json に手で書く（2026-11-23 確認）",
+      "manual_reason": "会社のサイトが自動取得を断っているか、予定のページから決算日を機械で読めないため、Yahoo Finance の確定日と、週2回の確認（manual_dates.json）で補う（2026-12-23 確認）",
       "about": "成膜・エッチングなど幅広い工程の装置を持つ、世界最大級の半導体製造装置メーカーです。"
     },
     {
@@ -303,11 +303,11 @@
       "sources": [
         {
           "url": "https://investor.atmeta.com/investor-events/default.aspx",
-          "render": true
+          "render": true,
+          "style": "calendar",
+          "next_only": true
         }
       ],
-      "manual": true,
-      "manual_reason": "自動取得プログラムからのアクセスを会社のサイトが断っているため、manual_dates.json に手で書く（2026-11-23 確認）",
       "about": "フェイスブックやインスタグラムの会社。AIへの設備投資を大きく増やしていて、その計画がAI関連株を動かします。"
     },
     {
@@ -347,12 +347,12 @@
       "ir_url": "https://investor.oracle.com/",
       "sources": [
         {
-          "url": "https://investor.oracle.com/events-and-presentations/default.aspx",
-          "render": true
+          "url": "https://investor.oracle.com/",
+          "render": true,
+          "style": "calendar",
+          "next_only": true
         }
       ],
-      "manual": true,
-      "manual_reason": "自動取得プログラムからのアクセスを会社のサイトが断っているため、manual_dates.json に手で書く（2026-11-23 確認）",
       "about": "データベースの会社から、AI向けクラウドの大型契約で急成長。受注残高（RPO）の数字が注目されます。"
     },
     {
@@ -371,7 +371,7 @@
         }
       ],
       "manual": true,
-      "manual_reason": "2026-11-19 に上場したばかりでIRページがまだ整っておらず、自動取得を断っている可能性もあるため、manual_dates.json に手で書く（2026-12-04 追加）",
+      "manual_reason": "会社のサイトが自動取得を断っているか、予定のページから決算日を機械で読めないため、Yahoo Finance の確定日と、週2回の確認（manual_dates.json）で補う（2026-12-23 確認）",
       "quote": null,
       "about": "AI「Claude」を開発する会社。2026年11月に上場しました。計算資源への投資が、半導体やデータセンター関連の需要につながります。"
     },
@@ -564,11 +564,12 @@
       "ir_url": "https://www.alibabagroup.com/en-US/ir-home",
       "sources": [
         {
-          "url": "https://www.alibabagroup.com/en-US/ir-home"
+          "url": "https://www.alibabagroup.com/en-US/ir-news-filings",
+          "style": "calendar",
+          "date_line": "after",
+          "next_only": true
         }
       ],
-      "manual": true,
-      "manual_reason": "会社のIRサイトが海外のサイトで、日付の書き方も会社ごとに違うため、manual_dates.json に手で書く（2026-12-17 追加）",
       "quote": "9988.HK",
       "about": "中国のネット通販とクラウドの最大手。中国のAI投資の動きを見るうえで代表的な会社です。"
     },
@@ -585,11 +586,11 @@
       "ir_url": "https://www.tencent.com/en-us/investors.html",
       "sources": [
         {
-          "url": "https://www.tencent.com/en-us/investors.html"
+          "url": "https://www.tencent.com/en-us/investors.html",
+          "date_line": "after",
+          "next_only": true
         }
       ],
-      "manual": true,
-      "manual_reason": "会社のIRサイトが海外のサイトで、日付の書き方も会社ごとに違うため、manual_dates.json に手で書く（2026-12-17 追加）",
       "about": "中国のSNS（WeChat）とゲームの大手。自社のAIモデルとデータセンターにも投資しています。"
     },
     {
@@ -609,7 +610,7 @@
         }
       ],
       "manual": true,
-      "manual_reason": "会社のIRサイトが海外のサイトで、日付の書き方も会社ごとに違うため、manual_dates.json に手で書く（2026-12-17 追加）",
+      "manual_reason": "会社のサイトが自動取得を断っているか、予定のページから決算日を機械で読めないため、Yahoo Finance の確定日と、週2回の確認（manual_dates.json）で補う（2026-12-23 確認）",
       "quote": "9888.HK",
       "about": "中国の検索最大手で、AIモデル「ERNIE」と自動運転に力を入れています。",
       "also": {
@@ -633,7 +634,7 @@
         }
       ],
       "manual": true,
-      "manual_reason": "会社のIRサイトが海外のサイトで、日付の書き方も会社ごとに違うため、manual_dates.json に手で書く（2026-12-17 追加）",
+      "manual_reason": "会社のサイトが自動取得を断っているか、予定のページから決算日を機械で読めないため、Yahoo Finance の確定日と、週2回の確認（manual_dates.json）で補う（2026-12-23 確認）",
       "about": "中国最大の半導体受託製造（ファウンドリ）。中国の半導体の自給の動きを映す会社です。"
     },
     {
@@ -649,11 +650,11 @@
       "ir_url": "https://www.mediatek.com/investor-relations",
       "sources": [
         {
-          "url": "https://www.mediatek.com/investor-relations"
+          "url": "https://www.mediatek.com/investor-relations",
+          "date_line": "after",
+          "next_only": true
         }
       ],
-      "manual": true,
-      "manual_reason": "会社のIRサイトが海外のサイトで、日付の書き方も会社ごとに違うため、manual_dates.json に手で書く（2026-12-17 追加）",
       "about": "台湾のスマホ向け半導体の大手。大手IT向けの専用AIチップにも事業を広げています。車載向けのチップにも広げています。",
       "also": {
         "car": "車の頭脳（半導体）"
@@ -676,7 +677,7 @@
         }
       ],
       "manual": true,
-      "manual_reason": "会社のIRサイトが海外のサイトで、日付の書き方も会社ごとに違うため、manual_dates.json に手で書く（2026-12-17 追加）",
+      "manual_reason": "会社のサイトが自動取得を断っているか、予定のページから決算日を機械で読めないため、Yahoo Finance の確定日と、週2回の確認（manual_dates.json）で補う（2026-12-23 確認）",
       "about": "スマホなどのチップの設計図（CPUの設計）を貸す英国の会社。ソフトバンクグループが大株主です。車載コンピューターの設計にも広く使われています。",
       "also": {
         "car": "車の頭脳（半導体）",
@@ -700,7 +701,7 @@
         }
       ],
       "manual": true,
-      "manual_reason": "会社のIRサイトが海外のサイトで、日付の書き方も会社ごとに違うため、manual_dates.json に手で書く（2026-12-17 追加）",
+      "manual_reason": "会社のサイトが自動取得を断っているか、予定のページから決算日を機械で読めないため、Yahoo Finance の確定日と、週2回の確認（manual_dates.json）で補う（2026-12-23 確認）",
       "about": "世界最大の電子機器の受託製造。iPhoneの組み立てに加え、AIサーバーの組み立てが大きく伸びています。"
     },
     {
@@ -720,7 +721,7 @@
         }
       ],
       "manual": true,
-      "manual_reason": "会社のIRサイトが海外のサイトで、日付の書き方も会社ごとに違うため、manual_dates.json に手で書く（2026-12-17 追加）",
+      "manual_reason": "会社のサイトが自動取得を断っているか、予定のページから決算日を機械で読めないため、Yahoo Finance の確定日と、週2回の確認（manual_dates.json）で補う（2026-12-23 確認）",
       "about": "韓国の総合電機。メモリで世界大手で、HBMの巻き返しと受託製造の行方が注目されます。決算の前に速報値を出します。テスラの運転支援用チップの受託製造も手がけます。",
       "also": {
         "car": "車の頭脳（半導体）"
@@ -739,11 +740,11 @@
       "ir_url": "https://www.asm.com/investors",
       "sources": [
         {
-          "url": "https://www.asm.com/investors"
+          "url": "https://www.asm.com/calendar",
+          "style": "calendar",
+          "next_only": true
         }
       ],
-      "manual": true,
-      "manual_reason": "会社のIRサイトが海外のサイトで、日付の書き方も会社ごとに違うため、manual_dates.json に手で書く（2026-12-17 追加）",
       "quote": "ASM.AS",
       "about": "オランダの製造装置メーカー。原子層成膜（ALD）装置で首位で、最先端チップ向けの需要が伸びています。"
     },
@@ -760,11 +761,11 @@
       "ir_url": "https://www.besi.com/investor-relations/financial-calendar/",
       "sources": [
         {
-          "url": "https://www.besi.com/investor-relations/financial-calendar/"
+          "url": "https://www.besi.com/investor-relations/financial-calendar/",
+          "style": "calendar",
+          "next_only": true
         }
       ],
-      "manual": true,
-      "manual_reason": "会社のIRサイトが海外のサイトで、日付の書き方も会社ごとに違うため、manual_dates.json に手で書く（2026-12-17 追加）",
       "quote": "BESI.AS",
       "about": "オランダの製造装置メーカー。チップを積み重ねる「ハイブリッドボンディング」装置で注目されています。"
     },
@@ -781,11 +782,12 @@
       "ir_url": "https://www.infineon.com/about/investor",
       "sources": [
         {
-          "url": "https://www.infineon.com/about/investor"
+          "url": "https://www.infineon.com/about/investor",
+          "render": true,
+          "style": "calendar",
+          "next_only": true
         }
       ],
-      "manual": true,
-      "manual_reason": "会社のIRサイトが海外のサイトで、日付の書き方も会社ごとに違うため、manual_dates.json に手で書く（2026-12-17 追加）",
       "quote": "IFX.DE",
       "about": "ドイツのパワー半導体の大手。自動車向けに加え、AIデータセンターの電源向けが伸びています。",
       "also": {
@@ -806,11 +808,11 @@
       "ir_url": "https://www.se.com/ww/en/about-us/investor-relations/financial-results.jsp",
       "sources": [
         {
-          "url": "https://www.se.com/ww/en/about-us/investor-relations/financial-results.jsp"
+          "url": "https://www.se.com/ww/en/about-us/investor-relations/financial-calendar-and-events/",
+          "style": "calendar",
+          "next_only": true
         }
       ],
-      "manual": true,
-      "manual_reason": "会社のIRサイトが海外のサイトで、日付の書き方も会社ごとに違うため、manual_dates.json に手で書く（2026-12-17 追加）",
       "quote": "SU.PA",
       "about": "フランスの電気設備の大手。データセンターの配電と冷却の設備を手がけます。"
     },
@@ -1199,7 +1201,7 @@
         }
       ],
       "manual": true,
-      "manual_reason": "自動取得プログラムからのアクセスを会社のサイトが断っているため、manual_dates.json に手で書く（2026-11-23 確認）",
+      "manual_reason": "会社のサイトが自動取得を断っているか、予定のページから決算日を機械で読めないため、Yahoo Finance の確定日と、週2回の確認（manual_dates.json）で補う（2026-12-23 確認）",
       "about": "電子部品と電池の大手。スマホ用の小型電池やセンサーに強みがあります。",
       "also": {
         "robot": "関節・部品"
@@ -1238,7 +1240,7 @@
         }
       ],
       "manual": true,
-      "manual_reason": "自動取得プログラムからのアクセスを会社のサイトが断っているため、manual_dates.json に手で書く（2026-11-23 確認）",
+      "manual_reason": "会社のサイトが自動取得を断っているか、予定のページから決算日を機械で読めないため、Yahoo Finance の確定日と、週2回の確認（manual_dates.json）で補う（2026-12-23 確認）",
       "about": "ポンプの大手で、ウエハーを平らに磨くCMP装置も作っています。"
     },
     {
@@ -1411,8 +1413,14 @@
       "ir_url": "https://ir.supermicro.com/",
       "about": "AIサーバーの組み立て大手。エヌビディアのGPUを積んだサーバーや液冷のラックを大手IT向けに作っています。",
       "lang": "en",
-      "manual": true,
-      "manual_reason": "2026-12-22 追加。IRページの自動取得はまだ設定していないため、会社が日付を出したら manual_dates.json に書く。それまでは過去の発表日（Yahoo Finance の記録）から推定する"
+      "sources": [
+        {
+          "url": "https://ir.supermicro.com/events-and-presentations/default.aspx",
+          "render": true,
+          "style": "calendar",
+          "next_only": true
+        }
+      ]
     },
     {
       "id": "INTC",
@@ -1426,8 +1434,12 @@
       "ir_url": "https://www.intc.com/",
       "about": "パソコン・サーバー用CPUの大手。受託製造（ファウンドリ）事業の立て直しと、米国政府などからの出資が注目されています。",
       "lang": "en",
-      "manual": true,
-      "manual_reason": "2026-12-22 追加。IRページの自動取得はまだ設定していないため、会社が日付を出したら manual_dates.json に書く。それまでは過去の発表日（Yahoo Finance の記録）から推定する"
+      "sources": [
+        {
+          "url": "https://www.intc.com/news-events/ir-calendar",
+          "next_only": true
+        }
+      ]
     },
     {
       "id": "ALAB",
@@ -1442,7 +1454,7 @@
       "about": "AIサーバーの中でGPUやメモリをつなぐ接続用チップの会社。2024年に上場し、急成長しています。",
       "lang": "en",
       "manual": true,
-      "manual_reason": "2026-12-22 追加。IRページの自動取得はまだ設定していないため、会社が日付を出したら manual_dates.json に書く。それまでは過去の発表日（Yahoo Finance の記録）から推定する"
+      "manual_reason": "会社のサイトが自動取得を断っているか、予定のページから決算日を機械で読めないため、Yahoo Finance の確定日と、週2回の確認（manual_dates.json）で補う（2026-12-23 確認）"
     },
     {
       "id": "CRWV",
@@ -1456,8 +1468,14 @@
       "ir_url": "https://investors.coreweave.com/",
       "about": "AI向けのGPUクラウドの会社。2025年に上場し、エヌビディアのGPUを大量に買ってAI企業に貸しています。",
       "lang": "en",
-      "manual": true,
-      "manual_reason": "2026-12-22 追加。IRページの自動取得はまだ設定していないため、会社が日付を出したら manual_dates.json に書く。それまでは過去の発表日（Yahoo Finance の記録）から推定する"
+      "sources": [
+        {
+          "url": "https://investors.coreweave.com/events-and-presentations/default.aspx",
+          "render": true,
+          "style": "calendar",
+          "next_only": true
+        }
+      ]
     },
     {
       "id": "GEV",
@@ -1471,8 +1489,13 @@
       "ir_url": "https://www.gevernova.com/investors",
       "about": "ガスタービンや送電設備の大手。データセンターの電力需要の増加で、発電設備の受注が伸びています。",
       "lang": "en",
-      "manual": true,
-      "manual_reason": "2026-12-22 追加。IRページの自動取得はまだ設定していないため、会社が日付を出したら manual_dates.json に書く。それまでは過去の発表日（Yahoo Finance の記録）から推定する"
+      "sources": [
+        {
+          "url": "https://www.gevernova.com/investors/events",
+          "style": "calendar",
+          "next_only": true
+        }
+      ]
     },
     {
       "id": "7741",
@@ -1486,8 +1509,12 @@
       "ir_url": "https://www.hoya.com/investor/",
       "about": "眼鏡レンズの大手で、半導体の回路の原版に使うマスクブランクス（EUV向けを含む）で高いシェアを持っています。",
       "lang": "ja",
-      "manual": true,
-      "manual_reason": "2026-12-22 追加。IRページの自動取得はまだ設定していないため、会社が日付を出したら manual_dates.json に書く。それまでは過去の発表日（Yahoo Finance の記録）から推定する"
+      "sources": [
+        {
+          "url": "https://www.hoya.com/investor/calendar/",
+          "next_only": true
+        }
+      ]
     },
     {
       "id": "5706",
@@ -1500,8 +1527,12 @@
       "ir_url": "https://www.mitsui-kinzoku.com/ir/",
       "about": "非鉄金属の会社。AIサーバーの基板に使う極薄の銅箔で高いシェアを持っています。",
       "lang": "ja",
-      "manual": true,
-      "manual_reason": "2026-12-22 追加。IRページの自動取得はまだ設定していないため、会社が日付を出したら manual_dates.json に書く。それまでは過去の発表日（Yahoo Finance の記録）から推定する"
+      "sources": [
+        {
+          "url": "https://www.mitsui-kinzoku.com/toushi/event/",
+          "next_only": true
+        }
+      ]
     },
     {
       "id": "6890",
@@ -1514,8 +1545,12 @@
       "ir_url": "https://www.ferrotec.co.jp/ir/",
       "about": "半導体の製造装置に使う部品（真空シール・石英・セラミックス）と、ウエハーの再生などを手がけます。",
       "lang": "ja",
-      "manual": true,
-      "manual_reason": "2026-12-22 追加。IRページの自動取得はまだ設定していないため、会社が日付を出したら manual_dates.json に書く。それまでは過去の発表日（Yahoo Finance の記録）から推定する"
+      "sources": [
+        {
+          "url": "https://www.ferrotec.co.jp/ir/ir_calendar.php",
+          "next_only": true
+        }
+      ]
     },
     {
       "id": "7203",
@@ -1590,7 +1625,7 @@
         }
       ],
       "manual": true,
-      "manual_reason": "自動取得プログラムからのアクセスを会社のサイトが断っているため、manual_dates.json に手で書く（2026-12-23 確認）",
+      "manual_reason": "会社のサイトが自動取得を断っているか、予定のページから決算日を機械で読めないため、Yahoo Finance の確定日と、週2回の確認（manual_dates.json）で補う（2026-12-23 確認）",
       "about": "電気自動車の大手。無人タクシー（ロボタクシー）と自動運転ソフトの進み具合が、決算のたびに注目されます。",
       "also": {
         "robot": "ロボットをつくる"
@@ -1610,12 +1645,12 @@
       "ir_url": "https://investor.uber.com/",
       "sources": [
         {
-          "url": "https://investor.uber.com/news-events/default.aspx",
-          "render": true
+          "url": "https://investor.uber.com/",
+          "render": true,
+          "style": "calendar",
+          "next_only": true
         }
       ],
-      "manual": true,
-      "manual_reason": "ニュース一覧の日付が決算日ではなく記事の掲載日なので、manual_dates.json に手で書く（2026-12-23 確認）",
       "about": "配車アプリの世界大手。自動運転の会社と組み、アプリから無人タクシーを呼べる地域を広げています。"
     },
     {
@@ -1637,7 +1672,7 @@
         }
       ],
       "manual": true,
-      "manual_reason": "自動取得プログラムからのアクセスを会社のサイトが断っているため、manual_dates.json に手で書く（2026-12-23 確認）",
+      "manual_reason": "会社のサイトが自動取得を断っているか、予定のページから決算日を機械で読めないため、Yahoo Finance の確定日と、週2回の確認（manual_dates.json）で補う（2026-12-23 確認）",
       "about": "運転支援用のカメラと画像処理チップの大手。世界の自動車メーカーに納めています。",
       "also": {
         "robot": "ロボットをつくる"
@@ -1663,7 +1698,7 @@
         }
       ],
       "manual": true,
-      "manual_reason": "ニュース一覧から決算日を読み取れないため、manual_dates.json に手で書く（2026-12-23 確認）",
+      "manual_reason": "会社のサイトが自動取得を断っているか、予定のページから決算日を機械で読めないため、Yahoo Finance の確定日と、週2回の確認（manual_dates.json）で補う（2026-12-23 確認）",
       "about": "スマホ用半導体の大手。車の画面や運転支援を動かす車載向けの半導体を伸ばしています。",
       "also": {
         "robot": "ロボットの頭脳と目"
@@ -1687,7 +1722,7 @@
         }
       ],
       "manual": true,
-      "manual_reason": "自動取得プログラムからのアクセスを会社のサイトが断っているため、manual_dates.json に手で書く（2026-12-23 確認）",
+      "manual_reason": "会社のサイトが自動取得を断っているか、予定のページから決算日を機械で読めないため、Yahoo Finance の確定日と、週2回の確認（manual_dates.json）で補う（2026-12-23 確認）",
       "about": "車載半導体の大手。レーダーや車のネットワーク向けに強く、自動車の生産の先行きを映します。"
     },
     {
@@ -1708,7 +1743,7 @@
         }
       ],
       "manual": true,
-      "manual_reason": "自動取得プログラムからのアクセスを会社のサイトが断っているため、manual_dates.json に手で書く（2026-12-23 確認）",
+      "manual_reason": "会社のサイトが自動取得を断っているか、予定のページから決算日を機械で読めないため、Yahoo Finance の確定日と、週2回の確認（manual_dates.json）で補う（2026-12-23 確認）",
       "about": "自動車部品の世界大手。運転支援用のセンサーや車載コンピューターを手がけます。",
       "also": {
         "robot": "ロボットをつくる"
@@ -1732,7 +1767,7 @@
         }
       ],
       "manual": true,
-      "manual_reason": "年間の予定がPDFで出るため、manual_dates.json に手で書く（2026-12-23 追加）",
+      "manual_reason": "会社のサイトが自動取得を断っているか、予定のページから決算日を機械で読めないため、Yahoo Finance の確定日と、週2回の確認（manual_dates.json）で補う（2026-12-23 確認）",
       "about": "画像センサーの世界大手。車の目になる車載カメラ向けにも広げています。",
       "also": {
         "robot": "ロボットの頭脳と目"
@@ -1769,11 +1804,10 @@
       "ir_url": "https://www.aisantec.co.jp/ir/",
       "sources": [
         {
-          "url": "https://www.aisantec.co.jp/ir/calender/"
+          "url": "https://www.aisantec.co.jp/ir/calender/",
+          "next_only": true
         }
       ],
-      "manual": true,
-      "manual_reason": "IRカレンダーに決算ではない日付が混ざるため、manual_dates.json に手で書く（2026-12-23 確認）",
       "about": "測量ソフトの会社。自動運転に使う高精度の3次元地図や、実証実験の支援を手がけます。"
     },
     {
@@ -1790,11 +1824,11 @@
       "ir_url": "https://ir.aptiv.com/",
       "sources": [
         {
-          "url": "https://ir.aptiv.com/"
+          "url": "https://ir.aptiv.com/events-and-presentations/default.aspx",
+          "render": true,
+          "next_only": true
         }
       ],
-      "manual": true,
-      "manual_reason": "海外の会社で、日付の書き方が会社ごとに違うため、manual_dates.json に手で書く（2026-12-23 追加）",
       "about": "運転支援用のレーダーやコンピューターの大手。2026年4月に電線（ワイヤーハーネス）の事業を分け、センサーとソフトに軸足を移しました。"
     },
     {
@@ -1815,7 +1849,7 @@
         }
       ],
       "manual": true,
-      "manual_reason": "海外の会社で、日付の書き方が会社ごとに違うため、manual_dates.json に手で書く（2026-12-23 追加）",
+      "manual_reason": "会社のサイトが自動取得を断っているか、予定のページから決算日を機械で読めないため、Yahoo Finance の確定日と、週2回の確認（manual_dates.json）で補う（2026-12-23 確認）",
       "about": "カナダの自動車部品の世界大手。カメラやレーダーのほか、車の組み立ての受託も手がけます。"
     },
     {
@@ -1836,7 +1870,7 @@
         }
       ],
       "manual": true,
-      "manual_reason": "海外の会社で、日付の書き方が会社ごとに違うため、manual_dates.json に手で書く（2026-12-23 追加）",
+      "manual_reason": "会社のサイトが自動取得を断っているか、予定のページから決算日を機械で読めないため、Yahoo Finance の確定日と、週2回の確認（manual_dates.json）で補う（2026-12-23 確認）",
       "quote": "AMV0.DE",
       "about": "ドイツの自動車部品大手コンチネンタルから2025年に分かれた会社。レーダーや運転支援システムを手がけます。"
     },
@@ -1854,11 +1888,11 @@
       "ir_url": "https://www.valeo.com/en/calendar-and-contacts/",
       "sources": [
         {
-          "url": "https://www.valeo.com/en/calendar-and-contacts/"
+          "url": "https://www.valeo.com/en/calendar-and-contacts/",
+          "style": "calendar",
+          "next_only": true
         }
       ],
-      "manual": true,
-      "manual_reason": "海外の会社で、日付の書き方が会社ごとに違うため、manual_dates.json に手で書く（2026-12-23 追加）",
       "about": "フランスの自動車部品大手。超音波センサー、カメラ、LiDARなど、車の目になる部品に強みがあります。"
     },
     {
@@ -1879,7 +1913,7 @@
         }
       ],
       "manual": true,
-      "manual_reason": "海外の会社で、日付の書き方が会社ごとに違うため、manual_dates.json に手で書く（2026-12-23 追加）",
+      "manual_reason": "会社のサイトが自動取得を断っているか、予定のページから決算日を機械で読めないため、Yahoo Finance の確定日と、週2回の確認（manual_dates.json）で補う（2026-12-23 確認）",
       "about": "韓国の現代自動車グループの部品会社。運転支援用のセンサーや電装部品を手がけます。",
       "backfill": false,
       "also": {
@@ -1904,7 +1938,7 @@
         }
       ],
       "manual": true,
-      "manual_reason": "海外の会社で、日付の書き方が会社ごとに違うため、manual_dates.json に手で書く（2026-12-23 追加）",
+      "manual_reason": "会社のサイトが自動取得を断っているか、予定のページから決算日を機械で読めないため、Yahoo Finance の確定日と、週2回の確認（manual_dates.json）で補う（2026-12-23 確認）",
       "about": "中国のLiDAR（光で周りの形をつかむセンサー）の大手。自動運転車のほか、ロボット向けも伸びています。",
       "also": {
         "robot": "ロボットの頭脳と目"
@@ -1928,7 +1962,7 @@
         }
       ],
       "manual": true,
-      "manual_reason": "海外の会社で、日付の書き方が会社ごとに違うため、manual_dates.json に手で書く（2026-12-23 追加）",
+      "manual_reason": "会社のサイトが自動取得を断っているか、予定のページから決算日を機械で読めないため、Yahoo Finance の確定日と、週2回の確認（manual_dates.json）で補う（2026-12-23 確認）",
       "about": "車載向けの画像センサーと電力用半導体の大手。車の目と電気の制御の両方を支えます。"
     },
     {
@@ -1949,7 +1983,7 @@
         }
       ],
       "manual": true,
-      "manual_reason": "海外の会社で、日付の書き方が会社ごとに違うため、manual_dates.json に手で書く（2026-12-23 追加）",
+      "manual_reason": "会社のサイトが自動取得を断っているか、予定のページから決算日を機械で読めないため、Yahoo Finance の確定日と、週2回の確認（manual_dates.json）で補う（2026-12-23 確認）",
       "about": "中国の自動運転の会社。無人タクシーを中国の大都市で広げています。"
     },
     {
@@ -1966,11 +2000,12 @@
       "ir_url": "https://ir.weride.ai/",
       "sources": [
         {
-          "url": "https://ir.weride.ai/"
+          "url": "https://ir.weride.ai/news-events/events",
+          "style": "calendar",
+          "date_line": "after",
+          "next_only": true
         }
       ],
-      "manual": true,
-      "manual_reason": "海外の会社で、日付の書き方が会社ごとに違うため、manual_dates.json に手で書く（2026-12-23 追加）",
       "about": "中国の自動運転の会社。無人タクシーや無人バスを、中東など海外でも走らせています。"
     },
     {
@@ -2010,7 +2045,7 @@
         }
       ],
       "manual": true,
-      "manual_reason": "IRページから決算日を機械で読み取れないため、manual_dates.json に手で書く（2026-12-23 確認）",
+      "manual_reason": "会社のサイトが自動取得を断っているか、予定のページから決算日を機械で読めないため、Yahoo Finance の確定日と、週2回の確認（manual_dates.json）で補う（2026-12-23 確認）",
       "about": "トラックとバスの大手。自動運転のトラック・バスを2027年度に事業化する計画で、ティアフォーに出資しています。"
     },
     {
@@ -2026,11 +2061,12 @@
       "ir_url": "https://archion.co.jp/ir/",
       "sources": [
         {
-          "url": "https://archion.co.jp/ir/"
+          "url": "https://archion.co.jp/ir/calendar/",
+          "render": true,
+          "style": "calendar",
+          "next_only": true
         }
       ],
-      "manual": true,
-      "manual_reason": "IRページから決算日を機械で読み取れないため、manual_dates.json に手で書く（2026-12-23 確認）",
       "backfill": false,
       "about": "日野自動車と三菱ふそうが統合し、2026年4月に上場した商用車の会社。トラックの自動運転を両社で進めます。"
     },
@@ -2066,11 +2102,10 @@
       "ir_url": "https://tier4.co.jp/",
       "sources": [
         {
-          "url": "https://tier4.co.jp/"
+          "url": "https://tier4.co.jp/ir/ir-calendar?hsLang=ja",
+          "next_only": true
         }
       ],
-      "manual": true,
-      "manual_reason": "IRページから決算日を機械で読み取れないため、manual_dates.json に手で書く（2026-12-23 確認）",
       "about": "自動運転ソフト「Autoware」の開発を率いる会社。2026年7月に上場しました。"
     },
     {
@@ -2086,11 +2121,11 @@
       "ir_url": "https://goinc.jp/ir/",
       "sources": [
         {
-          "url": "https://goinc.jp/ir/"
+          "url": "https://goinc.jp/ir/calendar/",
+          "render": true,
+          "next_only": true
         }
       ],
-      "manual": true,
-      "manual_reason": "IRページから決算日を機械で読み取れないため、manual_dates.json に手で書く（2026-12-23 確認）",
       "about": "タクシー配車アプリの大手。ウェイモ、日本交通と組み、東京で自動運転タクシーの準備を進めています。"
     },
     {
@@ -2143,11 +2178,11 @@
       "ir_url": "https://holdings.macnica.co.jp/investors/",
       "sources": [
         {
-          "url": "https://holdings.macnica.co.jp/investors/"
+          "url": "https://holdings.macnica.co.jp/investors/calendar/",
+          "render": true,
+          "next_only": true
         }
       ],
-      "manual": true,
-      "manual_reason": "IRページから決算日を機械で読み取れないため、manual_dates.json に手で書く（2026-12-23 確認）",
       "backfill": false,
       "about": "半導体商社の大手。自動運転バス「EVO」の導入と運行の支援を各地で進めています。",
       "also": {
@@ -2171,7 +2206,7 @@
         }
       ],
       "manual": true,
-      "manual_reason": "自動取得プログラムからのアクセスを会社のサイトが断っているため、manual_dates.json に手で書く（2026-12-23 確認）",
+      "manual_reason": "会社のサイトが自動取得を断っているか、予定のページから決算日を機械で読めないため、Yahoo Finance の確定日と、週2回の確認（manual_dates.json）で補う（2026-12-23 確認）",
       "about": "損害保険の大手。ティアフォーの筆頭株主で、自動運転向けの保険も手がけます。"
     },
     {
@@ -2187,11 +2222,11 @@
       "ir_url": "https://www.witz-inc.co.jp/ir/",
       "sources": [
         {
-          "url": "https://www.witz-inc.co.jp/ir/"
+          "url": "https://www.witz-inc.co.jp/ir/calendar/",
+          "render": true,
+          "next_only": true
         }
       ],
-      "manual": true,
-      "manual_reason": "IRページから決算日を機械で読み取れないため、manual_dates.json に手で書く（2026-12-23 確認）",
       "about": "車載ソフトの会社。車のシステムの安全性を確かめる技術に強みがあります。"
     },
     {
@@ -2207,11 +2242,11 @@
       "ir_url": "https://www.esol.co.jp/ir/",
       "sources": [
         {
-          "url": "https://www.esol.co.jp/ir/"
+          "url": "https://www.esol.co.jp/ir/schedule.html",
+          "render": true,
+          "next_only": true
         }
       ],
-      "manual": true,
-      "manual_reason": "IRページから決算日を機械で読み取れないため、manual_dates.json に手で書く（2026-12-23 確認）",
       "about": "車載コンピューター向けの基本ソフト（OS）の会社。自動運転ソフトの土台を手がけます。"
     },
     {
@@ -2303,12 +2338,12 @@
       "ir_url": "https://www.zenrin.co.jp/company/ir/index.html",
       "sources": [
         {
-          "url": "https://www.zenrin.co.jp/ir/calendar/"
+          "url": "https://www.zenrin.co.jp/ir/calendar/",
+          "style": "calendar",
+          "next_only": true
         }
       ],
-      "about": "地図の大手。カーナビ用の地図から、自動運転向けの高精度な地図まで手がけます。",
-      "manual": true,
-      "manual_reason": "IRカレンダーの説明会の日付が決算発表の日に混ざるため、manual_dates.json に手で書く（2026-12-23 確認）"
+      "about": "地図の大手。カーナビ用の地図から、自動運転向けの高精度な地図まで手がけます。"
     },
     {
       "id": "6741",
@@ -2328,7 +2363,7 @@
         }
       ],
       "manual": true,
-      "manual_reason": "IRページから決算日を機械で読み取れないため、manual_dates.json に手で書く（2026-12-23 確認）",
+      "manual_reason": "会社のサイトが自動取得を断っているか、予定のページから決算日を機械で読めないため、Yahoo Finance の確定日と、週2回の確認（manual_dates.json）で補う（2026-12-23 確認）",
       "about": "信号機の大手。信号の情報を車に伝えるなど、道路の側から自動運転を支えます。"
     },
     {
@@ -2349,7 +2384,7 @@
         }
       ],
       "manual": true,
-      "manual_reason": "海外の会社で、日付の書き方が会社ごとに違うため、manual_dates.json に手で書く（2026-12-23 追加）",
+      "manual_reason": "会社のサイトが自動取得を断っているか、予定のページから決算日を機械で読めないため、Yahoo Finance の確定日と、週2回の確認（manual_dates.json）で補う（2026-12-23 確認）",
       "about": "米国の自動車最大手。手放し運転の「スーパークルーズ」を広げ、目を離せる運転支援を2028年に出す計画です。"
     },
     {
@@ -2366,11 +2401,12 @@
       "ir_url": "https://shareholder.ford.com/",
       "sources": [
         {
-          "url": "https://shareholder.ford.com/"
+          "url": "https://shareholder.ford.com/events",
+          "render": true,
+          "style": "calendar",
+          "next_only": true
         }
       ],
-      "manual": true,
-      "manual_reason": "海外の会社で、日付の書き方が会社ごとに違うため、manual_dates.json に手で書く（2026-12-23 追加）",
       "about": "米国の自動車大手。手放し運転の「ブルークルーズ」を広げ、目を離せる運転支援を2028年に出す計画です。"
     },
     {
@@ -2391,7 +2427,7 @@
         }
       ],
       "manual": true,
-      "manual_reason": "海外の会社で、日付の書き方が会社ごとに違うため、manual_dates.json に手で書く（2026-12-23 追加）",
+      "manual_reason": "会社のサイトが自動取得を断っているか、予定のページから決算日を機械で読めないため、Yahoo Finance の確定日と、週2回の確認（manual_dates.json）で補う（2026-12-23 確認）",
       "about": "米国の電気自動車メーカー。自動運転用の半導体を自社で設計しています。"
     },
     {
@@ -2412,7 +2448,7 @@
         }
       ],
       "manual": true,
-      "manual_reason": "海外の会社で、日付の書き方が会社ごとに違うため、manual_dates.json に手で書く（2026-12-23 追加）",
+      "manual_reason": "会社のサイトが自動取得を断っているか、予定のページから決算日を機械で読めないため、Yahoo Finance の確定日と、週2回の確認（manual_dates.json）で補う（2026-12-23 確認）",
       "about": "米国の電気自動車メーカー。ウーバー、ニューロと組んだ無人タクシー向けに車を供給します。"
     },
     {
@@ -2433,7 +2469,7 @@
         }
       ],
       "manual": true,
-      "manual_reason": "海外の会社で、日付の書き方が会社ごとに違うため、manual_dates.json に手で書く（2026-12-23 追加）",
+      "manual_reason": "会社のサイトが自動取得を断っているか、予定のページから決算日を機械で読めないため、Yahoo Finance の確定日と、週2回の確認（manual_dates.json）で補う（2026-12-23 確認）",
       "about": "中国の電気自動車の最大手。運転支援「天神之眼」を安い車種にも広げています。"
     },
     {
@@ -2454,7 +2490,7 @@
         }
       ],
       "manual": true,
-      "manual_reason": "海外の会社で、日付の書き方が会社ごとに違うため、manual_dates.json に手で書く（2026-12-23 追加）",
+      "manual_reason": "会社のサイトが自動取得を断っているか、予定のページから決算日を機械で読めないため、Yahoo Finance の確定日と、週2回の確認（manual_dates.json）で補う（2026-12-23 確認）",
       "about": "中国の電気自動車メーカー。自社で設計した半導体を使い、無人タクシーの開発も進めています。",
       "also": {
         "robot": "ロボットをつくる"
@@ -2478,7 +2514,7 @@
         }
       ],
       "manual": true,
-      "manual_reason": "海外の会社で、日付の書き方が会社ごとに違うため、manual_dates.json に手で書く（2026-12-23 追加）",
+      "manual_reason": "会社のサイトが自動取得を断っているか、予定のページから決算日を機械で読めないため、Yahoo Finance の確定日と、週2回の確認（manual_dates.json）で補う（2026-12-23 確認）",
       "about": "中国の電動車メーカー。運転支援の機能を多くの車に標準で載せています。"
     },
     {
@@ -2499,7 +2535,7 @@
         }
       ],
       "manual": true,
-      "manual_reason": "海外の会社で、日付の書き方が会社ごとに違うため、manual_dates.json に手で書く（2026-12-23 追加）",
+      "manual_reason": "会社のサイトが自動取得を断っているか、予定のページから決算日を機械で読めないため、Yahoo Finance の確定日と、週2回の確認（manual_dates.json）で補う（2026-12-23 確認）",
       "about": "中国の電気自動車メーカー。運転支援用の半導体を自社で設計しています。"
     },
     {
@@ -2520,7 +2556,7 @@
         }
       ],
       "manual": true,
-      "manual_reason": "海外の会社で、日付の書き方が会社ごとに違うため、manual_dates.json に手で書く（2026-12-23 追加）",
+      "manual_reason": "会社のサイトが自動取得を断っているか、予定のページから決算日を機械で読めないため、Yahoo Finance の確定日と、週2回の確認（manual_dates.json）で補う（2026-12-23 確認）",
       "about": "中国のスマホ・家電の大手。電気自動車にも参入し、運転支援を自社で開発しています。",
       "also": {
         "robot": "ロボットをつくる"
@@ -2544,7 +2580,7 @@
         }
       ],
       "manual": true,
-      "manual_reason": "海外の会社で、日付の書き方が会社ごとに違うため、manual_dates.json に手で書く（2026-12-23 追加）",
+      "manual_reason": "会社のサイトが自動取得を断っているか、予定のページから決算日を機械で読めないため、Yahoo Finance の確定日と、週2回の確認（manual_dates.json）で補う（2026-12-23 確認）",
       "backfill": false,
       "about": "韓国の自動車最大手。傘下のモーショナルが米国で無人タクシーを手がけます。",
       "also": {
@@ -2565,11 +2601,11 @@
       "ir_url": "https://group.mercedes-benz.com/investors/",
       "sources": [
         {
-          "url": "https://group.mercedes-benz.com/investors/"
+          "url": "https://group.mercedes-benz.com/investors/",
+          "style": "calendar",
+          "next_only": true
         }
       ],
-      "manual": true,
-      "manual_reason": "海外の会社で、日付の書き方が会社ごとに違うため、manual_dates.json に手で書く（2026-12-23 追加）",
       "about": "ドイツの高級車大手。条件つきで前から目を離せるレベル3を市販車に載せました。エヌビディアと無人タクシーの計画も進めています。"
     },
     {
@@ -2590,7 +2626,7 @@
         }
       ],
       "manual": true,
-      "manual_reason": "海外の会社で、日付の書き方が会社ごとに違うため、manual_dates.json に手で書く（2026-12-23 追加）",
+      "manual_reason": "会社のサイトが自動取得を断っているか、予定のページから決算日を機械で読めないため、Yahoo Finance の確定日と、週2回の確認（manual_dates.json）で補う（2026-12-23 確認）",
       "about": "ドイツの高級車大手。新しい世代の車に、クアルコムと共同で開発した運転支援を載せています。"
     },
     {
@@ -2607,11 +2643,11 @@
       "ir_url": "https://www.volkswagen-group.com/en/publications-and-financial-calendar-16121",
       "sources": [
         {
-          "url": "https://www.volkswagen-group.com/en/publications-and-financial-calendar-16121"
+          "url": "https://www.volkswagen-group.com/en/events",
+          "style": "calendar",
+          "next_only": true
         }
       ],
-      "manual": true,
-      "manual_reason": "海外の会社で、日付の書き方が会社ごとに違うため、manual_dates.json に手で書く（2026-12-23 追加）",
       "about": "欧州最大の自動車メーカー。傘下のMOIAが、自動運転のワゴン車「ID. Buzz」を使う移動サービスを手がけます。"
     },
     {
@@ -2628,11 +2664,11 @@
       "ir_url": "https://investor.lyft.com/",
       "sources": [
         {
-          "url": "https://investor.lyft.com/"
+          "url": "https://investor.lyft.com/news-events-presentations/events",
+          "style": "calendar",
+          "next_only": true
         }
       ],
-      "manual": true,
-      "manual_reason": "海外の会社で、日付の書き方が会社ごとに違うため、manual_dates.json に手で書く（2026-12-23 追加）",
       "about": "米国の配車アプリ大手。自動運転の会社と組み、無人タクシーを呼べる街を広げています。"
     },
     {
@@ -2649,11 +2685,11 @@
       "ir_url": "https://ir.aurora.tech/",
       "sources": [
         {
-          "url": "https://ir.aurora.tech/"
+          "url": "https://ir.aurora.tech/news-events",
+          "style": "calendar",
+          "next_only": true
         }
       ],
-      "manual": true,
-      "manual_reason": "海外の会社で、日付の書き方が会社ごとに違うため、manual_dates.json に手で書く（2026-12-23 追加）",
       "about": "米国の自動運転トラックの会社。テキサス州で運転手のいない長距離輸送を始めています。"
     },
     {
@@ -2674,7 +2710,7 @@
         }
       ],
       "manual": true,
-      "manual_reason": "海外の会社で、日付の書き方が会社ごとに違うため、manual_dates.json に手で書く（2026-12-23 追加）",
+      "manual_reason": "会社のサイトが自動取得を断っているか、予定のページから決算日を機械で読めないため、Yahoo Finance の確定日と、週2回の確認（manual_dates.json）で補う（2026-12-23 確認）",
       "about": "米国の自動運転トラックの会社。2025年に上場し、油田の専用道路から公道へと広げています。"
     },
     {
@@ -2695,7 +2731,7 @@
         }
       ],
       "manual": true,
-      "manual_reason": "海外の会社で、日付の書き方が会社ごとに違うため、manual_dates.json に手で書く（2026-12-23 追加）",
+      "manual_reason": "会社のサイトが自動取得を断っているか、予定のページから決算日を機械で読めないため、Yahoo Finance の確定日と、週2回の確認（manual_dates.json）で補う（2026-12-23 確認）",
       "about": "中国の自動運転ソフトの会社。自動車メーカー向けの運転支援が中心で、2026年7月に香港に上場しました。"
     },
     {
@@ -2715,9 +2751,10 @@
           "url": "https://investors.blackberry.com/"
         }
       ],
+      "about": "カナダのソフト会社。車載コンピューターの基本ソフト「QNX」が、多くの車の運転支援に使われています。",
       "manual": true,
-      "manual_reason": "海外の会社で、日付の書き方が会社ごとに違うため、manual_dates.json に手で書く（2026-12-23 追加）",
-      "about": "カナダのソフト会社。車載コンピューターの基本ソフト「QNX」が、多くの車の運転支援に使われています。"
+      "manual_reason": "会社のページの日付は「目安」と断り書きがあるため確定として使わない。Yahoo Finance の確定日と、週2回の確認（manual_dates.json）で補う（2026-12-23 確認）",
+      "yahoo": false
     },
     {
       "id": "TXN",
@@ -2737,7 +2774,7 @@
         }
       ],
       "manual": true,
-      "manual_reason": "海外の会社で、日付の書き方が会社ごとに違うため、manual_dates.json に手で書く（2026-12-23 追加）",
+      "manual_reason": "会社のサイトが自動取得を断っているか、予定のページから決算日を機械で読めないため、Yahoo Finance の確定日と、週2回の確認（manual_dates.json）で補う（2026-12-23 確認）",
       "about": "アナログ半導体の世界大手。車載向けの比率が高く、レーダー用や運転支援用のチップも手がけます。",
       "also": {
         "robot": "ロボットの頭脳と目"
@@ -2761,7 +2798,7 @@
         }
       ],
       "manual": true,
-      "manual_reason": "海外の会社で、日付の書き方が会社ごとに違うため、manual_dates.json に手で書く（2026-12-23 追加）",
+      "manual_reason": "会社のサイトが自動取得を断っているか、予定のページから決算日を機械で読めないため、Yahoo Finance の確定日と、週2回の確認（manual_dates.json）で補う（2026-12-23 確認）",
       "about": "欧州の半導体大手。車載マイコンと電力用半導体に強く、運転支援用のチップもつくります。",
       "also": {
         "robot": "ロボットの頭脳と目"
@@ -2785,7 +2822,7 @@
         }
       ],
       "manual": true,
-      "manual_reason": "海外の会社で、日付の書き方が会社ごとに違うため、manual_dates.json に手で書く（2026-12-23 追加）",
+      "manual_reason": "会社のサイトが自動取得を断っているか、予定のページから決算日を機械で読めないため、Yahoo Finance の確定日と、週2回の確認（manual_dates.json）で補う（2026-12-23 確認）",
       "about": "アナログ半導体の大手。車載カメラの映像を送るチップや、電池を見張るチップを手がけます。",
       "also": {
         "robot": "ロボットの頭脳と目"
@@ -2809,7 +2846,7 @@
         }
       ],
       "manual": true,
-      "manual_reason": "海外の会社で、日付の書き方が会社ごとに違うため、manual_dates.json に手で書く（2026-12-23 追加）",
+      "manual_reason": "会社のサイトが自動取得を断っているか、予定のページから決算日を機械で読めないため、Yahoo Finance の確定日と、週2回の確認（manual_dates.json）で補う（2026-12-23 確認）",
       "about": "カメラの映像をその場で判断するAI半導体の会社。車載カメラや運転支援向けも手がけます。",
       "also": {
         "robot": "ロボットの頭脳と目"
@@ -2829,11 +2866,11 @@
       "ir_url": "https://www.horizon.auto/en/investor-relations",
       "sources": [
         {
-          "url": "https://www.horizon.auto/en/investor-relations"
+          "url": "https://www.horizon.auto/en/investor-relations",
+          "style": "calendar",
+          "next_only": true
         }
       ],
-      "manual": true,
-      "manual_reason": "海外の会社で、日付の書き方が会社ごとに違うため、manual_dates.json に手で書く（2026-12-23 追加）",
       "about": "中国の運転支援用の半導体とソフトの大手。中国の多くの自動車メーカーに納めています。"
     },
     {
@@ -2854,7 +2891,7 @@
         }
       ],
       "manual": true,
-      "manual_reason": "海外の会社で、日付の書き方が会社ごとに違うため、manual_dates.json に手で書く（2026-12-23 追加）",
+      "manual_reason": "会社のサイトが自動取得を断っているか、予定のページから決算日を機械で読めないため、Yahoo Finance の確定日と、週2回の確認（manual_dates.json）で補う（2026-12-23 確認）",
       "about": "中国の自動運転用の半導体の会社。2024年に香港に上場し、ロボット向けにも広げています。"
     },
     {
@@ -2875,7 +2912,7 @@
         }
       ],
       "manual": true,
-      "manual_reason": "海外の会社で、日付の書き方が会社ごとに違うため、manual_dates.json に手で書く（2026-12-23 追加）",
+      "manual_reason": "会社のサイトが自動取得を断っているか、予定のページから決算日を機械で読めないため、Yahoo Finance の確定日と、週2回の確認（manual_dates.json）で補う（2026-12-23 確認）",
       "about": "米国のLiDAR大手。2023年に同業のベロダインと合併し、産業機械やロボット向けにも売っています。",
       "also": {
         "robot": "ロボットの頭脳と目"
@@ -2899,7 +2936,7 @@
         }
       ],
       "manual": true,
-      "manual_reason": "海外の会社で、日付の書き方が会社ごとに違うため、manual_dates.json に手で書く（2026-12-23 追加）",
+      "manual_reason": "会社のサイトが自動取得を断っているか、予定のページから決算日を機械で読めないため、Yahoo Finance の確定日と、週2回の確認（manual_dates.json）で補う（2026-12-23 確認）",
       "about": "中国のLiDAR大手。車載向けに加えて、ロボット向けが伸びています。",
       "also": {
         "robot": "ロボットの頭脳と目"
@@ -2923,7 +2960,7 @@
         }
       ],
       "manual": true,
-      "manual_reason": "海外の会社で、日付の書き方が会社ごとに違うため、manual_dates.json に手で書く（2026-12-23 追加）",
+      "manual_reason": "会社のサイトが自動取得を断っているか、予定のページから決算日を機械で読めないため、Yahoo Finance の確定日と、週2回の確認（manual_dates.json）で補う（2026-12-23 確認）",
       "about": "米国のLiDARの会社。距離だけでなく、相手の速さも同時に測れる方式が特徴です。"
     },
     {
@@ -2940,11 +2977,10 @@
       "ir_url": "https://ir.innoviz.tech/",
       "sources": [
         {
-          "url": "https://ir.innoviz.tech/"
+          "url": "https://ir.innoviz.tech/news-events/ir-calendar",
+          "next_only": true
         }
       ],
-      "manual": true,
-      "manual_reason": "海外の会社で、日付の書き方が会社ごとに違うため、manual_dates.json に手で書く（2026-12-23 追加）",
       "about": "イスラエルのLiDARの会社。フォルクスワーゲンの自動運転車などに向けて開発しています。"
     },
     {
@@ -2965,7 +3001,7 @@
         }
       ],
       "manual": true,
-      "manual_reason": "海外の会社で、日付の書き方が会社ごとに違うため、manual_dates.json に手で書く（2026-12-23 追加）",
+      "manual_reason": "会社のサイトが自動取得を断っているか、予定のページから決算日を機械で読めないため、Yahoo Finance の確定日と、週2回の確認（manual_dates.json）で補う（2026-12-23 確認）",
       "backfill": false,
       "about": "韓国の電子部品大手。スマホのカメラが主力で、車載カメラやLiDARなど運転支援用のセンサーを広げています。",
       "also": {
@@ -2990,7 +3026,7 @@
         }
       ],
       "manual": true,
-      "manual_reason": "海外の会社で、日付の書き方が会社ごとに違うため、manual_dates.json に手で書く（2026-12-23 追加）",
+      "manual_reason": "会社のサイトが自動取得を断っているか、予定のページから決算日を機械で読めないため、Yahoo Finance の確定日と、週2回の確認（manual_dates.json）で補う（2026-12-23 確認）",
       "about": "中国の車載電子機器の大手。エヌビディアの半導体を使った運転支援用のコンピューターを手がけます。"
     },
     {
@@ -3010,7 +3046,7 @@
         }
       ],
       "manual": true,
-      "manual_reason": "IRページから決算日を機械で正しく読み取れないため、manual_dates.json に手で書く（2026-12-23 確認）",
+      "manual_reason": "会社のサイトが自動取得を断っているか、予定のページから決算日を機械で読めないため、Yahoo Finance の確定日と、週2回の確認（manual_dates.json）で補う（2026-12-23 確認）",
       "about": "産業用ロボットと、工作機械の頭脳にあたる数値制御装置の世界大手。エヌビディアやグーグルと組み、AIで動くロボットの開発を進めています。"
     },
     {
@@ -3067,7 +3103,7 @@
         }
       ],
       "manual": true,
-      "manual_reason": "IRページから決算日を機械で正しく読み取れないため、manual_dates.json に手で書く（2026-12-23 確認）",
+      "manual_reason": "会社のサイトが自動取得を断っているか、予定のページから決算日を機械で読めないため、Yahoo Finance の確定日と、週2回の確認（manual_dates.json）で補う（2026-12-23 確認）",
       "backfill": false,
       "about": "富山の機械メーカー。自動車工場などで使う産業用ロボットのほか、ベアリングや工具も自社で作っています。"
     },
@@ -3106,7 +3142,7 @@
         }
       ],
       "manual": true,
-      "manual_reason": "自動取得プログラムからのアクセスを会社のサイトが断っているため、manual_dates.json に手で書く（2026-12-23 確認）",
+      "manual_reason": "会社のサイトが自動取得を断っているか、予定のページから決算日を機械で読めないため、Yahoo Finance の確定日と、週2回の確認（manual_dates.json）で補う（2026-12-23 確認）",
       "about": "プリンターが主力。部品の組み立てに使う小型の産業用ロボット（スカラロボット）でも世界の大手です。"
     },
     {
@@ -3164,7 +3200,7 @@
         }
       ],
       "manual": true,
-      "manual_reason": "自動取得プログラムからのアクセスを会社のサイトが断っているため、manual_dates.json に手で書く（2026-12-23 確認）",
+      "manual_reason": "会社のサイトが自動取得を断っているか、予定のページから決算日を機械で読めないため、Yahoo Finance の確定日と、週2回の確認（manual_dates.json）で補う（2026-12-23 確認）",
       "about": "工場を動かす制御機器とセンサーの大手。協働ロボットや、荷物を運ぶ自動搬送ロボットも扱います。"
     },
     {
@@ -3270,11 +3306,11 @@
       "ir_url": "https://www.hds.co.jp/ir/",
       "sources": [
         {
-          "url": "https://www.hds.co.jp/ir/"
+          "url": "https://www.hds.co.jp/ir/event/calendar/",
+          "render": true,
+          "next_only": true
         }
       ],
-      "manual": true,
-      "manual_reason": "IRページから決算日を機械で正しく読み取れないため、manual_dates.json に手で書く（2026-12-23 確認）",
       "backfill": false,
       "about": "ロボットの関節に使う、小さくて精密な減速機の代表的な会社。産業用や人型ロボットの需要を映しやすい銘柄として注目されます。"
     },
@@ -3291,11 +3327,10 @@
       "ir_url": "https://www.nabtesco.com/ir/",
       "sources": [
         {
-          "url": "https://www.nabtesco.com/ir/"
+          "url": "https://www.nabtesco.com/about/ir/calender/",
+          "next_only": true
         }
       ],
-      "manual": true,
-      "manual_reason": "IRページから決算日を機械で正しく読み取れないため、manual_dates.json に手で書く（2026-12-23 確認）",
       "backfill": false,
       "about": "産業用ロボットの大きな関節に使う精密減速機の世界大手。鉄道のブレーキや自動ドアも手がけます。"
     },
@@ -3316,7 +3351,7 @@
         }
       ],
       "manual": true,
-      "manual_reason": "IRページから決算日を機械で正しく読み取れないため、manual_dates.json に手で書く（2026-12-23 確認）",
+      "manual_reason": "会社のサイトが自動取得を断っているか、予定のページから決算日を機械で読めないため、Yahoo Finance の確定日と、週2回の確認（manual_dates.json）で補う（2026-12-23 確認）",
       "about": "ロボットの関節にも使われる精密減速機や、プラスチックの成形機、建設機械などを作る総合機械メーカーです。"
     },
     {
@@ -3369,11 +3404,11 @@
       "ir_url": "https://www.nidec.com/jp/ir/",
       "sources": [
         {
-          "url": "https://www.nidec.com/jp/ir/"
+          "url": "https://www.nidec.com/jp/ir/event/calender/",
+          "style": "calendar",
+          "next_only": true
         }
       ],
-      "manual": true,
-      "manual_reason": "IRページから決算日を機械で正しく読み取れないため、manual_dates.json に手で書く（2026-12-23 確認）",
       "backfill": false,
       "about": "モーターの世界大手で、ロボット用の減速機も作ります。会計の問題で東証の「特別注意銘柄」に指定されていて、上場を続けられるかの審査が続いています。"
     },
@@ -3412,7 +3447,7 @@
         }
       ],
       "manual": true,
-      "manual_reason": "自動取得プログラムからのアクセスを会社のサイトが断っているため、manual_dates.json に手で書く（2026-12-23 確認）",
+      "manual_reason": "会社のサイトが自動取得を断っているか、予定のページから決算日を機械で読めないため、Yahoo Finance の確定日と、週2回の確認（manual_dates.json）で補う（2026-12-23 確認）",
       "about": "ベアリングの大手。ロボットの手首の動きに使える部品も手がけます。日本精工と2027年に経営統合する予定です。"
     },
     {
@@ -3503,11 +3538,12 @@
       "ir_url": "https://www.sec.co.jp/ir/",
       "sources": [
         {
-          "url": "https://www.sec.co.jp/ir/"
+          "url": "https://www.sec.co.jp/ja/ir.html",
+          "render": true,
+          "style": "calendar",
+          "next_only": true
         }
       ],
-      "manual": true,
-      "manual_reason": "IRページから決算日を機械で正しく読み取れないため、manual_dates.json に手で書く（2026-12-23 確認）",
       "backfill": false,
       "about": "リアルタイムで動くソフトの開発会社。宇宙や防衛のほか、ロボットを制御するソフトに強みがあります。"
     },
@@ -3528,7 +3564,7 @@
         }
       ],
       "manual": true,
-      "manual_reason": "自動取得プログラムからのアクセスを会社のサイトが断っているため、manual_dates.json に手で書く（2026-12-23 確認）",
+      "manual_reason": "会社のサイトが自動取得を断っているか、予定のページから決算日を機械で読めないため、Yahoo Finance の確定日と、週2回の確認（manual_dates.json）で補う（2026-12-23 確認）",
       "about": "国内最大手のITサービス会社。ロボットとAIをつなぐ共通の制御基盤を、国内のロボット大手やエヌビディアと進めています。"
     },
     {
@@ -3548,7 +3584,7 @@
         }
       ],
       "manual": true,
-      "manual_reason": "IRページから決算日を機械で正しく読み取れないため、manual_dates.json に手で書く（2026-12-23 確認）",
+      "manual_reason": "会社のサイトが自動取得を断っているか、予定のページから決算日を機械で読めないため、Yahoo Finance の確定日と、週2回の確認（manual_dates.json）で補う（2026-12-23 確認）",
       "about": "企業のAI導入を支える会社。ロボットを動かすAIモデルの開発にも取り組んでいます。"
     },
     {
@@ -3569,7 +3605,7 @@
         }
       ],
       "manual": true,
-      "manual_reason": "海外の会社で、日付の書き方が会社ごとに違うため、manual_dates.json に手で書く（2026-12-23 確認）",
+      "manual_reason": "会社のサイトが自動取得を断っているか、予定のページから決算日を機械で読めないため、Yahoo Finance の確定日と、週2回の確認（manual_dates.json）で補う（2026-12-23 確認）",
       "about": "倉庫で箱を運ぶ人型ロボット「Digit」の会社。2026年11月に米ナスダックに上場しました。売上はまだ小さく、赤字が続いています。"
     },
     {
@@ -3590,7 +3626,7 @@
         }
       ],
       "manual": true,
-      "manual_reason": "海外の会社で、日付の書き方が会社ごとに違うため、manual_dates.json に手で書く（2026-12-23 確認）",
+      "manual_reason": "会社のサイトが自動取得を断っているか、予定のページから決算日を機械で読めないため、Yahoo Finance の確定日と、週2回の確認（manual_dates.json）で補う（2026-12-23 確認）",
       "about": "手術支援ロボット「ダビンチ」の会社。世界の病院で使われ、手術のたびに売れる器具が収益を支えます。"
     },
     {
@@ -3611,7 +3647,7 @@
         }
       ],
       "manual": true,
-      "manual_reason": "海外の会社で、日付の書き方が会社ごとに違うため、manual_dates.json に手で書く（2026-12-23 確認）",
+      "manual_reason": "会社のサイトが自動取得を断っているか、予定のページから決算日を機械で読めないため、Yahoo Finance の確定日と、週2回の確認（manual_dates.json）で補う（2026-12-23 確認）",
       "about": "歩道を走って料理を届ける配達ロボットの会社。ウーバーから独立しました。"
     },
     {
@@ -3632,7 +3668,7 @@
         }
       ],
       "manual": true,
-      "manual_reason": "海外の会社で、日付の書き方が会社ごとに違うため、manual_dates.json に手で書く（2026-12-23 確認）",
+      "manual_reason": "会社のサイトが自動取得を断っているか、予定のページから決算日を機械で読めないため、Yahoo Finance の確定日と、週2回の確認（manual_dates.json）で補う（2026-12-23 確認）",
       "about": "倉庫をロボットで自動化する会社。最大の顧客はウォルマートで、受注残の大きさが注目されます。"
     },
     {
@@ -3653,7 +3689,7 @@
         }
       ],
       "manual": true,
-      "manual_reason": "海外の会社で、日付の書き方が会社ごとに違うため、manual_dates.json に手で書く（2026-12-23 確認）",
+      "manual_reason": "会社のサイトが自動取得を断っているか、予定のページから決算日を機械で読めないため、Yahoo Finance の確定日と、週2回の確認（manual_dates.json）で補う（2026-12-23 確認）",
       "about": "米国の工場自動化の大手。工場の制御機器やソフトを手がけ、米国の設備投資の目安になります。"
     },
     {
@@ -3673,9 +3709,9 @@
           "url": "https://investors.zebra.com/"
         }
       ],
+      "about": "バーコード読み取り機の世界大手。倉庫や店の作業を、読み取りと画像認識で自動化します。",
       "manual": true,
-      "manual_reason": "海外の会社で、日付の書き方が会社ごとに違うため、manual_dates.json に手で書く（2026-12-23 確認）",
-      "about": "バーコード読み取り機の世界大手。倉庫や店の作業を、読み取りと画像認識で自動化します。"
+      "manual_reason": "会社のページの日付は「目安」と断り書きがあるため確定として使わない。Yahoo Finance の確定日と、週2回の確認（manual_dates.json）で補う（2026-12-23 確認）"
     },
     {
       "id": "DE",
@@ -3691,11 +3727,13 @@
       "ir_url": "https://investor.deere.com/",
       "sources": [
         {
-          "url": "https://investor.deere.com/"
+          "url": "https://investor.deere.com/",
+          "render": true,
+          "style": "calendar",
+          "date_line": "after",
+          "next_only": true
         }
       ],
-      "manual": true,
-      "manual_reason": "海外の会社で、日付の書き方が会社ごとに違うため、manual_dates.json に手で書く（2026-12-23 確認）",
       "about": "農業機械「ジョンディア」の世界最大手。無人で走るトラクターや、雑草だけを見分けて農薬をまく機械を広げています。"
     },
     {
@@ -3712,11 +3750,12 @@
       "ir_url": "https://investors.timken.com/",
       "sources": [
         {
-          "url": "https://investors.timken.com/"
+          "url": "https://investors.timken.com/events",
+          "render": true,
+          "style": "calendar",
+          "next_only": true
         }
       ],
-      "manual": true,
-      "manual_reason": "海外の会社で、日付の書き方が会社ごとに違うため、manual_dates.json に手で書く（2026-12-23 確認）",
       "about": "ベアリングと動力伝達部品の米大手。ロボット向けの精密な減速機やベアリングも手がけます。"
     },
     {
@@ -3737,7 +3776,7 @@
         }
       ],
       "manual": true,
-      "manual_reason": "海外の会社で、日付の書き方が会社ごとに違うため、manual_dates.json に手で書く（2026-12-23 確認）",
+      "manual_reason": "会社のサイトが自動取得を断っているか、予定のページから決算日を機械で読めないため、Yahoo Finance の確定日と、週2回の確認（manual_dates.json）で補う（2026-12-23 確認）",
       "about": "ロボットの関節や手術支援ロボットに使う、モーター・角度センサー・力のセンサーの会社です。"
     },
     {
@@ -3754,11 +3793,12 @@
       "ir_url": "https://investors.mpmaterials.com/",
       "sources": [
         {
-          "url": "https://investors.mpmaterials.com/"
+          "url": "https://investors.mpmaterials.com/events-and-presentations/default.aspx",
+          "render": true,
+          "style": "calendar",
+          "next_only": true
         }
       ],
-      "manual": true,
-      "manual_reason": "海外の会社で、日付の書き方が会社ごとに違うため、manual_dates.json に手で書く（2026-12-23 確認）",
       "about": "米国でレアアースを掘り、磁石まで作る会社。強力な磁石は、ロボットのモーターに欠かせません。"
     },
     {
@@ -3775,11 +3815,12 @@
       "ir_url": "https://investor.cognex.com/",
       "sources": [
         {
-          "url": "https://investor.cognex.com/"
+          "url": "https://investor.cognex.com/events-and-presentations",
+          "render": true,
+          "style": "calendar",
+          "next_only": true
         }
       ],
-      "manual": true,
-      "manual_reason": "海外の会社で、日付の書き方が会社ごとに違うため、manual_dates.json に手で書く（2026-12-23 確認）",
       "about": "工場や物流向けの画像認識の大手。機械の「目」として、部品の検査や荷物の読み取りに使われます。"
     },
     {
@@ -3800,7 +3841,7 @@
         }
       ],
       "manual": true,
-      "manual_reason": "海外の会社で、日付の書き方が会社ごとに違うため、manual_dates.json に手で書く（2026-12-23 確認）",
+      "manual_reason": "会社のサイトが自動取得を断っているか、予定のページから決算日を機械で読めないため、Yahoo Finance の確定日と、週2回の確認（manual_dates.json）で補う（2026-12-23 確認）",
       "about": "消費電力の少ない、後から回路を書き換えられる半導体の会社。ロボットのセンサーやモーターのそばで使われます。"
     },
     {
@@ -3821,7 +3862,7 @@
         }
       ],
       "manual": true,
-      "manual_reason": "海外の会社で、日付の書き方が会社ごとに違うため、manual_dates.json に手で書く（2026-12-23 確認）",
+      "manual_reason": "会社のサイトが自動取得を断っているか、予定のページから決算日を機械で読めないため、Yahoo Finance の確定日と、週2回の確認（manual_dates.json）で補う（2026-12-23 確認）",
       "about": "中国の人型ロボット大手。工場で働く「Walker S」シリーズの出荷を増やしています。香港に上場しています。"
     },
     {
@@ -3842,7 +3883,7 @@
         }
       ],
       "manual": true,
-      "manual_reason": "海外の会社で、日付の書き方が会社ごとに違うため、manual_dates.json に手で書く（2026-12-23 確認）",
+      "manual_reason": "会社のサイトが自動取得を断っているか、予定のページから決算日を機械で読めないため、Yahoo Finance の確定日と、週2回の確認（manual_dates.json）で補う（2026-12-23 確認）",
       "backfill": false,
       "estimate": false,
       "about": "四足歩行と人型ロボットで世界の先頭を走る中国の会社。2026年8月に上海の科創板に上場しました。"
@@ -3865,7 +3906,7 @@
         }
       ],
       "manual": true,
-      "manual_reason": "海外の会社で、日付の書き方が会社ごとに違うため、manual_dates.json に手で書く（2026-12-23 確認）",
+      "manual_reason": "会社のサイトが自動取得を断っているか、予定のページから決算日を機械で読めないため、Yahoo Finance の確定日と、週2回の確認（manual_dates.json）で補う（2026-12-23 確認）",
       "about": "人のそばで働く協働ロボットの中国大手。人型ロボットにも参入しています。香港に上場しています。"
     },
     {
@@ -3886,7 +3927,7 @@
         }
       ],
       "manual": true,
-      "manual_reason": "海外の会社で、日付の書き方が会社ごとに違うため、manual_dates.json に手で書く（2026-12-23 確認）",
+      "manual_reason": "会社のサイトが自動取得を断っているか、予定のページから決算日を機械で読めないため、Yahoo Finance の確定日と、週2回の確認（manual_dates.json）で補う（2026-12-23 確認）",
       "backfill": false,
       "about": "韓国で最初の二足歩行ロボットを作った研究者らの会社。サムスン電子が筆頭株主で、協働ロボットや人型ロボットを手がけます。"
     },
@@ -3908,7 +3949,7 @@
         }
       ],
       "manual": true,
-      "manual_reason": "海外の会社で、日付の書き方が会社ごとに違うため、manual_dates.json に手で書く（2026-12-23 確認）",
+      "manual_reason": "会社のサイトが自動取得を断っているか、予定のページから決算日を機械で読めないため、Yahoo Finance の確定日と、週2回の確認（manual_dates.json）で補う（2026-12-23 確認）",
       "backfill": false,
       "about": "韓国の協働ロボット最大手。人のそばで働くロボットアームを欧米にも売っています。"
     },
@@ -3930,7 +3971,7 @@
         }
       ],
       "manual": true,
-      "manual_reason": "海外の会社で、日付の書き方が会社ごとに違うため、manual_dates.json に手で書く（2026-12-23 確認）",
+      "manual_reason": "会社のサイトが自動取得を断っているか、予定のページから決算日を機械で読めないため、Yahoo Finance の確定日と、週2回の確認（manual_dates.json）で補う（2026-12-23 確認）",
       "backfill": false,
       "about": "中国の家電最大手。ドイツの産業用ロボット大手KUKA（クーカ）を子会社に持ち、人型ロボットも開発しています。"
     },
@@ -3952,7 +3993,7 @@
         }
       ],
       "manual": true,
-      "manual_reason": "海外の会社で、日付の書き方が会社ごとに違うため、manual_dates.json に手で書く（2026-12-23 確認）",
+      "manual_reason": "会社のサイトが自動取得を断っているか、予定のページから決算日を機械で読めないため、Yahoo Finance の確定日と、週2回の確認（manual_dates.json）で補う（2026-12-23 確認）",
       "late_days": 100,
       "about": "中国の産業用ロボット大手。中国市場で日本や欧州のメーカーと競います。"
     },
@@ -3975,7 +4016,7 @@
         }
       ],
       "manual": true,
-      "manual_reason": "海外の会社で、日付の書き方が会社ごとに違うため、manual_dates.json に手で書く（2026-12-23 確認）",
+      "manual_reason": "会社のサイトが自動取得を断っているか、予定のページから決算日を機械で読めないため、Yahoo Finance の確定日と、週2回の確認（manual_dates.json）で補う（2026-12-23 確認）",
       "about": "スイスの電機大手で、産業用ロボットの世界4強の一角。ロボット事業はソフトバンクグループへの売却を決めましたが、2026年11月に中国当局が中国分の買収を禁じ、手続きが続いています。"
     },
     {
@@ -3996,7 +4037,7 @@
         }
       ],
       "manual": true,
-      "manual_reason": "海外の会社で、日付の書き方が会社ごとに違うため、manual_dates.json に手で書く（2026-12-23 確認）",
+      "manual_reason": "会社のサイトが自動取得を断っているか、予定のページから決算日を機械で読めないため、Yahoo Finance の確定日と、週2回の確認（manual_dates.json）で補う（2026-12-23 確認）",
       "about": "ドイツの産業機器最大手。工場の制御と、仮想空間で工場やロボットを試すソフトに強みがあります。"
     },
     {
@@ -4013,11 +4054,12 @@
       "ir_url": "https://www.kiongroup.com/en/Investor-Relations/",
       "sources": [
         {
-          "url": "https://www.kiongroup.com/en/Investor-Relations/"
+          "url": "https://www.kiongroup.com/en/Investors/Events-Publications/Financial-Calendar/",
+          "render": true,
+          "style": "calendar",
+          "next_only": true
         }
       ],
-      "manual": true,
-      "manual_reason": "海外の会社で、日付の書き方が会社ごとに違うため、manual_dates.json に手で書く（2026-12-23 確認）",
       "about": "フォークリフトと倉庫自動化のドイツ大手。エヌビディアと組み、倉庫をAIで動かす仕組みを開発しています。"
     },
     {
@@ -4034,11 +4076,11 @@
       "ir_url": "https://www.autostoresystem.com/investors",
       "sources": [
         {
-          "url": "https://www.autostoresystem.com/investors"
+          "url": "https://www.autostoresystem.com/investors/financial-calendar",
+          "style": "calendar",
+          "next_only": true
         }
       ],
-      "manual": true,
-      "manual_reason": "海外の会社で、日付の書き方が会社ごとに違うため、manual_dates.json に手で書く（2026-12-23 確認）",
       "about": "格子状の棚の上をロボットが走る、立体倉庫の会社。ノルウェーのオスロに上場しています。"
     },
     {
@@ -4059,7 +4101,7 @@
         }
       ],
       "manual": true,
-      "manual_reason": "海外の会社で、日付の書き方が会社ごとに違うため、manual_dates.json に手で書く（2026-12-23 確認）",
+      "manual_reason": "会社のサイトが自動取得を断っているか、予定のページから決算日を機械で読めないため、Yahoo Finance の確定日と、週2回の確認（manual_dates.json）で補う（2026-12-23 確認）",
       "about": "倉庫で棚や箱を運ぶ搬送ロボットの世界大手。日本の物流倉庫にも入っています。香港に上場しています。"
     },
     {
@@ -4080,7 +4122,7 @@
         }
       ],
       "manual": true,
-      "manual_reason": "海外の会社で、日付の書き方が会社ごとに違うため、manual_dates.json に手で書く（2026-12-23 確認）",
+      "manual_reason": "会社のサイトが自動取得を断っているか、予定のページから決算日を機械で読めないため、Yahoo Finance の確定日と、週2回の確認（manual_dates.json）で補う（2026-12-23 確認）",
       "late_days": 100,
       "about": "中国の工場自動化の最大手。サーボモーターや制御装置、産業用ロボットを作ります。"
     },
@@ -4098,11 +4140,11 @@
       "ir_url": "https://www.schaeffler.com/en/investor-relations/",
       "sources": [
         {
-          "url": "https://www.schaeffler.com/en/investor-relations/"
+          "url": "https://www.schaeffler.com/en/investor-relations/",
+          "style": "calendar",
+          "next_only": true
         }
       ],
-      "manual": true,
-      "manual_reason": "海外の会社で、日付の書き方が会社ごとに違うため、manual_dates.json に手で書く（2026-12-23 確認）",
       "about": "ドイツのベアリング・自動車部品大手。人型ロボットの関節を動かす部品の受注を増やしています。"
     },
     {
@@ -4123,7 +4165,7 @@
         }
       ],
       "manual": true,
-      "manual_reason": "海外の会社で、日付の書き方が会社ごとに違うため、manual_dates.json に手で書く（2026-12-23 確認）",
+      "manual_reason": "会社のサイトが自動取得を断っているか、予定のページから決算日を機械で読めないため、Yahoo Finance の確定日と、週2回の確認（manual_dates.json）で補う（2026-12-23 確認）",
       "late_days": 100,
       "about": "冷却部品の世界大手。人型ロボットの関節を動かす部品（アクチュエーター）の有力な作り手とみられています。"
     },
@@ -4145,7 +4187,7 @@
         }
       ],
       "manual": true,
-      "manual_reason": "海外の会社で、日付の書き方が会社ごとに違うため、manual_dates.json に手で書く（2026-12-23 確認）",
+      "manual_reason": "会社のサイトが自動取得を断っているか、予定のページから決算日を機械で読めないため、Yahoo Finance の確定日と、週2回の確認（manual_dates.json）で補う（2026-12-23 確認）",
       "late_days": 100,
       "about": "中国の自動車部品大手。車で培った技術で、人型ロボットの関節部品に力を入れています。"
     },
@@ -4167,7 +4209,7 @@
         }
       ],
       "manual": true,
-      "manual_reason": "海外の会社で、日付の書き方が会社ごとに違うため、manual_dates.json に手で書く（2026-12-23 確認）",
+      "manual_reason": "会社のサイトが自動取得を断っているか、予定のページから決算日を機械で読めないため、Yahoo Finance の確定日と、週2回の確認（manual_dates.json）で補う（2026-12-23 確認）",
       "late_days": 100,
       "about": "ロボットの関節に使う精密減速機の中国大手。日本のハーモニック・ドライブ・システムズと競います。"
     },
@@ -4189,7 +4231,7 @@
         }
       ],
       "manual": true,
-      "manual_reason": "海外の会社で、日付の書き方が会社ごとに違うため、manual_dates.json に手で書く（2026-12-23 確認）",
+      "manual_reason": "会社のサイトが自動取得を断っているか、予定のページから決算日を機械で読めないため、Yahoo Finance の確定日と、週2回の確認（manual_dates.json）で補う（2026-12-23 確認）",
       "late_days": 100,
       "about": "小さなモーターと歯車を組み合わせた部品の会社。人型ロボットの指を動かす部品を作ります。"
     },
@@ -4211,7 +4253,7 @@
         }
       ],
       "manual": true,
-      "manual_reason": "海外の会社で、日付の書き方が会社ごとに違うため、manual_dates.json に手で書く（2026-12-23 確認）",
+      "manual_reason": "会社のサイトが自動取得を断っているか、予定のページから決算日を機械で読めないため、Yahoo Finance の確定日と、週2回の確認（manual_dates.json）で補う（2026-12-23 確認）",
       "backfill": false,
       "about": "ロボットの関節に使うモーター一体型の部品「ダイナミクセル」で知られる韓国の会社。世界の研究用ロボットに使われています。"
     },
@@ -4233,7 +4275,7 @@
         }
       ],
       "manual": true,
-      "manual_reason": "海外の会社で、日付の書き方が会社ごとに違うため、manual_dates.json に手で書く（2026-12-23 確認）",
+      "manual_reason": "会社のサイトが自動取得を断っているか、予定のページから決算日を機械で読めないため、Yahoo Finance の確定日と、週2回の確認（manual_dates.json）で補う（2026-12-23 確認）",
       "about": "台湾の直動部品の大手。ボールねじや直動案内、産業用ロボットを作り、THKなどと競います。"
     },
     {
@@ -4254,7 +4296,7 @@
         }
       ],
       "manual": true,
-      "manual_reason": "海外の会社で、日付の書き方が会社ごとに違うため、manual_dates.json に手で書く（2026-12-23 確認）",
+      "manual_reason": "会社のサイトが自動取得を断っているか、予定のページから決算日を機械で読めないため、Yahoo Finance の確定日と、週2回の確認（manual_dates.json）で補う（2026-12-23 確認）",
       "about": "精密な測定機とセンサーのスウェーデン大手。その技術を使った人型ロボット「AEON」を開発しています。"
     },
     {
@@ -4275,7 +4317,7 @@
         }
       ],
       "manual": true,
-      "manual_reason": "海外の会社で、日付の書き方が会社ごとに違うため、manual_dates.json に手で書く（2026-12-23 確認）",
+      "manual_reason": "会社のサイトが自動取得を断っているか、予定のページから決算日を機械で読めないため、Yahoo Finance の確定日と、週2回の確認（manual_dates.json）で補う（2026-12-23 確認）",
       "backfill": false,
       "about": "韓国の家電大手。家事をするロボット「CLOiD」を発表し、ロボットの関節部品にも参入しています。"
     },
@@ -4292,11 +4334,11 @@
       "ir_url": "https://www.takeda.com/jp/investors/ir-calendar/",
       "sources": [
         {
-          "url": "https://www.takeda.com/jp/investors/ir-calendar/"
+          "url": "https://www.takeda.com/jp/investors/ir-calendar/",
+          "date_line": "after",
+          "next_only": true
         }
       ],
-      "manual": true,
-      "manual_reason": "IRページから決算の日付を自動では読めないため、manual_dates.json に手で書く（2026-12-23 追加）",
       "about": "売上で国内最大の製薬会社。腸の病気の薬が主力で、乾癬の飲み薬など次の新薬の承認を控えています。"
     },
     {
@@ -4332,11 +4374,11 @@
       "ir_url": "https://www.daiichisankyo.co.jp/investors/",
       "sources": [
         {
-          "url": "https://www.daiichisankyo.co.jp/investors/"
+          "url": "https://www.daiichisankyo.co.jp/investors/",
+          "render": true,
+          "next_only": true
         }
       ],
-      "manual": true,
-      "manual_reason": "IRページから決算の日付を自動では読めないため、manual_dates.json に手で書く（2026-12-23 追加）",
       "about": "抗体に抗がん剤を付けて届けるADCという薬で世界の先頭を走る会社。エンハーツが主力です。"
     },
     {
@@ -4356,7 +4398,7 @@
         }
       ],
       "manual": true,
-      "manual_reason": "IRページから決算の日付を自動では読めないため、manual_dates.json に手で書く（2026-12-23 追加）",
+      "manual_reason": "会社のサイトが自動取得を断っているか、予定のページから決算日を機械で読めないため、Yahoo Finance の確定日と、週2回の確認（manual_dates.json）で補う（2026-12-23 確認）",
       "about": "前立腺がんの薬イクスタンジが主力。特許が切れたあとを支える新しい薬を育てています。"
     },
     {
@@ -4413,7 +4455,7 @@
         }
       ],
       "manual": true,
-      "manual_reason": "IRページから決算の日付を自動では読めないため、manual_dates.json に手で書く（2026-12-23 追加）",
+      "manual_reason": "会社のサイトが自動取得を断っているか、予定のページから決算日を機械で読めないため、Yahoo Finance の確定日と、週2回の確認（manual_dates.json）で補う（2026-12-23 確認）",
       "about": "アルツハイマー病の薬レケンビと、がんの薬レンビマの会社です。"
     },
     {
@@ -4465,11 +4507,10 @@
       "ir_url": "https://www.sumitomo-pharma.co.jp/ir/",
       "sources": [
         {
-          "url": "https://www.sumitomo-pharma.co.jp/ir/"
+          "url": "https://www.sumitomo-pharma.co.jp/ir/calendar/",
+          "next_only": true
         }
       ],
-      "manual": true,
-      "manual_reason": "IRページから決算の日付を自動では読めないため、manual_dates.json に手で書く（2026-12-23 追加）",
       "about": "前立腺がんの薬オルゴビクスなどの北米での売上が中心。iPS細胞の薬も手がけます。"
     },
     {
@@ -4563,7 +4604,7 @@
         }
       ],
       "manual": true,
-      "manual_reason": "海外の会社で、日付の書き方が会社ごとに違うため、manual_dates.json に手で書く（2026-12-23 追加）",
+      "manual_reason": "会社のサイトが自動取得を断っているか、予定のページから決算日を機械で読めないため、Yahoo Finance の確定日と、週2回の確認（manual_dates.json）で補う（2026-12-23 確認）",
       "about": "肥満症と糖尿病の薬ゼップバウンド・マンジャロで、製薬会社で時価総額が世界最大になった会社です。"
     },
     {
@@ -4580,11 +4621,12 @@
       "ir_url": "https://www.investor.jnj.com/",
       "sources": [
         {
-          "url": "https://www.investor.jnj.com/"
+          "url": "https://www.investor.jnj.com/events-and-presentations/default.aspx",
+          "render": true,
+          "style": "calendar",
+          "next_only": true
         }
       ],
-      "manual": true,
-      "manual_reason": "海外の会社で、日付の書き方が会社ごとに違うため、manual_dates.json に手で書く（2026-12-23 追加）",
       "about": "がんや免疫の薬と医療機器の大手。大手の中で決算がいちばん早く、業界の様子を先に知る手がかりになります。"
     },
     {
@@ -4601,11 +4643,11 @@
       "ir_url": "https://www.merck.com/investor-relations/",
       "sources": [
         {
-          "url": "https://www.merck.com/investor-relations/"
+          "url": "https://www.merck.com/investor-relations/events-and-presentations/",
+          "style": "calendar",
+          "next_only": true
         }
       ],
-      "manual": true,
-      "manual_reason": "海外の会社で、日付の書き方が会社ごとに違うため、manual_dates.json に手で書く（2026-12-23 追加）",
       "about": "がん免疫薬キイトルーダの会社。日本ではMSDの名前で知られます。2028年ごろの特許切れに備えて買収を続けています。"
     },
     {
@@ -4622,11 +4664,11 @@
       "ir_url": "https://investors.pfizer.com/",
       "sources": [
         {
-          "url": "https://investors.pfizer.com/"
+          "url": "https://investors.pfizer.com/",
+          "render": true,
+          "next_only": true
         }
       ],
-      "manual": true,
-      "manual_reason": "海外の会社で、日付の書き方が会社ごとに違うため、manual_dates.json に手で書く（2026-12-23 追加）",
       "about": "新型コロナのワクチンで知られる大手。がんと肥満症の薬に力を入れています。"
     },
     {
@@ -4647,7 +4689,7 @@
         }
       ],
       "manual": true,
-      "manual_reason": "海外の会社で、日付の書き方が会社ごとに違うため、manual_dates.json に手で書く（2026-12-23 追加）",
+      "manual_reason": "会社のサイトが自動取得を断っているか、予定のページから決算日を機械で読めないため、Yahoo Finance の確定日と、週2回の確認（manual_dates.json）で補う（2026-12-23 確認）",
       "about": "免疫の薬スキリージとリンヴォック、しわ取りのボトックスの会社です。"
     },
     {
@@ -4668,7 +4710,7 @@
         }
       ],
       "manual": true,
-      "manual_reason": "海外の会社で、日付の書き方が会社ごとに違うため、manual_dates.json に手で書く（2026-12-23 追加）",
+      "manual_reason": "会社のサイトが自動取得を断っているか、予定のページから決算日を機械で読めないため、Yahoo Finance の確定日と、週2回の確認（manual_dates.json）で補う（2026-12-23 確認）",
       "about": "バイオ医薬の先がけの大手。月1回の肥満症の注射薬を開発しています。"
     },
     {
@@ -4685,11 +4727,12 @@
       "ir_url": "https://www.bms.com/investors.html",
       "sources": [
         {
-          "url": "https://www.bms.com/investors.html"
+          "url": "https://www.bms.com/investors/events-and-presentations.html",
+          "render": true,
+          "style": "calendar",
+          "next_only": true
         }
       ],
-      "manual": true,
-      "manual_reason": "海外の会社で、日付の書き方が会社ごとに違うため、manual_dates.json に手で書く（2026-12-23 追加）",
       "about": "オプジーボを世界で売る会社。小野薬品とは提携先の関係です。"
     },
     {
@@ -4706,11 +4749,11 @@
       "ir_url": "https://investors.gilead.com/",
       "sources": [
         {
-          "url": "https://investors.gilead.com/"
+          "url": "https://investors.gilead.com/events-and-presentations/default.aspx",
+          "render": true,
+          "next_only": true
         }
       ],
-      "manual": true,
-      "manual_reason": "海外の会社で、日付の書き方が会社ごとに違うため、manual_dates.json に手で書く（2026-12-23 追加）",
       "about": "HIVの薬で世界首位。がんの細胞治療も手がけます。"
     },
     {
@@ -4731,7 +4774,7 @@
         }
       ],
       "manual": true,
-      "manual_reason": "海外の会社で、日付の書き方が会社ごとに違うため、manual_dates.json に手で書く（2026-12-23 追加）",
+      "manual_reason": "会社のサイトが自動取得を断っているか、予定のページから決算日を機械で読めないため、Yahoo Finance の確定日と、週2回の確認（manual_dates.json）で補う（2026-12-23 確認）",
       "about": "肺などの病気、嚢胞性線維症の薬で大きくなった会社。痛みと腎臓の薬を次の柱にしようとしています。"
     },
     {
@@ -4752,7 +4795,7 @@
         }
       ],
       "manual": true,
-      "manual_reason": "海外の会社で、日付の書き方が会社ごとに違うため、manual_dates.json に手で書く（2026-12-23 追加）",
+      "manual_reason": "会社のサイトが自動取得を断っているか、予定のページから決算日を機械で読めないため、Yahoo Finance の確定日と、週2回の確認（manual_dates.json）で補う（2026-12-23 確認）",
       "about": "目の病気の薬アイリーアと、アトピーなどの薬デュピクセントの会社です。"
     },
     {
@@ -4773,7 +4816,7 @@
         }
       ],
       "manual": true,
-      "manual_reason": "海外の会社で、日付の書き方が会社ごとに違うため、manual_dates.json に手で書く（2026-12-23 追加）",
+      "manual_reason": "会社のサイトが自動取得を断っているか、予定のページから決算日を機械で読めないため、Yahoo Finance の確定日と、週2回の確認（manual_dates.json）で補う（2026-12-23 確認）",
       "about": "脳と神経の病気の薬の会社。エーザイとアルツハイマー病の薬レケンビを売っています。"
     },
     {
@@ -4790,11 +4833,12 @@
       "ir_url": "https://www.novonordisk.com/investors.html",
       "sources": [
         {
-          "url": "https://www.novonordisk.com/investors.html"
+          "url": "https://www.novonordisk.com/investors/financial-results.html",
+          "render": true,
+          "style": "calendar",
+          "next_only": true
         }
       ],
-      "manual": true,
-      "manual_reason": "海外の会社で、日付の書き方が会社ごとに違うため、manual_dates.json に手で書く（2026-12-23 追加）",
       "about": "デンマークの会社。肥満症の薬ウゴービと糖尿病の薬オゼンピックで、リリーと競っています。"
     },
     {
@@ -4811,11 +4855,12 @@
       "ir_url": "https://www.roche.com/investors",
       "sources": [
         {
-          "url": "https://www.roche.com/investors"
+          "url": "https://www.roche.com/investors/events",
+          "render": true,
+          "style": "calendar",
+          "next_only": true
         }
       ],
-      "manual": true,
-      "manual_reason": "海外の会社で、日付の書き方が会社ごとに違うため、manual_dates.json に手で書く（2026-12-23 追加）",
       "about": "スイスの大手。がんの薬と検査に強く、中外製薬の親会社です。",
       "quote": "RHHBY"
     },
@@ -4837,7 +4882,7 @@
         }
       ],
       "manual": true,
-      "manual_reason": "海外の会社で、日付の書き方が会社ごとに違うため、manual_dates.json に手で書く（2026-12-23 追加）",
+      "manual_reason": "会社のサイトが自動取得を断っているか、予定のページから決算日を機械で読めないため、Yahoo Finance の確定日と、週2回の確認（manual_dates.json）で補う（2026-12-23 確認）",
       "about": "スイスの大手。心不全や乳がんの薬に加え、放射線で治療する薬に力を入れています。"
     },
     {
@@ -4858,7 +4903,7 @@
         }
       ],
       "manual": true,
-      "manual_reason": "海外の会社で、日付の書き方が会社ごとに違うため、manual_dates.json に手で書く（2026-12-23 追加）",
+      "manual_reason": "会社のサイトが自動取得を断っているか、予定のページから決算日を機械で読めないため、Yahoo Finance の確定日と、週2回の確認（manual_dates.json）で補う（2026-12-23 確認）",
       "about": "英国の大手。がんの薬に強く、第一三共とエンハーツを共同で売っています。"
     },
     {
@@ -4875,11 +4920,11 @@
       "ir_url": "https://www.gsk.com/en-gb/investors/",
       "sources": [
         {
-          "url": "https://www.gsk.com/en-gb/investors/"
+          "url": "https://www.gsk.com/en-gb/investors/events-calendar/",
+          "style": "calendar",
+          "next_only": true
         }
       ],
-      "manual": true,
-      "manual_reason": "海外の会社で、日付の書き方が会社ごとに違うため、manual_dates.json に手で書く（2026-12-23 追加）",
       "about": "英国の大手。帯状疱疹などのワクチンとHIVの薬の会社で、塩野義とHIVの合弁会社を持っています。"
     },
     {
@@ -4896,11 +4941,11 @@
       "ir_url": "https://www.sanofi.com/en/investors",
       "sources": [
         {
-          "url": "https://www.sanofi.com/en/investors"
+          "url": "https://www.sanofi.com/en/investors/financial-results-and-events",
+          "style": "calendar",
+          "next_only": true
         }
       ],
-      "manual": true,
-      "manual_reason": "海外の会社で、日付の書き方が会社ごとに違うため、manual_dates.json に手で書く（2026-12-23 追加）",
       "about": "フランスの大手。リジェネロンと売るデュピクセントが売上の柱です。"
     },
     {
@@ -4938,7 +4983,7 @@
         }
       ],
       "manual": true,
-      "manual_reason": "IRページから決算の日付を自動では読めないため、manual_dates.json に手で書く（2026-12-23 追加）",
+      "manual_reason": "会社のサイトが自動取得を断っているか、予定のページから決算日を機械で読めないため、Yahoo Finance の確定日と、週2回の確認（manual_dates.json）で補う（2026-12-23 確認）",
       "about": "ウイルスでがんを壊すテロメライシンの会社。2026年に日本で承認され、発売しました。"
     },
     {
@@ -4954,11 +4999,11 @@
       "ir_url": "https://heartseed.jp/ir/",
       "sources": [
         {
-          "url": "https://heartseed.jp/ir/"
+          "url": "https://heartseed.jp/ir/calendar/index.html",
+          "render": true,
+          "next_only": true
         }
       ],
-      "manual": true,
-      "manual_reason": "IRページから決算の日付を自動では読めないため、manual_dates.json に手で書く（2026-12-23 追加）",
       "about": "iPS細胞から作った心筋で重い心不全を治す治療の会社。2027年内の承認を目標にしています。"
     },
     {
@@ -4978,7 +5023,7 @@
         }
       ],
       "manual": true,
-      "manual_reason": "IRページから決算の日付を自動では読めないため、manual_dates.json に手で書く（2026-12-23 追加）",
+      "manual_reason": "会社のサイトが自動取得を断っているか、予定のページから決算日を機械で読めないため、Yahoo Finance の確定日と、週2回の確認（manual_dates.json）で補う（2026-12-23 確認）",
       "about": "旧そーせいグループ。体のセンサーの形を調べて薬を設計する技術を持ち、睡眠薬なども売っています。",
       "quote": "4565.T"
     },
@@ -5032,11 +5077,10 @@
       "ir_url": "https://www.gnipharma.com/ir/",
       "sources": [
         {
-          "url": "https://www.gnipharma.com/ir/"
+          "url": "https://www.gnipharma.com/ir/calendar/",
+          "next_only": true
         }
       ],
-      "manual": true,
-      "manual_reason": "IRページから決算の日付を自動では読めないため、manual_dates.json に手で書く（2026-12-23 追加）",
       "about": "中国で売る肺の病気の薬が柱の、日本と中国と米国にまたがる会社です。"
     },
     {
@@ -5075,7 +5119,7 @@
         }
       ],
       "manual": true,
-      "manual_reason": "IRページから決算の日付を自動では読めないため、manual_dates.json に手で書く（2026-12-23 追加）",
+      "manual_reason": "会社のサイトが自動取得を断っているか、予定のページから決算日を機械で読めないため、Yahoo Finance の確定日と、週2回の確認（manual_dates.json）で補う（2026-12-23 確認）",
       "about": "体の幹細胞を集めて傷んだ組織を治す薬、レダセムチドを塩野義と開発しています。"
     },
     {
@@ -5114,7 +5158,7 @@
         }
       ],
       "manual": true,
-      "manual_reason": "IRページから決算の日付を自動では読めないため、manual_dates.json に手で書く（2026-12-23 追加）",
+      "manual_reason": "会社のサイトが自動取得を断っているか、予定のページから決算日を機械で読めないため、Yahoo Finance の確定日と、週2回の確認（manual_dates.json）で補う（2026-12-23 確認）",
       "about": "ウイルス感染症とがんの薬を、海外から導入して開発する会社です。"
     },
     {
@@ -5134,7 +5178,7 @@
         }
       ],
       "manual": true,
-      "manual_reason": "IRページから決算の日付を自動では読めないため、manual_dates.json に手で書く（2026-12-23 追加）",
+      "manual_reason": "会社のサイトが自動取得を断っているか、予定のページから決算日を機械で読めないため、Yahoo Finance の確定日と、週2回の確認（manual_dates.json）で補う（2026-12-23 確認）",
       "about": "ファイザーの研究所から独立した会社。胃酸を抑える薬などの使用料を受け取っています。"
     },
     {
@@ -5154,7 +5198,7 @@
         }
       ],
       "manual": true,
-      "manual_reason": "IRページから決算の日付を自動では読めないため、manual_dates.json に手で書く（2026-12-23 追加）",
+      "manual_reason": "会社のサイトが自動取得を断っているか、予定のページから決算日を機械で読めないため、Yahoo Finance の確定日と、週2回の確認（manual_dates.json）で補う（2026-12-23 確認）",
       "about": "遺伝子で足の血管を再生する薬を、米国で開発している会社です。"
     },
     {
@@ -5170,11 +5214,10 @@
       "ir_url": "https://www.chiome.co.jp/ir/calendar/",
       "sources": [
         {
-          "url": "https://www.chiome.co.jp/ir/calendar/"
+          "url": "https://www.chiome.co.jp/ir/calendar/",
+          "next_only": true
         }
       ],
-      "manual": true,
-      "manual_reason": "IRページから決算の日付を自動では読めないため、manual_dates.json に手で書く（2026-12-23 追加）",
       "about": "抗体を作る独自の技術を持ち、がんの抗体の薬を開発しています。"
     },
     {
@@ -5194,7 +5237,7 @@
         }
       ],
       "manual": true,
-      "manual_reason": "IRページから決算の日付を自動では読めないため、manual_dates.json に手で書く（2026-12-23 追加）",
+      "manual_reason": "会社のサイトが自動取得を断っているか、予定のページから決算日を機械で読めないため、Yahoo Finance の確定日と、週2回の確認（manual_dates.json）で補う（2026-12-23 確認）",
       "about": "がんの免疫を助ける薬を開発する、静岡県沼津市の会社です。"
     },
     {
@@ -5229,11 +5272,12 @@
       "ir_url": "https://investors.modernatx.com/",
       "sources": [
         {
-          "url": "https://investors.modernatx.com/"
+          "url": "https://investors.modernatx.com/events-presentations",
+          "render": true,
+          "date_line": "after",
+          "next_only": true
         }
       ],
-      "manual": true,
-      "manual_reason": "海外の会社で、日付の書き方が会社ごとに違うため、manual_dates.json に手で書く（2026-12-23 追加）",
       "about": "mRNAワクチンの会社。メルクと、患者ごとに作るがんワクチンの承認を申請しています。"
     },
     {
@@ -5254,7 +5298,7 @@
         }
       ],
       "manual": true,
-      "manual_reason": "海外の会社で、日付の書き方が会社ごとに違うため、manual_dates.json に手で書く（2026-12-23 追加）",
+      "manual_reason": "会社のサイトが自動取得を断っているか、予定のページから決算日を機械で読めないため、Yahoo Finance の確定日と、週2回の確認（manual_dates.json）で補う（2026-12-23 確認）",
       "about": "RNA干渉という仕組みを使う薬の先がけ。心臓の難病の薬が伸びています。"
     },
     {
@@ -5271,11 +5315,12 @@
       "ir_url": "https://investor.insmed.com/",
       "sources": [
         {
-          "url": "https://investor.insmed.com/"
+          "url": "https://investor.insmed.com/events",
+          "render": true,
+          "style": "calendar",
+          "next_only": true
         }
       ],
-      "manual": true,
-      "manual_reason": "海外の会社で、日付の書き方が会社ごとに違うため、manual_dates.json に手で書く（2026-12-23 追加）",
       "about": "肺の病気の薬の会社。気管支拡張症の飲み薬が伸びています。"
     },
     {
@@ -5296,7 +5341,7 @@
         }
       ],
       "manual": true,
-      "manual_reason": "海外の会社で、日付の書き方が会社ごとに違うため、manual_dates.json に手で書く（2026-12-23 追加）",
+      "manual_reason": "会社のサイトが自動取得を断っているか、予定のページから決算日を機械で読めないため、Yahoo Finance の確定日と、週2回の確認（manual_dates.json）で補う（2026-12-23 確認）",
       "about": "腎臓がんの薬カボメティクスの会社。日本では武田薬品が売っています。"
     },
     {
@@ -5313,11 +5358,11 @@
       "ir_url": "https://investors.biomarin.com/",
       "sources": [
         {
-          "url": "https://investors.biomarin.com/"
+          "url": "https://investors.biomarin.com/events-and-presentations/default.aspx",
+          "render": true,
+          "next_only": true
         }
       ],
-      "manual": true,
-      "manual_reason": "海外の会社で、日付の書き方が会社ごとに違うため、manual_dates.json に手で書く（2026-12-23 追加）",
       "about": "背が伸びにくい病気など、希少な病気の薬の会社です。"
     },
     {
@@ -5334,11 +5379,12 @@
       "ir_url": "https://investor.bridgebio.com/",
       "sources": [
         {
-          "url": "https://investor.bridgebio.com/"
+          "url": "https://investor.bridgebio.com/events-and-presentations/default.aspx",
+          "render": true,
+          "style": "calendar",
+          "next_only": true
         }
       ],
-      "manual": true,
-      "manual_reason": "海外の会社で、日付の書き方が会社ごとに違うため、manual_dates.json に手で書く（2026-12-23 追加）",
       "about": "遺伝の病気の薬を多く抱える会社。2027年に新しい薬の審査の期限が続きます。"
     },
     {
@@ -5359,7 +5405,7 @@
         }
       ],
       "manual": true,
-      "manual_reason": "海外の会社で、日付の書き方が会社ごとに違うため、manual_dates.json に手で書く（2026-12-23 追加）",
+      "manual_reason": "会社のサイトが自動取得を断っているか、予定のページから決算日を機械で読めないため、Yahoo Finance の確定日と、週2回の確認（manual_dates.json）で補う（2026-12-23 確認）",
       "about": "すい臓がんなどに多いRASという遺伝子の変異をねらう薬の会社です。"
     },
     {
@@ -5380,7 +5426,7 @@
         }
       ],
       "manual": true,
-      "manual_reason": "海外の会社で、日付の書き方が会社ごとに違うため、manual_dates.json に手で書く（2026-12-23 追加）",
+      "manual_reason": "会社のサイトが自動取得を断っているか、予定のページから決算日を機械で読めないため、Yahoo Finance の確定日と、週2回の確認（manual_dates.json）で補う（2026-12-23 確認）",
       "about": "中国のアケソから導入した、がん免疫の新しい抗体を開発しています。"
     },
     {
@@ -5401,7 +5447,7 @@
         }
       ],
       "manual": true,
-      "manual_reason": "海外の会社で、日付の書き方が会社ごとに違うため、manual_dates.json に手で書く（2026-12-23 追加）",
+      "manual_reason": "会社のサイトが自動取得を断っているか、予定のページから決算日を機械で読めないため、Yahoo Finance の確定日と、週2回の確認（manual_dates.json）で補う（2026-12-23 確認）",
       "about": "ふるえやてんかんなど、脳の病気の薬の会社。最初の製品の審査を受けています。"
     },
     {
@@ -5422,7 +5468,7 @@
         }
       ],
       "manual": true,
-      "manual_reason": "海外の会社で、日付の書き方が会社ごとに違うため、manual_dates.json に手で書く（2026-12-23 追加）",
+      "manual_reason": "会社のサイトが自動取得を断っているか、予定のページから決算日を機械で読めないため、Yahoo Finance の確定日と、週2回の確認（manual_dates.json）で補う（2026-12-23 確認）",
       "about": "肥満症の注射と飲み薬を開発する会社。買収の候補としてよく名前が挙がります。"
     },
     {
@@ -5443,7 +5489,7 @@
         }
       ],
       "manual": true,
-      "manual_reason": "海外の会社で、日付の書き方が会社ごとに違うため、manual_dates.json に手で書く（2026-12-23 追加）",
+      "manual_reason": "会社のサイトが自動取得を断っているか、予定のページから決算日を機械で読めないため、Yahoo Finance の確定日と、週2回の確認（manual_dates.json）で補う（2026-12-23 確認）",
       "about": "ゲノム編集の薬を世界で初めて世に出した会社です。"
     },
     {
@@ -5464,7 +5510,7 @@
         }
       ],
       "manual": true,
-      "manual_reason": "海外の会社で、日付の書き方が会社ごとに違うため、manual_dates.json に手で書く（2026-12-23 追加）",
+      "manual_reason": "会社のサイトが自動取得を断っているか、予定のページから決算日を機械で読めないため、Yahoo Finance の確定日と、週2回の確認（manual_dates.json）で補う（2026-12-23 確認）",
       "about": "体の中で遺伝子を書きかえる、ゲノム編集の薬の会社です。"
     },
     {
@@ -5485,7 +5531,7 @@
         }
       ],
       "manual": true,
-      "manual_reason": "海外の会社で、日付の書き方が会社ごとに違うため、manual_dates.json に手で書く（2026-12-23 追加）",
+      "manual_reason": "会社のサイトが自動取得を断っているか、予定のページから決算日を機械で読めないため、Yahoo Finance の確定日と、週2回の確認（manual_dates.json）で補う（2026-12-23 確認）",
       "about": "AIと自動化した実験で薬の種を探す会社。エヌビディアと組んだことでも知られます。"
     },
     {
@@ -5502,11 +5548,11 @@
       "ir_url": "https://argenx.com/investors",
       "sources": [
         {
-          "url": "https://argenx.com/investors"
+          "url": "https://argenx.com/investors/events-presentations",
+          "render": true,
+          "next_only": true
         }
       ],
-      "manual": true,
-      "manual_reason": "海外の会社で、日付の書き方が会社ごとに違うため、manual_dates.json に手で書く（2026-12-23 追加）",
       "about": "重症筋無力症の薬ヒフデュラで急に大きくなった、オランダの会社です。"
     },
     {
@@ -5527,7 +5573,7 @@
         }
       ],
       "manual": true,
-      "manual_reason": "海外の会社で、日付の書き方が会社ごとに違うため、manual_dates.json に手で書く（2026-12-23 追加）",
+      "manual_reason": "会社のサイトが自動取得を断っているか、予定のページから決算日を機械で読めないため、Yahoo Finance の確定日と、週2回の確認（manual_dates.json）で補う（2026-12-23 確認）",
       "about": "ファイザーと新型コロナのワクチンを作ったドイツの会社。いまはがんの薬に集中しています。"
     },
     {
@@ -5604,7 +5650,7 @@
         }
       ],
       "manual": true,
-      "manual_reason": "海外の会社で、日付の書き方が会社ごとに違うため、manual_dates.json に手で書く（2026-12-23 追加）",
+      "manual_reason": "会社のサイトが自動取得を断っているか、予定のページから決算日を機械で読めないため、Yahoo Finance の確定日と、週2回の確認（manual_dates.json）で補う（2026-12-23 確認）",
       "about": "スイスの会社。バイオ医薬品の製造受託で世界の最大手です。",
       "backfill": false
     },
@@ -5626,7 +5672,7 @@
         }
       ],
       "manual": true,
-      "manual_reason": "海外の会社で、日付の書き方が会社ごとに違うため、manual_dates.json に手で書く（2026-12-23 追加）",
+      "manual_reason": "会社のサイトが自動取得を断っているか、予定のページから決算日を機械で読めないため、Yahoo Finance の確定日と、週2回の確認（manual_dates.json）で補う（2026-12-23 確認）",
       "about": "韓国の会社。世界最大級の工場で、大手の抗体の薬を受託で作っています。",
       "backfill": false
     },
@@ -5648,7 +5694,7 @@
         }
       ],
       "manual": true,
-      "manual_reason": "海外の会社で、日付の書き方が会社ごとに違うため、manual_dates.json に手で書く（2026-12-23 追加）",
+      "manual_reason": "会社のサイトが自動取得を断っているか、予定のページから決算日を機械で読めないため、Yahoo Finance の確定日と、週2回の確認（manual_dates.json）で補う（2026-12-23 確認）",
       "about": "中国の会社。バイオ医薬品の開発と製造を請け負う大手で、米国の規制の話でも注目されます。",
       "backfill": false
     },
@@ -5666,11 +5712,12 @@
       "ir_url": "https://ir.thermofisher.com/",
       "sources": [
         {
-          "url": "https://ir.thermofisher.com/"
+          "url": "https://ir.thermofisher.com/investors/news-events/events/default.aspx",
+          "render": true,
+          "style": "calendar",
+          "next_only": true
         }
       ],
-      "manual": true,
-      "manual_reason": "海外の会社で、日付の書き方が会社ごとに違うため、manual_dates.json に手で書く（2026-12-23 追加）",
       "about": "研究用の装置と試薬で世界最大。薬の製造受託も手がけ、製薬業界の投資の勢いが見えます。"
     },
     {
@@ -5691,7 +5738,7 @@
         }
       ],
       "manual": true,
-      "manual_reason": "海外の会社で、日付の書き方が会社ごとに違うため、manual_dates.json に手で書く（2026-12-23 追加）",
+      "manual_reason": "会社のサイトが自動取得を断っているか、予定のページから決算日を機械で読めないため、Yahoo Finance の確定日と、週2回の確認（manual_dates.json）で補う（2026-12-23 確認）",
       "about": "バイオ医薬品を作る装置や材料（サイティバ）と検査機器の会社です。"
     },
     {
@@ -5712,7 +5759,7 @@
         }
       ],
       "manual": true,
-      "manual_reason": "海外の会社で、日付の書き方が会社ごとに違うため、manual_dates.json に手で書く（2026-12-23 追加）",
+      "manual_reason": "会社のサイトが自動取得を断っているか、予定のページから決算日を機械で読めないため、Yahoo Finance の確定日と、週2回の確認（manual_dates.json）で補う（2026-12-23 確認）",
       "about": "注射薬のびんのゴム栓など、注射用の部品で世界の大手。肥満症の注射薬でも使われます。"
     },
     {
@@ -5733,7 +5780,7 @@
         }
       ],
       "manual": true,
-      "manual_reason": "海外の会社で、日付の書き方が会社ごとに違うため、manual_dates.json に手で書く（2026-12-23 追加）",
+      "manual_reason": "会社のサイトが自動取得を断っているか、予定のページから決算日を機械で読めないため、Yahoo Finance の確定日と、週2回の確認（manual_dates.json）で補う（2026-12-23 確認）",
       "about": "薬の開発の初めに必要な安全性の試験を請け負う会社です。"
     },
     {
@@ -5750,11 +5797,11 @@
       "ir_url": "https://ir.iqvia.com/",
       "sources": [
         {
-          "url": "https://ir.iqvia.com/"
+          "url": "https://ir.iqvia.com/events-and-presentations/default.aspx",
+          "render": true,
+          "next_only": true
         }
       ],
-      "manual": true,
-      "manual_reason": "海外の会社で、日付の書き方が会社ごとに違うため、manual_dates.json に手で書く（2026-12-23 追加）",
       "about": "治験の受託で世界最大級。治験の受注から、製薬会社の開発の勢いが分かります。"
     }
   ]

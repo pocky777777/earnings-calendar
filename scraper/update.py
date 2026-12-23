@@ -15,8 +15,9 @@ from datetime import date, datetime, timedelta, timezone
 from pathlib import Path
 from zoneinfo import ZoneInfo
 
-from . import fetch
+from . import fetch, yahoo
 from .extract import Candidate, extract_candidates, find_follow_links, html_to_lines
+from .schedule import extract_schedule
 
 ROOT = Path(__file__).resolve().parent.parent
 CONFIG = ROOT / "companies.json"
@@ -45,10 +46,15 @@ def collect(company: dict, today: date) -> tuple[list[Candidate], str, str]:
                         print(f"    記事を読めませんでした: {e}", file=sys.stderr)
             per_page: list[tuple[str, list[Candidate]]] = []
             for url, page in pages:
-                found = extract_candidates(html_to_lines(page), company["lang"], today,
-                                           date_line=src.get("date_line", "before"))
+                read = extract_schedule if src.get("style") == "calendar" else extract_candidates
+                args = (today,) if src.get("style") == "calendar" else (company["lang"], today)
+                found = read(html_to_lines(page), *args, date_line=src.get("date_line", "before"))
                 per_page.append((url, found))
             cands, used = pick_candidates(per_page, src.get("follow"))
+            if cands and src.get("next_only"):
+                future = [c for c in cands if c.scheduled and c.date >= today]
+                note = "次の決算日はまだ載っていません" if not future else f"次の決算日を{len(future)}件取得"
+                return future, used, note
             if cands:
                 return cands, used, f"{len(cands)}件の日付を取得"
             errors.append(f"{src['url']}: 決算の日付が見つかりません")
@@ -133,6 +139,7 @@ def merge(events: list[dict], company: dict, cands: list[Candidate], today: date
             "source": c.context or ev.get("source"),
             "checked_at": now,
         })
+        ev.pop("via", None)
         by_date[key] = ev
 
     for ev in by_date.values():
@@ -141,6 +148,65 @@ def merge(events: list[dict], company: dict, cands: list[Candidate], today: date
         set_jst(ev, company)
 
     return others + sorted(by_date.values(), key=lambda e: e["date"])
+
+
+QUARTER = 45   # この日数以内の予定は、同じ決算の予定とみなす
+
+
+def _days(ev: dict, d: date) -> int:
+    return abs((date.fromisoformat(ev["date"]) - d).days)
+
+
+def pick_next(cands: list[Candidate], done: list[date], today: date) -> list[Candidate]:
+    """予定表から読んだこれからの日付のうち、いつもの決算の時期に合うものだけを、1回の決算につき1つ選ぶ。
+    説明会や決算期末など、決算ではない日付が混ざるページがあるため、前年同期（52週後）の前後3週間に限る。"""
+    if not done:   # 過去の決算日が分からない会社は、いちばん近い日付だけを使う
+        return sorted(cands, key=lambda c: c.date)[:1]
+    expected = [d + timedelta(days=364 * n) for d in done for n in (1, 2)]
+    expected = [d for d in expected if d >= today - timedelta(days=21)]
+    step = max(done) + timedelta(days=91)
+    if not any(abs((d - step).days) <= QUARTER for d in expected):
+        expected.append(step)
+    best: dict[date, Candidate] = {}
+    for c in cands:
+        near = min(expected, key=lambda d: abs((d - c.date).days))
+        if abs((near - c.date).days) > 21:
+            continue
+        if near not in best or abs((near - c.date).days) < abs((near - best[near].date).days):
+            best[near] = c
+    out: list[Candidate] = []
+    for c in sorted(best.values(), key=lambda c: c.date):
+        if not out or (c.date - out[-1].date).days > QUARTER:
+            out.append(c)
+    return out
+
+
+def merge_next(events: list[dict], company: dict, cands: list[Candidate], today: date, now: str) -> list[dict]:
+    """"next_only" の会社: これからの予定だけを足す。人が確かめて manual_dates.json に書いた予定があれば、そちらを残す。"""
+    cid = company["id"]
+    done = [date.fromisoformat(e["date"]) for e in events if e["company"] == cid and e["status"] == "done"]
+    for c in pick_next(cands, done, today):
+        same = [e for e in events if e["company"] == cid and e["status"] == "confirmed" and _days(e, c.date) <= QUARTER]
+        kept = [e for e in same if e.get("via") == "manual"]
+        if kept:
+            if all(e["date"] != c.date.isoformat() for e in kept):
+                print(f"    [確認] {company['name']}: 手で書いた {kept[0]['date']} と会社のページの {c.date} が違います")
+            continue
+        old = next((e for e in same if e["date"] == c.date.isoformat()), {})
+        events = [e for e in events if e not in same]
+        ev = {"company": cid, "date": c.date.isoformat(), "time": c.time or old.get("time"), "tz": c.tz or company["tz"],
+              "label": c.label or old.get("label"), "status": "confirmed", "approx": c.approx,
+              "source": c.context, "checked_at": now}
+        set_jst(ev, company)
+        events.append(ev)
+    return events
+
+
+def close_passed(events: list[dict], company: dict, today: date) -> None:
+    """日付が過ぎた確定の予定を「発表済み」にする（会社のページもYahooも読めなかった日のため）。"""
+    for e in events:
+        if e["company"] == company["id"] and e["status"] == "confirmed" and date.fromisoformat(e["date"]) < today:
+            e["status"] = "done"
 
 
 # 日付が毎年同じ日本の祝日（推定日がここに当たったら前の営業日にずらす）
@@ -159,8 +225,7 @@ def estimate(events: list[dict], company: dict, today: date) -> list[dict]:
     cid = company["id"]
     events = [e for e in events if not (e["company"] == cid and e["status"] == "estimated")]
     mine = [e for e in events if e["company"] == cid]
-    if any(e["status"] == "confirmed" for e in mine):
-        return events
+    confirmed = [date.fromisoformat(e["date"]) for e in mine if e["status"] == "confirmed"]
     history = sorted(date.fromisoformat(e["date"]) for e in mine if e["status"] == "done")
     if not history or company.get("estimate") is False:   # 上場したばかりなどで、目安を出せない会社は「未定」のままにする
         return events
@@ -177,6 +242,9 @@ def estimate(events: list[dict], company: dict, today: date) -> list[dict]:
         late = [d for d in history if 25 < (d + timedelta(days=364) - target).days <= company.get("late_days", 60)]
         if late:
             target, basis = late[-1] + timedelta(days=364), f"前年同期（{late[-1].isoformat()}）と同じ時期と推定"
+    # 確定があれば推定は出さない。ただし、さらに先の四半期だけが発表されているときは、手前の決算を推定で残す
+    if confirmed and (min(confirmed) <= target + timedelta(days=QUARTER) or not basis.startswith("前年同期")):
+        return events
     moved = business_day_on_or_before(target, company.get("market", "JP"))
     if moved != target and moved >= today:
         target, basis = moved, basis + "（休日を避けて前の営業日に）"
@@ -220,35 +288,46 @@ def run(dry_run: bool = False, today: date | None = None, offline: bool = False)
 
     manual = load_manual()
     failures = 0
+    quotes = {} if offline else yahoo.fetch_all(config["companies"])
     for company in config["companies"]:
         cid = company["id"]
-        if company.get("manual"):
-            # 自動取得を断っている会社には取りに行かない。手で書いた日付だけを使う
-            cands = manual.get(cid, [])
-            if cands:
-                events = merge(events, company, cands, today, now)
-            status[cid] = {"ok": True, "manual": True, "checked_at": now,
-                           "message": f"手入力（manual_dates.json）{len(cands)}件",
-                           "last_success": status.get(cid, {}).get("last_success")}
-            print(f"[手入力] {company['name']}: {len(cands)}件")
-            events = estimate(events, company, today)
-            continue
-        if offline:   # 会社の設定だけを反映する（どこにも取りに行かない）
-            events = estimate(events, company, today)
-            continue
-        try:
-            cands, used, msg = collect(company, today)
-            events = merge(events, company, cands, today, now)
-            status[cid] = {"ok": True, "message": msg, "source": used, "checked_at": now,
-                           "last_success": now}
-            print(f"[OK]   {company['name']}: " + ", ".join(
-                f"{c.date}{'' if c.scheduled else '(実績)'}" for c in cands))
-        except fetch.FetchError as e:
-            failures += 1
+        written = manual.get(cid, [])
+        if written:   # 人が会社の発表で確かめて書いた日付
+            events = merge(events, company, written, today, now)
+            days = {c.date.isoformat() for c in written}
+            for e in events:
+                if e["company"] == cid and e["date"] in days:
+                    e["via"] = "manual"
+        if not offline:   # offline は会社の設定と手入力だけを反映する（どこにも取りに行かない）
             prev = status.get(cid, {})
-            status[cid] = {"ok": False, "message": str(e), "checked_at": now,
-                           "last_success": prev.get("last_success")}
-            print(f"[FAIL] {company['name']}: {e}", file=sys.stderr)
+            if company.get("manual"):
+                # 会社のサイトが自動取得を断っている会社には取りに行かない
+                st = {"ok": True, "message": "会社のサイトは自動で読めません", "last_success": prev.get("last_success")}
+            else:
+                try:
+                    cands, used, msg = collect(company, today)
+                    next_only = all(src.get("next_only") for src in company["sources"])
+                    events = (merge_next if next_only else merge)(events, company, cands, today, now)
+                    st = {"ok": True, "message": msg, "source": used, "last_success": now}
+                    print(f"[OK]   {company['name']}: {msg} " + ", ".join(
+                        f"{c.date}{'' if c.scheduled else '(実績)'}" for c in cands))
+                except fetch.FetchError as e:
+                    failures += 1
+                    st = {"ok": False, "message": str(e), "last_success": prev.get("last_success")}
+                    print(f"[FAIL] {company['name']}: {e}", file=sys.stderr)
+            close_passed(events, company, today)
+            if cid in quotes:
+                events = yahoo.apply(events, company, quotes[cid], today, now)
+                st["yahoo"] = True   # Yahoo の予定も見に行けた
+                if company.get("manual"):
+                    st["last_success"] = now
+            elif company.get("manual") and yahoo.usable(company):
+                st["ok"] = False
+                st["message"] += "。Yahoo Finance の予定も取れませんでした"
+            elif company.get("manual"):
+                st["ok"] = None
+                st["message"] += "。会社の発表を週2回確かめています"
+            status[cid] = {**st, "checked_at": now}
         events = estimate(events, company, today)
     fetch.close()
 
