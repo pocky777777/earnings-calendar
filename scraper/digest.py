@@ -1,7 +1,7 @@
 """「今日のポイント」（docs/data/digest.json）、見出しの日本語訳（docs/data/news_ja.json）、
 重要度（docs/data/news_importance.json）の下ごしらえと点検。
 
-3つのファイルは Claude の定期タスクが1日2回書く。ページにするのは scraper/news.py。
+3つのファイルは 定期タスクが1日2回書く。ページにするのは scraper/news.py。
 ニュースの見出し（news.json）は GitHub Actions が2時間ごとに書くので、ぶつからないようファイルを分けている。
 
 使い方:
