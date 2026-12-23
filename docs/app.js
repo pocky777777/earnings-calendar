@@ -151,6 +151,7 @@
     mapCat: "製造装置",        // null ならすべてのカテゴリ
     favs: new Set(),          // お気に入り（★）の会社
     favOnly: false,           // お気に入りだけ表示
+    stages: null,             // 中心の薬の今の段階（docs/data/drug_stages.json。創薬だけ）
     milestones: [],           // 決算以外の予定（docs/data/milestones.json。創薬だけ）
     show: "all",              // all / earnings / milestones（決算以外の予定がある業種だけで使う）
   };
@@ -455,6 +456,20 @@
     }
   }
 
+  // 中心の薬が、発売までのどの段階にいるか（絵は scraper/guide_art.py が作る）
+  const stageOf = (c) => state.stages?.items[c.id];
+  const stageChip = (c) => stageOf(c) ? el("span", { class: "stage-chip" }, el("span", { html: state.stages.icons[stageOf(c).stage] }), `${stageOf(c).drug}：${stageOf(c).stage}`) : null;
+  function stageBlock(c, { long = false } = {}) {
+    const s = stageOf(c);
+    if (!s) return null;
+    return el("div", { class: "co-stage" },
+      el("p", { class: "co-drug" }, el("b", {}, s.drug), el("span", { class: "muted small" }, s.what)),
+      el("div", { html: state.stages.strips[s.stage] }),
+      el("p", { class: "small" }, el("b", {}, "次は："), s.next),
+      long ? el("p", { class: "small" }, s.note, s.sold ? "ほかに発売中の薬があります。" : "", " ",
+        s.page ? el("a", { href: s.page }, "くわしい解説") : el("a", { href: s.source, target: "_blank", rel: "noopener" }, `出典（${s.source_name}）`)) : null);
+  }
+
   // 銘柄1行（週間・月間の右の一覧）
   function eventRow(ev, { withCategory = true } = {}) {
     const c = state.companies[ev.company];
@@ -467,7 +482,8 @@
         el("div", { class: "row-title" },
           el("span", { class: codeClass(c) }, c.id),
           el("span", { class: "name" }, state.favs.has(c.id) ? "★ " : "", c.name)),
-        sub ? el("div", { class: "row-sub" }, sub) : null),
+        sub ? el("div", { class: "row-sub" }, sub) : null,
+        stageChip(c)),
       badge(ev)),
       flash ? el("a", { class: "row-analysis", href: flash, "aria-label": `${c.name}の決算解説を見る` }, "決算解説を見る ›")
         : a ? el("button", {
@@ -741,7 +757,8 @@
         el("div", { class: "tl-date" }, ev ? (ev.approx || md(parse(placeDate(ev)))) : "未定"),
         el("div", { class: "row-main" },
           el("div", { class: "row-title" }, el("span", { class: codeClass(c) }, c.id), el("span", { class: "name" }, c.name)),
-          cat ? null : el("div", { class: "row-sub" }, c.category)),
+          cat ? null : el("div", { class: "row-sub" }, c.category),
+          stageChip(c)),
         el("div", { class: "small" }, marketLabel(c)),
         el("div", {}, ev ? badge(ev) : "—"),
         el("div", { class: "tl-track-wrap" }, track));
@@ -766,13 +783,19 @@
         : el("span", { class: "na", title: st.message || "" }, st.checked_at ? "週2回確認" : "未実行");
       return el("tr", {},
         el("td", { class: "mono" }, c.id),
-        el("td", {}, favButton(c, renderList), " ", el("a", { href: `c/${encodeURIComponent(c.id)}.html` }, c.name)),
+        el("td", {}, favButton(c, renderList), " ", el("a", { href: `c/${encodeURIComponent(c.id)}.html` }, c.name), stageBlock(c)),
         el("td", {}, marketLabel(c)),
         el("td", {}, `${c.category}${c.role === "leader" ? "（けん引役）" : ""}`),
         el("td", {}, next ? [whenText(next), " ", badge(next)] : "—"),
         el("td", {}, okCell),
         el("td", {}, st.last_success ? new Date(st.last_success).toLocaleDateString("ja-JP") : "—"));
     });
+    if (state.stages && !$("stage-guide")) {
+      $("status").closest(".scroll-x").before(el("details", { class: "more wide", id: "stage-guide" },
+        el("summary", {}, "薬の絵の見方（オレンジの枠が今の段階）"),
+        el("div", { class: "next-body" }, el("div", { html: state.stages.road }),
+          el("p", { class: "small" }, "会社ごとに、株価が動きやすい薬を1つ選んで、今の段階を示しています。ほかの薬は別の段階にいることがあります。"))));
+    }
     $("status").replaceChildren(el("thead", {}, head), el("tbody", {}, body));
   }
 
@@ -813,6 +836,7 @@
       el("h3", { id: "detail-title" }, favButton(c, () => { openDetail(ev); renderView(); }), " ", c.name, " ", badge(ev)),
       flashOf(ev) ? el("a", { class: "btn-analysis", href: flashOf(ev) }, "決算解説を見る")
         : a ? el("button", { type: "button", class: "btn-analysis", onclick: () => openAnalysis(ev, a) }, analysisLabel(a)) : "",
+      stageBlock(c, { long: true }) || "",
       el("dl", {}, rows.flatMap(([k, v]) => [el("dt", {}, k), el("dd", {}, v)])));
     if (!$("detail").open) $("detail").showModal();
   }
@@ -929,6 +953,14 @@
     } catch { return {}; }
   }
 
+  async function loadStages() {
+    if (!document.body.hasAttribute("data-milestones")) return null;
+    try {
+      const res = await fetch("data/drug_stages.json", { cache: "no-cache" });
+      return res.ok ? await res.json() : null;
+    } catch { return null; }
+  }
+
   // この業種の会社だけに絞る。ほかの業種が主な会社（also で載せる会社）は、この業種での分野に置きかえる
   function pickIndustry() {
     // スマホでは業種の並びが画面に収まらないので、今の業種が見えるところまで動かす
@@ -950,7 +982,7 @@
 
   async function main() {
     try {
-      [state.data, state.results, state.analysis, state.flash, state.milestones] = await Promise.all([load(), loadResults(), loadAnalysis(), loadFlash(), loadMilestones()]);
+      [state.data, state.results, state.analysis, state.flash, state.milestones, state.stages] = await Promise.all([load(), loadResults(), loadAnalysis(), loadFlash(), loadMilestones(), loadStages()]);
     } catch (e) {
       $("loading").textContent = e.message;
       return;

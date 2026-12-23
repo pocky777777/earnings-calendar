@@ -210,7 +210,9 @@
       ]
      ]
     }
-   ]
+   ],
+   "sold": false,
+   "what": "食道がん"
   },
   {
    "checked": "2026-12-23",
@@ -435,7 +437,9 @@
       ]
      ]
     }
-   ]
+   ],
+   "sold": false,
+   "what": "足の血管が詰まる病気"
   },
   {
    "checked": "2026-12-23",
@@ -660,7 +664,9 @@
       ]
      ]
     }
-   ]
+   ],
+   "sold": false,
+   "what": "重い心不全"
   },
   {
    "checked": "2026-12-23",
@@ -835,7 +841,9 @@
      "売上は？",
      "会社の予想なし。皮膚の難病の患者は国内で約1,000人"
     ]
-   ]
+   ],
+   "sold": false,
+   "what": "皮膚の難病"
   },
   {
    "checked": "2026-12-23",
@@ -1038,7 +1046,9 @@
       ]
      ]
     }
-   ]
+   ],
+   "sold": false,
+   "what": "重い肺の病気（ARDS）"
   },
   {
    "checked": "2026-12-23",
@@ -1213,7 +1223,9 @@
      "売上は？",
      "会社の予想なし。声帯の患者は国内で約1万人"
     ]
-   ]
+   ],
+   "sold": false,
+   "what": "声帯が硬くなる病気"
   },
   {
    "checked": "2026-12-23",
@@ -1426,7 +1438,9 @@
       ]
      ]
     }
-   ]
+   ],
+   "sold": true,
+   "what": "統合失調症"
   },
   {
    "checked": "2026-12-23",
@@ -1613,7 +1627,9 @@
      "売上は？",
      "2026年の会社予想は320億円。提携先からの収入で大きく変わる"
     ]
-   ]
+   ],
+   "sold": true,
+   "what": "脳腫瘍など"
   },
   {
    "checked": "2026-12-23",
@@ -1826,7 +1842,9 @@
       ]
      ]
     }
-   ]
+   ],
+   "sold": false,
+   "what": "すい臓がん"
   },
   {
    "checked": "2026-12-23",
@@ -2025,7 +2043,9 @@
       ]
      ]
     }
-   ]
+   ],
+   "sold": false,
+   "what": "脳のけがのあとのまひ"
   },
   {
    "checked": "2026-12-23",
@@ -2232,7 +2252,9 @@
       ]
      ]
     }
-   ]
+   ],
+   "sold": false,
+   "what": "重い心不全"
   },
   {
    "checked": "2026-12-23",
@@ -2409,7 +2431,239 @@
      "売上は？",
      "会社の試算は年1,000億円超（シェア半分の場合）"
     ]
-   ]
+   ],
+   "sold": false,
+   "what": "白血病"
+  }
+ ],
+ "others": [
+  {
+   "id": "2160",
+   "drug": "CONPRAY（F351）",
+   "what": "B型肝炎で肝臓が硬くなる病気",
+   "stage": "承認",
+   "note": "2026年12月に中国で承認されました。",
+   "next": "2027年前半に中国で発売の予定",
+   "sold": true,
+   "source_name": "子会社ジャイアの発表",
+   "source": "https://finviz.com/news/434304/gyre-therapeutics-conpray-hydropirfenidone-granted-approval-in-china-for-the-treatment-of-significant-liver-fibrosis-and-early-stage-cirrhosis-in-adult-patients-with-chronic-hepatitis-b",
+   "checked": "2026-12-23"
+  },
+  {
+   "id": "4582",
+   "drug": "ブリンシドフォビル",
+   "what": "骨髄などの移植のあとのウイルス感染症",
+   "stage": "第3相",
+   "note": "欧米で180人の治験を進める計画です。",
+   "next": "承認申請は2028年の後半の想定",
+   "sold": true,
+   "source_name": "会社のレポート（IFIS掲載）",
+   "source": "https://column.ifis.co.jp/wp-content/uploads/2026/02/884d94013e41be5843c6936ff4cc1710.pdf",
+   "checked": "2026-12-23"
+  },
+  {
+   "id": "4579",
+   "drug": "テゴプラザン",
+   "what": "胃酸を抑える薬",
+   "stage": "申請",
+   "note": "米国での段階です。韓国や中国ではすでに売られています。",
+   "next": "2027年1月に米国で承認の見込み",
+   "sold": true,
+   "source_name": "会社の説明会（ログミーファイナンス）",
+   "source": "https://finance.logmi.jp/articles/385460",
+   "checked": "2026-12-23"
+  },
+  {
+   "id": "4583",
+   "drug": "CBA-1205",
+   "what": "肝臓がんなどの抗体の薬",
+   "stage": "第1相",
+   "note": "肝臓がんなどのデータを解析しています。",
+   "next": "結果をもとに提携先を探す方針",
+   "sold": false,
+   "source_name": "2026年12月期 第3四半期の補足資料",
+   "source": "https://finance-frontend-pc-dist.west.edge.storage-yahoo.jp/disclosure/20261110/20261106568111.pdf",
+   "checked": "2026-12-23"
+  },
+  {
+   "id": "MRNA",
+   "drug": "インティスメラン",
+   "what": "皮膚がんの個別化ワクチン",
+   "stage": "申請",
+   "note": "メルクと共同で、米国で優先審査を受けています。",
+   "next": "米国の審査の期限は2027年6月末",
+   "sold": true,
+   "source_name": "メルクとモデルナの発表",
+   "source": "https://www.stocktitan.net/news/MRK/merck-and-moderna-receive-u-s-fda-priority-review-for-intismeran-0xcipcp50v98.html",
+   "checked": "2026-12-23"
+  },
+  {
+   "id": "ALNY",
+   "drug": "ヌクレシラン",
+   "what": "心臓の難病（ATTR心筋症）",
+   "stage": "第3相",
+   "note": "主力薬アムヴトラに続く薬です。",
+   "next": "2030年までの発売が目標",
+   "sold": true,
+   "source_name": "2026年7〜9月期の決算",
+   "source": "https://finviz.com/news/411459/alnylam-pharmaceuticals-reports-third-quarter-2026-financial-results-and-highlights-recent-period-progress",
+   "checked": "2026-12-23"
+  },
+  {
+   "id": "INSM",
+   "drug": "アリケイス",
+   "what": "肺の感染症（MAC症）",
+   "stage": "申請",
+   "note": "すでに売っている薬を、より広い患者に使うための申請です。",
+   "next": "米国の審査の期限は2027年1月末",
+   "sold": true,
+   "source_name": "インスメッドの発表",
+   "source": "https://finviz.com/news/393720/fda-grants-priority-review-to-insmeds-snda-for-arikayce-amikacin-liposome-inhalation-suspension-for-treatment-of-mac-lung-disease-with-pdufa-target-action-date-set-for-january-28-2027",
+   "checked": "2026-12-23"
+  },
+  {
+   "id": "EXEL",
+   "drug": "ザンザリンチニブ",
+   "what": "大腸がん",
+   "stage": "申請",
+   "note": "主力薬カボメティクスに続く新薬です。",
+   "next": "米国の審査の期限は2027年3月はじめ",
+   "sold": true,
+   "source_name": "OncLive",
+   "source": "https://www.onclive.com/view/fda-extends-review-period-for-zanzalintinib-plus-atezolizumab-nda-in-pretreated-mcrc",
+   "checked": "2026-12-23"
+  },
+  {
+   "id": "BMRN",
+   "drug": "ボックスゾゴ",
+   "what": "背が伸びにくい病気（軟骨無形成症）",
+   "stage": "発売",
+   "note": "条件つきの承認で売っていて、正式な承認の審査を受けています。",
+   "next": "米国の審査の期限は2027年2月末",
+   "sold": false,
+   "source_name": "バイオマリンの発表",
+   "source": "https://www.biospace.com/press-releases/u-s-food-and-drug-administration-accepts-biomarins-supplemental-new-drug-application-for-full-approval-of-voxzogo-vosoritide-for-children-with-achondroplasia",
+   "checked": "2026-12-23"
+  },
+  {
+   "id": "BBIO",
+   "drug": "インフィグラチニブ",
+   "what": "子どもの軟骨無形成症",
+   "stage": "申請",
+   "note": "米国で優先審査を受けています。",
+   "next": "米国の審査の期限は2027年2月はじめ",
+   "sold": true,
+   "source_name": "ブリッジバイオの発表",
+   "source": "https://finviz.com/news/399114/bridgebio-announces-fda-acceptance-and-priority-review-of-nda-for-oral-infigratinib-for-children-with-achondroplasia",
+   "checked": "2026-12-23"
+  },
+  {
+   "id": "RVMD",
+   "drug": "ラソンク（ダラクソンラシブ）",
+   "what": "すい臓がん",
+   "stage": "発売",
+   "note": "2026年8月に米国で承認され、発売しました。",
+   "next": "売れ行きと、ほかのがんへの治験",
+   "sold": false,
+   "source_name": "会社の発表",
+   "source": "https://ir.revmed.com/news-releases/news-release-details/us-fda-approves-revolution-medicines-rasonquetm-daraxonrasib",
+   "checked": "2026-12-23"
+  },
+  {
+   "id": "SMMT",
+   "drug": "イボネシマブ",
+   "what": "肺がん",
+   "stage": "第3相",
+   "note": "別の種類の肺がんでの申請は、2026年11月に米国で承認されませんでした。いまは次の治験（HARMONi-3）の結果を待っています。",
+   "next": "2027年前半に、生存期間などの途中の結果",
+   "sold": false,
+   "source_name": "2026年7〜9月期の決算",
+   "source": "https://s206.q4cdn.com/652410165/files/doc_news/Summit-Therapeutics-Reports-Financial-Results-and-Operational-Progress-for-the-Third-Quarter-and-Nine-Months-Ended-September-30-2026-2026.pdf",
+   "checked": "2026-12-23"
+  },
+  {
+   "id": "PRAX",
+   "drug": "ウリキサカルタミド",
+   "what": "手などのふるえ（本態性振戦）",
+   "stage": "申請",
+   "note": "承認されれば、会社の最初の製品になります。",
+   "next": "米国の審査の期限は2027年1月末",
+   "sold": false,
+   "source_name": "プラクシス",
+   "source": "https://investors.praxismedicines.com/news-releases/news-release-details/praxis-precision-medicines-announces-fda-acceptance-new-drug",
+   "checked": "2026-12-23"
+  },
+  {
+   "id": "VKTX",
+   "drug": "VK2735",
+   "what": "肥満症",
+   "stage": "第3相",
+   "note": "注射と飲み薬の両方で第3相を進めています。",
+   "next": "注射の第3相は2027年に終わる見込み",
+   "sold": false,
+   "source_name": "2026年7〜9月期の決算",
+   "source": "https://finviz.com/news/410487/viking-therapeutics-reports-third-quarter-2026-financial-results-and-provides-corporate-update",
+   "checked": "2026-12-23"
+  },
+  {
+   "id": "CRSP",
+   "drug": "カスジェビ",
+   "what": "血液の遺伝病（鎌状赤血球症など）",
+   "stage": "発売",
+   "note": "世界で初めて承認されたゲノム編集の薬です。",
+   "next": "コレステロールなどの次の薬は第1相",
+   "sold": false,
+   "source_name": "2026年7〜9月期の決算",
+   "source": "https://biospace.com/press-releases/crispr-therapeutics-provides-business-update-and-reports-third-quarter-2026-financial-results",
+   "checked": "2026-12-23"
+  },
+  {
+   "id": "NTLA",
+   "drug": "lonvo-z",
+   "what": "体がはれる遺伝病（遺伝性血管性浮腫）",
+   "stage": "申請",
+   "note": "体の中で遺伝子を書きかえる薬です。米国で優先審査を受けています。",
+   "next": "米国の審査の期限は2027年3月",
+   "sold": false,
+   "source_name": "インテリアの発表",
+   "source": "https://finviz.com/news/389506/intellia-therapeutics-announces-fda-acceptance-of-biologics-license-application-with-priority-review-for-lonvoguran-ziclumeran-lonvo-z-for-hereditary-angioedema-hae",
+   "checked": "2026-12-23"
+  },
+  {
+   "id": "RXRX",
+   "drug": "REC-4881",
+   "what": "大腸にポリープが多くできる遺伝病",
+   "stage": "第2相",
+   "note": "第1b/2相の治験を進めています。",
+   "next": "2027年後半に、承認に向けた治験を開始の計画",
+   "sold": false,
+   "source_name": "2026年7〜9月期の決算",
+   "source": "https://finviz.com/news/413647/recursion-reports-third-quarter-2026-financial-results-and-extends-cash-runway-highlights-positive-clinical-data-in-rec-4881-and-rec-1245-sanofi-development-candidate-option-and-appointment-of-fred-hassan-as-chair",
+   "checked": "2026-12-23"
+  },
+  {
+   "id": "ARGX",
+   "drug": "エンパシプルバート",
+   "what": "手足の力が弱くなる病気（多巣性運動ニューロパチー）",
+   "stage": "第3相",
+   "note": "2026年12月に、第3相で目標を達成したと発表しました。",
+   "next": "承認申請に向けて当局と相談",
+   "sold": true,
+   "source_name": "会社の発表",
+   "source": "https://finviz.com/news/428937/argenx-announces-positive-topline-results-from-phase-3-empassion-study-of-empasiprubart-in-multifocal-motor-neuropathy",
+   "checked": "2026-12-23"
+  },
+  {
+   "id": "BNTX",
+   "drug": "プミタミグ",
+   "what": "肺がん・乳がんなど",
+   "stage": "第3相",
+   "note": "承認に向けた治験を7本進めています。",
+   "next": "2027年3月2日の決算で次の説明",
+   "sold": true,
+   "source_name": "2026年7〜9月期の決算",
+   "source": "https://www.globenewswire.com/news-release/2026/11/03/3394017/0/en/biontech-announces-third-quarter-2026-financial-results-and-corporate-update.html",
+   "checked": "2026-12-23"
   }
  ]
 }

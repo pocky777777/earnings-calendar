@@ -17,7 +17,7 @@ for i in 1 2 3 4 5; do
   python -m scraper.update --offline > /dev/null   # 途中で足された会社と手入力の日付を反映する
   python -m scraper.pages
   # 業種を足しても直さなくてよいよう、まとめて指定する
-  git add $data docs/data/flash.json docs/data/milestones.json docs/c docs/drug docs/flash docs/*.html docs/*.ics docs/sitemap.xml
+  git add $data docs/data/flash.json docs/data/milestones.json docs/data/drug_stages.json docs/c docs/drug docs/flash docs/*.html docs/*.ics docs/sitemap.xml
   if git diff --cached --quiet; then echo "変わったところはありません"; exit 0; fi
   git commit -q -m "$1"
   if git push origin HEAD:main; then exit 0; fi

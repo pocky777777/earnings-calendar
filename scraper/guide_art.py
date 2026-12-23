@@ -95,11 +95,29 @@ def road() -> str:
     return '<ol class="art-road">' + "".join(f'<li><span class="art-pic">{icon(n, 64)}</span><b>{t}</b><span>{x}</span></li>' for n, t, x in ROAD) + "</ol>"
 
 
+def position(stage: str) -> int:
+    """ROAD（発売までの6つの絵）の何番目か。承認と発売は同じ絵。"""
+    return min(STAGES.index(stage), len(ROAD) - 1)
+
+
+def strip(stage: str, big: bool = False) -> str:
+    """発売までの流れの6つの絵を並べ、今の段階だけを目立たせる。会社の横（小）と解説のページ（大）で使う。"""
+    now = position(stage)
+    names = ["研究", "第1相", "第2相", "第3相", "申請", stage if stage in ("承認", "発売") else "発売"]
+    lis = "".join(
+        f'<li class="{"past" if k < now else "now" if k == now else "next"}"{" aria-current=" + chr(34) + "step" + chr(34) if k == now else ""}>'
+        f'<span class="road-pic">{icon(ROAD[k][0], 56 if big else 24)}</span><span>{n}</span></li>' for k, n in enumerate(names))
+    return f'<ol class="road-strip{" big" if big else ""}" aria-label="発売までの流れ。今は{escape(names[now])}">{lis}</ol>'
+
+
+def pictures() -> dict:
+    """docs/app.js が使う絵（docs/data/drug_stages.json に入れる）。"""
+    return {"road": road(), "strips": {s: strip(s) for s in STAGES}, "icons": {s: icon(ROAD[position(s)][0], 18) for s in STAGES}}
+
+
 def steps(stage: str, note: str = "") -> str:
     """治験から発売までの、今いる所。note は条件付きの承認などの補足。"""
-    now = STAGES.index(stage)
-    lis = "".join(f'<li class="{"past" if k < now else "now" if k == now else "next"}"{" aria-current=" + chr(34) + "step" + chr(34) if k == now else ""}><span>{s}</span></li>' for k, s in enumerate(STAGES))
-    return f'<div class="steps"><ol>{lis}</ol>' + (f'<p class="small">{escape(note)}</p>' if note else "") + "</div>"
+    return f'<div class="steps">{strip(stage, True)}' + (f'<p class="small">{escape(note)}</p>' if note else "") + "</div>"
 
 
 def chart(c: dict) -> str:

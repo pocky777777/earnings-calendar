@@ -1,27 +1,6 @@
 {
  "items": [
   {
-   "id": "data-argenx-empassion",
-   "industry": "bio",
-   "companies": [
-    "ARGX"
-   ],
-   "kind": "data",
-   "title": "エンパシプルバート、多巣性運動ニューロパチーの第3相（EMPASSION）の結果",
-   "short": "エンパシプルバート",
-   "note": "主力薬に続く、2つ目の柱の候補です。",
-   "approx": "2026年12月",
-   "from": "2026-12-01",
-   "to": "2026-12-31",
-   "source_name": "アルジェニクス",
-   "source": "https://argenx.gcs-web.com/static-files/86a847d1-c2e7-40e2-8e0a-130d1552798c",
-   "checked": "2026-12-23",
-   "kind_name": "治験の結果",
-   "start": "2026-12-01",
-   "end": "2026-12-31",
-   "state": "plan"
-  },
-  {
    "id": "file-givinostat",
    "industry": "bio",
    "companies": [
@@ -41,6 +20,29 @@
    "start": "2026-12-01",
    "end": "2026-12-31",
    "state": "plan"
+  },
+  {
+   "id": "data-argenx-empassion",
+   "industry": "bio",
+   "companies": [
+    "ARGX"
+   ],
+   "kind": "data",
+   "title": "エンパシプルバート、多巣性運動ニューロパチーの第3相（EMPASSION）の結果",
+   "short": "エンパシプルバート",
+   "note": "主力薬に続く、2つ目の柱の候補です。",
+   "source_name": "アルジェニクスの発表",
+   "source": "https://finviz.com/news/428937/argenx-announces-positive-topline-results-from-phase-3-empassion-study-of-empasiprubart-in-multifocal-motor-neuropathy",
+   "checked": "2026-12-23",
+   "date": "2026-12-02",
+   "tz": "Europe/Amsterdam",
+   "result": "目標を達成しました（154人の第3相）",
+   "kind_name": "治験の結果",
+   "day": "2026-12-02",
+   "start": "2026-12-02",
+   "until": "2026-12-02",
+   "end": "2026-12-02",
+   "state": "done"
   },
   {
    "id": "panel-1-202612",
@@ -63,6 +65,29 @@
    "start": "2026-12-02",
    "until": "2026-12-02",
    "end": "2026-12-02",
+   "state": "done"
+  },
+  {
+   "id": "appr-conpray",
+   "industry": "bio",
+   "companies": [
+    "2160"
+   ],
+   "kind": "approval",
+   "title": "CONPRAY（F351）、B型肝炎で肝臓が硬くなる病気の薬",
+   "short": "CONPRAY承認",
+   "note": "中国での承認です。子会社のジャイアが発表しました。",
+   "date": "2026-12-16",
+   "tz": "Asia/Shanghai",
+   "result": "中国で承認されました（発売は2027年前半の予定）",
+   "source_name": "ジャイアの発表",
+   "source": "https://finviz.com/news/434304/gyre-therapeutics-conpray-hydropirfenidone-granted-approval-in-china-for-the-treatment-of-significant-liver-fibrosis-and-early-stage-cirrhosis-in-adult-patients-with-chronic-hepatitis-b",
+   "checked": "2026-12-23",
+   "kind_name": "承認",
+   "day": "2026-12-16",
+   "start": "2026-12-16",
+   "until": "2026-12-16",
+   "end": "2026-12-16",
    "state": "done"
   },
   {
@@ -154,6 +179,27 @@
    "state": "plan"
   },
   {
+   "id": "appr-tegoprazan-us",
+   "industry": "bio",
+   "companies": [
+    "4579"
+   ],
+   "kind": "approval",
+   "title": "胃酸を抑える薬テゴプラザンの米国での承認",
+   "short": "テゴプラザン承認",
+   "note": "米国の提携先セベラが2026年1月に申請しました。会社が見込みとして示した時期です。",
+   "approx": "2027年1月",
+   "from": "2027-01-01",
+   "to": "2027-01-31",
+   "source_name": "会社の説明会（ログミーファイナンス）",
+   "source": "https://finance.logmi.jp/articles/385460",
+   "checked": "2026-12-23",
+   "kind_name": "承認",
+   "start": "2027-01-01",
+   "end": "2027-01-31",
+   "state": "plan"
+  },
+  {
    "id": "fda-tozorakimab",
    "industry": "bio",
    "companies": [
@@ -231,6 +277,27 @@
    "to": "2027-06-30",
    "source_name": "アルジェニクス",
    "source": "https://argenx.gcs-web.com/static-files/86a847d1-c2e7-40e2-8e0a-130d1552798c",
+   "checked": "2026-12-23",
+   "kind_name": "治験の結果",
+   "start": "2027-01-01",
+   "end": "2027-06-30",
+   "state": "plan"
+  },
+  {
+   "id": "data-harmoni3",
+   "industry": "bio",
+   "companies": [
+    "SMMT"
+   ],
+   "kind": "data",
+   "title": "イボネシマブ、肺がんの第3相（HARMONi-3）の途中の結果",
+   "short": "イボネシマブ結果",
+   "note": "扁平上皮がんの生存期間の途中の解析と、非扁平上皮がんの解析の見込みです。",
+   "approx": "2027年1〜6月",
+   "from": "2027-01-01",
+   "to": "2027-06-30",
+   "source_name": "サミットの決算発表",
+   "source": "https://s206.q4cdn.com/652410165/files/doc_news/Summit-Therapeutics-Reports-Financial-Results-and-Operational-Progress-for-the-Third-Quarter-and-Nine-Months-Ended-September-30-2026-2026.pdf",
    "checked": "2026-12-23",
    "kind_name": "治験の結果",
    "start": "2027-01-01",

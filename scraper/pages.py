@@ -29,7 +29,7 @@ BRAND = "ひとくち決算カレンダー"
 YOUTUBE = "https://www.youtube.com/@hitokuchi_kessan"
 ANALYSIS = DOCS / "data" / "analysis.json"   # 決算の解説（毎週月曜に更新。scraper/analysis.py が作る）
 MORE = DOCS / "data" / "analysis_more.json"   # 半導体以外の業種の決算の解説 {業種: {updated, items, sources}}。形は analysis.json と同じ
-ASSET_V = "20261223i"   # style.css を変えたら上げる（ブラウザの古いキャッシュを使わせないため。docs/index.html も同じ値に）
+ASSET_V = "20261223j"   # style.css を変えたら上げる（ブラウザの古いキャッシュを使わせないため。docs/index.html も同じ値に）
 JST = ZoneInfo("Asia/Tokyo")
 DOW = "月火水木金土日"
 OG_DEFAULT = f"{SITE}og.png?v=2"   # 共有したときの画像。会社と今週の決算のページは scraper/og.py が専用の画像を作る
@@ -278,7 +278,7 @@ def page_shell(title: str, description: str, canonical: str, body: str, depth: s
 
 def company_page(c: dict, events: list[dict], peers: list[tuple[dict, dict | None]], today: date, generated: str,
                  results: dict | None = None, analysis: dict | None = None, image: str | None = None,
-                 flash: dict | None = None, plans: list[dict] = (), guide: dict | None = None) -> str:
+                 flash: dict | None = None, plans: list[dict] = (), guide: dict | None = None, stage: dict | None = None) -> str:
     results = results or {}
     industry = c.get("industry", "chip")   # その会社が主に載っている業種
     home = "../" + INDUSTRY_NAV[industry]["home"]
@@ -420,7 +420,7 @@ def company_page(c: dict, events: list[dict], peers: list[tuple[dict, dict | Non
     <h1>{esc(name)}（{esc(code)}）の{topic}</h1>
     <p class="lead">{esc(c["name_en"])} ・ {market} ・ {esc(c["category"])}{"（業界をけん引する会社）" if c.get("role") == "leader" else ""}</p>
     <div class="company-grid">
-      <div class="company-main">{next_html}{company_plans(c, plans, industry, guide)}
+      <div class="company-main">{next_html}{company_plans(c, plans, industry, guide, stage)}
 {company_analysis(c, analysis, flash)}{past_html}
 {faq_block}
       </div>
@@ -475,10 +475,18 @@ def plan_text(plans: list[dict]) -> str:
     return "、".join(f"{ms.when(x)}に「{x['title']}」" for x in plans)
 
 
-def company_plans(c: dict, plans: list[dict], industry: str, guide: dict | None = None) -> str:
+def stage_block(st: dict, depth: str = "../") -> str:
+    """中心の薬が今どの段階かの絵と説明（docs/app.js の stageBlock と同じ並び）。"""
+    more = (f'<a href="{depth}{esc(st["page"])}">くわしい解説</a>' if st.get("page") else
+            f'<a href="{esc(st["source"])}" target="_blank" rel="noopener">出典（{esc(st["source_name"])}）</a>')
+    return (f'<div class="co-stage"><p class="co-drug"><b>{esc(st["drug"])}</b><span class="muted small">{esc(st["what"])}</span></p>{guide_art.strip(st["stage"])}'
+            f'<p class="small"><b>次は：</b>{esc(st["next"])}</p><p class="small">{esc(st["note"])}{"ほかに発売中の薬があります。" if st.get("sold") else ""} {more}</p></div>')
+
+
+def company_plans(c: dict, plans: list[dict], industry: str, guide: dict | None = None, stage: dict | None = None) -> str:
     """会社ページに載せる、その会社の申請・承認・治験の予定。guide があれば、くわしい解説への案内も出す。"""
     mine = [x for x in plans if c["id"] in x["companies"]]
-    if not mine and not guide:
+    if not mine and not guide and not stage:
         return ""
     more = f'<p><a href="../drug/{esc(c["id"])}.html"><b>{esc(c["name"])}の{esc(guide["heading"])}</b></a></p>' if guide else ""
     ahead, done = [x for x in mine if x["state"] != "done"], [x for x in mine if x["state"] == "done"][::-1]
@@ -486,7 +494,7 @@ def company_plans(c: dict, plans: list[dict], industry: str, guide: dict | None 
     return f"""
       <section class="panel" aria-labelledby="ms-h">
         <div class="panel-head"><h2 id="ms-h">{esc(c["name"])}の治験・承認はいつ？</h2><span class="muted small">決算以外の予定</span></div>
-        <div class="next-body">{more}{body}
+        <div class="next-body">{stage_block(stage) if stage else ""}{more}{body}
           <p class="small"><a href="../{section_url("pipeline.html", industry)}">ほかの会社の予定も見る</a></p>
         </div>
       </section>"""
@@ -831,7 +839,7 @@ def calendar_ics(data: dict, today: date, label: str = "AI半導体・データ�
     return "\r\n".join(lines) + "\r\n"
 
 
-def index_page(data: dict, nexts: dict[str, dict | None], generated: str, industry: str = "chip") -> str:
+def index_page(data: dict, nexts: dict[str, dict | None], generated: str, industry: str = "chip", stages: dict | None = None) -> str:
     """会社ごとのページの一覧。data はその業種の会社だけにしたもの（only）。"""
     nav = INDUSTRY_NAV[industry]
     groups = []
@@ -840,7 +848,8 @@ def index_page(data: dict, nexts: dict[str, dict | None], generated: str, indust
         lis = "".join(
             f'<li><a href="{esc(c["id"])}.html">{esc(c["name"])}<span class="muted small">（{esc(c["id"])}）</span></a>'
             f'<span class="small">{(nexts[c["id"]].get("approx") or jp_date(place(nexts[c["id"]]))) if nexts[c["id"]] else "未定"}'
-            f'{(" " + badge(nexts[c["id"]])) if nexts[c["id"]] else ""}</span></li>'
+            f'{(" " + badge(nexts[c["id"]])) if nexts[c["id"]] else ""}</span>'
+            + (f'<div class="co-stage"><p class="co-drug"><b>{esc(st["drug"])}</b><span class="muted small">{esc(st["what"])}</span></p>{guide_art.strip(st["stage"])}</div>' if (st := (stages or {}).get(c["id"])) else "") + "</li>"
             for c in items
         )
         groups.append(f"""
@@ -1055,7 +1064,7 @@ def industry_page(index: str, ind: dict, n: int, image: str | None = None) -> st
 
 
 def build(data: dict, today: date, out: Path = OUT, docs: Path = DOCS, results: dict | None = None,
-          analysis: dict | None = None, more: dict | None = None, plans: list[dict] = (), guides: list[dict] = ()) -> list[Path]:
+          analysis: dict | None = None, more: dict | None = None, plans: list[dict] = (), guides: list[dict] = (), stages: dict | None = None) -> list[Path]:
     out.mkdir(parents=True, exist_ok=True)
     gen_at = data.get("generated_at")
     if gen_at:
@@ -1081,7 +1090,7 @@ def build(data: dict, today: date, out: Path = OUT, docs: Path = DOCS, results: 
         peers.sort(key=lambda pe: place(pe[1]) if pe[1] else date.max)
         path = out / f"{c['id']}.html"
         path.write_text(company_page(c, by_company.get(c["id"], []), peers, today, generated, results, everything,
-                                     share_image(out, c["id"], company_card(c, nexts[c["id"]])), latest_flash.get(c["id"]), plans, guide_of.get(c["id"])), encoding="utf-8")
+                                     share_image(out, c["id"], company_card(c, nexts[c["id"]])), latest_flash.get(c["id"]), plans, guide_of.get(c["id"]), (stages or {}).get(c["id"])), encoding="utf-8")
         written.append(path)
         ids.append(c["id"])
     (out / "index.html").write_text(index_page(members["chip"], nexts, generated), encoding="utf-8")
@@ -1120,7 +1129,7 @@ def build(data: dict, today: date, out: Path = OUT, docs: Path = DOCS, results: 
             i, res = ind["id"], {k: r for k, r in (results or {}).items() if r["company"] in {c["id"] for c in d["companies"]}}
             pre = INDUSTRY_NAV[i]["pre"]
             mine = {
-                INDUSTRY_NAV[i]["list"]: index_page(d, nexts, generated, i),
+                INDUSTRY_NAV[i]["list"]: index_page(d, nexts, generated, i, stages),
                 f"{pre}week.html": week_page(d, res, today, generated, share_image(out, f"{pre}week", week_card(d, today, i)), i, own),
                 f"{pre}ranking.html": ranking_page(d, res, today, generated, i),
             }
@@ -1163,7 +1172,10 @@ def main() -> int:
     plans = ms.prepare(ms.load(), today)
     (DOCS / "data" / "milestones.json").write_text(json.dumps({"items": plans}, ensure_ascii=False, indent=1) + "\n", encoding="utf-8")
     from scraper import guides
-    written = build(data, today, results=results, analysis=analysis, plans=plans, guides=guides.load(),
+    items = guides.load()
+    stages = guides.stage_data(items, guides.load_others())
+    (DOCS / "data" / "drug_stages.json").write_text(json.dumps({**guide_art.pictures(), "items": stages}, ensure_ascii=False) + "\n", encoding="utf-8")
+    written = build(data, today, results=results, analysis=analysis, plans=plans, guides=items, stages=stages,
                     more=json.loads(MORE.read_text(encoding="utf-8")) if MORE.exists() else None)
     print(f"会社ごとのページを書き出しました: {len(written)} ファイル")
     return 0

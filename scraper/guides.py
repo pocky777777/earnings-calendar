@@ -21,15 +21,41 @@ from scraper.pages import BRAND, INDUSTRY_NAV, JST, SITE, badge, esc, jp_date, p
 SOURCE = Path(__file__).resolve().parent.parent / "drug_guides.json"
 FOLDER = "drug"
 KINDS = {"company": ("会社の発表", "b-conf"), "guess": ("当サイトの推測", "b-est"), "done": ("済み", "b-done")}
-TEXTS = ("id", "stage", "stage_note", "drug", "heading", "lead", "money", "vs", "checked")
+TEXTS = ("id", "what", "stage", "stage_note", "drug", "heading", "lead", "money", "vs", "checked")
 LISTS = ("points", "art", "facts", "when", "about", "partner", "profit", "risk", "faq", "sources")
 ROW = {"stage": "今の段階", "next": "次の節目", "partner": "提携先", "price": "1人あたりの値段", "peak": "ピーク時の売上の見込み", "cash": "現金"}
 BENCH = "4588"   # 比べる物差しにする会社（治験から承認・発売まで進んだオンコリス）
 STALE = 45
+STALE_OTHERS = 14   # 段階だけの会社
 
 
 def load(path: Path = SOURCE) -> list[dict]:
     return json.loads(path.read_text(encoding="utf-8"))["items"] if path.exists() else []
+
+
+def load_others(path: Path = SOURCE) -> list[dict]:
+    """くわしい解説はないが、今の段階だけを絵で見せる会社。"""
+    return json.loads(path.read_text(encoding="utf-8")).get("others", []) if path.exists() else []
+
+
+def stage_data(items: list[dict], others: list[dict]) -> dict[str, dict]:
+    """会社ごとの、中心の薬の今の段階。会社一覧・会社ページ・カレンダーの詳細で使う。"""
+    rows = [{"id": g["id"], "drug": _short_drug(g), "what": g["what"], "stage": g["stage"], "note": g["stage_note"], "next": g["row"]["next"],
+             "sold": g["sold"], "page": url(g)} for g in items] + others
+    return {x["id"]: {k: x.get(k) for k in ("drug", "what", "stage", "note", "next", "sold", "page", "source", "source_name")} for x in rows}
+
+
+def other_problems(others: list[dict], items: list[dict], ids: set[str]) -> list[str]:
+    out, guided = [], {g["id"] for g in items}
+    for x in others:
+        k = x.get("id", "?")
+        if k not in ids or k in guided:
+            out.append(f"{k}: companies.json に無いか、くわしい解説がある会社です")
+        if miss := [f for f in ("drug", "what", "stage", "note", "next", "source", "source_name", "checked") if not x.get(f)]:
+            out.append(f"{k}: 書いていない項目 {miss}")
+        elif x["stage"] not in art.STAGES or not re.match(r"https?://", x["source"]):
+            out.append(f"{k}: stage か source")
+    return out
 
 
 def url(g: dict) -> str:
@@ -186,7 +212,7 @@ def index_page(items: list[dict], names: dict[str, str], industry: str = "bio") 
         <div><h3><a href="{url(g)}">{esc(names[g["id"]])}「{esc(_short_drug(g))}」</a></h3><p class="card-stage"><span class="badge b-ms">{esc(g["row"]["stage"])}</span></p>{_points(g)}</div>
       </article>""" for g in items)
     board = '<dl class="stage-board">' + "".join(
-        f'<div{"" if mine else " class=empty"}><dt>{s}</dt><dd>{"".join(mine) or "—"}</dd></div>' for s in reversed(art.STAGES)
+        f'<div{"" if mine else " class=empty"}><dt>{art.icon(art.ROAD[art.position(s)][0], 40)}{s}</dt><dd>{"".join(mine) or "—"}</dd></div>' for s in reversed(art.STAGES)
         for mine in [[f'<a href="{url(g)}">{esc(names[g["id"]])}<span>{esc(_short_drug(g))}</span></a>' for g in items if g["stage"] == s]]) + "</dl>"
     title = f"バイオ株の治験結果はいつ？薬の効果・提携先・売上の見込みを{len(items)}社で比較｜{BRAND}"
     desc = f"{'、'.join(names[g['id']] for g in items)}の薬の効果、治験の結果と承認の時期、提携先、売上の見込みを、やさしい言葉で比較・解説しています。"
@@ -219,9 +245,10 @@ def build(items: list[dict], names: dict[str, str], nexts: dict[str, dict | None
 
 
 def main(argv: list[str]) -> int:
-    items = load()
+    items, others = load(), load_others()
     cfg = json.loads((SOURCE.parent / "companies.json").read_text(encoding="utf-8"))
-    if bad := problems(items, {c["id"] for c in cfg["companies"]}):
+    ids = {c["id"] for c in cfg["companies"]}
+    if bad := problems(items, ids) + other_problems(others, items, ids):
         print("\n".join(bad))
         return 1
     if "--todo" in argv:
@@ -229,8 +256,11 @@ def main(argv: list[str]) -> int:
         for g in items:
             if today - date.fromisoformat(g["checked"]) > timedelta(days=STALE):
                 print(f"見直す: {g['id']} {g['drug']}（{g['checked']}）")
+        for x in others:
+            if today - date.fromisoformat(x["checked"]) > timedelta(days=STALE_OTHERS):
+                print(f"段階（others）を見直す: {x['id']} {x['drug']} 今は{x['stage']}（{x['checked']}）")
         return 0
-    print(f"OK: {len(items)}社")
+    print(f"OK: 解説{len(items)}社、段階だけ{len(others)}社")
     return 0
 
 

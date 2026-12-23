@@ -450,18 +450,24 @@ a.btn-analysis, a.btn-analysis:hover { color: #fff; }
 .art-road { gap: 14px; grid-template-columns: repeat(6, minmax(0, 1fr)); margin: 0; }
 .art-road li { display: flex; flex-direction: column; gap: 4px; line-height: 1.5; }
 .art-road .art-pic { padding: 8px; }
-.steps ol { list-style: none; display: grid; grid-template-columns: repeat(7, minmax(0, 1fr)); margin: 6px 0 8px; padding: 0; }
-.steps li { position: relative; padding-top: 24px; text-align: center; font-size: 12px; color: var(--muted); }
-.steps li::before { content: ""; position: absolute; top: 8px; left: 0; right: 0; height: 4px; background: var(--line); }
-.steps li:first-child::before { left: 50%; }
-.steps li:last-child::before { right: 50%; }
-.steps li::after { content: ""; position: absolute; top: 3px; left: calc(50% - 7px); width: 14px; height: 14px; border-radius: 50%; background: var(--surface); border: 3px solid var(--line); }
-.steps .past::before { background: var(--navy); }
-.steps .now::before { background: linear-gradient(90deg, var(--navy) 50%, var(--line) 50%); }
-.steps .now:last-child::before { background: var(--navy); }
-.steps .past::after { background: var(--navy); border-color: var(--navy); }
-.steps .now::after { top: 0; left: calc(50% - 10px); width: 20px; height: 20px; background: var(--orange); border-color: #fff; box-shadow: 0 0 0 2px var(--orange); }
-.steps .now { color: var(--ink); font-weight: 700; }
+/* 発売までの6つの絵。今の段階だけオレンジの枠で囲み、これからの段階は薄くする */
+.road-strip { list-style: none; display: inline-grid; grid-template-columns: repeat(6, 36px); gap: 4px; margin: 4px 0; padding: 0; }
+.road-strip li { display: grid; justify-items: center; gap: 2px; font-size: 10px; line-height: 1.3; color: var(--muted); white-space: nowrap; }
+.road-pic { display: grid; place-items: center; width: 32px; height: 32px; border-radius: 8px; background: #e6edfb; }
+.road-strip .next .road-pic { background: var(--sub); }
+.road-strip .next svg { opacity: .35; filter: grayscale(1); }
+.road-strip .now .road-pic { background: var(--orange-soft); box-shadow: 0 0 0 2px var(--orange); }
+.road-strip .now { color: var(--ink); font-weight: 700; }
+.road-strip.big { display: grid; grid-template-columns: repeat(6, minmax(0, 1fr)); gap: 8px; margin: 8px 0 12px; }
+.road-strip.big li { font-size: 13px; gap: 6px; }
+.road-strip.big .road-pic { width: 100%; height: 76px; border-radius: 12px; }
+.road-strip.big .now .road-pic { box-shadow: 0 0 0 3px var(--orange); }
+.co-stage { margin: 6px 0 4px; white-space: normal; }
+.co-stage p { margin: 0; }
+.co-stage .co-drug { display: flex; flex-wrap: wrap; gap: 0 8px; align-items: baseline; }
+#status .co-stage { width: 250px; }
+.stage-chip { display: flex; align-items: center; gap: 4px; font-size: 11px; color: var(--ink-2); }
+.stage-chip svg { display: block; }
 .hbars { margin: 0 0 14px; }
 .hbars figcaption { font-weight: 700; margin-bottom: 6px; }
 .hbar { display: grid; grid-template-columns: 170px minmax(0, 1fr) 84px; gap: 10px; align-items: center; min-height: 28px; }
@@ -474,8 +480,8 @@ a.btn-analysis, a.btn-analysis:hover { color: #fff; }
 .more > summary { cursor: pointer; padding: 10px 0; color: var(--blue); font-weight: 700; }
 .more.wide > summary { padding: 14px 16px; }
 .stage-board { margin: 0 0 8px; }
-.stage-board > div { display: grid; grid-template-columns: 64px minmax(0, 1fr); gap: 10px; padding: 8px 0; border-bottom: 1px solid var(--line-2); align-items: center; }
-.stage-board dt { font-weight: 700; color: var(--navy); }
+.stage-board > div { display: grid; grid-template-columns: 92px minmax(0, 1fr); gap: 10px; padding: 8px 0; border-bottom: 1px solid var(--line-2); align-items: center; }
+.stage-board dt { display: flex; align-items: center; gap: 6px; white-space: nowrap; font-weight: 700; color: var(--navy); }
 .stage-board dd { margin: 0; display: flex; flex-wrap: wrap; gap: 8px; }
 .stage-board .empty { color: var(--muted); }
 .stage-board a { padding: 6px 12px; border: 1px solid #c9d1dd; border-radius: 10px; text-decoration: none; font-weight: 700; line-height: 1.4; }
@@ -500,8 +506,15 @@ a.btn-analysis, a.btn-analysis:hover { color: #fff; }
   .art-flow li + li::before { left: 39px; top: -8px; border: 7px solid transparent; border-top: 9px solid var(--orange); }
   .art-cap { margin: 0; }
   .hbar { grid-template-columns: 108px minmax(0, 1fr) 72px; gap: 8px; }
-  .steps li { font-size: 11px; }
+  .road-strip.big { gap: 6px; }
+  .road-strip.big li { font-size: 11px; }
+  .road-strip.big .road-pic { height: 48px; border-radius: 8px; }
+  .road-strip.big svg { width: 36px; height: 36px; }
   .guide-card { grid-template-columns: 64px minmax(0, 1fr); gap: 12px; }
   .guide-card svg { width: 52px; height: 52px; }
 }
 .road-panel { margin-bottom: 16px; }
+.peer-list li:has(.co-stage) { flex-wrap: wrap; }
+.peer-list li > .co-stage { flex-basis: 100%; }
+.peer-list .road-strip li { display: grid; justify-content: normal; padding: 0; border: 0; gap: 2px; }
+#detail .co-stage { margin: 8px 0 14px; }
