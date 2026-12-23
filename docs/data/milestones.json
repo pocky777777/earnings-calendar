@@ -1,6 +1,30 @@
 {
  "items": [
   {
+   "id": "en-nrc-longmott",
+   "industry": "energy",
+   "companies": [
+    "XE",
+    "AMZN"
+   ],
+   "kind": "ruling",
+   "title": "Xエナジーの小型原子炉、テキサス州の工場に建てる許可",
+   "short": "ロングモット原発の建設許可",
+   "note": "ダウの化学工場の隣に、小型の原子炉4基を建てる計画です。運転には別の許可が要ります。",
+   "date": "2026-11-09",
+   "tz": "America/New_York",
+   "result": "米原子力規制委員会が建設を許可。ダウは2027年に予備的な投資判断をする見込み",
+   "source_name": "米原子力学会",
+   "source": "https://www.ans.org/news/2026-11-10/article-8573/nrc-issues-construction-permit-for-dowxenergy-long-mott-project/",
+   "checked": "2026-12-23",
+   "kind_name": "審査・認可",
+   "day": "2026-11-10",
+   "start": "2026-11-10",
+   "until": "2026-11-10",
+   "end": "2026-11-10",
+   "state": "done"
+  },
+  {
    "id": "file-givinostat",
    "industry": "bio",
    "companies": [
@@ -65,6 +89,32 @@
    "start": "2026-12-02",
    "until": "2026-12-02",
    "end": "2026-12-02",
+   "state": "done"
+  },
+  {
+   "id": "en-fusion-law",
+   "industry": "energy",
+   "companies": [
+    "GFUZ",
+    "DJT",
+    "5803",
+    "5801"
+   ],
+   "kind": "policy",
+   "title": "核融合の実用化を後押しする「フュージョンエネルギー推進法」",
+   "short": "核融合の推進法",
+   "note": "国が核融合の開発と産業づくりを進めるための法律です。",
+   "date": "2026-12-11",
+   "result": "参議院の本会議で可決・成立",
+   "tz": "Asia/Tokyo",
+   "source_name": "参議院",
+   "source": "https://www.sangiin.go.jp/japanese/joho1/kousei/gian/222/meisai/m222090222004.htm",
+   "checked": "2026-12-23",
+   "kind_name": "予算・政策",
+   "day": "2026-12-11",
+   "start": "2026-12-11",
+   "until": "2026-12-11",
+   "end": "2026-12-11",
    "state": "done"
   },
   {
@@ -214,6 +264,54 @@
    "state": "plan"
   },
   {
+   "id": "en-hamaoka",
+   "industry": "energy",
+   "companies": [
+    "9502"
+   ],
+   "kind": "ruling",
+   "title": "浜岡原発のデータ不正、規制委が追加検査を決定",
+   "short": "浜岡原発の追加検査",
+   "note": "改善が確かめられるまで、再稼働に必要な審査は進みません。",
+   "date": "2026-12-23",
+   "result": "追加検査を決定。再稼働の審査は当面行わない",
+   "tz": "Asia/Tokyo",
+   "source_name": "NHK",
+   "source": "https://news.web.nhk/newsweb/na/nd-20261223de96151",
+   "checked": "2026-12-23",
+   "kind_name": "審査・認可",
+   "day": "2026-12-23",
+   "start": "2026-12-23",
+   "until": "2026-12-23",
+   "end": "2026-12-23",
+   "state": "done"
+  },
+  {
+   "id": "en-pjm-bra2930",
+   "industry": "energy",
+   "companies": [
+    "VST",
+    "CEG",
+    "TLN"
+   ],
+   "kind": "auction",
+   "title": "米最大の送電網PJM、2029年度の発電能力の入札結果",
+   "short": "PJMの入札結果",
+   "note": "データセンターが集まる米東部で、電力会社が発電所に払う「待機の料金」を決める入札です。値段が上がると発電会社の収入が増えます。",
+   "date": "2026-12-22",
+   "tz": "America/New_York",
+   "result": "上限の1日1メガワットあたり337.83ドルで決着。必要な量に届かなかった",
+   "source_name": "ビストラの開示（米SEC）",
+   "source": "https://www.sec.gov/Archives/edgar/data/1692819/000114036126049274/ef20088413_8k.htm",
+   "checked": "2026-12-23",
+   "kind_name": "電力の入札",
+   "day": "2026-12-23",
+   "start": "2026-12-23",
+   "until": "2026-12-23",
+   "end": "2026-12-23",
+   "state": "done"
+  },
+  {
    "id": "sp-vegac-vv31",
    "industry": "space",
    "companies": [
@@ -234,6 +332,27 @@
    "start": "2026-12-23",
    "until": "2026-12-23",
    "end": "2026-12-23",
+   "state": "plan"
+  },
+  {
+   "id": "en-fervo",
+   "industry": "energy",
+   "companies": [
+    "FRVO"
+   ],
+   "kind": "restart",
+   "title": "ファーボの地熱発電所、第1期の残り2区画が営業運転へ",
+   "short": "ファーボの地熱発電所",
+   "note": "ユタ州のケープ・ステーションです。最初の区画は2026年秋に発電を始めました。",
+   "approx": "2027年1月1日まで",
+   "from": "2026-12-23",
+   "to": "2027-01-01",
+   "source_name": "ファーボの開示（米SEC）",
+   "source": "https://www.sec.gov/Archives/edgar/data/1853868/000162828026064103/exhibit991pressrelease10126.htm",
+   "checked": "2026-12-23",
+   "kind_name": "発電所の稼働",
+   "start": "2026-12-23",
+   "end": "2027-01-01",
    "state": "plan"
   },
   {
@@ -701,6 +820,51 @@
    "state": "plan"
   },
   {
+   "id": "en-capacity30",
+   "industry": "energy",
+   "companies": [
+    "9513",
+    "9501",
+    "9502",
+    "9503"
+   ],
+   "kind": "auction",
+   "title": "国の電力入札（容量市場）、2030年度分の結果",
+   "short": "容量市場の結果",
+   "note": "将来の発電能力にあらかじめ値段を付ける入札です。発電所を持つ会社の収入に関わります。結果の公表は当初の予定から延期されました。",
+   "approx": "2027年1月中",
+   "from": "2027-01-04",
+   "to": "2027-01-31",
+   "source_name": "電力広域的運営推進機関",
+   "source": "https://www.occto.or.jp/news/014212.html",
+   "checked": "2026-12-23",
+   "kind_name": "電力の入札",
+   "start": "2027-01-04",
+   "end": "2027-01-31",
+   "state": "plan"
+  },
+  {
+   "id": "en-tomari-doc",
+   "industry": "energy",
+   "companies": [
+    "9509"
+   ],
+   "kind": "ruling",
+   "title": "泊原発3号機、工事計画の説明書を規制委に提出",
+   "short": "泊3号機の説明書",
+   "note": "このあと最終の書類を出し、認可を受けてから、運転の決まり（保安規定）の審査に進みます。",
+   "approx": "2027年1月中",
+   "from": "2027-01-04",
+   "to": "2027-01-31",
+   "source_name": "北海道ニュースUHB",
+   "source": "https://www.uhb.jp/news/single.html?id=64341",
+   "checked": "2026-12-23",
+   "kind_name": "審査・認可",
+   "start": "2027-01-04",
+   "end": "2027-01-31",
+   "state": "plan"
+  },
+  {
    "id": "sp-diet27",
    "industry": "space",
    "companies": [
@@ -747,6 +911,28 @@
    "kind_name": "予算・政策",
    "start": "2027-01-04",
    "end": "2027-02-28",
+   "state": "plan"
+  },
+  {
+   "id": "en-shimane3",
+   "industry": "energy",
+   "companies": [
+    "9504",
+    "6501"
+   ],
+   "kind": "ruling",
+   "title": "島根原発3号機、規制委の審査の「事実上の合格」",
+   "short": "島根3号機の審査",
+   "note": "建設中の原発です。福島の事故のあと、新しく動き出す最初の原発になる可能性があります。中国電力は2030年度までの運転開始をめざしています。",
+   "approx": "2027年の年明け以降",
+   "from": "2027-01-04",
+   "to": "2027-03-31",
+   "source_name": "中国新聞",
+   "source": "https://www.chugoku-np.co.jp/articles/-/943292",
+   "checked": "2026-12-23",
+   "kind_name": "審査・認可",
+   "start": "2027-01-04",
+   "end": "2027-03-31",
    "state": "plan"
   },
   {
@@ -947,6 +1133,29 @@
    "state": "plan"
   },
   {
+   "id": "en-nee-d-va",
+   "industry": "energy",
+   "companies": [
+    "NEE",
+    "D"
+   ],
+   "kind": "ruling",
+   "title": "ネクステラとドミニオンの合併、バージニア州の判断の期限",
+   "short": "合併の判断（バージニア州）",
+   "note": "約670億ドルの大型合併です。判断が期限までに出なければ、承認されたとみなされます。",
+   "date": "2027-01-11",
+   "tz": "America/New_York",
+   "source_name": "法律事務所ウィリアムズ・マレン",
+   "source": "https://www.williamsmullen.com/insights/news/legal-news/dominion-and-nextera-file-joint-petition-virginia-scc-approval-merger",
+   "checked": "2026-12-23",
+   "kind_name": "審査・認可",
+   "day": "2027-01-12",
+   "start": "2027-01-12",
+   "until": "2027-01-12",
+   "end": "2027-01-12",
+   "state": "plan"
+  },
+  {
    "id": "conf-jpm-2027",
    "industry": "bio",
    "companies": [],
@@ -1012,6 +1221,32 @@
    "state": "plan"
   },
   {
+   "id": "en-longauction",
+   "industry": "energy",
+   "companies": [
+    "9503",
+    "9513",
+    "642A",
+    "485A",
+    "1407"
+   ],
+   "kind": "auction",
+   "title": "脱炭素の発電所と蓄電池の国の入札、応札を開始（長期脱炭素電源オークション）",
+   "short": "脱炭素電源の入札開始",
+   "note": "落札すると、原則20年にわたり固定の収入が得られます。原発の安全対策や大型の蓄電池も対象です。応札は1月26日までで、結果は4月下旬ごろの見込みです。",
+   "date": "2027-01-19",
+   "tz": "Asia/Tokyo",
+   "source_name": "電力広域的運営推進機関",
+   "source": "https://www.occto.or.jp/news/013615.html",
+   "checked": "2026-12-23",
+   "kind_name": "電力の入札",
+   "day": "2027-01-19",
+   "start": "2027-01-19",
+   "until": "2027-01-19",
+   "end": "2027-01-19",
+   "state": "plan"
+  },
+  {
    "id": "sp-starliner1",
    "industry": "space",
    "companies": [
@@ -1032,6 +1267,75 @@
    "start": "2027-01-20",
    "until": "2027-01-20",
    "end": "2027-01-20",
+   "state": "plan"
+  },
+  {
+   "id": "en-ohi3",
+   "industry": "energy",
+   "companies": [
+    "9503"
+   ],
+   "kind": "restart",
+   "title": "大飯原発3号機、発電を再開",
+   "short": "大飯3号機の再開",
+   "note": "発電機のトラブルと定期検査で止まっています。原発が止まると、代わりの燃料費がかさみます。",
+   "approx": "2027年1月下旬",
+   "from": "2027-01-21",
+   "to": "2027-01-31",
+   "source_name": "関西電力",
+   "source": "https://www.kepco.co.jp/corporate/pr/2026/pdf/20261029_1j.pdf",
+   "checked": "2026-12-23",
+   "kind_name": "発電所の稼働",
+   "start": "2027-01-21",
+   "end": "2027-01-31",
+   "state": "plan"
+  },
+  {
+   "id": "en-opec-jmmc",
+   "industry": "energy",
+   "companies": [
+    "1605",
+    "XOM",
+    "CVX",
+    "SHEL"
+   ],
+   "kind": "council",
+   "title": "産油国（OPECプラス）の監視委員会",
+   "short": "OPECプラスの監視委員会",
+   "note": "原油の生産量が約束どおりかを確かめる会合です。必要なら臨時の会合を求めることがあります。日にちは未定です。",
+   "approx": "2027年1月下旬〜2月上旬",
+   "from": "2027-01-21",
+   "to": "2027-02-10",
+   "source_name": "タス通信（ロシア副首相の発言）",
+   "source": "https://tass.com/economy/2226671",
+   "checked": "2026-12-23",
+   "kind_name": "会合",
+   "start": "2027-01-21",
+   "end": "2027-02-10",
+   "state": "plan"
+  },
+  {
+   "id": "en-ferc-01",
+   "industry": "energy",
+   "companies": [
+    "CEG",
+    "VST",
+    "TLN"
+   ],
+   "kind": "council",
+   "title": "米国の電力の規制委員会（FERC）の1月の会合",
+   "short": "FERCの会合",
+   "note": "データセンターを発電所や送電網につなぐときの決まりを受け持つ役所です。議題は約1週間前に出ます。",
+   "date": "2027-01-21",
+   "tz": "America/New_York",
+   "source_name": "米連邦エネルギー規制委員会（FERC）",
+   "source": "https://www.ferc.gov/news-events/news/ferc-announces-2027-commission-meeting-schedule",
+   "checked": "2026-12-23",
+   "kind_name": "会合",
+   "day": "2027-01-22",
+   "start": "2027-01-22",
+   "until": "2027-01-22",
+   "end": "2027-01-22",
    "state": "plan"
   },
   {
@@ -1099,6 +1403,29 @@
    "start": "2027-01-29",
    "until": "2027-01-29",
    "end": "2027-01-29",
+   "state": "plan"
+  },
+  {
+   "id": "en-nee-d-sc",
+   "industry": "energy",
+   "companies": [
+    "NEE",
+    "D"
+   ],
+   "kind": "ruling",
+   "title": "ネクステラとドミニオンの合併、サウスカロライナ州の判断の期限",
+   "short": "合併の判断（サウスカロライナ州）",
+   "note": "会社は州の関係者と条件で合意しています。合併は2027年後半に終わる見込みです。",
+   "date": "2027-01-29",
+   "tz": "America/New_York",
+   "source_name": "SC Daily Gazette",
+   "source": "https://scdailygazette.com/2026/08/04/sc-utility-regulators-set-january-deadline-for-decision-on-dominion-nextera-merger/",
+   "checked": "2026-12-23",
+   "kind_name": "審査・認可",
+   "day": "2027-01-30",
+   "start": "2027-01-30",
+   "until": "2027-01-30",
+   "end": "2027-01-30",
    "state": "plan"
   },
   {
@@ -1394,6 +1721,30 @@
    "state": "plan"
   },
   {
+   "id": "en-ferc-02",
+   "industry": "energy",
+   "companies": [
+    "CEG",
+    "VST",
+    "TLN"
+   ],
+   "kind": "council",
+   "title": "米国の電力の規制委員会（FERC）の2月の会合",
+   "short": "FERCの会合",
+   "note": "データセンターを発電所や送電網につなぐときの決まりを受け持つ役所です。議題は約1週間前に出ます。",
+   "date": "2027-02-18",
+   "tz": "America/New_York",
+   "source_name": "米連邦エネルギー規制委員会（FERC）",
+   "source": "https://www.ferc.gov/news-events/news/ferc-announces-2027-commission-meeting-schedule",
+   "checked": "2026-12-23",
+   "kind_name": "会合",
+   "day": "2027-02-19",
+   "start": "2027-02-19",
+   "until": "2027-02-19",
+   "end": "2027-02-19",
+   "state": "plan"
+  },
+  {
    "id": "fda-vyvgart-ped",
    "industry": "bio",
    "companies": [
@@ -1457,6 +1808,29 @@
    "start": "2027-02-23",
    "until": "2027-02-23",
    "end": "2027-02-23",
+   "state": "plan"
+  },
+  {
+   "id": "en-nee-d-nc",
+   "industry": "energy",
+   "companies": [
+    "NEE",
+    "D"
+   ],
+   "kind": "ruling",
+   "title": "ネクステラとドミニオンの合併、ノースカロライナ州の審理",
+   "short": "合併の審理（ノースカロライナ州）",
+   "note": "専門家の証言を聞く審理が始まる日です。判断はこのあとになります。",
+   "date": "2027-02-23",
+   "tz": "America/New_York",
+   "source_name": "ノースカロライナ州公益事業委員会",
+   "source": "https://www.ncuc.gov/hearings/hearings.html",
+   "checked": "2026-12-23",
+   "kind_name": "審査・認可",
+   "day": "2027-02-24",
+   "start": "2027-02-24",
+   "until": "2027-02-24",
+   "end": "2027-02-24",
    "state": "plan"
   },
   {
@@ -1612,6 +1986,31 @@
    "kind_name": "打ち上げ",
    "start": "2027-03-01",
    "end": "2027-06-30",
+   "state": "plan"
+  },
+  {
+   "id": "en-pjm-rbp",
+   "industry": "energy",
+   "companies": [
+    "CEG",
+    "VST",
+    "TLN",
+    "GEV"
+   ],
+   "kind": "auction",
+   "title": "PJM、足りない電力を集める特別な入札を開始",
+   "short": "PJMの特別な入札",
+   "note": "データセンターの需要に発電所が追いつかないため、新しい発電所を募ります。締め切りは3月28日です。FERCが修正案を認めることが前提です。",
+   "date": "2027-03-01",
+   "tz": "America/New_York",
+   "source_name": "PJMの発表",
+   "source": "https://insidelines.pjm.com/pjm-files-amended-reliability-backstop-proposal/",
+   "checked": "2026-12-23",
+   "kind_name": "電力の入札",
+   "day": "2027-03-02",
+   "start": "2027-03-02",
+   "until": "2027-03-02",
+   "end": "2027-03-02",
    "state": "plan"
   },
   {
@@ -1855,6 +2254,30 @@
    "start": "2027-03-15",
    "until": "2027-03-15",
    "end": "2027-03-15",
+   "state": "plan"
+  },
+  {
+   "id": "en-ferc-03",
+   "industry": "energy",
+   "companies": [
+    "CEG",
+    "VST",
+    "TLN"
+   ],
+   "kind": "council",
+   "title": "米国の電力の規制委員会（FERC）の3月の会合",
+   "short": "FERCの会合",
+   "note": "コンステレーションは、発電所のすぐ隣にデータセンターを置くときの決まりについて、FERCの判断が1〜3月ごろに出るとみています。",
+   "date": "2027-03-18",
+   "tz": "America/New_York",
+   "source_name": "米連邦エネルギー規制委員会（FERC）",
+   "source": "https://www.ferc.gov/news-events/news/ferc-announces-2027-commission-meeting-schedule",
+   "checked": "2026-12-23",
+   "kind_name": "会合",
+   "day": "2027-03-19",
+   "start": "2027-03-19",
+   "until": "2027-03-19",
+   "end": "2027-03-19",
    "state": "plan"
   },
   {
@@ -2151,6 +2574,31 @@
    "state": "plan"
   },
   {
+   "id": "en-longauction-r",
+   "industry": "energy",
+   "companies": [
+    "9503",
+    "9513",
+    "642A",
+    "485A",
+    "1407"
+   ],
+   "kind": "auction",
+   "title": "長期脱炭素電源オークションの結果",
+   "short": "脱炭素電源の入札結果",
+   "note": "応札の終わりから3か月後が公表の目安です。前後することがあります。",
+   "approx": "2027年4月下旬ごろ",
+   "from": "2027-04-19",
+   "to": "2027-05-15",
+   "source_name": "電力広域的運営推進機関",
+   "source": "https://www.occto.or.jp/news/013615.html",
+   "checked": "2026-12-23",
+   "kind_name": "電力の入札",
+   "start": "2027-04-19",
+   "end": "2027-05-15",
+   "state": "plan"
+  },
+  {
    "id": "en-bts",
    "industry": "ent",
    "companies": [
@@ -2353,6 +2801,31 @@
    "state": "plan"
   },
   {
+   "id": "en-pjm-rbp-r",
+   "industry": "energy",
+   "companies": [
+    "CEG",
+    "VST",
+    "TLN",
+    "GEV"
+   ],
+   "kind": "auction",
+   "title": "PJMの特別な入札の結果",
+   "short": "PJMの特別な入札の結果",
+   "note": "どれだけの発電所が、いくらで集まったかが分かります。",
+   "date": "2027-05-10",
+   "tz": "America/New_York",
+   "source_name": "PJMの発表",
+   "source": "https://insidelines.pjm.com/pjm-files-amended-reliability-backstop-proposal/",
+   "checked": "2026-12-23",
+   "kind_name": "電力の入札",
+   "day": "2027-05-11",
+   "start": "2027-05-11",
+   "until": "2027-05-11",
+   "end": "2027-05-11",
+   "state": "plan"
+  },
+  {
    "id": "fda-mezigdomide",
    "industry": "bio",
    "companies": [
@@ -2480,6 +2953,31 @@
    "start": "2027-06-04",
    "until": "2027-06-08",
    "end": "2027-06-08",
+   "state": "plan"
+  },
+  {
+   "id": "en-opec-43",
+   "industry": "energy",
+   "companies": [
+    "1605",
+    "XOM",
+    "CVX",
+    "SHEL"
+   ],
+   "kind": "council",
+   "title": "OPECプラスの閣僚会合、次の生産量を決める",
+   "short": "OPECプラスの閣僚会合",
+   "note": "原油の値段が動きやすい会合です。市場の状況によっては早まることがあります。",
+   "date": "2027-06-06",
+   "tz": "Europe/Vienna",
+   "source_name": "OPEC",
+   "source": "https://www.opec.org/pr-detail/628-29-november-2026.html",
+   "checked": "2026-12-23",
+   "kind_name": "会合",
+   "day": "2027-06-06",
+   "start": "2027-06-06",
+   "until": "2027-06-06",
+   "end": "2027-06-06",
    "state": "plan"
   },
   {
@@ -2698,6 +3196,28 @@
    "state": "plan"
   },
   {
+   "id": "en-crane",
+   "industry": "energy",
+   "companies": [
+    "CEG",
+    "MSFT"
+   ],
+   "kind": "restart",
+   "title": "スリーマイル島原発1号機（クレーン）、運転を再開",
+   "short": "スリーマイル島の再稼働",
+   "note": "マイクロソフトが電気を買う契約です。コンステレーションは当初の計画より1年早いと説明しています。",
+   "approx": "2027年後半",
+   "from": "2027-07-01",
+   "to": "2027-12-31",
+   "source_name": "コンステレーションの決算説明会",
+   "source": "https://www.fool.com/earnings/call-transcripts/2026/11/09/constellation-energy-ceg-q3-2026-earnings-call-transcript/",
+   "checked": "2026-12-23",
+   "kind_name": "発電所の稼働",
+   "start": "2027-07-01",
+   "end": "2027-12-31",
+   "state": "plan"
+  },
+  {
    "id": "en-kh4",
    "industry": "ent",
    "companies": [
@@ -2764,6 +3284,27 @@
    "state": "plan"
   },
   {
+   "id": "en-takahama1",
+   "industry": "energy",
+   "companies": [
+    "9503"
+   ],
+   "kind": "restart",
+   "title": "高浜原発1号機、発電を再開",
+   "short": "高浜1号機の再開",
+   "note": "2026年12月20日から約8か月の定期検査に入りました。営業運転に戻るのは8月中旬の予定です。",
+   "approx": "2027年7月下旬",
+   "from": "2027-07-21",
+   "to": "2027-07-31",
+   "source_name": "関西電力",
+   "source": "https://www.kepco.co.jp/corporate/pr/2026/pdf/20261218_2j.pdf",
+   "checked": "2026-12-23",
+   "kind_name": "発電所の稼働",
+   "start": "2027-07-21",
+   "end": "2027-07-31",
+   "state": "plan"
+  },
+  {
    "id": "en-minecraft2",
    "industry": "ent",
    "companies": [
@@ -2808,6 +3349,27 @@
    "start": "2027-08-06",
    "until": "2027-08-06",
    "end": "2027-08-06",
+   "state": "plan"
+  },
+  {
+   "id": "en-tomari-wall",
+   "industry": "energy",
+   "companies": [
+    "9509"
+   ],
+   "kind": "restart",
+   "title": "泊原発の防潮堤が完成、3号機の再稼働の前提",
+   "short": "泊原発の防潮堤",
+   "note": "北海道電力は3号機を「2027年のできるだけ早い時期」に動かしたいとしていますが、具体的な時期は示していません。再稼働すれば電気料金を下げる方針です。",
+   "approx": "2027年8月中旬ごろ",
+   "from": "2027-08-11",
+   "to": "2027-08-31",
+   "source_name": "エネハブ（北海道電力の会見）",
+   "source": "https://enehub.jp/news/%E5%8C%97%E9%9B%BB_%E6%B3%8A%E5%8E%9F%E7%99%BA%E3%81%AE%E9%98%B2%E6%BD%AE%E5%A0%A4%E3%81%AF2027%E5%B9%B48%E6%9C%88%E4%B8%AD%E6%97%AC%E9%A0%83%E5%AE%8C%E6%88%90%E3%81%B8/",
+   "checked": "2026-12-23",
+   "kind_name": "発電所の稼働",
+   "start": "2027-08-11",
+   "end": "2027-08-31",
    "state": "plan"
   },
   {
