@@ -1,7 +1,7 @@
 {
  "cursor": {
-  "en": "2026-12-23T21:45:00Z",
-  "ja": "2026-12-23T21:30:00Z"
+  "en": "2026-12-23T23:00:00Z",
+  "ja": "2026-12-23T22:45:00Z"
  },
  "items": [
   {
@@ -3317,7 +3317,32 @@
    "companies": [],
    "seen": "2026-12-23T21:00:00Z",
    "others": []
+  },
+  {
+   "title": "SpaceX Stock Pops Amid Double-Catch Milestone: Nvidia Report",
+   "url": "https://www.investors.com:443/research/ibd-stock-of-the-day/spacex-stock-up-5-percent-dec-23-nvidia-interdependence-musk-huang/",
+   "source": "Investor's Business Daily",
+   "lang": "en",
+   "topic": "株価・決算",
+   "companies": [
+    "NVDA",
+    "SPCX"
+   ],
+   "seen": "2026-12-23T22:00:00Z",
+   "others": []
+  },
+  {
+   "title": "US: Wall Street ends higher on Nvidia but trade choppy as inflation data spurs caution",
+   "url": "https://www.businesstimes.com.sg/companies-markets/us-wall-street-ends-higher-nvidia-trade-choppy-inflation-data-spurs-caution",
+   "source": "The Business Times",
+   "lang": "en",
+   "topic": "株価・決算",
+   "companies": [
+    "NVDA"
+   ],
+   "seen": "2026-12-23T22:30:00Z",
+   "others": []
   }
  ],
- "generated_at": "2026-12-23T21:44:35Z"
+ "generated_at": "2026-12-23T22:52:24Z"
 }
