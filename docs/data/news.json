@@ -1,7 +1,7 @@
 {
  "cursor": {
-  "en": "2026-12-23T06:00:00Z",
-  "ja": "2026-12-23T05:45:00Z"
+  "en": "2026-12-23T07:15:00Z",
+  "ja": "2026-12-23T07:00:00Z"
  },
  "items": [
   {
@@ -2704,7 +2704,124 @@
    ],
    "seen": "2026-12-23T05:45:00Z",
    "others": []
+  },
+  {
+   "title": "Will US chip curbs buy Samsung, SK hynix time against Chinese rivals?",
+   "url": "https://www.koreaherald.com/article/10978615",
+   "source": "The Korea Herald",
+   "lang": "en",
+   "topic": "規制・政策",
+   "companies": [
+    "SKHY",
+    "005930.KS"
+   ],
+   "seen": "2026-12-23T06:15:00Z",
+   "others": []
+  },
+  {
+   "title": "〔中国・香港株式〕中国株下落 米国の半導体規制懸念で（２３日前場）：時事ドットコム",
+   "url": "https://www.jiji.com/jc/article?k=2026122300780&g=int",
+   "source": "時事通信",
+   "lang": "ja",
+   "topic": "規制・政策",
+   "companies": [],
+   "seen": "2026-12-23T06:45:00Z",
+   "others": []
+  },
+  {
+   "title": "Nvidia supplier Ibiden's substrate capacity nearly fully booked through 2035",
+   "url": "https://www.digitimes.com/news/a20261223VL207/ibiden-nvidia-capacity-substrate-supplier.html",
+   "source": "DIGITIMES",
+   "lang": "en",
+   "topic": "製品・企業",
+   "companies": [
+    "NVDA",
+    "4062"
+   ],
+   "seen": "2026-12-23T07:00:00Z",
+   "others": []
+  },
+  {
+   "title": "Alliance Material expands Balance Film capacity as OSATs adopt it, a major foundry tests it",
+   "url": "https://www.digitimes.com/news/a20261223PD212/capacity-chips-materials-packaging-demand.html",
+   "source": "DIGITIMES",
+   "lang": "en",
+   "topic": "製造・装置",
+   "companies": [],
+   "seen": "2026-12-23T07:00:00Z",
+   "others": []
+  },
+  {
+   "title": "China holds rare earth card as US chip bill heads to Trump; Southeast Asia seeks balance",
+   "url": "https://www.digitimes.com/news/a20261223PD202/beijing-asia-exports-chips-donald-trump.html",
+   "source": "DIGITIMES",
+   "lang": "en",
+   "topic": "規制・政策",
+   "companies": [],
+   "seen": "2026-12-23T07:00:00Z",
+   "others": []
+  },
+  {
+   "title": "MATCH Act puts ASML's China business in firing line, with TEL and Lam Research close behind",
+   "url": "https://www.digitimes.com/news/a20261223PD214/applied-materials-asml-lam-research-tokyo-electron-equipment-sales.html",
+   "source": "DIGITIMES",
+   "lang": "en",
+   "topic": "規制・政策",
+   "companies": [
+    "ASML",
+    "LRCX"
+   ],
+   "seen": "2026-12-23T07:00:00Z",
+   "others": []
+  },
+  {
+   "title": "Nvidia said to have leased 20,000 sq ft high floor in Shaw Tower in expansion move",
+   "url": "https://www.businesstimes.com.sg/property/nvidia-said-have-leased-20000-sq-ft-high-floor-shaw-tower-expansion-move",
+   "source": "The Business Times",
+   "lang": "en",
+   "topic": "製品・企業",
+   "companies": [
+    "NVDA"
+   ],
+   "seen": "2026-12-23T07:00:00Z",
+   "others": []
+  },
+  {
+   "title": "Samsung reportedly teams up with Broadcom to challenge TSMC in AI packaging",
+   "url": "https://www.digitimes.com/news/a20261223VL211/samsung-broadcom-packaging-tsmc-production.html",
+   "source": "DIGITIMES",
+   "lang": "en",
+   "topic": "製造・装置",
+   "companies": [
+    "AVGO",
+    "TSM",
+    "005930.KS"
+   ],
+   "seen": "2026-12-23T07:00:00Z",
+   "others": []
+  },
+  {
+   "title": "US export control bill raises liability risks for chip designers",
+   "url": "https://www.digitimes.com/news/a20261223PD213/ic-design-asic-chips-china-export-restrictions-2026.html",
+   "source": "DIGITIMES",
+   "lang": "en",
+   "topic": "規制・政策",
+   "companies": [],
+   "seen": "2026-12-23T07:00:00Z",
+   "others": []
+  },
+  {
+   "title": "Nvidia's $70 billion investment spree in 2026 deepens AI exposure",
+   "url": "https://www.cnbc.com/2026/12/23/nvidia-investment-spree-2026.html",
+   "source": "CNBC",
+   "lang": "en",
+   "topic": "製品・企業",
+   "companies": [
+    "NVDA"
+   ],
+   "seen": "2026-12-23T07:15:00Z",
+   "others": []
   }
  ],
- "generated_at": "2026-12-23T05:56:09Z"
+ "generated_at": "2026-12-23T07:18:05Z"
 }
