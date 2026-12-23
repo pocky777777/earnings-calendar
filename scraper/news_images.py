@@ -70,13 +70,15 @@ KEEP_APART = 6   # 直近のこの本数で使った画像は、ほかに候補�
 INDUSTRY_TABLES = {
     "car": ([(re.compile(p, re.I), v.split()) for p, v in [
         (r"株|決算|ETF|投資家|stocks?\b|shares|investors|earnings", "chart1 chart2 newyork coins"),
-        (r"提訴|訴訟|裁判|調査|法案|規制|lawsuit|probe|investigat|\bbills?\b|regulat", "gavel capitol"),
-        (r"半導体|チップ|\bchips?\b|semiconductor", "die1 die4 board1"),
-        (r"日本|東京|国交省|Japan|Tokyo", "tokyo1 tokyo2 diet"),
-        (r"中国|China|Chinese|Beijing", "china shanghai beijing"),
-        (r"韓国|Korea", "seoul korea"),
-        (r"工場|factory|production", "robot1 robot2 fab1"),
-    ]], {}, "light1 light2 network robot1 siliconvalley".split()),
+        (r"提訴|訴訟|裁判|捜査|法案|lawsuit|probe|investigat|\bbills?\b", "gavel capitol"),
+        (r"LiDAR|ＬｉＤＡＲ|センサー|レーダー|カメラ|sensor|radar|camera", "car_lidar1 car_lidar2"),
+        (r"半導体|チップ|\bchips?\b|semiconductor", "car_ecu1 car_ecu2 die1"),
+        (r"テスラ|Tesla|サイバーキャブ|cybercab|\bFSD\b", "car_ev car_inside car_charge"),
+        (r"(?:日本|東京|国交省|都内).*(?:タクシー|バス)|日本交通|(?<![A-Za-z])GO(?![A-Za-z])|Tokyo|Japan", "car_taxi1 car_taxi2 car_taxi3"),
+        (r"タクシー|taxi|Waymo|ウェイモ|Zoox|ズークス|Uber|ウーバー", "car_robotaxi car_lidar1 car_taxi1 car_lidar2 car_road"),
+        (r"運転支援|手放し|ADAS|hands-free|driver assist", "car_inside car_road car_ev"),
+        (r"電気自動車|充電|(?<![A-Za-z])EVs?(?![A-Za-z])", "car_charge car_ev"),
+    ]], {}, "car_road car_lidar1 car_inside car_robotaxi car_ecu1".split()),
 }
 
 
