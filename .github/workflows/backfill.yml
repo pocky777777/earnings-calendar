@@ -9,7 +9,7 @@ permissions:
   contents: write
 
 concurrency:
-  group: data-update   # 毎晩の更新と同時に書き込まない
+  group: probe-energy   # 毎晩の更新と同時に書き込まない
 
 jobs:
   backfill:
@@ -19,10 +19,15 @@ jobs:
       - uses: actions/setup-python@v5
         with: { python-version: "3.12" }
       - run: pip install -r requirements.txt
-      - name: 過去の決算日を足す
-        run: python -m scraper.backfill
-      - name: 発表後の株価の反応を集める
-        run: python -m scraper.results
-        continue-on-error: true
-      - name: ページを作り直し、変わっていたらコミット
-        run: bash scripts/push_data.sh "過去の決算日を補う $(date -u +%Y-%m-%d)"
+      - run: |
+          pip install -q pillow beautifulsoup4 || true
+          python -m playwright install --with-deps chromium > /dev/null 2>&1 || true
+          mkdir -p probe_out
+          for k in 0 1 2 3 4 5; do timeout 1500 python -m scripts.probe_ir $k 6 > probe_out/irlog$k.txt 2>&1 & done
+          timeout 1200 python -m scripts.probe_yf > probe_out/yflog.txt 2>&1 &
+          timeout 1400 python -m scripts.probe_img > probe_out/imglog.txt 2>&1 &
+          wait
+      - if: always()
+        run: |
+          git config user.name x; git config user.email x@users.noreply.github.com
+          git add probe_out; git commit -qm out; git push
