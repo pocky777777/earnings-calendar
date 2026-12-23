@@ -1,7 +1,7 @@
 {
  "cursor": {
-  "en": "2026-12-23T12:00:00Z",
-  "ja": "2026-12-23T11:45:00Z"
+  "en": "2026-12-23T14:00:00Z",
+  "ja": "2026-12-23T13:45:00Z"
  },
  "items": [
   {
@@ -88,7 +88,17 @@
    "companies": [],
    "seen": "2026-12-23T02:45:00Z",
    "others": []
+  },
+  {
+   "title": "The Waymo Wars Are Just Beginning",
+   "url": "https://www.wired.com/story/expired-tired-wired-uber-robotaxi/",
+   "source": "WIRED",
+   "lang": "en",
+   "topic": "無人タクシー・バス",
+   "companies": [],
+   "seen": "2026-12-23T13:45:00Z",
+   "others": []
   }
  ],
- "generated_at": "2026-12-23T11:58:14Z"
+ "generated_at": "2026-12-23T13:58:48Z"
 }
