@@ -1,0 +1,9 @@
+/home/runner/work/earnings-calendar/earnings-calendar/scripts/probe_ir.py:22: SyntaxWarning: invalid escape sequence '\d'
+  if re.search('robots|404|403|40\d',str(e)): break
+6506 [('https://www.yaskawa.co.jp/ir/calendar', False, [('2026-01-09', None, True, '2026年2月期 第3四半期'), ('2026-04-10', None, True, '2026年2月期'), ('2026-07-10', None, True, '2027年2月期 第1四半期'), ('2026-10-09', None, True, '2027年2月期 第2四半期'), ('2027-01-08', None, True, '2026年度第3四半期')])]
+6324 [('https://www.hds.co.jp/ir/management_policy/top_message/', True, 'https://www.hds.co.jp/ir/management_policy/top_message/: 決算の日付が見つかりません')]
+6594 [('https://www.nidec.com/jp/ir/individual-new/', True, 'https://www.nidec.com/jp/ir/individual-new/: 決算の日付が見つかりません')]
+6383 [('https://www.daifuku.com/jp/ir/policy/governance/', True, 'https://www.daifuku.com/jp/ir/policy/governance/: 決算の日付が見つかりません')]
+6407 [('https://www.ckd.co.jp/ir/highlight/', True, 'https://www.ckd.co.jp/ir/highlight/: 決算の日付が見つかりません')]
+3741 [('https://www.sec.co.jp/ja/ir.html', False, [('2026-11-12', None, False, '2027年3月期 第2四半期'), ('2026-11-25', None, True, '2027年3月期 第2四半期'), ('2027-02-08', '15:45', True, '2027年3月期 第3四半期')])]
+6516 [('https://www.sanyodenki.co.jp/', False, 'HTTP 403: https://www.sanyodenki.co.jp/')]

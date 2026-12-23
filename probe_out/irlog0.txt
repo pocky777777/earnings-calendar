@@ -1,0 +1,10 @@
+/home/runner/work/earnings-calendar/earnings-calendar/scripts/probe_ir.py:22: SyntaxWarning: invalid escape sequence '\d'
+  if re.search('robots|404|403|40\d',str(e)): break
+6954 [('https://www.fanuc.co.jp/ja/ir/securitiesreport/index.html', True, 'https://www.fanuc.co.jp/ja/ir/securitiesreport/index.html: 決算の日付が見つかりません')]
+6861 [('https://www.keyence.co.jp/investor/calender.jsp', False, [('2026-01-29', None, False, '2026年3月期第3四半期'), ('2026-04-24', None, False, '2026年3月期'), ('2026-07-28', None, False, '2027年3月期第1四半期'), ('2026-10-29', None, False, '2027年3月期第2四半期')])]
+6479 [('https://www.minebeamitsumi.com/investors/calendar/index.html', False, [('2026-02-05', None, True, '2026年3月期第3四半期'), ('2026-05-12', None, True, '2026年3月期'), ('2026-08-05', None, True, '2027年3月期第1四半期'), ('2026-11-06', None, True, '2027年3月期第2四半期'), ('2027-02-05', None, True, '2027年3月期第3四半期')])]
+6273 [('https://www.smcworld.com/ir/ja-jp/calendar.html', False, [('2026-02-12', None, True, '2026年3月期 第3四半期'), ('2026-05-14', None, True, '2026年3月期 通期'), ('2026-08-07', None, True, '2027年3月期 第1四半期'), ('2026-11-13', None, True, '2027年3月期 第2四半期'), ('2027-02-09', None, True, '2027年3月期 第3四半期')])]
+6770 [('https://www.alpsalpine.com/j/ir/calendar.html', True, [('2027-01-29', '15:30', True, '2027年3月期 第3四半期')])]
+7779 [('https://www.cyberdyne.jp/conference-exhibition', True, 'https://www.cyberdyne.jp/conference-exhibition: 決算の日付が見つかりません')]
+6258 [('https://www.hirata.co.jp/ir/schedule/', False, [('2026-08-07', '15:30', True, '2027年3月期 第1四半期'), ('2026-11-13', '15:30', True, '2027年3月期 第2四半期'), ('2027-02-10', '15:30', True, '2027年3月期 第3四半期')])]
+5574 [('https://www.abejainc.com/ir', False, 'HTTP 404: https://www.abejainc.com/ir')]

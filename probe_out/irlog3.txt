@@ -1,0 +1,9 @@
+/home/runner/work/earnings-calendar/earnings-calendar/scripts/probe_ir.py:22: SyntaxWarning: invalid escape sequence '\d'
+  if re.search('robots|404|403|40\d',str(e)): break
+6645 [('https://www.omron.com/jp/ja/ir/', False, 'HTTP 403: https://www.omron.com/jp/ja/ir/')]
+6481 [('https://www.thk.com/jp/ja/', True, [('2027-02-12', None, True, '2026年12月期')])]
+6472 [('https://www.ntn.co.jp/japan/', False, 'HTTP 403: https://www.ntn.co.jp/japan/')]
+6104 [('https://www.shibaura-machine.co.jp/jp/ir/calendar.html', False, [('2026-05-25', None, True, '2026年3月期'), ('2026-06-02', None, True, '2026年3月期'), ('2026-07-31', None, True, '2027年3月期第1四半期'), ('2026-11-11', None, True, '2027年3月期第2四半期'), ('2027-01-25', None, True, '2027年3月期第3四半期')])]
+4425 [('https://www.kudan.io/jp/ir/ir_library', True, [('2026-02-13', None, False, '2026年３月期 第３四半期'), ('2026-05-14', None, False, '2026年３月期'), ('2026-08-13', None, False, '2027年３月期 第１四半期'), ('2026-11-12', None, False, '2027年３月期 第２四半期')])]
+6622 [('https://www.daihen.co.jp/ir/library/calendar.html', False, [('2026-02-03', None, True, '2026年3月期 第3四半期'), ('2026-05-11', None, True, '2026年3月期'), ('2026-08-04', None, True, '2027年3月期 第1四半期'), ('2026-11-05', None, True, '2027年3月期 第2四半期')])]
+7272 [('https://global.yamaha-motor.com/jp/ir/library/integrated-report/', True, 'https://global.yamaha-motor.com/jp/ir/library/integrated-report/: 決算の日付が見つかりません')]
