@@ -106,7 +106,7 @@ def strip(stage: str, big: bool = False) -> str:
     names = ["研究", "第1相", "第2相", "第3相", "申請", stage if stage in ("承認", "発売") else "発売"]
     lis = "".join(
         f'<li class="{"past" if k < now else "now" if k == now else "next"}"{" aria-current=" + chr(34) + "step" + chr(34) if k == now else ""}>'
-        f'<span class="road-pic">{icon(ROAD[k][0], 56 if big else 24)}</span><span>{n}</span></li>' for k, n in enumerate(names))
+        f'<span class="road-pic">{icon(ROAD[k][0], 56 if big else 40)}</span><span>{n}</span></li>' for k, n in enumerate(names))
     return f'<ol class="road-strip{" big" if big else ""}" aria-label="発売までの流れ。今は{escape(names[now])}">{lis}</ol>'
 
 

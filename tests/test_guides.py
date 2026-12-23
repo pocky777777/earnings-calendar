@@ -65,12 +65,12 @@ def test_bad_picture_and_chart_are_reported():
     assert len(guides.problems([g], set(NAMES))) == 2
 
 
-def test_every_venture_has_a_stage_picture():
+def test_every_drug_maker_has_a_stage_picture():
     from scraper import guide_art
     items, others = guides.load(), guides.load_others()
     assert guides.other_problems(others, items, set(NAMES)) == []
     stages = guides.stage_data(items, others)
-    assert {c["id"] for c in COMPANIES if c["category"] == "バイオベンチャー"} == set(stages)
+    assert {c["id"] for c in COMPANIES if c["category"] in ("バイオベンチャー", "国内の製薬大手", "海外の製薬大手")} == set(stages)
     for s in guide_art.STAGES:
         html = guide_art.strip(s)
         assert html.count("<li") == 6 and html.count('class="now"') == 1 and f"今は{s}" in html

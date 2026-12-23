@@ -451,21 +451,40 @@ a.btn-analysis, a.btn-analysis:hover { color: #fff; }
 .art-road li { display: flex; flex-direction: column; gap: 4px; line-height: 1.5; }
 .art-road .art-pic { padding: 8px; }
 /* 発売までの6つの絵。今の段階だけオレンジの枠で囲み、これからの段階は薄くする */
-.road-strip { list-style: none; display: inline-grid; grid-template-columns: repeat(6, 36px); gap: 4px; margin: 4px 0; padding: 0; }
-.road-strip li { display: grid; justify-items: center; gap: 2px; font-size: 10px; line-height: 1.3; color: var(--muted); white-space: nowrap; }
-.road-pic { display: grid; place-items: center; width: 32px; height: 32px; border-radius: 8px; background: #e6edfb; }
+.road-strip { list-style: none; display: grid; grid-template-columns: repeat(6, minmax(0, 1fr)); gap: 6px; max-width: 460px; margin: 6px 0; padding: 0; }
+.road-strip li { display: grid; justify-items: stretch; text-align: center; gap: 4px; font-size: 12px; line-height: 1.3; color: var(--muted); white-space: nowrap; }
+.road-pic { display: grid; place-items: center; height: 54px; border-radius: 10px; background: #e6edfb; }
 .road-strip .next .road-pic { background: var(--sub); }
 .road-strip .next svg { opacity: .35; filter: grayscale(1); }
 .road-strip .now .road-pic { background: var(--orange-soft); box-shadow: 0 0 0 2px var(--orange); }
 .road-strip .now { color: var(--ink); font-weight: 700; }
-.road-strip.big { display: grid; grid-template-columns: repeat(6, minmax(0, 1fr)); gap: 8px; margin: 8px 0 12px; }
+.road-strip.big { max-width: none; gap: 8px; margin: 8px 0 12px; }
 .road-strip.big li { font-size: 13px; gap: 6px; }
-.road-strip.big .road-pic { width: 100%; height: 76px; border-radius: 12px; }
+.road-strip.big .road-pic { height: 76px; border-radius: 12px; }
 .road-strip.big .now .road-pic { box-shadow: 0 0 0 3px var(--orange); }
 .co-stage { margin: 6px 0 4px; white-space: normal; }
 .co-stage p { margin: 0; }
 .co-stage .co-drug { display: flex; flex-wrap: wrap; gap: 0 8px; align-items: baseline; }
-#status .co-stage { width: 250px; }
+/* 創薬の銘柄一覧: 社名の右に「新薬の状況」。スマホでは社名の下に画面の幅いっぱいで出す */
+#status.with-stage td { vertical-align: top; }
+#status.with-stage .st-name { white-space: normal; min-width: 150px; font-weight: 700; }
+#status.with-stage .st-name p { margin: 2px 0 0; font-weight: 400; }
+#status.with-stage .st-stage { width: 460px; white-space: normal; }
+#status.with-stage .st-stage p { margin: 0; }
+#status.with-stage .co-stage { width: 440px; margin: 0; }
+#status.with-stage .co-drug b { font-size: 15px; }
+@media (max-width: 640px) {
+  #status.with-stage { display: block; min-width: 0; }
+  #status.with-stage thead { display: none; }
+  #status.with-stage tbody { display: block; }
+  #status.with-stage tr { display: grid; grid-template-columns: minmax(0, 1fr) auto; gap: 8px 12px; padding: 14px 14px; border-bottom: 1px solid var(--line); }
+  #status.with-stage td { display: none; padding: 0; border: 0; }
+  #status.with-stage .st-name, #status.with-stage .st-stage, #status.with-stage .st-next { display: block; min-width: 0; }
+  #status.with-stage .st-next { grid-column: 2; grid-row: 1; text-align: right; white-space: normal; word-break: keep-all; max-width: 150px; }
+  #status.with-stage .st-stage { grid-column: 1 / -1; width: auto; }
+  #status.with-stage .st-stage::before { content: "新薬の状況"; display: block; font-size: 12px; color: var(--muted); margin-bottom: 2px; }
+  #status.with-stage .co-stage { width: auto; }
+}
 .stage-chip { display: flex; align-items: center; gap: 4px; font-size: 11px; color: var(--ink-2); }
 .stage-chip svg { display: block; }
 .hbars { margin: 0 0 14px; }
@@ -514,7 +533,14 @@ a.btn-analysis, a.btn-analysis:hover { color: #fff; }
   .guide-card svg { width: 52px; height: 52px; }
 }
 .road-panel { margin-bottom: 16px; }
-.peer-list li:has(.co-stage) { flex-wrap: wrap; }
-.peer-list li > .co-stage { flex-basis: 100%; }
-.peer-list .road-strip li { display: grid; justify-content: normal; padding: 0; border: 0; gap: 2px; }
+.peer-list li.with-stage { display: grid; grid-template-columns: minmax(0, 1fr); gap: 4px; padding: 14px 16px; }
+@media (min-width: 900px) {
+  .index-grid:has(.with-stage) { grid-template-columns: 1fr; }
+  .peer-list li.with-stage { grid-template-columns: 320px 460px; align-items: start; justify-content: start; column-gap: 24px; }
+  .peer-list li.with-stage { grid-template-rows: auto 1fr; }
+  .peer-list li.with-stage > a { align-self: start; }
+  .peer-list li.with-stage > span { grid-column: 1; align-self: start; }
+  .peer-list li.with-stage > .co-stage { grid-column: 2; grid-row: 1 / span 2; }
+}
+.peer-list .road-strip li { display: grid; justify-content: normal; padding: 0; border: 0; gap: 4px; }
 #detail .co-stage { margin: 8px 0 14px; }

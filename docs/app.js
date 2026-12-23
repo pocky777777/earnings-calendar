@@ -459,6 +459,7 @@
   // 中心の薬が、発売までのどの段階にいるか（絵は scraper/guide_art.py が作る）
   const stageOf = (c) => state.stages?.items[c.id];
   const stageChip = (c) => stageOf(c) ? el("span", { class: "stage-chip" }, el("span", { html: state.stages.icons[stageOf(c).stage] }), `${stageOf(c).drug}：${stageOf(c).stage}`) : null;
+  const NO_STAGE = "ほかの会社の薬づくりを手伝う会社のため、段階の表示はありません。";   // scraper/pages.py の NO_STAGE と同じ
   function stageBlock(c, { long = false } = {}) {
     const s = stageOf(c);
     if (!s) return null;
@@ -773,7 +774,8 @@
       ? `最終更新 ${new Date(t).toLocaleString("ja-JP", { timeZone: "Asia/Tokyo" })}（日本時間）`
       : "";
     const today = todayJST();
-    const head = el("tr", {}, ["コード", "銘柄", "市場", "カテゴリ", "次回の決算", "自動取得", "最終成功"].map((h) => el("th", {}, h)));
+    const bio = !!state.stages;   // 創薬は、社名の右に「新薬の状況」の欄を作る（コードと市場は社名の下にまとめる）
+    const head = el("tr", {}, (bio ? ["銘柄", "新薬の状況", "次回の決算", "自動取得", "最終成功"] : ["コード", "銘柄", "市場", "カテゴリ", "次回の決算", "自動取得", "最終成功"]).map((h) => el("th", {}, h)));
     const body = state.data.companies.filter((c) => companyVisible(c)).map((c) => {
       const st = state.data.status?.[c.id] || {};
       const next = nextEventOf(c.id, today);
@@ -781,12 +783,14 @@
         : st.ok === false && st.yahoo ? el("span", { class: "ok", title: `会社のページから読めなかったため、Yahoo Finance で確認しました。${st.message || ""}` }, "成功（Yahoo）")
         : st.ok === false ? el("span", { class: "ng", title: st.message || "" }, "失敗（前回の値を表示中）")
         : el("span", { class: "na", title: st.message || "" }, st.checked_at ? "週2回確認" : "未実行");
+      const name = [favButton(c, renderList), " ", el("a", { href: `c/${encodeURIComponent(c.id)}.html` }, c.name)];
+      const category = `${c.category}${c.role === "leader" ? "（けん引役）" : ""}`;
       return el("tr", {},
-        el("td", { class: "mono" }, c.id),
-        el("td", {}, favButton(c, renderList), " ", el("a", { href: `c/${encodeURIComponent(c.id)}.html` }, c.name), stageBlock(c)),
-        el("td", {}, marketLabel(c)),
-        el("td", {}, `${c.category}${c.role === "leader" ? "（けん引役）" : ""}`),
-        el("td", {}, next ? [whenText(next), " ", badge(next)] : "—"),
+        ...(bio ? [
+          el("td", { class: "st-name" }, name, el("p", { class: "muted small" }, `${c.id} ・ ${marketLabel(c)}`), el("p", { class: "muted small" }, category)),
+          el("td", { class: "st-stage" }, stageBlock(c) || el("p", { class: "muted small" }, NO_STAGE)),
+        ] : [el("td", { class: "mono" }, c.id), el("td", {}, name), el("td", {}, marketLabel(c)), el("td", {}, category)]),
+        el("td", { class: "st-next" }, next ? [whenText(next), " ", badge(next)] : "—"),
         el("td", {}, okCell),
         el("td", {}, st.last_success ? new Date(st.last_success).toLocaleDateString("ja-JP") : "—"));
     });
@@ -794,8 +798,9 @@
       $("status").closest(".scroll-x").before(el("details", { class: "more wide", id: "stage-guide" },
         el("summary", {}, "薬の絵の見方（オレンジの枠が今の段階）"),
         el("div", { class: "next-body" }, el("div", { html: state.stages.road }),
-          el("p", { class: "small" }, "会社ごとに、株価が動きやすい薬を1つ選んで、今の段階を示しています。ほかの薬は別の段階にいることがあります。"))));
+          el("p", { class: "small" }, "会社ごとに、注目される新薬を1つ選んで、今の段階を示しています。ほかの薬は別の段階にいることがあります。"))));
     }
+    $("status").classList.toggle("with-stage", bio);
     $("status").replaceChildren(el("thead", {}, head), el("tbody", {}, body));
   }
 

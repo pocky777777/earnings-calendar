@@ -29,7 +29,7 @@ BRAND = "ひとくち決算カレンダー"
 YOUTUBE = "https://www.youtube.com/@hitokuchi_kessan"
 ANALYSIS = DOCS / "data" / "analysis.json"   # 決算の解説（毎週月曜に更新。scraper/analysis.py が作る）
 MORE = DOCS / "data" / "analysis_more.json"   # 半導体以外の業種の決算の解説 {業種: {updated, items, sources}}。形は analysis.json と同じ
-ASSET_V = "20261223j"   # style.css を変えたら上げる（ブラウザの古いキャッシュを使わせないため。docs/index.html も同じ値に）
+ASSET_V = "20261223k"   # style.css を変えたら上げる（ブラウザの古いキャッシュを使わせないため。docs/index.html も同じ値に）
 JST = ZoneInfo("Asia/Tokyo")
 DOW = "月火水木金土日"
 OG_DEFAULT = f"{SITE}og.png?v=2"   # 共有したときの画像。会社と今週の決算のページは scraper/og.py が専用の画像を作る
@@ -475,6 +475,9 @@ def plan_text(plans: list[dict]) -> str:
     return "、".join(f"{ms.when(x)}に「{x['title']}」" for x in plans)
 
 
+NO_STAGE = "ほかの会社の薬づくりを手伝う会社のため、段階の表示はありません。"   # docs/app.js の NO_STAGE と同じ
+
+
 def stage_block(st: dict, depth: str = "../") -> str:
     """中心の薬が今どの段階かの絵と説明（docs/app.js の stageBlock と同じ並び）。"""
     more = (f'<a href="{depth}{esc(st["page"])}">くわしい解説</a>' if st.get("page") else
@@ -846,15 +849,16 @@ def index_page(data: dict, nexts: dict[str, dict | None], generated: str, indust
     for cat in data["categories"]:
         items = [c for c in data["companies"] if c["category"] == cat]
         lis = "".join(
-            f'<li><a href="{esc(c["id"])}.html">{esc(c["name"])}<span class="muted small">（{esc(c["id"])}）</span></a>'
+            f'<li{" class=" + chr(34) + "with-stage" + chr(34) if stages and industry == "bio" else ""}><a href="{esc(c["id"])}.html">{esc(c["name"])}<span class="muted small">（{esc(c["id"])}）</span></a>'
             f'<span class="small">{(nexts[c["id"]].get("approx") or jp_date(place(nexts[c["id"]]))) if nexts[c["id"]] else "未定"}'
             f'{(" " + badge(nexts[c["id"]])) if nexts[c["id"]] else ""}</span>'
-            + (f'<div class="co-stage"><p class="co-drug"><b>{esc(st["drug"])}</b><span class="muted small">{esc(st["what"])}</span></p>{guide_art.strip(st["stage"])}</div>' if (st := (stages or {}).get(c["id"])) else "") + "</li>"
+            + (f'<div class="co-stage"><p class="co-drug"><b>{esc(st["drug"])}</b><span class="muted small">{esc(st["what"])}</span></p>{guide_art.strip(st["stage"])}<p class="small"><b>次は：</b>{esc(st["next"])}</p></div>' if (st := (stages or {}).get(c["id"]))
+               else f'<p class="co-stage muted small">{NO_STAGE}</p>' if stages and industry == "bio" else "") + "</li>"
             for c in items
         )
         groups.append(f"""
       <section class="panel" aria-labelledby="g-{esc(cat)}">
-        <div class="panel-head"><h2 id="g-{esc(cat)}">{esc(cat)}</h2><span class="muted small">{len(items)}社</span></div>
+        <div class="panel-head"><h2 id="g-{esc(cat)}">{esc(cat)}</h2><span class="muted small">{"会社と次回の決算 ／ 新薬の状況" if stages and industry == "bio" else f"{len(items)}社"}</span></div>
         <ul class="peer-list">{lis}</ul>
       </section>""")
     body = f"""    <nav class="crumbs small"><a href="../{nav["home"]}">カレンダー</a> › 会社一覧</nav>

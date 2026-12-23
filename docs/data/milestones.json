@@ -477,6 +477,27 @@
    "state": "plan"
   },
   {
+   "id": "fda-odronextamab",
+   "industry": "bio",
+   "companies": [
+    "REGN"
+   ],
+   "kind": "review",
+   "title": "オードスポノ、悪性リンパ腫（びまん性大細胞型B細胞リンパ腫）への使い道の追加",
+   "short": "オードスポノ",
+   "note": "再提出した申請が受理されました。FDAの判断は2027年2月の見通しで、日付は出ていません。",
+   "approx": "2027年2月",
+   "from": "2027-02-01",
+   "to": "2027-02-28",
+   "source_name": "リジェネロンの決算発表",
+   "source": "https://biospace.com/press-releases/regeneron-reports-third-quarter-2026-financial-and-operating-results",
+   "checked": "2026-12-23",
+   "kind_name": "審査の期限",
+   "start": "2027-02-01",
+   "end": "2027-02-28",
+   "state": "plan"
+  },
+  {
    "id": "fda-yeztugo-oral",
    "industry": "bio",
    "companies": [
