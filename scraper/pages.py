@@ -907,6 +907,7 @@ def sitemap(company_ids: list[str], lastmod: str, extra: tuple[str, ...] = (), n
 
 
 CONTACT_URL = "https://github.com/pocky777777/earnings-calendar/issues"
+CONTACT_MAIL = "hitokuchi.kessan@gmail.com"   # 2026-12-23 yuhoが決めたサイト・チャンネル用の窓口
 POLICY_DATE = "2026年12月23日"
 
 
@@ -920,6 +921,7 @@ def about_page() -> str:
         <tr><th style="white-space:nowrap">サイト名</th><td>{BRAND}</td></tr>
         <tr><th style="white-space:nowrap">URL</th><td><a href="{SITE}">{SITE}</a></td></tr>
         <tr><th style="white-space:nowrap">運営</th><td>ひとくち決算（<a href="{YOUTUBE}" target="_blank" rel="noopener">YouTubeチャンネル</a>）</td></tr>
+        <tr><th style="white-space:nowrap">連絡先</th><td><a href="mailto:{CONTACT_MAIL}">{CONTACT_MAIL}</a></td></tr>
         <tr><th style="white-space:nowrap">内容</th><td>AI・半導体、自動運転、フィジカルAI（ロボット）、創薬の関連企業について、決算発表日と発表後の株価の動きを日本時間でまとめた無料のカレンダーです。</td></tr>
         <tr><th style="white-space:nowrap">更新</th><td>毎晩、各社のIRページなどから日程を取り直して自動で更新しています。</td></tr>
       </table>
@@ -928,7 +930,7 @@ def about_page() -> str:
       <h2>データの出どころ</h2>
       <p>決算発表日は各社のIR（投資家向け）ページを第一の出典にしています。会社のページから読み取れないときは、Yahoo Finance などで確定している日付を使い、どちらを使ったかを各ページの出典欄に書いています。会社がまだ日付を出していないものは、前年の同じ時期の発表日から出した「予想」です。</p>
       <h2>お問い合わせ</h2>
-      <p>日付の誤り、載せてほしい会社、そのほかのご連絡は、<a href="{CONTACT_URL}" target="_blank" rel="noopener">GitHubのお問い合わせ欄（Issues）</a>か、<a href="{YOUTUBE}" target="_blank" rel="noopener">YouTubeチャンネル</a>のコメントからお願いします。</p>
+      <p>日付の誤り、載せてほしい会社、そのほかのご連絡は、メール（<a href="mailto:{CONTACT_MAIL}">{CONTACT_MAIL}</a>）でお願いします。<a href="{CONTACT_URL}" target="_blank" rel="noopener">GitHubのお問い合わせ欄（Issues）</a>や<a href="{YOUTUBE}" target="_blank" rel="noopener">YouTubeチャンネル</a>のコメントでも受け付けています。</p>
       <p class="small muted"><a href="privacy.html">プライバシーポリシー・免責事項</a></p>
     </section>"""
     return page_shell(f"運営者情報・お問い合わせ｜{BRAND}", f"{BRAND}の運営者情報、データの出どころ、お問い合わせ先です。",
