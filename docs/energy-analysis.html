@@ -18,8 +18,9 @@
   <meta property="og:image:height" content="630">
   <meta property="og:locale" content="ja_JP">
   <meta name="twitter:card" content="summary_large_image">
-  <link rel="stylesheet" href="./style.css?v=20261223r">
+  <link rel="stylesheet" href="./style.css?v=20261223s">
   <script src="./analytics.js" defer></script>
+  <script src="./movers.js?v=20261223s" defer></script>
 </head>
 <body>
   <header class="site-header">
@@ -43,13 +44,13 @@
     </div>
     <nav class="industries" aria-label="業種の切り替え">
       <div class="wrap"><span>業種</span>
-        <a href="./analysis.html">半導体・AI</a>
-        <a href="./car-analysis.html">自動運転</a>
-        <a href="./robot-analysis.html">フィジカルAI</a>
-        <a href="./bio-analysis.html">創薬</a>
-        <a href="./ent-analysis.html">エンタメ</a>
-        <a href="./space-analysis.html">宇宙・防衛</a>
-        <a href="./energy-analysis.html" aria-current="true">電力・エネルギー</a>
+        <a href="./analysis.html" data-industry-link="chip">半導体・AI</a>
+        <a href="./car-analysis.html" data-industry-link="car">自動運転</a>
+        <a href="./robot-analysis.html" data-industry-link="robot">フィジカルAI</a>
+        <a href="./bio-analysis.html" data-industry-link="bio">創薬</a>
+        <a href="./ent-analysis.html" data-industry-link="ent">エンタメ</a>
+        <a href="./space-analysis.html" data-industry-link="space">宇宙・防衛</a>
+        <a href="./energy-analysis.html" data-industry-link="energy" aria-current="true">電力・エネルギー</a>
       </div>
       <script>(function (n) { var a = n.querySelector("[aria-current]"); if (a) n.scrollLeft = a.offsetLeft - n.offsetLeft - (n.clientWidth - a.offsetWidth) / 2; })(document.querySelector(".industries .wrap"));</script>
     </nav>

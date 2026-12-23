@@ -18,8 +18,9 @@
   <meta property="og:image:height" content="630">
   <meta property="og:locale" content="ja_JP">
   <meta name="twitter:card" content="summary_large_image">
-  <link rel="stylesheet" href="../style.css?v=20261223r">
+  <link rel="stylesheet" href="../style.css?v=20261223s">
   <script src="../analytics.js" defer></script>
+  <script src="../movers.js?v=20261223s" defer></script>
   <script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "カレンダー", "item": "https://hitokuchi-kessan.com/"}, {"@type": "ListItem", "position": 2, "name": "会社一覧", "item": "https://hitokuchi-kessan.com/c/"}, {"@type": "ListItem", "position": 3, "name": "クオリプスの決算発表日", "item": "https://hitokuchi-kessan.com/c/4894.html"}]}</script>
   <script type="application/ld+json">{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "リハートの効果は？", "acceptedAnswer": {"@type": "Answer", "text": "8人の治験で、心不全の重さは全員が1段階以上よくなりました。主な目標だった心臓が血液を送り出す力（LVEF）は、8人のうち2人で5%以上よくなりました。"}}, {"@type": "Question", "name": "リハートの本承認はいつですか？", "acceptedAnswer": {"@type": "Answer", "text": "期限は承認から7年の2033年3月ごろです。75人の調査が会社の目標どおり進めば、申請は2030〜2031年ごろと当サイトでは見ています。"}}, {"@type": "Question", "name": "クオリプスの次の決算発表日はいつですか？", "acceptedAnswer": {"@type": "Answer", "text": "2027年2月12日（金）の予定です（予想）。会社がまだ日程を出していないため、前年同期から推定した目安です。"}}, {"@type": "Question", "name": "クオリプスの株価は決算のあとどう動きますか？", "acceptedAnswer": {"@type": "Answer", "text": "クオリプスの株価は、直近4回の決算発表のあと2回上がり、2回下がりました。上げ下げの大きさは平均9.4%で、いちばん大きく動いたのは2026年2月16日の+15.9%です。"}}]}</script>
 </head>
@@ -47,13 +48,13 @@
     </div>
     <nav class="industries" aria-label="業種の切り替え">
       <div class="wrap"><span>業種</span>
-        <a href="../c/">半導体・AI</a>
-        <a href="../c/car.html">自動運転</a>
-        <a href="../c/robot.html">フィジカルAI</a>
-        <a href="../c/bio.html" aria-current="true">創薬</a>
-        <a href="../c/ent.html">エンタメ</a>
-        <a href="../c/space.html">宇宙・防衛</a>
-        <a href="../c/energy.html">電力・エネルギー</a>
+        <a href="../c/" data-industry-link="chip">半導体・AI</a>
+        <a href="../c/car.html" data-industry-link="car">自動運転</a>
+        <a href="../c/robot.html" data-industry-link="robot">フィジカルAI</a>
+        <a href="../c/bio.html" data-industry-link="bio" aria-current="true">創薬</a>
+        <a href="../c/ent.html" data-industry-link="ent">エンタメ</a>
+        <a href="../c/space.html" data-industry-link="space">宇宙・防衛</a>
+        <a href="../c/energy.html" data-industry-link="energy">電力・エネルギー</a>
       </div>
       <script>(function (n) { var a = n.querySelector("[aria-current]"); if (a) n.scrollLeft = a.offsetLeft - n.offsetLeft - (n.clientWidth - a.offsetWidth) / 2; })(document.querySelector(".industries .wrap"));</script>
     </nav>

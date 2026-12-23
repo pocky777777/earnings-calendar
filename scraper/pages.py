@@ -29,7 +29,7 @@ BRAND = "ひとくち決算カレンダー"
 YOUTUBE = "https://www.youtube.com/@hitokuchi_kessan"
 ANALYSIS = DOCS / "data" / "analysis.json"   # 決算の解説（毎週月曜に更新。scraper/analysis.py が作る）
 MORE = DOCS / "data" / "analysis_more.json"   # 半導体以外の業種の決算の解説 {業種: {updated, items, sources}}。形は analysis.json と同じ
-ASSET_V = "20261223r"   # style.css を変えたら上げる（ブラウザの古いキャッシュを使わせないため。docs/index.html も同じ値に）
+ASSET_V = "20261223s"   # style.css を変えたら上げる（ブラウザの古いキャッシュを使わせないため。docs/index.html も同じ値に）
 JST = ZoneInfo("Asia/Tokyo")
 DOW = "月火水木金土日"
 OG_DEFAULT = f"{SITE}og.png?v=2"   # 共有したときの画像。会社と今週の決算のページは scraper/og.py が専用の画像を作る
@@ -206,7 +206,7 @@ def section_url(section: str, industry: str) -> str:
 def industry_switch(path: str, industry: str, depth: str) -> str:
     """見出しの下の業種の切り替え。同じ種類のページの、ほかの業種に移る。"""
     sec = section_of(path, industry)
-    links = "".join(f'\n        <a href="{depth}{section_url(sec, i)}"{" aria-current=" + chr(34) + "true" + chr(34) if i == industry else ""}>{n["name"]}</a>'
+    links = "".join(f'\n        <a href="{depth}{section_url(sec, i)}" data-industry-link="{i}"{" aria-current=" + chr(34) + "true" + chr(34) if i == industry else ""}>{n["name"]}</a>'
                     for i, n in INDUSTRY_NAV.items())
     return f"""
     <nav class="industries" aria-label="業種の切り替え">
@@ -255,7 +255,8 @@ def page_shell(title: str, description: str, canonical: str, body: str, depth: s
   <meta property="og:locale" content="ja_JP">
   <meta name="twitter:card" content="summary_large_image">
   <link rel="stylesheet" href="{depth}style.css?v={ASSET_V}">
-  <script src="{depth}analytics.js" defer></script>{ld}
+  <script src="{depth}analytics.js" defer></script>
+  <script src="{depth}movers.js?v={ASSET_V}" defer></script>{ld}
 </head>
 <body>
   <header class="site-header">

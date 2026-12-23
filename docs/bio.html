@@ -21,7 +21,7 @@
   <meta property="og:image:height" content="630">
   <meta property="og:locale" content="ja_JP">
   <meta name="twitter:card" content="summary_large_image">
-  <link rel="stylesheet" href="style.css?v=20261223r">
+  <link rel="stylesheet" href="style.css?v=20261223s">
   <script src="analytics.js" defer></script>
   <script type="application/ld+json">
   {"@context": "https://schema.org", "@type": "WebSite", "name": "ひとくち決算カレンダー",
@@ -66,6 +66,9 @@
 
   <main class="wrap main">
     <p class="loading" id="loading">読み込み中…</p>
+
+    <!-- いま動いている業種（movers.js が入れる） -->
+    <section class="movers panel" id="movers" aria-labelledby="movers-title"></section>
 
     <div class="search panel" id="search"></div>
 
@@ -194,6 +197,7 @@
     </div>
   </footer>
 
-  <script src="app.js?v=20261223r"></script>
+  <script src="app.js?v=20261223s"></script>
+  <script src="movers.js?v=20261223s"></script>
 </body>
 </html>

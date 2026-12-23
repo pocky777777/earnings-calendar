@@ -61,6 +61,18 @@ GitHub Actions（毎晩 21:17 JST）
 
 業種は `companies.json` の `industries` で決めます。メニューの各ページ（決算の解説・ニュース・会社一覧・今週の決算・株価の反応）にも業種ごとのページがあり、置き場所は `scraper/pages.py` の `INDUSTRY_NAV` です。会社の `industry`（省略時は半導体・AI）が主な業種、`also` はほかの業種のページにも出すときの分野です。`docs/car.html` は `docs/index.html` から `scraper/pages.py` が作るので、直接は直しません。会社を足したら `python -m scraper.update --offline` と `python -m scraper.pages` を実行し、push のあと GitHub の「過去の決算日を補う」を動かします。
 
+### いま動いている業種（scraper/movers.py）
+
+カレンダーの上に最大3つの業種を並べ、業種の切り替えにも小さな印（▲▼）を付けます。`python -m scraper.movers` が全社の株価と売買代金を集めて `docs/data/movers.json` に書き、`docs/movers.js` がどのページでもそれを読みます。
+
+- 業種の数字は、会社ごとの値の中央値です。1社だけの急騰に引っ張られないためです。
+- 「市場平均との差」は、直近5営業日の値動きから、その国の指数（日本はTOPIX連動ETF、米国はS&P500連動ETFなど）の値動きを引いたものです。
+- 「売買代金」は、直近5営業日の1日平均が、その前の20営業日の真ん中の日の何倍かです。1.2倍以上は太字にします。
+- 差が1%以上の業種を「差 × 売買代金」の大きい順に選びます。当てはまる業種がなければ、そう表示します。
+- 決算予定日の更新と一緒に、1日2回作り直します。4日より古いデータは画面に出しません。
+
+業種を足したときに直すところはありません（`companies.json` の業種と会社をそのまま使います）。
+
 ### 決算速報（docs/flash/）
 
 発表の翌朝に出すページです。原稿は `docs/data/flash/<会社>-<発表日>.json` に数字と短い文だけを書き、`python -m scraper.flash --check` で点検、`python -m scraper.pages` でページにします。◎○△×は、売上・1株利益・次の売上見通しのうち市場予想を上回った数で決まります。翌日の終値は、毎晩の `results.json` に入ると自動で反映されます。

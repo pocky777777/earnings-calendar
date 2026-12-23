@@ -568,3 +568,34 @@ a.btn-analysis, a.btn-analysis:hover { color: #fff; }
 }
 .peer-list .road-strip li { display: grid; justify-content: normal; padding: 0; border: 0; gap: 4px; }
 #detail .co-stage { margin: 8px 0 14px; }
+
+/* いま動いている業種（movers.js）。上げは赤、下げは青 */
+.mv-mark { display: inline-grid; place-items: center; width: 18px; height: 18px; margin-left: 6px; border: 1px solid #fff; border-radius: 50%; color: #fff; font-size: 9px; font-style: normal; line-height: 1; }
+.mv-mark.up { background: #d23c3c; }
+.mv-mark.down { background: #2b62c4; }
+.movers { min-height: 128px; margin-bottom: 12px; padding: 10px 12px; }   /* 読み込みのあとにカレンダーが下へずれないよう、先に高さを取る */
+.movers-head { display: flex; flex-wrap: wrap; align-items: baseline; gap: 0 10px; margin-bottom: 8px; }
+.movers-head h2 { font-size: 15px; }
+.movers-list { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 8px; margin: 0; padding: 0; list-style: none; }
+.mover { display: flex; flex-wrap: wrap; align-items: baseline; gap: 0 9px; height: 100%; padding: 8px 10px; border: 1px solid var(--line); border-left-width: 4px; border-radius: 6px; color: var(--ink); text-decoration: none; }
+.mover:hover { background: var(--sub); color: var(--ink); }
+.mover.up { border-left-color: #d23c3c; }
+.mover.down { border-left-color: #2b62c4; }
+.mover-name { font-weight: 700; }
+.mover-diff { font-size: 17px; }
+.mover.up .mover-diff { color: #c23030; }
+.mover.down .mover-diff { color: #2b62c4; }
+.mover-sub { font-size: 12px; color: var(--muted); white-space: nowrap; }
+.mover-sub.money { color: var(--ink); font-weight: 700; }
+.movers-none { margin: 0; }
+.movers-how { margin-top: 6px; }
+.movers-how summary { cursor: pointer; }
+.movers-how p { margin: 4px 0 0; line-height: 1.7; }
+@media (max-width: 640px) {
+  .movers { min-height: 178px; padding: 10px; }
+  .movers-list { gap: 6px; }
+  .mover { flex-direction: column; flex-wrap: nowrap; gap: 1px; padding: 6px 8px; }
+  .mover-name { font-size: 12px; white-space: nowrap; letter-spacing: -0.02em; }
+  .mover-diff { font-size: 15px; white-space: nowrap; }
+  .mover-sub { font-size: 11px; }
+}

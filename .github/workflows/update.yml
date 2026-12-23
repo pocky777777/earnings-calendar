@@ -42,5 +42,8 @@ jobs:
       - name: 発表済みの決算への株価の反応を集める（失敗しても前回の結果で続ける）
         run: python -m scraper.results
         continue-on-error: true
+      - name: いま動いている業種を選ぶ（失敗しても前回の結果で続ける）
+        run: python -m scraper.movers
+        continue-on-error: true
       - name: ページを作り直し、変わっていたらコミット（GitHub Pages が自動で更新される）
         run: bash scripts/push_data.sh "決算予定日を更新 $(date -u +%Y-%m-%d)"
