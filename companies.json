@@ -1683,6 +1683,196 @@
       "manual": true,
       "manual_reason": "IRカレンダーに決算ではない日付が混ざるため、manual_dates.json に手で書く（2026-12-23 確認）",
       "about": "測量ソフトの会社。自動運転に使う高精度の3次元地図や、実証実験の支援を手がけます。"
+    },
+    {
+      "id": "APTV",
+      "name": "アプティブ",
+      "name_en": "Aptiv",
+      "market": "US",
+      "role": "leader",
+      "industry": "car",
+      "category": "センサー・部品",
+      "lang": "en",
+      "tz": "America/New_York",
+      "usual_time": "06:45",
+      "ir_url": "https://ir.aptiv.com/",
+      "sources": [
+        {
+          "url": "https://ir.aptiv.com/"
+        }
+      ],
+      "manual": true,
+      "manual_reason": "海外の会社で、日付の書き方が会社ごとに違うため、manual_dates.json に手で書く（2026-12-23 追加）",
+      "about": "運転支援用のレーダーやコンピューターの大手。2026年4月に電線（ワイヤーハーネス）の事業を分け、センサーとソフトに軸足を移しました。"
+    },
+    {
+      "id": "MGA",
+      "name": "マグナ",
+      "name_en": "Magna International",
+      "market": "INTL",
+      "role": "leader",
+      "industry": "car",
+      "category": "センサー・部品",
+      "lang": "en",
+      "tz": "America/New_York",
+      "usual_time": "05:00",
+      "ir_url": "https://www.magna.com/company/investors",
+      "sources": [
+        {
+          "url": "https://www.magna.com/company/investors"
+        }
+      ],
+      "manual": true,
+      "manual_reason": "海外の会社で、日付の書き方が会社ごとに違うため、manual_dates.json に手で書く（2026-12-23 追加）",
+      "about": "カナダの自動車部品の世界大手。カメラやレーダーのほか、車の組み立ての受託も手がけます。"
+    },
+    {
+      "id": "AMV0",
+      "name": "オーモビオ",
+      "name_en": "AUMOVIO",
+      "market": "INTL",
+      "role": "leader",
+      "industry": "car",
+      "category": "センサー・部品",
+      "lang": "en",
+      "tz": "Europe/Berlin",
+      "usual_time": "07:00",
+      "ir_url": "https://ir.aumovio.com/",
+      "sources": [
+        {
+          "url": "https://ir.aumovio.com/"
+        }
+      ],
+      "manual": true,
+      "manual_reason": "海外の会社で、日付の書き方が会社ごとに違うため、manual_dates.json に手で書く（2026-12-23 追加）",
+      "quote": "AMV0.DE",
+      "about": "ドイツの自動車部品大手コンチネンタルから2025年に分かれた会社。レーダーや運転支援システムを手がけます。"
+    },
+    {
+      "id": "FR.PA",
+      "name": "ヴァレオ",
+      "name_en": "Valeo",
+      "market": "INTL",
+      "role": "leader",
+      "industry": "car",
+      "category": "センサー・部品",
+      "lang": "en",
+      "tz": "Europe/Paris",
+      "usual_time": "18:00",
+      "ir_url": "https://www.valeo.com/en/investors-and-shareholders/",
+      "sources": [
+        {
+          "url": "https://www.valeo.com/en/investors-and-shareholders/"
+        }
+      ],
+      "manual": true,
+      "manual_reason": "海外の会社で、日付の書き方が会社ごとに違うため、manual_dates.json に手で書く（2026-12-23 追加）",
+      "about": "フランスの自動車部品大手。超音波センサー、カメラ、LiDARなど、車の目になる部品に強みがあります。"
+    },
+    {
+      "id": "012330.KS",
+      "name": "現代モービス",
+      "name_en": "Hyundai Mobis",
+      "market": "INTL",
+      "role": "leader",
+      "industry": "car",
+      "category": "センサー・部品",
+      "lang": "en",
+      "tz": "Asia/Seoul",
+      "usual_time": "14:00",
+      "ir_url": "https://www.mobis.com/en/invest/main.do",
+      "sources": [
+        {
+          "url": "https://www.mobis.com/en/invest/main.do"
+        }
+      ],
+      "manual": true,
+      "manual_reason": "海外の会社で、日付の書き方が会社ごとに違うため、manual_dates.json に手で書く（2026-12-23 追加）",
+      "about": "韓国の現代自動車グループの部品会社。運転支援用のセンサーや電装部品を手がけます。"
+    },
+    {
+      "id": "HSAI",
+      "name": "ヘサイ",
+      "name_en": "Hesai Group",
+      "market": "INTL",
+      "role": "leader",
+      "industry": "car",
+      "category": "センサー・部品",
+      "lang": "en",
+      "tz": "Asia/Shanghai",
+      "usual_time": "16:30",
+      "ir_url": "https://investor.hesaitech.com/",
+      "sources": [
+        {
+          "url": "https://investor.hesaitech.com/"
+        }
+      ],
+      "manual": true,
+      "manual_reason": "海外の会社で、日付の書き方が会社ごとに違うため、manual_dates.json に手で書く（2026-12-23 追加）",
+      "about": "中国のLiDAR（光で周りの形をつかむセンサー）の大手。自動運転車のほか、ロボット向けも伸びています。"
+    },
+    {
+      "id": "ON",
+      "name": "オン・セミコンダクター",
+      "name_en": "onsemi",
+      "market": "US",
+      "role": "leader",
+      "industry": "car",
+      "category": "車の頭脳（半導体）",
+      "lang": "en",
+      "tz": "America/New_York",
+      "usual_time": "16:05",
+      "ir_url": "https://investor.onsemi.com/",
+      "sources": [
+        {
+          "url": "https://investor.onsemi.com/"
+        }
+      ],
+      "manual": true,
+      "manual_reason": "海外の会社で、日付の書き方が会社ごとに違うため、manual_dates.json に手で書く（2026-12-23 追加）",
+      "about": "車載向けの画像センサーと電力用半導体の大手。車の目と電気の制御の両方を支えます。"
+    },
+    {
+      "id": "PONY",
+      "name": "ポニーAI",
+      "name_en": "Pony AI",
+      "market": "INTL",
+      "role": "leader",
+      "industry": "car",
+      "category": "自動運転サービス",
+      "lang": "en",
+      "tz": "America/New_York",
+      "usual_time": "06:00",
+      "ir_url": "https://ir.pony.ai/",
+      "sources": [
+        {
+          "url": "https://ir.pony.ai/"
+        }
+      ],
+      "manual": true,
+      "manual_reason": "海外の会社で、日付の書き方が会社ごとに違うため、manual_dates.json に手で書く（2026-12-23 追加）",
+      "about": "中国の自動運転の会社。無人タクシーを中国の大都市で広げています。"
+    },
+    {
+      "id": "WRD",
+      "name": "ウィーライド",
+      "name_en": "WeRide",
+      "market": "INTL",
+      "role": "leader",
+      "industry": "car",
+      "category": "自動運転サービス",
+      "lang": "en",
+      "tz": "America/New_York",
+      "usual_time": "06:00",
+      "ir_url": "https://ir.weride.ai/",
+      "sources": [
+        {
+          "url": "https://ir.weride.ai/"
+        }
+      ],
+      "manual": true,
+      "manual_reason": "海外の会社で、日付の書き方が会社ごとに違うため、manual_dates.json に手で書く（2026-12-23 追加）",
+      "about": "中国の自動運転の会社。無人タクシーや無人バスを、中東など海外でも走らせています。"
     }
   ]
 }

@@ -216,6 +216,20 @@
       "date": "2027-02-10",
       "label": "2027年3月期 第3四半期",
       "source": "https://www.aisantec.co.jp/ir/calender/"
+    },
+    {
+      "company": "AMV0",
+      "date": "2027-02-24",
+      "time": "07:00",
+      "tz": "Europe/Berlin",
+      "label": "Q4 2026（通期）",
+      "source": "https://ir.aumovio.com/"
+    },
+    {
+      "company": "FR.PA",
+      "date": "2027-02-25",
+      "label": "2026年 通期",
+      "source": "https://www.valeo.com/en/calendar-and-contacts/"
     }
   ]
 }
