@@ -122,7 +122,7 @@ _ENT_CO_EN = (r"\bNintendo\b|\bPlayStation\b|\bSony\b|\bTake-Two\b|\bRoblox\b|\b
 _ENT_BIZ_EN = (r"earnings|profits?\b|revenue|\bsales\b|\bshares?\b|\bstocks?\b|forecast|outlook|subscribers?|bookings|box office|\bacqui|\bmerger|\bdeal\b|takeover|\bbid\b|\bbuy(?:s|out|ing)?\b|layoffs?|job cuts|lawsuit|\bsue[sd]?\b|antitrust|regulat|"
                r"price (?:hike|increase|rise)|raises? prices|tariff|\bbillion\b|\bmillion\b|\bCEO\b|\bIPO\b|invest|license|copyright")
 ENT_EN = re.compile(rf"(?=.*(?:{_ENT_CO_EN}))(?=.*(?:{_ENT_BIZ_EN}))|\bGTA (?:6|VI)\b|\bGrand Theft Auto VI\b|\bSwitch 2\b(?=.*(?:million|price|sales|sold))", re.I)
-ENT_NOISE = re.compile(r"攻略|レビュー|予告(?:編|映像)|試写|プレゼント|ランキング|占い|イメージセンサー|センサー事業|競馬|野球|ベイスターズ|サッカー|ディズニー(?:コラボ|デザイン|グッズ)|コラボ(?:カフェ|商品|グッズ)|福袋|お得|セール|求人|"
+ENT_NOISE = re.compile(r"攻略|独占配信|紅白|伝統市場|ドラマ『|大賞|Tamron|タムロン|レビュー|予告(?:編|映像)|試写|プレゼント|ランキング|占い|イメージセンサー|センサー事業|競馬|野球|ベイスターズ|サッカー|ディズニー(?:コラボ|デザイン|グッズ)|コラボ(?:カフェ|商品|グッズ)|福袋|お得|セール|求人|"
                        r"\breview\b|\btrailer\b|\brecap\b|how to watch|\bquiz\b|\bbest (?:movies|shows|games)\b|\bwhat to (?:watch|stream)|\bCyber Monday\b|\bBlack Friday\b|\bcoupon|gift (?:guide|ideas)|Sony (?:camera|headphones|Bravia)|image sensor|class action|law firm|shareholder alert", re.I)
 ENT_PR = re.compile(r"市場規模|市場調査|市場動向|マーケットリサーチ|年平均成長率|CAGR|意識調査|キャンペーン|発売記念|\d+% off|\bdeals?\b.*\b(?:off|save|sold out)\b|casino|Price, Quote|Jim Cramer|horoscope", re.I)
 ENT_TOPICS = [
