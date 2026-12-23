@@ -1841,6 +1841,20 @@
       "jst_guess": true
     },
     {
+      "company": "APTV",
+      "date": "2025-02-06",
+      "time": null,
+      "tz": "America/New_York",
+      "label": null,
+      "status": "done",
+      "approx": null,
+      "source": "https://ir.aptiv.com/",
+      "checked_at": "2026-12-23T02:32:23Z",
+      "jst": "2025-02-06T20:45",
+      "backfill": "yahoo",
+      "jst_guess": true
+    },
+    {
       "company": "2454.TW",
       "date": "2025-02-07",
       "time": null,
@@ -1916,6 +1930,20 @@
       "approx": null,
       "source": "https://ir.asteralabs.com/",
       "checked_at": "2026-12-21T17:31:51Z",
+      "jst": "2025-02-11T06:05",
+      "backfill": "yahoo",
+      "jst_guess": true
+    },
+    {
+      "company": "ON",
+      "date": "2025-02-10",
+      "time": null,
+      "tz": "America/New_York",
+      "label": null,
+      "status": "done",
+      "approx": null,
+      "source": "https://investor.onsemi.com/",
+      "checked_at": "2026-12-23T02:32:32Z",
       "jst": "2025-02-11T06:05",
       "backfill": "yahoo",
       "jst_guess": true
@@ -2080,6 +2108,20 @@
       "backfill": "yahoo"
     },
     {
+      "company": "MGA",
+      "date": "2025-02-14",
+      "time": null,
+      "tz": "America/New_York",
+      "label": null,
+      "status": "done",
+      "approx": null,
+      "source": "https://www.magna.com/company/investors",
+      "checked_at": "2026-12-23T02:32:24Z",
+      "jst": "2025-02-14T19:00",
+      "backfill": "yahoo",
+      "jst_guess": true
+    },
+    {
       "company": "ANET",
       "date": "2025-02-18",
       "time": null,
@@ -2206,6 +2248,20 @@
       "jst_guess": true
     },
     {
+      "company": "012330.KS",
+      "date": "2025-03-05",
+      "time": null,
+      "tz": "Asia/Seoul",
+      "label": null,
+      "status": "done",
+      "approx": null,
+      "source": "https://www.mobis.com/en/invest/main.do",
+      "checked_at": "2026-12-23T02:32:29Z",
+      "jst": "2025-03-05T14:00",
+      "backfill": "yahoo",
+      "jst_guess": true
+    },
+    {
       "company": "MRVL",
       "date": "2025-03-05",
       "time": null,
@@ -2244,6 +2300,20 @@
       "source": "https://investor.oracle.com/",
       "checked_at": "2026-12-21T17:23:23Z",
       "jst": "2025-03-11T05:00",
+      "backfill": "yahoo",
+      "jst_guess": true
+    },
+    {
+      "company": "HSAI",
+      "date": "2025-03-11",
+      "time": null,
+      "tz": "Asia/Shanghai",
+      "label": null,
+      "status": "done",
+      "approx": null,
+      "source": "https://investor.hesaitech.com/",
+      "checked_at": "2026-12-23T02:32:31Z",
+      "jst": "2025-03-11T17:30",
       "backfill": "yahoo",
       "jst_guess": true
     },
@@ -2753,6 +2823,48 @@
       "jst_guess": true
     },
     {
+      "company": "APTV",
+      "date": "2025-05-01",
+      "time": null,
+      "tz": "America/New_York",
+      "label": null,
+      "status": "done",
+      "approx": null,
+      "source": "https://ir.aptiv.com/",
+      "checked_at": "2026-12-23T02:32:23Z",
+      "jst": "2025-05-01T19:45",
+      "backfill": "yahoo",
+      "jst_guess": true
+    },
+    {
+      "company": "MGA",
+      "date": "2025-05-02",
+      "time": null,
+      "tz": "America/New_York",
+      "label": null,
+      "status": "done",
+      "approx": null,
+      "source": "https://www.magna.com/company/investors",
+      "checked_at": "2026-12-23T02:32:24Z",
+      "jst": "2025-05-02T18:00",
+      "backfill": "yahoo",
+      "jst_guess": true
+    },
+    {
+      "company": "ON",
+      "date": "2025-05-05",
+      "time": null,
+      "tz": "America/New_York",
+      "label": null,
+      "status": "done",
+      "approx": null,
+      "source": "https://investor.onsemi.com/",
+      "checked_at": "2026-12-23T02:32:32Z",
+      "jst": "2025-05-06T05:05",
+      "backfill": "yahoo",
+      "jst_guess": true
+    },
+    {
       "company": "ALAB",
       "date": "2025-05-06",
       "time": null,
@@ -3182,6 +3294,20 @@
       "jst_guess": true
     },
     {
+      "company": "012330.KS",
+      "date": "2025-05-15",
+      "time": null,
+      "tz": "Asia/Seoul",
+      "label": null,
+      "status": "done",
+      "approx": null,
+      "source": "https://www.mobis.com/en/invest/main.do",
+      "checked_at": "2026-12-23T02:32:29Z",
+      "jst": "2025-05-15T14:00",
+      "backfill": "yahoo",
+      "jst_guess": true
+    },
+    {
       "company": "6361",
       "date": "2025-05-15",
       "time": null,
@@ -3233,6 +3359,20 @@
       "source": "https://ir.baidu.com/",
       "checked_at": "2026-12-21T17:23:41Z",
       "jst": "2025-05-21T18:30",
+      "backfill": "yahoo",
+      "jst_guess": true
+    },
+    {
+      "company": "HSAI",
+      "date": "2025-05-27",
+      "time": null,
+      "tz": "Asia/Shanghai",
+      "label": null,
+      "status": "done",
+      "approx": null,
+      "source": "https://investor.hesaitech.com/",
+      "checked_at": "2026-12-23T02:32:31Z",
+      "jst": "2025-05-27T17:30",
       "backfill": "yahoo",
       "jst_guess": true
     },
@@ -3798,6 +3938,20 @@
       "jst_guess": true
     },
     {
+      "company": "APTV",
+      "date": "2025-07-31",
+      "time": null,
+      "tz": "America/New_York",
+      "label": null,
+      "status": "done",
+      "approx": null,
+      "source": "https://ir.aptiv.com/",
+      "checked_at": "2026-12-23T02:32:23Z",
+      "jst": "2025-07-31T19:45",
+      "backfill": "yahoo",
+      "jst_guess": true
+    },
+    {
       "company": "KLAC",
       "date": "2025-07-31",
       "time": null,
@@ -3851,6 +4005,20 @@
       "backfill": "yahoo"
     },
     {
+      "company": "MGA",
+      "date": "2025-08-01",
+      "time": null,
+      "tz": "America/New_York",
+      "label": null,
+      "status": "done",
+      "approx": null,
+      "source": "https://www.magna.com/company/investors",
+      "checked_at": "2026-12-23T02:32:24Z",
+      "jst": "2025-08-01T18:00",
+      "backfill": "yahoo",
+      "jst_guess": true
+    },
+    {
       "company": "2802",
       "date": "2025-08-04",
       "time": null,
@@ -3875,6 +4043,20 @@
       "checked_at": "2026-12-21T17:24:27Z",
       "jst": null,
       "backfill": "yahoo"
+    },
+    {
+      "company": "ON",
+      "date": "2025-08-04",
+      "time": null,
+      "tz": "America/New_York",
+      "label": null,
+      "status": "done",
+      "approx": null,
+      "source": "https://investor.onsemi.com/",
+      "checked_at": "2026-12-23T02:32:32Z",
+      "jst": "2025-08-05T05:05",
+      "backfill": "yahoo",
+      "jst_guess": true
     },
     {
       "company": "ALAB",
@@ -4195,6 +4377,20 @@
       "source": "https://ir.coherent.com/",
       "checked_at": "2026-12-21T17:23:29Z",
       "jst": "2025-08-14T05:00",
+      "backfill": "yahoo",
+      "jst_guess": true
+    },
+    {
+      "company": "012330.KS",
+      "date": "2025-08-14",
+      "time": null,
+      "tz": "Asia/Seoul",
+      "label": null,
+      "status": "done",
+      "approx": null,
+      "source": "https://www.mobis.com/en/invest/main.do",
+      "checked_at": "2026-12-23T02:32:29Z",
+      "jst": "2025-08-14T14:00",
       "backfill": "yahoo",
       "jst_guess": true
     },
@@ -4738,6 +4934,20 @@
       "jst_guess": true
     },
     {
+      "company": "APTV",
+      "date": "2025-10-30",
+      "time": null,
+      "tz": "America/New_York",
+      "label": null,
+      "status": "done",
+      "approx": null,
+      "source": "https://ir.aptiv.com/",
+      "checked_at": "2026-12-23T02:32:23Z",
+      "jst": "2025-10-30T19:45",
+      "backfill": "yahoo",
+      "jst_guess": true
+    },
+    {
       "company": "2454.TW",
       "date": "2025-10-31",
       "time": null,
@@ -4874,6 +5084,34 @@
       "checked_at": "2026-12-04T20:55:28Z",
       "jst": null,
       "approx": null
+    },
+    {
+      "company": "MGA",
+      "date": "2025-10-31",
+      "time": null,
+      "tz": "America/New_York",
+      "label": null,
+      "status": "done",
+      "approx": null,
+      "source": "https://www.magna.com/company/investors",
+      "checked_at": "2026-12-23T02:32:24Z",
+      "jst": "2025-10-31T18:00",
+      "backfill": "yahoo",
+      "jst_guess": true
+    },
+    {
+      "company": "ON",
+      "date": "2025-11-03",
+      "time": null,
+      "tz": "America/New_York",
+      "label": null,
+      "status": "done",
+      "approx": null,
+      "source": "https://investor.onsemi.com/",
+      "checked_at": "2026-12-23T02:32:32Z",
+      "jst": "2025-11-04T06:05",
+      "backfill": "yahoo",
+      "jst_guess": true
     },
     {
       "company": "7729",
@@ -5102,6 +5340,20 @@
       "backfill": "yahoo"
     },
     {
+      "company": "AMV0",
+      "date": "2025-11-07",
+      "time": null,
+      "tz": "Europe/Berlin",
+      "label": null,
+      "status": "done",
+      "approx": null,
+      "source": "https://ir.aumovio.com/",
+      "checked_at": "2026-12-23T02:32:26Z",
+      "jst": "2025-11-07T15:00",
+      "backfill": "yahoo",
+      "jst_guess": true
+    },
+    {
       "company": "5801",
       "date": "2025-11-10",
       "time": null,
@@ -5228,6 +5480,20 @@
       "jst": null
     },
     {
+      "company": "HSAI",
+      "date": "2025-11-11",
+      "time": null,
+      "tz": "Asia/Shanghai",
+      "label": null,
+      "status": "done",
+      "approx": null,
+      "source": "https://investor.hesaitech.com/",
+      "checked_at": "2026-12-23T02:32:31Z",
+      "jst": "2025-11-11T17:30",
+      "backfill": "yahoo",
+      "jst_guess": true
+    },
+    {
       "company": "5805",
       "date": "2025-11-12",
       "time": null,
@@ -5316,6 +5582,20 @@
       "source": "https://ir.appliedmaterials.com/",
       "checked_at": "2026-12-21T17:23:11Z",
       "jst": "2025-11-14T06:00",
+      "backfill": "yahoo",
+      "jst_guess": true
+    },
+    {
+      "company": "012330.KS",
+      "date": "2025-11-14",
+      "time": null,
+      "tz": "Asia/Seoul",
+      "label": null,
+      "status": "done",
+      "approx": null,
+      "source": "https://www.mobis.com/en/invest/main.do",
+      "checked_at": "2026-12-23T02:32:29Z",
+      "jst": "2025-11-14T14:00",
       "backfill": "yahoo",
       "jst_guess": true
     },
@@ -5795,6 +6075,20 @@
       "jst": "2026-02-02T14:00"
     },
     {
+      "company": "APTV",
+      "date": "2026-02-02",
+      "time": null,
+      "tz": "America/New_York",
+      "label": null,
+      "status": "done",
+      "approx": null,
+      "source": "https://ir.aptiv.com/",
+      "checked_at": "2026-12-23T02:32:23Z",
+      "jst": "2026-02-02T20:45",
+      "backfill": "yahoo",
+      "jst_guess": true
+    },
+    {
       "company": "NXPI",
       "date": "2026-02-02",
       "time": null,
@@ -6155,6 +6449,20 @@
       "jst": null
     },
     {
+      "company": "ON",
+      "date": "2026-02-09",
+      "time": null,
+      "tz": "America/New_York",
+      "label": null,
+      "status": "done",
+      "approx": null,
+      "source": "https://investor.onsemi.com/",
+      "checked_at": "2026-12-23T02:32:32Z",
+      "jst": "2026-02-10T06:05",
+      "backfill": "yahoo",
+      "jst_guess": true
+    },
+    {
       "company": "0981.HK",
       "date": "2026-02-10",
       "time": null,
@@ -6371,6 +6679,20 @@
       "jst": null
     },
     {
+      "company": "MGA",
+      "date": "2026-02-13",
+      "time": null,
+      "tz": "America/New_York",
+      "label": null,
+      "status": "done",
+      "approx": null,
+      "source": "https://www.magna.com/company/investors",
+      "checked_at": "2026-12-23T02:32:24Z",
+      "jst": "2026-02-13T19:00",
+      "backfill": "yahoo",
+      "jst_guess": true
+    },
+    {
       "company": "BESI",
       "date": "2026-02-19",
       "time": null,
@@ -6491,6 +6813,20 @@
       "jst_guess": true
     },
     {
+      "company": "012330.KS",
+      "date": "2026-03-05",
+      "time": null,
+      "tz": "Asia/Seoul",
+      "label": null,
+      "status": "done",
+      "approx": null,
+      "source": "https://www.mobis.com/en/invest/main.do",
+      "checked_at": "2026-12-23T02:32:29Z",
+      "jst": "2026-03-05T14:00",
+      "backfill": "yahoo",
+      "jst_guess": true
+    },
+    {
       "company": "MRVL",
       "date": "2026-03-05",
       "time": null,
@@ -6545,6 +6881,20 @@
       "jst_guess": true
     },
     {
+      "company": "AMV0",
+      "date": "2026-03-18",
+      "time": null,
+      "tz": "Europe/Berlin",
+      "label": null,
+      "status": "done",
+      "approx": null,
+      "source": "https://ir.aumovio.com/",
+      "checked_at": "2026-12-23T02:32:26Z",
+      "jst": "2026-03-18T15:00",
+      "backfill": "yahoo",
+      "jst_guess": true
+    },
+    {
       "company": "MU",
       "date": "2026-03-18",
       "time": null,
@@ -6568,6 +6918,48 @@
       "source": "https://home.alibabagroup.com/en-US/document-1966595975967408128",
       "checked_at": "2026-12-23T02:31:27Z",
       "jst": "2026-03-19T19:30",
+      "jst_guess": true
+    },
+    {
+      "company": "WRD",
+      "date": "2026-03-23",
+      "time": null,
+      "tz": "America/New_York",
+      "label": null,
+      "status": "done",
+      "approx": null,
+      "source": "https://ir.weride.ai/",
+      "checked_at": "2026-12-23T02:32:35Z",
+      "jst": "2026-03-23T19:00",
+      "backfill": "yahoo",
+      "jst_guess": true
+    },
+    {
+      "company": "HSAI",
+      "date": "2026-03-24",
+      "time": null,
+      "tz": "Asia/Shanghai",
+      "label": null,
+      "status": "done",
+      "approx": null,
+      "source": "https://investor.hesaitech.com/",
+      "checked_at": "2026-12-23T02:32:31Z",
+      "jst": "2026-03-24T17:30",
+      "backfill": "yahoo",
+      "jst_guess": true
+    },
+    {
+      "company": "PONY",
+      "date": "2026-03-26",
+      "time": null,
+      "tz": "America/New_York",
+      "label": null,
+      "status": "done",
+      "approx": null,
+      "source": "https://ir.pony.ai/",
+      "checked_at": "2026-12-23T02:32:33Z",
+      "jst": "2026-03-26T19:00",
+      "backfill": "yahoo",
       "jst_guess": true
     },
     {
@@ -7083,6 +7475,34 @@
       "jst_guess": true
     },
     {
+      "company": "MGA",
+      "date": "2026-05-01",
+      "time": null,
+      "tz": "America/New_York",
+      "label": null,
+      "status": "done",
+      "approx": null,
+      "source": "https://www.magna.com/company/investors",
+      "checked_at": "2026-12-23T02:32:24Z",
+      "jst": "2026-05-01T18:00",
+      "backfill": "yahoo",
+      "jst_guess": true
+    },
+    {
+      "company": "ON",
+      "date": "2026-05-04",
+      "time": null,
+      "tz": "America/New_York",
+      "label": null,
+      "status": "done",
+      "approx": null,
+      "source": "https://investor.onsemi.com/",
+      "checked_at": "2026-12-23T02:32:32Z",
+      "jst": "2026-05-05T05:05",
+      "backfill": "yahoo",
+      "jst_guess": true
+    },
+    {
       "company": "ALAB",
       "date": "2026-05-05",
       "time": null,
@@ -7121,6 +7541,20 @@
       "source": "https://investors.arista.com/Communications/Press-Releases-and-Events/default.aspx",
       "checked_at": "2026-12-23T02:01:13Z",
       "jst": "2026-05-06T05:05",
+      "jst_guess": true
+    },
+    {
+      "company": "APTV",
+      "date": "2026-05-05",
+      "time": null,
+      "tz": "America/New_York",
+      "label": null,
+      "status": "done",
+      "approx": null,
+      "source": "https://ir.aptiv.com/",
+      "checked_at": "2026-12-23T02:32:23Z",
+      "jst": "2026-05-05T19:45",
+      "backfill": "yahoo",
       "jst_guess": true
     },
     {
@@ -7202,6 +7636,20 @@
       "source": "https://www.ajinomoto.co.jp/company/jp/ir/event/ircalendar.html",
       "checked_at": "2026-12-23T02:01:13Z",
       "jst": "2026-05-07T15:30"
+    },
+    {
+      "company": "AMV0",
+      "date": "2026-05-07",
+      "time": null,
+      "tz": "Europe/Berlin",
+      "label": null,
+      "status": "done",
+      "approx": null,
+      "source": "https://ir.aumovio.com/",
+      "checked_at": "2026-12-23T02:32:26Z",
+      "jst": "2026-05-07T14:00",
+      "backfill": "yahoo",
+      "jst_guess": true
     },
     {
       "company": "CRWV",
@@ -7468,6 +7916,20 @@
       "jst_guess": true
     },
     {
+      "company": "WRD",
+      "date": "2026-05-13",
+      "time": null,
+      "tz": "America/New_York",
+      "label": null,
+      "status": "done",
+      "approx": null,
+      "source": "https://ir.weride.ai/",
+      "checked_at": "2026-12-23T02:32:35Z",
+      "jst": "2026-05-13T19:00",
+      "backfill": "yahoo",
+      "jst_guess": true
+    },
+    {
       "company": "0981.HK",
       "date": "2026-05-14",
       "time": null,
@@ -7547,6 +8009,20 @@
       "jst_guess": true
     },
     {
+      "company": "012330.KS",
+      "date": "2026-05-15",
+      "time": null,
+      "tz": "Asia/Seoul",
+      "label": null,
+      "status": "done",
+      "approx": null,
+      "source": "https://www.mobis.com/en/invest/main.do",
+      "checked_at": "2026-12-23T02:32:29Z",
+      "jst": "2026-05-15T14:00",
+      "backfill": "yahoo",
+      "jst_guess": true
+    },
+    {
       "company": "285A",
       "date": "2026-05-15",
       "time": null,
@@ -7585,6 +8061,20 @@
       "jst_guess": true
     },
     {
+      "company": "HSAI",
+      "date": "2026-05-19",
+      "time": null,
+      "tz": "Asia/Shanghai",
+      "label": null,
+      "status": "done",
+      "approx": null,
+      "source": "https://investor.hesaitech.com/",
+      "checked_at": "2026-12-23T02:32:31Z",
+      "jst": "2026-05-19T17:30",
+      "backfill": "yahoo",
+      "jst_guess": true
+    },
+    {
       "company": "NVDA",
       "date": "2026-05-20",
       "time": "14:00",
@@ -7596,6 +8086,20 @@
       "checked_at": "2026-12-23T02:01:13Z",
       "seed": true,
       "approx": null
+    },
+    {
+      "company": "PONY",
+      "date": "2026-05-26",
+      "time": null,
+      "tz": "America/New_York",
+      "label": null,
+      "status": "done",
+      "approx": null,
+      "source": "https://ir.pony.ai/",
+      "checked_at": "2026-12-23T02:32:33Z",
+      "jst": "2026-05-26T19:00",
+      "backfill": "yahoo",
+      "jst_guess": true
     },
     {
       "company": "MRVL",
@@ -8205,6 +8709,20 @@
       "backfill": "yahoo"
     },
     {
+      "company": "MGA",
+      "date": "2026-07-31",
+      "time": null,
+      "tz": "America/New_York",
+      "label": null,
+      "status": "done",
+      "approx": null,
+      "source": "https://www.magna.com/company/investors",
+      "checked_at": "2026-12-23T02:32:24Z",
+      "jst": "2026-07-31T18:00",
+      "backfill": "yahoo",
+      "jst_guess": true
+    },
+    {
       "company": "7201",
       "date": "2026-08-03",
       "time": null,
@@ -8216,6 +8734,20 @@
       "checked_at": "2026-12-23T02:01:13Z",
       "jst": null,
       "backfill": "yahoo"
+    },
+    {
+      "company": "ON",
+      "date": "2026-08-03",
+      "time": null,
+      "tz": "America/New_York",
+      "label": null,
+      "status": "done",
+      "approx": null,
+      "source": "https://investor.onsemi.com/",
+      "checked_at": "2026-12-23T02:32:32Z",
+      "jst": "2026-08-04T05:05",
+      "backfill": "yahoo",
+      "jst_guess": true
     },
     {
       "company": "4062",
@@ -8291,6 +8823,20 @@
       "source": "https://investors.arista.com/Communications/Press-Releases-and-Events/default.aspx",
       "checked_at": "2026-12-23T02:01:13Z",
       "jst": "2026-08-05T05:05",
+      "jst_guess": true
+    },
+    {
+      "company": "APTV",
+      "date": "2026-08-04",
+      "time": null,
+      "tz": "America/New_York",
+      "label": null,
+      "status": "done",
+      "approx": null,
+      "source": "https://ir.aptiv.com/",
+      "checked_at": "2026-12-23T02:32:23Z",
+      "jst": "2026-08-04T19:45",
+      "backfill": "yahoo",
       "jst_guess": true
     },
     {
@@ -8468,6 +9014,20 @@
       "jst": null
     },
     {
+      "company": "AMV0",
+      "date": "2026-08-06",
+      "time": null,
+      "tz": "Europe/Berlin",
+      "label": null,
+      "status": "done",
+      "approx": null,
+      "source": "https://ir.aumovio.com/",
+      "checked_at": "2026-12-23T02:32:26Z",
+      "jst": "2026-08-06T14:00",
+      "backfill": "yahoo",
+      "jst_guess": true
+    },
+    {
       "company": "4667",
       "date": "2026-08-07",
       "time": null,
@@ -8597,6 +9157,20 @@
       "jst": "2026-08-13T05:30"
     },
     {
+      "company": "WRD",
+      "date": "2026-08-12",
+      "time": null,
+      "tz": "America/New_York",
+      "label": null,
+      "status": "done",
+      "approx": null,
+      "source": "https://ir.weride.ai/",
+      "checked_at": "2026-12-23T02:32:35Z",
+      "jst": "2026-08-12T19:00",
+      "backfill": "yahoo",
+      "jst_guess": true
+    },
+    {
       "company": "0981.HK",
       "date": "2026-08-13",
       "time": null,
@@ -8624,6 +9198,20 @@
       "jst_guess": true
     },
     {
+      "company": "012330.KS",
+      "date": "2026-08-14",
+      "time": null,
+      "tz": "Asia/Seoul",
+      "label": null,
+      "status": "done",
+      "approx": null,
+      "source": "https://www.mobis.com/en/invest/main.do",
+      "checked_at": "2026-12-23T02:32:29Z",
+      "jst": "2026-08-14T14:00",
+      "backfill": "yahoo",
+      "jst_guess": true
+    },
+    {
       "company": "6361",
       "date": "2026-08-14",
       "time": "15:30",
@@ -8646,6 +9234,34 @@
       "source": "https://ir.baidu.com/",
       "checked_at": "2026-12-21T17:23:41Z",
       "jst": "2026-08-18T18:30",
+      "backfill": "yahoo",
+      "jst_guess": true
+    },
+    {
+      "company": "HSAI",
+      "date": "2026-08-18",
+      "time": null,
+      "tz": "Asia/Shanghai",
+      "label": null,
+      "status": "done",
+      "approx": null,
+      "source": "https://investor.hesaitech.com/",
+      "checked_at": "2026-12-23T02:32:31Z",
+      "jst": "2026-08-18T17:30",
+      "backfill": "yahoo",
+      "jst_guess": true
+    },
+    {
+      "company": "PONY",
+      "date": "2026-08-18",
+      "time": null,
+      "tz": "America/New_York",
+      "label": null,
+      "status": "done",
+      "approx": null,
+      "source": "https://ir.pony.ai/",
+      "checked_at": "2026-12-23T02:32:33Z",
+      "jst": "2026-08-18T19:00",
       "backfill": "yahoo",
       "jst_guess": true
     },
@@ -9255,6 +9871,48 @@
       "approx": null
     },
     {
+      "company": "MGA",
+      "date": "2026-10-30",
+      "time": null,
+      "tz": "America/New_York",
+      "label": null,
+      "status": "done",
+      "approx": null,
+      "source": "https://www.magna.com/company/investors",
+      "checked_at": "2026-12-23T02:32:24Z",
+      "jst": "2026-10-30T18:00",
+      "backfill": "yahoo",
+      "jst_guess": true
+    },
+    {
+      "company": "APTV",
+      "date": "2026-11-02",
+      "time": null,
+      "tz": "America/New_York",
+      "label": null,
+      "status": "done",
+      "approx": null,
+      "source": "https://ir.aptiv.com/",
+      "checked_at": "2026-12-23T02:32:23Z",
+      "jst": "2026-11-02T20:45",
+      "backfill": "yahoo",
+      "jst_guess": true
+    },
+    {
+      "company": "ON",
+      "date": "2026-11-02",
+      "time": null,
+      "tz": "America/New_York",
+      "label": null,
+      "status": "done",
+      "approx": null,
+      "source": "https://investor.onsemi.com/",
+      "checked_at": "2026-12-23T02:32:32Z",
+      "jst": "2026-11-03T06:05",
+      "backfill": "yahoo",
+      "jst_guess": true
+    },
+    {
       "company": "ALAB",
       "date": "2026-11-03",
       "time": null,
@@ -9411,6 +10069,20 @@
       "backfill": "yahoo"
     },
     {
+      "company": "AMV0",
+      "date": "2026-11-05",
+      "time": null,
+      "tz": "Europe/Berlin",
+      "label": null,
+      "status": "done",
+      "approx": null,
+      "source": "https://ir.aumovio.com/",
+      "checked_at": "2026-12-23T02:32:26Z",
+      "jst": "2026-11-05T15:00",
+      "backfill": "yahoo",
+      "jst_guess": true
+    },
+    {
       "company": "6315",
       "date": "2026-11-06",
       "time": null,
@@ -9544,6 +10216,20 @@
       "source": "https://investors.coreweave.com/",
       "checked_at": "2026-12-21T17:31:53Z",
       "jst": "2026-11-11T06:05",
+      "backfill": "yahoo",
+      "jst_guess": true
+    },
+    {
+      "company": "HSAI",
+      "date": "2026-11-10",
+      "time": null,
+      "tz": "Asia/Shanghai",
+      "label": null,
+      "status": "done",
+      "approx": null,
+      "source": "https://investor.hesaitech.com/",
+      "checked_at": "2026-12-23T02:32:31Z",
+      "jst": "2026-11-10T17:30",
       "backfill": "yahoo",
       "jst_guess": true
     },
@@ -9686,6 +10372,20 @@
       "jst": "2026-11-13T15:30"
     },
     {
+      "company": "012330.KS",
+      "date": "2026-11-16",
+      "time": null,
+      "tz": "Asia/Seoul",
+      "label": null,
+      "status": "done",
+      "approx": null,
+      "source": "https://www.mobis.com/en/invest/main.do",
+      "checked_at": "2026-12-23T02:32:29Z",
+      "jst": "2026-11-16T14:00",
+      "backfill": "yahoo",
+      "jst_guess": true
+    },
+    {
       "company": "6890",
       "date": "2026-11-16",
       "time": null,
@@ -9739,6 +10439,20 @@
       "jst_guess": true
     },
     {
+      "company": "PONY",
+      "date": "2026-11-18",
+      "time": null,
+      "tz": "America/New_York",
+      "label": null,
+      "status": "done",
+      "approx": null,
+      "source": "https://ir.pony.ai/",
+      "checked_at": "2026-12-23T02:32:33Z",
+      "jst": "2026-11-18T20:00",
+      "backfill": "yahoo",
+      "jst_guess": true
+    },
+    {
       "company": "BABA",
       "date": "2026-11-19",
       "time": null,
@@ -9749,6 +10463,20 @@
       "source": "https://investingnews.com/alibaba-group-will-announce-september-quarter-2026-results-on-november-19-2026/",
       "checked_at": "2026-12-23T02:31:27Z",
       "jst": "2026-11-19T19:30",
+      "jst_guess": true
+    },
+    {
+      "company": "WRD",
+      "date": "2026-11-20",
+      "time": null,
+      "tz": "America/New_York",
+      "label": null,
+      "status": "done",
+      "approx": null,
+      "source": "https://ir.weride.ai/",
+      "checked_at": "2026-12-23T02:32:35Z",
+      "jst": "2026-11-20T20:00",
+      "backfill": "yahoo",
       "jst_guess": true
     },
     {
