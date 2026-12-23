@@ -1,11 +1,13 @@
 name: 取得元の診断
 on:
-  workflow_dispatch: {}
+  workflow_dispatch:
+    inputs: { job: { default: probe } }
 permissions:
   contents: read
 jobs:
   probe:
     runs-on: ubuntu-latest
+    if: inputs.job == 'probe'
     strategy:
       fail-fast: false
       matrix: { k: [0, 1, 2, 3, 4, 5, 6, 7] }
@@ -16,3 +18,12 @@ jobs:
       - run: pip install -r requirements.txt
       - run: python -m playwright install --with-deps chromium
       - run: timeout 3000 python -m scripts.space_probe 8 ${{ matrix.k }}
+  photos:
+    runs-on: ubuntu-latest
+    if: inputs.job == 'photos'
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with: { python-version: "3.12" }
+      - run: pip install requests pillow
+      - run: python -m scripts.space_photos
