@@ -1,0 +1,24 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//hitokuchi-kessan//earnings-calendar//JA
+CALSCALE:GREGORIAN
+X-WR-CALNAME:Xエナジーの決算予定
+X-WR-TIMEZONE:Asia/Tokyo
+REFRESH-INTERVAL;VALUE=DURATION:PT12H
+BEGIN:VEVENT
+UID:XE-2026-11-12@hitokuchi-kessan
+DTSTAMP:20261223T093215Z
+DTSTART;VALUE=DATE:20261112
+DTEND;VALUE=DATE:20261113
+SUMMARY:Xエナジー（XE）決算 21:00頃［発表済み］
+URL:https://hitokuchi-kessan.com/c/XE.html
+END:VEVENT
+BEGIN:VEVENT
+UID:en-nrc-longmott@hitokuchi-kessan
+DTSTAMP:20261223T093215Z
+DTSTART;VALUE=DATE:20261110
+DTEND;VALUE=DATE:20261111
+SUMMARY:審査・認可：Xエナジー ロングモット原発の建設許可［終了］
+URL:https://hitokuchi-kessan.com/energy-pipeline.html#en-nrc-longmott
+END:VEVENT
+END:VCALENDAR

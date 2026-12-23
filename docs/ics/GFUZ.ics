@@ -1,0 +1,24 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//hitokuchi-kessan//earnings-calendar//JA
+CALSCALE:GREGORIAN
+X-WR-CALNAME:ジェネラル・フュージョンの決算予定
+X-WR-TIMEZONE:Asia/Tokyo
+REFRESH-INTERVAL;VALUE=DURATION:PT12H
+BEGIN:VEVENT
+UID:GFUZ-2026-11-16@hitokuchi-kessan
+DTSTAMP:20261223T093215Z
+DTSTART;VALUE=DATE:20261117
+DTEND;VALUE=DATE:20261118
+SUMMARY:ジェネラル・フュージョン（GFUZ）決算 6:05［発表済み］
+URL:https://hitokuchi-kessan.com/c/GFUZ.html
+END:VEVENT
+BEGIN:VEVENT
+UID:en-fusion-law@hitokuchi-kessan
+DTSTAMP:20261223T093215Z
+DTSTART;VALUE=DATE:20261211
+DTEND;VALUE=DATE:20261212
+SUMMARY:予算・政策：ジェネラル・フュージョン 核融合の推進法［終了］
+URL:https://hitokuchi-kessan.com/energy-pipeline.html#en-fusion-law
+END:VEVENT
+END:VCALENDAR

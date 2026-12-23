@@ -1,0 +1,56 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//hitokuchi-kessan//earnings-calendar//JA
+CALSCALE:GREGORIAN
+X-WR-CALNAME:東宝の決算予定
+X-WR-TIMEZONE:Asia/Tokyo
+REFRESH-INTERVAL;VALUE=DURATION:PT12H
+BEGIN:VEVENT
+UID:9602-2026-10-15@hitokuchi-kessan
+DTSTAMP:20261223T093215Z
+DTSTART;VALUE=DATE:20261015
+DTEND;VALUE=DATE:20261016
+SUMMARY:東宝（9602）決算［発表済み］
+URL:https://hitokuchi-kessan.com/c/9602.html
+END:VEVENT
+BEGIN:VEVENT
+UID:9602-2027-01-14@hitokuchi-kessan
+DTSTAMP:20261223T093215Z
+DTSTART;VALUE=DATE:20270114
+DTEND;VALUE=DATE:20270115
+SUMMARY:東宝（9602）決算
+URL:https://hitokuchi-kessan.com/c/9602.html
+END:VEVENT
+BEGIN:VEVENT
+UID:en-doraemon@hitokuchi-kessan
+DTSTAMP:20261223T093215Z
+DTSTART;VALUE=DATE:20270305
+DTEND;VALUE=DATE:20270306
+SUMMARY:発売・公開：東宝 映画ドラえもん
+URL:https://hitokuchi-kessan.com/ent-pipeline.html#en-doraemon
+END:VEVENT
+BEGIN:VEVENT
+UID:en-godzilla@hitokuchi-kessan
+DTSTAMP:20261223T093215Z
+DTSTART;VALUE=DATE:20270326
+DTEND;VALUE=DATE:20270327
+SUMMARY:発売・公開：東宝 ゴジラxコング
+URL:https://hitokuchi-kessan.com/ent-pipeline.html#en-godzilla
+END:VEVENT
+BEGIN:VEVENT
+UID:en-conan@hitokuchi-kessan
+DTSTAMP:20261223T093215Z
+DTSTART;VALUE=DATE:20270416
+DTEND;VALUE=DATE:20270417
+SUMMARY:発売・公開：東宝 映画 名探偵コナン
+URL:https://hitokuchi-kessan.com/ent-pipeline.html#en-conan
+END:VEVENT
+BEGIN:VEVENT
+UID:en-haikyu@hitokuchi-kessan
+DTSTAMP:20261223T093215Z
+DTSTART;VALUE=DATE:20270604
+DTEND;VALUE=DATE:20270605
+SUMMARY:発売・公開：東宝 映画 ハイキュー!!
+URL:https://hitokuchi-kessan.com/ent-pipeline.html#en-haikyu
+END:VEVENT
+END:VCALENDAR

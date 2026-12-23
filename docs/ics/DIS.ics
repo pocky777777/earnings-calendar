@@ -1,0 +1,88 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//hitokuchi-kessan//earnings-calendar//JA
+CALSCALE:GREGORIAN
+X-WR-CALNAME:ウォルト・ディズニーの決算予定
+X-WR-TIMEZONE:Asia/Tokyo
+REFRESH-INTERVAL;VALUE=DURATION:PT12H
+BEGIN:VEVENT
+UID:DIS-2026-11-17@hitokuchi-kessan
+DTSTAMP:20261223T093215Z
+DTSTART;VALUE=DATE:20261117
+DTEND;VALUE=DATE:20261118
+SUMMARY:ウォルト・ディズニー（DIS）決算 20:45頃［発表済み］
+URL:https://hitokuchi-kessan.com/c/DIS.html
+END:VEVENT
+BEGIN:VEVENT
+UID:DIS-2027-02-01@hitokuchi-kessan
+DTSTAMP:20261223T093215Z
+DTSTART;VALUE=DATE:20270201
+DTEND;VALUE=DATE:20270202
+SUMMARY:ウォルト・ディズニー（DIS）決算 20:45頃［予想］
+URL:https://hitokuchi-kessan.com/c/DIS.html
+END:VEVENT
+BEGIN:VEVENT
+UID:en-iceage@hitokuchi-kessan
+DTSTAMP:20261223T093215Z
+DTSTART;VALUE=DATE:20270205
+DTEND;VALUE=DATE:20270206
+SUMMARY:発売・公開：ウォルト・ディズニー アイス・エイジ 新作（米）
+URL:https://hitokuchi-kessan.com/ent-pipeline.html#en-iceage
+END:VEVENT
+BEGIN:VEVENT
+UID:en-grammy@hitokuchi-kessan
+DTSTAMP:20261223T093215Z
+DTSTART;VALUE=DATE:20270208
+DTEND;VALUE=DATE:20270209
+SUMMARY:催し・見本市：ウォルト・ディズニー グラミー賞
+URL:https://hitokuchi-kessan.com/ent-pipeline.html#en-grammy
+END:VEVENT
+BEGIN:VEVENT
+UID:en-superbowl@hitokuchi-kessan
+DTSTAMP:20261223T093215Z
+DTSTART;VALUE=DATE:20270215
+DTEND;VALUE=DATE:20270216
+SUMMARY:催し・見本市：ウォルト・ディズニー スーパーボウル
+URL:https://hitokuchi-kessan.com/ent-pipeline.html#en-superbowl
+END:VEVENT
+BEGIN:VEVENT
+UID:en-gatto@hitokuchi-kessan
+DTSTAMP:20261223T093215Z
+DTSTART;VALUE=DATE:20270305
+DTEND;VALUE=DATE:20270306
+SUMMARY:発売・公開：ウォルト・ディズニー ピクサー「Gatto」（米）
+URL:https://hitokuchi-kessan.com/ent-pipeline.html#en-gatto
+END:VEVENT
+BEGIN:VEVENT
+UID:en-oscar@hitokuchi-kessan
+DTSTAMP:20261223T093215Z
+DTSTART;VALUE=DATE:20270315
+DTEND;VALUE=DATE:20270316
+SUMMARY:催し・見本市：ウォルト・ディズニー アカデミー賞
+URL:https://hitokuchi-kessan.com/ent-pipeline.html#en-oscar
+END:VEVENT
+BEGIN:VEVENT
+UID:en-starfighter@hitokuchi-kessan
+DTSTAMP:20261223T093215Z
+DTSTART;VALUE=DATE:20270528
+DTEND;VALUE=DATE:20270529
+SUMMARY:発売・公開：ウォルト・ディズニー スター・ウォーズ 新作（米）
+URL:https://hitokuchi-kessan.com/ent-pipeline.html#en-starfighter
+END:VEVENT
+BEGIN:VEVENT
+UID:en-frozen3@hitokuchi-kessan
+DTSTAMP:20261223T093215Z
+DTSTART;VALUE=DATE:20271124
+DTEND;VALUE=DATE:20271125
+SUMMARY:発売・公開：ウォルト・ディズニー アナ雪3（米）
+URL:https://hitokuchi-kessan.com/ent-pipeline.html#en-frozen3
+END:VEVENT
+BEGIN:VEVENT
+UID:en-avengers@hitokuchi-kessan
+DTSTAMP:20261223T093215Z
+DTSTART;VALUE=DATE:20271217
+DTEND;VALUE=DATE:20271218
+SUMMARY:発売・公開：ウォルト・ディズニー アベンジャーズ（米）
+URL:https://hitokuchi-kessan.com/ent-pipeline.html#en-avengers
+END:VEVENT
+END:VCALENDAR

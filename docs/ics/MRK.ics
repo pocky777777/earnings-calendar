@@ -1,0 +1,48 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//hitokuchi-kessan//earnings-calendar//JA
+CALSCALE:GREGORIAN
+X-WR-CALNAME:メルク（米国）の決算予定
+X-WR-TIMEZONE:Asia/Tokyo
+REFRESH-INTERVAL;VALUE=DURATION:PT12H
+BEGIN:VEVENT
+UID:MRK-2026-10-29@hitokuchi-kessan
+DTSTAMP:20261223T093215Z
+DTSTART;VALUE=DATE:20261029
+DTEND;VALUE=DATE:20261030
+SUMMARY:メルク（米国）（MRK）決算 19:30頃［発表済み］
+URL:https://hitokuchi-kessan.com/c/MRK.html
+END:VEVENT
+BEGIN:VEVENT
+UID:MRK-2027-02-02@hitokuchi-kessan
+DTSTAMP:20261223T093215Z
+DTSTART;VALUE=DATE:20270202
+DTEND;VALUE=DATE:20270203
+SUMMARY:メルク（米国）（MRK）決算 20:30頃
+URL:https://hitokuchi-kessan.com/c/MRK.html
+END:VEVENT
+BEGIN:VEVENT
+UID:fda-enflonsia@hitokuchi-kessan
+DTSTAMP:20261223T093215Z
+DTSTART;VALUE=DATE:20270323
+DTEND;VALUE=DATE:20270324
+SUMMARY:審査の期限：メルク（米国） エンフロンシア
+URL:https://hitokuchi-kessan.com/bio-pipeline.html#fda-enflonsia
+END:VEVENT
+BEGIN:VEVENT
+UID:fda-sactmt@hitokuchi-kessan
+DTSTAMP:20261223T093215Z
+DTSTART;VALUE=DATE:20270616
+DTEND;VALUE=DATE:20270617
+SUMMARY:審査の期限：メルク（米国） sac-TMT
+URL:https://hitokuchi-kessan.com/bio-pipeline.html#fda-sactmt
+END:VEVENT
+BEGIN:VEVENT
+UID:fda-intismeran@hitokuchi-kessan
+DTSTAMP:20261223T093215Z
+DTSTART;VALUE=DATE:20270629
+DTEND;VALUE=DATE:20270630
+SUMMARY:審査の期限：メルク（米国） がんワクチン
+URL:https://hitokuchi-kessan.com/bio-pipeline.html#fda-intismeran
+END:VEVENT
+END:VCALENDAR

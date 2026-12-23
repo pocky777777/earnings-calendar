@@ -29,7 +29,7 @@ BRAND = "ひとくち決算カレンダー"
 YOUTUBE = "https://www.youtube.com/@hitokuchi_kessan"
 ANALYSIS = DOCS / "data" / "analysis.json"   # 決算の解説（毎週月曜に更新。scraper/analysis.py が作る）
 MORE = DOCS / "data" / "analysis_more.json"   # 半導体以外の業種の決算の解説 {業種: {updated, items, sources}}。形は analysis.json と同じ
-ASSET_V = "20261223w"   # style.css を変えたら上げる（ブラウザの古いキャッシュを使わせないため。docs/index.html も同じ値に）
+ASSET_V = "20261223x"   # style.css を変えたら上げる（ブラウザの古いキャッシュを使わせないため。docs/index.html も同じ値に）
 JST = ZoneInfo("Asia/Tokyo")
 DOW = "月火水木金土日"
 OG_DEFAULT = f"{SITE}og.png?v=2"   # 共有したときの画像。会社と今週の決算のページは scraper/og.py が専用の画像を作る
@@ -273,6 +273,7 @@ def page_shell(title: str, description: str, canonical: str, body: str, depth: s
       <nav class="tabs" aria-label="ページの移動">
         <a href="{home}#month">月間</a>
         <a href="{home}#week">週間</a>
+        <a href="{depth}my.html"{' aria-current="page"' if path == "my.html" else ""}>★マイ銘柄</a>
         <a href="{home}#map">業界マップ</a>
 {f"        {item('pipeline.html', nav['pipeline'])}" + chr(10) if "pipeline" in nav else ""}{f"        {item('guide.html', nav['guide'])}" + chr(10) if "guide" in nav else ""}        {item("analysis.html", "決算の解説")}
         {item("news.html", nav["news"])}
@@ -454,6 +455,8 @@ def company_page(c: dict, events: list[dict], peers: list[tuple[dict, dict | Non
     <h1>{esc(name)}（{esc(code)}）の{topic}はいつ？</h1>
     <p class="answer">{esc(answer)}</p>
     <p class="lead">{esc(c["name_en"])} ・ {market} ・ {esc(c["category"])}{"（業界をけん引する会社）" if c.get("role") == "leader" else ""}</p>
+    <p class="co-fav" data-fav="{esc(code)}" hidden></p>
+    <script src="../fav.js?v={ASSET_V}"></script>
     <div class="company-grid">
       <div class="company-main">{next_html}{company_plans(c, plans, industry, guide, stage)}
 {company_analysis(c, analysis, flash)}{past_html}
@@ -927,14 +930,15 @@ def ranking_page(data: dict, results: dict, today: date, generated: str, industr
     return page_shell(title, desc, SITE + section_url("ranking.html", industry), page, depth="", industry=industry)
 
 
-def calendar_ics(data: dict, today: date, label: str = "AI半導体・データセンター", plans: list[dict] = ()) -> str:
+def calendar_ics(data: dict, today: date, label: str = "AI半導体・データセンター", plans: list[dict] = (),
+                 title: str | None = None, days_back: int = 30) -> str:
     """カレンダーアプリで購読できる決算予定（docs/calendar.ics）。日本時間の日付の終日予定にする。"""
     comp = {c["id"]: c for c in data["companies"]}
     stamp = datetime.now(JST).astimezone(ZoneInfo("UTC")).strftime("%Y%m%dT%H%M%SZ")
     lines = ["BEGIN:VCALENDAR", "VERSION:2.0", "PRODID:-//hitokuchi-kessan//earnings-calendar//JA", "CALSCALE:GREGORIAN",
-             f"X-WR-CALNAME:ひとくち決算カレンダー（{label}）", "X-WR-TIMEZONE:Asia/Tokyo",
+             f"X-WR-CALNAME:{title or f'ひとくち決算カレンダー（{label}）'}", "X-WR-TIMEZONE:Asia/Tokyo",
              "REFRESH-INTERVAL;VALUE=DURATION:PT12H"]
-    since = today - timedelta(days=30)
+    since = today - timedelta(days=days_back)
     for e in sorted(data["events"], key=lambda e: (place(e), e["company"])):
         if e["company"] not in comp or e.get("approx") or place(e) < since:
             continue
@@ -958,6 +962,66 @@ def calendar_ics(data: dict, today: date, label: str = "AI半導体・データ�
                   f"SUMMARY:{summary}", f"URL:{SITE}{section_url('pipeline.html', x['industry'])}#{x['id']}", "END:VEVENT"]
     lines.append("END:VCALENDAR")
     return "\r\n".join(lines) + "\r\n"
+
+
+def my_files(data: dict, by_company: dict[str, list[dict]], today: date, docs: Path, results: dict, plans: list[dict]) -> None:
+    """マイ銘柄のページ（docs/my.js）が読む軽いデータと、会社ごとに購読できる予定表（docs/ics/<コード>.ics）。
+
+    サーバーがないので「選んだ会社だけの予定表」は作れない。代わりに1社1つの予定表を置き、入れたい会社の分だけ購読してもらう。
+    """
+    names = {i["id"]: i["name"] for i in data.get("industries") or []}
+    folder = docs / "ics"
+    folder.mkdir(parents=True, exist_ok=True)
+    of_company: dict[str, list[dict]] = {}
+    for x in plans:
+        for cid in x["companies"]:
+            of_company.setdefault(cid, []).append(x)
+    companies = []
+    for c in data["companies"]:
+        events, own = by_company.get(c["id"], []), of_company.get(c["id"], [])
+        # 前回の決算が必ず1つは入るよう、4か月前から載せる（予定が空の予定表は、購読できないアプリがある）
+        ics = calendar_ics({"companies": [c], "events": events}, today, plans=own, title=f"{c['name']}の決算予定", days_back=120)
+        path = folder / f"{c['id']}.ics"
+        # 作った時刻（DTSTAMP）しか変わらないときは書き直さない。毎日全社のファイルがコミットされるのを防ぐ
+        plain = lambda s: re.sub(r"DTSTAMP:\w+", "", s)
+        if not path.exists() or plain(path.read_bytes().decode("utf-8")) != plain(ics):
+            path.write_text(ics, encoding="utf-8", newline="")
+        near = [e for e in events if (place(e) >= today if e["status"] != "done" else place(e) >= today - timedelta(days=30))]
+        companies.append({
+            "id": c["id"], "name": c["name"], "en": c.get("name_en") or "", "market": c["market"],
+            "industry": names.get(c.get("industry", "chip"), ""), "category": c["category"], "ics": "BEGIN:VEVENT" in ics,
+            "events": [{"date": e["date"], "day": place(e).isoformat(), "time": jst_time(e).split("頃")[0], "guess": bool(e.get("jst_guess")),
+                        "approx": e.get("approx"), "status": e["status"], "eps": (results.get(f"{c['id']}|{e['date']}") or {}).get("eps")}
+                       for e in sorted(near, key=place)],
+            "plans": [{"title": x.get("short") or x["title"], "kind": x["kind_name"], "day": x.get("day"), "until": x.get("until") or x["end"], "approx": x.get("approx"),
+                       "url": f"{section_url('pipeline.html', x['industry'])}#{x['id']}"} for x in own if x["state"] == "plan"],
+        })
+    for old in folder.glob("*.ics"):
+        if old.stem not in {c["id"] for c in companies}:
+            old.unlink()
+    (docs / "data").mkdir(exist_ok=True)
+    (docs / "data" / "my.json").write_text(json.dumps({"companies": companies}, ensure_ascii=False, separators=(",", ":")) + "\n", encoding="utf-8")
+
+
+def my_page(n: int) -> str:
+    """★を付けた会社だけの一覧。中身は見る人のブラウザの中で docs/my.js が作る。"""
+    body = f"""    <h1>★マイ銘柄</h1>
+    <p class="lead">★を付けた会社の決算だけを、全業種まとめて近い順に並べます。日付はすべて日本時間です。</p>
+    <section class="panel my-add" aria-labelledby="my-add-h">
+      <h2 id="my-add-h">会社を足す</h2>
+      <input type="search" id="my-search" placeholder="会社名・コード（例：任天堂、7203、NVDA）" aria-label="足す会社を探す" autocomplete="off">
+      <ul class="my-hits" id="my-hits"></ul>
+      <p class="small muted" id="my-search-msg" role="status">{n}社から探せます。</p>
+    </section>
+    <div id="my-link"></div>
+    <div id="my-list"><p class="loading">読み込み中…</p></div>
+    <noscript><p>この一覧を表示するには、JavaScriptを有効にしてください。</p></noscript>
+    <script src="fav.js?v={ASSET_V}"></script>
+    <script src="my.js?v={ASSET_V}"></script>"""
+    page = page_shell(f"★マイ銘柄の決算予定｜{BRAND}", "★を付けた会社の決算発表日だけを近い順に並べ、スマホのカレンダーに入れられるページです。",
+                      f"{SITE}my.html", body, depth="", industry="")
+    # 見る人ごとに中身が変わるページなので、検索結果には出さない
+    return page.replace("</title>", '</title>\n  <meta name="robots" content="noindex">', 1)
 
 
 def index_page(data: dict, nexts: dict[str, dict | None], generated: str, industry: str = "chip", stages: dict | None = None) -> str:
@@ -1101,7 +1165,7 @@ def privacy_page() -> str:
       <h2>広告について</h2>
       <p>当サイトでは、第三者配信の広告サービス（Googleアドセンスなど）を利用することがあります。広告配信事業者は、利用者の興味に合わせた広告を表示するためにCookieを使うことがあります。パーソナライズ広告は<a href="https://adssettings.google.com/" target="_blank" rel="noopener">Googleの広告設定</a>で無効にできます。</p>
       <h2>お気に入り（★）について</h2>
-      <p>★を付けた会社の一覧は、お使いのブラウザの中（localStorage）だけに保存され、当サイトに送られることはありません。</p>
+      <p>★を付けた会社の一覧は、お使いのブラウザの中（localStorage）だけに保存され、当サイトに送られることはありません。「マイ銘柄」のページで作るリンクには会社のコードが入りますが、リンクの「#」より後ろにあるため、開いても当サイトには送られません。</p>
       <h2>免責事項</h2>
       <p>当サイトの情報は、できるだけ正確になるよう努めていますが、正確さや完全さを保証するものではありません。決算発表日は会社の都合で変わることがあるので、最終的な確認は各社の発表でお願いします。当サイトの情報は投資の助言や勧誘ではありません。投資の判断はご自身の責任でお願いします。当サイトの情報を使って生じた損害について、責任を負いかねます。</p>
       <h2>著作権・リンクについて</h2>
@@ -1250,6 +1314,9 @@ def build(data: dict, today: date, out: Path = OUT, docs: Path = DOCS, results: 
         if old.stem not in ids and not old.stem.endswith(("week", "home", "month")):
             old.unlink()
     # トップ直下のページは半導体・AI。ほかの業種は名前の前に car- などを付けたページに分ける
+    my_files(data, by_company, today, docs, results or {}, list(plans))
+    (docs / "my.html").write_text(my_page(len(data["companies"])), encoding="utf-8")
+    written.append(docs / "my.html")
     chip = members["chip"]
     chip_results = {k: r for k, r in (results or {}).items() if r["company"] in {c["id"] for c in chip["companies"]}}
     (docs / "calendar.ics").write_text(calendar_ics(chip, today), encoding="utf-8", newline="")

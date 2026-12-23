@@ -387,7 +387,7 @@
     return el("button", {
       type: "button", class: `fav ${on ? "on" : ""}`, "aria-pressed": String(on),
       "aria-label": on ? `${c.name}をお気に入りから外す` : `${c.name}をお気に入りに入れる`,
-      title: on ? "お気に入りから外す" : "お気に入りに入れる（★だけの表示や、カレンダーへの書き出しに使えます）",
+      title: on ? "お気に入りから外す" : "お気に入りに入れる（「★マイ銘柄」のページにまとまります）",
       onclick: (e) => { e.stopPropagation(); toggleFav(c.id); after?.(); },
     }, on ? "★" : "☆");
   }
@@ -422,9 +422,6 @@
     const a = el("a", { href: URL.createObjectURL(new Blob([lines.join("\r\n")], { type: "text/calendar" })), download: filename });
     document.body.append(a); a.click(); a.remove();
   }
-  const upcoming = (filter) => state.data.events
-    .filter((e) => e.status !== "done" && !e.approx && parse(placeDate(e)) >= todayJST() && filter(e))
-    .sort((a, b) => placeDate(a).localeCompare(placeDate(b)));
 
   // ---------- 会社の検索 ----------
   function renderSearch() {
@@ -506,11 +503,12 @@
         ...MARKETS.map(([k, label]) =>
           pillButton(label, state.market === k, () => { state.market = k; saveFilters(); renderView(); })));
       const parts = [filterBar(box, marketOnly), markets];
+      const mine = state.data.companies.filter((c) => state.favs.has(c.id)).length;   // ★は全業種で共通なので、この業種の分だけ数える
       if (state.favs.size) {
         parts.push(el("div", { class: "filter-group", role: "group", "aria-label": "お気に入り" },
           el("span", { class: "filter-label" }, "お気に入り"),
-          pillButton(`★だけ表示（${state.favs.size}社）`, state.favOnly, () => { state.favOnly = !state.favOnly; renderView(); }),
-          el("button", { type: "button", class: "ghost", onclick: () => downloadIcs(upcoming((e) => state.favs.has(e.company)), "earnings-favorites.ics") }, "★の予定をカレンダーアプリへ")));
+          mine > 0 && pillButton(`★だけ表示（${mine}社）`, state.favOnly, () => { state.favOnly = !state.favOnly; renderView(); }),
+          el("a", { class: "ghost", href: "my.html" }, "★マイ銘柄の一覧・カレンダーに入れる")));
       }
       if (state.milestones.length && !marketOnly) {
         parts.push(el("div", { class: "filter-group", role: "group", "aria-label": "予定の種類" },

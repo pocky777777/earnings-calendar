@@ -1,0 +1,40 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//hitokuchi-kessan//earnings-calendar//JA
+CALSCALE:GREGORIAN
+X-WR-CALNAME:ギリアド・サイエンシズの決算予定
+X-WR-TIMEZONE:Asia/Tokyo
+REFRESH-INTERVAL;VALUE=DURATION:PT12H
+BEGIN:VEVENT
+UID:GILD-2026-10-29@hitokuchi-kessan
+DTSTAMP:20261223T093215Z
+DTSTART;VALUE=DATE:20261030
+DTEND;VALUE=DATE:20261031
+SUMMARY:ギリアド・サイエンシズ（GILD）決算 5:05頃［発表済み］
+URL:https://hitokuchi-kessan.com/c/GILD.html
+END:VEVENT
+BEGIN:VEVENT
+UID:GILD-2027-02-09@hitokuchi-kessan
+DTSTAMP:20261223T093215Z
+DTSTART;VALUE=DATE:20270210
+DTEND;VALUE=DATE:20270211
+SUMMARY:ギリアド・サイエンシズ（GILD）決算 6:05頃［予想］
+URL:https://hitokuchi-kessan.com/c/GILD.html
+END:VEVENT
+BEGIN:VEVENT
+UID:fda-zenddmya@hitokuchi-kessan
+DTSTAMP:20261223T093215Z
+DTSTART;VALUE=DATE:20261222
+DTEND;VALUE=DATE:20261223
+SUMMARY:承認：ギリアド・サイエンシズ ゼンドミヤ承認［終了］
+URL:https://hitokuchi-kessan.com/bio-pipeline.html#fda-zenddmya
+END:VEVENT
+BEGIN:VEVENT
+UID:fda-yeztugo-oral@hitokuchi-kessan
+DTSTAMP:20261223T093215Z
+DTSTART;VALUE=DATE:20270203
+DTEND;VALUE=DATE:20270204
+SUMMARY:審査の期限：ギリアド・サイエンシズ イェズツゴ飲み薬
+URL:https://hitokuchi-kessan.com/bio-pipeline.html#fda-yeztugo-oral
+END:VEVENT
+END:VCALENDAR
