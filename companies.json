@@ -1779,7 +1779,7 @@
       "category": "センサー・部品",
       "lang": "en",
       "tz": "Asia/Seoul",
-      "usual_time": "14:00",
+      "usual_time": "09:00",
       "ir_url": "https://www.mobis.com/en/invest/main.do",
       "sources": [
         {
@@ -1788,7 +1788,8 @@
       ],
       "manual": true,
       "manual_reason": "海外の会社で、日付の書き方が会社ごとに違うため、manual_dates.json に手で書く（2026-12-23 追加）",
-      "about": "韓国の現代自動車グループの部品会社。運転支援用のセンサーや電装部品を手がけます。"
+      "about": "韓国の現代自動車グループの部品会社。運転支援用のセンサーや電装部品を手がけます。",
+      "backfill": false
     },
     {
       "id": "HSAI",

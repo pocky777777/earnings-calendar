@@ -75,6 +75,8 @@ def run(data: dict, companies: list[dict], today: date, fetch=fetch_dates, pause
     since = today - timedelta(days=365 * YEARS)
     total = 0
     for c in companies:
+        if c.get("backfill") is False:   # Yahoo の日付が発表日ではなく報告書の提出日になる会社
+            continue
         symbol = quote_symbol(c)
         if not symbol:
             continue

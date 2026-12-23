@@ -35,3 +35,13 @@ def test_repository_manual_file_is_valid():
     for cid, cands in load_manual(MANUAL).items():
         assert ids[cid].get("manual"), f"{cid} は companies.json で manual になっていない"
         assert all(c.context.startswith("https://") for c in cands), "出典URLが必要"
+
+
+def test_estimate_uses_last_years_late_annual_results():
+    """中国の会社のように通期だけ遅い場合、前回から3か月後ではなく前年の通期と同じころを予想にする。"""
+    from datetime import date
+    from scraper.update import estimate
+    c = {"id": "X", "market": "INTL", "tz": "America/New_York", "ir_url": "https://example.com/"}
+    done = [{"company": "X", "date": d, "status": "done"} for d in ("2026-03-26", "2026-05-26", "2026-08-18", "2026-11-18")]
+    got = [e for e in estimate(done, c, date(2026, 12, 23)) if e["status"] == "estimated"]
+    assert [e["date"] for e in got] == ["2027-03-25"]

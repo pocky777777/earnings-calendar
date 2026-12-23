@@ -172,6 +172,11 @@ def estimate(events: list[dict], company: dict, today: date) -> list[dict]:
         same_q = d + timedelta(days=364)  # 52週後＝前年と同じ曜日
         if abs((same_q - target).days) <= 25 and same_q >= today:
             target, basis = same_q, f"前年同期（{d.isoformat()}）と同じ時期と推定"
+    if basis.startswith("前回"):
+        # 通期の決算だけ遅く出す会社（中国の会社に多い）は、3か月後ではなく前年の通期決算と同じころになる
+        late = [d for d in history if 25 < (d + timedelta(days=364) - target).days <= 60]
+        if late:
+            target, basis = late[-1] + timedelta(days=364), f"前年同期（{late[-1].isoformat()}）と同じ時期と推定"
     moved = business_day_on_or_before(target, company.get("market", "JP"))
     if moved != target and moved >= today:
         target, basis = moved, basis + "（休日を避けて前の営業日に）"
