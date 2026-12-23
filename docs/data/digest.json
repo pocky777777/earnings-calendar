@@ -1,65 +1,66 @@
 {
- "updated_at": "2026-12-22T21:43:40Z",
+ "updated_at": "2026-12-23T08:44:20Z",
  "points": [
   {
-   "title": "米国の半導体株が大幅安、ナスダックは1.1%下落",
-   "body": "22日の米国株は、対中半導体輸出規制の法案が議会を通ったことを受けて半導体株が売られました。主な半導体株の指数（SOX）は4.6%下げ、AMDは5.8%安、エヌビディアは4.6%安でした。製造装置のラムリサーチやアプライド・マテリアルズも5%を超える下げです。ダウ平均はほぼ横ばいでした。",
+   "title": "日経平均は816円安と続落、アドバンテストが6%下落",
+   "body": "23日の日経平均は6万196円で終えました。米国の半導体輸出規制法案で前日の米ハイテク株が下げた流れを受け、アドバンテストと東京エレクトロンの2社で指数を約478円押し下げました。レーザーテックやディスコも下げましたが、キオクシアは小幅に上がりました。",
    "companies": [
-    "NVDA",
-    "AMD",
-    "LRCX",
-    "AMAT",
-    "KLAC"
+    "6857",
+    "8035",
+    "6920",
+    "6146",
+    "285A"
    ],
    "links": [
     {
-     "source": "WPTF（AP）",
-     "url": "https://www.wptf.com/2026/12/22/the-closing-bell-tech-stocks-fall-and-help-break-wall-streets-4-day-winning-streak/"
+     "source": "財経新聞",
+     "url": "https://www.zaikei.co.jp/article/20261223/883999.html"
     },
     {
-     "source": "MLQ.ai",
-     "url": "https://mlq.ai/news/chip-stocks-sink-56-as-export-bill-nears-trump-amd-and-lam-drop-7/"
+     "source": "LIMO",
+     "url": "https://limo.media/articles/-/155111"
     }
    ]
   },
   {
-   "title": "S&P、エヌビディアの信用格付けを1段階引き下げ",
-   "body": "格付け会社S&Pグローバルが、エヌビディアの長期格付けを「AA」から「AAマイナス」に下げ、見通しも「ネガティブ」のままにしました。輸出規制に違反した可能性をめぐる調査が続くなか、経営陣の監督体制に不備があったとみています。違反はこれまで確認されておらず、財務の基盤は引き続き強いとしています。",
+   "title": "トランプ大統領、半導体の輸出規制法案への署名を明言せず",
+   "body": "米議会が全会一致で可決した法案について、トランプ大統領は「様子を見よう」と述べ、署名するかどうかを決めていません。半導体株が大きく下がるおそれも気にしています。成立すると、エヌビディアの「Blackwell」などの高性能品は、中国国内の企業への輸出許可が出せなくなります。",
    "companies": [
     "NVDA"
    ],
    "links": [
     {
-     "source": "ニューズウィーク日本版（ロイター）",
-     "url": "https://www.newsweekjapan.jp/articles/-/344187"
+     "source": "ABC News（GMA）",
+     "url": "https://www.goodmorningamerica.com/news/story/trump-noncommittal-signing-chip-export-control-bill-congress-139132170"
     }
    ]
   },
   {
-   "title": "EUとオランダ、米国の半導体装置規制に反発",
-   "body": "米議会を通った、中国向けの製造装置の販売や保守を制限する法案に、EUのコスタ大統領とオランダのイェッテン首相がそろって反対を示しました。ASMLは、すぐに事業は変わらないものの、中国での保守の仕事が弱まるおそれがあるとしています。法案が法律になるには、トランプ大統領の署名が必要です。",
+   "title": "エヌビディア、行き先が心配な半導体は「売らずに貸す」方針",
+   "body": "フアンCEOが、輸出の抜け穴を防ぐための見直しを説明しました。流通の途中に疑問がある場合は、機器を売らずに自社で持ったまま貸し出し、廃棄まで追跡します。法令順守の責任者を経営陣に加え、取締役会にも直接報告させる計画です。",
    "companies": [
-    "ASML"
+    "NVDA"
    ],
    "links": [
     {
-     "source": "WSLS（AP）",
-     "url": "https://www.wsls.com/business/2026/12/22/european-union-and-the-netherlands-push-back-on-new-us-chip-restrictions-in-latest-trade-dispute/"
+     "source": "WTBX（ロイター）",
+     "url": "https://wtbx.com/2026/12/22/nvidia-ceo-huang-details-compliance-overhaul-to-rebuild-trust-curb-export-leaks/"
     }
    ]
   },
   {
-   "title": "インテルのAI半導体、中国大手3社から大口の購入約束か",
-   "body": "アリババ、バイトダンス、テンセントの3社が、インテルのAI向けGPU「Crescent Island」を200万個以上、160億〜220億ドル分買う約束をしたとロイターが伝えました。まだ確定した注文ではなく、量産は2027年4〜6月期の見込みです。米国の輸出規制や中国側の輸入制限で、計画が変わる可能性もあります。",
+   "title": "イビデン、AI向け基板の生産能力が2035年までほぼ予約済み",
+   "body": "イビデンの社長がブルームバーグの取材に、計画中の分も含めたAI向け基板の生産能力が2035年までほぼ埋まっていると話しました。主な客はエヌビディア、インテル、AMDなどです。2030年までに能力を2倍にする目標ですが、数字は会社の見通しで、22日の株価は5%ほど下げました。",
    "companies": [
+    "4062",
+    "NVDA",
     "INTC",
-    "BABA",
-    "0700.HK"
+    "AMD"
    ],
    "links": [
     {
-     "source": "Tom's Hardware",
-     "url": "https://www.tomshardware.com/tech-industry/artificial-intelligence/intel-reportedly-lands-up-to-usd22-billion-in-crescent-island-ai-gpu-commitments-from-chinese-cloud-giants-alibaba-bytedance-and-tencent-said-to-want-over-two-million-accelerators"
+     "source": "The Inference",
+     "url": "https://theinference.org/article/nvidia-supplier-ibiden-says-ai-substrate-capacity-is-nearly-booked-through-2035"
     }
    ]
   }
