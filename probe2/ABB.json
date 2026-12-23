@@ -1,0 +1,12 @@
+[
+{
+"url": "https://global.abb/group/en/investors",
+"render": false,
+"error": "接続できませんでした: HTTPSConnectionPool(host='www.abb.com', port=443): Read timed out. (read timeout=25)"
+},
+{
+"url": "https://global.abb/",
+"render": false,
+"error": "接続できませんでした: HTTPSConnectionPool(host='www.abb.com', port=443): Read timed out. (read timeout=25)"
+}
+]

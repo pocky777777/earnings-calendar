@@ -1,0 +1,12 @@
+[
+{
+"url": "https://www.novartis.com/investors",
+"render": false,
+"error": "HTTP 403: https://www.novartis.com/investors"
+},
+{
+"url": "https://www.novartis.com/",
+"render": false,
+"error": "HTTP 403: https://www.novartis.com/"
+}
+]
