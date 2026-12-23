@@ -8,7 +8,7 @@ on:
   workflow_dispatch: {}
   push:   # 今日のポイント・日本語訳・重要度が届いたら、すぐページに反映する
     branches: [main]
-    paths: ["docs/data/digest.json", "docs/data/news_ja.json", "docs/data/news_importance.json"]
+    paths: ["docs/data/digest*.json", "docs/data/news_ja.json", "docs/data/news_importance.json"]
 
 permissions:
   contents: write
@@ -32,7 +32,9 @@ jobs:
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add docs/data/news.json docs/data/news_car.json docs/data/news docs/news.html docs/car-news.html docs/news docs/sitemap.xml
+          git add docs/data/news.json docs/data/news docs/news.html docs/news docs/sitemap.xml
+          # ほかの業種の分（news_業種.json、日ごとの data/news_業種/、業種-news.html、業種-news/）
+          git add docs/data/news_* docs/*-news.html docs/*-news
           git diff --cached --quiet || git commit -m "AI半導体ニュースを更新 $(date -u +'%Y-%m-%d %H:%M') UTC"
           # ほかの更新と同時になったら、取り込み直してもう一度送る
           for i in 1 2 3 4 5; do git pull --rebase && git push && exit 0; sleep 5; done

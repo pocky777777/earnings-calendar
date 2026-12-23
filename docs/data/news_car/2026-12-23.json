@@ -1,0 +1,101 @@
+{
+ "date": "2026-12-23",
+ "items": [
+  {
+   "title": "It takes a robot to know a robotaxi",
+   "url": "https://www.koreaherald.com/article/10978315",
+   "source": "The Korea Herald",
+   "lang": "en",
+   "topic": "無人タクシー・バス",
+   "companies": [],
+   "seen": "2026-12-23T02:45:00Z",
+   "others": [],
+   "ja": "ロボットだから分かるロボタクシー、現代自動車グループがCESの予告動画",
+   "imp": 1
+  },
+  {
+   "title": "どんなバスでも自動運転車に 開発したつくば市の企業を茨城県が表彰 [茨城県]",
+   "url": "https://www.asahi.com/articles/ASVDQ3F8DVDQUJHB003M.html",
+   "source": "朝日新聞",
+   "lang": "ja",
+   "topic": "無人タクシー・バス",
+   "companies": [],
+   "seen": "2026-12-22T22:00:00Z",
+   "others": [],
+   "imp": 1
+  },
+  {
+   "title": "Improper ADAS use while driving linked to crashes",
+   "url": "https://www.taipeitimes.com/News/taiwan/archives/2026/12/23/2003869961",
+   "source": "Taipei Times",
+   "lang": "en",
+   "topic": "規制・安全",
+   "companies": [],
+   "seen": "2026-12-22T20:30:00Z",
+   "others": [],
+   "ja": "運転支援の不適切な使い方が事故につながる、台湾の交通部が注意",
+   "imp": 2
+  },
+  {
+   "title": "Uber and WeRide expand self-driving vehicle partnership to London",
+   "url": "https://techcrunch.com/2026/12/22/uber-and-weride-expand-self-driving-vehicle-partnership-to-london/",
+   "source": "TechCrunch",
+   "lang": "en",
+   "topic": "無人タクシー・バス",
+   "companies": [
+    "UBER",
+    "WRD"
+   ],
+   "seen": "2026-12-22T17:45:00Z",
+   "others": [],
+   "ja": "ウーバーとウィーライド、自動運転の提携をロンドンに拡大",
+   "imp": 3
+  }
+ ],
+ "digest": {
+  "updated_at": "2026-12-23T03:20:00Z",
+  "points": [
+   {
+    "title": "ウーバーとウィーライド、ロンドンで自動運転の準備を開始",
+    "body": "ウーバーは22日、中国のウィーライドがロンドンで地図づくりと試験走行を始めると発表しました。車は数週間のうちに持ち込む予定です。英国政府が進める自動運転の試験運行の一部で、ロンドンにはまだ有料の無人タクシーはありません。両社はアブダビとドバイですでに一緒に運行しています。",
+    "companies": [
+     "UBER",
+     "WRD"
+    ],
+    "links": [
+     {
+      "source": "TechCrunch",
+      "url": "https://techcrunch.com/2026/12/22/uber-and-weride-expand-self-driving-vehicle-partnership-to-london/"
+     }
+    ]
+   },
+   {
+    "title": "台湾、運転支援の使い過ぎに注意　追突の6割弱が搭載車",
+    "body": "台湾の交通部は、運転支援の機能に頼りすぎないよう呼びかけました。高速道路の作業車への追突は2021年から2026年9月までに737件あり、うち425件が運転支援の付いた車でした。メーカーには販売員の教育を、販売店には使い方の案内を求めています。テスラについては近年同じ事故が見つかっていないとしています。",
+    "companies": [
+     "TSLA"
+    ],
+    "links": [
+     {
+      "source": "Taipei Times",
+      "url": "https://www.taipeitimes.com/News/taiwan/archives/2026/12/23/2003869961"
+     }
+    ]
+   },
+   {
+    "title": "現代自動車、CESで無人タクシーの乗車体験を用意",
+    "body": "現代自動車グループが、年明けのCES 2027に向けた予告動画を公開しました。人型ロボットのアトラスが、無人タクシーに乗る人のシートベルトを確かめる内容です。グループのモーショナルは12月2日から、ラスベガスでウーバーを通じた無人タクシーの営業を始めており、会場に来た人が乗れるようにする計画です。",
+    "companies": [
+     "005380.KS",
+     "UBER"
+    ],
+    "links": [
+     {
+      "source": "The Korea Herald",
+      "url": "https://www.koreaherald.com/article/10978315"
+     }
+    ]
+   }
+  ]
+ }
+}

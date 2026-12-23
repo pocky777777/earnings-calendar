@@ -175,3 +175,20 @@ GitHub からも家庭の回線からも、自動取得であることを名乗�
 ## 共有したときの画像
 
 XやLINEにリンクを貼ったときに出る画像は `scraper/og.py` が作ります。会社ごとのページ（会社名・次回の決算日・確定/予想）と今週の決算のページは専用の画像（`docs/c/og/`）で、毎晩の更新で変わったものだけ書き直します。ほかのページは共通の `docs/og.png` です。文字は Noto Sans JP（SIL Open Font License、`scraper/fonts/OFL.txt`）を必要な字だけに絞ったものを使っています。
+
+## 業種を足す
+
+業種（半導体・AI、自動運転など）ごとに、カレンダー・今週の決算・株価の反応・決算の解説・ニュース・会社一覧がそろいます。足すときに直す場所は次のとおりです。
+
+| 場所 | 書くもの |
+|---|---|
+| `companies.json` | `industries` に業種、会社ごとに `industry` と `category`。両方の業種に載せる会社は `also` |
+| `news_config.json` | `company_aliases`（全社） |
+| `scraper/pages.py` | `INDUSTRY_NAV`、`INDUSTRY_PAGE`、`CAT_DESC`、`index_page` の紹介文 |
+| `docs/index.html`・`docs/app.js` | 業種の切り替え、`STAGES`、`CAT_INFO` |
+| `scraper/news.py` | `INDUSTRY_NEWS`（載せる見出しの言葉と話題） |
+| `scraper/news_images.py` | `INDUSTRY_TABLES`（見出しに添える写真） |
+| `docs/data/analysis_more.json` | 決算の解説と見どころ。`analysis.json`（半導体、毎週作り直す）と同じ形 |
+| `docs/data/digest_業種.json` | ニュースの「今日のポイント」（任意） |
+
+自動更新（`.github/workflows`）は直さなくて大丈夫です。取引時間中に発表する日本の会社は、`usual_time` にいつもの時刻を書くと、発表日の値動きも株価の反応に入ります。

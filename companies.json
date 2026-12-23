@@ -877,6 +877,7 @@
       "category": "製造装置",
       "lang": "ja",
       "tz": "Asia/Tokyo",
+      "usual_time": "14:00",
       "ir_url": "https://www.kokusai-electric.com/ir/",
       "sources": [
         {
@@ -1005,6 +1006,7 @@
       "category": "光・電線",
       "lang": "ja",
       "tz": "Asia/Tokyo",
+      "usual_time": "14:00",
       "ir_url": "https://www.fujikura.co.jp/ir/",
       "sources": [
         {
@@ -1023,6 +1025,7 @@
       "category": "光・電線",
       "lang": "ja",
       "tz": "Asia/Tokyo",
+      "usual_time": "14:00",
       "ir_url": "https://www.furukawaelectric.com/ir/",
       "sources": [
         {
@@ -1094,6 +1097,7 @@
       "category": "基板・電子部品",
       "lang": "ja",
       "tz": "Asia/Tokyo",
+      "usual_time": "14:00",
       "ir_url": "https://corporate.murata.com/ja-jp/ir",
       "sources": [
         {
@@ -1254,6 +1258,7 @@
       "category": "メモリ・素材",
       "lang": "ja",
       "tz": "Asia/Tokyo",
+      "usual_time": "14:00",
       "ir_url": "https://www.tok.co.jp/ir",
       "sources": [
         {
@@ -1433,6 +1438,7 @@
       "role": "related",
       "category": "メモリ・素材",
       "tz": "Asia/Tokyo",
+      "usual_time": "13:00",
       "ir_url": "https://www.hoya.com/investor/",
       "about": "眼鏡レンズの大手で、半導体の回路の原版に使うマスクブランクス（EUV向けを含む）で高いシェアを持っています。",
       "lang": "ja",
@@ -1477,6 +1483,7 @@
       "category": "車をつくる",
       "lang": "ja",
       "tz": "Asia/Tokyo",
+      "usual_time": "14:00",
       "ir_url": "https://global.toyota/jp/ir/",
       "sources": [
         {
@@ -1640,6 +1647,7 @@
       "category": "センサー・部品",
       "lang": "ja",
       "tz": "Asia/Tokyo",
+      "usual_time": "11:00",
       "ir_url": "https://www.denso.com/jp/ja/about-us/investors/",
       "sources": [
         {
@@ -1660,6 +1668,7 @@
       "category": "センサー・部品",
       "lang": "ja",
       "tz": "Asia/Tokyo",
+      "usual_time": "12:00",
       "ir_url": "https://www.sony.com/ja/SonyInfo/IR/",
       "sources": [
         {
@@ -1909,6 +1918,7 @@
       "category": "車をつくる",
       "lang": "ja",
       "tz": "Asia/Tokyo",
+      "usual_time": "13:00",
       "ir_url": "https://www.subaru.co.jp/ir/",
       "sources": [
         {
@@ -1927,6 +1937,7 @@
       "category": "車をつくる",
       "lang": "ja",
       "tz": "Asia/Tokyo",
+      "usual_time": "14:00",
       "ir_url": "https://www.isuzu.co.jp/company/investor/",
       "sources": [
         {
@@ -1968,6 +1979,7 @@
       "category": "車をつくる",
       "lang": "ja",
       "tz": "Asia/Tokyo",
+      "usual_time": "14:00",
       "ir_url": "https://www.komatsu.jp/ja/ir",
       "sources": [
         {
@@ -2044,6 +2056,7 @@
       "category": "自動運転サービス",
       "lang": "ja",
       "tz": "Asia/Tokyo",
+      "usual_time": "13:00",
       "ir_url": "https://group.ntt/jp/ir/",
       "sources": [
         {
@@ -2143,6 +2156,7 @@
       "category": "センサー・部品",
       "lang": "ja",
       "tz": "Asia/Tokyo",
+      "usual_time": "13:00",
       "ir_url": "https://www.aisin.com/jp/investors/",
       "sources": [
         {
@@ -2235,6 +2249,7 @@
       "category": "センサー・部品",
       "lang": "ja",
       "tz": "Asia/Tokyo",
+      "usual_time": "13:00",
       "ir_url": "https://www.signal.co.jp/ir/",
       "sources": [
         {

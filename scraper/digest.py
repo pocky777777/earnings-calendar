@@ -1,7 +1,7 @@
-"""「今日のポイント」（docs/data/digest.json）、見出しの日本語訳（docs/data/news_ja.json）、
+"""「今日のポイント」（半導体は docs/data/digest.json、ほかの業種は digest_car.json など）、見出しの日本語訳（docs/data/news_ja.json）、
 重要度（docs/data/news_importance.json）の下ごしらえと点検。
 
-3つのファイルは 定期タスクが1日2回書く。ページにするのは scraper/news.py。
+どのファイルも定期タスクが1日2回書く。ページにするのは scraper/news.py。
 ニュースの見出し（news.json）は GitHub Actions が2時間ごとに書くので、ぶつからないようファイルを分けている。
 
 使い方:
@@ -15,7 +15,8 @@ import re
 import sys
 from datetime import datetime, timedelta, timezone
 
-from scraper.news import CAR_STORE, COMPANIES, DIGEST, IMP_NAME, IMPORTANCE, STORE, TRANS, _t, load_json
+from scraper.news import COMPANIES, IMP_NAME, IMPORTANCE, INDUSTRY_NEWS, TRANS, _t, digest_path, load_json, store_path
+from scraper.pages import INDUSTRY_NAV
 
 JA = re.compile(r"[ぁ-んァ-ヶ一-龠]")
 
@@ -46,9 +47,9 @@ def problems(digest: dict, trans: dict, ids: set[str], importance: dict | None =
 
 
 def main(argv: list[str]) -> int:
-    chip = load_json(STORE, {"items": []})["items"]
-    seen = {i["url"] for i in chip}   # 訳と重要度は自動運転のニュースにも付ける。両方に載る見出しは1回だけ
-    items = chip + [i for i in load_json(CAR_STORE, {"items": []})["items"] if i["url"] not in seen]
+    industries = ["chip", *INDUSTRY_NEWS]
+    stores = {k: load_json(store_path(k), {"items": []})["items"] for k in industries}
+    items = list({i["url"]: i for k in industries for i in stores[k]}.values())   # いくつかの業種に載る見出しは1回だけ
     trans = load_json(TRANS, {})
     importance = load_json(IMPORTANCE, {})
     if "--todo" in argv:
@@ -61,9 +62,11 @@ def main(argv: list[str]) -> int:
         for i in items:
             if i["url"] not in importance:
                 print(json.dumps({"url": i["url"], "title": i["title"]}, ensure_ascii=False))
-        print("## 直近24時間の見出し")
-        for i in sorted(chip, key=lambda i: i["seen"], reverse=True):   # 「今日のポイント」は半導体の見出しから書く
-            if now - _t(i["seen"]) <= timedelta(hours=24):
+        for k in industries:   # 「今日のポイント」は業種ごとに、その業種の見出しから書く
+            print(f"## 直近24時間の見出し：{INDUSTRY_NAV[k]['name']}（ポイントは {digest_path(k).name}）")
+            for i in sorted(stores[k], key=lambda i: i["seen"], reverse=True):
+                if now - _t(i["seen"]) > timedelta(hours=24):
+                    continue
                 print(f"{i['seen']} [{i['topic']}] {trans.get(i['url'], i['title'])}（{i['source']}、ほか{len(i['others'])}媒体）{i['url']}")
         return 0
     urls = {i["url"] for i in items}
@@ -71,7 +74,11 @@ def main(argv: list[str]) -> int:
     importance = {u: v for u, v in importance.items() if u in urls}
     companies = json.loads(COMPANIES.read_text(encoding="utf-8"))
     companies = companies if isinstance(companies, list) else companies["companies"]
-    bad = problems(load_json(DIGEST, {}), trans, {c["id"] for c in companies}, importance)
+    ids = {c["id"] for c in companies}
+    bad = problems(load_json(digest_path("chip"), {}), trans, ids, importance)
+    for k in INDUSTRY_NEWS:   # ほかの業種のポイントは、書くことがない日もあるので、あるときだけ見る
+        if digest_path(k).exists():
+            bad += [f"{digest_path(k).name}: {x}" for x in problems(load_json(digest_path(k), {}), {}, ids)]
     if bad:
         print("\n".join(bad))
         return 1

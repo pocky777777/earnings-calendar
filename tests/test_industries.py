@@ -65,3 +65,35 @@ def test_car_news_rules():
     assert got and got["topic"] == "無人タクシー・バス"
     assert pick("トヨタ自動車、新型SUVを来春に発売すると発表") is None
     assert pick("Tesla robotaxi crash prompts NHTSA investigation", "en")["topic"] == "規制・安全"
+
+
+def test_every_industry_has_the_same_depth():
+    """どの業種にも、解説・ニュースの決まりがそろっていて、解説に出てくる会社はサイトにある。"""
+    from datetime import date
+    from scraper.news import INDUSTRY_NEWS
+    from scraper.news_images import DIR, INDUSTRY_TABLES, credits
+    from scraper.pages import INDUSTRY_NAV, MORE
+    more = json.loads(MORE.read_text(encoding="utf-8"))
+    ids = {c["id"] for c in CFG["companies"]}
+    seen = set()
+    for i in set(INDUSTRY_NAV) - {"chip"}:
+        assert i in INDUSTRY_NEWS and i in INDUSTRY_TABLES and i in more, i
+        rules, topics, rest = INDUSTRY_TABLES[i]
+        for n in {n for _, v in rules for n in v} | {n for v in topics.values() for n in v} | set(rest):
+            assert n in credits() and (DIR / f"{n}.webp").exists(), n
+        for a in more[i]["items"]:
+            assert a["id"] not in seen, a["id"]
+            seen.add(a["id"])
+            date.fromisoformat(a["date"])
+            assert set(a["companies"]) <= ids and 1 <= len(a["watch"]) <= 3 and a["impact"], a["id"]
+            assert {n["id"] for x in a["impact"] for n in x["names"]} <= ids, a["id"]
+            assert not a["done"] or (a["verdict"]["grade"] in ("good", "mixed", "bad") and a["reaction"]["grade"] in ("good", "mixed", "bad") and a["result"]), a["id"]
+        assert all(s["url"].startswith("https://") for s in more[i]["sources"])
+
+
+def test_analysis_from_other_industry_links_to_its_page():
+    from scraper.pages import all_analysis, company_analysis
+    item = {"id": "x1", "date": "2026-11-05", "name": "見本", "when": "", "kind": "earnings", "companies": ["7203"], "done": True, "watch": ["a"], "impact": [],
+            "verdict": {"grade": "good", "label": "b", "text": "c"}, "reaction": {"grade": "good", "label": "b", "text": "c"}, "result": "d"}
+    html = company_analysis({"id": "7203"}, all_analysis({"items": []}, {"car": {"items": [item]}}))
+    assert "../car-analysis.html#x1" in html

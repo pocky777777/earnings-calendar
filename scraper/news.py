@@ -23,7 +23,7 @@ from pathlib import Path
 from urllib.parse import urlparse
 
 from scraper import news_images
-from scraper.pages import BRAND, DOCS, JST, ROOT, SITE, esc, jp_date, page_shell
+from scraper.pages import BRAND, DOCS, INDUSTRY_NAV, JST, ROOT, SITE, esc, jp_date, page_shell
 
 CONFIG = ROOT / "news_config.json"
 COMPANIES = ROOT / "companies.json"
@@ -33,8 +33,6 @@ TRANS = DOCS / "data" / "news_ja.json"   # 英語の見出しの日本語訳 {UR
 IMPORTANCE = DOCS / "data" / "news_importance.json"   # 見出しの重要度 {URL: 3（大）・2（中）・1（小）}
 IMP_NAME = {3: "大", 2: "中", 1: "小"}
 PAGE = DOCS / "news.html"
-CAR_STORE = DOCS / "data" / "news_car.json"   # 自動運転の見出し
-CAR_PAGE = DOCS / "car-news.html"
 
 BASE = "https://storage.googleapis.com/data.gdeltproject.org/gdeltv2/"   # data.gdeltproject.org の実体（https で読める）
 FEEDS = {   # 名前: (最新ファイルの案内, ファイル名の終わり)。translation は英語以外のニュース
@@ -79,7 +77,28 @@ CAR_TOPICS = [
     ("半導体・センサー", re.compile(r"半導体|チップ|センサー|LiDAR|カメラ|\bchips?\b|semiconductor|sensor|lidar|radar|camera", re.I)),
     ("車・運転支援", re.compile(r"新型|搭載|運転支援|レベル|\bADAS\b|\bFSD\b|Full Self-Driving|hands-free|driver assist|Level [234]|model", re.I)),
 ]
-CAR_ORDER = [t for t, _ in CAR_TOPICS] + [OTHER_TOPIC]
+
+# 半導体・AI 以外の業種のニュースのページ。ファイルは、見出しが news_業種.json、今日のポイントが digest_業種.json、
+# 日ごとの記録が data/news_業種/ と 業種-news/ にある（業種の名前は companies.json の industries の id）
+# noise（任意）に当たる見出しは載せない
+INDUSTRY_NEWS = {
+    "car": {
+        "ja": CAR_JA, "en": CAR_EN, "topics": CAR_TOPICS, "about": "自動運転と無人タクシー、運転支援",
+        "title": "無人タクシー・運転支援・LiDAR", "examples": "規制・安全、株価・決算、センサー",
+    },
+}
+
+
+def topic_order(industry: str) -> list[str]:
+    return TOPIC_ORDER if industry == "chip" else [t for t, _ in INDUSTRY_NEWS[industry]["topics"]] + [OTHER_TOPIC]
+
+
+def store_path(industry: str) -> Path:
+    return STORE if industry == "chip" else DOCS / "data" / f"news_{industry}.json"
+
+
+def digest_path(industry: str) -> Path:
+    return DIGEST if industry == "chip" else DOCS / "data" / f"digest_{industry}.json"
 
 
 def load_json(path: Path, default):
@@ -135,10 +154,10 @@ class Rules:
         if len(title) < 10 or NOISE.search(title):
             return None
         comps = self.companies(title)
-        if self.industry == "car":
-            if not (CAR_JA if lang == "ja" else CAR_EN).search(title):
+        if own := INDUSTRY_NEWS.get(self.industry):
+            if not own[lang].search(title) or ("noise" in own and own["noise"].search(title)):
                 return None
-            topics = CAR_TOPICS
+            topics = own["topics"]
         else:
             if not (CORE_JA if lang == "ja" else CORE_EN).search(title) and not self.chip & set(comps):
                 return None
@@ -340,11 +359,11 @@ def filters_html(order: list[str] = TOPIC_ORDER) -> str:
       <p class="panel next-body muted" id="news-empty" hidden>この条件のニュースはありません。</p>"""
 
 
-def notes_html(photos: bool = True) -> str:
+def notes_html(industry: str = "chip") -> str:
     credit_html = "".join(f'<li><a href="{esc(c["source"])}" target="_blank" rel="noopener">{esc(c["title"])}</a>（{esc(c["author"])}、{esc(c["license"])}）</li>'
-                          for c in news_images.credits().values())
-    return f"""      <p class="note">見出しを押すと元の記事が開きます（会員限定の記事もあります）。時刻は記事が見つかった日本時間で、公開から少し遅れることがあります。話題と会社名は見出しの言葉から自動で付けているので、まちがうことがあります。英語の見出しの日本語訳と重要度は1日2回まとめて付けます。重要度は「大」が業界全体や多くの銘柄に関わるもの、「中」が個別の会社に関わるもの、「小」が背景や読み物などの目安です。まだ付いていない新しい見出しは「すべて」のときだけ表示します。ニュースのデータは <a href="https://www.gdeltproject.org/" target="_blank" rel="noopener">The GDELT Project</a> を利用しています。</p>""" + (f"""
-      <details class="note news-credits"><summary>見出しの横の写真について</summary><p>内容に合わせて自動で選んだイメージ画像で、記事の写真ではありません。写っている製品・建物・場所が、その記事のものとは限りません。すべて Wikimedia Commons の、自由に使える写真（CC0・パブリックドメイン）を小さく切り抜いて使っています。</p><ul>{credit_html}</ul></details>""" if photos else "")
+                          for c in news_images.credits_for(industry).values())
+    return f"""      <p class="note">見出しを押すと元の記事が開きます（会員限定の記事もあります）。時刻は記事が見つかった日本時間で、公開から少し遅れることがあります。話題と会社名は見出しの言葉から自動で付けているので、まちがうことがあります。英語の見出しの日本語訳と重要度は1日2回まとめて付けます。重要度は「大」が業界全体や多くの銘柄に関わるもの、「中」が個別の会社に関わるもの、「小」が背景や読み物などの目安です。まだ付いていない新しい見出しは「すべて」のときだけ表示します。ニュースのデータは <a href="https://www.gdeltproject.org/" target="_blank" rel="noopener">The GDELT Project</a> を利用しています。</p>
+      <details class="note news-credits"><summary>見出しの横の写真について</summary><p>内容に合わせて自動で選んだイメージ画像で、記事の写真ではありません。写っている製品・建物・場所が、その記事のものとは限りません。すべて Wikimedia Commons の、自由に使える写真（CC0・パブリックドメイン）を小さく切り抜いて使っています。</p><ul>{credit_html}</ul></details>"""
 
 
 def news_page(store: dict, companies: list[dict], digest: dict | None = None, trans: dict | None = None,
@@ -354,9 +373,10 @@ def news_page(store: dict, companies: list[dict], digest: dict | None = None, tr
     comp = {c["id"]: c["name"] for c in companies}
     gen = _t(store["generated_at"]).astimezone(JST)
     items = sorted(store["items"], key=lambda i: i["seen"], reverse=True)
-    car = industry == "car"
-    order = CAR_ORDER if car else TOPIC_ORDER
-    images = {} if car else news_images.assign(items, trans)   # 用意してある写真は半導体のものなので、自動運転には付けない
+    order = topic_order(industry)
+    images = news_images.assign(items, trans, industry)
+    nav = INDUSTRY_NAV[industry]
+    pre, name = nav["pre"], nav["news"]
     recent = [i for i in items if _t(store["generated_at"]) - _t(i["seen"]) <= timedelta(hours=24)]
 
     def li(i: dict) -> str:
@@ -380,38 +400,33 @@ def news_page(store: dict, companies: list[dict], digest: dict | None = None, tr
         days.setdefault(_t(i["seen"]).astimezone(JST).date(), []).append(i)
     day_html = "".join(f"""
       <section class="panel news-day" aria-labelledby="d-{d}">
-        <div class="panel-head"><h2 id="d-{d}">{jp_date(d)}</h2><span class="muted small"><span class="news-count">{len(v)}</span>本{f'・<a href="news/{d}.html">この日のページ</a>' if d in archived else ""}</span></div>
+        <div class="panel-head"><h2 id="d-{d}">{jp_date(d)}</h2><span class="muted small"><span class="news-count">{len(v)}</span>本{f'・<a href="{pre}news/{d}.html">この日のページ</a>' if d in archived else ""}</span></div>
         <ul class="news-list">{"".join(li(i) for i in v)}</ul>
       </section>""" for d, v in days.items()) or '<section class="panel"><p class="next-body muted">まだニュースがありません。</p></section>'
 
     archive_html = f"""
       <section class="panel" aria-labelledby="arc-h">
-        <div class="panel-head"><h2 id="arc-h">過去のニュース</h2><a class="small" href="news/">日付の一覧</a></div>
-        <p class="next-body news-cos">{"".join(f'<a class="news-co" href="news/{d}.html">{d.month}月{d.day}日</a>' for d in archived[:14])}</p>
+        <div class="panel-head"><h2 id="arc-h">過去のニュース</h2><a class="small" href="{pre}news/">日付の一覧</a></div>
+        <p class="next-body news-cos">{"".join(f'<a class="news-co" href="{pre}news/{d}.html">{d.month}月{d.day}日</a>' for d in archived[:14])}</p>
       </section>""" if archived else ""
     when = f"{gen.year}年{gen.month}月{gen.day}日 {_hm(gen)}"
     title = f"AI半導体ニュースまとめ（{gen.month}月{gen.day}日更新）｜エヌビディア・TSMC・メモリ・データセンター｜{BRAND}"
     desc = ("AI半導体とデータセンターのニュースの見出しを、国内外の媒体から2時間ごとに自動で集めています。1日2回の「今日のポイント」と英語の見出しの日本語訳つき。"
             "輸出規制、株価・決算、メモリ、製造装置などの話題ごとに絞り込め、関連する会社の決算発表日も確認できます。")
-    if car:
-        title = f"自動運転ニュースまとめ（{gen.month}月{gen.day}日更新）｜無人タクシー・運転支援・LiDAR｜{BRAND}"
-        desc = "自動運転と無人タクシー、運転支援のニュースの見出しを、国内外の媒体から自動で集めています。規制・安全、株価・決算、センサーなどの話題ごとに絞り込め、関連する会社の決算発表日も確認できます。"
-        body = f"""    <nav class="crumbs small"><a href="./car.html">カレンダー</a> › 自動運転ニュース</nav>
-    <h1>自動運転ニュース</h1>
-    <p class="lead">国内外の媒体から、自動運転と無人タクシー、運転支援に関する見出しを集めています。最終更新は{when}（日本時間）、新しいものから7日分を載せています。会社名を押すと決算発表日のページが開きます。</p>
-    <div class="company-main">{summary}{filters_html(order)}{day_html}
-{notes_html(photos=False)}
+    lead = "AI半導体とデータセンター"
+    if own := INDUSTRY_NEWS.get(industry):
+        lead = own["about"]
+        title = f"{name}まとめ（{gen.month}月{gen.day}日更新）｜{own['title']}｜{BRAND}"
+        desc = (f"{lead}のニュースの見出しを、国内外の媒体から2時間ごとに自動で集めています。1日2回の「今日のポイント」と英語の見出しの日本語訳つき。"
+                f"{own['examples']}などの話題ごとに絞り込め、関連する会社の決算発表日も確認できます。")
+    body = f"""    <nav class="crumbs small"><a href="./{nav["home"]}">カレンダー</a> › {name}</nav>
+    <h1>{name}</h1>
+    <p class="lead">国内外の媒体から、{lead}に関する見出しを2時間ごとに集めています。最終更新は{when}（日本時間）、このページには新しいものから7日分を載せ、それより前は<a href="{pre}news/">日ごとのページ</a>に残します。会社名を押すと決算発表日のページが開きます。</p>
+    <div class="company-main">{digest_html(digest or {}, comp, _t(store["generated_at"]))}{summary}{filters_html(order)}{day_html}{archive_html}
+{notes_html(industry)}
     </div>
     <script src="news.js?v=2" defer></script>"""
-        return page_shell(title, desc, f"{SITE}car-news.html", body, depth="", industry="car")
-    body = f"""    <nav class="crumbs small"><a href="./">カレンダー</a> › AI半導体ニュース</nav>
-    <h1>AI半導体ニュース</h1>
-    <p class="lead">国内外の媒体から、AI半導体とデータセンターに関する見出しを2時間ごとに集めています。最終更新は{when}（日本時間）、このページには新しいものから7日分を載せ、それより前は<a href="news/">日ごとのページ</a>に残します。会社名を押すと決算発表日のページが開きます。</p>
-    <div class="company-main">{digest_html(digest or {}, comp, _t(store["generated_at"]))}{summary}{filters_html()}{day_html}{archive_html}
-{notes_html()}
-    </div>
-    <script src="news.js?v=2" defer></script>"""
-    return page_shell(title, desc, f"{SITE}news.html", body, depth="")
+    return page_shell(title, desc, f"{SITE}{pre}news.html", body, depth="", industry=industry)
 
 
 def refresh(path: Path, rules: Rules, fetch: bool) -> dict | None:
@@ -442,18 +457,19 @@ def main(argv: list[str]) -> int:
     cfg = load_config()
     companies = json.loads(COMPANIES.read_text(encoding="utf-8"))
     companies = companies if isinstance(companies, list) else companies["companies"]
-    store = refresh(STORE, Rules(cfg), fetch)
-    if store is None:
-        return 1   # どちらも読めなければ前回のページを残し、Actions を失敗にして気づけるようにする
+    trans, importance = load_json(TRANS, {}), load_json(IMPORTANCE, {})
     from scraper import news_archive   # news_archive もこのファイルを使うので、ここで読み込む
-    digest, trans, importance = load_json(DIGEST, {}), load_json(TRANS, {}), load_json(IMPORTANCE, {})
-    days = news_archive.update(store, companies, digest, trans, importance, KEEP)
-    PAGE.write_text(news_page(store, companies, digest, trans, importance, days), encoding="utf-8")
-    print(f"ニュース {len(store['items'])}本のページを書き出しました")
-    car = refresh(CAR_STORE, Rules(cfg, "car"), fetch)
-    if car:   # 読めなかったときは前回のページを残す
-        CAR_PAGE.write_text(news_page(car, companies, None, trans, importance, industry="car"), encoding="utf-8")
-        print(f"自動運転のニュース {len(car['items'])}本のページを書き出しました")
+    for industry in ["chip", *INDUSTRY_NEWS]:
+        nav = INDUSTRY_NAV[industry]
+        store = refresh(store_path(industry), Rules(cfg, industry), fetch)
+        if store is None:   # 読めなかったときは前回のページを残す
+            if industry == "chip":
+                return 1   # Actions を失敗にして気づけるようにする
+            continue
+        digest = load_json(digest_path(industry), {})
+        days = news_archive.update(store, companies, digest, trans, importance, KEEP, industry=industry)
+        (DOCS / f"{nav['pre']}news.html").write_text(news_page(store, companies, digest, trans, importance, days, industry), encoding="utf-8")
+        print(f"{nav['news']} {len(store['items'])}本のページを書き出しました")
     return 0
 
 

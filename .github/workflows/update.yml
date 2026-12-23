@@ -48,7 +48,7 @@ jobs:
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add docs/data/earnings.json docs/data/results.json docs/c docs/car.html docs/car-week.html docs/car-ranking.html docs/car-analysis.html docs/car.ics docs/flash docs/data/flash.json docs/analysis.html docs/week.html docs/ranking.html docs/calendar.ics docs/sitemap.xml
+          git add docs/data/earnings.json docs/data/results.json docs/data/flash.json docs/c docs/flash docs/*.html docs/*.ics docs/sitemap.xml   # 業種を足しても直さなくてよいよう、まとめて指定する
           git diff --cached --quiet || git commit -m "決算予定日を更新 $(date -u +%Y-%m-%d)"
           # ほかの更新と同時になったら、取り込み直してもう一度送る
           for i in 1 2 3 4 5; do git pull --rebase && git push && exit 0; sleep 5; done

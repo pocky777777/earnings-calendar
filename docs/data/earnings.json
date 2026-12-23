@@ -590,6 +590,7 @@
       "role": "related",
       "category": "製造装置",
       "tz": "Asia/Tokyo",
+      "usual_time": "14:00",
       "ir_url": "https://www.kokusai-electric.com/ir/",
       "about": "成膜装置（バッチ式）の大手。2023年に上場し、メモリ向けの比率が高い会社です。"
     },
@@ -673,6 +674,7 @@
       "role": "related",
       "category": "光・電線",
       "tz": "Asia/Tokyo",
+      "usual_time": "14:00",
       "ir_url": "https://www.fujikura.co.jp/ir/",
       "about": "光ファイバーとケーブルの大手。米国のデータセンター向けの需要で業績が大きく伸びました。"
     },
@@ -684,6 +686,7 @@
       "role": "related",
       "category": "光・電線",
       "tz": "Asia/Tokyo",
+      "usual_time": "14:00",
       "ir_url": "https://www.furukawaelectric.com/ir/",
       "about": "光ファイバーと電線の大手。データセンター向けの光部品も手がけます。"
     },
@@ -731,6 +734,7 @@
       "role": "related",
       "category": "基板・電子部品",
       "tz": "Asia/Tokyo",
+      "usual_time": "14:00",
       "ir_url": "https://corporate.murata.com/ja-jp/ir",
       "about": "コンデンサー（MLCC）で世界首位の電子部品メーカー。AIサーバーには大量のコンデンサーが使われます。車の動きをつかむセンサーなど、運転支援向けの部品も手がけます。",
       "also": {
@@ -835,6 +839,7 @@
       "role": "related",
       "category": "メモリ・素材",
       "tz": "Asia/Tokyo",
+      "usual_time": "14:00",
       "ir_url": "https://www.tok.co.jp/ir",
       "about": "回路を描く感光材（フォトレジスト）の大手。EUV向けでも高いシェアを持っています。"
     },
@@ -969,6 +974,7 @@
       "role": "related",
       "category": "メモリ・素材",
       "tz": "Asia/Tokyo",
+      "usual_time": "13:00",
       "ir_url": "https://www.hoya.com/investor/",
       "about": "眼鏡レンズの大手で、半導体の回路の原版に使うマスクブランクス（EUV向けを含む）で高いシェアを持っています。",
       "manual": true
@@ -1006,6 +1012,7 @@
       "industry": "car",
       "category": "車をつくる",
       "tz": "Asia/Tokyo",
+      "usual_time": "14:00",
       "ir_url": "https://global.toyota/jp/ir/",
       "about": "世界最大級の自動車メーカー。運転支援の機能を広く売る車に載せていて、日本の自動車株の方向を決める会社です。"
     },
@@ -1112,6 +1119,7 @@
       "industry": "car",
       "category": "センサー・部品",
       "tz": "Asia/Tokyo",
+      "usual_time": "11:00",
       "ir_url": "https://www.denso.com/jp/ja/about-us/investors/",
       "manual": true,
       "about": "自動車部品の世界大手。運転支援用のセンサーや車載コンピューターを手がけます。"
@@ -1125,6 +1133,7 @@
       "industry": "car",
       "category": "センサー・部品",
       "tz": "Asia/Tokyo",
+      "usual_time": "12:00",
       "ir_url": "https://www.sony.com/ja/SonyInfo/IR/",
       "manual": true,
       "about": "画像センサーの世界大手。車の目になる車載カメラ向けにも広げています。"
@@ -1291,6 +1300,7 @@
       "industry": "car",
       "category": "車をつくる",
       "tz": "Asia/Tokyo",
+      "usual_time": "13:00",
       "ir_url": "https://www.subaru.co.jp/ir/",
       "about": "自動車メーカー。2つのカメラで前を見る運転支援「アイサイト」に強みがあります。"
     },
@@ -1303,6 +1313,7 @@
       "industry": "car",
       "category": "車をつくる",
       "tz": "Asia/Tokyo",
+      "usual_time": "14:00",
       "ir_url": "https://www.isuzu.co.jp/company/investor/",
       "manual": true,
       "about": "トラックとバスの大手。自動運転のトラック・バスを2027年度に事業化する計画で、ティアフォーに出資しています。"
@@ -1330,6 +1341,7 @@
       "industry": "car",
       "category": "車をつくる",
       "tz": "Asia/Tokyo",
+      "usual_time": "14:00",
       "ir_url": "https://www.komatsu.jp/ja/ir",
       "about": "建設機械の世界大手。鉱山で走る無人ダンプトラックを実用化していて、導入は累計1,000台に達しました。"
     },
@@ -1380,6 +1392,7 @@
       "industry": "car",
       "category": "自動運転サービス",
       "tz": "Asia/Tokyo",
+      "usual_time": "13:00",
       "ir_url": "https://group.ntt/jp/ir/",
       "about": "通信大手。子会社のNTTモビリティが、自動運転バス・タクシーの導入と遠隔からの運行の支援を手がけます。"
     },
@@ -1445,6 +1458,7 @@
       "industry": "car",
       "category": "センサー・部品",
       "tz": "Asia/Tokyo",
+      "usual_time": "13:00",
       "ir_url": "https://www.aisin.com/jp/investors/",
       "about": "トヨタグループの部品大手。ブレーキなど、自動運転で車を動かす部品や自動駐車を手がけます。"
     },
@@ -1506,6 +1520,7 @@
       "industry": "car",
       "category": "センサー・部品",
       "tz": "Asia/Tokyo",
+      "usual_time": "13:00",
       "ir_url": "https://www.signal.co.jp/ir/",
       "manual": true,
       "about": "信号機の大手。信号の情報を車に伝えるなど、道路の側から自動運転を支えます。"
@@ -2220,8 +2235,9 @@
       "approx": null,
       "source": "https://www.komatsu.jp/ja/ir",
       "checked_at": "2026-12-23T02:57:53Z",
-      "jst": null,
-      "backfill": "yahoo"
+      "jst": "2025-01-31T14:00",
+      "backfill": "yahoo",
+      "jst_guess": true
     },
     {
       "company": "6473",
@@ -2272,8 +2288,9 @@
       "approx": null,
       "source": "https://www.denso.com/jp/ja/about-us/investors/",
       "checked_at": "2026-12-23T01:48:32Z",
-      "jst": null,
-      "backfill": "yahoo"
+      "jst": "2025-01-31T11:00",
+      "backfill": "yahoo",
+      "jst_guess": true
     },
     {
       "company": "6920",
@@ -2298,8 +2315,9 @@
       "approx": null,
       "source": "https://www.aisin.com/jp/investors/",
       "checked_at": "2026-12-23T02:58:04Z",
-      "jst": null,
-      "backfill": "yahoo"
+      "jst": "2025-01-31T13:00",
+      "backfill": "yahoo",
+      "jst_guess": true
     },
     {
       "company": "7735",
@@ -2336,7 +2354,7 @@
       "status": "done",
       "approx": null,
       "source": "https://irbank.net/E31167/reports",
-      "checked_at": "2026-12-23T02:51:55Z",
+      "checked_at": "2026-12-23T03:24:47Z",
       "jst": null
     },
     {
@@ -2362,8 +2380,9 @@
       "approx": null,
       "source": "https://corporate.murata.com/ja-jp/ir",
       "checked_at": "2026-12-21T17:24:20Z",
-      "jst": null,
-      "backfill": "yahoo"
+      "jst": "2025-02-03T14:00",
+      "backfill": "yahoo",
+      "jst_guess": true
     },
     {
       "company": "7741",
@@ -2375,8 +2394,9 @@
       "approx": null,
       "source": "https://www.hoya.com/investor/",
       "checked_at": "2026-12-21T17:31:56Z",
-      "jst": null,
-      "backfill": "yahoo"
+      "jst": "2025-02-03T13:00",
+      "backfill": "yahoo",
+      "jst_guess": true
     },
     {
       "company": "NXPI",
@@ -2496,8 +2516,9 @@
       "approx": null,
       "source": "https://global.toyota/jp/ir/",
       "checked_at": "2026-12-23T01:48:20Z",
-      "jst": null,
-      "backfill": "yahoo"
+      "jst": "2025-02-05T14:00",
+      "backfill": "yahoo",
+      "jst_guess": true
     },
     {
       "company": "ARM",
@@ -2699,8 +2720,9 @@
       "approx": null,
       "source": "https://www.kokusai-electric.com/ir/",
       "checked_at": "2026-12-21T17:24:02Z",
-      "jst": null,
-      "backfill": "yahoo"
+      "jst": "2025-02-07T14:00",
+      "backfill": "yahoo",
+      "jst_guess": true
     },
     {
       "company": "7202",
@@ -2712,8 +2734,9 @@
       "approx": null,
       "source": "https://www.isuzu.co.jp/company/investor/",
       "checked_at": "2026-12-23T02:57:51Z",
-      "jst": null,
-      "backfill": "yahoo"
+      "jst": "2025-02-07T14:00",
+      "backfill": "yahoo",
+      "jst_guess": true
     },
     {
       "company": "7270",
@@ -2725,8 +2748,9 @@
       "approx": null,
       "source": "https://www.subaru.co.jp/ir/",
       "checked_at": "2026-12-23T02:57:50Z",
-      "jst": null,
-      "backfill": "yahoo"
+      "jst": "2025-02-07T13:00",
+      "backfill": "yahoo",
+      "jst_guess": true
     },
     {
       "company": "9432",
@@ -2738,8 +2762,9 @@
       "approx": null,
       "source": "https://group.ntt/jp/ir/",
       "checked_at": "2026-12-23T02:57:59Z",
-      "jst": null,
-      "backfill": "yahoo"
+      "jst": "2025-02-07T13:00",
+      "backfill": "yahoo",
+      "jst_guess": true
     },
     {
       "company": "5803",
@@ -2751,8 +2776,9 @@
       "approx": null,
       "source": "https://www.fujikura.co.jp/ir/",
       "checked_at": "2026-12-21T17:24:13Z",
-      "jst": null,
-      "backfill": "yahoo"
+      "jst": "2025-02-10T14:00",
+      "backfill": "yahoo",
+      "jst_guess": true
     },
     {
       "company": "9434",
@@ -2833,8 +2859,9 @@
       "approx": null,
       "source": "https://www.tok.co.jp/ir",
       "checked_at": "2026-12-21T17:24:34Z",
-      "jst": null,
-      "backfill": "yahoo"
+      "jst": "2025-02-12T14:00",
+      "backfill": "yahoo",
+      "jst_guess": true
     },
     {
       "company": "5706",
@@ -2859,8 +2886,9 @@
       "approx": null,
       "source": "https://www.furukawaelectric.com/ir/",
       "checked_at": "2026-12-21T17:24:14Z",
-      "jst": null,
-      "backfill": "yahoo"
+      "jst": "2025-02-12T14:00",
+      "backfill": "yahoo",
+      "jst_guess": true
     },
     {
       "company": "9984",
@@ -2913,8 +2941,9 @@
       "approx": null,
       "source": "https://www.sony.com/ja/SonyInfo/IR/",
       "checked_at": "2026-12-23T01:48:34Z",
-      "jst": null,
-      "backfill": "yahoo"
+      "jst": "2025-02-13T12:00",
+      "backfill": "yahoo",
+      "jst_guess": true
     },
     {
       "company": "7201",
@@ -3425,7 +3454,7 @@
       "status": "done",
       "approx": null,
       "source": "https://www.horizon.auto/en/investor-relations/calendar",
-      "checked_at": "2026-12-23T02:51:55Z",
+      "checked_at": "2026-12-23T03:24:47Z",
       "jst": "2025-03-21T20:00",
       "jst_guess": true
     },
@@ -3769,8 +3798,9 @@
       "approx": null,
       "source": "https://www.denso.com/jp/ja/about-us/investors/",
       "checked_at": "2026-12-23T01:48:32Z",
-      "jst": null,
-      "backfill": "yahoo"
+      "jst": "2025-04-25T11:00",
+      "backfill": "yahoo",
+      "jst_guess": true
     },
     {
       "company": "7259",
@@ -3782,8 +3812,9 @@
       "approx": null,
       "source": "https://www.aisin.com/jp/investors/",
       "checked_at": "2026-12-23T02:58:04Z",
-      "jst": null,
-      "backfill": "yahoo"
+      "jst": "2025-04-25T13:00",
+      "backfill": "yahoo",
+      "jst_guess": true
     },
     {
       "company": "6301",
@@ -3795,8 +3826,9 @@
       "approx": null,
       "source": "https://www.komatsu.jp/ja/ir",
       "checked_at": "2026-12-23T02:57:53Z",
-      "jst": null,
-      "backfill": "yahoo"
+      "jst": "2025-04-28T14:00",
+      "backfill": "yahoo",
+      "jst_guess": true
     },
     {
       "company": "6501",
@@ -3944,8 +3976,9 @@
       "approx": null,
       "source": "https://corporate.murata.com/ja-jp/ir",
       "checked_at": "2026-12-21T17:24:20Z",
-      "jst": null,
-      "backfill": "yahoo"
+      "jst": "2025-04-30T14:00",
+      "backfill": "yahoo",
+      "jst_guess": true
     },
     {
       "company": "8035",
@@ -4054,8 +4087,9 @@
       "approx": null,
       "source": "https://www.hoya.com/investor/",
       "checked_at": "2026-12-21T17:31:56Z",
-      "jst": null,
-      "backfill": "yahoo"
+      "jst": "2025-05-01T13:00",
+      "backfill": "yahoo",
+      "jst_guess": true
     },
     {
       "company": "AMZN",
@@ -4220,7 +4254,7 @@
       "status": "done",
       "approx": null,
       "source": "https://irbank.net/E31167/reports",
-      "checked_at": "2026-12-23T02:51:55Z",
+      "checked_at": "2026-12-23T03:24:47Z",
       "jst": null
     },
     {
@@ -4356,8 +4390,9 @@
       "approx": null,
       "source": "https://global.toyota/jp/ir/",
       "checked_at": "2026-12-23T01:48:20Z",
-      "jst": null,
-      "backfill": "yahoo"
+      "jst": "2025-05-08T14:00",
+      "backfill": "yahoo",
+      "jst_guess": true
     },
     {
       "company": "9434",
@@ -4490,8 +4525,9 @@
       "approx": null,
       "source": "https://group.ntt/jp/ir/",
       "checked_at": "2026-12-23T02:57:59Z",
-      "jst": null,
-      "backfill": "yahoo"
+      "jst": "2025-05-09T13:00",
+      "backfill": "yahoo",
+      "jst_guess": true
     },
     {
       "company": "4186",
@@ -4503,8 +4539,9 @@
       "approx": null,
       "source": "https://www.tok.co.jp/ir",
       "checked_at": "2026-12-21T17:24:34Z",
-      "jst": null,
-      "backfill": "yahoo"
+      "jst": "2025-05-12T14:00",
+      "backfill": "yahoo",
+      "jst_guess": true
     },
     {
       "company": "5706",
@@ -4529,8 +4566,9 @@
       "approx": null,
       "source": "https://www.furukawaelectric.com/ir/",
       "checked_at": "2026-12-21T17:24:14Z",
-      "jst": null,
-      "backfill": "yahoo"
+      "jst": "2025-05-13T14:00",
+      "backfill": "yahoo",
+      "jst_guess": true
     },
     {
       "company": "5802",
@@ -4555,8 +4593,9 @@
       "approx": null,
       "source": "https://www.fujikura.co.jp/ir/",
       "checked_at": "2026-12-21T17:24:13Z",
-      "jst": null,
-      "backfill": "yahoo"
+      "jst": "2025-05-13T14:00",
+      "backfill": "yahoo",
+      "jst_guess": true
     },
     {
       "company": "5805",
@@ -4581,8 +4620,9 @@
       "approx": null,
       "source": "https://www.kokusai-electric.com/ir/",
       "checked_at": "2026-12-21T17:24:02Z",
-      "jst": null,
-      "backfill": "yahoo"
+      "jst": "2025-05-13T14:00",
+      "backfill": "yahoo",
+      "jst_guess": true
     },
     {
       "company": "7201",
@@ -4661,8 +4701,9 @@
       "approx": null,
       "source": "https://www.sony.com/ja/SonyInfo/IR/",
       "checked_at": "2026-12-23T01:48:34Z",
-      "jst": null,
-      "backfill": "yahoo"
+      "jst": "2025-05-14T12:00",
+      "backfill": "yahoo",
+      "jst_guess": true
     },
     {
       "company": "6971",
@@ -4687,8 +4728,9 @@
       "approx": null,
       "source": "https://www.isuzu.co.jp/company/investor/",
       "checked_at": "2026-12-23T02:57:51Z",
-      "jst": null,
-      "backfill": "yahoo"
+      "jst": "2025-05-14T14:00",
+      "backfill": "yahoo",
+      "jst_guess": true
     },
     {
       "company": "7270",
@@ -4700,8 +4742,9 @@
       "approx": null,
       "source": "https://www.subaru.co.jp/ir/",
       "checked_at": "2026-12-23T02:57:50Z",
-      "jst": null,
-      "backfill": "yahoo"
+      "jst": "2025-05-14T13:00",
+      "backfill": "yahoo",
+      "jst_guess": true
     },
     {
       "company": "AEVA",
@@ -5268,7 +5311,7 @@
       "status": "done",
       "approx": null,
       "source": "https://irbank.net/E31167/reports",
-      "checked_at": "2026-12-23T02:51:55Z",
+      "checked_at": "2026-12-23T03:24:47Z",
       "jst": null
     },
     {
@@ -5281,8 +5324,9 @@
       "approx": null,
       "source": "https://www.komatsu.jp/ja/ir",
       "checked_at": "2026-12-23T02:57:53Z",
-      "jst": null,
-      "backfill": "yahoo"
+      "jst": "2025-07-29T14:00",
+      "backfill": "yahoo",
+      "jst_guess": true
     },
     {
       "company": "6857",
@@ -5375,8 +5419,9 @@
       "approx": null,
       "source": "https://corporate.murata.com/ja-jp/ir",
       "checked_at": "2026-12-21T17:24:20Z",
-      "jst": null,
-      "backfill": "yahoo"
+      "jst": "2025-07-30T14:00",
+      "backfill": "yahoo",
+      "jst_guess": true
     },
     {
       "company": "7201",
@@ -5592,8 +5637,9 @@
       "approx": null,
       "source": "https://www.denso.com/jp/ja/about-us/investors/",
       "checked_at": "2026-12-23T01:48:32Z",
-      "jst": null,
-      "backfill": "yahoo"
+      "jst": "2025-07-31T11:00",
+      "backfill": "yahoo",
+      "jst_guess": true
     },
     {
       "company": "7259",
@@ -5605,8 +5651,9 @@
       "approx": null,
       "source": "https://www.aisin.com/jp/investors/",
       "checked_at": "2026-12-23T02:58:04Z",
-      "jst": null,
-      "backfill": "yahoo"
+      "jst": "2025-07-31T13:00",
+      "backfill": "yahoo",
+      "jst_guess": true
     },
     {
       "company": "8035",
@@ -5727,8 +5774,9 @@
       "approx": null,
       "source": "https://www.hoya.com/investor/",
       "checked_at": "2026-12-21T17:31:56Z",
-      "jst": null,
-      "backfill": "yahoo"
+      "jst": "2025-08-01T13:00",
+      "backfill": "yahoo",
+      "jst_guess": true
     },
     {
       "company": "MGA",
@@ -5905,8 +5953,9 @@
       "approx": null,
       "source": "https://www.tok.co.jp/ir",
       "checked_at": "2026-12-21T17:24:34Z",
-      "jst": null,
-      "backfill": "yahoo"
+      "jst": "2025-08-06T14:00",
+      "backfill": "yahoo",
+      "jst_guess": true
     },
     {
       "company": "7267",
@@ -5931,8 +5980,9 @@
       "approx": null,
       "source": "https://group.ntt/jp/ir/",
       "checked_at": "2026-12-23T02:57:59Z",
-      "jst": null,
-      "backfill": "yahoo"
+      "jst": "2025-08-06T13:00",
+      "backfill": "yahoo",
+      "jst_guess": true
     },
     {
       "company": "LYFT",
@@ -5999,8 +6049,9 @@
       "approx": null,
       "source": "https://www.furukawaelectric.com/ir/",
       "checked_at": "2026-12-21T17:24:14Z",
-      "jst": null,
-      "backfill": "yahoo"
+      "jst": "2025-08-07T14:00",
+      "backfill": "yahoo",
+      "jst_guess": true
     },
     {
       "company": "5803",
@@ -6012,8 +6063,9 @@
       "approx": null,
       "source": "https://www.fujikura.co.jp/ir/",
       "checked_at": "2026-12-21T17:24:13Z",
-      "jst": null,
-      "backfill": "yahoo"
+      "jst": "2025-08-07T14:00",
+      "backfill": "yahoo",
+      "jst_guess": true
     },
     {
       "company": "6315",
@@ -6038,8 +6090,9 @@
       "approx": null,
       "source": "https://www.kokusai-electric.com/ir/",
       "checked_at": "2026-12-21T17:24:02Z",
-      "jst": null,
-      "backfill": "yahoo"
+      "jst": "2025-08-07T14:00",
+      "backfill": "yahoo",
+      "jst_guess": true
     },
     {
       "company": "6758",
@@ -6051,8 +6104,9 @@
       "approx": null,
       "source": "https://www.sony.com/ja/SonyInfo/IR/",
       "checked_at": "2026-12-23T01:48:34Z",
-      "jst": null,
-      "backfill": "yahoo"
+      "jst": "2025-08-07T12:00",
+      "backfill": "yahoo",
+      "jst_guess": true
     },
     {
       "company": "6920",
@@ -6077,8 +6131,9 @@
       "approx": null,
       "source": "https://www.isuzu.co.jp/company/investor/",
       "checked_at": "2026-12-23T02:57:51Z",
-      "jst": null,
-      "backfill": "yahoo"
+      "jst": "2025-08-07T14:00",
+      "backfill": "yahoo",
+      "jst_guess": true
     },
     {
       "company": "7203",
@@ -6090,8 +6145,9 @@
       "approx": null,
       "source": "https://global.toyota/jp/ir/",
       "checked_at": "2026-12-23T01:48:20Z",
-      "jst": null,
-      "backfill": "yahoo"
+      "jst": "2025-08-07T14:00",
+      "backfill": "yahoo",
+      "jst_guess": true
     },
     {
       "company": "7270",
@@ -6103,8 +6159,9 @@
       "approx": null,
       "source": "https://www.subaru.co.jp/ir/",
       "checked_at": "2026-12-23T02:57:50Z",
-      "jst": null,
-      "backfill": "yahoo"
+      "jst": "2025-08-07T13:00",
+      "backfill": "yahoo",
+      "jst_guess": true
     },
     {
       "company": "9984",
@@ -6363,7 +6420,7 @@
       "status": "done",
       "approx": null,
       "source": "https://www.horizon.auto/en/investor-relations/calendar",
-      "checked_at": "2026-12-23T02:51:55Z",
+      "checked_at": "2026-12-23T03:24:47Z",
       "jst": "2025-08-27T20:00",
       "jst_guess": true
     },
@@ -6544,7 +6601,7 @@
       "status": "done",
       "approx": null,
       "source": "https://kabutan.jp/stock/news?code=4440&b=k202510140007",
-      "checked_at": "2026-12-23T02:51:55Z",
+      "checked_at": "2026-12-23T03:24:47Z",
       "jst": null
     },
     {
@@ -6761,7 +6818,7 @@
       "status": "done",
       "approx": null,
       "source": "https://irbank.net/E31167/reports",
-      "checked_at": "2026-12-23T02:51:55Z",
+      "checked_at": "2026-12-23T03:24:47Z",
       "jst": null
     },
     {
@@ -6881,8 +6938,9 @@
       "approx": null,
       "source": "https://www.komatsu.jp/ja/ir",
       "checked_at": "2026-12-23T02:57:53Z",
-      "jst": null,
-      "backfill": "yahoo"
+      "jst": "2025-10-29T14:00",
+      "backfill": "yahoo",
+      "jst_guess": true
     },
     {
       "company": "GOOGL",
@@ -7182,8 +7240,9 @@
       "approx": null,
       "source": "https://www.denso.com/jp/ja/about-us/investors/",
       "checked_at": "2026-12-23T01:48:32Z",
-      "jst": null,
-      "backfill": "yahoo"
+      "jst": "2025-10-31T11:00",
+      "backfill": "yahoo",
+      "jst_guess": true
     },
     {
       "company": "6920",
@@ -7220,8 +7279,9 @@
       "approx": null,
       "source": "https://www.aisin.com/jp/investors/",
       "checked_at": "2026-12-23T02:58:04Z",
-      "jst": null,
-      "backfill": "yahoo"
+      "jst": "2025-10-31T13:00",
+      "backfill": "yahoo",
+      "jst_guess": true
     },
     {
       "company": "7735",
@@ -7245,8 +7305,9 @@
       "approx": null,
       "source": "https://www.hoya.com/investor/",
       "checked_at": "2026-12-21T17:31:56Z",
-      "jst": null,
-      "backfill": "yahoo"
+      "jst": "2025-10-31T13:00",
+      "backfill": "yahoo",
+      "jst_guess": true
     },
     {
       "company": "8035",
@@ -7310,8 +7371,9 @@
       "approx": null,
       "source": "https://group.ntt/jp/ir/",
       "checked_at": "2026-12-23T02:57:59Z",
-      "jst": null,
-      "backfill": "yahoo"
+      "jst": "2025-11-04T13:00",
+      "backfill": "yahoo",
+      "jst_guess": true
     },
     {
       "company": "ALAB",
@@ -7421,8 +7483,9 @@
       "approx": null,
       "source": "https://global.toyota/jp/ir/",
       "checked_at": "2026-12-23T01:48:20Z",
-      "jst": null,
-      "backfill": "yahoo"
+      "jst": "2025-11-05T14:00",
+      "backfill": "yahoo",
+      "jst_guess": true
     },
     {
       "company": "9434",
@@ -7596,8 +7659,9 @@
       "approx": null,
       "source": "https://www.fujikura.co.jp/ir/",
       "checked_at": "2026-12-21T17:24:13Z",
-      "jst": null,
-      "backfill": "yahoo"
+      "jst": "2025-11-07T14:00",
+      "backfill": "yahoo",
+      "jst_guess": true
     },
     {
       "company": "6315",
@@ -7648,8 +7712,9 @@
       "approx": null,
       "source": "https://www.furukawaelectric.com/ir/",
       "checked_at": "2026-12-21T17:24:14Z",
-      "jst": null,
-      "backfill": "yahoo"
+      "jst": "2025-11-10T14:00",
+      "backfill": "yahoo",
+      "jst_guess": true
     },
     {
       "company": "7270",
@@ -7661,8 +7726,9 @@
       "approx": null,
       "source": "https://www.subaru.co.jp/ir/",
       "checked_at": "2026-12-23T02:57:50Z",
-      "jst": null,
-      "backfill": "yahoo"
+      "jst": "2025-11-10T13:00",
+      "backfill": "yahoo",
+      "jst_guess": true
     },
     {
       "company": "CRWV",
@@ -7700,7 +7766,8 @@
       "approx": null,
       "source": "https://www.tok.co.jp/ir/calender",
       "checked_at": "2026-12-16T05:59:41Z",
-      "jst": null
+      "jst": "2025-11-11T14:00",
+      "jst_guess": true
     },
     {
       "company": "5016",
@@ -7738,7 +7805,8 @@
       "approx": null,
       "source": "https://www.kokusai-electric.com/ir/calendar",
       "checked_at": "2026-12-16T05:59:41Z",
-      "jst": null
+      "jst": "2025-11-11T14:00",
+      "jst_guess": true
     },
     {
       "company": "6741",
@@ -7750,8 +7818,9 @@
       "approx": null,
       "source": "https://www.signal.co.jp/ir/",
       "checked_at": "2026-12-23T02:58:11Z",
-      "jst": null,
-      "backfill": "yahoo"
+      "jst": "2025-11-11T13:00",
+      "backfill": "yahoo",
+      "jst_guess": true
     },
     {
       "company": "6758",
@@ -7763,8 +7832,9 @@
       "approx": null,
       "source": "https://www.sony.com/ja/SonyInfo/IR/",
       "checked_at": "2026-12-23T01:48:34Z",
-      "jst": null,
-      "backfill": "yahoo"
+      "jst": "2025-11-11T12:00",
+      "backfill": "yahoo",
+      "jst_guess": true
     },
     {
       "company": "6871",
@@ -7826,8 +7896,9 @@
       "approx": null,
       "source": "https://www.isuzu.co.jp/company/investor/",
       "checked_at": "2026-12-23T02:57:51Z",
-      "jst": null,
-      "backfill": "yahoo"
+      "jst": "2025-11-12T14:00",
+      "backfill": "yahoo",
+      "jst_guess": true
     },
     {
       "company": "IFX",
@@ -7960,7 +8031,7 @@
       "status": "done",
       "approx": null,
       "source": "https://kabutan.jp/stock/news?code=4420&b=k202511140206",
-      "checked_at": "2026-12-23T02:51:55Z",
+      "checked_at": "2026-12-23T03:24:47Z",
       "jst": null
     },
     {
@@ -8209,7 +8280,7 @@
       "status": "done",
       "approx": null,
       "source": "https://kabutan.jp/stock/news?code=4440&b=k202601090001",
-      "checked_at": "2026-12-23T02:51:55Z",
+      "checked_at": "2026-12-23T03:24:47Z",
       "jst": null
     },
     {
@@ -8274,7 +8345,7 @@
       "status": "done",
       "approx": null,
       "source": "https://www.koreatimes.co.kr/business/tech-science/20260126/lg-innotek-q4-net-rises-271-on-high-end-products",
-      "checked_at": "2026-12-23T02:51:55Z",
+      "checked_at": "2026-12-23T03:24:47Z",
       "jst": "2026-01-26T13:30",
       "jst_guess": true
     },
@@ -8327,7 +8398,7 @@
       "status": "done",
       "approx": null,
       "source": "https://www.ajupress.com/view/20260128101458515",
-      "checked_at": "2026-12-23T02:51:55Z",
+      "checked_at": "2026-12-23T03:24:47Z",
       "jst": "2026-01-28T09:00",
       "jst_guess": true
     },
@@ -8434,7 +8505,7 @@
       "status": "done",
       "approx": null,
       "source": "https://www.hyundai.com/worldwide/en/newsroom/detail/hyundai-motor-announces-2025-annual-and-q4-business-results-0000001116",
-      "checked_at": "2026-12-23T02:51:55Z",
+      "checked_at": "2026-12-23T03:24:47Z",
       "jst": "2026-01-29T14:00",
       "jst_guess": true
     },
@@ -8447,7 +8518,7 @@
       "status": "done",
       "approx": null,
       "source": "https://news.samsung.com/global/samsung-electronics-announces-fourth-quarter-and-fy-2025-results",
-      "checked_at": "2026-12-23T02:51:55Z",
+      "checked_at": "2026-12-23T03:24:47Z",
       "jst": "2026-01-29T08:00",
       "jst_guess": true
     },
@@ -8552,7 +8623,8 @@
       "approx": null,
       "source": "https://ir.komatsu.com/ja-jp/ir/event/calendar.html",
       "checked_at": "2026-12-23T02:51:55Z",
-      "jst": null
+      "jst": "2026-01-30T14:00",
+      "jst_guess": true
     },
     {
       "company": "6526",
@@ -8613,8 +8685,9 @@
       "approx": null,
       "source": "https://www.hoya.com/investor/",
       "checked_at": "2026-12-21T17:31:56Z",
-      "jst": null,
-      "backfill": "yahoo"
+      "jst": "2026-01-30T13:00",
+      "backfill": "yahoo",
+      "jst_guess": true
     },
     {
       "company": "9474",
@@ -8625,7 +8698,7 @@
       "status": "done",
       "approx": null,
       "source": "https://www.zenrin.co.jp/ir/calendar/",
-      "checked_at": "2026-12-23T02:51:55Z",
+      "checked_at": "2026-12-23T03:24:47Z",
       "jst": null
     },
     {
@@ -8637,7 +8710,7 @@
       "status": "done",
       "approx": null,
       "source": "https://irbank.net/E31167/reports",
-      "checked_at": "2026-12-23T02:51:55Z",
+      "checked_at": "2026-12-23T03:24:47Z",
       "jst": null
     },
     {
@@ -8779,8 +8852,9 @@
       "approx": null,
       "source": "https://www.signal.co.jp/ir/",
       "checked_at": "2026-12-23T02:58:11Z",
-      "jst": null,
-      "backfill": "yahoo"
+      "jst": "2026-02-03T13:00",
+      "backfill": "yahoo",
+      "jst_guess": true
     },
     {
       "company": "6902",
@@ -8792,8 +8866,9 @@
       "approx": null,
       "source": "https://www.denso.com/jp/ja/about-us/investors/",
       "checked_at": "2026-12-23T01:48:32Z",
-      "jst": null,
-      "backfill": "yahoo"
+      "jst": "2026-02-03T11:00",
+      "backfill": "yahoo",
+      "jst_guess": true
     },
     {
       "company": "7259",
@@ -8805,8 +8880,9 @@
       "approx": null,
       "source": "https://www.aisin.com/jp/investors/",
       "checked_at": "2026-12-23T02:58:04Z",
-      "jst": null,
-      "backfill": "yahoo"
+      "jst": "2026-02-03T13:00",
+      "backfill": "yahoo",
+      "jst_guess": true
     },
     {
       "company": "AMD",
@@ -8845,7 +8921,7 @@
       "status": "done",
       "approx": null,
       "source": "https://www.mediatek.com/hubfs/MediaTek%20Assets/Pdfs/Quarterly%20Earnings%20Release/2025/Quarterly%20Earnings%20Release-2025Q4/Press%20Release.pdf?hsLang=en",
-      "checked_at": "2026-12-23T02:51:55Z",
+      "checked_at": "2026-12-23T03:24:47Z",
       "jst": "2026-02-04T15:00",
       "jst_guess": true
     },
@@ -8858,7 +8934,7 @@
       "status": "done",
       "approx": null,
       "source": "https://newsroom.arm.com/news/arm-q3-fye26-results",
-      "checked_at": "2026-12-23T02:51:55Z",
+      "checked_at": "2026-12-23T03:24:47Z",
       "jst": "2026-02-05T06:05",
       "jst_guess": true
     },
@@ -8897,7 +8973,7 @@
       "status": "done",
       "approx": null,
       "source": "https://www.infineon.com/about/investor",
-      "checked_at": "2026-12-23T02:51:55Z",
+      "checked_at": "2026-12-23T03:24:47Z",
       "jst": "2026-02-04T15:00",
       "jst_guess": true
     },
@@ -8975,8 +9051,9 @@
       "approx": null,
       "source": "https://www.sony.com/ja/SonyInfo/IR/",
       "checked_at": "2026-12-23T01:48:34Z",
-      "jst": null,
-      "backfill": "yahoo"
+      "jst": "2026-02-05T12:00",
+      "backfill": "yahoo",
+      "jst_guess": true
     },
     {
       "company": "9432",
@@ -8988,8 +9065,9 @@
       "approx": null,
       "source": "https://group.ntt/jp/ir/",
       "checked_at": "2026-12-23T02:57:59Z",
-      "jst": null,
-      "backfill": "yahoo"
+      "jst": "2026-02-05T13:00",
+      "backfill": "yahoo",
+      "jst_guess": true
     },
     {
       "company": "AMZN",
@@ -9026,8 +9104,9 @@
       "approx": null,
       "source": "https://global.toyota/jp/ir/",
       "checked_at": "2026-12-23T02:51:55Z",
-      "jst": null,
-      "backfill": "yahoo"
+      "jst": "2026-02-06T14:00",
+      "backfill": "yahoo",
+      "jst_guess": true
     },
     {
       "company": "7270",
@@ -9039,7 +9118,8 @@
       "approx": null,
       "source": "https://www.subaru.co.jp/ir/calendar.html",
       "checked_at": "2026-12-23T02:51:55Z",
-      "jst": null
+      "jst": "2026-02-06T13:00",
+      "jst_guess": true
     },
     {
       "company": "7729",
@@ -9076,7 +9156,8 @@
       "approx": null,
       "source": "https://www.tok.co.jp/ir/calender",
       "checked_at": "2026-12-23T02:51:55Z",
-      "jst": null
+      "jst": "2026-02-09T14:00",
+      "jst_guess": true
     },
     {
       "company": "5801",
@@ -9088,8 +9169,9 @@
       "approx": null,
       "source": "https://www.furukawaelectric.com/ir/",
       "checked_at": "2026-12-21T17:24:14Z",
-      "jst": null,
-      "backfill": "yahoo"
+      "jst": "2026-02-09T14:00",
+      "backfill": "yahoo",
+      "jst_guess": true
     },
     {
       "company": "5803",
@@ -9150,7 +9232,7 @@
       "status": "done",
       "approx": null,
       "source": "https://www.trendforce.com/news/2026/02/11/news-smic-posts-record-9-3b-in-2025-sales-7nm-yields-reportedly-weigh-on-margins/",
-      "checked_at": "2026-12-23T02:51:55Z",
+      "checked_at": "2026-12-23T03:24:47Z",
       "jst": "2026-02-10T18:30",
       "jst_guess": true
     },
@@ -9282,7 +9364,7 @@
       "status": "done",
       "approx": null,
       "source": "https://www.aisantec.co.jp/ir/calender/",
-      "checked_at": "2026-12-23T02:51:55Z",
+      "checked_at": "2026-12-23T03:24:47Z",
       "jst": null
     },
     {
@@ -9295,7 +9377,8 @@
       "approx": null,
       "source": "https://www.kokusai-electric.com/ir/calendar",
       "checked_at": "2026-12-23T02:51:55Z",
-      "jst": null
+      "jst": "2026-02-12T14:00",
+      "jst_guess": true
     },
     {
       "company": "7201",
@@ -9320,8 +9403,9 @@
       "approx": null,
       "source": "https://www.isuzu.co.jp/company/investor/",
       "checked_at": "2026-12-23T02:57:51Z",
-      "jst": null,
-      "backfill": "yahoo"
+      "jst": "2026-02-12T14:00",
+      "backfill": "yahoo",
+      "jst_guess": true
     },
     {
       "company": "9984",
@@ -9412,7 +9496,7 @@
       "status": "done",
       "approx": null,
       "source": "https://kabutan.jp/news/?b=k202602130402",
-      "checked_at": "2026-12-23T02:51:55Z",
+      "checked_at": "2026-12-23T03:24:47Z",
       "jst": null
     },
     {
@@ -9502,7 +9586,7 @@
       "status": "done",
       "approx": null,
       "source": "https://www.besi.com/investor-relations/financial-calendar/details/besis-2025-fourth-quarter-and-full-year-results/",
-      "checked_at": "2026-12-23T02:51:55Z",
+      "checked_at": "2026-12-23T03:24:47Z",
       "jst": "2026-02-19T15:00",
       "jst_guess": true
     },
@@ -9584,7 +9668,7 @@
       "status": "done",
       "approx": null,
       "source": "https://baidu.gcs-web.com/news-releases/news-release-details/baidu-report-fourth-quarter-and-fiscal-year-2025-financial",
-      "checked_at": "2026-12-23T02:51:55Z",
+      "checked_at": "2026-12-23T03:24:47Z",
       "jst": "2026-02-26T18:30",
       "jst_guess": true
     },
@@ -9625,7 +9709,7 @@
       "status": "done",
       "approx": null,
       "source": "https://www.se.com/ww/en/about-us/investor-relations/financial-results.jsp",
-      "checked_at": "2026-12-23T02:51:55Z",
+      "checked_at": "2026-12-23T03:24:47Z",
       "jst": "2026-02-26T15:00",
       "jst_guess": true
     },
@@ -9665,7 +9749,7 @@
       "status": "done",
       "approx": null,
       "source": "https://www.globenewswire.com/news-release/2026/03/03/3248697/0/en/asm-reports-q4-and-full-year-2025-results.html",
-      "checked_at": "2026-12-23T02:51:55Z",
+      "checked_at": "2026-12-23T03:24:47Z",
       "jst": "2026-03-04T02:00",
       "jst_guess": true
     },
@@ -9804,7 +9888,7 @@
       "status": "done",
       "approx": null,
       "source": "https://focustaiwan.tw/business/202603160019",
-      "checked_at": "2026-12-23T02:51:55Z",
+      "checked_at": "2026-12-23T03:24:47Z",
       "jst": "2026-03-16T15:30",
       "jst_guess": true
     },
@@ -9817,7 +9901,7 @@
       "status": "done",
       "approx": null,
       "source": "https://www1.hkexnews.hk/listedco/listconews/sehk/2026/0318/2026031800388.pdf",
-      "checked_at": "2026-12-23T02:51:55Z",
+      "checked_at": "2026-12-23T03:24:47Z",
       "jst": "2026-03-18T17:30",
       "jst_guess": true
     },
@@ -9857,7 +9941,7 @@
       "status": "done",
       "approx": null,
       "source": "https://www.horizon.auto/en/investor-relations/calendar",
-      "checked_at": "2026-12-23T02:51:55Z",
+      "checked_at": "2026-12-23T03:24:47Z",
       "jst": "2026-03-19T20:00",
       "jst_guess": true
     },
@@ -9870,7 +9954,7 @@
       "status": "done",
       "approx": null,
       "source": "https://home.alibabagroup.com/en-US/document-1966595975967408128",
-      "checked_at": "2026-12-23T02:51:55Z",
+      "checked_at": "2026-12-23T03:24:47Z",
       "jst": "2026-03-19T19:30",
       "jst_guess": true
     },
@@ -9981,7 +10065,7 @@
       "status": "done",
       "approx": null,
       "source": "https://www1.hkexnews.hk/listedco/listconews/sehk/2026/0331/2026033100746.pdf",
-      "checked_at": "2026-12-23T02:51:55Z",
+      "checked_at": "2026-12-23T03:24:47Z",
       "jst": "2026-03-31T21:00",
       "jst_guess": true
     },
@@ -10154,7 +10238,7 @@
       "status": "done",
       "approx": null,
       "source": "https://www.hyundai.com/worldwide/en/newsroom/detail/hyundai-motor-announces-2026-q1-business-results-0000001162",
-      "checked_at": "2026-12-23T02:51:55Z",
+      "checked_at": "2026-12-23T03:24:47Z",
       "jst": "2026-04-23T14:00",
       "jst_guess": true
     },
@@ -10236,7 +10320,7 @@
       "status": "done",
       "approx": null,
       "source": "https://en.sedaily.com/finance/2026/04/24/hyundai-mobis-q1-operating-profit-rises-33-percent-to-8026",
-      "checked_at": "2026-12-23T02:51:55Z",
+      "checked_at": "2026-12-23T03:24:47Z",
       "jst": "2026-04-24T09:00",
       "jst_guess": true
     },
@@ -10275,7 +10359,7 @@
       "status": "done",
       "approx": null,
       "source": "https://www.asiae.co.kr/en/article/enterprise-CEO/2026042713412941783",
-      "checked_at": "2026-12-23T02:51:55Z",
+      "checked_at": "2026-12-23T03:24:47Z",
       "jst": "2026-04-27T13:30",
       "jst_guess": true
     },
@@ -10325,7 +10409,7 @@
       "status": "done",
       "approx": null,
       "source": "https://www.zenrin.co.jp/ir/calendar/",
-      "checked_at": "2026-12-23T02:51:55Z",
+      "checked_at": "2026-12-23T03:24:47Z",
       "jst": null
     },
     {
@@ -10364,7 +10448,8 @@
       "approx": null,
       "source": "https://ir.komatsu.com/ja-jp/ir/event/calendar.html",
       "checked_at": "2026-12-23T02:51:55Z",
-      "jst": null
+      "jst": "2026-04-28T14:00",
+      "jst_guess": true
     },
     {
       "company": "6473",
@@ -10438,8 +10523,9 @@
       "approx": null,
       "source": "https://www.denso.com/jp/ja/about-us/investors/",
       "checked_at": "2026-12-23T01:48:32Z",
-      "jst": null,
-      "backfill": "yahoo"
+      "jst": "2026-04-28T11:00",
+      "backfill": "yahoo",
+      "jst_guess": true
     },
     {
       "company": "7259",
@@ -10451,7 +10537,8 @@
       "approx": null,
       "source": "https://www.aisin.com/jp/investors/calendar/",
       "checked_at": "2026-12-23T02:51:55Z",
-      "jst": null
+      "jst": "2026-04-28T13:00",
+      "jst_guess": true
     },
     {
       "company": "GM",
@@ -10680,8 +10767,9 @@
       "approx": null,
       "source": "https://www.hoya.com/investor/",
       "checked_at": "2026-12-21T17:31:56Z",
-      "jst": null,
-      "backfill": "yahoo"
+      "jst": "2026-04-30T13:00",
+      "backfill": "yahoo",
+      "jst_guess": true
     },
     {
       "company": "8035",
@@ -11036,8 +11124,9 @@
       "approx": null,
       "source": "https://www.sony.com/ja/SonyInfo/IR/",
       "checked_at": "2026-12-23T01:48:34Z",
-      "jst": null,
-      "backfill": "yahoo"
+      "jst": "2026-05-08T12:00",
+      "backfill": "yahoo",
+      "jst_guess": true
     },
     {
       "company": "7203",
@@ -11049,8 +11138,9 @@
       "approx": null,
       "source": "https://global.toyota/jp/ir/",
       "checked_at": "2026-12-23T02:51:55Z",
-      "jst": null,
-      "backfill": "yahoo"
+      "jst": "2026-05-08T14:00",
+      "backfill": "yahoo",
+      "jst_guess": true
     },
     {
       "company": "9432",
@@ -11062,8 +11152,9 @@
       "approx": null,
       "source": "https://group.ntt/jp/ir/",
       "checked_at": "2026-12-23T02:57:59Z",
-      "jst": null,
-      "backfill": "yahoo"
+      "jst": "2026-05-08T13:00",
+      "backfill": "yahoo",
+      "jst_guess": true
     },
     {
       "company": "3132",
@@ -11074,7 +11165,7 @@
       "status": "done",
       "approx": null,
       "source": "https://irbank.net/E31167/reports",
-      "checked_at": "2026-12-23T02:51:55Z",
+      "checked_at": "2026-12-23T03:24:47Z",
       "jst": null
     },
     {
@@ -11099,7 +11190,8 @@
       "approx": null,
       "source": "https://www.tok.co.jp/ir/calender",
       "checked_at": "2026-12-23T02:51:55Z",
-      "jst": null
+      "jst": "2026-05-11T14:00",
+      "jst_guess": true
     },
     {
       "company": "5016",
@@ -11171,8 +11263,9 @@
       "approx": null,
       "source": "https://www.furukawaelectric.com/ir/",
       "checked_at": "2026-12-21T17:24:14Z",
-      "jst": null,
-      "backfill": "yahoo"
+      "jst": "2026-05-12T14:00",
+      "backfill": "yahoo",
+      "jst_guess": true
     },
     {
       "company": "5802",
@@ -11196,8 +11289,9 @@
       "approx": null,
       "source": "https://www.signal.co.jp/ir/",
       "checked_at": "2026-12-23T02:58:11Z",
-      "jst": null,
-      "backfill": "yahoo"
+      "jst": "2026-05-12T13:00",
+      "backfill": "yahoo",
+      "jst_guess": true
     },
     {
       "company": "0700.HK",
@@ -11236,7 +11330,8 @@
       "approx": null,
       "source": "https://www.kokusai-electric.com/ir/calendar",
       "checked_at": "2026-12-23T02:51:55Z",
-      "jst": null
+      "jst": "2026-05-13T14:00",
+      "jst_guess": true
     },
     {
       "company": "6871",
@@ -11273,8 +11368,9 @@
       "approx": null,
       "source": "https://www.isuzu.co.jp/company/investor/",
       "checked_at": "2026-12-23T02:57:51Z",
-      "jst": null,
-      "backfill": "yahoo"
+      "jst": "2026-05-13T14:00",
+      "backfill": "yahoo",
+      "jst_guess": true
     },
     {
       "company": "7276",
@@ -11402,7 +11498,7 @@
       "status": "done",
       "approx": null,
       "source": "https://archion.co.jp/ir/",
-      "checked_at": "2026-12-23T02:51:55Z",
+      "checked_at": "2026-12-23T03:24:47Z",
       "jst": null
     },
     {
@@ -11504,7 +11600,8 @@
       "approx": null,
       "source": "https://www.subaru.co.jp/ir/calendar.html",
       "checked_at": "2026-12-23T02:51:55Z",
-      "jst": null
+      "jst": "2026-05-15T13:00",
+      "jst_guess": true
     },
     {
       "company": "BIDU",
@@ -11760,7 +11857,7 @@
       "status": "done",
       "approx": null,
       "source": "https://goinc.jp/ir/",
-      "checked_at": "2026-12-23T02:51:55Z",
+      "checked_at": "2026-12-23T03:24:47Z",
       "jst": null
     },
     {
@@ -11867,7 +11964,7 @@
       "status": "done",
       "approx": null,
       "source": "https://www.hyundai.com/worldwide/en/newsroom/detail/0000001234",
-      "checked_at": "2026-12-23T02:51:55Z",
+      "checked_at": "2026-12-23T03:24:47Z",
       "jst": "2026-07-23T14:00",
       "jst_guess": true
     },
@@ -11948,7 +12045,7 @@
       "status": "done",
       "approx": null,
       "source": "https://en.sedaily.com/finance/2026/07/24/hyundai-mobis-q2-operating-profit-rises-12-percent-to-9752",
-      "checked_at": "2026-12-23T02:51:55Z",
+      "checked_at": "2026-12-23T03:24:47Z",
       "jst": "2026-07-24T09:00",
       "jst_guess": true
     },
@@ -11987,7 +12084,7 @@
       "status": "done",
       "approx": null,
       "source": "https://en.sedaily.com/finance/2026/07/27/lg-innotek-q2-operating-profit-surges-22-fold-to-2458",
-      "checked_at": "2026-12-23T02:51:55Z",
+      "checked_at": "2026-12-23T03:24:47Z",
       "jst": "2026-07-27T13:30",
       "jst_guess": true
     },
@@ -12000,7 +12097,7 @@
       "status": "done",
       "approx": null,
       "source": "https://irbank.net/E31167/reports",
-      "checked_at": "2026-12-23T02:51:55Z",
+      "checked_at": "2026-12-23T03:24:47Z",
       "jst": null
     },
     {
@@ -12105,7 +12202,8 @@
       "approx": null,
       "source": "https://ir.komatsu.com/ja-jp/ir/event/calendar.html",
       "checked_at": "2026-12-23T02:51:55Z",
-      "jst": null
+      "jst": "2026-07-29T14:00",
+      "jst_guess": true
     },
     {
       "company": "6501",
@@ -12165,7 +12263,7 @@
       "status": "done",
       "approx": null,
       "source": "https://www.zenrin.co.jp/ir/calendar/",
-      "checked_at": "2026-12-23T02:51:55Z",
+      "checked_at": "2026-12-23T03:24:47Z",
       "jst": null
     },
     {
@@ -12464,8 +12562,9 @@
       "approx": null,
       "source": "https://www.sony.com/ja/SonyInfo/IR/",
       "checked_at": "2026-12-23T01:48:34Z",
-      "jst": null,
-      "backfill": "yahoo"
+      "jst": "2026-07-31T12:00",
+      "backfill": "yahoo",
+      "jst_guess": true
     },
     {
       "company": "6762",
@@ -12489,8 +12588,9 @@
       "approx": null,
       "source": "https://www.denso.com/jp/ja/about-us/investors/",
       "checked_at": "2026-12-23T01:48:32Z",
-      "jst": null,
-      "backfill": "yahoo"
+      "jst": "2026-07-31T11:00",
+      "backfill": "yahoo",
+      "jst_guess": true
     },
     {
       "company": "6981",
@@ -12514,7 +12614,8 @@
       "approx": null,
       "source": "https://www.aisin.com/jp/investors/calendar/",
       "checked_at": "2026-12-23T02:51:55Z",
-      "jst": null
+      "jst": "2026-07-31T13:00",
+      "jst_guess": true
     },
     {
       "company": "7741",
@@ -12526,8 +12627,9 @@
       "approx": null,
       "source": "https://www.hoya.com/investor/",
       "checked_at": "2026-12-21T17:31:56Z",
-      "jst": null,
-      "backfill": "yahoo"
+      "jst": "2026-07-31T13:00",
+      "backfill": "yahoo",
+      "jst_guess": true
     },
     {
       "company": "MGA",
@@ -12566,8 +12668,9 @@
       "approx": null,
       "source": "https://www.isuzu.co.jp/company/investor/",
       "checked_at": "2026-12-23T02:57:51Z",
-      "jst": null,
-      "backfill": "yahoo"
+      "jst": "2026-08-03T14:00",
+      "backfill": "yahoo",
+      "jst_guess": true
     },
     {
       "company": "ON",
@@ -12605,8 +12708,9 @@
       "approx": null,
       "source": "https://www.signal.co.jp/ir/",
       "checked_at": "2026-12-23T02:58:11Z",
-      "jst": null,
-      "backfill": "yahoo"
+      "jst": "2026-08-04T13:00",
+      "backfill": "yahoo",
+      "jst_guess": true
     },
     {
       "company": "7203",
@@ -12618,8 +12722,9 @@
       "approx": null,
       "source": "https://global.toyota/jp/ir/",
       "checked_at": "2026-12-23T02:51:55Z",
-      "jst": null,
-      "backfill": "yahoo"
+      "jst": "2026-08-04T14:00",
+      "backfill": "yahoo",
+      "jst_guess": true
     },
     {
       "company": "7729",
@@ -12747,7 +12852,8 @@
       "approx": null,
       "source": "https://www.subaru.co.jp/ir/calendar.html",
       "checked_at": "2026-12-23T02:51:55Z",
-      "jst": null
+      "jst": "2026-08-05T13:00",
+      "jst_guess": true
     },
     {
       "company": "AEVA",
@@ -12851,7 +12957,8 @@
       "approx": null,
       "source": "https://www.tok.co.jp/ir/calender",
       "checked_at": "2026-12-23T02:51:55Z",
-      "jst": null
+      "jst": "2026-08-06T14:00",
+      "jst_guess": true
     },
     {
       "company": "5016",
@@ -12875,8 +12982,9 @@
       "approx": null,
       "source": "https://www.furukawaelectric.com/ir/",
       "checked_at": "2026-12-21T17:24:14Z",
-      "jst": null,
-      "backfill": "yahoo"
+      "jst": "2026-08-06T14:00",
+      "backfill": "yahoo",
+      "jst_guess": true
     },
     {
       "company": "6315",
@@ -12900,7 +13008,8 @@
       "approx": null,
       "source": "https://www.kokusai-electric.com/ir/calendar",
       "checked_at": "2026-12-23T02:51:55Z",
-      "jst": null
+      "jst": "2026-08-06T14:00",
+      "jst_guess": true
     },
     {
       "company": "6920",
@@ -12924,7 +13033,8 @@
       "approx": null,
       "source": "https://group.ntt/jp/ir/",
       "checked_at": "2026-12-23T02:51:55Z",
-      "jst": null
+      "jst": "2026-08-06T13:00",
+      "jst_guess": true
     },
     {
       "company": "9984",
@@ -13015,7 +13125,7 @@
       "status": "done",
       "approx": null,
       "source": "https://www.aisantec.co.jp/ir/calender/",
-      "checked_at": "2026-12-23T02:51:55Z",
+      "checked_at": "2026-12-23T03:24:47Z",
       "jst": null
     },
     {
@@ -13120,7 +13230,7 @@
       "status": "done",
       "approx": null,
       "source": "https://archion.co.jp/ir/",
-      "checked_at": "2026-12-23T02:51:55Z",
+      "checked_at": "2026-12-23T03:24:47Z",
       "jst": null
     },
     {
@@ -13211,7 +13321,7 @@
       "status": "done",
       "approx": null,
       "source": "https://irbank.net/E41887/reports",
-      "checked_at": "2026-12-23T02:51:55Z",
+      "checked_at": "2026-12-23T03:24:47Z",
       "jst": null
     },
     {
@@ -13413,7 +13523,7 @@
       "status": "done",
       "approx": null,
       "source": "https://www.futunn.com/en/stock/02533-HK/announcement",
-      "checked_at": "2026-12-23T02:51:55Z",
+      "checked_at": "2026-12-23T03:24:47Z",
       "jst": "2026-08-31T21:00",
       "jst_guess": true
     },
@@ -13426,7 +13536,7 @@
       "status": "done",
       "approx": null,
       "source": "https://www.horizon.auto/en/investor-relations/calendar",
-      "checked_at": "2026-12-23T02:51:55Z",
+      "checked_at": "2026-12-23T03:24:47Z",
       "jst": "2026-08-31T20:00",
       "jst_guess": true
     },
@@ -13545,7 +13655,7 @@
       "status": "done",
       "approx": null,
       "source": "https://kabutan.jp/stock/news?code=4440&b=k202610090003",
-      "checked_at": "2026-12-23T02:51:55Z",
+      "checked_at": "2026-12-23T03:24:47Z",
       "jst": null
     },
     {
@@ -13674,7 +13784,7 @@
       "status": "done",
       "approx": null,
       "source": "https://www.besi.com/investor-relations/financial-calendar/",
-      "checked_at": "2026-12-23T02:51:55Z",
+      "checked_at": "2026-12-23T03:24:47Z",
       "jst": "2026-10-22T14:00",
       "jst_guess": true
     },
@@ -13701,7 +13811,7 @@
       "status": "done",
       "approx": null,
       "source": "https://en.sedaily.com/finance/2026/10/27/lg-innotek-tops-6-trillion-won-in-quarterly-revenue-but",
-      "checked_at": "2026-12-23T02:51:55Z",
+      "checked_at": "2026-12-23T03:24:47Z",
       "jst": "2026-10-27T13:30",
       "jst_guess": true
     },
@@ -13932,7 +14042,7 @@
       "status": "done",
       "approx": null,
       "source": "https://www.hyundai.com/worldwide/en/newsroom/detail/0000001298",
-      "checked_at": "2026-12-23T02:51:55Z",
+      "checked_at": "2026-12-23T03:24:47Z",
       "jst": "2026-10-29T14:00",
       "jst_guess": true
     },
@@ -13945,7 +14055,7 @@
       "status": "done",
       "approx": null,
       "source": "https://news.samsung.com/global/samsung-electronics-announces-third-quarter-2026-results",
-      "checked_at": "2026-12-23T02:51:55Z",
+      "checked_at": "2026-12-23T03:24:47Z",
       "jst": "2026-10-29T08:00",
       "jst_guess": true
     },
@@ -13985,7 +14095,8 @@
       "approx": null,
       "source": "https://ir.komatsu.com/ja-jp/ir/event/calendar.html",
       "checked_at": "2026-12-23T02:51:55Z",
-      "jst": null
+      "jst": "2026-10-29T14:00",
+      "jst_guess": true
     },
     {
       "company": "6473",
@@ -14033,8 +14144,9 @@
       "approx": null,
       "source": "https://www.denso.com/jp/ja/about-us/investors/",
       "checked_at": "2026-12-23T01:48:32Z",
-      "jst": null,
-      "backfill": "yahoo"
+      "jst": "2026-10-29T11:00",
+      "backfill": "yahoo",
+      "jst_guess": true
     },
     {
       "company": "7259",
@@ -14046,7 +14158,8 @@
       "approx": null,
       "source": "https://www.aisin.com/jp/investors/calendar/",
       "checked_at": "2026-12-23T02:51:55Z",
-      "jst": null
+      "jst": "2026-10-29T13:00",
+      "jst_guess": true
     },
     {
       "company": "9474",
@@ -14057,7 +14170,7 @@
       "status": "done",
       "approx": null,
       "source": "https://www.zenrin.co.jp/ir/calendar/",
-      "checked_at": "2026-12-23T02:51:55Z",
+      "checked_at": "2026-12-23T03:24:47Z",
       "jst": null
     },
     {
@@ -14164,7 +14277,7 @@
       "status": "done",
       "approx": null,
       "source": "https://en.sedaily.com/finance/2026/10/30/hyundai-mobis-q3-operating-profit-rises-172-percent-to-9141",
-      "checked_at": "2026-12-23T02:51:55Z",
+      "checked_at": "2026-12-23T03:24:47Z",
       "jst": "2026-10-30T09:00",
       "jst_guess": true
     },
@@ -14177,7 +14290,7 @@
       "status": "done",
       "approx": null,
       "source": "https://focustaiwan.tw/business/202610310007",
-      "checked_at": "2026-12-23T02:51:55Z",
+      "checked_at": "2026-12-23T03:24:47Z",
       "jst": "2026-10-30T15:00",
       "jst_guess": true
     },
@@ -14275,8 +14388,9 @@
       "approx": null,
       "source": "https://www.hoya.com/investor/",
       "checked_at": "2026-12-21T17:31:56Z",
-      "jst": null,
-      "backfill": "yahoo"
+      "jst": "2026-10-30T13:00",
+      "backfill": "yahoo",
+      "jst_guess": true
     },
     {
       "company": "8035",
@@ -14313,7 +14427,7 @@
       "status": "done",
       "approx": null,
       "source": "https://irbank.net/E31167/reports",
-      "checked_at": "2026-12-23T02:51:55Z",
+      "checked_at": "2026-12-23T03:24:47Z",
       "jst": null
     },
     {
@@ -14445,7 +14559,8 @@
       "approx": null,
       "source": "https://group.ntt/jp/ir/",
       "checked_at": "2026-12-23T02:51:55Z",
-      "jst": null
+      "jst": "2026-11-04T13:00",
+      "jst_guess": true
     },
     {
       "company": "AEVA",
@@ -14470,7 +14585,7 @@
       "status": "done",
       "approx": null,
       "source": "https://newsroom.arm.com/news/arm-announces-earnings-release-date-for-second-quarter-fiscal-year-ending-2027",
-      "checked_at": "2026-12-23T02:51:55Z",
+      "checked_at": "2026-12-23T03:24:47Z",
       "jst": "2026-11-05T06:05",
       "jst_guess": true
     },
@@ -14550,8 +14665,9 @@
       "approx": null,
       "source": "https://www.sony.com/ja/SonyInfo/IR/",
       "checked_at": "2026-12-23T01:48:34Z",
-      "jst": null,
-      "backfill": "yahoo"
+      "jst": "2026-11-05T12:00",
+      "backfill": "yahoo",
+      "jst_guess": true
     },
     {
       "company": "7203",
@@ -14563,8 +14679,9 @@
       "approx": null,
       "source": "https://global.toyota/jp/ir/",
       "checked_at": "2026-12-23T02:51:55Z",
-      "jst": null,
-      "backfill": "yahoo"
+      "jst": "2026-11-05T14:00",
+      "backfill": "yahoo",
+      "jst_guess": true
     },
     {
       "company": "AMV0",
@@ -14630,8 +14747,9 @@
       "approx": null,
       "source": "https://www.isuzu.co.jp/company/investor/",
       "checked_at": "2026-12-23T02:57:51Z",
-      "jst": null,
-      "backfill": "yahoo"
+      "jst": "2026-11-06T14:00",
+      "backfill": "yahoo",
+      "jst_guess": true
     },
     {
       "company": "2802",
@@ -14667,8 +14785,9 @@
       "approx": null,
       "source": "https://www.furukawaelectric.com/ir/",
       "checked_at": "2026-12-21T17:24:14Z",
-      "jst": null,
-      "backfill": "yahoo"
+      "jst": "2026-11-09T14:00",
+      "backfill": "yahoo",
+      "jst_guess": true
     },
     {
       "company": "6525",
@@ -14718,7 +14837,8 @@
       "approx": null,
       "source": "https://www.tok.co.jp/ir/calender",
       "checked_at": "2026-12-23T02:51:55Z",
-      "jst": null
+      "jst": "2026-11-10T14:00",
+      "jst_guess": true
     },
     {
       "company": "543A",
@@ -14729,7 +14849,7 @@
       "status": "done",
       "approx": null,
       "source": "https://archion.co.jp/ir/",
-      "checked_at": "2026-12-23T02:51:55Z",
+      "checked_at": "2026-12-23T03:24:47Z",
       "jst": null
     },
     {
@@ -14767,8 +14887,9 @@
       "approx": null,
       "source": "https://www.signal.co.jp/ir/",
       "checked_at": "2026-12-23T02:58:11Z",
-      "jst": null,
-      "backfill": "yahoo"
+      "jst": "2026-11-10T13:00",
+      "backfill": "yahoo",
+      "jst_guess": true
     },
     {
       "company": "7267",
@@ -14793,7 +14914,8 @@
       "approx": null,
       "source": "https://www.subaru.co.jp/ir/calendar.html",
       "checked_at": "2026-12-23T02:51:55Z",
-      "jst": null
+      "jst": "2026-11-10T13:00",
+      "jst_guess": true
     },
     {
       "company": "9984",
@@ -14844,7 +14966,7 @@
       "status": "done",
       "approx": null,
       "source": "https://www.infineon.com/assets/row/public/documents/corporate/press/2026/infpr202611-025e.pdf",
-      "checked_at": "2026-12-23T02:51:55Z",
+      "checked_at": "2026-12-23T03:24:47Z",
       "jst": "2026-11-10T15:00",
       "jst_guess": true
     },
@@ -14881,7 +15003,7 @@
       "status": "done",
       "approx": null,
       "source": "https://www.aisantec.co.jp/ir/calender/",
-      "checked_at": "2026-12-23T02:51:55Z",
+      "checked_at": "2026-12-23T03:24:47Z",
       "jst": null
     },
     {
@@ -14932,7 +15054,7 @@
       "status": "done",
       "approx": null,
       "source": "https://www.newsquawk.com/headlines/smic-981-hk-q3-2026-usd-revenue-391bln-prev-3bln-yy-net-income-4284mln-exp-423mln",
-      "checked_at": "2026-12-23T02:51:55Z",
+      "checked_at": "2026-12-23T03:24:47Z",
       "jst": "2026-11-12T18:30",
       "jst_guess": true
     },
@@ -14957,7 +15079,7 @@
       "status": "done",
       "approx": null,
       "source": "https://finance.biggo.jp/news/jpx_tdnet_140120261112575558",
-      "checked_at": "2026-12-23T02:51:55Z",
+      "checked_at": "2026-12-23T03:24:47Z",
       "jst": null
     },
     {
@@ -15008,7 +15130,7 @@
       "status": "done",
       "approx": null,
       "source": "https://kabutan.jp/news/?b=k202611130768",
-      "checked_at": "2026-12-23T02:51:55Z",
+      "checked_at": "2026-12-23T03:24:47Z",
       "jst": null
     },
     {
@@ -15045,7 +15167,7 @@
       "status": "done",
       "approx": null,
       "source": "https://finviz.com/news/408464/baidu-to-report-third-quarter-2026-financial-results-on-november-16-2026",
-      "checked_at": "2026-12-23T02:51:55Z",
+      "checked_at": "2026-12-23T03:24:47Z",
       "jst": "2026-11-16T18:30",
       "jst_guess": true
     },
@@ -15126,7 +15248,7 @@
       "status": "done",
       "approx": null,
       "source": "https://investingnews.com/alibaba-group-will-announce-september-quarter-2026-results-on-november-19-2026/",
-      "checked_at": "2026-12-23T02:51:55Z",
+      "checked_at": "2026-12-23T03:24:47Z",
       "jst": "2026-11-19T19:30",
       "jst_guess": true
     },
@@ -15274,7 +15396,7 @@
       "status": "done",
       "approx": null,
       "source": "https://investors.broadcom.com/news-releases/news-release-details/broadcom-inc-announce-fourth-quarter-and-fiscal-year-2026",
-      "checked_at": "2026-12-23T02:51:55Z",
+      "checked_at": "2026-12-23T03:24:47Z",
       "jst": "2026-12-10T07:00"
     },
     {
@@ -15286,7 +15408,7 @@
       "status": "done",
       "approx": null,
       "source": "https://investor.oracle.com/investor-news/news-details/2026/Oracle-Sets-the-Date-for-its-Second-Quarter-Fiscal-Year-2027-Earnings-Announcement/default.aspx",
-      "checked_at": "2026-12-23T02:51:55Z",
+      "checked_at": "2026-12-23T03:24:47Z",
       "jst": "2026-12-15T07:00"
     },
     {
@@ -15298,7 +15420,7 @@
       "status": "done",
       "approx": null,
       "source": "https://investors.blackberry.com/",
-      "checked_at": "2026-12-23T02:51:55Z",
+      "checked_at": "2026-12-23T03:24:47Z",
       "jst": "2026-12-18T07:00"
     },
     {
@@ -15328,7 +15450,7 @@
     },
     {
       "company": "581A",
-      "date": "2027-01-12",
+      "date": "2027-01-14",
       "time": null,
       "tz": "Asia/Tokyo",
       "jst": null,
@@ -15411,8 +15533,21 @@
       "status": "confirmed",
       "approx": "1月下旬",
       "source": "https://www.denso.com/jp/ja/about-us/investors/",
-      "checked_at": "2026-12-23T02:51:55Z",
+      "checked_at": "2026-12-23T03:24:47Z",
       "jst": null
+    },
+    {
+      "company": "TXN",
+      "date": "2027-01-26",
+      "time": null,
+      "tz": "America/New_York",
+      "jst": "2027-01-27T06:00",
+      "label": null,
+      "status": "estimated",
+      "basis": "前年同期（2026-01-27）と同じ時期と推定",
+      "source": "https://investor.ti.com/",
+      "checked_at": null,
+      "jst_guess": true
     },
     {
       "company": "012330.KS",
@@ -15460,7 +15595,7 @@
       "status": "confirmed",
       "approx": null,
       "source": "https://investor.asml.com/",
-      "checked_at": "2026-12-23T02:51:55Z",
+      "checked_at": "2026-12-23T03:24:47Z",
       "jst": "2027-01-27T15:00",
       "jst_guess": true
     },
@@ -15486,7 +15621,7 @@
       "status": "confirmed",
       "approx": null,
       "source": "https://investors.gm.com/news-releases/news-release-details/gm-announces-fourth-quarter-and-full-year-2026-earnings",
-      "checked_at": "2026-12-23T02:51:55Z",
+      "checked_at": "2026-12-23T03:24:47Z",
       "jst": "2027-01-27T20:30"
     },
     {
@@ -15616,18 +15751,6 @@
       "jst": null
     },
     {
-      "company": "7259",
-      "date": "2027-01-28",
-      "time": null,
-      "tz": "Asia/Tokyo",
-      "jst": null,
-      "label": null,
-      "status": "estimated",
-      "basis": "前回の決算から約3か月ごとと推定",
-      "source": "https://www.aisin.com/jp/investors/",
-      "checked_at": null
-    },
-    {
       "company": "KLAC",
       "date": "2027-01-28",
       "time": null,
@@ -15675,7 +15798,7 @@
       "status": "confirmed",
       "approx": null,
       "source": "https://investors.st.com/events-and-presentations",
-      "checked_at": "2026-12-23T02:51:55Z",
+      "checked_at": "2026-12-23T03:24:47Z",
       "jst": "2027-01-28T15:00",
       "jst_guess": true
     },
@@ -15701,7 +15824,8 @@
       "approx": null,
       "source": "https://ir.komatsu.com/ja-jp/ir/event/calendar.html",
       "checked_at": "2026-12-23T02:51:55Z",
-      "jst": null
+      "jst": "2027-01-29T14:00",
+      "jst_guess": true
     },
     {
       "company": "6920",
@@ -15744,12 +15868,13 @@
       "date": "2027-01-29",
       "time": null,
       "tz": "Asia/Tokyo",
-      "jst": null,
+      "jst": "2027-01-29T13:00",
       "label": null,
       "status": "estimated",
       "basis": "前年同期（2026-01-30）と同じ時期と推定",
       "source": "https://www.hoya.com/investor/",
-      "checked_at": null
+      "checked_at": null,
+      "jst_guess": true
     },
     {
       "company": "9474",
@@ -15863,6 +15988,19 @@
       "checked_at": null
     },
     {
+      "company": "6741",
+      "date": "2027-02-02",
+      "time": null,
+      "tz": "Asia/Tokyo",
+      "jst": "2027-02-02T13:00",
+      "label": null,
+      "status": "estimated",
+      "basis": "前年同期（2026-02-03）と同じ時期と推定",
+      "source": "https://www.signal.co.jp/ir/",
+      "checked_at": null,
+      "jst_guess": true
+    },
+    {
       "company": "6981",
       "date": "2027-02-02",
       "time": "14:00",
@@ -15873,6 +16011,19 @@
       "source": "https://corporate.murata.com/ja-jp/ir/calendar",
       "checked_at": "2026-12-23T02:51:55Z",
       "jst": "2027-02-02T14:00"
+    },
+    {
+      "company": "7259",
+      "date": "2027-02-02",
+      "time": null,
+      "tz": "Asia/Tokyo",
+      "jst": "2027-02-02T13:00",
+      "label": null,
+      "status": "estimated",
+      "basis": "前年同期（2026-02-03）と同じ時期と推定",
+      "source": "https://www.aisin.com/jp/investors/",
+      "checked_at": null,
+      "jst_guess": true
     },
     {
       "company": "AMD",
@@ -15912,18 +16063,6 @@
       "source": "https://www.mediatek.com/investor-relations",
       "checked_at": null,
       "jst_guess": true
-    },
-    {
-      "company": "9432",
-      "date": "2027-02-03",
-      "time": null,
-      "tz": "Asia/Tokyo",
-      "jst": null,
-      "label": null,
-      "status": "estimated",
-      "basis": "前回の決算から約3か月ごとと推定",
-      "source": "https://group.ntt/jp/ir/",
-      "checked_at": null
     },
     {
       "company": "ARM",
@@ -15973,7 +16112,7 @@
       "status": "confirmed",
       "approx": null,
       "source": "https://www.infineon.com/assets/row/public/documents/corporate/press/2026/infpr202611-025e.pdf",
-      "checked_at": "2026-12-23T02:51:55Z",
+      "checked_at": "2026-12-23T03:24:47Z",
       "jst": "2027-02-03T15:00",
       "jst_guess": true
     },
@@ -16048,8 +16187,22 @@
       "status": "confirmed",
       "approx": null,
       "source": "https://www.sony.com/ja/SonyInfo/IR/news/IR_Schedule2026_J.pdf",
-      "checked_at": "2026-12-23T02:51:55Z",
-      "jst": null
+      "checked_at": "2026-12-23T03:24:47Z",
+      "jst": "2027-02-04T12:00",
+      "jst_guess": true
+    },
+    {
+      "company": "9432",
+      "date": "2027-02-04",
+      "time": null,
+      "tz": "Asia/Tokyo",
+      "jst": "2027-02-04T13:00",
+      "label": null,
+      "status": "estimated",
+      "basis": "前年同期（2026-02-05）と同じ時期と推定",
+      "source": "https://group.ntt/jp/ir/",
+      "checked_at": null,
+      "jst_guess": true
     },
     {
       "company": "AMZN",
@@ -16105,24 +16258,26 @@
       "date": "2027-02-05",
       "time": null,
       "tz": "Asia/Tokyo",
-      "jst": null,
+      "jst": "2027-02-05T14:00",
       "label": null,
       "status": "estimated",
       "basis": "前年同期（2026-02-06）と同じ時期と推定",
       "source": "https://global.toyota/jp/ir/",
-      "checked_at": null
+      "checked_at": null,
+      "jst_guess": true
     },
     {
       "company": "7270",
       "date": "2027-02-05",
       "time": null,
       "tz": "Asia/Tokyo",
-      "jst": null,
+      "jst": "2027-02-05T13:00",
       "label": null,
       "status": "estimated",
       "basis": "前年同期（2026-02-06）と同じ時期と推定",
       "source": "https://www.subaru.co.jp/ir/",
-      "checked_at": null
+      "checked_at": null,
+      "jst_guess": true
     },
     {
       "company": "8035",
@@ -16158,7 +16313,8 @@
       "approx": null,
       "source": "https://www.tok.co.jp/ir/calender",
       "checked_at": "2026-12-23T02:51:55Z",
-      "jst": null
+      "jst": "2027-02-08T14:00",
+      "jst_guess": true
     },
     {
       "company": "5801",
@@ -16177,12 +16333,13 @@
       "date": "2027-02-08",
       "time": null,
       "tz": "Asia/Tokyo",
-      "jst": null,
+      "jst": "2027-02-08T14:00",
       "label": null,
       "status": "estimated",
       "basis": "前年同期（2026-02-09）と同じ時期と推定",
       "source": "https://www.fujikura.co.jp/ir/",
-      "checked_at": null
+      "checked_at": null,
+      "jst_guess": true
     },
     {
       "company": "ON",
@@ -16272,6 +16429,32 @@
       "jst_guess": true
     },
     {
+      "company": "F",
+      "date": "2027-02-09",
+      "time": null,
+      "tz": "America/New_York",
+      "jst": "2027-02-10T06:05",
+      "label": null,
+      "status": "estimated",
+      "basis": "前年同期（2026-02-10）と同じ時期と推定",
+      "source": "https://shareholder.ford.com/",
+      "checked_at": null,
+      "jst_guess": true
+    },
+    {
+      "company": "LYFT",
+      "date": "2027-02-09",
+      "time": null,
+      "tz": "America/New_York",
+      "jst": "2027-02-10T06:05",
+      "label": null,
+      "status": "estimated",
+      "basis": "前年同期（2026-02-10）と同じ時期と推定",
+      "source": "https://investor.lyft.com/",
+      "checked_at": null,
+      "jst_guess": true
+    },
+    {
       "company": "285A",
       "date": "2027-02-10",
       "time": null,
@@ -16304,7 +16487,7 @@
       "status": "confirmed",
       "approx": null,
       "source": "https://www.aisantec.co.jp/ir/calender/",
-      "checked_at": "2026-12-23T02:51:55Z",
+      "checked_at": "2026-12-23T03:24:47Z",
       "jst": null
     },
     {
@@ -16320,6 +16503,19 @@
       "checked_at": null
     },
     {
+      "company": "7202",
+      "date": "2027-02-10",
+      "time": null,
+      "tz": "Asia/Tokyo",
+      "jst": "2027-02-10T14:00",
+      "label": null,
+      "status": "estimated",
+      "basis": "前年同期（2026-02-12）と同じ時期と推定（休日を避けて前の営業日に）",
+      "source": "https://www.isuzu.co.jp/company/investor/",
+      "checked_at": null,
+      "jst_guess": true
+    },
+    {
       "company": "9984",
       "date": "2027-02-10",
       "time": null,
@@ -16330,6 +16526,19 @@
       "basis": "前年同期（2026-02-12）と同じ時期と推定（休日を避けて前の営業日に）",
       "source": "https://group.softbank/ir",
       "checked_at": null
+    },
+    {
+      "company": "AUR",
+      "date": "2027-02-10",
+      "time": null,
+      "tz": "America/New_York",
+      "jst": "2027-02-11T06:05",
+      "label": null,
+      "status": "estimated",
+      "basis": "前年同期（2026-02-11）と同じ時期と推定",
+      "source": "https://ir.aurora.tech/",
+      "checked_at": null,
+      "jst_guess": true
     },
     {
       "company": "VRT",
@@ -16367,6 +16576,19 @@
       "status": "estimated",
       "basis": "前年同期（2026-02-12）と同じ時期と推定",
       "source": "https://investors.arista.com/",
+      "checked_at": null,
+      "jst_guess": true
+    },
+    {
+      "company": "RIVN",
+      "date": "2027-02-11",
+      "time": null,
+      "tz": "America/New_York",
+      "jst": "2027-02-12T06:05",
+      "label": null,
+      "status": "estimated",
+      "basis": "前年同期（2026-02-12）と同じ時期と推定",
+      "source": "https://rivian.com/investors",
       "checked_at": null,
       "jst_guess": true
     },
@@ -16443,6 +16665,18 @@
       "checked_at": null
     },
     {
+      "company": "8630",
+      "date": "2027-02-12",
+      "time": null,
+      "tz": "Asia/Tokyo",
+      "jst": null,
+      "label": null,
+      "status": "estimated",
+      "basis": "前年同期（2026-02-13）と同じ時期と推定",
+      "source": "https://www.sompo-hd.com/ir/",
+      "checked_at": null
+    },
+    {
       "company": "MGA",
       "date": "2027-02-12",
       "time": null,
@@ -16492,6 +16726,19 @@
       "jst": null
     },
     {
+      "company": "ADI",
+      "date": "2027-02-17",
+      "time": null,
+      "tz": "America/New_York",
+      "jst": "2027-02-17T21:00",
+      "label": null,
+      "status": "estimated",
+      "basis": "前年同期（2026-02-18）と同じ時期と推定",
+      "source": "https://investor.analog.com/",
+      "checked_at": null,
+      "jst_guess": true
+    },
+    {
       "company": "MBG.DE",
       "date": "2027-02-18",
       "time": null,
@@ -16500,7 +16747,7 @@
       "status": "confirmed",
       "approx": null,
       "source": "https://group.mercedes-benz.com/investors/",
-      "checked_at": "2026-12-23T02:51:55Z",
+      "checked_at": "2026-12-23T03:24:47Z",
       "jst": "2027-02-18T15:00",
       "jst_guess": true
     },
@@ -16513,7 +16760,7 @@
       "status": "confirmed",
       "approx": null,
       "source": "https://www.se.com/ww/en/about-us/investor-relations/financial-results.jsp",
-      "checked_at": "2026-12-23T02:51:55Z",
+      "checked_at": "2026-12-23T03:24:47Z",
       "jst": "2027-02-18T15:00",
       "jst_guess": true
     },
@@ -16526,8 +16773,21 @@
       "status": "confirmed",
       "approx": null,
       "source": "https://www.asm.com/calendar",
-      "checked_at": "2026-12-23T02:51:55Z",
+      "checked_at": "2026-12-23T03:24:47Z",
       "jst": "2027-02-24T02:00"
+    },
+    {
+      "company": "LCID",
+      "date": "2027-02-23",
+      "time": null,
+      "tz": "America/New_York",
+      "jst": "2027-02-24T06:05",
+      "label": null,
+      "status": "estimated",
+      "basis": "前年同期（2026-02-24）と同じ時期と推定",
+      "source": "https://ir.lucidmotors.com/",
+      "checked_at": null,
+      "jst_guess": true
     },
     {
       "company": "AMV0",
@@ -16538,8 +16798,21 @@
       "status": "confirmed",
       "approx": null,
       "source": "https://ir.aumovio.com/",
-      "checked_at": "2026-12-23T02:51:55Z",
+      "checked_at": "2026-12-23T03:24:47Z",
       "jst": "2027-02-24T15:00"
+    },
+    {
+      "company": "INVZ",
+      "date": "2027-02-24",
+      "time": null,
+      "tz": "America/New_York",
+      "jst": "2027-02-24T21:30",
+      "label": null,
+      "status": "estimated",
+      "basis": "前年同期（2026-02-25）と同じ時期と推定",
+      "source": "https://ir.innoviz.tech/",
+      "checked_at": null,
+      "jst_guess": true
     },
     {
       "company": "NVDA",
@@ -16555,6 +16828,32 @@
       "jst_guess": true
     },
     {
+      "company": "AEVA",
+      "date": "2027-02-25",
+      "time": null,
+      "tz": "America/New_York",
+      "jst": "2027-02-26T06:05",
+      "label": null,
+      "status": "estimated",
+      "basis": "前年同期（2026-02-26）と同じ時期と推定",
+      "source": "https://investors.aeva.com/",
+      "checked_at": null,
+      "jst_guess": true
+    },
+    {
+      "company": "AMBA",
+      "date": "2027-02-25",
+      "time": null,
+      "tz": "America/New_York",
+      "jst": "2027-02-26T06:05",
+      "label": null,
+      "status": "estimated",
+      "basis": "前年同期（2026-02-26）と同じ時期と推定",
+      "source": "https://investor.ambarella.com/",
+      "checked_at": null,
+      "jst_guess": true
+    },
+    {
       "company": "BESI",
       "date": "2027-02-25",
       "time": "07:00",
@@ -16563,7 +16862,7 @@
       "status": "confirmed",
       "approx": null,
       "source": "https://www.besi.com/investor-relations/financial-calendar/",
-      "checked_at": "2026-12-23T02:51:55Z",
+      "checked_at": "2026-12-23T03:24:47Z",
       "jst": "2027-02-25T15:00"
     },
     {
@@ -16614,7 +16913,7 @@
       "status": "confirmed",
       "approx": null,
       "source": "https://www.valeo.com/en/calendar-and-contacts/",
-      "checked_at": "2026-12-23T02:51:55Z",
+      "checked_at": "2026-12-23T03:24:47Z",
       "jst": "2027-02-26T02:00",
       "jst_guess": true
     },
@@ -16632,6 +16931,19 @@
       "jst_guess": true
     },
     {
+      "company": "OUST",
+      "date": "2027-03-01",
+      "time": null,
+      "tz": "America/New_York",
+      "jst": "2027-03-02T06:05",
+      "label": null,
+      "status": "estimated",
+      "basis": "前年同期（2026-03-02）と同じ時期と推定",
+      "source": "https://investors.ouster.com/",
+      "checked_at": null,
+      "jst_guess": true
+    },
+    {
       "company": "AVGO",
       "date": "2027-03-03",
       "time": null,
@@ -16645,6 +16957,19 @@
       "jst_guess": true
     },
     {
+      "company": "002920.SZ",
+      "date": "2027-03-04",
+      "time": null,
+      "tz": "Asia/Shanghai",
+      "jst": "2027-03-04T21:00",
+      "label": null,
+      "status": "estimated",
+      "basis": "前年同期（2026-03-05）と同じ時期と推定",
+      "source": "https://www.desaysv.com",
+      "checked_at": null,
+      "jst_guess": true
+    },
+    {
       "company": "MRVL",
       "date": "2027-03-04",
       "time": null,
@@ -16654,6 +16979,32 @@
       "status": "estimated",
       "basis": "前年同期（2026-03-05）と同じ時期と推定",
       "source": "https://investor.marvell.com/",
+      "checked_at": null,
+      "jst_guess": true
+    },
+    {
+      "company": "KDK",
+      "date": "2027-03-09",
+      "time": null,
+      "tz": "America/New_York",
+      "jst": "2027-03-10T06:05",
+      "label": null,
+      "status": "estimated",
+      "basis": "前年同期（2026-03-10）と同じ時期と推定",
+      "source": "https://kodiak.ai",
+      "checked_at": null,
+      "jst_guess": true
+    },
+    {
+      "company": "NIO",
+      "date": "2027-03-09",
+      "time": null,
+      "tz": "America/New_York",
+      "jst": "2027-03-09T19:30",
+      "label": null,
+      "status": "estimated",
+      "basis": "前年同期（2026-03-10）と同じ時期と推定",
+      "source": "https://ir.nio.com/",
       "checked_at": null,
       "jst_guess": true
     },
@@ -16679,8 +17030,34 @@
       "status": "confirmed",
       "approx": null,
       "source": "https://www.volkswagen-group.com/en/publications-and-financial-calendar-16121",
-      "checked_at": "2026-12-23T02:51:55Z",
+      "checked_at": "2026-12-23T03:24:47Z",
       "jst": "2027-03-09T15:30",
+      "jst_guess": true
+    },
+    {
+      "company": "BMW.DE",
+      "date": "2027-03-11",
+      "time": null,
+      "tz": "Europe/Berlin",
+      "jst": "2027-03-11T15:30",
+      "label": null,
+      "status": "estimated",
+      "basis": "前年同期（2026-03-12）と同じ時期と推定",
+      "source": "https://www.bmwgroup.com/en/investor-relations/company-reports.html",
+      "checked_at": null,
+      "jst_guess": true
+    },
+    {
+      "company": "LI",
+      "date": "2027-03-11",
+      "time": null,
+      "tz": "America/New_York",
+      "jst": "2027-03-11T18:00",
+      "label": null,
+      "status": "estimated",
+      "basis": "前年同期（2026-03-12）と同じ時期と推定",
+      "source": "https://ir.lixiang.com/",
+      "checked_at": null,
       "jst_guess": true
     },
     {
@@ -16749,15 +17126,15 @@
       "jst_guess": true
     },
     {
-      "company": "BB",
-      "date": "2027-03-18",
+      "company": "XPEV",
+      "date": "2027-03-19",
       "time": null,
       "tz": "America/New_York",
-      "jst": "2027-03-18T20:00",
+      "jst": "2027-03-19T18:00",
       "label": null,
       "status": "estimated",
-      "basis": "前回の決算から約3か月ごとと推定",
-      "source": "https://investors.blackberry.com/",
+      "basis": "前年同期（2026-03-20）と同じ時期と推定",
+      "source": "https://ir.xiaopeng.com/",
       "checked_at": null,
       "jst_guess": true
     },
@@ -16775,6 +17152,19 @@
       "jst_guess": true
     },
     {
+      "company": "1810.HK",
+      "date": "2027-03-23",
+      "time": null,
+      "tz": "Asia/Hong_Kong",
+      "jst": "2027-03-23T19:00",
+      "label": null,
+      "status": "estimated",
+      "basis": "前年同期（2026-03-24）と同じ時期と推定",
+      "source": "https://ir.mi.com/",
+      "checked_at": null,
+      "jst_guess": true
+    },
+    {
       "company": "HSAI",
       "date": "2027-03-23",
       "time": null,
@@ -16784,6 +17174,19 @@
       "status": "estimated",
       "basis": "前年同期（2026-03-24）と同じ時期と推定",
       "source": "https://investor.hesaitech.com/",
+      "checked_at": null,
+      "jst_guess": true
+    },
+    {
+      "company": "2498.HK",
+      "date": "2027-03-24",
+      "time": null,
+      "tz": "Asia/Hong_Kong",
+      "jst": "2027-03-24T20:00",
+      "label": null,
+      "status": "estimated",
+      "basis": "前年同期（2026-03-25）と同じ時期と推定",
+      "source": "https://www.robosense.ai",
       "checked_at": null,
       "jst_guess": true
     },
@@ -16801,6 +17204,19 @@
       "jst_guess": true
     },
     {
+      "company": "1211.HK",
+      "date": "2027-03-26",
+      "time": null,
+      "tz": "Asia/Hong_Kong",
+      "jst": "2027-03-26T20:00",
+      "label": null,
+      "status": "estimated",
+      "basis": "前年同期（2026-03-27）と同じ時期と推定",
+      "source": "https://www.bydglobal.com",
+      "checked_at": null,
+      "jst_guess": true
+    },
+    {
       "company": "2533.HK",
       "date": "2027-03-30",
       "time": null,
@@ -16810,6 +17226,19 @@
       "status": "estimated",
       "basis": "前年同期（2026-03-31）と同じ時期と推定",
       "source": "https://www.blacksesame.com.cn",
+      "checked_at": null,
+      "jst_guess": true
+    },
+    {
+      "company": "BB",
+      "date": "2027-04-08",
+      "time": null,
+      "tz": "America/New_York",
+      "jst": "2027-04-08T20:00",
+      "label": null,
+      "status": "estimated",
+      "basis": "前年同期（2026-04-09）と同じ時期と推定",
+      "source": "https://investors.blackberry.com/",
       "checked_at": null,
       "jst_guess": true
     },
@@ -16882,7 +17311,7 @@
     "AVGO": {
       "ok": true,
       "manual": true,
-      "checked_at": "2026-12-23T02:51:55Z",
+      "checked_at": "2026-12-23T03:24:47Z",
       "message": "手入力（manual_dates.json）1件",
       "last_success": "2026-11-21T11:19:47Z"
     },
@@ -16896,14 +17325,14 @@
     "ASML": {
       "ok": true,
       "manual": true,
-      "checked_at": "2026-12-23T02:51:55Z",
+      "checked_at": "2026-12-23T03:24:47Z",
       "message": "手入力（manual_dates.json）1件",
       "last_success": "2026-11-21T11:19:47Z"
     },
     "AMAT": {
       "ok": true,
       "manual": true,
-      "checked_at": "2026-12-23T02:51:55Z",
+      "checked_at": "2026-12-23T03:24:47Z",
       "message": "手入力（manual_dates.json）0件",
       "last_success": "2026-11-21T11:19:47Z"
     },
@@ -16944,7 +17373,7 @@
     "META": {
       "ok": true,
       "manual": true,
-      "checked_at": "2026-12-23T02:51:55Z",
+      "checked_at": "2026-12-23T03:24:47Z",
       "message": "手入力（manual_dates.json）0件",
       "last_success": "2026-11-21T11:19:47Z"
     },
@@ -17028,7 +17457,7 @@
     "ORCL": {
       "ok": true,
       "manual": true,
-      "checked_at": "2026-12-23T02:51:55Z",
+      "checked_at": "2026-12-23T03:24:47Z",
       "message": "手入力（manual_dates.json）1件",
       "last_success": "2026-11-21T11:19:47Z"
     },
@@ -17152,7 +17581,7 @@
     "6762": {
       "ok": true,
       "manual": true,
-      "checked_at": "2026-12-23T02:51:55Z",
+      "checked_at": "2026-12-23T03:24:47Z",
       "message": "手入力（manual_dates.json）0件",
       "last_success": "2026-11-21T11:19:47Z"
     },
@@ -17166,7 +17595,7 @@
     "6361": {
       "ok": true,
       "manual": true,
-      "checked_at": "2026-12-23T02:51:55Z",
+      "checked_at": "2026-12-23T03:24:47Z",
       "message": "手入力（manual_dates.json）0件",
       "last_success": "2026-11-21T11:19:47Z"
     },
@@ -17235,203 +17664,203 @@
     "ANT": {
       "ok": true,
       "manual": true,
-      "checked_at": "2026-12-23T02:51:55Z",
+      "checked_at": "2026-12-23T03:24:47Z",
       "message": "手入力（manual_dates.json）0件",
       "last_success": null
     },
     "BABA": {
       "ok": true,
       "manual": true,
-      "checked_at": "2026-12-23T02:51:55Z",
+      "checked_at": "2026-12-23T03:24:47Z",
       "message": "手入力（manual_dates.json）2件",
       "last_success": null
     },
     "0700.HK": {
       "ok": true,
       "manual": true,
-      "checked_at": "2026-12-23T02:51:55Z",
+      "checked_at": "2026-12-23T03:24:47Z",
       "message": "手入力（manual_dates.json）1件",
       "last_success": null
     },
     "BIDU": {
       "ok": true,
       "manual": true,
-      "checked_at": "2026-12-23T02:51:55Z",
+      "checked_at": "2026-12-23T03:24:47Z",
       "message": "手入力（manual_dates.json）2件",
       "last_success": null
     },
     "0981.HK": {
       "ok": true,
       "manual": true,
-      "checked_at": "2026-12-23T02:51:55Z",
+      "checked_at": "2026-12-23T03:24:47Z",
       "message": "手入力（manual_dates.json）2件",
       "last_success": null
     },
     "2454.TW": {
       "ok": true,
       "manual": true,
-      "checked_at": "2026-12-23T02:51:55Z",
+      "checked_at": "2026-12-23T03:24:47Z",
       "message": "手入力（manual_dates.json）2件",
       "last_success": null
     },
     "ARM": {
       "ok": true,
       "manual": true,
-      "checked_at": "2026-12-23T02:51:55Z",
+      "checked_at": "2026-12-23T03:24:47Z",
       "message": "手入力（manual_dates.json）2件",
       "last_success": null
     },
     "2317.TW": {
       "ok": true,
       "manual": true,
-      "checked_at": "2026-12-23T02:51:55Z",
+      "checked_at": "2026-12-23T03:24:47Z",
       "message": "手入力（manual_dates.json）1件",
       "last_success": null
     },
     "005930.KS": {
       "ok": true,
       "manual": true,
-      "checked_at": "2026-12-23T02:51:55Z",
+      "checked_at": "2026-12-23T03:24:47Z",
       "message": "手入力（manual_dates.json）2件",
       "last_success": null
     },
     "ASM": {
       "ok": true,
       "manual": true,
-      "checked_at": "2026-12-23T02:51:55Z",
+      "checked_at": "2026-12-23T03:24:47Z",
       "message": "手入力（manual_dates.json）2件",
       "last_success": null
     },
     "BESI": {
       "ok": true,
       "manual": true,
-      "checked_at": "2026-12-23T02:51:55Z",
+      "checked_at": "2026-12-23T03:24:47Z",
       "message": "手入力（manual_dates.json）3件",
       "last_success": null
     },
     "IFX": {
       "ok": true,
       "manual": true,
-      "checked_at": "2026-12-23T02:51:55Z",
+      "checked_at": "2026-12-23T03:24:47Z",
       "message": "手入力（manual_dates.json）3件",
       "last_success": null
     },
     "SU": {
       "ok": true,
       "manual": true,
-      "checked_at": "2026-12-23T02:51:55Z",
+      "checked_at": "2026-12-23T03:24:47Z",
       "message": "手入力（manual_dates.json）2件",
       "last_success": null
     },
     "SMCI": {
       "ok": true,
       "manual": true,
-      "checked_at": "2026-12-23T02:51:55Z",
+      "checked_at": "2026-12-23T03:24:47Z",
       "message": "手入力（manual_dates.json）0件",
       "last_success": null
     },
     "INTC": {
       "ok": true,
       "manual": true,
-      "checked_at": "2026-12-23T02:51:55Z",
+      "checked_at": "2026-12-23T03:24:47Z",
       "message": "手入力（manual_dates.json）0件",
       "last_success": null
     },
     "ALAB": {
       "ok": true,
       "manual": true,
-      "checked_at": "2026-12-23T02:51:55Z",
+      "checked_at": "2026-12-23T03:24:47Z",
       "message": "手入力（manual_dates.json）0件",
       "last_success": null
     },
     "CRWV": {
       "ok": true,
       "manual": true,
-      "checked_at": "2026-12-23T02:51:55Z",
+      "checked_at": "2026-12-23T03:24:47Z",
       "message": "手入力（manual_dates.json）0件",
       "last_success": null
     },
     "GEV": {
       "ok": true,
       "manual": true,
-      "checked_at": "2026-12-23T02:51:55Z",
+      "checked_at": "2026-12-23T03:24:47Z",
       "message": "手入力（manual_dates.json）0件",
       "last_success": null
     },
     "7741": {
       "ok": true,
       "manual": true,
-      "checked_at": "2026-12-23T02:51:55Z",
+      "checked_at": "2026-12-23T03:24:47Z",
       "message": "手入力（manual_dates.json）0件",
       "last_success": null
     },
     "5706": {
       "ok": true,
       "manual": true,
-      "checked_at": "2026-12-23T02:51:55Z",
+      "checked_at": "2026-12-23T03:24:47Z",
       "message": "手入力（manual_dates.json）0件",
       "last_success": null
     },
     "6890": {
       "ok": true,
       "manual": true,
-      "checked_at": "2026-12-23T02:51:55Z",
+      "checked_at": "2026-12-23T03:24:47Z",
       "message": "手入力（manual_dates.json）0件",
       "last_success": null
     },
     "6758": {
       "ok": true,
       "manual": true,
-      "checked_at": "2026-12-23T02:51:55Z",
+      "checked_at": "2026-12-23T03:24:47Z",
       "message": "手入力（manual_dates.json）1件",
       "last_success": null
     },
     "TSLA": {
       "ok": true,
       "manual": true,
-      "checked_at": "2026-12-23T02:51:55Z",
+      "checked_at": "2026-12-23T03:24:47Z",
       "message": "手入力（manual_dates.json）0件",
       "last_success": null
     },
     "UBER": {
       "ok": true,
       "manual": true,
-      "checked_at": "2026-12-23T02:51:55Z",
+      "checked_at": "2026-12-23T03:24:47Z",
       "message": "手入力（manual_dates.json）0件",
       "last_success": null
     },
     "MBLY": {
       "ok": true,
       "manual": true,
-      "checked_at": "2026-12-23T02:51:55Z",
+      "checked_at": "2026-12-23T03:24:47Z",
       "message": "手入力（manual_dates.json）0件",
       "last_success": null
     },
     "QCOM": {
       "ok": true,
       "manual": true,
-      "checked_at": "2026-12-23T02:51:55Z",
+      "checked_at": "2026-12-23T03:24:47Z",
       "message": "手入力（manual_dates.json）0件",
       "last_success": null
     },
     "NXPI": {
       "ok": true,
       "manual": true,
-      "checked_at": "2026-12-23T02:51:55Z",
+      "checked_at": "2026-12-23T03:24:47Z",
       "message": "手入力（manual_dates.json）0件",
       "last_success": null
     },
     "6902": {
       "ok": true,
       "manual": true,
-      "checked_at": "2026-12-23T02:51:55Z",
+      "checked_at": "2026-12-23T03:24:47Z",
       "message": "手入力（manual_dates.json）1件",
       "last_success": null
     },
     "4667": {
       "ok": true,
       "manual": true,
-      "checked_at": "2026-12-23T02:51:55Z",
+      "checked_at": "2026-12-23T03:24:47Z",
       "message": "手入力（manual_dates.json）4件",
       "last_success": null
     },
@@ -17466,343 +17895,343 @@
     "APTV": {
       "ok": true,
       "manual": true,
-      "checked_at": "2026-12-23T02:51:55Z",
+      "checked_at": "2026-12-23T03:24:47Z",
       "message": "手入力（manual_dates.json）0件",
       "last_success": null
     },
     "MGA": {
       "ok": true,
       "manual": true,
-      "checked_at": "2026-12-23T02:51:55Z",
+      "checked_at": "2026-12-23T03:24:47Z",
       "message": "手入力（manual_dates.json）0件",
       "last_success": null
     },
     "AMV0": {
       "ok": true,
       "manual": true,
-      "checked_at": "2026-12-23T02:51:55Z",
+      "checked_at": "2026-12-23T03:24:47Z",
       "message": "手入力（manual_dates.json）1件",
       "last_success": null
     },
     "FR.PA": {
       "ok": true,
       "manual": true,
-      "checked_at": "2026-12-23T02:51:55Z",
+      "checked_at": "2026-12-23T03:24:47Z",
       "message": "手入力（manual_dates.json）1件",
       "last_success": null
     },
     "012330.KS": {
       "ok": true,
       "manual": true,
-      "checked_at": "2026-12-23T02:51:55Z",
+      "checked_at": "2026-12-23T03:24:47Z",
       "message": "手入力（manual_dates.json）4件",
       "last_success": null
     },
     "HSAI": {
       "ok": true,
       "manual": true,
-      "checked_at": "2026-12-23T02:51:55Z",
+      "checked_at": "2026-12-23T03:24:47Z",
       "message": "手入力（manual_dates.json）0件",
       "last_success": null
     },
     "ON": {
       "ok": true,
       "manual": true,
-      "checked_at": "2026-12-23T02:51:55Z",
+      "checked_at": "2026-12-23T03:24:47Z",
       "message": "手入力（manual_dates.json）0件",
       "last_success": null
     },
     "PONY": {
       "ok": true,
       "manual": true,
-      "checked_at": "2026-12-23T02:51:55Z",
+      "checked_at": "2026-12-23T03:24:47Z",
       "message": "手入力（manual_dates.json）0件",
       "last_success": null
     },
     "WRD": {
       "ok": true,
       "manual": true,
-      "checked_at": "2026-12-23T02:51:55Z",
+      "checked_at": "2026-12-23T03:24:47Z",
       "message": "手入力（manual_dates.json）0件",
       "last_success": null
     },
     "7202": {
       "ok": true,
       "manual": true,
-      "checked_at": "2026-12-23T02:51:55Z",
+      "checked_at": "2026-12-23T03:24:47Z",
       "message": "手入力（manual_dates.json）0件",
       "last_success": null
     },
     "543A": {
       "ok": true,
       "manual": true,
-      "checked_at": "2026-12-23T02:51:55Z",
+      "checked_at": "2026-12-23T03:24:47Z",
       "message": "手入力（manual_dates.json）3件",
       "last_success": null
     },
     "593A": {
       "ok": true,
       "manual": true,
-      "checked_at": "2026-12-23T02:51:55Z",
+      "checked_at": "2026-12-23T03:24:47Z",
       "message": "手入力（manual_dates.json）2件",
       "last_success": null
     },
     "581A": {
       "ok": true,
       "manual": true,
-      "checked_at": "2026-12-23T02:51:55Z",
+      "checked_at": "2026-12-23T03:24:47Z",
       "message": "手入力（manual_dates.json）1件",
       "last_success": null
     },
     "3132": {
       "ok": true,
       "manual": true,
-      "checked_at": "2026-12-23T02:51:55Z",
+      "checked_at": "2026-12-23T03:24:47Z",
       "message": "手入力（manual_dates.json）8件",
       "last_success": null
     },
     "8630": {
       "ok": true,
       "manual": true,
-      "checked_at": "2026-12-23T02:51:55Z",
+      "checked_at": "2026-12-23T03:24:47Z",
       "message": "手入力（manual_dates.json）0件",
       "last_success": null
     },
     "4440": {
       "ok": true,
       "manual": true,
-      "checked_at": "2026-12-23T02:51:55Z",
+      "checked_at": "2026-12-23T03:24:47Z",
       "message": "手入力（manual_dates.json）3件",
       "last_success": null
     },
     "4420": {
       "ok": true,
       "manual": true,
-      "checked_at": "2026-12-23T02:51:55Z",
+      "checked_at": "2026-12-23T03:24:47Z",
       "message": "手入力（manual_dates.json）3件",
       "last_success": null
     },
     "6741": {
       "ok": true,
       "manual": true,
-      "checked_at": "2026-12-23T02:51:55Z",
+      "checked_at": "2026-12-23T03:24:47Z",
       "message": "手入力（manual_dates.json）0件",
       "last_success": null
     },
     "GM": {
       "ok": true,
       "manual": true,
-      "checked_at": "2026-12-23T02:51:55Z",
+      "checked_at": "2026-12-23T03:24:47Z",
       "message": "手入力（manual_dates.json）1件",
       "last_success": null
     },
     "F": {
       "ok": true,
       "manual": true,
-      "checked_at": "2026-12-23T02:51:55Z",
+      "checked_at": "2026-12-23T03:24:47Z",
       "message": "手入力（manual_dates.json）0件",
       "last_success": null
     },
     "RIVN": {
       "ok": true,
       "manual": true,
-      "checked_at": "2026-12-23T02:51:55Z",
+      "checked_at": "2026-12-23T03:24:47Z",
       "message": "手入力（manual_dates.json）0件",
       "last_success": null
     },
     "LCID": {
       "ok": true,
       "manual": true,
-      "checked_at": "2026-12-23T02:51:55Z",
+      "checked_at": "2026-12-23T03:24:47Z",
       "message": "手入力（manual_dates.json）0件",
       "last_success": null
     },
     "1211.HK": {
       "ok": true,
       "manual": true,
-      "checked_at": "2026-12-23T02:51:55Z",
+      "checked_at": "2026-12-23T03:24:47Z",
       "message": "手入力（manual_dates.json）0件",
       "last_success": null
     },
     "XPEV": {
       "ok": true,
       "manual": true,
-      "checked_at": "2026-12-23T02:51:55Z",
+      "checked_at": "2026-12-23T03:24:47Z",
       "message": "手入力（manual_dates.json）0件",
       "last_success": null
     },
     "LI": {
       "ok": true,
       "manual": true,
-      "checked_at": "2026-12-23T02:51:55Z",
+      "checked_at": "2026-12-23T03:24:47Z",
       "message": "手入力（manual_dates.json）0件",
       "last_success": null
     },
     "NIO": {
       "ok": true,
       "manual": true,
-      "checked_at": "2026-12-23T02:51:55Z",
+      "checked_at": "2026-12-23T03:24:47Z",
       "message": "手入力（manual_dates.json）0件",
       "last_success": null
     },
     "1810.HK": {
       "ok": true,
       "manual": true,
-      "checked_at": "2026-12-23T02:51:55Z",
+      "checked_at": "2026-12-23T03:24:47Z",
       "message": "手入力（manual_dates.json）0件",
       "last_success": null
     },
     "005380.KS": {
       "ok": true,
       "manual": true,
-      "checked_at": "2026-12-23T02:51:55Z",
+      "checked_at": "2026-12-23T03:24:47Z",
       "message": "手入力（manual_dates.json）4件",
       "last_success": null
     },
     "MBG.DE": {
       "ok": true,
       "manual": true,
-      "checked_at": "2026-12-23T02:51:55Z",
+      "checked_at": "2026-12-23T03:24:47Z",
       "message": "手入力（manual_dates.json）1件",
       "last_success": null
     },
     "BMW.DE": {
       "ok": true,
       "manual": true,
-      "checked_at": "2026-12-23T02:51:55Z",
+      "checked_at": "2026-12-23T03:24:47Z",
       "message": "手入力（manual_dates.json）0件",
       "last_success": null
     },
     "VOW3.DE": {
       "ok": true,
       "manual": true,
-      "checked_at": "2026-12-23T02:51:55Z",
+      "checked_at": "2026-12-23T03:24:47Z",
       "message": "手入力（manual_dates.json）1件",
       "last_success": null
     },
     "LYFT": {
       "ok": true,
       "manual": true,
-      "checked_at": "2026-12-23T02:51:55Z",
+      "checked_at": "2026-12-23T03:24:47Z",
       "message": "手入力（manual_dates.json）0件",
       "last_success": null
     },
     "AUR": {
       "ok": true,
       "manual": true,
-      "checked_at": "2026-12-23T02:51:55Z",
+      "checked_at": "2026-12-23T03:24:47Z",
       "message": "手入力（manual_dates.json）0件",
       "last_success": null
     },
     "KDK": {
       "ok": true,
       "manual": true,
-      "checked_at": "2026-12-23T02:51:55Z",
+      "checked_at": "2026-12-23T03:24:47Z",
       "message": "手入力（manual_dates.json）0件",
       "last_success": null
     },
     "6880.HK": {
       "ok": true,
       "manual": true,
-      "checked_at": "2026-12-23T02:51:55Z",
+      "checked_at": "2026-12-23T03:24:47Z",
       "message": "手入力（manual_dates.json）0件",
       "last_success": null
     },
     "BB": {
       "ok": true,
       "manual": true,
-      "checked_at": "2026-12-23T02:51:55Z",
+      "checked_at": "2026-12-23T03:24:47Z",
       "message": "手入力（manual_dates.json）1件",
       "last_success": null
     },
     "TXN": {
       "ok": true,
       "manual": true,
-      "checked_at": "2026-12-23T02:51:55Z",
+      "checked_at": "2026-12-23T03:24:47Z",
       "message": "手入力（manual_dates.json）0件",
       "last_success": null
     },
     "STM": {
       "ok": true,
       "manual": true,
-      "checked_at": "2026-12-23T02:51:55Z",
+      "checked_at": "2026-12-23T03:24:47Z",
       "message": "手入力（manual_dates.json）1件",
       "last_success": null
     },
     "ADI": {
       "ok": true,
       "manual": true,
-      "checked_at": "2026-12-23T02:51:55Z",
+      "checked_at": "2026-12-23T03:24:47Z",
       "message": "手入力（manual_dates.json）0件",
       "last_success": null
     },
     "AMBA": {
       "ok": true,
       "manual": true,
-      "checked_at": "2026-12-23T02:51:55Z",
+      "checked_at": "2026-12-23T03:24:47Z",
       "message": "手入力（manual_dates.json）0件",
       "last_success": null
     },
     "9660.HK": {
       "ok": true,
       "manual": true,
-      "checked_at": "2026-12-23T02:51:55Z",
+      "checked_at": "2026-12-23T03:24:47Z",
       "message": "手入力（manual_dates.json）4件",
       "last_success": null
     },
     "2533.HK": {
       "ok": true,
       "manual": true,
-      "checked_at": "2026-12-23T02:51:55Z",
+      "checked_at": "2026-12-23T03:24:47Z",
       "message": "手入力（manual_dates.json）2件",
       "last_success": null
     },
     "OUST": {
       "ok": true,
       "manual": true,
-      "checked_at": "2026-12-23T02:51:55Z",
+      "checked_at": "2026-12-23T03:24:47Z",
       "message": "手入力（manual_dates.json）0件",
       "last_success": null
     },
     "2498.HK": {
       "ok": true,
       "manual": true,
-      "checked_at": "2026-12-23T02:51:55Z",
+      "checked_at": "2026-12-23T03:24:47Z",
       "message": "手入力（manual_dates.json）0件",
       "last_success": null
     },
     "AEVA": {
       "ok": true,
       "manual": true,
-      "checked_at": "2026-12-23T02:51:55Z",
+      "checked_at": "2026-12-23T03:24:47Z",
       "message": "手入力（manual_dates.json）0件",
       "last_success": null
     },
     "INVZ": {
       "ok": true,
       "manual": true,
-      "checked_at": "2026-12-23T02:51:55Z",
+      "checked_at": "2026-12-23T03:24:47Z",
       "message": "手入力（manual_dates.json）0件",
       "last_success": null
     },
     "011070.KS": {
       "ok": true,
       "manual": true,
-      "checked_at": "2026-12-23T02:51:55Z",
+      "checked_at": "2026-12-23T03:24:47Z",
       "message": "手入力（manual_dates.json）4件",
       "last_success": null
     },
     "002920.SZ": {
       "ok": true,
       "manual": true,
-      "checked_at": "2026-12-23T02:51:55Z",
+      "checked_at": "2026-12-23T03:24:47Z",
       "message": "手入力（manual_dates.json）0件",
       "last_success": null
     },
     "9474": {
       "ok": true,
       "manual": true,
-      "checked_at": "2026-12-23T02:51:55Z",
+      "checked_at": "2026-12-23T03:24:47Z",
       "message": "手入力（manual_dates.json）4件",
       "last_success": null
     },

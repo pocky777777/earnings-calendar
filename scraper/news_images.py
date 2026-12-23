@@ -66,23 +66,50 @@ TOPICS = {k: v.split() for k, v in {
 KEEP_APART = 6   # 直近のこの本数で使った画像は、ほかに候補があれば避ける
 
 
+# 半導体・AI 以外の業種の表 {業種: (言葉の表, 話題ごとの画像, どれにも当たらないときの画像)}
+INDUSTRY_TABLES = {
+    "car": ([(re.compile(p, re.I), v.split()) for p, v in [
+        (r"株|決算|ETF|投資家|stocks?\b|shares|investors|earnings", "chart1 chart2 newyork coins"),
+        (r"提訴|訴訟|裁判|調査|法案|規制|lawsuit|probe|investigat|\bbills?\b|regulat", "gavel capitol"),
+        (r"半導体|チップ|\bchips?\b|semiconductor", "die1 die4 board1"),
+        (r"日本|東京|国交省|Japan|Tokyo", "tokyo1 tokyo2 diet"),
+        (r"中国|China|Chinese|Beijing", "china shanghai beijing"),
+        (r"韓国|Korea", "seoul korea"),
+        (r"工場|factory|production", "robot1 robot2 fab1"),
+    ]], {}, "light1 light2 network robot1 siliconvalley".split()),
+}
+
+
 def credits() -> dict:
     return json.loads((DIR / "credits.json").read_text(encoding="utf-8"))
 
 
-def candidates(title: str, topic: str) -> list[str]:
-    for pat, names in RULES:
+def _tables(industry: str) -> tuple[list, dict, list[str]]:
+    """その業種の（言葉の表、話題ごとの画像、どれにも当たらないときの画像）。"""
+    return (RULES, TOPICS, CHIP.split()) if industry == "chip" else INDUSTRY_TABLES[industry]
+
+
+def credits_for(industry: str) -> dict:
+    """その業種のページに出ることがある写真の作者と出典。"""
+    rules, topics, rest = _tables(industry)
+    used = {n for _, v in rules for n in v} | {n for v in topics.values() for n in v} | set(rest)
+    return {k: v for k, v in credits().items() if k in used}
+
+
+def candidates(title: str, topic: str, industry: str = "chip") -> list[str]:
+    rules, topics, rest = _tables(industry)
+    for pat, names in rules:
         if pat.search(title):
             return names
-    return TOPICS.get(topic) or CHIP.split()
+    return topics.get(topic) or rest
 
 
-def assign(items: list[dict], trans: dict) -> dict[str, str]:
+def assign(items: list[dict], trans: dict, industry: str = "chip") -> dict[str, str]:
     """見出しのURL→画像の名前。古い順に決めるので、新しい見出しが増えても前の画像は変わりにくい。"""
     out: dict[str, str] = {}
     recent: list[str] = []
     for i in sorted(items, key=lambda i: (i["seen"], i["url"])):
-        names = candidates(f'{trans.get(i["url"], "")} {i["title"]}', i["topic"])
+        names = candidates(f'{trans.get(i["url"], "")} {i["title"]}', i["topic"], industry)
         start = int(hashlib.md5(i["url"].encode()).hexdigest(), 16) % len(names)
         order = names[start:] + names[:start]
         # 使っていないもの → 使ったのがいちばん前のもの、の順に選ぶ

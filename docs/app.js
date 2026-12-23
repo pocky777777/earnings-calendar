@@ -145,7 +145,7 @@
   // 発表済みの決算の結果（docs/data/results.json）。1株利益が市場予想を上回れば「好決算」。
   // 予想が取れない決算は判定せず「発表済み」とだけ出す（株価の動きでは決めない）
   const resultOf = (ev) => (ev.status === "done" ? state.results?.[`${ev.company}|${ev.date}`] : null);
-  // 決算の解説（docs/data/analysis.json。毎週月曜に更新）。会社が同じで、日付がいちばん近い決算に結び付ける。
+  // 決算の解説（docs/data/analysis.json と analysis_more.json）。会社が同じで、日付がいちばん近い決算に結び付ける。
   // 解説の日付は「日本株が反応する日」なので数日ずれる。予定はまだ動くので広めに見る
   const analysisOf = (ev) => {
     const gap = (a) => Math.abs(daysBetween(parse(a.date), parse(placeDate(ev))));
@@ -655,7 +655,7 @@
   function openAnalysis(ev, a) {
     const c = state.companies[ev.company];
     const box = (title, g) => el("div", { class: `an-box ${g.grade}` }, el("span", { class: "an-cap" }, title), el("b", {}, g.label), el("p", {}, g.text));
-    const [y, m, d] = state.analysis.updated.split("-").map(Number);
+    const [y, m, d] = a.updated.split("-").map(Number);
     $("detail").classList.add("wide");
     $("detail-body").replaceChildren(
       el("p", { class: "eyebrow" }, `${c.id} ・ ${whenText(ev)}（日本時間）`),
@@ -672,7 +672,7 @@
         el("p", { class: "muted small" }, `${y}年${m}月${d}日時点の解説です。影響しやすい日本株は、取引のつながりなどから挙げたもので、必ずそう動くという意味ではありません。投資の助言ではありません。`)),
       el("div", { class: "an-actions" },
         el("button", { type: "button", class: "btn", onclick: () => openDetail(ev) }, "← 発表日・1株利益"),
-        el("a", { class: "btn", href: `analysis.html#${a.id}` }, "ほかの解説と出典"),
+        el("a", { class: "btn", href: `${a.page}#${a.id}` }, "ほかの解説と出典"),
         el("button", { type: "button", class: "btn", onclick: () => $("detail").close() }, "閉じる")));
     if (!$("detail").open) $("detail").showModal();
     $("detail").scrollTop = 0;
@@ -712,12 +712,18 @@
   }
 
   // 解説も、読めなければボタンを出さないだけにする
+  // analysis.json は半導体・AI、analysis_more.json はほかの業種の分 {業種: {updated, items}}。1つの一覧にまとめて使う
   async function loadAnalysis() {
-    if (window.__ANALYSIS_DATA__) return window.__ANALYSIS_DATA__;
-    try {
-      const res = await fetch("data/analysis.json", { cache: "no-cache" });
-      return res.ok ? await res.json() : null;
-    } catch { return null; }
+    const read = async (path) => {
+      try {
+        const res = await fetch(path, { cache: "no-cache" });
+        return res.ok ? await res.json() : null;
+      } catch { return null; }
+    };
+    const [chip, more] = window.__ANALYSIS_DATA__ ? [window.__ANALYSIS_DATA__, window.__ANALYSIS_MORE__] : await Promise.all([read("data/analysis.json"), read("data/analysis_more.json")]);
+    const items = Object.entries({ chip, ...more }).flatMap(([id, a]) =>
+      (a?.items || []).map((i) => ({ ...i, updated: a.updated, page: `${id === "chip" ? "" : id + "-"}analysis.html` })));
+    return { items };
   }
 
   async function loadFlash() {
