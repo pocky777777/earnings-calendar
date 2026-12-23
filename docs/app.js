@@ -18,7 +18,12 @@
     { step: "② つくる", cats: ["車をつくる"], grow: 1 },
     { step: "③ 頭脳と目", cats: ["車の頭脳（半導体）", "センサー・部品"], grow: 2 },
   ];
-  const STAGES = INDUSTRY === "car" ? CAR_STAGES : [
+  const ROBOT_STAGES = [
+    { step: "① 使う", cats: ["工場・物流の自動化"], grow: 1 },
+    { step: "② つくる", cats: ["ロボットをつくる"], grow: 1 },
+    { step: "③ 頭脳と体", cats: ["ロボットの頭脳と目", "関節・部品"], grow: 2 },
+  ];
+  const STAGES = { car: CAR_STAGES, robot: ROBOT_STAGES }[INDUSTRY] || [
     { step: "① 買う", cats: ["AIの買い手"], grow: 1 },
     { step: "② つなぐ・動かす", cats: ["AIサーバー・ネットワーク", "光・電線", "電力・冷却"], grow: 3 },
     { step: "③ 頭脳と記憶", cats: ["AI半導体", "メモリ・素材"], grow: 2 },
@@ -85,6 +90,26 @@
       short: "センサー・部品", sub: "",
       desc: "カメラ、ライト、地図など、車の目になる部品やデータの会社。",
       icon: '<circle cx="24" cy="32" r="12" fill="#eaf0ff"/><circle cx="24" cy="32" r="5" fill="#e8711a" stroke="none"/><path d="M42 20c6 7 6 17 0 24M50 14c9 11 9 25 0 36"/>',
+    },
+    "ロボットをつくる": {
+      short: "ロボットをつくる", sub: "人型・産業用など",
+      desc: "人型ロボットや産業用ロボット、手術支援ロボットを作る会社。受注の伸びが、右側の部品の需要の目安になります。",
+      icon: '<rect x="18" y="10" width="28" height="20" rx="5" fill="#eaf0ff"/><circle cx="26" cy="20" r="2.6" fill="#e8711a" stroke="none"/><circle cx="38" cy="20" r="2.6" fill="#e8711a" stroke="none"/><path d="M32 10V5M22 34h20v16H22zM22 38l-9 8M42 38l9 8M27 50v8M37 50v8"/>',
+    },
+    "工場・物流の自動化": {
+      short: "工場・物流の自動化", sub: "",
+      desc: "工場や倉庫の機械とロボットをまとめて動かす会社。企業の設備投資がそのまま売上になります。",
+      icon: '<path d="M8 54V28l14 8v-8l14 8V14h18v40z" fill="#eaf0ff"/><path d="M4 54h56"/><rect x="16" y="42" width="8" height="7" fill="#e8711a" stroke="none"/><rect x="30" y="42" width="8" height="7" fill="#e8711a" stroke="none"/><path d="M42 22h6M42 30h6"/>',
+    },
+    "関節・部品": {
+      short: "関節・部品", sub: "減速機・モーターなど",
+      desc: "減速機、モーター、ベアリングなど、ロボットの関節を動かす部品の会社。日本企業が強い分野です。",
+      icon: '<circle cx="32" cy="32" r="16" fill="#eaf0ff"/><circle cx="32" cy="32" r="6" fill="#e8711a" stroke="none"/><path d="M32 8v8M32 48v8M8 32h8M48 32h8M15 15l6 6M43 43l6 6M49 15l-6 6M21 43l-6 6"/>',
+    },
+    "ロボットの頭脳と目": {
+      short: "ロボットの頭脳と目", sub: "AI・センサーなど",
+      desc: "周りを見て、考えて動くための半導体、AI、センサーの会社。",
+      icon: '<path d="M6 32s10-16 26-16 26 16 26 16-10 16-26 16S6 32 6 32z" fill="#eaf0ff"/><rect x="24" y="24" width="16" height="16" rx="2" fill="#e8711a" stroke="none"/><path d="M28 18v6M36 18v6M28 40v6M36 40v6"/>',
     },
   };
 
@@ -275,7 +300,7 @@
     box.dataset.ready = "1";
     const list = el("datalist", { id: "company-names" },
       state.data.companies.map((c) => el("option", { value: `${c.name}（${c.id}）` })));
-    const input = el("input", { type: "search", id: "search-input", placeholder: `会社名・コードで探す（例：${INDUSTRY === "car" ? "トヨタ、TSLA" : "フジクラ、NVDA"}）`, list: "company-names", "aria-label": "会社を探す", autocomplete: "off" });
+    const input = el("input", { type: "search", id: "search-input", placeholder: `会社名・コードで探す（例：${{ car: "トヨタ、TSLA", robot: "ファナック、TSLA" }[INDUSTRY] || "フジクラ、NVDA"}）`, list: "company-names", "aria-label": "会社を探す", autocomplete: "off" });
     const find = () => {
       const q = input.value.trim().toLowerCase().replace(/[（）()\s]/g, "");
       if (!q) return;

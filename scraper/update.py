@@ -162,7 +162,7 @@ def estimate(events: list[dict], company: dict, today: date) -> list[dict]:
     if any(e["status"] == "confirmed" for e in mine):
         return events
     history = sorted(date.fromisoformat(e["date"]) for e in mine if e["status"] == "done")
-    if not history:
+    if not history or company.get("estimate") is False:   # 上場したばかりなどで、目安を出せない会社は「未定」のままにする
         return events
     target = history[-1] + timedelta(days=91)
     while target < today:
@@ -174,7 +174,7 @@ def estimate(events: list[dict], company: dict, today: date) -> list[dict]:
             target, basis = same_q, f"前年同期（{d.isoformat()}）と同じ時期と推定"
     if basis.startswith("前回"):
         # 通期の決算だけ遅く出す会社（中国の会社に多い）は、3か月後ではなく前年の通期決算と同じころになる
-        late = [d for d in history if 25 < (d + timedelta(days=364) - target).days <= 60]
+        late = [d for d in history if 25 < (d + timedelta(days=364) - target).days <= company.get("late_days", 60)]
         if late:
             target, basis = late[-1] + timedelta(days=364), f"前年同期（{late[-1].isoformat()}）と同じ時期と推定"
     moved = business_day_on_or_before(target, company.get("market", "JP"))

@@ -504,6 +504,254 @@
       "date": "2026-10-29",
       "label": "2027年3月期 第2四半期",
       "source": "https://www.zenrin.co.jp/ir/calendar/"
+    },
+    {
+      "company": "6268",
+      "date": "2026-02-12",
+      "label": "2025年12月期 通期",
+      "source": "https://www.nabtesco.com/about/ir/calender/"
+    },
+    {
+      "company": "6268",
+      "date": "2026-04-30",
+      "label": "2026年12月期 第1四半期",
+      "source": "https://www.nabtesco.com/about/ir/calender/"
+    },
+    {
+      "company": "6268",
+      "date": "2026-07-31",
+      "label": "2026年12月期 第2四半期",
+      "source": "https://www.nabtesco.com/about/ir/calender/"
+    },
+    {
+      "company": "6268",
+      "date": "2026-11-13",
+      "label": "2026年12月期 第3四半期",
+      "source": "https://www.nabtesco.com/about/ir/calender/"
+    },
+    {
+      "company": "6268",
+      "date": "2027-02-12",
+      "label": "2026年12月期 通期",
+      "source": "https://www.nabtesco.com/about/ir/calender/"
+    },
+    {
+      "company": "6324",
+      "date": "2026-02-10",
+      "label": "2026年3月期 第3四半期",
+      "source": "https://www.hds.co.jp/ir/event/calendar/"
+    },
+    {
+      "company": "6324",
+      "date": "2026-05-13",
+      "label": "2026年3月期 通期",
+      "source": "https://www.hds.co.jp/ir/event/calendar/"
+    },
+    {
+      "company": "6324",
+      "date": "2026-08-07",
+      "label": "2027年3月期 第1四半期",
+      "source": "https://www.hds.co.jp/ir/event/calendar/"
+    },
+    {
+      "company": "6324",
+      "date": "2026-11-11",
+      "label": "2027年3月期 第2四半期",
+      "source": "https://www.hds.co.jp/ir/event/calendar/"
+    },
+    {
+      "company": "3741",
+      "date": "2026-11-12",
+      "label": "2027年3月期 第2四半期",
+      "source": "https://www.sec.co.jp/ja/ir.html"
+    },
+    {
+      "company": "3741",
+      "date": "2027-02-08",
+      "time": "15:45",
+      "label": "2027年3月期 第3四半期",
+      "source": "https://www.sec.co.jp/ja/ir.html"
+    },
+    {
+      "company": "6594",
+      "date": "2026-01-28",
+      "label": "2026年3月期 第3四半期",
+      "source": "https://www.nidec.com/jp/ir/news/"
+    },
+    {
+      "company": "6594",
+      "date": "2026-09-30",
+      "label": "2026年3月期 通期",
+      "source": "https://www.nidec.com/jp/ir/news/"
+    },
+    {
+      "company": "6594",
+      "date": "2026-12-16",
+      "label": "2027年3月期 第1・第2四半期",
+      "source": "https://www.nidec.com/files/user/www-nidec-com/corporate/news/2026/1215-01/261215-01jp.pdf"
+    },
+    {
+      "company": "5574",
+      "date": "2026-01-14",
+      "label": "2026年8月期 第1四半期",
+      "source": "https://kabutan.jp/stock/news?code=5574&b=k202601140139"
+    },
+    {
+      "company": "5574",
+      "date": "2026-10-15",
+      "label": "2026年8月期 通期",
+      "source": "https://kabutan.jp/news/?b=k202610150068"
+    },
+    {
+      "company": "9880.HK",
+      "date": "2026-03-31",
+      "label": "2025年 通期",
+      "source": "https://www1.hkexnews.hk/listedco/listconews/sehk/2026/0331/2026033102607.pdf"
+    },
+    {
+      "company": "9880.HK",
+      "date": "2026-08-28",
+      "label": "2026年 中間",
+      "source": "https://www1.hkexnews.hk/listedco/listconews/sehk/2026/0828/2026082801691.pdf"
+    },
+    {
+      "company": "2432.HK",
+      "date": "2026-03-30",
+      "label": "2025年 通期",
+      "source": "https://www1.hkexnews.hk/listedco/listconews/sehk/2026/0330/2026033001520.pdf"
+    },
+    {
+      "company": "2432.HK",
+      "date": "2026-08-24",
+      "label": "2026年 中間",
+      "source": "https://www1.hkexnews.hk/listedco/listconews/sehk/2026/0824/2026082400904.pdf"
+    },
+    {
+      "company": "2590.HK",
+      "date": "2026-08-28",
+      "label": "2026年 中間",
+      "source": "https://www1.hkexnews.hk/listedco/listconews/sehk/2026/0828/2026082803684.pdf"
+    },
+    {
+      "company": "003021.SZ",
+      "date": "2026-03-30",
+      "label": "2025年 通期",
+      "source": "https://announcement.valueonline.cn/20260331/202603311774878551515061807.pdf"
+    },
+    {
+      "company": "003021.SZ",
+      "date": "2026-10-28",
+      "label": "2026年 第3四半期",
+      "source": "https://www.21jingji.com/article/20261029/herald/eb041e590c1c01fc595fd7acf41f75ab.html"
+    },
+    {
+      "company": "688836.SS",
+      "date": "2026-10-28",
+      "label": "2026年 第3四半期",
+      "source": "https://finance.eastmoney.com/a/202610283912455456.html"
+    },
+    {
+      "company": "277810.KQ",
+      "date": "2026-11-16",
+      "label": "2026年 第3四半期",
+      "source": "https://www.vegannews.co.kr/news/article.html?no=406092"
+    },
+    {
+      "company": "454910.KS",
+      "date": "2026-10-29",
+      "label": "2026年 第3四半期",
+      "source": "https://quartr.com/events/doosan-robotics-inc-454910-q3-2026_F119jfd2"
+    },
+    {
+      "company": "066570.KS",
+      "date": "2025-10-31",
+      "label": "2025年 第3四半期",
+      "source": "https://www.lg.com/global/investor-relations/ir-events/"
+    },
+    {
+      "company": "066570.KS",
+      "date": "2026-10-28",
+      "time": "16:00",
+      "label": "2026年 第3四半期",
+      "source": "https://www.lg.com/global/investor-relations/ir-events/"
+    },
+    {
+      "company": "066570.KS",
+      "date": "2026-01-30",
+      "label": "2025年 通期",
+      "source": "https://www.lg.com/global/newsroom/news/corporate/lg-electronics-releases-fourth-quarter-and-full-year-2025-financial-results/"
+    },
+    {
+      "company": "066570.KS",
+      "date": "2026-07-30",
+      "label": "2026年 第2四半期",
+      "source": "https://www.lg.com/global/newsroom/news/corporate/lg-electronics-releases-second-quarter-2026-financial-results/"
+    },
+    {
+      "company": "454910.KS",
+      "date": "2026-02-11",
+      "label": "2025年 通期",
+      "source": "https://cbci.co.kr/news/articleView.html?idxno=555356"
+    },
+    {
+      "company": "108490.KQ",
+      "date": "2026-11-16",
+      "label": "2026年 第3四半期",
+      "source": "https://www.g-enews.com/article/Securities/2026/11/20261117102145739444093b5d4e_1"
+    },
+    {
+      "company": "AGLT",
+      "date": "2026-11-13",
+      "label": "Q3 2026",
+      "source": "https://stockanalysis.com/stocks/aglt/"
+    },
+    {
+      "company": "6474",
+      "date": "2026-01-14",
+      "label": "2025年11月期 通期",
+      "source": "https://www.nachi-fujikoshi.co.jp/ir/earnings.html"
+    },
+    {
+      "company": "6474",
+      "date": "2026-04-06",
+      "label": "2026年11月期 第1四半期",
+      "source": "https://www.nachi-fujikoshi.co.jp/ir/earnings.html"
+    },
+    {
+      "company": "6474",
+      "date": "2026-07-14",
+      "label": "2026年11月期 第2四半期",
+      "source": "https://www.nachi-fujikoshi.co.jp/ir/earnings.html"
+    },
+    {
+      "company": "6474",
+      "date": "2026-10-05",
+      "label": "2026年11月期 第3四半期",
+      "source": "https://www.nachi-fujikoshi.co.jp/ir/earnings.html"
+    },
+    {
+      "company": "0300.HK",
+      "date": "2026-03-30",
+      "label": "2025年 通期",
+      "source": "https://www1.hkexnews.hk/listedco/listconews/sehk/2026/0330/2026033001928.pdf"
+    },
+    {
+      "company": "0300.HK",
+      "date": "2026-08-28",
+      "label": "2026年 中間",
+      "source": "https://www1.hkexnews.hk/listedco/listconews/sehk/2026/0828/2026082802074.pdf"
+    },
+    {
+      "company": "0300.HK",
+      "date": "2026-10-29",
+      "label": "2026年 第3四半期",
+      "source": "https://quartr.com/events/midea-group-000333-q3-2026_F9HRW0m4"
+    },
+    {
+      "company": "2590.HK",
+      "date": "2026-03-30",
+      "label": "2025年 通期",
+      "source": "https://ir.geekplus.com/hubfs/Annual%20Results%20Announcement%20for%20the%20Year%20Ended%20Dec%2031,%202025.pdf?hsLang=en"
     }
   ]
 }
