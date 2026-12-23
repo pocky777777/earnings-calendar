@@ -2086,30 +2086,6 @@
    "state": "plan"
   },
   {
-   "id": "en-bts",
-   "industry": "ent",
-   "companies": [
-    "352820.KS",
-    "LYV"
-   ],
-   "kind": "event",
-   "title": "BTSの世界ツアー、最後の東京公演（MUFGスタジアム、7日間）",
-   "short": "BTS 東京公演",
-   "note": "HYBEの売上を2倍にしたツアーの締めくくり。終わったあとの収益の柱が次の注目点です。",
-   "date": "2027-04-08",
-   "date_end": "2027-04-28",
-   "tz": "Asia/Tokyo",
-   "source_name": "Tatler Asia",
-   "source": "https://www.tatlerasia.com/lifestyle/entertainment/bts-world-tour-arirang-2027-asia-australia",
-   "checked": "2026-12-23",
-   "kind_name": "催し・見本市",
-   "day": "2027-04-08",
-   "start": "2027-04-08",
-   "until": "2027-04-28",
-   "end": "2027-04-28",
-   "state": "plan"
-  },
-  {
    "id": "conf-acc-2027",
    "industry": "bio",
    "companies": [],
@@ -2172,6 +2148,29 @@
    "start": "2027-04-16",
    "until": "2027-04-16",
    "end": "2027-04-16",
+   "state": "plan"
+  },
+  {
+   "id": "en-bts",
+   "industry": "ent",
+   "companies": [
+    "352820.KS",
+    "LYV"
+   ],
+   "kind": "event",
+   "title": "BTSの世界ツアー、東京での最終公演（MUFGスタジアム）",
+   "short": "BTSツアー最終日",
+   "note": "東京公演は4月8日から7回。HYBEの売上を2倍にしたツアーの締めくくりで、終わったあとの収益の柱が次の注目点です。",
+   "date": "2027-04-28",
+   "tz": "Asia/Tokyo",
+   "source_name": "Tatler Asia",
+   "source": "https://www.tatlerasia.com/lifestyle/entertainment/bts-world-tour-arirang-2027-asia-australia",
+   "checked": "2026-12-23",
+   "kind_name": "催し・見本市",
+   "day": "2027-04-28",
+   "start": "2027-04-28",
+   "until": "2027-04-28",
+   "end": "2027-04-28",
    "state": "plan"
   },
   {
