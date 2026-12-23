@@ -29,7 +29,7 @@ BRAND = "ひとくち決算カレンダー"
 YOUTUBE = "https://www.youtube.com/@hitokuchi_kessan"
 ANALYSIS = DOCS / "data" / "analysis.json"   # 決算の解説（毎週月曜に更新。scraper/analysis.py が作る）
 MORE = DOCS / "data" / "analysis_more.json"   # 半導体以外の業種の決算の解説 {業種: {updated, items, sources}}。形は analysis.json と同じ
-ASSET_V = "20261223t"   # style.css を変えたら上げる（ブラウザの古いキャッシュを使わせないため。docs/index.html も同じ値に）
+ASSET_V = "20261223u"   # style.css を変えたら上げる（ブラウザの古いキャッシュを使わせないため。docs/index.html も同じ値に）
 JST = ZoneInfo("Asia/Tokyo")
 DOW = "月火水木金土日"
 OG_DEFAULT = f"{SITE}og.png?v=2"   # 共有したときの画像。会社と今週の決算のページは scraper/og.py が専用の画像を作る
@@ -181,7 +181,7 @@ INDUSTRY_NAV = {
             "pipeline": "申請・承認の予定", "guide": "薬の解説"},   # guide: 銘柄ごとのくわしい解説（drug_guides.json）
     "ent": {"name": "エンタメ", "home": "ent.html", "pre": "ent-", "list": "c/ent.html", "news": "エンタメニュース", "brand": "ゲーム・アニメ・映画・音楽関連", "short": "エンタメ関連"},
     "space": {"name": "宇宙・防衛", "home": "space.html", "pre": "space-", "list": "c/space.html", "news": "宇宙・防衛ニュース", "brand": "宇宙・防衛関連", "short": "宇宙・防衛関連",
-              "pipeline": "打ち上げの予定"},
+              "pipeline": "打ち上げ・国会の予定"},
     "energy": {"name": "電力・エネルギー", "home": "energy.html", "pre": "energy-", "list": "c/energy.html", "news": "電力・エネルギーニュース", "brand": "電力・エネルギー関連", "short": "電力・エネルギー関連"},
 }
 SECTIONS = ("analysis.html", "news.html", "week.html", "ranking.html", "pipeline.html", "guide.html")
@@ -495,12 +495,13 @@ def plan_rows(plans: list[dict], names: dict[str, str], depth: str = "") -> str:
     out = []
     for x in plans:
         who = "・".join(f'<a href="{depth}c/{esc(i)}.html">{esc(names[i])}</a>' for i in x["companies"] if i in names)
+        policy = x["kind"] == "policy"   # 国が決めることなので、会社を主語にしない
         result = f'<br><b>{esc(x["result"])}</b>' if x.get("result") else "<br><b>結果を確認中</b>" if x["state"] == "check" else ""
         local = f' <span class="muted small">{esc(ms.local(x))}</span>' if ms.local(x) else ""
         out.append(
             f'<li id="{esc(x["id"])}"><p class="ms-when">{esc(ms.when(x))}{local} <span class="badge {MS_STATE[x["state"]]}">{esc(x["kind_name"])}</span></p>'
-            f'<p class="ms-title">{(who + "：") if who else ""}{esc(x["title"])}</p>'
-            f'<p class="small">{esc(x["note"])}{result} <a href="{esc(x["source"])}" target="_blank" rel="noopener">出典（{esc(x["source_name"])}）</a></p></li>')
+            f'<p class="ms-title">{(who + "：") if who and not policy else ""}{esc(x["title"])}</p>'
+            f'<p class="small">{esc(x["note"])}{f"関わる会社は{who}など。" if who and policy else ""}{result} <a href="{esc(x["source"])}" target="_blank" rel="noopener">出典（{esc(x["source_name"])}）</a></p></li>')
     return f'<ul class="ms-list">{"".join(out)}</ul>'
 
 
@@ -557,18 +558,27 @@ PIPELINE_TEXT = {
     },
     "space": {
         "first": "launch",
-        "title": "ロケットの打ち上げ予定カレンダー（H3・イプシロンS・カイロス・スターシップ）",
-        "desc": "日本と米国のロケット打ち上げと月面着陸の予定を、関わる上場企業と一緒に日本時間で一覧に。",
+        "title": "ロケットの打ち上げと、防衛費・国会の予定カレンダー（H3・スターシップ・予算案）",
+        "desc": "ロケットの打ち上げと、防衛費の予算案・国会・宇宙基本計画・米国の予算の予定を、関わる上場企業と一緒に日本時間で一覧に。",
         "desc_end": "出典の発表へのリンクつき。",
-        "h1": "ロケットの打ち上げ予定と、関わる会社",
-        "lead": "宇宙株は、決算のほかにロケットの打ち上げや月面着陸の成否でも大きく動きます。その予定を、関わる上場企業と一緒にまとめました。日付は日本時間です（{generated} 時点）。",
+        "h1": "ロケットの打ち上げと、国会・予算の予定",
+        "lead": "宇宙株はロケットの打ち上げの成否で、防衛株は国の予算や国会での議論で、決算のほかにも大きく動きます。その予定を、関わる上場企業と一緒にまとめました。日付は日本時間です（{generated} 時点）。",
+        # split: 別のまとまりにして出す予定（見出し, 種類）。month / rough は残りの予定の見出し
+        "split": ("国会・予算・展示会の予定", ("policy", "meeting")),
+        "month": "{}の打ち上げ",
+        "rough": "時期だけ発表されている打ち上げ",
         "terms": [
+            ("通常国会", "毎年1月に始まる国会です。会期は150日間で、4月からの1年間の予算を話し合います。防衛費も予算の一部です。"),
+            ("安保3文書", "国の守り方と、5年間の防衛費を決める3つの計画です。2026年12月に改定されました。"),
+            ("宇宙基本計画", "国が宇宙にどう取り組むかを決める計画です。毎年の「工程表」で、衛星やロケットの予定を見直します。"),
+            ("つなぎ予算", "米国で正式な予算が決まるまで、前の年と同じくらいのお金で政府を動かすしくみです。新しい事業は始めにくくなります。"),
+            ("国防権限法", "米国が毎年、国防の方針と使ってよい金額の上限を決める法律です。実際のお金は、別の予算の法律で決まります。"),
             ("予備期間", "天気や機体の都合で延びたときに、代わりに打ち上げられる期間です。打ち上げの延期はよくあります。"),
             ("基幹ロケット", "国が自前で衛星を打ち上げるためのロケットです。日本では大型のH3と、小型のイプシロンSがあります。"),
             ("SDA（宇宙領域把握）", "ほかの国の衛星や宇宙ごみの動きを見張ることです。防衛省が力を入れています。"),
             ("月着陸船", "荷物や探査車を月面に届ける無人の船です。NASAは民間の会社に輸送を頼んでいます。"),
         ],
-        "note": "打ち上げは天気や点検で直前に延びることがよくあります。最終確認は出典でお願いします。投資の助言ではありません。",
+        "note": "打ち上げは天気や点検で直前に延びることがよくあります。国会の日程も、話し合いしだいで変わります。「例年」と書いた時期は、発表ではなく、これまでの流れからの目安です。最終確認は出典でお願いします。投資の助言ではありません。",
     },
 }
 
@@ -579,13 +589,18 @@ def pipeline_page(data: dict, plans: list[dict], today: date, generated: str, in
     names = {c["id"]: c["name"] for c in data["companies"]}
     ahead = [x for x in plans if x["state"] != "done"]
     done = sorted((x for x in plans if x["state"] == "done"), key=lambda x: x["end"], reverse=True)
+    t = PIPELINE_TEXT[industry]
+    split_name, split_kinds = t.get("split", ("", ()))
+    apart = [x for x in ahead if x["kind"] in split_kinds]
+    month, rough_name = t.get("month", "{}"), t.get("rough", "時期だけ発表されている予定")
     groups: dict[str, list[dict]] = {}
-    for x in ahead:   # 日付があるものは月ごと、時期だけのものは別にまとめる
+    for x in (x for x in ahead if x not in apart):   # 日付があるものは月ごと、時期だけのものは別にまとめる
         d = max(date.fromisoformat(x["start"]), today)
-        groups.setdefault(f"{d.year}年{d.month}月" if x.get("day") else "時期だけ発表されている予定", []).append(x)
-    rough = groups.pop("時期だけ発表されている予定", [])
-    if rough:
-        groups["時期だけ発表されている予定"] = rough
+        groups.setdefault(month.format(f"{d.year}年{d.month}月") if x.get("day") else rough_name, []).append(x)
+    if rough := groups.pop(rough_name, []):
+        groups[rough_name] = rough
+    if apart:
+        groups[split_name] = apart
 
     def section(n: int, title: str, xs: list[dict]) -> str:
         return f"""
@@ -598,7 +613,6 @@ def pipeline_page(data: dict, plans: list[dict], today: date, generated: str, in
     if done:
         secs += section(99, "最近の結果", done)
     toc = "".join(f'<li><a href="#pl-{n}">{esc(t)}</a><span class="muted small">{len(xs)}件</span></li>' for n, (t, xs) in enumerate(groups.items()))
-    t = PIPELINE_TEXT[industry]
     first = [x for x in ahead if x.get("day") and x["kind"] == t["first"] and x["companies"]][:3]
     lead = "、".join(f"{names.get(x['companies'][0], '')}の{x.get('short') or x['title']}（{md(date.fromisoformat(x['day']))}）" for x in first)
     title = f"{t['title']}｜{nav['brand']}株｜{BRAND}"
@@ -606,10 +620,11 @@ def pipeline_page(data: dict, plans: list[dict], today: date, generated: str, in
     road = (f"""
     <section class="panel road-panel"><details class="more wide"><summary>薬が発売されるまでの流れを図で見る</summary><div class="next-body">{guide_art.road()}</div></details></section>"""
             if industry == "bio" else "")
+    jump = f'<p class="small"><a href="#pl-{len(groups) - 1}">{esc(split_name)}へ進む（{len(apart)}件）</a></p>' if apart else ""
     terms = "".join(f"<dt>{a}</dt><dd>{b}</dd>" for a, b in t["terms"])
     body = f"""    <nav class="crumbs small"><a href="./{nav["home"]}">カレンダー</a> › {nav["pipeline"]}</nav>
     <h1>{t["h1"]}</h1>
-    <p class="lead">{t["lead"].format(generated=esc(generated))}</p>{road}
+    <p class="lead">{t["lead"].format(generated=esc(generated))}</p>{jump}{road}
     <div class="company-grid">
       <div class="company-main">{secs}
       </div>
@@ -1105,9 +1120,9 @@ INDUSTRY_PAGE = {
         "map_note": "左で生まれた作品やキャラクターが、右のゲームや映像、ライブ、グッズへ広がります。",
     },
     "space": {
-        "title": "宇宙・防衛関連株の決算発表日とロケット打ち上げ予定カレンダー｜スペースX・三菱重工・ispaceなど{n}社｜ひとくち決算カレンダー",
-        "desc": "スペースX、ロケットラボ、ispace、アストロスケール、三菱重工業、IHI、ロッキード・マーチンなど、宇宙と防衛に関わる日米と海外{n}社の決算発表日カレンダー。H3やスターシップなどロケットの打ち上げ予定も、同じカレンダーに日本時間で表示します。",
-        "about": "スペースX、ロケットラボなどの米国株と、ispace、アストロスケール、三菱重工業などの日本株、エアバスやラインメタルなど欧州・韓国の会社を合わせた、宇宙・防衛関連{n}社の決算スケジュールです。ロケットの打ち上げや月面着陸の予定も、JAXAや会社の発表などをもとに載せています。日付はすべて日本時間です。",
+        "title": "宇宙・防衛関連株の決算発表日とロケット打ち上げ・国会の予定カレンダー｜スペースX・三菱重工・ispaceなど{n}社｜ひとくち決算カレンダー",
+        "desc": "スペースX、ロケットラボ、ispace、アストロスケール、三菱重工業、IHI、ロッキード・マーチンなど、宇宙と防衛に関わる日米と海外{n}社の決算発表日カレンダー。ロケットの打ち上げや、防衛費の予算案・国会の予定も、同じカレンダーに日本時間で表示します。",
+        "about": "スペースX、ロケットラボなどの米国株と、ispace、アストロスケール、三菱重工業などの日本株、エアバスやラインメタルなど欧州・韓国の会社を合わせた、宇宙・防衛関連{n}社の決算スケジュールです。ロケットの打ち上げや、国会・予算・政策の予定も、国やJAXA、会社の発表、報道をもとに載せています。日付はすべて日本時間です。",
         "map": "宇宙と防衛の会社のつながりと、決算の順番",
         "map_note": "右の部品と素材が、ロケットや衛星、防衛の装備になります。両方を手がける会社が多い業界です。",
     },

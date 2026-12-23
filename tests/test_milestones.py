@@ -58,3 +58,13 @@ def test_shown_on_pages():
     assert "見本の薬" in company_plans(lly, [x], "bio")
     assert "DTSTART;VALUE=DATE:20270205" in calendar_ics(data, today, "創薬", [x])
     assert section_url("pipeline.html", "car") == "car.html" and section_url("pipeline.html", "bio") == "bio-pipeline.html"
+
+
+def test_space_pipeline_splits_politics():
+    """宇宙・防衛の一覧は、打ち上げと、国会・予算・展示会を別のまとまりにする。国の予定は会社を主語にしない。"""
+    base = {"industry": "space", "note": "n", "source": "https://e.com", "source_name": "s", "checked": "2026-12-23", "date": "2027-01-10"}
+    items = [dict(base, id="a", kind="launch", title="打つ", companies=["X"]), dict(base, id="b", kind="policy", title="決める", companies=["X"])]
+    html = pipeline_page({"companies": [{"id": "X", "name": "会社X"}]}, ms.prepare(items, date(2026, 12, 23)), date(2026, 12, 23), "", "space")
+    launch, politics = html.split("国会・予算・展示会の予定</h2>")
+    assert "2027年1月の打ち上げ" in launch and 'id="a"' in launch and 'id="b"' not in launch
+    assert 'id="b"' in politics and "会社X</a>：決める" not in politics and "関わる会社は" in politics

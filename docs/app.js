@@ -456,7 +456,7 @@
   const MARKETS = [["all", "すべて"], ["JP", "日本株"], ["US", "米国株"], ["INTL", "海外株"]];
   // 決算以外の予定の呼び方（業種ごと。scraper/milestones.py の WORDS と合わせる）
   const MS_WORDS = {
-    space: { only: "打ち上げだけ", badge: "打ち上げ", legend: "ロケットの打ち上げや月面着陸など、決算以外の予定", group: "ロケットの打ち上げなど", month: "打ち上げなどの予定", count: "打ち上げなど" },
+    space: { only: "打ち上げ・国会だけ", badge: "打ち上げ・国会", legend: "ロケットの打ち上げや、国会・予算・政策など、決算以外の予定", group: "打ち上げ・国会など", month: "打ち上げ・国会などの予定", count: "打ち上げ・国会など" },
   }[INDUSTRY] || { only: "申請・承認・治験だけ", badge: "申請・承認", legend: "決算以外の予定（審査の期限、治験の結果、学会など）", group: "申請・承認・治験など", month: "申請・承認・治験の予定", count: "申請・承認など" };
   const SHOWS = [["all", "すべて"], ["earnings", "決算だけ"], ["milestones", MS_WORDS.only]];
 
