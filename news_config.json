@@ -61,7 +61,22 @@
     "ABB": ["ABB"], "SIE.DE": ["シーメンス", "Siemens"], "KGX.DE": ["KION"], "AUTO.OL": ["AutoStore"],
     "2590.HK": ["ギークプラス", "Geek+", "Geekplus"], "300124.SZ": ["Inovance"], "SHA0.DE": ["シェフラー", "Schaeffler"], "002050.SZ": ["Sanhua"],
     "601689.SS": ["Tuopu"], "688017.SS": ["Leaderdrive", "Leader Harmonious"], "003021.SZ": ["Zhaowei"], "108490.KQ": ["ROBOTIS"],
-    "2049.TW": ["HIWIN", "Hiwin"], "HEXA-B.ST": ["Hexagon AB", "Hexagon Robotics"], "066570.KS": ["LGエレクトロニクス", "LG Electronics"]
+    "2049.TW": ["HIWIN", "Hiwin"], "HEXA-B.ST": ["Hexagon AB", "Hexagon Robotics"], "066570.KS": ["LGエレクトロニクス", "LG Electronics"],
+    "4502": ["武田薬品", "武田薬", "Takeda"], "4519": ["中外製薬", "中外薬", "Chugai"], "4568": ["第一三共", "Daiichi Sankyo"], "4503": ["アステラス", "Astellas"], "4578": ["大塚ホールディングス", "大塚HD", "大塚製薬", "大鵬薬品", "Otsuka"],
+    "4507": ["塩野義", "シオノギ", "Shionogi"], "4523": ["エーザイ", "Eisai"], "4151": ["協和キリン", "Kyowa Kirin"], "4528": ["小野薬品", "Ono Pharma"], "4506": ["住友ファーマ", "Sumitomo Pharma"],
+    "4536": ["参天製薬", "Santen"], "4516": ["日本新薬", "Nippon Shinyaku"], "4521": ["科研製薬", "Kaken Pharma"], "4552": ["JCRファーマ", "ＪＣＲファーマ", "JCR Pharma"], "LLY": ["イーライリリー", "イーライ・リリー", "Eli Lilly", "Lilly"],
+    "JNJ": ["ジョンソン・エンド・ジョンソン", "ジョンソン＆ジョンソン", "Johnson & Johnson", "J&J"], "MRK": ["メルク", "MSD", "Merck"], "PFE": ["ファイザー", "Pfizer"], "ABBV": ["アッヴィ", "AbbVie"], "AMGN": ["アムジェン", "Amgen"],
+    "BMY": ["ブリストル", "BMS", "Bristol Myers"], "GILD": ["ギリアド", "Gilead"], "VRTX": ["バーテックス", "Vertex"], "REGN": ["リジェネロン", "Regeneron"], "BIIB": ["バイオジェン", "Biogen"],
+    "NVO": ["ノボノルディスク", "ノボ・ノルディスク", "ノボ ノルディスク", "Novo Nordisk"], "ROG.SW": ["ロシュ", "Roche"], "NVS": ["ノバルティス", "Novartis"], "AZN": ["アストラゼネカ", "AstraZeneca"], "GSK": ["GSK", "グラクソ"],
+    "SNY": ["サノフィ", "Sanofi"], "4587": ["ペプチドリーム", "PeptiDream"], "4588": ["オンコリス", "Oncolys"], "219A": ["ハートシード", "Heartseed"], "4565": ["ネクセラ", "そーせい", "Nxera"],
+    "4592": ["サンバイオ", "SanBio"], "4593": ["ヘリオス", "Healios"], "2160": ["ジーエヌアイ", "GNI Group"], "4894": ["クオリプス", "Cuorips"], "4599": ["ステムリム", "StemRIM"],
+    "4884": ["クリングルファーマ", "Kringle Pharma"], "4582": ["シンバイオ製薬", "SymBio"], "4579": ["ラクオリア", "RaQualia"], "4563": ["アンジェス", "AnGes"], "4583": ["カイオム", "Chiome"],
+    "4575": ["株式会社キャンバス", "CanBas"], "190A": ["コーディア", "Chordia"], "MRNA": ["モデルナ", "Moderna"], "ALNY": ["アルナイラム", "Alnylam"], "INSM": ["インスメッド", "Insmed"],
+    "EXEL": ["エクセリクシス", "Exelixis"], "BMRN": ["バイオマリン", "BioMarin"], "BBIO": ["ブリッジバイオ", "BridgeBio"], "RVMD": ["レボリューション・メディシンズ", "Revolution Medicines"], "SMMT": ["サミット・セラピューティクス", "Summit Therapeutics"],
+    "PRAX": ["プラクシス", "Praxis Precision"], "VKTX": ["バイキング・セラピューティクス", "Viking Therapeutics"], "CRSP": ["クリスパー・セラピューティクス", "CRISPR Therapeutics"], "NTLA": ["インテリア・セラピューティクス", "Intellia"], "RXRX": ["リカージョン", "Recursion Pharma"],
+    "ARGX": ["アルジェニクス", "argenx"], "BNTX": ["ビオンテック", "BioNTech"], "4901": ["富士フイルム", "富士フィルム", "Fujifilm"], "5201": ["AGC", "旭硝子"], "2183": ["リニカル", "Linical"],
+    "LONN.SW": ["ロンザ", "Lonza"], "207940.KS": ["サムスンバイオロジクス", "サムスンバイオ", "Samsung Biologics"], "2269.HK": ["薬明生物", "ウーシー・バイオ", "WuXi Biologics"], "TMO": ["サーモフィッシャー", "Thermo Fisher"], "DHR": ["ダナハー", "Danaher", "Cytiva"],
+    "WST": ["ウエスト・ファーマ", "West Pharmaceutical"], "CRL": ["チャールズ・リバー", "チャールズリバー", "Charles River Lab"], "IQV": ["IQVIA", "アイキュービア"]
   },
   "chip_companies": ["NVDA", "AVGO", "TSM", "ASML", "AMAT", "LRCX", "MU", "SKHY", "SNDK", "0981.HK", "2454.TW", "8035", "6857", "6920", "6525", "6526", "6723", "285A", "3436", "4062", "6871", "CRWV", "ALAB"]
 }

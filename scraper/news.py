@@ -91,6 +91,23 @@ ROBOT_TOPICS = [
     ("頭脳・部品", re.compile(r"基盤モデル|半導体|センサー|減速機|モーター|部品|エヌビディア|foundation model|\bchips?\b|sensor|actuator|motor|Nvidia|world model", re.I)),
 ]
 
+# 創薬のニュース。「薬」だけだと薬物事件やドラッグストアの話まで入るので、新薬・治験・製薬会社の言葉で選ぶ
+BIO_JA = re.compile(r"創薬|製薬|新薬|治験|臨床試験|医薬品|バイオ医薬|抗体医薬|抗がん剤|がん治療薬|治療薬|肥満症|認知症薬|アルツハイマー|ｉＰＳ|(?<![A-Za-z])iPS|再生医療|遺伝子治療|ゲノム編集|mRNA|核酸医薬|薬価|"
+                    r"武田薬品|第一三共|中外製薬|アステラス|エーザイ|塩野義|大塚(?:製薬|ホールディングス|ＨＤ|HD)|小野薬品|協和キリン|住友ファーマ|ペプチドリーム|ハートシード|オンコリス|サンバイオ|"
+                    r"ノボ[ ・]?ノルディスク|イーライ[ ・]?リリー|ファイザー|モデルナ|ロシュ(?!ガ)|ノバルティス|アストラゼネカ", re.I)
+BIO_EN = re.compile(r"\bFDA (?:approv|reject|accept|panel|decision|advis|clear|grant|delay|extend)\w*|\bclinical trials?\b|\bphase (?:[123]|I{1,3})\b|\bbiotechs?\b|\bpharma(?:ceuticals?)?\b|\bdrug-?mak\w*|\bobesity (?:drug|pill|shot)s?\b|"
+                    r"\bweight-loss (?:drug|pill|shot)s?\b|\bGLP-1s?\b|\bEli Lilly\b|\bNovo Nordisk\b|\bPfizer\b|\bModerna\b|\bAstraZeneca\b|\bNovartis\b|\bRoche\b|\bGSK\b|\bAbbVie\b|\bAmgen\b|\bGilead\b|\bVertex\b|\bBioNTech\b|\bSanofi\b|"
+                    r"\bTakeda\b|\bDaiichi Sankyo\b|\bAstellas\b|\bEisai\b|\bgene (?:therapy|editing)\b|\bcancer (?:drug|vaccine)s?\b", re.I)
+BIO_NOISE = re.compile(r"覚醒剤|大麻|麻薬|薬物(?:事件|使用|所持)|違法薬物|ドラッグストア|薬局|薬剤師|農薬|募集|採用情報|健康食品|サプリ|化粧品|動物用|"
+                       r"\bcannabis\b|\bmarijuana\b|\bfentanyl\b|\bcartels?\b|\boverdos|\bdrug (?:traffick|dealer|bust|smuggl)|\bsupplements?\b|\bpet (?:food|drug)|class action|law firm|shareholder alert|market size", re.I)
+BIO_TOPICS = [
+    ("承認・審査", re.compile(r"承認|申請|審査|厚労省|厚生労働省|部会|\bFDA\b|\bEMA\b|approv|reject|\bregulator|clearance", re.I)),
+    ("治験・研究", re.compile(r"治験|臨床|第[123３２１]相|研究|開発|有効性|効果|\btrials?\b|\bphase\b|\bstud(?:y|ies)\b|\bresearch|\bdata\b|results show", re.I)),
+    ("提携・買収", re.compile(r"買収|提携|合併|出資|ライセンス|導出|\bacqui|\bmerger|\bdeal\b|\bbuy(?:s|out|ing)?\b|licens|partner|collaborat", re.I)),
+    ("薬価・政策", re.compile(r"薬価|関税|保険|政策|法案|\bprices?\b|pricing|tariff|Medicare|Medicaid|Trump|senat|congress|\bbills?\b|\bRFK\b", re.I)),
+    ("株価・決算", TOPICS[1][1]),
+]
+
 # 半導体・AI 以外の業種のニュースのページ。ファイルは、見出しが news_業種.json、今日のポイントが digest_業種.json、
 # 日ごとの記録が data/news_業種/ と 業種-news/ にある（業種の名前は companies.json の industries の id）
 # noise（任意）に当たる見出しは載せない
@@ -102,6 +119,10 @@ INDUSTRY_NEWS = {
     "robot": {
         "ja": ROBOT_JA, "en": ROBOT_EN, "noise": ROBOT_NOISE, "topics": ROBOT_TOPICS, "about": "フィジカルAIと人型ロボット、工場や物流の自動化",
         "title": "人型ロボット・産業用ロボット・自動化", "examples": "人型ロボット、工場・物流、株価・決算",
+    },
+    "bio": {
+        "ja": BIO_JA, "en": BIO_EN, "noise": BIO_NOISE, "topics": BIO_TOPICS, "about": "新薬の承認や治験、製薬会社とバイオ企業",
+        "title": "新薬の承認・治験・製薬会社", "examples": "承認・審査、治験、株価・決算",
     },
 }
 
@@ -132,8 +153,8 @@ def _alias_regex(alias: str) -> re.Pattern:
     if re.fullmatch(r"[\x20-\x7e]+", alias):
         flags = 0 if len(alias) <= 5 else re.I   # 短い名前（Meta, Intel, Dell など）は大文字小文字も合わせる
         return re.compile(rf"(?<![A-Za-z0-9]){a}(?![A-Za-z0-9])", flags)
-    if alias == "メタ":
-        return re.compile(r"(?<![ァ-ヶー])メタ(?![ァ-ヶー])")
+    if alias in ("メタ", "ロシュ"):   # 「メタバース」「ゼロシュガー」などに当たらないように
+        return re.compile(rf"(?<![ァ-ヶー]){a}(?![ァ-ヶー])")
     return re.compile(a)
 
 

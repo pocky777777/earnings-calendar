@@ -50,6 +50,18 @@
         "関節・部品",
         "ロボットの頭脳と目"
       ]
+    },
+    {
+      "id": "bio",
+      "name": "創薬",
+      "page": "bio.html",
+      "label": "創薬関連",
+      "categories": [
+        "国内の製薬大手",
+        "海外の製薬大手",
+        "バイオベンチャー",
+        "製造の受託・装置"
+      ]
     }
   ],
   "companies": [
@@ -4266,6 +4278,1482 @@
       "manual_reason": "海外の会社で、日付の書き方が会社ごとに違うため、manual_dates.json に手で書く（2026-12-23 確認）",
       "backfill": false,
       "about": "韓国の家電大手。家事をするロボット「CLOiD」を発表し、ロボットの関節部品にも参入しています。"
+    },
+    {
+      "id": "4502",
+      "name": "武田薬品工業",
+      "name_en": "Takeda Pharmaceutical",
+      "market": "JP",
+      "role": "leader",
+      "industry": "bio",
+      "category": "国内の製薬大手",
+      "lang": "ja",
+      "tz": "Asia/Tokyo",
+      "ir_url": "https://www.takeda.com/jp/investors/ir-calendar/",
+      "sources": [
+        {
+          "url": "https://www.takeda.com/jp/investors/ir-calendar/"
+        }
+      ],
+      "manual": true,
+      "manual_reason": "IRページから決算の日付を自動では読めないため、manual_dates.json に手で書く（2026-12-23 追加）",
+      "about": "売上で国内最大の製薬会社。腸の病気の薬が主力で、乾癬の飲み薬など次の新薬の承認を控えています。"
+    },
+    {
+      "id": "4519",
+      "name": "中外製薬",
+      "name_en": "Chugai Pharmaceutical",
+      "market": "JP",
+      "role": "leader",
+      "industry": "bio",
+      "category": "国内の製薬大手",
+      "lang": "ja",
+      "tz": "Asia/Tokyo",
+      "usual_time": "17:00",
+      "ir_url": "https://www.chugai-pharm.co.jp/ir/",
+      "sources": [
+        {
+          "url": "https://www.chugai-pharm.co.jp/ir/"
+        }
+      ],
+      "about": "スイスのロシュのグループ。血友病の薬など自社で作った薬がロシュを通じて世界で売られています。"
+    },
+    {
+      "id": "4568",
+      "name": "第一三共",
+      "name_en": "Daiichi Sankyo",
+      "market": "JP",
+      "role": "leader",
+      "industry": "bio",
+      "category": "国内の製薬大手",
+      "lang": "ja",
+      "tz": "Asia/Tokyo",
+      "usual_time": "13:00",
+      "ir_url": "https://www.daiichisankyo.co.jp/investors/",
+      "sources": [
+        {
+          "url": "https://www.daiichisankyo.co.jp/investors/"
+        }
+      ],
+      "manual": true,
+      "manual_reason": "IRページから決算の日付を自動では読めないため、manual_dates.json に手で書く（2026-12-23 追加）",
+      "about": "抗体に抗がん剤を付けて届けるADCという薬で世界の先頭を走る会社。エンハーツが主力です。"
+    },
+    {
+      "id": "4503",
+      "name": "アステラス製薬",
+      "name_en": "Astellas Pharma",
+      "market": "JP",
+      "role": "leader",
+      "industry": "bio",
+      "category": "国内の製薬大手",
+      "lang": "ja",
+      "tz": "Asia/Tokyo",
+      "ir_url": "https://www.astellas.com/jp/investors",
+      "sources": [
+        {
+          "url": "https://www.astellas.com/jp/investors"
+        }
+      ],
+      "manual": true,
+      "manual_reason": "IRページから決算の日付を自動では読めないため、manual_dates.json に手で書く（2026-12-23 追加）",
+      "about": "前立腺がんの薬イクスタンジが主力。特許が切れたあとを支える新しい薬を育てています。"
+    },
+    {
+      "id": "4578",
+      "name": "大塚ホールディングス",
+      "name_en": "Otsuka Holdings",
+      "market": "JP",
+      "role": "related",
+      "industry": "bio",
+      "category": "国内の製薬大手",
+      "lang": "ja",
+      "tz": "Asia/Tokyo",
+      "usual_time": "13:30",
+      "ir_url": "https://www.otsuka.com/jp/ir/",
+      "sources": [
+        {
+          "url": "https://www.otsuka.com/jp/ir/calendar/"
+        }
+      ],
+      "about": "精神や腎臓の病気の薬と、ポカリスエットなどの飲料の会社。大鵬薬品も傘下にあります。"
+    },
+    {
+      "id": "4507",
+      "name": "塩野義製薬",
+      "name_en": "Shionogi",
+      "market": "JP",
+      "role": "related",
+      "industry": "bio",
+      "category": "国内の製薬大手",
+      "lang": "ja",
+      "tz": "Asia/Tokyo",
+      "ir_url": "https://www.shionogi.com/jp/ja/investors.html",
+      "sources": [
+        {
+          "url": "https://www.shionogi.com/jp/ja/investors/ir-calendar.html"
+        }
+      ],
+      "about": "感染症の薬に強い会社。英国の合弁会社から入るHIVの薬の収入が利益を支えています。"
+    },
+    {
+      "id": "4523",
+      "name": "エーザイ",
+      "name_en": "Eisai",
+      "market": "JP",
+      "role": "related",
+      "industry": "bio",
+      "category": "国内の製薬大手",
+      "lang": "ja",
+      "tz": "Asia/Tokyo",
+      "ir_url": "https://www.eisai.co.jp/ir/index.html",
+      "sources": [
+        {
+          "url": "https://www.eisai.co.jp/ir/index.html"
+        }
+      ],
+      "manual": true,
+      "manual_reason": "IRページから決算の日付を自動では読めないため、manual_dates.json に手で書く（2026-12-23 追加）",
+      "about": "アルツハイマー病の薬レケンビと、がんの薬レンビマの会社です。"
+    },
+    {
+      "id": "4151",
+      "name": "協和キリン",
+      "name_en": "Kyowa Kirin",
+      "market": "JP",
+      "role": "related",
+      "industry": "bio",
+      "category": "国内の製薬大手",
+      "lang": "ja",
+      "tz": "Asia/Tokyo",
+      "ir_url": "https://ir.kyowakirin.com/ja/index.html",
+      "sources": [
+        {
+          "url": "https://ir.kyowakirin.com/ja/index.html"
+        }
+      ],
+      "about": "骨の病気の薬クリースビータが主力。抗体の薬に強い、キリンのグループ会社です。"
+    },
+    {
+      "id": "4528",
+      "name": "小野薬品工業",
+      "name_en": "Ono Pharmaceutical",
+      "market": "JP",
+      "role": "related",
+      "industry": "bio",
+      "category": "国内の製薬大手",
+      "lang": "ja",
+      "tz": "Asia/Tokyo",
+      "ir_url": "https://www.ono-pharma.com/ja/ir",
+      "sources": [
+        {
+          "url": "https://www.ono-pharma.com/ja/ir/calendar"
+        }
+      ],
+      "about": "がん免疫薬オプジーボの会社。特許が切れる前に、次の柱を育てています。"
+    },
+    {
+      "id": "4506",
+      "name": "住友ファーマ",
+      "name_en": "Sumitomo Pharma",
+      "market": "JP",
+      "role": "related",
+      "industry": "bio",
+      "category": "国内の製薬大手",
+      "lang": "ja",
+      "tz": "Asia/Tokyo",
+      "ir_url": "https://www.sumitomo-pharma.co.jp/ir/",
+      "sources": [
+        {
+          "url": "https://www.sumitomo-pharma.co.jp/ir/"
+        }
+      ],
+      "about": "前立腺がんの薬オルゴビクスなどの北米での売上が中心。iPS細胞の薬も手がけます。"
+    },
+    {
+      "id": "4536",
+      "name": "参天製薬",
+      "name_en": "Santen Pharmaceutical",
+      "market": "JP",
+      "role": "related",
+      "industry": "bio",
+      "category": "国内の製薬大手",
+      "lang": "ja",
+      "tz": "Asia/Tokyo",
+      "ir_url": "https://www.santen.com/ja/ir",
+      "sources": [
+        {
+          "url": "https://www.santen.com/ja/ir/stock/calendar"
+        }
+      ],
+      "about": "目薬など目の病気の薬の専門会社。国内の医療用の目薬で首位です。"
+    },
+    {
+      "id": "4516",
+      "name": "日本新薬",
+      "name_en": "Nippon Shinyaku",
+      "market": "JP",
+      "role": "related",
+      "industry": "bio",
+      "category": "国内の製薬大手",
+      "lang": "ja",
+      "tz": "Asia/Tokyo",
+      "ir_url": "https://www.nippon-shinyaku.co.jp/ir/",
+      "sources": [
+        {
+          "url": "https://www.nippon-shinyaku.co.jp/ir/ir_calendar.php"
+        }
+      ],
+      "about": "肺の血管の病気の薬や、筋ジストロフィーの核酸医薬の会社です。"
+    },
+    {
+      "id": "4521",
+      "name": "科研製薬",
+      "name_en": "Kaken Pharmaceutical",
+      "market": "JP",
+      "role": "related",
+      "industry": "bio",
+      "category": "国内の製薬大手",
+      "lang": "ja",
+      "tz": "Asia/Tokyo",
+      "ir_url": "https://www.kaken.co.jp/invest/",
+      "sources": [
+        {
+          "url": "https://www.kaken.co.jp/invest/irc.html",
+          "render": true
+        }
+      ],
+      "about": "爪の水虫の薬など、皮膚と整形の薬の会社です。"
+    },
+    {
+      "id": "4552",
+      "name": "JCRファーマ",
+      "name_en": "JCR Pharmaceuticals",
+      "market": "JP",
+      "role": "related",
+      "industry": "bio",
+      "category": "国内の製薬大手",
+      "lang": "ja",
+      "tz": "Asia/Tokyo",
+      "ir_url": "https://www.jcrpharm.co.jp/ir/",
+      "sources": [
+        {
+          "url": "https://www.jcrpharm.co.jp/ir/calendar/"
+        }
+      ],
+      "about": "脳に薬を届ける技術を持つ、希少な病気の薬の会社です。"
+    },
+    {
+      "id": "LLY",
+      "name": "イーライリリー",
+      "name_en": "Eli Lilly",
+      "market": "US",
+      "role": "leader",
+      "industry": "bio",
+      "category": "海外の製薬大手",
+      "lang": "en",
+      "tz": "America/New_York",
+      "usual_time": "06:25",
+      "ir_url": "https://investor.lilly.com/",
+      "sources": [
+        {
+          "url": "https://investor.lilly.com/"
+        }
+      ],
+      "manual": true,
+      "manual_reason": "海外の会社で、日付の書き方が会社ごとに違うため、manual_dates.json に手で書く（2026-12-23 追加）",
+      "about": "肥満症と糖尿病の薬ゼップバウンド・マンジャロで、製薬会社で時価総額が世界最大になった会社です。"
+    },
+    {
+      "id": "JNJ",
+      "name": "ジョンソン・エンド・ジョンソン",
+      "name_en": "Johnson & Johnson",
+      "market": "US",
+      "role": "leader",
+      "industry": "bio",
+      "category": "海外の製薬大手",
+      "lang": "en",
+      "tz": "America/New_York",
+      "usual_time": "06:45",
+      "ir_url": "https://www.investor.jnj.com/",
+      "sources": [
+        {
+          "url": "https://www.investor.jnj.com/"
+        }
+      ],
+      "manual": true,
+      "manual_reason": "海外の会社で、日付の書き方が会社ごとに違うため、manual_dates.json に手で書く（2026-12-23 追加）",
+      "about": "がんや免疫の薬と医療機器の大手。大手の中で決算がいちばん早く、業界の様子を先に知る手がかりになります。"
+    },
+    {
+      "id": "MRK",
+      "name": "メルク（米国）",
+      "name_en": "Merck & Co.",
+      "market": "US",
+      "role": "leader",
+      "industry": "bio",
+      "category": "海外の製薬大手",
+      "lang": "en",
+      "tz": "America/New_York",
+      "usual_time": "06:30",
+      "ir_url": "https://www.merck.com/investor-relations/",
+      "sources": [
+        {
+          "url": "https://www.merck.com/investor-relations/"
+        }
+      ],
+      "manual": true,
+      "manual_reason": "海外の会社で、日付の書き方が会社ごとに違うため、manual_dates.json に手で書く（2026-12-23 追加）",
+      "about": "がん免疫薬キイトルーダの会社。日本ではMSDの名前で知られます。2028年ごろの特許切れに備えて買収を続けています。"
+    },
+    {
+      "id": "PFE",
+      "name": "ファイザー",
+      "name_en": "Pfizer",
+      "market": "US",
+      "role": "leader",
+      "industry": "bio",
+      "category": "海外の製薬大手",
+      "lang": "en",
+      "tz": "America/New_York",
+      "usual_time": "06:45",
+      "ir_url": "https://investors.pfizer.com/",
+      "sources": [
+        {
+          "url": "https://investors.pfizer.com/"
+        }
+      ],
+      "manual": true,
+      "manual_reason": "海外の会社で、日付の書き方が会社ごとに違うため、manual_dates.json に手で書く（2026-12-23 追加）",
+      "about": "新型コロナのワクチンで知られる大手。がんと肥満症の薬に力を入れています。"
+    },
+    {
+      "id": "ABBV",
+      "name": "アッヴィ",
+      "name_en": "AbbVie",
+      "market": "US",
+      "role": "related",
+      "industry": "bio",
+      "category": "海外の製薬大手",
+      "lang": "en",
+      "tz": "America/New_York",
+      "usual_time": "07:45",
+      "ir_url": "https://investors.abbvie.com/",
+      "sources": [
+        {
+          "url": "https://investors.abbvie.com/"
+        }
+      ],
+      "manual": true,
+      "manual_reason": "海外の会社で、日付の書き方が会社ごとに違うため、manual_dates.json に手で書く（2026-12-23 追加）",
+      "about": "免疫の薬スキリージとリンヴォック、しわ取りのボトックスの会社です。"
+    },
+    {
+      "id": "AMGN",
+      "name": "アムジェン",
+      "name_en": "Amgen",
+      "market": "US",
+      "role": "related",
+      "industry": "bio",
+      "category": "海外の製薬大手",
+      "lang": "en",
+      "tz": "America/New_York",
+      "usual_time": "16:00",
+      "ir_url": "https://investors.amgen.com/",
+      "sources": [
+        {
+          "url": "https://investors.amgen.com/"
+        }
+      ],
+      "manual": true,
+      "manual_reason": "海外の会社で、日付の書き方が会社ごとに違うため、manual_dates.json に手で書く（2026-12-23 追加）",
+      "about": "バイオ医薬の先がけの大手。月1回の肥満症の注射薬を開発しています。"
+    },
+    {
+      "id": "BMY",
+      "name": "ブリストル・マイヤーズ スクイブ",
+      "name_en": "Bristol Myers Squibb",
+      "market": "US",
+      "role": "related",
+      "industry": "bio",
+      "category": "海外の製薬大手",
+      "lang": "en",
+      "tz": "America/New_York",
+      "usual_time": "06:59",
+      "ir_url": "https://www.bms.com/investors.html",
+      "sources": [
+        {
+          "url": "https://www.bms.com/investors.html"
+        }
+      ],
+      "manual": true,
+      "manual_reason": "海外の会社で、日付の書き方が会社ごとに違うため、manual_dates.json に手で書く（2026-12-23 追加）",
+      "about": "オプジーボを世界で売る会社。小野薬品とは提携先の関係です。"
+    },
+    {
+      "id": "GILD",
+      "name": "ギリアド・サイエンシズ",
+      "name_en": "Gilead Sciences",
+      "market": "US",
+      "role": "related",
+      "industry": "bio",
+      "category": "海外の製薬大手",
+      "lang": "en",
+      "tz": "America/New_York",
+      "usual_time": "16:05",
+      "ir_url": "https://investors.gilead.com/",
+      "sources": [
+        {
+          "url": "https://investors.gilead.com/"
+        }
+      ],
+      "manual": true,
+      "manual_reason": "海外の会社で、日付の書き方が会社ごとに違うため、manual_dates.json に手で書く（2026-12-23 追加）",
+      "about": "HIVの薬で世界首位。がんの細胞治療も手がけます。"
+    },
+    {
+      "id": "VRTX",
+      "name": "バーテックス",
+      "name_en": "Vertex Pharmaceuticals",
+      "market": "US",
+      "role": "related",
+      "industry": "bio",
+      "category": "海外の製薬大手",
+      "lang": "en",
+      "tz": "America/New_York",
+      "usual_time": "16:02",
+      "ir_url": "https://investors.vrtx.com/",
+      "sources": [
+        {
+          "url": "https://investors.vrtx.com/"
+        }
+      ],
+      "manual": true,
+      "manual_reason": "海外の会社で、日付の書き方が会社ごとに違うため、manual_dates.json に手で書く（2026-12-23 追加）",
+      "about": "肺などの病気、嚢胞性線維症の薬で大きくなった会社。痛みと腎臓の薬を次の柱にしようとしています。"
+    },
+    {
+      "id": "REGN",
+      "name": "リジェネロン",
+      "name_en": "Regeneron Pharmaceuticals",
+      "market": "US",
+      "role": "related",
+      "industry": "bio",
+      "category": "海外の製薬大手",
+      "lang": "en",
+      "tz": "America/New_York",
+      "usual_time": "06:30",
+      "ir_url": "https://investor.regeneron.com/",
+      "sources": [
+        {
+          "url": "https://investor.regeneron.com/"
+        }
+      ],
+      "manual": true,
+      "manual_reason": "海外の会社で、日付の書き方が会社ごとに違うため、manual_dates.json に手で書く（2026-12-23 追加）",
+      "about": "目の病気の薬アイリーアと、アトピーなどの薬デュピクセントの会社です。"
+    },
+    {
+      "id": "BIIB",
+      "name": "バイオジェン",
+      "name_en": "Biogen",
+      "market": "US",
+      "role": "related",
+      "industry": "bio",
+      "category": "海外の製薬大手",
+      "lang": "en",
+      "tz": "America/New_York",
+      "usual_time": "06:30",
+      "ir_url": "https://investors.biogen.com/",
+      "sources": [
+        {
+          "url": "https://investors.biogen.com/"
+        }
+      ],
+      "manual": true,
+      "manual_reason": "海外の会社で、日付の書き方が会社ごとに違うため、manual_dates.json に手で書く（2026-12-23 追加）",
+      "about": "脳と神経の病気の薬の会社。エーザイとアルツハイマー病の薬レケンビを売っています。"
+    },
+    {
+      "id": "NVO",
+      "name": "ノボ ノルディスク",
+      "name_en": "Novo Nordisk",
+      "market": "INTL",
+      "role": "leader",
+      "industry": "bio",
+      "category": "海外の製薬大手",
+      "lang": "en",
+      "tz": "Europe/Copenhagen",
+      "usual_time": "07:30",
+      "ir_url": "https://www.novonordisk.com/investors.html",
+      "sources": [
+        {
+          "url": "https://www.novonordisk.com/investors.html"
+        }
+      ],
+      "manual": true,
+      "manual_reason": "海外の会社で、日付の書き方が会社ごとに違うため、manual_dates.json に手で書く（2026-12-23 追加）",
+      "about": "デンマークの会社。肥満症の薬ウゴービと糖尿病の薬オゼンピックで、リリーと競っています。"
+    },
+    {
+      "id": "ROG.SW",
+      "name": "ロシュ",
+      "name_en": "Roche",
+      "market": "INTL",
+      "role": "leader",
+      "industry": "bio",
+      "category": "海外の製薬大手",
+      "lang": "en",
+      "tz": "Europe/Zurich",
+      "usual_time": "07:00",
+      "ir_url": "https://www.roche.com/investors",
+      "sources": [
+        {
+          "url": "https://www.roche.com/investors"
+        }
+      ],
+      "manual": true,
+      "manual_reason": "海外の会社で、日付の書き方が会社ごとに違うため、manual_dates.json に手で書く（2026-12-23 追加）",
+      "about": "スイスの大手。がんの薬と検査に強く、中外製薬の親会社です。",
+      "quote": "RHHBY"
+    },
+    {
+      "id": "NVS",
+      "name": "ノバルティス",
+      "name_en": "Novartis",
+      "market": "INTL",
+      "role": "related",
+      "industry": "bio",
+      "category": "海外の製薬大手",
+      "lang": "en",
+      "tz": "Europe/Zurich",
+      "usual_time": "07:00",
+      "ir_url": "https://www.novartis.com/investors",
+      "sources": [
+        {
+          "url": "https://www.novartis.com/investors"
+        }
+      ],
+      "manual": true,
+      "manual_reason": "海外の会社で、日付の書き方が会社ごとに違うため、manual_dates.json に手で書く（2026-12-23 追加）",
+      "about": "スイスの大手。心不全や乳がんの薬に加え、放射線で治療する薬に力を入れています。"
+    },
+    {
+      "id": "AZN",
+      "name": "アストラゼネカ",
+      "name_en": "AstraZeneca",
+      "market": "INTL",
+      "role": "related",
+      "industry": "bio",
+      "category": "海外の製薬大手",
+      "lang": "en",
+      "tz": "Europe/London",
+      "usual_time": "07:00",
+      "ir_url": "https://www.astrazeneca.com/investor-relations.html",
+      "sources": [
+        {
+          "url": "https://www.astrazeneca.com/investor-relations.html"
+        }
+      ],
+      "manual": true,
+      "manual_reason": "海外の会社で、日付の書き方が会社ごとに違うため、manual_dates.json に手で書く（2026-12-23 追加）",
+      "about": "英国の大手。がんの薬に強く、第一三共とエンハーツを共同で売っています。"
+    },
+    {
+      "id": "GSK",
+      "name": "GSK",
+      "name_en": "GSK",
+      "market": "INTL",
+      "role": "related",
+      "industry": "bio",
+      "category": "海外の製薬大手",
+      "lang": "en",
+      "tz": "Europe/London",
+      "usual_time": "07:00",
+      "ir_url": "https://www.gsk.com/en-gb/investors/",
+      "sources": [
+        {
+          "url": "https://www.gsk.com/en-gb/investors/"
+        }
+      ],
+      "manual": true,
+      "manual_reason": "海外の会社で、日付の書き方が会社ごとに違うため、manual_dates.json に手で書く（2026-12-23 追加）",
+      "about": "英国の大手。帯状疱疹などのワクチンとHIVの薬の会社で、塩野義とHIVの合弁会社を持っています。"
+    },
+    {
+      "id": "SNY",
+      "name": "サノフィ",
+      "name_en": "Sanofi",
+      "market": "INTL",
+      "role": "related",
+      "industry": "bio",
+      "category": "海外の製薬大手",
+      "lang": "en",
+      "tz": "Europe/Paris",
+      "usual_time": "07:30",
+      "ir_url": "https://www.sanofi.com/en/investors",
+      "sources": [
+        {
+          "url": "https://www.sanofi.com/en/investors"
+        }
+      ],
+      "manual": true,
+      "manual_reason": "海外の会社で、日付の書き方が会社ごとに違うため、manual_dates.json に手で書く（2026-12-23 追加）",
+      "about": "フランスの大手。リジェネロンと売るデュピクセントが売上の柱です。"
+    },
+    {
+      "id": "4587",
+      "name": "ペプチドリーム",
+      "name_en": "PeptiDream",
+      "market": "JP",
+      "role": "leader",
+      "industry": "bio",
+      "category": "バイオベンチャー",
+      "lang": "ja",
+      "tz": "Asia/Tokyo",
+      "ir_url": "https://www.peptidream.com/ir/",
+      "sources": [
+        {
+          "url": "https://www.peptidream.com/ir/calendar/"
+        }
+      ],
+      "about": "特殊なペプチドという物質から薬の種を見つける技術を、世界の大手に提供している会社です。"
+    },
+    {
+      "id": "4588",
+      "name": "オンコリスバイオファーマ",
+      "name_en": "Oncolys BioPharma",
+      "market": "JP",
+      "role": "leader",
+      "industry": "bio",
+      "category": "バイオベンチャー",
+      "lang": "ja",
+      "tz": "Asia/Tokyo",
+      "ir_url": "https://www.oncolys.com/jp/ir/ir-calendar.html",
+      "sources": [
+        {
+          "url": "https://www.oncolys.com/jp/ir/ir-calendar.html"
+        }
+      ],
+      "manual": true,
+      "manual_reason": "IRページから決算の日付を自動では読めないため、manual_dates.json に手で書く（2026-12-23 追加）",
+      "about": "ウイルスでがんを壊すテロメライシンの会社。2026年に日本で承認され、発売しました。"
+    },
+    {
+      "id": "219A",
+      "name": "ハートシード",
+      "name_en": "Heartseed",
+      "market": "JP",
+      "role": "leader",
+      "industry": "bio",
+      "category": "バイオベンチャー",
+      "lang": "ja",
+      "tz": "Asia/Tokyo",
+      "ir_url": "https://heartseed.jp/ir/",
+      "sources": [
+        {
+          "url": "https://heartseed.jp/ir/"
+        }
+      ],
+      "manual": true,
+      "manual_reason": "IRページから決算の日付を自動では読めないため、manual_dates.json に手で書く（2026-12-23 追加）",
+      "about": "iPS細胞から作った心筋で重い心不全を治す治療の会社。2027年内の承認を目標にしています。"
+    },
+    {
+      "id": "4565",
+      "name": "ネクセラファーマ",
+      "name_en": "Nxera Pharma",
+      "market": "JP",
+      "role": "related",
+      "industry": "bio",
+      "category": "バイオベンチャー",
+      "lang": "ja",
+      "tz": "Asia/Tokyo",
+      "ir_url": "https://www.nxera.life/jp/investors/",
+      "sources": [
+        {
+          "url": "https://www.nxera.life/jp/investors/"
+        }
+      ],
+      "manual": true,
+      "manual_reason": "IRページから決算の日付を自動では読めないため、manual_dates.json に手で書く（2026-12-23 追加）",
+      "about": "旧そーせいグループ。体のセンサーの形を調べて薬を設計する技術を持ち、睡眠薬なども売っています。",
+      "quote": "4565.T"
+    },
+    {
+      "id": "4592",
+      "name": "サンバイオ",
+      "name_en": "SanBio",
+      "market": "JP",
+      "role": "related",
+      "industry": "bio",
+      "category": "バイオベンチャー",
+      "lang": "ja",
+      "tz": "Asia/Tokyo",
+      "ir_url": "https://www.sanbio.com/ir/",
+      "sources": [
+        {
+          "url": "https://www.sanbio.com/ir/calendar/",
+          "render": true
+        }
+      ],
+      "about": "脳の外傷による体のまひを治す細胞の薬アクーゴの会社です。"
+    },
+    {
+      "id": "4593",
+      "name": "ヘリオス",
+      "name_en": "Healios",
+      "market": "JP",
+      "role": "related",
+      "industry": "bio",
+      "category": "バイオベンチャー",
+      "lang": "ja",
+      "tz": "Asia/Tokyo",
+      "ir_url": "https://www.healios.co.jp/ir/",
+      "sources": [
+        {
+          "url": "https://www.healios.co.jp/"
+        }
+      ],
+      "about": "体性幹細胞で脳梗塞や重い肺の病気の治療をめざす会社です。"
+    },
+    {
+      "id": "2160",
+      "name": "ジーエヌアイグループ",
+      "name_en": "GNI Group",
+      "market": "JP",
+      "role": "related",
+      "industry": "bio",
+      "category": "バイオベンチャー",
+      "lang": "ja",
+      "tz": "Asia/Tokyo",
+      "ir_url": "https://www.gnipharma.com/ir/",
+      "sources": [
+        {
+          "url": "https://www.gnipharma.com/ir/"
+        }
+      ],
+      "manual": true,
+      "manual_reason": "IRページから決算の日付を自動では読めないため、manual_dates.json に手で書く（2026-12-23 追加）",
+      "about": "中国で売る肺の病気の薬が柱の、日本と中国と米国にまたがる会社です。"
+    },
+    {
+      "id": "4894",
+      "name": "クオリプス",
+      "name_en": "Cuorips",
+      "market": "JP",
+      "role": "related",
+      "industry": "bio",
+      "category": "バイオベンチャー",
+      "lang": "ja",
+      "tz": "Asia/Tokyo",
+      "ir_url": "https://cuorips.co.jp/",
+      "sources": [
+        {
+          "url": "https://cuorips.co.jp/irrelation/ircalendar/",
+          "render": true
+        }
+      ],
+      "about": "大阪大学発の会社。iPS細胞から作った心筋シートを開発しています。"
+    },
+    {
+      "id": "4599",
+      "name": "ステムリム",
+      "name_en": "StemRIM",
+      "market": "JP",
+      "role": "related",
+      "industry": "bio",
+      "category": "バイオベンチャー",
+      "lang": "ja",
+      "tz": "Asia/Tokyo",
+      "ir_url": "https://stemrim.com/investors/",
+      "sources": [
+        {
+          "url": "https://stemrim.com/investors/"
+        }
+      ],
+      "manual": true,
+      "manual_reason": "IRページから決算の日付を自動では読めないため、manual_dates.json に手で書く（2026-12-23 追加）",
+      "about": "体の幹細胞を集めて傷んだ組織を治す薬、レダセムチドを塩野義と開発しています。"
+    },
+    {
+      "id": "4884",
+      "name": "クリングルファーマ",
+      "name_en": "Kringle Pharma",
+      "market": "JP",
+      "role": "related",
+      "industry": "bio",
+      "category": "バイオベンチャー",
+      "lang": "ja",
+      "tz": "Asia/Tokyo",
+      "ir_url": "https://www.kringle-pharma.com/ir_info/calendar/",
+      "sources": [
+        {
+          "url": "https://www.kringle-pharma.com/ir_info/calendar/",
+          "render": true
+        }
+      ],
+      "about": "傷んだ組織を治す体内の物質HGFを薬にする会社。声のかすれと脊髄損傷の治験を進めています。"
+    },
+    {
+      "id": "4582",
+      "name": "シンバイオ製薬",
+      "name_en": "SymBio Pharmaceuticals",
+      "market": "JP",
+      "role": "related",
+      "industry": "bio",
+      "category": "バイオベンチャー",
+      "lang": "ja",
+      "tz": "Asia/Tokyo",
+      "ir_url": "https://www.symbiopharma.com/ir/",
+      "sources": [
+        {
+          "url": "https://www.symbiopharma.com/ir/"
+        }
+      ],
+      "manual": true,
+      "manual_reason": "IRページから決算の日付を自動では読めないため、manual_dates.json に手で書く（2026-12-23 追加）",
+      "about": "ウイルス感染症とがんの薬を、海外から導入して開発する会社です。"
+    },
+    {
+      "id": "4579",
+      "name": "ラクオリア創薬",
+      "name_en": "RaQualia Pharma",
+      "market": "JP",
+      "role": "related",
+      "industry": "bio",
+      "category": "バイオベンチャー",
+      "lang": "ja",
+      "tz": "Asia/Tokyo",
+      "ir_url": "https://www.raqualia.co.jp/",
+      "sources": [
+        {
+          "url": "https://www.raqualia.co.jp/"
+        }
+      ],
+      "manual": true,
+      "manual_reason": "IRページから決算の日付を自動では読めないため、manual_dates.json に手で書く（2026-12-23 追加）",
+      "about": "ファイザーの研究所から独立した会社。胃酸を抑える薬などの使用料を受け取っています。"
+    },
+    {
+      "id": "4563",
+      "name": "アンジェス",
+      "name_en": "AnGes",
+      "market": "JP",
+      "role": "related",
+      "industry": "bio",
+      "category": "バイオベンチャー",
+      "lang": "ja",
+      "tz": "Asia/Tokyo",
+      "ir_url": "https://www.anges.co.jp/ir/",
+      "sources": [
+        {
+          "url": "https://www.anges.co.jp/ir/"
+        }
+      ],
+      "manual": true,
+      "manual_reason": "IRページから決算の日付を自動では読めないため、manual_dates.json に手で書く（2026-12-23 追加）",
+      "about": "遺伝子で足の血管を再生する薬を、米国で開発している会社です。"
+    },
+    {
+      "id": "4583",
+      "name": "カイオム・バイオサイエンス",
+      "name_en": "Chiome Bioscience",
+      "market": "JP",
+      "role": "related",
+      "industry": "bio",
+      "category": "バイオベンチャー",
+      "lang": "ja",
+      "tz": "Asia/Tokyo",
+      "ir_url": "https://www.chiome.co.jp/ir/calendar/",
+      "sources": [
+        {
+          "url": "https://www.chiome.co.jp/ir/calendar/"
+        }
+      ],
+      "manual": true,
+      "manual_reason": "IRページから決算の日付を自動では読めないため、manual_dates.json に手で書く（2026-12-23 追加）",
+      "about": "抗体を作る独自の技術を持ち、がんの抗体の薬を開発しています。"
+    },
+    {
+      "id": "4575",
+      "name": "キャンバス",
+      "name_en": "CanBas",
+      "market": "JP",
+      "role": "related",
+      "industry": "bio",
+      "category": "バイオベンチャー",
+      "lang": "ja",
+      "tz": "Asia/Tokyo",
+      "ir_url": "https://www.canbas.co.jp/ir/news",
+      "sources": [
+        {
+          "url": "https://www.canbas.co.jp/ir/news"
+        }
+      ],
+      "manual": true,
+      "manual_reason": "IRページから決算の日付を自動では読めないため、manual_dates.json に手で書く（2026-12-23 追加）",
+      "about": "がんの免疫を助ける薬を開発する、静岡県沼津市の会社です。"
+    },
+    {
+      "id": "190A",
+      "name": "コーディア・セラピューティクス",
+      "name_en": "Chordia Therapeutics",
+      "market": "JP",
+      "role": "related",
+      "industry": "bio",
+      "category": "バイオベンチャー",
+      "lang": "ja",
+      "tz": "Asia/Tokyo",
+      "ir_url": "https://www.chordiatherapeutics.com/ir/",
+      "sources": [
+        {
+          "url": "https://www.chordiatherapeutics.com/ja/ir/calendar.html"
+        }
+      ],
+      "about": "武田薬品の研究所から独立した、がんの薬の会社です。"
+    },
+    {
+      "id": "MRNA",
+      "name": "モデルナ",
+      "name_en": "Moderna",
+      "market": "US",
+      "role": "leader",
+      "industry": "bio",
+      "category": "バイオベンチャー",
+      "lang": "en",
+      "tz": "America/New_York",
+      "usual_time": "06:45",
+      "ir_url": "https://investors.modernatx.com/",
+      "sources": [
+        {
+          "url": "https://investors.modernatx.com/"
+        }
+      ],
+      "manual": true,
+      "manual_reason": "海外の会社で、日付の書き方が会社ごとに違うため、manual_dates.json に手で書く（2026-12-23 追加）",
+      "about": "mRNAワクチンの会社。メルクと、患者ごとに作るがんワクチンの承認を申請しています。"
+    },
+    {
+      "id": "ALNY",
+      "name": "アルナイラム",
+      "name_en": "Alnylam Pharmaceuticals",
+      "market": "US",
+      "role": "related",
+      "industry": "bio",
+      "category": "バイオベンチャー",
+      "lang": "en",
+      "tz": "America/New_York",
+      "usual_time": "08:00",
+      "ir_url": "https://investors.alnylam.com/",
+      "sources": [
+        {
+          "url": "https://investors.alnylam.com/"
+        }
+      ],
+      "manual": true,
+      "manual_reason": "海外の会社で、日付の書き方が会社ごとに違うため、manual_dates.json に手で書く（2026-12-23 追加）",
+      "about": "RNA干渉という仕組みを使う薬の先がけ。心臓の難病の薬が伸びています。"
+    },
+    {
+      "id": "INSM",
+      "name": "インスメッド",
+      "name_en": "Insmed",
+      "market": "US",
+      "role": "related",
+      "industry": "bio",
+      "category": "バイオベンチャー",
+      "lang": "en",
+      "tz": "America/New_York",
+      "usual_time": "07:00",
+      "ir_url": "https://investor.insmed.com/",
+      "sources": [
+        {
+          "url": "https://investor.insmed.com/"
+        }
+      ],
+      "manual": true,
+      "manual_reason": "海外の会社で、日付の書き方が会社ごとに違うため、manual_dates.json に手で書く（2026-12-23 追加）",
+      "about": "肺の病気の薬の会社。気管支拡張症の飲み薬が伸びています。"
+    },
+    {
+      "id": "EXEL",
+      "name": "エクセリクシス",
+      "name_en": "Exelixis",
+      "market": "US",
+      "role": "related",
+      "industry": "bio",
+      "category": "バイオベンチャー",
+      "lang": "en",
+      "tz": "America/New_York",
+      "usual_time": "16:05",
+      "ir_url": "https://ir.exelixis.com/",
+      "sources": [
+        {
+          "url": "https://ir.exelixis.com/"
+        }
+      ],
+      "manual": true,
+      "manual_reason": "海外の会社で、日付の書き方が会社ごとに違うため、manual_dates.json に手で書く（2026-12-23 追加）",
+      "about": "腎臓がんの薬カボメティクスの会社。日本では武田薬品が売っています。"
+    },
+    {
+      "id": "BMRN",
+      "name": "バイオマリン",
+      "name_en": "BioMarin Pharmaceutical",
+      "market": "US",
+      "role": "related",
+      "industry": "bio",
+      "category": "バイオベンチャー",
+      "lang": "en",
+      "tz": "America/New_York",
+      "usual_time": "16:05",
+      "ir_url": "https://investors.biomarin.com/",
+      "sources": [
+        {
+          "url": "https://investors.biomarin.com/"
+        }
+      ],
+      "manual": true,
+      "manual_reason": "海外の会社で、日付の書き方が会社ごとに違うため、manual_dates.json に手で書く（2026-12-23 追加）",
+      "about": "背が伸びにくい病気など、希少な病気の薬の会社です。"
+    },
+    {
+      "id": "BBIO",
+      "name": "ブリッジバイオ",
+      "name_en": "BridgeBio Pharma",
+      "market": "US",
+      "role": "related",
+      "industry": "bio",
+      "category": "バイオベンチャー",
+      "lang": "en",
+      "tz": "America/New_York",
+      "usual_time": "16:00",
+      "ir_url": "https://investor.bridgebio.com/",
+      "sources": [
+        {
+          "url": "https://investor.bridgebio.com/"
+        }
+      ],
+      "manual": true,
+      "manual_reason": "海外の会社で、日付の書き方が会社ごとに違うため、manual_dates.json に手で書く（2026-12-23 追加）",
+      "about": "遺伝の病気の薬を多く抱える会社。2027年に新しい薬の審査の期限が続きます。"
+    },
+    {
+      "id": "RVMD",
+      "name": "レボリューション・メディシンズ",
+      "name_en": "Revolution Medicines",
+      "market": "US",
+      "role": "related",
+      "industry": "bio",
+      "category": "バイオベンチャー",
+      "lang": "en",
+      "tz": "America/New_York",
+      "usual_time": "16:05",
+      "ir_url": "https://ir.revmed.com/",
+      "sources": [
+        {
+          "url": "https://ir.revmed.com/"
+        }
+      ],
+      "manual": true,
+      "manual_reason": "海外の会社で、日付の書き方が会社ごとに違うため、manual_dates.json に手で書く（2026-12-23 追加）",
+      "about": "すい臓がんなどに多いRASという遺伝子の変異をねらう薬の会社です。"
+    },
+    {
+      "id": "SMMT",
+      "name": "サミット・セラピューティクス",
+      "name_en": "Summit Therapeutics",
+      "market": "US",
+      "role": "related",
+      "industry": "bio",
+      "category": "バイオベンチャー",
+      "lang": "en",
+      "tz": "America/New_York",
+      "usual_time": "16:05",
+      "ir_url": "https://www.smmttx.com/",
+      "sources": [
+        {
+          "url": "https://www.smmttx.com/"
+        }
+      ],
+      "manual": true,
+      "manual_reason": "海外の会社で、日付の書き方が会社ごとに違うため、manual_dates.json に手で書く（2026-12-23 追加）",
+      "about": "中国のアケソから導入した、がん免疫の新しい抗体を開発しています。"
+    },
+    {
+      "id": "PRAX",
+      "name": "プラクシス",
+      "name_en": "Praxis Precision Medicines",
+      "market": "US",
+      "role": "related",
+      "industry": "bio",
+      "category": "バイオベンチャー",
+      "lang": "en",
+      "tz": "America/New_York",
+      "usual_time": "07:30",
+      "ir_url": "https://investors.praxismedicines.com/",
+      "sources": [
+        {
+          "url": "https://investors.praxismedicines.com/"
+        }
+      ],
+      "manual": true,
+      "manual_reason": "海外の会社で、日付の書き方が会社ごとに違うため、manual_dates.json に手で書く（2026-12-23 追加）",
+      "about": "ふるえやてんかんなど、脳の病気の薬の会社。最初の製品の審査を受けています。"
+    },
+    {
+      "id": "VKTX",
+      "name": "バイキング・セラピューティクス",
+      "name_en": "Viking Therapeutics",
+      "market": "US",
+      "role": "related",
+      "industry": "bio",
+      "category": "バイオベンチャー",
+      "lang": "en",
+      "tz": "America/New_York",
+      "usual_time": "16:05",
+      "ir_url": "https://ir.vikingtherapeutics.com/",
+      "sources": [
+        {
+          "url": "https://ir.vikingtherapeutics.com/"
+        }
+      ],
+      "manual": true,
+      "manual_reason": "海外の会社で、日付の書き方が会社ごとに違うため、manual_dates.json に手で書く（2026-12-23 追加）",
+      "about": "肥満症の注射と飲み薬を開発する会社。買収の候補としてよく名前が挙がります。"
+    },
+    {
+      "id": "CRSP",
+      "name": "クリスパー・セラピューティクス",
+      "name_en": "CRISPR Therapeutics",
+      "market": "US",
+      "role": "related",
+      "industry": "bio",
+      "category": "バイオベンチャー",
+      "lang": "en",
+      "tz": "America/New_York",
+      "usual_time": "16:05",
+      "ir_url": "https://ir.crisprtx.com/",
+      "sources": [
+        {
+          "url": "https://ir.crisprtx.com/"
+        }
+      ],
+      "manual": true,
+      "manual_reason": "海外の会社で、日付の書き方が会社ごとに違うため、manual_dates.json に手で書く（2026-12-23 追加）",
+      "about": "ゲノム編集の薬を世界で初めて世に出した会社です。"
+    },
+    {
+      "id": "NTLA",
+      "name": "インテリア・セラピューティクス",
+      "name_en": "Intellia Therapeutics",
+      "market": "US",
+      "role": "related",
+      "industry": "bio",
+      "category": "バイオベンチャー",
+      "lang": "en",
+      "tz": "America/New_York",
+      "usual_time": "07:30",
+      "ir_url": "https://ir.intelliatx.com/",
+      "sources": [
+        {
+          "url": "https://ir.intelliatx.com/"
+        }
+      ],
+      "manual": true,
+      "manual_reason": "海外の会社で、日付の書き方が会社ごとに違うため、manual_dates.json に手で書く（2026-12-23 追加）",
+      "about": "体の中で遺伝子を書きかえる、ゲノム編集の薬の会社です。"
+    },
+    {
+      "id": "RXRX",
+      "name": "リカージョン",
+      "name_en": "Recursion Pharmaceuticals",
+      "market": "US",
+      "role": "related",
+      "industry": "bio",
+      "category": "バイオベンチャー",
+      "lang": "en",
+      "tz": "America/New_York",
+      "usual_time": "16:00",
+      "ir_url": "https://ir.recursion.com/",
+      "sources": [
+        {
+          "url": "https://ir.recursion.com/"
+        }
+      ],
+      "manual": true,
+      "manual_reason": "海外の会社で、日付の書き方が会社ごとに違うため、manual_dates.json に手で書く（2026-12-23 追加）",
+      "about": "AIと自動化した実験で薬の種を探す会社。エヌビディアと組んだことでも知られます。"
+    },
+    {
+      "id": "ARGX",
+      "name": "アルジェニクス",
+      "name_en": "argenx",
+      "market": "INTL",
+      "role": "related",
+      "industry": "bio",
+      "category": "バイオベンチャー",
+      "lang": "en",
+      "tz": "Europe/Amsterdam",
+      "usual_time": "07:00",
+      "ir_url": "https://argenx.com/investors",
+      "sources": [
+        {
+          "url": "https://argenx.com/investors"
+        }
+      ],
+      "manual": true,
+      "manual_reason": "海外の会社で、日付の書き方が会社ごとに違うため、manual_dates.json に手で書く（2026-12-23 追加）",
+      "about": "重症筋無力症の薬ヒフデュラで急に大きくなった、オランダの会社です。"
+    },
+    {
+      "id": "BNTX",
+      "name": "ビオンテック",
+      "name_en": "BioNTech",
+      "market": "INTL",
+      "role": "related",
+      "industry": "bio",
+      "category": "バイオベンチャー",
+      "lang": "en",
+      "tz": "Europe/Berlin",
+      "usual_time": "12:45",
+      "ir_url": "https://investors.biontech.de/",
+      "sources": [
+        {
+          "url": "https://investors.biontech.de/"
+        }
+      ],
+      "manual": true,
+      "manual_reason": "海外の会社で、日付の書き方が会社ごとに違うため、manual_dates.json に手で書く（2026-12-23 追加）",
+      "about": "ファイザーと新型コロナのワクチンを作ったドイツの会社。いまはがんの薬に集中しています。"
+    },
+    {
+      "id": "4901",
+      "name": "富士フイルムホールディングス",
+      "name_en": "FUJIFILM Holdings",
+      "market": "JP",
+      "role": "leader",
+      "industry": "bio",
+      "category": "製造の受託・装置",
+      "lang": "ja",
+      "tz": "Asia/Tokyo",
+      "usual_time": "15:30",
+      "ir_url": "https://ir.fujifilm.com/ja/investors.html",
+      "sources": [
+        {
+          "url": "https://ir.fujifilm.com/ja/investors/ir-calendar.html"
+        }
+      ],
+      "about": "カメラと医療機器の会社ですが、バイオ医薬品の製造受託でも世界の大手。半導体の材料も作ります。"
+    },
+    {
+      "id": "5201",
+      "name": "AGC",
+      "name_en": "AGC",
+      "market": "JP",
+      "role": "related",
+      "industry": "bio",
+      "category": "製造の受託・装置",
+      "lang": "ja",
+      "tz": "Asia/Tokyo",
+      "usual_time": "13:00",
+      "ir_url": "https://www.agc.com/ir/",
+      "sources": [
+        {
+          "url": "https://www.agc.com/ir/"
+        }
+      ],
+      "about": "ガラスの大手。日米欧でバイオ医薬品の製造を請け負っています。"
+    },
+    {
+      "id": "2183",
+      "name": "リニカル",
+      "name_en": "Linical",
+      "market": "JP",
+      "role": "related",
+      "industry": "bio",
+      "category": "製造の受託・装置",
+      "lang": "ja",
+      "tz": "Asia/Tokyo",
+      "ir_url": "https://www.linical.com/ja/investors/ir-library/ir-calendar",
+      "sources": [
+        {
+          "url": "https://www.linical.com/ja/investors/ir-library/ir-calendar"
+        }
+      ],
+      "about": "製薬会社から治験の実務を請け負う会社です。"
+    },
+    {
+      "id": "LONN.SW",
+      "name": "ロンザ",
+      "name_en": "Lonza",
+      "market": "INTL",
+      "role": "leader",
+      "industry": "bio",
+      "category": "製造の受託・装置",
+      "lang": "en",
+      "tz": "Europe/Zurich",
+      "usual_time": "07:00",
+      "ir_url": "https://www.lonza.com/investor-relations",
+      "sources": [
+        {
+          "url": "https://www.lonza.com/investor-relations"
+        }
+      ],
+      "manual": true,
+      "manual_reason": "海外の会社で、日付の書き方が会社ごとに違うため、manual_dates.json に手で書く（2026-12-23 追加）",
+      "about": "スイスの会社。バイオ医薬品の製造受託で世界の最大手です。",
+      "backfill": false
+    },
+    {
+      "id": "207940.KS",
+      "name": "サムスンバイオロジクス",
+      "name_en": "Samsung Biologics",
+      "market": "INTL",
+      "role": "leader",
+      "industry": "bio",
+      "category": "製造の受託・装置",
+      "lang": "en",
+      "tz": "Asia/Seoul",
+      "usual_time": "15:30",
+      "ir_url": "https://samsungbiologics.com/ir",
+      "sources": [
+        {
+          "url": "https://samsungbiologics.com/ir"
+        }
+      ],
+      "manual": true,
+      "manual_reason": "海外の会社で、日付の書き方が会社ごとに違うため、manual_dates.json に手で書く（2026-12-23 追加）",
+      "about": "韓国の会社。世界最大級の工場で、大手の抗体の薬を受託で作っています。",
+      "backfill": false
+    },
+    {
+      "id": "2269.HK",
+      "name": "薬明生物（ウーシー・バイオロジクス）",
+      "name_en": "WuXi Biologics",
+      "market": "INTL",
+      "role": "related",
+      "industry": "bio",
+      "category": "製造の受託・装置",
+      "lang": "en",
+      "tz": "Asia/Hong_Kong",
+      "usual_time": "19:00",
+      "ir_url": "https://www.wuxibiologics.com/investors/",
+      "sources": [
+        {
+          "url": "https://www.wuxibiologics.com/investors/"
+        }
+      ],
+      "manual": true,
+      "manual_reason": "海外の会社で、日付の書き方が会社ごとに違うため、manual_dates.json に手で書く（2026-12-23 追加）",
+      "about": "中国の会社。バイオ医薬品の開発と製造を請け負う大手で、米国の規制の話でも注目されます。",
+      "backfill": false
+    },
+    {
+      "id": "TMO",
+      "name": "サーモフィッシャー",
+      "name_en": "Thermo Fisher Scientific",
+      "market": "US",
+      "role": "leader",
+      "industry": "bio",
+      "category": "製造の受託・装置",
+      "lang": "en",
+      "tz": "America/New_York",
+      "usual_time": "06:00",
+      "ir_url": "https://ir.thermofisher.com/",
+      "sources": [
+        {
+          "url": "https://ir.thermofisher.com/"
+        }
+      ],
+      "manual": true,
+      "manual_reason": "海外の会社で、日付の書き方が会社ごとに違うため、manual_dates.json に手で書く（2026-12-23 追加）",
+      "about": "研究用の装置と試薬で世界最大。薬の製造受託も手がけ、製薬業界の投資の勢いが見えます。"
+    },
+    {
+      "id": "DHR",
+      "name": "ダナハー",
+      "name_en": "Danaher",
+      "market": "US",
+      "role": "related",
+      "industry": "bio",
+      "category": "製造の受託・装置",
+      "lang": "en",
+      "tz": "America/New_York",
+      "usual_time": "06:00",
+      "ir_url": "https://investors.danaher.com/",
+      "sources": [
+        {
+          "url": "https://investors.danaher.com/"
+        }
+      ],
+      "manual": true,
+      "manual_reason": "海外の会社で、日付の書き方が会社ごとに違うため、manual_dates.json に手で書く（2026-12-23 追加）",
+      "about": "バイオ医薬品を作る装置や材料（サイティバ）と検査機器の会社です。"
+    },
+    {
+      "id": "WST",
+      "name": "ウエスト・ファーマ",
+      "name_en": "West Pharmaceutical Services",
+      "market": "US",
+      "role": "related",
+      "industry": "bio",
+      "category": "製造の受託・装置",
+      "lang": "en",
+      "tz": "America/New_York",
+      "usual_time": "06:30",
+      "ir_url": "https://investor.westpharma.com/",
+      "sources": [
+        {
+          "url": "https://investor.westpharma.com/"
+        }
+      ],
+      "manual": true,
+      "manual_reason": "海外の会社で、日付の書き方が会社ごとに違うため、manual_dates.json に手で書く（2026-12-23 追加）",
+      "about": "注射薬のびんのゴム栓など、注射用の部品で世界の大手。肥満症の注射薬でも使われます。"
+    },
+    {
+      "id": "CRL",
+      "name": "チャールズリバー",
+      "name_en": "Charles River Laboratories",
+      "market": "US",
+      "role": "related",
+      "industry": "bio",
+      "category": "製造の受託・装置",
+      "lang": "en",
+      "tz": "America/New_York",
+      "usual_time": "07:00",
+      "ir_url": "https://ir.criver.com/",
+      "sources": [
+        {
+          "url": "https://ir.criver.com/"
+        }
+      ],
+      "manual": true,
+      "manual_reason": "海外の会社で、日付の書き方が会社ごとに違うため、manual_dates.json に手で書く（2026-12-23 追加）",
+      "about": "薬の開発の初めに必要な安全性の試験を請け負う会社です。"
+    },
+    {
+      "id": "IQV",
+      "name": "IQVIA",
+      "name_en": "IQVIA Holdings",
+      "market": "US",
+      "role": "related",
+      "industry": "bio",
+      "category": "製造の受託・装置",
+      "lang": "en",
+      "tz": "America/New_York",
+      "usual_time": "07:00",
+      "ir_url": "https://ir.iqvia.com/",
+      "sources": [
+        {
+          "url": "https://ir.iqvia.com/"
+        }
+      ],
+      "manual": true,
+      "manual_reason": "海外の会社で、日付の書き方が会社ごとに違うため、manual_dates.json に手で書く（2026-12-23 追加）",
+      "about": "治験の受託で世界最大級。治験の受注から、製薬会社の開発の勢いが分かります。"
     }
   ]
 }

@@ -16,6 +16,8 @@ from datetime import date, datetime, timedelta
 from pathlib import Path
 from zoneinfo import ZoneInfo
 
+from scraper import milestones as ms   # 決算以外の予定（承認申請・審査の期限・治験の結果・学会）
+
 ROOT = Path(__file__).resolve().parent.parent
 DOCS = ROOT / "docs"
 DATA = DOCS / "data" / "earnings.json"
@@ -26,7 +28,7 @@ BRAND = "ひとくち決算カレンダー"
 YOUTUBE = "https://www.youtube.com/@hitokuchi_kessan"
 ANALYSIS = DOCS / "data" / "analysis.json"   # 決算の解説（毎週月曜に更新。scraper/analysis.py が作る）
 MORE = DOCS / "data" / "analysis_more.json"   # 半導体以外の業種の決算の解説 {業種: {updated, items, sources}}。形は analysis.json と同じ
-ASSET_V = "20261223d"   # style.css を変えたら上げる（ブラウザの古いキャッシュを使わせないため。docs/index.html も同じ値に）
+ASSET_V = "20261223e"   # style.css を変えたら上げる（ブラウザの古いキャッシュを使わせないため。docs/index.html も同じ値に）
 JST = ZoneInfo("Asia/Tokyo")
 DOW = "月火水木金土日"
 OG_DEFAULT = f"{SITE}og.png?v=2"   # 共有したときの画像。会社と今週の決算のページは scraper/og.py が専用の画像を作る
@@ -49,6 +51,10 @@ CAT_DESC = {
     "工場・物流の自動化": "工場や倉庫の機械とロボットをまとめて動かす会社。企業の設備投資が売上になります。",
     "関節・部品": "減速機、モーター、ベアリングなど、ロボットの関節を動かす部品の会社。日本企業が強い分野です。",
     "ロボットの頭脳と目": "ロボットが周りを見て、考えて動くための半導体、AI、センサーの会社です。",
+    "国内の製薬大手": "日本の製薬会社。いまの主力薬の売れ行きと、次の薬の承認や治験の結果で株価が動きます。",
+    "海外の製薬大手": "米国や欧州の製薬会社。肥満症やがんの薬の売れ行きと、有望な薬の買収が注目されます。",
+    "バイオベンチャー": "新しい薬の種を見つけて育てる会社。赤字の会社が多く、決算よりも治験の結果や承認で大きく動きます。",
+    "製造の受託・装置": "薬の製造や治験を請け負う会社と、その装置・材料の会社です。",
 }
 
 # 市場の表示名。INTL は米国・日本以外（中国・台湾・韓国・欧州など）の会社
@@ -155,8 +161,11 @@ INDUSTRY_NAV = {
     "chip": {"name": "半導体・AI", "home": "", "pre": "", "list": "c/", "news": "AI半導体ニュース", "brand": "AI半導体・データセンター関連", "short": "AI半導体関連"},
     "car": {"name": "自動運転", "home": "car.html", "pre": "car-", "list": "c/car.html", "news": "自動運転ニュース", "brand": "自動運転関連", "short": "自動運転関連"},
     "robot": {"name": "フィジカルAI", "home": "robot.html", "pre": "robot-", "list": "c/robot.html", "news": "フィジカルAIニュース", "brand": "フィジカルAI関連", "short": "フィジカルAI関連"},
+    # pipeline: 決算以外の予定（milestones.json）のページがある業種だけに書く。メニューに出る名前
+    "bio": {"name": "創薬", "home": "bio.html", "pre": "bio-", "list": "c/bio.html", "news": "創薬ニュース", "brand": "創薬関連", "short": "創薬関連",
+            "pipeline": "申請・承認の予定"},
 }
-SECTIONS = ("analysis.html", "news.html", "week.html", "ranking.html")
+SECTIONS = ("analysis.html", "news.html", "week.html", "ranking.html", "pipeline.html")
 
 
 def section_of(path: str, industry: str) -> str:
@@ -170,6 +179,8 @@ def section_of(path: str, industry: str) -> str:
 def section_url(section: str, industry: str) -> str:
     """その業種の、同じ種類のページ。"""
     nav = INDUSTRY_NAV[industry]
+    if section == "pipeline.html" and "pipeline" not in nav:
+        section = ""   # このページがない業種へは、カレンダーに移る
     return nav["list"] if section == "c/" else nav["pre"] + section if section else nav["home"]
 
 
@@ -182,6 +193,7 @@ def industry_switch(path: str, industry: str, depth: str) -> str:
     <nav class="industries" aria-label="業種の切り替え">
       <div class="wrap"><span>業種</span>{links}
       </div>
+      <script>(function (n) {{ var a = n.querySelector("[aria-current]"); if (a) n.scrollLeft = a.offsetLeft - n.offsetLeft - (n.clientWidth - a.offsetWidth) / 2; }})(document.querySelector(".industries .wrap"));</script>
     </nav>"""
 
 
@@ -237,7 +249,7 @@ def page_shell(title: str, description: str, canonical: str, body: str, depth: s
         <a href="{home}#month">月間</a>
         <a href="{home}#week">週間</a>
         <a href="{home}#map">業界マップ</a>
-        {item("analysis.html", "決算の解説")}
+{f"        {item('pipeline.html', nav['pipeline'])}" + chr(10) if "pipeline" in nav else ""}        {item("analysis.html", "決算の解説")}
         {item("news.html", nav["news"])}
         {item("c/", "会社一覧")}
         {item("week.html", "今週の決算")}
@@ -264,7 +276,7 @@ def page_shell(title: str, description: str, canonical: str, body: str, depth: s
 
 def company_page(c: dict, events: list[dict], peers: list[tuple[dict, dict | None]], today: date, generated: str,
                  results: dict | None = None, analysis: dict | None = None, image: str | None = None,
-                 flash: dict | None = None) -> str:
+                 flash: dict | None = None, plans: list[dict] = ()) -> str:
     results = results or {}
     industry = c.get("industry", "chip")   # その会社が主に載っている業種
     home = "../" + INDUSTRY_NAV[industry]["home"]
@@ -390,7 +402,7 @@ def company_page(c: dict, events: list[dict], peers: list[tuple[dict, dict | Non
     <h1>{esc(name)}（{esc(code)}）の決算発表日</h1>
     <p class="lead">{esc(c["name_en"])} ・ {market} ・ {esc(c["category"])}{"（業界をけん引する会社）" if c.get("role") == "leader" else ""}</p>
     <div class="company-grid">
-      <div class="company-main">{next_html}
+      <div class="company-main">{next_html}{company_plans(c, plans, industry)}
 {company_analysis(c, analysis, flash)}{past_html}
 {faq_block}
       </div>
@@ -421,6 +433,88 @@ def company_page(c: dict, events: list[dict], peers: list[tuple[dict, dict | Non
       </aside>
     </div>"""
     return page_shell(title, desc, f"{SITE}c/{code}.html", body, jsonld=jsonld, image=image, industry=industry)
+
+
+MS_STATE = {"plan": "b-ms", "check": "b-approx", "done": "b-done"}
+
+
+def plan_rows(plans: list[dict], names: dict[str, str], depth: str = "") -> str:
+    """決算以外の予定の一覧の中身。names は会社の id → 名前（書かない会社は渡さない）。"""
+    out = []
+    for x in plans:
+        who = "・".join(f'<a href="{depth}c/{esc(i)}.html">{esc(names[i])}</a>' for i in x["companies"] if i in names)
+        result = f'<br><b>{esc(x["result"])}</b>' if x.get("result") else "<br><b>結果を確認中</b>" if x["state"] == "check" else ""
+        local = f' <span class="muted small">{esc(ms.local(x))}</span>' if ms.local(x) else ""
+        out.append(
+            f'<li id="{esc(x["id"])}"><p class="ms-when">{esc(ms.when(x))}{local} <span class="badge {MS_STATE[x["state"]]}">{esc(x["kind_name"])}</span></p>'
+            f'<p class="ms-title">{(who + "：") if who else ""}{esc(x["title"])}</p>'
+            f'<p class="small">{esc(x["note"])}{result} <a href="{esc(x["source"])}" target="_blank" rel="noopener">出典（{esc(x["source_name"])}）</a></p></li>')
+    return f'<ul class="ms-list">{"".join(out)}</ul>'
+
+
+def company_plans(c: dict, plans: list[dict], industry: str) -> str:
+    """会社ページに載せる、その会社の申請・承認・治験の予定。"""
+    mine = [x for x in plans if c["id"] in x["companies"]]
+    if not mine:
+        return ""
+    ahead, done = [x for x in mine if x["state"] != "done"], [x for x in mine if x["state"] == "done"][::-1]
+    body = (plan_rows(ahead, {}, "../") if ahead else "") + (f'<h3 class="ms-sub">最近の結果</h3>{plan_rows(done, {}, "../")}' if done else "")
+    return f"""
+      <section class="panel" aria-labelledby="ms-h">
+        <div class="panel-head"><h2 id="ms-h">申請・承認・治験の予定</h2><span class="muted small">決算以外の予定</span></div>
+        <div class="next-body">{body}
+          <p class="small"><a href="../{section_url("pipeline.html", industry)}">ほかの会社の予定も見る</a></p>
+        </div>
+      </section>"""
+
+
+def pipeline_page(data: dict, plans: list[dict], today: date, generated: str, industry: str, image: str | None = None) -> str:
+    """申請・承認・治験の予定の一覧（docs/bio-pipeline.html）。"""
+    nav = INDUSTRY_NAV[industry]
+    names = {c["id"]: c["name"] for c in data["companies"]}
+    ahead = [x for x in plans if x["state"] != "done"]
+    done = sorted((x for x in plans if x["state"] == "done"), key=lambda x: x["end"], reverse=True)
+    groups: dict[str, list[dict]] = {}
+    for x in ahead:   # 日付があるものは月ごと、時期だけのものは別にまとめる
+        d = max(date.fromisoformat(x["start"]), today)
+        groups.setdefault(f"{d.year}年{d.month}月" if x.get("day") else "時期だけ発表されている予定", []).append(x)
+    rough = groups.pop("時期だけ発表されている予定", [])
+    if rough:
+        groups["時期だけ発表されている予定"] = rough
+
+    def section(n: int, title: str, xs: list[dict]) -> str:
+        return f"""
+      <section class="panel" aria-labelledby="pl-{n}">
+        <div class="panel-head"><h2 id="pl-{n}">{esc(title)}</h2><span class="muted small">{len(xs)}件</span></div>
+        <div class="next-body">{plan_rows(xs, names)}</div>
+      </section>"""
+
+    secs = "".join(section(n, t, xs) for n, (t, xs) in enumerate(groups.items()))
+    if done:
+        secs += section(99, "最近の結果", done)
+    toc = "".join(f'<li><a href="#pl-{n}">{esc(t)}</a><span class="muted small">{len(xs)}件</span></li>' for n, (t, xs) in enumerate(groups.items()))
+    first = [x for x in ahead if x.get("day") and x["kind"] == "review"][:3]
+    lead = "、".join(f"{names.get(x['companies'][0], '')}の{x.get('short') or x['title']}（{md(date.fromisoformat(x['day']))}）" for x in first)
+    title = f"新薬の承認申請・審査の期限（PDUFA）・治験結果の予定カレンダー｜{nav['brand']}株｜{BRAND}"
+    desc = f"製薬会社とバイオ株の、承認申請・FDAの審査の期限（PDUFA）・承認・治験の結果・学会の予定を日本時間で一覧に。{lead + 'など。' if lead else ''}すべて会社や当局の発表へのリンクつき。"
+    body = f"""    <nav class="crumbs small"><a href="./{nav["home"]}">カレンダー</a> › {nav["pipeline"]}</nav>
+    <h1>新薬の申請・承認・治験の予定</h1>
+    <p class="lead">決算以外で、製薬会社やバイオ株が動きやすい予定をまとめています。日付は日本時間です（{esc(generated)} 時点）。会社や当局が発表した日付・時期だけを載せ、発表のないものは載せていません。</p>
+    <div class="company-grid">
+      <div class="company-main">{secs}
+      </div>
+      <aside class="company-side">
+        <section class="panel"><div class="panel-head"><h2>目次</h2></div><ul class="peer-list">{toc}</ul></section>
+        <section class="panel"><div class="panel-head"><h2>言葉の説明</h2></div><div class="next-body"><dl class="faq">
+          <dt>承認申請</dt><dd>会社が国に「この薬を売りたい」と申し出ることです。申請が受け付けられると審査が始まります。</dd>
+          <dt>審査の期限</dt><dd>米国のFDAが、承認するかどうかを決める目標の日（PDUFA）です。期限より早く決まることも、延びることもあります。</dd>
+          <dt>国の審議会</dt><dd>日本で、専門家が承認してよいかを話し合う会議です。ここで了承されると、1か月ほどあとに正式に承認されるのが一般的です。日程は約2週間前に発表されます。</dd>
+          <dt>治験の結果</dt><dd>第3相は、申請の前の大きな治験です。よい結果なら申請に進みます。</dd>
+        </dl></div></section>
+        <section class="panel"><p class="note">審査の期限は米国の日付が多く、日本では翌日になることがあります。予定は変わることがあるので、最終確認は出典でお願いします。投資の助言ではありません。</p></section>
+      </aside>
+    </div>"""
+    return page_shell(title, desc, SITE + section_url("pipeline.html", industry), body, depth="", image=image, industry=industry)
 
 
 def analysis_date(item: dict) -> str:
@@ -549,7 +643,8 @@ def md(d: date) -> str:
     return f"{d.month}月{d.day}日"
 
 
-def week_page(data: dict, results: dict, today: date, generated: str, image: str | None = None, industry: str = "chip") -> str:
+def week_page(data: dict, results: dict, today: date, generated: str, image: str | None = None, industry: str = "chip",
+              plans: list[dict] = ()) -> str:
     """今週・来週の決算発表と、先週の決算が市場予想を上回ったかをまとめたページ（docs/week.html）。"""
     nav = INDUSTRY_NAV[industry]
     comp = {c["id"]: c for c in data["companies"]}
@@ -595,6 +690,9 @@ def week_page(data: dict, results: dict, today: date, generated: str, image: str
                     f'<span class="wk-extra">{extra}</span></li>')
             days.append(f'<h3 class="wk-day">{jp_date(d)}</h3><ul class="peer-list wk-list">{"".join(items)}</ul>')
         body = "".join(days) or '<p class="next-body muted">この週の決算発表の予定はありません。</p>'
+        this = [x for x in plans if x.get("day") and x["day"] <= end.isoformat() and x["until"] >= start.isoformat()]
+        if this:
+            body += f'<h3 class="wk-day">申請・承認・治験など</h3>{plan_rows(this, {k: c["name"] for k, c in comp.items()})}'
         note = "「好決算」は1株利益が市場予想を上回った決算、「予想未達」は下回った決算です。予想のデータがないものは「発表済み」とだけ表示します。" if label == "先週" else "「前回」は前回の1株利益が市場予想を上回ったかどうか、「平均」は過去の決算での値動きの大きさです。"
         sections.append(f"""
       <section class="panel" aria-labelledby="wk-{start.isoformat()}">
@@ -675,7 +773,7 @@ def ranking_page(data: dict, results: dict, today: date, generated: str, industr
     return page_shell(title, desc, SITE + section_url("ranking.html", industry), page, depth="", industry=industry)
 
 
-def calendar_ics(data: dict, today: date, label: str = "AI半導体・データセンター") -> str:
+def calendar_ics(data: dict, today: date, label: str = "AI半導体・データセンター", plans: list[dict] = ()) -> str:
     """カレンダーアプリで購読できる決算予定（docs/calendar.ics）。日本時間の日付の終日予定にする。"""
     comp = {c["id"]: c for c in data["companies"]}
     stamp = datetime.now(JST).astimezone(ZoneInfo("UTC")).strftime("%Y%m%dT%H%M%SZ")
@@ -695,6 +793,15 @@ def calendar_ics(data: dict, today: date, label: str = "AI半導体・データ�
         lines += ["BEGIN:VEVENT", f"UID:{c['id']}-{e['date']}@hitokuchi-kessan", f"DTSTAMP:{stamp}",
                   f"DTSTART;VALUE=DATE:{d:%Y%m%d}", f"DTEND;VALUE=DATE:{d + timedelta(days=1):%Y%m%d}",
                   f"SUMMARY:{summary}", f"URL:{SITE}c/{c['id']}.html", "END:VEVENT"]
+    for x in plans:   # 決算以外の予定。日付が出ているものだけ
+        if not x.get("day") or date.fromisoformat(x["until"]) < since:
+            continue
+        who = "・".join(comp[i]["name"] for i in x["companies"] if i in comp)
+        summary = f"{x['kind_name']}：{who + ' ' if who else ''}{x.get('short') or x['title']}{'［終了］' if x['state'] == 'done' else ''}"
+        summary = summary.replace("\\", "\\\\").replace(";", "\\;").replace(",", "\\,")
+        lines += ["BEGIN:VEVENT", f"UID:{x['id']}@hitokuchi-kessan", f"DTSTAMP:{stamp}",
+                  f"DTSTART;VALUE=DATE:{date.fromisoformat(x['day']):%Y%m%d}", f"DTEND;VALUE=DATE:{date.fromisoformat(x['until']) + timedelta(days=1):%Y%m%d}",
+                  f"SUMMARY:{summary}", f"URL:{SITE}{section_url('pipeline.html', x['industry'])}#{x['id']}", "END:VEVENT"]
     lines.append("END:VCALENDAR")
     return "\r\n".join(lines) + "\r\n"
 
@@ -724,7 +831,8 @@ def index_page(data: dict, nexts: dict[str, dict | None], generated: str, indust
     n = len(data["companies"])
     who = {"chip": "エヌビディアやマイクロンなど米国株と、東京エレクトロンやアドバンテストなど日本株、アリババやサムスンなど海外株",
            "car": "テスラやウーバーなど米国株と、トヨタ自動車やデンソーなど日本株、BYDやヴァレオなど海外株",
-           "robot": "テスラやインテュイティブ・サージカルなど米国株と、ファナックや安川電機など日本株、ユニツリーやABBなど海外株"}[industry]
+           "robot": "テスラやインテュイティブ・サージカルなど米国株と、ファナックや安川電機など日本株、ユニツリーやABBなど海外株",
+           "bio": "イーライリリーやファイザーなど米国株と、中外製薬や武田薬品など日本株、ノボ ノルディスクやロシュなど海外株"}[industry]
     return page_shell(f"米国株・日本株・海外株の決算スケジュール 会社別一覧（{nav['brand'].removesuffix('関連')}{n}社）｜{BRAND}",
                       f"{who}、{nav['brand']}{n}社の決算発表日を会社ごとにまとめています。海外の会社も日本時間で表示。",
                       SITE + nav["list"], body, industry=industry)
@@ -819,6 +927,13 @@ INDUSTRY_PAGE = {
         "about": "フィジカルAIは、ロボットや機械が周りを見て、自分で考えて動くためのAIです。ファナック、安川電機などの日本株、テスラ、エヌビディアなどの米国株と、ユニツリーやABBなど中国・韓国・欧州などの会社を合わせた、フィジカルAI関連{n}社の決算スケジュールです。海外の会社の決算発表日も日本時間で表示しています。",
         "map": "フィジカルAIの会社のつながりと、決算の順番",
     },
+    "bio": {
+        "title": "製薬・バイオ株の決算発表日と新薬の承認予定カレンダー｜武田・中外・イーライリリーなど{n}社｜ひとくち決算カレンダー",
+        "desc": "武田薬品、中外製薬、第一三共、イーライリリー、ノボ ノルディスクなど、創薬に関わる日米と海外{n}社の決算発表日カレンダー。承認申請、審査の期限（PDUFA）、治験の結果、学会の予定も同じカレンダーに日本時間で表示します。",
+        "about": "イーライリリー、ファイザーなどの米国株と、武田薬品、中外製薬などの日本株、ロシュやノボ ノルディスクなど欧州・アジアの会社を合わせた、創薬関連{n}社の決算スケジュールです。承認申請、審査の期限、承認、治験の結果、学会の予定も、会社や当局の発表をもとに載せています。日付はすべて日本時間です。",
+        "map": "薬ができるまでの流れと、決算の順番",
+        "map_note": "左で生まれた薬の種を、大手が買ったり提携したりして右へ育てます。",
+    },
 }
 
 
@@ -844,10 +959,15 @@ def industry_page(index: str, ind: dict, n: int, image: str | None = None) -> st
     put(r"<body>", f'<body data-industry="{esc(ind["id"])}">')
     put(r'(?<=id="brand-sub">)[^<]*', esc(ind["label"]))
     put(r'(?<=<h2 id="flow-title">)[^<]*', esc(t["map"]))
+    if "map_note" in t:
+        put(r"左の会社ほど先にお金を出し、右へ発注が流れます。", esc(t["map_note"]))
     put(r"<li>エヌビディア、ブロードコム.*?</li>", f"<li>{esc(t['about'])}</li>")
     index = index.replace("解説しています（毎週月曜更新）。", "解説しています。")   # 曜日を決めて更新しているのは半導体だけ
     # メニューの行き先を、その業種のページに替える
     nav = INDUSTRY_NAV[ind["id"]]
+    if "pipeline" in nav:   # 決算以外の予定も出す業種
+        index = index.replace(f'<body data-industry="{ind["id"]}">', f'<body data-industry="{ind["id"]}" data-milestones>')
+        index = index.replace('        <a href="analysis.html">決算の解説</a>\n', f'        <a href="{nav["pre"]}pipeline.html">{nav["pipeline"]}</a>\n        <a href="analysis.html">決算の解説</a>\n', 1)
     index = index.replace('<a href="news.html">AI半導体ニュース', f'<a href="news.html">{nav["news"]}')
     index = re.sub(r'href="(analysis|news|week|ranking)\.html"', rf'href="{nav["pre"]}\1.html"', index)
     index = index.replace('href="c/"', f'href="{nav["list"]}"')
@@ -857,7 +977,7 @@ def industry_page(index: str, ind: dict, n: int, image: str | None = None) -> st
 
 
 def build(data: dict, today: date, out: Path = OUT, docs: Path = DOCS, results: dict | None = None,
-          analysis: dict | None = None, more: dict | None = None) -> list[Path]:
+          analysis: dict | None = None, more: dict | None = None, plans: list[dict] = ()) -> list[Path]:
     out.mkdir(parents=True, exist_ok=True)
     gen_at = data.get("generated_at")
     if gen_at:
@@ -882,7 +1002,7 @@ def build(data: dict, today: date, out: Path = OUT, docs: Path = DOCS, results: 
         peers.sort(key=lambda pe: place(pe[1]) if pe[1] else date.max)
         path = out / f"{c['id']}.html"
         path.write_text(company_page(c, by_company.get(c["id"], []), peers, today, generated, results, everything,
-                                     share_image(out, c["id"], company_card(c, nexts[c["id"]])), latest_flash.get(c["id"])), encoding="utf-8")
+                                     share_image(out, c["id"], company_card(c, nexts[c["id"]])), latest_flash.get(c["id"]), plans), encoding="utf-8")
         written.append(path)
         ids.append(c["id"])
     (out / "index.html").write_text(index_page(members["chip"], nexts, generated), encoding="utf-8")
@@ -914,16 +1034,19 @@ def build(data: dict, today: date, out: Path = OUT, docs: Path = DOCS, results: 
             d = only(data, ind["id"])
             (docs / ind["page"]).write_text(industry_page((docs / "index.html").read_text(encoding="utf-8"), ind, len(d["companies"]),
                                                            share_image(out, f"{ind['id']}-home", home_card(d, ind["id"]))), encoding="utf-8")
-            (docs / f"{ind['id']}.ics").write_text(calendar_ics(d, today, ind["name"]), encoding="utf-8", newline="")
+            own = [x for x in plans if x["industry"] == ind["id"]]
+            (docs / f"{ind['id']}.ics").write_text(calendar_ics(d, today, ind["name"], own), encoding="utf-8", newline="")
             pages.append(ind["page"])
             written.append(docs / ind["page"])
             i, res = ind["id"], {k: r for k, r in (results or {}).items() if r["company"] in {c["id"] for c in d["companies"]}}
             pre = INDUSTRY_NAV[i]["pre"]
             mine = {
                 INDUSTRY_NAV[i]["list"]: index_page(d, nexts, generated, i),
-                f"{pre}week.html": week_page(d, res, today, generated, share_image(out, f"{pre}week", week_card(d, today, i)), i),
+                f"{pre}week.html": week_page(d, res, today, generated, share_image(out, f"{pre}week", week_card(d, today, i)), i, own),
                 f"{pre}ranking.html": ranking_page(d, res, today, generated, i),
             }
+            if "pipeline" in INDUSTRY_NAV[i]:
+                mine[f"{pre}pipeline.html"] = pipeline_page(d, own, today, generated, i)
             if (more or {}).get(i):
                 mine[f"{pre}analysis.html"] = own_analysis(i)
             for path, page in mine.items():
@@ -949,7 +1072,9 @@ def main() -> int:
     today = datetime.now(JST).date()
     results = json.loads(RESULTS.read_text(encoding="utf-8")).get("results", {}) if RESULTS.exists() else {}
     analysis = json.loads(ANALYSIS.read_text(encoding="utf-8")) if ANALYSIS.exists() else None
-    written = build(data, today, results=results, analysis=analysis,
+    plans = ms.prepare(ms.load(), today)
+    (DOCS / "data" / "milestones.json").write_text(json.dumps({"items": plans}, ensure_ascii=False, indent=1) + "\n", encoding="utf-8")
+    written = build(data, today, results=results, analysis=analysis, plans=plans,
                     more=json.loads(MORE.read_text(encoding="utf-8")) if MORE.exists() else None)
     print(f"会社ごとのページを書き出しました: {len(written)} ファイル")
     return 0

@@ -61,6 +61,7 @@ h2 { font-size: 18px; margin: 0; }
 .b-conf { color: #fff; background: var(--blue); font-weight: 700; }
 .b-est { color: #4a5568; border: 1px dashed #7a8596; padding: 0 5px; }
 .b-approx { color: var(--amber-ink); background: var(--amber-bg); font-weight: 700; }
+.b-ms { color: #fff; background: #6b3fa0; font-weight: 700; }
 .b-done { color: var(--muted); background: var(--line-2); }
 /* 発表済みの決算が市場予想を上回ったか（日本の株価の慣習に合わせて、上回る=赤、下回る=青） */
 .b-up { color: #fff; background: #d23c3c; font-weight: 700; }
@@ -152,6 +153,10 @@ h2 { font-size: 18px; margin: 0; }
 .cell-name.conf { color: #fff; background: var(--blue); }
 .cell-name.approx { color: var(--amber-ink); background: var(--amber-bg); }
 .cell-name.done { color: #8a94a3; background: #f6f7f9; }
+.cell-name.ms { color: #fff; background: #6b3fa0; }
+.count.has-ms { background: #6b3fa0; color: #fff; }
+.row-title .name.wrap-name { white-space: normal; }
+.ms-day { flex: none; font-weight: 700; color: #6b3fa0; }
 .cell-more { font-size: 11px; color: var(--muted); }
 
 /* 業界マップ */
@@ -388,3 +393,14 @@ a.btn-analysis, a.btn-analysis:hover { color: #fff; }
 .industries span { flex: none; margin-right: 4px; font-size: 12px; color: #c9d6f2; }
 .industries a { flex: none; display: inline-flex; align-items: center; min-height: 40px; padding: 0 16px; border: 1px solid #4a66a8; border-radius: 999px; color: #fff; font-size: 14px; text-decoration: none; }
 .industries a[aria-current] { background: #fff; border-color: #fff; color: var(--navy); font-weight: 700; }
+
+/* 申請・承認・治験の予定 */
+.ms-list { list-style: none; margin: 0; padding: 0; }
+.ms-list li { padding: 10px 0; border-bottom: 1px solid var(--line); scroll-margin-top: 90px; }
+.ms-list li:last-child { border-bottom: 0; }
+.ms-list p { margin: 0; }
+.ms-list .ms-when { font-weight: 700; color: #6b3fa0; }
+.ms-list .ms-title { font-weight: 700; margin: 2px 0; }
+.ms-sub { font-size: 14px; margin: 14px 0 0; }
+.wk-body .ms-list { padding: 0 16px; }
+#month-milestones { margin-top: 16px; }

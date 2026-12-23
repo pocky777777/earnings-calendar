@@ -1,0 +1,135 @@
+"""決算以外の予定（承認申請・審査の期限・承認・治験の結果・学会・国の審議会）。いまは創薬だけで使う。
+
+元のデータは milestones.json に、会社や当局の発表を見て手で書く（まとめサイトは古い日付が残っていることが
+あるので、出典にしない）。毎晩の更新（scraper/pages.py）が、日付を日本時間に直して docs/data/milestones.json に書き出す。
+
+使い方:
+    python -m scraper.milestones --check   # 書き方の点検
+    python -m scraper.milestones --todo    # 日付が過ぎたのに結果を書いていないもの・長く確かめていないものを並べる
+"""
+from __future__ import annotations
+
+import json
+import re
+import sys
+from datetime import date, datetime, timedelta
+from pathlib import Path
+from zoneinfo import ZoneInfo
+
+ROOT = Path(__file__).resolve().parent.parent
+SOURCE = ROOT / "milestones.json"
+JST = ZoneInfo("Asia/Tokyo")
+
+KINDS = {   # 種類: (表示名, いつもの現地の時刻)。審査の期限は現地のその日いっぱいなので、米国なら日本では翌日になる
+    "filing": ("承認申請", "12:00"),
+    "review": ("審査の期限", "17:00"),
+    "panel": ("国の審議会", "18:00"),
+    "approval": ("承認", "12:00"),
+    "data": ("治験の結果", "12:00"),
+    "meeting": ("学会・イベント", "08:00"),
+}
+STALE = 30   # この日数より長く出典を見直していない予定は --todo に出す
+
+
+def load(path: Path = SOURCE) -> list[dict]:
+    return json.loads(path.read_text(encoding="utf-8"))["items"] if path.exists() else []
+
+
+def to_jst(d: str, tz: str, time: str) -> date:
+    return datetime.fromisoformat(f"{d}T{time}").replace(tzinfo=ZoneInfo(tz)).astimezone(JST).date()
+
+
+def prepare(items: list[dict], today: date) -> list[dict]:
+    """画面とページで使う形にする。
+    day: カレンダーに置く日本の日付（日付が出ているものだけ）。until: 何日も続くときの最後の日。
+    start / end: 並べ替えと、月ごとの一覧に入れるための期間（時期だけのものは from〜to）。
+    state: plan（これから）・check（日付が過ぎて結果を確認中）・done（終わった）。"""
+    out = []
+    for i in items:
+        x = dict(i, kind_name=KINDS[i["kind"]][0])
+        if i.get("date"):
+            tz, t = i.get("tz", "Asia/Tokyo"), i.get("time") or KINDS[i["kind"]][1]
+            x["day"] = x["start"] = to_jst(i["date"], tz, t).isoformat()
+            x["until"] = x["end"] = to_jst(i.get("date_end") or i["date"], tz, t).isoformat()
+        else:
+            x["start"], x["end"] = i["from"], i["to"]
+        x["state"] = "done" if i.get("result") else "check" if date.fromisoformat(x["end"]) < today else "plan"
+        if x["state"] == "check" and i["kind"] == "meeting":
+            x["state"] = "done"   # 学会は終わっただけで、書く結果はない
+        out.append(x)
+    return sorted(out, key=lambda x: (x["start"], x["end"], x["id"]))
+
+
+def when(x: dict) -> str:
+    """「2月5日（金）」「2027年1〜3月」のような、日本の日付での表示。"""
+    if not x.get("day"):
+        return x["approx"]
+    a, b = date.fromisoformat(x["day"]), date.fromisoformat(x["until"])
+    s = f"{a.year}年{a.month}月{a.day}日（{'月火水木金土日'[a.weekday()]}）"
+    return s if a == b else s + f"〜{'' if a.month == b.month else f'{b.month}月'}{b.day}日"
+
+
+def local(x: dict) -> str:
+    """日本と現地で日付が違うときだけ、現地の日付を返す。"""
+    if not x.get("day") or x["day"] == x["date"]:
+        return ""
+    d = date.fromisoformat(x["date"])
+    e = date.fromisoformat(x.get("date_end") or x["date"])
+    return f"現地 {d.month}月{d.day}日" + ("" if d == e else f"〜{e.day}日" if d.month == e.month else f"〜{e.month}月{e.day}日")
+
+
+def problems(items: list[dict], ids: set[str], industries: set[str]) -> list[str]:
+    out, seen = [], set()
+    for i in items:
+        k = i.get("id", "?")
+        if k in seen:
+            out.append(f"{k}: id が重なっています")
+        seen.add(k)
+        if i.get("kind") not in KINDS:
+            out.append(f"{k}: kind は {'・'.join(KINDS)} のどれか")
+            continue
+        if bad := [c for c in i.get("companies", []) if c not in ids]:
+            out.append(f"{k}: companies.json に無い会社 {bad}")
+        if not i.get("companies") and i["kind"] not in ("meeting", "panel"):
+            out.append(f"{k}: 会社がありません")
+        if i.get("industry") not in industries:
+            out.append(f"{k}: industry がありません")
+        if not i.get("title") or len(i["title"]) > 50 or not i.get("note"):
+            out.append(f"{k}: title（50字まで）と note が要ります")
+        if not re.match(r"https?://", i.get("source", "")) or not i.get("source_name"):
+            out.append(f"{k}: 出典の名前とURLが要ります")
+        try:
+            date.fromisoformat(i["checked"])
+            if i.get("date"):
+                ZoneInfo(i.get("tz", "Asia/Tokyo"))
+                if date.fromisoformat(i["date"]) > date.fromisoformat(i.get("date_end") or i["date"]):
+                    out.append(f"{k}: date_end が date より前です")
+            elif not i.get("approx") or date.fromisoformat(i["from"]) > date.fromisoformat(i["to"]):
+                out.append(f"{k}: 日付が無いときは approx（表示する時期）と from・to が要ります")
+        except (KeyError, ValueError) as e:
+            out.append(f"{k}: 日付の書き方がちがいます（{e}）")
+    return out
+
+
+def main(argv: list[str]) -> int:
+    items = load()
+    cfg = json.loads((ROOT / "companies.json").read_text(encoding="utf-8"))
+    if bad := problems(items, {c["id"] for c in cfg["companies"]}, {i["id"] for i in cfg["industries"]}):
+        print("\n".join(bad))
+        return 1
+    if "--todo" in argv:
+        today = datetime.now(JST).date()
+        for x in prepare(items, today):
+            if x["state"] == "check":
+                print(f"結果を書く: {x['id']} {when(x)} {x['title']} {x['source']}")
+            elif x["state"] == "plan" and x["kind"] != "meeting" and today - date.fromisoformat(x["checked"]) > timedelta(days=STALE):
+                print(f"出典を見直す: {x['id']} {when(x)} {x['title']} {x['source']}")
+            elif x["state"] == "plan" and date.fromisoformat(x["start"]) - today <= timedelta(days=7) and x["kind"] != "meeting":
+                print(f"もうすぐ（早まることがある）: {x['id']} {when(x)} {x['title']} {x['source']}")
+        return 0
+    print(f"OK: {len(items)}件")
+    return 0
+
+
+if __name__ == "__main__":
+    raise SystemExit(main(sys.argv[1:]))

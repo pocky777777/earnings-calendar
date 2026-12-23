@@ -23,7 +23,12 @@
     { step: "② つくる", cats: ["ロボットをつくる"], grow: 1 },
     { step: "③ 頭脳と体", cats: ["ロボットの頭脳と目", "関節・部品"], grow: 2 },
   ];
-  const STAGES = { car: CAR_STAGES, robot: ROBOT_STAGES }[INDUSTRY] || [
+  const BIO_STAGES = [
+    { step: "① 見つける", cats: ["バイオベンチャー"], grow: 1 },
+    { step: "② 育てて売る", cats: ["国内の製薬大手", "海外の製薬大手"], grow: 2 },
+    { step: "③ つくる・支える", cats: ["製造の受託・装置"], grow: 1 },
+  ];
+  const STAGES = { car: CAR_STAGES, robot: ROBOT_STAGES, bio: BIO_STAGES }[INDUSTRY] || [
     { step: "① 買う", cats: ["AIの買い手"], grow: 1 },
     { step: "② つなぐ・動かす", cats: ["AIサーバー・ネットワーク", "光・電線", "電力・冷却"], grow: 3 },
     { step: "③ 頭脳と記憶", cats: ["AI半導体", "メモリ・素材"], grow: 2 },
@@ -31,6 +36,26 @@
   ];
   const SVG_HEAD = '<svg width="56" height="56" viewBox="0 0 64 64" fill="none" stroke="#12306e" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">';
   const CAT_INFO = {
+    "国内の製薬大手": {
+      short: "国内の製薬大手", sub: "",
+      desc: "日本の製薬会社。いまの主力薬の売れ行きと、次の薬の承認や治験の結果で株価が動きます。",
+      icon: '<rect x="10" y="22" width="44" height="20" rx="10" fill="#eaf0ff"/><path d="M32 22h12a10 10 0 0 1 0 20H32z" fill="#e8711a" stroke="none"/><rect x="10" y="22" width="44" height="20" rx="10"/>',
+    },
+    "海外の製薬大手": {
+      short: "海外の製薬大手", sub: "",
+      desc: "米国や欧州の製薬会社。肥満症やがんの薬の売れ行きと、有望な薬の買収が注目されます。",
+      icon: '<circle cx="32" cy="32" r="20" fill="#eaf0ff"/><path d="M12 32h40M32 12c-12 12-12 28 0 40M32 12c12 12 12 28 0 40"/><circle cx="32" cy="32" r="4" fill="#e8711a" stroke="none"/>',
+    },
+    "バイオベンチャー": {
+      short: "バイオベンチャー", sub: "新しい薬の種",
+      desc: "新しい薬の種を見つけて育てる会社。赤字の会社が多く、決算よりも治験の結果や承認で大きく動きます。",
+      icon: '<path d="M26 10v16L14 50a4 4 0 0 0 4 6h28a4 4 0 0 0 4-6L38 26V10z" fill="#eaf0ff"/><path d="M22 10h20"/><circle cx="32" cy="44" r="5" fill="#e8711a" stroke="none"/>',
+    },
+    "製造の受託・装置": {
+      short: "製造の受託・装置", sub: "",
+      desc: "薬の製造や治験を請け負う会社と、その装置・材料の会社です。",
+      icon: '<path d="M8 54V28l14 8v-8l14 8V14h14v40z" fill="#eaf0ff"/><rect x="16" y="42" width="8" height="6" fill="#e8711a" stroke="none"/>',
+    },
     "AIの買い手": {
       short: "AIの買い手", sub: "クラウド・AI企業",
       desc: "データセンターに投資する側。設備投資の見通しが、右側すべての需要の目安になります。",
@@ -125,6 +150,8 @@
     mapCat: "製造装置",        // null ならすべてのカテゴリ
     favs: new Set(),          // お気に入り（★）の会社
     favOnly: false,           // お気に入りだけ表示
+    milestones: [],           // 決算以外の予定（docs/data/milestones.json。創薬だけ）
+    show: "all",              // all / earnings / milestones（決算以外の予定がある業種だけで使う）
   };
 
   // ---------- 小さな道具 ----------
@@ -217,11 +244,27 @@
 
   const eventsByDay = () => {
     const by = {};
-    for (const ev of state.data.events) if (visible(ev)) (by[placeDate(ev)] ||= []).push(ev);
+    for (const ev of state.data.events) if (showEarnings() && visible(ev)) (by[placeDate(ev)] ||= []).push(ev);
     const rank = (e) => (e.status === "done" ? 2 : e.status === "estimated" ? 1 : 0);
     for (const k in by) by[k].sort((a, b) => rank(a) - rank(b) || ((a.jst || "").slice(11) || "99").localeCompare((b.jst || "").slice(11) || "99"));
     return by;
   };
+  // 決算以外の予定（申請・審査の期限・承認・治験の結果・学会）。日付が出ているものは day、時期だけのものは start〜end を持つ
+  const showEarnings = () => state.show !== "milestones";
+  const milestoneVisible = (m) => state.show !== "earnings" && (m.companies.length
+    ? m.companies.some((id) => companyVisible(state.companies[id]))
+    : state.market === "all" && !state.categories.size && !state.favOnly);
+  const milestonesByDay = () => {
+    const by = {};
+    for (const m of state.milestones) {
+      if (!m.day || !milestoneVisible(m)) continue;
+      // 学会は続いている間、どの日にも出す
+      for (let d = parse(m.day); ymd(d) <= m.until; d = addDays(d, 1)) (by[ymd(d)] ||= []).push(m);
+    }
+    return by;
+  };
+  const milestoneWhen = (m) => (m.day ? (m.day === m.until ? fmtDate(m.day) : `${fmtDate(m.day)}〜${fmtDate(m.until)}`) : m.approx);
+  const milestoneWho = (m) => m.companies.map((id) => state.companies[id]?.name).filter(Boolean).join("・");
   const nextEventOf = (cid, today) => state.data.events
     .filter((e) => e.company === cid && e.status !== "done" && parse(placeDate(e)) >= today)
     .sort((a, b) => placeDate(a).localeCompare(placeDate(b)))[0];
@@ -300,7 +343,7 @@
     box.dataset.ready = "1";
     const list = el("datalist", { id: "company-names" },
       state.data.companies.map((c) => el("option", { value: `${c.name}（${c.id}）` })));
-    const input = el("input", { type: "search", id: "search-input", placeholder: `会社名・コードで探す（例：${{ car: "トヨタ、TSLA", robot: "ファナック、TSLA" }[INDUSTRY] || "フジクラ、NVDA"}）`, list: "company-names", "aria-label": "会社を探す", autocomplete: "off" });
+    const input = el("input", { type: "search", id: "search-input", placeholder: `会社名・コードで探す（例：${{ car: "トヨタ、TSLA", robot: "ファナック、TSLA", bio: "中外製薬、LLY" }[INDUSTRY] || "フジクラ、NVDA"}）`, list: "company-names", "aria-label": "会社を探す", autocomplete: "off" });
     const find = () => {
       const q = input.value.trim().toLowerCase().replace(/[（）()\s]/g, "");
       if (!q) return;
@@ -334,6 +377,12 @@
           pillButton(`★だけ表示（${state.favs.size}社）`, state.favOnly, () => { state.favOnly = !state.favOnly; renderView(); }),
           el("button", { type: "button", class: "ghost", onclick: () => downloadIcs(upcoming((e) => state.favs.has(e.company)), "earnings-favorites.ics") }, "★の予定をカレンダーアプリへ")));
       }
+      if (state.milestones.length && !marketOnly) {
+        parts.push(el("div", { class: "filter-group", role: "group", "aria-label": "予定の種類" },
+          el("span", { class: "filter-label" }, "予定"),
+          ...[["all", "すべて"], ["earnings", "決算だけ"], ["milestones", "申請・承認・治験だけ"]].map(([k, label]) =>
+            pillButton(label, state.show === k, () => { state.show = k; renderView(); }))));
+      }
       if (!marketOnly) {
         parts.push(el("div", { class: "filter-group", role: "group", "aria-label": "カテゴリ" },
           el("span", { class: "filter-label" }, "カテゴリ"),
@@ -356,6 +405,7 @@
         el("span", {}, el("span", { class: "badge b-approx" }, "下旬"), "時期のみ発表"),
         el("span", {}, el("span", { class: "badge b-up" }, "好決算 ▲"), el("span", { class: "badge b-down" }, "予想未達 ▼"), "1株利益が市場予想を上回った／下回った"),
         el("span", {}, el("span", { class: "badge b-done" }, "発表済み"), "市場予想のデータがなく、判定していない"),
+        state.milestones.length ? el("span", {}, el("span", { class: "badge b-ms" }, "申請・承認"), "決算以外の予定（審査の期限、治験の結果、学会など）") : "",
       );
     }
   }
@@ -381,8 +431,19 @@
       }, `${analysisLabel(a)} ›`) : null);
   }
 
-  function groupedRows(evs) {
+  // 決算以外の予定1行
+  function milestoneRow(m) {
+    const who = milestoneWho(m);
+    return el("li", {}, el("button", { type: "button", class: "row", onclick: () => openMilestone(m) },
+      el("div", { class: "row-main" },
+        el("div", { class: "row-title" }, el("span", { class: "name wrap-name" }, m.title)),
+        el("div", { class: "row-sub" }, [who, m.day ? null : m.approx, m.state === "done" && m.result ? m.result : m.state === "check" ? "結果を確認中" : null].filter(Boolean).join(" ・ "))),
+      el("span", { class: `badge ${m.state === "plan" ? "b-ms" : "b-done"}` }, m.kind_name)));
+  }
+
+  function groupedRows(evs, ms = []) {
     const out = [];
+    if (ms.length) out.push(el("div", { class: "group-label" }, "申請・承認・治験など"), el("ul", { class: "row-list" }, ms.map(milestoneRow)));
     for (const [m, label] of [["JP", "日本株"], ["US", "米国株"], ["INTL", "海外株"]]) {
       const list = evs.filter((e) => state.companies[e.company].market === m);
       if (list.length) out.push(el("div", { class: "group-label" }, label), el("ul", { class: "row-list" }, list.map((e) => eventRow(e))));
@@ -414,13 +475,13 @@
     }));
   }
 
-  function renderWeekTabs(by) {
+  function renderWeekTabs(by, byMs) {
     const base = currentWeekStart();
     const tabs = [];
     for (let i = 0; i < 12; i++) {
       const mon = addDays(base, i * 7);
       let n = 0;
-      for (let k = 0; k < 7; k++) n += (by[ymd(addDays(mon, k))] || []).length;
+      for (let k = 0; k < 7; k++) n += (by[ymd(addDays(mon, k))] || []).length + (byMs[ymd(addDays(mon, k))] || []).length;
       tabs.push(el("button", {
         type: "button",
         "aria-pressed": String(ymd(mon) === ymd(state.weekStart)),
@@ -432,35 +493,37 @@
 
   function renderWeek() {
     const by = eventsByDay();
+    const byMs = milestonesByDay();
     renderNext();
-    renderWeekTabs(by);
+    renderWeekTabs(by, byMs);
     const mon = state.weekStart;
     const today = ymd(todayJST());
     const days = [];
     for (let k = 0; k < 7; k++) {
       const d = addDays(mon, k);
       const evs = by[ymd(d)] || [];
-      if (k >= 5 && !evs.length) continue; // 土日は予定があるときだけ出す
-      days.push([d, evs]);
+      const ms = byMs[ymd(d)] || [];
+      if (k >= 5 && !evs.length && !ms.length) continue; // 土日は予定があるときだけ出す
+      days.push([d, evs, ms]);
     }
     const last = days[days.length - 1][0];
     $("week-title").textContent =
       `${mon.getFullYear()}年${mon.getMonth() + 1}月${mon.getDate()}日（月）〜 ${last.getMonth() !== mon.getMonth() ? last.getMonth() + 1 + "月" : ""}${last.getDate()}日（${DOW[last.getDay()]}）`;
-    $("week-board").replaceChildren(...days.map(([d, evs]) => el("div", {
+    $("week-board").replaceChildren(...days.map(([d, evs, ms]) => el("div", {
       class: `week-day ${ymd(d) === today ? "is-today" : ""} ${d.getDay() % 6 === 0 ? "weekend" : ""}`,
     },
-      el("div", { class: "week-day-head" }, el("span", {}, mdw(d)), evs.length ? el("span", { class: "count" }, evs.length) : null),
-      el("div", { class: "week-day-body" }, evs.length ? groupedRows(evs) : el("div", { class: "empty small" }, "予定なし")))));
+      el("div", { class: "week-day-head" }, el("span", {}, mdw(d)), evs.length + ms.length ? el("span", { class: "count" }, evs.length + ms.length) : null),
+      el("div", { class: "week-day-body" }, evs.length + ms.length ? groupedRows(evs, ms) : el("div", { class: "empty small" }, "予定なし")))));
   }
 
   // ---------- 月間 ----------
-  function renderMonthTabs(by) {
+  function renderMonthTabs(by, byMs) {
     const t = todayJST();
     const tabs = [];
     for (let i = 0; i < 4; i++) {
       const m = new Date(t.getFullYear(), t.getMonth() + i, 1);
       const key = ymd(m).slice(0, 7);
-      const n = Object.entries(by).filter(([k]) => k.startsWith(key)).reduce((s, [, v]) => s + v.length, 0);
+      const n = [by, byMs].flatMap(Object.entries).filter(([k]) => k.startsWith(key)).reduce((s, [, v]) => s + v.length, 0);
       const label = i === 0 || m.getMonth() === 0 ? `${m.getFullYear()}年${m.getMonth() + 1}月` : `${m.getMonth() + 1}月`;
       tabs.push(el("button", {
         type: "button",
@@ -477,7 +540,7 @@
     const today = ymd(todayJST());
     if (today.startsWith(key)) state.selDay = today;
     else {
-      const by = eventsByDay();
+      const by = { ...eventsByDay(), ...milestonesByDay() };
       state.selDay = Object.keys(by).filter((k) => k.startsWith(key)).sort()[0] || `${key}-01`;
     }
     renderMonth();
@@ -485,7 +548,8 @@
 
   function renderMonth() {
     const by = eventsByDay();
-    renderMonthTabs(by);
+    const byMs = milestonesByDay();
+    renderMonthTabs(by, byMs);
     const first = state.month;
     $("month-title").textContent = `${first.getFullYear()}年${first.getMonth() + 1}月`;
     const today = ymd(todayJST());
@@ -496,31 +560,63 @@
       if (i === 35 && d.getMonth() !== first.getMonth()) break; // 5週で収まる月は6週目を描かない
       const key = ymd(d);
       const evs = by[key] || [];
+      const ms = byMs[key] || [];
+      const n = evs.length + ms.length;
       const other = d.getMonth() !== first.getMonth();
       const cls = ["cell", other && "other", key === today && "is-today", key === state.selDay && "selected",
         d.getDay() === 0 && "sun", d.getDay() === 6 && "sat", FIXED_HOLIDAYS.includes(key.slice(5)) && "holiday"].filter(Boolean).join(" ");
       cells.push(el("button", {
         type: "button", class: cls, role: "gridcell",
-        "aria-label": `${mdw(d)} ${evs.length}社`,
+        "aria-label": `${mdw(d)} ${evs.length}社${ms.length ? `、申請・承認など${ms.length}件` : ""}`,
         onclick: () => {
           state.selDay = key; if (other) state.month = new Date(d.getFullYear(), d.getMonth(), 1); renderMonth();
-          if (window.innerWidth <= 640 && evs.length) $("day-title").scrollIntoView({ behavior: "smooth", block: "start" });
+          if (window.innerWidth <= 640 && n) $("day-title").scrollIntoView({ behavior: "smooth", block: "start" });
         },
       },
-        el("div", { class: "cell-top" }, el("span", { class: "cell-num" }, d.getDate()), evs.length ? el("span", { class: "count" }, evs.length) : null,
+        el("div", { class: "cell-top" }, el("span", { class: "cell-num" }, d.getDate()), n ? el("span", { class: `count ${ms.length ? "has-ms" : ""}` }, n) : null,
           evs.some((e) => epsMark(resultOf(e))) ? el("span", { class: "cell-marks" }, evs.map((e) => epsMark(resultOf(e))).filter(Boolean).slice(0, 3)) : null),
-        ...evs.slice(0, 3).map((ev) => {
+        ...ms.slice(0, 2).map((m) => el("div", { class: `cell-name ${m.state === "plan" ? "ms" : "done"}`, title: m.title }, m.short || m.title)),
+        ...evs.slice(0, 3 - Math.min(ms.length, 2)).map((ev) => {
           const kind = ev.status === "done" ? "done" : ev.approx ? "approx" : ev.status === "confirmed" ? "conf" : "";
           return el("div", { class: `cell-name ${kind}` }, epsMark(resultOf(ev)), state.companies[ev.company].name);
         }),
-        evs.length > 3 ? el("div", { class: "cell-more" }, `ほか${evs.length - 3}社`) : null));
+        n > 3 || ms.length > 2 ? el("div", { class: "cell-more" }, ms.length ? `ほか${n - Math.min(ms.length, 2) - Math.min(evs.length, 3 - Math.min(ms.length, 2))}件` : `ほか${n - 3}社`) : null));
     }
     $("month-grid").replaceChildren(...cells);
 
     const sel = state.selDay ? parse(state.selDay) : first;
     const list = by[ymd(sel)] || [];
-    $("day-title").replaceChildren(...[mdw(sel), list.length ? el("span", { class: "count" }, `${list.length}社`) : null].filter(Boolean));
-    $("day-list").replaceChildren(...(list.length ? groupedRows(list) : [el("li", { class: "empty" }, "この日の決算予定はありません")]));
+    const msList = byMs[ymd(sel)] || [];
+    $("day-title").replaceChildren(...[mdw(sel), list.length || msList.length ? el("span", { class: "count" }, msList.length ? `${list.length + msList.length}件` : `${list.length}社`) : null].filter(Boolean));
+    $("day-list").replaceChildren(...(list.length || msList.length ? groupedRows(list, msList) : [el("li", { class: "empty" }, state.milestones.length ? "この日の予定はありません" : "この日の決算予定はありません")]));
+    renderMonthMilestones(first);
+  }
+
+  // その月にかかる申請・承認・治験の予定（日付が決まっていないものも）
+  function renderMonthMilestones(first) {
+    if (!state.milestones.length) return;
+    let box = $("month-milestones");
+    if (!box) {
+      box = el("section", { class: "panel", id: "month-milestones", "aria-labelledby": "ms-title" });
+      document.querySelector(".month-layout").after(box);
+    }
+    const a = ymd(first), b = ymd(new Date(first.getFullYear(), first.getMonth() + 1, 0));
+    const list = state.milestones.filter((m) => m.start <= b && m.end >= a && milestoneVisible(m));
+    const dated = list.filter((m) => m.day);
+    const rough = list.filter((m) => !m.day);
+    box.hidden = state.show === "earnings";
+    box.replaceChildren(
+      el("div", { class: "panel-head" },
+        el("h2", { id: "ms-title" }, `${first.getMonth() + 1}月の申請・承認・治験の予定`),
+        el("a", { class: "small", href: `${INDUSTRY}-pipeline.html` }, "すべての予定を見る")),
+      ...(list.length ? [
+        dated.length ? [el("div", { class: "group-label" }, "日付が出ているもの"), el("ul", { class: "row-list" }, dated.map((m) => {
+          const li = milestoneRow(m);
+          li.querySelector(".row-title").prepend(el("span", { class: "ms-day" }, md(parse(m.day))));
+          return li;
+        }))] : [],
+        rough.length ? [el("div", { class: "group-label" }, "時期だけ出ているもの（カレンダーの日付には入りません）"), el("ul", { class: "row-list" }, rough.map(milestoneRow))] : [],
+      ].flat() : [el("p", { class: "empty" }, "この月の予定はありません")]));
   }
 
   // ---------- 業界マップ ----------
@@ -676,6 +772,26 @@
     if (!$("detail").open) $("detail").showModal();
   }
 
+  // 決算以外の予定の詳細
+  function openMilestone(m) {
+    const cs = m.companies.map((id) => state.companies[id]).filter(Boolean);
+    const rows = [["種類", m.kind_name], [m.day ? "日本の日付" : "時期", milestoneWhen(m)]];
+    if (m.day && m.day !== m.date) rows.push(["現地の日付", fmtDate(m.date)]);
+    if (m.result) rows.push(["結果", m.result]);
+    else if (m.state === "check") rows.push(["結果", "日付が過ぎたため、結果を確認しています"]);
+    rows.push(["内容", m.note]);
+    if (m.kind === "review" && m.state === "plan") rows.push(["見方", "審査の期限は、当局が承認するかどうかを決める目標の日です。早まることも延びることもあります"]);
+    if (cs.length) rows.push(["会社", el("span", {}, cs.flatMap((c, i) => [i ? "・" : "", el("a", { href: `c/${encodeURIComponent(c.id)}.html` }, c.name)]))]);
+    rows.push(["出典", el("a", { href: m.source, target: "_blank", rel: "noopener" }, m.source_name)]);
+    rows.push(["確認した日", fmtDate(m.checked)]);
+    $("detail").classList.remove("wide");
+    $("detail-body").replaceChildren(
+      el("p", { class: "eyebrow" }, cs.map((c) => `${c.id} ・ ${c.name}`).join(" ／ ") || m.kind_name),
+      el("h3", { id: "detail-title" }, m.title, " ", el("span", { class: `badge ${m.state === "plan" ? "b-ms" : "b-done"}` }, m.kind_name)),
+      el("dl", {}, rows.flatMap(([k, v]) => [el("dt", {}, k), el("dd", {}, v)])));
+    if (!$("detail").open) $("detail").showModal();
+  }
+
   // 決算の解説を、同じダイアログの中に出す
   function openAnalysis(ev, a) {
     const c = state.companies[ev.company];
@@ -751,6 +867,15 @@
     return { items };
   }
 
+  // 決算以外の予定。読めなくてもカレンダーは出す
+  async function loadMilestones() {
+    if (!document.body.hasAttribute("data-milestones")) return [];
+    try {
+      const res = await fetch("data/milestones.json", { cache: "no-cache" });
+      return res.ok ? (await res.json()).items.filter((m) => m.industry === INDUSTRY) : [];
+    } catch { return []; }
+  }
+
   async function loadFlash() {
     if (window.__FLASH_DATA__) return window.__FLASH_DATA__;
     try {
@@ -761,6 +886,10 @@
 
   // この業種の会社だけに絞る。ほかの業種が主な会社（also で載せる会社）は、この業種での分野に置きかえる
   function pickIndustry() {
+    // スマホでは業種の並びが画面に収まらないので、今の業種が見えるところまで動かす
+    const strip = document.querySelector(".industries .wrap");
+    const cur = strip?.querySelector("[aria-current]");
+    if (cur) strip.scrollLeft = cur.offsetLeft - strip.offsetLeft - (strip.clientWidth - cur.offsetWidth) / 2;
     const d = state.data;
     const ind = (d.industries || []).find((i) => i.id === INDUSTRY);
     if (!ind) return;
@@ -776,7 +905,7 @@
 
   async function main() {
     try {
-      [state.data, state.results, state.analysis, state.flash] = await Promise.all([load(), loadResults(), loadAnalysis(), loadFlash()]);
+      [state.data, state.results, state.analysis, state.flash, state.milestones] = await Promise.all([load(), loadResults(), loadAnalysis(), loadFlash(), loadMilestones()]);
     } catch (e) {
       $("loading").textContent = e.message;
       return;
@@ -798,7 +927,7 @@
     state.selDay = ymd(t);
     // 今月の決算が1つもなければ、次の決算がある月と日を開く
     const thisMonth = ymd(t).slice(0, 7);
-    const days = state.data.events.map(placeDate).sort();
+    const days = [...state.data.events.map(placeDate), ...state.milestones.map((m) => m.day).filter(Boolean)].sort();
     const next = days.find((d) => d > ymd(t));
     if (next && !days.some((d) => d.startsWith(thisMonth))) {
       state.month = parse(next.slice(0, 7) + "-01");

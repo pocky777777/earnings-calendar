@@ -90,6 +90,17 @@ INDUSTRY_TABLES = {
         (r"半導体|チップ|\bchips?\b|semiconductor|エヌビディア|Nvidia", "die1 board1 robot_arm1"),
         (r"工場|製造|産業用|協働|factory|factories|manufactur|industrial|ファナック|安川|川崎重工|Fanuc|Yaskawa|Kawasaki", "robot_line robot_arm2 robot_arm1 robot_arm3"),
     ]], {}, "robot_arm1 robot_agv2 robot_human1 robot_line robot_dog2 robot_servo".split()),
+    "bio": ([(re.compile(p, re.I), v.split()) for p, v in [
+        (r"株|決算|ETF|投資家|stocks?\b|shares|investors|earnings", "chart1 chart2 newyork coins"),
+        (r"提訴|訴訟|裁判|特許|法案|lawsuit|probe|patent|\bbills?\b|senat|congress", "gavel capitol"),
+        (r"関税|tariff|Trump|トランプ|White House", "whitehouse port"),
+        (r"買収|提携|\bacqui|\bmerger|\bdeal\b", "dollar coins bio_reactor"),
+        (r"iPS|ｉＰＳ|再生医療|細胞|\bcells?\b|CAR-T", "bio_dish bio_lab4"),
+        (r"遺伝子|ゲノム|mRNA|抗体|核酸|\bgene\b|CRISPR|antibod", "bio_protein bio_lab4"),
+        (r"肥満|糖尿|ワクチン|注射|obesity|weight-loss|GLP-1|insulin|vaccin|\bshots?\b", "bio_vial bio_tube1"),
+        (r"工場|製造|受託|plant|manufactur|factory", "bio_reactor bio_vial"),
+        (r"治験|臨床|\btrials?\b|\bphase\b|\bstud(?:y|ies)\b", "bio_tube1 bio_tube2 bio_tube3 bio_lab3"),
+    ]], {}, "bio_lab3 bio_lab4 bio_tube1 bio_tube2 bio_tube3 bio_reactor bio_protein".split()),
 }
 
 

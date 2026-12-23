@@ -42,16 +42,15 @@ def test_every_section_can_switch_industry():
     """どの種類のページでも業種を切り替えられ、同じ種類のページへ移ること。"""
     import re
 
-    from scraper.pages import INDUSTRY_NAV, SITE, page_shell
+    from scraper.pages import INDUSTRY_NAV, SITE, page_shell, section_url
     assert [(i["id"], i["name"]) for i in CFG["industries"]] == [(k, v["name"]) for k, v in INDUSTRY_NAV.items()]
-    ids = list(INDUSTRY_NAV)
-    for page, depth in [("analysis.html", ""), ("news.html", ""), ("week.html", ""), ("ranking.html", ""), ("c/", "../")]:
-        pages = {i: page if i == "chip" else f"c/{i}.html" if page == "c/" else f"{i}-{page}" for i in ids}
-        for ind, path in pages.items():
+    for sec, depth in [("analysis.html", ""), ("news.html", ""), ("week.html", ""), ("ranking.html", ""), ("c/", "../")]:
+        paths = {i: section_url(sec, i) for i in INDUSTRY_NAV}
+        for ind, path in paths.items():
             h = page_shell("題", "説明", SITE + path, "", depth=depth, industry=ind)
             sw = h[h.index('<nav class="industries"'):h.index("</header>")]
             root = depth or "./"
-            assert re.findall(r'href="([^"]+)"', sw) == [root + pages[i] for i in ids]
+            assert re.findall(r'href="([^"]+)"', sw) == [root + p for p in paths.values()]
             assert re.search(r'aria-current="true">([^<]+)<', sw)[1] == INDUSTRY_NAV[ind]["name"]
     h = page_shell("題", "説明", SITE + "c/TSLA.html", "", industry="car")
     assert 'href="../car.html#month"' in h and 'href="../car-week.html"' in h
@@ -84,6 +83,16 @@ def test_companies_without_estimate_stay_undecided():
     data = json.loads((DOCS / "data" / "earnings.json").read_text(encoding="utf-8"))
     off = {c["id"] for c in CFG["companies"] if c.get("estimate") is False}
     assert off and not [e for e in data["events"] if e["company"] in off and e["status"] == "estimated"]
+
+
+def test_bio_news_rules():
+    from scraper.news import Rules, load_config
+    r = Rules(load_config(), "bio")
+    pick = lambda t, lang="ja": r.pick(lang, "nikkei.com" if lang == "ja" else "reuters.com", "https://example.com/a", t)
+    assert pick("中外製薬の肺がん治療薬、厚労省が承認")["topic"] == "承認・審査"
+    assert pick("FDA approves Gilead's cell therapy for multiple myeloma", "en")["companies"] == ["GILD"]
+    assert pick("覚醒剤所持の疑いで会社員を逮捕、薬物の入手先を調べる") is None
+    assert pick("トヨタ自動車、新型SUVを来春に発売すると発表") is None
 
 
 def test_every_industry_has_the_same_depth():
