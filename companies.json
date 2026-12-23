@@ -4313,7 +4313,7 @@
       "ir_url": "https://www.chugai-pharm.co.jp/ir/",
       "sources": [
         {
-          "url": "https://www.chugai-pharm.co.jp/ir/"
+          "url": "https://www.chugai-pharm.co.jp/ir/reports_downloads/event/"
         }
       ],
       "about": "スイスのロシュのグループ。血友病の薬など自社で作った薬がロシュを通じて世界で売られています。"
@@ -4468,6 +4468,8 @@
           "url": "https://www.sumitomo-pharma.co.jp/ir/"
         }
       ],
+      "manual": true,
+      "manual_reason": "IRページから決算の日付を自動では読めないため、manual_dates.json に手で書く（2026-12-23 追加）",
       "about": "前立腺がんの薬オルゴビクスなどの北米での売上が中心。iPS細胞の薬も手がけます。"
     },
     {

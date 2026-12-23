@@ -972,12 +972,6 @@
       "source": "https://www2.jpx.co.jp/disc/45880/081220260206550286_tse-anedjpsm-45880-20260206345880-ixbrl.htm"
     },
     {
-      "company": "4588",
-      "date": "2027-05-07",
-      "label": "2027年12月期 第1四半期",
-      "source": "https://www.oncolys.com/jp/ir/ir-calendar.html"
-    },
-    {
       "company": "4579",
       "date": "2026-02-13",
       "label": "2025年12月期 通期",
@@ -1048,6 +1042,25 @@
       "date": "2026-12-09",
       "label": "2027年7月期 第1四半期",
       "source": "https://stemrim.com/investors/"
+    },
+    {
+      "company": "4506",
+      "date": "2026-10-30",
+      "label": "2027年3月期 第2四半期",
+      "source": "https://www.sumitomo-pharma.co.jp/ir/"
+    },
+    {
+      "company": "4506",
+      "date": "2027-01-29",
+      "time": "15:30",
+      "label": "2027年3月期 第3四半期",
+      "source": "https://www.sumitomo-pharma.co.jp/ir/"
+    },
+    {
+      "company": "AZN",
+      "date": "2026-02-10",
+      "label": "2025年 通期",
+      "source": "https://www.londonstockexchange.com/news-article/AZN/final-results/17453368"
     }
   ]
 }
