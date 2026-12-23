@@ -104,3 +104,16 @@ def test_every_company_in_every_industry_has_an_automatic_way():
     none = [c["id"] for c in companies if c.get("manual") and not yahoo.usable(c)]
     # 上場したばかり、または Yahoo の日付が発表日と違う会社。週2回の定期タスクが会社の発表で確かめる
     assert len(none) <= 16, none
+
+
+def test_todo_lists_only_companies_that_need_a_person():
+    from scraper.todo import todo
+    auto = {**CO, "id": "A", "name": "A", "market": "US"}
+    hand = {**CO, "id": "H", "name": "H", "manual": True, "quote": None}
+    data = {"status": {"A": {"ok": False, "last_success": "2026-12-10T00:00:00Z", "message": "HTTP 500"}},
+            "events": [{"company": "A", "date": "2027-01-05", "status": "estimated"}, {"company": "H", "date": "2027-03-05", "status": "estimated"}]}
+    got = todo([auto, hand], data, TODAY)
+    assert [len(v) for v in got.values()] == [1, 1, 1]
+    data["events"] = [{"company": "A", "date": "2027-01-05", "status": "confirmed"}, {"company": "H", "date": "2027-03-05", "status": "confirmed"}]
+    data["status"] = {}
+    assert [len(v) for v in todo([auto, hand], data, TODAY).values()] == [0, 0, 0]
