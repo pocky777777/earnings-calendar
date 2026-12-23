@@ -1,7 +1,7 @@
 {
  "cursor": {
-  "en": "2026-12-23T14:00:00Z",
-  "ja": "2026-12-23T13:45:00Z"
+  "en": "2026-12-23T16:00:00Z",
+  "ja": "2026-12-23T15:45:00Z"
  },
  "items": [
   {
@@ -2583,7 +2583,9 @@
    "topic": "規制・政策",
    "companies": [],
    "seen": "2026-12-23T02:15:00Z",
-   "others": []
+   "others": [
+    "CNA"
+   ]
   },
   {
    "title": "トランプ氏、半導体規制法案への署名明言せず 株安など懸念表明",
@@ -3033,7 +3035,71 @@
    ],
    "seen": "2026-12-23T13:00:00Z",
    "others": []
+  },
+  {
+   "title": "China mulls tightening rare-earth exports as US adds new chip curbs: sources",
+   "url": "https://www.businesstimes.com.sg/international/china-mulls-tightening-rare-earth-exports-us-adds-new-chip-curbs-sources",
+   "source": "The Business Times",
+   "lang": "en",
+   "topic": "規制・政策",
+   "companies": [],
+   "seen": "2026-12-23T14:15:00Z",
+   "others": []
+  },
+  {
+   "title": "Japan chip firms hit by US export controls bill",
+   "url": "https://www.straitstimes.com/asia/east-asia/why-japans-chip-industry-heavyweights-are-reeling-from-proposed-us-curbs",
+   "source": "The Straits Times",
+   "lang": "en",
+   "topic": "規制・政策",
+   "companies": [],
+   "seen": "2026-12-23T15:00:00Z",
+   "others": []
+  },
+  {
+   "title": "US chip blacklist widens to second-tier firms",
+   "url": "https://www.straitstimes.com/asia/us-chip-blacklist-widens-to-second-tier-firms-testing-asias-data-centre-hubs",
+   "source": "The Straits Times",
+   "lang": "en",
+   "topic": "規制・政策",
+   "companies": [],
+   "seen": "2026-12-23T15:00:00Z",
+   "others": []
+  },
+  {
+   "title": "Stocks making the biggest moves Wednesday: Rare earth miners, AI chipmakers, Anthropic & more",
+   "url": "https://www.cnbc.com/2026/12/23/stocks-making-the-biggest-moves-wednesday-rare-earth-miners-ai-chipmakers-anthropic-more.html",
+   "source": "CNBC",
+   "lang": "en",
+   "topic": "株価・決算",
+   "companies": [
+    "ANT"
+   ],
+   "seen": "2026-12-23T15:00:00Z",
+   "others": []
+  },
+  {
+   "title": "Cancelled Nvidia orders spark glut in secondhand AI chip market",
+   "url": "https://www.theguardian.com/technology/2026/dec/23/cancelled-nvidia-orders-spark-glut-in-secondhand-ai-chip-market",
+   "source": "The Guardian",
+   "lang": "en",
+   "topic": "製品・企業",
+   "companies": [
+    "NVDA"
+   ],
+   "seen": "2026-12-23T15:00:00Z",
+   "others": []
+  },
+  {
+   "title": "Trump warns AI chip export curbs could spark 'large-scale trade war and worse'",
+   "url": "https://www.channelnewsasia.com/watch/trump-warns-ai-chip-export-curbs-could-spark-large-scale-trade-war-and-worse-6734496",
+   "source": "CNA",
+   "lang": "en",
+   "topic": "規制・政策",
+   "companies": [],
+   "seen": "2026-12-23T16:00:00Z",
+   "others": []
   }
  ],
- "generated_at": "2026-12-23T13:58:46Z"
+ "generated_at": "2026-12-23T15:59:26Z"
 }
