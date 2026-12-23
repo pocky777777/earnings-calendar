@@ -320,11 +320,12 @@ def company_page(c: dict, events: list[dict], peers: list[tuple[dict, dict | Non
 
     # 治験や承認の予定がある会社は「会社名 治験 いつ」で探す人が多いので、その言葉をタイトル・説明・見出しに入れる
     ahead = [x for x in plans if code in x["companies"] and x["state"] != "done"]
-    trials = bool(ahead or guide)
-    topic = "治験・承認の予定と決算発表日" if trials else "決算発表日"
+    words = ms.WORDS[ahead[0]["industry"] if ahead else "bio"]
+    trials = bool(guide or (ahead and words["title"]))
+    topic = f"{words['what']}の予定と決算発表日" if trials else "決算発表日"
     if trials:
         title = f"{name}（{code}）の{topic}はいつ？" + (f"次回決算は{head_date}（{state}）" if nxt else "") + f"｜{BRAND}"
-        near = f"{name}（{alias}）の治験・承認の予定は、{plan_text(ahead[:2])}。" if ahead else f"{name}（{alias}）の治験・承認の時期と薬の効果を解説しています。"
+        near = f"{name}（{alias}）の{words['what']}の予定は、{plan_text(ahead[:2])}。" if ahead else f"{name}（{alias}）の治験・承認の時期と薬の効果を解説しています。"
         desc = near + (f"次回の決算発表日は{head_date}（{state}）。" if nxt else "") + "過去の決算発表日と株価の反応もまとめています。毎晩更新。"
 
     # 次回の決算
@@ -381,7 +382,7 @@ def company_page(c: dict, events: list[dict], peers: list[tuple[dict, dict | Non
     # よくある質問（検索結果に出やすい「いつ？」「何時？」「株価は？」の形。構造化データにも同じ内容を入れる）
     faq: list[tuple[str, str]] = []
     if ahead:
-        faq.append((f"{name}の治験・承認の予定はいつですか？", f"{plan_text(ahead[:4])}です。会社や当局の発表による予定で、変わることがあります。"))
+        faq.append((f"{name}の{words['what']}の予定はいつですか？", f"{plan_text(ahead[:4])}です。会社や{'当局' if words is ms.WORDS['bio'] else '国の機関'}の発表による予定で、変わることがあります。"))
     if guide:
         faq += [tuple(x) for x in guide["faq"][:2]]
     if nxt:
@@ -494,17 +495,53 @@ def company_plans(c: dict, plans: list[dict], industry: str, guide: dict | None 
     more = f'<p><a href="../drug/{esc(c["id"])}.html"><b>{esc(c["name"])}の{esc(guide["heading"])}</b></a></p>' if guide else ""
     ahead, done = [x for x in mine if x["state"] != "done"], [x for x in mine if x["state"] == "done"][::-1]
     body = (plan_rows(ahead, {}, "../") if ahead else "") + (f'<h3 class="ms-sub">最近の結果</h3>{plan_rows(done, {}, "../")}' if done else "")
+    of = mine[0]["industry"] if mine else industry   # 予定の業種（also で載る会社は、会社の主な業種と違うことがある）
     return f"""
       <section class="panel" aria-labelledby="ms-h">
-        <div class="panel-head"><h2 id="ms-h">{esc(c["name"])}の治験・承認はいつ？</h2><span class="muted small">決算以外の予定</span></div>
+        <div class="panel-head"><h2 id="ms-h">{esc(c["name"])}{ms.WORDS[of]["ask"]}</h2><span class="muted small">決算以外の予定</span></div>
         <div class="next-body">{stage_block(stage) if stage else ""}{more}{body}
-          <p class="small"><a href="../{section_url("pipeline.html", industry)}">ほかの会社の予定も見る</a></p>
+          <p class="small"><a href="../{section_url("pipeline.html", of)}">ほかの会社の予定も見る</a></p>
         </div>
       </section>"""
 
 
+# 決算以外の予定のページの文章（業種ごと）。first は説明文の頭に出す予定の種類
+PIPELINE_TEXT = {
+    "bio": {
+        "first": "review",
+        "title": "新薬の承認申請・審査の期限（PDUFA）・治験結果の予定カレンダー",
+        "desc": "製薬会社とバイオ株の、承認申請・FDAの審査の期限（PDUFA）・承認・治験の結果・学会の予定を日本時間で一覧に。",
+        "desc_end": "すべて会社や当局の発表へのリンクつき。",
+        "h1": "新薬の申請・承認・治験の予定",
+        "lead": "決算以外で、製薬会社やバイオ株が動きやすい予定をまとめています。日付は日本時間です（{generated} 時点）。会社や当局が発表した日付・時期だけを載せ、発表のないものは載せていません。",
+        "terms": [
+            ("承認申請", "会社が国に「この薬を売りたい」と申し出ることです。申請が受け付けられると審査が始まります。"),
+            ("審査の期限", "米国のFDAが、承認するかどうかを決める目標の日（PDUFA）です。期限より早く決まることも、延びることもあります。"),
+            ("国の審議会", "日本で、専門家が承認してよいかを話し合う会議です。ここで了承されると、1か月ほどあとに正式に承認されるのが一般的です。日程は約2週間前に発表されます。"),
+            ("治験の結果", "第3相は、申請の前の大きな治験です。よい結果なら申請に進みます。"),
+        ],
+        "note": "審査の期限は米国の日付が多く、日本では翌日になることがあります。予定は変わることがあるので、最終確認は出典でお願いします。投資の助言ではありません。",
+    },
+    "space": {
+        "first": "launch",
+        "title": "ロケットの打ち上げ予定カレンダー（H3・イプシロンS・カイロス・スターシップ）",
+        "desc": "日本と米国のロケット打ち上げと月面着陸の予定を、関わる上場企業と一緒に日本時間で一覧に。",
+        "desc_end": "出典の発表へのリンクつき。",
+        "h1": "ロケットの打ち上げ予定と、関わる会社",
+        "lead": "宇宙株は、決算のほかにロケットの打ち上げや月面着陸の成否でも大きく動きます。その予定を、関わる上場企業と一緒にまとめました。日付は日本時間です（{generated} 時点）。",
+        "terms": [
+            ("予備期間", "天気や機体の都合で延びたときに、代わりに打ち上げられる期間です。打ち上げの延期はよくあります。"),
+            ("基幹ロケット", "国が自前で衛星を打ち上げるためのロケットです。日本では大型のH3と、小型のイプシロンSがあります。"),
+            ("SDA（宇宙領域把握）", "ほかの国の衛星や宇宙ごみの動きを見張ることです。防衛省が力を入れています。"),
+            ("月着陸船", "荷物や探査車を月面に届ける無人の船です。NASAは民間の会社に輸送を頼んでいます。"),
+        ],
+        "note": "打ち上げは天気や点検で直前に延びることがよくあります。最終確認は出典でお願いします。投資の助言ではありません。",
+    },
+}
+
+
 def pipeline_page(data: dict, plans: list[dict], today: date, generated: str, industry: str, image: str | None = None) -> str:
-    """申請・承認・治験の予定の一覧（docs/bio-pipeline.html）。"""
+    """決算以外の予定の一覧（docs/bio-pipeline.html、docs/space-pipeline.html）。"""
     nav = INDUSTRY_NAV[industry]
     names = {c["id"]: c["name"] for c in data["companies"]}
     ahead = [x for x in plans if x["state"] != "done"]
@@ -528,26 +565,25 @@ def pipeline_page(data: dict, plans: list[dict], today: date, generated: str, in
     if done:
         secs += section(99, "最近の結果", done)
     toc = "".join(f'<li><a href="#pl-{n}">{esc(t)}</a><span class="muted small">{len(xs)}件</span></li>' for n, (t, xs) in enumerate(groups.items()))
-    first = [x for x in ahead if x.get("day") and x["kind"] == "review"][:3]
+    t = PIPELINE_TEXT[industry]
+    first = [x for x in ahead if x.get("day") and x["kind"] == t["first"] and x["companies"]][:3]
     lead = "、".join(f"{names.get(x['companies'][0], '')}の{x.get('short') or x['title']}（{md(date.fromisoformat(x['day']))}）" for x in first)
-    title = f"新薬の承認申請・審査の期限（PDUFA）・治験結果の予定カレンダー｜{nav['brand']}株｜{BRAND}"
-    desc = f"製薬会社とバイオ株の、承認申請・FDAの審査の期限（PDUFA）・承認・治験の結果・学会の予定を日本時間で一覧に。{lead + 'など。' if lead else ''}すべて会社や当局の発表へのリンクつき。"
+    title = f"{t['title']}｜{nav['brand']}株｜{BRAND}"
+    desc = f"{t['desc']}{lead + 'など。' if lead else ''}{t['desc_end']}"
+    road = (f"""
+    <section class="panel road-panel"><details class="more wide"><summary>薬が発売されるまでの流れを図で見る</summary><div class="next-body">{guide_art.road()}</div></details></section>"""
+            if industry == "bio" else "")
+    terms = "".join(f"<dt>{a}</dt><dd>{b}</dd>" for a, b in t["terms"])
     body = f"""    <nav class="crumbs small"><a href="./{nav["home"]}">カレンダー</a> › {nav["pipeline"]}</nav>
-    <h1>新薬の申請・承認・治験の予定</h1>
-    <p class="lead">決算以外で、製薬会社やバイオ株が動きやすい予定をまとめています。日付は日本時間です（{esc(generated)} 時点）。会社や当局が発表した日付・時期だけを載せ、発表のないものは載せていません。</p>
-    <section class="panel road-panel"><details class="more wide"><summary>薬が発売されるまでの流れを図で見る</summary><div class="next-body">{guide_art.road()}</div></details></section>
+    <h1>{t["h1"]}</h1>
+    <p class="lead">{t["lead"].format(generated=esc(generated))}</p>{road}
     <div class="company-grid">
       <div class="company-main">{secs}
       </div>
       <aside class="company-side">
         <section class="panel"><div class="panel-head"><h2>目次</h2></div><ul class="peer-list">{toc}</ul></section>
-        <section class="panel"><div class="panel-head"><h2>言葉の説明</h2></div><div class="next-body"><dl class="faq">
-          <dt>承認申請</dt><dd>会社が国に「この薬を売りたい」と申し出ることです。申請が受け付けられると審査が始まります。</dd>
-          <dt>審査の期限</dt><dd>米国のFDAが、承認するかどうかを決める目標の日（PDUFA）です。期限より早く決まることも、延びることもあります。</dd>
-          <dt>国の審議会</dt><dd>日本で、専門家が承認してよいかを話し合う会議です。ここで了承されると、1か月ほどあとに正式に承認されるのが一般的です。日程は約2週間前に発表されます。</dd>
-          <dt>治験の結果</dt><dd>第3相は、申請の前の大きな治験です。よい結果なら申請に進みます。</dd>
-        </dl></div></section>
-        <section class="panel"><p class="note">審査の期限は米国の日付が多く、日本では翌日になることがあります。予定は変わることがあるので、最終確認は出典でお願いします。投資の助言ではありません。</p></section>
+        <section class="panel"><div class="panel-head"><h2>言葉の説明</h2></div><div class="next-body"><dl class="faq">{terms}</dl></div></section>
+        <section class="panel"><p class="note">{t["note"]}</p></section>
       </aside>
     </div>"""
     return page_shell(title, desc, SITE + section_url("pipeline.html", industry), body, depth="", image=image, industry=industry)
@@ -728,7 +764,7 @@ def week_page(data: dict, results: dict, today: date, generated: str, image: str
         body = "".join(days) or '<p class="next-body muted">この週の決算発表の予定はありません。</p>'
         this = [x for x in plans if x.get("day") and x["day"] <= end.isoformat() and x["until"] >= start.isoformat()]
         if this:
-            body += f'<h3 class="wk-day">申請・承認・治験など</h3>{plan_rows(this, {k: c["name"] for k, c in comp.items()})}'
+            body += f'<h3 class="wk-day">{ms.WORDS[industry]["list"]}</h3>{plan_rows(this, {k: c["name"] for k, c in comp.items()})}'
         note = "「好決算」は1株利益が市場予想を上回った決算、「予想未達」は下回った決算です。予想のデータがないものは「発表済み」とだけ表示します。" if label == "先週" else "「前回」は前回の1株利益が市場予想を上回ったかどうか、「平均」は過去の決算での値動きの大きさです。"
         sections.append(f"""
       <section class="panel" aria-labelledby="wk-{start.isoformat()}">

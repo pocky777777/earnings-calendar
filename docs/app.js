@@ -368,7 +368,11 @@
   }
 
   const MARKETS = [["all", "すべて"], ["JP", "日本株"], ["US", "米国株"], ["INTL", "海外株"]];
-  const SHOWS = [["all", "すべて"], ["earnings", "決算だけ"], ["milestones", "申請・承認・治験だけ"]];
+  // 決算以外の予定の呼び方（業種ごと。scraper/milestones.py の WORDS と合わせる）
+  const MS_WORDS = {
+    space: { only: "打ち上げだけ", badge: "打ち上げ", legend: "ロケットの打ち上げや月面着陸など、決算以外の予定", group: "ロケットの打ち上げなど", month: "打ち上げなどの予定", count: "打ち上げなど" },
+  }[INDUSTRY] || { only: "申請・承認・治験だけ", badge: "申請・承認", legend: "決算以外の予定（審査の期限、治験の結果、学会など）", group: "申請・承認・治験など", month: "申請・承認・治験の予定", count: "申請・承認など" };
+  const SHOWS = [["all", "すべて"], ["earnings", "決算だけ"], ["milestones", MS_WORDS.only]];
 
   // 今かけている絞り込み [[表示, 外す処理], …]。たたんでいても何で絞っているかが分かるように、バーに並べる
   function activeFilters(marketOnly) {
@@ -451,7 +455,7 @@
           el("span", {}, el("span", { class: "badge b-approx" }, "下旬"), "時期のみ発表"),
           el("span", {}, el("span", { class: "badge b-up" }, "好決算 ▲"), el("span", { class: "badge b-down" }, "予想未達 ▼"), "1株利益が市場予想を上回った／下回った"),
           el("span", {}, el("span", { class: "badge b-done" }, "発表済み"), "市場予想のデータがなく、判定していない"),
-          state.milestones.length ? el("span", {}, el("span", { class: "badge b-ms" }, "申請・承認"), "決算以外の予定（審査の期限、治験の結果、学会など）") : "",
+          state.milestones.length ? el("span", {}, el("span", { class: "badge b-ms" }, MS_WORDS.badge), MS_WORDS.legend) : "",
         )));
     }
   }
@@ -505,7 +509,7 @@
 
   function groupedRows(evs, ms = []) {
     const out = [];
-    if (ms.length) out.push(el("div", { class: "group-label" }, "申請・承認・治験など"), el("ul", { class: "row-list" }, ms.map(milestoneRow)));
+    if (ms.length) out.push(el("div", { class: "group-label" }, MS_WORDS.group), el("ul", { class: "row-list" }, ms.map(milestoneRow)));
     for (const [m, label] of [["JP", "日本株"], ["US", "米国株"], ["INTL", "海外株"]]) {
       const list = evs.filter((e) => state.companies[e.company].market === m);
       if (list.length) out.push(el("div", { class: "group-label" }, label), el("ul", { class: "row-list" }, list.map((e) => eventRow(e))));
@@ -629,7 +633,7 @@
         d.getDay() === 0 && "sun", d.getDay() === 6 && "sat", FIXED_HOLIDAYS.includes(key.slice(5)) && "holiday"].filter(Boolean).join(" ");
       cells.push(el("button", {
         type: "button", class: cls, role: "gridcell",
-        "aria-label": `${mdw(d)} ${evs.length}社${ms.length ? `、申請・承認など${ms.length}件` : ""}`,
+        "aria-label": `${mdw(d)} ${evs.length}社${ms.length ? `、${MS_WORDS.count}${ms.length}件` : ""}`,
         onclick: () => {
           state.selDay = key; if (other) state.month = new Date(d.getFullYear(), d.getMonth(), 1); renderMonth();
           if (window.innerWidth <= 640 && n) $("day-title").scrollIntoView({ behavior: "smooth", block: "start" });
@@ -669,7 +673,7 @@
     box.hidden = state.show === "earnings";
     box.replaceChildren(
       el("div", { class: "panel-head" },
-        el("h2", { id: "ms-title" }, `${first.getMonth() + 1}月の申請・承認・治験の予定`),
+        el("h2", { id: "ms-title" }, `${first.getMonth() + 1}月の${MS_WORDS.month}`),
         el("a", { class: "small", href: `${INDUSTRY}-pipeline.html` }, "すべての予定を見る")),
       ...(list.length ? [
         dated.length ? [el("div", { class: "group-label" }, "日付が出ているもの"), el("ul", { class: "row-list" }, dated.map((m) => {
@@ -959,7 +963,7 @@
   }
 
   async function loadStages() {
-    if (!document.body.hasAttribute("data-milestones")) return null;
+    if (INDUSTRY !== "bio") return null;
     try {
       const res = await fetch("data/drug_stages.json", { cache: "no-cache" });
       return res.ok ? await res.json() : null;

@@ -1,4 +1,4 @@
-"""決算以外の予定（承認申請・審査の期限・承認・治験の結果・学会・国の審議会）。いまは創薬だけで使う。
+"""決算以外の予定。創薬は承認申請・審査の期限・承認・治験の結果・学会・国の審議会、宇宙・防衛はロケットの打ち上げなど。
 
 元のデータは milestones.json に、会社や当局の発表を見て手で書く（まとめサイトは古い日付が残っていることが
 あるので、出典にしない）。毎晩の更新（scraper/pages.py）が、日付を日本時間に直して docs/data/milestones.json に書き出す。
@@ -27,6 +27,17 @@ KINDS = {   # 種類: (表示名, いつもの現地の時刻)。審査の期限
     "approval": ("承認", "12:00"),
     "data": ("治験の結果", "12:00"),
     "meeting": ("学会・イベント", "08:00"),
+    "launch": ("打ち上げ", "12:00"),
+    "landing": ("着陸・到着", "12:00"),
+    "policy": ("予算・政策", "12:00"),
+}
+NO_COMPANY = ("meeting", "panel", "policy")   # 会社を書かなくてよい種類
+
+# 業種ごとの言葉（画面の docs/app.js の MS_WORDS と合わせる）。業種を足すときはここに1つ足す
+WORDS = {
+    "bio": {"what": "治験・承認", "list": "申請・承認・治験など", "ask": "の治験・承認はいつ？", "title": True},
+    # title: 会社ページの題名に what を入れるか。会社名と決算日で探す人が多い業種では入れない
+    "space": {"what": "打ち上げ", "list": "ロケットの打ち上げなど", "ask": "の打ち上げ予定", "title": False},
 }
 STALE = 30   # この日数より長く出典を見直していない予定は --todo に出す
 
@@ -90,7 +101,7 @@ def problems(items: list[dict], ids: set[str], industries: set[str]) -> list[str
             continue
         if bad := [c for c in i.get("companies", []) if c not in ids]:
             out.append(f"{k}: companies.json に無い会社 {bad}")
-        if not i.get("companies") and i["kind"] not in ("meeting", "panel"):
+        if not i.get("companies") and i["kind"] not in NO_COMPANY:
             out.append(f"{k}: 会社がありません")
         if i.get("industry") not in industries:
             out.append(f"{k}: industry がありません")
