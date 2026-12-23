@@ -2,6 +2,31 @@
  "date": "2026-12-23",
  "items": [
   {
+   "title": "鴻海グループ、川崎重工と台湾で合弁会社を設立へ フィジカルAIの社会実装を推進",
+   "url": "https://japan.focustaiwan.tw/economy/202612230001",
+   "source": "フォーカス台湾",
+   "lang": "ja",
+   "topic": "製品・企業",
+   "companies": [
+    "2317.TW",
+    "7012"
+   ],
+   "seen": "2026-12-23T08:00:00Z",
+   "others": [],
+   "imp": 3
+  },
+  {
+   "title": "GMO AI＆ロボティクス商事、広島県福山市のセミヒューマノイド活用による防災備蓄管理の省力化実証に協力",
+   "url": "https://ascii.jp/elem/000/004/463/4463662/",
+   "source": "ASCII.jp",
+   "lang": "ja",
+   "topic": "人型ロボット",
+   "companies": [],
+   "seen": "2026-12-23T07:45:00Z",
+   "others": [],
+   "imp": 1
+  },
+  {
    "title": "400台の人型ロボットがひたすら食器洗い 「ロボットの学校」米Figureが開設",
    "url": "https://ascii.jp/elem/000/004/463/4463591/",
    "source": "ASCII.jp",
@@ -9,7 +34,8 @@
    "topic": "人型ロボット",
    "companies": [],
    "seen": "2026-12-23T05:45:00Z",
-   "others": []
+   "others": [],
+   "imp": 2
   },
   {
    "title": "Figure AI has 400 robots loading dishwashers and none of them are doing it well...yet",

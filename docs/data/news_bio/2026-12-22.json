@@ -9,7 +9,8 @@
    "topic": "治験・研究",
    "companies": [],
    "seen": "2026-12-22T13:30:00Z",
-   "others": []
+   "others": [],
+   "imp": 1
   },
   {
    "title": "Moderna, Merck Win Snag Another FDA Boon For Their Cancer Vaccine",
@@ -22,7 +23,9 @@
     "MRNA"
    ],
    "seen": "2026-12-22T13:15:00Z",
-   "others": []
+   "others": [],
+   "ja": "モデルナとメルク、がんワクチンで米FDAからさらに追い風",
+   "imp": 3
   },
   {
    "title": "心臓の血管を再生させる新手法、京都大などのチームが発表…新たな再生医療につながる可能性",
@@ -32,7 +35,8 @@
    "topic": "製品・企業",
    "companies": [],
    "seen": "2026-12-22T10:30:00Z",
-   "others": []
+   "others": [],
+   "imp": 1
   },
   {
    "title": "血管炎治療薬「タブネオス」の承認取り消し決定 27年3月末に",
@@ -42,7 +46,8 @@
    "topic": "承認・審査",
    "companies": [],
    "seen": "2026-12-22T09:45:00Z",
-   "others": []
+   "others": [],
+   "imp": 2
   },
   {
    "title": "決算:IRカンファレンス2026、大賞の中外製薬や野村総研を表彰",
@@ -54,7 +59,8 @@
     "4519"
    ],
    "seen": "2026-12-22T08:45:00Z",
-   "others": []
+   "others": [],
+   "imp": 1
   },
   {
    "title": "Korea recasts China as global biotech race intensifies",
@@ -64,7 +70,9 @@
    "topic": "製品・企業",
    "companies": [],
    "seen": "2026-12-22T08:45:00Z",
-   "others": []
+   "others": [],
+   "ja": "韓国、世界のバイオ競争が激しくなるなか中国の位置づけを見直し",
+   "imp": 1
   },
   {
    "title": "Celltrion advances four-target obesity drug toward US clinical trials",
@@ -74,7 +82,9 @@
    "topic": "治験・研究",
    "companies": [],
    "seen": "2026-12-22T07:00:00Z",
-   "others": []
+   "others": [],
+   "ja": "セルトリオン、4つの標的に働く肥満症薬で米国の臨床試験へ前進",
+   "imp": 2
   },
   {
    "title": "血管炎治療薬の承認取り消し／タブネオス、試験評価に問題",
@@ -89,7 +99,8 @@
     "北國新聞",
     "秋田魁新報",
     "山形新聞"
-   ]
+   ],
+   "imp": 3
   }
  ]
 }

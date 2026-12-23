@@ -1,7 +1,7 @@
 {
  "cursor": {
-  "en": "2026-12-23T07:30:00Z",
-  "ja": "2026-12-23T07:15:00Z"
+  "en": "2026-12-23T08:45:00Z",
+  "ja": "2026-12-23T08:30:00Z"
  },
  "items": [
   {
@@ -155,7 +155,29 @@
    "companies": [],
    "seen": "2026-12-22T15:30:00Z",
    "others": []
+  },
+  {
+   "title": "JCRファーマ、筋ジストロフィー治療薬を承認申請 27年の発売めざす",
+   "url": "https://www.nikkei.com/article/DGXZQOUF235SP0T21C26A2000000/",
+   "source": "日本経済新聞",
+   "lang": "ja",
+   "topic": "承認・審査",
+   "companies": [
+    "4552"
+   ],
+   "seen": "2026-12-23T08:30:00Z",
+   "others": []
+  },
+  {
+   "title": "社会保障費伸び2.4兆円、27年度予算案 薬価下げ400億円どまり",
+   "url": "https://www.nikkei.com/article/DGXZQOUA234M60T21C26A2000000/",
+   "source": "日本経済新聞",
+   "lang": "ja",
+   "topic": "薬価・政策",
+   "companies": [],
+   "seen": "2026-12-23T08:30:00Z",
+   "others": []
   }
  ],
- "generated_at": "2026-12-23T07:34:55Z"
+ "generated_at": "2026-12-23T08:44:47Z"
 }

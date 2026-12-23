@@ -2,6 +2,51 @@
  "date": "2026-12-23",
  "items": [
   {
+   "title": "Tech fears overshadow Santa Rally; oil price falls as Trump says 'no immediate plan' to attack Iran – business live",
+   "url": "https://www.theguardian.com/business/live/2026/dec/23/santa-rally-stock-markets-oil-price-trump-iran-latest-news-updates",
+   "source": "The Guardian",
+   "lang": "en",
+   "topic": "石油・ガス",
+   "companies": [],
+   "seen": "2026-12-23T08:15:00Z",
+   "others": [],
+   "ja": "ハイテク株への懸念が年末高に影 トランプ氏「イラン攻撃の当面の計画なし」で原油は下落",
+   "imp": 2
+  },
+  {
+   "title": "公明・伊佐進一氏、AI時代の原発再稼働訴え 審査長期化に問題提起「コストをかぶるのは国民」",
+   "url": "https://www.j-cast.com/2026/12/23520032.html",
+   "source": "j-cast.com",
+   "lang": "ja",
+   "topic": "原子力・核融合",
+   "companies": [],
+   "seen": "2026-12-23T08:15:00Z",
+   "others": [],
+   "imp": 1
+  },
+  {
+   "title": "『VIVANT』で話題の\"核融合\"、京大の研究室から企業価値1,000億円超へ 生みの親は「会社をつくるVC」",
+   "url": "https://www.toonippo.co.jp/articles/-/2430595",
+   "source": "toonippo.co.jp",
+   "lang": "ja",
+   "topic": "原子力・核融合",
+   "companies": [],
+   "seen": "2026-12-23T07:45:00Z",
+   "others": [],
+   "imp": 1
+  },
+  {
+   "title": "四国で蓄電池の戦略産業クラスター形成 政府が計画策定",
+   "url": "https://www.nikkei.com/article/DGXZQOCC22BCH0S6A221C2000000/",
+   "source": "日本経済新聞",
+   "lang": "ja",
+   "topic": "再エネ・蓄電池",
+   "companies": [],
+   "seen": "2026-12-23T07:45:00Z",
+   "others": [],
+   "imp": 2
+  },
+  {
    "title": "原発再稼働でも東電なぜ営業赤字？いつ黒字になるか聞いてみた",
    "url": "https://mainichi.jp/premier/business/articles/20261222/biz/00m/020/011000c",
    "source": "毎日新聞",
@@ -11,7 +56,8 @@
     "9501"
    ],
    "seen": "2026-12-23T05:15:00Z",
-   "others": []
+   "others": [],
+   "imp": 1
   },
   {
    "title": "北海道―本州の海底送電網、整備費5.7兆円に膨張 従来の約3倍",
@@ -21,7 +67,8 @@
    "topic": "送電網・設備",
    "companies": [],
    "seen": "2026-12-23T04:45:00Z",
-   "others": []
+   "others": [],
+   "imp": 2
   },
   {
    "title": "浜岡原発の審査凍結、データセンター立地に影 電源余力みえにくく",
@@ -31,7 +78,8 @@
    "topic": "原子力・核融合",
    "companies": [],
    "seen": "2026-12-23T04:00:00Z",
-   "others": []
+   "others": [],
+   "imp": 2
   },
   {
    "title": "浜岡原発３基、停止長期化へ 審査見送り、再稼働一層不透明に―データ不正、追加検査決定・規制委：時事ドットコム",
@@ -41,7 +89,8 @@
    "topic": "原子力・核融合",
    "companies": [],
    "seen": "2026-12-23T02:30:00Z",
-   "others": []
+   "others": [],
+   "imp": 3
   },
   {
    "title": "Oil prices jump 3% on escalating Middle East attacks",
@@ -53,7 +102,9 @@
    "seen": "2026-12-23T00:15:00Z",
    "others": [
     "The Business Times"
-   ]
+   ],
+   "ja": "中東での攻撃の激化で原油価格が3%上昇",
+   "imp": 2
   },
   {
    "title": "金融・不動産、インフラ投資拡大 続くＡＩ需要、ＤＣや蓄電池照準：時事ドットコム",
@@ -63,7 +114,8 @@
    "topic": "再エネ・蓄電池",
    "companies": [],
    "seen": "2026-12-23T00:00:00Z",
-   "others": []
+   "others": [],
+   "imp": 2
   },
   {
    "title": "Energy costs: Share Energy to increase electricity prices by 21%",
@@ -73,7 +125,9 @@
    "topic": "株価・決算",
    "companies": [],
    "seen": "2026-12-22T22:15:00Z",
-   "others": []
+   "others": [],
+   "ja": "英シェア・エナジー、電気料金を21%値上げへ",
+   "imp": 1
   },
   {
    "title": "NY商品、原油上昇 中東懸念が根強く 金は続落",
@@ -83,7 +137,8 @@
    "topic": "石油・ガス",
    "companies": [],
    "seen": "2026-12-22T21:30:00Z",
-   "others": []
+   "others": [],
+   "imp": 2
   },
   {
    "title": "Rising Oil Prices, Treasury Yields Stall S&P 500 Santa Rally",
@@ -93,7 +148,9 @@
    "topic": "石油・ガス",
    "companies": [],
    "seen": "2026-12-22T18:00:00Z",
-   "others": []
+   "others": [],
+   "ja": "原油高と国債利回りの上昇、S&P500の年末高に水を差す",
+   "imp": 2
   }
  ],
  "digest": {
