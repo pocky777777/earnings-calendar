@@ -19,4 +19,4 @@ jobs:
       - name: JavaScriptで表示するページ用のブラウザを入れる
         run: python -m playwright install --with-deps chromium
       - name: 候補の取得元を順に試す
-        run: python -m scripts.diagnose
+        run: python -m scripts.probe ir
