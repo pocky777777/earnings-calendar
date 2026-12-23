@@ -184,8 +184,9 @@ def flash_page(d: dict, company: dict, names: dict[str, str], results: dict) -> 
     sources = " ・ ".join(f'<a href="{esc(u)}" target="_blank" rel="noopener">{esc(t)}</a>' for t, u in d["sources"])
     follow = "" if settled is not None else "翌日の終値は、出しだいこのページに書き足します。"
 
+    industry = company.get("industry", "chip")
     body = f"""<div class="sk">
-<nav class="crumbs small"><a href="../">カレンダー</a> › <a href="../analysis.html">決算の解説</a> › {esc(company["name"])}の決算速報</nav>
+<nav class="crumbs small"><a href="../{P.INDUSTRY_NAV[industry]["home"]}">カレンダー</a> › <a href="../{P.section_url("analysis.html", industry)}">決算の解説</a> › {esc(company["name"])}の決算速報</nav>
 <section class="hero"><div class="ht"><p><span class="tag">決算速報</span>{day}朝</p>
 <p class="co">{esc(company["name"])}<small>{esc(company["id"])} ・ {esc(d["period"])}</small></p><h1>{"<br>".join(esc(h) for h in d["headline"])}</h1><p class="hs">{esc(d["lead"])}</p></div>
 <div class="vd"><div><span>決算</span><strong class="mk{"" if n >= 2 else " low"}">{mark}</strong><b>{mark_text}</b></div>{price}</div></section>
@@ -201,7 +202,7 @@ def flash_page(d: dict, company: dict, names: dict[str, str], results: dict) -> 
 <p class="small next">{follow}<a href="../c/{esc(company["id"])}.html">{esc(company["name"])}の次回の決算日と過去の決算</a></p>
 </div>"""
     title = f"{company['name']}決算速報（{pub.year}年{pub.month}月{pub.day}日）｜{title_line}｜{P.BRAND}"
-    page = P.page_shell(title, f"{company['name']}（{company['id']}）の{d['period']}の決算速報。{d['lead']}", f"{site}flash/{key(d)}.html", body)
+    page = P.page_shell(title, f"{company['name']}（{company['id']}）の{d['period']}の決算速報。{d['lead']}", f"{site}flash/{key(d)}.html", body, industry=industry)
     return page.replace("</head>", f'  <link rel="stylesheet" href="../flash.css?v={P.ASSET_V}">\n</head>', 1)
 
 

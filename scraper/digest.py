@@ -15,7 +15,7 @@ import re
 import sys
 from datetime import datetime, timedelta, timezone
 
-from scraper.news import COMPANIES, DIGEST, IMP_NAME, IMPORTANCE, STORE, TRANS, _t, load_json
+from scraper.news import CAR_STORE, COMPANIES, DIGEST, IMP_NAME, IMPORTANCE, STORE, TRANS, _t, load_json
 
 JA = re.compile(r"[ぁ-んァ-ヶ一-龠]")
 
@@ -46,7 +46,9 @@ def problems(digest: dict, trans: dict, ids: set[str], importance: dict | None =
 
 
 def main(argv: list[str]) -> int:
-    items = load_json(STORE, {"items": []})["items"]
+    chip = load_json(STORE, {"items": []})["items"]
+    seen = {i["url"] for i in chip}   # 訳と重要度は自動運転のニュースにも付ける。両方に載る見出しは1回だけ
+    items = chip + [i for i in load_json(CAR_STORE, {"items": []})["items"] if i["url"] not in seen]
     trans = load_json(TRANS, {})
     importance = load_json(IMPORTANCE, {})
     if "--todo" in argv:
@@ -60,7 +62,7 @@ def main(argv: list[str]) -> int:
             if i["url"] not in importance:
                 print(json.dumps({"url": i["url"], "title": i["title"]}, ensure_ascii=False))
         print("## 直近24時間の見出し")
-        for i in sorted(items, key=lambda i: i["seen"], reverse=True):
+        for i in sorted(chip, key=lambda i: i["seen"], reverse=True):   # 「今日のポイント」は半導体の見出しから書く
             if now - _t(i["seen"]) <= timedelta(hours=24):
                 print(f"{i['seen']} [{i['topic']}] {trans.get(i['url'], i['title'])}（{i['source']}、ほか{len(i['others'])}媒体）{i['url']}")
         return 0

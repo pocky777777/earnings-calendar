@@ -254,6 +254,256 @@
       "date": "2026-10-30",
       "label": "2026年 第3四半期",
       "source": "https://en.sedaily.com/finance/2026/10/30/hyundai-mobis-q3-operating-profit-rises-172-percent-to-9141"
+    },
+    {
+      "company": "543A",
+      "date": "2026-05-14",
+      "label": "2026年3月期 通期",
+      "source": "https://archion.co.jp/ir/"
+    },
+    {
+      "company": "543A",
+      "date": "2026-08-12",
+      "label": "2027年3月期 第1四半期",
+      "source": "https://archion.co.jp/ir/"
+    },
+    {
+      "company": "543A",
+      "date": "2026-11-10",
+      "label": "2027年3月期 第2四半期",
+      "source": "https://archion.co.jp/ir/"
+    },
+    {
+      "company": "3132",
+      "date": "2025-02-03",
+      "source": "https://irbank.net/E31167/reports"
+    },
+    {
+      "company": "3132",
+      "date": "2025-05-07",
+      "source": "https://irbank.net/E31167/reports"
+    },
+    {
+      "company": "3132",
+      "date": "2025-07-28",
+      "source": "https://irbank.net/E31167/reports"
+    },
+    {
+      "company": "3132",
+      "date": "2025-10-27",
+      "source": "https://irbank.net/E31167/reports"
+    },
+    {
+      "company": "3132",
+      "date": "2026-02-02",
+      "source": "https://irbank.net/E31167/reports"
+    },
+    {
+      "company": "3132",
+      "date": "2026-05-11",
+      "source": "https://irbank.net/E31167/reports"
+    },
+    {
+      "company": "3132",
+      "date": "2026-07-27",
+      "source": "https://irbank.net/E31167/reports"
+    },
+    {
+      "company": "3132",
+      "date": "2026-11-02",
+      "source": "https://irbank.net/E31167/reports"
+    },
+    {
+      "company": "593A",
+      "date": "2026-08-14",
+      "label": "2026年9月期 第3四半期",
+      "source": "https://irbank.net/E41887/reports"
+    },
+    {
+      "company": "593A",
+      "date": "2026-11-13",
+      "label": "2026年9月期 通期",
+      "source": "https://kabutan.jp/news/?b=k202611130768"
+    },
+    {
+      "company": "581A",
+      "date": "2026-07-14",
+      "label": "2026年5月期 通期",
+      "source": "https://goinc.jp/ir/"
+    },
+    {
+      "company": "4440",
+      "date": "2025-10-14",
+      "label": "2025年8月期 通期",
+      "source": "https://kabutan.jp/stock/news?code=4440&b=k202510140007"
+    },
+    {
+      "company": "4440",
+      "date": "2026-01-09",
+      "label": "2026年8月期 第1四半期",
+      "source": "https://kabutan.jp/stock/news?code=4440&b=k202601090001"
+    },
+    {
+      "company": "4440",
+      "date": "2026-10-09",
+      "label": "2026年8月期 通期",
+      "source": "https://kabutan.jp/stock/news?code=4440&b=k202610090003"
+    },
+    {
+      "company": "4420",
+      "date": "2025-11-14",
+      "label": "2025年12月期 第3四半期",
+      "source": "https://kabutan.jp/stock/news?code=4420&b=k202511140206"
+    },
+    {
+      "company": "4420",
+      "date": "2026-02-13",
+      "label": "2025年12月期 通期",
+      "source": "https://kabutan.jp/news/?b=k202602130402"
+    },
+    {
+      "company": "4420",
+      "date": "2026-11-12",
+      "label": "2026年12月期 第3四半期",
+      "source": "https://finance.biggo.jp/news/jpx_tdnet_140120261112575558"
+    },
+    {
+      "company": "GM",
+      "date": "2027-01-27",
+      "time": "06:30",
+      "tz": "America/New_York",
+      "label": "Q4 2026（通期）",
+      "source": "https://investors.gm.com/news-releases/news-release-details/gm-announces-fourth-quarter-and-full-year-2026-earnings"
+    },
+    {
+      "company": "MBG.DE",
+      "date": "2027-02-18",
+      "label": "2026年 通期",
+      "source": "https://group.mercedes-benz.com/investors/"
+    },
+    {
+      "company": "VOW3.DE",
+      "date": "2027-03-09",
+      "label": "2026年 通期",
+      "source": "https://www.volkswagen-group.com/en/publications-and-financial-calendar-16121"
+    },
+    {
+      "company": "STM",
+      "date": "2027-01-28",
+      "label": "Q4 2026（通期）",
+      "source": "https://investors.st.com/events-and-presentations"
+    },
+    {
+      "company": "BB",
+      "date": "2026-12-17",
+      "time": "17:00",
+      "tz": "America/New_York",
+      "label": "2027年2月期 第3四半期",
+      "source": "https://investors.blackberry.com/"
+    },
+    {
+      "company": "005380.KS",
+      "date": "2026-01-29",
+      "label": "2025年 通期",
+      "source": "https://www.hyundai.com/worldwide/en/newsroom/detail/hyundai-motor-announces-2025-annual-and-q4-business-results-0000001116"
+    },
+    {
+      "company": "005380.KS",
+      "date": "2026-04-23",
+      "label": "2026年 第1四半期",
+      "source": "https://www.hyundai.com/worldwide/en/newsroom/detail/hyundai-motor-announces-2026-q1-business-results-0000001162"
+    },
+    {
+      "company": "005380.KS",
+      "date": "2026-07-23",
+      "label": "2026年 第2四半期",
+      "source": "https://www.hyundai.com/worldwide/en/newsroom/detail/0000001234"
+    },
+    {
+      "company": "005380.KS",
+      "date": "2026-10-29",
+      "label": "2026年 第3四半期",
+      "source": "https://www.hyundai.com/worldwide/en/newsroom/detail/0000001298"
+    },
+    {
+      "company": "011070.KS",
+      "date": "2026-01-26",
+      "label": "2025年 通期",
+      "source": "https://www.koreatimes.co.kr/business/tech-science/20260126/lg-innotek-q4-net-rises-271-on-high-end-products"
+    },
+    {
+      "company": "011070.KS",
+      "date": "2026-04-27",
+      "label": "2026年 第1四半期",
+      "source": "https://www.asiae.co.kr/en/article/enterprise-CEO/2026042713412941783"
+    },
+    {
+      "company": "011070.KS",
+      "date": "2026-07-27",
+      "label": "2026年 第2四半期",
+      "source": "https://en.sedaily.com/finance/2026/07/27/lg-innotek-q2-operating-profit-surges-22-fold-to-2458"
+    },
+    {
+      "company": "011070.KS",
+      "date": "2026-10-27",
+      "label": "2026年 第3四半期",
+      "source": "https://en.sedaily.com/finance/2026/10/27/lg-innotek-tops-6-trillion-won-in-quarterly-revenue-but"
+    },
+    {
+      "company": "9660.HK",
+      "date": "2025-03-21",
+      "source": "https://www.horizon.auto/en/investor-relations/calendar"
+    },
+    {
+      "company": "9660.HK",
+      "date": "2025-08-27",
+      "source": "https://www.horizon.auto/en/investor-relations/calendar"
+    },
+    {
+      "company": "9660.HK",
+      "date": "2026-03-19",
+      "source": "https://www.horizon.auto/en/investor-relations/calendar"
+    },
+    {
+      "company": "9660.HK",
+      "date": "2026-08-31",
+      "source": "https://www.horizon.auto/en/investor-relations/calendar"
+    },
+    {
+      "company": "2533.HK",
+      "date": "2026-03-31",
+      "label": "2025年 通期",
+      "source": "https://www1.hkexnews.hk/listedco/listconews/sehk/2026/0331/2026033100746.pdf"
+    },
+    {
+      "company": "2533.HK",
+      "date": "2026-08-31",
+      "label": "2026年 中間",
+      "source": "https://www.futunn.com/en/stock/02533-HK/announcement"
+    },
+    {
+      "company": "9474",
+      "date": "2026-01-30",
+      "label": "2026年3月期 第3四半期",
+      "source": "https://www.zenrin.co.jp/ir/calendar/"
+    },
+    {
+      "company": "9474",
+      "date": "2026-04-27",
+      "label": "2026年3月期 通期",
+      "source": "https://www.zenrin.co.jp/ir/calendar/"
+    },
+    {
+      "company": "9474",
+      "date": "2026-07-29",
+      "label": "2027年3月期 第1四半期",
+      "source": "https://www.zenrin.co.jp/ir/calendar/"
+    },
+    {
+      "company": "9474",
+      "date": "2026-10-29",
+      "label": "2027年3月期 第2四半期",
+      "source": "https://www.zenrin.co.jp/ir/calendar/"
     }
   ]
 }

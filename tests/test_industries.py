@@ -36,3 +36,32 @@ def test_industry_pages():
         assert f'earnings-calendar/{ind["page"]}">' in html      # canonical
         head = html.split("</header>")[0]
         assert 'href="week.html"' not in head and "76社" not in html
+
+
+def test_every_section_can_switch_industry():
+    """どの種類のページでも業種を切り替えられ、同じ種類のページへ移ること。"""
+    import re
+
+    from scraper.pages import INDUSTRY_NAV, SITE, page_shell
+    assert [(i["id"], i["name"]) for i in CFG["industries"]] == [(k, v["name"]) for k, v in INDUSTRY_NAV.items()]
+    for a, b, depth in [("analysis.html", "car-analysis.html", ""), ("news.html", "car-news.html", ""), ("week.html", "car-week.html", ""),
+                        ("ranking.html", "car-ranking.html", ""), ("c/", "c/car.html", "../")]:
+        for path, ind in ((a, "chip"), (b, "car")):
+            h = page_shell("題", "説明", SITE + path, "", depth=depth, industry=ind)
+            sw = h[h.index('<nav class="industries"'):h.index("</header>")]
+            root = depth or "./"
+            assert re.findall(r'href="([^"]+)"', sw) == [root + a, root + b]
+            assert re.search(r'aria-current="true">([^<]+)<', sw)[1] == INDUSTRY_NAV[ind]["name"]
+    h = page_shell("題", "説明", SITE + "c/TSLA.html", "", industry="car")
+    assert 'href="../car.html#month"' in h and 'href="../car-week.html"' in h
+    assert 'href="../c/" ' not in h and 'aria-current="true">会社一覧' in h
+
+
+def test_car_news_rules():
+    from scraper.news import Rules, load_config
+    r = Rules(load_config(), "car")
+    pick = lambda t, lang="ja": r.pick(lang, "nikkei.com" if lang == "ja" else "reuters.com", "https://example.com/a", t)
+    got = pick("ウェイモ、東京で無人タクシーの試験を拡大へ")
+    assert got and got["topic"] == "無人タクシー・バス"
+    assert pick("トヨタ自動車、新型SUVを来春に発売すると発表") is None
+    assert pick("Tesla robotaxi crash prompts NHTSA investigation", "en")["topic"] == "規制・安全"

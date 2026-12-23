@@ -59,7 +59,7 @@ GitHub Actions（毎晩 21:17 JST）
 
 ### 業種の切り替え（docs/car.html など）
 
-業種は `companies.json` の `industries` で決めます。会社の `industry`（省略時は半導体・AI）が主な業種、`also` はほかの業種のページにも出すときの分野です。`docs/car.html` は `docs/index.html` から `scraper/pages.py` が作るので、直接は直しません。会社を足したら `python -m scraper.update --offline` と `python -m scraper.pages` を実行し、push のあと GitHub の「過去の決算日を補う」を動かします。
+業種は `companies.json` の `industries` で決めます。メニューの各ページ（決算の解説・ニュース・会社一覧・今週の決算・株価の反応）にも業種ごとのページがあり、置き場所は `scraper/pages.py` の `INDUSTRY_NAV` です。会社の `industry`（省略時は半導体・AI）が主な業種、`also` はほかの業種のページにも出すときの分野です。`docs/car.html` は `docs/index.html` から `scraper/pages.py` が作るので、直接は直しません。会社を足したら `python -m scraper.update --offline` と `python -m scraper.pages` を実行し、push のあと GitHub の「過去の決算日を補う」を動かします。
 
 ### 決算速報（docs/flash/）
 

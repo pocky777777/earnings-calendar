@@ -79,7 +79,8 @@ def test_menu_marks_the_current_page():
     for path, name in {"analysis.html": "決算の解説", "news.html": "AI半導体ニュース", "week.html": "今週の決算",
                        "ranking.html": "株価の反応", "c/": "会社一覧", "c/NVDA.html": "会社一覧"}.items():
         h = page_shell("題", "説明", SITE + path, "", depth="../" if path.startswith("c/") else "")
-        assert re.findall(r'<a [^>]*aria-current="\w+">([^<]+)</a>', h) == [name]
+        tabs = h[h.index('<nav class="tabs"'):h.index("</nav>")]
+        assert re.findall(r'<a [^>]*aria-current="\w+">([^<]+)</a>', tabs) == [name]
 
 
 def test_share_images(tmp_path):

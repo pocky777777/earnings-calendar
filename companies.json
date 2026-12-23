@@ -79,7 +79,10 @@
           "url": "https://ir.amd.com/news-events/ir-calendar"
         }
       ],
-      "about": "パソコン・サーバー用のCPUと、エヌビディアを追うAI向けGPU（Instinct）を手がけます。データセンター部門の伸びが注目点です。"
+      "about": "パソコン・サーバー用のCPUと、エヌビディアを追うAI向けGPU（Instinct）を手がけます。データセンター部門の伸びが注目点です。SUBARUの運転支援「アイサイト」など車載向けもあります。",
+      "also": {
+        "car": "車の頭脳（半導体）"
+      }
     },
     {
       "id": "AVGO",
@@ -299,7 +302,10 @@
           "date_line": "after"
         }
       ],
-      "about": "世界最大のクラウド（AWS）を持つ会社。自社AIチップも作っており、AWSの伸びと設備投資が注目点です。"
+      "about": "世界最大のクラウド（AWS）を持つ会社。自社AIチップも作っており、AWSの伸びと設備投資が注目点です。傘下のズークスが米国で無人タクシーを手がけます。",
+      "also": {
+        "car": "自動運転サービス"
+      }
     },
     {
       "id": "ORCL",
@@ -618,7 +624,10 @@
       ],
       "manual": true,
       "manual_reason": "会社のIRサイトが海外のサイトで、日付の書き方も会社ごとに違うため、manual_dates.json に手で書く（2026-12-17 追加）",
-      "about": "台湾のスマホ向け半導体の大手。大手IT向けの専用AIチップにも事業を広げています。"
+      "about": "台湾のスマホ向け半導体の大手。大手IT向けの専用AIチップにも事業を広げています。車載向けのチップにも広げています。",
+      "also": {
+        "car": "車の頭脳（半導体）"
+      }
     },
     {
       "id": "ARM",
@@ -638,7 +647,10 @@
       ],
       "manual": true,
       "manual_reason": "会社のIRサイトが海外のサイトで、日付の書き方も会社ごとに違うため、manual_dates.json に手で書く（2026-12-17 追加）",
-      "about": "スマホなどのチップの設計図（CPUの設計）を貸す英国の会社。ソフトバンクグループが大株主です。"
+      "about": "スマホなどのチップの設計図（CPUの設計）を貸す英国の会社。ソフトバンクグループが大株主です。車載コンピューターの設計にも広く使われています。",
+      "also": {
+        "car": "車の頭脳（半導体）"
+      }
     },
     {
       "id": "2317.TW",
@@ -678,7 +690,10 @@
       ],
       "manual": true,
       "manual_reason": "会社のIRサイトが海外のサイトで、日付の書き方も会社ごとに違うため、manual_dates.json に手で書く（2026-12-17 追加）",
-      "about": "韓国の総合電機。メモリで世界大手で、HBMの巻き返しと受託製造の行方が注目されます。決算の前に速報値を出します。"
+      "about": "韓国の総合電機。メモリで世界大手で、HBMの巻き返しと受託製造の行方が注目されます。決算の前に速報値を出します。テスラの運転支援用チップの受託製造も手がけます。",
+      "also": {
+        "car": "車の頭脳（半導体）"
+      }
     },
     {
       "id": "ASM",
@@ -1031,7 +1046,10 @@
           "url": "https://sumitomoelectric.com/jp/ir/calendar"
         }
       ],
-      "about": "電線の国内最大手。光ファイバーや自動車向けのワイヤーハーネスも作っています。"
+      "about": "電線の国内最大手。光ファイバーや自動車向けのワイヤーハーネスも作っています。信号の情報を車に送る設備や道路のセンサーなど、自動運転を支える交通のシステムも手がけます。",
+      "also": {
+        "car": "センサー・部品"
+      }
     },
     {
       "id": "4062",
@@ -1082,7 +1100,10 @@
           "url": "https://corporate.murata.com/ja-jp/ir/calendar"
         }
       ],
-      "about": "コンデンサー（MLCC）で世界首位の電子部品メーカー。AIサーバーには大量のコンデンサーが使われます。"
+      "about": "コンデンサー（MLCC）で世界首位の電子部品メーカー。AIサーバーには大量のコンデンサーが使われます。車の動きをつかむセンサーなど、運転支援向けの部品も手がけます。",
+      "also": {
+        "car": "センサー・部品"
+      }
     },
     {
       "id": "6501",
@@ -1290,7 +1311,10 @@
           "url": "https://www.mitsubishielectric.co.jp/investors/"
         }
       ],
-      "about": "総合電機。電力の設備やパワー半導体を手がけ、データセンター向けの需要を受けます。"
+      "about": "総合電機。電力の設備やパワー半導体を手がけ、データセンター向けの需要を受けます。高精度な測位や3次元の道路計測など、自動運転向けの技術もあります。",
+      "also": {
+        "car": "センサー・部品"
+      }
     },
     {
       "id": "6504",
@@ -1662,7 +1686,7 @@
           "url": "https://www.koito.co.jp/ir/"
         }
       ],
-      "about": "自動車用ライトの世界大手。周りの形をつかむセンサー（LiDAR）も手がけます。"
+      "about": "自動車用ライトの世界大手。周りの形をつかむLiDARは2026年に乗用車向けの開発を止め、道路などのインフラ向けに絞っています。"
     },
     {
       "id": "4667",
@@ -1759,10 +1783,10 @@
       "lang": "en",
       "tz": "Europe/Paris",
       "usual_time": "18:00",
-      "ir_url": "https://www.valeo.com/en/investors-and-shareholders/",
+      "ir_url": "https://www.valeo.com/en/calendar-and-contacts/",
       "sources": [
         {
-          "url": "https://www.valeo.com/en/investors-and-shareholders/"
+          "url": "https://www.valeo.com/en/calendar-and-contacts/"
         }
       ],
       "manual": true,
@@ -1780,10 +1804,10 @@
       "lang": "en",
       "tz": "Asia/Seoul",
       "usual_time": "09:00",
-      "ir_url": "https://www.mobis.com/en/invest/main.do",
+      "ir_url": "https://www.mobis.com/",
       "sources": [
         {
-          "url": "https://www.mobis.com/en/invest/main.do"
+          "url": "https://www.mobis.com/"
         }
       ],
       "manual": true,
@@ -1874,6 +1898,984 @@
       "manual": true,
       "manual_reason": "海外の会社で、日付の書き方が会社ごとに違うため、manual_dates.json に手で書く（2026-12-23 追加）",
       "about": "中国の自動運転の会社。無人タクシーや無人バスを、中東など海外でも走らせています。"
+    },
+    {
+      "id": "7270",
+      "name": "SUBARU",
+      "name_en": "SUBARU",
+      "market": "JP",
+      "role": "leader",
+      "industry": "car",
+      "category": "車をつくる",
+      "lang": "ja",
+      "tz": "Asia/Tokyo",
+      "ir_url": "https://www.subaru.co.jp/ir/",
+      "sources": [
+        {
+          "url": "https://www.subaru.co.jp/ir/calendar.html"
+        }
+      ],
+      "about": "自動車メーカー。2つのカメラで前を見る運転支援「アイサイト」に強みがあります。"
+    },
+    {
+      "id": "7202",
+      "name": "いすゞ自動車",
+      "name_en": "Isuzu Motors",
+      "market": "JP",
+      "role": "leader",
+      "industry": "car",
+      "category": "車をつくる",
+      "lang": "ja",
+      "tz": "Asia/Tokyo",
+      "ir_url": "https://www.isuzu.co.jp/company/investor/",
+      "sources": [
+        {
+          "url": "https://www.isuzu.co.jp/company/investor/"
+        }
+      ],
+      "manual": true,
+      "manual_reason": "IRページから決算日を機械で読み取れないため、manual_dates.json に手で書く（2026-12-23 確認）",
+      "about": "トラックとバスの大手。自動運転のトラック・バスを2027年度に事業化する計画で、ティアフォーに出資しています。"
+    },
+    {
+      "id": "543A",
+      "name": "アーチオン",
+      "name_en": "ARCHION",
+      "market": "JP",
+      "role": "leader",
+      "industry": "car",
+      "category": "車をつくる",
+      "lang": "ja",
+      "tz": "Asia/Tokyo",
+      "ir_url": "https://archion.co.jp/ir/",
+      "sources": [
+        {
+          "url": "https://archion.co.jp/ir/"
+        }
+      ],
+      "manual": true,
+      "manual_reason": "IRページから決算日を機械で読み取れないため、manual_dates.json に手で書く（2026-12-23 確認）",
+      "backfill": false,
+      "about": "日野自動車と三菱ふそうが統合し、2026年4月に上場した商用車の会社。トラックの自動運転を両社で進めます。"
+    },
+    {
+      "id": "6301",
+      "name": "コマツ",
+      "name_en": "Komatsu",
+      "market": "JP",
+      "role": "leader",
+      "industry": "car",
+      "category": "車をつくる",
+      "lang": "ja",
+      "tz": "Asia/Tokyo",
+      "ir_url": "https://www.komatsu.jp/ja/ir",
+      "sources": [
+        {
+          "url": "https://ir.komatsu.com/ja-jp/ir/event/calendar.html"
+        }
+      ],
+      "about": "建設機械の世界大手。鉱山で走る無人ダンプトラックを実用化していて、導入は累計1,000台に達しました。"
+    },
+    {
+      "id": "593A",
+      "name": "ティアフォー",
+      "name_en": "TIER IV",
+      "market": "JP",
+      "role": "leader",
+      "industry": "car",
+      "category": "自動運転サービス",
+      "lang": "ja",
+      "tz": "Asia/Tokyo",
+      "ir_url": "https://tier4.co.jp/",
+      "sources": [
+        {
+          "url": "https://tier4.co.jp/"
+        }
+      ],
+      "manual": true,
+      "manual_reason": "IRページから決算日を機械で読み取れないため、manual_dates.json に手で書く（2026-12-23 確認）",
+      "about": "自動運転ソフト「Autoware」の開発を率いる会社。2026年7月に上場しました。"
+    },
+    {
+      "id": "581A",
+      "name": "GO",
+      "name_en": "GO Inc.",
+      "market": "JP",
+      "role": "leader",
+      "industry": "car",
+      "category": "自動運転サービス",
+      "lang": "ja",
+      "tz": "Asia/Tokyo",
+      "ir_url": "https://goinc.jp/ir/",
+      "sources": [
+        {
+          "url": "https://goinc.jp/ir/"
+        }
+      ],
+      "manual": true,
+      "manual_reason": "IRページから決算日を機械で読み取れないため、manual_dates.json に手で書く（2026-12-23 確認）",
+      "about": "タクシー配車アプリの大手。ウェイモ、日本交通と組み、東京で自動運転タクシーの準備を進めています。"
+    },
+    {
+      "id": "9434",
+      "name": "ソフトバンク",
+      "name_en": "SoftBank Corp.",
+      "market": "JP",
+      "role": "leader",
+      "industry": "car",
+      "category": "自動運転サービス",
+      "lang": "ja",
+      "tz": "Asia/Tokyo",
+      "ir_url": "https://www.softbank.jp/corp/ir/",
+      "sources": [
+        {
+          "url": "https://www.softbank.jp/corp/ir/news/calendar/"
+        }
+      ],
+      "about": "通信大手。子会社のBOLDLYが自動運転バスの運行を支えています。親会社のソフトバンクGとは別の上場会社です。"
+    },
+    {
+      "id": "9432",
+      "name": "NTT",
+      "name_en": "NTT",
+      "market": "JP",
+      "role": "leader",
+      "industry": "car",
+      "category": "自動運転サービス",
+      "lang": "ja",
+      "tz": "Asia/Tokyo",
+      "ir_url": "https://group.ntt/jp/ir/",
+      "sources": [
+        {
+          "url": "https://group.ntt/jp/ir/"
+        }
+      ],
+      "about": "通信大手。子会社のNTTモビリティが、自動運転バス・タクシーの導入と遠隔からの運行の支援を手がけます。"
+    },
+    {
+      "id": "3132",
+      "name": "マクニカHD",
+      "name_en": "Macnica Holdings",
+      "market": "JP",
+      "role": "leader",
+      "industry": "car",
+      "category": "自動運転サービス",
+      "lang": "ja",
+      "tz": "Asia/Tokyo",
+      "ir_url": "https://holdings.macnica.co.jp/investors/",
+      "sources": [
+        {
+          "url": "https://holdings.macnica.co.jp/investors/"
+        }
+      ],
+      "manual": true,
+      "manual_reason": "IRページから決算日を機械で読み取れないため、manual_dates.json に手で書く（2026-12-23 確認）",
+      "backfill": false,
+      "about": "半導体商社の大手。自動運転バス「EVO」の導入と運行の支援を各地で進めています。"
+    },
+    {
+      "id": "8630",
+      "name": "SOMPOホールディングス",
+      "name_en": "Sompo Holdings",
+      "market": "JP",
+      "role": "leader",
+      "industry": "car",
+      "category": "自動運転サービス",
+      "lang": "ja",
+      "tz": "Asia/Tokyo",
+      "ir_url": "https://www.sompo-hd.com/ir/",
+      "sources": [
+        {
+          "url": "https://www.sompo-hd.com/ir/"
+        }
+      ],
+      "manual": true,
+      "manual_reason": "自動取得プログラムからのアクセスを会社のサイトが断っているため、manual_dates.json に手で書く（2026-12-23 確認）",
+      "about": "損害保険の大手。ティアフォーの筆頭株主で、自動運転向けの保険も手がけます。"
+    },
+    {
+      "id": "4440",
+      "name": "ヴィッツ",
+      "name_en": "WITZ",
+      "market": "JP",
+      "role": "leader",
+      "industry": "car",
+      "category": "自動運転サービス",
+      "lang": "ja",
+      "tz": "Asia/Tokyo",
+      "ir_url": "https://www.witz-inc.co.jp/ir/",
+      "sources": [
+        {
+          "url": "https://www.witz-inc.co.jp/ir/"
+        }
+      ],
+      "manual": true,
+      "manual_reason": "IRページから決算日を機械で読み取れないため、manual_dates.json に手で書く（2026-12-23 確認）",
+      "about": "車載ソフトの会社。車のシステムの安全性を確かめる技術に強みがあります。"
+    },
+    {
+      "id": "4420",
+      "name": "イーソル",
+      "name_en": "eSOL",
+      "market": "JP",
+      "role": "leader",
+      "industry": "car",
+      "category": "自動運転サービス",
+      "lang": "ja",
+      "tz": "Asia/Tokyo",
+      "ir_url": "https://www.esol.co.jp/ir/",
+      "sources": [
+        {
+          "url": "https://www.esol.co.jp/ir/"
+        }
+      ],
+      "manual": true,
+      "manual_reason": "IRページから決算日を機械で読み取れないため、manual_dates.json に手で書く（2026-12-23 確認）",
+      "about": "車載コンピューター向けの基本ソフト（OS）の会社。自動運転ソフトの土台を手がけます。"
+    },
+    {
+      "id": "7259",
+      "name": "アイシン",
+      "name_en": "Aisin",
+      "market": "JP",
+      "role": "leader",
+      "industry": "car",
+      "category": "センサー・部品",
+      "lang": "ja",
+      "tz": "Asia/Tokyo",
+      "ir_url": "https://www.aisin.com/jp/investors/",
+      "sources": [
+        {
+          "url": "https://www.aisin.com/jp/investors/calendar/"
+        }
+      ],
+      "about": "トヨタグループの部品大手。ブレーキなど、自動運転で車を動かす部品や自動駐車を手がけます。"
+    },
+    {
+      "id": "6473",
+      "name": "ジェイテクト",
+      "name_en": "JTEKT",
+      "market": "JP",
+      "role": "leader",
+      "industry": "car",
+      "category": "センサー・部品",
+      "lang": "ja",
+      "tz": "Asia/Tokyo",
+      "ir_url": "https://www.jtekt.co.jp/ir/",
+      "sources": [
+        {
+          "url": "https://www.jtekt.co.jp/ir/ir_calender.html"
+        }
+      ],
+      "about": "電動パワーステアリングの世界大手。自動でハンドルを切るための部品を手がけます。"
+    },
+    {
+      "id": "6971",
+      "name": "京セラ",
+      "name_en": "Kyocera",
+      "market": "JP",
+      "role": "leader",
+      "industry": "car",
+      "category": "センサー・部品",
+      "lang": "ja",
+      "tz": "Asia/Tokyo",
+      "ir_url": "https://www.kyocera.co.jp/ir/",
+      "sources": [
+        {
+          "url": "https://www.kyocera.co.jp/ir/calendar/"
+        }
+      ],
+      "about": "電子部品の大手。車載カメラや、カメラとLiDARを一体にしたセンサーを手がけます。"
+    },
+    {
+      "id": "336A",
+      "name": "ダイナミックマッププラットフォーム",
+      "name_en": "Dynamic Map Platform",
+      "market": "JP",
+      "role": "leader",
+      "industry": "car",
+      "category": "センサー・部品",
+      "lang": "ja",
+      "tz": "Asia/Tokyo",
+      "ir_url": "https://www.dynamic-maps.co.jp/ir/",
+      "sources": [
+        {
+          "url": "https://www.dynamic-maps.co.jp/ir/calendar/"
+        }
+      ],
+      "about": "自動運転や運転支援に使う高精度3次元地図の専業。日本と北米の道路の地図を手がけます。"
+    },
+    {
+      "id": "9474",
+      "name": "ゼンリン",
+      "name_en": "Zenrin",
+      "market": "JP",
+      "role": "leader",
+      "industry": "car",
+      "category": "センサー・部品",
+      "lang": "ja",
+      "tz": "Asia/Tokyo",
+      "ir_url": "https://www.zenrin.co.jp/company/ir/index.html",
+      "sources": [
+        {
+          "url": "https://www.zenrin.co.jp/ir/calendar/"
+        }
+      ],
+      "about": "地図の大手。カーナビ用の地図から、自動運転向けの高精度な地図まで手がけます。",
+      "manual": true,
+      "manual_reason": "IRカレンダーの説明会の日付が決算発表の日に混ざるため、manual_dates.json に手で書く（2026-12-23 確認）"
+    },
+    {
+      "id": "6741",
+      "name": "日本信号",
+      "name_en": "Nippon Signal",
+      "market": "JP",
+      "role": "leader",
+      "industry": "car",
+      "category": "センサー・部品",
+      "lang": "ja",
+      "tz": "Asia/Tokyo",
+      "ir_url": "https://www.signal.co.jp/ir/",
+      "sources": [
+        {
+          "url": "https://www.signal.co.jp/ir/"
+        }
+      ],
+      "manual": true,
+      "manual_reason": "IRページから決算日を機械で読み取れないため、manual_dates.json に手で書く（2026-12-23 確認）",
+      "about": "信号機の大手。信号の情報を車に伝えるなど、道路の側から自動運転を支えます。"
+    },
+    {
+      "id": "GM",
+      "name": "GM（ゼネラル・モーターズ）",
+      "name_en": "General Motors",
+      "market": "US",
+      "role": "leader",
+      "industry": "car",
+      "category": "車をつくる",
+      "lang": "en",
+      "tz": "America/New_York",
+      "usual_time": "06:30",
+      "ir_url": "https://investor.gm.com/",
+      "sources": [
+        {
+          "url": "https://investor.gm.com/"
+        }
+      ],
+      "manual": true,
+      "manual_reason": "海外の会社で、日付の書き方が会社ごとに違うため、manual_dates.json に手で書く（2026-12-23 追加）",
+      "about": "米国の自動車最大手。手放し運転の「スーパークルーズ」を広げ、目を離せる運転支援を2028年に出す計画です。"
+    },
+    {
+      "id": "F",
+      "name": "フォード",
+      "name_en": "Ford Motor",
+      "market": "US",
+      "role": "leader",
+      "industry": "car",
+      "category": "車をつくる",
+      "lang": "en",
+      "tz": "America/New_York",
+      "usual_time": "16:05",
+      "ir_url": "https://shareholder.ford.com/",
+      "sources": [
+        {
+          "url": "https://shareholder.ford.com/"
+        }
+      ],
+      "manual": true,
+      "manual_reason": "海外の会社で、日付の書き方が会社ごとに違うため、manual_dates.json に手で書く（2026-12-23 追加）",
+      "about": "米国の自動車大手。手放し運転の「ブルークルーズ」を広げ、目を離せる運転支援を2028年に出す計画です。"
+    },
+    {
+      "id": "RIVN",
+      "name": "リビアン",
+      "name_en": "Rivian Automotive",
+      "market": "US",
+      "role": "leader",
+      "industry": "car",
+      "category": "車をつくる",
+      "lang": "en",
+      "tz": "America/New_York",
+      "usual_time": "16:05",
+      "ir_url": "https://rivian.com/investors",
+      "sources": [
+        {
+          "url": "https://rivian.com/investors"
+        }
+      ],
+      "manual": true,
+      "manual_reason": "海外の会社で、日付の書き方が会社ごとに違うため、manual_dates.json に手で書く（2026-12-23 追加）",
+      "about": "米国の電気自動車メーカー。自動運転用の半導体を自社で設計しています。"
+    },
+    {
+      "id": "LCID",
+      "name": "ルーシッド",
+      "name_en": "Lucid Group",
+      "market": "US",
+      "role": "leader",
+      "industry": "car",
+      "category": "車をつくる",
+      "lang": "en",
+      "tz": "America/New_York",
+      "usual_time": "16:05",
+      "ir_url": "https://ir.lucidmotors.com/",
+      "sources": [
+        {
+          "url": "https://ir.lucidmotors.com/"
+        }
+      ],
+      "manual": true,
+      "manual_reason": "海外の会社で、日付の書き方が会社ごとに違うため、manual_dates.json に手で書く（2026-12-23 追加）",
+      "about": "米国の電気自動車メーカー。ウーバー、ニューロと組んだ無人タクシー向けに車を供給します。"
+    },
+    {
+      "id": "1211.HK",
+      "name": "BYD",
+      "name_en": "BYD",
+      "market": "INTL",
+      "role": "leader",
+      "industry": "car",
+      "category": "車をつくる",
+      "lang": "en",
+      "tz": "Asia/Hong_Kong",
+      "usual_time": "19:00",
+      "ir_url": "https://www.bydglobal.com",
+      "sources": [
+        {
+          "url": "https://www.bydglobal.com"
+        }
+      ],
+      "manual": true,
+      "manual_reason": "海外の会社で、日付の書き方が会社ごとに違うため、manual_dates.json に手で書く（2026-12-23 追加）",
+      "about": "中国の電気自動車の最大手。運転支援「天神之眼」を安い車種にも広げています。"
+    },
+    {
+      "id": "XPEV",
+      "name": "シャオペン",
+      "name_en": "XPeng",
+      "market": "INTL",
+      "role": "leader",
+      "industry": "car",
+      "category": "車をつくる",
+      "lang": "en",
+      "tz": "America/New_York",
+      "usual_time": "05:00",
+      "ir_url": "https://ir.xiaopeng.com/",
+      "sources": [
+        {
+          "url": "https://ir.xiaopeng.com/"
+        }
+      ],
+      "manual": true,
+      "manual_reason": "海外の会社で、日付の書き方が会社ごとに違うため、manual_dates.json に手で書く（2026-12-23 追加）",
+      "about": "中国の電気自動車メーカー。自社で設計した半導体を使い、無人タクシーの開発も進めています。"
+    },
+    {
+      "id": "LI",
+      "name": "リ・オート（理想汽車）",
+      "name_en": "Li Auto",
+      "market": "INTL",
+      "role": "leader",
+      "industry": "car",
+      "category": "車をつくる",
+      "lang": "en",
+      "tz": "America/New_York",
+      "usual_time": "04:00",
+      "ir_url": "https://ir.lixiang.com/",
+      "sources": [
+        {
+          "url": "https://ir.lixiang.com/"
+        }
+      ],
+      "manual": true,
+      "manual_reason": "海外の会社で、日付の書き方が会社ごとに違うため、manual_dates.json に手で書く（2026-12-23 追加）",
+      "about": "中国の電動車メーカー。運転支援の機能を多くの車に標準で載せています。"
+    },
+    {
+      "id": "NIO",
+      "name": "ニオ",
+      "name_en": "NIO",
+      "market": "INTL",
+      "role": "leader",
+      "industry": "car",
+      "category": "車をつくる",
+      "lang": "en",
+      "tz": "America/New_York",
+      "usual_time": "05:30",
+      "ir_url": "https://ir.nio.com/",
+      "sources": [
+        {
+          "url": "https://ir.nio.com/"
+        }
+      ],
+      "manual": true,
+      "manual_reason": "海外の会社で、日付の書き方が会社ごとに違うため、manual_dates.json に手で書く（2026-12-23 追加）",
+      "about": "中国の電気自動車メーカー。運転支援用の半導体を自社で設計しています。"
+    },
+    {
+      "id": "1810.HK",
+      "name": "シャオミ",
+      "name_en": "Xiaomi",
+      "market": "INTL",
+      "role": "leader",
+      "industry": "car",
+      "category": "車をつくる",
+      "lang": "en",
+      "tz": "Asia/Hong_Kong",
+      "usual_time": "18:00",
+      "ir_url": "https://ir.mi.com/",
+      "sources": [
+        {
+          "url": "https://ir.mi.com/"
+        }
+      ],
+      "manual": true,
+      "manual_reason": "海外の会社で、日付の書き方が会社ごとに違うため、manual_dates.json に手で書く（2026-12-23 追加）",
+      "about": "中国のスマホ・家電の大手。電気自動車にも参入し、運転支援を自社で開発しています。"
+    },
+    {
+      "id": "005380.KS",
+      "name": "現代自動車",
+      "name_en": "Hyundai Motor",
+      "market": "INTL",
+      "role": "leader",
+      "industry": "car",
+      "category": "車をつくる",
+      "lang": "en",
+      "tz": "Asia/Seoul",
+      "usual_time": "14:00",
+      "ir_url": "https://www.hyundai.com/worldwide/en/company/ir",
+      "sources": [
+        {
+          "url": "https://www.hyundai.com/worldwide/en/company/ir"
+        }
+      ],
+      "manual": true,
+      "manual_reason": "海外の会社で、日付の書き方が会社ごとに違うため、manual_dates.json に手で書く（2026-12-23 追加）",
+      "backfill": false,
+      "about": "韓国の自動車最大手。傘下のモーショナルが米国で無人タクシーを手がけます。"
+    },
+    {
+      "id": "MBG.DE",
+      "name": "メルセデス・ベンツ",
+      "name_en": "Mercedes-Benz Group",
+      "market": "INTL",
+      "role": "leader",
+      "industry": "car",
+      "category": "車をつくる",
+      "lang": "en",
+      "tz": "Europe/Berlin",
+      "usual_time": "07:00",
+      "ir_url": "https://group.mercedes-benz.com/investors/",
+      "sources": [
+        {
+          "url": "https://group.mercedes-benz.com/investors/"
+        }
+      ],
+      "manual": true,
+      "manual_reason": "海外の会社で、日付の書き方が会社ごとに違うため、manual_dates.json に手で書く（2026-12-23 追加）",
+      "about": "ドイツの高級車大手。条件つきで前から目を離せるレベル3を市販車に載せました。エヌビディアと無人タクシーの計画も進めています。"
+    },
+    {
+      "id": "BMW.DE",
+      "name": "BMW",
+      "name_en": "BMW Group",
+      "market": "INTL",
+      "role": "leader",
+      "industry": "car",
+      "category": "車をつくる",
+      "lang": "en",
+      "tz": "Europe/Berlin",
+      "usual_time": "07:30",
+      "ir_url": "https://www.bmwgroup.com/en/investor-relations/company-reports.html",
+      "sources": [
+        {
+          "url": "https://www.bmwgroup.com/en/investor-relations/company-reports.html"
+        }
+      ],
+      "manual": true,
+      "manual_reason": "海外の会社で、日付の書き方が会社ごとに違うため、manual_dates.json に手で書く（2026-12-23 追加）",
+      "about": "ドイツの高級車大手。新しい世代の車に、クアルコムと共同で開発した運転支援を載せています。"
+    },
+    {
+      "id": "VOW3.DE",
+      "name": "フォルクスワーゲン",
+      "name_en": "Volkswagen",
+      "market": "INTL",
+      "role": "leader",
+      "industry": "car",
+      "category": "車をつくる",
+      "lang": "en",
+      "tz": "Europe/Berlin",
+      "usual_time": "07:30",
+      "ir_url": "https://www.volkswagen-group.com/en/publications-and-financial-calendar-16121",
+      "sources": [
+        {
+          "url": "https://www.volkswagen-group.com/en/publications-and-financial-calendar-16121"
+        }
+      ],
+      "manual": true,
+      "manual_reason": "海外の会社で、日付の書き方が会社ごとに違うため、manual_dates.json に手で書く（2026-12-23 追加）",
+      "about": "欧州最大の自動車メーカー。傘下のMOIAが、自動運転のワゴン車「ID. Buzz」を使う移動サービスを手がけます。"
+    },
+    {
+      "id": "LYFT",
+      "name": "リフト",
+      "name_en": "Lyft",
+      "market": "US",
+      "role": "leader",
+      "industry": "car",
+      "category": "自動運転サービス",
+      "lang": "en",
+      "tz": "America/New_York",
+      "usual_time": "16:05",
+      "ir_url": "https://investor.lyft.com/",
+      "sources": [
+        {
+          "url": "https://investor.lyft.com/"
+        }
+      ],
+      "manual": true,
+      "manual_reason": "海外の会社で、日付の書き方が会社ごとに違うため、manual_dates.json に手で書く（2026-12-23 追加）",
+      "about": "米国の配車アプリ大手。自動運転の会社と組み、無人タクシーを呼べる街を広げています。"
+    },
+    {
+      "id": "AUR",
+      "name": "オーロラ・イノベーション",
+      "name_en": "Aurora Innovation",
+      "market": "US",
+      "role": "leader",
+      "industry": "car",
+      "category": "自動運転サービス",
+      "lang": "en",
+      "tz": "America/New_York",
+      "usual_time": "16:05",
+      "ir_url": "https://ir.aurora.tech/",
+      "sources": [
+        {
+          "url": "https://ir.aurora.tech/"
+        }
+      ],
+      "manual": true,
+      "manual_reason": "海外の会社で、日付の書き方が会社ごとに違うため、manual_dates.json に手で書く（2026-12-23 追加）",
+      "about": "米国の自動運転トラックの会社。テキサス州で運転手のいない長距離輸送を始めています。"
+    },
+    {
+      "id": "KDK",
+      "name": "コディアックAI",
+      "name_en": "Kodiak AI",
+      "market": "US",
+      "role": "leader",
+      "industry": "car",
+      "category": "自動運転サービス",
+      "lang": "en",
+      "tz": "America/New_York",
+      "usual_time": "16:05",
+      "ir_url": "https://kodiak.ai",
+      "sources": [
+        {
+          "url": "https://kodiak.ai"
+        }
+      ],
+      "manual": true,
+      "manual_reason": "海外の会社で、日付の書き方が会社ごとに違うため、manual_dates.json に手で書く（2026-12-23 追加）",
+      "about": "米国の自動運転トラックの会社。2025年に上場し、油田の専用道路から公道へと広げています。"
+    },
+    {
+      "id": "6880.HK",
+      "name": "モメンタ",
+      "name_en": "Momenta",
+      "market": "INTL",
+      "role": "leader",
+      "industry": "car",
+      "category": "自動運転サービス",
+      "lang": "en",
+      "tz": "Asia/Hong_Kong",
+      "usual_time": "19:00",
+      "ir_url": "https://www.momenta.cn",
+      "sources": [
+        {
+          "url": "https://www.momenta.cn"
+        }
+      ],
+      "manual": true,
+      "manual_reason": "海外の会社で、日付の書き方が会社ごとに違うため、manual_dates.json に手で書く（2026-12-23 追加）",
+      "about": "中国の自動運転ソフトの会社。自動車メーカー向けの運転支援が中心で、2026年7月に香港に上場しました。"
+    },
+    {
+      "id": "BB",
+      "name": "ブラックベリー",
+      "name_en": "BlackBerry",
+      "market": "INTL",
+      "role": "leader",
+      "industry": "car",
+      "category": "自動運転サービス",
+      "lang": "en",
+      "tz": "America/New_York",
+      "usual_time": "07:00",
+      "ir_url": "https://investors.blackberry.com/",
+      "sources": [
+        {
+          "url": "https://investors.blackberry.com/"
+        }
+      ],
+      "manual": true,
+      "manual_reason": "海外の会社で、日付の書き方が会社ごとに違うため、manual_dates.json に手で書く（2026-12-23 追加）",
+      "about": "カナダのソフト会社。車載コンピューターの基本ソフト「QNX」が、多くの車の運転支援に使われています。"
+    },
+    {
+      "id": "TXN",
+      "name": "テキサス・インスツルメンツ",
+      "name_en": "Texas Instruments",
+      "market": "US",
+      "role": "leader",
+      "industry": "car",
+      "category": "車の頭脳（半導体）",
+      "lang": "en",
+      "tz": "America/New_York",
+      "usual_time": "16:00",
+      "ir_url": "https://investor.ti.com/",
+      "sources": [
+        {
+          "url": "https://investor.ti.com/"
+        }
+      ],
+      "manual": true,
+      "manual_reason": "海外の会社で、日付の書き方が会社ごとに違うため、manual_dates.json に手で書く（2026-12-23 追加）",
+      "about": "アナログ半導体の世界大手。車載向けの比率が高く、レーダー用や運転支援用のチップも手がけます。"
+    },
+    {
+      "id": "STM",
+      "name": "STマイクロエレクトロニクス",
+      "name_en": "STMicroelectronics",
+      "market": "INTL",
+      "role": "leader",
+      "industry": "car",
+      "category": "車の頭脳（半導体）",
+      "lang": "en",
+      "tz": "Europe/Zurich",
+      "usual_time": "07:00",
+      "ir_url": "https://investors.st.com/",
+      "sources": [
+        {
+          "url": "https://investors.st.com/"
+        }
+      ],
+      "manual": true,
+      "manual_reason": "海外の会社で、日付の書き方が会社ごとに違うため、manual_dates.json に手で書く（2026-12-23 追加）",
+      "about": "欧州の半導体大手。車載マイコンと電力用半導体に強く、運転支援用のチップもつくります。"
+    },
+    {
+      "id": "ADI",
+      "name": "アナログ・デバイセズ",
+      "name_en": "Analog Devices",
+      "market": "US",
+      "role": "leader",
+      "industry": "car",
+      "category": "車の頭脳（半導体）",
+      "lang": "en",
+      "tz": "America/New_York",
+      "usual_time": "07:00",
+      "ir_url": "https://investor.analog.com/",
+      "sources": [
+        {
+          "url": "https://investor.analog.com/"
+        }
+      ],
+      "manual": true,
+      "manual_reason": "海外の会社で、日付の書き方が会社ごとに違うため、manual_dates.json に手で書く（2026-12-23 追加）",
+      "about": "アナログ半導体の大手。車載カメラの映像を送るチップや、電池を見張るチップを手がけます。"
+    },
+    {
+      "id": "AMBA",
+      "name": "アンバレラ",
+      "name_en": "Ambarella",
+      "market": "US",
+      "role": "leader",
+      "industry": "car",
+      "category": "車の頭脳（半導体）",
+      "lang": "en",
+      "tz": "America/New_York",
+      "usual_time": "16:05",
+      "ir_url": "https://investor.ambarella.com/",
+      "sources": [
+        {
+          "url": "https://investor.ambarella.com/"
+        }
+      ],
+      "manual": true,
+      "manual_reason": "海外の会社で、日付の書き方が会社ごとに違うため、manual_dates.json に手で書く（2026-12-23 追加）",
+      "about": "カメラの映像をその場で判断するAI半導体の会社。車載カメラや運転支援向けも手がけます。"
+    },
+    {
+      "id": "9660.HK",
+      "name": "ホライズン・ロボティクス",
+      "name_en": "Horizon Robotics",
+      "market": "INTL",
+      "role": "leader",
+      "industry": "car",
+      "category": "車の頭脳（半導体）",
+      "lang": "en",
+      "tz": "Asia/Hong_Kong",
+      "usual_time": "19:00",
+      "ir_url": "https://www.horizon.auto/en/investor-relations",
+      "sources": [
+        {
+          "url": "https://www.horizon.auto/en/investor-relations"
+        }
+      ],
+      "manual": true,
+      "manual_reason": "海外の会社で、日付の書き方が会社ごとに違うため、manual_dates.json に手で書く（2026-12-23 追加）",
+      "about": "中国の運転支援用の半導体とソフトの大手。中国の多くの自動車メーカーに納めています。"
+    },
+    {
+      "id": "2533.HK",
+      "name": "ブラックセサミ",
+      "name_en": "Black Sesame",
+      "market": "INTL",
+      "role": "leader",
+      "industry": "car",
+      "category": "車の頭脳（半導体）",
+      "lang": "en",
+      "tz": "Asia/Hong_Kong",
+      "usual_time": "20:00",
+      "ir_url": "https://www.blacksesame.com.cn",
+      "sources": [
+        {
+          "url": "https://www.blacksesame.com.cn"
+        }
+      ],
+      "manual": true,
+      "manual_reason": "海外の会社で、日付の書き方が会社ごとに違うため、manual_dates.json に手で書く（2026-12-23 追加）",
+      "about": "中国の自動運転用の半導体の会社。2024年に香港に上場し、ロボット向けにも広げています。"
+    },
+    {
+      "id": "OUST",
+      "name": "アウスター",
+      "name_en": "Ouster",
+      "market": "US",
+      "role": "leader",
+      "industry": "car",
+      "category": "センサー・部品",
+      "lang": "en",
+      "tz": "America/New_York",
+      "usual_time": "16:05",
+      "ir_url": "https://investors.ouster.com/",
+      "sources": [
+        {
+          "url": "https://investors.ouster.com/"
+        }
+      ],
+      "manual": true,
+      "manual_reason": "海外の会社で、日付の書き方が会社ごとに違うため、manual_dates.json に手で書く（2026-12-23 追加）",
+      "about": "米国のLiDAR大手。2023年に同業のベロダインと合併し、産業機械やロボット向けにも売っています。"
+    },
+    {
+      "id": "2498.HK",
+      "name": "ロボセンス",
+      "name_en": "RoboSense",
+      "market": "INTL",
+      "role": "leader",
+      "industry": "car",
+      "category": "センサー・部品",
+      "lang": "en",
+      "tz": "Asia/Hong_Kong",
+      "usual_time": "19:00",
+      "ir_url": "https://www.robosense.ai",
+      "sources": [
+        {
+          "url": "https://www.robosense.ai"
+        }
+      ],
+      "manual": true,
+      "manual_reason": "海外の会社で、日付の書き方が会社ごとに違うため、manual_dates.json に手で書く（2026-12-23 追加）",
+      "about": "中国のLiDAR大手。車載向けに加えて、ロボット向けが伸びています。"
+    },
+    {
+      "id": "AEVA",
+      "name": "エイバ",
+      "name_en": "Aeva Technologies",
+      "market": "US",
+      "role": "leader",
+      "industry": "car",
+      "category": "センサー・部品",
+      "lang": "en",
+      "tz": "America/New_York",
+      "usual_time": "16:05",
+      "ir_url": "https://investors.aeva.com/",
+      "sources": [
+        {
+          "url": "https://investors.aeva.com/"
+        }
+      ],
+      "manual": true,
+      "manual_reason": "海外の会社で、日付の書き方が会社ごとに違うため、manual_dates.json に手で書く（2026-12-23 追加）",
+      "about": "米国のLiDARの会社。距離だけでなく、相手の速さも同時に測れる方式が特徴です。"
+    },
+    {
+      "id": "INVZ",
+      "name": "イノビズ",
+      "name_en": "Innoviz Technologies",
+      "market": "INTL",
+      "role": "leader",
+      "industry": "car",
+      "category": "センサー・部品",
+      "lang": "en",
+      "tz": "America/New_York",
+      "usual_time": "07:30",
+      "ir_url": "https://ir.innoviz.tech/",
+      "sources": [
+        {
+          "url": "https://ir.innoviz.tech/"
+        }
+      ],
+      "manual": true,
+      "manual_reason": "海外の会社で、日付の書き方が会社ごとに違うため、manual_dates.json に手で書く（2026-12-23 追加）",
+      "about": "イスラエルのLiDARの会社。フォルクスワーゲンの自動運転車などに向けて開発しています。"
+    },
+    {
+      "id": "011070.KS",
+      "name": "LGイノテック",
+      "name_en": "LG Innotek",
+      "market": "INTL",
+      "role": "leader",
+      "industry": "car",
+      "category": "センサー・部品",
+      "lang": "en",
+      "tz": "Asia/Seoul",
+      "usual_time": "13:30",
+      "ir_url": "https://www.lginnotek.com",
+      "sources": [
+        {
+          "url": "https://www.lginnotek.com"
+        }
+      ],
+      "manual": true,
+      "manual_reason": "海外の会社で、日付の書き方が会社ごとに違うため、manual_dates.json に手で書く（2026-12-23 追加）",
+      "backfill": false,
+      "about": "韓国の電子部品大手。スマホのカメラが主力で、車載カメラやLiDARなど運転支援用のセンサーを広げています。"
+    },
+    {
+      "id": "002920.SZ",
+      "name": "デサイSV",
+      "name_en": "Desay SV",
+      "market": "INTL",
+      "role": "leader",
+      "industry": "car",
+      "category": "センサー・部品",
+      "lang": "en",
+      "tz": "Asia/Shanghai",
+      "usual_time": "20:00",
+      "ir_url": "https://www.desaysv.com",
+      "sources": [
+        {
+          "url": "https://www.desaysv.com"
+        }
+      ],
+      "manual": true,
+      "manual_reason": "海外の会社で、日付の書き方が会社ごとに違うため、manual_dates.json に手で書く（2026-12-23 追加）",
+      "about": "中国の車載電子機器の大手。エヌビディアの半導体を使った運転支援用のコンピューターを手がけます。"
     }
   ]
 }
