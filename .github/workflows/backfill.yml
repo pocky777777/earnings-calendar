@@ -9,7 +9,7 @@ permissions:
   contents: write
 
 concurrency:
-  group: probe   # 毎晩の更新と同時に書き込まない
+  group: probe-bio   # 毎晩の更新と同時に書き込まない
 
 jobs:
   backfill:
