@@ -3,7 +3,7 @@ from concurrent.futures import ThreadPoolExecutor
 from pathlib import Path
 from PIL import Image,ImageDraw
 UA={"User-Agent":"earnings-news-image-picker/1.0"}
-Q={'ent': ['video game controller', 'game console handheld', 'arcade game machines', 'arcade video game center Japan', 'claw machine crane game', 'computer keyboard gaming', 'esports arena', 'cinema auditorium seats', 'movie theater popcorn', 'film projector', 'movie camera film set', 'film reel', 'clapperboard', 'television studio camera', 'TV remote control', 'television broadcasting antenna tower', 'concert crowd stage lights', 'music festival crowd', 'electric guitar', 'recording studio mixing console', 'microphone stage', 'headphones', 'vinyl record turntable', 'piano keyboard', 'roller coaster', 'ferris wheel amusement park', 'fireworks amusement park', 'Akihabara street', 'manga bookshelf', 'capsule toy gashapon machine', 'plush toys', 'trading cards game', 'toy store shelves', 'karaoke', 'Hollywood sign', 'stadium concert night']}
+Q={'ent': ['arcade games', 'arcade machine', 'video game arcade Japan', 'game center Akihabara', 'claw machine', 'Akihabara', 'cinema seats', 'movie theater', 'cinema interior', 'popcorn', 'film projector', 'television camera', 'television studio', 'television set', 'remote control', 'concert', 'concert lights', 'rock concert', 'music festival', 'electric guitar', 'microphone', 'headphones', 'vinyl record', 'turntable', 'roller coaster', 'theme park', 'fireworks', 'manga', 'anime', 'plush toy', 'stuffed animal', 'playing cards', 'toy shop', 'toy cars', 'karaoke', 'Hollywood Boulevard', 'smartphone game', 'comic books']}
 def find(kq):
     k,q=kq; out=[]
     try:
