@@ -267,6 +267,7 @@ def page_shell(title: str, description: str, canonical: str, body: str, depth: s
       <p>日付は各社のIRページから毎日自動で取得しています。会社のページから読めないときは、Yahoo Finance で確定となっている決算日を使います。会社の都合で変わることがあるので、最終確認は出典でお願いします。投資の助言ではありません。</p>
       <p><a href="{YOUTUBE}" target="_blank" rel="noopener">YouTube「ひとくち決算」</a>で、決算から見る値動きを短い動画で解説しています。</p>
       <p>決算の中身と日本株への影響は<a href="{depth}{section_url("analysis.html", industry)}">決算の解説ページ</a>にまとめています。</p>
+      <p class="footer-links"><a href="{depth}about.html">運営者情報・お問い合わせ</a> ・ <a href="{depth}privacy.html">プライバシーポリシー・免責事項</a></p>
     </div>
   </footer>
 </body>
@@ -905,6 +906,57 @@ def sitemap(company_ids: list[str], lastmod: str, extra: tuple[str, ...] = (), n
     return f'<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n{items}\n</urlset>\n'
 
 
+CONTACT_URL = "https://github.com/pocky777777/earnings-calendar/issues"
+POLICY_DATE = "2026年12月23日"
+
+
+def about_page() -> str:
+    """運営者情報。名前や連絡先などの個人の情報は、本人が決めるまで載せない。"""
+    body = f"""    <nav class="crumbs small" aria-label="現在地"><a href="./">トップ</a> › 運営者情報</nav>
+    <h1>運営者情報・お問い合わせ</h1>
+    <section class="panel note-body">
+      <h2>このサイトについて</h2>
+      <table class="rank-table">
+        <tr><th>サイト名</th><td>{BRAND}</td></tr>
+        <tr><th>URL</th><td><a href="{SITE}">{SITE}</a></td></tr>
+        <tr><th>運営</th><td>ひとくち決算（<a href="{YOUTUBE}" target="_blank" rel="noopener">YouTubeチャンネル</a>）</td></tr>
+        <tr><th>内容</th><td>AI・半導体、自動運転、フィジカルAI（ロボット）、創薬の関連企業について、決算発表日と発表後の株価の動きを日本時間でまとめた無料のカレンダーです。</td></tr>
+        <tr><th>更新</th><td>毎晩、各社のIRページなどから日程を取り直して自動で更新しています。</td></tr>
+      </table>
+      <h2>作った理由</h2>
+      <p>証券会社などの決算カレンダーは、業種ごとに絞り込みにくく、海外の会社の発表が日本時間で何日の何時なのかも分かりにくいと感じていました。気になる分野の決算だけを、日本時間でまとめて見られるようにしたのがこのサイトです。</p>
+      <h2>データの出どころ</h2>
+      <p>決算発表日は各社のIR（投資家向け）ページを第一の出典にしています。会社のページから読み取れないときは、Yahoo Finance などで確定している日付を使い、どちらを使ったかを各ページの出典欄に書いています。会社がまだ日付を出していないものは、前年の同じ時期の発表日から出した「予想」です。</p>
+      <h2>お問い合わせ</h2>
+      <p>日付の誤り、載せてほしい会社、そのほかのご連絡は、<a href="{CONTACT_URL}" target="_blank" rel="noopener">GitHubのお問い合わせ欄（Issues）</a>か、<a href="{YOUTUBE}" target="_blank" rel="noopener">YouTubeチャンネル</a>のコメントからお願いします。</p>
+      <p class="small muted"><a href="privacy.html">プライバシーポリシー・免責事項</a></p>
+    </section>"""
+    return page_shell(f"運営者情報・お問い合わせ｜{BRAND}", f"{BRAND}の運営者情報、データの出どころ、お問い合わせ先です。",
+                      f"{SITE}about.html", body, depth="")
+
+
+def privacy_page() -> str:
+    body = f"""    <nav class="crumbs small" aria-label="現在地"><a href="./">トップ</a> › プライバシーポリシー</nav>
+    <h1>プライバシーポリシー・免責事項</h1>
+    <section class="panel note-body">
+      <h2>アクセス解析について</h2>
+      <p>当サイトでは、Googleによるアクセス解析ツール「Googleアナリティクス」を使っています。Googleアナリティクスは、Cookieを使って閲覧の情報を集めます。集めた情報は個人を特定するものではなく、Googleのプライバシーポリシーに基づいて管理されます。Cookieはブラウザの設定で無効にできます。詳しくは<a href="https://policies.google.com/technologies/partner-sites?hl=ja" target="_blank" rel="noopener">Googleのポリシーと規約</a>をご覧ください。</p>
+      <h2>広告について</h2>
+      <p>当サイトでは、第三者配信の広告サービス（Googleアドセンスなど）を利用することがあります。広告配信事業者は、利用者の興味に合わせた広告を表示するためにCookieを使うことがあります。パーソナライズ広告は<a href="https://adssettings.google.com/" target="_blank" rel="noopener">Googleの広告設定</a>で無効にできます。</p>
+      <h2>お気に入り（★）について</h2>
+      <p>★を付けた会社の一覧は、お使いのブラウザの中（localStorage）だけに保存され、当サイトに送られることはありません。</p>
+      <h2>免責事項</h2>
+      <p>当サイトの情報は、できるだけ正確になるよう努めていますが、正確さや完全さを保証するものではありません。決算発表日は会社の都合で変わることがあるので、最終的な確認は各社の発表でお願いします。当サイトの情報は投資の助言や勧誘ではありません。投資の判断はご自身の責任でお願いします。当サイトの情報を使って生じた損害について、責任を負いかねます。</p>
+      <h2>著作権・リンクについて</h2>
+      <p>当サイトの文章や画像の無断転載はご遠慮ください。リンクはご自由にどうぞ。各社の名称・ロゴは各社の商標です。</p>
+      <h2>改定</h2>
+      <p>このポリシーは、必要に応じて見直すことがあります。（{POLICY_DATE} 制定）</p>
+      <p class="small muted"><a href="about.html">運営者情報・お問い合わせ</a></p>
+    </section>"""
+    return page_shell(f"プライバシーポリシー・免責事項｜{BRAND}", f"{BRAND}のプライバシーポリシー（アクセス解析・広告・Cookie）と免責事項です。",
+                      f"{SITE}privacy.html", body, depth="")
+
+
 def only(data: dict, industry: str) -> dict:
     """その業種の会社だけのデータ。also で載せる会社は、その業種での分野に置きかえる。"""
     ind = next((i for i in data.get("industries") or [] if i["id"] == industry), None)
@@ -1066,6 +1118,10 @@ def build(data: dict, today: date, out: Path = OUT, docs: Path = DOCS, results: 
     if analysis:
         (docs / "analysis.html").write_text(own_analysis("chip"), encoding="utf-8")
         written.append(docs / "analysis.html")
+    for name, make in (("about.html", about_page), ("privacy.html", privacy_page)):
+        (docs / name).write_text(make(), encoding="utf-8")
+        written.append(docs / name)
+        pages.append(name)
     (docs / "sitemap.xml").write_text(sitemap(ids, today.isoformat(), tuple(pages) + (("analysis.html",) if analysis else ()) + tuple(f"flash/{f['company']}-{f['date']}.html" for f in flashes), news_urls(docs)), encoding="utf-8")
     return written
 
