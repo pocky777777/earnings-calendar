@@ -8485,17 +8485,6 @@
    "eps_actual": 296.47,
    "eps_estimate": 305.33
   },
-  "6146|2025-10-30": {
-   "company": "6146",
-   "date": "2025-10-30",
-   "symbol": "6146.T",
-   "base_date": "2025-10-30",
-   "react_date": "2025-10-31",
-   "change": -0.0029,
-   "eps": "miss",
-   "eps_actual": 296.47,
-   "eps_estimate": 305.33
-  },
   "6146|2026-01-21": {
    "company": "6146",
    "date": "2026-01-21",
@@ -21891,15 +21880,6 @@
    "eps_actual": 1.07,
    "eps_estimate": 0.94
   },
-  "CRDO|2026-04-14": {
-   "company": "CRDO",
-   "date": "2026-04-14",
-   "symbol": "CRDO",
-   "base_date": "2026-04-14",
-   "react_date": "2026-04-15",
-   "change": 0.0554,
-   "eps": null
-  },
   "CRDO|2026-06-01": {
    "company": "CRDO",
    "date": "2026-06-01",
@@ -27459,28 +27439,6 @@
    "eps": "miss",
    "eps_actual": 1.93,
    "eps_estimate": 2.08
-  },
-  "KOG.OL|2026-03-23": {
-   "company": "KOG.OL",
-   "date": "2026-03-23",
-   "symbol": "KOG.OL",
-   "base_date": "2026-03-20",
-   "react_date": "2026-03-23",
-   "change": -0.0021,
-   "eps": "beat",
-   "eps_actual": 2.68,
-   "eps_estimate": 2.1
-  },
-  "KOG.OL|2026-05-06": {
-   "company": "KOG.OL",
-   "date": "2026-05-06",
-   "symbol": "KOG.OL",
-   "base_date": "2026-05-05",
-   "react_date": "2026-05-06",
-   "change": 0.0506,
-   "eps": "miss",
-   "eps_actual": 1.29,
-   "eps_estimate": 1.35
   },
   "KOG.OL|2026-07-13": {
    "company": "KOG.OL",
@@ -35026,17 +34984,6 @@
    "eps_actual": 21522.0,
    "eps_estimate": 17822.42
   },
-  "SKHY|2026-04-22": {
-   "company": "SKHY",
-   "date": "2026-04-22",
-   "symbol": "000660.KS",
-   "base_date": "2026-04-21",
-   "react_date": "2026-04-22",
-   "change": -0.0008,
-   "eps": "beat",
-   "eps_actual": 56670.0,
-   "eps_estimate": 40016.55
-  },
   "SKHY|2026-04-23": {
    "company": "SKHY",
    "date": "2026-04-23",
@@ -36429,28 +36376,6 @@
    "eps": "beat",
    "eps_actual": 2.56,
    "eps_estimate": 2.12
-  },
-  "TER|2026-07-29": {
-   "company": "TER",
-   "date": "2026-07-29",
-   "symbol": "TER",
-   "base_date": "2026-07-28",
-   "react_date": "2026-07-29",
-   "change": -0.0039,
-   "eps": "beat",
-   "eps_actual": 2.47,
-   "eps_estimate": 2.05
-  },
-  "TER|2026-10-28": {
-   "company": "TER",
-   "date": "2026-10-28",
-   "symbol": "TER",
-   "base_date": "2026-10-27",
-   "react_date": "2026-10-28",
-   "change": -0.0323,
-   "eps": "beat",
-   "eps_actual": 2.29,
-   "eps_estimate": 2.06
   },
   "TKMS.DE|2026-12-07": {
    "company": "TKMS.DE",

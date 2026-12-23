@@ -15,7 +15,8 @@ STALE = 5     # この日数、自動取得に成功していない会社は、�
 
 
 def todo(companies: list[dict], data: dict, today: date) -> dict[str, list[str]]:
-    out: dict[str, list[str]] = {"自動の手段がない": [], "予想の日が近いのに未確定": [], "自動取得が失敗し続けている": []}
+    out: dict[str, list[str]] = {"自動の手段がない": [], "予想の日が近いのに未確定": [], "自動取得が失敗し続けている": [],
+                                "Yahoo の確定日と違う": []}
     for c in companies:
         mine = [e for e in data["events"] if e["company"] == c["id"] and e["status"] != "done"]
         nxt = min(mine, key=lambda e: e["date"], default=None)
@@ -27,6 +28,8 @@ def todo(companies: list[dict], data: dict, today: date) -> dict[str, list[str]]
                 out["自動の手段がない"].append(name)
         elif not fixed and nxt and date.fromisoformat(nxt["date"]) <= today + timedelta(days=SOON):
             out["予想の日が近いのに未確定"].append(name)
+        if st.get("yahoo_differs"):
+            out["Yahoo の確定日と違う"].append(f"{name}: Yahoo は {st['yahoo_differs']}")
         if st.get("ok") is False:
             last = st.get("last_success")
             if not last or (today - date.fromisoformat(last[:10])).days >= STALE:

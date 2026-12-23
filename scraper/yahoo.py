@@ -62,15 +62,34 @@ def _fits(approx: str, d: date) -> bool:
     return approx == f"{d.month}月{part}"
 
 
+def _confirmed(company: dict, quote: dict) -> date | None:
+    """Yahoo が確定としている日付（見込みなら None）。"""
+    ts = quote.get("earningsTimestampStart") or quote.get("earningsTimestamp")
+    if not ts or quote.get("isEarningsDateEstimate") is not False:
+        return None
+    return datetime.fromtimestamp(ts, timezone.utc).astimezone(ZoneInfo(company["tz"])).date()
+
+
+def conflict(events: list[dict], company: dict, quote: dict, today: date) -> str | None:
+    """サイトの確定日と、同じ決算についての Yahoo の確定日が違うとき、Yahoo の日付を返す。"""
+    d = _confirmed(company, quote)
+    if not d or d < today:
+        return None
+    near = [e for e in events if e["company"] == company["id"] and e["status"] == "confirmed"
+            and abs((date.fromisoformat(e["date"]) - d).days) <= SAME]
+    if not near or any(e["date"] == d.isoformat() or (e.get("approx") and _fits(e["approx"], d)) for e in near):
+        return None
+    return d.isoformat()
+
+
 def apply(events: list[dict], company: dict, quote: dict, today: date, now: str) -> list[dict]:
     cid = company["id"]
     mine = [e for e in events if e["company"] == cid]
     # 前回 Yahoo から入れた予定はいったん外して、今日の答えで入れ直す
     events = [e for e in events if not (e["company"] == cid and e.get("via") == "yahoo" and e["status"] == "confirmed")]
-    ts = quote.get("earningsTimestampStart") or quote.get("earningsTimestamp")
-    if not ts or quote.get("isEarningsDateEstimate") is not False:
+    d = _confirmed(company, quote)
+    if d is None:
         return events
-    d = datetime.fromtimestamp(ts, timezone.utc).astimezone(ZoneInfo(company["tz"])).date()
     if not today - timedelta(days=PAST) <= d <= today + timedelta(days=AHEAD):
         return events
     near = [e for e in events if e["company"] == cid and e["status"] != "estimated"

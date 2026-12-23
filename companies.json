@@ -570,6 +570,8 @@
           "url": "https://investors.teradyne.com/news-events/ir-calendar"
         }
       ],
+      "manual": true,
+      "manual_reason": "会社の予定表は翌朝の電話会議の日で、決算の発表（前日の引け後）より1日遅いため、Yahoo Finance の確定日を使う（2026-12-23 確認）",
       "about": "半導体の検査装置（テスター）の米国大手。アドバンテストの競合で、AIチップ向けのテストの需要が注目されます。",
       "also": {
         "robot": "ロボットをつくる"

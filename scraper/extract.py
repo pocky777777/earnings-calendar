@@ -51,6 +51,12 @@ PAST_HINT = {
     "ja": re.compile(r"発表しました|掲載しました|決算短信〔"),
     "en": re.compile(r"\breports?\b|\bannounce[sd] (?:its )?(?:20\d{2} )?\S*[- ]?quarter|announces financial results", re.I),
 }
+# お知らせの一覧の行。行頭の日付は掲載日で、決算の発表日ではない
+# （NTT「2026年12月23日 更新情報 …決算の発表予定日（2027年2月4日）を掲載しました」、Kudan「2026年12月23日 （訂正）「…決算説明資料」の一部訂正について」）
+NOTICE = {
+    "ja": re.compile(r"訂正|更新情報"),
+    "en": re.compile(r"\b(?:acquisition|merger)\b.*conference call", re.I),   # 買収の説明の電話会議（クレド）
+}
 # (A) でキーワードと日付の間にあってよい言葉。これが無いと別の項目の日付と結び付いてしまう
 CONNECTOR = {
     "ja": re.compile(r"^\s*(?:の?\s*(?:日程|予定日?|日時)\s*)?(?:は|[:：])\s*$"),
@@ -73,7 +79,7 @@ RE_EN = re.compile(
 RE_EN_NUM = re.compile(r"(?<![\d/])(\d{1,2})/(\d{1,2})/(20\d{2})\b")   # 米国式 月/日/年
 # 行頭の年の見出し: 「2026」「2026年」「2026年度 (2026年4月～2027年3月)」。「2026.10.15」は日付なので除く
 RE_YEAR_HEAD = re.compile(r"^(20\d{2})\s*(年度|年)?(?=\s|$|\(|（)")
-RE_TIME_JA = re.compile(r"(\d{1,2})\s*(?:[:：]\s*(\d{2})|時\s*(?:(\d{1,2})\s*分)?)")
+RE_TIME_JA = re.compile(r"(\d{1,2})\s*(?:[:：]\s*(\d{2})|時\s*(?:(\d{1,2})\s*分|(半))?)")
 RE_TIME_EN = re.compile(r"(?<![\d:])(\d{1,2})(?::(\d{2}))?\s*([ap])\.?m\.?", re.I)
 # 日付の行に付いてくるだけの言葉（これ以外が無ければ「日付だけの行」とみなす）
 RE_DATE_LINE_NOISE = re.compile(
@@ -251,7 +257,7 @@ def find_time(text: str, lang: str) -> str | None:
     if lang == "ja":
         m = RE_TIME_JA.search(text)
         if m and int(m[1]) < 24:
-            return f"{int(m[1]):02d}:{(m[2] or m[3] or '0').zfill(2)}"
+            return f"{int(m[1]):02d}:{(m[2] or m[3] or ('30' if m[4] else '0')).zfill(2)}"
         return None
     m = RE_TIME_EN.search(text)
     if not m or int(m[1]) > 12:
@@ -268,7 +274,7 @@ def find_tz(text: str) -> str | None:
 
 
 RE_LABEL_JA = re.compile(
-    r"20\d{2}年\d{1,2}月期\s*(?:第\s*\d\s*四半期|中間期?|通期|本決算|期末)?|20\d{2}年度\s*(?:第\s*\d\s*四半期|通期)?|"
+    r"20\d{2}年\d{1,2}月期\s*(?:（\d{4}年度）|[)）])?\s*(?:第\s*\d\s*四半期|中間期?|通期|本決算|期末)?|20\d{2}年度\s*(?:第\s*\d\s*四半期|通期)?|"
     r"第\s*\d\s*四半期"
 )
 QUARTER_EN = {"first": 1, "second": 2, "third": 3, "fourth": 4}
@@ -277,7 +283,8 @@ QUARTER_EN = {"first": 1, "second": 2, "third": 3, "fourth": 4}
 def find_label(text: str, lang: str) -> str | None:
     if lang == "ja":
         m = RE_LABEL_JA.search(text)
-        return " ".join(m.group(0).split()) if m else None
+        # 「第150期（2027年3月期） 第3四半期」のかっこは外し、四半期まで残す
+        return " ".join(re.sub(r"（\d{4}年度）|[)）]", " ", m.group(0)).split()) if m else None
     # "third quarter of fiscal year 2027" → "Q3 FY2027" / "Q4 2026" / "3Q'26" → "Q3 2026"
     m = re.search(r"\b([1-4])Q'(\d{2})\b", text)
     if m:
@@ -335,7 +342,7 @@ def extract_candidates(lines: list[str], lang: str, today: date,
     out: dict[date, Candidate] = {}
 
     def add(f: Found, text: str, time_text: str, label_text: str, context: str):
-        if not kw.search(text) or ex.search(text):
+        if not kw.search(text) or ex.search(text) or NOTICE[lang].search(text):
             return
         if not (window_days[0] <= (f.date - today).days <= window_days[1]):
             return
@@ -378,11 +385,14 @@ def extract_candidates(lines: list[str], lang: str, today: date,
             continue
         for f, text, time_text, label_text in _pairs_in_line(line, dates, lang):
             add(f, text, time_text, label_text, line)
-    # 決算発表の行があるページでは、その前後1週間の「説明会だけ」の日付は捨てる
-    # （日本マイクロニクスのように説明会を決算発表の翌日に開く会社があるため）
+    # 日本語のページで決算発表の行があるときは、その前後30日の「説明会だけ」の日付は捨てる
+    # （日本マイクロニクスのように説明会を決算発表の翌日に開く会社や、ジェイテクトのように
+    #  「4月下旬 決算発表」「5月中旬 決算説明会」と分けて書く会社があるため）。
+    # 英語のページは1週間（開催のお知らせの掲載日が、電話会議の2〜3週間前に並ぶため）
+    near = 30 if lang == "ja" else 7
     primaries = [c.date for c in out.values() if c.primary]
     result = [c for c in out.values()
-              if c.primary or not any(abs((c.date - p).days) <= 7 for p in primaries)]
+              if c.primary or not any(abs((c.date - p).days) <= near for p in primaries)]
     return sorted(result, key=lambda c: c.date)
 
 

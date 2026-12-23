@@ -114,7 +114,60 @@ def test_todo_lists_only_companies_that_need_a_person():
     data = {"status": {"A": {"ok": False, "last_success": "2026-12-10T00:00:00Z", "message": "HTTP 500"}},
             "events": [{"company": "A", "date": "2027-01-05", "status": "estimated"}, {"company": "H", "date": "2027-03-05", "status": "estimated"}]}
     got = todo([auto, hand], data, TODAY)
-    assert [len(v) for v in got.values()] == [1, 1, 1]
+    assert [len(v) for v in got.values()] == [1, 1, 1, 0]
     data["events"] = [{"company": "A", "date": "2027-01-05", "status": "confirmed"}, {"company": "H", "date": "2027-03-05", "status": "confirmed"}]
     data["status"] = {}
-    assert [len(v) for v in todo([auto, hand], data, TODAY).values()] == [0, 0, 0]
+    assert [len(v) for v in todo([auto, hand], data, TODAY).values()] == [0, 0, 0, 0]
+
+
+# ---- 2026-12-23 の総点検で見つかった読み違い（ページの文は実際のもの） ----
+
+def ja(lines):
+    from scraper.extract import extract_candidates
+    return {c.date.isoformat(): c for c in extract_candidates(lines, "ja", TODAY)}
+
+
+def test_notice_dates_are_not_earnings_dates():
+    ntt = ja(["2026年12月23日 更新情報 2026年度 第3四半期決算の発表予定日（2027年2月4日）を掲載しました",
+              "2027年2月4日（予定） 2026年度 第3四半期決算発表"])
+    assert list(ntt) == ["2027-02-04"]
+    assert ja(["2026年12月23日 （訂正）「2027年３月期 第２四半期決算説明資料」の一部訂正について (1MB）"]) == {}
+
+
+def test_briefing_weeks_after_the_announcement_is_not_an_earnings_date():
+    got = ja(["4月下旬 2027年3月期 決算発表 5月中旬 2027年3月期 決算説明会（アナリスト・機関投資家向け）"])
+    assert [c.approx for c in got.values()] == ["4月下旬"]
+
+
+def test_half_past_and_quarter_after_brackets():
+    c = ja(["2027年02月10日 2027年6月期 第2四半期 決算発表（15時半予定）"])["2027-02-10"]
+    assert c.time == "15:30"
+    c = ja(["1月27日 第150期（2027年3月期） 第3四半期決算発表 ＊15時30分に開示を予定しています"])["2027-01-27"]
+    assert (c.time, c.label) == ("15:30", "2027年3月期 第3四半期")
+
+
+def test_date_too_close_to_last_results_is_dropped_unless_same_as_last_year():
+    from scraper.update import drop_misread
+    c = [Candidate(date=date(2026, 12, 28))]
+    left = ev("2026-12-28", "confirmed")
+    assert drop_misread([ev("2026-02-05"), ev("2026-11-04"), left], CO, c, TODAY) == ([ev("2026-02-05"), ev("2026-11-04")], [])
+    # 前年も同じころに発表していれば残す。人が書いた日付には触らない
+    same = [ev("2025-12-30"), ev("2026-11-04"), left]
+    assert drop_misread(same, CO, c, TODAY) == (same, c)
+    hand = [ev("2026-11-04"), ev("2026-12-28", "confirmed", via="manual")]
+    assert drop_misread(hand, CO, [], TODAY)[0] == hand
+
+
+def test_yahoo_conflict_is_reported():
+    events = [ev("2027-02-03", "confirmed")]
+    assert yahoo.conflict(events, CO, quote(date(2027, 2, 2)), TODAY) == "2027-02-02"
+    assert yahoo.conflict(events, CO, quote(date(2027, 2, 3)), TODAY) is None
+    assert yahoo.conflict(events, CO, quote(date(2027, 2, 2), estimate_flag=True), TODAY) is None
+
+
+def test_estimate_avoids_exchange_holidays():
+    day = update.business_day_on_or_before
+    assert day(date(2027, 2, 9), "Asia/Seoul") == date(2027, 2, 5)         # 旧正月
+    assert day(date(2027, 2, 9), "Asia/Hong_Kong") == date(2027, 2, 5)
+    assert day(date(2027, 1, 11), "Asia/Tokyo") == date(2027, 1, 8)        # 成人の日
+    assert day(date(2027, 1, 18), "America/New_York") == date(2027, 1, 15)  # キング牧師の日

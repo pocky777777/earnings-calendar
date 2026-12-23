@@ -187,13 +187,6 @@
       "source": "https://www.sony.com/ja/SonyInfo/IR/news/IR_Schedule2026_J.pdf"
     },
     {
-      "company": "6902",
-      "date": "2027-01-26",
-      "label": "2027年3月期 第3四半期",
-      "approx": "1月下旬",
-      "source": "https://www.denso.com/jp/ja/about-us/investors/"
-    },
-    {
       "company": "4667",
       "date": "2026-02-12",
       "label": "2026年3月期 第3四半期",
@@ -3591,6 +3584,61 @@
       "company": "VSNT",
       "date": "2026-03-03",
       "source": "https://www.businesswire.com/news/home/20260303426085/en"
+    },
+    {
+      "company": "6902",
+      "date": "2027-02-02",
+      "time": "11:20",
+      "label": "2027年3月期 第3四半期",
+      "source": "https://www.denso.com/jp/ja/investors/ir-calendar"
+    },
+    {
+      "company": "7721",
+      "date": "2027-02-05",
+      "label": "2027年3月期 第3四半期",
+      "source": "https://www.tokyokeiki.jp/ir/"
+    },
+    {
+      "company": "PRY.MI",
+      "date": "2027-03-04",
+      "label": "2026年 通期",
+      "source": "https://www.prysmian.com/sites/www.prysmian.com/files/media/documents/PR_2026-10-29_Prysmian_Calendar%20of%20Corporate%20Events%202027_ENG.pdf"
+    },
+    {
+      "company": "IBE.MC",
+      "date": "2027-02-24",
+      "label": "2026年 通期",
+      "source": "https://www.iberdrola.com/calendar"
+    },
+    {
+      "company": "LONN.SW",
+      "date": "2027-01-27",
+      "label": "2026年 通期",
+      "source": "https://www.lonza.com/investor-relations/agenda-and-events"
+    },
+    {
+      "company": "TER",
+      "date": "2026-07-28",
+      "label": "Q2 2026",
+      "source": "https://investors.teradyne.com/"
+    },
+    {
+      "company": "TER",
+      "date": "2026-10-27",
+      "label": "Q3 2026",
+      "source": "https://www.sec.gov/Archives/edgar/data/0000097210/000119312526434981/ter-ex99_1.htm"
+    },
+    {
+      "company": "KOG.OL",
+      "date": "2026-02-06",
+      "label": "2025年 第4四半期",
+      "source": "https://www.kongsberg.com/news/news-archive/2026/q4-2025/"
+    },
+    {
+      "company": "KOG.OL",
+      "date": "2026-05-07",
+      "label": "2026年 第1四半期",
+      "source": "https://www.kongsberg.com/zh-hans/investor-relations/financial-calendar"
     }
   ]
 }
