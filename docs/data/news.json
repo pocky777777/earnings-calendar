@@ -1,7 +1,7 @@
 {
  "cursor": {
-  "en": "2026-12-23T17:15:00Z",
-  "ja": "2026-12-23T17:00:00Z"
+  "en": "2026-12-23T19:00:00Z",
+  "ja": "2026-12-23T18:45:00Z"
  },
  "items": [
   {
@@ -3179,7 +3179,76 @@
    ],
    "seen": "2026-12-23T16:45:00Z",
    "others": []
+  },
+  {
+   "title": "SpaceX Stock: Elon Musk Will Fuel Most Of Nvidia's Growth In 2027",
+   "url": "https://www.investors.com:443/news/technology/spacex-stock-elon-musk-fuel-most-of-nvidia-growth-in-2027/",
+   "source": "Investor's Business Daily",
+   "lang": "en",
+   "topic": "株価・決算",
+   "companies": [
+    "NVDA",
+    "SPCX"
+   ],
+   "seen": "2026-12-23T17:30:00Z",
+   "others": []
+  },
+  {
+   "title": "Chinese firms signed deals for over $512 million of restricted Nvidia chips from 2023 to 2026 — public stock exchange filings reveal continued demand for AI chips despite export controls",
+   "url": "https://www.tomshardware.com/tech-industry/policy/chinese-firms-signed-deals-for-over-usd512-million-of-restricted-nvidia-chips-from-2023-to-2026-public-stock-exchange-filings-reveal-continued-demand-for-ai-chips-despite-export-controls",
+   "source": "Tom's Hardware",
+   "lang": "en",
+   "topic": "規制・政策",
+   "companies": [
+    "NVDA"
+   ],
+   "seen": "2026-12-23T17:30:00Z",
+   "others": []
+  },
+  {
+   "title": "Nvidia App reportedly rewrites one 5.3MB file about 30,000 times after a single screenshot — Windows logged nearly 7 terabytes of overlay writes in seven weeks",
+   "url": "https://www.tomshardware.com/pc-components/gpu-drivers/nvidia-app-reportedly-rewrites-one-5-3mb-file-about-30-000-times-after-a-single-screenshot-windows-logged-nearly-7-terabytes-of-overlay-writes-in-seven-weeks",
+   "source": "Tom's Hardware",
+   "lang": "en",
+   "topic": "製品・企業",
+   "companies": [
+    "NVDA"
+   ],
+   "seen": "2026-12-23T17:30:00Z",
+   "others": []
+  },
+  {
+   "title": "US chip curbs' impact on Taiwan limited: Stan Shih",
+   "url": "https://www.taipeitimes.com/News/biz/archives/2026/12/24/2003869988",
+   "source": "Taipei Times",
+   "lang": "en",
+   "topic": "規制・政策",
+   "companies": [],
+   "seen": "2026-12-23T18:30:00Z",
+   "others": []
+  },
+  {
+   "title": "Chip crunch expected to worsen in 2027 as Trump warns of \"large-scale trade war\"",
+   "url": "https://arstechnica.com/tech-policy/2026/12/chip-crunch-expected-to-worsen-in-2027-as-trump-warns-of-large-scale-trade-war/",
+   "source": "Ars Technica",
+   "lang": "en",
+   "topic": "規制・政策",
+   "companies": [],
+   "seen": "2026-12-23T18:30:00Z",
+   "others": []
+  },
+  {
+   "title": "Carnegie Mellon's FlashCUA Turns Qwen4-35B Into A Real-Time Computer-Use Agent On A Single NVIDIA B300, Up To 2x Faster Than OpenAI's Skydive",
+   "url": "https://wccftech.com/cmu-flashcua-qwen4-35b-real-time-computer-use-agent-openai-skydive/",
+   "source": "Wccftech",
+   "lang": "en",
+   "topic": "製品・企業",
+   "companies": [
+    "NVDA"
+   ],
+   "seen": "2026-12-23T19:00:00Z",
+   "others": []
   }
  ],
- "generated_at": "2026-12-23T17:14:23Z"
+ "generated_at": "2026-12-23T19:00:30Z"
 }

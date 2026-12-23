@@ -1,7 +1,7 @@
 {
  "cursor": {
-  "en": "2026-12-23T17:15:00Z",
-  "ja": "2026-12-23T17:00:00Z"
+  "en": "2026-12-23T19:00:00Z",
+  "ja": "2026-12-23T18:45:00Z"
  },
  "items": [
   {
@@ -642,7 +642,32 @@
    "companies": [],
    "seen": "2026-12-23T16:45:00Z",
    "others": []
+  },
+  {
+   "title": "SpaceX Stock: Elon Musk Will Fuel Most Of Nvidia's Growth In 2027",
+   "url": "https://www.investors.com:443/news/technology/spacex-stock-elon-musk-fuel-most-of-nvidia-growth-in-2027/",
+   "source": "Investor's Business Daily",
+   "lang": "en",
+   "topic": "株価・決算",
+   "companies": [
+    "NVDA",
+    "SPCX"
+   ],
+   "seen": "2026-12-23T17:30:00Z",
+   "others": []
+  },
+  {
+   "title": "SpaceX nails first double catch of Starship",
+   "url": "https://www.taipeitimes.com/News/world/archives/2026/12/24/2003870037",
+   "source": "Taipei Times",
+   "lang": "en",
+   "topic": "ロケット・打ち上げ",
+   "companies": [
+    "SPCX"
+   ],
+   "seen": "2026-12-23T18:30:00Z",
+   "others": []
   }
  ],
- "generated_at": "2026-12-23T17:14:34Z"
+ "generated_at": "2026-12-23T19:00:42Z"
 }
