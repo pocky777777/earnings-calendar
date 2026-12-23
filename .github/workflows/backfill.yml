@@ -19,7 +19,15 @@ jobs:
       - uses: actions/setup-python@v5
         with: { python-version: "3.12" }
       - run: pip install -r requirements.txt
-      - run: timeout 500 python -m scripts.probe_car
       - run: |
+          pip install -q -r requirements.txt pillow beautifulsoup4 || true
+          python -m playwright install --with-deps chromium > /dev/null 2>&1 || true
+          cp scripts/ir.json /tmp/ir.json; rm -rf probe_out; mkdir probe_out
+          for k in 0 1 2 3; do timeout 800 python -m scripts.probe_ir $k 4 > probe_out/irlog$k.txt 2>&1 & done
+          timeout 800 python -m scripts.probe_yf > probe_out/yflog.txt 2>&1 &
+          timeout 850 python -m scripts.probe_car > probe_out/carlog.txt 2>&1 &
+          wait
+      - if: always()
+        run: |
           git config user.name x; git config user.email x@users.noreply.github.com
           git add probe_out; git commit -qm out; git push

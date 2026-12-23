@@ -9,7 +9,12 @@ Q={"car":["Waymo self-driving car","Waymo Jaguar","robotaxi","autonomous bus shu
 def find(kq):
     k,q=kq; out=[]
     try:
-        j=requests.get("https://commons.wikimedia.org/w/api.php",headers=UA,timeout=30,params=dict(action="query",format="json",generator="search",gsrnamespace=6,gsrlimit=40,gsrsearch=q+' filetype:bitmap haslicense:unrestricted',prop="imageinfo",iiprop="url|extmetadata|size",iiurlwidth=640)).json()
+        import time
+        for t in range(5):
+            resp=requests.get("https://commons.wikimedia.org/w/api.php",headers=UA,timeout=30,params=dict(action="query",format="json",generator="search",gsrnamespace=6,gsrlimit=40,gsrsearch=q+' filetype:bitmap haslicense:unrestricted',prop="imageinfo",iiprop="url|extmetadata|size",iiurlwidth=640))
+            if resp.ok and 'json' in resp.headers.get('content-type',''): break
+            w=int(resp.headers.get('retry-after') or 15*(t+1)); print('WAIT',resp.status_code,w,flush=True); time.sleep(min(w,90))
+        j=resp.json()
         for p in sorted(j.get("query",{}).get("pages",{}).values(),key=lambda p:p["index"]):
             i=p["imageinfo"][0]; m=i["extmetadata"]; l=m.get("LicenseShortName",{}).get("value","")
             if not re.search(r"CC0|public domain",l,re.I) or i["width"]<800: continue
@@ -18,13 +23,16 @@ def find(kq):
     except Exception as e: print("ERR",q,e)
     return out
 qs=[(k,q) for k in Q for q in Q[k]]
-with ThreadPoolExecutor(3) as p: L=[x for r in p.map(find,qs) for x in r]
+import time
+L=[]
+for kq in qs: L+=find(kq); time.sleep(2.5)
 seen=set(); L=[x for x in L if not(x["source"] in seen or seen.add(x["source"]))]
 def dl(x):
     try:
         r=requests.get(x["thumb"],headers=UA,timeout=30); im=Image.open(io.BytesIO(r.content)).convert("RGB"); w,h=im.size; t=min(w/3,h/2); im=im.crop((int(w/2-t*1.5),int(h/2-t),int(w/2+t*1.5),int(h/2+t))).resize((288,192),Image.LANCZOS); return im
     except Exception as e: return None
-with ThreadPoolExecutor(3) as p: I=list(p.map(dl,L))
+I=[]
+for x in L: I.append(dl(x)); time.sleep(.7)
 o=Path("probe_out"); o.mkdir(exist_ok=True); n=0; keep=[]
 for x,im in zip(L,I):
     if im is None: continue
@@ -35,9 +43,3 @@ for s in range(0,n,48):
     sh.save(o/f"sheet{s//48}.jpg",quality=80)
 (o/"list.json").write_text(json.dumps([x for x,_ in keep],ensure_ascii=False,indent=0))
 print("IMGS",n)
-T={}
-for c in json.load(open("companies.json"))["companies"]:
-    if c["market"]!="JP": continue
-    try: T[c["id"]]=[t.tz_convert("Asia/Tokyo").strftime("%Y-%m-%d %H:%M") for t in yf.Ticker(c["id"]+".T").get_earnings_dates(limit=10).index]
-    except Exception as e: T[c["id"]]=str(e)[:60]
-(o/"times.json").write_text(json.dumps(T,ensure_ascii=False))
