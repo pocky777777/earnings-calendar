@@ -1,0 +1,151 @@
+{
+ "date": "2026-12-23",
+ "items": [
+  {
+   "title": "原発再稼働でも東電なぜ営業赤字？いつ黒字になるか聞いてみた",
+   "url": "https://mainichi.jp/premier/business/articles/20261222/biz/00m/020/011000c",
+   "source": "毎日新聞",
+   "lang": "ja",
+   "topic": "原子力・核融合",
+   "companies": [
+    "9501"
+   ],
+   "seen": "2026-12-23T05:15:00Z",
+   "others": []
+  },
+  {
+   "title": "北海道―本州の海底送電網、整備費5.7兆円に膨張 従来の約3倍",
+   "url": "https://www.nikkei.com/article/DGXZQOUC230TT0T21C26A2000000/",
+   "source": "日本経済新聞",
+   "lang": "ja",
+   "topic": "送電網・設備",
+   "companies": [],
+   "seen": "2026-12-23T04:45:00Z",
+   "others": []
+  },
+  {
+   "title": "浜岡原発の審査凍結、データセンター立地に影 電源余力みえにくく",
+   "url": "https://www.nikkei.com/article/DGXZQOUA21ADW0R21C26A2000000/",
+   "source": "日本経済新聞",
+   "lang": "ja",
+   "topic": "原子力・核融合",
+   "companies": [],
+   "seen": "2026-12-23T04:00:00Z",
+   "others": []
+  },
+  {
+   "title": "浜岡原発３基、停止長期化へ 審査見送り、再稼働一層不透明に―データ不正、追加検査決定・規制委：時事ドットコム",
+   "url": "https://www.jiji.com/jc/article?k=2026122300153&g=eco",
+   "source": "時事通信",
+   "lang": "ja",
+   "topic": "原子力・核融合",
+   "companies": [],
+   "seen": "2026-12-23T02:30:00Z",
+   "others": []
+  },
+  {
+   "title": "Oil prices jump 3% on escalating Middle East attacks",
+   "url": "https://www.koreatimes.co.kr/world/20261223/oil-prices-jump-3-on-escalating-middle-east-attacks",
+   "source": "The Korea Times",
+   "lang": "en",
+   "topic": "石油・ガス",
+   "companies": [],
+   "seen": "2026-12-23T00:15:00Z",
+   "others": [
+    "The Business Times"
+   ]
+  },
+  {
+   "title": "金融・不動産、インフラ投資拡大 続くＡＩ需要、ＤＣや蓄電池照準：時事ドットコム",
+   "url": "https://www.jiji.com/jc/article?k=2026122200844&g=eco",
+   "source": "時事通信",
+   "lang": "ja",
+   "topic": "再エネ・蓄電池",
+   "companies": [],
+   "seen": "2026-12-23T00:00:00Z",
+   "others": []
+  },
+  {
+   "title": "Energy costs: Share Energy to increase electricity prices by 21%",
+   "url": "https://www.bbc.co.uk/news/articles/cxm224ey379lo",
+   "source": "BBC",
+   "lang": "en",
+   "topic": "株価・決算",
+   "companies": [],
+   "seen": "2026-12-22T22:15:00Z",
+   "others": []
+  },
+  {
+   "title": "NY商品、原油上昇 中東懸念が根強く 金は続落",
+   "url": "https://www.nikkei.com/article/DGXZQOFL22CTA0S6A221C2000000/",
+   "source": "日本経済新聞",
+   "lang": "ja",
+   "topic": "石油・ガス",
+   "companies": [],
+   "seen": "2026-12-22T21:30:00Z",
+   "others": []
+  },
+  {
+   "title": "Rising Oil Prices, Treasury Yields Stall S&P 500 Santa Rally",
+   "url": "https://www.investors.com:443/news/oil-prices-treasury-yields-stall-sp-500-santa-rally/",
+   "source": "Investor's Business Daily",
+   "lang": "en",
+   "topic": "石油・ガス",
+   "companies": [],
+   "seen": "2026-12-22T18:00:00Z",
+   "others": []
+  }
+ ],
+ "digest": {
+  "updated_at": "2026-12-23T07:15:00Z",
+  "points": [
+   {
+    "title": "米最大の送電網PJM、電力の確保が目標に1.6万メガワット届かず",
+    "body": "米東部13州などの送電網をまとめるPJMが22日、2029年6月からの1年に使う発電能力の入札の結果を発表しました。値段は上限の1日1メガワットあたり337.83ドルで決まり、必要な量に16,313メガワット足りませんでした。不足は前の2回の倍以上です。需要の伸びの大半はデータセンターです。発電会社のビストラは12,529メガワットを落札しました。",
+    "companies": [
+     "VST",
+     "CEG",
+     "TLN"
+    ],
+    "links": [
+     {
+      "source": "mgrid",
+      "url": "https://mgrid.org/2026/12/22/pjms-2029-2030-capacity-auction-clears-at-the-337-83-cap-and-falls-16313-mw-short-of-its-reliability-requirement/"
+     },
+     {
+      "source": "ビストラの開示（米SEC）",
+      "url": "https://www.sec.gov/Archives/edgar/data/1692819/000114036126049274/ef20088413_8k.htm"
+     }
+    ]
+   },
+   {
+    "title": "ビストラとXエナジー、既存の原発の隣に小型原子炉12基を計画",
+    "body": "米発電大手のビストラと、アマゾンが出資するXエナジーが21日、ペンシルベニア州のビーバーバレー原発に小型原子炉を建てる計画で合意しました。最大12基、合わせて960メガワットです。実現すれば、アマゾンが長期の契約で電気を買います。",
+    "companies": [
+     "VST",
+     "XE",
+     "AMZN"
+    ],
+    "links": [
+     {
+      "source": "BNN Bloomberg",
+      "url": "https://www.bnnbloomberg.ca/business/company-news/2026/12/21/vistra-amazon-backed-x-energy-sign-agreement-on-proposed-us-nuclear-project/"
+     }
+    ]
+   },
+   {
+    "title": "浜岡原発のデータ不正、規制委が追加検査を決定",
+    "body": "原子力規制委員会は23日、中部電力が浜岡原発の審査でデータを改ざんしていた問題で、追加の検査をすると決めました。改善が確かめられるまで、再稼働に必要な審査はしません。",
+    "companies": [
+     "9502"
+    ],
+    "links": [
+     {
+      "source": "NHK",
+      "url": "https://news.web.nhk/newsweb/na/nd-20261223de96151"
+     }
+    ]
+   }
+  ]
+ }
+}
