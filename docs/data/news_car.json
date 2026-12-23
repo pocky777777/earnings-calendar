@@ -1,7 +1,7 @@
 {
  "cursor": {
-  "en": "2026-12-23T21:00:00Z",
-  "ja": "2026-12-23T20:45:00Z"
+  "en": "2026-12-23T21:45:00Z",
+  "ja": "2026-12-23T21:30:00Z"
  },
  "items": [
   {
@@ -110,7 +110,19 @@
    ],
    "seen": "2026-12-23T16:45:00Z",
    "others": []
+  },
+  {
+   "title": "Tesla delivers its first Cybercab to a private customer",
+   "url": "https://techcrunch.com/2026/12/23/tesla-delivers-its-first-cybercab-to-a-private-customer/",
+   "source": "TechCrunch",
+   "lang": "en",
+   "topic": "無人タクシー・バス",
+   "companies": [
+    "TSLA"
+   ],
+   "seen": "2026-12-23T21:15:00Z",
+   "others": []
   }
  ],
- "generated_at": "2026-12-23T21:01:00Z"
+ "generated_at": "2026-12-23T21:44:37Z"
 }

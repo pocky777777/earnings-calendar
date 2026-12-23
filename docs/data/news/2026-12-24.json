@@ -9,7 +9,9 @@
    "topic": "製品・企業",
    "companies": [],
    "seen": "2026-12-23T21:00:00Z",
-   "others": []
+   "others": [],
+   "ja": "［社説］韓国の半導体のジレンマ",
+   "imp": 1
   },
   {
    "title": "Nvidia appoints interim crisis team for the next time something goes Huang",
@@ -21,7 +23,9 @@
     "NVDA"
    ],
    "seen": "2026-12-23T20:45:00Z",
-   "others": []
+   "others": [],
+   "ja": "エヌビディア、次の危機に備えて暫定チームを任命",
+   "imp": 1
   },
   {
    "title": "Why the S&P 500 and Nvidia could be headed for new lows",
@@ -33,7 +37,9 @@
     "NVDA"
    ],
    "seen": "2026-12-23T19:45:00Z",
-   "others": []
+   "others": [],
+   "ja": "S&P500とエヌビディアが新たな安値に向かうかもしれない理由（論評）",
+   "imp": 1
   },
   {
    "title": "China weighs broader rare earth export curbs in showdown over US chip bill, sources say",
@@ -43,7 +49,9 @@
    "topic": "規制・政策",
    "companies": [],
    "seen": "2026-12-23T19:30:00Z",
-   "others": []
+   "others": [],
+   "ja": "中国、レアアースの輸出規制の拡大を検討 米国の半導体法案をめぐる対立で 関係者",
+   "imp": 2
   },
   {
    "title": "S&P downgrades Nvidia rating over Huang scandal",
@@ -55,7 +63,9 @@
     "NVDA"
    ],
    "seen": "2026-12-23T19:30:00Z",
-   "others": []
+   "others": [],
+   "ja": "S&P、エヌビディアを格下げ フアン氏の問題をめぐり",
+   "imp": 1
   },
   {
    "title": "Nvidia and CoreWeave 'too cheap to ignore' says Altimeter's Gerstner",
@@ -68,7 +78,9 @@
     "CRWV"
    ],
    "seen": "2026-12-23T19:15:00Z",
-   "others": []
+   "others": [],
+   "ja": "エヌビディアとコアウィーブは「無視できないほど安い」 アルティメーターのガースナー氏",
+   "imp": 1
   },
   {
    "title": "Carnegie Mellon's FlashCUA Turns Qwen4-35B Into A Real-Time Computer-Use Agent On A Single NVIDIA B300, Up To 2x Faster Than OpenAI's Skydive",
@@ -80,7 +92,9 @@
     "NVDA"
    ],
    "seen": "2026-12-23T19:00:00Z",
-   "others": []
+   "others": [],
+   "ja": "カーネギーメロン大の「FlashCUA」、エヌビディアB300 1個でPCを操作するAIを実時間で動かす",
+   "imp": 1
   },
   {
    "title": "US chip curbs' impact on Taiwan limited: Stan Shih",
@@ -90,7 +104,9 @@
    "topic": "規制・政策",
    "companies": [],
    "seen": "2026-12-23T18:30:00Z",
-   "others": []
+   "others": [],
+   "ja": "米国の半導体規制が台湾に与える影響は限定的 スタン・シー氏",
+   "imp": 2
   },
   {
    "title": "Chip crunch expected to worsen in 2027 as Trump warns of \"large-scale trade war\"",
@@ -100,7 +116,9 @@
    "topic": "規制・政策",
    "companies": [],
    "seen": "2026-12-23T18:30:00Z",
-   "others": []
+   "others": [],
+   "ja": "半導体不足、2027年に悪化の見通し トランプ氏は「大規模な貿易戦争」を警告",
+   "imp": 2
   },
   {
    "title": "Chinese firms signed deals for over $512 million of restricted Nvidia chips from 2023 to 2026 — public stock exchange filings reveal continued demand for AI chips despite export controls",
@@ -112,7 +130,9 @@
     "NVDA"
    ],
    "seen": "2026-12-23T17:30:00Z",
-   "others": []
+   "others": [],
+   "ja": "中国企業、2023〜2026年に規制対象のエヌビディア製半導体を5億1200万ドル超契約 証券取引所の開示資料で判明",
+   "imp": 2
   },
   {
    "title": "Nvidia App reportedly rewrites one 5.3MB file about 30,000 times after a single screenshot — Windows logged nearly 7 terabytes of overlay writes in seven weeks",
@@ -124,7 +144,9 @@
     "NVDA"
    ],
    "seen": "2026-12-23T17:30:00Z",
-   "others": []
+   "others": [],
+   "ja": "エヌビディアのアプリ、1枚のスクリーンショットのあと5.3MBのファイルを約3万回書き直しか 7週間で7テラバイト近い書き込み",
+   "imp": 1
   },
   {
    "title": "SpaceX Stock: Elon Musk Will Fuel Most Of Nvidia's Growth In 2027",
@@ -137,7 +159,9 @@
     "SPCX"
    ],
    "seen": "2026-12-23T17:30:00Z",
-   "others": []
+   "others": [],
+   "ja": "スペースX株：マスク氏が2027年のエヌビディアの成長の大半を支えるとの見方",
+   "imp": 1
   },
   {
    "title": "Samsung's semiconductor employees get a 100% bonus on base salary for H2 2026 alongside $340,000 payouts — previous bonus payouts reduced productivity in other Samsung Electronics divisions",
@@ -149,7 +173,9 @@
     "005930.KS"
    ],
    "seen": "2026-12-23T16:45:00Z",
-   "others": []
+   "others": [],
+   "ja": "サムスンの半導体部門の社員、2026年下半期に基本給の100%の賞与 34万ドルの支給も",
+   "imp": 1
   },
   {
    "title": "Power grid bottlenecks are already slowing China's massive 34-gigawatt AI data center buildout in Inner Mongolia — substation lags threaten goals despite 300 gigawatts of power capacity",
@@ -159,7 +185,9 @@
    "topic": "データセンター・電力",
    "companies": [],
    "seen": "2026-12-23T16:45:00Z",
-   "others": []
+   "others": [],
+   "ja": "送電網の詰まりが中国・内モンゴルの34ギガワットのAIデータセンター建設を遅らせる 変電所の整備が追いつかず",
+   "imp": 2
   },
   {
    "title": "Custom AI chips projected to outsell GPUs in 2027 — how AI agents threaten Nvidia's CUDA moat, why hyperscalers are building their own silicon, and the risk of going custom",
@@ -171,7 +199,9 @@
     "NVDA"
    ],
    "seen": "2026-12-23T16:45:00Z",
-   "others": []
+   "others": [],
+   "ja": "独自開発のAI半導体、2027年にGPUの販売を上回る見通し エヌビディアの「CUDA」の強みを脅かすAIエージェント",
+   "imp": 2
   },
   {
    "title": "Latest SteamOS preview makes Nvidia GPUs workable at last — near-stable support comes with the caveat of an awkward installation process",
@@ -183,7 +213,9 @@
     "NVDA"
    ],
    "seen": "2026-12-23T16:45:00Z",
-   "others": []
+   "others": [],
+   "ja": "SteamOSの最新の試験版、エヌビディアのGPUがようやく実用的に ただし導入の手順は面倒",
+   "imp": 1
   },
   {
    "title": "Kioxia is teaching off-the-shelf SSDs to self-heal at up to 150°C in orbit — Japan-backed project targets orbiting data centers and cosmic ray resilience",
@@ -195,7 +227,9 @@
     "285A"
    ],
    "seen": "2026-12-23T16:45:00Z",
-   "others": []
+   "others": [],
+   "ja": "キオクシア、市販SSDを軌道上で最大150度に熱して自己修復させる研究 日本が支援、宇宙のデータセンターをめざす",
+   "imp": 2
   },
   {
    "title": "Community-made NoExcuse mod brings 6x ML multi-frame generation and RX 9000 upscaling to AMD RX 6000 and 7000 GPUs — works on RX 9000 cards too",
@@ -207,7 +241,9 @@
     "AMD"
    ],
    "seen": "2026-12-23T16:45:00Z",
-   "others": []
+   "others": [],
+   "ja": "有志が作った改造ソフト「NoExcuse」、AMDのRX 6000・7000にマルチフレーム生成とRX 9000の高画質化機能をもたらす",
+   "imp": 1
   },
   {
    "title": "Chip Stocks: Trump Signals Opposition To AI Chips Bill",
@@ -217,7 +253,9 @@
    "topic": "規制・政策",
    "companies": [],
    "seen": "2026-12-23T16:15:00Z",
-   "others": []
+   "others": [],
+   "ja": "半導体株：トランプ氏、AI半導体法案への反対を示唆",
+   "imp": 2
   },
   {
    "title": "Trump warns AI chip export curbs could spark 'large-scale trade war and worse'",
@@ -227,7 +265,9 @@
    "topic": "規制・政策",
    "companies": [],
    "seen": "2026-12-23T16:00:00Z",
-   "others": []
+   "others": [],
+   "ja": "トランプ氏、AI半導体の輸出規制は「大規模な貿易戦争、さらに悪い事態」を招くおそれと警告",
+   "imp": 2
   },
   {
    "title": "Cancelled Nvidia orders spark glut in secondhand AI chip market",
@@ -239,7 +279,9 @@
     "NVDA"
    ],
    "seen": "2026-12-23T15:00:00Z",
-   "others": []
+   "others": [],
+   "ja": "エヌビディアへの注文の取り消しで、AI半導体の中古市場がだぶつく",
+   "imp": 2
   },
   {
    "title": "US chip blacklist widens to second-tier firms",
@@ -249,7 +291,9 @@
    "topic": "規制・政策",
    "companies": [],
    "seen": "2026-12-23T15:00:00Z",
-   "others": []
+   "others": [],
+   "ja": "米国の半導体の取引制限リスト、2番手の企業にも拡大",
+   "imp": 2
   },
   {
    "title": "Japan chip firms hit by US export controls bill",
@@ -259,7 +303,9 @@
    "topic": "規制・政策",
    "companies": [],
    "seen": "2026-12-23T15:00:00Z",
-   "others": []
+   "others": [],
+   "ja": "日本の半導体企業、米国の輸出規制法案で打撃",
+   "imp": 2
   },
   {
    "title": "Stocks making the biggest moves Wednesday: Rare earth miners, AI chipmakers, Anthropic & more",
@@ -271,7 +317,78 @@
     "ANT"
    ],
    "seen": "2026-12-23T15:00:00Z",
-   "others": []
+   "others": [],
+   "ja": "水曜に大きく動いた株：レアアース採掘、AI半導体、アンソロピックなど",
+   "imp": 1
   }
- ]
+ ],
+ "digest": {
+  "updated_at": "2026-12-23T21:44:15Z",
+  "points": [
+   {
+    "title": "米中、貿易の休戦を来年7月10日まで6か月延長",
+    "body": "米国のベッセント財務長官とグリア通商代表が23日、1月10日に切れる予定だった中国との貿易の休戦を延ばすと発表しました。中国によるレアアースの輸出規制の停止も続きます。半導体の輸出規制法案への報復が心配されていたなかでの発表で、レアアース関連株は上げ幅を縮めました。",
+    "companies": [
+     "NVDA"
+    ],
+    "links": [
+     {
+      "source": "MLQ.ai",
+      "url": "https://mlq.ai/news/us-and-china-extend-their-trade-truce-by-six-months-to-july-10/"
+     },
+     {
+      "source": "StockTitan",
+      "url": "https://www.stocktitan.net/articles/stock-market-today-live-december-23-2026"
+     }
+    ]
+   },
+   {
+    "title": "米国株は反発、エヌビディアが4.4%上昇",
+    "body": "23日の米国株は、前日に売られた半導体株を中心に買い戻されました。S&P500に連動するETFは0.8%、ナスダック100のETFは1.2%の上昇です。エヌビディアは4.4%上がり、前日の下げをほぼ取り戻しました。半導体株のETFは1.8%高で、前日の4.7%安に比べると戻りは一部です。",
+    "companies": [
+     "NVDA"
+    ],
+    "links": [
+     {
+      "source": "StockTitan",
+      "url": "https://www.stocktitan.net/articles/stock-market-today-live-december-23-2026"
+     }
+    ]
+   },
+   {
+    "title": "トランプ大統領、半導体の輸出規制法案は「貿易戦争を招く」と警告",
+    "body": "トランプ大統領は米紙の取材に、議会が可決した法案が大規模な貿易戦争につながるおそれがあると話し、拒否権を使う可能性が出てきました。判断の期限は年末ごろです。法案は両院とも全会一致で通っており、拒否権を覆せる票数がありますが、今の議会の会期は残りわずかです。",
+    "companies": [
+     "NVDA",
+     "AMD",
+     "ASML"
+    ],
+    "links": [
+     {
+      "source": "Axios",
+      "url": "https://www.axios.com/2026/12/23/trump-china-chips-veto"
+     },
+     {
+      "source": "Quartz",
+      "url": "https://qz.com/trump-warns-ai-chip-export-bill-trade-war-122326"
+     }
+    ]
+   },
+   {
+    "title": "赤沢経産相、米国の半導体規制に懸念 日本の装置各社にも影響",
+    "body": "赤沢経済産業相が、米国の法案は他国が輸出管理を自分で決める権利を損なうおそれがあると述べました。成立すると、日本などの同盟国は150日以内に規制をそろえるよう求められます。東京エレクトロンとSCREEN、KOKUSAI ELECTRICは、売上の3分の1以上を中国が占めています。",
+    "companies": [
+     "8035",
+     "7735",
+     "6525"
+    ],
+    "links": [
+     {
+      "source": "The Inference",
+      "url": "https://theinference.org/article/japan-pushes-back-on-us-chip-curbs-as-the-match-act-s-150-day-clock-starts"
+     }
+    ]
+   }
+  ]
+ }
 }
