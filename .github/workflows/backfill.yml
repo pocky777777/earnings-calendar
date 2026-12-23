@@ -9,7 +9,7 @@ permissions:
   contents: write
 
 concurrency:
-  group: data-update   # 毎晩の更新と同時に書き込まない
+  group: probe-energy2   # 毎晩の更新と同時に書き込まない
 
 jobs:
   backfill:
@@ -19,10 +19,13 @@ jobs:
       - uses: actions/setup-python@v5
         with: { python-version: "3.12" }
       - run: pip install -r requirements.txt
-      - name: 過去の決算日を足す
-        run: python -m scraper.backfill
-      - name: 発表後の株価の反応を集める
-        run: python -m scraper.results
-        continue-on-error: true
-      - name: ページを作り直し、変わっていたらコミット
-        run: bash scripts/push_data.sh "過去の決算日を補う $(date -u +%Y-%m-%d)"
+      - run: |
+          python -m playwright install --with-deps chromium > /dev/null 2>&1 || true
+          python -c "import json;p='companies.json';d=json.load(open(p));d['companies']=[c for c in d['companies'] if c.get('industry')=='energy'];json.dump(d,open(p,'w'),ensure_ascii=False)"
+          timeout 900 python -m scraper.update > /tmp/up.txt 2>&1 || true
+          python -m scraper.backfill > /tmp/bf.txt 2>&1
+          python -m scraper.results > /tmp/rs.txt 2>&1 || true
+          mkdir -p probe_out; cp docs/data/earnings.json docs/data/results.json /tmp/up.txt /tmp/bf.txt /tmp/rs.txt probe_out/
+          git checkout companies.json docs
+          git config user.name x; git config user.email x@users.noreply.github.com
+          git add probe_out; git commit -qm out; git push

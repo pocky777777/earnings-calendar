@@ -113,6 +113,13 @@ INDUSTRY_TABLES = {
         (r"音楽|楽曲|レコード|歌手|ストリーミング再生|music|\bsongs?\b|album|Spotify|record label", "ent_record ent_studio ent_piano ent_mixer ent_mic"),
         (r"映画|興行|劇場|配信|ドラマ|テレビ|放送|movie|film|box office|cinema|theater|streaming|Netflix|Disney|\bTV\b", "ent_reel ent_hall ent_mixer"),
     ]], {}, "ent_reel ent_pad ent_live1 ent_akiba1 ent_record ent_wheel1".split()),
+    "energy": ([(re.compile(p, re.I), v.split()) for p, v in [
+        (r"電力株|株価|株高|株安|決算|ETF|投資家|stocks?\b|shares|investors|earnings", "chart1 chart2 newyork coins"),
+        (r"原発|原子力|ウラン|再稼働|柏崎刈羽|核融合|フュージョン|nuclear|reactor|uranium|fusion", "nuclear"),
+        (r"データセンター|data cent(?:er|re)", "dc1 dc2 dcsite dc3"),
+        (r"風力|再エネ|再生可能|太陽光|\bwind\b|solar|renewable", "wind"),
+        (r"送電|変圧器|変電|系統|\bgrid\b|transformer|transmission", "substation power1 power2"),
+    ]], {}, "power1 power2 substation".split()),
 }
 
 

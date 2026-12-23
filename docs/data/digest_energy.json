@@ -1,0 +1,26 @@
+{
+ "updated_at": "2026-12-23T07:15:00Z",
+ "points": [
+  {
+   "title": "米最大の送電網PJM、電力の確保が目標に1.6万メガワット届かず",
+   "body": "米東部13州などの送電網をまとめるPJMが22日、2029年6月からの1年に使う発電能力の入札の結果を発表しました。値段は上限の1日1メガワットあたり337.83ドルで決まり、必要な量に16,313メガワット足りませんでした。不足は前の2回の倍以上です。需要の伸びの大半はデータセンターです。発電会社のビストラは12,529メガワットを落札しました。",
+   "companies": ["VST", "CEG", "TLN"],
+   "links": [
+    {"source": "mgrid", "url": "https://mgrid.org/2026/12/22/pjms-2029-2030-capacity-auction-clears-at-the-337-83-cap-and-falls-16313-mw-short-of-its-reliability-requirement/"},
+    {"source": "ビストラの開示（米SEC）", "url": "https://www.sec.gov/Archives/edgar/data/1692819/000114036126049274/ef20088413_8k.htm"}
+   ]
+  },
+  {
+   "title": "ビストラとXエナジー、既存の原発の隣に小型原子炉12基を計画",
+   "body": "米発電大手のビストラと、アマゾンが出資するXエナジーが21日、ペンシルベニア州のビーバーバレー原発に小型原子炉を建てる計画で合意しました。最大12基、合わせて960メガワットです。実現すれば、アマゾンが長期の契約で電気を買います。",
+   "companies": ["VST", "XE", "AMZN"],
+   "links": [{"source": "BNN Bloomberg", "url": "https://www.bnnbloomberg.ca/business/company-news/2026/12/21/vistra-amazon-backed-x-energy-sign-agreement-on-proposed-us-nuclear-project/"}]
+  },
+  {
+   "title": "浜岡原発のデータ不正、規制委が追加検査を決定",
+   "body": "原子力規制委員会は23日、中部電力が浜岡原発の審査でデータを改ざんしていた問題で、追加の検査をすると決めました。改善が確かめられるまで、再稼働に必要な審査はしません。",
+   "companies": ["9502"],
+   "links": [{"source": "NHK", "url": "https://news.web.nhk/newsweb/na/nd-20261223de96151"}]
+  }
+ ]
+}
