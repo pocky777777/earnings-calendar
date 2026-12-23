@@ -1,0 +1,16 @@
+{
+ "id": "6758",
+ "name": "ソニーグループ",
+ "pages": [
+  {
+   "url": "https://www.sony.com/ja/SonyInfo/IR/",
+   "render": false,
+   "error": "HTTP 403: https://www.sony.com/ja/SonyInfo/IR/"
+  },
+  {
+   "url": "https://www.sony.com/ja/SonyInfo/IR/",
+   "render": true,
+   "error": "HTTP 403: https://www.sony.com/ja/SonyInfo/IR/"
+  }
+ ]
+}

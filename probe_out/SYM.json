@@ -1,0 +1,16 @@
+{
+ "id": "SYM",
+ "name": "シンボティック",
+ "pages": [
+  {
+   "url": "https://ir.symbotic.com/",
+   "render": false,
+   "error": "HTTP 403: https://ir.symbotic.com/"
+  },
+  {
+   "url": "https://ir.symbotic.com/",
+   "render": true,
+   "error": "HTTP 403: https://ir.symbotic.com/"
+  }
+ ]
+}

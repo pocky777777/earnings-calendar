@@ -1,0 +1,19 @@
+{
+ "id": "012330.KS",
+ "name": "現代モービス",
+ "pages": [
+  {
+   "url": "https://www.mobis.com/",
+   "render": false,
+   "chars": 5,
+   "before": [],
+   "after": [],
+   "lines": []
+  },
+  {
+   "url": "https://www.mobis.com/",
+   "render": true,
+   "error": "表示できませんでした: Page.goto: Timeout 25000ms exceeded.\nCall log:\n  - navigating to \"https://www.mobis.com/\", waiting until \"networkidle\"\n"
+  }
+ ]
+}

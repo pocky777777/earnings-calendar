@@ -1,0 +1,16 @@
+{
+ "id": "NIO",
+ "name": "ニオ",
+ "pages": [
+  {
+   "url": "https://ir.nio.com/",
+   "render": false,
+   "error": "HTTP 403: https://ir.nio.com/"
+  },
+  {
+   "url": "https://ir.nio.com/",
+   "render": true,
+   "error": "HTTP 403: https://ir.nio.com/"
+  }
+ ]
+}

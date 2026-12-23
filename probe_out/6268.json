@@ -1,0 +1,16 @@
+{
+ "id": "6268",
+ "name": "ナブテスコ",
+ "pages": [
+  {
+   "url": "https://www.nabtesco.com/ir/",
+   "render": false,
+   "error": "HTTP 404: https://www.nabtesco.com/ir/"
+  },
+  {
+   "url": "https://www.nabtesco.com/ir/",
+   "render": true,
+   "error": "HTTP 404: https://www.nabtesco.com/ir/"
+  }
+ ]
+}

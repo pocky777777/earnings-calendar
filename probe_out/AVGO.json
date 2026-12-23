@@ -1,0 +1,26 @@
+{
+ "id": "AVGO",
+ "name": "ブロードコム",
+ "pages": [
+  {
+   "url": "https://investors.broadcom.com/",
+   "render": false,
+   "error": "HTTP 403: https://investors.broadcom.com/"
+  },
+  {
+   "url": "https://investors.broadcom.com/",
+   "render": true,
+   "error": "HTTP 403: https://investors.broadcom.com/"
+  },
+  {
+   "url": "https://investors.broadcom.com/company-information/events-presentations",
+   "render": false,
+   "error": "HTTP 403: https://investors.broadcom.com/company-information/events-presentations"
+  },
+  {
+   "url": "https://investors.broadcom.com/company-information/events-presentations",
+   "render": true,
+   "error": "HTTP 403: https://investors.broadcom.com/company-information/events-presentations"
+  }
+ ]
+}

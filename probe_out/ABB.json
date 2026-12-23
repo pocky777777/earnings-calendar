@@ -1,0 +1,16 @@
+{
+ "id": "ABB",
+ "name": "ABB",
+ "pages": [
+  {
+   "url": "https://global.abb/group/en/investors",
+   "render": false,
+   "error": "接続できませんでした: HTTPSConnectionPool(host='www.abb.com', port=443): Read timed out. (read timeout=25)"
+  },
+  {
+   "url": "https://global.abb/group/en/investors",
+   "render": true,
+   "error": "表示できませんでした: Page.goto: net::ERR_HTTP2_PROTOCOL_ERROR at https://global.abb/group/en/investors\nCall log:\n  - navigating to \"https://global.abb/group/en/investors"
+  }
+ ]
+}

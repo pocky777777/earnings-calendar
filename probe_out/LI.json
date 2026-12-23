@@ -1,0 +1,16 @@
+{
+ "id": "LI",
+ "name": "リ・オート（理想汽車）",
+ "pages": [
+  {
+   "url": "https://ir.lixiang.com/",
+   "render": false,
+   "error": "HTTP 403: https://ir.lixiang.com/"
+  },
+  {
+   "url": "https://ir.lixiang.com/",
+   "render": true,
+   "error": "HTTP 403: https://ir.lixiang.com/"
+  }
+ ]
+}

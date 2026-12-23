@@ -1,0 +1,26 @@
+{
+ "id": "ASML",
+ "name": "ASML",
+ "pages": [
+  {
+   "url": "https://investor.asml.com/",
+   "render": false,
+   "error": "HTTP 403: https://investor.asml.com/"
+  },
+  {
+   "url": "https://investor.asml.com/",
+   "render": true,
+   "error": "HTTP 403: https://investor.asml.com/"
+  },
+  {
+   "url": "https://investor.asml.com/quarterly-results",
+   "render": false,
+   "error": "HTTP 403: https://investor.asml.com/quarterly-results"
+  },
+  {
+   "url": "https://investor.asml.com/quarterly-results",
+   "render": true,
+   "error": "HTTP 403: https://investor.asml.com/quarterly-results"
+  }
+ ]
+}

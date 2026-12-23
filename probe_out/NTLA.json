@@ -1,0 +1,16 @@
+{
+ "id": "NTLA",
+ "name": "インテリア・セラピューティクス",
+ "pages": [
+  {
+   "url": "https://ir.intelliatx.com/",
+   "render": false,
+   "error": "HTTP 403: https://ir.intelliatx.com/"
+  },
+  {
+   "url": "https://ir.intelliatx.com/",
+   "render": true,
+   "error": "HTTP 403: https://ir.intelliatx.com/"
+  }
+ ]
+}

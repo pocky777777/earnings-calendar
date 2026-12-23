@@ -1,0 +1,16 @@
+{
+ "id": "BIIB",
+ "name": "バイオジェン",
+ "pages": [
+  {
+   "url": "https://investors.biogen.com/",
+   "render": false,
+   "error": "HTTP 403: https://investors.biogen.com/"
+  },
+  {
+   "url": "https://investors.biogen.com/",
+   "render": true,
+   "error": "HTTP 403: https://investors.biogen.com/"
+  }
+ ]
+}

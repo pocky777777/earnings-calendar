@@ -1,0 +1,16 @@
+{
+ "id": "ABBV",
+ "name": "アッヴィ",
+ "pages": [
+  {
+   "url": "https://investors.abbvie.com/",
+   "render": false,
+   "error": "HTTP 403: https://investors.abbvie.com/"
+  },
+  {
+   "url": "https://investors.abbvie.com/",
+   "render": true,
+   "error": "HTTP 403: https://investors.abbvie.com/"
+  }
+ ]
+}

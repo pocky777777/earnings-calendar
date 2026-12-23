@@ -1,0 +1,38 @@
+{
+ "id": "AMV0",
+ "name": "オーモビオ",
+ "pages": [
+  {
+   "url": "https://ir.aumovio.com/",
+   "render": false,
+   "chars": 0,
+   "before": [],
+   "after": [],
+   "lines": []
+  },
+  {
+   "url": "https://ir.aumovio.com/",
+   "render": true,
+   "chars": 329,
+   "before": [],
+   "after": [],
+   "lines": []
+  },
+  {
+   "url": "https://ir.aumovio.com/events",
+   "render": false,
+   "chars": 0,
+   "before": [],
+   "after": [],
+   "lines": []
+  },
+  {
+   "url": "https://ir.aumovio.com/events",
+   "render": true,
+   "chars": 233,
+   "before": [],
+   "after": [],
+   "lines": []
+  }
+ ]
+}

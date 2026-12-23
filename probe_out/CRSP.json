@@ -1,0 +1,16 @@
+{
+ "id": "CRSP",
+ "name": "クリスパー・セラピューティクス",
+ "pages": [
+  {
+   "url": "https://ir.crisprtx.com/",
+   "render": false,
+   "error": "HTTP 403: https://ir.crisprtx.com/"
+  },
+  {
+   "url": "https://ir.crisprtx.com/",
+   "render": true,
+   "error": "HTTP 403: https://ir.crisprtx.com/"
+  }
+ ]
+}

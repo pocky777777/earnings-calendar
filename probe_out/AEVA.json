@@ -1,0 +1,16 @@
+{
+ "id": "AEVA",
+ "name": "エイバ",
+ "pages": [
+  {
+   "url": "https://investors.aeva.com/",
+   "render": false,
+   "error": "HTTP 403: https://investors.aeva.com/"
+  },
+  {
+   "url": "https://investors.aeva.com/",
+   "render": true,
+   "error": "HTTP 403: https://investors.aeva.com/"
+  }
+ ]
+}

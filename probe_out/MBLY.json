@@ -1,0 +1,26 @@
+{
+ "id": "MBLY",
+ "name": "モービルアイ",
+ "pages": [
+  {
+   "url": "https://ir.mobileye.com/",
+   "render": false,
+   "error": "HTTP 403: https://ir.mobileye.com/"
+  },
+  {
+   "url": "https://ir.mobileye.com/",
+   "render": true,
+   "error": "HTTP 403: https://ir.mobileye.com/"
+  },
+  {
+   "url": "https://ir.mobileye.com/news-events/news-releases",
+   "render": false,
+   "error": "HTTP 403: https://ir.mobileye.com/news-events/news-releases"
+  },
+  {
+   "url": "https://ir.mobileye.com/news-events/news-releases",
+   "render": true,
+   "error": "HTTP 403: https://ir.mobileye.com/news-events/news-releases"
+  }
+ ]
+}

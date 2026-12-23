@@ -1,0 +1,16 @@
+{
+ "id": "0981.HK",
+ "name": "SMIC",
+ "pages": [
+  {
+   "url": "https://www.smics.com/en/site/company_financialSummary",
+   "render": false,
+   "error": "HTTP 403: https://www.smics.com/en/site/company_financialSummary"
+  },
+  {
+   "url": "https://www.smics.com/en/site/company_financialSummary",
+   "render": true,
+   "error": "HTTP 403: https://www.smics.com/en/site/company_financialSummary"
+  }
+ ]
+}

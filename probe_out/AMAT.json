@@ -1,0 +1,26 @@
+{
+ "id": "AMAT",
+ "name": "アプライド・マテリアルズ",
+ "pages": [
+  {
+   "url": "https://ir.appliedmaterials.com/",
+   "render": false,
+   "error": "HTTP 403: https://ir.appliedmaterials.com/"
+  },
+  {
+   "url": "https://ir.appliedmaterials.com/",
+   "render": true,
+   "error": "HTTP 403: https://ir.appliedmaterials.com/"
+  },
+  {
+   "url": "https://ir.appliedmaterials.com/events-and-presentations",
+   "render": false,
+   "error": "HTTP 403: https://ir.appliedmaterials.com/events-and-presentations"
+  },
+  {
+   "url": "https://ir.appliedmaterials.com/events-and-presentations",
+   "render": true,
+   "error": "HTTP 403: https://ir.appliedmaterials.com/events-and-presentations"
+  }
+ ]
+}

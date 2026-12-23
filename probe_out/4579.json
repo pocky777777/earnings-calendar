@@ -1,0 +1,16 @@
+{
+ "id": "4579",
+ "name": "ラクオリア創薬",
+ "pages": [
+  {
+   "url": "https://www.raqualia.co.jp/",
+   "render": false,
+   "error": "接続できませんでした: HTTPSConnectionPool(host='www.raqualia.co.jp', port=443): Max retries exceeded with url: / (Caused by NameResolutionError(\"HTTPSConnection(host='www"
+  },
+  {
+   "url": "https://www.raqualia.co.jp/",
+   "render": true,
+   "error": "表示できませんでした: Page.goto: net::ERR_NAME_NOT_RESOLVED at https://www.raqualia.co.jp/\nCall log:\n  - navigating to \"https://www.raqualia.co.jp/\", waiting until \"netwo"
+  }
+ ]
+}

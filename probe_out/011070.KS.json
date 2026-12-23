@@ -1,0 +1,19 @@
+{
+ "id": "011070.KS",
+ "name": "LGイノテック",
+ "pages": [
+  {
+   "url": "https://www.lginnotek.com",
+   "render": false,
+   "chars": 15,
+   "before": [],
+   "after": [],
+   "lines": []
+  },
+  {
+   "url": "https://www.lginnotek.com",
+   "render": true,
+   "error": "表示できませんでした: Page.goto: Timeout 25000ms exceeded.\nCall log:\n  - navigating to \"https://www.lginnotek.com/\", waiting until \"networkidle\"\n"
+  }
+ ]
+}

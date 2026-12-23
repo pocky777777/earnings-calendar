@@ -1,0 +1,158 @@
+{
+ "id": "DE",
+ "name": "ディア",
+ "pages": [
+  {
+   "url": "https://investor.deere.com/",
+   "render": false,
+   "chars": 7174,
+   "before": [],
+   "after": [],
+   "lines": [
+    "12/22/2026",
+    "Deere & Company's 2026 Annual Meeting of Shareholders",
+    "2025 NYSE Investor Day Transcript",
+    "2025 Brazil Investor Day Transcript",
+    "2022 Investor Day Transcript"
+   ]
+  },
+  {
+   "url": "https://investor.deere.com/",
+   "render": true,
+   "chars": 10591,
+   "before": [],
+   "after": [
+    [
+     "2026-11-25",
+     null,
+     null,
+     true,
+     null,
+     "John Deere - 4Q Earnings Call November 25, 2026"
+    ]
+   ],
+   "lines": [
+    "12/22/2026",
+    "Market Cap",
+    "November 25, 2026",
+    "2026",
+    "25 November 2026",
+    "20 August 2026",
+    "21 May 2026",
+    "19 February 2026",
+    "2025",
+    "John Deere Investor Day 2025 | NYSE -",
+    "8 December 2025",
+    "26 November 2025",
+    "14 August 2025",
+    "10 June 2025",
+    "15 May 2025",
+    "13 February 2025",
+    "2024",
+    "21 November 2024",
+    "15 August 2024",
+    "16 May 2024",
+    "15 February 2024",
+    "2025 Annual Report",
+    "2026 Proxy Statement",
+    "2025 Business Impact Report",
+    "2025 Sustainability Disclosures and Metrics Report",
+    "2024 Impact Report | Brazil",
+    "Deere & Company's 2026 Annual Meeting of Shareholders",
+    "2025 Annual Report",
+    "2025 Business Impact Report",
+    "2025 Sustainability Disclosures and Metrics Report",
+    "2024 Impact Report | Brazil",
+    "2024 Annual Report",
+    "2023 Annual Report",
+    "2022 Annual Report",
+    "2021 Annual Report",
+    "2020 Annual Report",
+    "2019 Annual Report",
+    "2018 Annual Report",
+    "2017 Annual Report",
+    "2016 Annual Report",
+    "2025 NYSE Investor Day Transcript",
+    "2025 Brazil Investor Day Transcript",
+    "2022 Investor Day Transcript",
+    "2026"
+   ]
+  },
+  {
+   "url": "https://investor.deere.com/events/event-details/2026/John-Deere---4Q-Earnings-Call/default.aspx",
+   "render": false,
+   "chars": 6192,
+   "before": [],
+   "after": [
+    [
+     "2026-11-25",
+     null,
+     null,
+     true,
+     null,
+     "John Deere - 4Q Earnings Call November 25, 2026"
+    ]
+   ],
+   "lines": [
+    "November 25, 2026"
+   ]
+  },
+  {
+   "url": "https://investor.deere.com/DownloadICal.aspx?id=1282&platform=iCal",
+   "render": false,
+   "chars": 938,
+   "before": [],
+   "after": [],
+   "lines": [
+    "DTSTART:19700308T020000",
+    "DTSTART:19701101T020000",
+    "DTSTART;TZID=\"America/New_York\":20261125T100000",
+    "DTEND;TZID=\"America/New_York\":20261125T110000",
+    "DTSTAMP:20261222T232858",
+    "DESCRIPTION: View More Information: https://investor.deere.com/events/event-details/2026/John-Deere---4Q-Earnings-Call/default.aspx",
+    "URL;VALUE=URI:https://investor.deere.com/events/event-details/2026/John-Deere---4Q-Earnings-Call/default.aspx"
+   ]
+  },
+  {
+   "url": "https://investor.deere.com/DownloadICal.aspx?id=1282&platform=iCal",
+   "render": true,
+   "error": "表示できませんでした: Page.goto: Download is starting\nCall log:\n  - navigating to \"https://investor.deere.com/DownloadICal.aspx?id=1282&platform=iCal\", waiting until \"net"
+  },
+  {
+   "url": "https://investor.deere.com/DownloadICal.aspx?id=1282&platform=GoogleCalendar",
+   "render": false,
+   "chars": 162,
+   "before": [],
+   "after": [],
+   "lines": []
+  },
+  {
+   "url": "https://investor.deere.com/DownloadICal.aspx?id=1282&platform=GoogleCalendar",
+   "render": true,
+   "chars": 162,
+   "before": [],
+   "after": [],
+   "lines": []
+  },
+  {
+   "url": "https://investor.deere.com/events/event-details/2026/John-Deere---4Q-Earnings-Call/CustomModules/",
+   "render": false,
+   "error": "HTTP 404: https://investor.deere.com/events/event-details/2026/John-Deere---4Q-Earnings-Call/CustomModules/"
+  },
+  {
+   "url": "https://investor.deere.com/events/event-details/2026/John-Deere---4Q-Earnings-Call/CustomModules/",
+   "render": true,
+   "error": "HTTP 404: https://investor.deere.com/events/event-details/2026/John-Deere---4Q-Earnings-Call/CustomModules/"
+  },
+  {
+   "url": "https://investor.deere.com/signin/usernamerecovery?continue=https://calendar.google.com/calendar/event?action%3DTEMPLATE%26text%3DJohn%2BDeere%2B-%2B4Q%2BEarnings%2BCall%26dates%3D20261125T150000Z/20261125T160000Z%26details%3DView%2Bmore%2Binformation:%2Bhttps://investor.deere.com/events/event-details/2026/John-Deere---4Q-Earnings-Call/default.aspx%26location&dsh=S876286727:1798000147743905&emr=1&flowEntry=ServiceLogin&flowName=WebLiteSignIn&followup=https://calendar.google.com/calendar/event?action%3DTEMPLATE%26text%3DJohn%2BDeere%2B-%2B4Q%2BEarnings%2BCall%26dates%3D20261125T150000Z/20261125T160000Z%26details%3DView%2Bmore%2Binformation:%2Bhttps://investor.deere.com/events/event-details/2026/John-Deere---4Q-Earnings-Call/default.aspx%26location&osid=1&service=cl",
+   "render": false,
+   "error": "HTTP 404: https://investor.deere.com/signin/usernamerecovery?continue=https://calendar.google.com/calendar/event?action%3DTEMPLATE%26text%3DJohn%2BDeere%2B-%2B4"
+  },
+  {
+   "url": "https://investor.deere.com/signin/usernamerecovery?continue=https://calendar.google.com/calendar/event?action%3DTEMPLATE%26text%3DJohn%2BDeere%2B-%2B4Q%2BEarnings%2BCall%26dates%3D20261125T150000Z/20261125T160000Z%26details%3DView%2Bmore%2Binformation:%2Bhttps://investor.deere.com/events/event-details/2026/John-Deere---4Q-Earnings-Call/default.aspx%26location&dsh=S876286727:1798000147743905&emr=1&flowEntry=ServiceLogin&flowName=WebLiteSignIn&followup=https://calendar.google.com/calendar/event?action%3DTEMPLATE%26text%3DJohn%2BDeere%2B-%2B4Q%2BEarnings%2BCall%26dates%3D20261125T150000Z/20261125T160000Z%26details%3DView%2Bmore%2Binformation:%2Bhttps://investor.deere.com/events/event-details/2026/John-Deere---4Q-Earnings-Call/default.aspx%26location&osid=1&service=cl",
+   "render": true,
+   "error": "HTTP 404: https://investor.deere.com/signin/usernamerecovery?continue=https://calendar.google.com/calendar/event?action%3DTEMPLATE%26text%3DJohn%2BDeere%2B-%2B4"
+  }
+ ]
+}

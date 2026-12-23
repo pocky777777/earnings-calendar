@@ -1,0 +1,16 @@
+{
+ "id": "PRAX",
+ "name": "プラクシス",
+ "pages": [
+  {
+   "url": "https://investors.praxismedicines.com/",
+   "render": false,
+   "error": "HTTP 403: https://investors.praxismedicines.com/"
+  },
+  {
+   "url": "https://investors.praxismedicines.com/",
+   "render": true,
+   "error": "HTTP 403: https://investors.praxismedicines.com/"
+  }
+ ]
+}

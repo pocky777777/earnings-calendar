@@ -1,0 +1,16 @@
+{
+ "id": "ALAB",
+ "name": "アステラ・ラブズ",
+ "pages": [
+  {
+   "url": "https://ir.asteralabs.com/",
+   "render": false,
+   "error": "HTTP 403: https://ir.asteralabs.com/"
+  },
+  {
+   "url": "https://ir.asteralabs.com/",
+   "render": true,
+   "error": "HTTP 403: https://ir.asteralabs.com/"
+  }
+ ]
+}

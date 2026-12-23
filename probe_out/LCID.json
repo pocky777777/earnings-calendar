@@ -1,0 +1,16 @@
+{
+ "id": "LCID",
+ "name": "ルーシッド",
+ "pages": [
+  {
+   "url": "https://ir.lucidmotors.com/",
+   "render": false,
+   "error": "HTTP 403: https://ir.lucidmotors.com/"
+  },
+  {
+   "url": "https://ir.lucidmotors.com/",
+   "render": true,
+   "error": "HTTP 403: https://ir.lucidmotors.com/"
+  }
+ ]
+}

@@ -1,0 +1,16 @@
+{
+ "id": "RXRX",
+ "name": "リカージョン",
+ "pages": [
+  {
+   "url": "https://ir.recursion.com/",
+   "render": false,
+   "error": "HTTP 403: https://ir.recursion.com/"
+  },
+  {
+   "url": "https://ir.recursion.com/",
+   "render": true,
+   "error": "HTTP 403: https://ir.recursion.com/"
+  }
+ ]
+}

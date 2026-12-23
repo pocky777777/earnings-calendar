@@ -1,0 +1,16 @@
+{
+ "id": "5706",
+ "name": "三井金属",
+ "pages": [
+  {
+   "url": "https://www.mitsui-kinzoku.com/ir/",
+   "render": false,
+   "error": "HTTP 404: https://www.mitsui-kinzoku.com/ir/"
+  },
+  {
+   "url": "https://www.mitsui-kinzoku.com/ir/",
+   "render": true,
+   "error": "HTTP 404: https://www.mitsui-kinzoku.com/ir/"
+  }
+ ]
+}

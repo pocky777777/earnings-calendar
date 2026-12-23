@@ -1,0 +1,16 @@
+{
+ "id": "3741",
+ "name": "セック",
+ "pages": [
+  {
+   "url": "https://www.sec.co.jp/ir/",
+   "render": false,
+   "error": "HTTP 404: https://www.sec.co.jp/ir/"
+  },
+  {
+   "url": "https://www.sec.co.jp/ir/",
+   "render": true,
+   "error": "HTTP 404: https://www.sec.co.jp/ir/"
+  }
+ ]
+}

@@ -1,0 +1,16 @@
+{
+ "id": "GM",
+ "name": "GM（ゼネラル・モーターズ）",
+ "pages": [
+  {
+   "url": "https://investor.gm.com/",
+   "render": false,
+   "error": "HTTP 403: https://investor.gm.com/"
+  },
+  {
+   "url": "https://investor.gm.com/",
+   "render": true,
+   "error": "HTTP 403: https://investor.gm.com/"
+  }
+ ]
+}

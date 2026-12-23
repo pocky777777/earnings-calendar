@@ -1,0 +1,16 @@
+{
+ "id": "6902",
+ "name": "デンソー",
+ "pages": [
+  {
+   "url": "https://www.denso.com/jp/ja/about-us/investors/",
+   "render": false,
+   "error": "HTTP 403: https://www.denso.com/jp/ja/about-us/investors/"
+  },
+  {
+   "url": "https://www.denso.com/jp/ja/about-us/investors/",
+   "render": true,
+   "error": "HTTP 403: https://www.denso.com/jp/ja/about-us/investors/"
+  }
+ ]
+}

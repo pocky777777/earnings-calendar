@@ -1,0 +1,62 @@
+{
+ "id": "688017.SS",
+ "name": "緑的諧波（リーダードライブ）",
+ "pages": [
+  {
+   "url": "https://www.leaderdrive.com/",
+   "render": false,
+   "chars": 2181,
+   "before": [],
+   "after": [],
+   "lines": [
+    "ISO 9001:2015",
+    "ISO 14001:2015",
+    "2003",
+    "2013",
+    "2020",
+    "2025",
+    "2003 Product Development Revolutionized tooth profile design for strain wave reducers and developed basic gear models",
+    "2013 Market Acceptance Strain wave gears accepted by robotics customers; Standardized 14 product series; Achieved 3000 pcs annual sales volume",
+    "2020 Listed on Stock Exchange Listed on China Sci-Tech Innovation Board stock exchange; Moved into a world-class new factory with highly automated production lines and state-of-art new equipment to ensure product quality and fast order fulf",
+    "2025 Rapid Growth Achieved annual sales of more than 300,000 pcs strain wave reducers across 21 series; Released multiple new products with subsidiary companies",
+    "See You at CIIF 2026 This October",
+    "September 26, 2026",
+    "Leaderdrive to Showcase Innovative Humanoid and Automotive Solutions at iREX 2025 in Tokyo",
+    "November 27, 2025",
+    "Leaderdrive to Reveal Integrated Linear and Hydraulic Solutions at SPS 2025 in Nuremberg",
+    "November 14, 2025"
+   ]
+  },
+  {
+   "url": "https://www.leaderdrive.com/",
+   "render": true,
+   "error": "表示できませんでした: Page.goto: Timeout 25000ms exceeded.\nCall log:\n  - navigating to \"https://www.leaderdrive.com/\", waiting until \"networkidle\"\n"
+  },
+  {
+   "url": "https://www.leaderdrive.com/news/list-10-1.html",
+   "render": false,
+   "chars": 781,
+   "before": [],
+   "after": [],
+   "lines": [
+    "See You at CIIF 2026 This October",
+    "September 26, 2026",
+    "Leaderdrive to Showcase Innovative Humanoid and Automotive Solutions at iREX 2025 in Tokyo",
+    "November 27, 2025",
+    "Leaderdrive to Reveal Integrated Linear and Hydraulic Solutions at SPS 2025 in Nuremberg",
+    "November 14, 2025",
+    "Leaderdrive to Showcase Leading-Edge Humanoid Components at CIIF 2025 in Shanghai",
+    "September 21, 2025",
+    "Leaderdrive to Showcase Revolutionary Motion Control Solutions at AUTOMATICA 2025 in Munich",
+    "June 13, 2025",
+    "Leaderdrive to Showcase Next-Generation Humanoid Robotics Components at AUTOMATE 2025 in Detroit",
+    "April 24, 2025"
+   ]
+  },
+  {
+   "url": "https://www.leaderdrive.com/news/list-10-1.html",
+   "render": true,
+   "error": "表示できませんでした: Page.goto: Timeout 25000ms exceeded.\nCall log:\n  - navigating to \"https://www.leaderdrive.com/news/list-10-1.html\", waiting until \"networkidle\"\n"
+  }
+ ]
+}

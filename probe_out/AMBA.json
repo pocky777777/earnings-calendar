@@ -1,0 +1,16 @@
+{
+ "id": "AMBA",
+ "name": "アンバレラ",
+ "pages": [
+  {
+   "url": "https://investor.ambarella.com/",
+   "render": false,
+   "error": "HTTP 403: https://investor.ambarella.com/"
+  },
+  {
+   "url": "https://investor.ambarella.com/",
+   "render": true,
+   "error": "HTTP 403: https://investor.ambarella.com/"
+  }
+ ]
+}

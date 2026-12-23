@@ -1,0 +1,16 @@
+{
+ "id": "REGN",
+ "name": "リジェネロン",
+ "pages": [
+  {
+   "url": "https://investor.regeneron.com/",
+   "render": false,
+   "error": "HTTP 403: https://investor.regeneron.com/"
+  },
+  {
+   "url": "https://investor.regeneron.com/",
+   "render": true,
+   "error": "HTTP 403: https://investor.regeneron.com/"
+  }
+ ]
+}

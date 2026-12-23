@@ -1,0 +1,16 @@
+{
+ "id": "BNTX",
+ "name": "ビオンテック",
+ "pages": [
+  {
+   "url": "https://investors.biontech.de/",
+   "render": false,
+   "error": "HTTP 403: https://investors.biontech.de/"
+  },
+  {
+   "url": "https://investors.biontech.de/",
+   "render": true,
+   "error": "HTTP 403: https://investors.biontech.de/"
+  }
+ ]
+}

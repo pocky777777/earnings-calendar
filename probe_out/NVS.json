@@ -1,0 +1,16 @@
+{
+ "id": "NVS",
+ "name": "ノバルティス",
+ "pages": [
+  {
+   "url": "https://www.novartis.com/investors",
+   "render": false,
+   "error": "HTTP 403: https://www.novartis.com/investors"
+  },
+  {
+   "url": "https://www.novartis.com/investors",
+   "render": true,
+   "error": "表示できませんでした: Page.goto: Timeout 25000ms exceeded.\nCall log:\n  - navigating to \"https://www.novartis.com/investors\", waiting until \"networkidle\"\n"
+  }
+ ]
+}

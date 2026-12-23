@@ -1,0 +1,16 @@
+{
+ "id": "TXN",
+ "name": "テキサス・インスツルメンツ",
+ "pages": [
+  {
+   "url": "https://investor.ti.com/",
+   "render": false,
+   "error": "HTTP 403: https://investor.ti.com/"
+  },
+  {
+   "url": "https://investor.ti.com/",
+   "render": true,
+   "error": "HTTP 403: https://investor.ti.com/"
+  }
+ ]
+}

@@ -1,0 +1,39 @@
+{
+ "id": "SIE.DE",
+ "name": "シーメンス",
+ "pages": [
+  {
+   "url": "https://www.siemens.com/global/en/company/investor-relations.html",
+   "render": false,
+   "chars": 1597,
+   "before": [
+    [
+     "2026-11-12",
+     null,
+     "Q4",
+     true,
+     null,
+     "On November 12, 2026, Siemens released its fourth quarter results for 2026."
+    ]
+   ],
+   "after": [
+    [
+     "2026-11-12",
+     null,
+     "Q4",
+     true,
+     null,
+     "On November 12, 2026, Siemens released its fourth quarter results for 2026."
+    ]
+   ],
+   "lines": [
+    "Munich, December 10, 2026",
+    "Siemens in the fourth quarter 2026",
+    "Munich, November 12, 2026",
+    "On November 12, 2026, Siemens released its fourth quarter results for 2026.",
+    "Press Release “Outstanding fiscal 2026 performance – Industrial AI to drive future growth”",
+    "Presentation “Outstanding fiscal 2026 performance – Industrial AI to drive future growth”"
+   ]
+  }
+ ]
+}

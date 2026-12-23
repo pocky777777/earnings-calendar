@@ -1,0 +1,16 @@
+{
+ "id": "6724",
+ "name": "セイコーエプソン",
+ "pages": [
+  {
+   "url": "https://corporate.epson/ja/investors/",
+   "render": false,
+   "error": "HTTP 403: https://corporate.epson/ja/investors/"
+  },
+  {
+   "url": "https://corporate.epson/ja/investors/",
+   "render": true,
+   "error": "HTTP 403: https://corporate.epson/ja/investors/"
+  }
+ ]
+}

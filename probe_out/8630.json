@@ -1,0 +1,16 @@
+{
+ "id": "8630",
+ "name": "SOMPOホールディングス",
+ "pages": [
+  {
+   "url": "https://www.sompo-hd.com/ir/",
+   "render": false,
+   "error": "HTTP 403: https://www.sompo-hd.com/ir/"
+  },
+  {
+   "url": "https://www.sompo-hd.com/ir/",
+   "render": true,
+   "error": "HTTP 403: https://www.sompo-hd.com/ir/"
+  }
+ ]
+}

@@ -1,0 +1,16 @@
+{
+ "id": "AMGN",
+ "name": "アムジェン",
+ "pages": [
+  {
+   "url": "https://investors.amgen.com/",
+   "render": false,
+   "error": "HTTP 403: https://investors.amgen.com/"
+  },
+  {
+   "url": "https://investors.amgen.com/",
+   "render": true,
+   "error": "HTTP 403: https://investors.amgen.com/"
+  }
+ ]
+}

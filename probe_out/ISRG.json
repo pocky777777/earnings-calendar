@@ -1,0 +1,16 @@
+{
+ "id": "ISRG",
+ "name": "インテュイティブ・サージカル",
+ "pages": [
+  {
+   "url": "https://isrg.intuitive.com/",
+   "render": false,
+   "error": "HTTP 403: https://isrg.intuitive.com/"
+  },
+  {
+   "url": "https://isrg.intuitive.com/",
+   "render": true,
+   "error": "HTTP 403: https://isrg.intuitive.com/"
+  }
+ ]
+}

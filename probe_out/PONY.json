@@ -1,0 +1,16 @@
+{
+ "id": "PONY",
+ "name": "ポニーAI",
+ "pages": [
+  {
+   "url": "https://ir.pony.ai/",
+   "render": false,
+   "error": "HTTP 403: https://ir.pony.ai/"
+  },
+  {
+   "url": "https://ir.pony.ai/",
+   "render": true,
+   "error": "HTTP 403: https://ir.pony.ai/"
+  }
+ ]
+}

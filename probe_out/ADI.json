@@ -1,0 +1,16 @@
+{
+ "id": "ADI",
+ "name": "アナログ・デバイセズ",
+ "pages": [
+  {
+   "url": "https://investor.analog.com/",
+   "render": false,
+   "error": "HTTP 403: https://investor.analog.com/"
+  },
+  {
+   "url": "https://investor.analog.com/",
+   "render": true,
+   "error": "HTTP 403: https://investor.analog.com/"
+  }
+ ]
+}

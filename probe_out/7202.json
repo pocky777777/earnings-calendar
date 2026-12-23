@@ -1,0 +1,45 @@
+{
+ "id": "7202",
+ "name": "いすゞ自動車",
+ "pages": [
+  {
+   "url": "https://www.isuzu.co.jp/company/investor/",
+   "render": false,
+   "chars": 762,
+   "before": [],
+   "after": [],
+   "lines": [
+    "2026年12月1日 自己株式の取得状況に関するお知らせ （会社法第165条第２項の規定による定款の定めに基づく自己株式の取得） （106KB）",
+    "2026年12月1日 日経・東証ＩＲフェア in 大阪（日本経済新聞社、日本取引所グループ主催）に出展",
+    "2026年11月9日 自己株式立会外買付取引（ToSTNeT-3）による自己株式の取得結果に関するお知らせ （127KB）",
+    "2026年11月6日 自己株式立会外買付取引（ToSTNeT-3）による自己株式の買付けに関するお知らせ （111KB）",
+    "2026年11月6日 自己株式取得に係る事項の決定および自己株式の消却に関するお知らせ （138KB）"
+   ]
+  },
+  {
+   "url": "https://www.isuzu.co.jp/company/investor/",
+   "render": true,
+   "error": "HTTP 502: https://www.isuzu.co.jp/company/investor/"
+  },
+  {
+   "url": "https://www.isuzu.co.jp/ja/investor/stock/calendar.html",
+   "render": false,
+   "error": "HTTP 404: https://www.isuzu.co.jp/ja/investor/stock/calendar.html"
+  },
+  {
+   "url": "https://www.isuzu.co.jp/ja/investor/stock/calendar.html",
+   "render": true,
+   "error": "HTTP 404: https://www.isuzu.co.jp/ja/investor/stock/calendar.html"
+  },
+  {
+   "url": "https://www.isuzu.co.jp/ja/newsroom.html",
+   "render": false,
+   "error": "HTTP 404: https://www.isuzu.co.jp/ja/newsroom.html"
+  },
+  {
+   "url": "https://www.isuzu.co.jp/ja/newsroom.html",
+   "render": true,
+   "error": "HTTP 404: https://www.isuzu.co.jp/ja/newsroom.html"
+  }
+ ]
+}

@@ -1,0 +1,16 @@
+{
+ "id": "TSLA",
+ "name": "テスラ",
+ "pages": [
+  {
+   "url": "https://ir.tesla.com/",
+   "render": false,
+   "error": "HTTP 403: https://ir.tesla.com/"
+  },
+  {
+   "url": "https://ir.tesla.com/",
+   "render": true,
+   "error": "HTTP 403: https://ir.tesla.com/"
+  }
+ ]
+}

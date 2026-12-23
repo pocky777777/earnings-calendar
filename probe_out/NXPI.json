@@ -1,0 +1,26 @@
+{
+ "id": "NXPI",
+ "name": "NXP",
+ "pages": [
+  {
+   "url": "https://investors.nxp.com/",
+   "render": false,
+   "error": "HTTP 403: https://investors.nxp.com/"
+  },
+  {
+   "url": "https://investors.nxp.com/",
+   "render": true,
+   "error": "HTTP 403: https://investors.nxp.com/"
+  },
+  {
+   "url": "https://investors.nxp.com/events/",
+   "render": false,
+   "error": "HTTP 403: https://investors.nxp.com/events/"
+  },
+  {
+   "url": "https://investors.nxp.com/events/",
+   "render": true,
+   "error": "HTTP 403: https://investors.nxp.com/events/"
+  }
+ ]
+}

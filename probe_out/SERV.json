@@ -1,0 +1,16 @@
+{
+ "id": "SERV",
+ "name": "サーブ・ロボティクス",
+ "pages": [
+  {
+   "url": "https://investors.serverobotics.com/",
+   "render": false,
+   "error": "HTTP 403: https://investors.serverobotics.com/"
+  },
+  {
+   "url": "https://investors.serverobotics.com/",
+   "render": true,
+   "error": "HTTP 403: https://investors.serverobotics.com/"
+  }
+ ]
+}

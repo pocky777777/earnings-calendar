@@ -1,0 +1,16 @@
+{
+ "id": "6702",
+ "name": "富士通",
+ "pages": [
+  {
+   "url": "https://global.fujitsu/ja-jp/ir",
+   "render": false,
+   "error": "HTTP 429: https://global.fujitsu/ja-jp/ir"
+  },
+  {
+   "url": "https://global.fujitsu/ja-jp/ir",
+   "render": true,
+   "error": "HTTP 429: https://global.fujitsu/ja-jp/ir"
+  }
+ ]
+}

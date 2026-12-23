@@ -1,0 +1,16 @@
+{
+ "id": "277810.KQ",
+ "name": "レインボー・ロボティクス",
+ "pages": [
+  {
+   "url": "https://www.rainbow-robotics.com/en_main",
+   "render": false,
+   "error": "HTTP 404: https://www.rainbow-robotics.com/en_main"
+  },
+  {
+   "url": "https://www.rainbow-robotics.com/en_main",
+   "render": true,
+   "error": "HTTP 404: https://www.rainbow-robotics.com/en_main"
+  }
+ ]
+}

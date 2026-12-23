@@ -1,0 +1,16 @@
+{
+ "id": "CRL",
+ "name": "チャールズリバー",
+ "pages": [
+  {
+   "url": "https://ir.criver.com/",
+   "render": false,
+   "error": "HTTP 403: https://ir.criver.com/"
+  },
+  {
+   "url": "https://ir.criver.com/",
+   "render": true,
+   "error": "HTTP 403: https://ir.criver.com/"
+  }
+ ]
+}

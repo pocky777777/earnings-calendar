@@ -1,0 +1,26 @@
+{
+ "id": "6361",
+ "name": "荏原製作所",
+ "pages": [
+  {
+   "url": "https://www.ebara.com/jp-ja/ir/",
+   "render": false,
+   "error": "HTTP 403: https://www.ebara.com/jp-ja/ir/"
+  },
+  {
+   "url": "https://www.ebara.com/jp-ja/ir/",
+   "render": true,
+   "error": "HTTP 403: https://www.ebara.com/jp-ja/ir/"
+  },
+  {
+   "url": "https://www.ebara.com/jp-ja/ir/support/events/",
+   "render": false,
+   "error": "HTTP 403: https://www.ebara.com/jp-ja/ir/support/events/"
+  },
+  {
+   "url": "https://www.ebara.com/jp-ja/ir/support/events/",
+   "render": true,
+   "error": "HTTP 403: https://www.ebara.com/jp-ja/ir/support/events/"
+  }
+ ]
+}

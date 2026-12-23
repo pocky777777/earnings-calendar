@@ -1,0 +1,16 @@
+{
+ "id": "LLY",
+ "name": "イーライリリー",
+ "pages": [
+  {
+   "url": "https://investor.lilly.com/",
+   "render": false,
+   "error": "HTTP 403: https://investor.lilly.com/"
+  },
+  {
+   "url": "https://investor.lilly.com/",
+   "render": true,
+   "error": "HTTP 403: https://investor.lilly.com/"
+  }
+ ]
+}

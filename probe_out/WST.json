@@ -1,0 +1,16 @@
+{
+ "id": "WST",
+ "name": "ウエスト・ファーマ",
+ "pages": [
+  {
+   "url": "https://investor.westpharma.com/",
+   "render": false,
+   "error": "HTTP 403: https://investor.westpharma.com/"
+  },
+  {
+   "url": "https://investor.westpharma.com/",
+   "render": true,
+   "error": "HTTP 403: https://investor.westpharma.com/"
+  }
+ ]
+}

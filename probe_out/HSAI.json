@@ -1,0 +1,16 @@
+{
+ "id": "HSAI",
+ "name": "ヘサイ",
+ "pages": [
+  {
+   "url": "https://investor.hesaitech.com/",
+   "render": false,
+   "error": "HTTP 403: https://investor.hesaitech.com/"
+  },
+  {
+   "url": "https://investor.hesaitech.com/",
+   "render": true,
+   "error": "HTTP 403: https://investor.hesaitech.com/"
+  }
+ ]
+}

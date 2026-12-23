@@ -1,0 +1,102 @@
+{
+ "id": "BB",
+ "name": "ブラックベリー",
+ "pages": [
+  {
+   "url": "https://investors.blackberry.com/",
+   "render": false,
+   "chars": 2123,
+   "before": [],
+   "after": [
+    [
+     "2026-12-17",
+     "17:30",
+     "Q3 FY2027",
+     true,
+     null,
+     "Fiscal Year 2027 Third Quarter Results December 17, 2026, 5:30 PM ET"
+    ]
+   ],
+   "lines": [
+    "Fiscal Year 2027 Third Quarter Results",
+    "December 17, 2026, 5:30 PM ET",
+    "Report FY2027 FY2026 FY2025 FY2024",
+    "Annual Report (10-K) 2026 2025 2024",
+    "Q4 2027 Q1 2028 Q2 2028 Q3 2028 Q4 2028",
+    "Quarter Start Dec 1, 2026 Mar 1, 2027 Jun 1, 2027 Sept 1, 2027 Dec 1, 2027",
+    "Quarter End Feb 28, 2027 May 31, 2027 Aug 31, 2027 Nov 30, 2027 Feb 29, 2028",
+    "Planned Earnings Date Apr 8, 2027* Jun 30, 2027* Sept 23, 2027* Dec 21, 2027* Apr 6, 2028*",
+    "Copyright © 2026 BlackBerry Limited. All rights reserved."
+   ]
+  },
+  {
+   "url": "https://investors.blackberry.com/events-presentations",
+   "render": false,
+   "chars": 280,
+   "before": [],
+   "after": [],
+   "lines": [
+    "Q3 FY2027",
+    "Copyright © 2026 BlackBerry Limited. All rights reserved."
+   ]
+  },
+  {
+   "url": "https://investors.blackberry.com/events-presentations",
+   "render": true,
+   "chars": 1249,
+   "before": [],
+   "after": [],
+   "lines": [
+    "2026",
+    "2025",
+    "2024",
+    "2023",
+    "2022",
+    "2021",
+    "November 24, 2026",
+    "RBC Capital Markets Global TIMT Conference",
+    "November 17, 2026",
+    "November 12, 2026",
+    "August 12, 2026",
+    "BlackBerry Annual Meeting of Shareholders 2026 - Virtual",
+    "June 25, 2026",
+    "Baird 2026 Global Consumer, Technology & Services Conference – New York City",
+    "June 2, 2026",
+    "May 21, 2026",
+    "BlackBerry Investor Briefing @ CES 2026",
+    "January 7, 2026",
+    "Q3 FY2027",
+    "Copyright © 2026 BlackBerry Limited. All rights reserved."
+   ]
+  },
+  {
+   "url": "https://investors.blackberry.com/press-releases",
+   "render": false,
+   "chars": 198,
+   "before": [],
+   "after": [],
+   "lines": [
+    "Copyright © 2026 BlackBerry Limited. All rights reserved."
+   ]
+  },
+  {
+   "url": "https://investors.blackberry.com/press-releases",
+   "render": true,
+   "chars": 362,
+   "before": [],
+   "after": [],
+   "lines": [
+    "2026",
+    "2025",
+    "2024",
+    "2023",
+    "2022",
+    "2021",
+    "2020",
+    "2019",
+    "2018",
+    "Copyright © 2026 BlackBerry Limited. All rights reserved."
+   ]
+  }
+ ]
+}

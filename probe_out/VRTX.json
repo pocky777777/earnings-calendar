@@ -1,0 +1,16 @@
+{
+ "id": "VRTX",
+ "name": "バーテックス",
+ "pages": [
+  {
+   "url": "https://investors.vrtx.com/",
+   "render": false,
+   "error": "HTTP 403: https://investors.vrtx.com/"
+  },
+  {
+   "url": "https://investors.vrtx.com/",
+   "render": true,
+   "error": "HTTP 403: https://investors.vrtx.com/"
+  }
+ ]
+}

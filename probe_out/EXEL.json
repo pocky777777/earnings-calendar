@@ -1,0 +1,16 @@
+{
+ "id": "EXEL",
+ "name": "エクセリクシス",
+ "pages": [
+  {
+   "url": "https://ir.exelixis.com/",
+   "render": false,
+   "error": "HTTP 403: https://ir.exelixis.com/"
+  },
+  {
+   "url": "https://ir.exelixis.com/",
+   "render": true,
+   "error": "HTTP 403: https://ir.exelixis.com/"
+  }
+ ]
+}

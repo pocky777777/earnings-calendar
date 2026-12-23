@@ -1,0 +1,16 @@
+{
+ "id": "207940.KS",
+ "name": "サムスンバイオロジクス",
+ "pages": [
+  {
+   "url": "https://samsungbiologics.com/ir",
+   "render": false,
+   "error": "HTTP 404: https://samsungbiologics.com/ir"
+  },
+  {
+   "url": "https://samsungbiologics.com/ir",
+   "render": true,
+   "error": "HTTP 404: https://samsungbiologics.com/ir"
+  }
+ ]
+}
