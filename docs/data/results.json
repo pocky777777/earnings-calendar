@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-23T09:08:21Z",
+ "generated_at": "2026-12-23T12:07:49Z",
  "results": {
   "002050.SZ|2025-03-27": {
    "company": "002050.SZ",
@@ -27440,6 +27440,26 @@
    "eps_actual": 1.93,
    "eps_estimate": 2.08
   },
+  "KOG.OL|2026-02-06": {
+   "company": "KOG.OL",
+   "date": "2026-02-06",
+   "symbol": "KOG.OL",
+   "base_date": "2026-02-05",
+   "react_date": "2026-02-06",
+   "change": 0.1557,
+   "eps": null
+  },
+  "KOG.OL|2026-05-07": {
+   "company": "KOG.OL",
+   "date": "2026-05-07",
+   "symbol": "KOG.OL",
+   "base_date": "2026-05-06",
+   "react_date": "2026-05-07",
+   "change": -0.0274,
+   "eps": "miss",
+   "eps_actual": 1.29,
+   "eps_estimate": 1.35
+  },
   "KOG.OL|2026-07-13": {
    "company": "KOG.OL",
    "date": "2026-07-13",
@@ -36376,6 +36396,28 @@
    "eps": "beat",
    "eps_actual": 2.56,
    "eps_estimate": 2.12
+  },
+  "TER|2026-07-28": {
+   "company": "TER",
+   "date": "2026-07-28",
+   "symbol": "TER",
+   "base_date": "2026-07-28",
+   "react_date": "2026-07-29",
+   "change": -0.0039,
+   "eps": "beat",
+   "eps_actual": 2.47,
+   "eps_estimate": 2.05
+  },
+  "TER|2026-10-27": {
+   "company": "TER",
+   "date": "2026-10-27",
+   "symbol": "TER",
+   "base_date": "2026-10-27",
+   "react_date": "2026-10-28",
+   "change": -0.0323,
+   "eps": "beat",
+   "eps_actual": 2.29,
+   "eps_estimate": 2.06
   },
   "TKMS.DE|2026-12-07": {
    "company": "TKMS.DE",
