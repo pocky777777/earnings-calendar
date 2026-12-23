@@ -13,7 +13,7 @@ git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
 for i in 1 2 3 4 5; do
   git fetch -q origin main
   git reset -q --hard origin/main
-  cp "$keep/earnings.json" "$keep/results.json" docs/data/
+  python scripts/merge_data.py "$keep"   # 途中で足された会社の過去の決算日と値動きは main のものを残す
   python -m scraper.update --offline > /dev/null   # 途中で足された会社と手入力の日付を反映する
   python -m scraper.pages
   # 業種を足しても直さなくてよいよう、まとめて指定する
