@@ -629,8 +629,8 @@ def ranking_page(data: dict, results: dict, today: date, generated: str, industr
         return (f'<div class="scroll-x"><table class="status-table rank-table"><thead><tr><th>順位</th><th>会社</th><th>発表後の株価</th>'
                 f'<th>反応した日</th><th>1株利益（予想比）</th></tr></thead><tbody>{rows or "<tr><td colspan=5>まだありません</td></tr>"}</tbody></table></div>')
 
-    ups = sorted(recent, key=lambda r: -r["change"])[:10]
-    downs = sorted(recent, key=lambda r: r["change"])[:10]
+    ups = sorted((r for r in recent if r["change"] > 0), key=lambda r: -r["change"])[:10]
+    downs = sorted((r for r in recent if r["change"] < 0), key=lambda r: r["change"])[:10]
     by_c: dict[str, list[dict]] = {}
     for r in rs:
         by_c.setdefault(r["company"], []).append(r)
