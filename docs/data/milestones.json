@@ -471,6 +471,27 @@
    "state": "plan"
   },
   {
+   "id": "en-horizon",
+   "industry": "ent",
+   "companies": [
+    "036570.KS",
+    "6758"
+   ],
+   "kind": "release",
+   "title": "オンラインゲーム「Horizon Steel Frontiers」",
+   "note": "ソニーの人気作の世界を使ったNCの大型作。会社が投資家向けの資料で時期を示しました。",
+   "approx": "2027年1〜6月",
+   "from": "2027-01-01",
+   "to": "2027-06-30",
+   "source_name": "Insider Gaming",
+   "source": "https://insider-gaming.com/horizon-steel-frontiers-mmo-release-set-for-2027/",
+   "checked": "2026-12-23",
+   "kind_name": "発売・公開",
+   "start": "2027-01-01",
+   "end": "2027-06-30",
+   "state": "plan"
+  },
+  {
    "id": "appr-givinostat",
    "industry": "bio",
    "companies": [
@@ -508,6 +529,126 @@
    "source": "https://finance.logmi.jp/articles/386270",
    "checked": "2026-12-23",
    "kind_name": "承認",
+   "start": "2027-01-01",
+   "end": "2027-12-31",
+   "state": "plan"
+  },
+  {
+   "id": "en-dqrpg",
+   "industry": "ent",
+   "companies": [
+    "9684"
+   ],
+   "kind": "release",
+   "title": "スマホゲーム「ドラゴンクエストRPG 魔界樹と導かれし島」",
+   "note": "世界で同時に始める予定。スマホゲームの立て直しのかぎです。",
+   "approx": "2027年内",
+   "from": "2027-01-01",
+   "to": "2027-12-31",
+   "source_name": "スクウェア・エニックス",
+   "source": "https://www.jp.square-enix.com/topics/detail/4255/",
+   "checked": "2026-12-23",
+   "kind_name": "発売・公開",
+   "start": "2027-01-01",
+   "end": "2027-12-31",
+   "state": "plan"
+  },
+  {
+   "id": "en-mhw",
+   "industry": "ent",
+   "companies": [
+    "9697"
+   ],
+   "kind": "release",
+   "title": "「モンスターハンターワイルズ：アセンダンス」",
+   "note": "大型の追加作品。本編が売れ直すきっかけにもなります。",
+   "approx": "2027年内",
+   "from": "2027-01-01",
+   "to": "2027-12-31",
+   "source_name": "gamebiz",
+   "source": "https://gamebiz.jp/news/427295",
+   "checked": "2026-12-23",
+   "kind_name": "発売・公開",
+   "start": "2027-01-01",
+   "end": "2027-12-31",
+   "state": "plan"
+  },
+  {
+   "id": "en-pokemon",
+   "industry": "ent",
+   "companies": [
+    "7974"
+   ],
+   "kind": "release",
+   "title": "Switch 2「ポケットモンスター ウインド・ウェーブ」",
+   "note": "完全新作のポケモン。Switch 2の販売をいちばん押し上げそうな作品です。",
+   "approx": "2027年内",
+   "from": "2027-01-01",
+   "to": "2027-12-31",
+   "source_name": "AUTOMATON",
+   "source": "https://automaton-media.com/articles/newsjp/20260227-424965/",
+   "checked": "2026-12-23",
+   "kind_name": "発売・公開",
+   "start": "2027-01-01",
+   "end": "2027-12-31",
+   "state": "plan"
+  },
+  {
+   "id": "en-rever",
+   "industry": "ent",
+   "companies": [
+    "9697"
+   ],
+   "kind": "release",
+   "title": "ゲーム「バイオハザード RE:ベロニカ」",
+   "note": "人気作の作り直し。カプコンは発売日を後日発表するとしています。",
+   "approx": "2027年内",
+   "from": "2027-01-01",
+   "to": "2027-12-31",
+   "source_name": "カプコン（Business Wire）",
+   "source": "https://www.businesswire.com/news/home/20260608994346/en/",
+   "checked": "2026-12-23",
+   "kind_name": "発売・公開",
+   "start": "2027-01-01",
+   "end": "2027-12-31",
+   "state": "plan"
+  },
+  {
+   "id": "en-vindictus",
+   "industry": "ent",
+   "companies": [
+    "3659"
+   ],
+   "kind": "release",
+   "title": "ゲーム「Vindictus: Defying Fate」",
+   "note": "ネクソンの基本無料の新作。「NAKWON」も同じ年に予定しています。",
+   "approx": "2027年内",
+   "from": "2027-01-01",
+   "to": "2027-12-31",
+   "source_name": "gamebiz",
+   "source": "https://gamebiz.jp/news/435944",
+   "checked": "2026-12-23",
+   "kind_name": "発売・公開",
+   "start": "2027-01-01",
+   "end": "2027-12-31",
+   "state": "plan"
+  },
+  {
+   "id": "en-witcher",
+   "industry": "ent",
+   "companies": [
+    "CDR.WA"
+   ],
+   "kind": "release",
+   "title": "「ウィッチャー3」の新しい追加作品「Songs of the Past」",
+   "note": "次の新作「ウィッチャー4」までの収入を支える作品です。",
+   "approx": "2027年内",
+   "from": "2027-01-01",
+   "to": "2027-12-31",
+   "source_name": "CDプロジェクト",
+   "source": "https://www.cdprojekt.com/en/news/the-witcher-3-wild-hunt-songs-of-the-past-announced/",
+   "checked": "2026-12-23",
+   "kind_name": "発売・公開",
    "start": "2027-01-01",
    "end": "2027-12-31",
    "state": "plan"
@@ -827,6 +968,50 @@
    "state": "plan"
   },
   {
+   "id": "en-ananta",
+   "industry": "ent",
+   "companies": [
+    "NTES"
+   ],
+   "kind": "release",
+   "title": "ゲーム「ANANTA」を世界で同時に発売",
+   "short": "ゲーム「ANANTA」",
+   "note": "街を自由に動き回る基本無料の大作。事前登録は1,700万人を超えています。",
+   "date": "2027-01-15",
+   "tz": "Asia/Tokyo",
+   "source_name": "GamesPress（会社発表）",
+   "source": "https://www.gamespress.com/ANANTA-the-Highly-Anticipated-Urban-Open-World-RPG-Announces-January-1",
+   "checked": "2026-12-23",
+   "kind_name": "発売・公開",
+   "day": "2027-01-15",
+   "start": "2027-01-15",
+   "until": "2027-01-15",
+   "end": "2027-01-15",
+   "state": "plan"
+  },
+  {
+   "id": "en-sth",
+   "industry": "ent",
+   "companies": [
+    "6460"
+   ],
+   "kind": "release",
+   "title": "ゲーム「STRANGER THAN HEAVEN」発売",
+   "short": "STRANGER THAN HEAVEN",
+   "note": "「龍が如く」のチームの新作。最初の売れ行きは、1〜3月期の決算に入ります。",
+   "date": "2027-01-15",
+   "tz": "Asia/Tokyo",
+   "source_name": "セガ",
+   "source": "https://sega.co.jp/en/release/260608_3.html",
+   "checked": "2026-12-23",
+   "kind_name": "発売・公開",
+   "day": "2027-01-15",
+   "start": "2027-01-15",
+   "until": "2027-01-15",
+   "end": "2027-01-15",
+   "state": "plan"
+  },
+  {
    "id": "sp-starliner1",
    "industry": "space",
    "companies": [
@@ -870,6 +1055,28 @@
    "start": "2027-01-22",
    "until": "2027-01-22",
    "end": "2027-01-22",
+   "state": "plan"
+  },
+  {
+   "id": "en-metroid",
+   "industry": "ent",
+   "companies": [
+    "7974"
+   ],
+   "kind": "release",
+   "title": "Switch 2「メトロイド ラヴェナス」発売",
+   "short": "メトロイド ラヴェナス",
+   "note": "任天堂の年明け最初の大きな新作です。",
+   "date": "2027-01-28",
+   "tz": "Asia/Tokyo",
+   "source_name": "ファミ通",
+   "source": "https://www.famitsu.com/article/202609/87344",
+   "checked": "2026-12-23",
+   "kind_name": "発売・公開",
+   "day": "2027-01-28",
+   "start": "2027-01-28",
+   "until": "2027-01-28",
+   "end": "2027-01-28",
    "state": "plan"
   },
   {
@@ -940,6 +1147,28 @@
    "state": "plan"
   },
   {
+   "id": "en-onepiece-nf",
+   "industry": "ent",
+   "companies": [
+    "NFLX",
+    "4816",
+    "7832"
+   ],
+   "kind": "release",
+   "title": "アニメ「THE ONE PIECE」を世界で配信開始",
+   "note": "WIT STUDIOが一から作り直すアニメ。7話を一度に公開します。",
+   "approx": "2027年2月",
+   "from": "2027-02-01",
+   "to": "2027-02-28",
+   "source_name": "Netflix",
+   "source": "https://about.netflix.com/ja/news/the-one-piece-coming-february-2027",
+   "checked": "2026-12-23",
+   "kind_name": "発売・公開",
+   "start": "2027-02-01",
+   "end": "2027-02-28",
+   "state": "plan"
+  },
+  {
    "id": "fda-odronextamab",
    "industry": "bio",
    "companies": [
@@ -985,6 +1214,27 @@
    "state": "plan"
   },
   {
+   "id": "en-lyv-remedy",
+   "industry": "ent",
+   "companies": [
+    "LYV"
+   ],
+   "kind": "deal",
+   "title": "ライブ・ネーションの独占をめぐる裁判、会社を分けるかどうかの審理",
+   "short": "ライブ・ネーションの裁判",
+   "note": "陪審は州の訴えを認めました。チケットマスターの切り離しを命じるかを裁判官が判断します。早ければ2月に始まります。",
+   "approx": "早ければ2027年2月",
+   "from": "2027-02-01",
+   "to": "2027-05-31",
+   "source_name": "Courthouse News",
+   "source": "https://www.courthousenews.com/penalties-phase-of-live-nation-ticket-monopoly-trial-will-stretch-into-2027/",
+   "checked": "2026-12-23",
+   "kind_name": "買収・裁判",
+   "start": "2027-02-01",
+   "end": "2027-05-31",
+   "state": "plan"
+  },
+  {
    "id": "fda-yeztugo-oral",
    "industry": "bio",
    "companies": [
@@ -1004,6 +1254,28 @@
    "start": "2027-02-03",
    "until": "2027-02-03",
    "end": "2027-02-03",
+   "state": "plan"
+  },
+  {
+   "id": "en-iceage",
+   "industry": "ent",
+   "companies": [
+    "DIS"
+   ],
+   "kind": "release",
+   "title": "映画「アイス・エイジ」新作を米国で公開",
+   "short": "アイス・エイジ 新作（米）",
+   "note": "ディズニーの2027年最初の大型アニメ映画です。",
+   "date": "2027-02-05",
+   "tz": "America/New_York",
+   "source_name": "The Direct",
+   "source": "https://thedirect.com/article/disney-movies-2027-marvel-star-wars-pixar",
+   "checked": "2026-12-23",
+   "kind_name": "発売・公開",
+   "day": "2027-02-05",
+   "start": "2027-02-05",
+   "until": "2027-02-05",
+   "end": "2027-02-05",
    "state": "plan"
   },
   {
@@ -1030,6 +1302,98 @@
    "state": "plan"
   },
   {
+   "id": "en-grammy",
+   "industry": "ent",
+   "companies": [
+    "DIS",
+    "UMG.AS",
+    "WMG"
+   ],
+   "kind": "event",
+   "title": "グラミー賞の授賞式",
+   "short": "グラミー賞",
+   "note": "2027年からディズニーのABCが放送します。受賞すると、その曲の再生が伸びやすくなります。",
+   "date": "2027-02-07",
+   "tz": "America/New_York",
+   "time": "20:00",
+   "source_name": "ABC",
+   "source": "https://abc.com/news/f055deb9-3d58-4ecf-bdf2-70536dff9549/category/1138628",
+   "checked": "2026-12-23",
+   "kind_name": "催し・見本市",
+   "day": "2027-02-08",
+   "start": "2027-02-08",
+   "until": "2027-02-08",
+   "end": "2027-02-08",
+   "state": "plan"
+  },
+  {
+   "id": "en-superbowl",
+   "industry": "ent",
+   "companies": [
+    "DIS"
+   ],
+   "kind": "event",
+   "title": "スーパーボウルをABCとESPNが中継",
+   "short": "スーパーボウル",
+   "note": "米国でいちばん見られる番組。広告枠は売り切れていて、1〜3月期のディズニーの広告収入に入ります。",
+   "date": "2027-02-14",
+   "tz": "America/New_York",
+   "time": "18:30",
+   "source_name": "ESPN",
+   "source": "https://www.espn.com/nfl/story/_/id/47819308/super-bowl-2027-espn-how-watch-schedule-facts-stats",
+   "checked": "2026-12-23",
+   "kind_name": "催し・見本市",
+   "day": "2027-02-15",
+   "start": "2027-02-15",
+   "until": "2027-02-15",
+   "end": "2027-02-15",
+   "state": "plan"
+  },
+  {
+   "id": "en-tagforce",
+   "industry": "ent",
+   "companies": [
+    "9766"
+   ],
+   "kind": "release",
+   "title": "ゲーム「遊戯王 TAG FORCE GX」発売",
+   "short": "遊戯王 TAG FORCE GX",
+   "note": "人気作の作り直しで、オンライン対戦が加わります。",
+   "date": "2027-02-16",
+   "tz": "Asia/Tokyo",
+   "source_name": "コナミ",
+   "source": "https://www.konami.com/games/corporate/ja/news/topics/20260910/",
+   "checked": "2026-12-23",
+   "kind_name": "発売・公開",
+   "day": "2027-02-16",
+   "start": "2027-02-16",
+   "until": "2027-02-16",
+   "end": "2027-02-16",
+   "state": "plan"
+  },
+  {
+   "id": "en-p4r",
+   "industry": "ent",
+   "companies": [
+    "6460"
+   ],
+   "kind": "release",
+   "title": "ゲーム「ペルソナ4 リバイバル」発売",
+   "short": "ペルソナ4 リバイバル",
+   "note": "世界で売れた人気作のフルリメイク。セガサミーの今期の柱の1つです。",
+   "date": "2027-02-18",
+   "tz": "Asia/Tokyo",
+   "source_name": "AUTOMATON",
+   "source": "https://automaton-media.com/articles/newsjp/20260608-448084/",
+   "checked": "2026-12-23",
+   "kind_name": "発売・公開",
+   "day": "2027-02-18",
+   "start": "2027-02-18",
+   "until": "2027-02-18",
+   "end": "2027-02-18",
+   "state": "plan"
+  },
+  {
    "id": "fda-vyvgart-ped",
    "industry": "bio",
    "companies": [
@@ -1049,6 +1413,50 @@
    "start": "2027-02-19",
    "until": "2027-02-19",
    "end": "2027-02-19",
+   "state": "plan"
+  },
+  {
+   "id": "en-fable",
+   "industry": "ent",
+   "companies": [
+    "MSFT"
+   ],
+   "kind": "release",
+   "title": "ゲーム「Fable」発売（Xbox・PS5・PC）",
+   "short": "ゲーム「Fable」",
+   "note": "マイクロソフトのゲーム部門の大作です。",
+   "date": "2027-02-23",
+   "tz": "America/New_York",
+   "source_name": "Gematsu",
+   "source": "https://gematsu.com/2026/06/fable-launches-february-23-2027",
+   "checked": "2026-12-23",
+   "kind_name": "発売・公開",
+   "day": "2027-02-23",
+   "start": "2027-02-23",
+   "until": "2027-02-23",
+   "end": "2027-02-23",
+   "state": "plan"
+  },
+  {
+   "id": "en-ff14",
+   "industry": "ent",
+   "companies": [
+    "9684"
+   ],
+   "kind": "release",
+   "title": "「ファイナルファンタジーXIV」の拡張版「Evercold」発売",
+   "short": "FF14 拡張版",
+   "note": "長く続くオンラインゲームの大型の追加。月額の会員が戻るかが見どころです。発売日は一度延期されました。",
+   "date": "2027-02-23",
+   "tz": "Asia/Tokyo",
+   "source_name": "Gematsu",
+   "source": "https://www.gematsu.com/2026/10/final-fantasy-xiv-evercold-expansion-delayed-to-february-23-2027",
+   "checked": "2026-12-23",
+   "kind_name": "発売・公開",
+   "day": "2027-02-23",
+   "start": "2027-02-23",
+   "until": "2027-02-23",
+   "end": "2027-02-23",
    "state": "plan"
   },
   {
@@ -1141,6 +1549,30 @@
    "state": "plan"
   },
   {
+   "id": "en-gdc",
+   "industry": "ent",
+   "companies": [
+    "U"
+   ],
+   "kind": "event",
+   "title": "ゲーム開発者の会議「GDC」（サンフランシスコ）",
+   "short": "GDC",
+   "note": "ゲームを作る道具や新しい技術の発表が集まります。",
+   "date": "2027-03-01",
+   "date_end": "2027-03-04",
+   "tz": "America/Los_Angeles",
+   "time": "01:00",
+   "source_name": "モスコーニ・センター",
+   "source": "https://moscone.com/events/gdc-festival-gaming-2027",
+   "checked": "2026-12-23",
+   "kind_name": "催し・見本市",
+   "day": "2027-03-01",
+   "start": "2027-03-01",
+   "until": "2027-03-04",
+   "end": "2027-03-04",
+   "state": "plan"
+  },
+  {
    "id": "sp-im3",
    "industry": "space",
    "companies": [
@@ -1183,6 +1615,50 @@
    "state": "plan"
   },
   {
+   "id": "en-kirby",
+   "industry": "ent",
+   "companies": [
+    "7974"
+   ],
+   "kind": "release",
+   "title": "Switch 2「星のカービィ ワールドビヨンド」発売",
+   "short": "星のカービィ 新作",
+   "note": "任天堂の今期の最後を飾る新作。通期の販売計画に届くかに関わります。",
+   "date": "2027-03-04",
+   "tz": "Asia/Tokyo",
+   "source_name": "任天堂",
+   "source": "https://www.nintendo.com/jp/games/switch2/aamqa/index.html",
+   "checked": "2026-12-23",
+   "kind_name": "発売・公開",
+   "day": "2027-03-04",
+   "start": "2027-03-04",
+   "until": "2027-03-04",
+   "end": "2027-03-04",
+   "state": "plan"
+  },
+  {
+   "id": "en-wolong2",
+   "industry": "ent",
+   "companies": [
+    "3635"
+   ],
+   "kind": "release",
+   "title": "ゲーム「Wo Long 2: Wings of Ember」発売",
+   "short": "Wo Long 2",
+   "note": "前作は500万人以上が遊びました。通期の決算の直前に出る大型の新作です。",
+   "date": "2027-03-04",
+   "tz": "Asia/Tokyo",
+   "source_name": "gamebiz",
+   "source": "https://gamebiz.jp/news/432816",
+   "checked": "2026-12-23",
+   "kind_name": "発売・公開",
+   "day": "2027-03-04",
+   "start": "2027-03-04",
+   "until": "2027-03-04",
+   "end": "2027-03-04",
+   "state": "plan"
+  },
+  {
    "id": "fda-zanzalintinib",
    "industry": "bio",
    "companies": [
@@ -1202,6 +1678,73 @@
    "start": "2027-03-04",
    "until": "2027-03-04",
    "end": "2027-03-04",
+   "state": "plan"
+  },
+  {
+   "id": "en-doraemon",
+   "industry": "ent",
+   "companies": [
+    "9602",
+    "9409"
+   ],
+   "kind": "release",
+   "title": "映画「ドラえもん のび太の蒸気時間車」公開",
+   "short": "映画ドラえもん",
+   "note": "毎年春の東宝の定番です。",
+   "date": "2027-03-05",
+   "tz": "Asia/Tokyo",
+   "source_name": "映画.com",
+   "source": "https://eiga.com/news/20261222/22",
+   "checked": "2026-12-23",
+   "kind_name": "発売・公開",
+   "day": "2027-03-05",
+   "start": "2027-03-05",
+   "until": "2027-03-05",
+   "end": "2027-03-05",
+   "state": "plan"
+  },
+  {
+   "id": "en-gatto",
+   "industry": "ent",
+   "companies": [
+    "DIS"
+   ],
+   "kind": "release",
+   "title": "ピクサーの映画「Gatto」を米国で公開",
+   "short": "ピクサー「Gatto」（米）",
+   "note": "続編ではない新しい作品がどこまで伸びるかが見どころです。",
+   "date": "2027-03-05",
+   "tz": "America/New_York",
+   "source_name": "The Direct",
+   "source": "https://thedirect.com/article/disney-movies-2027-marvel-star-wars-pixar",
+   "checked": "2026-12-23",
+   "kind_name": "発売・公開",
+   "day": "2027-03-05",
+   "start": "2027-03-05",
+   "until": "2027-03-05",
+   "end": "2027-03-05",
+   "state": "plan"
+  },
+  {
+   "id": "en-gundam",
+   "industry": "ent",
+   "companies": [
+    "7832"
+   ],
+   "kind": "release",
+   "title": "ゲーム「ガンダム ローグオービット」発売",
+   "short": "ガンダム ローグオービット",
+   "note": "減益が続くゲーム部門の立て直しを占う完全新作です。",
+   "date": "2027-03-05",
+   "tz": "Asia/Tokyo",
+   "source_name": "ファミ通",
+   "source": "https://www.famitsu.com/article/202609/86592",
+   "checked": "2026-12-23",
+   "kind_name": "発売・公開",
+   "day": "2027-03-05",
+   "start": "2027-03-05",
+   "until": "2027-03-05",
+   "end": "2027-03-05",
    "state": "plan"
   },
   {
@@ -1248,6 +1791,28 @@
    "state": "plan"
   },
   {
+   "id": "en-nobunaga",
+   "industry": "ent",
+   "companies": [
+    "3635"
+   ],
+   "kind": "release",
+   "title": "ゲーム「信長の野望・飛翔」発売",
+   "short": "信長の野望・飛翔",
+   "note": "看板シリーズの新作です。",
+   "date": "2027-03-12",
+   "tz": "Asia/Tokyo",
+   "source_name": "ファミ通",
+   "source": "https://famitsu.com/article/202611/95105",
+   "checked": "2026-12-23",
+   "kind_name": "発売・公開",
+   "day": "2027-03-12",
+   "start": "2027-03-12",
+   "until": "2027-03-12",
+   "end": "2027-03-12",
+   "state": "plan"
+  },
+  {
    "id": "fda-reblozyl",
    "industry": "bio",
    "companies": [
@@ -1267,6 +1832,52 @@
    "start": "2027-03-12",
    "until": "2027-03-12",
    "end": "2027-03-12",
+   "state": "plan"
+  },
+  {
+   "id": "en-oscar",
+   "industry": "ent",
+   "companies": [
+    "DIS"
+   ],
+   "kind": "event",
+   "title": "アカデミー賞の授賞式",
+   "short": "アカデミー賞",
+   "note": "受賞した作品は、映画館での上映や配信の見られ方が伸びやすくなります。",
+   "date": "2027-03-14",
+   "tz": "America/New_York",
+   "time": "19:00",
+   "source_name": "アカデミー賞",
+   "source": "https://press.oscars.org/news/academy-and-abc-announce-show-dates-99th-and-100th-oscarsr",
+   "checked": "2026-12-23",
+   "kind_name": "催し・見本市",
+   "day": "2027-03-15",
+   "start": "2027-03-15",
+   "until": "2027-03-15",
+   "end": "2027-03-15",
+   "state": "plan"
+  },
+  {
+   "id": "en-sonic4",
+   "industry": "ent",
+   "companies": [
+    "SKYD",
+    "6460"
+   ],
+   "kind": "release",
+   "title": "映画「ソニック4」を米国で公開",
+   "short": "映画「ソニック4」（米）",
+   "note": "セガのキャラクターの映画。ゲームやグッズの売上にも効きます。",
+   "date": "2027-03-19",
+   "tz": "America/New_York",
+   "source_name": "Engadget",
+   "source": "https://www.engadget.com/entertainment/tv-movies/sonic-the-hedgehog-4-will-arrive-on-march-19-2027-133002387.html",
+   "checked": "2026-12-23",
+   "kind_name": "発売・公開",
+   "day": "2027-03-19",
+   "start": "2027-03-19",
+   "until": "2027-03-19",
+   "end": "2027-03-19",
    "state": "plan"
   },
   {
@@ -1317,6 +1928,50 @@
    "start": "2027-03-23",
    "until": "2027-03-23",
    "end": "2027-03-23",
+   "state": "plan"
+  },
+  {
+   "id": "en-godzilla",
+   "industry": "ent",
+   "companies": [
+    "9602",
+    "SKYD"
+   ],
+   "kind": "release",
+   "title": "映画「ゴジラxコング スーパーノヴァ」公開",
+   "short": "ゴジラxコング",
+   "note": "東宝のゴジラの海外での収入と、ワーナーの興行に関わります。",
+   "date": "2027-03-26",
+   "tz": "Asia/Tokyo",
+   "source_name": "映画.com",
+   "source": "https://eiga.com/news/20261222/22",
+   "checked": "2026-12-23",
+   "kind_name": "発売・公開",
+   "day": "2027-03-26",
+   "start": "2027-03-26",
+   "until": "2027-03-26",
+   "end": "2027-03-26",
+   "state": "plan"
+  },
+  {
+   "id": "en-animejapan",
+   "industry": "ent",
+   "companies": [],
+   "kind": "event",
+   "title": "AnimeJapan 2027（初めての大阪開催）",
+   "short": "AnimeJapan",
+   "note": "新作アニメの発表が集まる国内最大のアニメの催し。29〜30日は商談の日です。",
+   "date": "2027-03-27",
+   "date_end": "2027-03-30",
+   "tz": "Asia/Tokyo",
+   "source_name": "アニメジャパン（共同通信PRワイヤー）",
+   "source": "https://kyodonewsprwire.jp/release/202603276514",
+   "checked": "2026-12-23",
+   "kind_name": "催し・見本市",
+   "day": "2027-03-27",
+   "start": "2027-03-27",
+   "until": "2027-03-30",
+   "end": "2027-03-30",
    "state": "plan"
   },
   {
@@ -1409,6 +2064,52 @@
    "state": "plan"
   },
   {
+   "id": "en-ff7",
+   "industry": "ent",
+   "companies": [
+    "9684"
+   ],
+   "kind": "release",
+   "title": "ゲーム「ファイナルファンタジーVII リベレーション」発売",
+   "short": "FF7 リベレーション",
+   "note": "3部作の完結編。スクウェア・エニックスの来期の最大の作品です。",
+   "date": "2027-04-08",
+   "tz": "Asia/Tokyo",
+   "source_name": "gamebiz",
+   "source": "https://gamebiz.jp/news/432240",
+   "checked": "2026-12-23",
+   "kind_name": "発売・公開",
+   "day": "2027-04-08",
+   "start": "2027-04-08",
+   "until": "2027-04-08",
+   "end": "2027-04-08",
+   "state": "plan"
+  },
+  {
+   "id": "en-bts",
+   "industry": "ent",
+   "companies": [
+    "352820.KS",
+    "LYV"
+   ],
+   "kind": "event",
+   "title": "BTSの世界ツアー、最後の東京公演（MUFGスタジアム、7日間）",
+   "short": "BTS 東京公演",
+   "note": "HYBEの売上を2倍にしたツアーの締めくくり。終わったあとの収益の柱が次の注目点です。",
+   "date": "2027-04-08",
+   "date_end": "2027-04-28",
+   "tz": "Asia/Tokyo",
+   "source_name": "Tatler Asia",
+   "source": "https://www.tatlerasia.com/lifestyle/entertainment/bts-world-tour-arirang-2027-asia-australia",
+   "checked": "2026-12-23",
+   "kind_name": "催し・見本市",
+   "day": "2027-04-08",
+   "start": "2027-04-08",
+   "until": "2027-04-28",
+   "end": "2027-04-28",
+   "state": "plan"
+  },
+  {
    "id": "conf-acc-2027",
    "industry": "bio",
    "companies": [],
@@ -1430,6 +2131,50 @@
    "state": "plan"
   },
   {
+   "id": "en-ralph",
+   "industry": "ent",
+   "companies": [
+    "4661"
+   ],
+   "kind": "release",
+   "title": "東京ディズニーランドの新アトラクション「シュガー・ラッシュ」開業",
+   "short": "TDL 新アトラクション",
+   "note": "来年度の入園者と1人あたりの売上を押し上げるかが注目です。",
+   "date": "2027-04-15",
+   "tz": "Asia/Tokyo",
+   "source_name": "トラベルボイス",
+   "source": "https://www.travelvoice.jp/20261120-160877",
+   "checked": "2026-12-23",
+   "kind_name": "発売・公開",
+   "day": "2027-04-15",
+   "start": "2027-04-15",
+   "until": "2027-04-15",
+   "end": "2027-04-15",
+   "state": "plan"
+  },
+  {
+   "id": "en-conan",
+   "industry": "ent",
+   "companies": [
+    "9602"
+   ],
+   "kind": "release",
+   "title": "映画「名探偵コナン ふたりの名探偵」公開",
+   "short": "映画 名探偵コナン",
+   "note": "近年は毎年100億円を超える、東宝の最大の柱の1つです。",
+   "date": "2027-04-16",
+   "tz": "Asia/Tokyo",
+   "source_name": "映画.com",
+   "source": "https://eiga.com/news/20261222/22",
+   "checked": "2026-12-23",
+   "kind_name": "発売・公開",
+   "day": "2027-04-16",
+   "start": "2027-04-16",
+   "until": "2027-04-16",
+   "end": "2027-04-16",
+   "state": "plan"
+  },
+  {
    "id": "sp-dsei27",
    "industry": "space",
    "companies": [],
@@ -1448,6 +2193,29 @@
    "start": "2027-04-28",
    "until": "2027-04-30",
    "end": "2027-04-30",
+   "state": "plan"
+  },
+  {
+   "id": "en-zelda",
+   "industry": "ent",
+   "companies": [
+    "7974",
+    "6758"
+   ],
+   "kind": "release",
+   "title": "実写映画「ゼルダの伝説」公開（日本。米国は4月30日）",
+   "short": "映画「ゼルダの伝説」",
+   "note": "任天堂が製作し、ソニー・ピクチャーズが配給します。",
+   "date": "2027-04-29",
+   "tz": "Asia/Tokyo",
+   "source_name": "ファミ通",
+   "source": "https://www.famitsu.com/article/202612/98269",
+   "checked": "2026-12-23",
+   "kind_name": "発売・公開",
+   "day": "2027-04-29",
+   "start": "2027-04-29",
+   "until": "2027-04-29",
+   "end": "2027-04-29",
    "state": "plan"
   },
   {
@@ -1520,6 +2288,27 @@
    "state": "plan"
   },
   {
+   "id": "en-cmcsa-split",
+   "industry": "ent",
+   "companies": [
+    "CMCSA"
+   ],
+   "kind": "deal",
+   "title": "コムキャスト、NBCユニバーサルとSkyを別の上場会社に分ける",
+   "short": "コムキャストの分離",
+   "note": "2026年6月の発表で「約1年で完了」としています。取締役会の最終承認や当局の承認が条件です。",
+   "approx": "2027年の中ごろ",
+   "from": "2027-05-01",
+   "to": "2027-09-30",
+   "source_name": "NBCユニバーサル",
+   "source": "https://nbcuniversal.com/article/comcast-announces-plans-separate-media-and-technology-businesses-two-leading-public-companies",
+   "checked": "2026-12-23",
+   "kind_name": "買収・裁判",
+   "start": "2027-05-01",
+   "end": "2027-09-30",
+   "state": "plan"
+  },
+  {
    "id": "sp-artemis3",
    "industry": "space",
    "companies": [
@@ -1587,6 +2376,50 @@
    "state": "plan"
   },
   {
+   "id": "en-gow",
+   "industry": "ent",
+   "companies": [
+    "6758"
+   ],
+   "kind": "release",
+   "title": "PS5「ゴッド・オブ・ウォー ラーフェイ」発売",
+   "short": "ゴッド・オブ・ウォー 新作",
+   "note": "ソニーの自社スタジオの大作。2月から延期されました。",
+   "date": "2027-05-20",
+   "tz": "America/New_York",
+   "source_name": "Game Informer",
+   "source": "https://gameinformer.com/2026/11/04/god-of-war-laufey-delayed-to-may",
+   "checked": "2026-12-23",
+   "kind_name": "発売・公開",
+   "day": "2027-05-20",
+   "start": "2027-05-20",
+   "until": "2027-05-20",
+   "end": "2027-05-20",
+   "state": "plan"
+  },
+  {
+   "id": "en-starfighter",
+   "industry": "ent",
+   "companies": [
+    "DIS"
+   ],
+   "kind": "release",
+   "title": "映画「スター・ウォーズ／スターファイター」を米国で公開",
+   "short": "スター・ウォーズ 新作（米）",
+   "note": "ディズニーの夏の最大の作品です。",
+   "date": "2027-05-28",
+   "tz": "America/New_York",
+   "source_name": "The Direct",
+   "source": "https://thedirect.com/article/disney-movies-2027-marvel-star-wars-pixar",
+   "checked": "2026-12-23",
+   "kind_name": "発売・公開",
+   "day": "2027-05-28",
+   "start": "2027-05-28",
+   "until": "2027-05-28",
+   "end": "2027-05-28",
+   "state": "plan"
+  },
+  {
    "id": "sp-telesat",
    "industry": "space",
    "companies": [
@@ -1605,6 +2438,28 @@
    "kind_name": "打ち上げ",
    "start": "2027-06-01",
    "end": "2027-08-31",
+   "state": "plan"
+  },
+  {
+   "id": "en-haikyu",
+   "industry": "ent",
+   "companies": [
+    "9602"
+   ],
+   "kind": "release",
+   "title": "劇場版「ハイキュー!! VS 小さな巨人」公開",
+   "short": "映画 ハイキュー!!",
+   "note": "前の作品は100億円を超えるヒットでした。",
+   "date": "2027-06-04",
+   "tz": "Asia/Tokyo",
+   "source_name": "映画.com",
+   "source": "https://eiga.com/news/20261222/22",
+   "checked": "2026-12-23",
+   "kind_name": "発売・公開",
+   "day": "2027-06-04",
+   "start": "2027-06-04",
+   "until": "2027-06-04",
+   "end": "2027-06-04",
    "state": "plan"
   },
   {
@@ -1714,6 +2569,28 @@
    "state": "plan"
   },
   {
+   "id": "en-spiderverse",
+   "industry": "ent",
+   "companies": [
+    "6758"
+   ],
+   "kind": "release",
+   "title": "映画「スパイダーマン：ビヨンド・ザ・スパイダーバース」日米同時公開",
+   "short": "スパイダーバース完結編",
+   "note": "ソニーの映画部門の来期の柱です。",
+   "date": "2027-06-18",
+   "tz": "Asia/Tokyo",
+   "source_name": "シネマトゥデイ",
+   "source": "https://cinematoday.jp/news/N0158377",
+   "checked": "2026-12-23",
+   "kind_name": "発売・公開",
+   "day": "2027-06-18",
+   "start": "2027-06-18",
+   "until": "2027-06-18",
+   "end": "2027-06-18",
+   "state": "plan"
+  },
+  {
    "id": "conf-ada-2027",
    "industry": "bio",
    "companies": [],
@@ -1758,6 +2635,49 @@
    "state": "plan"
   },
   {
+   "id": "en-shrek5",
+   "industry": "ent",
+   "companies": [
+    "CMCSA"
+   ],
+   "kind": "release",
+   "title": "映画「シュレック5」を米国で公開",
+   "short": "シュレック5（米）",
+   "note": "分離する予定のNBCユニバーサルの大きな作品です。",
+   "date": "2027-06-30",
+   "tz": "America/New_York",
+   "source_name": "TheWrap",
+   "source": "https://www.thewrap.com/shrek-5-release-date-postponed-june-2027-dreamworks-animation/",
+   "checked": "2026-12-23",
+   "kind_name": "発売・公開",
+   "day": "2027-06-30",
+   "start": "2027-06-30",
+   "until": "2027-06-30",
+   "end": "2027-06-30",
+   "state": "plan"
+  },
+  {
+   "id": "en-pokemovie",
+   "industry": "ent",
+   "companies": [
+    "9602",
+    "7974"
+   ],
+   "kind": "release",
+   "title": "映画「ポケットモンスター ワイルドカード」公開",
+   "note": "新作ゲームと同じ年に公開されるポケモンの映画です。",
+   "approx": "2027年の夏休み",
+   "from": "2027-07-01",
+   "to": "2027-08-31",
+   "source_name": "映画.com",
+   "source": "https://eiga.com/news/20261222/22",
+   "checked": "2026-12-23",
+   "kind_name": "発売・公開",
+   "start": "2027-07-01",
+   "end": "2027-08-31",
+   "state": "plan"
+  },
+  {
    "id": "data-direclidine",
    "industry": "bio",
    "companies": [
@@ -1776,6 +2696,165 @@
    "kind_name": "治験の結果",
    "start": "2027-07-01",
    "end": "2027-12-31",
+   "state": "plan"
+  },
+  {
+   "id": "en-kh4",
+   "industry": "ent",
+   "companies": [
+    "9684",
+    "DIS"
+   ],
+   "kind": "release",
+   "title": "ゲーム「キングダム ハーツIV」",
+   "note": "ディズニーと組む人気シリーズの新作です。",
+   "approx": "2027年後半",
+   "from": "2027-07-01",
+   "to": "2027-12-31",
+   "source_name": "AUTOMATON",
+   "source": "https://automaton-media.com/articles/newsjp/20260815-460317/",
+   "checked": "2026-12-23",
+   "kind_name": "発売・公開",
+   "start": "2027-07-01",
+   "end": "2027-12-31",
+   "state": "plan"
+  },
+  {
+   "id": "en-lyv-class",
+   "industry": "ent",
+   "companies": [
+    "LYV"
+   ],
+   "kind": "deal",
+   "title": "ライブ・ネーション、チケット手数料をめぐる消費者の集団訴訟の裁判",
+   "short": "ライブ・ネーション集団訴訟",
+   "note": "全米の購入者が手数料の返還を求めている裁判の始まる日です。",
+   "date": "2027-07-06",
+   "tz": "America/New_York",
+   "time": "09:00",
+   "source_name": "Hypebot",
+   "source": "https://www.hypebot.com/live-nation-legal-tracker-key-doj-states-ftc-2027-dates/",
+   "checked": "2026-12-23",
+   "kind_name": "買収・裁判",
+   "day": "2027-07-06",
+   "start": "2027-07-06",
+   "until": "2027-07-06",
+   "end": "2027-07-06",
+   "state": "plan"
+  },
+  {
+   "id": "en-superman",
+   "industry": "ent",
+   "companies": [
+    "SKYD"
+   ],
+   "kind": "release",
+   "title": "映画「マン・オブ・トゥモロー」（スーパーマンの続編）を米国で公開",
+   "short": "スーパーマン続編（米）",
+   "note": "ワーナーの夏の柱。統合後のスカイダンスの興行を占います。",
+   "date": "2027-07-09",
+   "tz": "America/New_York",
+   "source_name": "Nerdist",
+   "source": "https://nerdist.com/article/warner-bros-2027-and-2028-film-slate-list-cinemacon/",
+   "checked": "2026-12-23",
+   "kind_name": "発売・公開",
+   "day": "2027-07-09",
+   "start": "2027-07-09",
+   "until": "2027-07-09",
+   "end": "2027-07-09",
+   "state": "plan"
+  },
+  {
+   "id": "en-minecraft2",
+   "industry": "ent",
+   "companies": [
+    "SKYD",
+    "MSFT"
+   ],
+   "kind": "release",
+   "title": "映画「マインクラフト」の続編を米国で公開",
+   "short": "マインクラフト続編（米）",
+   "note": "ゲームの権利はマイクロソフトが持っています。",
+   "date": "2027-07-23",
+   "tz": "America/New_York",
+   "source_name": "Nerdist",
+   "source": "https://nerdist.com/article/warner-bros-2027-and-2028-film-slate-list-cinemacon/",
+   "checked": "2026-12-23",
+   "kind_name": "発売・公開",
+   "day": "2027-07-23",
+   "start": "2027-07-23",
+   "until": "2027-07-23",
+   "end": "2027-07-23",
+   "state": "plan"
+  },
+  {
+   "id": "en-onepiece",
+   "industry": "ent",
+   "companies": [
+    "9605",
+    "4816",
+    "7832"
+   ],
+   "kind": "release",
+   "title": "映画「ONE PIECE FILM GOD VALLEY」公開",
+   "short": "映画 ONE PIECE",
+   "note": "前作は200億円を超えました。東映アニメは配信権と商品化の収入も伸びやすくなります。",
+   "date": "2027-08-06",
+   "tz": "Asia/Tokyo",
+   "source_name": "MOVIE WALKER PRESS",
+   "source": "https://press.moviewalker.jp/news/article/1470411/",
+   "checked": "2026-12-23",
+   "kind_name": "発売・公開",
+   "day": "2027-08-06",
+   "start": "2027-08-06",
+   "until": "2027-08-06",
+   "end": "2027-08-06",
+   "state": "plan"
+  },
+  {
+   "id": "en-gamescom",
+   "industry": "ent",
+   "companies": [],
+   "kind": "event",
+   "title": "世界最大のゲームの見本市「gamescom」（ドイツ・ケルン）",
+   "short": "gamescom",
+   "note": "年末商戦に向けた新作の発表が集まります。",
+   "date": "2027-08-23",
+   "date_end": "2027-08-29",
+   "tz": "Europe/Berlin",
+   "time": "09:00",
+   "source_name": "GamesMarket",
+   "source": "https://www.gamesmarket.global/when-will-gamescom-2027-take-place/",
+   "checked": "2026-12-23",
+   "kind_name": "催し・見本市",
+   "day": "2027-08-23",
+   "start": "2027-08-23",
+   "until": "2027-08-29",
+   "end": "2027-08-29",
+   "state": "plan"
+  },
+  {
+   "id": "en-toyshow",
+   "industry": "ent",
+   "companies": [
+    "7867",
+    "7832"
+   ],
+   "kind": "event",
+   "title": "TOKYOおもちゃショー2027（東京ビッグサイト）",
+   "short": "おもちゃショー",
+   "note": "年末商戦の新しい商品が並びます。26〜27日は商談、28〜29日は一般公開です。",
+   "date": "2027-08-26",
+   "date_end": "2027-08-29",
+   "tz": "Asia/Tokyo",
+   "source_name": "リセマム（主催者発表）",
+   "source": "https://resemom.jp/release/prtimes/20261207/237531.html",
+   "checked": "2026-12-23",
+   "kind_name": "催し・見本市",
+   "day": "2027-08-26",
+   "start": "2027-08-26",
+   "until": "2027-08-29",
+   "end": "2027-08-29",
    "state": "plan"
   },
   {
@@ -1821,6 +2900,27 @@
    "state": "plan"
   },
   {
+   "id": "en-tgs",
+   "industry": "ent",
+   "companies": [],
+   "kind": "event",
+   "title": "東京ゲームショウ2027（幕張メッセ）",
+   "short": "東京ゲームショウ",
+   "note": "国内のゲーム会社の新作と発売日の発表が集まります。",
+   "date": "2027-09-16",
+   "date_end": "2027-09-20",
+   "tz": "Asia/Tokyo",
+   "source_name": "GameBusiness.jp",
+   "source": "https://www.gamebusiness.jp/article/2026/09/21/28116.html",
+   "checked": "2026-12-23",
+   "kind_name": "催し・見本市",
+   "day": "2027-09-16",
+   "start": "2027-09-16",
+   "until": "2027-09-20",
+   "end": "2027-09-20",
+   "state": "plan"
+  },
+  {
    "id": "conf-esmo-2027",
    "industry": "bio",
    "companies": [],
@@ -1863,6 +2963,26 @@
    "state": "plan"
   },
   {
+   "id": "en-spy",
+   "industry": "ent",
+   "companies": [
+    "9602"
+   ],
+   "kind": "release",
+   "title": "劇場版「SPY×FAMILY」第2弾 公開",
+   "note": "1作目はヒットしました。東宝のアニメ事業の来期後半の柱です。",
+   "approx": "2027年冬",
+   "from": "2027-11-01",
+   "to": "2027-12-31",
+   "source_name": "映画.com",
+   "source": "https://eiga.com/news/20261222/22",
+   "checked": "2026-12-23",
+   "kind_name": "発売・公開",
+   "start": "2027-11-01",
+   "end": "2027-12-31",
+   "state": "plan"
+  },
+  {
    "id": "conf-aha-2027",
    "industry": "bio",
    "companies": [],
@@ -1881,6 +3001,50 @@
    "start": "2027-11-05",
    "until": "2027-11-08",
    "end": "2027-11-08",
+   "state": "plan"
+  },
+  {
+   "id": "en-frozen3",
+   "industry": "ent",
+   "companies": [
+    "DIS"
+   ],
+   "kind": "release",
+   "title": "映画「アナと雪の女王3」を米国で公開",
+   "short": "アナ雪3（米）",
+   "note": "グッズやテーマパークへの広がりが最も大きいディズニーの作品です。",
+   "date": "2027-11-24",
+   "tz": "America/New_York",
+   "source_name": "The Direct",
+   "source": "https://thedirect.com/article/disney-movies-2027-marvel-star-wars-pixar",
+   "checked": "2026-12-23",
+   "kind_name": "発売・公開",
+   "day": "2027-11-24",
+   "start": "2027-11-24",
+   "until": "2027-11-24",
+   "end": "2027-11-24",
+   "state": "plan"
+  },
+  {
+   "id": "en-avengers",
+   "industry": "ent",
+   "companies": [
+    "DIS"
+   ],
+   "kind": "release",
+   "title": "映画「アベンジャーズ／シークレット・ウォーズ」を米国で公開",
+   "short": "アベンジャーズ（米）",
+   "note": "マーベルの節目の大作です。同じ日にワーナーの「ロード・オブ・ザ・リング」の新作も公開される予定です。",
+   "date": "2027-12-17",
+   "tz": "America/New_York",
+   "source_name": "The Direct",
+   "source": "https://thedirect.com/article/disney-movies-2027-marvel-star-wars-pixar",
+   "checked": "2026-12-23",
+   "kind_name": "発売・公開",
+   "day": "2027-12-17",
+   "start": "2027-12-17",
+   "until": "2027-12-17",
+   "end": "2027-12-17",
    "state": "plan"
   },
   {

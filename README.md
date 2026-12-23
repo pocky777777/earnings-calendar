@@ -242,7 +242,7 @@ XやLINEにリンクを貼ったときに出る画像は `scraper/og.py` が作�
 - 載せるのは会社か当局が発表した日付・時期だけ。まとめサイトは古い日付が残っていることがあるので使わない。`source` に発表のURLを書く。
 - `date` は現地の日付で書き、`tz` を付ける。表示は自動で日本時間になる（米国の期限はその日いっぱいなので、日本では翌日）。
 - 日付が出ていないものは `date` の代わりに `approx`（「2027年1〜3月」など）と `from`・`to`。カレンダーのマスには入れず、月の下の一覧に出る。
-- `kind` は filing（承認申請）・review（審査の期限）・panel（国の審議会）・approval（承認）・data（治験の結果）・meeting（学会）。宇宙・防衛では launch（打ち上げ）・landing（着陸・到着）・policy（予算・政策。会社なしでもよい）。言葉は `scraper/milestones.py` の `WORDS` と `docs/app.js` の `MS_WORDS`、ページの文は `scraper/pages.py` の `PIPELINE_TEXT`。
+- `kind` は filing（承認申請）・review（審査の期限）・panel（国の審議会）・approval（承認）・data（治験の結果）・meeting（学会）。宇宙・防衛では launch（打ち上げ）・landing（着陸・到着）・policy（予算・政策。会社なしでもよい）。エンタメでは release（ゲームの発売・映画の公開・施設の開業。日付を過ぎたら自動で「終了」になる。米国だけの公開日は tz を America/New_York にする）・event（催し・見本市）・deal（買収・裁判）。言葉は `scraper/milestones.py` の `WORDS` と `docs/app.js` の `MS_WORDS`、ページの文は `scraper/pages.py` の `PIPELINE_TEXT`。
 - 決まったら消さずに `result` を書く。日付を過ぎても `result` がないものは「結果を確認中」と出る。FDAは期限より早く決めることがある。
 - 出典を見直したら `checked` を今日にする。`python -m scraper.milestones --todo` で、結果待ち・もうすぐ・30日以上見直していないものが並ぶ。点検は `--check`。
 - ほかの業種でも使うときは `INDUSTRY_NAV` に `pipeline`（メニューの名前）を足し、`milestones.json` の `industry` をその業種にする。

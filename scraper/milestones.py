@@ -1,4 +1,5 @@
-"""決算以外の予定。創薬は承認申請・審査の期限・承認・治験の結果・学会・国の審議会、宇宙・防衛はロケットの打ち上げと、国会・予算・政策など。
+"""決算以外の予定。創薬は承認申請・審査の期限・承認・治験の結果・学会・国の審議会、宇宙・防衛はロケットの打ち上げと、国会・予算・政策など、
+エンタメはゲームの発売・映画の公開・催し・裁判など。
 
 元のデータは milestones.json に、会社や当局の発表を見て手で書く（まとめサイトは古い日付が残っていることが
 あるので、出典にしない）。毎晩の更新（scraper/pages.py）が、日付を日本時間に直して docs/data/milestones.json に書き出す。
@@ -30,14 +31,18 @@ KINDS = {   # 種類: (表示名, いつもの現地の時刻)。審査の期限
     "launch": ("打ち上げ", "12:00"),
     "landing": ("着陸・到着", "12:00"),
     "policy": ("予算・政策", "12:00"),
+    "release": ("発売・公開", "00:00"),   # 米国だけの公開日が、日本の翌日にずれないように0時にする
+    "event": ("催し・見本市", "08:00"),
+    "deal": ("買収・裁判", "12:00"),
 }
-NO_COMPANY = ("meeting", "panel", "policy")   # 会社を書かなくてよい種類
+NO_COMPANY = ("meeting", "event", "panel", "policy")   # 会社を書かなくてよい種類
 
 # 業種ごとの言葉（画面の docs/app.js の MS_WORDS と合わせる）。業種を足すときはここに1つ足す
 WORDS = {
     "bio": {"what": "治験・承認", "list": "申請・承認・治験など", "ask": "の治験・承認はいつ？", "title": True},
     # title: 会社ページの題名に what を入れるか。会社名と決算日で探す人が多い業種では入れない
     "space": {"what": "打ち上げや国の政策", "list": "打ち上げ・国会など", "ask": "に関わる打ち上げ・国の予定", "title": False},
+    "ent": {"what": "発売・公開", "list": "新作の発売・公開、催し、裁判など", "ask": "の新作や催しなどの予定", "title": False},
 }
 STALE = 30   # この日数より長く出典を見直していない予定は --todo に出す
 
@@ -65,8 +70,8 @@ def prepare(items: list[dict], today: date) -> list[dict]:
         else:
             x["start"], x["end"] = i["from"], i["to"]
         x["state"] = "done" if i.get("result") else "check" if date.fromisoformat(x["end"]) < today else "plan"
-        if x["state"] == "check" and i["kind"] == "meeting":
-            x["state"] = "done"   # 学会は終わっただけで、書く結果はない
+        if x["state"] == "check" and i["kind"] in ("meeting", "event", "release") and i.get("date"):
+            x["state"] = "done"   # 学会や発売日は過ぎただけで、書く結果はない（時期だけの発売は、出たかどうかを確かめる）
         out.append(x)
     return sorted(out, key=lambda x: (x["start"], x["end"], x["id"]))
 
@@ -133,9 +138,9 @@ def main(argv: list[str]) -> int:
         for x in prepare(items, today):
             if x["state"] == "check":
                 print(f"結果を書く: {x['id']} {when(x)} {x['title']} {x['source']}")
-            elif x["state"] == "plan" and x["kind"] != "meeting" and today - date.fromisoformat(x["checked"]) > timedelta(days=STALE):
+            elif x["state"] == "plan" and x["kind"] not in ("meeting", "event") and today - date.fromisoformat(x["checked"]) > timedelta(days=STALE):
                 print(f"出典を見直す: {x['id']} {when(x)} {x['title']} {x['source']}")
-            elif x["state"] == "plan" and date.fromisoformat(x["start"]) - today <= timedelta(days=7) and x["kind"] != "meeting":
+            elif x["state"] == "plan" and date.fromisoformat(x["start"]) - today <= timedelta(days=7) and x["kind"] not in ("meeting", "event"):
                 print(f"もうすぐ（早まることがある）: {x['id']} {when(x)} {x['title']} {x['source']}")
         return 0
     print(f"OK: {len(items)}件")

@@ -68,3 +68,11 @@ def test_space_pipeline_splits_politics():
     launch, politics = html.split("国会・予算・展示会の予定</h2>")
     assert "2027年1月の打ち上げ" in launch and 'id="a"' in launch and 'id="b"' not in launch
     assert 'id="b"' in politics and "会社X</a>：決める" not in politics and "関わる会社は" in politics
+
+
+def test_release_day_ends_without_result():
+    """発売日・公開日は過ぎたら終わり。時期だけのものは、出たかどうかを確かめるまで「確認中」。"""
+    k = dict(kind="release", date="2027-05-28", tz="America/New_York")
+    assert one("2027-05-28", **k)["day"] == "2027-05-28"      # 米国の公開日は日本でも同じ日付で出す
+    assert one("2027-05-29", **k)["state"] == "done"
+    assert one("2028-01-05", kind="release", approx="2027年内", **{"from": "2027-01-01", "to": "2027-12-31"})["state"] == "check"
