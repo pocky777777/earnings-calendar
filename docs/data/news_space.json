@@ -1,7 +1,7 @@
 {
  "cursor": {
-  "en": "2026-12-23T10:00:00Z",
-  "ja": "2026-12-23T09:45:00Z"
+  "en": "2026-12-23T12:00:00Z",
+  "ja": "2026-12-23T11:45:00Z"
  },
  "items": [
   {
@@ -598,7 +598,29 @@
    "companies": [],
    "seen": "2026-12-23T08:45:00Z",
    "others": []
+  },
+  {
+   "title": "日本の月着陸機「SLIM」が発見、月のマントル由来とみられる\"かけら\"が意味すること",
+   "url": "https://wired.jp/article/japan-slim-lander-finds-possible-fragments-of-lunar-mantle/",
+   "source": "wired.jp",
+   "lang": "ja",
+   "topic": "衛星・月・宇宙開発",
+   "companies": [],
+   "seen": "2026-12-23T10:15:00Z",
+   "others": []
+  },
+  {
+   "title": "スペースＸ、スターシップの全体回収に初成功 ロケット完全再利用へ前進：時事ドットコム",
+   "url": "https://www.jiji.com/jc/article?k=20261223049743a&g=afp",
+   "source": "時事通信",
+   "lang": "ja",
+   "topic": "ロケット・打ち上げ",
+   "companies": [
+    "SPCX"
+   ],
+   "seen": "2026-12-23T10:30:00Z",
+   "others": []
   }
  ],
- "generated_at": "2026-12-23T09:53:17Z"
+ "generated_at": "2026-12-23T11:58:26Z"
 }

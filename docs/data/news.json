@@ -1,7 +1,7 @@
 {
  "cursor": {
-  "en": "2026-12-23T10:00:00Z",
-  "ja": "2026-12-23T09:45:00Z"
+  "en": "2026-12-23T12:00:00Z",
+  "ja": "2026-12-23T11:45:00Z"
  },
  "items": [
   {
@@ -2895,7 +2895,101 @@
    "companies": [],
    "seen": "2026-12-23T09:45:00Z",
    "others": []
+  },
+  {
+   "title": "US chip curbs undercut trade truce, daring China to hit back",
+   "url": "https://www.businesstimes.com.sg/international/us-chip-curbs-undercut-trade-truce-daring-china-hit-back",
+   "source": "The Business Times",
+   "lang": "en",
+   "topic": "規制・政策",
+   "companies": [],
+   "seen": "2026-12-23T10:30:00Z",
+   "others": []
+  },
+  {
+   "title": "China reportedly considering rare earth export ban after US curbs on AI chips",
+   "url": "https://www.theguardian.com/world/2026/dec/23/china-rare-earth-exports-us-curbs-ai-chips",
+   "source": "The Guardian",
+   "lang": "en",
+   "topic": "規制・政策",
+   "companies": [],
+   "seen": "2026-12-23T10:45:00Z",
+   "others": []
+  },
+  {
+   "title": "Why new US chip controls will be all but impossible to enforce",
+   "url": "https://www.bbc.co.uk/news/articles/cm200p74pq3eo",
+   "source": "BBC",
+   "lang": "en",
+   "topic": "製品・企業",
+   "companies": [],
+   "seen": "2026-12-23T11:00:00Z",
+   "others": []
+  },
+  {
+   "title": "US Department of Defense widens trusted chip network as six firms vie for US$500 million contract",
+   "url": "https://www.digitimes.com/news/a20261223PD225/production-chips-intel-skywater-military.html",
+   "source": "DIGITIMES",
+   "lang": "en",
+   "topic": "製品・企業",
+   "companies": [],
+   "seen": "2026-12-23T11:30:00Z",
+   "others": []
+  },
+  {
+   "title": "Taiwan chip tester KYEC cuts 2027 capex by over 20%, but spares its HPC expansion",
+   "url": "https://www.digitimes.com/news/a20261223PD237/king-yuan-testing-capex-hpc-taiwan-2027.html",
+   "source": "DIGITIMES",
+   "lang": "en",
+   "topic": "製品・企業",
+   "companies": [],
+   "seen": "2026-12-23T11:30:00Z",
+   "others": []
+  },
+  {
+   "title": "Samsung targets HBM lead, foundry profit in 2027",
+   "url": "https://www.digitimes.com/news/a20261223VL216/samsung-hbm-2027-shipments-production.html",
+   "source": "DIGITIMES",
+   "lang": "en",
+   "topic": "株価・決算",
+   "companies": [
+    "005930.KS"
+   ],
+   "seen": "2026-12-23T11:30:00Z",
+   "others": []
+  },
+  {
+   "title": "Korean chip toolmakers face US curbs as Chinese rivals gain ground",
+   "url": "https://www.digitimes.com/news/a20261223VL222/south-korea-equipment-exports-revenue-2026.html",
+   "source": "DIGITIMES",
+   "lang": "en",
+   "topic": "規制・政策",
+   "companies": [],
+   "seen": "2026-12-23T11:30:00Z",
+   "others": []
+  },
+  {
+   "title": "Taiex drops nearly 1,400 points after Nvidia credit downgrade",
+   "url": "https://focustaiwan.tw/business/202612230016",
+   "source": "Focus Taiwan",
+   "lang": "en",
+   "topic": "製品・企業",
+   "companies": [
+    "NVDA"
+   ],
+   "seen": "2026-12-23T11:45:00Z",
+   "others": []
+  },
+  {
+   "title": "Trump weighs chip export bill as report of China retaliation lifts rare earth stocks",
+   "url": "https://www.cnbc.com/2026/12/23/briefing-room-nvidia-credit-trump-chip-bill.html",
+   "source": "CNBC",
+   "lang": "en",
+   "topic": "規制・政策",
+   "companies": [],
+   "seen": "2026-12-23T12:00:00Z",
+   "others": []
   }
  ],
- "generated_at": "2026-12-23T09:53:08Z"
+ "generated_at": "2026-12-23T11:58:11Z"
 }
