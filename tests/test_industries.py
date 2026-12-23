@@ -1,7 +1,7 @@
 """業種の切り替え（自動運転など）のテスト。"""
 import json
 
-from scraper.pages import DOCS, INDUSTRY_PAGE, ROOT, only
+from scraper.pages import DOCS, INDUSTRY_PAGE, SITE, ROOT, only
 
 CFG = json.loads((ROOT / "companies.json").read_text(encoding="utf-8"))
 
@@ -33,7 +33,7 @@ def test_industry_pages():
         assert ind["id"] in INDUSTRY_PAGE
         html = (DOCS / ind["page"]).read_text(encoding="utf-8")
         assert f'data-industry="{ind["id"]}"' in html
-        assert f'earnings-calendar/{ind["page"]}">' in html      # canonical
+        assert f'href="{SITE}{ind["page"]}">' in html      # canonical
         head = html.split("</header>")[0]
         assert 'href="week.html"' not in head and "76社" not in html
 
