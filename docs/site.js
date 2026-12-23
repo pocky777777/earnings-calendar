@@ -30,6 +30,39 @@
     opened?.[0].focus();
   });
 
+  // ---------- 決算まであと何日（会社のページ） ----------
+  for (const n of document.querySelectorAll("[data-days-to]")) {
+    const today = new Intl.DateTimeFormat("en-CA", { timeZone: "Asia/Tokyo" }).format(new Date());
+    const left = Math.round((Date.parse(n.dataset.daysTo) - Date.parse(today)) / 864e5);
+    if (left >= 0) n.textContent = left ? `あと${left}日` : "今日";
+  }
+
+  // ---------- 長い中身をスマホでたたむ（幅の判定は style.css。パソコンではボタンを出さず、全部見せる） ----------
+  const openFold = (box) => { box.classList.add("open"); box.previousElementSibling.setAttribute("aria-expanded", "true"); };
+  for (const box of document.querySelectorAll("[data-fold]")) {
+    const b = document.createElement("button");
+    b.type = "button";
+    b.className = "fold-btn";
+    b.textContent = box.dataset.fold;
+    b.setAttribute("aria-expanded", "false");
+    b.addEventListener("click", () => {
+      const open = box.classList.toggle("open");
+      b.setAttribute("aria-expanded", String(open));
+    });
+    box.classList.add("fold");
+    box.before(b);
+  }
+  // 「#」付きのリンクで来た解説は、開いた形で見せる
+  const showHash = () => {
+    const target = location.hash.length > 1 && $(decodeURIComponent(location.hash.slice(1)));
+    const box = target && target.querySelector(".fold");
+    if (!box) return;
+    openFold(box);
+    target.scrollIntoView();
+  };
+  showHash();
+  window.addEventListener("hashchange", showHash);
+
   // ---------- 会社の検索 ----------
   // 全業種の会社から探す。一覧は、検索の欄に触れたときに初めて読む
   const form = $("search");

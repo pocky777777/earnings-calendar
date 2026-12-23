@@ -29,7 +29,7 @@ BRAND = "ひとくち決算カレンダー"
 YOUTUBE = "https://www.youtube.com/@hitokuchi_kessan"
 ANALYSIS = DOCS / "data" / "analysis.json"   # 決算の解説（毎週月曜に更新。scraper/analysis.py が作る）
 MORE = DOCS / "data" / "analysis_more.json"   # 半導体以外の業種の決算の解説 {業種: {updated, items, sources}}。形は analysis.json と同じ
-ASSET_V = "20261223z"   # style.css を変えたら上げる（ブラウザの古いキャッシュを使わせないため。docs/index.html も同じ値に）
+ASSET_V = "20261224a"   # style.css を変えたら上げる（ブラウザの古いキャッシュを使わせないため。docs/index.html も同じ値に）
 JST = ZoneInfo("Asia/Tokyo")
 DOW = "月火水木金土日"
 OG_DEFAULT = f"{SITE}og.png?v=2"   # 共有したときの画像。会社と今週の決算のページは scraper/og.py が専用の画像を作る
@@ -126,7 +126,7 @@ def badge(ev: dict) -> str:
 
 
 # 1株利益が市場予想を上回れば「好決算」。予想が取れない決算は判定しない（株価の動きでは決めない）
-VERDICT = {"beat": ("好決算 ▲", "b-up"), "miss": ("予想未達 ▼", "b-down"), "inline": ("予想どおり", "b-flat")}
+VERDICT = {"beat": ("好決算", "b-up"), "miss": ("予想未達", "b-down"), "inline": ("予想どおり", "b-flat")}
 EPS_TEXT = {"beat": "予想を上回る", "miss": "予想を下回る", "inline": "予想どおり"}
 
 
@@ -374,54 +374,57 @@ def company_page(c: dict, events: list[dict], peers: list[tuple[dict, dict | Non
     else:
         answer = f"{name}の次の決算発表日は、まだ発表されていません。" + (f"前回は{jp_date(place(past[0]))}でした。" if past else "")
 
-    # 次回の決算
+    # 次回の決算（紺のカード）。「あと何日」は見る日で変わるので docs/site.js が入れる
     if nxt:
         note = STATUS[nxt["status"]][2]
         if nxt.get("approx"):
             note = "会社が時期だけを発表しています。日付が決まると自動で置き換わります。"
-        basis = f'<p class="muted small">推定の根拠：{esc(nxt["basis"])}</p>' if nxt.get("basis") else ""
-        if recent:
-            r0 = recent[0]
-            if r0.get("eps"):
-                basis += f'<p class="small">前回の決算：{result_badge(r0)}（1株利益が市場{EPS_TEXT[r0["eps"]]}）</p>'
+        basis = f'<p class="small">推定の根拠：{esc(nxt["basis"])}</p>' if nxt.get("basis") else ""
         src_label = ("Yahoo Finance で確認する" if nxt["status"] == "estimated" and nxt.get("via") == "yahoo" else
                      "IRページで確認する" if nxt["status"] == "estimated" else
                      "出典（会社の発表）")
+        left = "" if nxt.get("approx") else f' <span data-days-to="{place(nxt)}"></span>'
+        day_html, _, rest = when_text(nxt, c).partition("）")
+        big = f"{day_html}）" if rest or day_html.endswith(tuple(DOW)) else day_html
         next_html = f"""
-      <section class="panel next-box" aria-labelledby="next-h">
-        <div class="panel-head"><h2 id="next-h">次回の決算発表</h2>{badge(nxt)}</div>
-        <div class="next-body">
-          <p class="next-date">{when_text(nxt, c)}</p>
-          <p class="muted small">{esc(nxt.get("label") or "")}</p>
-          <p>{esc(note)}</p>
+        <section class="co-next" aria-labelledby="next-h">
+          <h2 id="next-h">次の決算発表{left}</h2>
+          <p class="next-date">{big}</p>
+          {f"<p>{rest.strip()}</p>" if rest.strip() else ""}
+          <p><b>{"時期のみ" if nxt.get("approx") else STATUS[nxt["status"]][0]}</b>{"・" + esc(nxt["label"]) if nxt.get("label") else ""}</p>
+          <p class="small">{esc(note)}</p>
           {basis}
           <p><a href="{esc(nxt.get("source") or c["ir_url"])}" target="_blank" rel="noopener">{src_label}</a></p>
-        </div>
-      </section>"""
+        </section>"""
     else:
         next_html = """
-      <section class="panel next-box"><div class="next-body"><p>次回の決算発表日はまだ分かっていません。</p></div></section>"""
+        <section class="co-next"><h2>次の決算発表</h2><p>日付はまだ分かっていません。</p></section>"""
 
-    def reaction_cell(e: dict) -> str:
+    # 過去の決算。値動きは左右に伸びる棒（右の赤=上げ、左の青=下げ）で並べる。棒の長さはこの会社の中での比べやすさで決める
+    shown = past[:8]
+    scale = max([0.1] + [abs(r["change"]) for r in recent if "change" in r])
+
+    def past_row(e: dict) -> str:
         r = res.get(e["date"])
-        if not r or "change" not in r:
-            return "—"
-        b, a = date.fromisoformat(r["base_date"]), date.fromisoformat(r["react_date"])
-        return f'{pct(r["change"])}<br><span class="muted small">{b.month}/{b.day}→{a.month}/{a.day}の終値</span>'
+        if r and "change" in r:
+            b, a, v = date.fromisoformat(r["base_date"]), date.fromisoformat(r["react_date"]), r["change"]
+            way = "down" if v < 0 else "up"
+            bar = f'<span class="react-bar" aria-hidden="true"><i class="{way}" style="width: {abs(v) / scale * 50:.0f}%"></i></span>'
+            move_html = f'<b class="{way}">{pct(v).replace("-", "−")}</b><span class="muted small">{b.month}/{b.day}→{a.month}/{a.day}</span>'
+        else:
+            bar, move_html = "", '<span class="muted">—</span>'
+        src = f'<a href="{esc(e["source"])}" target="_blank" rel="noopener">出典</a>' if e.get("source") else ""
+        label = f'<span class="muted small">{esc(e["label"])}</span>' if e.get("label") else ""
+        return (f'<tr><td class="pr-day">{jp_date(place(e))}{label}</td><td class="pr-eps">{eps_cell(r)}</td>'
+                f'<td class="pr-bar">{bar}</td><td class="pr-move">{move_html}</td><td class="pr-src">{src}</td></tr>')
 
-    rows = "".join(
-        f"<tr><td>{jp_date(place(e))}</td><td>{esc(e.get('label') or '—')}</td>"
-        f"<td>{eps_cell(res.get(e['date']))}</td><td>{reaction_cell(e)}</td>"
-        f"<td>{('<a href=\"' + esc(e['source']) + '\" target=\"_blank\" rel=\"noopener\">出典</a>') if e.get('source') else '—'}</td></tr>"
-        for e in past[:8]
-    )
-    summary_html = f'<p class="note-body">{esc(summary)}</p>' if summary else ""
+    summary_html = f'<p class="sec-lead">{esc(summary)}</p>' if summary else ""
     past_html = f"""
       <section class="panel" aria-labelledby="past-h">
         <div class="panel-head"><h2 id="past-h">過去の決算と株価の反応</h2></div>{summary_html}
-        <div class="scroll-x"><table class="status-table"><thead><tr><th>発表日</th><th>決算</th><th>1株利益と市場予想</th><th>発表後の株価</th><th>出典</th></tr></thead>
-        <tbody>{rows or '<tr><td colspan="5">まだ記録がありません</td></tr>'}</tbody></table></div>
-        <p class="note">「好決算」は1株利益の実績が市場予想を上回った決算、「予想未達」は下回った決算です。予想のデータがない決算は判定していません。1株利益は現地通貨で、一時的な損益を含むことがあります。発表後の株価は、発表の直前の終値から発表を織り込んだ最初の終値までの値動きです。株価と市場予想は Yahoo Finance のデータによります。</p>
+        <table class="past-table"><thead><tr><th>発表日</th><th>1株利益と市場予想</th><th colspan="2">発表後の株価</th><th><span class="sr-only">出典</span></th></tr></thead>
+        <tbody>{"".join(map(past_row, shown)) or '<tr><td colspan="5">まだ記録がありません</td></tr>'}</tbody></table>
+        <details class="note"><summary>数字の見方</summary><p>「好決算」は1株利益の実績が市場予想を上回った決算、「予想未達」は下回った決算です。予想のデータがない決算は判定していません。1株利益は現地通貨で、一時的な損益を含むことがあります。発表後の株価は、発表の直前の終値から発表を織り込んだ最初の終値までの値動きです。株価と市場予想は Yahoo Finance のデータによります。</p></details>
       </section>"""
 
     # よくある質問（検索結果に出やすい「いつ？」「何時？」「株価は？」の形。構造化データにも同じ内容を入れる）
@@ -466,14 +469,14 @@ def company_page(c: dict, events: list[dict], peers: list[tuple[dict, dict | Non
     <h1>{esc(name)}（{esc(code)}）の{topic}はいつ？</h1>
     <p class="answer">{esc(answer)}</p>
     <p class="lead">{esc(c["name_en"])} ・ {market} ・ {esc(c["category"])}{"（業界をけん引する会社）" if c.get("role") == "leader" else ""}</p>
-    <p class="co-fav" data-fav="{esc(code)}" hidden></p>
-    <script src="../fav.js?v={ASSET_V}"></script>
-    <div class="company-grid">
-      <div class="company-main">{next_html}{company_plans(c, plans, industry, guide, stage)}
-{company_analysis(c, analysis, flash)}{past_html}
+    <div class="company-grid flat co">
+      <div class="company-main">{past_html}{company_plans(c, plans, industry, guide, stage)}
+{company_analysis(c, analysis, flash)}
 {faq_block}
       </div>
-      <aside class="company-side">
+      <aside class="company-side">{next_html}
+        <p class="co-fav" data-fav="{esc(code)}" hidden></p>
+        <script src="../fav.js?v={ASSET_V}"></script>
         <section class="panel" aria-labelledby="about-h">
           <div class="panel-head"><h2 id="about-h">{esc(name)}について</h2></div>
           <div class="next-body"><p>{esc(c.get("about") or "")}</p></div>
@@ -489,7 +492,8 @@ def company_page(c: dict, events: list[dict], peers: list[tuple[dict, dict | Non
           <div class="panel-head"><h2 id="peer-h">同じ分野の会社の次回</h2></div>
           <ul class="peer-list">{peer_rows}</ul>
         </section>
-        <section class="panel">
+        <section class="panel" aria-labelledby="link-h">
+          <div class="panel-head"><h2 id="link-h">あわせて見る</h2></div>
           <div class="next-body">
             <p class="small"><a href="../{section_url("week.html", industry)}">今週の決算発表スケジュール</a></p>
             <p class="small"><a href="../kessan/">全業種の今週の決算</a></p>
@@ -703,8 +707,9 @@ def analysis_body(item: dict, depth: str) -> str:
     result = f'<h4>結果のくわしい数字</h4><p>{esc(item["result"])}</p>' if item.get("result") else ""
     watch = "".join(f"<li>{esc(w)}</li>" for w in item["watch"])
     impact = "".join(f'<dt>{"・".join(name(n) for n in x["names"])}</dt><dd>{esc(x["reason"])}</dd>' for x in item["impact"])
-    return (f'<div class="analysis">{boxes}{result}<h4>{"見られていた点" if item["done"] else "注目する点"}</h4><ul>{watch}</ul>'
-            f'<h4>主に影響しやすい日本株</h4><dl class="an-impact">{impact}</dl></div>')
+    points = f'<h4>{"見られていた点" if item["done"] else "注目する点"}</h4><ul>{watch}</ul>'
+    return (f'<div class="analysis">{boxes}{"" if boxes else points}<div data-fold="{"くわしい数字と、影響しやすい日本株" if boxes else "影響しやすい日本株"}">{result}{points if boxes else ""}'
+            f'<h4>主に影響しやすい日本株</h4><dl class="an-impact">{impact}</dl></div></div>')
 
 
 def company_analysis(c: dict, analysis: dict | None, flash: dict | None = None) -> str:
@@ -785,7 +790,7 @@ def analysis_page(analysis: dict, flashes: list[dict] = (), company_names: dict[
     body = f"""    <nav class="crumbs small"><a href="./{nav["home"]}">カレンダー</a> › 決算の解説</nav>
     <h1>{label}決算の解説</h1>
     <p class="lead">{text["lead"]}</p>
-    <div class="company-grid">
+    <div class="company-grid flat an-page">
       <div class="company-main">{flash_list(flashes, company_names or {})}
         <h2 id="done">終わった決算</h2>{"".join(card(i) for i in done)}
         <h2 id="ahead">これからの決算の見どころ</h2>{"".join(card(i) for i in ahead)}
@@ -793,8 +798,8 @@ def analysis_page(analysis: dict, flashes: list[dict] = (), company_names: dict[
         <details class="note"><summary>出典（{len(analysis["sources"])}件）</summary><p>{sources}</p></details></section>
       </div>
       <aside class="company-side">
-        <section class="panel"><div class="panel-head"><h2>終わった決算</h2></div><ul class="peer-list an-toc">{toc(done)}</ul></section>
-        <section class="panel"><div class="panel-head"><h2>これからの決算</h2></div><ul class="peer-list an-toc">{toc(ahead)}</ul></section>{shared_html}{cal}
+        <section class="panel an-own"><div class="panel-head"><h2>終わった決算</h2></div><ul class="peer-list an-toc">{toc(done)}</ul></section>
+        <section class="panel an-own"><div class="panel-head"><h2>これからの決算</h2></div><ul class="peer-list an-toc">{toc(ahead)}</ul></section>{shared_html}{cal}
       </aside>
     </div>"""
     return page_shell(title, text["desc"], SITE + section_url("analysis.html", industry), body, depth="", industry=industry)
@@ -850,7 +855,7 @@ def week_page(data: dict, results: dict, today: date, generated: str, image: str
                 else:
                     pr = prev_reaction(e["company"], d)
                     am = avg_move(e["company"])
-                    bits = [f"前回は{VERDICT[pr['eps']][0].split()[0]}" if pr and pr.get("eps") else "", am]
+                    bits = [f"前回は{VERDICT[pr['eps']][0]}" if pr and pr.get("eps") else "", am]
                     extra = badge(e) + (f' <span class="muted small">{esc("・".join(b for b in bits if b))}</span>' if any(bits) else "")
                 items.append(
                     f'<li><a href="c/{esc(c["id"])}.html">{esc(c["name"])}</a>'
@@ -1011,6 +1016,8 @@ def my_files(data: dict, by_company: dict[str, list[dict]], today: date, docs: P
         if old.stem not in {c["id"] for c in companies}:
             old.unlink()
     (docs / "data").mkdir(exist_ok=True)
+    from scraper.kessan import FAMOUS   # kessan もこのファイルを使うので、ここで読み込む
+    (docs / "data" / "famous.json").write_text(json.dumps(FAMOUS) + "\n", encoding="utf-8")   # カレンダーの混む日に先に出す会社
     (docs / "data" / "my.json").write_text(json.dumps({"companies": companies}, ensure_ascii=False, separators=(",", ":")) + "\n", encoding="utf-8")
 
 

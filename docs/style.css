@@ -88,7 +88,7 @@ h2 { font-size: 18px; margin: 0; }
 .b-up { color: #fff; background: var(--red); font-weight: 700; }
 .b-down { color: #fff; background: var(--blue); font-weight: 700; }
 .b-flat { color: var(--ink-2); background: var(--line-2); }
-.mv { font-size: 13px; margin-right: 2px; }
+.mv { margin-right: 4px; font-weight: 700; }
 .mv.good { color: var(--red); }
 .mv.bad { color: var(--blue); }
 .note-body { margin: 0; padding: 12px 16px 0; line-height: 1.8; }
@@ -394,6 +394,48 @@ dialog dd { margin: 0; }
 .index-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(320px, 1fr)); gap: 16px; align-items: start; }
 .company-link { color: inherit; text-decoration: none; }
 .company-link:hover { text-decoration: underline; }
+
+/* 枠を重ねず、見出しと線だけで区切るページ（会社・決算の解説・ニュース） */
+.flat { gap: 28px 40px; }
+.lead + .flat { margin-top: 24px; }
+.flat .company-main, .flat .company-side, .company-main.flat { gap: 32px; }
+.flat .panel { border: 0; border-radius: 0; overflow: visible; }
+.flat .panel-head { padding: 0 0 8px; border-bottom: 1px solid var(--line); }
+.flat .panel-head h2 { font-size: 20px; }
+.flat .next-body { padding: 12px 0 0; }
+.flat .note { padding: 12px 0 0; font-size: 14px; }
+.flat .note summary { cursor: pointer; padding: 6px 0; }
+.flat .faq { padding: 0; }
+.flat .peer-list li { padding: 10px 0; }
+.flat :is(.news-list, .digest) > li { padding-left: 0; padding-right: 0; }
+.flat .news-index li { padding-left: 0; padding-right: 0; }
+.flat .filters.panel { padding: 0; }
+.sec-lead { margin: 12px 0 8px; line-height: 1.8; }
+.sr-only { position: absolute; width: 1px; height: 1px; overflow: hidden; clip-path: inset(50%); white-space: nowrap; }
+
+/* 会社のページ */
+.co { margin-top: 20px; }
+.co .company-side { flex-basis: 300px; }
+.co-next { padding: 18px 20px; border-radius: 6px; background: var(--navy); color: #fff; }
+.co-next h2 { font-size: 16px; font-weight: 400; }
+.co-next p { margin: 0 0 4px; }
+.co-next .next-date { margin: 0; color: #fff; }
+.co-next .small { font-size: 14px; color: #dbe4f7; }
+.co-next a { display: inline-flex; align-items: center; min-height: 40px; color: #fff; }
+.co .co-fav { margin: -16px 0 0; }
+.past-table { width: 100%; border-collapse: collapse; font-variant-numeric: tabular-nums; }
+.past-table th { padding: 8px 12px 8px 0; border-bottom: 1px solid var(--line); font-size: 14px; font-weight: 400; text-align: left; color: var(--muted); }
+.past-table td { padding: 8px 12px 8px 0; border-bottom: 1px solid var(--line); vertical-align: middle; }
+.past-table .small { display: block; }
+.past-table br { display: none; }
+.pr-bar { width: 24%; }
+.pr-bar .react-bar { display: block; }
+.pr-move { white-space: nowrap; }
+.pr-move b { font-size: 17px; }
+.past-table .pr-src { padding-right: 0; text-align: right; white-space: nowrap; }
+
+/* スマホでだけたたむ部分（site.js と news.js が付ける） */
+.fold-btn { display: none; }
 
 /* 今週の決算・ランキングのページ */
 .wk-body { padding: 4px 0 0; }
@@ -747,4 +789,34 @@ a.btn-analysis, a.btn-analysis:hover { color: #fff; }
 .btn:active, .next-card:active, .cal-name:active, .chip:active, .btn-analysis:active { transform: scale(.97); }
 @media (prefers-reduced-motion: reduce) {
   *, *::before, *::after { transition: none !important; animation: none !important; scroll-behavior: auto !important; }
+}
+
+@media (max-width: 640px) {
+  .fold-btn:not([hidden]) { display: flex; align-items: center; min-height: 44px; padding: 0; border: 0; background: none; color: var(--navy); font-weight: 700; text-decoration: underline; text-underline-offset: 3px; }
+  .fold-btn[aria-expanded]::after { content: ""; width: 7px; height: 7px; margin: -4px 0 0 10px; border: solid currentColor; border-width: 0 2px 2px 0; transform: rotate(45deg); }
+  .fold-btn[aria-expanded="true"]::after { margin-top: 4px; transform: rotate(225deg); }
+  .fold:not(.open), .flat .news-list > li.folded { display: none; }
+  /* 解説の一覧は、結論の2つだけを横に並べ、理由は開いたときに出す */
+  .an-page .an-boxes { grid-template-columns: 1fr 1fr; }
+  .an-page .analysis:has(.fold:not(.open)) .an-box p { display: none; }
+  .an-page .an-card { padding-bottom: 0; }
+  #news-filters:not(.open) .filter-group:nth-of-type(n + 2) { display: none; }
+  .flat .news-orig { display: none; }
+  .flat .news-list[class] > li { padding: 10px 0; }
+  .digest li { padding: 10px 0; }
+  .an-page .an-own { display: none; }   /* 解説が短くなったので、同じ並びの目次は出さない */
+  /* 会社のページは、次の決算 → ★ → 過去の決算 → ほか */
+  .co { flex-direction: column; flex-wrap: nowrap; align-items: stretch; margin-top: 12px; }
+  .co .company-side { display: contents; }
+  .co .company-main { flex: none; }
+  .co-next { order: -2; }
+  .co .co-fav { order: -1; margin: -12px 0 0; }
+  .past-table thead { display: none; }
+  .past-table tr { display: grid; grid-template-columns: minmax(0, 1fr) 72px 78px; gap: 0 8px; align-items: center; padding: 8px 0; border-bottom: 1px solid var(--line); }
+  .past-table td { display: block; padding: 0; border: 0; }
+  .past-table .pr-day { grid-column: 1; }
+  .past-table .pr-eps { grid-column: 1; grid-row: 2; }
+  .pr-bar { width: auto; grid-column: 2; grid-row: 1 / span 2; }
+  .pr-move { grid-column: 3; grid-row: 1 / span 2; text-align: right; }
+  .past-table .pr-src { display: none; }
 }

@@ -68,7 +68,7 @@ class Book:
         else:
             prev = next((x for x in reversed(self.by_c.get(c["id"], [])) if x["date"] < e["date"]), None)
             a = self.avg(c["id"])
-            bits = [f"前回は{p.VERDICT[prev['eps']][0].split()[0]}" if prev and prev.get("eps") else "", f"平均±{a * 100:.1f}%" if a else ""]
+            bits = [f"前回は{p.VERDICT[prev['eps']][0]}" if prev and prev.get("eps") else "", f"平均±{a * 100:.1f}%" if a else ""]
             extra = p.badge(e) + (f' <span class="muted small">{p.esc("・".join(b for b in bits if b))}</span>' if any(bits) else "")
         when = p.esc(e["approx"]) if e.get("approx") and e["status"] != "done" else t
         return (f'<li><a href="../c/{p.esc(c["id"])}.html">{p.esc(c["name"])}</a>'

@@ -429,8 +429,8 @@ def digest_panel(digest: dict, comp: dict[str, str], heading: str, root: str = "
         chips = "".join(f'<a class="news-co" href="{root}c/{esc(c)}.html">{esc(comp[c])}</a>' for c in p.get("companies", []) if c in comp)
         links = "、".join(f'<a href="{esc(x["url"])}" target="_blank" rel="noopener">{esc(x["source"])}</a>'
                          for x in p["links"] if re.match(r"https?://", x["url"]))
-        lis += (f'<li><h3>{esc(p["title"])}</h3><p>{esc(p["body"])}</p>'
-                f'<div class="news-meta"><span>元の記事：{links}</span>{chips}</div></li>')
+        lis += (f'<li><h3>{esc(p["title"])}</h3><div data-fold="続きを読む"><p>{esc(p["body"])}</p>'
+                f'<div class="news-meta"><span>元の記事：{links}</span>{chips}</div></div></li>')
     return f"""
       <section class="panel" aria-labelledby="digest-h">
         <div class="panel-head"><h2 id="digest-h">{esc(heading)}</h2><span class="muted small">{t.month}月{t.day}日 {_hm(t)} 時点</span></div>
@@ -538,10 +538,10 @@ def news_page(store: dict, companies: list[dict], digest: dict | None = None, tr
     body = f"""    <nav class="crumbs small"><a href="./{nav["home"]}">カレンダー</a> › {name}</nav>
     <h1>{name}</h1>
     <p class="lead">国内外の媒体から、{lead}に関する見出しを2時間ごとに集めています。最終更新は{when}（日本時間）、このページには新しいものから7日分を載せ、それより前は<a href="{pre}news/">日ごとのページ</a>に残します。会社名を押すと決算発表日のページが開きます。</p>
-    <div class="company-main">{digest_html(digest or {}, comp, _t(store["generated_at"]))}{summary}{filters_html(order)}{day_html}{archive_html}
+    <div class="company-main flat">{digest_html(digest or {}, comp, _t(store["generated_at"]))}{summary}{filters_html(order)}{day_html}{archive_html}
 {notes_html(industry)}
     </div>
-    <script src="news.js?v=2" defer></script>"""
+    <script src="news.js?v=3" defer></script>"""
     return page_shell(title, desc, f"{SITE}{pre}news.html", body, depth="", industry=industry)
 
 

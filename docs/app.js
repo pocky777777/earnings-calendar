@@ -240,6 +240,7 @@
     selDay: null,             // 月間で開いている日（YYYY-MM-DD）
     mapCat: "製造装置",        // null ならすべてのカテゴリ
     favs: new Set(),          // お気に入り（★）の会社
+    famous: [],               // 混む日に先に出す会社の順（docs/data/famous.json）
     favOnly: false,           // お気に入りだけ表示
     stages: null,             // 中心の薬の今の段階（docs/data/drug_stages.json。創薬だけ）
     milestones: [],           // 決算以外の予定（docs/data/milestones.json。創薬だけ）
@@ -314,9 +315,9 @@
   // 発表の朝に出した決算速報のページ（docs/data/flash.json）。あれば「決算解説を見る」はそのページを開く
   const flashOf = (ev) => state.flash?.[`${ev.company}|${ev.date}`] || null;
   const analysisLabel = (a) => (a.done ? "決算解説を見る" : "決算の見どころを見る");
-  const VERDICT = { beat: ["好決算 ▲", "b-up"], miss: ["予想未達 ▼", "b-down"], inline: ["予想どおり", "b-flat"] };
+  const VERDICT = { beat: ["好決算", "b-up"], miss: ["予想未達", "b-down"], inline: ["予想どおり", "b-flat"] };
   const EPS_TEXT = { beat: "市場予想を上回りました（好決算）", miss: "市場予想を下回りました", inline: "市場予想どおりでした" };
-  const epsMark = (r) => (r?.eps === "beat" ? el("span", { class: "mv good" }, "▲") : r?.eps === "miss" ? el("span", { class: "mv bad" }, "▼") : null);
+  const epsMark = (r) => (r?.eps === "beat" ? el("span", { class: "mv good" }, "好") : r?.eps === "miss" ? el("span", { class: "mv bad" }, "未") : null);
   const pctText = (x) => `${x > 0 ? "+" : ""}${(x * 100).toFixed(1)}%`;
   const badgeOf = (ev) => {
     const r = resultOf(ev);
@@ -532,7 +533,7 @@
           el("span", {}, el("span", { class: "badge b-est" }, "予想"), "前年同期や Yahoo Finance の予定日から（会社の発表で自動置換）"),
           el("span", {}, el("span", { class: "badge b-approx" }, "下旬"), "時期のみ発表。日付は目安の位置に置いています"),
           el("span", {}, el("b", {}, "6:00頃"), "会社は時刻を出していないため、例年の発表時刻から"),
-          el("span", {}, el("span", { class: "badge b-up" }, "好決算 ▲"), el("span", { class: "badge b-down" }, "予想未達 ▼"), "1株利益が市場予想を上回った／下回った"),
+          el("span", {}, el("span", { class: "badge b-up" }, "好決算"), el("span", { class: "badge b-down" }, "予想未達"), "1株利益が市場予想を上回った／下回った（月間では社名の前に「好」「未」）"),
           el("span", {}, el("span", { class: "badge b-done" }, "発表済み"), "市場予想のデータがなく、判定していない"),
           state.milestones.length ? el("span", {}, el("span", { class: "badge b-ms" }, MS_WORDS.badge), MS_WORDS.legend) : "",
         )));
@@ -580,6 +581,18 @@
       el("span", { class: "ev-name" }, m.title, note ? el("span", { class: "ev-note" }, note) : null)));
   }
 
+  // 混む日に、どの会社から出すか。★を付けた会社 → よく検索される主な会社（docs/data/famous.json の順）→ けん引役 → ほか
+  const rankOf = (ev) => {
+    if (state.favs.has(ev.company)) return -1;
+    const i = state.famous.indexOf(ev.company);
+    return i >= 0 ? i : state.companies[ev.company].role === "leader" ? 1000 : 2000;
+  };
+  // 先に出す n 社。並びは時刻順のまま
+  const pickMain = (evs, n) => {
+    const top = new Set([...evs].sort((a, b) => rankOf(a) - rankOf(b)).slice(0, n));
+    return evs.filter((e) => top.has(e));
+  };
+
   // 件数の言い方。「9社」「決算以外1件」「9社、ほか1件」
   const countText = (evs, ms) => (ms.length ? (evs.length ? `${evs.length}社、ほか${ms.length}件` : `${ms.length}件`) : `${evs.length}社`);
 
@@ -596,7 +609,7 @@
     const box = $("next");
     box.hidden = !next;
     if (!next) return;
-    const ev = next.evs[0];
+    const [ev] = pickMain(next.evs, 1);
     const t = shortTime(ev);
     box.replaceChildren(el("button", { type: "button", class: "next-card", onclick: () => openDetail(ev) },
       el("span", {}, next.left === 0 ? "次の決算は今日" : `次の決算まで あと${next.left}日`),
@@ -680,7 +693,7 @@
     const start = days[0][0] === ymd(todayJST()) ? "今日" : md(parse(days[0][0]));
     const ticks = [[0, start], [days.length - 1, md(parse(days[days.length - 1][0]))]];
     for (const i of [nextAt, peak]) {
-      if (i > 0 && ticks.every(([j]) => Math.abs(i - j) / days.length > 0.13)) ticks.push([i, md(parse(days[i][0])), i === nextAt ? state.companies[next.evs[0].company].name : null]);
+      if (i > 0 && ticks.every(([j]) => Math.abs(i - j) / days.length > 0.13)) ticks.push([i, md(parse(days[i][0])), i === nextAt ? state.companies[pickMain(next.evs, 1)[0].company].name : null]);
     }
     $("chart-ticks").replaceChildren(...ticks.map(([i, label, name]) => el("span", {
       class: i === 0 ? "first" : i === days.length - 1 ? "last" : "", style: `left: ${((i + 0.5) / days.length) * 100}%`,
@@ -702,12 +715,17 @@
   function dayBlock(key, evs, ms, next) {
     const d = parse(key);
     const isNext = key === next?.key;
-    const lines = [...ms.map((m) => milestoneLine(m)), ...evs.map(eventLine)];
-    const ul = el("ul", { class: "ev-list" }, lines.length > DAY_MAX + 1 ? lines.slice(0, DAY_MAX) : lines);
-    if (lines.length > DAY_MAX + 1) {
-      const rest = lines.slice(DAY_MAX);
-      const more = el("li", {}, el("button", { type: "button", class: "text-btn", onclick: () => { more.replaceWith(...rest); rest[0].querySelector("button").focus(); } },
-        `ほか${rest.length}${evs.length > DAY_MAX - ms.length && ms.length <= DAY_MAX ? "社" : "件"}を見る`));
+    const all = evs.map(eventLine);
+    const ul = el("ul", { class: "ev-list" }, ms.map((m) => milestoneLine(m)), all);
+    if (evs.length > DAY_MAX + 1) {
+      const main = new Set(pickMain(evs, DAY_MAX));
+      const rest = all.filter((_, i) => !main.has(evs[i]));
+      for (const li of rest) li.hidden = true;
+      const more = el("li", {}, el("button", { type: "button", class: "text-btn", onclick: () => {
+        more.remove();
+        for (const li of rest) li.hidden = false;
+        rest[0].querySelector("button").focus();
+      } }, `ほか${rest.length}社を見る`));
       ul.append(more);
     }
     return el("section", { class: `day ${isNext ? "is-next" : ""}`, id: `d-${key}`, tabindex: "-1", "aria-label": `${mdw(d)} ${countText(evs, ms)}` },
@@ -758,13 +776,17 @@
       document.querySelector(`[data-date="${key}"]`)?.focus({ preventScroll: true });
       $("cal-open")?.scrollIntoView({ block: "nearest" });
     };
+    // 入りきらない日は、決算以外の予定を2件までにして、残りを主な会社にあてる
+    const room = n > CELL_MAX ? CELL_MAX - 1 : n;
+    const showMs = n > CELL_MAX && evs.length ? ms.slice(0, 2) : ms.slice(0, room);
+    const showEvs = pickMain(evs, room - showMs.length);
+    const rest = n - showMs.length - showEvs.length;
     const chips = [
-      ...ms.map((m) => el("button", { type: "button", class: `cal-name ${m.state === "plan" ? "ms" : "done"}`, title: m.title, onclick: () => openMilestone(m) }, m.short || m.title)),
-      ...evs.map((ev) => el("button", {
+      ...showMs.map((m) => el("button", { type: "button", class: `cal-name ${m.state === "plan" ? "ms" : "done"}`, title: m.title, onclick: () => openMilestone(m) }, m.short || m.title)),
+      ...showEvs.map((ev) => el("button", {
         type: "button", class: `cal-name ${ev.status === "done" ? "done" : ev.approx ? "approx" : ev.status === "confirmed" ? "firm" : ""}`,
         title: `${state.companies[ev.company].name}（${badgeOf(ev)[0]}）`, onclick: () => openDetail(ev),
       }, epsMark(resultOf(ev)), state.favs.has(ev.company) ? "★" : "", state.companies[ev.company].name))];
-    const shown = chips.length > CELL_MAX ? CELL_MAX - 1 : chips.length;
     const t = Math.min(evs.length / 10, 1);
     const cls = ["cal-cell", d.getDay() === 0 || isHoliday(d) ? "sun" : d.getDay() === 6 ? "sat" : "", key === ymd(todayJST()) && "today", n && "has", open && "open"].filter(Boolean).join(" ");
     const num = el("span", { class: "cal-num" }, first || d.getDate() === 1 ? md(d) : d.getDate());
@@ -774,8 +796,8 @@
           evs.length ? el("span", { class: `cal-count ${t >= 0.7 ? "dense" : ""}`, style: `--t: ${t >= 0.7 ? 0.85 : 0.1 + 0.6 * t}` }, evs.length) : null,
           ms.length ? el("span", { class: "cal-count ms" }, ms.length) : null))
         : el("div", { class: "cal-date" }, num),
-      n ? el("div", { class: "cal-names" }, chips.slice(0, shown),
-        chips.length > shown ? el("button", { type: "button", class: "cal-rest", onclick: toggle }, `ほか${chips.length - shown}${ms.length > shown ? "件" : "社"}`) : null) : null);
+      n ? el("div", { class: "cal-names" }, chips,
+        rest ? el("button", { type: "button", class: "cal-rest", onclick: toggle }, `ほか${rest}${ms.length > showMs.length ? "件" : "社"}`) : null) : null);
   }
 
   function renderMonth() {
@@ -1122,6 +1144,13 @@
     } catch { return {}; }
   }
 
+  async function loadFamous() {
+    try {
+      const res = await fetch("data/famous.json", { cache: "no-cache" });
+      return res.ok ? await res.json() : [];
+    } catch { return []; }
+  }
+
   async function loadStages() {
     if (INDUSTRY !== "bio") return null;
     try {
@@ -1151,7 +1180,7 @@
 
   async function main() {
     try {
-      [state.data, state.results, state.analysis, state.flash, state.milestones, state.stages] = await Promise.all([load(), loadResults(), loadAnalysis(), loadFlash(), loadMilestones(), loadStages()]);
+      [state.data, state.results, state.analysis, state.flash, state.milestones, state.stages, state.famous] = await Promise.all([load(), loadResults(), loadAnalysis(), loadFlash(), loadMilestones(), loadStages(), loadFamous()]);
     } catch (e) {
       $("loading").textContent = e.message;
       return;

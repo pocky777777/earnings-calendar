@@ -46,6 +46,9 @@ GitHub Actions（毎晩 21:17 JST）
 
 - 色は紺（会社が発表した日・押せるもの）と灰色が基本。赤は上げと好決算、青は下げと予想未達、紫は決算以外の予定だけに使います。色は `docs/style.css` の先頭にまとめています。
 - 字は13px以上、文字と背景の明るさの差は4.5以上、押すところの高さは44px（パソコンの月間の社名だけ24px）を目安にします。
+- ▲▼ は値動きだけに使い、決算の良し悪しは「好決算」「予想未達」と文字で書きます。
+- 1日に入りきらない会社は、★ → よく検索される主な会社（`scraper/kessan.py` の `FAMOUS`。`docs/data/famous.json` に書き出す）→ けん引役の順に先に出します。
+- 決算の解説とニュースは、スマホの幅（640px以下）だけたたみます。解説は `data-fold` を付けた部分を `docs/site.js` が、ニュースは1日5本を超えた分を `docs/news.js` がたたみます。
 - 書体は Zen Kaku Gothic New（Google Fonts）。
 - 上の帯（メニュー・検索）は全ページ共通で、動きは `docs/site.js`。並びを変えるときは `docs/index.html` と `scraper/pages.py` の `page_shell` の両方を直します。
 - `style.css` や JS を変えたら、`scraper/pages.py` の `ASSET_V` と `docs/index.html` の `?v=` を同じ値に上げます。

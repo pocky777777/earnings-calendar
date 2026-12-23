@@ -37,7 +37,7 @@ def test_build_writes_company_pages_index_and_sitemap(tmp_path):
     assert "2026年10月28日（水）" in adv            # 過去の決算
     assert 'href="7735.html"' in adv and "1月下旬" in adv   # 同じ分野の会社へのリンク
     nv = (out / "NVDA.html").read_text(encoding="utf-8")
-    assert "2027年2月25日（木） 7:00（日本時間）" in nv
+    assert '<p class="next-date">2027年2月25日（木）</p>' in nv and "7:00（日本時間）" in nv
     assert "現地 2月24日 14:00" in nv
     assert "（確定・日本時間）" in nv and "米国株 決算スケジュール" in nv and "NVIDIA・NVDA" in nv
     sc = (out / "7735.html").read_text(encoding="utf-8")
@@ -130,3 +130,19 @@ def test_index_has_the_parts_app_js_uses():
     for name in set(re.findall(r'\$\("([a-z-]+)"\)', app)) - made:
         assert f'id="{name}"' in index, name
     assert set(re.findall(r"\.(?:js|css)\?v=(\w+)\"", index)) == {ASSET_V}
+
+
+def test_arrows_are_only_for_price_moves():
+    """▲▼は値動きだけに使う。決算の良し悪しは文字で書く。"""
+    from scraper.pages import DOCS, VERDICT
+    assert not any(m in label for label, _ in VERDICT.values() for m in "▲▼")
+    for f in ("app.js", "my.js"):
+        assert not set("▲▼") & set((DOCS / f).read_text(encoding="utf-8")), f
+
+
+def test_famous_companies_are_written_for_the_calendar(tmp_path):
+    import json
+
+    from scraper.kessan import FAMOUS
+    build(DATA, TODAY, out=tmp_path / "c", docs=tmp_path)
+    assert json.loads((tmp_path / "data" / "famous.json").read_text(encoding="utf-8")) == FAMOUS

@@ -4,7 +4,7 @@
   "use strict";
   const $ = (id) => document.getElementById(id);
   const DOW = ["日", "月", "火", "水", "木", "金", "土"];
-  const VERDICT = { beat: ["好決算 ▲", "b-up"], miss: ["予想未達 ▼", "b-down"], inline: ["予想どおり", "b-flat"] };
+  const VERDICT = { beat: ["好決算", "b-up"], miss: ["予想未達", "b-down"], inline: ["予想どおり", "b-flat"] };
   const MARKET = { JP: "日本株", US: "米国株", INTL: "海外株" };
   // iPadのSafariはMacと名乗る。MacもiPhoneも、webcal のリンクで「カレンダー」アプリが開く
   const APPLE = /iPhone|iPad|iPod|Macintosh/.test(navigator.userAgent);
