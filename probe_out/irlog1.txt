@@ -1,0 +1,4 @@
+/home/runner/work/earnings-calendar/earnings-calendar/scripts/probe_ir.py:22: SyntaxWarning: invalid escape sequence '\d'
+  if re.search('robots|404|403|40\d',str(e)): break
+6302 [('https://www.shi.co.jp/ir/stock/index.html', True, 'https://www.shi.co.jp/ir/stock/index.html: 決算の日付が見つかりません')]
+6146 [('https://www.disco.co.jp/jp/ir/calendar/', False, [('2026-01-21', '16:00', True, '2025年度 第3四半期'), ('2026-04-22', '16:00', True, '2025年度'), ('2026-07-23', '16:00', True, '2026年度 第1四半期'), ('2026-10-22', '16:00', True, '2026年度 第2四半期'), ('2027-01-28', '16:00', True, '2026年度 第3四半期')])]
