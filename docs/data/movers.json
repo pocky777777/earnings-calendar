@@ -1,22 +1,22 @@
 {
- "generated_at": "2026-12-23T12:08:26Z",
+ "generated_at": "2026-12-23T19:28:34Z",
  "last_day": {
-  "jp": "2026-12-23",
+  "jp": "2026-12-22",
   "us": "2026-12-22"
  },
  "top": [
   "bio",
-  "space",
-  "robot"
+  "robot",
+  "space"
  ],
  "industries": [
   {
    "id": "chip",
    "name": "半導体・AI",
    "companies": 75,
-   "ret": 0.05,
-   "diff": 0.0137,
-   "turnover": 1.001,
+   "ret": 0.0714,
+   "diff": 0.0225,
+   "turnover": 1.0195,
    "money": false
   },
   {
@@ -24,43 +24,43 @@
    "name": "自動運転",
    "companies": 83,
    "ret": 0.0529,
-   "diff": 0.0176,
-   "turnover": 1.1248,
+   "diff": 0.0123,
+   "turnover": 1.1213,
    "money": false
   },
   {
    "id": "robot",
    "name": "フィジカルAI",
    "companies": 94,
-   "ret": 0.0584,
-   "diff": 0.0263,
-   "turnover": 1.266,
+   "ret": 0.077,
+   "diff": 0.0421,
+   "turnover": 1.2933,
    "money": true
   },
   {
    "id": "bio",
    "name": "創薬",
    "companies": 73,
-   "ret": 0.0053,
-   "diff": -0.0362,
-   "turnover": 1.1542,
+   "ret": -0.004,
+   "diff": -0.0483,
+   "turnover": 1.1567,
    "money": false
   },
   {
    "id": "ent",
    "name": "エンタメ",
    "companies": 105,
-   "ret": 0.0238,
-   "diff": -0.0133,
-   "turnover": 1.0531,
+   "ret": 0.0042,
+   "diff": -0.0357,
+   "turnover": 1.0881,
    "money": false
   },
   {
    "id": "space",
    "name": "宇宙・防衛",
    "companies": 101,
-   "ret": 0.0716,
-   "diff": 0.0286,
+   "ret": 0.0751,
+   "diff": 0.0321,
    "turnover": 1.3493,
    "money": true
   },
@@ -68,9 +68,9 @@
    "id": "energy",
    "name": "電力・エネルギー",
    "companies": 131,
-   "ret": 0.048,
-   "diff": 0.0076,
-   "turnover": 1.1249,
+   "ret": 0.0524,
+   "diff": 0.0064,
+   "turnover": 1.0969,
    "money": false
   }
  ]
