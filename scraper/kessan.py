@@ -149,7 +149,7 @@ def week(b: Book, start: date, word: str, file: str, image: str | None) -> str:
     <div class="company-main">
       <section class="panel" aria-labelledby="wk-h"><div class="panel-head"><h2 id="wk-h">日ごとの決算一覧</h2><span class="muted small">{len(evs)}社</span></div>
         <div class="wk-body">{body}</div>
-        <p class="note">「前回」は前回の1株利益が市場予想を上回ったかどうか、「平均」は過去の決算での値動きの大きさ、「株価」は発表後の値動きです。「予想」の日付は、会社がまだ日程を出していないため前年の同じ時期から出した目安です。</p>
+        <p class="note">「前回」は前回の1株利益が市場予想を上回ったかどうか、「平均」は過去の決算での値動きの大きさ、「株価」は発表後の値動きです。「予想」の日付は、会社の発表をまだ確かめられていないため、前年の同じ時期や Yahoo Finance の予定日から出した目安です。</p>
       </section>{more}
       {by_industry("week.html", "業種ごとに見る")}
     </div>"""
@@ -221,7 +221,7 @@ def month(b: Book, ym: tuple[int, int], image: str | None) -> str:
     sections.append(f"""
       <section class="panel" aria-labelledby="day-h"><div class="panel-head"><h2 id="day-h">日ごとの決算一覧</h2><span class="muted small">{len(evs)}社</span></div>
         <div class="wk-body">{by_day(b, evs)}</div>
-        <p class="note">「好決算」は1株利益が市場予想を上回った決算です。「予想」の日付は、会社がまだ日程を出していないため前年の同じ時期から出した目安で、会社が発表すると置き換わります。株価と市場予想は Yahoo Finance のデータによります。投資の助言ではありません。</p></section>""")
+        <p class="note">「好決算」は1株利益が市場予想を上回った決算です。「予想」の日付は、会社の発表をまだ確かめられていないため、前年の同じ時期や Yahoo Finance の予定日から出した目安で、会社が発表すると置き換わります。株価と市場予想は Yahoo Finance のデータによります。投資の助言ではありません。</p></section>""")
     if loose:
         sections.append(f"""
       <section class="panel" aria-labelledby="lo-h"><div class="panel-head"><h2 id="lo-h">時期だけ発表している会社</h2></div>

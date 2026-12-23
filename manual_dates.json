@@ -523,12 +523,6 @@
       "source": "https://www.nabtesco.com/about/ir/calender/"
     },
     {
-      "company": "6268",
-      "date": "2027-02-12",
-      "label": "2026年12月期 通期",
-      "source": "https://www.nabtesco.com/about/ir/calender/"
-    },
-    {
       "company": "6324",
       "date": "2026-02-10",
       "label": "2026年3月期 第3四半期",
@@ -3639,6 +3633,121 @@
       "date": "2026-05-07",
       "label": "2026年 第1四半期",
       "source": "https://www.kongsberg.com/zh-hans/investor-relations/financial-calendar"
+    },
+    {
+      "company": "GE",
+      "date": "2027-01-21",
+      "label": "Q4 2026",
+      "source": "https://www.geaerospace.com/investor-relations/events-reports/ge-aerospace-4th-quarter-2026-earnings-webcast"
+    },
+    {
+      "company": "NOC",
+      "date": "2027-01-26",
+      "label": "Q4 2026",
+      "source": "https://finviz.com/news/434927/northrop-grumman-announces-date-for-fourth-quarter-and-full-year-2026-financial-results-and-webcast"
+    },
+    {
+      "company": "CMCSA",
+      "date": "2027-01-28",
+      "label": "Q4 2026",
+      "source": "https://finviz.com/news/434986/comcast-to-host-fourth-quarter-and-full-year-2026-earnings-conference-call"
+    },
+    {
+      "company": "4661",
+      "date": "2027-01-28",
+      "label": "2027年3月期 第3四半期",
+      "source": "https://www.olc.co.jp/ja/ir/calendar.html"
+    },
+    {
+      "company": "4151",
+      "date": "2027-02-08",
+      "label": "2026年12月期 通期",
+      "source": "https://ir.kyowakirin.com/ja/calendar.html"
+    },
+    {
+      "company": "7779",
+      "date": "2027-02-10",
+      "time": "15:30",
+      "label": "2027年3月期 第3四半期",
+      "source": "https://www.cyberdyne.jp/ir"
+    },
+    {
+      "company": "TKMS.DE",
+      "date": "2027-02-10",
+      "label": "2027年度 第1四半期",
+      "source": "https://ir.tkmsgroup.com/"
+    },
+    {
+      "company": "TTE",
+      "date": "2027-02-10",
+      "label": "2026年 通期",
+      "source": "https://totalenergies.com/en/investors/info/calendar"
+    },
+    {
+      "company": "EMBRAC-B.ST",
+      "date": "2027-02-11",
+      "label": "2026年度 第3四半期",
+      "source": "https://embracer.com/investors/"
+    },
+    {
+      "company": "ENR.DE",
+      "date": "2027-02-11",
+      "label": "2027年度 第1四半期",
+      "source": "https://www.siemens-energy.com/global/en/home/investor-relations.html"
+    },
+    {
+      "company": "VWS.CO",
+      "date": "2027-02-11",
+      "label": "2026年 通期",
+      "source": "https://www.vestas.com/en/investor/calendars"
+    },
+    {
+      "company": "BA.L",
+      "date": "2027-02-19",
+      "label": "2026年 通期",
+      "source": "https://investors.baesystems.com/financial-calendar"
+    },
+    {
+      "company": "ENGI.PA",
+      "date": "2027-02-25",
+      "label": "2026年 通期",
+      "source": "https://www.engie.com/en/finance/financial-agenda"
+    },
+    {
+      "company": "BNTX",
+      "date": "2027-03-02",
+      "label": "2026年 通期",
+      "source": "https://investors.biontech.de/financials-filings/financial-calendar"
+    },
+    {
+      "company": "LDO.MI",
+      "date": "2027-03-03",
+      "label": "2026年 通期",
+      "source": "https://www.soldionline.it/notizie/azioni-italia/leonardo-calendario-finanziario-dividendo-2027"
+    },
+    {
+      "company": "RWE.DE",
+      "date": "2027-03-04",
+      "label": "2026年 通期",
+      "source": "https://www.rwe.com/en/investor-relations/dates-and-events"
+    },
+    {
+      "company": "BMW.DE",
+      "date": "2027-03-11",
+      "label": "2026年 通期",
+      "source": "https://www.bmwgroup.com/en/investor-relations/corporate-events.html?year=2027"
+    },
+    {
+      "company": "OHB.DE",
+      "date": "2027-03-23",
+      "label": "2026年 通期",
+      "source": "https://www.ohb.de/en/investor-relations"
+    },
+    {
+      "company": "EVD.DE",
+      "date": "2027-03-24",
+      "label": "2026年 通期",
+      "source": "https://corporate.eventim.de/en/investor-relations/"
     }
   ]
 }

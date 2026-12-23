@@ -59,33 +59,39 @@ def test_company_page_does_not_override_hand_checked_date():
 
 
 def test_company_page_replaces_moved_date_and_yahoo():
-    events = [ev("2026-02-26"), ev("2027-02-25", "confirmed", via="yahoo")]
+    events = [ev("2026-02-26"), ev("2027-02-25", "estimated", via="yahoo")]
     got = merge_next(events, CO, [Candidate(date=date(2027, 3, 3), context="https://example.com/")], TODAY, NOW)
-    assert nexts(got) == [("2027-03-03", "confirmed", None)]
+    assert nexts(estimate(got, CO, TODAY)) == [("2027-03-03", "confirmed", None)]
     # 前からある読み方（merge）でも、会社のページで確かめられたら Yahoo の印は消える
     got = merge(events, CO, [Candidate(date=date(2027, 2, 25))], TODAY, NOW)
     assert nexts(got) == [("2027-02-25", "confirmed", None)]
 
 
-def test_yahoo_confirmed_date_becomes_confirmed():
+def test_yahoo_date_is_shown_as_an_estimate():
     got = estimate(yahoo.apply([ev("2026-02-26")], CO, quote(date(2027, 3, 4)), TODAY, NOW), CO, TODAY)
-    assert nexts(got) == [("2027-03-04", "confirmed", "yahoo")]
+    assert nexts(got) == [("2027-03-04", "estimated", "yahoo")]
     assert got[-1]["jst"] == "2027-03-04T15:00" and got[-1]["source"].startswith("https://finance.yahoo.com/")
 
 
 def test_yahoo_estimate_is_not_used_and_withdrawn_date_goes_back_to_estimate():
-    events = [ev("2026-02-26"), ev("2027-03-04", "confirmed", via="yahoo")]
+    events = [ev("2026-02-26"), ev("2027-03-04", "estimated", via="yahoo")]
     got = estimate(yahoo.apply(events, CO, quote(date(2027, 3, 4), True), TODAY, NOW), CO, TODAY)
     assert nexts(got) == [("2027-02-25", "estimated", None)]
 
 
-def test_yahoo_never_replaces_company_date_but_fills_matching_period():
+def test_yahoo_never_replaces_company_date_or_period():
     fixed = [ev("2027-02-25", "confirmed")]
     assert nexts(yahoo.apply(fixed, CO, quote(date(2027, 3, 4)), TODAY, NOW)) == [("2027-02-25", "confirmed", None)]
     early = [ev("2027-02-05", "confirmed", approx="2月上旬")]
-    assert nexts(yahoo.apply(early, CO, quote(date(2027, 2, 2)), TODAY, NOW)) == [("2027-02-02", "confirmed", "yahoo")]
+    assert nexts(yahoo.apply(early, CO, quote(date(2027, 2, 2)), TODAY, NOW)) == [("2027-02-05", "confirmed", None)]
     late = [ev("2027-01-25", "confirmed", approx="1月下旬")]
     assert nexts(yahoo.apply(late, CO, quote(date(2027, 2, 2)), TODAY, NOW)) == [("2027-01-25", "confirmed", None)]
+
+
+def test_passed_yahoo_estimate_becomes_done():
+    events = [ev("2026-12-16", "estimated", via="yahoo", basis="x")]
+    update.close_passed(events, CO, TODAY)
+    assert events[0]["status"] == "done" and "basis" not in events[0]
 
 
 def test_yahoo_records_a_result_that_was_never_announced_ahead():

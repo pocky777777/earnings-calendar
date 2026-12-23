@@ -29,7 +29,7 @@ BRAND = "ひとくち決算カレンダー"
 YOUTUBE = "https://www.youtube.com/@hitokuchi_kessan"
 ANALYSIS = DOCS / "data" / "analysis.json"   # 決算の解説（毎週月曜に更新。scraper/analysis.py が作る）
 MORE = DOCS / "data" / "analysis_more.json"   # 半導体以外の業種の決算の解説 {業種: {updated, items, sources}}。形は analysis.json と同じ
-ASSET_V = "20261223x"   # style.css を変えたら上げる（ブラウザの古いキャッシュを使わせないため。docs/index.html も同じ値に）
+ASSET_V = "20261223y"   # style.css を変えたら上げる（ブラウザの古いキャッシュを使わせないため。docs/index.html も同じ値に）
 JST = ZoneInfo("Asia/Tokyo")
 DOW = "月火水木金土日"
 OG_DEFAULT = f"{SITE}og.png?v=2"   # 共有したときの画像。会社と今週の決算のページは scraper/og.py が専用の画像を作る
@@ -77,7 +77,7 @@ MARKET_NAME = {"JP": "日本株", "US": "米国株", "INTL": "海外株"}
 
 STATUS = {
     "confirmed": ("確定", "b-conf", "会社が発表した日付です。"),
-    "estimated": ("予想", "b-est", "会社がまだ日程を出していないため、過去の発表日から出した目安です。会社が発表すると自動で置き換わります。"),
+    "estimated": ("予想", "b-est", "会社の発表をまだ確かめられていないため、過去の発表日や Yahoo Finance の予定日をもとにした目安です。会社の発表を確かめると置き換わります。"),
     "done": ("発表済み", "b-done", ""),
 }
 
@@ -290,7 +290,7 @@ def page_shell(title: str, description: str, canonical: str, body: str, depth: s
   </main>
   <footer class="site-footer">
     <div class="wrap">
-      <p>日付は各社のIRページから毎日自動で取得しています。会社のページから読めないときは、Yahoo Finance で確定となっている決算日を使います。会社の都合で変わることがあるので、最終確認は出典でお願いします。投資の助言ではありません。</p>
+      <p>日付は各社のIRページから毎日自動で取得しています。会社が日付を出しているか確かめられないときは、Yahoo Finance の決算予定日などをもとに「予想」として出します。会社の都合で変わることがあるので、最終確認は出典でお願いします。投資の助言ではありません。</p>
       <p><a href="{YOUTUBE}" target="_blank" rel="noopener">YouTube「ひとくち決算」</a>で、決算から見る値動きを短い動画で解説しています。</p>
       <p>決算の中身と日本株への影響は<a href="{depth}{section_url("analysis.html", industry)}">決算の解説ページ</a>にまとめています。</p>
       <p>全業種の決算予定：<a href="{depth}kessan/">今週の決算</a> ・ <a href="{depth}kessan/next-week.html">来週の決算</a> ・ <a href="{depth}kessan/{datetime.now(JST):%Y-%m}.html">今月の決算</a></p>
@@ -367,15 +367,14 @@ def company_page(c: dict, events: list[dict], peers: list[tuple[dict, dict | Non
         note = STATUS[nxt["status"]][2]
         if nxt.get("approx"):
             note = "会社が時期だけを発表しています。日付が決まると自動で置き換わります。"
-        elif nxt.get("via") == "yahoo":
-            note = "Yahoo Finance で確定となっている日付です。会社のページで日付を確認できたら、そちらに置き換わります。"
         basis = f'<p class="muted small">推定の根拠：{esc(nxt["basis"])}</p>' if nxt.get("basis") else ""
         if recent:
             r0 = recent[0]
             if r0.get("eps"):
                 basis += f'<p class="small">前回の決算：{result_badge(r0)}（1株利益が市場{EPS_TEXT[r0["eps"]]}）</p>'
-        src_label = ("IRページで確認する" if nxt["status"] == "estimated" else
-                     "出典（Yahoo Finance）" if nxt.get("via") == "yahoo" else "出典（会社の発表）")
+        src_label = ("Yahoo Finance で確認する" if nxt["status"] == "estimated" and nxt.get("via") == "yahoo" else
+                     "IRページで確認する" if nxt["status"] == "estimated" else
+                     "出典（会社の発表）")
         next_html = f"""
       <section class="panel next-box" aria-labelledby="next-h">
         <div class="panel-head"><h2 id="next-h">次回の決算発表</h2>{badge(nxt)}</div>
@@ -422,7 +421,7 @@ def company_page(c: dict, events: list[dict], peers: list[tuple[dict, dict | Non
     if nxt:
         nd = nxt.get("approx") or jp_date(place(nxt))
         faq.append((f"{name}の次の決算発表日はいつですか？",
-                    f"{nd}の予定です（{'時期のみ発表' if nxt.get('approx') else STATUS[nxt['status']][0]}）。{'会社がまだ日程を出していないため、前年同期から推定した目安です。' if nxt['status'] == 'estimated' else ''}"))
+                    f"{nd}の予定です（{'時期のみ発表' if nxt.get('approx') else STATUS[nxt['status']][0]}）。{'会社の発表をまだ確かめられていないため、' + ('Yahoo Finance の決算予定日' if nxt.get('via') == 'yahoo' else '前年同期の発表日') + 'をもとにした目安です。' if nxt['status'] == 'estimated' else ''}"))
         tt = jst_time(nxt) if not nxt.get("approx") else ""
         if tt:
             faq.append((f"{name}の決算発表は何時ですか？",
@@ -1147,7 +1146,7 @@ def about_page() -> str:
       <h2>作った理由</h2>
       <p>証券会社などの決算カレンダーは、業種ごとに絞り込みにくく、海外の会社の発表が日本時間で何日の何時なのかも分かりにくいと感じていました。気になる分野の決算だけを、日本時間でまとめて見られるようにしたのがこのサイトです。</p>
       <h2>データの出どころ</h2>
-      <p>決算発表日は各社のIR（投資家向け）ページを第一の出典にしています。会社のページから読み取れないときは、Yahoo Finance などで確定している日付を使い、どちらを使ったかを各ページの出典欄に書いています。会社がまだ日付を出していないものは、前年の同じ時期の発表日から出した「予想」です。</p>
+      <p>決算発表日は各社のIR（投資家向け）ページを第一の出典にしています。「確定」は会社の発表で確かめた日付です。確かめられていないものは、Yahoo Finance の決算予定日や前年の同じ時期の発表日から出した「予想」で、何をもとにしたかを各ページに書いています。</p>
       <h2>お問い合わせ</h2>
       <p>日付の誤り、載せてほしい会社、そのほかのご連絡は、メール（<a href="mailto:{CONTACT_MAIL}">{CONTACT_MAIL}</a>）でお願いします。<a href="{CONTACT_URL}" target="_blank" rel="noopener">GitHubのお問い合わせ欄（Issues）</a>や<a href="{YOUTUBE}" target="_blank" rel="noopener">YouTubeチャンネル</a>のコメントでも受け付けています。</p>
       <p class="small muted"><a href="privacy.html">プライバシーポリシー・免責事項</a></p>

@@ -206,8 +206,10 @@ def merge_next(events: list[dict], company: dict, cands: list[Candidate], today:
 def close_passed(events: list[dict], company: dict, today: date) -> None:
     """日付が過ぎた確定の予定を「発表済み」にする（会社のページもYahooも読めなかった日のため）。"""
     for e in events:
-        if e["company"] == company["id"] and e["status"] == "confirmed" and date.fromisoformat(e["date"]) < today:
+        open_ = e["status"] == "confirmed" or (e["status"] == "estimated" and e.get("via") == "yahoo")
+        if e["company"] == company["id"] and open_ and date.fromisoformat(e["date"]) < today:
             e["status"] = "done"
+            e.pop("basis", None)
 
 
 GAP = 60         # 前回の発表からこの日数以内の「次の決算」は、前年の同じころにも発表がなければ読み違いとみなす
@@ -260,9 +262,11 @@ def business_day_on_or_before(d: date, tz: str) -> date:
 def estimate(events: list[dict], company: dict, today: date) -> list[dict]:
     """確定した次回予定が無い会社に、過去の実績から「推定」の日付を1つ付ける。"""
     cid = company["id"]
-    events = [e for e in events if not (e["company"] == cid and e["status"] == "estimated")]
+    events = [e for e in events if not (e["company"] == cid and e["status"] == "estimated" and e.get("via") != "yahoo")]
+    confirmed = [date.fromisoformat(e["date"]) for e in events if e["company"] == cid and e["status"] == "confirmed"]
+    # 会社の日付が分かったら、同じ決算の Yahoo の予想は消す
+    events = [e for e in events if not (e["company"] == cid and e["status"] == "estimated" and any(_days(e, d) <= QUARTER for d in confirmed))]
     mine = [e for e in events if e["company"] == cid]
-    confirmed = [date.fromisoformat(e["date"]) for e in mine if e["status"] == "confirmed"]
     history = sorted(date.fromisoformat(e["date"]) for e in mine if e["status"] == "done")
     if not history or company.get("estimate") is False:   # 上場したばかりなどで、目安を出せない会社は「未定」のままにする
         return events
@@ -279,6 +283,9 @@ def estimate(events: list[dict], company: dict, today: date) -> list[dict]:
         late = [d for d in history if 25 < (d + timedelta(days=364) - target).days <= company.get("late_days", 60)]
         if late:
             target, basis = late[-1] + timedelta(days=364), f"前年同期（{late[-1].isoformat()}）と同じ時期と推定"
+    yahoo_days = [date.fromisoformat(e["date"]) for e in mine if e["status"] == "estimated"]
+    if any(d <= target + timedelta(days=QUARTER) for d in yahoo_days):
+        return events   # Yahoo の予定日のほうが、前年からの推定より近い
     # 確定があれば推定は出さない。ただし、さらに先の四半期だけが発表されているときは、手前の決算を推定で残す
     if confirmed and (min(confirmed) <= target + timedelta(days=QUARTER) or not basis.startswith("前年同期")):
         return events

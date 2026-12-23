@@ -312,8 +312,7 @@
   const badge = (ev) => { const [t, c] = badgeOf(ev); return el("span", { class: `badge ${c}` }, t); };
   const statusText = (ev) => {
     if (ev.status === "confirmed" && ev.approx) return `${ev.approx}（会社発表・日付は未定）`;
-    if (ev.status === "confirmed" && ev.via === "yahoo") return "確定（Yahoo Finance の決算予定日）";
-    return { confirmed: "確定（会社発表）", estimated: "予想（前年同期などから推定）", done: "発表済み" }[ev.status];
+    return { confirmed: "確定（会社発表）", estimated: "予想（会社の発表は未確認）", done: "発表済み" }[ev.status];
   };
   const whenText = (ev) => {
     if (ev.approx) return ev.approx;
@@ -536,8 +535,8 @@
       box.replaceChildren(el("details", open ? { open: "" } : {},
         el("summary", {}, "印と色の見方"),
         el("div", { class: "legend-items" },
-          el("span", {}, el("span", { class: "badge b-conf" }, "確定"), "決まった日付（会社の発表か、Yahoo Finance の確定日）"),
-          el("span", {}, el("span", { class: "badge b-est" }, "予想"), "前年同期から推定（会社発表で自動置換）"),
+          el("span", {}, el("span", { class: "badge b-conf" }, "確定"), "会社が発表した日付"),
+          el("span", {}, el("span", { class: "badge b-est" }, "予想"), "前年同期や Yahoo Finance の予定日から（会社の発表で自動置換）"),
           el("span", {}, el("span", { class: "badge b-approx" }, "下旬"), "時期のみ発表"),
           el("span", {}, el("span", { class: "badge b-up" }, "好決算 ▲"), el("span", { class: "badge b-down" }, "予想未達 ▼"), "1株利益が市場予想を上回った／下回った"),
           el("span", {}, el("span", { class: "badge b-done" }, "発表済み"), "市場予想のデータがなく、判定していない"),
