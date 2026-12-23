@@ -17,4 +17,10 @@ jobs:
         with: { python-version: "3.12" }
       - run: pip install -r requirements.txt
       - name: 候補の取得元を順に試す
-        run: python -m scripts.probe && git config user.name probe && git config user.email probe@users.noreply.github.com && git add -f probe_out && git commit -qm "一時: 写真の候補" && git push origin HEAD:tmp-ent-photo
+        run: |
+          python -m scripts.probe
+          git config user.name probe
+          git config user.email probe@users.noreply.github.com
+          git add -f probe_out
+          git commit -qm "一時的な写真の候補"
+          git push origin HEAD:tmp-ent-photo
