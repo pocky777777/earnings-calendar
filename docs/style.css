@@ -485,8 +485,32 @@ a.btn-analysis, a.btn-analysis:hover { color: #fff; }
   #status.with-stage .st-stage::before { content: "新薬の状況"; display: block; font-size: 12px; color: var(--muted); margin-bottom: 2px; }
   #status.with-stage .co-stage { width: auto; }
 }
-.stage-chip { display: flex; align-items: center; gap: 4px; font-size: 11px; color: var(--ink-2); }
-.stage-chip svg { display: block; }
+.stage-cell { display: flex; align-items: center; gap: 8px; min-width: 0; }
+.stage-pic { flex: none; display: grid; place-items: center; width: 40px; height: 40px; border-radius: 8px; background: var(--orange-soft); }
+.stage-pic svg { display: block; width: 30px; height: 30px; }
+.stage-text { display: grid; min-width: 0; font-size: 11px; line-height: 1.35; color: var(--ink-2); overflow-wrap: anywhere; }
+.stage-text b { font-size: 13px; color: var(--ink); }
+/* カレンダーの行では幅が足りないので、社名の下に別の枠として出す */
+.row:has(.stage-cell) { flex-wrap: wrap; }
+.row .stage-cell { flex: 1 0 100%; padding: 4px 8px; border-radius: 6px; background: var(--orange-soft); }
+.row .stage-pic { width: 26px; height: 26px; }
+.row .stage-pic svg { width: 24px; height: 24px; }
+.row .stage-text { display: flex; flex-wrap: wrap; gap: 0 8px; align-items: baseline; }
+/* 創薬の「すべての銘柄」: 新薬の状況を独立した欄にする。スマホは状態までが横に動かさずに見える幅 */
+.timeline.with-stage { min-width: 900px; }
+.timeline.with-stage .tl-row { grid-template-columns: 104px 230px 190px 80px minmax(0, 1fr); }
+@media (max-width: 640px) {
+  .timeline.with-stage { min-width: 700px; }
+  .timeline.with-stage .tl-row { grid-template-columns: 62px 122px 116px 60px minmax(0, 1fr); }
+  .timeline.with-stage .tl-row > * { padding: 8px 4px; }
+  .timeline.with-stage .tl-row > :first-child { padding-left: 12px; }
+  .timeline.with-stage .tl-date { font-size: 12px; }
+  .timeline.with-stage .row-title { flex-direction: column; gap: 0; }
+  .timeline.with-stage .row-title .name { white-space: normal; line-height: 1.35; }
+  .stage-cell { gap: 6px; }
+  .timeline.with-stage .stage-pic { width: 32px; height: 32px; }
+  .timeline.with-stage .stage-pic svg { width: 24px; height: 24px; }
+}
 .hbars { margin: 0 0 14px; }
 .hbars figcaption { font-weight: 700; margin-bottom: 6px; }
 .hbar { display: grid; grid-template-columns: 170px minmax(0, 1fr) 84px; gap: 10px; align-items: center; min-height: 28px; }

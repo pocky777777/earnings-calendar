@@ -462,7 +462,8 @@
 
   // 中心の薬が、発売までのどの段階にいるか（絵は scraper/guide_art.py が作る）
   const stageOf = (c) => state.stages?.items[c.id];
-  const stageChip = (c) => stageOf(c) ? el("span", { class: "stage-chip" }, el("span", { html: state.stages.icons[stageOf(c).stage] }), `${stageOf(c).drug}：${stageOf(c).stage}`) : null;
+  const stageCell = (c) => stageOf(c) ? el("span", { class: "stage-cell" }, el("span", { class: "stage-pic", html: state.stages.icons[stageOf(c).stage] }),
+    el("span", { class: "stage-text" }, el("b", {}, stageOf(c).stage), el("span", {}, stageOf(c).drug))) : null;
   const NO_STAGE = "ほかの会社の薬づくりを手伝う会社のため、段階の表示はありません。";   // scraper/pages.py の NO_STAGE と同じ
   function stageBlock(c, { long = false } = {}) {
     const s = stageOf(c);
@@ -487,9 +488,8 @@
         el("div", { class: "row-title" },
           el("span", { class: codeClass(c) }, c.id),
           el("span", { class: "name" }, state.favs.has(c.id) ? "★ " : "", c.name)),
-        sub ? el("div", { class: "row-sub" }, sub) : null,
-        stageChip(c)),
-      badge(ev)),
+        sub ? el("div", { class: "row-sub" }, sub) : null),
+      badge(ev), stageCell(c)),
       flash ? el("a", { class: "row-analysis", href: flash, "aria-label": `${c.name}の決算解説を見る` }, "決算解説を見る ›")
         : a ? el("button", {
         type: "button", class: "row-analysis", "aria-label": `${c.name}の${analysisLabel(a)}`,
@@ -738,8 +738,10 @@
     $("cat-title").replaceChildren(cat || "すべての銘柄", el("span", { class: "count" }, `${rows.length}社`));
     $("cat-desc").textContent = info.desc;
 
+    const bio = !!state.stages;   // 創薬は「新薬の状況」の欄を足し、市場は銘柄の下に書く
+    $("timeline").classList.toggle("with-stage", bio);
     const head = el("div", { class: "tl-row tl-head" },
-      el("div", {}, "発表日"), el("div", {}, "銘柄"), el("div", {}, "市場"), el("div", {}, "状態"),
+      el("div", {}, "発表日"), el("div", {}, "銘柄"), bio ? el("div", {}, "新薬の状況") : el("div", {}, "市場"), el("div", {}, "状態"),
       el("div", { class: "tl-months", style: `grid-template-columns: ${months.map(([, n]) => n + "fr").join(" ")}` },
         months.map(([label]) => el("span", {}, label))));
 
@@ -762,9 +764,8 @@
         el("div", { class: "tl-date" }, ev ? (ev.approx || md(parse(placeDate(ev)))) : "未定"),
         el("div", { class: "row-main" },
           el("div", { class: "row-title" }, el("span", { class: codeClass(c) }, c.id), el("span", { class: "name" }, c.name)),
-          cat ? null : el("div", { class: "row-sub" }, c.category),
-          stageChip(c)),
-        el("div", { class: "small" }, marketLabel(c)),
+          cat && !bio ? null : el("div", { class: "row-sub" }, [cat ? null : c.category, bio ? marketLabel(c) : null].filter(Boolean).join(" ・ "))),
+        bio ? el("div", {}, stageCell(c) || el("span", { class: "muted" }, "—")) : el("div", { class: "small" }, marketLabel(c)),
         el("div", {}, ev ? badge(ev) : "—"),
         el("div", { class: "tl-track-wrap" }, track));
     });
