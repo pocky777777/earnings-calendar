@@ -25,7 +25,7 @@ SITE = "https://pocky777777.github.io/earnings-calendar/"
 BRAND = "ひとくち決算カレンダー"
 YOUTUBE = "https://www.youtube.com/@hitokuchi_kessan"
 ANALYSIS = DOCS / "data" / "analysis.json"   # 決算の解説（毎週月曜に更新。scraper/analysis.py が作る）
-ASSET_V = "20261223a"   # style.css を変えたら上げる（ブラウザの古いキャッシュを使わせないため。docs/index.html も同じ値に）
+ASSET_V = "20261223b"   # style.css を変えたら上げる（ブラウザの古いキャッシュを使わせないため。docs/index.html も同じ値に）
 JST = ZoneInfo("Asia/Tokyo")
 DOW = "月火水木金土日"
 OG_DEFAULT = f"{SITE}og.png?v=2"   # 共有したときの画像。会社と今週の決算のページは scraper/og.py が専用の画像を作る
@@ -40,6 +40,10 @@ CAT_DESC = {
     "メモリ・素材": "HBMなどのメモリと、ウエハーや化学材料の会社です。",
     "製造装置": "チップを作る・検査する装置の会社。日本企業が強い分野です。",
     "基板・電子部品": "チップを載せる基板と、その材料・部品の会社です。",
+    "自動運転サービス": "無人タクシーや運転ソフトを手がける会社です。",
+    "車をつくる": "自動運転や運転支援の機能を車に載せて売る会社です。",
+    "車の頭脳（半導体）": "周りを見て判断し、車を動かすための半導体の会社です。",
+    "センサー・部品": "カメラ、ライト、地図など、車の目になる部品やデータの会社です。",
 }
 
 # 市場の表示名。INTL は米国・日本以外（中国・台湾・韓国・欧州など）の会社
@@ -216,6 +220,7 @@ def company_page(c: dict, events: list[dict], peers: list[tuple[dict, dict | Non
                  results: dict | None = None, analysis: dict | None = None, image: str | None = None,
                  flash: dict | None = None) -> str:
     results = results or {}
+    home = {"car": "../car.html"}.get(c.get("industry"), "../")   # その会社が主に載っているカレンダー
     code = c["id"]
     name = c["name"]
     nxt = next_event(events, today)
@@ -333,7 +338,7 @@ def company_page(c: dict, events: list[dict], peers: list[tuple[dict, dict | Non
         f'<span class="muted small">{(" " + (e.get("approx") or jp_date(place(e)))) if e else " 未定"}</span></li>'
         for p, e in peers
     )
-    body = f"""    <nav class="crumbs small"><a href="../">カレンダー</a> › <a href="./">会社一覧</a> › {esc(name)}</nav>
+    body = f"""    <nav class="crumbs small"><a href="{home}">カレンダー</a> › <a href="./">会社一覧</a> › {esc(name)}</nav>
     <h1>{esc(name)}（{esc(code)}）の決算発表日</h1>
     <p class="lead">{esc(c["name_en"])} ・ {market} ・ {esc(c["category"])}{"（業界をけん引する会社）" if c.get("role") == "leader" else ""}</p>
     <div class="company-grid">
@@ -350,7 +355,7 @@ def company_page(c: dict, events: list[dict], peers: list[tuple[dict, dict | Non
           <div class="panel-head"><h2 id="cat-h">{esc(c["category"])}</h2></div>
           <div class="next-body">
             <p>{esc(CAT_DESC.get(c["category"], ""))}</p>
-            <p class="small"><a href="../#map">業界マップで流れを見る</a></p>
+            <p class="small"><a href="{home}#map">業界マップで流れを見る</a></p>
           </div>
         </section>
         <section class="panel" aria-labelledby="peer-h">
@@ -592,12 +597,12 @@ def ranking_page(data: dict, results: dict, today: date, generated: str) -> str:
     return page_shell(title, desc, f"{SITE}ranking.html", page, depth="")
 
 
-def calendar_ics(data: dict, today: date) -> str:
+def calendar_ics(data: dict, today: date, label: str = "AI半導体・データセンター") -> str:
     """カレンダーアプリで購読できる決算予定（docs/calendar.ics）。日本時間の日付の終日予定にする。"""
     comp = {c["id"]: c for c in data["companies"]}
     stamp = datetime.now(JST).astimezone(ZoneInfo("UTC")).strftime("%Y%m%dT%H%M%SZ")
     lines = ["BEGIN:VCALENDAR", "VERSION:2.0", "PRODID:-//hitokuchi-kessan//earnings-calendar//JA", "CALSCALE:GREGORIAN",
-             "X-WR-CALNAME:ひとくち決算カレンダー（AI半導体・データセンター）", "X-WR-TIMEZONE:Asia/Tokyo",
+             f"X-WR-CALNAME:ひとくち決算カレンダー（{label}）", "X-WR-TIMEZONE:Asia/Tokyo",
              "REFRESH-INTERVAL;VALUE=DURATION:PT12H"]
     since = today - timedelta(days=30)
     for e in sorted(data["events"], key=lambda e: (place(e), e["company"])):
@@ -618,7 +623,8 @@ def calendar_ics(data: dict, today: date) -> str:
 
 def index_page(data: dict, nexts: dict[str, dict | None], generated: str) -> str:
     groups = []
-    for cat in data["categories"]:
+    industries = data.get("industries") or [{"name": "", "categories": data["categories"]}]
+    for cat, ind in [(cat, i["name"]) for i in industries for cat in i["categories"]]:
         items = [c for c in data["companies"] if c["category"] == cat]
         lis = "".join(
             f'<li><a href="{esc(c["id"])}.html">{esc(c["name"])}<span class="muted small">（{esc(c["id"])}）</span></a>'
@@ -628,12 +634,12 @@ def index_page(data: dict, nexts: dict[str, dict | None], generated: str) -> str
         )
         groups.append(f"""
       <section class="panel" aria-labelledby="g-{esc(cat)}">
-        <div class="panel-head"><h2 id="g-{esc(cat)}">{esc(cat)}</h2><span class="muted small">{len(items)}社</span></div>
+        <div class="panel-head"><h2 id="g-{esc(cat)}">{esc(cat)}</h2><span class="muted small">{esc(ind + "・") if ind else ""}{len(items)}社</span></div>
         <ul class="peer-list">{lis}</ul>
       </section>""")
     body = f"""    <nav class="crumbs small"><a href="../">カレンダー</a> › 会社一覧</nav>
     <h1>会社ごとの決算発表日</h1>
-    <p class="lead">AI半導体・データセンター関連の日米と海外{len(data["companies"])}社の、次回の決算発表日の一覧です（{esc(generated)} 時点）。</p>
+    <p class="lead">AI半導体・データセンター{"・自動運転" if len(industries) > 1 else ""}関連の日米と海外{len(data["companies"])}社の、次回の決算発表日の一覧です（{esc(generated)} 時点）。</p>
     <div class="index-grid">{"".join(groups)}
     </div>"""
     n = len(data["companies"])
@@ -697,6 +703,57 @@ def sitemap(company_ids: list[str], lastmod: str, extra: tuple[str, ...] = (), n
     return f'<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n{items}\n</urlset>\n'
 
 
+def only(data: dict, industry: str) -> dict:
+    """その業種の会社だけのデータ。also で載せる会社は、その業種での分野に置きかえる。"""
+    ind = next((i for i in data.get("industries") or [] if i["id"] == industry), None)
+    if not ind:
+        return data
+    cos = [c if c.get("industry", "chip") == industry else {**c, "category": c["also"][industry]}
+           for c in data["companies"] if c.get("industry", "chip") == industry or industry in c.get("also", {})]
+    ids = {c["id"] for c in cos}
+    return {**data, "categories": ind["categories"], "companies": cos, "events": [e for e in data["events"] if e["company"] in ids]}
+
+
+# 半導体以外の業種のトップページ。index.html の文言だけを替えて作るので、画面の直しは index.html と app.js だけでよい
+INDUSTRY_PAGE = {
+    "car": {
+        "title": "自動運転関連株の決算発表日カレンダー｜テスラ・トヨタ・エヌビディアなど{n}社｜ひとくち決算カレンダー",
+        "desc": "テスラ、アルファベット（ウェイモ）、エヌビディア、トヨタ、デンソーなど、自動運転に関わる日米と海外{n}社の決算発表日カレンダー。海外の会社も日本時間で表示し、毎晩自動更新。車をつくる会社、無人タクシー、車載半導体、センサーの分野ごとに絞り込めます。",
+        "about": "テスラ、アルファベット（ウェイモの親会社）、ウーバーなどの米国株と、トヨタ自動車、デンソーなどの日本株、中国・欧州の会社を合わせた、自動運転関連{n}社の決算スケジュールです。海外の会社の決算発表日も日本時間で表示しています。",
+        "map": "自動運転の会社のつながりと、決算の順番",
+    },
+}
+
+
+def industry_page(index: str, ind: dict, n: int) -> str:
+    """index.html から、ほかの業種のトップページを作る。"""
+    t = {k: v.format(n=n) for k, v in INDUSTRY_PAGE[ind["id"]].items()}
+    url = f"{SITE}{ind['page']}"
+
+    def put(pattern: str, text: str) -> None:
+        nonlocal index
+        index, k = re.subn(pattern, lambda m: text, index, flags=re.S)
+        if k != 1:
+            raise ValueError(f"index.html の形が変わりました（{k}か所）: {pattern}")
+
+    put(r"<title>.*?</title>", f"<title>{esc(t['title'])}</title>")
+    put(r'<meta name="description" content="[^"]*">', f'<meta name="description" content="{esc(t["desc"])}">')
+    put(r'<link rel="canonical" href="[^"]*">', f'<link rel="canonical" href="{esc(url)}">')
+    put(r'<meta property="og:title" content="[^"]*">', f'<meta property="og:title" content="{esc(t["title"])}">')
+    put(r'<meta property="og:description" content="[^"]*">', f'<meta property="og:description" content="{esc(t["desc"])}">')
+    put(r'<meta property="og:url" content="[^"]*">', f'<meta property="og:url" content="{esc(url)}">')
+    put(r"<body>", f'<body data-industry="{esc(ind["id"])}">')
+    put(r'(?<=id="brand-sub">)[^<]*', esc(ind["label"]))
+    put(r'(?<=<h2 id="flow-title">)[^<]*', esc(t["map"]))
+    put(r"<li>エヌビディア、ブロードコム.*?</li>", f"<li>{esc(t['about'])}</li>")
+    # 半導体の記事だけのページへの案内は外す
+    put(r'\n\s*<aside class="yt-banner" aria-label="決算の解説">.*?</aside>', "")
+    index = re.sub(r'\n\s*<a href="(?:analysis|news|week|ranking)\.html">[^<]*</a>(?=\s*\n)', "", index)
+    index = index.replace('href="calendar.ics"', f'href="{ind["id"]}.ics"')
+    index = re.sub(r'(<a href="[^"]*" data-industry-link="[^"]*") aria-current="page"', r"\1", index)
+    return index.replace(f'data-industry-link="{ind["id"]}"', f'data-industry-link="{ind["id"]}" aria-current="page"')
+
+
 def build(data: dict, today: date, out: Path = OUT, docs: Path = DOCS, results: dict | None = None,
           analysis: dict | None = None) -> list[Path]:
     out.mkdir(parents=True, exist_ok=True)
@@ -733,15 +790,27 @@ def build(data: dict, today: date, out: Path = OUT, docs: Path = DOCS, results: 
     for old in (out / "og").glob("*.png"):
         if old.stem not in ids and old.stem != "week":
             old.unlink()
-    (docs / "calendar.ics").write_text(calendar_ics(data, today), encoding="utf-8", newline="")
-    (docs / "week.html").write_text(week_page(data, results or {}, today, generated,
-                                               share_image(out, "week", week_card(data, today))), encoding="utf-8")
-    (docs / "ranking.html").write_text(ranking_page(data, results or {}, today, generated), encoding="utf-8")
+    # 今週の決算・株価の反応・カレンダーの購読は、これまでどおり半導体・AI の会社だけ
+    chip = only(data, "chip")
+    chip_ids = {c["id"] for c in chip["companies"]}
+    chip_results = {k: r for k, r in (results or {}).items() if r["company"] in chip_ids}
+    (docs / "calendar.ics").write_text(calendar_ics(chip, today), encoding="utf-8", newline="")
+    pages = []
+    for ind in data.get("industries") or []:
+        if ind["id"] in INDUSTRY_PAGE and (docs / "index.html").exists():
+            d = only(data, ind["id"])
+            (docs / ind["page"]).write_text(industry_page((docs / "index.html").read_text(encoding="utf-8"), ind, len(d["companies"])), encoding="utf-8")
+            (docs / f"{ind['id']}.ics").write_text(calendar_ics(d, today, ind["name"]), encoding="utf-8", newline="")
+            pages.append(ind["page"])
+            written.append(docs / ind["page"])
+    (docs / "week.html").write_text(week_page(chip, chip_results, today, generated,
+                                               share_image(out, "week", week_card(chip, today))), encoding="utf-8")
+    (docs / "ranking.html").write_text(ranking_page(chip, chip_results, today, generated), encoding="utf-8")
     written += [docs / "week.html", docs / "ranking.html"]
     if analysis:
         (docs / "analysis.html").write_text(analysis_page(analysis, flashes, {c["id"]: c["name"] for c in data["companies"]}), encoding="utf-8")
         written.append(docs / "analysis.html")
-    (docs / "sitemap.xml").write_text(sitemap(ids, today.isoformat(), (("analysis.html",) if analysis else ()) + tuple(f"flash/{f['company']}-{f['date']}.html" for f in flashes), news_urls(docs)), encoding="utf-8")
+    (docs / "sitemap.xml").write_text(sitemap(ids, today.isoformat(), tuple(pages) + (("analysis.html",) if analysis else ()) + tuple(f"flash/{f['company']}-{f['date']}.html" for f in flashes), news_urls(docs)), encoding="utf-8")
     return written
 
 

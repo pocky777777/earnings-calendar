@@ -3,6 +3,7 @@
 使い方:
     python -m scraper.update            # 取得して更新
     python -m scraper.update --dry-run  # 取得結果を表示するだけ（ファイルは書かない）
+    python -m scraper.update --offline  # 会社を足したとき、取りに行かずに設定だけ反映する
 """
 from __future__ import annotations
 
@@ -205,7 +206,7 @@ def load_manual(path: Path = MANUAL) -> dict[str, list[Candidate]]:
     return out
 
 
-def run(dry_run: bool = False, today: date | None = None) -> int:
+def run(dry_run: bool = False, today: date | None = None, offline: bool = False) -> int:
     today = today or datetime.now(JST).date()
     now = datetime.now(timezone.utc).strftime("%Y-%m-%dT%H:%M:%SZ")
     config = json.loads(CONFIG.read_text(encoding="utf-8"))
@@ -225,6 +226,9 @@ def run(dry_run: bool = False, today: date | None = None) -> int:
                            "message": f"手入力（manual_dates.json）{len(cands)}件",
                            "last_success": status.get(cid, {}).get("last_success")}
             print(f"[手入力] {company['name']}: {len(cands)}件")
+            events = estimate(events, company, today)
+            continue
+        if offline:   # 会社の設定だけを反映する（どこにも取りに行かない）
             events = estimate(events, company, today)
             continue
         try:
@@ -253,8 +257,9 @@ def run(dry_run: bool = False, today: date | None = None) -> int:
     status = {k: v for k, v in status.items() if k in ids}
 
     out = {
-        "generated_at": now,
+        "generated_at": data.get("generated_at", now) if offline else now,
         "categories": config.get("categories", []),
+        "industries": config.get("industries", []),
         "companies": [{k: v for k, v in c.items() if k not in ("sources", "lang", "manual_reason")}
                       for c in config["companies"]],
         "events": sorted(events, key=lambda e: (e["date"], e["company"])),
@@ -273,4 +278,6 @@ def run(dry_run: bool = False, today: date | None = None) -> int:
 if __name__ == "__main__":
     ap = argparse.ArgumentParser()
     ap.add_argument("--dry-run", action="store_true")
-    sys.exit(run(ap.parse_args().dry_run))
+    ap.add_argument("--offline", action="store_true", help="IRページに取りに行かず、companies.json と manual_dates.json の変更だけを反映する")
+    args = ap.parse_args()
+    sys.exit(run(args.dry_run, offline=args.offline))

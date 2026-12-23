@@ -1,0 +1,176 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>自動運転関連株の決算発表日カレンダー｜テスラ・トヨタ・エヌビディアなど18社｜ひとくち決算カレンダー</title>
+  <meta name="description" content="テスラ、アルファベット（ウェイモ）、エヌビディア、トヨタ、デンソーなど、自動運転に関わる日米と海外18社の決算発表日カレンダー。海外の会社も日本時間で表示し、毎晩自動更新。車をつくる会社、無人タクシー、車載半導体、センサーの分野ごとに絞り込めます。">
+  <link rel="canonical" href="https://pocky777777.github.io/earnings-calendar/car.html">
+  <link rel="icon" href="favicon.svg" type="image/svg+xml">
+  <meta name="theme-color" content="#12306e">
+  <!-- Google Search Console の所有確認用 -->
+  <meta name="google-site-verification" content="1rEoLaxRmMy-pgWicqfG7Nvgv2p1e5bSvKC1ML0ahsE">
+  <!-- SNSでURLを共有したときのカード -->
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="ひとくち決算カレンダー">
+  <meta property="og:title" content="自動運転関連株の決算発表日カレンダー｜テスラ・トヨタ・エヌビディアなど18社｜ひとくち決算カレンダー">
+  <meta property="og:description" content="テスラ、アルファベット（ウェイモ）、エヌビディア、トヨタ、デンソーなど、自動運転に関わる日米と海外18社の決算発表日カレンダー。海外の会社も日本時間で表示し、毎晩自動更新。車をつくる会社、無人タクシー、車載半導体、センサーの分野ごとに絞り込めます。">
+  <meta property="og:url" content="https://pocky777777.github.io/earnings-calendar/car.html">
+  <meta property="og:image" content="https://pocky777777.github.io/earnings-calendar/og.png?v=2">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:locale" content="ja_JP">
+  <meta name="twitter:card" content="summary_large_image">
+  <link rel="stylesheet" href="style.css?v=20261223b">
+  <script src="analytics.js" defer></script>
+  <script type="application/ld+json">
+  {"@context": "https://schema.org", "@type": "WebSite", "name": "ひとくち決算カレンダー",
+   "url": "https://pocky777777.github.io/earnings-calendar/",
+   "publisher": {"@type": "Organization", "name": "ひとくち決算", "sameAs": ["https://www.youtube.com/@hitokuchi_kessan"]}}
+  </script>
+</head>
+<body data-industry="car">
+  <header class="site-header">
+    <div class="wrap header-row">
+      <a class="brand" href="#month">
+        <h1 class="brand-name">ひとくち決算カレンダー</h1>
+        <span class="brand-sub" id="brand-sub">自動運転関連</span>
+      </a>
+      <nav class="tabs" aria-label="表示の切り替え">
+        <a href="#month" data-view="month">月間</a>
+        <a href="#week" data-view="week">週間</a>
+        <a href="#map" data-view="map">業界マップ</a>
+        <a href="#list" data-view="list">銘柄一覧</a>
+        <a href="c/">会社別</a>
+        <a href="https://www.youtube.com/@hitokuchi_kessan" class="yt-link" target="_blank" rel="noopener">YouTube</a>
+      </nav>
+    </div>
+  </header>
+
+  <main class="wrap main">
+    <p class="loading" id="loading">読み込み中…</p>
+
+    <aside class="yt-banner" aria-label="YouTube">
+      <p>決算のポイントと値動きを、YouTube「ひとくち決算」の短い動画で解説しています。</p>
+      <a class="btn-yt" href="https://www.youtube.com/@hitokuchi_kessan" target="_blank" rel="noopener">▶ YouTubeで見る</a>
+    </aside>
+
+    <div class="search panel" id="search"></div>
+
+    <!-- 週間 -->
+    <section id="view-week" class="view" hidden aria-label="週間">
+      <section class="panel" aria-labelledby="next-title">
+        <div class="panel-head">
+          <h2 id="next-title">直近の確定決算</h2>
+          <span class="muted small">時刻は日本時間</span>
+        </div>
+        <ol class="next-list" id="next"></ol>
+      </section>
+      <div class="period-tabs" id="week-tabs" role="group" aria-label="週を選ぶ"></div>
+      <div class="filters panel" data-filters></div>
+      <section class="panel" aria-labelledby="week-title">
+        <div class="panel-head">
+          <h2 id="week-title"></h2>
+          <div class="nav-buttons">
+            <button type="button" class="btn" id="week-prev">← 前の週</button>
+            <button type="button" class="btn" id="week-today">今週</button>
+            <button type="button" class="btn" id="week-next">次の週 →</button>
+          </div>
+        </div>
+        <div class="scroll-x"><div class="week-board" id="week-board"></div></div>
+        <div class="legend" data-legend></div>
+      </section>
+    </section>
+
+    <!-- 月間 -->
+    <section id="view-month" class="view" hidden aria-label="月間">
+      <div class="period-tabs" id="month-tabs" role="group" aria-label="月を選ぶ"></div>
+      <div class="filters panel" data-filters></div>
+      <div class="month-layout">
+        <section class="panel month-main" aria-labelledby="month-title">
+          <div class="panel-head">
+            <h2 id="month-title"></h2>
+            <div class="nav-buttons">
+              <button type="button" class="btn" id="month-prev" aria-label="前の月">←</button>
+              <button type="button" class="btn" id="month-today">今月</button>
+              <button type="button" class="btn" id="month-next" aria-label="次の月">→</button>
+            </div>
+          </div>
+          <div class="scroll-x"><div class="month-grid" id="month-grid" role="grid"></div></div>
+          <div class="legend" data-legend></div>
+        </section>
+        <aside class="panel day-panel" aria-labelledby="day-title">
+          <div class="panel-head column">
+            <span class="muted small">選択した日</span>
+            <h2 id="day-title"></h2>
+          </div>
+          <ul class="row-list" id="day-list"></ul>
+          <p class="note">日付と時刻はすべて日本時間です。米国株の引け後の決算は、日本では翌朝になります。会社が時刻を出していないものは、例年の発表時刻から日本時間の日付に置いています。</p>
+        </aside>
+      </div>
+    </section>
+
+    <!-- 業界マップ -->
+    <section id="view-map" class="view" hidden aria-label="業界マップ">
+      <section class="panel" aria-labelledby="flow-title">
+        <div class="panel-head">
+          <h2 id="flow-title">自動運転の会社のつながりと、決算の順番</h2>
+          <span class="muted small">左の会社ほど先にお金を出し、右へ発注が流れます。カードを押すとそのカテゴリに絞り込み、もう一度押すと全銘柄に戻ります。</span>
+        </div>
+        <div class="flow" id="flow"></div>
+      </section>
+      <div class="filters panel" data-filters data-market-only></div>
+      <section class="panel" aria-labelledby="cat-title">
+        <div class="panel-head">
+          <div>
+            <span class="muted small" id="cat-step"></span>
+            <h2 id="cat-title"></h2>
+            <p class="cat-desc" id="cat-desc"></p>
+          </div>
+          <div class="legend inline">
+            <span><i class="dot conf"></i>確定</span>
+            <span><i class="dot est"></i>予想</span>
+            <span><i class="bar-swatch"></i>時期のみ</span>
+          </div>
+        </div>
+        <div class="scroll-x"><div class="timeline" id="timeline"></div></div>
+        <p class="note">オレンジの縦線が今日。日付はすべて日本時間です。</p>
+      </section>
+    </section>
+
+    <!-- 銘柄一覧 -->
+    <section id="view-list" class="view" hidden aria-label="銘柄一覧">
+      <div class="filters panel" data-filters></div>
+      <section class="panel" aria-labelledby="list-title">
+        <div class="panel-head">
+          <h2 id="list-title">掲載銘柄と取得状況</h2>
+          <span class="muted small" id="updated"></span>
+        </div>
+        <div class="scroll-x"><table class="status-table" id="status"></table></div>
+      </section>
+    </section>
+
+    <dialog id="detail" aria-labelledby="detail-title">
+      <form method="dialog"><button class="close" aria-label="閉じる">×</button></form>
+      <div id="detail-body"></div>
+    </dialog>
+  </main>
+
+  <footer class="site-footer">
+    <div class="wrap">
+      <h2>ひとくち決算カレンダーについて</h2>
+      <ul>
+        <li>テスラ、アルファベット（ウェイモの親会社）、ウーバーなどの米国株と、トヨタ自動車、デンソーなどの日本株、中国・欧州の会社を合わせた、自動運転関連18社の決算スケジュールです。海外の会社の決算発表日も日本時間で表示しています。</li>
+        <li>日付は各社のIRページ（出典リンク先）から毎晩自動で取得しています。会社の都合で日程が変わることがあるので、最終確認は出典でお願いします。</li>
+        <li>「予想」は、会社がまだ日程を出していない場合に、前年同期の発表日などから出した目安です。会社が日付を出すと自動で置き換わります。「1月下旬」のように時期だけ発表されている場合はその時期を表示します。</li>
+        <li>投資の助言ではありません。</li>
+      </ul>
+      <p>YouTube「<a href="https://www.youtube.com/@hitokuchi_kessan" target="_blank" rel="noopener">ひとくち決算</a>」で、決算書から読み解く値動きを短い動画で解説しています。</p>
+      <p>カレンダーアプリで購読：<a href="car.ics">全社の決算予定（.ics）</a>（GoogleカレンダーやiPhoneの「照会するカレンダー」にこのURLを追加すると、毎晩の更新が自動で反映されます）。気になる会社だけ入れたいときは、銘柄の詳細や一覧の☆を押して「★の予定をカレンダーアプリへ」を使ってください。</p>
+      <p><a href="c/">会社ごとの決算発表日</a> ・ <a href="analysis.html">決算の解説</a> ・ <a href="week.html">今週の決算発表スケジュール</a> ・ <a href="ranking.html">決算後の株価の反応ランキング</a> ・ <a href="news.html">AI半導体ニュースまとめ</a> ・ <a href="https://github.com/pocky777777/earnings-calendar">ソースコード（GitHub）</a></p>
+    </div>
+  </footer>
+
+  <script src="app.js?v=20261223b"></script>
+</body>
+</html>

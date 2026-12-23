@@ -1,5 +1,5 @@
 {
-  "_comment": "掲載する会社の設定。sources は上から順に試し、決算日が取れた時点で止まる。render: JavaScriptで表示するページはブラウザで表示してから読む。follow: 一覧ページ内でリンク文字が一致する記事（新しい順に最大3件）も読む。date_line: 日付だけの行が項目名の前(before)か後(after)か。各社のページは2026-11に実際に開いて確認済み。usual_time: 海外の会社がいつも発表する現地の時刻（会社のtzで）。発表時刻が出ていない予定も、この時刻で日本時間の日付に直して置く（米国の引け後なら日本の翌朝）。 market: JP=日本株 / US=米国株 / INTL=海外株（米国・日本以外の会社。米国ADRで取引できる会社も含む）。 quote: 株価を取る Yahoo Finance の銘柄コード（省略時は日本株=コード.T、それ以外=id。null は取らない）。about: 会社ページに出す短い紹介。",
+  "_comment": "掲載する会社の設定。sources は上から順に試し、決算日が取れた時点で止まる。render: JavaScriptで表示するページはブラウザで表示してから読む。follow: 一覧ページ内でリンク文字が一致する記事（新しい順に最大3件）も読む。date_line: 日付だけの行が項目名の前(before)か後(after)か。各社のページは2026-11に実際に開いて確認済み。usual_time: 海外の会社がいつも発表する現地の時刻（会社のtzで）。発表時刻が出ていない予定も、この時刻で日本時間の日付に直して置く（米国の引け後なら日本の翌朝）。 market: JP=日本株 / US=米国株 / INTL=海外株（米国・日本以外の会社。米国ADRで取引できる会社も含む）。 quote: 株価を取る Yahoo Finance の銘柄コード（省略時は日本株=コード.T、それ以外=id。null は取らない）。about: 会社ページに出す短い紹介。 industries: 業種。会社の industry（省略時は chip）が主な業種、also はほかの業種のページにも出すときの分野（例 {\"car\": \"車の頭脳（半導体）\"}）。分野の名前は業種どうしで重ねない。",
   "categories": [
     "AI半導体",
     "製造装置",
@@ -9,6 +9,36 @@
     "AIサーバー・ネットワーク",
     "電力・冷却",
     "AIの買い手"
+  ],
+  "industries": [
+    {
+      "id": "chip",
+      "name": "半導体・AI",
+      "page": "./",
+      "label": "AI半導体・データセンター関連",
+      "categories": [
+        "AI半導体",
+        "製造装置",
+        "メモリ・素材",
+        "基板・電子部品",
+        "光・電線",
+        "AIサーバー・ネットワーク",
+        "電力・冷却",
+        "AIの買い手"
+      ]
+    },
+    {
+      "id": "car",
+      "name": "自動運転",
+      "page": "car.html",
+      "label": "自動運転関連",
+      "categories": [
+        "車をつくる",
+        "自動運転サービス",
+        "車の頭脳（半導体）",
+        "センサー・部品"
+      ]
+    }
   ],
   "companies": [
     {
@@ -28,7 +58,10 @@
           "follow": "Sets Conference Call"
         }
       ],
-      "about": "AI向けGPUで世界最大の会社。データセンター向けの売上が業績の大半を占め、決算はAI関連株全体の方向を決めるといわれます。"
+      "about": "AI向けGPUで世界最大の会社。データセンター向けの売上が業績の大半を占め、決算はAI関連株全体の方向を決めるといわれます。",
+      "also": {
+        "car": "車の頭脳（半導体）"
+      }
     },
     {
       "id": "AMD",
@@ -222,7 +255,10 @@
           "follow": "Announces Date of"
         }
       ],
-      "about": "グーグルの親会社。クラウドと自社AIチップ（TPU）に大きく投資しており、設備投資の見通しが注目されます。"
+      "about": "グーグルの親会社。クラウドと自社AIチップ（TPU）に大きく投資しており、設備投資の見通しが注目されます。",
+      "also": {
+        "car": "自動運転サービス"
+      }
     },
     {
       "id": "META",
@@ -539,7 +575,10 @@
       "manual": true,
       "manual_reason": "会社のIRサイトが海外のサイトで、日付の書き方も会社ごとに違うため、manual_dates.json に手で書く（2026-12-17 追加）",
       "quote": "9888.HK",
-      "about": "中国の検索最大手で、AIモデル「ERNIE」と自動運転に力を入れています。"
+      "about": "中国の検索最大手で、AIモデル「ERNIE」と自動運転に力を入れています。",
+      "also": {
+        "car": "自動運転サービス"
+      }
     },
     {
       "id": "0981.HK",
@@ -702,7 +741,10 @@
       "manual": true,
       "manual_reason": "会社のIRサイトが海外のサイトで、日付の書き方も会社ごとに違うため、manual_dates.json に手で書く（2026-12-17 追加）",
       "quote": "IFX.DE",
-      "about": "ドイツのパワー半導体の大手。自動車向けに加え、AIデータセンターの電源向けが伸びています。"
+      "about": "ドイツのパワー半導体の大手。自動車向けに加え、AIデータセンターの電源向けが伸びています。",
+      "also": {
+        "car": "車の頭脳（半導体）"
+      }
     },
     {
       "id": "SU",
@@ -862,7 +904,10 @@
           "tls_legacy": true
         }
       ],
-      "about": "大手IT向けの専用チップ（カスタムSoC）を設計する会社です。"
+      "about": "大手IT向けの専用チップ（カスタムSoC）を設計する会社です。",
+      "also": {
+        "car": "車の頭脳（半導体）"
+      }
     },
     {
       "id": "6723",
@@ -879,7 +924,10 @@
           "url": "https://www.renesas.com/ja/about/investor-relations/events/financial-calendar"
         }
       ],
-      "about": "自動車・産業向けのマイコンの大手。データセンターの電源向けの半導体も手がけます。"
+      "about": "自動車・産業向けのマイコンの大手。データセンターの電源向けの半導体も手がけます。",
+      "also": {
+        "car": "車の頭脳（半導体）"
+      }
     },
     {
       "id": "285A",
@@ -1394,6 +1442,233 @@
       "lang": "ja",
       "manual": true,
       "manual_reason": "2026-12-22 追加。IRページの自動取得はまだ設定していないため、会社が日付を出したら manual_dates.json に書く。それまでは過去の発表日（Yahoo Finance の記録）から推定する"
+    },
+    {
+      "id": "7203",
+      "name": "トヨタ自動車",
+      "name_en": "Toyota Motor",
+      "market": "JP",
+      "role": "leader",
+      "industry": "car",
+      "category": "車をつくる",
+      "lang": "ja",
+      "tz": "Asia/Tokyo",
+      "ir_url": "https://global.toyota/jp/ir/",
+      "sources": [
+        {
+          "url": "https://global.toyota/jp/ir/"
+        }
+      ],
+      "about": "世界最大級の自動車メーカー。運転支援の機能を広く売る車に載せていて、日本の自動車株の方向を決める会社です。"
+    },
+    {
+      "id": "7267",
+      "name": "ホンダ",
+      "name_en": "Honda Motor",
+      "market": "JP",
+      "role": "related",
+      "industry": "car",
+      "category": "車をつくる",
+      "lang": "ja",
+      "tz": "Asia/Tokyo",
+      "ir_url": "https://global.honda/jp/investors/",
+      "sources": [
+        {
+          "url": "https://global.honda/jp/investors/calendar.html"
+        }
+      ],
+      "about": "自動車と二輪車の大手。運転支援や自動運転の技術を自社で開発しています。"
+    },
+    {
+      "id": "7201",
+      "name": "日産自動車",
+      "name_en": "Nissan Motor",
+      "market": "JP",
+      "role": "related",
+      "industry": "car",
+      "category": "車をつくる",
+      "lang": "ja",
+      "tz": "Asia/Tokyo",
+      "ir_url": "https://www.nissan-global.com/JP/IR/",
+      "sources": [
+        {
+          "url": "https://www.nissan-global.com/JP/IR/"
+        }
+      ],
+      "about": "自動車の大手。運転支援システム「プロパイロット」を広げています。"
+    },
+    {
+      "id": "TSLA",
+      "name": "テスラ",
+      "name_en": "Tesla",
+      "market": "US",
+      "role": "leader",
+      "industry": "car",
+      "category": "車をつくる",
+      "lang": "en",
+      "tz": "America/Chicago",
+      "usual_time": "15:05",
+      "ir_url": "https://ir.tesla.com/",
+      "sources": [
+        {
+          "url": "https://ir.tesla.com/"
+        }
+      ],
+      "about": "電気自動車の大手。無人タクシー（ロボタクシー）と自動運転ソフトの進み具合が、決算のたびに注目されます。"
+    },
+    {
+      "id": "UBER",
+      "name": "ウーバー",
+      "name_en": "Uber Technologies",
+      "market": "US",
+      "role": "leader",
+      "industry": "car",
+      "category": "自動運転サービス",
+      "lang": "en",
+      "tz": "America/New_York",
+      "usual_time": "06:55",
+      "ir_url": "https://investor.uber.com/",
+      "sources": [
+        {
+          "url": "https://investor.uber.com/news-events/default.aspx",
+          "render": true
+        }
+      ],
+      "about": "配車アプリの世界大手。自動運転の会社と組み、アプリから無人タクシーを呼べる地域を広げています。"
+    },
+    {
+      "id": "MBLY",
+      "name": "モービルアイ",
+      "name_en": "Mobileye Global",
+      "market": "US",
+      "role": "leader",
+      "industry": "car",
+      "category": "自動運転サービス",
+      "lang": "en",
+      "tz": "America/New_York",
+      "usual_time": "07:00",
+      "ir_url": "https://ir.mobileye.com/",
+      "sources": [
+        {
+          "url": "https://ir.mobileye.com/news-events/news-releases",
+          "follow": "Announces Timing"
+        }
+      ],
+      "about": "運転支援用のカメラと画像処理チップの大手。世界の自動車メーカーに納めています。"
+    },
+    {
+      "id": "QCOM",
+      "name": "クアルコム",
+      "name_en": "Qualcomm",
+      "market": "US",
+      "role": "leader",
+      "industry": "car",
+      "category": "車の頭脳（半導体）",
+      "lang": "en",
+      "tz": "America/Los_Angeles",
+      "usual_time": "13:00",
+      "ir_url": "https://investor.qualcomm.com/",
+      "sources": [
+        {
+          "url": "https://investor.qualcomm.com/news-events/press-releases/default.aspx",
+          "render": true,
+          "follow": "Schedules .*Earnings"
+        }
+      ],
+      "about": "スマホ用半導体の大手。車の画面や運転支援を動かす車載向けの半導体を伸ばしています。"
+    },
+    {
+      "id": "NXPI",
+      "name": "NXP",
+      "name_en": "NXP Semiconductors",
+      "market": "US",
+      "role": "leader",
+      "industry": "car",
+      "category": "車の頭脳（半導体）",
+      "lang": "en",
+      "tz": "America/New_York",
+      "usual_time": "16:05",
+      "ir_url": "https://investors.nxp.com/",
+      "sources": [
+        {
+          "url": "https://investors.nxp.com/events/"
+        }
+      ],
+      "about": "車載半導体の大手。レーダーや車のネットワーク向けに強く、自動車の生産の先行きを映します。"
+    },
+    {
+      "id": "6902",
+      "name": "デンソー",
+      "name_en": "DENSO",
+      "market": "JP",
+      "role": "leader",
+      "industry": "car",
+      "category": "センサー・部品",
+      "lang": "ja",
+      "tz": "Asia/Tokyo",
+      "ir_url": "https://www.denso.com/jp/ja/about-us/investors/",
+      "sources": [
+        {
+          "url": "https://www.denso.com/jp/ja/about-us/investors/"
+        }
+      ],
+      "about": "自動車部品の世界大手。運転支援用のセンサーや車載コンピューターを手がけます。"
+    },
+    {
+      "id": "6758",
+      "name": "ソニーグループ",
+      "name_en": "Sony Group",
+      "market": "JP",
+      "role": "related",
+      "industry": "car",
+      "category": "センサー・部品",
+      "lang": "ja",
+      "tz": "Asia/Tokyo",
+      "ir_url": "https://www.sony.com/ja/SonyInfo/IR/",
+      "sources": [
+        {
+          "url": "https://www.sony.com/ja/SonyInfo/IR/"
+        }
+      ],
+      "manual": true,
+      "manual_reason": "年間の予定がPDFで出るため、manual_dates.json に手で書く（2026-12-23 追加）",
+      "about": "画像センサーの世界大手。車の目になる車載カメラ向けにも広げています。"
+    },
+    {
+      "id": "7276",
+      "name": "小糸製作所",
+      "name_en": "Koito Manufacturing",
+      "market": "JP",
+      "role": "related",
+      "industry": "car",
+      "category": "センサー・部品",
+      "lang": "ja",
+      "tz": "Asia/Tokyo",
+      "ir_url": "https://www.koito.co.jp/ir/",
+      "sources": [
+        {
+          "url": "https://www.koito.co.jp/ir/"
+        }
+      ],
+      "about": "自動車用ライトの世界大手。周りの形をつかむセンサー（LiDAR）も手がけます。"
+    },
+    {
+      "id": "4667",
+      "name": "アイサンテクノロジー",
+      "name_en": "Aisan Technology",
+      "market": "JP",
+      "role": "related",
+      "industry": "car",
+      "category": "センサー・部品",
+      "lang": "ja",
+      "tz": "Asia/Tokyo",
+      "ir_url": "https://www.aisantec.co.jp/ir/",
+      "sources": [
+        {
+          "url": "https://www.aisantec.co.jp/ir/calender/"
+        }
+      ],
+      "about": "測量ソフトの会社。自動運転に使う高精度の3次元地図や、実証実験の支援を手がけます。"
     }
   ]
 }

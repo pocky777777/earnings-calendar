@@ -4,14 +4,21 @@
   "use strict";
 
   const DOW = ["日", "月", "火", "水", "木", "金", "土"];
-  const STORE_KEY = "earnings-calendar-filters-v2";
+  // 業種（body の data-industry）。半導体・AI は index.html、ほかの業種は scraper/pages.py が index.html から作る
+  const INDUSTRY = document.body.dataset.industry || "chip";
+  const STORE_KEY = "earnings-calendar-filters-v2" + (INDUSTRY === "chip" ? "" : "-" + INDUSTRY);
   const FAV_KEY = "earnings-calendar-favorites";
   const VIEWS = ["week", "month", "map", "list"];
   // 毎年同じ日の祝日（月間カレンダーで赤くするだけの用途）
   const FIXED_HOLIDAYS = ["01-01", "02-11", "02-23", "04-29", "05-03", "05-04", "05-05", "08-11", "11-03", "11-23"];
 
   // 業界マップ: サプライチェーンの段階と、各分野の説明・イラスト
-  const STAGES = [
+  const CAR_STAGES = [
+    { step: "① 乗せる", cats: ["自動運転サービス"], grow: 1 },
+    { step: "② つくる", cats: ["車をつくる"], grow: 1 },
+    { step: "③ 頭脳と目", cats: ["車の頭脳（半導体）", "センサー・部品"], grow: 2 },
+  ];
+  const STAGES = INDUSTRY === "car" ? CAR_STAGES : [
     { step: "① 買う", cats: ["AIの買い手"], grow: 1 },
     { step: "② つなぐ・動かす", cats: ["AIサーバー・ネットワーク", "光・電線", "電力・冷却"], grow: 3 },
     { step: "③ 頭脳と記憶", cats: ["AI半導体", "メモリ・素材"], grow: 2 },
@@ -58,6 +65,26 @@
       short: "基板・電子部品", sub: "",
       desc: "チップを載せる基板と、その材料・部品。",
       icon: '<rect x="8" y="12" width="48" height="40" rx="3" fill="#eaf0ff"/><rect x="24" y="24" width="16" height="16" rx="1" fill="#e8711a" stroke="none"/><path d="M14 20h10v4M14 46h10v-6M50 20H40v4M50 46H40v-6"/>',
+    },
+    "自動運転サービス": {
+      short: "自動運転サービス", sub: "無人タクシーなど",
+      desc: "無人タクシーや運転ソフトを手がける会社。サービスの広がりが、右側の需要の目安になります。",
+      icon: '<path d="M32 54s16-16 16-28a16 16 0 0 0-32 0c0 12 16 28 16 28z" fill="#eaf0ff"/><circle cx="32" cy="26" r="6" fill="#e8711a" stroke="none"/>',
+    },
+    "車をつくる": {
+      short: "車をつくる", sub: "",
+      desc: "自動運転や運転支援の機能を車に載せて売る会社。",
+      icon: '<path d="M8 38l6-14h32l8 14v10H8z" fill="#eaf0ff"/><circle cx="18" cy="48" r="5" fill="#e8711a" stroke="none"/><circle cx="46" cy="48" r="5" fill="#e8711a" stroke="none"/><path d="M16 36h32"/>',
+    },
+    "車の頭脳（半導体）": {
+      short: "車の頭脳（半導体）", sub: "",
+      desc: "周りを見て判断し、車を動かすための半導体の会社。",
+      icon: '<rect x="16" y="16" width="32" height="32" rx="3" fill="#eaf0ff"/><rect x="25" y="25" width="14" height="14" rx="1" fill="#e8711a" stroke="none"/><path d="M24 8v8M32 8v8M40 8v8M24 48v8M32 48v8M40 48v8M8 24h8M8 32h8M8 40h8M48 24h8M48 32h8M48 40h8"/>',
+    },
+    "センサー・部品": {
+      short: "センサー・部品", sub: "",
+      desc: "カメラ、ライト、地図など、車の目になる部品やデータの会社。",
+      icon: '<circle cx="24" cy="32" r="12" fill="#eaf0ff"/><circle cx="24" cy="32" r="5" fill="#e8711a" stroke="none"/><path d="M42 20c6 7 6 17 0 24M50 14c9 11 9 25 0 36"/>',
     },
   };
 
@@ -248,7 +275,7 @@
     box.dataset.ready = "1";
     const list = el("datalist", { id: "company-names" },
       state.data.companies.map((c) => el("option", { value: `${c.name}（${c.id}）` })));
-    const input = el("input", { type: "search", id: "search-input", placeholder: "会社名・コードで探す（例：フジクラ、NVDA）", list: "company-names", "aria-label": "会社を探す", autocomplete: "off" });
+    const input = el("input", { type: "search", id: "search-input", placeholder: `会社名・コードで探す（例：${INDUSTRY === "car" ? "トヨタ、TSLA" : "フジクラ、NVDA"}）`, list: "company-names", "aria-label": "会社を探す", autocomplete: "off" });
     const find = () => {
       const q = input.value.trim().toLowerCase().replace(/[（）()\s]/g, "");
       if (!q) return;
@@ -701,6 +728,21 @@
     } catch { return {}; }
   }
 
+  // この業種の会社だけに絞る。ほかの業種が主な会社（also で載せる会社）は、この業種での分野に置きかえる
+  function pickIndustry() {
+    const d = state.data;
+    const ind = (d.industries || []).find((i) => i.id === INDUSTRY);
+    if (!ind) return;
+    d.companies = d.companies.flatMap((c) => {
+      if ((c.industry || "chip") === INDUSTRY) return [c];
+      return c.also?.[INDUSTRY] ? [{ ...c, category: c.also[INDUSTRY] }] : [];
+    });
+    const ids = new Set(d.companies.map((c) => c.id));
+    d.events = d.events.filter((e) => ids.has(e.company));
+    d.categories = ind.categories;
+    state.label = ind.label;
+  }
+
   async function main() {
     try {
       [state.data, state.results, state.analysis, state.flash] = await Promise.all([load(), loadResults(), loadAnalysis(), loadFlash()]);
@@ -709,10 +751,11 @@
       return;
     }
     $("loading").remove();
+    pickIndustry();
     state.data.categories ||= [...new Set(state.data.companies.map((c) => c.category))];
     state.companies = Object.fromEntries(state.data.companies.map((c) => [c.id, c]));
     if (state.mapCat && !state.data.categories.includes(state.mapCat)) state.mapCat = state.data.categories[0];
-    $("brand-sub").textContent = `AI半導体・データセンター関連 ${state.data.companies.length}社`;
+    $("brand-sub").textContent = `${state.label || "AI半導体・データセンター関連"} ${state.data.companies.length}社`;
     loadFilters();
     loadFavs();
     renderSearch();
@@ -722,6 +765,14 @@
     state.weekStart = currentWeekStart();
     state.month = new Date(t.getFullYear(), t.getMonth(), 1);
     state.selDay = ymd(t);
+    // 今月の決算が1つもなければ、次の決算がある月と日を開く
+    const thisMonth = ymd(t).slice(0, 7);
+    const days = state.data.events.map(placeDate).sort();
+    const next = days.find((d) => d > ymd(t));
+    if (next && !days.some((d) => d.startsWith(thisMonth))) {
+      state.month = parse(next.slice(0, 7) + "-01");
+      state.selDay = next;
+    }
 
     $("week-prev").addEventListener("click", () => { state.weekStart = addDays(state.weekStart, -7); renderWeek(); });
     $("week-next").addEventListener("click", () => { state.weekStart = addDays(state.weekStart, 7); renderWeek(); });
