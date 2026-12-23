@@ -113,6 +113,20 @@ INDUSTRY_TABLES = {
         (r"音楽|楽曲|レコード|歌手|ストリーミング再生|music|\bsongs?\b|album|Spotify|record label", "ent_record ent_studio ent_piano ent_mixer ent_mic"),
         (r"映画|興行|劇場|配信|ドラマ|テレビ|放送|movie|film|box office|cinema|theater|streaming|Netflix|Disney|\bTV\b", "ent_reel ent_hall ent_mixer"),
     ]], {}, "ent_reel ent_pad ent_live1 ent_akiba1 ent_record ent_wheel1".split()),
+    "space": ([(re.compile(p, re.I), v.split()) for p, v in [
+        (r"宇宙(?:ごみ|ゴミ)|デブリ|アストロスケール|space (?:debris|junk)|Astroscale", "space_debris satellite"),
+        (r"株(?!式会社)|決算|ETF|投資家|stocks?\b|shares|investors|earnings", "chart1 chart2 newyork coins"),
+        (r"ロケット|打ち上げ|打上げ|スターシップ|スペース[XＸ]|イプシロン|カイロス|\brockets?\b|\blaunch|Starship|Falcon|Rocket Lab", "space_rocket1 space_rocket2 space_rocket3 space_rocket4 space_heavy1 space_heavy2"),
+        (r"衛星|スターリンク|satellite|Starlink", "space_smallsat1 space_clean1 space_smallsat2 space_clean2 space_smallsat3 satellite"),
+        (r"月面|月着陸|月探査|宇宙船|宇宙ステーション|lunar|\bmoon\b|NASA|spacecraft|space station|Artemis", "satellite space_heavy1 space_heavy2 space_clean2"),
+        (r"ドローン|無人機|\bdrones?\b|unmanned|autonomous", "space_drone2 space_drone4"),
+        (r"戦闘機|空自|航空自衛隊|(?<![A-Za-z])GCAP|fighter|\bF-\d\d|\bjets?\b", "space_jet1 space_jet2"),
+        (r"エンジン|チタン|材料|IHI|ＩＨＩ|engine|titanium|turbine", "space_blade space_jet2"),
+        (r"予算|防衛費|安保|閣議|政府|増税|自衛隊|防衛省", "diet tokyo1 space_jet1"),
+        (r"Pentagon|budget|congress|senat|Trump|トランプ|米国防|米議会|\bbills?\b", "capitol whitehouse"),
+        (r"レーダー|ミサイル|防空|radar|missile", "space_radar space_jet1"),
+        (r"潜水艦|護衛艦|軍艦|造船|submarine|warship|shipbuild|\bnavy\b", "ship port"),
+    ]], {}, "space_rocket1 space_smallsat1 space_jet1 space_heavy1 space_clean1 space_rocket3 space_drone2".split()),
 }
 
 

@@ -135,6 +135,24 @@ ENT_TOPICS = [
     ("株価・決算", TOPICS[1][1]),
 ]
 
+# 宇宙・防衛のニュース。戦況や外交の記事まで広げず、宇宙開発・防衛費・装備・会社の話を選ぶ
+SPACE_JA = re.compile(r"ロケット(?!団|スタート|ニュース)|人工衛星|衛星(?:通信|画像|データ|打ち上げ|コンステ|網|を打ち上げ|の打ち上げ)|観測衛星|宇宙(?:開発|事業|産業|ビジネス|企業|船|ごみ|ゴミ|ステーション|飛行|旅行|関連|戦略|ベンチャー|軍|作戦|領域|港|機|基本計画|安全保障)|月面|月着陸|月探査|JAXA|ＪＡＸＡ|NASA|ＮＡＳＡ|"
+                      r"防衛(?:費|関連|産業|装備|株|企業|大手|予算|力整備|事業|テック|増税)|安保(?:3|３|三)文書|次期戦闘機|(?<![A-Za-z])GCAP|装備品(?:の)?(?:輸出|移転)|軍需|迎撃ミサイル|防空システム|潜水艦|護衛艦|軍用ドローン|攻撃型ドローン|迎撃ドローン|軍用無人機|"
+                      r"スペース[XＸ]|スターシップ|スターリンク|ロケットラボ|ispace|アストロスケール|シンスペクティブ|Synspective|QPS研究所|アクセルスペース|ブルーオリジン|ブルー・オリジン|三菱重工|(?<![A-Za-z])IHI(?![A-Za-z])|ロッキード|ノースロップ|ラインメタル|レイセオン|ハンファ・?エアロ|アンドゥリル", re.I)
+SPACE_EN = re.compile(r"\bSpaceX\b|\bStarship\b|\bStarlink\b|\bRocket Lab\b|\bBlue Origin\b|\bNASA\b|\bJAXA\b|\brocket (?:launch|engine|maker|startup|company)|\bsatellites?\b|\bspacecraft\b|\bspace (?:station|force|economy|industry|stocks?|startup|company|launch|race)\b|\blunar (?:lander|mission)|\bmoon (?:landing|mission|lander)\b|\bArtemis\b|"
+                      r"\bdefen[cs]e (?:stocks?|contractors?|spending|budget|industry|company|companies|firms?|tech|giant|contracts?|startup)\b|\bmissile (?:defen[cs]e|maker|production|contract)|\bfighter jets?\b|\bF-35s?\b|\bmilitary drones?\b|\bdrone (?:maker|startup|company|contract)|\bGolden Dome\b|"
+                      r"\bLockheed\b|\bNorthrop\b|\bRaytheon\b|\bRheinmetall\b|\bBAE Systems\b|\bAnduril\b|\bPalantir\b|\bKratos\b|\bAeroVironment\b|\bGeneral Dynamics\b|\bL3Harris\b|\bMitsubishi Heavy\b", re.I)
+SPACE_NOISE = re.compile(r"人民網|列島まるごと|列島全体|市民集会|映画|アニメ|ゲーム|ガンダム|プロ野球|サッカー|占い|星座|宇宙人|ＵＦＯ|UFO|花火|ペンシルロケット|鉛筆|プラモデル|展示会場|募集|求人|採用情報|事故で死亡|"
+                         r"\bmovie\b|\bvideo game|\bfireworks?\b|\basteroid\b|\bUFOs?\b|\baliens?\b|\bhoroscope|\bsatellite (?:TV|radio|office|campus|dish)|\bNBA\b|\bHouston Rockets\b|class action|law firm|shareholder alert|market size", re.I)
+SPACE_TOPICS = [
+    ("ロケット・打ち上げ", re.compile(r"ロケット|打ち上げ|打上げ|スターシップ|イプシロン|カイロス|Ｈ３|(?<![A-Za-z])H3(?![0-9A-Za-z])|\brockets?\b|\blaunch(?:es|ed)?\b|Starship|Neutron|Falcon|New Glenn", re.I)),
+    ("衛星・月・宇宙開発", re.compile(r"衛星|月面|月着陸|月探査|宇宙|スターリンク|satellite|Starlink|lunar|\bmoon\b|\bspace\b|NASA|JAXA|Artemis|orbit", re.I)),
+    ("防衛費・政策", re.compile(r"防衛費|防衛予算|予算|政府|閣議|安保|輸出|規制|法案|増税|防衛力整備|budget|spending|congress|senat|Pentagon|tariff|\bNATO\b|policy|\bban\b", re.I)),
+    ("株価・決算", TOPICS[1][1]),
+    ("無人機・防衛テック", re.compile(r"ドローン|無人機|人工知能|(?<![A-Za-z])AI(?![A-Za-z])|パランティア|アンドゥリル|\bdrones?\b|unmanned|autonomous|Anduril|Palantir|Kratos|AeroVironment", re.I)),
+    ("装備・受注", re.compile(r"戦闘機|ミサイル|潜水艦|護衛艦|装備|受注|契約|量産|fighter|missile|submarine|warship|contract|\border|\bF-35|production", re.I)),
+]
+
 # 半導体・AI 以外の業種のニュースのページ。ファイルは、見出しが news_業種.json、今日のポイントが digest_業種.json、
 # 日ごとの記録が data/news_業種/ と 業種-news/ にある（業種の名前は companies.json の industries の id）
 # noise（任意）に当たる見出しは載せない
@@ -154,6 +172,10 @@ INDUSTRY_NEWS = {
     "ent": {
         "ja": ENT_JA, "en": ENT_EN, "noise": ENT_NOISE, "topics": ENT_TOPICS, "about": "ゲーム、アニメ、映画、音楽の会社の業績や買収",
         "title": "ゲーム・アニメ・映画・音楽の会社", "examples": "ゲーム、アニメ・キャラクター、買収・再編",
+    },
+    "space": {
+        "ja": SPACE_JA, "en": SPACE_EN, "noise": SPACE_NOISE, "topics": SPACE_TOPICS, "about": "ロケットや衛星、月の探査と、防衛費や防衛の会社",
+        "title": "ロケット・衛星・防衛費・防衛株", "examples": "ロケット・打ち上げ、防衛費・政策、株価・決算",
     },
 }
 

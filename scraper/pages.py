@@ -29,7 +29,7 @@ BRAND = "ひとくち決算カレンダー"
 YOUTUBE = "https://www.youtube.com/@hitokuchi_kessan"
 ANALYSIS = DOCS / "data" / "analysis.json"   # 決算の解説（毎週月曜に更新。scraper/analysis.py が作る）
 MORE = DOCS / "data" / "analysis_more.json"   # 半導体以外の業種の決算の解説 {業種: {updated, items, sources}}。形は analysis.json と同じ
-ASSET_V = "20261223n"   # style.css を変えたら上げる（ブラウザの古いキャッシュを使わせないため。docs/index.html も同じ値に）
+ASSET_V = "20261223q"   # style.css を変えたら上げる（ブラウザの古いキャッシュを使わせないため。docs/index.html も同じ値に）
 JST = ZoneInfo("Asia/Tokyo")
 DOW = "月火水木金土日"
 OG_DEFAULT = f"{SITE}og.png?v=2"   # 共有したときの画像。会社と今週の決算のページは scraper/og.py が専用の画像を作る
@@ -60,6 +60,11 @@ CAT_DESC = {
     "アニメ・キャラクター": "アニメや漫画、キャラクターを生み出し、グッズや使用権で稼ぐ会社です。",
     "映画・テレビ・配信": "映画会社、テレビ局、動画配信の会社です。ヒット作と会員数、広告の売上で業績が動きます。",
     "音楽・ライブ・レジャー": "音楽、ライブ、カラオケ、テーマパークなど、出かけて楽しむ場をつくる会社です。",
+    "ロケット・月探査": "ロケットを打ち上げる会社と、月着陸船や宇宙ごみの除去など宇宙で新しい仕事をつくる会社です。打ち上げの成否で株価が大きく動きます。",
+    "衛星・宇宙データ": "通信や地球の観測をする衛星をつくり、動かす会社。衛星の数と、国や企業との契約が業績を決めます。",
+    "防衛の大手": "戦闘機、軍艦、ミサイルなどをつくる大きな会社。国の防衛費と受注残が業績の目安です。宇宙の仕事も持つ会社が多い分野です。",
+    "無人機・防衛テック": "無人機（ドローン）や、防衛に使うAIと電子機器の会社。小型株が多く、受注のニュースで大きく動きます。",
+    "エンジン・部品・素材": "ロケットや航空機のエンジン、チタンや炭素繊維、固体燃料などを作る会社。日本企業が強い分野です。",
 }
 
 # 市場の表示名。INTL は米国・日本以外（中国・台湾・韓国・欧州など）の会社
@@ -170,6 +175,8 @@ INDUSTRY_NAV = {
     "bio": {"name": "創薬", "home": "bio.html", "pre": "bio-", "list": "c/bio.html", "news": "創薬ニュース", "brand": "創薬関連", "short": "創薬関連",
             "pipeline": "申請・承認の予定", "guide": "薬の解説"},   # guide: 銘柄ごとのくわしい解説（drug_guides.json）
     "ent": {"name": "エンタメ", "home": "ent.html", "pre": "ent-", "list": "c/ent.html", "news": "エンタメニュース", "brand": "ゲーム・アニメ・映画・音楽関連", "short": "エンタメ関連"},
+    "space": {"name": "宇宙・防衛", "home": "space.html", "pre": "space-", "list": "c/space.html", "news": "宇宙・防衛ニュース", "brand": "宇宙・防衛関連", "short": "宇宙・防衛関連",
+              "pipeline": "打ち上げの予定"},
 }
 SECTIONS = ("analysis.html", "news.html", "week.html", "ranking.html", "pipeline.html", "guide.html")
 
@@ -912,7 +919,8 @@ def index_page(data: dict, nexts: dict[str, dict | None], generated: str, indust
            "car": "テスラやウーバーなど米国株と、トヨタ自動車やデンソーなど日本株、BYDやヴァレオなど海外株",
            "robot": "テスラやインテュイティブ・サージカルなど米国株と、ファナックや安川電機など日本株、ユニツリーやABBなど海外株",
            "bio": "イーライリリーやファイザーなど米国株と、中外製薬や武田薬品など日本株、ノボ ノルディスクやロシュなど海外株",
-           "ent": "ネットフリックスやディズニーなど米国株と、任天堂やソニーグループなど日本株、スポティファイやHYBEなど海外株"}[industry]
+           "ent": "ネットフリックスやディズニーなど米国株と、任天堂やソニーグループなど日本株、スポティファイやHYBEなど海外株",
+           "space": "スペースXやロッキード・マーチンなど米国株と、三菱重工業やispaceなど日本株、エアバスやラインメタルなど海外株"}[industry]
     return page_shell(f"米国株・日本株・海外株の決算スケジュール 会社別一覧（{nav['brand'].removesuffix('関連')}{n}社）｜{BRAND}",
                       f"{who}、{nav['brand']}{n}社の決算発表日を会社ごとにまとめています。海外の会社も日本時間で表示。",
                       SITE + nav["list"], body, industry=industry)
@@ -998,7 +1006,7 @@ def about_page() -> str:
         <tr><th style="white-space:nowrap">URL</th><td><a href="{SITE}">{SITE}</a></td></tr>
         <tr><th style="white-space:nowrap">運営</th><td>ひとくち決算（<a href="{YOUTUBE}" target="_blank" rel="noopener">YouTubeチャンネル</a>）</td></tr>
         <tr><th style="white-space:nowrap">連絡先</th><td><a href="mailto:{CONTACT_MAIL}">{CONTACT_MAIL}</a></td></tr>
-        <tr><th style="white-space:nowrap">内容</th><td>AI・半導体、自動運転、フィジカルAI（ロボット）、創薬、エンタメ（ゲーム・アニメ・映画・音楽）の関連企業について、決算発表日と発表後の株価の動きを日本時間でまとめた無料のカレンダーです。</td></tr>
+        <tr><th style="white-space:nowrap">内容</th><td>AI・半導体、自動運転、フィジカルAI（ロボット）、創薬、エンタメ（ゲーム・アニメ・映画・音楽）、宇宙・防衛の関連企業について、決算発表日と発表後の株価の動きを日本時間でまとめた無料のカレンダーです。</td></tr>
         <tr><th style="white-space:nowrap">更新</th><td>毎晩、各社のIRページなどから日程を取り直して自動で更新しています。</td></tr>
       </table>
       <h2>作った理由</h2>
@@ -1074,6 +1082,13 @@ INDUSTRY_PAGE = {
         "map": "作品の広がりと、決算の順番",
         "map_note": "左で生まれた作品やキャラクターが、右のゲームや映像、ライブ、グッズへ広がります。",
     },
+    "space": {
+        "title": "宇宙・防衛関連株の決算発表日とロケット打ち上げ予定カレンダー｜スペースX・三菱重工・ispaceなど{n}社｜ひとくち決算カレンダー",
+        "desc": "スペースX、ロケットラボ、ispace、アストロスケール、三菱重工業、IHI、ロッキード・マーチンなど、宇宙と防衛に関わる日米と海外{n}社の決算発表日カレンダー。H3やスターシップなどロケットの打ち上げ予定も、同じカレンダーに日本時間で表示します。",
+        "about": "スペースX、ロケットラボなどの米国株と、ispace、アストロスケール、三菱重工業などの日本株、エアバスやラインメタルなど欧州・韓国の会社を合わせた、宇宙・防衛関連{n}社の決算スケジュールです。ロケットの打ち上げや月面着陸の予定も、JAXAや会社の発表などをもとに載せています。日付はすべて日本時間です。",
+        "map": "宇宙と防衛の会社のつながりと、決算の順番",
+        "map_note": "右の部品と素材が、ロケットや衛星、防衛の装備になります。両方を手がける会社が多い業界です。",
+    },
 }
 
 
@@ -1107,7 +1122,8 @@ def industry_page(index: str, ind: dict, n: int, image: str | None = None) -> st
     nav = INDUSTRY_NAV[ind["id"]]
     if "pipeline" in nav:   # 決算以外の予定も出す業種
         index = index.replace(f'<body data-industry="{ind["id"]}">', f'<body data-industry="{ind["id"]}" data-milestones>')
-        index = index.replace('        <a href="analysis.html">決算の解説</a>\n', f'        <a href="{nav["pre"]}pipeline.html">{nav["pipeline"]}</a>\n        <a href="{nav["pre"]}guide.html">{nav["guide"]}</a>\n        <a href="analysis.html">決算の解説</a>\n', 1)
+        guide = f'        <a href="{nav["pre"]}guide.html">{nav["guide"]}</a>\n' if "guide" in nav else ""
+        index = index.replace('        <a href="analysis.html">決算の解説</a>\n', f'        <a href="{nav["pre"]}pipeline.html">{nav["pipeline"]}</a>\n{guide}        <a href="analysis.html">決算の解説</a>\n', 1)
     index = index.replace('<a href="news.html">AI半導体ニュース', f'<a href="news.html">{nav["news"]}')
     index = re.sub(r'href="(analysis|news|week|ranking)\.html"', rf'href="{nav["pre"]}\1.html"', index)
     index = index.replace('href="c/"', f'href="{nav["list"]}"')

@@ -106,6 +106,18 @@ def test_ent_news_rules():
     assert pick("トヨタ自動車、新型SUVを来春に発売すると発表") is None
 
 
+def test_space_news_rules():
+    from scraper.news import Rules, load_config
+    r = Rules(load_config(), "space")
+    pick = lambda t, lang="ja": r.pick(lang, "nikkei.com" if lang == "ja" else "reuters.com", "https://example.com/a", t)
+    got = pick("H3ロケット12号機、2月27日に打ち上げ 三菱重工")
+    assert got and got["topic"] == "ロケット・打ち上げ" and "7011" in got["companies"]
+    assert pick("防衛費、5年で66兆円に 政府が閣議決定")["topic"] == "防衛費・政策"
+    assert pick("Lockheed wins missile defense contract", "en")["companies"] == ["LMT"]
+    assert pick("Houston Rockets beat Lakers behind rocket launch from three", "en") is None
+    assert pick("トヨタ自動車、新型SUVを来春に発売すると発表") is None
+
+
 def test_every_industry_has_the_same_depth():
     """どの業種にも、解説・ニュースの決まりがそろっていて、解説に出てくる会社はサイトにある。"""
     from datetime import date

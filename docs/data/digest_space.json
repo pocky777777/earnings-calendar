@@ -1,0 +1,53 @@
+{
+ "updated_at": "2026-12-23T08:00:00Z",
+ "points": [
+  {
+   "title": "スターシップ、1段目と2段目の両方を初めて回収",
+   "body": "スペースXの巨大ロケット「スターシップ」が現地12月21日に16回目の飛行を行い、1段目と、約22時間後に戻ってきた2段目を、どちらも発射塔のアームで受け止めました。両方の段をそろって回収できたのは初めてです。通信衛星スターリンクV3も24基放出しました。機体を丸ごと使い回せれば、打ち上げの費用が大きく下がります。",
+   "companies": [
+    "SPCX"
+   ],
+   "links": [
+    {
+     "source": "Aerospace Global News（飛行の計画）",
+     "url": "https://aerospaceglobalnews.com/news/spacex-targets-double-starship-catch-flight-16/"
+    },
+    {
+     "source": "Starlust",
+     "url": "https://starlust.org/"
+    }
+   ]
+  },
+  {
+   "title": "H3ロケット12号機は2月27日、防衛省の宇宙監視衛星を載せる",
+   "body": "JAXAは12月22日、H3ロケット12号機を2027年2月27日に種子島から打ち上げると発表しました。載せるのは、ほかの国の衛星や宇宙ごみを見張る防衛省の衛星です。その前の1月11日には、三菱重工が打ち上げの運用を受け持つ最初のH3となる11号機も控えています。",
+   "companies": [
+    "7011"
+   ],
+   "links": [
+    {
+     "source": "JAXA",
+     "url": "https://www.jaxa.jp/press/2026/12/20261222-1_j.html"
+    }
+   ]
+  },
+  {
+   "title": "防衛費5年で66.3兆円、21日の株式市場では防衛株が急伸",
+   "body": "政府は12月18日に安保3文書の改定を閣議決定し、2027年度からの5年間の防衛費を66.3兆円としました。いまの5年間の43兆円から大きく増えます。週明け21日の東京市場では、IHIが11%高、三菱重工業も大きく上げるなど、防衛関連の株が買われました。",
+   "companies": [
+    "7011",
+    "7013"
+   ],
+   "links": [
+    {
+     "source": "共同通信（Yahoo!ニュース）",
+     "url": "https://news.yahoo.co.jp/articles/fb92e07c51f8d8c1ebe7a9d113f6e69868f39f6d"
+    },
+    {
+     "source": "Investing.com",
+     "url": "https://jp.investing.com/news/stock-market-news/article-1795364"
+    }
+   ]
+  }
+ ]
+}

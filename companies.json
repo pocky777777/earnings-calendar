@@ -74,6 +74,19 @@
         "映画・テレビ・配信",
         "音楽・ライブ・レジャー"
       ]
+    },
+    {
+      "id": "space",
+      "name": "宇宙・防衛",
+      "page": "space.html",
+      "label": "宇宙・防衛関連",
+      "categories": [
+        "ロケット・月探査",
+        "衛星・宇宙データ",
+        "防衛の大手",
+        "無人機・防衛テック",
+        "エンジン・部品・素材"
+      ]
     }
   ],
   "companies": [
@@ -348,7 +361,8 @@
       "also": {
         "car": "自動運転サービス",
         "robot": "工場・物流の自動化",
-        "ent": "映画・テレビ・配信"
+        "ent": "映画・テレビ・配信",
+        "space": "衛星・宇宙データ"
       }
     },
     {
@@ -1384,7 +1398,8 @@
       "about": "総合電機。電力の設備やパワー半導体を手がけ、データセンター向けの需要を受けます。高精度な測位や3次元の道路計測など、自動運転向けの技術もあります。",
       "also": {
         "car": "センサー・部品",
-        "robot": "ロボットをつくる"
+        "robot": "ロボットをつくる",
+        "space": "衛星・宇宙データ"
       }
     },
     {
@@ -2046,7 +2061,10 @@
           "url": "https://www.subaru.co.jp/ir/calendar.html"
         }
       ],
-      "about": "自動車メーカー。2つのカメラで前を見る運転支援「アイサイト」に強みがあります。"
+      "about": "自動車メーカー。2つのカメラで前を見る運転支援「アイサイト」に強みがあります。",
+      "also": {
+        "space": "防衛の大手"
+      }
     },
     {
       "id": "7202",
@@ -3105,7 +3123,10 @@
           "url": "https://www.khi.co.jp/ir/calendar.html"
         }
       ],
-      "about": "航空機やバイク、発電設備まで手がける重工大手。産業用ロボットの老舗で、人型ロボット「Kaleido」や手術支援ロボットも開発しています。"
+      "about": "航空機やバイク、発電設備まで手がける重工大手。産業用ロボットの老舗で、人型ロボット「Kaleido」や手術支援ロボットも開発しています。",
+      "also": {
+        "space": "防衛の大手"
+      }
     },
     {
       "id": "6474",
@@ -3333,7 +3354,10 @@
         }
       ],
       "backfill": false,
-      "about": "ロボットの関節に使う、小さくて精密な減速機の代表的な会社。産業用や人型ロボットの需要を映しやすい銘柄として注目されます。"
+      "about": "ロボットの関節に使う、小さくて精密な減速機の代表的な会社。産業用や人型ロボットの需要を映しやすい銘柄として注目されます。",
+      "also": {
+        "space": "エンジン・部品・素材"
+      }
     },
     {
       "id": "6268",
@@ -3410,7 +3434,10 @@
           "url": "https://www.minebeamitsumi.com/investors/calendar/index.html"
         }
       ],
-      "about": "小さなベアリングの世界最大手。モーターやセンサーも作り、ロボットの手や関節向けの部品を広げています。"
+      "about": "小さなベアリングの世界最大手。モーターやセンサーも作り、ロボットの手や関節向けの部品を広げています。",
+      "also": {
+        "space": "エンジン・部品・素材"
+      }
     },
     {
       "id": "6594",
@@ -3586,7 +3613,10 @@
       ],
       "manual": true,
       "manual_reason": "会社のサイトが自動取得を断っているか、予定のページから決算日を機械で読めないため、Yahoo Finance の確定日と、週2回の確認（manual_dates.json）で補う（2026-12-23 確認）",
-      "about": "国内最大手のITサービス会社。ロボットとAIをつなぐ共通の制御基盤を、国内のロボット大手やエヌビディアと進めています。"
+      "about": "国内最大手のITサービス会社。ロボットとAIをつなぐ共通の制御基盤を、国内のロボット大手やエヌビディアと進めています。",
+      "also": {
+        "space": "防衛の大手"
+      }
     },
     {
       "id": "5574",
@@ -7857,6 +7887,1956 @@
       "manual_reason": "会社のサイトが自動取得を断っているか、予定のページから決算日を機械で読めないため、Yahoo Finance の確定日と、週2回の確認（manual_dates.json）で補う（2026-12-23 確認）",
       "backfill": false,
       "about": "BLACKPINKやBABYMONSTERが所属する韓国の芸能事務所です。"
+    },
+    {
+      "id": "SPCX",
+      "name": "スペースX",
+      "name_en": "SpaceX",
+      "market": "US",
+      "role": "leader",
+      "industry": "space",
+      "category": "ロケット・月探査",
+      "lang": "en",
+      "tz": "America/New_York",
+      "usual_time": "16:05",
+      "ir_url": "https://ir.spacex.com",
+      "sources": [
+        {
+          "url": "https://ir.spacex.com/events/default.aspx",
+          "render": true,
+          "style": "calendar",
+          "next_only": true
+        }
+      ],
+      "about": "世界で一番多くロケットを打ち上げている会社。何度も使えるロケット「ファルコン9」と衛星インターネット「スターリンク」が柱で、巨大ロケット「スターシップ」を開発中です。2026年に上場し、宇宙株の中心になっています。"
+    },
+    {
+      "id": "RKLB",
+      "name": "ロケットラボ",
+      "name_en": "Rocket Lab",
+      "market": "US",
+      "role": "leader",
+      "industry": "space",
+      "category": "ロケット・月探査",
+      "lang": "en",
+      "tz": "America/New_York",
+      "usual_time": "16:05",
+      "ir_url": "https://investors.rocketlabcorp.com",
+      "sources": [
+        {
+          "url": "https://investors.rocketlabcorp.com"
+        }
+      ],
+      "manual": true,
+      "manual_reason": "会社のサイトが自動取得を断っているか、予定のページから決算日を機械で読めないため、Yahoo Finance の確定日と、週2回の確認（manual_dates.json）で補う（2026-12-23 確認）",
+      "about": "小型ロケット「エレクトロン」で打ち上げ回数を伸ばす、スペースXに次ぐ存在。衛星の製造も手がけ、次の中型ロケット「ニュートロン」の初打ち上げが2027年に控えています。"
+    },
+    {
+      "id": "FLY",
+      "name": "ファイアフライ・エアロスペース",
+      "name_en": "Firefly Aerospace",
+      "market": "US",
+      "role": "leader",
+      "industry": "space",
+      "category": "ロケット・月探査",
+      "lang": "en",
+      "tz": "America/New_York",
+      "usual_time": "16:05",
+      "ir_url": "https://investors.fireflyspace.com",
+      "sources": [
+        {
+          "url": "https://investors.fireflyspace.com"
+        }
+      ],
+      "manual": true,
+      "manual_reason": "会社のサイトが自動取得を断っているか、予定のページから決算日を機械で読めないため、Yahoo Finance の確定日と、週2回の確認（manual_dates.json）で補う（2026-12-23 確認）",
+      "about": "2025年に民間の会社として月面着陸を成功させた「ブルーゴースト」の会社。小型ロケット「アルファ」も持っています。"
+    },
+    {
+      "id": "LUNR",
+      "name": "インテュイティブ・マシーンズ",
+      "name_en": "Intuitive Machines",
+      "market": "US",
+      "role": "leader",
+      "industry": "space",
+      "category": "ロケット・月探査",
+      "lang": "en",
+      "tz": "America/New_York",
+      "usual_time": "07:00",
+      "ir_url": "https://www.intuitivemachines.com/investors",
+      "sources": [
+        {
+          "url": "https://www.intuitivemachines.com/investors"
+        }
+      ],
+      "manual": true,
+      "manual_reason": "会社のサイトが自動取得を断っているか、予定のページから決算日を機械で読めないため、Yahoo Finance の確定日と、週2回の確認（manual_dates.json）で補う（2026-12-23 確認）",
+      "about": "NASAの荷物を月へ運ぶ月着陸船の会社。衛星づくりの会社を買って、売上が大きく増えました。3回目の月着陸が2027年春の予定です。"
+    },
+    {
+      "id": "VOYG",
+      "name": "ボイジャー・テクノロジーズ",
+      "name_en": "Voyager Technologies",
+      "market": "US",
+      "role": "leader",
+      "industry": "space",
+      "category": "ロケット・月探査",
+      "lang": "en",
+      "tz": "America/New_York",
+      "usual_time": "16:05",
+      "ir_url": "https://investors.voyagertechnologies.com",
+      "sources": [
+        {
+          "url": "https://investors.voyagertechnologies.com/events-and-presentations/default.aspx",
+          "render": true,
+          "style": "calendar",
+          "next_only": true
+        }
+      ],
+      "about": "国際宇宙ステーションの次に使う民間の宇宙ステーション「スターラブ」を進める会社。日本の三菱商事なども計画に出資しています。"
+    },
+    {
+      "id": "SPCE",
+      "name": "ヴァージン・ギャラクティック",
+      "name_en": "Virgin Galactic",
+      "market": "US",
+      "role": "related",
+      "industry": "space",
+      "category": "ロケット・月探査",
+      "lang": "en",
+      "tz": "America/New_York",
+      "usual_time": "16:05",
+      "ir_url": "https://investors.virgingalactic.com",
+      "sources": [
+        {
+          "url": "https://investors.virgingalactic.com/events-and-presentations/default.aspx",
+          "render": true,
+          "style": "calendar",
+          "next_only": true
+        }
+      ],
+      "about": "宇宙の入り口まで飛ぶ宇宙旅行の会社。新しい機体の準備のために客を乗せた飛行を休んでいて、再開の時期が注目されています。"
+    },
+    {
+      "id": "AVIO.MI",
+      "name": "アビオ",
+      "name_en": "Avio",
+      "market": "INTL",
+      "role": "leader",
+      "industry": "space",
+      "category": "ロケット・月探査",
+      "lang": "en",
+      "tz": "Europe/Rome",
+      "usual_time": "17:45",
+      "ir_url": "https://investors.avio.com",
+      "sources": [
+        {
+          "url": "https://investors.avio.com"
+        }
+      ],
+      "manual": true,
+      "manual_reason": "会社のサイトが自動取得を断っているか、予定のページから決算日を機械で読めないため、Yahoo Finance の確定日と、週2回の確認（manual_dates.json）で補う（2026-12-23 確認）",
+      "about": "イタリアのロケット会社。欧州の小型ロケット「ベガC」を作って打ち上げ、ミサイルの固体燃料エンジンも手がけます。"
+    },
+    {
+      "id": "9348",
+      "name": "ispace",
+      "name_en": "ispace",
+      "market": "JP",
+      "role": "leader",
+      "industry": "space",
+      "category": "ロケット・月探査",
+      "lang": "ja",
+      "tz": "Asia/Tokyo",
+      "ir_url": "https://www.ispace-inc.com/ja/investor-relation-home-jp/",
+      "sources": [
+        {
+          "url": "https://www.ispace-inc.com/ja/investor-relation-home-jp/ir-calendar-jp/",
+          "next_only": true
+        }
+      ],
+      "about": "月着陸船をつくる日本の会社。民間の月面着陸に2回挑み、次の着陸船を日米で開発しています。"
+    },
+    {
+      "id": "186A",
+      "name": "アストロスケールホールディングス",
+      "name_en": "Astroscale",
+      "market": "JP",
+      "role": "leader",
+      "industry": "space",
+      "category": "ロケット・月探査",
+      "lang": "en",
+      "tz": "Asia/Tokyo",
+      "ir_url": "https://www.astroscale.com/ja/ir",
+      "sources": [
+        {
+          "url": "https://www.astroscale.com/en/ir/calendar",
+          "style": "calendar",
+          "next_only": true
+        }
+      ],
+      "about": "宇宙ごみの除去や、人工衛星の点検・燃料補給をめざす会社。JAXAや防衛省、米軍の仕事を受注しています。"
+    },
+    {
+      "id": "ASTS",
+      "name": "ASTスペースモバイル",
+      "name_en": "AST SpaceMobile",
+      "market": "US",
+      "role": "leader",
+      "industry": "space",
+      "category": "衛星・宇宙データ",
+      "lang": "en",
+      "tz": "America/New_York",
+      "usual_time": "16:05",
+      "ir_url": "https://investors.ast-science.com",
+      "sources": [
+        {
+          "url": "https://investors.ast-science.com"
+        }
+      ],
+      "manual": true,
+      "manual_reason": "会社のサイトが自動取得を断っているか、予定のページから決算日を機械で読めないため、Yahoo Finance の確定日と、週2回の確認（manual_dates.json）で補う（2026-12-23 確認）",
+      "about": "普通のスマホと直接つながる巨大な通信衛星「ブルーバード」の会社。日本では楽天モバイルが組んでいます。衛星を何基打ち上げられるかで株価が動きます。"
+    },
+    {
+      "id": "PL",
+      "name": "プラネット・ラボ",
+      "name_en": "Planet Labs",
+      "market": "US",
+      "role": "leader",
+      "industry": "space",
+      "category": "衛星・宇宙データ",
+      "lang": "en",
+      "tz": "America/New_York",
+      "usual_time": "16:05",
+      "ir_url": "https://investors.planet.com",
+      "sources": [
+        {
+          "url": "https://investors.planet.com"
+        }
+      ],
+      "manual": true,
+      "manual_reason": "会社のサイトが自動取得を断っているか、予定のページから決算日を機械で読めないため、Yahoo Finance の確定日と、週2回の確認（manual_dates.json）で補う（2026-12-23 確認）",
+      "about": "200基ほどの小型衛星で、地球のほぼ全体を毎日撮影する会社。防衛や農業、災害の調査にデータを売っています。"
+    },
+    {
+      "id": "BKSY",
+      "name": "ブラックスカイ",
+      "name_en": "BlackSky",
+      "market": "US",
+      "role": "leader",
+      "industry": "space",
+      "category": "衛星・宇宙データ",
+      "lang": "en",
+      "tz": "America/New_York",
+      "usual_time": "07:00",
+      "ir_url": "https://ir.blacksky.com",
+      "sources": [
+        {
+          "url": "https://ir.blacksky.com/news-events/events-and-presentations/default.aspx",
+          "render": true,
+          "style": "calendar",
+          "next_only": true
+        }
+      ],
+      "about": "同じ場所を1日に何度も撮れる観測衛星の会社。各国の防衛や情報の機関が主な客です。"
+    },
+    {
+      "id": "HAWK",
+      "name": "ホークアイ360",
+      "name_en": "HawkEye 360",
+      "market": "US",
+      "role": "leader",
+      "industry": "space",
+      "category": "衛星・宇宙データ",
+      "lang": "en",
+      "tz": "America/New_York",
+      "usual_time": "16:05",
+      "ir_url": "https://www.he360.com",
+      "sources": [
+        {
+          "url": "https://www.he360.com"
+        }
+      ],
+      "manual": true,
+      "manual_reason": "会社のサイトが自動取得を断っているか、予定のページから決算日を機械で読めないため、Yahoo Finance の確定日と、週2回の確認（manual_dates.json）で補う（2026-12-23 確認）",
+      "about": "電波の出どころを宇宙から突き止める衛星の会社。船や軍の動きの監視に使われます。2026年に上場しました。"
+    },
+    {
+      "id": "SATL",
+      "name": "サテロジック",
+      "name_en": "Satellogic",
+      "market": "US",
+      "role": "related",
+      "industry": "space",
+      "category": "衛星・宇宙データ",
+      "lang": "en",
+      "tz": "America/New_York",
+      "usual_time": "16:05",
+      "ir_url": "https://investors.satellogic.com",
+      "sources": [
+        {
+          "url": "https://investors.satellogic.com"
+        }
+      ],
+      "manual": true,
+      "manual_reason": "会社のサイトが自動取得を断っているか、予定のページから決算日を機械で読めないため、Yahoo Finance の確定日と、週2回の確認（manual_dates.json）で補う（2026-12-23 確認）",
+      "about": "安く作った小型衛星で、細かい地上の写真を売る会社。国に衛星そのものを売る仕事も増えています。"
+    },
+    {
+      "id": "SPIR",
+      "name": "スパイア・グローバル",
+      "name_en": "Spire Global",
+      "market": "US",
+      "role": "related",
+      "industry": "space",
+      "category": "衛星・宇宙データ",
+      "lang": "en",
+      "tz": "America/New_York",
+      "usual_time": "16:05",
+      "ir_url": "https://ir.spire.com",
+      "sources": [
+        {
+          "url": "https://ir.spire.com/news-events/ir-calendar",
+          "next_only": true
+        }
+      ],
+      "about": "小型衛星の群れで、天気や飛行機の位置のデータを集めて売る会社です。"
+    },
+    {
+      "id": "RDW",
+      "name": "レッドワイヤー",
+      "name_en": "Redwire",
+      "market": "US",
+      "role": "leader",
+      "industry": "space",
+      "category": "衛星・宇宙データ",
+      "lang": "en",
+      "tz": "America/New_York",
+      "usual_time": "16:05",
+      "ir_url": "https://ir.redwirespace.com",
+      "sources": [
+        {
+          "url": "https://ir.redwirespace.com"
+        }
+      ],
+      "manual": true,
+      "manual_reason": "会社のサイトが自動取得を断っているか、予定のページから決算日を機械で読めないため、Yahoo Finance の確定日と、週2回の確認（manual_dates.json）で補う（2026-12-23 確認）",
+      "about": "巻き取り式の太陽電池パネルなど、宇宙で使う部品と装置の会社。無人機の会社も買い、防衛に広げています。"
+    },
+    {
+      "id": "YSS",
+      "name": "ヨーク・スペース・システムズ",
+      "name_en": "York Space Systems",
+      "market": "US",
+      "role": "leader",
+      "industry": "space",
+      "category": "衛星・宇宙データ",
+      "lang": "en",
+      "tz": "America/New_York",
+      "usual_time": "16:05",
+      "ir_url": "https://www.yorkspacesystems.com",
+      "sources": [
+        {
+          "url": "https://www.yorkspacesystems.com"
+        }
+      ],
+      "manual": true,
+      "manual_reason": "会社のサイトが自動取得を断っているか、予定のページから決算日を機械で読めないため、Yahoo Finance の確定日と、週2回の確認（manual_dates.json）で補う（2026-12-23 確認）",
+      "about": "同じ型の衛星をまとめて安く作る会社。米宇宙軍の衛星網が主な仕事です。2026年に上場しました。"
+    },
+    {
+      "id": "VSAT",
+      "name": "バイアサット",
+      "name_en": "Viasat",
+      "market": "US",
+      "role": "leader",
+      "industry": "space",
+      "category": "衛星・宇宙データ",
+      "lang": "en",
+      "tz": "America/New_York",
+      "usual_time": "16:05",
+      "ir_url": "https://investors.viasat.com",
+      "sources": [
+        {
+          "url": "https://investors.viasat.com"
+        }
+      ],
+      "manual": true,
+      "manual_reason": "会社のサイトが自動取得を断っているか、予定のページから決算日を機械で読めないため、Yahoo Finance の確定日と、週2回の確認（manual_dates.json）で補う（2026-12-23 確認）",
+      "about": "飛行機や船、軍に衛星通信を提供する米国の会社。飛行機の機内Wi-Fiで知られています。"
+    },
+    {
+      "id": "ECHO",
+      "name": "エコースター",
+      "name_en": "EchoStar",
+      "market": "US",
+      "role": "leader",
+      "industry": "space",
+      "category": "衛星・宇宙データ",
+      "lang": "en",
+      "tz": "America/New_York",
+      "usual_time": "08:00",
+      "ir_url": "https://ir.echostar.com",
+      "sources": [
+        {
+          "url": "https://ir.echostar.com"
+        }
+      ],
+      "manual": true,
+      "manual_reason": "会社のサイトが自動取得を断っているか、予定のページから決算日を機械で読めないため、Yahoo Finance の確定日と、週2回の確認（manual_dates.json）で補う（2026-12-23 確認）",
+      "about": "衛星放送と衛星通信の会社。持っていた電波の権利をスペースXなどに売り、スペースXの株を受け取る取引で注目されています。"
+    },
+    {
+      "id": "TSAT",
+      "name": "テレサット",
+      "name_en": "Telesat",
+      "market": "INTL",
+      "role": "leader",
+      "industry": "space",
+      "category": "衛星・宇宙データ",
+      "lang": "en",
+      "tz": "America/Toronto",
+      "usual_time": "07:00",
+      "ir_url": "https://www.telesat.com/investor-relations/",
+      "sources": [
+        {
+          "url": "https://www.telesat.com/investor-relations/"
+        }
+      ],
+      "manual": true,
+      "manual_reason": "会社のサイトが自動取得を断っているか、予定のページから決算日を機械で読めないため、Yahoo Finance の確定日と、週2回の確認（manual_dates.json）で補う（2026-12-23 確認）",
+      "about": "カナダの衛星通信会社。低い軌道に約200基の衛星を並べる「ライトスピード」を準備しています。最初の試験衛星は2027年6月以降の予定です。"
+    },
+    {
+      "id": "GILT",
+      "name": "ギラット・サテライト",
+      "name_en": "Gilat Satellite Networks",
+      "market": "INTL",
+      "role": "related",
+      "industry": "space",
+      "category": "衛星・宇宙データ",
+      "lang": "en",
+      "tz": "America/New_York",
+      "usual_time": "07:00",
+      "ir_url": "https://investors.gilat.com",
+      "sources": [
+        {
+          "url": "https://investors.gilat.com"
+        }
+      ],
+      "manual": true,
+      "manual_reason": "会社のサイトが自動取得を断っているか、予定のページから決算日を機械で読めないため、Yahoo Finance の確定日と、週2回の確認（manual_dates.json）で補う（2026-12-23 確認）",
+      "about": "イスラエルの衛星通信機器の会社。地上のアンテナや、飛行機に載せる通信装置を作っています。"
+    },
+    {
+      "id": "MDA.TO",
+      "name": "MDAスペース",
+      "name_en": "MDA Space",
+      "market": "INTL",
+      "role": "leader",
+      "industry": "space",
+      "category": "衛星・宇宙データ",
+      "lang": "en",
+      "tz": "America/Toronto",
+      "usual_time": "06:30",
+      "ir_url": "https://mda-en.investorroom.com",
+      "sources": [
+        {
+          "url": "https://mda-en.investorroom.com"
+        }
+      ],
+      "manual": true,
+      "manual_reason": "会社のサイトが自動取得を断っているか、予定のページから決算日を機械で読めないため、Yahoo Finance の確定日と、週2回の確認（manual_dates.json）で補う（2026-12-23 確認）",
+      "about": "カナダの宇宙大手。宇宙ステーションのロボットアームで知られ、通信衛星の量産が柱になっています。"
+    },
+    {
+      "id": "OHB.DE",
+      "name": "OHB",
+      "name_en": "OHB",
+      "market": "INTL",
+      "role": "related",
+      "industry": "space",
+      "category": "衛星・宇宙データ",
+      "lang": "en",
+      "tz": "Europe/Berlin",
+      "usual_time": "07:30",
+      "ir_url": "https://www.ohb.de/en/investor-relations",
+      "sources": [
+        {
+          "url": "https://www.ohb.de/en/investor-relations"
+        }
+      ],
+      "manual": true,
+      "manual_reason": "会社のサイトが自動取得を断っているか、予定のページから決算日を機械で読めないため、Yahoo Finance の確定日と、週2回の確認（manual_dates.json）で補う（2026-12-23 確認）",
+      "about": "ドイツの衛星メーカー。欧州の位置情報衛星「ガリレオ」などを作ってきました。"
+    },
+    {
+      "id": "ETL.PA",
+      "name": "ユーテルサット",
+      "name_en": "Eutelsat",
+      "market": "INTL",
+      "role": "leader",
+      "industry": "space",
+      "category": "衛星・宇宙データ",
+      "lang": "en",
+      "tz": "Europe/Paris",
+      "usual_time": "07:30",
+      "ir_url": "https://www.eutelsat.com/investors/investors",
+      "sources": [
+        {
+          "url": "https://www.eutelsat.com/investors/financial-calendar",
+          "style": "calendar",
+          "next_only": true
+        }
+      ],
+      "about": "フランスの衛星通信会社。スターリンクに対抗する低軌道の通信網「ワンウェブ」を持っています。"
+    },
+    {
+      "id": "SESG.PA",
+      "name": "SES",
+      "name_en": "SES",
+      "market": "INTL",
+      "role": "leader",
+      "industry": "space",
+      "category": "衛星・宇宙データ",
+      "lang": "en",
+      "tz": "Europe/Paris",
+      "usual_time": "07:00",
+      "ir_url": "https://www.ses.com/investors",
+      "sources": [
+        {
+          "url": "https://www.ses.com/investors/financial-results/financial-calendar",
+          "style": "calendar",
+          "next_only": true
+        }
+      ],
+      "about": "ルクセンブルクの衛星通信大手。2025年に同業のインテルサットを買収しました。"
+    },
+    {
+      "id": "9412",
+      "name": "スカパーJSATホールディングス",
+      "name_en": "SKY Perfect JSAT",
+      "market": "JP",
+      "role": "leader",
+      "industry": "space",
+      "category": "衛星・宇宙データ",
+      "lang": "ja",
+      "tz": "Asia/Tokyo",
+      "ir_url": "https://www.skyperfectjsat.space/ir/",
+      "sources": [
+        {
+          "url": "https://www.skyperfectjsat.space/ir/"
+        }
+      ],
+      "manual": true,
+      "manual_reason": "会社のサイトが自動取得を断っているか、予定のページから決算日を機械で読めないため、Yahoo Finance の確定日と、週2回の確認（manual_dates.json）で補う（2026-12-23 確認）",
+      "about": "アジア最大級の衛星通信会社で、スカパー！も運営。防衛省の仕事や、自前の観測衛星などの宇宙事業で利益を伸ばしています。"
+    },
+    {
+      "id": "290A",
+      "name": "Synspective",
+      "name_en": "Synspective",
+      "market": "JP",
+      "role": "leader",
+      "industry": "space",
+      "category": "衛星・宇宙データ",
+      "lang": "ja",
+      "tz": "Asia/Tokyo",
+      "ir_url": "https://synspective.com/ir/",
+      "sources": [
+        {
+          "url": "https://synspective.com/ir/"
+        }
+      ],
+      "manual": true,
+      "manual_reason": "会社のサイトが自動取得を断っているか、予定のページから決算日を機械で読めないため、Yahoo Finance の確定日と、週2回の確認（manual_dates.json）で補う（2026-12-23 確認）",
+      "about": "夜でも雲があっても地上を撮れるレーダー衛星「StriX」の会社。防衛省の衛星網の仕事に加わっています。"
+    },
+    {
+      "id": "464A",
+      "name": "QPSホールディングス",
+      "name_en": "QPS Holdings",
+      "market": "JP",
+      "role": "leader",
+      "industry": "space",
+      "category": "衛星・宇宙データ",
+      "lang": "ja",
+      "tz": "Asia/Tokyo",
+      "ir_url": "https://qpshd.com/investors/",
+      "sources": [
+        {
+          "url": "https://qpshd.com/investors/calendar/",
+          "next_only": true
+        }
+      ],
+      "about": "福岡のレーダー衛星の会社。小型で軽い衛星を増やし、防衛省などに画像を売っています。"
+    },
+    {
+      "id": "402A",
+      "name": "アクセルスペースホールディングス",
+      "name_en": "Axelspace",
+      "market": "JP",
+      "role": "leader",
+      "industry": "space",
+      "category": "衛星・宇宙データ",
+      "lang": "ja",
+      "tz": "Asia/Tokyo",
+      "ir_url": "https://www.axelspacehd.com/ja/ir",
+      "sources": [
+        {
+          "url": "https://www.axelspacehd.com/ja/ir/calendar/",
+          "render": true,
+          "next_only": true
+        }
+      ],
+      "about": "東大発の小型衛星の会社。自社の衛星で地上を撮るほか、客の衛星づくりも請け負います。"
+    },
+    {
+      "id": "LMT",
+      "name": "ロッキード・マーチン",
+      "name_en": "Lockheed Martin",
+      "market": "US",
+      "role": "leader",
+      "industry": "space",
+      "category": "防衛の大手",
+      "lang": "en",
+      "tz": "America/New_York",
+      "usual_time": "07:30",
+      "ir_url": "https://investors.lockheedmartin.com",
+      "sources": [
+        {
+          "url": "https://investors.lockheedmartin.com"
+        }
+      ],
+      "manual": true,
+      "manual_reason": "会社のサイトが自動取得を断っているか、予定のページから決算日を機械で読めないため、Yahoo Finance の確定日と、週2回の確認（manual_dates.json）で補う（2026-12-23 確認）",
+      "about": "売上が世界最大の防衛会社。戦闘機F-35やミサイル防衛に加え、月へ向かう宇宙船「オリオン」も作っています。"
+    },
+    {
+      "id": "RTX",
+      "name": "RTX（レイセオン）",
+      "name_en": "RTX",
+      "market": "US",
+      "role": "leader",
+      "industry": "space",
+      "category": "防衛の大手",
+      "lang": "en",
+      "tz": "America/New_York",
+      "usual_time": "07:00",
+      "ir_url": "https://investors.rtx.com",
+      "sources": [
+        {
+          "url": "https://investors.rtx.com"
+        }
+      ],
+      "manual": true,
+      "manual_reason": "会社のサイトが自動取得を断っているか、予定のページから決算日を機械で読めないため、Yahoo Finance の確定日と、週2回の確認（manual_dates.json）で補う（2026-12-23 確認）",
+      "about": "パトリオットなどのミサイルと、航空機エンジンの「プラット・アンド・ホイットニー」を持つ米国の大手です。"
+    },
+    {
+      "id": "NOC",
+      "name": "ノースロップ・グラマン",
+      "name_en": "Northrop Grumman",
+      "market": "US",
+      "role": "leader",
+      "industry": "space",
+      "category": "防衛の大手",
+      "lang": "en",
+      "tz": "America/New_York",
+      "usual_time": "06:30",
+      "ir_url": "https://investor.northropgrumman.com",
+      "sources": [
+        {
+          "url": "https://investor.northropgrumman.com"
+        }
+      ],
+      "manual": true,
+      "manual_reason": "会社のサイトが自動取得を断っているか、予定のページから決算日を機械で読めないため、Yahoo Finance の確定日と、週2回の確認（manual_dates.json）で補う（2026-12-23 確認）",
+      "about": "ステルス爆撃機B-21と、核ミサイル、宇宙の3つが柱。ロケットの固体燃料ブースターや衛星も作ります。"
+    },
+    {
+      "id": "GD",
+      "name": "ゼネラル・ダイナミクス",
+      "name_en": "General Dynamics",
+      "market": "US",
+      "role": "leader",
+      "industry": "space",
+      "category": "防衛の大手",
+      "lang": "en",
+      "tz": "America/New_York",
+      "usual_time": "07:00",
+      "ir_url": "https://investorrelations.gd.com/",
+      "sources": [
+        {
+          "url": "https://investorrelations.gd.com/",
+          "render": true,
+          "next_only": true
+        }
+      ],
+      "about": "原子力潜水艦とエイブラムス戦車、ビジネスジェット機「ガルフストリーム」の会社です。"
+    },
+    {
+      "id": "LHX",
+      "name": "L3ハリス・テクノロジーズ",
+      "name_en": "L3Harris Technologies",
+      "market": "US",
+      "role": "leader",
+      "industry": "space",
+      "category": "防衛の大手",
+      "lang": "en",
+      "tz": "America/New_York",
+      "usual_time": "06:55",
+      "ir_url": "https://investors.l3harris.com",
+      "sources": [
+        {
+          "url": "https://investors.l3harris.com/events-and-presentations/default.aspx",
+          "render": true,
+          "next_only": true
+        }
+      ],
+      "about": "軍の無線機やミサイル追跡衛星に強い会社。ロケットエンジンの「エアロジェット・ロケットダイン」も傘下にあります。"
+    },
+    {
+      "id": "BA",
+      "name": "ボーイング",
+      "name_en": "Boeing",
+      "market": "US",
+      "role": "leader",
+      "industry": "space",
+      "category": "防衛の大手",
+      "lang": "en",
+      "tz": "America/New_York",
+      "usual_time": "07:30",
+      "ir_url": "https://investors.boeing.com",
+      "sources": [
+        {
+          "url": "https://investors.boeing.com/investors/events-and-presentations/default.aspx",
+          "render": true,
+          "style": "calendar",
+          "next_only": true
+        }
+      ],
+      "about": "旅客機の2強の一つで、戦闘機や宇宙船も作ります。旅客機を何機作れるかと、宇宙船「スターライナー」の立て直しが見どころです。"
+    },
+    {
+      "id": "HII",
+      "name": "ハンティントン・インガルス",
+      "name_en": "HII",
+      "market": "US",
+      "role": "leader",
+      "industry": "space",
+      "category": "防衛の大手",
+      "lang": "en",
+      "tz": "America/New_York",
+      "usual_time": "07:15",
+      "ir_url": "https://ir.hii.com",
+      "sources": [
+        {
+          "url": "https://ir.hii.com/events-and-presentations/default.aspx",
+          "render": true,
+          "next_only": true
+        }
+      ],
+      "about": "米海軍の原子力空母を作れるただ一つの会社。潜水艦や、無人の船も手がけます。"
+    },
+    {
+      "id": "LDOS",
+      "name": "レイドス",
+      "name_en": "Leidos",
+      "market": "US",
+      "role": "leader",
+      "industry": "space",
+      "category": "防衛の大手",
+      "lang": "en",
+      "tz": "America/New_York",
+      "usual_time": "06:00",
+      "ir_url": "https://investors.leidos.com",
+      "sources": [
+        {
+          "url": "https://investors.leidos.com"
+        }
+      ],
+      "manual": true,
+      "manual_reason": "会社のサイトが自動取得を断っているか、予定のページから決算日を機械で読めないため、Yahoo Finance の確定日と、週2回の確認（manual_dates.json）で補う（2026-12-23 確認）",
+      "about": "米国の国防総省や情報機関のITを支える会社。無人機への対策などの防衛装備も作っています。"
+    },
+    {
+      "id": "BA.L",
+      "name": "BAEシステムズ",
+      "name_en": "BAE Systems",
+      "market": "INTL",
+      "role": "leader",
+      "industry": "space",
+      "category": "防衛の大手",
+      "lang": "en",
+      "tz": "Europe/London",
+      "usual_time": "07:00",
+      "ir_url": "https://investors.baesystems.com",
+      "sources": [
+        {
+          "url": "https://investors.baesystems.com"
+        }
+      ],
+      "manual": true,
+      "manual_reason": "会社のサイトが自動取得を断っているか、予定のページから決算日を機械で読めないため、Yahoo Finance の確定日と、週2回の確認（manual_dates.json）で補う（2026-12-23 確認）",
+      "about": "英国最大の防衛会社。日本・イタリアと一緒に次の戦闘機（GCAP）を開発しています。"
+    },
+    {
+      "id": "RHM.DE",
+      "name": "ラインメタル",
+      "name_en": "Rheinmetall",
+      "market": "INTL",
+      "role": "leader",
+      "industry": "space",
+      "category": "防衛の大手",
+      "lang": "en",
+      "tz": "Europe/Berlin",
+      "usual_time": "07:30",
+      "ir_url": "https://ir.rheinmetall.com",
+      "sources": [
+        {
+          "url": "https://ir.rheinmetall.com"
+        }
+      ],
+      "manual": true,
+      "manual_reason": "会社のサイトが自動取得を断っているか、予定のページから決算日を機械で読めないため、Yahoo Finance の確定日と、週2回の確認（manual_dates.json）で補う（2026-12-23 確認）",
+      "about": "ドイツの戦車と砲弾の大手。欧州が防衛費を増やす流れの中心にいる会社です。"
+    },
+    {
+      "id": "LDO.MI",
+      "name": "レオナルド",
+      "name_en": "Leonardo",
+      "market": "INTL",
+      "role": "leader",
+      "industry": "space",
+      "category": "防衛の大手",
+      "lang": "en",
+      "tz": "Europe/Rome",
+      "usual_time": "17:45",
+      "ir_url": "https://www.leonardo.com/en/investors",
+      "sources": [
+        {
+          "url": "https://www.leonardo.com/en/investors"
+        }
+      ],
+      "manual": true,
+      "manual_reason": "会社のサイトが自動取得を断っているか、予定のページから決算日を機械で読めないため、Yahoo Finance の確定日と、週2回の確認（manual_dates.json）で補う（2026-12-23 確認）",
+      "about": "イタリアの防衛大手。ヘリコプターや電子機器に強く、日英との次期戦闘機の開発にも加わっています。"
+    },
+    {
+      "id": "HO.PA",
+      "name": "タレス",
+      "name_en": "Thales",
+      "market": "INTL",
+      "role": "leader",
+      "industry": "space",
+      "category": "防衛の大手",
+      "lang": "en",
+      "tz": "Europe/Paris",
+      "usual_time": "07:00",
+      "ir_url": "https://www.thalesgroup.com/en/investors",
+      "sources": [
+        {
+          "url": "https://www.thalesgroup.com/en/investors"
+        }
+      ],
+      "manual": true,
+      "manual_reason": "会社のサイトが自動取得を断っているか、予定のページから決算日を機械で読めないため、Yahoo Finance の確定日と、週2回の確認（manual_dates.json）で補う（2026-12-23 確認）",
+      "about": "フランスの防衛・電子機器の大手。レーダーや衛星、サイバー防衛に強い会社です。"
+    },
+    {
+      "id": "SAAB-B.ST",
+      "name": "サーブ",
+      "name_en": "Saab",
+      "market": "INTL",
+      "role": "leader",
+      "industry": "space",
+      "category": "防衛の大手",
+      "lang": "en",
+      "tz": "Europe/Stockholm",
+      "usual_time": "07:30",
+      "ir_url": "https://www.saab.com/investors",
+      "sources": [
+        {
+          "url": "https://www.saab.com/investors/calendar",
+          "style": "calendar",
+          "next_only": true
+        }
+      ],
+      "about": "スウェーデンの防衛会社。戦闘機「グリペン」や早期警戒機、潜水艦を作っています。"
+    },
+    {
+      "id": "KOG.OL",
+      "name": "コングスベルグ",
+      "name_en": "Kongsberg Gruppen",
+      "market": "INTL",
+      "role": "leader",
+      "industry": "space",
+      "category": "防衛の大手",
+      "lang": "en",
+      "tz": "Europe/Oslo",
+      "usual_time": "07:00",
+      "ir_url": "https://www.kongsberg.com/investor-relations/",
+      "sources": [
+        {
+          "url": "https://www.kongsberg.com/investor-relations/"
+        }
+      ],
+      "manual": true,
+      "manual_reason": "会社のサイトが自動取得を断っているか、予定のページから決算日を機械で読めないため、Yahoo Finance の確定日と、週2回の確認（manual_dates.json）で補う（2026-12-23 確認）",
+      "about": "ノルウェーの防衛会社。ミサイルと防空システムが主力で、自衛隊のF-35向けミサイルも作っています。"
+    },
+    {
+      "id": "AIR.PA",
+      "name": "エアバス",
+      "name_en": "Airbus",
+      "market": "INTL",
+      "role": "leader",
+      "industry": "space",
+      "category": "防衛の大手",
+      "lang": "en",
+      "tz": "Europe/Paris",
+      "usual_time": "17:45",
+      "ir_url": "https://www.airbus.com/en/investors",
+      "sources": [
+        {
+          "url": "https://www.airbus.com/en/investors/upcoming-events-presentations",
+          "style": "calendar",
+          "next_only": true
+        }
+      ],
+      "about": "旅客機の世界最大手。戦闘機や輸送機、衛星も作り、欧州の宇宙事業の中心です。"
+    },
+    {
+      "id": "AM.PA",
+      "name": "ダッソー・アビエーション",
+      "name_en": "Dassault Aviation",
+      "market": "INTL",
+      "role": "leader",
+      "industry": "space",
+      "category": "防衛の大手",
+      "lang": "en",
+      "tz": "Europe/Paris",
+      "usual_time": "07:30",
+      "ir_url": "https://www.dassault-aviation.com/en/group/finance/",
+      "sources": [
+        {
+          "url": "https://www.dassault-aviation.com/en/group/finance/financial-calendar/",
+          "style": "calendar",
+          "next_only": true
+        }
+      ],
+      "about": "戦闘機「ラファール」とビジネスジェット「ファルコン」のフランスの会社。決算は年2回です。"
+    },
+    {
+      "id": "TKMS.DE",
+      "name": "TKMS",
+      "name_en": "TKMS",
+      "market": "INTL",
+      "role": "leader",
+      "industry": "space",
+      "category": "防衛の大手",
+      "lang": "en",
+      "tz": "Europe/Berlin",
+      "usual_time": "07:30",
+      "ir_url": "https://ir.tkmsgroup.com/",
+      "sources": [
+        {
+          "url": "https://ir.tkmsgroup.com/"
+        }
+      ],
+      "manual": true,
+      "manual_reason": "会社のサイトが自動取得を断っているか、予定のページから決算日を機械で読めないため、Yahoo Finance の確定日と、週2回の確認（manual_dates.json）で補う（2026-12-23 確認）",
+      "about": "ドイツの潜水艦と軍艦の会社。鉄鋼大手ティッセンクルップから分かれて2025年に上場しました。"
+    },
+    {
+      "id": "012450.KS",
+      "name": "ハンファ・エアロスペース",
+      "name_en": "Hanwha Aerospace",
+      "market": "INTL",
+      "role": "leader",
+      "industry": "space",
+      "category": "防衛の大手",
+      "lang": "en",
+      "tz": "Asia/Seoul",
+      "usual_time": "15:30",
+      "ir_url": "https://www.hanwhaaerospace.com/eng/index.do",
+      "sources": [
+        {
+          "url": "https://www.hanwhaaerospace.com/eng/index.do"
+        }
+      ],
+      "manual": true,
+      "manual_reason": "会社のサイトが自動取得を断っているか、予定のページから決算日を機械で読めないため、Yahoo Finance の確定日と、週2回の確認（manual_dates.json）で補う（2026-12-23 確認）",
+      "backfill": false,
+      "about": "韓国の防衛最大手。自走砲「K9」を世界に輸出し、韓国の国産ロケット「ヌリ号」の打ち上げも担います。"
+    },
+    {
+      "id": "047810.KS",
+      "name": "韓国航空宇宙産業（KAI）",
+      "name_en": "Korea Aerospace Industries",
+      "market": "INTL",
+      "role": "leader",
+      "industry": "space",
+      "category": "防衛の大手",
+      "lang": "en",
+      "tz": "Asia/Seoul",
+      "usual_time": "15:30",
+      "ir_url": "https://www.koreaaero.com/EN/",
+      "sources": [
+        {
+          "url": "https://www.koreaaero.com/EN/"
+        }
+      ],
+      "manual": true,
+      "manual_reason": "会社のサイトが自動取得を断っているか、予定のページから決算日を機械で読めないため、Yahoo Finance の確定日と、週2回の確認（manual_dates.json）で補う（2026-12-23 確認）",
+      "backfill": false,
+      "about": "韓国の戦闘機「KF-21」や練習機を作る会社。衛星の開発も手がけます。"
+    },
+    {
+      "id": "079550.KS",
+      "name": "LIG D&A（旧LIGネクスワン）",
+      "name_en": "LIG D&A",
+      "market": "INTL",
+      "role": "leader",
+      "industry": "space",
+      "category": "防衛の大手",
+      "lang": "en",
+      "tz": "Asia/Seoul",
+      "usual_time": "15:30",
+      "ir_url": "https://www.lignex1.com/",
+      "sources": [
+        {
+          "url": "https://www.lignex1.com/"
+        }
+      ],
+      "manual": true,
+      "manual_reason": "会社のサイトが自動取得を断っているか、予定のページから決算日を機械で読めないため、Yahoo Finance の確定日と、週2回の確認（manual_dates.json）で補う（2026-12-23 確認）",
+      "backfill": false,
+      "about": "防空ミサイル「天弓2」を作る韓国の会社。中東への輸出が伸びています。"
+    },
+    {
+      "id": "064350.KS",
+      "name": "現代ロテム",
+      "name_en": "Hyundai Rotem",
+      "market": "INTL",
+      "role": "leader",
+      "industry": "space",
+      "category": "防衛の大手",
+      "lang": "en",
+      "tz": "Asia/Seoul",
+      "usual_time": "15:30",
+      "ir_url": "https://www.hyundai-rotem.co.kr/",
+      "sources": [
+        {
+          "url": "https://www.hyundai-rotem.co.kr/"
+        }
+      ],
+      "manual": true,
+      "manual_reason": "会社のサイトが自動取得を断っているか、予定のページから決算日を機械で読めないため、Yahoo Finance の確定日と、週2回の確認（manual_dates.json）で補う（2026-12-23 確認）",
+      "backfill": false,
+      "about": "韓国の戦車「K2」と鉄道車両の会社。ポーランドへの戦車の輸出で利益が大きく増えました。",
+      "estimate": false
+    },
+    {
+      "id": "272210.KS",
+      "name": "ハンファ・システム",
+      "name_en": "Hanwha Systems",
+      "market": "INTL",
+      "role": "leader",
+      "industry": "space",
+      "category": "防衛の大手",
+      "lang": "en",
+      "tz": "Asia/Seoul",
+      "usual_time": "15:30",
+      "ir_url": "https://www.hanwhasystems.com/en/index.do",
+      "sources": [
+        {
+          "url": "https://www.hanwhasystems.com/en/index.do"
+        }
+      ],
+      "manual": true,
+      "manual_reason": "会社のサイトが自動取得を断っているか、予定のページから決算日を機械で読めないため、Yahoo Finance の確定日と、週2回の確認（manual_dates.json）で補う（2026-12-23 確認）",
+      "backfill": false,
+      "about": "韓国のレーダーと防衛電子機器の会社。観測衛星づくりにも力を入れています。"
+    },
+    {
+      "id": "ESLT",
+      "name": "エルビット・システムズ",
+      "name_en": "Elbit Systems",
+      "market": "INTL",
+      "role": "leader",
+      "industry": "space",
+      "category": "防衛の大手",
+      "lang": "en",
+      "tz": "America/New_York",
+      "usual_time": "07:00",
+      "ir_url": "https://elbitsystems.com/investor-relations/",
+      "sources": [
+        {
+          "url": "https://elbitsystems.com/investor-relations/"
+        }
+      ],
+      "manual": true,
+      "manual_reason": "会社のサイトが自動取得を断っているか、予定のページから決算日を機械で読めないため、Yahoo Finance の確定日と、週2回の確認（manual_dates.json）で補う（2026-12-23 確認）",
+      "about": "イスラエル最大の上場防衛会社。無人機や、ドローンを落とすレーザー兵器を手がけます。"
+    },
+    {
+      "id": "7011",
+      "name": "三菱重工業",
+      "name_en": "Mitsubishi Heavy Industries",
+      "market": "JP",
+      "role": "leader",
+      "industry": "space",
+      "category": "防衛の大手",
+      "lang": "ja",
+      "tz": "Asia/Tokyo",
+      "ir_url": "https://www.mhi.com/jp/finance",
+      "sources": [
+        {
+          "url": "https://www.mhi.com/jp/finance"
+        }
+      ],
+      "manual": true,
+      "manual_reason": "会社のサイトが自動取得を断っているか、予定のページから決算日を機械で読めないため、Yahoo Finance の確定日と、週2回の確認（manual_dates.json）で補う（2026-12-23 確認）",
+      "about": "日本最大の防衛会社で、国の基幹ロケット「H3」も作ります。戦闘機、潜水艦、ミサイルに加えて、発電用のガスタービンも大きな柱です。"
+    },
+    {
+      "id": "6701",
+      "name": "NEC",
+      "name_en": "NEC",
+      "market": "JP",
+      "role": "leader",
+      "industry": "space",
+      "category": "防衛の大手",
+      "lang": "ja",
+      "tz": "Asia/Tokyo",
+      "ir_url": "https://jpn.nec.com/ir/",
+      "sources": [
+        {
+          "url": "https://jpn.nec.com/ir/"
+        }
+      ],
+      "manual": true,
+      "manual_reason": "会社のサイトが自動取得を断っているか、予定のページから決算日を機械で読めないため、Yahoo Finance の確定日と、週2回の確認（manual_dates.json）で補う（2026-12-23 確認）",
+      "about": "防衛のレーダーや通信、人工衛星、海底ケーブルを作るIT大手。防衛事業の売上が伸びています。"
+    },
+    {
+      "id": "KTOS",
+      "name": "クレイトス・ディフェンス",
+      "name_en": "Kratos Defense",
+      "market": "US",
+      "role": "leader",
+      "industry": "space",
+      "category": "無人機・防衛テック",
+      "lang": "en",
+      "tz": "America/New_York",
+      "usual_time": "16:05",
+      "ir_url": "https://ir.kratosdefense.com",
+      "sources": [
+        {
+          "url": "https://ir.kratosdefense.com"
+        }
+      ],
+      "manual": true,
+      "manual_reason": "会社のサイトが自動取得を断っているか、予定のページから決算日を機械で読めないため、Yahoo Finance の確定日と、週2回の確認（manual_dates.json）で補う（2026-12-23 確認）",
+      "about": "ジェットエンジンで飛ぶ安い無人機「ヴァルキリー」の会社。極超音速ミサイルの試験機や小型エンジンも作ります。"
+    },
+    {
+      "id": "AVAV",
+      "name": "エアロバイロンメント",
+      "name_en": "AeroVironment",
+      "market": "US",
+      "role": "leader",
+      "industry": "space",
+      "category": "無人機・防衛テック",
+      "lang": "en",
+      "tz": "America/New_York",
+      "usual_time": "16:05",
+      "ir_url": "https://investor.avinc.com",
+      "sources": [
+        {
+          "url": "https://investor.avinc.com"
+        }
+      ],
+      "manual": true,
+      "manual_reason": "会社のサイトが自動取得を断っているか、予定のページから決算日を機械で読めないため、Yahoo Finance の確定日と、週2回の確認（manual_dates.json）で補う（2026-12-23 確認）",
+      "about": "体当たりする小型無人機「スイッチブレード」の会社。買収で宇宙通信やレーザー兵器にも広げました。"
+    },
+    {
+      "id": "PLTR",
+      "name": "パランティア",
+      "name_en": "Palantir",
+      "market": "US",
+      "role": "leader",
+      "industry": "space",
+      "category": "無人機・防衛テック",
+      "lang": "en",
+      "tz": "America/New_York",
+      "usual_time": "16:05",
+      "ir_url": "https://investors.palantir.com",
+      "sources": [
+        {
+          "url": "https://investors.palantir.com"
+        }
+      ],
+      "manual": true,
+      "manual_reason": "会社のサイトが自動取得を断っているか、予定のページから決算日を機械で読めないため、Yahoo Finance の確定日と、週2回の確認（manual_dates.json）で補う（2026-12-23 確認）",
+      "about": "軍や企業のデータをまとめて判断を助けるAIソフトの会社。米軍の作戦システムに使われています。"
+    },
+    {
+      "id": "ONDS",
+      "name": "オンダス",
+      "name_en": "Ondas",
+      "market": "US",
+      "role": "related",
+      "industry": "space",
+      "category": "無人機・防衛テック",
+      "lang": "en",
+      "tz": "America/New_York",
+      "usual_time": "08:00",
+      "ir_url": "https://ir.ondas.com",
+      "sources": [
+        {
+          "url": "https://ir.ondas.com"
+        }
+      ],
+      "manual": true,
+      "manual_reason": "会社のサイトが自動取得を断っているか、予定のページから決算日を機械で読めないため、Yahoo Finance の確定日と、週2回の確認（manual_dates.json）で補う（2026-12-23 確認）",
+      "about": "無人機と、無人機を捕まえるシステムの会社。買収を続けて大きくなっています。"
+    },
+    {
+      "id": "RCAT",
+      "name": "レッドキャット",
+      "name_en": "Red Cat",
+      "market": "US",
+      "role": "leader",
+      "industry": "space",
+      "category": "無人機・防衛テック",
+      "lang": "en",
+      "tz": "America/New_York",
+      "usual_time": "16:05",
+      "ir_url": "https://ir.redcatholdings.com",
+      "sources": [
+        {
+          "url": "https://ir.redcatholdings.com/news-events/ir-calendar",
+          "next_only": true
+        }
+      ],
+      "about": "米陸軍が選んだ偵察用の小型ドローン「ブラックウィドウ」の会社。無人の船も始めました。"
+    },
+    {
+      "id": "UMAC",
+      "name": "アンユージュアル・マシーンズ",
+      "name_en": "Unusual Machines",
+      "market": "US",
+      "role": "related",
+      "industry": "space",
+      "category": "無人機・防衛テック",
+      "lang": "en",
+      "tz": "America/New_York",
+      "usual_time": "16:05",
+      "ir_url": "https://www.unusualmachines.com",
+      "sources": [
+        {
+          "url": "https://www.unusualmachines.com"
+        }
+      ],
+      "manual": true,
+      "manual_reason": "会社のサイトが自動取得を断っているか、予定のページから決算日を機械で読めないため、Yahoo Finance の確定日と、週2回の確認（manual_dates.json）で補う（2026-12-23 確認）",
+      "about": "中国製に頼らないドローン部品を米国で作る会社。トランプ大統領の長男が関わることでも知られています。"
+    },
+    {
+      "id": "SWMR",
+      "name": "スウォーマー",
+      "name_en": "Swarmer",
+      "market": "US",
+      "role": "related",
+      "industry": "space",
+      "category": "無人機・防衛テック",
+      "lang": "en",
+      "tz": "America/New_York",
+      "usual_time": "16:05",
+      "ir_url": "https://investors.swarmer.com/",
+      "sources": [
+        {
+          "url": "https://investors.swarmer.com/"
+        }
+      ],
+      "manual": true,
+      "manual_reason": "会社のサイトが自動取得を断っているか、予定のページから決算日を機械で読めないため、Yahoo Finance の確定日と、週2回の確認（manual_dates.json）で補う（2026-12-23 確認）",
+      "about": "たくさんの無人機を群れで動かすソフトの会社。ウクライナの戦場で使われてきました。2026年に上場しました。"
+    },
+    {
+      "id": "AVEX",
+      "name": "エイベックス（AEVEX）",
+      "name_en": "AEVEX",
+      "market": "US",
+      "role": "leader",
+      "industry": "space",
+      "category": "無人機・防衛テック",
+      "lang": "en",
+      "tz": "America/New_York",
+      "usual_time": "16:05",
+      "ir_url": "https://ir.aevex.com",
+      "sources": [
+        {
+          "url": "https://ir.aevex.com/events-and-presentations/default.aspx",
+          "render": true,
+          "next_only": true
+        }
+      ],
+      "about": "長い距離を飛ぶ使い切りの無人機を作る米国の会社。2026年に上場しました。"
+    },
+    {
+      "id": "AXON",
+      "name": "アクソン・エンタープライズ",
+      "name_en": "Axon Enterprise",
+      "market": "US",
+      "role": "related",
+      "industry": "space",
+      "category": "無人機・防衛テック",
+      "lang": "en",
+      "tz": "America/New_York",
+      "usual_time": "16:05",
+      "ir_url": "https://investor.axon.com",
+      "sources": [
+        {
+          "url": "https://investor.axon.com"
+        }
+      ],
+      "manual": true,
+      "manual_reason": "会社のサイトが自動取得を断っているか、予定のページから決算日を機械で読めないため、Yahoo Finance の確定日と、週2回の確認（manual_dates.json）で補う（2026-12-23 確認）",
+      "about": "スタンガン「テーザー」と警察用カメラの会社。不審なドローンを見つけて止める事業も伸ばしています。"
+    },
+    {
+      "id": "278A",
+      "name": "Terra Drone",
+      "name_en": "Terra Drone",
+      "market": "JP",
+      "role": "leader",
+      "industry": "space",
+      "category": "無人機・防衛テック",
+      "lang": "ja",
+      "tz": "Asia/Tokyo",
+      "ir_url": "https://terra-drone.net/ir",
+      "sources": [
+        {
+          "url": "https://terra-drone.net/ir/ir-calendar/",
+          "next_only": true
+        }
+      ],
+      "about": "日本のドローン会社。測量や点検に加え、迎撃用ドローンなど防衛の仕事に広げています。"
+    },
+    {
+      "id": "6946",
+      "name": "日本アビオニクス",
+      "name_en": "Nippon Avionics",
+      "market": "JP",
+      "role": "leader",
+      "industry": "space",
+      "category": "無人機・防衛テック",
+      "lang": "ja",
+      "tz": "Asia/Tokyo",
+      "ir_url": "https://www.avio.co.jp/company/ir/",
+      "sources": [
+        {
+          "url": "https://www.avio.co.jp/company/ir/calendar/",
+          "style": "calendar",
+          "next_only": true
+        }
+      ],
+      "about": "防衛用の指揮システムや表示装置、赤外線カメラの会社。売上の多くを防衛が占めます。"
+    },
+    {
+      "id": "7721",
+      "name": "東京計器",
+      "name_en": "Tokyo Keiki",
+      "market": "JP",
+      "role": "leader",
+      "industry": "space",
+      "category": "無人機・防衛テック",
+      "lang": "ja",
+      "tz": "Asia/Tokyo",
+      "ir_url": "https://www.tokyokeiki.jp/ir/",
+      "sources": [
+        {
+          "url": "https://www.tokyokeiki.jp/ir/calendar.html",
+          "next_only": true
+        }
+      ],
+      "about": "戦闘機のレーダー警戒装置や、船のジャイロコンパスの会社。衛星向けの電波部品も作ります。"
+    },
+    {
+      "id": "6208",
+      "name": "石川製作所",
+      "name_en": "Ishikawa Seisakusho",
+      "market": "JP",
+      "role": "related",
+      "industry": "space",
+      "category": "無人機・防衛テック",
+      "lang": "ja",
+      "tz": "Asia/Tokyo",
+      "ir_url": "https://www.ishiss.co.jp/",
+      "sources": [
+        {
+          "url": "https://www.ishiss.co.jp/",
+          "next_only": true
+        }
+      ],
+      "about": "機雷などの防衛機器と、段ボール用の印刷機の会社。小型株で、国際情勢のニュースに大きく反応します。"
+    },
+    {
+      "id": "4274",
+      "name": "細谷火工",
+      "name_en": "Hosoya Pyro-Engineering",
+      "market": "JP",
+      "role": "related",
+      "industry": "space",
+      "category": "無人機・防衛テック",
+      "lang": "ja",
+      "tz": "Asia/Tokyo",
+      "ir_url": "https://hosoya-pyro.co.jp/ir-information",
+      "sources": [
+        {
+          "url": "https://hosoya-pyro.co.jp/ir-information",
+          "next_only": true
+        }
+      ],
+      "about": "照明弾や発煙筒など、自衛隊向けの火工品の会社。小型株で、防衛のニュースに反応しやすい銘柄です。"
+    },
+    {
+      "id": "GE",
+      "name": "GEエアロスペース",
+      "name_en": "GE Aerospace",
+      "market": "US",
+      "role": "leader",
+      "industry": "space",
+      "category": "エンジン・部品・素材",
+      "lang": "en",
+      "tz": "America/New_York",
+      "usual_time": "06:30",
+      "ir_url": "https://www.geaerospace.com/investor-relations",
+      "sources": [
+        {
+          "url": "https://www.geaerospace.com/investor-relations"
+        }
+      ],
+      "manual": true,
+      "manual_reason": "会社のサイトが自動取得を断っているか、予定のページから決算日を機械で読めないため、Yahoo Finance の確定日と、週2回の確認（manual_dates.json）で補う（2026-12-23 確認）",
+      "about": "旅客機と戦闘機のエンジンの世界最大手。売ったあとの整備と部品で稼ぎます。"
+    },
+    {
+      "id": "HWM",
+      "name": "ハウメット・エアロスペース",
+      "name_en": "Howmet Aerospace",
+      "market": "US",
+      "role": "leader",
+      "industry": "space",
+      "category": "エンジン・部品・素材",
+      "lang": "en",
+      "tz": "America/New_York",
+      "usual_time": "07:00",
+      "ir_url": "https://www.howmet.com/investors/",
+      "sources": [
+        {
+          "url": "https://www.howmet.com/investors/"
+        }
+      ],
+      "manual": true,
+      "manual_reason": "会社のサイトが自動取得を断っているか、予定のページから決算日を機械で読めないため、Yahoo Finance の確定日と、週2回の確認（manual_dates.json）で補う（2026-12-23 確認）",
+      "about": "ジェットエンジンの羽根の世界大手。発電用ガスタービンの部品も伸びています。"
+    },
+    {
+      "id": "HONA",
+      "name": "ハネウェル・エアロスペース",
+      "name_en": "Honeywell Aerospace",
+      "market": "US",
+      "role": "leader",
+      "industry": "space",
+      "category": "エンジン・部品・素材",
+      "lang": "en",
+      "tz": "America/New_York",
+      "usual_time": "16:05",
+      "ir_url": "https://www.honeywell.com",
+      "sources": [
+        {
+          "url": "https://www.honeywell.com"
+        }
+      ],
+      "manual": true,
+      "manual_reason": "会社のサイトが自動取得を断っているか、予定のページから決算日を機械で読めないため、Yahoo Finance の確定日と、週2回の確認（manual_dates.json）で補う（2026-12-23 確認）",
+      "about": "飛行機の電子機器や補助エンジンの大手。2026年にハネウェルから分かれて上場しました。"
+    },
+    {
+      "id": "HEI",
+      "name": "ハイコ",
+      "name_en": "HEICO",
+      "market": "US",
+      "role": "leader",
+      "industry": "space",
+      "category": "エンジン・部品・素材",
+      "lang": "en",
+      "tz": "America/New_York",
+      "usual_time": "16:30",
+      "ir_url": "https://www.heico.com/investors",
+      "sources": [
+        {
+          "url": "https://www.heico.com/investors"
+        }
+      ],
+      "manual": true,
+      "manual_reason": "会社のサイトが自動取得を断っているか、予定のページから決算日を機械で読めないため、Yahoo Finance の確定日と、週2回の確認（manual_dates.json）で補う（2026-12-23 確認）",
+      "about": "航空機の交換部品を、純正品より安く作る会社。衛星や防衛の電子部品も持っています。"
+    },
+    {
+      "id": "TDG",
+      "name": "トランスダイム",
+      "name_en": "TransDigm",
+      "market": "US",
+      "role": "leader",
+      "industry": "space",
+      "category": "エンジン・部品・素材",
+      "lang": "en",
+      "tz": "America/New_York",
+      "usual_time": "07:15",
+      "ir_url": "https://www.transdigm.com/investor-relations/",
+      "sources": [
+        {
+          "url": "https://www.transdigm.com/investor-relations/"
+        }
+      ],
+      "manual": true,
+      "manual_reason": "会社のサイトが自動取得を断っているか、予定のページから決算日を機械で読めないため、Yahoo Finance の確定日と、週2回の確認（manual_dates.json）で補う（2026-12-23 確認）",
+      "about": "ほかでは作れない航空機部品を数多く持ち、利益率がとても高い会社です。"
+    },
+    {
+      "id": "CW",
+      "name": "カーチス・ライト",
+      "name_en": "Curtiss-Wright",
+      "market": "US",
+      "role": "leader",
+      "industry": "space",
+      "category": "エンジン・部品・素材",
+      "lang": "en",
+      "tz": "America/New_York",
+      "usual_time": "16:30",
+      "ir_url": "https://www.curtisswright.com/investor-relations/overview",
+      "sources": [
+        {
+          "url": "https://www.curtisswright.com/investor-relations/overview"
+        }
+      ],
+      "manual": true,
+      "manual_reason": "会社のサイトが自動取得を断っているか、予定のページから決算日を機械で読めないため、Yahoo Finance の確定日と、週2回の確認（manual_dates.json）で補う（2026-12-23 確認）",
+      "about": "潜水艦のポンプや戦車の電子機器の会社。原子力発電の部品も手がけます。"
+    },
+    {
+      "id": "KRMN",
+      "name": "カーマン・スペース＆ディフェンス",
+      "name_en": "Karman Space & Defense",
+      "market": "US",
+      "role": "leader",
+      "industry": "space",
+      "category": "エンジン・部品・素材",
+      "lang": "en",
+      "tz": "America/New_York",
+      "usual_time": "16:05",
+      "ir_url": "https://karman-sd.com/investors/",
+      "sources": [
+        {
+          "url": "https://investors.karman-sd.com/News--Events/events-and-presentations/default.aspx",
+          "render": true,
+          "style": "calendar",
+          "next_only": true
+        }
+      ],
+      "about": "ロケットとミサイルの先端カバーや切り離し装置の会社。宇宙と防衛の両方の増産で伸びています。"
+    },
+    {
+      "id": "AADX",
+      "name": "アプライド・エアロスペース＆ディフェンス",
+      "name_en": "Applied Aerospace & Defense",
+      "market": "US",
+      "role": "related",
+      "industry": "space",
+      "category": "エンジン・部品・素材",
+      "lang": "en",
+      "tz": "America/New_York",
+      "usual_time": "07:00",
+      "ir_url": "https://investors.applied-ad.com/",
+      "sources": [
+        {
+          "url": "https://investors.applied-ad.com/news-events/ir-calendar",
+          "next_only": true
+        }
+      ],
+      "about": "ロケットや衛星、航空機の構造部品の会社。2026年に上場しました。"
+    },
+    {
+      "id": "ARXS",
+      "name": "アークシス",
+      "name_en": "Arxis",
+      "market": "US",
+      "role": "related",
+      "industry": "space",
+      "category": "エンジン・部品・素材",
+      "lang": "en",
+      "tz": "America/New_York",
+      "usual_time": "16:05",
+      "ir_url": "https://www.arxis.com",
+      "sources": [
+        {
+          "url": "https://www.arxis.com"
+        }
+      ],
+      "manual": true,
+      "manual_reason": "会社のサイトが自動取得を断っているか、予定のページから決算日を機械で読めないため、Yahoo Finance の確定日と、週2回の確認（manual_dates.json）で補う（2026-12-23 確認）",
+      "about": "航空・防衛・医療向けの電子部品と機械部品の会社。2026年に上場しました。"
+    },
+    {
+      "id": "HXL",
+      "name": "ヘクセル",
+      "name_en": "Hexcel",
+      "market": "US",
+      "role": "leader",
+      "industry": "space",
+      "category": "エンジン・部品・素材",
+      "lang": "en",
+      "tz": "America/New_York",
+      "usual_time": "16:15",
+      "ir_url": "https://investors.hexcel.com",
+      "sources": [
+        {
+          "url": "https://investors.hexcel.com/investor-relations/events-and-presentations/default.aspx",
+          "render": true,
+          "next_only": true
+        }
+      ],
+      "about": "航空機やロケットに使う炭素繊維の大手。エアバスとボーイングの作る機数に業績が連動します。"
+    },
+    {
+      "id": "ATI",
+      "name": "ATI",
+      "name_en": "ATI",
+      "market": "US",
+      "role": "leader",
+      "industry": "space",
+      "category": "エンジン・部品・素材",
+      "lang": "en",
+      "tz": "America/New_York",
+      "usual_time": "07:30",
+      "ir_url": "https://ir.atimaterials.com/",
+      "sources": [
+        {
+          "url": "https://ir.atimaterials.com/news-events/default.aspx",
+          "render": true,
+          "next_only": true
+        }
+      ],
+      "about": "ジェットエンジンや機体に使うチタンと特殊合金の大手です。"
+    },
+    {
+      "id": "CRS",
+      "name": "カーペンター・テクノロジー",
+      "name_en": "Carpenter Technology",
+      "market": "US",
+      "role": "leader",
+      "industry": "space",
+      "category": "エンジン・部品・素材",
+      "lang": "en",
+      "tz": "America/New_York",
+      "usual_time": "07:00",
+      "ir_url": "https://ir.carpentertechnology.com",
+      "sources": [
+        {
+          "url": "https://ir.carpentertechnology.com/news-events/events-and-presentations/default.aspx",
+          "render": true,
+          "next_only": true
+        }
+      ],
+      "about": "エンジンに使う、熱に強い特殊合金の会社。作れる量が限られ、値上げが続いてきました。"
+    },
+    {
+      "id": "MRCY",
+      "name": "マーキュリー・システムズ",
+      "name_en": "Mercury Systems",
+      "market": "US",
+      "role": "leader",
+      "industry": "space",
+      "category": "エンジン・部品・素材",
+      "lang": "en",
+      "tz": "America/New_York",
+      "usual_time": "16:05",
+      "ir_url": "https://ir.mrcy.com",
+      "sources": [
+        {
+          "url": "https://ir.mrcy.com"
+        }
+      ],
+      "manual": true,
+      "manual_reason": "会社のサイトが自動取得を断っているか、予定のページから決算日を機械で読めないため、Yahoo Finance の確定日と、週2回の確認（manual_dates.json）で補う（2026-12-23 確認）",
+      "about": "レーダーやミサイルに入る計算機の会社。過酷な場所で動く電子基板が得意です。"
+    },
+    {
+      "id": "RR.L",
+      "name": "ロールス・ロイス",
+      "name_en": "Rolls-Royce",
+      "market": "INTL",
+      "role": "leader",
+      "industry": "space",
+      "category": "エンジン・部品・素材",
+      "lang": "en",
+      "tz": "Europe/London",
+      "usual_time": "07:00",
+      "ir_url": "https://www.rolls-royce.com/investors.aspx",
+      "sources": [
+        {
+          "url": "https://www.rolls-royce.com/investors.aspx"
+        }
+      ],
+      "manual": true,
+      "manual_reason": "会社のサイトが自動取得を断っているか、予定のページから決算日を機械で読めないため、Yahoo Finance の確定日と、週2回の確認（manual_dates.json）で補う（2026-12-23 確認）",
+      "about": "大型旅客機と戦闘機のエンジンの英国大手。小型の原子炉（SMR）も開発しています。車のロールス・ロイスとは別の会社です。"
+    },
+    {
+      "id": "SAF.PA",
+      "name": "サフラン",
+      "name_en": "Safran",
+      "market": "INTL",
+      "role": "leader",
+      "industry": "space",
+      "category": "エンジン・部品・素材",
+      "lang": "en",
+      "tz": "Europe/Paris",
+      "usual_time": "07:00",
+      "ir_url": "https://www.safran-group.com/finance",
+      "sources": [
+        {
+          "url": "https://www.safran-group.com/finance"
+        }
+      ],
+      "manual": true,
+      "manual_reason": "会社のサイトが自動取得を断っているか、予定のページから決算日を機械で読めないため、Yahoo Finance の確定日と、週2回の確認（manual_dates.json）で補う（2026-12-23 確認）",
+      "about": "フランスのエンジン大手。GEと一緒に、世界で一番多く飛ぶ小型旅客機のエンジンを作っています。"
+    },
+    {
+      "id": "7013",
+      "name": "IHI",
+      "name_en": "IHI",
+      "market": "JP",
+      "role": "leader",
+      "industry": "space",
+      "category": "エンジン・部品・素材",
+      "lang": "ja",
+      "tz": "Asia/Tokyo",
+      "usual_time": "13:00",
+      "ir_url": "https://www.ihi.co.jp/ir/",
+      "sources": [
+        {
+          "url": "https://www.ihi.co.jp/ir/event/calendar/",
+          "next_only": true
+        }
+      ],
+      "about": "航空機エンジンの部品と整備が柱。傘下のIHIエアロスペースが固体燃料ロケット「イプシロンS」を作り、民間ロケット「カイロス」にも出資しています。"
+    },
+    {
+      "id": "5631",
+      "name": "日本製鋼所",
+      "name_en": "Japan Steel Works",
+      "market": "JP",
+      "role": "leader",
+      "industry": "space",
+      "category": "エンジン・部品・素材",
+      "lang": "ja",
+      "tz": "Asia/Tokyo",
+      "ir_url": "https://www.jsw.co.jp/ja/ir/",
+      "sources": [
+        {
+          "url": "https://www.jsw.co.jp/ja/ir/event.html",
+          "next_only": true
+        }
+      ],
+      "about": "戦車や護衛艦の大砲を作る会社。電磁力で弾を飛ばすレールガンの研究や、発電用の大型部品も手がけます。"
+    },
+    {
+      "id": "7224",
+      "name": "新明和工業",
+      "name_en": "ShinMaywa",
+      "market": "JP",
+      "role": "leader",
+      "industry": "space",
+      "category": "エンジン・部品・素材",
+      "lang": "ja",
+      "tz": "Asia/Tokyo",
+      "ir_url": "https://www.shinmaywa.co.jp/ir/",
+      "sources": [
+        {
+          "url": "https://www.shinmaywa.co.jp/ir/calendar.html",
+          "next_only": true
+        }
+      ],
+      "about": "海に降りられる自衛隊の救難飛行艇「US-2」の会社。ごみ収集車やポンプも作ります。"
+    },
+    {
+      "id": "3402",
+      "name": "東レ",
+      "name_en": "Toray",
+      "market": "JP",
+      "role": "related",
+      "industry": "space",
+      "category": "エンジン・部品・素材",
+      "lang": "ja",
+      "tz": "Asia/Tokyo",
+      "usual_time": "13:00",
+      "ir_url": "https://www.toray.co.jp/ir/",
+      "sources": [
+        {
+          "url": "https://www.toray.co.jp/ir/"
+        }
+      ],
+      "manual": true,
+      "manual_reason": "会社のサイトが自動取得を断っているか、予定のページから決算日を機械で読めないため、Yahoo Finance の確定日と、週2回の確認（manual_dates.json）で補う（2026-12-23 確認）",
+      "about": "炭素繊維の世界最大手。ボーイングの旅客機や、ロケットの材料に使われています。"
+    },
+    {
+      "id": "6807",
+      "name": "日本航空電子工業",
+      "name_en": "Japan Aviation Electronics",
+      "market": "JP",
+      "role": "related",
+      "industry": "space",
+      "category": "エンジン・部品・素材",
+      "lang": "ja",
+      "tz": "Asia/Tokyo",
+      "ir_url": "https://www.jae.com/ir/",
+      "sources": [
+        {
+          "url": "https://www.jae.com/ir/"
+        }
+      ],
+      "manual": true,
+      "manual_reason": "会社のサイトが自動取得を断っているか、予定のページから決算日を機械で読めないため、Yahoo Finance の確定日と、週2回の確認（manual_dates.json）で補う（2026-12-23 確認）",
+      "about": "コネクターの大手。飛行機やロケットの向きを測るセンサーなど、航空と防衛の電子機器も作ります。"
+    },
+    {
+      "id": "4403",
+      "name": "日油",
+      "name_en": "NOF",
+      "market": "JP",
+      "role": "leader",
+      "industry": "space",
+      "category": "エンジン・部品・素材",
+      "lang": "ja",
+      "tz": "Asia/Tokyo",
+      "ir_url": "https://www.nof.co.jp/ir/",
+      "sources": [
+        {
+          "url": "https://www.nof.co.jp/ir/stocks/ir-calendar/",
+          "next_only": true
+        }
+      ],
+      "about": "油脂化学の会社で、H3などのロケットの固体燃料やミサイルの推進薬を作る数少ない会社です。"
+    },
+    {
+      "id": "4275",
+      "name": "カーリット",
+      "name_en": "Carlit",
+      "market": "JP",
+      "role": "related",
+      "industry": "space",
+      "category": "エンジン・部品・素材",
+      "lang": "ja",
+      "tz": "Asia/Tokyo",
+      "ir_url": "https://www.carlithd.co.jp/ir/",
+      "sources": [
+        {
+          "url": "https://www.carlithd.co.jp/ir/event.html",
+          "next_only": true
+        }
+      ],
+      "about": "ロケットの固体燃料の原料になる「過塩素酸アンモニウム」を国内で作る会社です。"
+    },
+    {
+      "id": "6507",
+      "name": "シンフォニアテクノロジー",
+      "name_en": "Sinfonia Technology",
+      "market": "JP",
+      "role": "related",
+      "industry": "space",
+      "category": "エンジン・部品・素材",
+      "lang": "ja",
+      "tz": "Asia/Tokyo",
+      "ir_url": "https://www.sinfo-t.jp/ir/",
+      "sources": [
+        {
+          "url": "https://www.sinfo-t.jp/ir/ir-calendar/",
+          "next_only": true
+        }
+      ],
+      "about": "航空機の電源装置や、ロケット向けの電気機器の会社。半導体の搬送装置も伸びています。"
+    },
+    {
+      "id": "6674",
+      "name": "ジーエス・ユアサ コーポレーション",
+      "name_en": "GS Yuasa",
+      "market": "JP",
+      "role": "related",
+      "industry": "space",
+      "category": "エンジン・部品・素材",
+      "lang": "ja",
+      "tz": "Asia/Tokyo",
+      "usual_time": "15:00",
+      "ir_url": "https://ir.gs-yuasa.com/jp/ir.html",
+      "sources": [
+        {
+          "url": "https://ir.gs-yuasa.com/jp/ir/calendar.html",
+          "next_only": true
+        }
+      ],
+      "about": "電池の大手。H3ロケットや人工衛星、自衛隊の潜水艦に載るリチウムイオン電池を作っています。"
+    },
+    {
+      "id": "5726",
+      "name": "大阪チタニウムテクノロジーズ",
+      "name_en": "Osaka Titanium",
+      "market": "JP",
+      "role": "related",
+      "industry": "space",
+      "category": "エンジン・部品・素材",
+      "lang": "ja",
+      "tz": "Asia/Tokyo",
+      "ir_url": "https://www.osaka-ti.co.jp/ir/",
+      "sources": [
+        {
+          "url": "https://www.osaka-ti.co.jp/ir/"
+        }
+      ],
+      "manual": true,
+      "manual_reason": "会社のサイトが自動取得を断っているか、予定のページから決算日を機械で読めないため、Yahoo Finance の確定日と、週2回の確認（manual_dates.json）で補う（2026-12-23 確認）",
+      "about": "航空機に使うチタンの材料「スポンジチタン」の世界大手。旅客機の作る数に業績が連動します。"
+    },
+    {
+      "id": "6965",
+      "name": "浜松ホトニクス",
+      "name_en": "Hamamatsu Photonics",
+      "market": "JP",
+      "role": "related",
+      "industry": "space",
+      "category": "エンジン・部品・素材",
+      "lang": "ja",
+      "tz": "Asia/Tokyo",
+      "usual_time": "15:00",
+      "ir_url": "https://www.hamamatsu.com/jp/ja/investor-relations.html",
+      "sources": [
+        {
+          "url": "https://www.hamamatsu.com/jp/ja/investor-relations.html"
+        }
+      ],
+      "manual": true,
+      "manual_reason": "会社のサイトが自動取得を断っているか、予定のページから決算日を機械で読めないため、Yahoo Finance の確定日と、週2回の確認（manual_dates.json）で補う（2026-12-23 確認）",
+      "about": "光を測るセンサーの世界大手。宇宙の観測装置や、衛星の光センサーに使われています。"
     }
   ]
 }

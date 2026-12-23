@@ -34,7 +34,13 @@
     { step: "② 遊ぶ・見る", cats: ["ゲーム会社", "映画・テレビ・配信"], grow: 2 },
     { step: "③ 出かけて楽しむ", cats: ["音楽・ライブ・レジャー"], grow: 1 },
   ];
-  const STAGES = { car: CAR_STAGES, robot: ROBOT_STAGES, bio: BIO_STAGES, ent: ENT_STAGES }[INDUSTRY] || [
+  const SPACE_STAGES = [
+    { step: "① 宇宙へ運ぶ", cats: ["ロケット・月探査"], grow: 1 },
+    { step: "② 宇宙で働く", cats: ["衛星・宇宙データ"], grow: 1 },
+    { step: "③ 国を守る", cats: ["防衛の大手", "無人機・防衛テック"], grow: 2 },
+    { step: "④ 支える", cats: ["エンジン・部品・素材"], grow: 1 },
+  ];
+  const STAGES = { car: CAR_STAGES, robot: ROBOT_STAGES, bio: BIO_STAGES, ent: ENT_STAGES, space: SPACE_STAGES }[INDUSTRY] || [
     { step: "① 買う", cats: ["AIの買い手"], grow: 1 },
     { step: "② つなぐ・動かす", cats: ["AIサーバー・ネットワーク", "光・電線", "電力・冷却"], grow: 3 },
     { step: "③ 頭脳と記憶", cats: ["AI半導体", "メモリ・素材"], grow: 2 },
@@ -61,6 +67,31 @@
       short: "音楽・ライブ・レジャー", sub: "テーマパークも",
       desc: "音楽、ライブ、カラオケ、テーマパークの会社。入場者の数と、1人が使う金額が見どころです。",
       icon: '<path d="M24 46V14l28-6v32" fill="#eaf0ff"/><path d="M24 22l28-6"/><ellipse cx="18" cy="46" rx="7" ry="5.5" fill="#e8711a" stroke="none"/><ellipse cx="46" cy="40" rx="7" ry="5.5" fill="#e8711a" stroke="none"/>',
+    },
+    "ロケット・月探査": {
+      short: "ロケット・月探査", sub: "打ち上げ・月着陸",
+      desc: "ロケットを打ち上げる会社と、月着陸船や宇宙ごみの除去など宇宙で新しい仕事をつくる会社です。打ち上げの成否で株価が大きく動きます。",
+      icon: '<path d="M32 6c7 6 10 14 10 22v12H22V28c0-8 3-16 10-22z" fill="#eaf0ff"/><circle cx="32" cy="24" r="4.5"/><path d="M22 32l-8 10v6l8-4M42 32l8 10v6l-8-4"/><path d="M27 44c0 6 2 10 5 14 3-4 5-8 5-14z" fill="#e8711a" stroke="none"/>',
+    },
+    "衛星・宇宙データ": {
+      short: "衛星・宇宙データ", sub: "通信・地球の観測",
+      desc: "通信や地球の観測をする衛星をつくり、動かす会社。衛星の数と、国や企業との契約が業績を決めます。",
+      icon: '<rect x="25" y="23" width="14" height="18" rx="2" fill="#eaf0ff"/><rect x="5" y="26" width="16" height="12" fill="#eaf0ff"/><rect x="43" y="26" width="16" height="12" fill="#eaf0ff"/><path d="M13 26v12M51 26v12M21 32h4M39 32h4M32 41v5"/><path d="M25 50c4-5 10-5 14 0" stroke="#e8711a"/><circle cx="32" cy="16" r="3" fill="#e8711a" stroke="none"/>',
+    },
+    "防衛の大手": {
+      short: "防衛の大手", sub: "戦闘機・軍艦など",
+      desc: "戦闘機、軍艦、ミサイルなどをつくる大きな会社。国の防衛費と受注残が業績の目安です。宇宙の仕事も持つ会社が多い分野です。",
+      icon: '<path d="M32 7l20 7v15c0 13-9 22-20 28C21 51 12 42 12 29V14z" fill="#eaf0ff"/><path d="M32 18l3.5 10 11 7v3l-11-3-1 7 4 4H25.5l4-4-1-7-11 3v-3l11-7z" fill="#e8711a" stroke="none"/>',
+    },
+    "無人機・防衛テック": {
+      short: "無人機・防衛テック", sub: "ドローン・AI",
+      desc: "無人機（ドローン）や、防衛に使うAIと電子機器の会社。小型株が多く、受注のニュースで大きく動きます。",
+      icon: '<rect x="24" y="27" width="16" height="11" rx="4" fill="#eaf0ff"/><path d="M25 29l-9-9M39 29l9-9M25 36l-9 9M39 36l9 9"/><ellipse cx="15" cy="19" rx="9" ry="3"/><ellipse cx="49" cy="19" rx="9" ry="3"/><ellipse cx="15" cy="46" rx="9" ry="3"/><ellipse cx="49" cy="46" rx="9" ry="3"/><circle cx="32" cy="33" r="3" fill="#e8711a" stroke="none"/>',
+    },
+    "エンジン・部品・素材": {
+      short: "エンジン・部品・素材", sub: "チタン・固体燃料など",
+      desc: "ロケットや航空機のエンジン、チタンや炭素繊維、固体燃料などを作る会社。日本企業が強い分野です。",
+      icon: '<circle cx="32" cy="32" r="23" fill="#eaf0ff"/><path d="M32 27c-3-7-2-12 0-17 5 4 5 11 3 17M37 32c7-3 12-2 17 0-4 5-11 5-17 3M32 37c3 7 2 12 0 17-5-4-5-11-3-17M27 32c-7 3-12 2-17 0 4-5 11-5 17-3"/><circle cx="32" cy="32" r="5" fill="#e8711a" stroke="none"/>',
     },
     "国内の製薬大手": {
       short: "国内の製薬大手", sub: "",
@@ -372,7 +403,7 @@
     box.dataset.ready = "1";
     const list = el("datalist", { id: "company-names" },
       state.data.companies.map((c) => el("option", { value: `${c.name}（${c.id}）` })));
-    const input = el("input", { type: "search", id: "search-input", placeholder: `会社名・コードで探す（例：${{ car: "トヨタ、TSLA", robot: "ファナック、TSLA", bio: "中外製薬、LLY", ent: "任天堂、NFLX" }[INDUSTRY] || "フジクラ、NVDA"}）`, list: "company-names", "aria-label": "会社を探す", autocomplete: "off" });
+    const input = el("input", { type: "search", id: "search-input", placeholder: `会社名・コードで探す（例：${{ car: "トヨタ、TSLA", robot: "ファナック、TSLA", bio: "中外製薬、LLY", ent: "任天堂、NFLX", space: "三菱重工、SPCX" }[INDUSTRY] || "フジクラ、NVDA"}）`, list: "company-names", "aria-label": "会社を探す", autocomplete: "off" });
     const find = () => {
       const q = input.value.trim().toLowerCase().replace(/[（）()\s]/g, "");
       if (!q) return;

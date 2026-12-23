@@ -114,6 +114,32 @@
    "state": "done"
   },
   {
+   "id": "sp-anpo3",
+   "industry": "space",
+   "companies": [
+    "7011",
+    "7012",
+    "7013",
+    "6701"
+   ],
+   "kind": "policy",
+   "title": "安保3文書の改定を閣議決定、防衛費は5年で66.3兆円",
+   "short": "安保3文書の改定",
+   "note": "2027年度からの5年間の計画です。無人機やAIに力を入れます。いまの5年間は43兆円でした。",
+   "date": "2026-12-18",
+   "tz": "Asia/Tokyo",
+   "result": "閣議決定。5年間で66.3兆円",
+   "source_name": "共同通信（Yahoo!ニュース）",
+   "source": "https://news.yahoo.co.jp/articles/fb92e07c51f8d8c1ebe7a9d113f6e69868f39f6d",
+   "checked": "2026-12-23",
+   "kind_name": "予算・政策",
+   "day": "2026-12-18",
+   "start": "2026-12-18",
+   "until": "2026-12-18",
+   "end": "2026-12-18",
+   "state": "done"
+  },
+  {
    "id": "fda-zenddmya",
    "industry": "bio",
    "companies": [
@@ -135,6 +161,53 @@
    "until": "2026-12-22",
    "end": "2026-12-22",
    "state": "done"
+  },
+  {
+   "id": "sp-starship16",
+   "industry": "space",
+   "companies": [
+    "SPCX"
+   ],
+   "kind": "launch",
+   "title": "スターシップ16回目の飛行（1段目と2段目の両方を初めて回収）",
+   "short": "スターシップ16回目",
+   "note": "通信衛星スターリンクV3を24基放出し、1段目に続いて2段目も発射塔で受け止めました。",
+   "date": "2026-12-21",
+   "tz": "America/Chicago",
+   "time": "15:13",
+   "result": "成功。1段目と2段目の両方の回収は初めて",
+   "source_name": "Aerospace Global News",
+   "source": "https://aerospaceglobalnews.com/news/spacex-targets-double-starship-catch-flight-16/",
+   "checked": "2026-12-23",
+   "kind_name": "打ち上げ",
+   "day": "2026-12-22",
+   "start": "2026-12-22",
+   "until": "2026-12-22",
+   "end": "2026-12-22",
+   "state": "done"
+  },
+  {
+   "id": "sp-vegac-vv31",
+   "industry": "space",
+   "companies": [
+    "AVIO.MI"
+   ],
+   "kind": "launch",
+   "title": "ベガC、イタリアのレーダー衛星「イリデ」6基を打ち上げ",
+   "short": "ベガC（イリデ衛星6基）",
+   "note": "アビオが自社で運用する3回目のベガC。日本時間の18時44分の予定です。",
+   "date": "2026-12-23",
+   "tz": "America/Cayenne",
+   "time": "06:44",
+   "source_name": "テレボルサ（イタリア証券取引所）",
+   "source": "https://www.borsaitaliana.it/borsa/notizie/teleborsa/finanza/avio-lancera-sei-satelliti-nimbus-sar-per-il-programma-iride-il-23-dicembre-2026-con-vega-c-45_2026-12-15_TLB.html?lang=it",
+   "checked": "2026-12-23",
+   "kind_name": "打ち上げ",
+   "day": "2026-12-23",
+   "start": "2026-12-23",
+   "until": "2026-12-23",
+   "end": "2026-12-23",
+   "state": "plan"
   },
   {
    "id": "file-redasemtide",
@@ -176,6 +249,30 @@
    "kind_name": "承認申請",
    "start": "2026-12-23",
    "end": "2027-03-31",
+   "state": "plan"
+  },
+  {
+   "id": "sp-budget27",
+   "industry": "space",
+   "companies": [
+    "7011",
+    "7012",
+    "7013",
+    "6701"
+   ],
+   "kind": "policy",
+   "title": "2027年度の予算案の決定（防衛費は10兆円を超える見通し）",
+   "short": "2027年度の防衛予算案",
+   "note": "年末の閣議で決まるのが例年の流れです。初めての10兆円超えになる見通しと報じられています。",
+   "approx": "2026年12月下旬",
+   "from": "2026-12-24",
+   "to": "2026-12-31",
+   "source_name": "共同通信（Yahoo!ニュース）",
+   "source": "https://news.yahoo.co.jp/articles/cc753d400f21469c62293c759f81dfb1ca78b3c5",
+   "checked": "2026-12-23",
+   "kind_name": "予算・政策",
+   "start": "2026-12-24",
+   "end": "2026-12-31",
    "state": "plan"
   },
   {
@@ -389,6 +486,133 @@
    "state": "plan"
   },
   {
+   "id": "sp-bluebird14",
+   "industry": "space",
+   "companies": [
+    "ASTS"
+   ],
+   "kind": "launch",
+   "title": "スマホ直結衛星ブルーバードの続けての打ち上げ（14〜25号）",
+   "short": "ブルーバード14〜25号",
+   "note": "2027年の半ばまでに約45基を並べる計画の途中です。スペースXやブルーオリジンのロケットで運びます。",
+   "approx": "2027年1〜3月",
+   "from": "2027-01-05",
+   "to": "2027-03-31",
+   "source_name": "会社の決算発表（Finviz）",
+   "source": "https://finviz.com/news/419591/ast-spacemobile-provides-business-update-and-third-quarter-2026-results",
+   "checked": "2026-12-23",
+   "kind_name": "打ち上げ",
+   "start": "2027-01-05",
+   "end": "2027-03-31",
+   "state": "plan"
+  },
+  {
+   "id": "sp-starship17",
+   "industry": "space",
+   "companies": [
+    "SPCX"
+   ],
+   "kind": "launch",
+   "title": "スターシップ、フロリダから初めての打ち上げ",
+   "short": "スターシップ フロリダ初飛行",
+   "note": "これまでのテキサスに加えて、フロリダのケネディ宇宙センターからも飛ばす計画です。",
+   "approx": "2027年1月以降",
+   "from": "2027-01-05",
+   "to": "2027-03-31",
+   "source_name": "Aerospace Global News",
+   "source": "https://aerospaceglobalnews.com/news/spacex-targets-double-starship-catch-flight-16/",
+   "checked": "2026-12-23",
+   "kind_name": "打ち上げ",
+   "start": "2027-01-05",
+   "end": "2027-03-31",
+   "state": "plan"
+  },
+  {
+   "id": "sp-griffin1",
+   "industry": "space",
+   "companies": [
+    "VOYG",
+    "SPCX"
+   ],
+   "kind": "launch",
+   "title": "ボイジャーの月着陸船グリフィンの打ち上げ",
+   "short": "月着陸船グリフィン",
+   "note": "ボイジャーが買った会社（旧アストロボティック）の月着陸船。スペースXのファルコンヘビーで打ち上げます。",
+   "approx": "2027年1月以降",
+   "from": "2027-01-05",
+   "to": "2027-06-30",
+   "source_name": "The Space Review",
+   "source": "https://www.thespacereview.com/article/5344/1",
+   "checked": "2026-12-23",
+   "kind_name": "打ち上げ",
+   "start": "2027-01-05",
+   "end": "2027-06-30",
+   "state": "plan"
+  },
+  {
+   "id": "sp-bluehost2",
+   "industry": "space",
+   "companies": [
+    "FLY"
+   ],
+   "kind": "launch",
+   "title": "ファイアフライの月着陸船ブルーゴースト2号機",
+   "short": "ブルーゴースト2号機",
+   "note": "2025年に成功した1号機の次。月の裏側をめざします。",
+   "approx": "2027年以降",
+   "from": "2027-01-05",
+   "to": "2027-12-31",
+   "source_name": "The Space Review",
+   "source": "https://www.thespacereview.com/article/5344/1",
+   "checked": "2026-12-23",
+   "kind_name": "打ち上げ",
+   "start": "2027-01-05",
+   "end": "2027-12-31",
+   "state": "plan"
+  },
+  {
+   "id": "sp-ispace25",
+   "industry": "space",
+   "companies": [
+    "9348"
+   ],
+   "kind": "launch",
+   "title": "ispaceの次の打ち上げ（ミッション2.5）",
+   "short": "ispace ミッション2.5",
+   "note": "月の周りを回る衛星を送る計画です。次の月面着陸は、H3ロケットで2028年に予定しています。",
+   "approx": "2027年内",
+   "from": "2027-01-05",
+   "to": "2027-12-31",
+   "source_name": "SPACE CONNECT",
+   "source": "https://space-connect.jp/ispace-mission-schedule/",
+   "checked": "2026-12-23",
+   "kind_name": "打ち上げ",
+   "start": "2027-01-05",
+   "end": "2027-12-31",
+   "state": "plan"
+  },
+  {
+   "id": "sp-neutron",
+   "industry": "space",
+   "companies": [
+    "RKLB"
+   ],
+   "kind": "launch",
+   "title": "ロケットラボの中型ロケット「ニュートロン」の初打ち上げ",
+   "short": "ニュートロン初号機",
+   "note": "ファルコン9に挑む新型ロケット。延期が続いてきたので、時期の発表だけでも株価が動きます。",
+   "approx": "2027年以降",
+   "from": "2027-01-05",
+   "to": "2027-12-31",
+   "source_name": "会社の決算発表",
+   "source": "https://investors.rocketlabcorp.com/news-releases/news-release-details/rocket-lab-announces-third-quarter-2026-financial-results-posts",
+   "checked": "2026-12-23",
+   "kind_name": "打ち上げ",
+   "start": "2027-01-05",
+   "end": "2027-12-31",
+   "state": "plan"
+  },
+  {
    "id": "fda-enspryng-mogad",
    "industry": "bio",
    "companies": [
@@ -405,6 +629,29 @@
    "source": "https://www.roche.com/media/releases/med-cor-2026-09-10",
    "checked": "2026-12-23",
    "kind_name": "審査の期限",
+   "day": "2027-01-11",
+   "start": "2027-01-11",
+   "until": "2027-01-11",
+   "end": "2027-01-11",
+   "state": "plan"
+  },
+  {
+   "id": "sp-h3f11",
+   "industry": "space",
+   "companies": [
+    "7011"
+   ],
+   "kind": "launch",
+   "title": "H3ロケット11号機、情報収集衛星の打ち上げ（種子島）",
+   "short": "H3ロケット11号機",
+   "note": "三菱重工が打ち上げの運用を受け持つ最初のH3。時間は8〜10時で、予備期間は2月28日までです。",
+   "date": "2027-01-11",
+   "tz": "Asia/Tokyo",
+   "time": "08:00",
+   "source_name": "JAXA",
+   "source": "https://www.jaxa.jp/press/2026/11/20261120-1_j.html",
+   "checked": "2026-12-23",
+   "kind_name": "打ち上げ",
    "day": "2027-01-11",
    "start": "2027-01-11",
    "until": "2027-01-11",
@@ -430,6 +677,52 @@
    "start": "2027-01-12",
    "until": "2027-01-15",
    "end": "2027-01-15",
+   "state": "plan"
+  },
+  {
+   "id": "sp-starliner1",
+   "industry": "space",
+   "companies": [
+    "BA"
+   ],
+   "kind": "launch",
+   "title": "ボーイングの宇宙船スターライナー、無人の貨物便",
+   "short": "スターライナー1号",
+   "note": "有人の試験で不具合が出た宇宙船の立て直し。アトラスVロケットで国際宇宙ステーションへ向かいます。",
+   "date": "2027-01-19",
+   "tz": "America/New_York",
+   "time": "14:35",
+   "source_name": "ULA",
+   "source": "https://www.ulalaunch.com/missions/next-launch/atlas-v-starliner-1",
+   "checked": "2026-12-23",
+   "kind_name": "打ち上げ",
+   "day": "2027-01-20",
+   "start": "2027-01-20",
+   "until": "2027-01-20",
+   "end": "2027-01-20",
+   "state": "plan"
+  },
+  {
+   "id": "sp-kairos4",
+   "industry": "space",
+   "companies": [
+    "7013"
+   ],
+   "kind": "launch",
+   "title": "民間ロケット「カイロス」4号機、防衛省の衛星（和歌山・串本）",
+   "short": "カイロス4号機",
+   "note": "IHIエアロスペースやキヤノン電子などが出資するスペースワンのロケット。15時から15時20分の予定で、予備期間は3月31日までです。",
+   "date": "2027-01-22",
+   "tz": "Asia/Tokyo",
+   "time": "15:00",
+   "source_name": "日本経済新聞",
+   "source": "https://www.nikkei.com/article/DGXZQOUC248C30U6A121C2000000/",
+   "checked": "2026-12-23",
+   "kind_name": "打ち上げ",
+   "day": "2027-01-22",
+   "start": "2027-01-22",
+   "until": "2027-01-22",
+   "end": "2027-01-22",
    "state": "plan"
   },
   {
@@ -474,6 +767,29 @@
    "start": "2027-01-30",
    "until": "2027-01-30",
    "end": "2027-01-30",
+   "state": "plan"
+  },
+  {
+   "id": "sp-epsilons",
+   "industry": "space",
+   "companies": [
+    "7013"
+   ],
+   "kind": "launch",
+   "title": "イプシロンSロケット実証機の打ち上げ（鹿児島・内之浦）",
+   "short": "イプシロンS実証機",
+   "note": "地上の試験で2段目が2回爆発し、実績のある2段目に替えて飛ばす固体燃料ロケットの初飛行です。12時30分から17時の予定です。",
+   "date": "2027-02-01",
+   "tz": "Asia/Tokyo",
+   "time": "12:30",
+   "source_name": "JAXA",
+   "source": "https://www.jaxa.jp/press/2026/12/20261201-1_j.html",
+   "checked": "2026-12-23",
+   "kind_name": "打ち上げ",
+   "day": "2027-02-01",
+   "start": "2027-02-01",
+   "until": "2027-02-01",
+   "end": "2027-02-01",
    "state": "plan"
   },
   {
@@ -565,6 +881,29 @@
    "state": "plan"
   },
   {
+   "id": "sp-h3f12",
+   "industry": "space",
+   "companies": [
+    "7011"
+   ],
+   "kind": "launch",
+   "title": "H3ロケット12号機、防衛省の宇宙監視（SDA）衛星",
+   "short": "H3ロケット12号機",
+   "note": "ほかの国の衛星や宇宙ごみを見張る衛星です。15時50分から17時30分の予定で、予備期間は3月31日までです。",
+   "date": "2027-02-27",
+   "tz": "Asia/Tokyo",
+   "time": "15:50",
+   "source_name": "JAXA",
+   "source": "https://www.jaxa.jp/press/2026/12/20261222-1_j.html",
+   "checked": "2026-12-23",
+   "kind_name": "打ち上げ",
+   "day": "2027-02-27",
+   "start": "2027-02-27",
+   "until": "2027-02-27",
+   "end": "2027-02-27",
+   "state": "plan"
+  },
+  {
    "id": "fda-zipalertinib",
    "industry": "bio",
    "companies": [
@@ -628,6 +967,48 @@
    "start": "2027-03-01",
    "until": "2027-03-01",
    "end": "2027-03-01",
+   "state": "plan"
+  },
+  {
+   "id": "sp-im3",
+   "industry": "space",
+   "companies": [
+    "LUNR"
+   ],
+   "kind": "launch",
+   "title": "インテュイティブ・マシーンズの3回目の月着陸（IM-3）",
+   "short": "月着陸 IM-3",
+   "note": "過去2回は着陸したあとに機体が倒れました。まっすぐ立てるかが見どころです。",
+   "approx": "2027年3〜4月",
+   "from": "2027-03-01",
+   "to": "2027-04-30",
+   "source_name": "New Space Economy",
+   "source": "https://newspaceeconomy.ca/2026/11/12/intuitive-machines-third-quarter-2026-results/",
+   "checked": "2026-12-23",
+   "kind_name": "打ち上げ",
+   "start": "2027-03-01",
+   "end": "2027-04-30",
+   "state": "plan"
+  },
+  {
+   "id": "sp-issaj1",
+   "industry": "space",
+   "companies": [
+    "186A"
+   ],
+   "kind": "launch",
+   "title": "アストロスケール、大きな宇宙ごみに近づいて調べる「ISSA-J1」",
+   "short": "ISSA-J1",
+   "note": "大きな宇宙ごみに近づいて、写真を撮り状態を調べる実証です。インドのPSLVロケットで打ち上げます。",
+   "approx": "2027年春",
+   "from": "2027-03-01",
+   "to": "2027-06-30",
+   "source_name": "sorae",
+   "source": "https://sorae.info/space/20250912-astroscale.html",
+   "checked": "2026-12-23",
+   "kind_name": "打ち上げ",
+   "start": "2027-03-01",
+   "end": "2027-06-30",
    "state": "plan"
   },
   {
@@ -846,6 +1227,30 @@
    "state": "plan"
   },
   {
+   "id": "sp-artemis3",
+   "industry": "space",
+   "companies": [
+    "LMT",
+    "BA",
+    "NOC",
+    "SPCX"
+   ],
+   "kind": "launch",
+   "title": "アルテミス3（地球の周りで宇宙船と月着陸船のドッキングを試す）",
+   "short": "アルテミス3",
+   "note": "オリオン宇宙船をロッキード、大型ロケットSLSをボーイングとノースロップが作っています。",
+   "approx": "2027年夏ごろ",
+   "from": "2027-05-01",
+   "to": "2027-09-30",
+   "source_name": "Aerospace America",
+   "source": "https://aerospaceamerica.aiaa.org/nasa-eyeing-year-end-tanking-test-and-summer-2027-launch-for-artemis-iii/",
+   "checked": "2026-12-23",
+   "kind_name": "打ち上げ",
+   "start": "2027-05-01",
+   "end": "2027-09-30",
+   "state": "plan"
+  },
+  {
    "id": "conf-asgct-2027",
    "industry": "bio",
    "companies": [],
@@ -886,6 +1291,27 @@
    "start": "2027-05-14",
    "until": "2027-05-14",
    "end": "2027-05-14",
+   "state": "plan"
+  },
+  {
+   "id": "sp-telesat",
+   "industry": "space",
+   "companies": [
+    "TSAT"
+   ],
+   "kind": "launch",
+   "title": "テレサット「ライトスピード」の試験衛星2基",
+   "short": "ライトスピード試験衛星",
+   "note": "2026年12月の予定から遅れました。本番の衛星は2027年9月以降です。",
+   "approx": "2027年6月以降",
+   "from": "2027-06-01",
+   "to": "2027-08-31",
+   "source_name": "SpaceQ",
+   "source": "https://spaceq.ca/telesat-q3-2026-lightspeed-global-service-slips/",
+   "checked": "2026-12-23",
+   "kind_name": "打ち上げ",
+   "start": "2027-06-01",
+   "end": "2027-08-31",
    "state": "plan"
   },
   {
