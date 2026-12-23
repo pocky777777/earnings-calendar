@@ -78,6 +78,19 @@ CAR_TOPICS = [
     ("車・運転支援", re.compile(r"新型|搭載|運転支援|レベル|\bADAS\b|\bFSD\b|Full Self-Driving|hands-free|driver assist|Level [234]|model", re.I)),
 ]
 
+# フィジカルAIのニュース。掃除ロボットの安売りや「ロボット審判」のような話は載せない
+ROBOT_JA = re.compile(r"フィジカルAI|フィジカルＡＩ|ヒューマノイド|人型ロボ|人間型ロボ|二足歩行|四足歩行ロボ|産業用ロボ|協働ロボ|物流ロボ|搬送ロボ|配膳ロボ|手術支援ロボ|自律ロボ|ロボット(?:開発|向け|事業|工場|メーカー|産業|基盤モデル|大手|新興|株|導入|市場|量産)|オプティマス|ファナック|安川電機|ユニツリー|宇樹|ボストン・?ダイナミクス")
+ROBOT_EN = re.compile(r"\bphysical AI\b|\bembodied AI\b|\bhumanoids?\b|\bindustrial robots?\b|\bwarehouse robot|\brobotics\b|\brobot(?:s|ic)? (?:maker|startup|factory|arm|dog|worker|surgery)|\bcobots?\b|\bsurgical robot|\bUnitree\b|\bBoston Dynamics\b|\bFigure AI\b|\bOptimus\b(?! Prime)|\bFanuc\b|\bYaskawa\b|\bSymbotic\b", re.I)
+ROBOT_NOISE = re.compile(r"掃除機|ロボット審判|ガンダム|競馬|ドローンショー|大会|コンテスト|ロボコン|映画|アニメ|おもちゃ|\bvacuums?\b|\bumpire|\bhigh school\b|\bstudents?\b|\bteam wins\b|\bcompetition\b|\bmovie\b|\btoys?\b|\bOptimus Prime\b|\bTransformers?\b", re.I)
+ROBOT_TOPICS = [
+    ("規制・政策", re.compile(r"規制|法案|政府|補助|経産省|戦略|安全保障|関税|制裁|regulat|\bbills?\b|senat|congress|lawmaker|government|tariff|sanction|restrict|\bban\b|national security|policy", re.I)),
+    ("株価・決算", TOPICS[1][1]),
+    ("人型ロボット", re.compile(r"ヒューマノイド|人型|人間型|二足|オプティマス|ユニツリー|humanoid|Optimus|Unitree|Figure AI|1X\b|Apptronik|Agility", re.I)),
+    ("工場・物流", re.compile(r"工場|製造|物流|倉庫|搬送|産業用|協働|ファナック|安川|factory|factories|manufactur|warehouse|logistic|industrial|cobot|Fanuc|Yaskawa|Symbotic|Amazon", re.I)),
+    ("医療・サービス", re.compile(r"手術|医療|介護|配膳|農業|建設|surg|medical|hospital|\bcare\b|restaurant|delivery|farm|construction", re.I)),
+    ("頭脳・部品", re.compile(r"基盤モデル|半導体|センサー|減速機|モーター|部品|エヌビディア|foundation model|\bchips?\b|sensor|actuator|motor|Nvidia|world model", re.I)),
+]
+
 # 半導体・AI 以外の業種のニュースのページ。ファイルは、見出しが news_業種.json、今日のポイントが digest_業種.json、
 # 日ごとの記録が data/news_業種/ と 業種-news/ にある（業種の名前は companies.json の industries の id）
 # noise（任意）に当たる見出しは載せない
@@ -85,6 +98,10 @@ INDUSTRY_NEWS = {
     "car": {
         "ja": CAR_JA, "en": CAR_EN, "topics": CAR_TOPICS, "about": "自動運転と無人タクシー、運転支援",
         "title": "無人タクシー・運転支援・LiDAR", "examples": "規制・安全、株価・決算、センサー",
+    },
+    "robot": {
+        "ja": ROBOT_JA, "en": ROBOT_EN, "noise": ROBOT_NOISE, "topics": ROBOT_TOPICS, "about": "フィジカルAIと人型ロボット、工場や物流の自動化",
+        "title": "人型ロボット・産業用ロボット・自動化", "examples": "人型ロボット、工場・物流、株価・決算",
     },
 }
 

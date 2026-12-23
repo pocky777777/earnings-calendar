@@ -191,4 +191,4 @@ XやLINEにリンクを貼ったときに出る画像は `scraper/og.py` が作�
 | `docs/data/analysis_more.json` | 決算の解説と見どころ。`analysis.json`（半導体、毎週作り直す）と同じ形 |
 | `docs/data/digest_業種.json` | ニュースの「今日のポイント」（任意） |
 
-自動更新（`.github/workflows` と `scripts/push_data.sh`）は直さなくて大丈夫です。取引時間中に発表する日本の会社は、`usual_time` にいつもの時刻を書くと、発表日の値動きも株価の反応に入ります。
+自動更新（`.github/workflows` と `scripts/push_data.sh`）は直さなくて大丈夫です。取引時間中に発表する日本の会社は、`usual_time` にいつもの時刻を書くと、発表日の値動きも株価の反応に入ります。上場したばかりなどで次の決算日を推定させたくない会社は `"estimate": false`（「未定」のまま）、通期の発表が四半期よりずっと遅い会社は `late_days`（例: 100）を書きます。

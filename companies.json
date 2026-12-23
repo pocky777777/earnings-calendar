@@ -38,6 +38,18 @@
         "車の頭脳（半導体）",
         "センサー・部品"
       ]
+    },
+    {
+      "id": "robot",
+      "name": "フィジカルAI",
+      "page": "robot.html",
+      "label": "フィジカルAI・ロボット関連",
+      "categories": [
+        "ロボットをつくる",
+        "工場・物流の自動化",
+        "関節・部品",
+        "ロボットの頭脳と目"
+      ]
     }
   ],
   "companies": [
@@ -60,7 +72,8 @@
       ],
       "about": "AI向けGPUで世界最大の会社。データセンター向けの売上が業績の大半を占め、決算はAI関連株全体の方向を決めるといわれます。",
       "also": {
-        "car": "車の頭脳（半導体）"
+        "car": "車の頭脳（半導体）",
+        "robot": "ロボットの頭脳と目"
       }
     },
     {
@@ -260,7 +273,8 @@
       ],
       "about": "グーグルの親会社。クラウドと自社AIチップ（TPU）に大きく投資しており、設備投資の見通しが注目されます。",
       "also": {
-        "car": "自動運転サービス"
+        "car": "自動運転サービス",
+        "robot": "ロボットの頭脳と目"
       }
     },
     {
@@ -304,7 +318,8 @@
       ],
       "about": "世界最大のクラウド（AWS）を持つ会社。自社AIチップも作っており、AWSの伸びと設備投資が注目点です。傘下のズークスが米国で無人タクシーを手がけます。",
       "also": {
-        "car": "自動運転サービス"
+        "car": "自動運転サービス",
+        "robot": "工場・物流の自動化"
       }
     },
     {
@@ -496,7 +511,10 @@
           "url": "https://investors.teradyne.com/news-events/ir-calendar"
         }
       ],
-      "about": "半導体の検査装置（テスター）の米国大手。アドバンテストの競合で、AIチップ向けのテストの需要が注目されます。"
+      "about": "半導体の検査装置（テスター）の米国大手。アドバンテストの競合で、AIチップ向けのテストの需要が注目されます。",
+      "also": {
+        "robot": "ロボットをつくる"
+      }
     },
     {
       "id": "CRDO",
@@ -649,7 +667,8 @@
       "manual_reason": "会社のIRサイトが海外のサイトで、日付の書き方も会社ごとに違うため、manual_dates.json に手で書く（2026-12-17 追加）",
       "about": "スマホなどのチップの設計図（CPUの設計）を貸す英国の会社。ソフトバンクグループが大株主です。車載コンピューターの設計にも広く使われています。",
       "also": {
-        "car": "車の頭脳（半導体）"
+        "car": "車の頭脳（半導体）",
+        "robot": "ロボットの頭脳と目"
       }
     },
     {
@@ -758,7 +777,8 @@
       "quote": "IFX.DE",
       "about": "ドイツのパワー半導体の大手。自動車向けに加え、AIデータセンターの電源向けが伸びています。",
       "also": {
-        "car": "車の頭脳（半導体）"
+        "car": "車の頭脳（半導体）",
+        "robot": "ロボットの頭脳と目"
       }
     },
     {
@@ -902,7 +922,10 @@
           "url": "https://group.softbank/ir/calendar"
         }
       ],
-      "about": "投資会社。英アームの大株主で、AIへの大型投資を進めています。保有株の値動きが株価に大きく響きます。"
+      "about": "投資会社。英アームの大株主で、AIへの大型投資を進めています。保有株の値動きが株価に大きく響きます。",
+      "also": {
+        "robot": "ロボットをつくる"
+      }
     },
     {
       "id": "6526",
@@ -942,7 +965,8 @@
       ],
       "about": "自動車・産業向けのマイコンの大手。データセンターの電源向けの半導体も手がけます。",
       "also": {
-        "car": "車の頭脳（半導体）"
+        "car": "車の頭脳（半導体）",
+        "robot": "ロボットの頭脳と目"
       }
     },
     {
@@ -1106,7 +1130,8 @@
       ],
       "about": "コンデンサー（MLCC）で世界首位の電子部品メーカー。AIサーバーには大量のコンデンサーが使われます。車の動きをつかむセンサーなど、運転支援向けの部品も手がけます。",
       "also": {
-        "car": "センサー・部品"
+        "car": "センサー・部品",
+        "robot": "関節・部品"
       }
     },
     {
@@ -1124,7 +1149,10 @@
           "url": "https://www.hitachi.com/ja-jp/ir/library/fr/"
         }
       ],
-      "about": "電力の送電・変電設備とITの大手。データセンターの電力インフラの需要を受けます。"
+      "about": "電力の送電・変電設備とITの大手。データセンターの電力インフラの需要を受けます。",
+      "also": {
+        "robot": "工場・物流の自動化"
+      }
     },
     {
       "id": "3110",
@@ -1160,7 +1188,10 @@
       ],
       "manual": true,
       "manual_reason": "自動取得プログラムからのアクセスを会社のサイトが断っているため、manual_dates.json に手で書く（2026-11-23 確認）",
-      "about": "電子部品と電池の大手。スマホ用の小型電池やセンサーに強みがあります。"
+      "about": "電子部品と電池の大手。スマホ用の小型電池やセンサーに強みがあります。",
+      "also": {
+        "robot": "関節・部品"
+      }
     },
     {
       "id": "7729",
@@ -1318,7 +1349,8 @@
       ],
       "about": "総合電機。電力の設備やパワー半導体を手がけ、データセンター向けの需要を受けます。高精度な測位や3次元の道路計測など、自動運転向けの技術もあります。",
       "also": {
-        "car": "センサー・部品"
+        "car": "センサー・部品",
+        "robot": "ロボットをつくる"
       }
     },
     {
@@ -1547,7 +1579,10 @@
       ],
       "manual": true,
       "manual_reason": "自動取得プログラムからのアクセスを会社のサイトが断っているため、manual_dates.json に手で書く（2026-12-23 確認）",
-      "about": "電気自動車の大手。無人タクシー（ロボタクシー）と自動運転ソフトの進み具合が、決算のたびに注目されます。"
+      "about": "電気自動車の大手。無人タクシー（ロボタクシー）と自動運転ソフトの進み具合が、決算のたびに注目されます。",
+      "also": {
+        "robot": "ロボットをつくる"
+      }
     },
     {
       "id": "UBER",
@@ -1591,7 +1626,10 @@
       ],
       "manual": true,
       "manual_reason": "自動取得プログラムからのアクセスを会社のサイトが断っているため、manual_dates.json に手で書く（2026-12-23 確認）",
-      "about": "運転支援用のカメラと画像処理チップの大手。世界の自動車メーカーに納めています。"
+      "about": "運転支援用のカメラと画像処理チップの大手。世界の自動車メーカーに納めています。",
+      "also": {
+        "robot": "ロボットをつくる"
+      }
     },
     {
       "id": "QCOM",
@@ -1614,7 +1652,10 @@
       ],
       "manual": true,
       "manual_reason": "ニュース一覧から決算日を読み取れないため、manual_dates.json に手で書く（2026-12-23 確認）",
-      "about": "スマホ用半導体の大手。車の画面や運転支援を動かす車載向けの半導体を伸ばしています。"
+      "about": "スマホ用半導体の大手。車の画面や運転支援を動かす車載向けの半導体を伸ばしています。",
+      "also": {
+        "robot": "ロボットの頭脳と目"
+      }
     },
     {
       "id": "NXPI",
@@ -1656,7 +1697,10 @@
       ],
       "manual": true,
       "manual_reason": "自動取得プログラムからのアクセスを会社のサイトが断っているため、manual_dates.json に手で書く（2026-12-23 確認）",
-      "about": "自動車部品の世界大手。運転支援用のセンサーや車載コンピューターを手がけます。"
+      "about": "自動車部品の世界大手。運転支援用のセンサーや車載コンピューターを手がけます。",
+      "also": {
+        "robot": "ロボットをつくる"
+      }
     },
     {
       "id": "6758",
@@ -1677,7 +1721,10 @@
       ],
       "manual": true,
       "manual_reason": "年間の予定がPDFで出るため、manual_dates.json に手で書く（2026-12-23 追加）",
-      "about": "画像センサーの世界大手。車の目になる車載カメラ向けにも広げています。"
+      "about": "画像センサーの世界大手。車の目になる車載カメラ向けにも広げています。",
+      "also": {
+        "robot": "ロボットの頭脳と目"
+      }
     },
     {
       "id": "7276",
@@ -1822,7 +1869,10 @@
       "manual": true,
       "manual_reason": "海外の会社で、日付の書き方が会社ごとに違うため、manual_dates.json に手で書く（2026-12-23 追加）",
       "about": "韓国の現代自動車グループの部品会社。運転支援用のセンサーや電装部品を手がけます。",
-      "backfill": false
+      "backfill": false,
+      "also": {
+        "robot": "関節・部品"
+      }
     },
     {
       "id": "HSAI",
@@ -1843,7 +1893,10 @@
       ],
       "manual": true,
       "manual_reason": "海外の会社で、日付の書き方が会社ごとに違うため、manual_dates.json に手で書く（2026-12-23 追加）",
-      "about": "中国のLiDAR（光で周りの形をつかむセンサー）の大手。自動運転車のほか、ロボット向けも伸びています。"
+      "about": "中国のLiDAR（光で周りの形をつかむセンサー）の大手。自動運転車のほか、ロボット向けも伸びています。",
+      "also": {
+        "robot": "ロボットの頭脳と目"
+      }
     },
     {
       "id": "ON",
@@ -2084,7 +2137,10 @@
       "manual": true,
       "manual_reason": "IRページから決算日を機械で読み取れないため、manual_dates.json に手で書く（2026-12-23 確認）",
       "backfill": false,
-      "about": "半導体商社の大手。自動運転バス「EVO」の導入と運行の支援を各地で進めています。"
+      "about": "半導体商社の大手。自動運転バス「EVO」の導入と運行の支援を各地で進めています。",
+      "also": {
+        "robot": "ロボットの頭脳と目"
+      }
     },
     {
       "id": "8630",
@@ -2181,7 +2237,10 @@
           "url": "https://www.jtekt.co.jp/ir/ir_calender.html"
         }
       ],
-      "about": "電動パワーステアリングの世界大手。自動でハンドルを切るための部品を手がけます。"
+      "about": "電動パワーステアリングの世界大手。自動でハンドルを切るための部品を手がけます。",
+      "also": {
+        "robot": "関節・部品"
+      }
     },
     {
       "id": "6971",
@@ -2384,7 +2443,10 @@
       ],
       "manual": true,
       "manual_reason": "海外の会社で、日付の書き方が会社ごとに違うため、manual_dates.json に手で書く（2026-12-23 追加）",
-      "about": "中国の電気自動車メーカー。自社で設計した半導体を使い、無人タクシーの開発も進めています。"
+      "about": "中国の電気自動車メーカー。自社で設計した半導体を使い、無人タクシーの開発も進めています。",
+      "also": {
+        "robot": "ロボットをつくる"
+      }
     },
     {
       "id": "LI",
@@ -2447,7 +2509,10 @@
       ],
       "manual": true,
       "manual_reason": "海外の会社で、日付の書き方が会社ごとに違うため、manual_dates.json に手で書く（2026-12-23 追加）",
-      "about": "中国のスマホ・家電の大手。電気自動車にも参入し、運転支援を自社で開発しています。"
+      "about": "中国のスマホ・家電の大手。電気自動車にも参入し、運転支援を自社で開発しています。",
+      "also": {
+        "robot": "ロボットをつくる"
+      }
     },
     {
       "id": "005380.KS",
@@ -2469,7 +2534,10 @@
       "manual": true,
       "manual_reason": "海外の会社で、日付の書き方が会社ごとに違うため、manual_dates.json に手で書く（2026-12-23 追加）",
       "backfill": false,
-      "about": "韓国の自動車最大手。傘下のモーショナルが米国で無人タクシーを手がけます。"
+      "about": "韓国の自動車最大手。傘下のモーショナルが米国で無人タクシーを手がけます。",
+      "also": {
+        "robot": "ロボットをつくる"
+      }
     },
     {
       "id": "MBG.DE",
@@ -2658,7 +2726,10 @@
       ],
       "manual": true,
       "manual_reason": "海外の会社で、日付の書き方が会社ごとに違うため、manual_dates.json に手で書く（2026-12-23 追加）",
-      "about": "アナログ半導体の世界大手。車載向けの比率が高く、レーダー用や運転支援用のチップも手がけます。"
+      "about": "アナログ半導体の世界大手。車載向けの比率が高く、レーダー用や運転支援用のチップも手がけます。",
+      "also": {
+        "robot": "ロボットの頭脳と目"
+      }
     },
     {
       "id": "STM",
@@ -2679,7 +2750,10 @@
       ],
       "manual": true,
       "manual_reason": "海外の会社で、日付の書き方が会社ごとに違うため、manual_dates.json に手で書く（2026-12-23 追加）",
-      "about": "欧州の半導体大手。車載マイコンと電力用半導体に強く、運転支援用のチップもつくります。"
+      "about": "欧州の半導体大手。車載マイコンと電力用半導体に強く、運転支援用のチップもつくります。",
+      "also": {
+        "robot": "ロボットの頭脳と目"
+      }
     },
     {
       "id": "ADI",
@@ -2700,7 +2774,10 @@
       ],
       "manual": true,
       "manual_reason": "海外の会社で、日付の書き方が会社ごとに違うため、manual_dates.json に手で書く（2026-12-23 追加）",
-      "about": "アナログ半導体の大手。車載カメラの映像を送るチップや、電池を見張るチップを手がけます。"
+      "about": "アナログ半導体の大手。車載カメラの映像を送るチップや、電池を見張るチップを手がけます。",
+      "also": {
+        "robot": "ロボットの頭脳と目"
+      }
     },
     {
       "id": "AMBA",
@@ -2721,7 +2798,10 @@
       ],
       "manual": true,
       "manual_reason": "海外の会社で、日付の書き方が会社ごとに違うため、manual_dates.json に手で書く（2026-12-23 追加）",
-      "about": "カメラの映像をその場で判断するAI半導体の会社。車載カメラや運転支援向けも手がけます。"
+      "about": "カメラの映像をその場で判断するAI半導体の会社。車載カメラや運転支援向けも手がけます。",
+      "also": {
+        "robot": "ロボットの頭脳と目"
+      }
     },
     {
       "id": "9660.HK",
@@ -2784,7 +2864,10 @@
       ],
       "manual": true,
       "manual_reason": "海外の会社で、日付の書き方が会社ごとに違うため、manual_dates.json に手で書く（2026-12-23 追加）",
-      "about": "米国のLiDAR大手。2023年に同業のベロダインと合併し、産業機械やロボット向けにも売っています。"
+      "about": "米国のLiDAR大手。2023年に同業のベロダインと合併し、産業機械やロボット向けにも売っています。",
+      "also": {
+        "robot": "ロボットの頭脳と目"
+      }
     },
     {
       "id": "2498.HK",
@@ -2805,7 +2888,10 @@
       ],
       "manual": true,
       "manual_reason": "海外の会社で、日付の書き方が会社ごとに違うため、manual_dates.json に手で書く（2026-12-23 追加）",
-      "about": "中国のLiDAR大手。車載向けに加えて、ロボット向けが伸びています。"
+      "about": "中国のLiDAR大手。車載向けに加えて、ロボット向けが伸びています。",
+      "also": {
+        "robot": "ロボットの頭脳と目"
+      }
     },
     {
       "id": "AEVA",
@@ -2869,7 +2955,10 @@
       "manual": true,
       "manual_reason": "海外の会社で、日付の書き方が会社ごとに違うため、manual_dates.json に手で書く（2026-12-23 追加）",
       "backfill": false,
-      "about": "韓国の電子部品大手。スマホのカメラが主力で、車載カメラやLiDARなど運転支援用のセンサーを広げています。"
+      "about": "韓国の電子部品大手。スマホのカメラが主力で、車載カメラやLiDARなど運転支援用のセンサーを広げています。",
+      "also": {
+        "robot": "ロボットの頭脳と目"
+      }
     },
     {
       "id": "002920.SZ",
@@ -2891,6 +2980,1292 @@
       "manual": true,
       "manual_reason": "海外の会社で、日付の書き方が会社ごとに違うため、manual_dates.json に手で書く（2026-12-23 追加）",
       "about": "中国の車載電子機器の大手。エヌビディアの半導体を使った運転支援用のコンピューターを手がけます。"
+    },
+    {
+      "id": "6954",
+      "name": "ファナック",
+      "name_en": "FANUC",
+      "market": "JP",
+      "role": "leader",
+      "industry": "robot",
+      "category": "ロボットをつくる",
+      "lang": "ja",
+      "tz": "Asia/Tokyo",
+      "ir_url": "https://www.fanuc.co.jp/ja/ir/",
+      "sources": [
+        {
+          "url": "https://www.fanuc.co.jp/ja/ir/"
+        }
+      ],
+      "manual": true,
+      "manual_reason": "IRページから決算日を機械で正しく読み取れないため、manual_dates.json に手で書く（2026-12-23 確認）",
+      "about": "産業用ロボットと、工作機械の頭脳にあたる数値制御装置の世界大手。エヌビディアやグーグルと組み、AIで動くロボットの開発を進めています。"
+    },
+    {
+      "id": "6506",
+      "name": "安川電機",
+      "name_en": "Yaskawa Electric",
+      "market": "JP",
+      "role": "leader",
+      "industry": "robot",
+      "category": "ロボットをつくる",
+      "lang": "ja",
+      "tz": "Asia/Tokyo",
+      "ir_url": "https://www.yaskawa.co.jp/ir/",
+      "sources": [
+        {
+          "url": "https://www.yaskawa.co.jp/ir/calendar"
+        }
+      ],
+      "about": "産業用ロボット「MOTOMAN」と、機械を動かすサーボモーターの大手。自分で判断して動く「MOTOMAN NEXT」を広げています。2月期決算なので、日本の機械株の先がけになります。"
+    },
+    {
+      "id": "7012",
+      "name": "川崎重工業",
+      "name_en": "Kawasaki Heavy Industries",
+      "market": "JP",
+      "role": "leader",
+      "industry": "robot",
+      "category": "ロボットをつくる",
+      "lang": "ja",
+      "tz": "Asia/Tokyo",
+      "usual_time": "11:30",
+      "ir_url": "https://www.khi.co.jp/ir/",
+      "sources": [
+        {
+          "url": "https://www.khi.co.jp/ir/calendar.html"
+        }
+      ],
+      "about": "航空機やバイク、発電設備まで手がける重工大手。産業用ロボットの老舗で、人型ロボット「Kaleido」や手術支援ロボットも開発しています。"
+    },
+    {
+      "id": "6474",
+      "name": "不二越",
+      "name_en": "Nachi-Fujikoshi",
+      "market": "JP",
+      "role": "leader",
+      "industry": "robot",
+      "category": "ロボットをつくる",
+      "lang": "ja",
+      "tz": "Asia/Tokyo",
+      "ir_url": "https://www.nachi-fujikoshi.co.jp/",
+      "sources": [
+        {
+          "url": "https://www.nachi-fujikoshi.co.jp/"
+        }
+      ],
+      "manual": true,
+      "manual_reason": "IRページから決算日を機械で正しく読み取れないため、manual_dates.json に手で書く（2026-12-23 確認）",
+      "backfill": false,
+      "about": "富山の機械メーカー。自動車工場などで使う産業用ロボットのほか、ベアリングや工具も自社で作っています。"
+    },
+    {
+      "id": "6622",
+      "name": "ダイヘン",
+      "name_en": "DAIHEN",
+      "market": "JP",
+      "role": "leader",
+      "industry": "robot",
+      "category": "ロボットをつくる",
+      "lang": "ja",
+      "tz": "Asia/Tokyo",
+      "ir_url": "https://www.daihen.co.jp/ir/",
+      "sources": [
+        {
+          "url": "https://www.daihen.co.jp/ir/library/calendar.html"
+        }
+      ],
+      "about": "変圧器などの電力機器と、溶接ロボットの大手。半導体工場でウエハーを運ぶロボットも手がけます。"
+    },
+    {
+      "id": "6724",
+      "name": "セイコーエプソン",
+      "name_en": "Seiko Epson",
+      "market": "JP",
+      "role": "leader",
+      "industry": "robot",
+      "category": "ロボットをつくる",
+      "lang": "ja",
+      "tz": "Asia/Tokyo",
+      "ir_url": "https://corporate.epson/ja/investors/",
+      "sources": [
+        {
+          "url": "https://corporate.epson/ja/investors/"
+        }
+      ],
+      "manual": true,
+      "manual_reason": "自動取得プログラムからのアクセスを会社のサイトが断っているため、manual_dates.json に手で書く（2026-12-23 確認）",
+      "about": "プリンターが主力。部品の組み立てに使う小型の産業用ロボット（スカラロボット）でも世界の大手です。"
+    },
+    {
+      "id": "7272",
+      "name": "ヤマハ発動機",
+      "name_en": "Yamaha Motor",
+      "market": "JP",
+      "role": "leader",
+      "industry": "robot",
+      "category": "ロボットをつくる",
+      "lang": "ja",
+      "tz": "Asia/Tokyo",
+      "usual_time": "13:00",
+      "ir_url": "https://global.yamaha-motor.com/jp/ir/",
+      "sources": [
+        {
+          "url": "https://global.yamaha-motor.com/jp/ir/event/calendar/"
+        }
+      ],
+      "about": "バイクと船のエンジンの大手。電子部品を基板に載せる装置や産業用ロボット、農薬をまく無人ヘリも手がけています。"
+    },
+    {
+      "id": "7779",
+      "name": "サイバーダイン",
+      "name_en": "CYBERDYNE",
+      "market": "JP",
+      "role": "leader",
+      "industry": "robot",
+      "category": "ロボットをつくる",
+      "lang": "ja",
+      "tz": "Asia/Tokyo",
+      "ir_url": "https://www.cyberdyne.jp/company/IR.html",
+      "sources": [
+        {
+          "url": "https://www.cyberdyne.jp/ir",
+          "render": true
+        }
+      ],
+      "about": "体に着けて動きを助ける装着型サイボーグ「HAL」の会社。医療や介護の現場で使われています。"
+    },
+    {
+      "id": "6645",
+      "name": "オムロン",
+      "name_en": "OMRON",
+      "market": "JP",
+      "role": "leader",
+      "industry": "robot",
+      "category": "工場・物流の自動化",
+      "lang": "ja",
+      "tz": "Asia/Tokyo",
+      "ir_url": "https://www.omron.com/jp/ja/ir/",
+      "sources": [
+        {
+          "url": "https://www.omron.com/jp/ja/ir/"
+        }
+      ],
+      "manual": true,
+      "manual_reason": "自動取得プログラムからのアクセスを会社のサイトが断っているため、manual_dates.json に手で書く（2026-12-23 確認）",
+      "about": "工場を動かす制御機器とセンサーの大手。協働ロボットや、荷物を運ぶ自動搬送ロボットも扱います。"
+    },
+    {
+      "id": "6273",
+      "name": "SMC",
+      "name_en": "SMC",
+      "market": "JP",
+      "role": "leader",
+      "industry": "robot",
+      "category": "工場・物流の自動化",
+      "lang": "ja",
+      "tz": "Asia/Tokyo",
+      "ir_url": "https://www.smcworld.com/ir/ja-jp/",
+      "sources": [
+        {
+          "url": "https://www.smcworld.com/ir/ja-jp/calendar.html"
+        }
+      ],
+      "about": "空気の力で機械を動かす空圧機器の世界最大手。ロボットの手先に付けるグリッパーも作っています。"
+    },
+    {
+      "id": "6383",
+      "name": "ダイフク",
+      "name_en": "Daifuku",
+      "market": "JP",
+      "role": "leader",
+      "industry": "robot",
+      "category": "工場・物流の自動化",
+      "lang": "ja",
+      "tz": "Asia/Tokyo",
+      "ir_url": "https://www.daifuku.com/jp/ir/",
+      "sources": [
+        {
+          "url": "https://www.daifuku.com/jp/ir/financials/calendar/"
+        }
+      ],
+      "about": "倉庫や工場、空港で物を運ぶ自動搬送システムの世界大手。半導体工場の中の搬送にも強みがあります。"
+    },
+    {
+      "id": "6134",
+      "name": "FUJI",
+      "name_en": "FUJI",
+      "market": "JP",
+      "role": "leader",
+      "industry": "robot",
+      "category": "工場・物流の自動化",
+      "lang": "ja",
+      "tz": "Asia/Tokyo",
+      "ir_url": "https://www.fuji.co.jp/ir/",
+      "sources": [
+        {
+          "url": "https://www.fuji.co.jp/ir/calendar.html"
+        }
+      ],
+      "about": "電子部品を基板に載せる実装装置の大手。介護の現場で人の立ち上がりを助けるロボットも作っています。"
+    },
+    {
+      "id": "6258",
+      "name": "平田機工",
+      "name_en": "Hirata",
+      "market": "JP",
+      "role": "leader",
+      "industry": "robot",
+      "category": "工場・物流の自動化",
+      "lang": "ja",
+      "tz": "Asia/Tokyo",
+      "ir_url": "https://www.hirata.co.jp/ir/",
+      "sources": [
+        {
+          "url": "https://www.hirata.co.jp/ir/schedule/"
+        }
+      ],
+      "about": "自動車や半導体の工場向けに、生産ラインを丸ごと設計して作る会社です。"
+    },
+    {
+      "id": "6407",
+      "name": "CKD",
+      "name_en": "CKD",
+      "market": "JP",
+      "role": "leader",
+      "industry": "robot",
+      "category": "工場・物流の自動化",
+      "lang": "ja",
+      "tz": "Asia/Tokyo",
+      "ir_url": "https://www.ckd.co.jp/company/ir/",
+      "sources": [
+        {
+          "url": "https://www.ckd.co.jp/ir/"
+        }
+      ],
+      "about": "空圧機器と自動化機械の大手。人の作業を助けるアシスト装置や、ロボット向けのハンドも扱います。"
+    },
+    {
+      "id": "6324",
+      "name": "ハーモニック・ドライブ・システムズ",
+      "name_en": "Harmonic Drive Systems",
+      "market": "JP",
+      "role": "leader",
+      "industry": "robot",
+      "category": "関節・部品",
+      "lang": "ja",
+      "tz": "Asia/Tokyo",
+      "ir_url": "https://www.hds.co.jp/ir/",
+      "sources": [
+        {
+          "url": "https://www.hds.co.jp/ir/"
+        }
+      ],
+      "manual": true,
+      "manual_reason": "IRページから決算日を機械で正しく読み取れないため、manual_dates.json に手で書く（2026-12-23 確認）",
+      "backfill": false,
+      "about": "ロボットの関節に使う、小さくて精密な減速機の代表的な会社。産業用や人型ロボットの需要を映しやすい銘柄として注目されます。"
+    },
+    {
+      "id": "6268",
+      "name": "ナブテスコ",
+      "name_en": "Nabtesco",
+      "market": "JP",
+      "role": "leader",
+      "industry": "robot",
+      "category": "関節・部品",
+      "lang": "ja",
+      "tz": "Asia/Tokyo",
+      "ir_url": "https://www.nabtesco.com/ir/",
+      "sources": [
+        {
+          "url": "https://www.nabtesco.com/ir/"
+        }
+      ],
+      "manual": true,
+      "manual_reason": "IRページから決算日を機械で正しく読み取れないため、manual_dates.json に手で書く（2026-12-23 確認）",
+      "backfill": false,
+      "about": "産業用ロボットの大きな関節に使う精密減速機の世界大手。鉄道のブレーキや自動ドアも手がけます。"
+    },
+    {
+      "id": "6302",
+      "name": "住友重機械工業",
+      "name_en": "Sumitomo Heavy Industries",
+      "market": "JP",
+      "role": "leader",
+      "industry": "robot",
+      "category": "関節・部品",
+      "lang": "ja",
+      "tz": "Asia/Tokyo",
+      "ir_url": "https://www.shi.co.jp/ir/",
+      "sources": [
+        {
+          "url": "https://www.shi.co.jp/ir/"
+        }
+      ],
+      "manual": true,
+      "manual_reason": "IRページから決算日を機械で正しく読み取れないため、manual_dates.json に手で書く（2026-12-23 確認）",
+      "about": "ロボットの関節にも使われる精密減速機や、プラスチックの成形機、建設機械などを作る総合機械メーカーです。"
+    },
+    {
+      "id": "6481",
+      "name": "THK",
+      "name_en": "THK",
+      "market": "JP",
+      "role": "leader",
+      "industry": "robot",
+      "category": "関節・部品",
+      "lang": "ja",
+      "tz": "Asia/Tokyo",
+      "ir_url": "https://www.thk.com/jp/ir/",
+      "sources": [
+        {
+          "url": "https://www.thk.com/jp/ja/",
+          "render": true
+        }
+      ],
+      "about": "機械をまっすぐ滑らかに動かす「直動案内」の世界大手。工場の自動化に欠かせない部品です。"
+    },
+    {
+      "id": "6479",
+      "name": "ミネベアミツミ",
+      "name_en": "MinebeaMitsumi",
+      "market": "JP",
+      "role": "leader",
+      "industry": "robot",
+      "category": "関節・部品",
+      "lang": "ja",
+      "tz": "Asia/Tokyo",
+      "ir_url": "https://www.minebeamitsumi.com/corp/investors/",
+      "sources": [
+        {
+          "url": "https://www.minebeamitsumi.com/investors/calendar/index.html"
+        }
+      ],
+      "about": "小さなベアリングの世界最大手。モーターやセンサーも作り、ロボットの手や関節向けの部品を広げています。"
+    },
+    {
+      "id": "6594",
+      "name": "ニデック",
+      "name_en": "NIDEC",
+      "market": "JP",
+      "role": "leader",
+      "industry": "robot",
+      "category": "関節・部品",
+      "lang": "ja",
+      "tz": "Asia/Tokyo",
+      "ir_url": "https://www.nidec.com/jp/ir/",
+      "sources": [
+        {
+          "url": "https://www.nidec.com/jp/ir/"
+        }
+      ],
+      "manual": true,
+      "manual_reason": "IRページから決算日を機械で正しく読み取れないため、manual_dates.json に手で書く（2026-12-23 確認）",
+      "backfill": false,
+      "about": "モーターの世界大手で、ロボット用の減速機も作ります。会計の問題で東証の「特別注意銘柄」に指定されていて、上場を続けられるかの審査が続いています。"
+    },
+    {
+      "id": "6471",
+      "name": "日本精工",
+      "name_en": "NSK",
+      "market": "JP",
+      "role": "leader",
+      "industry": "robot",
+      "category": "関節・部品",
+      "lang": "ja",
+      "tz": "Asia/Tokyo",
+      "ir_url": "https://www.nsk.com/jp-ja/investors/",
+      "sources": [
+        {
+          "url": "https://www.nsk.com/jp-ja/company/investors/ir-calendar/"
+        }
+      ],
+      "about": "ベアリングの国内最大手。ロボットの関節や直線の動きを支える部品も作ります。NTNと2027年に経営統合する予定です。"
+    },
+    {
+      "id": "6472",
+      "name": "NTN",
+      "name_en": "NTN",
+      "market": "JP",
+      "role": "leader",
+      "industry": "robot",
+      "category": "関節・部品",
+      "lang": "ja",
+      "tz": "Asia/Tokyo",
+      "ir_url": "https://www.ntn.co.jp/japan/investors/",
+      "sources": [
+        {
+          "url": "https://www.ntn.co.jp/japan/investors/"
+        }
+      ],
+      "manual": true,
+      "manual_reason": "自動取得プログラムからのアクセスを会社のサイトが断っているため、manual_dates.json に手で書く（2026-12-23 確認）",
+      "about": "ベアリングの大手。ロボットの手首の動きに使える部品も手がけます。日本精工と2027年に経営統合する予定です。"
+    },
+    {
+      "id": "6592",
+      "name": "マブチモーター",
+      "name_en": "Mabuchi Motor",
+      "market": "JP",
+      "role": "leader",
+      "industry": "robot",
+      "category": "関節・部品",
+      "lang": "ja",
+      "tz": "Asia/Tokyo",
+      "ir_url": "https://www.mabuchi-motor.co.jp/investor/",
+      "sources": [
+        {
+          "url": "https://www.mabuchi-motor.co.jp/investor/event/calendar/",
+          "render": true
+        }
+      ],
+      "about": "小型モーターの世界大手。自動車向けが主力で、ロボットや搬送台車向けのモーターを育てています。"
+    },
+    {
+      "id": "6770",
+      "name": "アルプスアルパイン",
+      "name_en": "Alps Alpine",
+      "market": "JP",
+      "role": "leader",
+      "industry": "robot",
+      "category": "関節・部品",
+      "lang": "ja",
+      "tz": "Asia/Tokyo",
+      "ir_url": "https://www.alpsalpine.com/j/ir/",
+      "sources": [
+        {
+          "url": "https://www.alpsalpine.com/j/ir/calendar.html",
+          "render": true
+        }
+      ],
+      "about": "スイッチやセンサーなどの電子部品大手。ロボットの手に触った感覚を持たせるセンサーを開発しています。"
+    },
+    {
+      "id": "6861",
+      "name": "キーエンス",
+      "name_en": "KEYENCE",
+      "market": "JP",
+      "role": "leader",
+      "industry": "robot",
+      "category": "ロボットの頭脳と目",
+      "lang": "ja",
+      "tz": "Asia/Tokyo",
+      "ir_url": "https://www.keyence.co.jp/company/ir/",
+      "sources": [
+        {
+          "url": "https://www.keyence.co.jp/investor/calender.jsp"
+        }
+      ],
+      "about": "工場向けのセンサーと画像認識の大手。ロボットの「目」になる3次元カメラも扱い、利益率の高さで知られます。"
+    },
+    {
+      "id": "4425",
+      "name": "Kudan",
+      "name_en": "Kudan",
+      "market": "JP",
+      "role": "leader",
+      "industry": "robot",
+      "category": "ロボットの頭脳と目",
+      "lang": "ja",
+      "tz": "Asia/Tokyo",
+      "ir_url": "https://www.kudan.io/jp/investors",
+      "sources": [
+        {
+          "url": "https://www.kudan.io/jp/ir/ir_library",
+          "render": true
+        }
+      ],
+      "about": "カメラなどの映像から自分の位置と周りの地図を同時に作る技術（SLAM）の会社。ロボットや自動搬送車の「目」のソフトを提供します。"
+    },
+    {
+      "id": "3741",
+      "name": "セック",
+      "name_en": "SEC",
+      "market": "JP",
+      "role": "leader",
+      "industry": "robot",
+      "category": "ロボットの頭脳と目",
+      "lang": "ja",
+      "tz": "Asia/Tokyo",
+      "ir_url": "https://www.sec.co.jp/ir/",
+      "sources": [
+        {
+          "url": "https://www.sec.co.jp/ir/"
+        }
+      ],
+      "manual": true,
+      "manual_reason": "IRページから決算日を機械で正しく読み取れないため、manual_dates.json に手で書く（2026-12-23 確認）",
+      "backfill": false,
+      "about": "リアルタイムで動くソフトの開発会社。宇宙や防衛のほか、ロボットを制御するソフトに強みがあります。"
+    },
+    {
+      "id": "6702",
+      "name": "富士通",
+      "name_en": "Fujitsu",
+      "market": "JP",
+      "role": "leader",
+      "industry": "robot",
+      "category": "ロボットの頭脳と目",
+      "lang": "ja",
+      "tz": "Asia/Tokyo",
+      "ir_url": "https://global.fujitsu/ja-jp/ir",
+      "sources": [
+        {
+          "url": "https://global.fujitsu/ja-jp/ir"
+        }
+      ],
+      "manual": true,
+      "manual_reason": "自動取得プログラムからのアクセスを会社のサイトが断っているため、manual_dates.json に手で書く（2026-12-23 確認）",
+      "about": "国内最大手のITサービス会社。ロボットとAIをつなぐ共通の制御基盤を、国内のロボット大手やエヌビディアと進めています。"
+    },
+    {
+      "id": "5574",
+      "name": "ABEJA",
+      "name_en": "ABEJA",
+      "market": "JP",
+      "role": "leader",
+      "industry": "robot",
+      "category": "ロボットの頭脳と目",
+      "lang": "ja",
+      "tz": "Asia/Tokyo",
+      "ir_url": "https://www.abejainc.com/ir",
+      "sources": [
+        {
+          "url": "https://www.abejainc.com/ir"
+        }
+      ],
+      "manual": true,
+      "manual_reason": "IRページから決算日を機械で正しく読み取れないため、manual_dates.json に手で書く（2026-12-23 確認）",
+      "about": "企業のAI導入を支える会社。ロボットを動かすAIモデルの開発にも取り組んでいます。"
+    },
+    {
+      "id": "AGLT",
+      "name": "アジリティ・ロボティクス",
+      "name_en": "Agility Robotics",
+      "market": "US",
+      "role": "leader",
+      "industry": "robot",
+      "category": "ロボットをつくる",
+      "lang": "en",
+      "tz": "America/New_York",
+      "usual_time": "16:05",
+      "ir_url": "https://www.agilityrobotics.com/",
+      "sources": [
+        {
+          "url": "https://www.agilityrobotics.com/"
+        }
+      ],
+      "manual": true,
+      "manual_reason": "海外の会社で、日付の書き方が会社ごとに違うため、manual_dates.json に手で書く（2026-12-23 確認）",
+      "about": "倉庫で箱を運ぶ人型ロボット「Digit」の会社。2026年11月に米ナスダックに上場しました。売上はまだ小さく、赤字が続いています。"
+    },
+    {
+      "id": "ISRG",
+      "name": "インテュイティブ・サージカル",
+      "name_en": "Intuitive Surgical",
+      "market": "US",
+      "role": "leader",
+      "industry": "robot",
+      "category": "ロボットをつくる",
+      "lang": "en",
+      "tz": "America/New_York",
+      "usual_time": "16:05",
+      "ir_url": "https://isrg.intuitive.com/",
+      "sources": [
+        {
+          "url": "https://isrg.intuitive.com/"
+        }
+      ],
+      "manual": true,
+      "manual_reason": "海外の会社で、日付の書き方が会社ごとに違うため、manual_dates.json に手で書く（2026-12-23 確認）",
+      "about": "手術支援ロボット「ダビンチ」の会社。世界の病院で使われ、手術のたびに売れる器具が収益を支えます。"
+    },
+    {
+      "id": "SERV",
+      "name": "サーブ・ロボティクス",
+      "name_en": "Serve Robotics",
+      "market": "US",
+      "role": "leader",
+      "industry": "robot",
+      "category": "ロボットをつくる",
+      "lang": "en",
+      "tz": "America/New_York",
+      "usual_time": "16:05",
+      "ir_url": "https://investors.serverobotics.com/",
+      "sources": [
+        {
+          "url": "https://investors.serverobotics.com/"
+        }
+      ],
+      "manual": true,
+      "manual_reason": "海外の会社で、日付の書き方が会社ごとに違うため、manual_dates.json に手で書く（2026-12-23 確認）",
+      "about": "歩道を走って料理を届ける配達ロボットの会社。ウーバーから独立しました。"
+    },
+    {
+      "id": "SYM",
+      "name": "シンボティック",
+      "name_en": "Symbotic",
+      "market": "US",
+      "role": "leader",
+      "industry": "robot",
+      "category": "工場・物流の自動化",
+      "lang": "en",
+      "tz": "America/New_York",
+      "usual_time": "16:05",
+      "ir_url": "https://ir.symbotic.com/",
+      "sources": [
+        {
+          "url": "https://ir.symbotic.com/"
+        }
+      ],
+      "manual": true,
+      "manual_reason": "海外の会社で、日付の書き方が会社ごとに違うため、manual_dates.json に手で書く（2026-12-23 確認）",
+      "about": "倉庫をロボットで自動化する会社。最大の顧客はウォルマートで、受注残の大きさが注目されます。"
+    },
+    {
+      "id": "ROK",
+      "name": "ロックウェル・オートメーション",
+      "name_en": "Rockwell Automation",
+      "market": "US",
+      "role": "leader",
+      "industry": "robot",
+      "category": "工場・物流の自動化",
+      "lang": "en",
+      "tz": "America/New_York",
+      "usual_time": "07:00",
+      "ir_url": "https://ir.rockwellautomation.com/",
+      "sources": [
+        {
+          "url": "https://ir.rockwellautomation.com/"
+        }
+      ],
+      "manual": true,
+      "manual_reason": "海外の会社で、日付の書き方が会社ごとに違うため、manual_dates.json に手で書く（2026-12-23 確認）",
+      "about": "米国の工場自動化の大手。工場の制御機器やソフトを手がけ、米国の設備投資の目安になります。"
+    },
+    {
+      "id": "ZBRA",
+      "name": "ゼブラ・テクノロジーズ",
+      "name_en": "Zebra Technologies",
+      "market": "US",
+      "role": "leader",
+      "industry": "robot",
+      "category": "工場・物流の自動化",
+      "lang": "en",
+      "tz": "America/New_York",
+      "usual_time": "06:30",
+      "ir_url": "https://investors.zebra.com/",
+      "sources": [
+        {
+          "url": "https://investors.zebra.com/"
+        }
+      ],
+      "manual": true,
+      "manual_reason": "海外の会社で、日付の書き方が会社ごとに違うため、manual_dates.json に手で書く（2026-12-23 確認）",
+      "about": "バーコード読み取り機の世界大手。倉庫や店の作業を、読み取りと画像認識で自動化します。"
+    },
+    {
+      "id": "DE",
+      "name": "ディア",
+      "name_en": "Deere",
+      "market": "US",
+      "role": "leader",
+      "industry": "robot",
+      "category": "工場・物流の自動化",
+      "lang": "en",
+      "tz": "America/New_York",
+      "usual_time": "07:00",
+      "ir_url": "https://investor.deere.com/",
+      "sources": [
+        {
+          "url": "https://investor.deere.com/"
+        }
+      ],
+      "manual": true,
+      "manual_reason": "海外の会社で、日付の書き方が会社ごとに違うため、manual_dates.json に手で書く（2026-12-23 確認）",
+      "about": "農業機械「ジョンディア」の世界最大手。無人で走るトラクターや、雑草だけを見分けて農薬をまく機械を広げています。"
+    },
+    {
+      "id": "TKR",
+      "name": "ティムケン",
+      "name_en": "Timken",
+      "market": "US",
+      "role": "leader",
+      "industry": "robot",
+      "category": "関節・部品",
+      "lang": "en",
+      "tz": "America/New_York",
+      "usual_time": "07:00",
+      "ir_url": "https://investors.timken.com/",
+      "sources": [
+        {
+          "url": "https://investors.timken.com/"
+        }
+      ],
+      "manual": true,
+      "manual_reason": "海外の会社で、日付の書き方が会社ごとに違うため、manual_dates.json に手で書く（2026-12-23 確認）",
+      "about": "ベアリングと動力伝達部品の米大手。ロボット向けの精密な減速機やベアリングも手がけます。"
+    },
+    {
+      "id": "NOVT",
+      "name": "ノバンタ",
+      "name_en": "Novanta",
+      "market": "US",
+      "role": "leader",
+      "industry": "robot",
+      "category": "関節・部品",
+      "lang": "en",
+      "tz": "America/New_York",
+      "usual_time": "07:00",
+      "ir_url": "https://investors.novanta.com/",
+      "sources": [
+        {
+          "url": "https://investors.novanta.com/"
+        }
+      ],
+      "manual": true,
+      "manual_reason": "海外の会社で、日付の書き方が会社ごとに違うため、manual_dates.json に手で書く（2026-12-23 確認）",
+      "about": "ロボットの関節や手術支援ロボットに使う、モーター・角度センサー・力のセンサーの会社です。"
+    },
+    {
+      "id": "MP",
+      "name": "MPマテリアルズ",
+      "name_en": "MP Materials",
+      "market": "US",
+      "role": "leader",
+      "industry": "robot",
+      "category": "関節・部品",
+      "lang": "en",
+      "tz": "America/New_York",
+      "usual_time": "16:05",
+      "ir_url": "https://investors.mpmaterials.com/",
+      "sources": [
+        {
+          "url": "https://investors.mpmaterials.com/"
+        }
+      ],
+      "manual": true,
+      "manual_reason": "海外の会社で、日付の書き方が会社ごとに違うため、manual_dates.json に手で書く（2026-12-23 確認）",
+      "about": "米国でレアアースを掘り、磁石まで作る会社。強力な磁石は、ロボットのモーターに欠かせません。"
+    },
+    {
+      "id": "CGNX",
+      "name": "コグネックス",
+      "name_en": "Cognex",
+      "market": "US",
+      "role": "leader",
+      "industry": "robot",
+      "category": "ロボットの頭脳と目",
+      "lang": "en",
+      "tz": "America/New_York",
+      "usual_time": "16:05",
+      "ir_url": "https://investor.cognex.com/",
+      "sources": [
+        {
+          "url": "https://investor.cognex.com/"
+        }
+      ],
+      "manual": true,
+      "manual_reason": "海外の会社で、日付の書き方が会社ごとに違うため、manual_dates.json に手で書く（2026-12-23 確認）",
+      "about": "工場や物流向けの画像認識の大手。機械の「目」として、部品の検査や荷物の読み取りに使われます。"
+    },
+    {
+      "id": "LSCC",
+      "name": "ラティス・セミコンダクター",
+      "name_en": "Lattice Semiconductor",
+      "market": "US",
+      "role": "leader",
+      "industry": "robot",
+      "category": "ロボットの頭脳と目",
+      "lang": "en",
+      "tz": "America/New_York",
+      "usual_time": "16:05",
+      "ir_url": "https://ir.latticesemi.com/",
+      "sources": [
+        {
+          "url": "https://ir.latticesemi.com/"
+        }
+      ],
+      "manual": true,
+      "manual_reason": "海外の会社で、日付の書き方が会社ごとに違うため、manual_dates.json に手で書く（2026-12-23 確認）",
+      "about": "消費電力の少ない、後から回路を書き換えられる半導体の会社。ロボットのセンサーやモーターのそばで使われます。"
+    },
+    {
+      "id": "9880.HK",
+      "name": "UBテック（優必選）",
+      "name_en": "UBTech Robotics",
+      "market": "INTL",
+      "role": "leader",
+      "industry": "robot",
+      "category": "ロボットをつくる",
+      "lang": "en",
+      "tz": "Asia/Hong_Kong",
+      "usual_time": "20:00",
+      "ir_url": "https://www.ubtrobot.com/en/",
+      "sources": [
+        {
+          "url": "https://www.ubtrobot.com/en/"
+        }
+      ],
+      "manual": true,
+      "manual_reason": "海外の会社で、日付の書き方が会社ごとに違うため、manual_dates.json に手で書く（2026-12-23 確認）",
+      "about": "中国の人型ロボット大手。工場で働く「Walker S」シリーズの出荷を増やしています。香港に上場しています。"
+    },
+    {
+      "id": "688836.SS",
+      "name": "ユニツリー（宇樹科技）",
+      "name_en": "Unitree Robotics",
+      "market": "INTL",
+      "role": "leader",
+      "industry": "robot",
+      "category": "ロボットをつくる",
+      "lang": "en",
+      "tz": "Asia/Shanghai",
+      "usual_time": "18:00",
+      "ir_url": "https://www.unitree.com/",
+      "sources": [
+        {
+          "url": "https://www.unitree.com/"
+        }
+      ],
+      "manual": true,
+      "manual_reason": "海外の会社で、日付の書き方が会社ごとに違うため、manual_dates.json に手で書く（2026-12-23 確認）",
+      "backfill": false,
+      "estimate": false,
+      "about": "四足歩行と人型ロボットで世界の先頭を走る中国の会社。2026年8月に上海の科創板に上場しました。"
+    },
+    {
+      "id": "2432.HK",
+      "name": "ドゥーボット（越疆科技）",
+      "name_en": "Dobot",
+      "market": "INTL",
+      "role": "leader",
+      "industry": "robot",
+      "category": "ロボットをつくる",
+      "lang": "en",
+      "tz": "Asia/Hong_Kong",
+      "usual_time": "20:00",
+      "ir_url": "https://www.dobot-robots.com/",
+      "sources": [
+        {
+          "url": "https://www.dobot-robots.com/"
+        }
+      ],
+      "manual": true,
+      "manual_reason": "海外の会社で、日付の書き方が会社ごとに違うため、manual_dates.json に手で書く（2026-12-23 確認）",
+      "about": "人のそばで働く協働ロボットの中国大手。人型ロボットにも参入しています。香港に上場しています。"
+    },
+    {
+      "id": "277810.KQ",
+      "name": "レインボー・ロボティクス",
+      "name_en": "Rainbow Robotics",
+      "market": "INTL",
+      "role": "leader",
+      "industry": "robot",
+      "category": "ロボットをつくる",
+      "lang": "en",
+      "tz": "Asia/Seoul",
+      "usual_time": "15:30",
+      "ir_url": "https://www.rainbow-robotics.com/en_main",
+      "sources": [
+        {
+          "url": "https://www.rainbow-robotics.com/en_main"
+        }
+      ],
+      "manual": true,
+      "manual_reason": "海外の会社で、日付の書き方が会社ごとに違うため、manual_dates.json に手で書く（2026-12-23 確認）",
+      "backfill": false,
+      "about": "韓国で最初の二足歩行ロボットを作った研究者らの会社。サムスン電子が筆頭株主で、協働ロボットや人型ロボットを手がけます。"
+    },
+    {
+      "id": "454910.KS",
+      "name": "斗山ロボティクス",
+      "name_en": "Doosan Robotics",
+      "market": "INTL",
+      "role": "leader",
+      "industry": "robot",
+      "category": "ロボットをつくる",
+      "lang": "en",
+      "tz": "Asia/Seoul",
+      "usual_time": "15:30",
+      "ir_url": "https://www.doosanrobotics.com/en",
+      "sources": [
+        {
+          "url": "https://www.doosanrobotics.com/en"
+        }
+      ],
+      "manual": true,
+      "manual_reason": "海外の会社で、日付の書き方が会社ごとに違うため、manual_dates.json に手で書く（2026-12-23 確認）",
+      "backfill": false,
+      "about": "韓国の協働ロボット最大手。人のそばで働くロボットアームを欧米にも売っています。"
+    },
+    {
+      "id": "0300.HK",
+      "name": "美的集団",
+      "name_en": "Midea Group",
+      "market": "INTL",
+      "role": "leader",
+      "industry": "robot",
+      "category": "ロボットをつくる",
+      "lang": "en",
+      "tz": "Asia/Hong_Kong",
+      "usual_time": "20:00",
+      "ir_url": "https://www.midea.com/global",
+      "sources": [
+        {
+          "url": "https://www.midea.com/global"
+        }
+      ],
+      "manual": true,
+      "manual_reason": "海外の会社で、日付の書き方が会社ごとに違うため、manual_dates.json に手で書く（2026-12-23 確認）",
+      "backfill": false,
+      "about": "中国の家電最大手。ドイツの産業用ロボット大手KUKA（クーカ）を子会社に持ち、人型ロボットも開発しています。"
+    },
+    {
+      "id": "002747.SZ",
+      "name": "エスタン（埃斯頓）",
+      "name_en": "Estun Automation",
+      "market": "INTL",
+      "role": "leader",
+      "industry": "robot",
+      "category": "ロボットをつくる",
+      "lang": "en",
+      "tz": "Asia/Shanghai",
+      "usual_time": "20:00",
+      "ir_url": "https://www.estun.com/",
+      "sources": [
+        {
+          "url": "https://www.estun.com/"
+        }
+      ],
+      "manual": true,
+      "manual_reason": "海外の会社で、日付の書き方が会社ごとに違うため、manual_dates.json に手で書く（2026-12-23 確認）",
+      "late_days": 100,
+      "about": "中国の産業用ロボット大手。中国市場で日本や欧州のメーカーと競います。"
+    },
+    {
+      "id": "ABB",
+      "name": "ABB",
+      "name_en": "ABB",
+      "market": "INTL",
+      "role": "leader",
+      "industry": "robot",
+      "category": "ロボットをつくる",
+      "lang": "en",
+      "tz": "Europe/Zurich",
+      "usual_time": "07:00",
+      "ir_url": "https://global.abb/group/en/investors",
+      "quote": "ABBN.SW",
+      "sources": [
+        {
+          "url": "https://global.abb/group/en/investors"
+        }
+      ],
+      "manual": true,
+      "manual_reason": "海外の会社で、日付の書き方が会社ごとに違うため、manual_dates.json に手で書く（2026-12-23 確認）",
+      "about": "スイスの電機大手で、産業用ロボットの世界4強の一角。ロボット事業はソフトバンクグループへの売却を決めましたが、2026年11月に中国当局が中国分の買収を禁じ、手続きが続いています。"
+    },
+    {
+      "id": "SIE.DE",
+      "name": "シーメンス",
+      "name_en": "Siemens",
+      "market": "INTL",
+      "role": "leader",
+      "industry": "robot",
+      "category": "工場・物流の自動化",
+      "lang": "en",
+      "tz": "Europe/Berlin",
+      "usual_time": "07:00",
+      "ir_url": "https://www.siemens.com/global/en/company/investor-relations.html",
+      "sources": [
+        {
+          "url": "https://www.siemens.com/global/en/company/investor-relations.html"
+        }
+      ],
+      "manual": true,
+      "manual_reason": "海外の会社で、日付の書き方が会社ごとに違うため、manual_dates.json に手で書く（2026-12-23 確認）",
+      "about": "ドイツの産業機器最大手。工場の制御と、仮想空間で工場やロボットを試すソフトに強みがあります。"
+    },
+    {
+      "id": "KGX.DE",
+      "name": "キオン",
+      "name_en": "KION Group",
+      "market": "INTL",
+      "role": "leader",
+      "industry": "robot",
+      "category": "工場・物流の自動化",
+      "lang": "en",
+      "tz": "Europe/Berlin",
+      "usual_time": "07:00",
+      "ir_url": "https://www.kiongroup.com/en/Investor-Relations/",
+      "sources": [
+        {
+          "url": "https://www.kiongroup.com/en/Investor-Relations/"
+        }
+      ],
+      "manual": true,
+      "manual_reason": "海外の会社で、日付の書き方が会社ごとに違うため、manual_dates.json に手で書く（2026-12-23 確認）",
+      "about": "フォークリフトと倉庫自動化のドイツ大手。エヌビディアと組み、倉庫をAIで動かす仕組みを開発しています。"
+    },
+    {
+      "id": "AUTO.OL",
+      "name": "オートストア",
+      "name_en": "AutoStore",
+      "market": "INTL",
+      "role": "leader",
+      "industry": "robot",
+      "category": "工場・物流の自動化",
+      "lang": "en",
+      "tz": "Europe/Oslo",
+      "usual_time": "07:00",
+      "ir_url": "https://www.autostoresystem.com/investors",
+      "sources": [
+        {
+          "url": "https://www.autostoresystem.com/investors"
+        }
+      ],
+      "manual": true,
+      "manual_reason": "海外の会社で、日付の書き方が会社ごとに違うため、manual_dates.json に手で書く（2026-12-23 確認）",
+      "about": "格子状の棚の上をロボットが走る、立体倉庫の会社。ノルウェーのオスロに上場しています。"
+    },
+    {
+      "id": "2590.HK",
+      "name": "ギークプラス（極智嘉）",
+      "name_en": "Geek+",
+      "market": "INTL",
+      "role": "leader",
+      "industry": "robot",
+      "category": "工場・物流の自動化",
+      "lang": "en",
+      "tz": "Asia/Hong_Kong",
+      "usual_time": "20:00",
+      "ir_url": "https://www.geekplus.com/",
+      "sources": [
+        {
+          "url": "https://www.geekplus.com/"
+        }
+      ],
+      "manual": true,
+      "manual_reason": "海外の会社で、日付の書き方が会社ごとに違うため、manual_dates.json に手で書く（2026-12-23 確認）",
+      "about": "倉庫で棚や箱を運ぶ搬送ロボットの世界大手。日本の物流倉庫にも入っています。香港に上場しています。"
+    },
+    {
+      "id": "300124.SZ",
+      "name": "イノバンス（匯川技術）",
+      "name_en": "Inovance Technology",
+      "market": "INTL",
+      "role": "leader",
+      "industry": "robot",
+      "category": "工場・物流の自動化",
+      "lang": "en",
+      "tz": "Asia/Shanghai",
+      "usual_time": "20:00",
+      "ir_url": "https://www.inovance.com/global",
+      "sources": [
+        {
+          "url": "https://www.inovance.com/global"
+        }
+      ],
+      "manual": true,
+      "manual_reason": "海外の会社で、日付の書き方が会社ごとに違うため、manual_dates.json に手で書く（2026-12-23 確認）",
+      "late_days": 100,
+      "about": "中国の工場自動化の最大手。サーボモーターや制御装置、産業用ロボットを作ります。"
+    },
+    {
+      "id": "SHA0.DE",
+      "name": "シェフラー",
+      "name_en": "Schaeffler",
+      "market": "INTL",
+      "role": "leader",
+      "industry": "robot",
+      "category": "関節・部品",
+      "lang": "en",
+      "tz": "Europe/Berlin",
+      "usual_time": "07:00",
+      "ir_url": "https://www.schaeffler.com/en/investor-relations/",
+      "sources": [
+        {
+          "url": "https://www.schaeffler.com/en/investor-relations/"
+        }
+      ],
+      "manual": true,
+      "manual_reason": "海外の会社で、日付の書き方が会社ごとに違うため、manual_dates.json に手で書く（2026-12-23 確認）",
+      "about": "ドイツのベアリング・自動車部品大手。人型ロボットの関節を動かす部品の受注を増やしています。"
+    },
+    {
+      "id": "002050.SZ",
+      "name": "三花智控",
+      "name_en": "Sanhua Intelligent Controls",
+      "market": "INTL",
+      "role": "leader",
+      "industry": "robot",
+      "category": "関節・部品",
+      "lang": "en",
+      "tz": "Asia/Shanghai",
+      "usual_time": "20:00",
+      "ir_url": "https://www.sanhuagroup.com/en/",
+      "sources": [
+        {
+          "url": "https://www.sanhuagroup.com/en/"
+        }
+      ],
+      "manual": true,
+      "manual_reason": "海外の会社で、日付の書き方が会社ごとに違うため、manual_dates.json に手で書く（2026-12-23 確認）",
+      "late_days": 100,
+      "about": "冷却部品の世界大手。人型ロボットの関節を動かす部品（アクチュエーター）の有力な作り手とみられています。"
+    },
+    {
+      "id": "601689.SS",
+      "name": "拓普集団",
+      "name_en": "Tuopu Group",
+      "market": "INTL",
+      "role": "leader",
+      "industry": "robot",
+      "category": "関節・部品",
+      "lang": "en",
+      "tz": "Asia/Shanghai",
+      "usual_time": "20:00",
+      "ir_url": "https://www.tuopu.com/en/",
+      "sources": [
+        {
+          "url": "https://www.tuopu.com/en/"
+        }
+      ],
+      "manual": true,
+      "manual_reason": "海外の会社で、日付の書き方が会社ごとに違うため、manual_dates.json に手で書く（2026-12-23 確認）",
+      "late_days": 100,
+      "about": "中国の自動車部品大手。車で培った技術で、人型ロボットの関節部品に力を入れています。"
+    },
+    {
+      "id": "688017.SS",
+      "name": "緑的諧波（リーダードライブ）",
+      "name_en": "Leader Harmonious Drive",
+      "market": "INTL",
+      "role": "leader",
+      "industry": "robot",
+      "category": "関節・部品",
+      "lang": "en",
+      "tz": "Asia/Shanghai",
+      "usual_time": "20:00",
+      "ir_url": "https://www.leaderdrive.com/",
+      "sources": [
+        {
+          "url": "https://www.leaderdrive.com/"
+        }
+      ],
+      "manual": true,
+      "manual_reason": "海外の会社で、日付の書き方が会社ごとに違うため、manual_dates.json に手で書く（2026-12-23 確認）",
+      "late_days": 100,
+      "about": "ロボットの関節に使う精密減速機の中国大手。日本のハーモニック・ドライブ・システムズと競います。"
+    },
+    {
+      "id": "003021.SZ",
+      "name": "兆威機電",
+      "name_en": "Zhaowei Machinery & Electronics",
+      "market": "INTL",
+      "role": "leader",
+      "industry": "robot",
+      "category": "関節・部品",
+      "lang": "en",
+      "tz": "Asia/Shanghai",
+      "usual_time": "20:00",
+      "ir_url": "https://www.szzhaowei.net/",
+      "sources": [
+        {
+          "url": "https://www.szzhaowei.net/"
+        }
+      ],
+      "manual": true,
+      "manual_reason": "海外の会社で、日付の書き方が会社ごとに違うため、manual_dates.json に手で書く（2026-12-23 確認）",
+      "late_days": 100,
+      "about": "小さなモーターと歯車を組み合わせた部品の会社。人型ロボットの指を動かす部品を作ります。"
+    },
+    {
+      "id": "108490.KQ",
+      "name": "ロボティズ",
+      "name_en": "ROBOTIS",
+      "market": "INTL",
+      "role": "leader",
+      "industry": "robot",
+      "category": "関節・部品",
+      "lang": "en",
+      "tz": "Asia/Seoul",
+      "usual_time": "15:30",
+      "ir_url": "https://en.robotis.com/",
+      "sources": [
+        {
+          "url": "https://en.robotis.com/"
+        }
+      ],
+      "manual": true,
+      "manual_reason": "海外の会社で、日付の書き方が会社ごとに違うため、manual_dates.json に手で書く（2026-12-23 確認）",
+      "backfill": false,
+      "about": "ロボットの関節に使うモーター一体型の部品「ダイナミクセル」で知られる韓国の会社。世界の研究用ロボットに使われています。"
+    },
+    {
+      "id": "2049.TW",
+      "name": "ハイウィン（上銀科技）",
+      "name_en": "HIWIN Technologies",
+      "market": "INTL",
+      "role": "leader",
+      "industry": "robot",
+      "category": "関節・部品",
+      "lang": "en",
+      "tz": "Asia/Taipei",
+      "usual_time": "14:30",
+      "ir_url": "https://www.hiwin.tw/",
+      "sources": [
+        {
+          "url": "https://www.hiwin.tw/"
+        }
+      ],
+      "manual": true,
+      "manual_reason": "海外の会社で、日付の書き方が会社ごとに違うため、manual_dates.json に手で書く（2026-12-23 確認）",
+      "about": "台湾の直動部品の大手。ボールねじや直動案内、産業用ロボットを作り、THKなどと競います。"
+    },
+    {
+      "id": "HEXA-B.ST",
+      "name": "ヘキサゴン",
+      "name_en": "Hexagon",
+      "market": "INTL",
+      "role": "leader",
+      "industry": "robot",
+      "category": "ロボットの頭脳と目",
+      "lang": "en",
+      "tz": "Europe/Stockholm",
+      "usual_time": "08:00",
+      "ir_url": "https://hexagon.com/company/investors",
+      "sources": [
+        {
+          "url": "https://hexagon.com/company/investors"
+        }
+      ],
+      "manual": true,
+      "manual_reason": "海外の会社で、日付の書き方が会社ごとに違うため、manual_dates.json に手で書く（2026-12-23 確認）",
+      "about": "精密な測定機とセンサーのスウェーデン大手。その技術を使った人型ロボット「AEON」を開発しています。"
+    },
+    {
+      "id": "066570.KS",
+      "name": "LGエレクトロニクス",
+      "name_en": "LG Electronics",
+      "market": "INTL",
+      "role": "leader",
+      "industry": "robot",
+      "category": "ロボットをつくる",
+      "lang": "en",
+      "tz": "Asia/Seoul",
+      "usual_time": "15:30",
+      "ir_url": "https://www.lg.com/global/investor-relations/",
+      "sources": [
+        {
+          "url": "https://www.lg.com/global/investor-relations/"
+        }
+      ],
+      "manual": true,
+      "manual_reason": "海外の会社で、日付の書き方が会社ごとに違うため、manual_dates.json に手で書く（2026-12-23 確認）",
+      "backfill": false,
+      "about": "韓国の家電大手。家事をするロボット「CLOiD」を発表し、ロボットの関節部品にも参入しています。"
     }
   ]
 }

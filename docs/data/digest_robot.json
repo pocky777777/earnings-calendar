@@ -1,0 +1,30 @@
+{
+ "updated_at": "2026-12-23T03:40:00Z",
+ "points": [
+  {
+   "title": "川崎重工と鴻海グループ、台湾にAIロボットの合弁会社",
+   "body": "川崎重工業と、鴻海の子会社パンインターナショナルが22日、台湾にAIロボットの合弁会社をつくる覚書を結んだと発表しました。鴻海側が51%を持ちます。まず半人型（セミヒューマノイド）のロボットを標準品として用意し、工場と病院に売る計画です。出資額や始める時期は明かしていません。",
+   "companies": [
+    "7012",
+    "2317.TW"
+   ],
+   "links": [
+    {
+     "source": "Focus Taiwan",
+     "url": "https://focustaiwan.tw/sci-tech/202612220021"
+    }
+   ]
+  },
+  {
+   "title": "フィギュアAI、400台の人型ロボットに食器入れを練習させる",
+   "body": "米国のフィギュアAIは、倉庫に集めた400台の人型ロボットに、食洗機へ食器を入れる作業を繰り返させています。5分ごとに全台の経験を1か所に集めて学ばせるしくみです。記事は、まだどのロボットも上手にはできていないと伝えています。",
+   "companies": [],
+   "links": [
+    {
+     "source": "TechRadar",
+     "url": "https://www.techradar.com/science/robotics/figure-ai-has-400-robots-loading-dishwashers-and-none-of-them-are-doing-it-well-yet"
+    }
+   ]
+  }
+ ]
+}

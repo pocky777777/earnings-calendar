@@ -44,13 +44,14 @@ def test_every_section_can_switch_industry():
 
     from scraper.pages import INDUSTRY_NAV, SITE, page_shell
     assert [(i["id"], i["name"]) for i in CFG["industries"]] == [(k, v["name"]) for k, v in INDUSTRY_NAV.items()]
-    for a, b, depth in [("analysis.html", "car-analysis.html", ""), ("news.html", "car-news.html", ""), ("week.html", "car-week.html", ""),
-                        ("ranking.html", "car-ranking.html", ""), ("c/", "c/car.html", "../")]:
-        for path, ind in ((a, "chip"), (b, "car")):
+    ids = list(INDUSTRY_NAV)
+    for page, depth in [("analysis.html", ""), ("news.html", ""), ("week.html", ""), ("ranking.html", ""), ("c/", "../")]:
+        pages = {i: page if i == "chip" else f"c/{i}.html" if page == "c/" else f"{i}-{page}" for i in ids}
+        for ind, path in pages.items():
             h = page_shell("題", "説明", SITE + path, "", depth=depth, industry=ind)
             sw = h[h.index('<nav class="industries"'):h.index("</header>")]
             root = depth or "./"
-            assert re.findall(r'href="([^"]+)"', sw) == [root + a, root + b]
+            assert re.findall(r'href="([^"]+)"', sw) == [root + pages[i] for i in ids]
             assert re.search(r'aria-current="true">([^<]+)<', sw)[1] == INDUSTRY_NAV[ind]["name"]
     h = page_shell("題", "説明", SITE + "c/TSLA.html", "", industry="car")
     assert 'href="../car.html#month"' in h and 'href="../car-week.html"' in h
@@ -65,6 +66,24 @@ def test_car_news_rules():
     assert got and got["topic"] == "無人タクシー・バス"
     assert pick("トヨタ自動車、新型SUVを来春に発売すると発表") is None
     assert pick("Tesla robotaxi crash prompts NHTSA investigation", "en")["topic"] == "規制・安全"
+
+
+def test_robot_news_rules():
+    from scraper.news import Rules, load_config
+    r = Rules(load_config(), "robot")
+    pick = lambda t, lang="ja": r.pick(lang, "nikkei.com" if lang == "ja" else "reuters.com", "https://example.com/a", t)
+    got = pick("川崎重工と鴻海、フィジカルAIで合弁設立へ 工場や病院に導入")
+    assert got and got["topic"] == "工場・物流" and "7012" in got["companies"]
+    assert pick("ロボット掃除機がセールで半額、人気の5機種") is None
+    assert pick("Unitree humanoid robots head to factories", "en")["topic"] == "人型ロボット"
+    assert pick("High school students win robotics competition", "en") is None
+
+
+def test_companies_without_estimate_stay_undecided():
+    """estimate: false の会社（上場したばかりなど）には、推定の決算日を出さない。"""
+    data = json.loads((DOCS / "data" / "earnings.json").read_text(encoding="utf-8"))
+    off = {c["id"] for c in CFG["companies"] if c.get("estimate") is False}
+    assert off and not [e for e in data["events"] if e["company"] in off and e["status"] == "estimated"]
 
 
 def test_every_industry_has_the_same_depth():

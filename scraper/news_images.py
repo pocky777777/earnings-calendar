@@ -79,6 +79,17 @@ INDUSTRY_TABLES = {
         (r"運転支援|手放し|ADAS|hands-free|driver assist", "car_inside car_road car_ev"),
         (r"電気自動車|充電|(?<![A-Za-z])EVs?(?![A-Za-z])", "car_charge car_ev"),
     ]], {}, "car_road car_lidar1 car_inside car_robotaxi car_ecu1".split()),
+    "robot": ([(re.compile(p, re.I), v.split()) for p, v in [
+        (r"株(?!式会社)|決算|ETF|投資家|stocks?\b|shares|investors|earnings", "chart1 chart2 newyork coins"),
+        (r"提訴|訴訟|法案|規制|lawsuit|probe|\bbills?\b|sanction|\bban\b|export", "gavel capitol port"),
+        (r"手術|医療|病院|surg|medical|hospital", "robot_surgery"),
+        (r"ロボット犬|四足|robot dog|quadruped|Boston Dynamics|ボストン・?ダイナミクス|\bSpot\b", "robot_dog3 robot_dog2 robot_dog4 robot_dog1"),
+        (r"人型|ヒューマノイド|人間型|二足|humanoid|Optimus|オプティマス|Figure AI|Unitree|ユニツリー", "robot_human2 robot_human1 robot_android robot_dog3"),
+        (r"物流|倉庫|搬送|配送|warehouse|logistic|Symbotic|Amazon", "robot_agv2 robot_agv1 robot_agv3 robot_port"),
+        (r"減速機|モーター|部品|軸受|電池|actuator|motor|bearing|batter|supply chain|modules", "robot_bearing robot_servo robot_arm3"),
+        (r"半導体|チップ|\bchips?\b|semiconductor|エヌビディア|Nvidia", "die1 board1 robot_arm1"),
+        (r"工場|製造|産業用|協働|factory|factories|manufactur|industrial|ファナック|安川|川崎重工|Fanuc|Yaskawa|Kawasaki", "robot_line robot_arm2 robot_arm1 robot_arm3"),
+    ]], {}, "robot_arm1 robot_agv2 robot_human1 robot_line robot_dog2 robot_servo".split()),
 }
 
 
