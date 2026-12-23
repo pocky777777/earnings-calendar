@@ -87,6 +87,19 @@
         "無人機・防衛テック",
         "エンジン・部品・素材"
       ]
+    },
+    {
+      "id": "energy",
+      "name": "電力・エネルギー",
+      "page": "energy.html",
+      "label": "電力・エネルギー関連",
+      "categories": [
+        "電力・ガス会社",
+        "原子力・核融合",
+        "発電・送電の設備",
+        "再エネ・蓄電池",
+        "石油・天然ガス・燃料"
+      ]
     }
   ],
   "companies": [
@@ -497,7 +510,10 @@
           "render": true
         }
       ],
-      "about": "データセンターの電源と冷却装置の大手。AIサーバーの発熱が増えるほど、液冷などの需要が伸びます。"
+      "about": "データセンターの電源と冷却装置の大手。AIサーバーの発熱が増えるほど、液冷などの需要が伸びます。",
+      "also": {
+        "energy": "発電・送電の設備"
+      }
     },
     {
       "id": "SKHY",
@@ -848,7 +864,10 @@
         }
       ],
       "quote": "SU.PA",
-      "about": "フランスの電気設備の大手。データセンターの配電と冷却の設備を手がけます。"
+      "about": "フランスの電気設備の大手。データセンターの配電と冷却の設備を手がけます。",
+      "also": {
+        "energy": "発電・送電の設備"
+      }
     },
     {
       "id": "8035",
@@ -1086,7 +1105,10 @@
           "render": true
         }
       ],
-      "about": "光ファイバーとケーブルの大手。米国のデータセンター向けの需要で業績が大きく伸びました。"
+      "about": "光ファイバーとケーブルの大手。米国のデータセンター向けの需要で業績が大きく伸びました。",
+      "also": {
+        "energy": "原子力・核融合"
+      }
     },
     {
       "id": "5801",
@@ -1104,7 +1126,10 @@
           "url": "https://www.furukawaelectric.com/ir/stock/event.html"
         }
       ],
-      "about": "光ファイバーと電線の大手。データセンター向けの光部品も手がけます。"
+      "about": "光ファイバーと電線の大手。データセンター向けの光部品も手がけます。",
+      "also": {
+        "energy": "原子力・核融合"
+      }
     },
     {
       "id": "5802",
@@ -1123,7 +1148,8 @@
       ],
       "about": "電線の国内最大手。光ファイバーや自動車向けのワイヤーハーネスも作っています。信号の情報を車に送る設備や道路のセンサーなど、自動運転を支える交通のシステムも手がけます。",
       "also": {
-        "car": "センサー・部品"
+        "car": "センサー・部品",
+        "energy": "発電・送電の設備"
       }
     },
     {
@@ -1199,7 +1225,8 @@
       ],
       "about": "電力の送電・変電設備とITの大手。データセンターの電力インフラの需要を受けます。",
       "also": {
-        "robot": "工場・物流の自動化"
+        "robot": "工場・物流の自動化",
+        "energy": "発電・送電の設備"
       }
     },
     {
@@ -1378,7 +1405,10 @@
           "url": "https://www.swcc.co.jp/jpn/ir/meeting/calendar.html"
         }
       ],
-      "about": "電線の大手（旧昭和電線）。データセンター向けの電力ケーブルの需要を受けます。"
+      "about": "電線の大手（旧昭和電線）。データセンター向けの電力ケーブルの需要を受けます。",
+      "also": {
+        "energy": "発電・送電の設備"
+      }
     },
     {
       "id": "6503",
@@ -1399,7 +1429,8 @@
       "also": {
         "car": "センサー・部品",
         "robot": "ロボットをつくる",
-        "space": "衛星・宇宙データ"
+        "space": "衛星・宇宙データ",
+        "energy": "発電・送電の設備"
       }
     },
     {
@@ -1417,7 +1448,10 @@
           "url": "https://www.fujielectric.co.jp/ir/other/index12.html"
         }
       ],
-      "about": "パワー半導体と電源装置の会社。データセンターの電源設備の需要を受けます。"
+      "about": "パワー半導体と電源装置の会社。データセンターの電源設備の需要を受けます。",
+      "also": {
+        "energy": "発電・送電の設備"
+      }
     },
     {
       "id": "3778",
@@ -1530,7 +1564,10 @@
           "style": "calendar",
           "next_only": true
         }
-      ]
+      ],
+      "also": {
+        "energy": "発電・送電の設備"
+      }
     },
     {
       "id": "7741",
@@ -1663,7 +1700,8 @@
       "manual_reason": "会社のサイトが自動取得を断っているか、予定のページから決算日を機械で読めないため、Yahoo Finance の確定日と、週2回の確認（manual_dates.json）で補う（2026-12-23 確認）",
       "about": "電気自動車の大手。無人タクシー（ロボタクシー）と自動運転ソフトの進み具合が、決算のたびに注目されます。",
       "also": {
-        "robot": "ロボットをつくる"
+        "robot": "ロボットをつくる",
+        "energy": "再エネ・蓄電池"
       }
     },
     {
@@ -2509,7 +2547,10 @@
       ],
       "manual": true,
       "manual_reason": "会社のサイトが自動取得を断っているか、予定のページから決算日を機械で読めないため、Yahoo Finance の確定日と、週2回の確認（manual_dates.json）で補う（2026-12-23 確認）",
-      "about": "中国の電気自動車の最大手。運転支援「天神之眼」を安い車種にも広げています。"
+      "about": "中国の電気自動車の最大手。運転支援「天神之眼」を安い車種にも広げています。",
+      "also": {
+        "energy": "再エネ・蓄電池"
+      }
     },
     {
       "id": "XPEV",
@@ -3125,7 +3166,8 @@
       ],
       "about": "航空機やバイク、発電設備まで手がける重工大手。産業用ロボットの老舗で、人型ロボット「Kaleido」や手術支援ロボットも開発しています。",
       "also": {
-        "space": "防衛の大手"
+        "space": "防衛の大手",
+        "energy": "発電・送電の設備"
       }
     },
     {
@@ -3165,7 +3207,10 @@
           "url": "https://www.daihen.co.jp/ir/library/calendar.html"
         }
       ],
-      "about": "変圧器などの電力機器と、溶接ロボットの大手。半導体工場でウエハーを運ぶロボットも手がけます。"
+      "about": "変圧器などの電力機器と、溶接ロボットの大手。半導体工場でウエハーを運ぶロボットも手がけます。",
+      "also": {
+        "energy": "発電・送電の設備"
+      }
     },
     {
       "id": "6724",
@@ -4068,7 +4113,10 @@
       ],
       "manual": true,
       "manual_reason": "会社のサイトが自動取得を断っているか、予定のページから決算日を機械で読めないため、Yahoo Finance の確定日と、週2回の確認（manual_dates.json）で補う（2026-12-23 確認）",
-      "about": "スイスの電機大手で、産業用ロボットの世界4強の一角。ロボット事業はソフトバンクグループへの売却を決めましたが、2026年11月に中国当局が中国分の買収を禁じ、手続きが続いています。"
+      "about": "スイスの電機大手で、産業用ロボットの世界4強の一角。ロボット事業はソフトバンクグループへの売却を決めましたが、2026年11月に中国当局が中国分の買収を禁じ、手続きが続いています。",
+      "also": {
+        "energy": "発電・送電の設備"
+      }
     },
     {
       "id": "SIE.DE",
@@ -4089,7 +4137,10 @@
       ],
       "manual": true,
       "manual_reason": "会社のサイトが自動取得を断っているか、予定のページから決算日を機械で読めないため、Yahoo Finance の確定日と、週2回の確認（manual_dates.json）で補う（2026-12-23 確認）",
-      "about": "ドイツの産業機器最大手。工場の制御と、仮想空間で工場やロボットを試すソフトに強みがあります。"
+      "about": "ドイツの産業機器最大手。工場の制御と、仮想空間で工場やロボットを試すソフトに強みがあります。",
+      "also": {
+        "energy": "発電・送電の設備"
+      }
     },
     {
       "id": "KGX.DE",
@@ -9000,7 +9051,10 @@
       ],
       "manual": true,
       "manual_reason": "会社のサイトが自動取得を断っているか、予定のページから決算日を機械で読めないため、Yahoo Finance の確定日と、週2回の確認（manual_dates.json）で補う（2026-12-23 確認）",
-      "about": "日本最大の防衛会社で、国の基幹ロケット「H3」も作ります。戦闘機、潜水艦、ミサイルに加えて、発電用のガスタービンも大きな柱です。"
+      "about": "日本最大の防衛会社で、国の基幹ロケット「H3」も作ります。戦闘機、潜水艦、ミサイルに加えて、発電用のガスタービンも大きな柱です。",
+      "also": {
+        "energy": "発電・送電の設備"
+      }
     },
     {
       "id": "6701",
@@ -9598,7 +9652,10 @@
       ],
       "manual": true,
       "manual_reason": "会社のサイトが自動取得を断っているか、予定のページから決算日を機械で読めないため、Yahoo Finance の確定日と、週2回の確認（manual_dates.json）で補う（2026-12-23 確認）",
-      "about": "大型旅客機と戦闘機のエンジンの英国大手。小型の原子炉（SMR）も開発しています。車のロールス・ロイスとは別の会社です。"
+      "about": "大型旅客機と戦闘機のエンジンの英国大手。小型の原子炉（SMR）も開発しています。車のロールス・ロイスとは別の会社です。",
+      "also": {
+        "energy": "原子力・核融合"
+      }
     },
     {
       "id": "SAF.PA",
@@ -9639,7 +9696,10 @@
           "next_only": true
         }
       ],
-      "about": "航空機エンジンの部品と整備が柱。傘下のIHIエアロスペースが固体燃料ロケット「イプシロンS」を作り、民間ロケット「カイロス」にも出資しています。"
+      "about": "航空機エンジンの部品と整備が柱。傘下のIHIエアロスペースが固体燃料ロケット「イプシロンS」を作り、民間ロケット「カイロス」にも出資しています。",
+      "also": {
+        "energy": "発電・送電の設備"
+      }
     },
     {
       "id": "5631",
@@ -9658,7 +9718,10 @@
           "next_only": true
         }
       ],
-      "about": "戦車や護衛艦の大砲を作る会社。電磁力で弾を飛ばすレールガンの研究や、発電用の大型部品も手がけます。"
+      "about": "戦車や護衛艦の大砲を作る会社。電磁力で弾を飛ばすレールガンの研究や、発電用の大型部品も手がけます。",
+      "also": {
+        "energy": "原子力・核融合"
+      }
     },
     {
       "id": "7224",
@@ -9795,7 +9858,10 @@
           "next_only": true
         }
       ],
-      "about": "電池の大手。H3ロケットや人工衛星、自衛隊の潜水艦に載るリチウムイオン電池を作っています。"
+      "about": "電池の大手。H3ロケットや人工衛星、自衛隊の潜水艦に載るリチウムイオン電池を作っています。",
+      "also": {
+        "energy": "再エネ・蓄電池"
+      }
     },
     {
       "id": "5726",
@@ -9836,7 +9902,2274 @@
       ],
       "manual": true,
       "manual_reason": "会社のサイトが自動取得を断っているか、予定のページから決算日を機械で読めないため、Yahoo Finance の確定日と、週2回の確認（manual_dates.json）で補う（2026-12-23 確認）",
-      "about": "光を測るセンサーの世界大手。宇宙の観測装置や、衛星の光センサーに使われています。"
+      "about": "光を測るセンサーの世界大手。宇宙の観測装置や、衛星の光センサーに使われています。",
+      "also": {
+        "energy": "原子力・核融合"
+      }
+    },
+    {
+      "id": "9501",
+      "name": "東京電力ホールディングス",
+      "name_en": "Tokyo Electric Power (TEPCO)",
+      "market": "JP",
+      "role": "leader",
+      "industry": "energy",
+      "category": "電力・ガス会社",
+      "lang": "ja",
+      "tz": "Asia/Tokyo",
+      "ir_url": "https://www.tepco.co.jp/about/ir/",
+      "sources": [
+        {
+          "url": "https://www.tepco.co.jp/about/ir/"
+        }
+      ],
+      "manual": true,
+      "manual_reason": "会社のサイトが自動取得を断っているか、予定のページから決算日を機械で読めないため、Yahoo Finance の確定日と、週2回の確認（manual_dates.json）で補う（2026-12-23 確認）",
+      "about": "首都圏に電気を届ける国内最大の電力会社。福島第一原発の廃炉と賠償を抱えながら、柏崎刈羽原発の再稼働を進めています。データセンターの新設が集まる地域でもあります。"
+    },
+    {
+      "id": "9502",
+      "name": "中部電力",
+      "name_en": "Chubu Electric Power",
+      "market": "JP",
+      "role": "leader",
+      "industry": "energy",
+      "category": "電力・ガス会社",
+      "lang": "ja",
+      "tz": "Asia/Tokyo",
+      "ir_url": "https://www.chuden.co.jp/ir/",
+      "sources": [
+        {
+          "url": "https://www.chuden.co.jp/ir/"
+        }
+      ],
+      "manual": true,
+      "manual_reason": "会社のサイトが自動取得を断っているか、予定のページから決算日を機械で読めないため、Yahoo Finance の確定日と、週2回の確認（manual_dates.json）で補う（2026-12-23 確認）",
+      "about": "愛知など中部地方の電力会社。燃料の調達と火力発電は、東京電力と折半で作ったJERAが担います。浜岡原発は審査のデータ不正が見つかり、再稼働の見通しが立っていません。"
+    },
+    {
+      "id": "9503",
+      "name": "関西電力",
+      "name_en": "Kansai Electric Power (KEPCO)",
+      "market": "JP",
+      "role": "leader",
+      "industry": "energy",
+      "category": "電力・ガス会社",
+      "lang": "ja",
+      "tz": "Asia/Tokyo",
+      "ir_url": "https://www.kepco.co.jp/ir/",
+      "sources": [
+        {
+          "url": "https://www.kepco.co.jp/ir/"
+        }
+      ],
+      "manual": true,
+      "manual_reason": "会社のサイトが自動取得を断っているか、予定のページから決算日を機械で読めないため、Yahoo Finance の確定日と、週2回の確認（manual_dates.json）で補う（2026-12-23 確認）",
+      "about": "関西の電力会社。国内で最も多い7基の原発を動かしていて、燃料費の影響を受けにくいのが強みです。"
+    },
+    {
+      "id": "9504",
+      "name": "中国電力",
+      "name_en": "Chugoku Electric Power",
+      "market": "JP",
+      "role": "leader",
+      "industry": "energy",
+      "category": "電力・ガス会社",
+      "lang": "ja",
+      "tz": "Asia/Tokyo",
+      "ir_url": "https://www.energia.co.jp/ir/",
+      "sources": [
+        {
+          "url": "https://www.energia.co.jp/ir/"
+        }
+      ],
+      "manual": true,
+      "manual_reason": "会社のサイトが自動取得を断っているか、予定のページから決算日を機械で読めないため、Yahoo Finance の確定日と、週2回の確認（manual_dates.json）で補う（2026-12-23 確認）",
+      "about": "広島など中国地方の電力会社。2024年12月に島根原発2号機を再稼働しました。"
+    },
+    {
+      "id": "9505",
+      "name": "北陸電力",
+      "name_en": "Hokuriku Electric Power",
+      "market": "JP",
+      "role": "leader",
+      "industry": "energy",
+      "category": "電力・ガス会社",
+      "lang": "ja",
+      "tz": "Asia/Tokyo",
+      "ir_url": "https://www.rikuden.co.jp/ir/",
+      "sources": [
+        {
+          "url": "https://www.rikuden.co.jp/ir/"
+        }
+      ],
+      "manual": true,
+      "manual_reason": "会社のサイトが自動取得を断っているか、予定のページから決算日を機械で読めないため、Yahoo Finance の確定日と、週2回の確認（manual_dates.json）で補う（2026-12-23 確認）",
+      "about": "富山・石川・福井の電力会社。水力発電の割合が高く、志賀原発は止まったままです。"
+    },
+    {
+      "id": "9506",
+      "name": "東北電力",
+      "name_en": "Tohoku Electric Power",
+      "market": "JP",
+      "role": "leader",
+      "industry": "energy",
+      "category": "電力・ガス会社",
+      "lang": "ja",
+      "tz": "Asia/Tokyo",
+      "ir_url": "https://www.tohoku-epco.co.jp/ir/",
+      "sources": [
+        {
+          "url": "https://www.tohoku-epco.co.jp/ir/"
+        }
+      ],
+      "manual": true,
+      "manual_reason": "会社のサイトが自動取得を断っているか、予定のページから決算日を機械で読めないため、Yahoo Finance の確定日と、週2回の確認（manual_dates.json）で補う（2026-12-23 確認）",
+      "about": "東北と新潟の電力会社。2024年に女川原発2号機を再稼働しました。"
+    },
+    {
+      "id": "9507",
+      "name": "四国電力",
+      "name_en": "Shikoku Electric Power",
+      "market": "JP",
+      "role": "leader",
+      "industry": "energy",
+      "category": "電力・ガス会社",
+      "lang": "ja",
+      "tz": "Asia/Tokyo",
+      "ir_url": "https://www.yonden.co.jp/corporate/ir/",
+      "sources": [
+        {
+          "url": "https://www.yonden.co.jp/corporate/ir/",
+          "next_only": true
+        }
+      ],
+      "usual_time": "14:00",
+      "about": "四国の電力会社。伊方原発3号機を動かしています。原発の定期検査の時期で利益が動きます。"
+    },
+    {
+      "id": "642A",
+      "name": "キューデンホールディングス（九州電力）",
+      "name_en": "Kyushu Electric Power",
+      "market": "JP",
+      "role": "leader",
+      "industry": "energy",
+      "category": "電力・ガス会社",
+      "lang": "ja",
+      "tz": "Asia/Tokyo",
+      "ir_url": "https://www.kyudenhd.co.jp/press.html",
+      "sources": [
+        {
+          "url": "https://www.kyudenhd.co.jp/press.html"
+        }
+      ],
+      "manual": true,
+      "manual_reason": "会社のサイトが自動取得を断っているか、予定のページから決算日を機械で読めないため、Yahoo Finance の確定日と、週2回の確認（manual_dates.json）で補う（2026-12-23 確認）",
+      "backfill": false,
+      "usual_time": "15:30",
+      "about": "九州の電力会社。4基の原発を動かし、電気料金の安さから半導体工場やデータセンターの進出が続いています。2026年10月に持ち株会社に移りました。"
+    },
+    {
+      "id": "9509",
+      "name": "北海道電力",
+      "name_en": "Hokkaido Electric Power",
+      "market": "JP",
+      "role": "leader",
+      "industry": "energy",
+      "category": "電力・ガス会社",
+      "lang": "ja",
+      "tz": "Asia/Tokyo",
+      "ir_url": "https://www.hepco.co.jp/corporate/ir/",
+      "sources": [
+        {
+          "url": "https://www.hepco.co.jp/corporate/ir/"
+        }
+      ],
+      "manual": true,
+      "manual_reason": "会社のサイトが自動取得を断っているか、予定のページから決算日を機械で読めないため、Yahoo Finance の確定日と、週2回の確認（manual_dates.json）で補う（2026-12-23 確認）",
+      "about": "北海道の電力会社。ラピダスの半導体工場やデータセンターで需要が増える見込みです。泊原発3号機の再稼働をめざしています。"
+    },
+    {
+      "id": "9511",
+      "name": "沖縄電力",
+      "name_en": "Okinawa Electric Power",
+      "market": "JP",
+      "role": "leader",
+      "industry": "energy",
+      "category": "電力・ガス会社",
+      "lang": "ja",
+      "tz": "Asia/Tokyo",
+      "ir_url": "https://www.okiden.co.jp/ir/",
+      "sources": [
+        {
+          "url": "https://www.okiden.co.jp/ir/"
+        }
+      ],
+      "manual": true,
+      "manual_reason": "会社のサイトが自動取得を断っているか、予定のページから決算日を機械で読めないため、Yahoo Finance の確定日と、週2回の確認（manual_dates.json）で補う（2026-12-23 確認）",
+      "about": "沖縄の電力会社。原発がなく火力が中心なので、燃料の値段が業績に響きやすい会社です。"
+    },
+    {
+      "id": "9513",
+      "name": "J-POWER（電源開発）",
+      "name_en": "J-POWER",
+      "market": "JP",
+      "role": "leader",
+      "industry": "energy",
+      "category": "電力・ガス会社",
+      "lang": "ja",
+      "tz": "Asia/Tokyo",
+      "ir_url": "https://www.jpower.co.jp/ir/",
+      "sources": [
+        {
+          "url": "https://www.jpower.co.jp/ir/"
+        }
+      ],
+      "manual": true,
+      "manual_reason": "会社のサイトが自動取得を断っているか、予定のページから決算日を機械で読めないため、Yahoo Finance の確定日と、週2回の確認（manual_dates.json）で補う（2026-12-23 確認）",
+      "about": "電力会社に電気を売る卸の大手。水力と石炭火力、風力を持ち、青森で大間原発を建設しています。"
+    },
+    {
+      "id": "9531",
+      "name": "東京ガス",
+      "name_en": "Tokyo Gas",
+      "market": "JP",
+      "role": "leader",
+      "industry": "energy",
+      "category": "電力・ガス会社",
+      "lang": "ja",
+      "tz": "Asia/Tokyo",
+      "ir_url": "https://www.tokyo-gas.co.jp/IR/",
+      "sources": [
+        {
+          "url": "https://www.tokyo-gas.co.jp/IR/"
+        }
+      ],
+      "manual": true,
+      "manual_reason": "会社のサイトが自動取得を断っているか、予定のページから決算日を機械で読めないため、Yahoo Finance の確定日と、週2回の確認（manual_dates.json）で補う（2026-12-23 確認）",
+      "usual_time": "14:15",
+      "about": "国内最大の都市ガス会社。電気の販売でも大手で、米国ではシェールガスの開発も手がけます。"
+    },
+    {
+      "id": "9532",
+      "name": "大阪ガス",
+      "name_en": "Osaka Gas",
+      "market": "JP",
+      "role": "leader",
+      "industry": "energy",
+      "category": "電力・ガス会社",
+      "lang": "ja",
+      "tz": "Asia/Tokyo",
+      "ir_url": "https://www.osakagas.co.jp/company/ir/",
+      "sources": [
+        {
+          "url": "https://www.osakagas.co.jp/company/ir/"
+        }
+      ],
+      "manual": true,
+      "manual_reason": "会社のサイトが自動取得を断っているか、予定のページから決算日を機械で読めないため、Yahoo Finance の確定日と、週2回の確認（manual_dates.json）で補う（2026-12-23 確認）",
+      "about": "関西の都市ガス会社。Daigasグループとして、発電や米国のガス事業も広げています。"
+    },
+    {
+      "id": "9533",
+      "name": "東邦ガス",
+      "name_en": "Toho Gas",
+      "market": "JP",
+      "role": "leader",
+      "industry": "energy",
+      "category": "電力・ガス会社",
+      "lang": "ja",
+      "tz": "Asia/Tokyo",
+      "ir_url": "https://www.tohogas.co.jp/corporate/ir/",
+      "sources": [
+        {
+          "url": "https://www.tohogas.co.jp/corporate/ir/"
+        }
+      ],
+      "manual": true,
+      "manual_reason": "会社のサイトが自動取得を断っているか、予定のページから決算日を機械で読めないため、Yahoo Finance の確定日と、週2回の確認（manual_dates.json）で補う（2026-12-23 確認）",
+      "usual_time": "11:40",
+      "about": "名古屋を中心とする都市ガス会社。自動車など製造業の工場向けの販売が多いのが特徴です。"
+    },
+    {
+      "id": "NEE",
+      "name": "ネクステラ・エナジー",
+      "name_en": "NextEra Energy",
+      "market": "US",
+      "role": "leader",
+      "industry": "energy",
+      "category": "電力・ガス会社",
+      "lang": "en",
+      "tz": "America/New_York",
+      "usual_time": "07:30",
+      "ir_url": "https://www.investor.nexteraenergy.com/",
+      "sources": [
+        {
+          "url": "https://www.investor.nexteraenergy.com/"
+        }
+      ],
+      "manual": true,
+      "manual_reason": "会社のサイトが自動取得を断っているか、予定のページから決算日を機械で読めないため、Yahoo Finance の確定日と、週2回の確認（manual_dates.json）で補う（2026-12-23 確認）",
+      "about": "米国最大級の電力会社。フロリダの電力会社と、風力・太陽光・蓄電池の開発が2本柱です。同じ電力大手のドミニオンとの合併を進めています。"
+    },
+    {
+      "id": "SO",
+      "name": "サザン・カンパニー",
+      "name_en": "Southern Company",
+      "market": "US",
+      "role": "leader",
+      "industry": "energy",
+      "category": "電力・ガス会社",
+      "lang": "en",
+      "tz": "America/New_York",
+      "usual_time": "07:30",
+      "ir_url": "https://investor.southerncompany.com/events-and-presentations/default.aspx",
+      "sources": [
+        {
+          "url": "https://investor.southerncompany.com/events-and-presentations/default.aspx"
+        }
+      ],
+      "manual": true,
+      "manual_reason": "会社のサイトが自動取得を断っているか、予定のページから決算日を機械で読めないため、Yahoo Finance の確定日と、週2回の確認（manual_dates.json）で補う（2026-12-23 確認）",
+      "about": "米南部の電力大手。ジョージア州で新しい原発（ボーグル3・4号機）を完成させ、データセンターの需要も集まっています。"
+    },
+    {
+      "id": "DUK",
+      "name": "デューク・エナジー",
+      "name_en": "Duke Energy",
+      "market": "US",
+      "role": "leader",
+      "industry": "energy",
+      "category": "電力・ガス会社",
+      "lang": "en",
+      "tz": "America/New_York",
+      "usual_time": "07:00",
+      "ir_url": "https://investors.duke-energy.com/events-and-presentations/default.aspx",
+      "sources": [
+        {
+          "url": "https://investors.duke-energy.com/events-and-presentations/default.aspx"
+        }
+      ],
+      "manual": true,
+      "manual_reason": "会社のサイトが自動取得を断っているか、予定のページから決算日を機械で読めないため、Yahoo Finance の確定日と、週2回の確認（manual_dates.json）で補う（2026-12-23 確認）",
+      "about": "米南東部と中西部の電力大手。原発とガス火力を持ち、データセンター向けの供給の契約を増やしています。"
+    },
+    {
+      "id": "AEP",
+      "name": "アメリカン・エレクトリック・パワー",
+      "name_en": "American Electric Power",
+      "market": "US",
+      "role": "leader",
+      "industry": "energy",
+      "category": "電力・ガス会社",
+      "lang": "en",
+      "tz": "America/New_York",
+      "usual_time": "07:00",
+      "ir_url": "https://www.aep.com/investors/events",
+      "sources": [
+        {
+          "url": "https://www.aep.com/investors/events"
+        }
+      ],
+      "manual": true,
+      "manual_reason": "会社のサイトが自動取得を断っているか、予定のページから決算日を機械で読めないため、Yahoo Finance の確定日と、週2回の確認（manual_dates.json）で補う（2026-12-23 確認）",
+      "about": "米国で最大級の送電網を持つ電力会社。オハイオやテキサスでデータセンターの接続の申し込みが増えています。"
+    },
+    {
+      "id": "D",
+      "name": "ドミニオン・エナジー",
+      "name_en": "Dominion Energy",
+      "market": "US",
+      "role": "leader",
+      "industry": "energy",
+      "category": "電力・ガス会社",
+      "lang": "en",
+      "tz": "America/New_York",
+      "usual_time": "07:30",
+      "ir_url": "https://investors.dominionenergy.com/events-and-presentations/default.aspx",
+      "sources": [
+        {
+          "url": "https://investors.dominionenergy.com/events-and-presentations/default.aspx"
+        }
+      ],
+      "manual": true,
+      "manual_reason": "会社のサイトが自動取得を断っているか、予定のページから決算日を機械で読めないため、Yahoo Finance の確定日と、週2回の確認（manual_dates.json）で補う（2026-12-23 確認）",
+      "about": "世界最大のデータセンター集積地、バージニア州北部に電気を届ける電力会社。ネクステラとの合併を進めています。"
+    },
+    {
+      "id": "EXC",
+      "name": "エクセロン",
+      "name_en": "Exelon",
+      "market": "US",
+      "role": "leader",
+      "industry": "energy",
+      "category": "電力・ガス会社",
+      "lang": "en",
+      "tz": "America/New_York",
+      "usual_time": "07:00",
+      "ir_url": "https://investors.exeloncorp.com/events-and-presentations",
+      "sources": [
+        {
+          "url": "https://investors.exeloncorp.com/events-and-presentations"
+        }
+      ],
+      "manual": true,
+      "manual_reason": "会社のサイトが自動取得を断っているか、予定のページから決算日を機械で読めないため、Yahoo Finance の確定日と、週2回の確認（manual_dates.json）で補う（2026-12-23 確認）",
+      "about": "シカゴやフィラデルフィアなどに電気を届ける、送配電が専門の大手。発電はコンステレーションに分けました。"
+    },
+    {
+      "id": "ETR",
+      "name": "エンタジー",
+      "name_en": "Entergy",
+      "market": "US",
+      "role": "leader",
+      "industry": "energy",
+      "category": "電力・ガス会社",
+      "lang": "en",
+      "tz": "America/New_York",
+      "usual_time": "06:30",
+      "ir_url": "https://www.entergy.com/investors/events",
+      "sources": [
+        {
+          "url": "https://www.entergy.com/investors/events"
+        }
+      ],
+      "manual": true,
+      "manual_reason": "会社のサイトが自動取得を断っているか、予定のページから決算日を機械で読めないため、Yahoo Finance の確定日と、週2回の確認（manual_dates.json）で補う（2026-12-23 確認）",
+      "about": "米南部の電力会社。ルイジアナ州でメタの巨大データセンター向けにガス火力を建てています。"
+    },
+    {
+      "id": "CEG",
+      "name": "コンステレーション・エナジー",
+      "name_en": "Constellation Energy",
+      "market": "US",
+      "role": "leader",
+      "industry": "energy",
+      "category": "電力・ガス会社",
+      "lang": "en",
+      "tz": "America/New_York",
+      "usual_time": "07:00",
+      "ir_url": "https://investors.constellationenergy.com/events-and-presentations",
+      "sources": [
+        {
+          "url": "https://investors.constellationenergy.com/events-and-presentations"
+        }
+      ],
+      "manual": true,
+      "manual_reason": "会社のサイトが自動取得を断っているか、予定のページから決算日を機械で読めないため、Yahoo Finance の確定日と、週2回の確認（manual_dates.json）で補う（2026-12-23 確認）",
+      "about": "米国最大の原発の運営会社。マイクロソフトやメタなどに原発の電気を長期で売る契約を結び、AIと電力のつながりを代表する銘柄です。"
+    },
+    {
+      "id": "VST",
+      "name": "ビストラ",
+      "name_en": "Vistra",
+      "market": "US",
+      "role": "leader",
+      "industry": "energy",
+      "category": "電力・ガス会社",
+      "lang": "en",
+      "tz": "America/New_York",
+      "usual_time": "07:00",
+      "ir_url": "https://investor.vistracorp.com/events",
+      "sources": [
+        {
+          "url": "https://investor.vistracorp.com/events"
+        }
+      ],
+      "manual": true,
+      "manual_reason": "会社のサイトが自動取得を断っているか、予定のページから決算日を機械で読めないため、Yahoo Finance の確定日と、週2回の確認（manual_dates.json）で補う（2026-12-23 確認）",
+      "about": "テキサスを中心とする発電と電力小売りの大手。原発とガス火力を持ち、電気の値上がりが利益につながりやすい会社です。"
+    },
+    {
+      "id": "NRG",
+      "name": "NRGエナジー",
+      "name_en": "NRG Energy",
+      "market": "US",
+      "role": "leader",
+      "industry": "energy",
+      "category": "電力・ガス会社",
+      "lang": "en",
+      "tz": "America/New_York",
+      "usual_time": "07:00",
+      "ir_url": "https://investors.nrg.com/events-and-presentations",
+      "sources": [
+        {
+          "url": "https://investors.nrg.com/events-and-presentations"
+        }
+      ],
+      "manual": true,
+      "manual_reason": "会社のサイトが自動取得を断っているか、予定のページから決算日を機械で読めないため、Yahoo Finance の確定日と、週2回の確認（manual_dates.json）で補う（2026-12-23 確認）",
+      "about": "米国の発電と電力小売りの大手。家庭向けの販売が強く、データセンター向けのガス火力も計画しています。"
+    },
+    {
+      "id": "TLN",
+      "name": "タレン・エナジー",
+      "name_en": "Talen Energy",
+      "market": "US",
+      "role": "leader",
+      "industry": "energy",
+      "category": "電力・ガス会社",
+      "lang": "en",
+      "tz": "America/New_York",
+      "usual_time": "07:00",
+      "ir_url": "https://ir.talenenergy.com/news-events/events",
+      "sources": [
+        {
+          "url": "https://ir.talenenergy.com/news-events/events"
+        }
+      ],
+      "manual": true,
+      "manual_reason": "会社のサイトが自動取得を断っているか、予定のページから決算日を機械で読めないため、Yahoo Finance の確定日と、週2回の確認（manual_dates.json）で補う（2026-12-23 確認）",
+      "about": "ペンシルベニア州の原発を持つ発電会社。隣に建つアマゾンのデータセンターに電気を売ります。"
+    },
+    {
+      "id": "015760.KS",
+      "name": "韓国電力公社（KEPCO）",
+      "name_en": "Korea Electric Power",
+      "market": "INTL",
+      "role": "leader",
+      "industry": "energy",
+      "category": "電力・ガス会社",
+      "lang": "en",
+      "tz": "Asia/Seoul",
+      "usual_time": "16:00",
+      "ir_url": "https://home.kepco.co.kr/kepco/EN/main.do",
+      "sources": [
+        {
+          "url": "https://home.kepco.co.kr/kepco/EN/main.do"
+        }
+      ],
+      "manual": true,
+      "manual_reason": "会社のサイトが自動取得を断っているか、予定のページから決算日を機械で読めないため、Yahoo Finance の確定日と、週2回の確認（manual_dates.json）で補う（2026-12-23 確認）",
+      "backfill": false,
+      "about": "韓国の電力をほぼ一手に担う公営企業。子会社が原発の輸出も手がけます。燃料の値段と電気料金の改定で利益が大きく動きます。"
+    },
+    {
+      "id": "IBE.MC",
+      "name": "イベルドローラ",
+      "name_en": "Iberdrola",
+      "market": "INTL",
+      "role": "leader",
+      "industry": "energy",
+      "category": "電力・ガス会社",
+      "lang": "en",
+      "tz": "Europe/Madrid",
+      "usual_time": "08:00",
+      "ir_url": "https://www.iberdrola.com/shareholders-investors",
+      "sources": [
+        {
+          "url": "https://www.iberdrola.com/shareholders-investors"
+        }
+      ],
+      "manual": true,
+      "manual_reason": "会社のサイトが自動取得を断っているか、予定のページから決算日を機械で読めないため、Yahoo Finance の確定日と、週2回の確認（manual_dates.json）で補う（2026-12-23 確認）",
+      "about": "スペインの電力大手。風力発電の世界大手で、英国や米国の送電網への投資を増やしています。"
+    },
+    {
+      "id": "ENEL.MI",
+      "name": "エネル",
+      "name_en": "Enel",
+      "market": "INTL",
+      "role": "leader",
+      "industry": "energy",
+      "category": "電力・ガス会社",
+      "lang": "en",
+      "tz": "Europe/Rome",
+      "usual_time": "18:00",
+      "ir_url": "https://www.enel.com/investors/financial-calendar",
+      "sources": [
+        {
+          "url": "https://www.enel.com/investors/financial-calendar"
+        }
+      ],
+      "manual": true,
+      "manual_reason": "会社のサイトが自動取得を断っているか、予定のページから決算日を機械で読めないため、Yahoo Finance の確定日と、週2回の確認（manual_dates.json）で補う（2026-12-23 確認）",
+      "about": "イタリアの電力大手。欧州と中南米で発電と送配電を手がけます。"
+    },
+    {
+      "id": "EOAN.DE",
+      "name": "エーオン",
+      "name_en": "E.ON",
+      "market": "INTL",
+      "role": "leader",
+      "industry": "energy",
+      "category": "電力・ガス会社",
+      "lang": "en",
+      "tz": "Europe/Berlin",
+      "usual_time": "07:00",
+      "ir_url": "https://www.eon.com/en/investor-relations/financial-calendar.html",
+      "sources": [
+        {
+          "url": "https://www.eon.com/en/investor-relations/financial-calendar.html"
+        }
+      ],
+      "manual": true,
+      "manual_reason": "会社のサイトが自動取得を断っているか、予定のページから決算日を機械で読めないため、Yahoo Finance の確定日と、週2回の確認（manual_dates.json）で補う（2026-12-23 確認）",
+      "about": "ドイツの送配電の大手。欧州の送電網への投資が利益の柱です。"
+    },
+    {
+      "id": "RWE.DE",
+      "name": "RWE",
+      "name_en": "RWE",
+      "market": "INTL",
+      "role": "leader",
+      "industry": "energy",
+      "category": "電力・ガス会社",
+      "lang": "en",
+      "tz": "Europe/Berlin",
+      "usual_time": "07:00",
+      "ir_url": "https://www.rwe.com/en/investor-relations/financial-calendar-and-publications/financial-calendar/",
+      "sources": [
+        {
+          "url": "https://www.rwe.com/en/investor-relations/financial-calendar-and-publications/financial-calendar/"
+        }
+      ],
+      "manual": true,
+      "manual_reason": "会社のサイトが自動取得を断っているか、予定のページから決算日を機械で読めないため、Yahoo Finance の確定日と、週2回の確認（manual_dates.json）で補う（2026-12-23 確認）",
+      "about": "ドイツの発電大手。洋上風力や蓄電池、ガス火力を欧州と米国で広げています。"
+    },
+    {
+      "id": "ENGI.PA",
+      "name": "エンジー",
+      "name_en": "Engie",
+      "market": "INTL",
+      "role": "leader",
+      "industry": "energy",
+      "category": "電力・ガス会社",
+      "lang": "en",
+      "tz": "Europe/Paris",
+      "usual_time": "07:00",
+      "ir_url": "https://www.engie.com/en/finance/financial-agenda",
+      "sources": [
+        {
+          "url": "https://www.engie.com/en/finance/financial-agenda"
+        }
+      ],
+      "manual": true,
+      "manual_reason": "会社のサイトが自動取得を断っているか、予定のページから決算日を機械で読めないため、Yahoo Finance の確定日と、週2回の確認（manual_dates.json）で補う（2026-12-23 確認）",
+      "about": "フランスのガスと電力の大手。再生可能エネルギーと送ガス網を世界で展開しています。"
+    },
+    {
+      "id": "NG.L",
+      "name": "ナショナル・グリッド",
+      "name_en": "National Grid",
+      "market": "INTL",
+      "role": "leader",
+      "industry": "energy",
+      "category": "電力・ガス会社",
+      "lang": "en",
+      "tz": "Europe/London",
+      "usual_time": "07:00",
+      "ir_url": "https://www.nationalgrid.com/investors/events/financial-calendar",
+      "sources": [
+        {
+          "url": "https://www.nationalgrid.com/investors/events/financial-calendar"
+        }
+      ],
+      "manual": true,
+      "manual_reason": "会社のサイトが自動取得を断っているか、予定のページから決算日を機械で読めないため、Yahoo Finance の確定日と、週2回の確認（manual_dates.json）で補う（2026-12-23 確認）",
+      "estimate": false,
+      "about": "英国の送電網を運営する会社。米国北東部でも電気とガスを届けます。決算は年2回です。"
+    },
+    {
+      "id": "1945",
+      "name": "東京エネシス",
+      "name_en": "Tokyo Energy & Systems",
+      "market": "JP",
+      "role": "leader",
+      "industry": "energy",
+      "category": "原子力・核融合",
+      "lang": "ja",
+      "tz": "Asia/Tokyo",
+      "ir_url": "https://www.qtes.co.jp/ir/",
+      "sources": [
+        {
+          "url": "https://www.qtes.co.jp/ir/calendar/",
+          "next_only": true
+        }
+      ],
+      "about": "発電所の工事と保守の会社。東京電力の原発や火力の仕事が多く、再稼働の工事が業績に響きます。"
+    },
+    {
+      "id": "7711",
+      "name": "助川電気工業",
+      "name_en": "Sukegawa Electric",
+      "market": "JP",
+      "role": "leader",
+      "industry": "energy",
+      "category": "原子力・核融合",
+      "lang": "ja",
+      "tz": "Asia/Tokyo",
+      "ir_url": "https://www.sukegawadenki.co.jp/",
+      "sources": [
+        {
+          "url": "https://www.sukegawadenki.co.jp/"
+        }
+      ],
+      "manual": true,
+      "manual_reason": "会社のサイトが自動取得を断っているか、予定のページから決算日を機械で読めないため、Yahoo Finance の確定日と、週2回の確認（manual_dates.json）で補う（2026-12-23 確認）",
+      "usual_time": "15:00",
+      "about": "茨城の計測機器メーカー。原子力や核融合の研究向けに、溶けた金属を扱う装置や特殊なヒーターを作っています。核融合の話題で株価が大きく動きます。"
+    },
+    {
+      "id": "5310",
+      "name": "東洋炭素",
+      "name_en": "Toyo Tanso",
+      "market": "JP",
+      "role": "leader",
+      "industry": "energy",
+      "category": "原子力・核融合",
+      "lang": "ja",
+      "tz": "Asia/Tokyo",
+      "ir_url": "https://www.toyotanso.co.jp/IR/",
+      "sources": [
+        {
+          "url": "https://www.toyotanso.co.jp/IR/calendar.html",
+          "next_only": true,
+          "render": true
+        }
+      ],
+      "about": "高い温度に耐える黒鉛の大手。半導体の製造装置向けのほか、原子炉や核融合の実験装置にも使われます。"
+    },
+    {
+      "id": "1968",
+      "name": "太平電業",
+      "name_en": "Taihei Dengyo",
+      "market": "JP",
+      "role": "leader",
+      "industry": "energy",
+      "category": "原子力・核融合",
+      "lang": "ja",
+      "tz": "Asia/Tokyo",
+      "ir_url": "https://www.taihei-dengyo.co.jp/ir/",
+      "sources": [
+        {
+          "url": "https://www.taihei-dengyo.co.jp/ir/guide/calendar",
+          "next_only": true
+        }
+      ],
+      "usual_time": "15:00",
+      "about": "発電所の建設と補修の専門会社。原発と火力の定期検査や、廃炉の仕事を手がけます。"
+    },
+    {
+      "id": "6378",
+      "name": "木村化工機",
+      "name_en": "Kimura Chemical Plants",
+      "market": "JP",
+      "role": "leader",
+      "industry": "energy",
+      "category": "原子力・核融合",
+      "lang": "ja",
+      "tz": "Asia/Tokyo",
+      "ir_url": "https://www.kcpc.co.jp/ir/",
+      "sources": [
+        {
+          "url": "https://www.kcpc.co.jp/ir/"
+        }
+      ],
+      "manual": true,
+      "manual_reason": "会社のサイトが自動取得を断っているか、予定のページから決算日を機械で読めないため、Yahoo Finance の確定日と、週2回の確認（manual_dates.json）で補う（2026-12-23 確認）",
+      "about": "化学プラントの会社。使用済み核燃料を運ぶ容器など、原子力向けの機器も作っています。"
+    },
+    {
+      "id": "6492",
+      "name": "岡野バルブ製造",
+      "name_en": "Okano Valve",
+      "market": "JP",
+      "role": "leader",
+      "industry": "energy",
+      "category": "原子力・核融合",
+      "lang": "ja",
+      "tz": "Asia/Tokyo",
+      "ir_url": "https://www.okano-valve.co.jp/ir/",
+      "sources": [
+        {
+          "url": "https://www.okano-valve.co.jp/ir/"
+        }
+      ],
+      "manual": true,
+      "manual_reason": "会社のサイトが自動取得を断っているか、予定のページから決算日を機械で読めないため、Yahoo Finance の確定日と、週2回の確認（manual_dates.json）で補う（2026-12-23 確認）",
+      "about": "発電所で使う高温高圧のバルブの大手。原発の定期検査での保守の仕事が利益を支えます。"
+    },
+    {
+      "id": "OKLO",
+      "name": "オクロ",
+      "name_en": "Oklo",
+      "market": "US",
+      "role": "leader",
+      "industry": "energy",
+      "category": "原子力・核融合",
+      "lang": "en",
+      "tz": "America/New_York",
+      "usual_time": "08:00",
+      "ir_url": "https://oklo.com/investors/events-and-presentations/default.aspx",
+      "sources": [
+        {
+          "url": "https://oklo.com/investors/events-and-presentations/default.aspx"
+        }
+      ],
+      "manual": true,
+      "manual_reason": "会社のサイトが自動取得を断っているか、予定のページから決算日を機械で読めないため、Yahoo Finance の確定日と、週2回の確認（manual_dates.json）で補う（2026-12-23 確認）",
+      "about": "小型の高速炉「オーロラ」を開発する会社。アイダホ州で最初の炉を建てています。まだ本格的な売上はなく、許認可の進み具合で株価が動きます。"
+    },
+    {
+      "id": "SMR",
+      "name": "ニュースケール・パワー",
+      "name_en": "NuScale Power",
+      "market": "US",
+      "role": "leader",
+      "industry": "energy",
+      "category": "原子力・核融合",
+      "lang": "en",
+      "tz": "America/New_York",
+      "usual_time": "16:05",
+      "ir_url": "https://www.nuscalepower.com/investors",
+      "sources": [
+        {
+          "url": "https://www.nuscalepower.com/investors"
+        }
+      ],
+      "manual": true,
+      "manual_reason": "会社のサイトが自動取得を断っているか、予定のページから決算日を機械で読めないため、Yahoo Finance の確定日と、週2回の確認（manual_dates.json）で補う（2026-12-23 確認）",
+      "about": "小型の原子炉（SMR）の先頭集団の会社。米国の規制当局から設計の認証を受けています。"
+    },
+    {
+      "id": "XE",
+      "name": "Xエナジー",
+      "name_en": "X-energy",
+      "market": "US",
+      "role": "leader",
+      "industry": "energy",
+      "category": "原子力・核融合",
+      "lang": "en",
+      "tz": "America/New_York",
+      "usual_time": "07:00",
+      "ir_url": "https://investors.x-energy.com/",
+      "sources": [
+        {
+          "url": "https://investors.x-energy.com/"
+        }
+      ],
+      "manual": true,
+      "manual_reason": "会社のサイトが自動取得を断っているか、予定のページから決算日を機械で読めないため、Yahoo Finance の確定日と、週2回の確認（manual_dates.json）で補う（2026-12-23 確認）",
+      "estimate": false,
+      "about": "高温ガス炉という型の小型原子炉を開発する会社。アマゾンが出資し、2026年4月に米ナスダックに上場しました。"
+    },
+    {
+      "id": "NNE",
+      "name": "ナノ・ニュークリア・エナジー",
+      "name_en": "NANO Nuclear Energy",
+      "market": "US",
+      "role": "leader",
+      "industry": "energy",
+      "category": "原子力・核融合",
+      "lang": "en",
+      "tz": "America/New_York",
+      "usual_time": "16:05",
+      "ir_url": "https://ir.nanonuclearenergy.com/",
+      "sources": [
+        {
+          "url": "https://ir.nanonuclearenergy.com/"
+        }
+      ],
+      "manual": true,
+      "manual_reason": "会社のサイトが自動取得を断っているか、予定のページから決算日を機械で読めないため、Yahoo Finance の確定日と、週2回の確認（manual_dates.json）で補う（2026-12-23 確認）",
+      "about": "持ち運べるほど小さな原子炉を開発する会社。まだ売上はほとんどありません。"
+    },
+    {
+      "id": "BWXT",
+      "name": "BWXテクノロジーズ",
+      "name_en": "BWX Technologies",
+      "market": "US",
+      "role": "leader",
+      "industry": "energy",
+      "category": "原子力・核融合",
+      "lang": "en",
+      "tz": "America/New_York",
+      "usual_time": "16:05",
+      "ir_url": "https://investors.bwxt.com/events-presentations/default.aspx",
+      "sources": [
+        {
+          "url": "https://investors.bwxt.com/events-presentations/default.aspx"
+        }
+      ],
+      "manual": true,
+      "manual_reason": "会社のサイトが自動取得を断っているか、予定のページから決算日を機械で読めないため、Yahoo Finance の確定日と、週2回の確認（manual_dates.json）で補う（2026-12-23 確認）",
+      "about": "米海軍の原子力潜水艦や空母の原子炉を作る会社。民間の原発や小型原子炉の部品も手がけます。"
+    },
+    {
+      "id": "CCJ",
+      "name": "カメコ",
+      "name_en": "Cameco",
+      "market": "INTL",
+      "role": "leader",
+      "industry": "energy",
+      "category": "原子力・核融合",
+      "lang": "en",
+      "tz": "America/New_York",
+      "usual_time": "06:45",
+      "ir_url": "https://www.cameco.com/invest/events-presentations",
+      "sources": [
+        {
+          "url": "https://www.cameco.com/invest/events-presentations"
+        }
+      ],
+      "manual": true,
+      "manual_reason": "会社のサイトが自動取得を断っているか、予定のページから決算日を機械で読めないため、Yahoo Finance の確定日と、週2回の確認（manual_dates.json）で補う（2026-12-23 確認）",
+      "about": "カナダのウラン大手。原子炉メーカーのウェスチングハウスの株も49%持ち、原発の燃料から建設まで関わります。"
+    },
+    {
+      "id": "LEU",
+      "name": "セントラス・エナジー",
+      "name_en": "Centrus Energy",
+      "market": "US",
+      "role": "leader",
+      "industry": "energy",
+      "category": "原子力・核融合",
+      "lang": "en",
+      "tz": "America/New_York",
+      "usual_time": "16:05",
+      "ir_url": "https://investors.centrusenergy.com/",
+      "sources": [
+        {
+          "url": "https://investors.centrusenergy.com/"
+        }
+      ],
+      "manual": true,
+      "manual_reason": "会社のサイトが自動取得を断っているか、予定のページから決算日を機械で読めないため、Yahoo Finance の確定日と、週2回の確認（manual_dates.json）で補う（2026-12-23 確認）",
+      "about": "原発の燃料になる濃縮ウランの会社。次世代の原子炉に必要な、濃度の高い燃料（HALEU）を米国で作っています。"
+    },
+    {
+      "id": "UEC",
+      "name": "ウラニウム・エナジー",
+      "name_en": "Uranium Energy",
+      "market": "US",
+      "role": "leader",
+      "industry": "energy",
+      "category": "原子力・核融合",
+      "lang": "en",
+      "tz": "America/New_York",
+      "usual_time": "07:00",
+      "ir_url": "https://www.uraniumenergy.com/investors/",
+      "sources": [
+        {
+          "url": "https://www.uraniumenergy.com/investors/"
+        }
+      ],
+      "manual": true,
+      "manual_reason": "会社のサイトが自動取得を断っているか、予定のページから決算日を機械で読めないため、Yahoo Finance の確定日と、週2回の確認（manual_dates.json）で補う（2026-12-23 確認）",
+      "about": "米国とカナダでウランの鉱山を開発する会社。7月期決算です。"
+    },
+    {
+      "id": "KAP.L",
+      "name": "カザトムプロム",
+      "name_en": "Kazatomprom",
+      "market": "INTL",
+      "role": "leader",
+      "industry": "energy",
+      "category": "原子力・核融合",
+      "lang": "en",
+      "tz": "Asia/Almaty",
+      "ir_url": "https://www.kazatomprom.kz/en/page/investors",
+      "sources": [
+        {
+          "url": "https://www.kazatomprom.kz/en/page/investors"
+        }
+      ],
+      "manual": true,
+      "manual_reason": "会社のサイトが自動取得を断っているか、予定のページから決算日を機械で読めないため、Yahoo Finance の確定日と、週2回の確認（manual_dates.json）で補う（2026-12-23 確認）",
+      "about": "カザフスタンの国営ウラン会社で、生産量は世界一。生産の計画がウランの値段を動かします。"
+    },
+    {
+      "id": "034020.KS",
+      "name": "斗山エナビリティ",
+      "name_en": "Doosan Enerbility",
+      "market": "INTL",
+      "role": "leader",
+      "industry": "energy",
+      "category": "原子力・核融合",
+      "lang": "en",
+      "tz": "Asia/Seoul",
+      "usual_time": "15:40",
+      "ir_url": "https://www.doosanenerbility.com/en/ir",
+      "sources": [
+        {
+          "url": "https://www.doosanenerbility.com/en/ir"
+        }
+      ],
+      "manual": true,
+      "manual_reason": "会社のサイトが自動取得を断っているか、予定のページから決算日を機械で読めないため、Yahoo Finance の確定日と、週2回の確認（manual_dates.json）で補う（2026-12-23 確認）",
+      "backfill": false,
+      "about": "韓国の発電設備の大手。原子炉の圧力容器や蒸気発生器、ガスタービンを作り、小型原子炉の部品の受注も増やしています。"
+    },
+    {
+      "id": "1816.HK",
+      "name": "中国広核電力（CGNパワー）",
+      "name_en": "CGN Power",
+      "market": "INTL",
+      "role": "leader",
+      "industry": "energy",
+      "category": "原子力・核融合",
+      "lang": "en",
+      "tz": "Asia/Hong_Kong",
+      "usual_time": "18:00",
+      "ir_url": "http://en.cgnp.com.cn/",
+      "sources": [
+        {
+          "url": "http://en.cgnp.com.cn/"
+        }
+      ],
+      "manual": true,
+      "manual_reason": "会社のサイトが自動取得を断っているか、予定のページから決算日を機械で読めないため、Yahoo Finance の確定日と、週2回の確認（manual_dates.json）で補う（2026-12-23 確認）",
+      "about": "中国の原発大手。広東省などで多くの原発を動かし、新設も続けています。"
+    },
+    {
+      "id": "GFUZ",
+      "name": "ジェネラル・フュージョン",
+      "name_en": "General Fusion",
+      "market": "US",
+      "role": "leader",
+      "industry": "energy",
+      "category": "原子力・核融合",
+      "lang": "en",
+      "tz": "America/New_York",
+      "usual_time": "16:05",
+      "ir_url": "https://investors.generalfusion.com/",
+      "sources": [
+        {
+          "url": "https://investors.generalfusion.com/"
+        }
+      ],
+      "manual": true,
+      "manual_reason": "会社のサイトが自動取得を断っているか、予定のページから決算日を機械で読めないため、Yahoo Finance の確定日と、週2回の確認（manual_dates.json）で補う（2026-12-23 確認）",
+      "estimate": false,
+      "about": "カナダ生まれの核融合の会社。2026年7月に、核融合の専業として初めて株式市場に上場しました。売上はまだありません。"
+    },
+    {
+      "id": "DJT",
+      "name": "トランプ・メディア（TAEテクノロジーズ）",
+      "name_en": "Trump Media & Technology Group",
+      "market": "US",
+      "role": "leader",
+      "industry": "energy",
+      "category": "原子力・核融合",
+      "lang": "en",
+      "tz": "America/New_York",
+      "usual_time": "16:05",
+      "ir_url": "https://ir.tmtgcorp.com/",
+      "sources": [
+        {
+          "url": "https://ir.tmtgcorp.com/"
+        }
+      ],
+      "manual": true,
+      "manual_reason": "会社のサイトが自動取得を断っているか、予定のページから決算日を機械で読めないため、Yahoo Finance の確定日と、週2回の確認（manual_dates.json）で補う（2026-12-23 確認）",
+      "estimate": false,
+      "about": "SNS「トゥルース・ソーシャル」の会社。2026年12月16日に核融合の開発会社TAEテクノロジーズとの合併を終えました。"
+    },
+    {
+      "id": "6508",
+      "name": "明電舎",
+      "name_en": "Meidensha",
+      "market": "JP",
+      "role": "leader",
+      "industry": "energy",
+      "category": "発電・送電の設備",
+      "lang": "ja",
+      "tz": "Asia/Tokyo",
+      "ir_url": "https://www.meidensha.co.jp/ir/",
+      "sources": [
+        {
+          "url": "https://www.meidensha.co.jp/ir/"
+        }
+      ],
+      "manual": true,
+      "manual_reason": "会社のサイトが自動取得を断っているか、予定のページから決算日を機械で読めないため、Yahoo Finance の確定日と、週2回の確認（manual_dates.json）で補う（2026-12-23 確認）",
+      "about": "変電設備や発電機の重電メーカー。電力会社や鉄道、データセンター向けの設備を作っています。"
+    },
+    {
+      "id": "6617",
+      "name": "東光高岳",
+      "name_en": "Takaoka Toko",
+      "market": "JP",
+      "role": "leader",
+      "industry": "energy",
+      "category": "発電・送電の設備",
+      "lang": "ja",
+      "tz": "Asia/Tokyo",
+      "ir_url": "https://www.tktk.co.jp/ir/",
+      "sources": [
+        {
+          "url": "https://www.tktk.co.jp/ir/"
+        }
+      ],
+      "manual": true,
+      "manual_reason": "会社のサイトが自動取得を断っているか、予定のページから決算日を機械で読めないため、Yahoo Finance の確定日と、週2回の確認（manual_dates.json）で補う（2026-12-23 確認）",
+      "usual_time": "14:30",
+      "about": "変圧器や電力メーターの会社。東京電力グループ向けの仕事が多く、送配電網への投資の恩恵を受けます。"
+    },
+    {
+      "id": "1942",
+      "name": "関電工",
+      "name_en": "Kandenko",
+      "market": "JP",
+      "role": "leader",
+      "industry": "energy",
+      "category": "発電・送電の設備",
+      "lang": "ja",
+      "tz": "Asia/Tokyo",
+      "ir_url": "https://www.kandenko.co.jp/ir/",
+      "sources": [
+        {
+          "url": "https://www.kandenko.co.jp/ir/"
+        }
+      ],
+      "manual": true,
+      "manual_reason": "会社のサイトが自動取得を断っているか、予定のページから決算日を機械で読めないため、Yahoo Finance の確定日と、週2回の確認（manual_dates.json）で補う（2026-12-23 確認）",
+      "usual_time": "13:00",
+      "about": "東京電力系の電気工事の大手。データセンターや送配電線の工事が増えています。"
+    },
+    {
+      "id": "1944",
+      "name": "きんでん",
+      "name_en": "Kinden",
+      "market": "JP",
+      "role": "leader",
+      "industry": "energy",
+      "category": "発電・送電の設備",
+      "lang": "ja",
+      "tz": "Asia/Tokyo",
+      "ir_url": "https://www.kinden.co.jp/ir/",
+      "sources": [
+        {
+          "url": "https://www.kinden.co.jp/ir/"
+        }
+      ],
+      "manual": true,
+      "manual_reason": "会社のサイトが自動取得を断っているか、予定のページから決算日を機械で読めないため、Yahoo Finance の確定日と、週2回の確認（manual_dates.json）で補う（2026-12-23 確認）",
+      "about": "関西電力系の電気工事の大手。ビルや工場、データセンターの電気設備を手がけます。"
+    },
+    {
+      "id": "1959",
+      "name": "クラフティア",
+      "name_en": "Kraftia",
+      "market": "JP",
+      "role": "leader",
+      "industry": "energy",
+      "category": "発電・送電の設備",
+      "lang": "ja",
+      "tz": "Asia/Tokyo",
+      "ir_url": "https://www.kraftia.co.jp/ir/",
+      "sources": [
+        {
+          "url": "https://www.kraftia.co.jp/ir/"
+        }
+      ],
+      "manual": true,
+      "manual_reason": "会社のサイトが自動取得を断っているか、予定のページから決算日を機械で読めないため、Yahoo Finance の確定日と、週2回の確認（manual_dates.json）で補う（2026-12-23 確認）",
+      "about": "旧・九電工。九州電力系の電気工事の大手で、半導体工場やデータセンターの工事が伸びています。"
+    },
+    {
+      "id": "1941",
+      "name": "中電工",
+      "name_en": "Chudenko",
+      "market": "JP",
+      "role": "leader",
+      "industry": "energy",
+      "category": "発電・送電の設備",
+      "lang": "ja",
+      "tz": "Asia/Tokyo",
+      "ir_url": "https://www.chudenko.co.jp/ir/",
+      "sources": [
+        {
+          "url": "https://www.chudenko.co.jp/ir/"
+        }
+      ],
+      "manual": true,
+      "manual_reason": "会社のサイトが自動取得を断っているか、予定のページから決算日を機械で読めないため、Yahoo Finance の確定日と、週2回の確認（manual_dates.json）で補う（2026-12-23 確認）",
+      "usual_time": "15:00",
+      "about": "中国電力系の電気工事の会社。中国地方の配電線と、ビルや工場の電気設備を手がけます。"
+    },
+    {
+      "id": "1939",
+      "name": "四電工",
+      "name_en": "Yondenko",
+      "market": "JP",
+      "role": "leader",
+      "industry": "energy",
+      "category": "発電・送電の設備",
+      "lang": "ja",
+      "tz": "Asia/Tokyo",
+      "ir_url": "https://www.yondenko.co.jp/ir/",
+      "sources": [
+        {
+          "url": "https://www.yondenko.co.jp/ir/"
+        }
+      ],
+      "manual": true,
+      "manual_reason": "会社のサイトが自動取得を断っているか、予定のページから決算日を機械で読めないため、Yahoo Finance の確定日と、週2回の確認（manual_dates.json）で補う（2026-12-23 確認）",
+      "about": "四国電力系の電気工事の会社。首都圏や関西の大型工事も増やしています。"
+    },
+    {
+      "id": "ETN",
+      "name": "イートン",
+      "name_en": "Eaton",
+      "market": "US",
+      "role": "leader",
+      "industry": "energy",
+      "category": "発電・送電の設備",
+      "lang": "en",
+      "tz": "America/New_York",
+      "usual_time": "06:30",
+      "ir_url": "https://www.eaton.com/us/en-us/company/investor-relations.html",
+      "sources": [
+        {
+          "url": "https://www.eaton.com/us/en-us/company/investor-relations.html"
+        }
+      ],
+      "manual": true,
+      "manual_reason": "会社のサイトが自動取得を断っているか、予定のページから決算日を機械で読めないため、Yahoo Finance の確定日と、週2回の確認（manual_dates.json）で補う（2026-12-23 確認）",
+      "about": "配電盤や無停電電源など、電気を安全に配る設備の世界大手。データセンター向けの受注の伸びが注目されます。"
+    },
+    {
+      "id": "PWR",
+      "name": "クアンタ・サービシズ",
+      "name_en": "Quanta Services",
+      "market": "US",
+      "role": "leader",
+      "industry": "energy",
+      "category": "発電・送電の設備",
+      "lang": "en",
+      "tz": "America/New_York",
+      "usual_time": "06:30",
+      "ir_url": "https://investors.quantaservices.com/news-events/events",
+      "sources": [
+        {
+          "url": "https://investors.quantaservices.com/news-events/events"
+        }
+      ],
+      "manual": true,
+      "manual_reason": "会社のサイトが自動取得を断っているか、予定のページから決算日を機械で読めないため、Yahoo Finance の確定日と、週2回の確認（manual_dates.json）で補う（2026-12-23 確認）",
+      "about": "米国最大の送電線の工事会社。電力網の増強とデータセンター、再エネの工事で受注残が膨らんでいます。"
+    },
+    {
+      "id": "HUBB",
+      "name": "ハベル",
+      "name_en": "Hubbell",
+      "market": "US",
+      "role": "leader",
+      "industry": "energy",
+      "category": "発電・送電の設備",
+      "lang": "en",
+      "tz": "America/New_York",
+      "usual_time": "07:00",
+      "ir_url": "https://investor.hubbell.com/events-and-presentations",
+      "sources": [
+        {
+          "url": "https://investor.hubbell.com/events-and-presentations"
+        }
+      ],
+      "manual": true,
+      "manual_reason": "会社のサイトが自動取得を断っているか、予定のページから決算日を機械で読めないため、Yahoo Finance の確定日と、週2回の確認（manual_dates.json）で補う（2026-12-23 確認）",
+      "about": "送配電の部品の米大手。電力会社の送電網への投資が売上になります。"
+    },
+    {
+      "id": "NVT",
+      "name": "エヌベント・エレクトリック",
+      "name_en": "nVent Electric",
+      "market": "US",
+      "role": "leader",
+      "industry": "energy",
+      "category": "発電・送電の設備",
+      "lang": "en",
+      "tz": "America/New_York",
+      "usual_time": "06:30",
+      "ir_url": "https://investors.nvent.com/events-and-presentations",
+      "sources": [
+        {
+          "url": "https://investors.nvent.com/events-and-presentations"
+        }
+      ],
+      "manual": true,
+      "manual_reason": "会社のサイトが自動取得を断っているか、予定のページから決算日を機械で読めないため、Yahoo Finance の確定日と、週2回の確認（manual_dates.json）で補う（2026-12-23 確認）",
+      "about": "電気設備を守る箱や、AIサーバーを冷やす液冷の部品の会社です。"
+    },
+    {
+      "id": "POWL",
+      "name": "パウエル・インダストリーズ",
+      "name_en": "Powell Industries",
+      "market": "US",
+      "role": "leader",
+      "industry": "energy",
+      "category": "発電・送電の設備",
+      "lang": "en",
+      "tz": "America/New_York",
+      "usual_time": "16:05",
+      "ir_url": "https://powell-industries-ir.com/",
+      "sources": [
+        {
+          "url": "https://powell-industries-ir.com/"
+        }
+      ],
+      "manual": true,
+      "manual_reason": "会社のサイトが自動取得を断っているか、予定のページから決算日を機械で読めないため、Yahoo Finance の確定日と、週2回の確認（manual_dates.json）で補う（2026-12-23 確認）",
+      "about": "工場やLNG基地、データセンター向けに、特注の配電盤を作る米国の会社です。9月期決算です。"
+    },
+    {
+      "id": "CAT",
+      "name": "キャタピラー",
+      "name_en": "Caterpillar",
+      "market": "US",
+      "role": "leader",
+      "industry": "energy",
+      "category": "発電・送電の設備",
+      "lang": "en",
+      "tz": "America/New_York",
+      "usual_time": "06:30",
+      "ir_url": "https://investors.caterpillar.com/events-presentations/default.aspx",
+      "sources": [
+        {
+          "url": "https://investors.caterpillar.com/events-presentations/default.aspx"
+        }
+      ],
+      "manual": true,
+      "manual_reason": "会社のサイトが自動取得を断っているか、予定のページから決算日を機械で読めないため、Yahoo Finance の確定日と、週2回の確認（manual_dates.json）で補う（2026-12-23 確認）",
+      "about": "建設機械の世界最大手。データセンターの自家発電に使う大型エンジンとガスタービンの受注が急に増えています。"
+    },
+    {
+      "id": "CMI",
+      "name": "カミンズ",
+      "name_en": "Cummins",
+      "market": "US",
+      "role": "leader",
+      "industry": "energy",
+      "category": "発電・送電の設備",
+      "lang": "en",
+      "tz": "America/New_York",
+      "usual_time": "07:30",
+      "ir_url": "https://investor.cummins.com/events-and-presentations",
+      "sources": [
+        {
+          "url": "https://investor.cummins.com/events-and-presentations"
+        }
+      ],
+      "manual": true,
+      "manual_reason": "会社のサイトが自動取得を断っているか、予定のページから決算日を機械で読めないため、Yahoo Finance の確定日と、週2回の確認（manual_dates.json）で補う（2026-12-23 確認）",
+      "about": "ディーゼルエンジンの大手。データセンターの非常用発電機で稼ぎを伸ばしています。"
+    },
+    {
+      "id": "BE",
+      "name": "ブルーム・エナジー",
+      "name_en": "Bloom Energy",
+      "market": "US",
+      "role": "leader",
+      "industry": "energy",
+      "category": "発電・送電の設備",
+      "lang": "en",
+      "tz": "America/New_York",
+      "usual_time": "16:05",
+      "ir_url": "https://investor.bloomenergy.com/events-and-presentations",
+      "sources": [
+        {
+          "url": "https://investor.bloomenergy.com/events-and-presentations"
+        }
+      ],
+      "manual": true,
+      "manual_reason": "会社のサイトが自動取得を断っているか、予定のページから決算日を機械で読めないため、Yahoo Finance の確定日と、週2回の確認（manual_dates.json）で補う（2026-12-23 確認）",
+      "about": "ガスから電気を作る燃料電池の会社。送電線につながるのを待たずに使える電源として、データセンター向けの受注が急増しています。"
+    },
+    {
+      "id": "ENR.DE",
+      "name": "シーメンス・エナジー",
+      "name_en": "Siemens Energy",
+      "market": "INTL",
+      "role": "leader",
+      "industry": "energy",
+      "category": "発電・送電の設備",
+      "lang": "en",
+      "tz": "Europe/Berlin",
+      "usual_time": "07:00",
+      "ir_url": "https://www.siemens-energy.com/global/en/home/investor-relations.html",
+      "sources": [
+        {
+          "url": "https://www.siemens-energy.com/global/en/home/investor-relations.html"
+        }
+      ],
+      "manual": true,
+      "manual_reason": "会社のサイトが自動取得を断っているか、予定のページから決算日を機械で読めないため、Yahoo Finance の確定日と、週2回の確認（manual_dates.json）で補う（2026-12-23 確認）",
+      "about": "ドイツの発電設備の大手。ガスタービンと送電設備で世界の上位に入ります。風力の子会社ガメサは立て直しの途中です。9月期決算です。"
+    },
+    {
+      "id": "PRY.MI",
+      "name": "プリズミアン",
+      "name_en": "Prysmian",
+      "market": "INTL",
+      "role": "leader",
+      "industry": "energy",
+      "category": "発電・送電の設備",
+      "lang": "en",
+      "tz": "Europe/Rome",
+      "usual_time": "08:00",
+      "ir_url": "https://www.prysmian.com/en/investors/financial-calendar",
+      "sources": [
+        {
+          "url": "https://www.prysmian.com/en/investors/financial-calendar"
+        }
+      ],
+      "manual": true,
+      "manual_reason": "会社のサイトが自動取得を断っているか、予定のページから決算日を機械で読めないため、Yahoo Finance の確定日と、週2回の確認（manual_dates.json）で補う（2026-12-23 確認）",
+      "about": "電線の世界最大手。海底の送電ケーブルと、北米の送電網向けが伸びています。"
+    },
+    {
+      "id": "NEX.PA",
+      "name": "ネクサンス",
+      "name_en": "Nexans",
+      "market": "INTL",
+      "role": "leader",
+      "industry": "energy",
+      "category": "発電・送電の設備",
+      "lang": "en",
+      "tz": "Europe/Paris",
+      "usual_time": "07:00",
+      "ir_url": "https://www.nexans.com/finance/financial-calendar/",
+      "sources": [
+        {
+          "url": "https://www.nexans.com/finance/financial-calendar/"
+        }
+      ],
+      "manual": true,
+      "manual_reason": "会社のサイトが自動取得を断っているか、予定のページから決算日を機械で読めないため、Yahoo Finance の確定日と、週2回の確認（manual_dates.json）で補う（2026-12-23 確認）",
+      "about": "フランスの電線大手。洋上風力や国どうしをつなぐ海底の送電ケーブルに強みがあります。"
+    },
+    {
+      "id": "267260.KS",
+      "name": "HD現代エレクトリック",
+      "name_en": "HD Hyundai Electric",
+      "market": "INTL",
+      "role": "leader",
+      "industry": "energy",
+      "category": "発電・送電の設備",
+      "lang": "en",
+      "tz": "Asia/Seoul",
+      "usual_time": "14:00",
+      "ir_url": "https://www.hd-hyundaielectric.com/en/",
+      "sources": [
+        {
+          "url": "https://www.hd-hyundaielectric.com/en/"
+        }
+      ],
+      "manual": true,
+      "manual_reason": "会社のサイトが自動取得を断っているか、予定のページから決算日を機械で読めないため、Yahoo Finance の確定日と、週2回の確認（manual_dates.json）で補う（2026-12-23 確認）",
+      "backfill": false,
+      "about": "韓国の変圧器の大手。北米の送電網とデータセンター向けの大型の変圧器で利益を伸ばしています。"
+    },
+    {
+      "id": "298040.KS",
+      "name": "暁星重工業",
+      "name_en": "Hyosung Heavy Industries",
+      "market": "INTL",
+      "role": "leader",
+      "industry": "energy",
+      "category": "発電・送電の設備",
+      "lang": "en",
+      "tz": "Asia/Seoul",
+      "usual_time": "15:40",
+      "ir_url": "https://www.hyosungheavyindustries.com/en/",
+      "sources": [
+        {
+          "url": "https://www.hyosungheavyindustries.com/en/"
+        }
+      ],
+      "manual": true,
+      "manual_reason": "会社のサイトが自動取得を断っているか、予定のページから決算日を機械で読めないため、Yahoo Finance の確定日と、週2回の確認（manual_dates.json）で補う（2026-12-23 確認）",
+      "backfill": false,
+      "about": "韓国の変圧器と遮断器の大手。米テネシー州の工場で大型の変圧器を作っています。"
+    },
+    {
+      "id": "010120.KS",
+      "name": "LSエレクトリック",
+      "name_en": "LS Electric",
+      "market": "INTL",
+      "role": "leader",
+      "industry": "energy",
+      "category": "発電・送電の設備",
+      "lang": "en",
+      "tz": "Asia/Seoul",
+      "usual_time": "13:00",
+      "ir_url": "https://www.ls-electric.com/",
+      "sources": [
+        {
+          "url": "https://www.ls-electric.com/"
+        }
+      ],
+      "manual": true,
+      "manual_reason": "会社のサイトが自動取得を断っているか、予定のページから決算日を機械で読めないため、Yahoo Finance の確定日と、週2回の確認（manual_dates.json）で補う（2026-12-23 確認）",
+      "backfill": false,
+      "about": "韓国の配電設備の大手。データセンターや半導体工場向けの配電盤を北米に広げています。"
+    },
+    {
+      "id": "9519",
+      "name": "レノバ",
+      "name_en": "RENOVA",
+      "market": "JP",
+      "role": "leader",
+      "industry": "energy",
+      "category": "再エネ・蓄電池",
+      "lang": "ja",
+      "tz": "Asia/Tokyo",
+      "ir_url": "https://www.renovainc.com/ir/",
+      "sources": [
+        {
+          "url": "https://www.renovainc.com/ir/"
+        }
+      ],
+      "manual": true,
+      "manual_reason": "会社のサイトが自動取得を断っているか、予定のページから決算日を機械で読めないため、Yahoo Finance の確定日と、週2回の確認（manual_dates.json）で補う（2026-12-23 確認）",
+      "about": "太陽光やバイオマス、風力の発電所を開発して運営する会社。大型の蓄電所も広げています。"
+    },
+    {
+      "id": "1407",
+      "name": "ウエストホールディングス",
+      "name_en": "West Holdings",
+      "market": "JP",
+      "role": "leader",
+      "industry": "energy",
+      "category": "再エネ・蓄電池",
+      "lang": "ja",
+      "tz": "Asia/Tokyo",
+      "ir_url": "https://www.west-gr.co.jp/ir/",
+      "sources": [
+        {
+          "url": "https://www.west-gr.co.jp/ir/"
+        }
+      ],
+      "manual": true,
+      "manual_reason": "会社のサイトが自動取得を断っているか、予定のページから決算日を機械で読めないため、Yahoo Finance の確定日と、週2回の確認（manual_dates.json）で補う（2026-12-23 確認）",
+      "usual_time": "10:00",
+      "backfill": false,
+      "about": "太陽光発電所の建設と販売の大手。電力系統につなぐ蓄電所の仕事を増やしています。8月期決算です。"
+    },
+    {
+      "id": "9517",
+      "name": "イーレックス",
+      "name_en": "eREX",
+      "market": "JP",
+      "role": "leader",
+      "industry": "energy",
+      "category": "再エネ・蓄電池",
+      "lang": "ja",
+      "tz": "Asia/Tokyo",
+      "ir_url": "https://www.erex.co.jp/ir/",
+      "sources": [
+        {
+          "url": "https://www.erex.co.jp/ir/"
+        }
+      ],
+      "manual": true,
+      "manual_reason": "会社のサイトが自動取得を断っているか、予定のページから決算日を機械で読めないため、Yahoo Finance の確定日と、週2回の確認（manual_dates.json）で補う（2026-12-23 確認）",
+      "about": "木くずなどを燃やすバイオマス発電と、電力の小売りの会社。ベトナムなど海外でも発電所を作っています。"
+    },
+    {
+      "id": "6752",
+      "name": "パナソニックホールディングス",
+      "name_en": "Panasonic Holdings",
+      "market": "JP",
+      "role": "leader",
+      "industry": "energy",
+      "category": "再エネ・蓄電池",
+      "lang": "ja",
+      "tz": "Asia/Tokyo",
+      "ir_url": "https://holdings.panasonic/jp/corporate/investors.html",
+      "sources": [
+        {
+          "url": "https://holdings.panasonic/jp/corporate/investors.html"
+        }
+      ],
+      "manual": true,
+      "manual_reason": "会社のサイトが自動取得を断っているか、予定のページから決算日を機械で読めないため、Yahoo Finance の確定日と、週2回の確認（manual_dates.json）で補う（2026-12-23 確認）",
+      "about": "電機大手。テスラ向けの車載電池に加え、AIデータセンターのサーバーを支える蓄電システムが急に伸びています。"
+    },
+    {
+      "id": "4204",
+      "name": "積水化学工業",
+      "name_en": "Sekisui Chemical",
+      "market": "JP",
+      "role": "leader",
+      "industry": "energy",
+      "category": "再エネ・蓄電池",
+      "lang": "ja",
+      "tz": "Asia/Tokyo",
+      "ir_url": "https://www.sekisui.co.jp/ir/",
+      "sources": [
+        {
+          "url": "https://www.sekisui.co.jp/ir/support/calendar/",
+          "next_only": true
+        }
+      ],
+      "about": "住宅と樹脂の大手。薄くて曲がる次世代の太陽電池「ペロブスカイト」の量産を進めています。"
+    },
+    {
+      "id": "350A",
+      "name": "デジタルグリッド",
+      "name_en": "Digital Grid",
+      "market": "JP",
+      "role": "leader",
+      "industry": "energy",
+      "category": "再エネ・蓄電池",
+      "lang": "ja",
+      "tz": "Asia/Tokyo",
+      "ir_url": "https://www.digitalgrid.com/ir",
+      "sources": [
+        {
+          "url": "https://www.digitalgrid.com/ir/calendar/",
+          "next_only": true,
+          "render": true
+        }
+      ],
+      "about": "企業どうしが電気を売り買いする市場を運営する会社。2025年に東証グロースに上場しました。7月期決算です。"
+    },
+    {
+      "id": "485A",
+      "name": "パワーエックス",
+      "name_en": "PowerX",
+      "market": "JP",
+      "role": "leader",
+      "industry": "energy",
+      "category": "再エネ・蓄電池",
+      "lang": "ja",
+      "tz": "Asia/Tokyo",
+      "ir_url": "https://power-x.jp/ir",
+      "sources": [
+        {
+          "url": "https://power-x.jp/investors/calendar",
+          "next_only": true
+        }
+      ],
+      "about": "国産の大型蓄電池を作る会社。2025年12月に東証グロースに上場し、蓄電所向けの受注が急に増えています。"
+    },
+    {
+      "id": "5074",
+      "name": "テスホールディングス",
+      "name_en": "TESS Holdings",
+      "market": "JP",
+      "role": "leader",
+      "industry": "energy",
+      "category": "再エネ・蓄電池",
+      "lang": "ja",
+      "tz": "Asia/Tokyo",
+      "ir_url": "https://www.tess-hd.co.jp/ir/",
+      "sources": [
+        {
+          "url": "https://www.tess-hd.co.jp/ir/"
+        }
+      ],
+      "manual": true,
+      "manual_reason": "会社のサイトが自動取得を断っているか、予定のページから決算日を機械で読めないため、Yahoo Finance の確定日と、週2回の確認（manual_dates.json）で補う（2026-12-23 確認）",
+      "usual_time": "15:00",
+      "about": "工場向けの省エネ設備や太陽光発電、蓄電所の設計と運営を手がける会社です。6月期決算です。"
+    },
+    {
+      "id": "FSLR",
+      "name": "ファースト・ソーラー",
+      "name_en": "First Solar",
+      "market": "US",
+      "role": "leader",
+      "industry": "energy",
+      "category": "再エネ・蓄電池",
+      "lang": "en",
+      "tz": "America/New_York",
+      "usual_time": "16:05",
+      "ir_url": "https://investor.firstsolar.com/events/default.aspx",
+      "sources": [
+        {
+          "url": "https://investor.firstsolar.com/events/default.aspx"
+        }
+      ],
+      "manual": true,
+      "manual_reason": "会社のサイトが自動取得を断っているか、予定のページから決算日を機械で読めないため、Yahoo Finance の確定日と、週2回の確認（manual_dates.json）で補う（2026-12-23 確認）",
+      "about": "米国最大の太陽光パネルのメーカー。中国製への関税と、国内生産への税の優遇が追い風です。"
+    },
+    {
+      "id": "NXT",
+      "name": "ネクストパワー（旧ネクストラッカー）",
+      "name_en": "Nextpower",
+      "market": "US",
+      "role": "leader",
+      "industry": "energy",
+      "category": "再エネ・蓄電池",
+      "lang": "en",
+      "tz": "America/New_York",
+      "usual_time": "16:05",
+      "ir_url": "https://investors.nextpower.com/",
+      "sources": [
+        {
+          "url": "https://investors.nextpower.com/"
+        }
+      ],
+      "manual": true,
+      "manual_reason": "会社のサイトが自動取得を断っているか、予定のページから決算日を機械で読めないため、Yahoo Finance の確定日と、週2回の確認（manual_dates.json）で補う（2026-12-23 確認）",
+      "about": "太陽の向きに合わせて発電パネルを動かす架台の世界大手。3月期決算です。"
+    },
+    {
+      "id": "ENPH",
+      "name": "エンフェーズ・エナジー",
+      "name_en": "Enphase Energy",
+      "market": "US",
+      "role": "leader",
+      "industry": "energy",
+      "category": "再エネ・蓄電池",
+      "lang": "en",
+      "tz": "America/New_York",
+      "usual_time": "16:05",
+      "ir_url": "https://investor.enphase.com/events-and-presentations",
+      "sources": [
+        {
+          "url": "https://investor.enphase.com/events-and-presentations"
+        }
+      ],
+      "manual": true,
+      "manual_reason": "会社のサイトが自動取得を断っているか、予定のページから決算日を機械で読めないため、Yahoo Finance の確定日と、週2回の確認（manual_dates.json）で補う（2026-12-23 確認）",
+      "about": "家庭の太陽光発電に使う小型の変換装置と蓄電池の会社。米国の補助金の変化に業績が左右されます。"
+    },
+    {
+      "id": "FLNC",
+      "name": "フルエンス・エナジー",
+      "name_en": "Fluence Energy",
+      "market": "US",
+      "role": "leader",
+      "industry": "energy",
+      "category": "再エネ・蓄電池",
+      "lang": "en",
+      "tz": "America/New_York",
+      "usual_time": "16:05",
+      "ir_url": "https://ir.fluenceenergy.com/news-events/events",
+      "sources": [
+        {
+          "url": "https://ir.fluenceenergy.com/news-events/events"
+        }
+      ],
+      "manual": true,
+      "manual_reason": "会社のサイトが自動取得を断っているか、予定のページから決算日を機械で読めないため、Yahoo Finance の確定日と、週2回の確認（manual_dates.json）で補う（2026-12-23 確認）",
+      "about": "電力会社向けの大型の蓄電システムの大手。シーメンスとAESが作った会社です。9月期決算です。"
+    },
+    {
+      "id": "EOSE",
+      "name": "イオス・エナジー",
+      "name_en": "Eos Energy",
+      "market": "US",
+      "role": "leader",
+      "industry": "energy",
+      "category": "再エネ・蓄電池",
+      "lang": "en",
+      "tz": "America/New_York",
+      "usual_time": "16:05",
+      "ir_url": "https://investors.eose.com/events-and-presentations",
+      "sources": [
+        {
+          "url": "https://investors.eose.com/events-and-presentations"
+        }
+      ],
+      "manual": true,
+      "manual_reason": "会社のサイトが自動取得を断っているか、予定のページから決算日を機械で読めないため、Yahoo Finance の確定日と、週2回の確認（manual_dates.json）で補う（2026-12-23 確認）",
+      "about": "亜鉛を使った長持ちする蓄電池の会社。米国で生産を増やしている途中で、赤字が続いています。"
+    },
+    {
+      "id": "PLUG",
+      "name": "プラグ・パワー",
+      "name_en": "Plug Power",
+      "market": "US",
+      "role": "leader",
+      "industry": "energy",
+      "category": "再エネ・蓄電池",
+      "lang": "en",
+      "tz": "America/New_York",
+      "usual_time": "16:05",
+      "ir_url": "https://www.ir.plugpower.com/",
+      "sources": [
+        {
+          "url": "https://www.ir.plugpower.com/"
+        }
+      ],
+      "manual": true,
+      "manual_reason": "会社のサイトが自動取得を断っているか、予定のページから決算日を機械で読めないため、Yahoo Finance の確定日と、週2回の確認（manual_dates.json）で補う（2026-12-23 確認）",
+      "about": "水素と燃料電池の会社。フォークリフト向けが中心で、赤字を減らす途中です。"
+    },
+    {
+      "id": "FRVO",
+      "name": "ファーボ・エナジー",
+      "name_en": "Fervo Energy",
+      "market": "US",
+      "role": "leader",
+      "industry": "energy",
+      "category": "再エネ・蓄電池",
+      "lang": "en",
+      "tz": "America/New_York",
+      "usual_time": "16:05",
+      "ir_url": "https://investors.fervoenergy.com/",
+      "sources": [
+        {
+          "url": "https://investors.fervoenergy.com/"
+        }
+      ],
+      "manual": true,
+      "manual_reason": "会社のサイトが自動取得を断っているか、予定のページから決算日を機械で読めないため、Yahoo Finance の確定日と、週2回の確認（manual_dates.json）で補う（2026-12-23 確認）",
+      "estimate": false,
+      "about": "地下の熱い岩に水を通して発電する、新しい地熱発電の会社。グーグルなどが買い手で、2026年に米国で上場しました。"
+    },
+    {
+      "id": "ORA",
+      "name": "オーマット・テクノロジーズ",
+      "name_en": "Ormat Technologies",
+      "market": "US",
+      "role": "leader",
+      "industry": "energy",
+      "category": "再エネ・蓄電池",
+      "lang": "en",
+      "tz": "America/New_York",
+      "usual_time": "16:05",
+      "ir_url": "https://investor.ormat.com/events-presentations",
+      "sources": [
+        {
+          "url": "https://investor.ormat.com/events-presentations"
+        }
+      ],
+      "manual": true,
+      "manual_reason": "会社のサイトが自動取得を断っているか、予定のページから決算日を機械で読めないため、Yahoo Finance の確定日と、週2回の確認（manual_dates.json）で補う（2026-12-23 確認）",
+      "about": "地熱発電の世界大手。発電所の運営と設備の販売、蓄電池を手がけます。"
+    },
+    {
+      "id": "300750.SZ",
+      "name": "CATL（寧徳時代）",
+      "name_en": "CATL",
+      "market": "INTL",
+      "role": "leader",
+      "industry": "energy",
+      "category": "再エネ・蓄電池",
+      "lang": "en",
+      "tz": "Asia/Shanghai",
+      "usual_time": "19:00",
+      "ir_url": "https://www.catl.com/en/investor/",
+      "sources": [
+        {
+          "url": "https://www.catl.com/en/investor/"
+        }
+      ],
+      "manual": true,
+      "manual_reason": "会社のサイトが自動取得を断っているか、予定のページから決算日を機械で読めないため、Yahoo Finance の確定日と、週2回の確認（manual_dates.json）で補う（2026-12-23 確認）",
+      "about": "車載電池の世界最大手。電力をためる大型の蓄電池でも世界一です。"
+    },
+    {
+      "id": "373220.KS",
+      "name": "LGエナジーソリューション",
+      "name_en": "LG Energy Solution",
+      "market": "INTL",
+      "role": "leader",
+      "industry": "energy",
+      "category": "再エネ・蓄電池",
+      "lang": "en",
+      "tz": "Asia/Seoul",
+      "usual_time": "10:00",
+      "ir_url": "https://www.lgensol.com/en/ir",
+      "sources": [
+        {
+          "url": "https://www.lgensol.com/en/ir"
+        }
+      ],
+      "manual": true,
+      "manual_reason": "会社のサイトが自動取得を断っているか、予定のページから決算日を機械で読めないため、Yahoo Finance の確定日と、週2回の確認（manual_dates.json）で補う（2026-12-23 確認）",
+      "backfill": false,
+      "about": "韓国の電池大手。米国の工場で、データセンターや電力会社向けの蓄電池の生産を増やしています。"
+    },
+    {
+      "id": "006400.KS",
+      "name": "サムスンSDI",
+      "name_en": "Samsung SDI",
+      "market": "INTL",
+      "role": "leader",
+      "industry": "energy",
+      "category": "再エネ・蓄電池",
+      "lang": "en",
+      "tz": "Asia/Seoul",
+      "usual_time": "10:00",
+      "ir_url": "https://www.samsungsdi.com/ir/",
+      "sources": [
+        {
+          "url": "https://www.samsungsdi.com/ir/"
+        }
+      ],
+      "manual": true,
+      "manual_reason": "会社のサイトが自動取得を断っているか、予定のページから決算日を機械で読めないため、Yahoo Finance の確定日と、週2回の確認（manual_dates.json）で補う（2026-12-23 確認）",
+      "backfill": false,
+      "about": "韓国の電池大手。車載向けの不振を、データセンター向けの蓄電池で補おうとしています。"
+    },
+    {
+      "id": "300274.SZ",
+      "name": "サングロウ（陽光電源）",
+      "name_en": "Sungrow",
+      "market": "INTL",
+      "role": "leader",
+      "industry": "energy",
+      "category": "再エネ・蓄電池",
+      "lang": "en",
+      "tz": "Asia/Shanghai",
+      "usual_time": "19:00",
+      "ir_url": "https://en.sungrowpower.com/",
+      "sources": [
+        {
+          "url": "https://en.sungrowpower.com/"
+        }
+      ],
+      "manual": true,
+      "manual_reason": "会社のサイトが自動取得を断っているか、予定のページから決算日を機械で読めないため、Yahoo Finance の確定日と、週2回の確認（manual_dates.json）で補う（2026-12-23 確認）",
+      "late_days": 100,
+      "about": "太陽光発電用の変換装置と、大型の蓄電システムの世界大手。中国の会社です。"
+    },
+    {
+      "id": "VWS.CO",
+      "name": "ベスタス",
+      "name_en": "Vestas",
+      "market": "INTL",
+      "role": "leader",
+      "industry": "energy",
+      "category": "再エネ・蓄電池",
+      "lang": "en",
+      "tz": "Europe/Copenhagen",
+      "usual_time": "07:30",
+      "ir_url": "https://www.vestas.com/en/investor/financial-calendar",
+      "sources": [
+        {
+          "url": "https://www.vestas.com/en/investor/financial-calendar"
+        }
+      ],
+      "manual": true,
+      "manual_reason": "会社のサイトが自動取得を断っているか、予定のページから決算日を機械で読めないため、Yahoo Finance の確定日と、週2回の確認（manual_dates.json）で補う（2026-12-23 確認）",
+      "about": "風力発電機の世界大手。デンマークの会社で、欧州と米国の受注が注目されます。"
+    },
+    {
+      "id": "ORSTED.CO",
+      "name": "オーステッド",
+      "name_en": "Orsted",
+      "market": "INTL",
+      "role": "leader",
+      "industry": "energy",
+      "category": "再エネ・蓄電池",
+      "lang": "en",
+      "tz": "Europe/Copenhagen",
+      "usual_time": "08:00",
+      "ir_url": "https://orsted.com/en/investors/ir-material/financial-calendar",
+      "sources": [
+        {
+          "url": "https://orsted.com/en/investors/ir-material/financial-calendar"
+        }
+      ],
+      "manual": true,
+      "manual_reason": "会社のサイトが自動取得を断っているか、予定のページから決算日を機械で読めないため、Yahoo Finance の確定日と、週2回の確認（manual_dates.json）で補う（2026-12-23 確認）",
+      "about": "洋上風力の開発で世界最大手。デンマークの会社で、米国の政策の影響を強く受けます。"
+    },
+    {
+      "id": "1605",
+      "name": "INPEX",
+      "name_en": "INPEX",
+      "market": "JP",
+      "role": "leader",
+      "industry": "energy",
+      "category": "石油・天然ガス・燃料",
+      "lang": "ja",
+      "tz": "Asia/Tokyo",
+      "ir_url": "https://www.inpex.com/ir/",
+      "sources": [
+        {
+          "url": "https://www.inpex.com/ir/",
+          "next_only": true
+        }
+      ],
+      "about": "日本最大の石油・天然ガスの開発会社。オーストラリアの大型LNG事業「イクシス」が利益の柱で、原油の値段と円安で利益が動きます。"
+    },
+    {
+      "id": "1662",
+      "name": "石油資源開発",
+      "name_en": "JAPEX",
+      "market": "JP",
+      "role": "leader",
+      "industry": "energy",
+      "category": "石油・天然ガス・燃料",
+      "lang": "ja",
+      "tz": "Asia/Tokyo",
+      "ir_url": "https://www.japex.co.jp/ir/",
+      "sources": [
+        {
+          "url": "https://www.japex.co.jp/ir/library/calendar/",
+          "next_only": true
+        }
+      ],
+      "about": "国内と北米で石油と天然ガスを掘る会社。CO2を地下にためる事業にも取り組みます。"
+    },
+    {
+      "id": "5020",
+      "name": "ENEOSホールディングス",
+      "name_en": "ENEOS Holdings",
+      "market": "JP",
+      "role": "leader",
+      "industry": "energy",
+      "category": "石油・天然ガス・燃料",
+      "lang": "ja",
+      "tz": "Asia/Tokyo",
+      "ir_url": "https://www.hd.eneos.co.jp/ir/",
+      "sources": [
+        {
+          "url": "https://www.hd.eneos.co.jp/ir/"
+        }
+      ],
+      "manual": true,
+      "manual_reason": "会社のサイトが自動取得を断っているか、予定のページから決算日を機械で読めないため、Yahoo Finance の確定日と、週2回の確認（manual_dates.json）で補う（2026-12-23 確認）",
+      "about": "ガソリンなどの国内最大手。原油の値段が動くと、在庫の評価で利益が大きくぶれます。"
+    },
+    {
+      "id": "5019",
+      "name": "出光興産",
+      "name_en": "Idemitsu Kosan",
+      "market": "JP",
+      "role": "leader",
+      "industry": "energy",
+      "category": "石油・天然ガス・燃料",
+      "lang": "ja",
+      "tz": "Asia/Tokyo",
+      "ir_url": "https://www.idemitsu.com/jp/ir/",
+      "sources": [
+        {
+          "url": "https://www.idemitsu.com/jp/ir/",
+          "next_only": true,
+          "render": true
+        }
+      ],
+      "about": "石油元売りの国内2位。次世代の電池（全固体電池）の材料の量産も進めています。"
+    },
+    {
+      "id": "5021",
+      "name": "コスモエネルギーホールディングス",
+      "name_en": "Cosmo Energy Holdings",
+      "market": "JP",
+      "role": "leader",
+      "industry": "energy",
+      "category": "石油・天然ガス・燃料",
+      "lang": "ja",
+      "tz": "Asia/Tokyo",
+      "ir_url": "https://www.cosmo-energy.co.jp/ja/ir.html",
+      "sources": [
+        {
+          "url": "https://www.cosmo-energy.co.jp/ja/ir.html",
+          "next_only": true
+        }
+      ],
+      "about": "石油元売りの大手。風力発電でも国内の上位に入ります。"
+    },
+    {
+      "id": "8088",
+      "name": "岩谷産業",
+      "name_en": "Iwatani",
+      "market": "JP",
+      "role": "leader",
+      "industry": "energy",
+      "category": "石油・天然ガス・燃料",
+      "lang": "ja",
+      "tz": "Asia/Tokyo",
+      "ir_url": "https://www.iwatani.co.jp/jpn/ir/",
+      "sources": [
+        {
+          "url": "https://www.iwatani.co.jp/jpn/ir/calendar/",
+          "next_only": true
+        }
+      ],
+      "about": "家庭用のLPガスとカセットこんろの大手。水素でも国内の中心で、コスモエネルギーの大株主です。"
+    },
+    {
+      "id": "XOM",
+      "name": "エクソンモービル",
+      "name_en": "Exxon Mobil",
+      "market": "US",
+      "role": "leader",
+      "industry": "energy",
+      "category": "石油・天然ガス・燃料",
+      "lang": "en",
+      "tz": "America/New_York",
+      "usual_time": "06:30",
+      "ir_url": "https://investor.exxonmobil.com/events",
+      "sources": [
+        {
+          "url": "https://investor.exxonmobil.com/events"
+        }
+      ],
+      "manual": true,
+      "manual_reason": "会社のサイトが自動取得を断っているか、予定のページから決算日を機械で読めないため、Yahoo Finance の確定日と、週2回の確認（manual_dates.json）で補う（2026-12-23 確認）",
+      "about": "米国最大の石油会社。原油と天然ガスの生産から製油、化学品まで手がけます。"
+    },
+    {
+      "id": "CVX",
+      "name": "シェブロン",
+      "name_en": "Chevron",
+      "market": "US",
+      "role": "leader",
+      "industry": "energy",
+      "category": "石油・天然ガス・燃料",
+      "lang": "en",
+      "tz": "America/New_York",
+      "usual_time": "06:15",
+      "ir_url": "https://www.chevron.com/investors/events-presentations",
+      "sources": [
+        {
+          "url": "https://www.chevron.com/investors/events-presentations"
+        }
+      ],
+      "manual": true,
+      "manual_reason": "会社のサイトが自動取得を断っているか、予定のページから決算日を機械で読めないため、Yahoo Finance の確定日と、週2回の確認（manual_dates.json）で補う（2026-12-23 確認）",
+      "about": "米国2位の石油会社。テキサスで、データセンター向けのガス火力発電にも乗り出しています。"
+    },
+    {
+      "id": "LNG",
+      "name": "シェニエール・エナジー",
+      "name_en": "Cheniere Energy",
+      "market": "US",
+      "role": "leader",
+      "industry": "energy",
+      "category": "石油・天然ガス・燃料",
+      "lang": "en",
+      "tz": "America/New_York",
+      "usual_time": "07:00",
+      "ir_url": "https://lngir.cheniere.com/news-events/events-and-webcasts",
+      "sources": [
+        {
+          "url": "https://lngir.cheniere.com/news-events/events-and-webcasts"
+        }
+      ],
+      "manual": true,
+      "manual_reason": "会社のサイトが自動取得を断っているか、予定のページから決算日を機械で読めないため、Yahoo Finance の確定日と、週2回の確認（manual_dates.json）で補う（2026-12-23 確認）",
+      "about": "米国最大のLNG（液化天然ガス）の輸出会社。日本を含むアジアと欧州に売っています。"
+    },
+    {
+      "id": "WMB",
+      "name": "ウィリアムズ",
+      "name_en": "Williams Companies",
+      "market": "US",
+      "role": "leader",
+      "industry": "energy",
+      "category": "石油・天然ガス・燃料",
+      "lang": "en",
+      "tz": "America/New_York",
+      "usual_time": "16:15",
+      "ir_url": "https://investor.williams.com/events-and-presentations",
+      "sources": [
+        {
+          "url": "https://investor.williams.com/events-and-presentations"
+        }
+      ],
+      "manual": true,
+      "manual_reason": "会社のサイトが自動取得を断っているか、予定のページから決算日を機械で読めないため、Yahoo Finance の確定日と、週2回の確認（manual_dates.json）で補う（2026-12-23 確認）",
+      "about": "米国の天然ガスのパイプラインの大手。データセンターの隣に建てるガス発電も手がけます。"
+    },
+    {
+      "id": "BKR",
+      "name": "ベーカー・ヒューズ",
+      "name_en": "Baker Hughes",
+      "market": "US",
+      "role": "leader",
+      "industry": "energy",
+      "category": "石油・天然ガス・燃料",
+      "lang": "en",
+      "tz": "America/New_York",
+      "usual_time": "17:00",
+      "ir_url": "https://investors.bakerhughes.com/events-presentations",
+      "sources": [
+        {
+          "url": "https://investors.bakerhughes.com/events-presentations"
+        }
+      ],
+      "manual": true,
+      "manual_reason": "会社のサイトが自動取得を断っているか、予定のページから決算日を機械で読めないため、Yahoo Finance の確定日と、週2回の確認（manual_dates.json）で補う（2026-12-23 確認）",
+      "about": "油田の設備の大手。LNG基地やデータセンターの発電に使うガスタービンの受注が増えています。"
+    },
+    {
+      "id": "SHEL",
+      "name": "シェル",
+      "name_en": "Shell",
+      "market": "INTL",
+      "role": "leader",
+      "industry": "energy",
+      "category": "石油・天然ガス・燃料",
+      "lang": "en",
+      "tz": "Europe/London",
+      "usual_time": "07:00",
+      "ir_url": "https://www.shell.com/investors/financial-calendar.html",
+      "sources": [
+        {
+          "url": "https://www.shell.com/investors/financial-calendar.html"
+        }
+      ],
+      "manual": true,
+      "manual_reason": "会社のサイトが自動取得を断っているか、予定のページから決算日を機械で読めないため、Yahoo Finance の確定日と、週2回の確認（manual_dates.json）で補う（2026-12-23 確認）",
+      "about": "英国の石油大手で、LNGの取引では世界最大級。原油とガスの値段が業績に直結します。"
+    },
+    {
+      "id": "TTE",
+      "name": "トタルエナジーズ",
+      "name_en": "TotalEnergies",
+      "market": "INTL",
+      "role": "leader",
+      "industry": "energy",
+      "category": "石油・天然ガス・燃料",
+      "lang": "en",
+      "tz": "Europe/Paris",
+      "usual_time": "07:30",
+      "ir_url": "https://totalenergies.com/investors/financial-calendar",
+      "sources": [
+        {
+          "url": "https://totalenergies.com/investors/financial-calendar"
+        }
+      ],
+      "manual": true,
+      "manual_reason": "会社のサイトが自動取得を断っているか、予定のページから決算日を機械で読めないため、Yahoo Finance の確定日と、週2回の確認（manual_dates.json）で補う（2026-12-23 確認）",
+      "about": "フランスの石油大手。LNGと、再エネを含む電力の事業を広げています。"
+    },
+    {
+      "id": "BP",
+      "name": "BP",
+      "name_en": "BP",
+      "market": "INTL",
+      "role": "leader",
+      "industry": "energy",
+      "category": "石油・天然ガス・燃料",
+      "lang": "en",
+      "tz": "Europe/London",
+      "usual_time": "07:00",
+      "ir_url": "https://www.bp.com/en/global/corporate/investors/financial-calendar.html",
+      "sources": [
+        {
+          "url": "https://www.bp.com/en/global/corporate/investors/financial-calendar.html"
+        }
+      ],
+      "manual": true,
+      "manual_reason": "会社のサイトが自動取得を断っているか、予定のページから決算日を機械で読めないため、Yahoo Finance の確定日と、週2回の確認（manual_dates.json）で補う（2026-12-23 確認）",
+      "about": "英国の石油大手。再エネへの投資を絞り、石油とガスに力を戻しています。"
+    },
+    {
+      "id": "EQNR",
+      "name": "エクイノール",
+      "name_en": "Equinor",
+      "market": "INTL",
+      "role": "leader",
+      "industry": "energy",
+      "category": "石油・天然ガス・燃料",
+      "lang": "en",
+      "tz": "Europe/Oslo",
+      "usual_time": "07:00",
+      "ir_url": "https://www.equinor.com/investors/financial-calendar",
+      "sources": [
+        {
+          "url": "https://www.equinor.com/investors",
+          "next_only": true,
+          "style": "calendar"
+        }
+      ],
+      "about": "ノルウェーの石油・ガス大手。欧州向けの天然ガスの最大の供給元で、洋上風力も手がけます。"
     }
   ]
 }

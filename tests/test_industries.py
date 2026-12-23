@@ -118,6 +118,17 @@ def test_space_news_rules():
     assert pick("トヨタ自動車、新型SUVを来春に発売すると発表") is None
 
 
+def test_energy_news_rules():
+    from scraper.news import Rules, load_config
+    r = Rules(load_config(), "energy")
+    pick = lambda t, lang="ja": r.pick(lang, "nikkei.com" if lang == "ja" else "reuters.com", "https://example.com/a", t)
+    got = pick("東京電力、柏崎刈羽原発の7号機の準備を急ぐ")
+    assert got and got["topic"] == "原子力・核融合" and "9501" in got["companies"]
+    assert pick("Vistra signs power purchase deal for Texas data center", "en")["topic"] == "データセンターと電力"
+    assert pick("北朝鮮の核実験をめぐり各国が協議、原子力機関も参加") is None
+    assert pick("トヨタ自動車、新型SUVを来春に発売すると発表") is None
+
+
 def test_every_industry_has_the_same_depth():
     """どの業種にも、解説・ニュースの決まりがそろっていて、解説に出てくる会社はサイトにある。"""
     from datetime import date

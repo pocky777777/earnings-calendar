@@ -40,7 +40,12 @@
     { step: "③ 国を守る", cats: ["防衛の大手", "無人機・防衛テック"], grow: 2 },
     { step: "④ 支える", cats: ["エンジン・部品・素材"], grow: 1 },
   ];
-  const STAGES = { car: CAR_STAGES, robot: ROBOT_STAGES, bio: BIO_STAGES, ent: ENT_STAGES, space: SPACE_STAGES }[INDUSTRY] || [
+  const ENERGY_STAGES = [
+    { step: "① 燃料と発電", cats: ["石油・天然ガス・燃料", "再エネ・蓄電池", "原子力・核融合"], grow: 3 },
+    { step: "② 届ける", cats: ["電力・ガス会社"], grow: 1 },
+    { step: "③ 設備をつくる", cats: ["発電・送電の設備"], grow: 1 },
+  ];
+  const STAGES = { car: CAR_STAGES, robot: ROBOT_STAGES, bio: BIO_STAGES, ent: ENT_STAGES, space: SPACE_STAGES, energy: ENERGY_STAGES }[INDUSTRY] || [
     { step: "① 買う", cats: ["AIの買い手"], grow: 1 },
     { step: "② つなぐ・動かす", cats: ["AIサーバー・ネットワーク", "光・電線", "電力・冷却"], grow: 3 },
     { step: "③ 頭脳と記憶", cats: ["AI半導体", "メモリ・素材"], grow: 2 },
@@ -48,6 +53,31 @@
   ];
   const SVG_HEAD = '<svg width="56" height="56" viewBox="0 0 64 64" fill="none" stroke="#12306e" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">';
   const CAT_INFO = {
+    "電力・ガス会社": {
+      short: "電力・ガス会社", sub: "",
+      desc: "電気とガスを届ける会社。燃料の値段、原発の稼働、データセンターの新設で利益が動きます。",
+      icon: '<path d="M32 6 20 56M32 6l12 50M24 38h16M21 50h22M26 26h12" /><path d="M12 20h40M16 30h32"/><circle cx="12" cy="24" r="3" fill="#e8711a" stroke="none"/><circle cx="52" cy="24" r="3" fill="#e8711a" stroke="none"/>',
+    },
+    "原子力・核融合": {
+      short: "原子力・核融合", sub: "小型炉・ウランなど",
+      desc: "原発の部品と保守、小型原子炉、ウラン、核融合の会社。許認可や再稼働の進み具合で株価が動きます。",
+      icon: '<ellipse cx="32" cy="32" rx="24" ry="9" fill="#eaf0ff"/><ellipse cx="32" cy="32" rx="24" ry="9" transform="rotate(60 32 32)"/><ellipse cx="32" cy="32" rx="24" ry="9" transform="rotate(120 32 32)"/><circle cx="32" cy="32" r="5" fill="#e8711a" stroke="none"/>',
+    },
+    "発電・送電の設備": {
+      short: "発電・送電の設備", sub: "タービン・変圧器など",
+      desc: "ガスタービン、変圧器、配電盤、電気工事の会社。電力会社とデータセンターの投資が、受注と売上になります。",
+      icon: '<rect x="12" y="24" width="40" height="28" rx="3" fill="#eaf0ff"/><path d="M20 24V12M32 24V12M44 24V12M16 12h8M28 12h8M40 12h8M8 52h48"/><path d="M34 28l-8 11h6l-2 9 8-11h-6z" fill="#e8711a" stroke="none"/>',
+    },
+    "再エネ・蓄電池": {
+      short: "再エネ・蓄電池", sub: "",
+      desc: "太陽光、風力、地熱と、電気をためる電池の会社。国の補助と金利の影響を受けやすい分野です。",
+      icon: '<circle cx="46" cy="16" r="7" fill="#e8711a" stroke="none"/><path d="M8 50l8-22h30l8 22z" fill="#eaf0ff"/><path d="M12 39h38M26 28l-3 22M37 28l3 22"/>',
+    },
+    "石油・天然ガス・燃料": {
+      short: "石油・天然ガス・燃料", sub: "",
+      desc: "原油、天然ガス、LNG、水素などの燃料の会社。原油とガスの値段がそのまま利益に響きます。",
+      icon: '<path d="M14 18h36v36H14z" fill="#eaf0ff"/><ellipse cx="32" cy="18" rx="18" ry="6" fill="#eaf0ff"/><path d="M14 54c0 3 8 6 18 6s18-3 18-6"/><path d="M32 28c5 7 7 10 7 13a7 7 0 0 1-14 0c0-3 2-6 7-13z" fill="#e8711a" stroke="none"/>',
+    },
     "ゲーム会社": {
       short: "ゲーム会社", sub: "家庭用・スマホなど",
       desc: "家庭用ゲームとスマホゲームの会社。新作の発売日と最初の売れ行きで、株価が大きく動きます。",
@@ -403,7 +433,7 @@
     box.dataset.ready = "1";
     const list = el("datalist", { id: "company-names" },
       state.data.companies.map((c) => el("option", { value: `${c.name}（${c.id}）` })));
-    const input = el("input", { type: "search", id: "search-input", placeholder: `会社名・コードで探す（例：${{ car: "トヨタ、TSLA", robot: "ファナック、TSLA", bio: "中外製薬、LLY", ent: "任天堂、NFLX", space: "三菱重工、SPCX" }[INDUSTRY] || "フジクラ、NVDA"}）`, list: "company-names", "aria-label": "会社を探す", autocomplete: "off" });
+    const input = el("input", { type: "search", id: "search-input", placeholder: `会社名・コードで探す（例：${{ car: "トヨタ、TSLA", robot: "ファナック、TSLA", bio: "中外製薬、LLY", ent: "任天堂、NFLX", space: "三菱重工、SPCX", energy: "関西電力、CEG" }[INDUSTRY] || "フジクラ、NVDA"}）`, list: "company-names", "aria-label": "会社を探す", autocomplete: "off" });
     const find = () => {
       const q = input.value.trim().toLowerCase().replace(/[（）()\s]/g, "");
       if (!q) return;

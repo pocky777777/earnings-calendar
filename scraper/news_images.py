@@ -127,6 +127,20 @@ INDUSTRY_TABLES = {
         (r"レーダー|ミサイル|防空|radar|missile", "space_radar space_jet1"),
         (r"潜水艦|護衛艦|軍艦|造船|submarine|warship|shipbuild|\bnavy\b", "ship port"),
     ]], {}, "space_rocket1 space_smallsat1 space_jet1 space_heavy1 space_clean1 space_rocket3 space_drone2".split()),
+    "energy": ([(re.compile(p, re.I), v.split()) for p, v in [
+        (r"電力株|株価|株高|株安|投資家|stocks?\b|shares|investors", "chart1 chart2 newyork coins"),
+        (r"ウラン|核燃料|uranium|nuclear fuel|enrichment", "energy_fuel energy_nuc3"),
+        (r"原発|原子力|再稼働|柏崎刈羽|核融合|フュージョン|nuclear|reactor|\bSMRs?\b|fusion", "nuclear energy_nuc1 energy_nuc2 energy_nuc3"),
+        (r"データセンター|data cent(?:er|re)", "dc1 dc2 dcsite dc3"),
+        (r"蓄電|電池|batter|storage", "energy_batt1 energy_batt2"),
+        (r"地熱|geothermal", "energy_geo"),
+        (r"風力|再エネ|再生可能|太陽光|\bwind\b|solar|renewable", "wind energy_wind1 energy_wind2"),
+        (r"LNG|天然ガス|都市ガス|natural gas", "energy_lng"),
+        (r"ガソリン|石油|原油|製油|gasoline|\boil\b|crude|refiner", "energy_pump"),
+        (r"タービン|火力|turbine|gas[- ]fired|coal", "energy_turbine energy_plant"),
+        (r"送電|変圧器|変電|系統|\bgrid\b|transformer|transmission|substation", "energy_line1 energy_line2 energy_trans energy_sub1 substation power1 power2"),
+        (r"電気料金|電気代|electricity (?:price|bill)|power (?:price|bill)", "energy_meter"),
+    ]], {}, "energy_line1 energy_line2 energy_trans energy_meter energy_turbine power1 power2 substation".split()),
 }
 
 
