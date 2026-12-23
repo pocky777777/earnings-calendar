@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-23T04:04:24Z",
+ "generated_at": "2026-12-23T05:11:46Z",
  "results": {
   "002050.SZ|2025-03-27": {
    "company": "002050.SZ",
@@ -2698,6 +2698,17 @@
    "eps": "beat",
    "eps_actual": 39.02,
    "eps_estimate": 19.13
+  },
+  "4506|2026-10-30": {
+   "company": "4506",
+   "date": "2026-10-30",
+   "symbol": "4506.T",
+   "base_date": "2026-10-30",
+   "react_date": "2026-11-02",
+   "change": 0.0467,
+   "eps": "beat",
+   "eps_actual": 47.46,
+   "eps_estimate": 28.2
   },
   "4507|2025-01-31": {
    "company": "4507",
@@ -11590,6 +11601,15 @@
    "eps": "beat",
    "eps_actual": 1.19,
    "eps_estimate": 1.13
+  },
+  "AZN|2026-02-10": {
+   "company": "AZN",
+   "date": "2026-02-10",
+   "symbol": "AZN",
+   "base_date": "2026-02-09",
+   "react_date": "2026-02-10",
+   "change": 0.0287,
+   "eps": null
   },
   "AZN|2026-04-29": {
    "company": "AZN",
