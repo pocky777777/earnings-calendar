@@ -717,6 +717,7 @@
       const st = state.data.status?.[c.id] || {};
       const next = nextEventOf(c.id, today);
       const okCell = st.ok === true ? el("span", { class: "ok", title: st.message || "" }, st.source ? "成功" : "成功（Yahoo）")
+        : st.ok === false && st.yahoo ? el("span", { class: "ok", title: `会社のページから読めなかったため、Yahoo Finance で確認しました。${st.message || ""}` }, "成功（Yahoo）")
         : st.ok === false ? el("span", { class: "ng", title: st.message || "" }, "失敗（前回の値を表示中）")
         : el("span", { class: "na", title: st.message || "" }, st.checked_at ? "週2回確認" : "未実行");
       return el("tr", {},
