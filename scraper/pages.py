@@ -29,7 +29,7 @@ BRAND = "ひとくち決算カレンダー"
 YOUTUBE = "https://www.youtube.com/@hitokuchi_kessan"
 ANALYSIS = DOCS / "data" / "analysis.json"   # 決算の解説（毎週月曜に更新。scraper/analysis.py が作る）
 MORE = DOCS / "data" / "analysis_more.json"   # 半導体以外の業種の決算の解説 {業種: {updated, items, sources}}。形は analysis.json と同じ
-ASSET_V = "20261223s"   # style.css を変えたら上げる（ブラウザの古いキャッシュを使わせないため。docs/index.html も同じ値に）
+ASSET_V = "20261223t"   # style.css を変えたら上げる（ブラウザの古いキャッシュを使わせないため。docs/index.html も同じ値に）
 JST = ZoneInfo("Asia/Tokyo")
 DOW = "月火水木金土日"
 OG_DEFAULT = f"{SITE}og.png?v=2"   # 共有したときの画像。会社と今週の決算のページは scraper/og.py が専用の画像を作る
@@ -205,7 +205,7 @@ def section_url(section: str, industry: str) -> str:
 
 def industry_switch(path: str, industry: str, depth: str) -> str:
     """見出しの下の業種の切り替え。同じ種類のページの、ほかの業種に移る。"""
-    sec = section_of(path, industry)
+    sec = section_of(path, industry) if industry else "week.html"   # 全業種のページからは、その業種の今週の決算へ
     links = "".join(f'\n        <a href="{depth}{section_url(sec, i)}" data-industry-link="{i}"{" aria-current=" + chr(34) + "true" + chr(34) if i == industry else ""}>{n["name"]}</a>'
                     for i, n in INDUSTRY_NAV.items())
     return f"""
@@ -220,9 +220,12 @@ def page_shell(title: str, description: str, canonical: str, body: str, depth: s
                image: str | None = None, industry: str = "chip") -> str:
     depth = depth or "./"   # 空のままだと「#month」がカレンダーではなく今のページの中を指し、押しても動かない
     path = canonical.removeprefix(SITE)
+    whole = not industry   # 業種をまたぐページ（scraper/kessan.py）
+    switch = industry_switch(path, industry, depth)
+    industry = industry or "chip"
     nav = INDUSTRY_NAV[industry]
     home = depth + nav["home"]
-    here = section_of(path, industry)
+    here = "" if whole else section_of(path, industry)
 
     def cur(link: str) -> str:
         """メニューの、今いるページの項目に付ける印（青い下線）。"""
@@ -263,7 +266,7 @@ def page_shell(title: str, description: str, canonical: str, body: str, depth: s
     <div class="wrap header-row">
       <a class="brand" href="{home}">
         <span class="brand-name">{BRAND}</span>
-        <span class="brand-sub">{nav["brand"]}の決算予定日</span>
+        <span class="brand-sub">{"全業種" if whole else nav["brand"]}の決算予定日</span>
       </a>
       <nav class="tabs" aria-label="ページの移動">
         <a href="{home}#month">月間</a>
@@ -277,7 +280,7 @@ def page_shell(title: str, description: str, canonical: str, body: str, depth: s
         <a href="{YOUTUBE}" class="yt-link" target="_blank" rel="noopener">YouTube</a>
       </nav>
       <script>(function (n) {{ var a = n.querySelector("[aria-current]"); if (a) n.scrollLeft = a.offsetLeft - n.offsetLeft - (n.clientWidth - a.offsetWidth) / 2; }})(document.querySelector(".tabs"));</script>
-    </div>{industry_switch(path, industry, depth)}
+    </div>{switch}
   </header>
   <main class="wrap main company-page">
 {body}
@@ -287,6 +290,7 @@ def page_shell(title: str, description: str, canonical: str, body: str, depth: s
       <p>日付は各社のIRページから毎日自動で取得しています。会社のページから読めないときは、Yahoo Finance で確定となっている決算日を使います。会社の都合で変わることがあるので、最終確認は出典でお願いします。投資の助言ではありません。</p>
       <p><a href="{YOUTUBE}" target="_blank" rel="noopener">YouTube「ひとくち決算」</a>で、決算から見る値動きを短い動画で解説しています。</p>
       <p>決算の中身と日本株への影響は<a href="{depth}{section_url("analysis.html", industry)}">決算の解説ページ</a>にまとめています。</p>
+      <p>全業種の決算予定：<a href="{depth}kessan/">今週の決算</a> ・ <a href="{depth}kessan/next-week.html">来週の決算</a> ・ <a href="{depth}kessan/{datetime.now(JST):%Y-%m}.html">今月の決算</a></p>
       <p class="footer-links"><a href="{depth}about.html">運営者情報・お問い合わせ</a> ・ <a href="{depth}privacy.html">プライバシーポリシー・免責事項</a></p>
     </div>
   </footer>
@@ -334,7 +338,7 @@ def company_page(c: dict, events: list[dict], peers: list[tuple[dict, dict | Non
             desc = (f"{name}（{code}）の次回の決算発表日は{head_date}{(' ' + t) if t else ''}（{state}）。"
                     f"{move}{c['category']}の{market}。過去の決算発表日と株価の反応、同じ分野の会社の予定もまとめています。毎晩更新。")
     else:
-        title = f"{name}（{code}）の決算発表日｜{market + ' 決算スケジュール' if us else BRAND}"
+        title = f"{name}（{code}）の決算発表日はいつ？｜{market + ' 決算スケジュール' if us else BRAND}"
         desc = f"{name}（{alias}）の決算発表日。{c['category']}の{market}。"
 
     # 治験や承認の予定がある会社は「会社名 治験 いつ」で探す人が多いので、その言葉をタイトル・説明・見出しに入れる
@@ -346,6 +350,14 @@ def company_page(c: dict, events: list[dict], peers: list[tuple[dict, dict | Non
         title = f"{name}（{code}）の{topic}はいつ？" + (f"次回決算は{head_date}（{state}）" if nxt else "") + f"｜{BRAND}"
         near = f"{name}（{alias}）の{words['what']}の予定は、{plan_text(ahead[:2])}。" if ahead else f"{name}（{alias}）の治験・承認の時期と薬の効果を解説しています。"
         desc = near + (f"次回の決算発表日は{head_date}（{state}）。" if nxt else "") + "過去の決算発表日と株価の反応もまとめています。毎晩更新。"
+
+    # 開いてすぐ「いつ？」の答えが分かるように、見出しの下の1文で答える
+    if nxt:
+        day = nxt.get("approx") or jp_date(place(nxt)) + (f" {jst_time(nxt)}" if jst_time(nxt) else "")
+        zone = "日本時間で" if us and nxt.get("jst") and not nxt.get("approx") else ""
+        answer = f"{name}の次の決算発表日は、{zone}{day}の予定です（{state}）。{move}"
+    else:
+        answer = f"{name}の次の決算発表日は、まだ発表されていません。" + (f"前回は{jp_date(place(past[0]))}でした。" if past else "")
 
     # 次回の決算
     if nxt:
@@ -437,7 +449,8 @@ def company_page(c: dict, events: list[dict], peers: list[tuple[dict, dict | Non
         for p, e in peers
     )
     body = f"""    <nav class="crumbs small"><a href="{home}">カレンダー</a> › <a href="{lst}">会社一覧</a> › {esc(name)}</nav>
-    <h1>{esc(name)}（{esc(code)}）の{topic}</h1>
+    <h1>{esc(name)}（{esc(code)}）の{topic}はいつ？</h1>
+    <p class="answer">{esc(answer)}</p>
     <p class="lead">{esc(c["name_en"])} ・ {market} ・ {esc(c["category"])}{"（業界をけん引する会社）" if c.get("role") == "leader" else ""}</p>
     <div class="company-grid">
       <div class="company-main">{next_html}{company_plans(c, plans, industry, guide, stage)}
@@ -463,6 +476,7 @@ def company_page(c: dict, events: list[dict], peers: list[tuple[dict, dict | Non
         <section class="panel">
           <div class="next-body">
             <p class="small"><a href="../{section_url("week.html", industry)}">今週の決算発表スケジュール</a></p>
+            <p class="small"><a href="../kessan/">全業種の今週の決算</a></p>
             <p class="small"><a href="../{section_url("ranking.html", industry)}">決算後の株価の反応ランキング</a></p>
             <p class="small"><a href="{esc(c["ir_url"])}" target="_blank" rel="noopener">{esc(name)}のIRページ</a></p>
             <p class="small muted">このページの更新：{esc(generated)}（日本時間）</p>
@@ -1184,7 +1198,7 @@ def build(data: dict, today: date, out: Path = OUT, docs: Path = DOCS, results: 
         if old.stem not in ids + ["index"] + [i["id"] for i in data.get("industries") or []]:
             old.unlink()
     for old in (out / "og").glob("*.png"):
-        if old.stem not in ids and not old.stem.endswith(("week", "home")):
+        if old.stem not in ids and not old.stem.endswith(("week", "home", "month")):
             old.unlink()
     # トップ直下のページは半導体・AI。ほかの業種は名前の前に car- などを付けたページに分ける
     chip = members["chip"]
@@ -1239,6 +1253,10 @@ def build(data: dict, today: date, out: Path = OUT, docs: Path = DOCS, results: 
         (docs / name).write_text(make(), encoding="utf-8")
         written.append(docs / name)
         pages.append(name)
+    from scraper import kessan   # kessan.py もこのファイルの部品を使うので、ここで読む
+    whole = kessan.build(data, results or {}, today, generated, out, docs, plans)
+    pages += whole
+    written += [docs / (x if x.endswith(".html") else x + "index.html") for x in whole]
     if guides:
         from scraper import guides as gd   # guides.py もこのファイルの部品を使うので、ここで読む
         made = gd.build(guides, {c["id"]: c["name"] for c in data["companies"]}, nexts, docs)

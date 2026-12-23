@@ -599,3 +599,22 @@ a.btn-analysis, a.btn-analysis:hover { color: #fff; }
   .mover-diff { font-size: 15px; white-space: nowrap; }
   .mover-sub { font-size: 11px; }
 }
+
+/* 会社のページの、見出しの下の答え */
+.company-page .answer { margin: 8px 0 0; font-size: 16px; font-weight: 700; line-height: 1.7; }
+
+/* 全業種の今週・来週・月ごとの決算（docs/kessan/） */
+.ks-links { display: flex; flex-wrap: wrap; gap: 8px; margin: 0 0 16px; }
+.next-body.ks-links { margin: 0; }
+.ks-links .btn { text-decoration: none; }
+.ks-links [aria-current] { background: var(--navy); border-color: var(--navy); color: #fff; }
+.ks-date { flex: 0 0 104px; color: var(--navy); font-weight: 700; }
+.ks-two { display: grid; grid-template-columns: 1fr 1fr; }
+.ks-grid { width: 100%; table-layout: fixed; border-collapse: collapse; }
+.ks-grid th { padding: 6px 0; font-size: 12px; font-weight: 500; color: var(--muted); background: var(--sub); }
+.ks-grid td { height: 56px; padding: 0; border: 1px solid var(--line-2); text-align: center; font-size: 12px; color: var(--muted); }
+.ks-grid a { display: flex; flex-direction: column; justify-content: center; height: 56px; text-decoration: none; color: inherit; }
+.ks-grid a:hover { background: var(--sub); }
+.ks-grid b { font-size: 14px; color: var(--blue); }
+.wk-day { scroll-margin-top: 12px; }
+@media (max-width: 640px) { .ks-two { grid-template-columns: 1fr; } .ks-date { flex-basis: 100%; } }
