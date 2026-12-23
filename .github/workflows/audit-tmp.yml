@@ -1,0 +1,19 @@
+name: 決算日の総点検（一時）
+on:
+  push: { branches: [audit-dates-tmp], paths: ["scripts/audit_probe.py"] }
+permissions: { contents: write }
+jobs:
+  probe:
+    runs-on: ubuntu-latest
+    timeout-minutes: 90
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with: { python-version: "3.12" }
+      - run: pip install -r requirements.txt
+      - run: python -m playwright install --with-deps chromium
+      - run: python -m scripts.audit_probe
+      - if: always()
+        run: |
+          git config user.name "github-actions[bot]"; git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          tar czf audit_out.tgz audit_out && git add -f audit_out.tgz && git commit -qm "点検の材料" && git push origin HEAD:audit-dates-tmp
