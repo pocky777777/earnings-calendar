@@ -110,3 +110,11 @@ def test_share_images(tmp_path):
     assert card("7735")["lines"] == ["2027年1月下旬"] and card("7735")["badge"] == "時期のみ"
     assert week_card(DATA, TODAY)["lines"] == ["発表の予定はありません"]
     assert week_card(DATA, date(2026, 10, 28))["lines"] == ["1社が発表", "アドバンテスト"]
+
+
+def test_site_address_is_the_same_everywhere():
+    """サイトのURLは pages.py の SITE が元。手で書いているファイルとずれていないか。"""
+    from scraper.pages import DOCS, SITE
+    assert f'<link rel="canonical" href="{SITE}">' in (DOCS / "index.html").read_text(encoding="utf-8")
+    assert f"Sitemap: {SITE}sitemap.xml" in (DOCS / "robots.txt").read_text(encoding="utf-8")
+    assert (DOCS / "CNAME").read_text(encoding="utf-8").strip() == SITE.split("/")[2]
