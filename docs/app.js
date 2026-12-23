@@ -7,6 +7,7 @@
   // 業種（body の data-industry）。半導体・AI は index.html、ほかの業種は scraper/pages.py が index.html から作る
   const INDUSTRY = document.body.dataset.industry || "chip";
   const STORE_KEY = "earnings-calendar-filters-v2" + (INDUSTRY === "chip" ? "" : "-" + INDUSTRY);
+  const OPEN_KEY = "earnings-calendar-filters-open";   // 絞り込みを開いたままにするか
   const FAV_KEY = "earnings-calendar-favorites";
   const VIEWS = ["week", "month", "map", "list"];
   // 毎年同じ日の祝日（月間カレンダーで赤くするだけの用途）
@@ -278,6 +279,7 @@
   }
   function loadFilters() {
     try {
+      state.filtersOpen = localStorage.getItem(OPEN_KEY) === "1";
       const s = JSON.parse(localStorage.getItem(STORE_KEY) || "null");
       if (["all", "JP", "US", "INTL"].includes(s?.m)) state.market = s.m;
       if (Array.isArray(s?.c)) state.categories = new Set(s.c.filter((c) => state.data.categories.includes(c)));
@@ -364,14 +366,53 @@
     return el("button", { type: "button", "aria-pressed": String(pressed), onclick }, label);
   }
 
+  const MARKETS = [["all", "すべて"], ["JP", "日本株"], ["US", "米国株"], ["INTL", "海外株"]];
+  const SHOWS = [["all", "すべて"], ["earnings", "決算だけ"], ["milestones", "申請・承認・治験だけ"]];
+
+  // 今かけている絞り込み [[表示, 外す処理], …]。たたんでいても何で絞っているかが分かるように、バーに並べる
+  function activeFilters(marketOnly) {
+    const on = [];
+    if (state.market !== "all") on.push([MARKETS.find(([k]) => k === state.market)[1], () => { state.market = "all"; }]);
+    if (state.favOnly) on.push(["★だけ", () => { state.favOnly = false; }]);
+    if (!marketOnly) {
+      if (state.milestones.length && state.show !== "all") on.push([SHOWS.find(([k]) => k === state.show)[1], () => { state.show = "all"; }]);
+      for (const cat of state.categories) on.push([cat, () => { state.categories.delete(cat); }]);
+    }
+    return on;
+  }
+
+  function filterBar(box, marketOnly) {
+    const on = activeFilters(marketOnly);
+    const redo = (undo) => { undo(); saveFilters(); renderView(); };
+    return el("div", { class: "filter-bar" },
+      el("button", {
+        type: "button", class: "filter-toggle", "aria-expanded": String(state.filtersOpen),
+        onclick: (e) => {
+          state.filtersOpen = !state.filtersOpen;
+          try { localStorage.setItem(OPEN_KEY, state.filtersOpen ? "1" : ""); } catch { /* 保存できない環境では何もしない */ }
+          renderFilters();
+          box.querySelector(".filter-toggle").focus();
+        },
+      }, "絞り込み"),
+      on.length
+        ? el("div", { class: "filter-chips" },
+          ...on.map(([label, undo]) => el("button", { type: "button", class: "chip", "aria-label": `${label}の絞り込みを外す`, onclick: () => redo(undo) }, `${label} ×`)),
+          on.length > 1 ? el("button", { type: "button", class: "ghost", onclick: () => redo(() => on.forEach(([, undo]) => undo())) }, "すべて外す") : "")
+        : el("span", { class: "muted small" }, "すべて表示中"));
+  }
+
   function renderFilters() {
     for (const box of $$("[data-filters]")) {
       const marketOnly = box.hasAttribute("data-market-only");
+      if (!state.filtersOpen) {
+        box.replaceChildren(filterBar(box, marketOnly));
+        continue;
+      }
       const markets = el("div", { class: "filter-group", role: "group", "aria-label": "市場" },
         el("span", { class: "filter-label" }, "市場"),
-        ...[["all", "すべて"], ["JP", "日本株"], ["US", "米国株"], ["INTL", "海外株"]].map(([k, label]) =>
+        ...MARKETS.map(([k, label]) =>
           pillButton(label, state.market === k, () => { state.market = k; saveFilters(); renderView(); })));
-      const parts = [markets];
+      const parts = [filterBar(box, marketOnly), markets];
       if (state.favs.size) {
         parts.push(el("div", { class: "filter-group", role: "group", "aria-label": "お気に入り" },
           el("span", { class: "filter-label" }, "お気に入り"),
@@ -381,7 +422,7 @@
       if (state.milestones.length && !marketOnly) {
         parts.push(el("div", { class: "filter-group", role: "group", "aria-label": "予定の種類" },
           el("span", { class: "filter-label" }, "予定"),
-          ...[["all", "すべて"], ["earnings", "決算だけ"], ["milestones", "申請・承認・治験だけ"]].map(([k, label]) =>
+          ...SHOWS.map(([k, label]) =>
             pillButton(label, state.show === k, () => { state.show = k; renderView(); }))));
       }
       if (!marketOnly) {
@@ -400,14 +441,17 @@
 
   function renderLegends() {
     for (const box of $$("[data-legend]")) {
-      box.replaceChildren(
-        el("span", {}, el("span", { class: "badge b-conf" }, "確定"), "決まった日付（会社の発表か、Yahoo Finance の確定日）"),
-        el("span", {}, el("span", { class: "badge b-est" }, "予想"), "前年同期から推定（会社発表で自動置換）"),
-        el("span", {}, el("span", { class: "badge b-approx" }, "下旬"), "時期のみ発表"),
-        el("span", {}, el("span", { class: "badge b-up" }, "好決算 ▲"), el("span", { class: "badge b-down" }, "予想未達 ▼"), "1株利益が市場予想を上回った／下回った"),
-        el("span", {}, el("span", { class: "badge b-done" }, "発表済み"), "市場予想のデータがなく、判定していない"),
-        state.milestones.length ? el("span", {}, el("span", { class: "badge b-ms" }, "申請・承認"), "決算以外の予定（審査の期限、治験の結果、学会など）") : "",
-      );
+      const open = box.querySelector("details")?.open;
+      box.replaceChildren(el("details", open ? { open: "" } : {},
+        el("summary", {}, "印と色の見方"),
+        el("div", { class: "legend-items" },
+          el("span", {}, el("span", { class: "badge b-conf" }, "確定"), "決まった日付（会社の発表か、Yahoo Finance の確定日）"),
+          el("span", {}, el("span", { class: "badge b-est" }, "予想"), "前年同期から推定（会社発表で自動置換）"),
+          el("span", {}, el("span", { class: "badge b-approx" }, "下旬"), "時期のみ発表"),
+          el("span", {}, el("span", { class: "badge b-up" }, "好決算 ▲"), el("span", { class: "badge b-down" }, "予想未達 ▼"), "1株利益が市場予想を上回った／下回った"),
+          el("span", {}, el("span", { class: "badge b-done" }, "発表済み"), "市場予想のデータがなく、判定していない"),
+          state.milestones.length ? el("span", {}, el("span", { class: "badge b-ms" }, "申請・承認"), "決算以外の予定（審査の期限、治験の結果、学会など）") : "",
+        )));
     }
   }
 

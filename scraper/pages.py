@@ -16,6 +16,7 @@ from datetime import date, datetime, timedelta
 from pathlib import Path
 from zoneinfo import ZoneInfo
 
+from scraper import guide_art
 from scraper import milestones as ms   # 決算以外の予定（承認申請・審査の期限・治験の結果・学会）
 
 ROOT = Path(__file__).resolve().parent.parent
@@ -28,7 +29,7 @@ BRAND = "ひとくち決算カレンダー"
 YOUTUBE = "https://www.youtube.com/@hitokuchi_kessan"
 ANALYSIS = DOCS / "data" / "analysis.json"   # 決算の解説（毎週月曜に更新。scraper/analysis.py が作る）
 MORE = DOCS / "data" / "analysis_more.json"   # 半導体以外の業種の決算の解説 {業種: {updated, items, sources}}。形は analysis.json と同じ
-ASSET_V = "20261223h"   # style.css を変えたら上げる（ブラウザの古いキャッシュを使わせないため。docs/index.html も同じ値に）
+ASSET_V = "20261223i"   # style.css を変えたら上げる（ブラウザの古いキャッシュを使わせないため。docs/index.html も同じ値に）
 JST = ZoneInfo("Asia/Tokyo")
 DOW = "月火水木金土日"
 OG_DEFAULT = f"{SITE}og.png?v=2"   # 共有したときの画像。会社と今週の決算のページは scraper/og.py が専用の画像を作る
@@ -523,6 +524,7 @@ def pipeline_page(data: dict, plans: list[dict], today: date, generated: str, in
     body = f"""    <nav class="crumbs small"><a href="./{nav["home"]}">カレンダー</a> › {nav["pipeline"]}</nav>
     <h1>新薬の申請・承認・治験の予定</h1>
     <p class="lead">決算以外で、製薬会社やバイオ株が動きやすい予定をまとめています。日付は日本時間です（{esc(generated)} 時点）。会社や当局が発表した日付・時期だけを載せ、発表のないものは載せていません。</p>
+    <section class="panel road-panel"><details class="more wide"><summary>薬が発売されるまでの流れを図で見る</summary><div class="next-body">{guide_art.road()}</div></details></section>
     <div class="company-grid">
       <div class="company-main">{secs}
       </div>

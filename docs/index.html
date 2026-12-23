@@ -21,7 +21,7 @@
   <meta property="og:image:height" content="630">
   <meta property="og:locale" content="ja_JP">
   <meta name="twitter:card" content="summary_large_image">
-  <link rel="stylesheet" href="style.css?v=20261223h">
+  <link rel="stylesheet" href="style.css?v=20261223i">
   <script src="analytics.js" defer></script>
   <script type="application/ld+json">
   {"@context": "https://schema.org", "@type": "WebSite", "name": "ひとくち決算カレンダー",
@@ -61,15 +61,6 @@
 
   <main class="wrap main">
     <p class="loading" id="loading">読み込み中…</p>
-
-    <aside class="yt-banner" aria-label="YouTube">
-      <p>決算のポイントと値動きを、YouTube「ひとくち決算」の短い動画で解説しています。</p>
-      <a class="btn-yt" href="https://www.youtube.com/@hitokuchi_kessan" target="_blank" rel="noopener">▶ YouTubeで見る</a>
-    </aside>
-    <aside class="yt-banner" aria-label="決算の解説">
-      <p>終わった決算の中身と株価の反応、日本株への影響を解説しています（毎週月曜更新）。日付を押して「決算解説を見る」からも読めます。</p>
-      <a class="btn" href="analysis.html">決算の解説を見る</a>
-    </aside>
 
     <div class="search panel" id="search"></div>
 
@@ -166,6 +157,16 @@
       </section>
     </section>
 
+    <!-- 案内はカレンダーの下に置く（開いてすぐカレンダーが見えるように） -->
+    <aside class="yt-banner" aria-label="YouTube">
+      <p>決算のポイントと値動きを、YouTube「ひとくち決算」の短い動画で解説しています。</p>
+      <a class="btn-yt" href="https://www.youtube.com/@hitokuchi_kessan" target="_blank" rel="noopener">▶ YouTubeで見る</a>
+    </aside>
+    <aside class="yt-banner" aria-label="決算の解説">
+      <p>終わった決算の中身と株価の反応、日本株への影響を解説しています（毎週月曜更新）。日付を押して「決算解説を見る」からも読めます。</p>
+      <a class="btn" href="analysis.html">決算の解説を見る</a>
+    </aside>
+
     <dialog id="detail" aria-labelledby="detail-title">
       <form method="dialog"><button class="close" aria-label="閉じる">×</button></form>
       <div id="detail-body"></div>
@@ -188,6 +189,6 @@
     </div>
   </footer>
 
-  <script src="app.js?v=20261223h"></script>
+  <script src="app.js?v=20261223i"></script>
 </body>
 </html>

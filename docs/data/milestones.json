@@ -112,6 +112,27 @@
    "state": "done"
   },
   {
+   "id": "file-redasemtide",
+   "industry": "bio",
+   "companies": [
+    "4599"
+   ],
+   "kind": "filing",
+   "title": "レダセムチドの国内での承認申請（表皮水疱症）",
+   "short": "レダセムチド申請",
+   "note": "塩野義製薬が2026年5月に示した予定です。9月の治験の結果のあと、方針を検討中としているため、変わることがあります。",
+   "approx": "2027年3月末まで",
+   "from": "2026-12-23",
+   "to": "2027-03-31",
+   "source_name": "Media-IR",
+   "source": "https://www.media-ir.com/news/?p=170686",
+   "checked": "2026-12-23",
+   "kind_name": "承認申請",
+   "start": "2026-12-23",
+   "end": "2027-03-31",
+   "state": "plan"
+  },
+  {
    "id": "file-retatrutide",
    "industry": "bio",
    "companies": [
@@ -170,6 +191,27 @@
    "source": "https://www.takeda.com/newsroom/newsreleases/2026/fda-priority-review-zasocitinib-psoriasis/",
    "checked": "2026-12-23",
    "kind_name": "審査の期限",
+   "start": "2027-01-01",
+   "end": "2027-03-31",
+   "state": "plan"
+  },
+  {
+   "id": "file-collategene",
+   "industry": "bio",
+   "companies": [
+    "4563"
+   ],
+   "kind": "filing",
+   "title": "コラテジェンの米国での承認申請が完了",
+   "short": "コラテジェン申請完了",
+   "note": "足の血管が詰まる病気の潰瘍を治すための遺伝子の薬です。書類を分けて出していて、1回目は2026年12月14日に出しました。",
+   "approx": "2027年1〜3月",
+   "from": "2027-01-01",
+   "to": "2027-03-31",
+   "source_name": "会社の発表（日本IR）",
+   "source": "https://japanir.jp/company/company-4563/ir/4563-20261214-01_wp_product_announcement/",
+   "checked": "2026-12-23",
+   "kind_name": "承認申請",
    "start": "2027-01-01",
    "end": "2027-03-31",
    "state": "plan"
@@ -254,6 +296,27 @@
    "source": "https://finance.logmi.jp/articles/386270",
    "checked": "2026-12-23",
    "kind_name": "承認",
+   "start": "2027-01-01",
+   "end": "2027-12-31",
+   "state": "plan"
+  },
+  {
+   "id": "file-psma-dx",
+   "industry": "bio",
+   "companies": [
+    "4587"
+   ],
+   "kind": "filing",
+   "title": "前立腺がんの診断薬（64Cu-PSMA I&T）の国内での承認申請",
+   "short": "前立腺がん診断薬の申請",
+   "note": "治験の投与は2026年6月に終わり、結果をまとめています。",
+   "approx": "2027年",
+   "from": "2027-01-01",
+   "to": "2027-12-31",
+   "source_name": "会社の説明資料",
+   "source": "https://www.irwebcasting.com/20260812/1/f8c07ab8d6/media/20260812152733247s.pdf",
+   "checked": "2026-12-23",
+   "kind_name": "承認申請",
    "start": "2027-01-01",
    "end": "2027-12-31",
    "state": "plan"
@@ -864,6 +927,27 @@
    "start": "2027-06-29",
    "until": "2027-06-29",
    "end": "2027-06-29",
+   "state": "plan"
+  },
+  {
+   "id": "data-direclidine",
+   "industry": "bio",
+   "companies": [
+    "4565"
+   ],
+   "kind": "data",
+   "title": "統合失調症の薬ダイレクリジンの第3相の結果（1本目）",
+   "short": "ダイレクリジン結果",
+   "note": "米ニューロクラインが開発している飲み薬です。2本目の結果は2028年前半の見込みです。",
+   "approx": "2027年後半",
+   "from": "2027-07-01",
+   "to": "2027-12-31",
+   "source_name": "会社の説明資料",
+   "source": "https://investors.nxera.life/jp/common/pdf/2026.08.07%20FY2026%201H%20result%20briefing_JP_vF.pdf",
+   "checked": "2026-12-23",
+   "kind_name": "治験の結果",
+   "start": "2027-07-01",
+   "end": "2027-12-31",
    "state": "plan"
   },
   {

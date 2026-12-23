@@ -49,3 +49,17 @@ def test_company_page_links_to_guide():
 
 def test_plan_text():
     assert plan_text([{"approx": "2027年内", "title": "薬の承認"}]) == "2027年内に「薬の承認」"
+
+
+def test_every_guide_has_pictures_and_stage():
+    items = guides.load()
+    for g in items:
+        html = guides.guide_page(g, items, NAMES, None)
+        assert html.count('class="art-pic"') == 3 and html.count('aria-current="step"') == 1, g["id"]
+        assert html.count('class="hbars"') == len(g.get("charts", []))
+
+
+def test_bad_picture_and_chart_are_reported():
+    g = json.loads(json.dumps(guides.load()[0]))
+    g["art"][0][0], g["charts"][0]["rows"][0][1] = "nothing", 999
+    assert len(guides.problems([g], set(NAMES))) == 2
