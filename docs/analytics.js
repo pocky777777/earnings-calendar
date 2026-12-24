@@ -17,6 +17,25 @@
   var h = location.hostname;
   if (!h || h === "localhost" || h === "127.0.0.1") return;
 
+  // 運営者の端末は数えない: 一度 ?notrack=1 を付けて開くと、その端末のブラウザでは以後計測しない。
+  // 戻すときは ?notrack=0 を付けて開く。印は localStorage（このサイトの中だけ）に残す。
+  try {
+    var m = location.search.match(/[?&]notrack=([01])/);
+    if (m) {
+      if (m[1] === "1") localStorage.setItem("noTrack", "1");
+      else localStorage.removeItem("noTrack");
+      var note = function () {
+        var d = document.createElement("div");
+        d.textContent = m[1] === "1" ? "この端末の閲覧は、これから数えません" : "この端末の閲覧を、また数えるようにしました";
+        d.style.cssText = "position:fixed;left:50%;bottom:16px;transform:translateX(-50%);z-index:9999;background:#1d2b4f;color:#fff;padding:10px 16px;border-radius:8px;font-size:14px";
+        document.body.appendChild(d);
+        setTimeout(function () { d.remove(); }, 4000);
+      };
+      if (document.body) note(); else document.addEventListener("DOMContentLoaded", note);
+    }
+    if (localStorage.getItem("noTrack") === "1") return;
+  } catch (e) {}
+
   // マイ銘柄のリンク（my.html#c=7203,NVDA）には会社のコードが入るので、そのURLは計測に送らない
   window.stopAnalytics = function () { window["ga-disable-" + GA_ID] = true; };
   if (location.hash.indexOf("#c=") === 0) return;
