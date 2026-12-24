@@ -162,6 +162,11 @@ def main() -> int:
         print("株価が半分も取れなかったので、前回の結果を残します", file=sys.stderr)
         return 1
     OUT.write_text(json.dumps(out, ensure_ascii=False, indent=1) + "\n", encoding="utf-8")
+    try:   # 会社ごとの注目度。同じ株価を使うので続けて付ける
+        from scraper import attention
+        attention.write(config["companies"], bars, datetime.now(timezone.utc))
+    except Exception as e:   # 失敗しても業種の動きは出す（注目度は前回のまま）
+        print(f"注目度を付けられませんでした: {e!r}", file=sys.stderr)
     for r in out["industries"]:
         mark = f"{out['top'].index(r['id']) + 1}位" if r["id"] in out["top"] else "  "
         print(f"  {mark} {r['name']}: 市場平均との差 {r['diff']:+.1%}、値動き {r['ret']:+.1%}、売買代金 {r['turnover']:.2f}倍（{r['companies']}社）")
