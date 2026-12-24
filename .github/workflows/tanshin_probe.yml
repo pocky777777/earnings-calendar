@@ -1,0 +1,17 @@
+name: 短信の試し読み（一時）
+on:
+  push:
+    branches: [probe-tanshin]
+    paths: [scripts/tanshin_probe.py]
+permissions: {contents: read}
+jobs:
+  probe:
+    runs-on: ubuntu-latest
+    timeout-minutes: 6
+    strategy: {fail-fast: false, matrix: {n: [0,1,2,3,4,5,6,7]}}
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with: {python-version: "3.12"}
+      - run: sudo apt-get install -y -q poppler-utils poppler-data >/dev/null && pip install -q -r requirements.txt && python -m playwright install --with-deps chromium >/dev/null
+      - run: python -m scripts.tanshin_probe ${{ matrix.n }}
