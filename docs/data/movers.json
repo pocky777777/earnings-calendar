@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-24T10:07:14Z",
+ "generated_at": "2026-12-24T10:09:43Z",
  "last_day": {
   "jp": "2026-12-24",
   "us": "2026-12-23"
@@ -22,19 +22,19 @@
   {
    "id": "car",
    "name": "自動運転",
-   "companies": 82,
-   "ret": 0.0685,
-   "diff": 0.0196,
-   "turnover": 1.0624,
+   "companies": 83,
+   "ret": 0.0689,
+   "diff": 0.0203,
+   "turnover": 1.0644,
    "money": false
   },
   {
    "id": "robot",
    "name": "フィジカルAI",
-   "companies": 93,
-   "ret": 0.0623,
-   "diff": 0.0253,
-   "turnover": 1.2224,
+   "companies": 94,
+   "ret": 0.0635,
+   "diff": 0.0264,
+   "turnover": 1.2223,
    "money": true
   },
   {

@@ -20054,7 +20054,9 @@
     },
     {
       "id": "2502",
-      "irregular": ["2026-03-10"],
+      "irregular": [
+        "2026-03-10"
+      ],
       "name": "アサヒグループホールディングス",
       "name_en": "Asahi Group Holdings",
       "market": "JP",
@@ -27111,12 +27113,12 @@
       "ir_url": "https://www.frontlineplc.cy/calendar/",
       "sources": [
         {
-          "url": "https://www.frontlineplc.cy/calendar/",
-          "next_only": true,
-          "style": "calendar"
+          "url": "https://www.frontlineplc.cy/calendar/"
         }
       ],
-      "about": "原油タンカーの世界大手。中東の情勢と原油の動きで運賃が大きく変わります。"
+      "about": "原油タンカーの世界大手。中東の情勢と原油の動きで運賃が大きく変わります。",
+      "manual": true,
+      "manual_reason": "予定表にある年次報告書の公開日（4月30日）を、決算日として読んでしまうため、Yahoo Finance の予定日と manual_dates.json で補う（2026-12-24 確認）"
     },
     {
       "id": "DHT",
