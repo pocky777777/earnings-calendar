@@ -1,0 +1,5332 @@
+{
+ "PANW": {
+  "last": [
+   "2026-12-23",
+   NaN,
+   352.989990234375
+  ],
+  "longName": "Palo Alto Networks, Inc.",
+  "marketCap": 407708598272,
+  "website": "https://www.paloaltonetworks.com",
+  "irWebsite": null,
+  "currency": "USD",
+  "exchangeTimezoneName": "America/New_York",
+  "totalRevenue": 12451000320,
+  "lastFiscalYearEnd": 1785456000,
+  "longBusinessSummary": "Palo Alto Networks, Inc. provides cybersecurity solutions in the Americas, Europe, the Middle East, Africa, the Asia Pacific, and Japan. It offers Prisma Access, a secure access service edge solution; Strata Cloud Manager, a network security management solution; and Prisma AIRS to protect customers'",
+  "dates": [
+   [
+    "2027-02-16 16:00:00-05:00",
+    1.03,
+    null
+   ],
+   [
+    "2026-11-18 16:00:00-05:00",
+    0.97,
+    1.05
+   ],
+   [
+    "2026-09-01 16:00:00-04:00",
+    0.98,
+    1.02
+   ],
+   [
+    "2026-06-02 16:00:00-04:00",
+    0.8,
+    0.85
+   ],
+   [
+    "2026-02-17 16:00:00-05:00",
+    0.94,
+    1.03
+   ],
+   [
+    "2025-11-19 16:00:00-05:00",
+    0.89,
+    0.93
+   ],
+   [
+    "2025-08-18 16:00:00-04:00",
+    0.89,
+    0.95
+   ],
+   [
+    "2025-05-20 16:00:00-04:00",
+    0.77,
+    0.8
+   ],
+   [
+    "2025-02-13 16:00:00-05:00",
+    0.78,
+    0.81
+   ],
+   [
+    "2024-11-20 16:00:00-05:00",
+    0.74,
+    0.78
+   ],
+   [
+    "2024-08-19 16:00:00-04:00",
+    0.71,
+    0.76
+   ],
+   [
+    "2024-05-20 16:00:00-04:00",
+    0.62,
+    0.66
+   ]
+  ]
+ },
+ "CRWD": {
+  "last": [
+   "2026-12-23",
+   NaN,
+   210.86000061035156
+  ],
+  "longName": "CrowdStrike Holdings, Inc.",
+  "marketCap": 264935456768,
+  "website": "https://www.crowdstrike.com",
+  "irWebsite": null,
+  "currency": "USD",
+  "exchangeTimezoneName": "America/New_York",
+  "totalRevenue": 5745319936,
+  "lastFiscalYearEnd": 1769817600,
+  "longBusinessSummary": "CrowdStrike Holdings, Inc. provides cybersecurity solutions in the United States and internationally. Its unified platform provides cloud-delivered protection of endpoints, cloud workloads, identity, and data through a software as a service (SaaS) subscription-based model. The company offers corpora",
+  "dates": [
+   [
+    "2027-03-02 08:00:00-05:00",
+    0.36,
+    null
+   ],
+   [
+    "2026-11-23 05:00:00-05:00",
+    0.31,
+    0.34
+   ],
+   [
+    "2026-08-26 16:00:00-04:00",
+    0.29,
+    0.31
+   ],
+   [
+    "2026-06-03 16:00:00-04:00",
+    0.27,
+    0.28
+   ],
+   [
+    "2026-03-03 16:00:00-05:00",
+    0.28,
+    0.28
+   ],
+   [
+    "2025-12-02 16:00:00-05:00",
+    0.24,
+    0.24
+   ],
+   [
+    "2025-08-27 16:00:00-04:00",
+    0.21,
+    0.23
+   ],
+   [
+    "2025-06-03 16:00:00-04:00",
+    0.16,
+    0.18
+   ],
+   [
+    "2025-03-04 16:00:00-05:00",
+    0.21,
+    0.26
+   ],
+   [
+    "2024-11-26 16:00:00-05:00",
+    0.2,
+    0.23
+   ],
+   [
+    "2024-08-28 16:00:00-04:00",
+    0.24,
+    0.26
+   ],
+   [
+    "2024-06-04 16:00:00-04:00",
+    0.22,
+    0.23
+   ]
+  ]
+ },
+ "FTNT": {
+  "last": [
+   "2026-12-23",
+   NaN,
+   132.5
+  ],
+  "longName": "Fortinet, Inc.",
+  "marketCap": 146508480512,
+  "website": "https://www.fortinet.com",
+  "irWebsite": null,
+  "currency": "USD",
+  "exchangeTimezoneName": "America/New_York",
+  "totalRevenue": 7880900096,
+  "lastFiscalYearEnd": 1767139200,
+  "longBusinessSummary": "Fortinet, Inc. provides cybersecurity and convergence of networking and security solutions worldwide. The company offers FortiOS, a unified operating system designed to address cybersecurity threats; FortiASIC application-specific integrated circuit (ASIC)-based security processing units; FortiCloud",
+  "dates": [
+   [
+    "2027-02-04 16:00:00-05:00",
+    0.94,
+    null
+   ],
+   [
+    "2026-10-28 16:00:00-04:00",
+    0.86,
+    0.91
+   ],
+   [
+    "2026-07-29 16:00:00-04:00",
+    0.75,
+    0.9
+   ],
+   [
+    "2026-05-06 16:00:00-04:00",
+    0.62,
+    0.82
+   ],
+   [
+    "2026-02-05 16:00:00-05:00",
+    0.74,
+    0.81
+   ],
+   [
+    "2025-11-05 16:00:00-05:00",
+    0.63,
+    0.74
+   ],
+   [
+    "2025-08-06 16:00:00-04:00",
+    0.59,
+    0.64
+   ],
+   [
+    "2025-05-07 16:00:00-04:00",
+    0.53,
+    0.58
+   ],
+   [
+    "2025-02-06 16:00:00-05:00",
+    0.61,
+    0.74
+   ],
+   [
+    "2024-11-07 16:00:00-05:00",
+    0.52,
+    0.63
+   ],
+   [
+    "2024-08-06 16:00:00-04:00",
+    0.41,
+    0.57
+   ],
+   [
+    "2024-05-02 16:00:00-04:00",
+    0.38,
+    0.43
+   ]
+  ]
+ },
+ "ZS": {
+  "last": [
+   "2026-12-23",
+   NaN,
+   231.6199951171875
+  ],
+  "longName": "Zscaler, Inc.",
+  "marketCap": 47144329216,
+  "website": "https://www.zscaler.com",
+  "irWebsite": null,
+  "currency": "USD",
+  "exchangeTimezoneName": "America/New_York",
+  "totalRevenue": 3513736960,
+  "lastFiscalYearEnd": 1785456000,
+  "longBusinessSummary": "Zscaler, Inc. operates as a cloud security company worldwide. The company offers cyberthreat protection products, including Zero Trust SASE, a solution that securely connects workforces, AI agents, workloads, and IoT/OT devices to cloud apps and AI services; Zscaler Internet Access, which provides a",
+  "dates": [
+   [
+    "2027-02-25 08:00:00-05:00",
+    1.2,
+    null
+   ],
+   [
+    "2026-11-23 05:00:00-05:00",
+    1.16,
+    1.23
+   ],
+   [
+    "2026-09-03 16:00:00-04:00",
+    1.09,
+    1.19
+   ],
+   [
+    "2026-05-26 16:00:00-04:00",
+    1.01,
+    1.08
+   ],
+   [
+    "2026-02-26 16:00:00-05:00",
+    0.9,
+    1.01
+   ],
+   [
+    "2025-11-25 16:00:00-05:00",
+    0.86,
+    0.96
+   ],
+   [
+    "2025-09-02 16:00:00-04:00",
+    0.8,
+    0.89
+   ],
+   [
+    "2025-05-29 16:00:00-04:00",
+    0.76,
+    0.84
+   ],
+   [
+    "2025-03-05 16:00:00-05:00",
+    0.69,
+    0.78
+   ],
+   [
+    "2024-12-02 16:00:00-05:00",
+    0.63,
+    0.77
+   ],
+   [
+    "2024-09-03 16:00:00-04:00",
+    0.69,
+    0.88
+   ],
+   [
+    "2024-05-30 16:00:00-04:00",
+    0.65,
+    0.88
+   ]
+  ]
+ },
+ "NET": {
+  "last": [
+   "2026-12-23",
+   NaN,
+   287.2900085449219
+  ],
+  "longName": "Cloudflare, Inc.",
+  "marketCap": 141697548288,
+  "website": "https://www.cloudflare.com",
+  "irWebsite": null,
+  "currency": "USD",
+  "exchangeTimezoneName": "America/New_York",
+  "totalRevenue": 2732836096,
+  "lastFiscalYearEnd": 1767139200,
+  "longBusinessSummary": "Cloudflare, Inc. operates as a cloud services provider that delivers a range of services to businesses worldwide. The company provides a cloud-based security solution to secure a range of combination of platforms, including public and private cloud, on-premises, software-as-a-service applications, a",
+  "dates": [
+   [
+    "2027-02-09 16:00:00-05:00",
+    0.49,
+    null
+   ],
+   [
+    "2026-11-05 16:00:00-05:00",
+    0.34,
+    0.38
+   ],
+   [
+    "2026-08-06 16:00:00-04:00",
+    0.27,
+    0.29
+   ],
+   [
+    "2026-05-07 16:00:00-04:00",
+    0.23,
+    0.25
+   ],
+   [
+    "2026-02-10 16:00:00-05:00",
+    0.27,
+    0.28
+   ],
+   [
+    "2025-10-30 16:00:00-04:00",
+    0.23,
+    0.27
+   ],
+   [
+    "2025-07-31 16:00:00-04:00",
+    0.18,
+    0.21
+   ],
+   [
+    "2025-05-08 16:00:00-04:00",
+    0.16,
+    0.16
+   ],
+   [
+    "2025-02-06 16:00:00-05:00",
+    0.18,
+    0.19
+   ],
+   [
+    "2024-11-07 16:00:00-05:00",
+    0.18,
+    0.2
+   ],
+   [
+    "2024-08-01 16:00:00-04:00",
+    0.14,
+    0.2
+   ],
+   [
+    "2024-05-02 16:00:00-04:00",
+    0.13,
+    0.16
+   ]
+  ]
+ },
+ "OKTA": {
+  "last": [
+   "2026-12-23",
+   NaN,
+   198.1199951171875
+  ],
+  "longName": "Okta, Inc.",
+  "marketCap": 40429101056,
+  "website": "https://www.okta.com",
+  "irWebsite": null,
+  "currency": "USD",
+  "exchangeTimezoneName": "America/New_York",
+  "totalRevenue": 3164999936,
+  "lastFiscalYearEnd": 1769817600,
+  "longBusinessSummary": "Okta, Inc. operates as an identity partner in the United States and internationally. It offers Single Sign-on to secure access to cloud and on-premises applications from any device; Adaptive MFA for a risk-based layer of security for an organization's cloud, mobile, and web applications; API Access ",
+  "dates": [
+   [
+    "2027-03-03 16:00:00-05:00",
+    0.98,
+    null
+   ],
+   [
+    "2026-12-01 16:00:00-05:00",
+    0.93,
+    1.04
+   ],
+   [
+    "2026-08-26 16:00:00-04:00",
+    0.96,
+    1.05
+   ],
+   [
+    "2026-05-28 16:00:00-04:00",
+    0.85,
+    0.91
+   ],
+   [
+    "2026-03-04 16:00:00-05:00",
+    0.85,
+    0.9
+   ],
+   [
+    "2025-12-02 16:00:00-05:00",
+    0.76,
+    0.82
+   ],
+   [
+    "2025-08-26 16:00:00-04:00",
+    0.85,
+    0.91
+   ],
+   [
+    "2025-05-27 16:00:00-04:00",
+    0.77,
+    0.86
+   ],
+   [
+    "2025-03-03 16:00:00-05:00",
+    0.74,
+    0.78
+   ],
+   [
+    "2024-12-03 16:00:00-05:00",
+    0.58,
+    0.67
+   ],
+   [
+    "2024-08-28 16:00:00-04:00",
+    0.61,
+    0.72
+   ],
+   [
+    "2024-05-29 16:00:00-04:00",
+    0.55,
+    0.65
+   ]
+  ]
+ },
+ "S": {
+  "last": [
+   "2026-12-23",
+   NaN,
+   24.0
+  ],
+  "longName": "SentinelOne, Inc.",
+  "marketCap": 11906178048,
+  "website": "https://www.sentinelone.com",
+  "irWebsite": null,
+  "currency": "USD",
+  "exchangeTimezoneName": "America/New_York",
+  "totalRevenue": 1154466944,
+  "lastFiscalYearEnd": 1769817600,
+  "longBusinessSummary": "SentinelOne, Inc. operates as a cybersecurity provider in the United States and internationally. The company's Singularity Platform delivers an artificial intelligence-powered autonomous threat prevention, detection, and response capabilities across an organization's endpoints, cloud workloads, and ",
+  "dates": [
+   [
+    "2027-03-11 16:00:00-05:00",
+    0.11,
+    null
+   ],
+   [
+    "2026-12-03 16:00:00-05:00",
+    0.09,
+    0.11
+   ],
+   [
+    "2026-08-27 16:00:00-04:00",
+    -0.23,
+    -0.27
+   ],
+   [
+    "2026-05-28 16:00:00-04:00",
+    -0.24,
+    -0.23
+   ],
+   [
+    "2026-03-12 16:00:00-04:00",
+    -0.18,
+    -0.33
+   ],
+   [
+    "2025-12-04 16:00:00-05:00",
+    -0.17,
+    -0.18
+   ],
+   [
+    "2025-08-28 16:00:00-04:00",
+    -0.19,
+    -0.22
+   ],
+   [
+    "2025-05-28 16:00:00-04:00",
+    -0.24,
+    -0.63
+   ],
+   [
+    "2025-03-12 16:00:00-04:00",
+    -0.21,
+    -0.22
+   ],
+   [
+    "2024-12-04 16:00:00-05:00",
+    -0.2,
+    -0.25
+   ],
+   [
+    "2024-08-27 16:00:00-04:00",
+    -0.22,
+    -0.22
+   ],
+   [
+    "2024-05-30 16:00:00-04:00",
+    -0.27,
+    -0.23
+   ]
+  ]
+ },
+ "SAIL": {
+  "last": [
+   "2026-12-23",
+   NaN,
+   21.979999542236328
+  ],
+  "longName": "SailPoint, Inc.",
+  "marketCap": 15970929664,
+  "website": "https://www.sailpoint.com",
+  "irWebsite": null,
+  "currency": "USD",
+  "exchangeTimezoneName": "America/New_York",
+  "totalRevenue": 1212156032,
+  "lastFiscalYearEnd": 1769817600,
+  "longBusinessSummary": "SailPoint, Inc. delivers solutions to enable identity security for the enterprise in the Americas, Europe, the Middle East, Africa, the Asia-Pacific, and internationally. Its solutions enable organizations to establish, control, and automate policies that help define and maintain a robust security p",
+  "dates": [
+   [
+    "2027-03-17 08:00:00-04:00",
+    0.11,
+    null
+   ],
+   [
+    "2026-12-08 07:00:00-05:00",
+    0.08,
+    0.08
+   ],
+   [
+    "2026-09-09 07:00:00-04:00",
+    0.08,
+    0.09
+   ],
+   [
+    "2026-06-09 07:00:00-04:00",
+    0.04,
+    0.05
+   ],
+   [
+    "2026-03-18 07:00:00-04:00",
+    0.08,
+    0.08
+   ],
+   [
+    "2025-12-09 07:00:00-05:00",
+    0.06,
+    0.08
+   ],
+   [
+    "2025-09-09 07:00:00-04:00",
+    0.04,
+    0.07
+   ],
+   [
+    "2025-06-11 07:00:00-04:00",
+    -0.01,
+    0.01
+   ]
+  ]
+ },
+ "RBRK": {
+  "last": [
+   "2026-12-23",
+   NaN,
+   110.62999725341797
+  ],
+  "longName": null,
+  "marketCap": 29545793536,
+  "website": "https://www.rubrik.com",
+  "irWebsite": null,
+  "currency": "USD",
+  "exchangeTimezoneName": "America/New_York",
+  "totalRevenue": 1653526016,
+  "lastFiscalYearEnd": 1769817600,
+  "longBusinessSummary": "Rubrik, Inc. provides data security solutions to individuals and businesses worldwide. The company offers enterprise data protection, unstructured data protection, cloud data protection, SaaS data protection solutions, and identity provider services protection; data threat analytics; data security p",
+  "dates": [
+   [
+    "2027-03-11 16:00:00-05:00",
+    0.08,
+    null
+   ],
+   [
+    "2026-11-30 16:00:00-05:00",
+    0.08,
+    0.27
+   ],
+   [
+    "2026-08-27 16:00:00-04:00",
+    0.04,
+    0.2
+   ],
+   [
+    "2026-06-04 16:00:00-04:00",
+    -0.03,
+    0.16
+   ],
+   [
+    "2026-03-12 16:00:00-04:00",
+    -0.11,
+    0.04
+   ],
+   [
+    "2025-12-04 16:00:00-05:00",
+    -0.17,
+    0.1
+   ],
+   [
+    "2025-09-09 16:00:00-04:00",
+    -0.34,
+    -0.03
+   ],
+   [
+    "2025-06-05 16:00:00-04:00",
+    -0.32,
+    -0.15
+   ],
+   [
+    "2025-03-13 16:00:00-04:00",
+    -0.39,
+    -0.18
+   ],
+   [
+    "2024-12-05 16:00:00-05:00",
+    -0.4,
+    -0.21
+   ],
+   [
+    "2024-09-09 16:00:00-04:00",
+    -0.49,
+    -0.4
+   ],
+   [
+    "2024-06-11 16:00:00-04:00",
+    -1.73,
+    -1.58
+   ]
+  ]
+ },
+ "FFIV": {
+  "last": [
+   "2026-12-23",
+   NaN,
+   316.8699951171875
+  ],
+  "longName": "F5, Inc.",
+  "marketCap": 25509646336,
+  "website": "https://www.f5.com",
+  "irWebsite": "http://www.f5.com/about/investor-relations/",
+  "currency": "USD",
+  "exchangeTimezoneName": "America/New_York",
+  "totalRevenue": 3416668928,
+  "lastFiscalYearEnd": 1790726400,
+  "longBusinessSummary": "F5, Inc. provides multi-cloud application security and delivery solutions in the United States, Europe, the Middle East, Africa, and the Asia Pacific region. The company's distributed cloud services enable its customers to deploy, secure, and operate applications in architecture, from on-premises to",
+  "dates": [
+   [
+    "2027-01-26 16:00:00-05:00",
+    4.32,
+    null
+   ],
+   [
+    "2026-10-27 16:00:00-04:00",
+    4.26,
+    4.42
+   ],
+   [
+    "2026-07-27 16:00:00-04:00",
+    4.0,
+    4.73
+   ],
+   [
+    "2026-04-28 16:00:00-04:00",
+    3.46,
+    3.9
+   ],
+   [
+    "2026-01-27 16:00:00-05:00",
+    3.65,
+    4.45
+   ],
+   [
+    "2025-10-27 16:00:00-04:00",
+    3.97,
+    4.39
+   ],
+   [
+    "2025-07-30 16:00:00-04:00",
+    3.49,
+    4.16
+   ],
+   [
+    "2025-04-28 16:00:00-04:00",
+    3.09,
+    3.42
+   ],
+   [
+    "2025-01-28 16:00:00-05:00",
+    3.38,
+    3.84
+   ],
+   [
+    "2024-10-28 16:00:00-04:00",
+    3.45,
+    3.67
+   ],
+   [
+    "2024-07-29 16:00:00-04:00",
+    2.97,
+    3.36
+   ],
+   [
+    "2024-04-29 16:00:00-04:00",
+    2.87,
+    2.91
+   ]
+  ]
+ },
+ "AKAM": {
+  "last": [
+   "2026-12-23",
+   NaN,
+   89.31999969482422
+  ],
+  "longName": "Akamai Technologies, Inc.",
+  "marketCap": 16944043008,
+  "website": "https://www.akamai.com",
+  "irWebsite": "http://www.akamai.com/html/investor/index.html",
+  "currency": "USD",
+  "exchangeTimezoneName": "America/New_York",
+  "totalRevenue": 4390164992,
+  "lastFiscalYearEnd": 1767139200,
+  "longBusinessSummary": "Akamai Technologies, Inc. engages in the provision of security, delivery, and cloud computing solutions in the United States and internationally. It offers security solutions that include web application and application programming interfaces (API) protection solutions, which protect web, API, and m",
+  "dates": [
+   [
+    "2027-02-18 16:00:00-05:00",
+    1.61,
+    null
+   ],
+   [
+    "2026-11-05 16:00:00-05:00",
+    1.67,
+    1.77
+   ],
+   [
+    "2026-08-06 16:00:00-04:00",
+    1.58,
+    1.59
+   ],
+   [
+    "2026-05-07 16:00:00-04:00",
+    1.6,
+    1.61
+   ],
+   [
+    "2026-02-19 16:00:00-05:00",
+    1.75,
+    1.84
+   ],
+   [
+    "2025-11-06 16:00:00-05:00",
+    1.64,
+    1.86
+   ],
+   [
+    "2025-08-07 16:00:00-04:00",
+    1.53,
+    1.73
+   ],
+   [
+    "2025-05-08 16:00:00-04:00",
+    1.57,
+    1.7
+   ],
+   [
+    "2025-02-20 16:00:00-05:00",
+    1.52,
+    1.66
+   ],
+   [
+    "2024-11-07 16:00:00-05:00",
+    1.59,
+    1.59
+   ],
+   [
+    "2024-08-08 16:00:00-04:00",
+    1.53,
+    1.58
+   ],
+   [
+    "2024-05-09 16:00:00-04:00",
+    1.61,
+    1.64
+   ]
+  ]
+ },
+ "CHKP": {
+  "last": [
+   "2026-12-23",
+   NaN,
+   159.33999633789062
+  ],
+  "longName": "Check Point Software Technologies Ltd.",
+  "marketCap": 18894743552,
+  "website": "https://www.checkpoint.com",
+  "irWebsite": "http://www.checkpoint.com/corporate/investor-relations/index.html",
+  "currency": "USD",
+  "exchangeTimezoneName": "America/New_York",
+  "totalRevenue": 2756699904,
+  "lastFiscalYearEnd": 1767139200,
+  "longBusinessSummary": "Check Point Software Technologies Ltd. develops, markets, and supports a range of products and services for IT security worldwide. It provides a multilevel security architecture that defends enterprises' cloud, network, mobile devices, endpoints information, and IOT solutions. The company offers Mes",
+  "dates": [
+   [
+    "2027-02-18 08:00:00-05:00",
+    2.77,
+    null
+   ],
+   [
+    "2026-11-02 05:00:00-05:00",
+    2.49,
+    2.49
+   ],
+   [
+    "2026-07-30 07:00:00-04:00",
+    2.45,
+    2.55
+   ],
+   [
+    "2026-04-30 05:00:00-04:00",
+    2.4,
+    2.5
+   ],
+   [
+    "2026-02-12 05:00:00-05:00",
+    2.77,
+    3.4
+   ],
+   [
+    "2025-10-28 06:00:00-04:00",
+    2.45,
+    3.94
+   ],
+   [
+    "2025-07-30 05:00:00-04:00",
+    2.36,
+    2.37
+   ],
+   [
+    "2025-04-23 05:00:00-04:00",
+    2.19,
+    2.21
+   ],
+   [
+    "2025-01-30 05:00:00-05:00",
+    2.65,
+    2.7
+   ],
+   [
+    "2024-10-29 06:00:00-04:00",
+    2.25,
+    2.25
+   ],
+   [
+    "2024-07-24 05:00:00-04:00",
+    2.16,
+    2.17
+   ],
+   [
+    "2024-04-25 05:00:00-04:00",
+    2.01,
+    2.04
+   ]
+  ]
+ },
+ "GEN": {
+  "last": [
+   "2026-12-23",
+   NaN,
+   29.950000762939453
+  ],
+  "longName": "Gen Digital Inc.",
+  "marketCap": 19121289216,
+  "website": "https://www.gendigital.com",
+  "irWebsite": "http://investor.symantec.com/phoenix.zhtml?c=89422&p=irol-irhomeNews",
+  "currency": "USD",
+  "exchangeTimezoneName": "America/New_York",
+  "totalRevenue": 5228000256,
+  "lastFiscalYearEnd": 1775174400,
+  "longBusinessSummary": "Gen Digital Inc. engages in the provision of cyber safety and trust-based solutions for individuals, families, and small businesses. The company offers security and performance management, identity protection, and online privacy, as well as technology platforms. It also provides restoration support ",
+  "dates": [
+   [
+    "2027-02-04 16:00:00-05:00",
+    0.74,
+    null
+   ],
+   [
+    "2026-10-28 16:00:00-04:00",
+    0.72,
+    0.74
+   ],
+   [
+    "2026-08-06 16:00:00-04:00",
+    0.69,
+    0.71
+   ],
+   [
+    "2026-05-07 16:00:00-04:00",
+    0.65,
+    0.67
+   ],
+   [
+    "2026-02-05 16:00:00-05:00",
+    0.63,
+    0.64
+   ],
+   [
+    "2025-11-06 16:00:00-05:00",
+    0.61,
+    0.62
+   ],
+   [
+    "2025-08-07 16:00:00-04:00",
+    0.6,
+    0.64
+   ],
+   [
+    "2025-05-06 16:00:00-04:00",
+    0.58,
+    0.59
+   ],
+   [
+    "2025-01-30 16:00:00-05:00",
+    0.55,
+    0.56
+   ],
+   [
+    "2024-10-30 16:00:00-04:00",
+    0.54,
+    0.54
+   ],
+   [
+    "2024-08-01 16:00:00-04:00",
+    0.53,
+    0.53
+   ],
+   [
+    "2024-05-09 16:00:00-04:00",
+    0.52,
+    0.53
+   ]
+  ]
+ },
+ "QLYS": {
+  "last": [
+   "2026-12-23",
+   NaN,
+   192.16000366210938
+  ],
+  "longName": "Qualys, Inc.",
+  "marketCap": 8233385984,
+  "website": "https://www.qualys.com",
+  "irWebsite": null,
+  "currency": "USD",
+  "exchangeTimezoneName": "America/New_York",
+  "totalRevenue": 721144000,
+  "lastFiscalYearEnd": 1767139200,
+  "longBusinessSummary": "Qualys, Inc. provides cloud-based platform delivering information technology (IT), security, and compliance solutions in the United States and internationally. The company provides Qualys Cloud Apps, which include cybersecurity asset management; enterprise TruRisk management; vulnerability managemen",
+  "dates": [
+   [
+    "2027-02-02 16:00:00-05:00",
+    2.08,
+    null
+   ],
+   [
+    "2026-11-09 16:00:00-05:00",
+    1.96,
+    2.12
+   ],
+   [
+    "2026-08-04 16:00:00-04:00",
+    1.78,
+    1.98
+   ],
+   [
+    "2026-05-05 16:00:00-04:00",
+    1.8,
+    1.95
+   ],
+   [
+    "2026-02-05 16:00:00-05:00",
+    1.78,
+    1.87
+   ],
+   [
+    "2025-11-04 16:00:00-05:00",
+    1.56,
+    1.86
+   ],
+   [
+    "2025-08-05 16:00:00-04:00",
+    1.48,
+    1.68
+   ],
+   [
+    "2025-05-06 16:00:00-04:00",
+    1.47,
+    1.67
+   ],
+   [
+    "2025-02-06 16:00:00-05:00",
+    1.37,
+    1.6
+   ],
+   [
+    "2024-11-05 16:00:00-05:00",
+    1.34,
+    1.56
+   ],
+   [
+    "2024-08-06 16:00:00-04:00",
+    1.32,
+    1.52
+   ],
+   [
+    "2024-05-07 16:00:00-04:00",
+    1.31,
+    1.45
+   ]
+  ]
+ },
+ "TENB": {
+  "last": [
+   "2026-12-23",
+   NaN,
+   45.22999954223633
+  ],
+  "longName": "Tenable Holdings, Inc.",
+  "marketCap": 5776136192,
+  "website": "https://www.tenable.com",
+  "irWebsite": null,
+  "currency": "USD",
+  "exchangeTimezoneName": "America/New_York",
+  "totalRevenue": 1067486016,
+  "lastFiscalYearEnd": 1767139200,
+  "longBusinessSummary": "Tenable Holdings, Inc. provides cyber exposure management solutions in the Americas, Europe, the Middle East, Africa, the Asia Pacific, and Japan. Its platforms include Tenable AI Exposure, a solution that helps organizations identify, assess, and reduce security risks associated with the use of art",
+  "dates": [
+   [
+    "2027-02-03 16:00:00-05:00",
+    0.57,
+    null
+   ],
+   [
+    "2026-10-28 16:00:00-04:00",
+    0.51,
+    0.63
+   ],
+   [
+    "2026-07-29 16:00:00-04:00",
+    0.47,
+    0.51
+   ],
+   [
+    "2026-04-29 16:00:00-04:00",
+    0.41,
+    0.47
+   ],
+   [
+    "2026-02-04 16:00:00-05:00",
+    0.41,
+    0.48
+   ],
+   [
+    "2025-10-29 16:00:00-04:00",
+    0.37,
+    0.42
+   ],
+   [
+    "2025-07-30 16:00:00-04:00",
+    0.3,
+    0.34
+   ],
+   [
+    "2025-04-29 16:00:00-04:00",
+    0.28,
+    0.36
+   ],
+   [
+    "2025-02-05 16:00:00-05:00",
+    0.34,
+    0.41
+   ],
+   [
+    "2024-10-30 16:00:00-04:00",
+    0.29,
+    0.32
+   ],
+   [
+    "2024-07-31 16:00:00-04:00",
+    0.24,
+    0.31
+   ],
+   [
+    "2024-05-01 16:00:00-04:00",
+    0.17,
+    0.25
+   ]
+  ]
+ },
+ "RPD": {
+  "last": [
+   "2026-12-23",
+   NaN,
+   15.600000381469727
+  ],
+  "longName": "Rapid7, Inc.",
+  "marketCap": 1315201408,
+  "website": "https://www.rapid7.com",
+  "irWebsite": null,
+  "currency": "USD",
+  "exchangeTimezoneName": "America/New_York",
+  "totalRevenue": 850366016,
+  "lastFiscalYearEnd": 1767139200,
+  "longBusinessSummary": "Rapid7, Inc. provides cybersecurity software and services under the Rapid7, Nexpose, and Metasploit brand names. It offers Rapid7 Agent, a software-based agent that is used on assets across on-premises and cloud environments to centralize and monitor data on company's platform; Rapid7 Network Sensor",
+  "dates": [
+   [
+    "2027-02-10 16:00:00-05:00",
+    0.55,
+    null
+   ],
+   [
+    "2026-11-04 16:00:00-05:00",
+    0.46,
+    0.6
+   ],
+   [
+    "2026-08-10 16:00:00-04:00",
+    0.35,
+    0.44
+   ],
+   [
+    "2026-05-05 16:00:00-04:00",
+    0.3,
+    0.36
+   ],
+   [
+    "2026-02-10 16:00:00-05:00",
+    0.42,
+    0.44
+   ],
+   [
+    "2025-11-04 16:00:00-05:00",
+    0.46,
+    0.57
+   ],
+   [
+    "2025-08-07 16:00:00-04:00",
+    0.44,
+    0.58
+   ],
+   [
+    "2025-05-12 16:00:00-04:00",
+    0.34,
+    0.49
+   ],
+   [
+    "2025-02-12 16:00:00-05:00",
+    0.5,
+    0.48
+   ],
+   [
+    "2024-11-06 16:00:00-05:00",
+    0.52,
+    0.66
+   ],
+   [
+    "2024-08-06 16:00:00-04:00",
+    0.52,
+    0.58
+   ],
+   [
+    "2024-05-07 16:00:00-04:00",
+    0.54,
+    0.55
+   ]
+  ]
+ },
+ "VRNS": {
+  "last": [
+   "2026-12-23",
+   NaN,
+   49.2400016784668
+  ],
+  "longName": "Varonis Systems, Inc.",
+  "marketCap": 5734950912,
+  "website": "https://www.varonis.com",
+  "irWebsite": null,
+  "currency": "USD",
+  "exchangeTimezoneName": "America/New_York",
+  "totalRevenue": 715979008,
+  "lastFiscalYearEnd": 1767139200,
+  "longBusinessSummary": "Varonis Systems, Inc. provides software products and services that continuously discover and classify critical data, remediate exposures, and detect advanced threats with AI-powered technology in North America, Europe, APAC, and rest of worlds. The company offers Varonis Data Security Platform, a So",
+  "dates": [
+   [
+    "2027-02-09 16:00:00-05:00",
+    0.04,
+    null
+   ],
+   [
+    "2026-11-03 16:00:00-05:00",
+    0.03,
+    0.09
+   ],
+   [
+    "2026-07-28 16:00:00-04:00",
+    0.01,
+    0.04
+   ],
+   [
+    "2026-04-28 16:00:00-04:00",
+    -0.05,
+    0.06
+   ],
+   [
+    "2026-02-03 16:00:00-05:00",
+    0.03,
+    0.08
+   ],
+   [
+    "2025-10-28 16:00:00-04:00",
+    0.05,
+    0.06
+   ],
+   [
+    "2025-07-29 16:00:00-04:00",
+    0.01,
+    0.03
+   ],
+   [
+    "2025-05-06 16:00:00-04:00",
+    -0.05,
+    0.01
+   ],
+   [
+    "2025-02-04 16:00:00-05:00",
+    0.14,
+    0.18
+   ],
+   [
+    "2024-10-29 16:00:00-04:00",
+    0.07,
+    0.1
+   ],
+   [
+    "2024-07-29 16:00:00-04:00",
+    -0.02,
+    0.05
+   ],
+   [
+    "2024-05-06 16:00:00-04:00",
+    -0.09,
+    -0.03
+   ]
+  ]
+ },
+ "NTSK": {
+  "last": [
+   "2026-12-23",
+   NaN,
+   25.530000686645508
+  ],
+  "longName": "Netskope, Inc.",
+  "marketCap": 16254900224,
+  "website": "https://www.netskope.com",
+  "irWebsite": null,
+  "currency": "USD",
+  "exchangeTimezoneName": "America/New_York",
+  "totalRevenue": 851811008,
+  "lastFiscalYearEnd": 1769817600,
+  "longBusinessSummary": "Netskope, Inc., a cybersecurity company, provides security, networking, and analytics solutions to largest enterprises to mid-sized companies worldwide. The company develops Netskope One platform, a cloud-native platform for securing and accelerating the digital interactions of enterprises. Its plat",
+  "dates": [
+   [
+    "2027-03-10 16:00:00-05:00",
+    -0.01,
+    null
+   ],
+   [
+    "2026-12-02 16:00:00-05:00",
+    -0.03,
+    -0.01
+   ],
+   [
+    "2026-09-02 16:00:00-04:00",
+    -0.07,
+    -0.03
+   ],
+   [
+    "2026-06-03 16:00:00-04:00",
+    -0.07,
+    -0.06
+   ],
+   [
+    "2026-03-11 16:00:00-04:00",
+    -0.06,
+    -0.04
+   ],
+   [
+    "2025-12-11 16:00:00-05:00",
+    -0.25,
+    -0.1
+   ]
+  ]
+ },
+ "CVLT": {
+  "last": [
+   "2026-12-23",
+   NaN,
+   153.74000549316406
+  ],
+  "longName": "Commvault Systems, Inc.",
+  "marketCap": 7448546304,
+  "website": "https://www.commvault.com",
+  "irWebsite": "http://ir.commvault.com/phoenix.zhtml?c=197582&p=irol-IRHome",
+  "currency": "USD",
+  "exchangeTimezoneName": "America/New_York",
+  "totalRevenue": 1252044032,
+  "lastFiscalYearEnd": 1774915200,
+  "longBusinessSummary": "Commvault Systems, Inc. provides cyber resiliency solutions for enterprises to protect, secure, and recover data, applications, and identity system. The company offers Operational Recovery for backup and recovery capabilities in hybrid enterprise workloads, such as backup, restore, recovery validati",
+  "dates": [
+   [
+    "2027-01-26 08:00:00-05:00",
+    1.4,
+    null
+   ],
+   [
+    "2026-10-27 07:00:00-04:00",
+    1.24,
+    1.38
+   ],
+   [
+    "2026-07-28 07:00:00-04:00",
+    1.16,
+    1.42
+   ],
+   [
+    "2026-04-28 07:00:00-04:00",
+    1.09,
+    1.28
+   ],
+   [
+    "2026-01-27 07:00:00-05:00",
+    0.98,
+    1.17
+   ],
+   [
+    "2025-10-28 07:00:00-04:00",
+    0.94,
+    0.91
+   ],
+   [
+    "2025-07-29 07:00:00-04:00",
+    0.97,
+    1.01
+   ],
+   [
+    "2025-04-29 07:00:00-04:00",
+    0.93,
+    1.03
+   ],
+   [
+    "2025-01-28 07:00:00-05:00",
+    0.87,
+    0.94
+   ],
+   [
+    "2024-10-29 07:00:00-04:00",
+    0.76,
+    0.83
+   ],
+   [
+    "2024-07-30 07:00:00-04:00",
+    0.73,
+    0.85
+   ],
+   [
+    "2024-04-30 07:00:00-04:00",
+    0.73,
+    0.79
+   ]
+  ]
+ },
+ "ATEN": {
+  "last": [
+   "2026-12-23",
+   NaN,
+   30.940000534057617
+  ],
+  "longName": "A10 Networks, Inc.",
+  "marketCap": 3717150464,
+  "website": "https://www.a10networks.com",
+  "irWebsite": null,
+  "currency": "USD",
+  "exchangeTimezoneName": "America/New_York",
+  "totalRevenue": 327036992,
+  "lastFiscalYearEnd": 1767139200,
+  "longBusinessSummary": "A10 Networks, Inc. provides secure application and network infrastructure solutions in the United States, the rest of Americas, Japan, rest of the Asia Pacific, Europe, the Middle East, and Africa. The company offers security products, such as ThreatX, a web application protection platform; A10 Defe",
+  "dates": [
+   [
+    "2027-02-03 16:00:00-05:00",
+    0.29,
+    null
+   ],
+   [
+    "2026-11-05 16:00:00-05:00",
+    0.27,
+    0.31
+   ],
+   [
+    "2026-08-05 16:00:00-04:00",
+    0.24,
+    0.25
+   ],
+   [
+    "2026-04-28 16:00:00-04:00",
+    0.23,
+    0.24
+   ],
+   [
+    "2026-02-04 16:00:00-05:00",
+    0.24,
+    0.26
+   ],
+   [
+    "2025-11-04 16:00:00-05:00",
+    0.21,
+    0.23
+   ],
+   [
+    "2025-08-05 16:00:00-04:00",
+    0.2,
+    0.21
+   ],
+   [
+    "2025-05-01 16:00:00-04:00",
+    0.18,
+    0.2
+   ],
+   [
+    "2025-02-04 16:00:00-05:00",
+    0.22,
+    0.31
+   ],
+   [
+    "2024-11-07 16:00:00-05:00",
+    0.19,
+    0.21
+   ],
+   [
+    "2024-07-30 16:00:00-04:00",
+    0.17,
+    0.18
+   ],
+   [
+    "2024-04-30 16:00:00-04:00",
+    0.16,
+    0.17
+   ]
+  ]
+ },
+ "OSPN": {
+  "last": [
+   "2026-12-23",
+   NaN,
+   23.360000610351562
+  ],
+  "longName": "OneSpan Inc.",
+  "marketCap": 969226112,
+  "website": "https://www.onespan.com",
+  "irWebsite": "http://www.vasco.com/investor_relations/info/investors_overview/investors_overview.aspx",
+  "currency": "USD",
+  "exchangeTimezoneName": "America/New_York",
+  "totalRevenue": 253212992,
+  "lastFiscalYearEnd": 1767139200,
+  "longBusinessSummary": "OneSpan Inc., together with its subsidiaries, provides digital solutions for security, authentication, identity, electronic signature, and digital workflow products in the Americas, Europe, the Middle East, Africa, and the Asia Pacific regions. It operates through Cybersecurity and Digital Agreement",
+  "dates": [
+   [
+    "2027-02-25 16:00:00-05:00",
+    0.31,
+    null
+   ],
+   [
+    "2026-10-29 16:00:00-04:00",
+    0.24,
+    0.35
+   ],
+   [
+    "2026-08-04 16:00:00-04:00",
+    0.23,
+    0.3
+   ],
+   [
+    "2026-04-30 16:00:00-04:00",
+    0.35,
+    0.39
+   ],
+   [
+    "2026-02-26 16:00:00-05:00",
+    0.29,
+    0.36
+   ],
+   [
+    "2025-10-30 16:00:00-04:00",
+    0.29,
+    0.33
+   ],
+   [
+    "2025-08-05 16:00:00-04:00",
+    0.29,
+    0.34
+   ],
+   [
+    "2025-05-01 16:00:00-04:00",
+    0.33,
+    0.45
+   ],
+   [
+    "2025-02-27 16:00:00-05:00",
+    0.26,
+    0.24
+   ],
+   [
+    "2024-10-30 16:00:00-04:00",
+    0.19,
+    0.33
+   ],
+   [
+    "2024-08-01 16:00:00-04:00",
+    0.14,
+    0.31
+   ],
+   [
+    "2024-05-02 16:00:00-04:00",
+    0.17,
+    0.43
+   ]
+  ]
+ },
+ "TLS": {
+  "last": [
+   "2026-12-23",
+   NaN,
+   7.869999885559082
+  ],
+  "longName": "Telos Corporation",
+  "marketCap": 852247104,
+  "website": "https://www.telos.com",
+  "irWebsite": null,
+  "currency": "USD",
+  "exchangeTimezoneName": "America/New_York",
+  "totalRevenue": 197462000,
+  "lastFiscalYearEnd": 1767139200,
+  "longBusinessSummary": "Telos Corporation, together with its subsidiaries, provides cyber, cloud, and enterprise security solutions in the United States and internationally. It operates through two segments: Security Solutions and Secure Networks. The company offers Xacta, a platform delivering automated cyber risk managem",
+  "dates": [
+   [
+    "2027-03-15 08:00:00-04:00",
+    0.06,
+    null
+   ],
+   [
+    "2026-11-09 09:00:00-05:00",
+    0.04,
+    0.09
+   ],
+   [
+    "2026-08-10 09:00:00-04:00",
+    0.02,
+    0.04
+   ],
+   [
+    "2026-05-11 09:00:00-04:00",
+    0.02,
+    0.06
+   ],
+   [
+    "2026-03-16 09:00:00-04:00",
+    0.02,
+    0.06
+   ],
+   [
+    "2025-11-10 08:00:00-05:00",
+    0.01,
+    0.09
+   ],
+   [
+    "2025-08-11 09:00:00-04:00",
+    -0.06,
+    -0.03
+   ],
+   [
+    "2025-05-09 08:00:00-04:00",
+    -0.05,
+    -0.03
+   ],
+   [
+    "2025-03-10 08:00:00-04:00",
+    -0.09,
+    -0.04
+   ],
+   [
+    "2024-11-12 09:00:00-05:00",
+    -0.14,
+    -0.1
+   ],
+   [
+    "2024-08-09 07:00:00-04:00",
+    -0.14,
+    -0.09
+   ],
+   [
+    "2024-05-10 08:00:00-04:00",
+    -0.11,
+    -0.08
+   ]
+  ]
+ },
+ "NABL": {
+  "last": [
+   "2026-12-23",
+   NaN,
+   5.010000228881836
+  ],
+  "longName": "N-able, Inc.",
+  "marketCap": 908338304,
+  "website": "https://www.n-able.com",
+  "irWebsite": null,
+  "currency": "USD",
+  "exchangeTimezoneName": "America/New_York",
+  "totalRevenue": 539806016,
+  "lastFiscalYearEnd": 1767139200,
+  "longBusinessSummary": "N-able, Inc. provides unified endpoint management, security operations, and data protection solutions worldwide. The company's solutions enable IT service providers and organizations to drive digital transformation and keep their businesses secure. It also offers a software platform designed to be a",
+  "dates": [
+   [
+    "2027-02-18 08:00:00-05:00",
+    0.11,
+    null
+   ],
+   [
+    "2026-11-05 07:00:00-05:00",
+    0.1,
+    0.12
+   ],
+   [
+    "2026-08-10 07:00:00-04:00",
+    0.1,
+    0.1
+   ],
+   [
+    "2026-05-07 07:00:00-04:00",
+    0.09,
+    0.09
+   ],
+   [
+    "2026-02-19 07:00:00-05:00",
+    0.1,
+    0.06
+   ],
+   [
+    "2025-11-06 07:00:00-05:00",
+    0.09,
+    0.13
+   ],
+   [
+    "2025-08-07 07:00:00-04:00",
+    0.09,
+    0.11
+   ],
+   [
+    "2025-05-08 07:00:00-04:00",
+    0.06,
+    0.08
+   ],
+   [
+    "2025-03-03 07:00:00-05:00",
+    0.08,
+    0.1
+   ],
+   [
+    "2024-11-07 07:00:00-05:00",
+    0.1,
+    0.13
+   ],
+   [
+    "2024-08-08 07:00:00-04:00",
+    0.1,
+    0.14
+   ],
+   [
+    "2024-05-09 07:00:00-04:00",
+    0.09,
+    0.11
+   ]
+  ]
+ },
+ "ESTC": {
+  "last": [
+   "2026-12-23",
+   NaN,
+   82.02999877929688
+  ],
+  "longName": "Elastic N.V.",
+  "marketCap": 8182183424,
+  "website": "https://www.elastic.co",
+  "irWebsite": null,
+  "currency": "USD",
+  "exchangeTimezoneName": "America/New_York",
+  "totalRevenue": 1874621952,
+  "lastFiscalYearEnd": 1777507200,
+  "longBusinessSummary": "Elastic N.V., a search artificial intelligence (AI) company, provides software platforms to run in hybrid, public or private clouds, and multi-cloud environments in the United States and internationally. It primarily offers Elasticsearch Platform, a set of software products that ingest and store dat",
+  "dates": [
+   [
+    "2027-02-25 16:00:00-05:00",
+    0.91,
+    null
+   ],
+   [
+    "2026-11-19 16:00:00-05:00",
+    0.81,
+    0.94
+   ],
+   [
+    "2026-08-27 16:00:00-04:00",
+    0.58,
+    0.7
+   ],
+   [
+    "2026-05-28 16:00:00-04:00",
+    0.56,
+    0.61
+   ],
+   [
+    "2026-02-26 16:00:00-05:00",
+    0.65,
+    0.73
+   ],
+   [
+    "2025-11-20 16:00:00-05:00",
+    0.58,
+    0.64
+   ],
+   [
+    "2025-08-28 16:00:00-04:00",
+    0.42,
+    0.6
+   ],
+   [
+    "2025-05-29 16:00:00-04:00",
+    0.37,
+    0.47
+   ],
+   [
+    "2025-02-27 16:00:00-05:00",
+    0.47,
+    0.63
+   ],
+   [
+    "2024-11-21 16:00:00-05:00",
+    0.38,
+    0.59
+   ],
+   [
+    "2024-08-29 16:00:00-04:00",
+    0.25,
+    0.35
+   ],
+   [
+    "2024-05-30 16:00:00-04:00",
+    0.2,
+    0.21
+   ]
+  ]
+ },
+ "CSCO": {
+  "last": [
+   "2026-12-23",
+   NaN,
+   93.98999786376953
+  ],
+  "longName": "Cisco Systems, Inc.",
+  "marketCap": 516815519744,
+  "website": "https://www.cisco.com",
+  "irWebsite": null,
+  "currency": "USD",
+  "exchangeTimezoneName": "America/New_York",
+  "totalRevenue": 66958999552,
+  "lastFiscalYearEnd": 1784937600,
+  "longBusinessSummary": "Cisco Systems, Inc. designs, develops, and sells technologies to power, help, secure, and draw insights from the internet in the Americas, Europe, the Middle East, Africa, the Asia Pacific, Japan, and China. The company provides data center switching; network security, identity and access management",
+  "dates": [
+   [
+    "2027-02-10 16:00:00-05:00",
+    1.35,
+    null
+   ],
+   [
+    "2026-11-12 16:00:00-05:00",
+    1.32,
+    1.4
+   ],
+   [
+    "2026-08-12 16:00:00-04:00",
+    1.17,
+    1.22
+   ],
+   [
+    "2026-05-13 16:00:00-04:00",
+    1.04,
+    1.06
+   ],
+   [
+    "2026-02-11 16:00:00-05:00",
+    1.02,
+    1.04
+   ],
+   [
+    "2025-11-12 16:00:00-05:00",
+    0.98,
+    1.0
+   ],
+   [
+    "2025-08-13 16:00:00-04:00",
+    0.98,
+    0.99
+   ],
+   [
+    "2025-05-14 16:00:00-04:00",
+    0.92,
+    0.96
+   ],
+   [
+    "2025-02-12 16:00:00-05:00",
+    0.91,
+    0.94
+   ],
+   [
+    "2024-11-13 16:00:00-05:00",
+    0.87,
+    0.91
+   ],
+   [
+    "2024-08-14 16:00:00-04:00",
+    0.85,
+    0.87
+   ],
+   [
+    "2024-05-15 16:00:00-04:00",
+    0.82,
+    0.88
+   ]
+  ]
+ },
+ "IBM": {
+  "last": [
+   "2026-12-23",
+   NaN,
+   235.6199951171875
+  ],
+  "longName": "International Business Machines Corporation",
+  "marketCap": 264709423104,
+  "website": "https://www.ibm.com",
+  "irWebsite": "http://www.ibm.com/investor/?lnk=ftif",
+  "currency": "USD",
+  "exchangeTimezoneName": "America/New_York",
+  "totalRevenue": 69868003328,
+  "lastFiscalYearEnd": 1767139200,
+  "longBusinessSummary": "International Business Machines Corporation, together with its subsidiaries, provides integrated solutions and services in the Americas, Europe, the Middle East, Africa, and the Asia Pacific. It operates through Software, Consulting, Infrastructure, and Financing segments. The Software segment offer",
+  "dates": [
+   [
+    "2027-01-27 16:00:00-05:00",
+    4.62,
+    null
+   ],
+   [
+    "2026-10-21 16:00:00-04:00",
+    2.87,
+    2.95
+   ],
+   [
+    "2026-07-22 16:00:00-04:00",
+    2.93,
+    2.93
+   ],
+   [
+    "2026-04-22 16:00:00-04:00",
+    1.81,
+    1.91
+   ],
+   [
+    "2026-01-28 16:00:00-05:00",
+    4.29,
+    4.52
+   ],
+   [
+    "2025-10-22 16:00:00-04:00",
+    2.45,
+    2.65
+   ],
+   [
+    "2025-07-23 16:00:00-04:00",
+    2.65,
+    2.8
+   ],
+   [
+    "2025-04-23 16:00:00-04:00",
+    1.43,
+    1.6
+   ],
+   [
+    "2025-01-29 16:00:00-05:00",
+    3.78,
+    3.92
+   ],
+   [
+    "2024-10-23 16:00:00-04:00",
+    2.23,
+    2.3
+   ],
+   [
+    "2024-07-24 16:00:00-04:00",
+    2.17,
+    2.43
+   ],
+   [
+    "2024-04-24 16:00:00-04:00",
+    1.6,
+    1.68
+   ]
+  ]
+ },
+ "BAH": {
+  "last": [
+   "2026-12-23",
+   NaN,
+   84.41999816894531
+  ],
+  "longName": "Booz Allen Hamilton Holding Corporation",
+  "marketCap": 12609832960,
+  "website": "https://www.boozallen.com",
+  "irWebsite": null,
+  "currency": "USD",
+  "exchangeTimezoneName": "America/New_York",
+  "totalRevenue": 10981000192,
+  "lastFiscalYearEnd": 1774915200,
+  "longBusinessSummary": "Booz Allen Hamilton Holding Corporation, a technology company, provides technology solutions using artificial intelligence, cyber, and other technologies for government's cabinet-level departments and commercial customers in the United States and internationally. The company offers artificial intell",
+  "dates": [
+   [
+    "2027-01-29 08:00:00-05:00",
+    1.47,
+    null
+   ],
+   [
+    "2026-10-23 06:00:00-04:00",
+    1.48,
+    1.76
+   ],
+   [
+    "2026-07-24 06:00:00-04:00",
+    1.48,
+    1.81
+   ],
+   [
+    "2026-05-22 06:00:00-04:00",
+    1.36,
+    1.78
+   ],
+   [
+    "2026-01-23 06:00:00-05:00",
+    1.29,
+    1.77
+   ],
+   [
+    "2025-10-24 06:00:00-04:00",
+    1.51,
+    1.49
+   ],
+   [
+    "2025-07-25 06:00:00-04:00",
+    1.45,
+    1.48
+   ],
+   [
+    "2025-05-23 06:00:00-04:00",
+    1.61,
+    1.61
+   ],
+   [
+    "2025-01-30 19:00:00-05:00",
+    1.52,
+    1.55
+   ],
+   [
+    "2024-10-25 06:00:00-04:00",
+    1.49,
+    1.81
+   ],
+   [
+    "2024-07-26 06:00:00-04:00",
+    1.52,
+    1.38
+   ],
+   [
+    "2024-05-24 06:00:00-04:00",
+    1.23,
+    1.33
+   ]
+  ]
+ },
+ "CACI": {
+  "last": [
+   "2026-12-23",
+   NaN,
+   602.9199829101562
+  ],
+  "longName": "CACI International Inc",
+  "marketCap": 15914780672,
+  "website": "https://www.caci.com",
+  "irWebsite": null,
+  "currency": "USD",
+  "exchangeTimezoneName": "America/New_York",
+  "totalRevenue": 9754753024,
+  "lastFiscalYearEnd": 1782777600,
+  "longBusinessSummary": "CACI International Inc, through its subsidiaries, provides expertise and technology solutions in the United States, the United Kingdom, continental Europe, and internationally. The company offers command, control, communications, and intelligence technology and networks; software-defined signals int",
+  "dates": [
+   [
+    "2027-01-20 16:00:00-05:00",
+    7.37,
+    null
+   ],
+   [
+    "2026-10-21 16:00:00-04:00",
+    6.57,
+    7.66
+   ],
+   [
+    "2026-08-05 16:00:00-04:00",
+    7.23,
+    8.91
+   ],
+   [
+    "2026-04-22 16:00:00-04:00",
+    6.93,
+    7.27
+   ],
+   [
+    "2026-01-21 16:00:00-05:00",
+    6.49,
+    6.81
+   ],
+   [
+    "2025-10-22 16:00:00-04:00",
+    6.15,
+    6.85
+   ],
+   [
+    "2025-08-06 16:00:00-04:00",
+    6.58,
+    8.4
+   ],
+   [
+    "2025-04-23 16:00:00-04:00",
+    5.6,
+    6.23
+   ],
+   [
+    "2025-01-22 16:00:00-05:00",
+    5.2,
+    5.95
+   ],
+   [
+    "2024-10-23 16:00:00-04:00",
+    5.04,
+    5.93
+   ],
+   [
+    "2024-08-07 16:00:00-04:00",
+    5.93,
+    6.61
+   ],
+   [
+    "2024-04-24 16:00:00-04:00",
+    5.54,
+    5.74
+   ]
+  ]
+ },
+ "SAIC": {
+  "last": [
+   "2026-12-23",
+   NaN,
+   144.75
+  ],
+  "longName": "Science Applications International Corporation",
+  "marketCap": 6207909888,
+  "website": "https://www.saic.com",
+  "irWebsite": null,
+  "currency": "USD",
+  "exchangeTimezoneName": "America/New_York",
+  "totalRevenue": 7468000256,
+  "lastFiscalYearEnd": 1769731200,
+  "longBusinessSummary": "Science Applications International Corporation provides technical, engineering, and mission and enterprise information technology (IT) services in the United States. It operates through two segments, Defense and Intelligence; and Civilian. The company offers IT modernization services for defense, in",
+  "dates": [
+   [
+    "2027-03-15 08:00:00-04:00",
+    2.32,
+    null
+   ],
+   [
+    "2026-12-03 06:00:00-05:00",
+    2.34,
+    3.07
+   ],
+   [
+    "2026-08-31 07:00:00-04:00",
+    2.31,
+    3.01
+   ],
+   [
+    "2026-06-01 06:00:00-04:00",
+    2.28,
+    3.23
+   ],
+   [
+    "2026-03-16 07:00:00-04:00",
+    2.01,
+    2.62
+   ],
+   [
+    "2025-12-04 07:00:00-05:00",
+    2.15,
+    2.58
+   ],
+   [
+    "2025-09-04 07:00:00-04:00",
+    2.24,
+    3.63
+   ],
+   [
+    "2025-06-02 06:00:00-04:00",
+    2.12,
+    1.92
+   ],
+   [
+    "2025-03-17 06:00:00-04:00",
+    2.09,
+    2.57
+   ],
+   [
+    "2024-12-05 07:00:00-05:00",
+    2.16,
+    2.61
+   ],
+   [
+    "2024-09-05 07:00:00-04:00",
+    1.85,
+    2.05
+   ],
+   [
+    "2024-06-03 16:00:00-04:00",
+    1.92,
+    1.92
+   ]
+  ]
+ },
+ "VRSN": {
+  "last": [
+   "2026-12-23",
+   NaN,
+   317.25
+  ],
+  "longName": "VeriSign, Inc.",
+  "marketCap": 30323083264,
+  "website": "https://www.verisign.com",
+  "irWebsite": "https://investor.verisign.com/index.cfm",
+  "currency": "USD",
+  "exchangeTimezoneName": "America/New_York",
+  "totalRevenue": 1731800064,
+  "lastFiscalYearEnd": 1767139200,
+  "longBusinessSummary": "VeriSign, Inc., together with its subsidiaries, provides internet infrastructure and domain name registry services that enable internet navigation for various recognized domain names worldwide. The company provides root zone maintainer services operating two of thirteen internet root servers; and re",
+  "dates": [
+   [
+    "2027-02-04 16:00:00-05:00",
+    2.45,
+    null
+   ],
+   [
+    "2026-10-22 16:00:00-04:00",
+    2.42,
+    2.35
+   ],
+   [
+    "2026-07-23 16:00:00-04:00",
+    2.35,
+    2.38
+   ],
+   [
+    "2026-04-23 16:00:00-04:00",
+    2.25,
+    2.34
+   ],
+   [
+    "2026-02-05 16:00:00-05:00",
+    2.28,
+    2.23
+   ],
+   [
+    "2025-10-23 16:00:00-04:00",
+    2.24,
+    2.27
+   ],
+   [
+    "2025-07-24 16:00:00-04:00",
+    2.18,
+    2.21
+   ],
+   [
+    "2025-04-24 16:00:00-04:00",
+    2.09,
+    2.1
+   ],
+   [
+    "2025-02-06 16:00:00-05:00",
+    2.01,
+    2.0
+   ],
+   [
+    "2024-10-24 16:00:00-04:00",
+    1.99,
+    2.07
+   ],
+   [
+    "2024-07-25 16:00:00-04:00",
+    1.94,
+    2.01
+   ],
+   [
+    "2024-04-25 16:00:00-04:00",
+    1.86,
+    1.92
+   ]
+  ]
+ },
+ "MITK": {
+  "last": [
+   "2026-12-23",
+   NaN,
+   16.530000686645508
+  ],
+  "longName": "Mitek Systems, Inc.",
+  "marketCap": 786203392,
+  "website": "https://www.miteksystems.com",
+  "irWebsite": "http://www.miteksystems.com/InvestorRelations.asp",
+  "currency": "USD",
+  "exchangeTimezoneName": "America/New_York",
+  "totalRevenue": 200642000,
+  "lastFiscalYearEnd": 1790726400,
+  "longBusinessSummary": "Mitek Systems, Inc. provides digital identity verification and fraud prevention solutions worldwide. The company offers Mobile Deposit, a mobile remote deposit capture solution for retail financial institutions, brokerages, and prepaid card providers; Check Fraud Defender, a cloud-hosted fraud mitig",
+  "dates": [
+   [
+    "2027-02-04 16:00:00-05:00",
+    0.26,
+    null
+   ],
+   [
+    "2026-12-10 16:00:00-05:00",
+    0.16,
+    0.19
+   ],
+   [
+    "2026-08-06 16:00:00-04:00",
+    0.28,
+    0.34
+   ],
+   [
+    "2026-05-07 16:00:00-04:00",
+    0.36,
+    0.38
+   ],
+   [
+    "2026-02-05 16:00:00-05:00",
+    0.18,
+    0.26
+   ],
+   [
+    "2025-12-11 16:00:00-05:00",
+    0.18,
+    0.24
+   ],
+   [
+    "2025-08-07 16:00:00-04:00",
+    0.19,
+    0.22
+   ],
+   [
+    "2025-05-08 16:00:00-04:00",
+    0.26,
+    0.36
+   ],
+   [
+    "2025-02-10 16:00:00-05:00",
+    0.14,
+    0.15
+   ],
+   [
+    "2024-12-16 16:00:00-05:00",
+    0.17,
+    0.33
+   ],
+   [
+    "2024-08-08 16:00:00-04:00",
+    0.26,
+    0.25
+   ],
+   [
+    "2024-05-10 16:00:00-04:00",
+    0.27,
+    0.24
+   ]
+  ]
+ },
+ "CLBT": {
+  "last": [
+   "2026-12-23",
+   NaN,
+   11.630000114440918
+  ],
+  "longName": "Cellebrite DI Ltd.",
+  "marketCap": 2940690432,
+  "website": "https://www.cellebrite.com",
+  "irWebsite": null,
+  "currency": "USD",
+  "exchangeTimezoneName": "America/New_York",
+  "totalRevenue": 537281984,
+  "lastFiscalYearEnd": 1767139200,
+  "longBusinessSummary": "Cellebrite DI Ltd. develops software and services for legally sanctioned investigations in Europe, the Middle East, Africa, the Americas, and the Asia-Pacific. The company provides a platform of software solutions used to access, collect, review, extract, decode, decrypt, analyze, share and manage d",
+  "dates": [
+   [
+    "2027-02-10 08:00:00-05:00",
+    0.17,
+    null
+   ],
+   [
+    "2026-11-12 07:00:00-05:00",
+    0.16,
+    0.17
+   ],
+   [
+    "2026-08-13 07:00:00-04:00",
+    0.11,
+    0.11
+   ],
+   [
+    "2026-05-14 07:00:00-04:00",
+    0.1,
+    0.12
+   ],
+   [
+    "2026-02-11 07:00:00-05:00",
+    0.14,
+    0.14
+   ],
+   [
+    "2025-11-12 16:00:00-05:00",
+    0.13,
+    0.14
+   ],
+   [
+    "2025-08-14 07:00:00-04:00",
+    0.11,
+    0.12
+   ],
+   [
+    "2025-05-14 07:00:00-04:00",
+    0.09,
+    0.1
+   ],
+   [
+    "2025-02-13 07:00:00-05:00",
+    0.1,
+    0.1
+   ],
+   [
+    "2024-11-06 07:00:00-05:00",
+    0.09,
+    0.14
+   ],
+   [
+    "2024-08-15 07:00:00-04:00",
+    0.05,
+    0.1
+   ],
+   [
+    "2024-05-23 07:00:00-04:00",
+    0.06,
+    0.08
+   ]
+  ]
+ },
+ "CGNT": {
+  "last": [
+   "2026-12-23",
+   NaN,
+   7.869999885559082
+  ],
+  "longName": "Cognyte Software Ltd.",
+  "marketCap": 624438784,
+  "website": "https://www.cognyte.com",
+  "irWebsite": null,
+  "currency": "USD",
+  "exchangeTimezoneName": "America/New_York",
+  "totalRevenue": 434273984,
+  "lastFiscalYearEnd": 1769817600,
+  "longBusinessSummary": "Cognyte Software Ltd., a software-driven technology company, focuses on investigative analytics solutions worldwide. The company offers network intelligence analytics, threat intelligence analytics, decision intelligence analytics, and operational intelligence analytics solutions. It also offers sof",
+  "dates": [
+   [
+    "2027-03-24 08:00:00-04:00",
+    0.12,
+    null
+   ],
+   [
+    "2026-12-09 07:00:00-05:00",
+    0.12,
+    0.18
+   ],
+   [
+    "2026-09-09 07:00:00-04:00",
+    0.09,
+    0.15
+   ],
+   [
+    "2026-06-03 07:00:00-04:00",
+    0.09,
+    0.03
+   ],
+   [
+    "2026-03-25 07:00:00-04:00",
+    0.04,
+    0.1
+   ],
+   [
+    "2025-12-09 07:00:00-05:00",
+    0.01,
+    0.03
+   ],
+   [
+    "2025-09-09 07:00:00-04:00",
+    0.03,
+    0.08
+   ],
+   [
+    "2025-06-11 07:00:00-04:00",
+    0.01,
+    0.07
+   ],
+   [
+    "2025-04-02 07:00:00-04:00",
+    0.01,
+    0.03
+   ],
+   [
+    "2024-12-11 07:00:00-05:00",
+    -0.04,
+    0.02
+   ],
+   [
+    "2024-09-10 07:00:00-04:00",
+    -0.02,
+    0.05
+   ],
+   [
+    "2024-06-18 07:00:00-04:00",
+    -0.06,
+    -0.04
+   ]
+  ]
+ },
+ "RDWR": {
+  "last": [
+   "2026-12-23",
+   NaN,
+   35.33000183105469
+  ],
+  "longName": "Radware Ltd.",
+  "marketCap": 1998076544,
+  "website": "https://www.radware.com",
+  "irWebsite": "http://www.radware.com/Company/InvestorRelations/default.aspx",
+  "currency": "USD",
+  "exchangeTimezoneName": "America/New_York",
+  "totalRevenue": 326904000,
+  "lastFiscalYearEnd": 1767139200,
+  "longBusinessSummary": "Radware Ltd., together with its subsidiaries, develops, manufactures, and markets cyber security and application delivery solutions for cloud, on-premises, and software defined data centers. The company operates in two segments, Radware's Core Business and The Hawks' Business. It offers cloud applic",
+  "dates": [
+   [
+    "2027-02-10 08:00:00-05:00",
+    0.35,
+    null
+   ],
+   [
+    "2026-10-28 06:00:00-04:00",
+    0.29,
+    0.32
+   ],
+   [
+    "2026-07-29 06:00:00-04:00",
+    0.28,
+    0.25
+   ],
+   [
+    "2026-05-07 06:00:00-04:00",
+    0.28,
+    0.25
+   ],
+   [
+    "2026-02-11 06:00:00-05:00",
+    0.3,
+    0.32
+   ],
+   [
+    "2025-10-29 06:00:00-04:00",
+    0.27,
+    0.28
+   ],
+   [
+    "2025-07-30 06:00:00-04:00",
+    0.26,
+    0.28
+   ],
+   [
+    "2025-05-07 06:00:00-04:00",
+    0.23,
+    0.27
+   ],
+   [
+    "2025-02-12 06:00:00-05:00",
+    0.24,
+    0.27
+   ],
+   [
+    "2024-10-31 06:00:00-04:00",
+    0.2,
+    0.23
+   ],
+   [
+    "2024-07-31 06:00:00-04:00",
+    0.16,
+    0.2
+   ],
+   [
+    "2024-05-08 06:00:00-04:00",
+    0.13,
+    0.16
+   ]
+  ]
+ },
+ "ALLT": {
+  "last": [
+   "2026-12-23",
+   NaN,
+   7.699999809265137
+  ],
+  "longName": "Allot Ltd.",
+  "marketCap": 473309728,
+  "website": "https://www.allot.com",
+  "irWebsite": null,
+  "currency": "USD",
+  "exchangeTimezoneName": "America/New_York",
+  "totalRevenue": 113137000,
+  "lastFiscalYearEnd": 1767139200,
+  "longBusinessSummary": "Allot Ltd., together with its subsidiaries, develops, sells, and markets network intelligence and security solutions in Israel, Europe, Asia, Oceania, the Americas, the Middle East, and Africa. The company's Allot Secure Management platform, which provides end-to-end security management infrastructu",
+  "dates": [
+   [
+    "2027-02-25 08:00:00-05:00",
+    0.09,
+    null
+   ],
+   [
+    "2026-11-12 06:00:00-05:00",
+    0.09,
+    0.09
+   ],
+   [
+    "2026-08-12 06:00:00-04:00",
+    0.06,
+    0.09
+   ],
+   [
+    "2026-02-25 06:00:00-05:00",
+    0.08,
+    0.08
+   ],
+   [
+    "2025-11-20 06:00:00-05:00",
+    0.04,
+    0.1
+   ],
+   [
+    "2025-08-14 06:00:00-04:00",
+    null,
+    0.03
+   ],
+   [
+    "2025-05-12 06:00:00-04:00",
+    -0.05,
+    0.02
+   ],
+   [
+    "2025-02-25 06:00:00-05:00",
+    null,
+    0.05
+   ],
+   [
+    "2024-11-19 06:00:00-05:00",
+    -0.03,
+    0.03
+   ],
+   [
+    "2024-08-27 06:00:00-04:00",
+    -0.04,
+    -0.02
+   ],
+   [
+    "2024-05-29 05:00:00-04:00",
+    -0.09,
+    -0.03
+   ],
+   [
+    "2024-02-15 06:00:00-05:00",
+    -0.16,
+    -0.43
+   ]
+  ]
+ },
+ "ARQQ": {
+  "last": [
+   "2026-12-23",
+   NaN,
+   9.949999809265137
+  ],
+  "longName": "Arqit Quantum Inc.",
+  "marketCap": 422548416,
+  "website": "https://arqit.uk",
+  "irWebsite": null,
+  "currency": "USD",
+  "exchangeTimezoneName": "America/New_York",
+  "totalRevenue": 990000,
+  "lastFiscalYearEnd": 1790726400,
+  "longBusinessSummary": "Arqit Quantum Inc. provides cybersecurity services through satellite and terrestrial platforms in the United Kingdom. It offers QuantumCloud, a Platform as a Service that creates unbreakable software encryption keys. The company also provides maintenance and support, and professional services. Arqit",
+  "dates": [
+   [
+    "2027-05-20 08:00:00-04:00",
+    null,
+    null
+   ]
+  ]
+ },
+ "LAES": {
+  "last": [
+   "2026-12-23",
+   NaN,
+   0.9739999771118164
+  ],
+  "longName": "SEALSQ Corp",
+  "marketCap": 612507264,
+  "website": "https://www.sealsq.com",
+  "irWebsite": null,
+  "currency": "USD",
+  "exchangeTimezoneName": "America/New_York",
+  "totalRevenue": 24578000,
+  "lastFiscalYearEnd": 1767139200,
+  "longBusinessSummary": "SEALSQ Corp, together with its subsidiaries, designs, develops, and markets semiconductors in North America, Europe, the Middle East, Africa, the Asia Pacific, and Latin America. It offers semiconductors, such as VaultIC secure elements, quantum-resistant RISC-V secure chips, secure ARM platform, an",
+  "dates": [
+   [
+    "2027-03-22 08:00:00-04:00",
+    null,
+    null
+   ]
+  ]
+ },
+ "YOU": {
+  "last": [
+   "2026-12-23",
+   NaN,
+   51.09126663208008
+  ],
+  "longName": "Clear Secure, Inc.",
+  "marketCap": 7988852224,
+  "website": "https://www.clearme.com",
+  "irWebsite": null,
+  "currency": "USD",
+  "exchangeTimezoneName": "America/New_York",
+  "totalRevenue": 1064361024,
+  "lastFiscalYearEnd": 1767139200,
+  "longBusinessSummary": "Clear Secure, Inc. operates a secure identity platform under the CLEAR brand name primarily in the United States. It provides secure identity platform, a multi-layered infrastructure consisting of front-end, including enrollment, verification, and linking, as well as back-end. The company also offer",
+  "dates": [
+   [
+    "2027-02-24 08:00:00-05:00",
+    0.59,
+    null
+   ],
+   [
+    "2026-11-04 06:00:00-05:00",
+    0.54,
+    0.63
+   ],
+   [
+    "2026-08-05 06:00:00-04:00",
+    0.47,
+    0.57
+   ],
+   [
+    "2026-05-06 06:00:00-04:00",
+    0.36,
+    0.47
+   ],
+   [
+    "2026-02-25 06:00:00-05:00",
+    0.43,
+    0.46
+   ],
+   [
+    "2025-11-06 06:00:00-05:00",
+    0.33,
+    0.37
+   ],
+   [
+    "2025-08-05 06:00:00-04:00",
+    0.34,
+    0.36
+   ],
+   [
+    "2025-05-08 06:00:00-04:00",
+    0.3,
+    0.34
+   ],
+   [
+    "2025-02-26 06:00:00-05:00",
+    0.29,
+    0.9
+   ],
+   [
+    "2024-11-07 06:00:00-05:00",
+    0.33,
+    0.3
+   ],
+   [
+    "2024-08-06 06:00:00-04:00",
+    0.26,
+    0.34
+   ],
+   [
+    "2024-05-08 08:00:00-04:00",
+    0.17,
+    0.28
+   ]
+  ]
+ },
+ "NTCT": {
+  "last": [
+   "2026-12-23",
+   NaN,
+   32.150001525878906
+  ],
+  "longName": "NetScout Systems, Inc.",
+  "marketCap": 2810012416,
+  "website": "https://www.netscout.com",
+  "irWebsite": "http://ir.netscout.com/phoenix.zhtml?c=92658&p=irol-irhome",
+  "currency": "USD",
+  "exchangeTimezoneName": "America/New_York",
+  "totalRevenue": 886326016,
+  "lastFiscalYearEnd": 1774915200,
+  "longBusinessSummary": "NetScout Systems, Inc. provides carrier service assurance, cybersecurity, and Distributed Denial-of-Service (DDoS) solutions to protect digital business services against disruptions. It offers nGeniusONE management software to predict, preempt, and resolve network and service delivery problems, as w",
+  "dates": [
+   [
+    "2027-02-04 08:00:00-05:00",
+    0.93,
+    null
+   ],
+   [
+    "2026-11-05 08:00:00-05:00",
+    0.67,
+    0.71
+   ],
+   [
+    "2026-08-06 07:00:00-04:00",
+    0.39,
+    0.52
+   ],
+   [
+    "2026-05-07 07:00:00-04:00",
+    0.46,
+    0.52
+   ],
+   [
+    "2026-02-05 07:00:00-05:00",
+    0.82,
+    1.0
+   ],
+   [
+    "2025-11-06 07:00:00-05:00",
+    0.45,
+    0.62
+   ],
+   [
+    "2025-08-07 07:00:00-04:00",
+    0.3,
+    0.34
+   ],
+   [
+    "2025-05-08 07:00:00-04:00",
+    0.49,
+    0.52
+   ],
+   [
+    "2025-01-30 07:00:00-05:00",
+    0.69,
+    0.94
+   ],
+   [
+    "2024-10-24 07:00:00-04:00",
+    0.45,
+    0.47
+   ],
+   [
+    "2024-07-25 07:00:00-04:00",
+    0.11,
+    0.28
+   ],
+   [
+    "2024-05-09 07:00:00-04:00",
+    0.52,
+    0.55
+   ]
+  ]
+ },
+ "OTEX": {
+  "last": [
+   "2026-12-23",
+   NaN,
+   23.172901153564453
+  ],
+  "longName": "Open Text Corporation",
+  "marketCap": 5127891968,
+  "website": "https://www.opentext.com",
+  "irWebsite": null,
+  "currency": "USD",
+  "exchangeTimezoneName": "America/New_York",
+  "totalRevenue": 5194899968,
+  "lastFiscalYearEnd": 1782777600,
+  "longBusinessSummary": "Open Text Corporation provides data management solutions for enterprise AI in North, Central and South America, Europe, the Middle East, Africa, Australia, Japan, Singapore, India, and China. Its products and solutions help organizations collect, connect, contextualize, protect, govern, use, and sec",
+  "dates": [
+   [
+    "2027-02-04 08:00:00-05:00",
+    0.99,
+    null
+   ],
+   [
+    "2026-11-05 07:00:00-05:00",
+    0.93,
+    1.05
+   ],
+   [
+    "2026-08-06 07:00:00-04:00",
+    1.04,
+    1.23
+   ],
+   [
+    "2026-05-07 16:00:00-04:00",
+    0.92,
+    1.01
+   ],
+   [
+    "2026-02-05 16:00:00-05:00",
+    1.03,
+    1.13
+   ],
+   [
+    "2025-11-05 16:00:00-05:00",
+    0.99,
+    1.05
+   ],
+   [
+    "2025-08-07 16:00:00-04:00",
+    0.83,
+    0.97
+   ],
+   [
+    "2025-04-30 16:00:00-04:00",
+    0.76,
+    0.82
+   ],
+   [
+    "2025-02-06 16:00:00-05:00",
+    0.93,
+    1.11
+   ],
+   [
+    "2024-10-31 07:00:00-04:00",
+    0.8,
+    0.93
+   ],
+   [
+    "2024-08-01 16:00:00-04:00",
+    1.01,
+    0.98
+   ],
+   [
+    "2024-05-02 16:00:00-04:00",
+    0.94,
+    0.94
+   ]
+  ]
+ },
+ "IDN": {
+  "last": [
+   "2026-12-23",
+   NaN,
+   1.7100000381469727
+  ],
+  "longName": "Intellicheck, Inc.",
+  "marketCap": 32056810,
+  "website": "https://www.intellicheck.com",
+  "irWebsite": null,
+  "currency": "USD",
+  "exchangeTimezoneName": "America/New_York",
+  "totalRevenue": 23839000,
+  "lastFiscalYearEnd": 1767139200,
+  "longBusinessSummary": "Intellicheck, Inc., a technology company, provides on-demand digital identity validation solutions for KYC, fraud, and age verification needs in North America. It validates both digital and physical identities for financial services, fintech companies, BNPL providers, e-commerce and retail commerce ",
+  "dates": [
+   [
+    "2027-03-18 16:00:00-04:00",
+    0.01,
+    null
+   ],
+   [
+    "2026-11-12 16:00:00-05:00",
+    0.03,
+    0.05
+   ],
+   [
+    "2026-08-13 16:00:00-04:00",
+    0.04,
+    0.05
+   ],
+   [
+    "2026-03-19 16:00:00-04:00",
+    0.03,
+    0.09
+   ],
+   [
+    "2025-11-12 16:00:00-05:00",
+    0.01,
+    0.02
+   ],
+   [
+    "2025-08-12 16:00:00-04:00",
+    null,
+    null
+   ],
+   [
+    "2025-05-13 16:00:00-04:00",
+    -0.01,
+    -0.01
+   ],
+   [
+    "2025-03-20 16:00:00-04:00",
+    null,
+    0.04
+   ],
+   [
+    "2024-11-13 16:00:00-05:00",
+    null,
+    -0.01
+   ],
+   [
+    "2024-08-08 16:00:00-04:00",
+    -0.01,
+    null
+   ],
+   [
+    "2024-05-13 16:00:00-04:00",
+    null,
+    -0.01
+   ],
+   [
+    "2024-04-01 13:00:00-04:00",
+    0.03,
+    0.05
+   ]
+  ]
+ },
+ "DDOG": {
+  "last": [
+   "2026-12-23",
+   NaN,
+   165.3800048828125
+  ],
+  "longName": "Datadog, Inc.",
+  "marketCap": 70475505664,
+  "website": "https://www.datadoghq.com",
+  "irWebsite": null,
+  "currency": "USD",
+  "exchangeTimezoneName": "America/New_York",
+  "totalRevenue": 4278163968,
+  "lastFiscalYearEnd": 1767139200,
+  "longBusinessSummary": "Datadog, Inc. operates an observability and security platform for cloud applications in the United States and internationally. The company's products comprise infrastructure and application performance monitoring, log management, observability pipelines, synthetics, real user monitoring, product ana",
+  "dates": [
+   [
+    "2027-02-11 08:00:00-05:00",
+    0.7,
+    null
+   ],
+   [
+    "2026-11-04 07:00:00-05:00",
+    0.64,
+    0.81
+   ],
+   [
+    "2026-08-06 07:00:00-04:00",
+    0.58,
+    0.65
+   ],
+   [
+    "2026-05-07 07:00:00-04:00",
+    0.51,
+    0.6
+   ],
+   [
+    "2026-02-10 07:00:00-05:00",
+    0.55,
+    0.59
+   ],
+   [
+    "2025-11-06 07:00:00-05:00",
+    0.46,
+    0.55
+   ],
+   [
+    "2025-08-07 07:00:00-04:00",
+    0.41,
+    0.46
+   ],
+   [
+    "2025-05-06 07:00:00-04:00",
+    0.42,
+    0.46
+   ],
+   [
+    "2025-02-13 07:00:00-05:00",
+    0.43,
+    0.49
+   ],
+   [
+    "2024-11-07 07:00:00-05:00",
+    0.4,
+    0.46
+   ],
+   [
+    "2024-08-08 07:00:00-04:00",
+    0.36,
+    0.43
+   ],
+   [
+    "2024-05-07 07:00:00-04:00",
+    0.35,
+    0.44
+   ]
+  ]
+ },
+ "YUBICO.ST": {
+  "last": [
+   "2026-12-23",
+   NaN,
+   188.8000030517578
+  ],
+  "longName": "Yubico AB (publ)",
+  "marketCap": 25457174528,
+  "website": "https://www.yubico.com",
+  "irWebsite": null,
+  "currency": "SEK",
+  "exchangeTimezoneName": "Europe/Stockholm",
+  "totalRevenue": 2279600128,
+  "lastFiscalYearEnd": 1767139200,
+  "longBusinessSummary": "Yubico AB (publ) provides authentication solutions for use in computers, networks, and online services. It provides YubiKey 5, YubiKey 5 FIPS, YubiKey Bio, and security key series hardware products. The company also offers YubiHSM, a hardware security module application for protection of cryptograph",
+  "dates": [
+   [
+    "2027-02-11 05:00:00-05:00",
+    1.16,
+    null
+   ],
+   [
+    "2026-11-05 07:00:00-05:00",
+    0.81,
+    1.69
+   ],
+   [
+    "2026-08-06 09:00:00-04:00",
+    0.23,
+    0.7
+   ],
+   [
+    "2026-05-05 01:00:00-04:00",
+    0.3,
+    0.25
+   ],
+   [
+    "2026-02-12 01:00:00-05:00",
+    0.52,
+    0.04
+   ],
+   [
+    "2025-11-12 01:00:00-05:00",
+    0.63,
+    0.74
+   ],
+   [
+    "2025-08-14 01:00:00-04:00",
+    0.98,
+    0.1
+   ],
+   [
+    "2025-05-13 01:00:00-04:00",
+    1.02,
+    0.58
+   ],
+   [
+    "2025-02-13 01:00:00-05:00",
+    1.45,
+    1.27
+   ],
+   [
+    "2024-11-13 01:00:00-05:00",
+    1.14,
+    0.91
+   ],
+   [
+    "2024-08-15 01:00:00-04:00",
+    1.08,
+    1.17
+   ],
+   [
+    "2024-05-14 01:00:00-04:00",
+    0.91,
+    0.88
+   ]
+  ]
+ },
+ "FSECURE.HE": {
+  "last": [
+   "2026-12-23",
+   NaN,
+   1.3760000467300415
+  ],
+  "longName": "F-Secure Oyj",
+  "marketCap": 299179744,
+  "website": "https://www.f-secure.com",
+  "irWebsite": null,
+  "currency": "EUR",
+  "exchangeTimezoneName": "Europe/Helsinki",
+  "totalRevenue": 152332992,
+  "lastFiscalYearEnd": 1767139200,
+  "longBusinessSummary": "F-Secure Oyj operates as a cybersecurity company in Finland and internationally. The company designs and offers security and privacy products and services that help consumers to protect themselves against online threats. It also provides cybersecurity products and services related to endpoint securi",
+  "dates": [
+   [
+    "2027-02-05 05:00:00-05:00",
+    0.03,
+    null
+   ],
+   [
+    "2026-10-28 02:00:00-04:00",
+    0.04,
+    0.02
+   ],
+   [
+    "2026-07-16 20:00:00-04:00",
+    0.03,
+    0.02
+   ],
+   [
+    "2026-04-28 20:00:00-04:00",
+    0.03,
+    0.03
+   ],
+   [
+    "2026-02-04 19:00:00-05:00",
+    0.03,
+    0.03
+   ],
+   [
+    "2025-10-26 20:00:00-04:00",
+    0.04,
+    0.04
+   ],
+   [
+    "2025-07-16 20:00:00-04:00",
+    0.03,
+    0.03
+   ],
+   [
+    "2025-04-28 20:00:00-04:00",
+    0.03,
+    0.03
+   ],
+   [
+    "2025-02-06 01:00:00-05:00",
+    0.03,
+    0.03
+   ],
+   [
+    "2024-10-24 01:00:00-04:00",
+    0.04,
+    0.04
+   ],
+   [
+    "2024-07-17 20:00:00-04:00",
+    0.03,
+    0.03
+   ],
+   [
+    "2024-04-25 20:00:00-04:00",
+    0.03,
+    0.03
+   ]
+  ]
+ },
+ "WITH.HE": {
+  "last": null,
+  "longName": null,
+  "marketCap": null,
+  "website": null,
+  "irWebsite": null,
+  "currency": null,
+  "exchangeTimezoneName": null,
+  "totalRevenue": null,
+  "lastFiscalYearEnd": null,
+  "longBusinessSummary": "",
+  "dates": []
+ },
+ "NCC.L": {
+  "last": [
+   "2026-12-23",
+   NaN,
+   147.39999389648438
+  ],
+  "longName": "NCC Group plc",
+  "marketCap": 260201632,
+  "website": "https://www.nccgroup.com",
+  "irWebsite": null,
+  "currency": "GBp",
+  "exchangeTimezoneName": "Europe/London",
+  "totalRevenue": 235700000,
+  "lastFiscalYearEnd": 1790726400,
+  "longBusinessSummary": "NCC Group plc engages in the cyber security and software resilience business in the United Kingdom, the Asian-Pacific, North America, and Europe. The company operates through two segments, Cyber Security and Escode. It offers incident readiness, cyber incident response management and retainer, incid",
+  "dates": [
+   [
+    "2027-06-10 06:00:00-04:00",
+    null,
+    null
+   ]
+  ]
+ },
+ "YSN.DE": {
+  "last": [
+   "2026-12-23",
+   NaN,
+   188.60000610351562
+  ],
+  "longName": "secunet Security Networks Aktiengesellschaft",
+  "marketCap": 1843808128,
+  "website": "https://www.secunet.com",
+  "irWebsite": null,
+  "currency": "EUR",
+  "exchangeTimezoneName": "Europe/Berlin",
+  "totalRevenue": 491814816,
+  "lastFiscalYearEnd": 1767139200,
+  "longBusinessSummary": "secunet Security Networks Aktiengesellschaft operates as a cybersecurity company in Germany and internationally. It operates in Public Sector and Business Sector segments. The company provides safety audits and analyses; Biomiddle, a middleware for biometrics and eID applications; Bocoa, a digital I",
+  "dates": [
+   [
+    "2027-04-01 06:00:00-04:00",
+    null,
+    null
+   ],
+   [
+    "2007-11-08 03:00:00-05:00",
+    0.06,
+    0.03
+   ],
+   [
+    "2007-08-02 02:00:00-04:00",
+    0.06,
+    0.03
+   ],
+   [
+    "2007-02-02 13:00:00-05:00",
+    0.14,
+    0.24
+   ],
+   [
+    "2006-11-09 02:00:00-05:00",
+    0.12,
+    0.06
+   ],
+   [
+    "2006-08-03 02:00:00-04:00",
+    0.16,
+    0.04
+   ],
+   [
+    "2006-05-04 02:00:00-04:00",
+    -0.05,
+    null
+   ],
+   [
+    "2006-03-31 15:00:00-05:00",
+    0.13,
+    0.38
+   ],
+   [
+    "2005-07-28 01:00:00-04:00",
+    0.02,
+    0.1
+   ],
+   [
+    "2005-05-04 01:00:00-04:00",
+    -0.01,
+    0.06
+   ]
+  ]
+ },
+ "053800.KQ": {
+  "last": [
+   "2026-12-24",
+   360500.0,
+   121500.0
+  ],
+  "longName": "AhnLab, Inc.",
+  "marketCap": 3240299069440,
+  "website": "https://www.ahnlab.com",
+  "irWebsite": "http://www.ahnlab.com/company/site/eng/ir/present_stock_price.jsp",
+  "currency": "KRW",
+  "exchangeTimezoneName": "Asia/Seoul",
+  "totalRevenue": 293475155968,
+  "lastFiscalYearEnd": 1767139200,
+  "longBusinessSummary": "AhnLab, Inc. provides information security solutions and services for consumers, enterprises, and small and medium businesses worldwide. It offers AhnLab AI PLUS, an AI security platform; AhnLab V3, a set of anti-malware products that protect desktops, laptops and servers; AhnLab EPP which unifies m",
+  "dates": [
+   [
+    "2010-11-15 18:00:00-05:00",
+    245.0,
+    338.0
+   ],
+   [
+    "2010-05-17 14:00:00-04:00",
+    262.0,
+    409.0
+   ],
+   [
+    "2010-03-23 23:00:00-04:00",
+    168.0,
+    770.0
+   ],
+   [
+    "2010-02-07 19:00:00-05:00",
+    286.0,
+    133.23
+   ],
+   [
+    "2009-10-18 23:00:00-04:00",
+    246.0,
+    519.0
+   ],
+   [
+    "2009-06-03 02:00:00-04:00",
+    306.51,
+    345.0
+   ],
+   [
+    "2009-04-26 23:00:00-04:00",
+    179.0,
+    -8.0
+   ],
+   [
+    "2008-12-03 22:00:00-05:00",
+    309.95,
+    234.0
+   ],
+   [
+    "2008-07-24 19:00:00-04:00",
+    369.25,
+    325.0
+   ],
+   [
+    "2008-04-28 19:00:00-04:00",
+    371.63,
+    496.0
+   ],
+   [
+    "2008-01-29 20:00:00-05:00",
+    476.87,
+    261.0
+   ],
+   [
+    "2007-10-17 21:00:00-04:00",
+    401.0,
+    576.0
+   ]
+  ]
+ },
+ "136540.KQ": {
+  "last": [
+   "2026-12-24",
+   27000.0,
+   11880.0
+  ],
+  "longName": "WINS Technet Co., Ltd.",
+  "marketCap": 283958968320,
+  "website": "https://www.wins21.co.kr",
+  "irWebsite": null,
+  "currency": "KRW",
+  "exchangeTimezoneName": "Asia/Seoul",
+  "totalRevenue": 100928315392,
+  "lastFiscalYearEnd": 1767139200,
+  "longBusinessSummary": "WINS Technet Co., Ltd. provides information security solutions and services in South Korea. The company offers SNIPER ONE-i, an intelligent intrusion prevention system; SNIPER NGFW, a smart next-generation firewall; SNIPER ONE-d, a DDoS response system; SNIPER AP, a sand box-based APT response syste",
+  "dates": [
+   [
+    "2013-03-29 05:00:00-04:00",
+    400.0,
+    450.0
+   ]
+  ]
+ },
+ "688561.SS": {
+  "last": [
+   "2026-12-24",
+   29.25,
+   22.06999969482422
+  ],
+  "longName": "Qi An Xin Technology Group Inc.",
+  "marketCap": 19955892224,
+  "website": "https://www.qianxin.com",
+  "irWebsite": null,
+  "currency": "CNY",
+  "exchangeTimezoneName": "Asia/Shanghai",
+  "totalRevenue": 3819141376,
+  "lastFiscalYearEnd": 1767139200,
+  "longBusinessSummary": "Qi An Xin Technology Group Inc., a cybersecurity company, provides cybersecurity products and services for government and enterprises in China and internationally. The company provides security operations and response, threat intelligence, network and perimeter security, endpoint and identity securi",
+  "dates": []
+ },
+ "300454.SZ": {
+  "last": [
+   "2026-12-24",
+   151.4600067138672,
+   108.08999633789062
+  ],
+  "longName": "Sangfor Technologies Inc.",
+  "marketCap": 65363935232,
+  "website": "https://www.sangfor.com.cn",
+  "irWebsite": null,
+  "currency": "CNY",
+  "exchangeTimezoneName": "Asia/Shanghai",
+  "totalRevenue": 9696976896,
+  "lastFiscalYearEnd": 1767139200,
+  "longBusinessSummary": "Sangfor Technologies Inc. provides IT infrastructure, cloud computing, and network security solutions in China and internationally. The company offers cyber security products, including Sangfor Network Secure Firewall platform; Sangfor Cyber Command, an intelligent threat detection and response plat",
+  "dates": [
+   [
+    "2026-04-27 03:00:00-04:00",
+    -1.12,
+    -0.15
+   ],
+   [
+    "2026-03-30 20:00:00-04:00",
+    1.15,
+    1.09
+   ],
+   [
+    "2025-10-27 04:00:00-04:00",
+    0.11,
+    0.34
+   ],
+   [
+    "2025-08-21 04:00:00-04:00",
+    -0.19,
+    0.05
+   ],
+   [
+    "2025-04-24 04:00:00-04:00",
+    -0.96,
+    -0.59
+   ],
+   [
+    "2025-03-28 17:00:00-04:00",
+    2.2,
+    1.73
+   ],
+   [
+    "2024-10-24 10:00:00-04:00",
+    -0.16,
+    0.01
+   ],
+   [
+    "2024-08-22 03:00:00-04:00",
+    -0.53,
+    -0.35
+   ],
+   [
+    "2024-04-25 13:00:00-04:00",
+    -0.95,
+    -1.22
+   ],
+   [
+    "2024-04-09 06:00:00-04:00",
+    1.76,
+    1.71
+   ],
+   [
+    "2023-10-25 03:00:00-04:00",
+    0.14,
+    0.02
+   ],
+   [
+    "2023-08-30 04:00:00-04:00",
+    -0.06,
+    -0.34
+   ]
+  ]
+ },
+ "601360.SS": {
+  "last": [
+   "2026-12-24",
+   8.850000381469727,
+   7.429999828338623
+  ],
+  "longName": "360 Security Technology Inc.",
+  "marketCap": 61946089472,
+  "website": "https://www.360.cn",
+  "irWebsite": null,
+  "currency": "CNY",
+  "exchangeTimezoneName": "Asia/Shanghai",
+  "totalRevenue": 8949363712,
+  "lastFiscalYearEnd": 1767139200,
+  "longBusinessSummary": "360 Security Technology Inc. operates as an Internet and security service provider in China. The company offers security products, such as 360 Security Guard, 360 Mobile Guard, and 360 Security Browser. Its products include computer security, safe internet, system emergency, system tools, lifestyle ",
+  "dates": []
+ },
+ "002439.SZ": {
+  "last": [
+   "2026-12-24",
+   15.5,
+   12.300000190734863
+  ],
+  "longName": "Venustech Group Inc.",
+  "marketCap": 18776702976,
+  "website": "https://www.venustech.com.cn",
+  "irWebsite": null,
+  "currency": "CNY",
+  "exchangeTimezoneName": "Asia/Shanghai",
+  "totalRevenue": 2526594816,
+  "lastFiscalYearEnd": 1767139200,
+  "longBusinessSummary": "Venustech Group Inc. provides network security products, trusted security management platforms, and specialized security services and solutions worldwide. It provides Venusense Traffic Anomaly Detection and Mitigation System, an anti-DDOS security defense system; NGFW; unified threat management prod",
+  "dates": [
+   [
+    "2025-10-28 10:00:00-04:00",
+    -0.03,
+    -0.1
+   ],
+   [
+    "2025-08-26 14:00:00-04:00",
+    -0.05,
+    -0.08
+   ],
+   [
+    "2025-04-25 20:00:00-04:00",
+    -0.01,
+    null
+   ],
+   [
+    "2025-04-14 14:00:00-04:00",
+    0.57,
+    -0.02
+   ],
+   [
+    "2024-10-29 10:00:00-04:00",
+    0.1,
+    -0.04
+   ],
+   [
+    "2024-08-28 13:00:00-04:00",
+    0.01,
+    -0.04
+   ],
+   [
+    "2024-04-26 10:00:00-04:00",
+    -0.11,
+    -0.04
+   ],
+   [
+    "2024-02-22 04:00:00-05:00",
+    0.59,
+    0.5
+   ],
+   [
+    "2023-10-27 14:00:00-04:00",
+    0.14,
+    0.06
+   ],
+   [
+    "2023-08-29 16:00:00-04:00",
+    0.3,
+    0.27
+   ],
+   [
+    "2023-04-25 12:00:00-04:00",
+    -0.12,
+    -0.07
+   ],
+   [
+    "2023-04-19 10:00:00-04:00",
+    1.11,
+    0.94
+   ]
+  ]
+ },
+ "QUICKHEAL.NS": {
+  "last": [
+   "2026-12-23",
+   NaN,
+   143.39999389648438
+  ],
+  "longName": "Quick Heal Technologies Limited",
+  "marketCap": 14035677184,
+  "website": "https://www.quickheal.co.in",
+  "irWebsite": null,
+  "currency": "INR",
+  "exchangeTimezoneName": "Asia/Kolkata",
+  "totalRevenue": 2301900032,
+  "lastFiscalYearEnd": 1774915200,
+  "longBusinessSummary": "Quick Heal Technologies Limited engages in the provision of security software products and solutions to consumers, small businesses, government establishments, and corporate houses in India and internationally. It offers antivirus solutions, including total security, internet security, antivirus pro",
+  "dates": [
+   [
+    "2020-02-05 09:00:00-05:00",
+    5.85,
+    2.8
+   ],
+   [
+    "2019-11-14 08:00:00-05:00",
+    2.36,
+    5.85
+   ],
+   [
+    "2018-08-08 10:00:00-04:00",
+    0.81,
+    0.91
+   ],
+   [
+    "2017-05-15 00:00:00-04:00",
+    5.9,
+    3.15
+   ],
+   [
+    "2017-02-03 12:00:00-05:00",
+    4.1,
+    4.1
+   ]
+  ]
+ },
+ "SOP.PA": {
+  "last": [
+   "2026-12-23",
+   NaN,
+   187.6999969482422
+  ],
+  "longName": "Sopra Steria Group SA",
+  "marketCap": 3921020416,
+  "website": "https://www.soprasteria.com",
+  "irWebsite": null,
+  "currency": "EUR",
+  "exchangeTimezoneName": "Europe/Paris",
+  "totalRevenue": 5763200000,
+  "lastFiscalYearEnd": 1767139200,
+  "longBusinessSummary": "Sopra Steria Group SA provides consulting, digital, and software development services in France and internationally. The company offers digital transformation consulting services; artificial intelligence; technology services in the field of artificial intelligence, blockchain, cloud, data, internet ",
+  "dates": [
+   [
+    "2027-02-25 05:00:00-05:00",
+    null,
+    null
+   ]
+  ]
+ },
+ "ATO.PA": {
+  "last": [
+   "2026-12-23",
+   NaN,
+   20.299999237060547
+  ],
+  "longName": "Atos Group",
+  "marketCap": 510160352,
+  "website": "https://www.atosgroup.com",
+  "irWebsite": null,
+  "currency": "EUR",
+  "exchangeTimezoneName": "Europe/Paris",
+  "totalRevenue": 7391000064,
+  "lastFiscalYearEnd": 1767139200,
+  "longBusinessSummary": "Atos Group provides digital transformation solutions and services in France and internationally. It offers cloud and infrastructure services, such as sovereign cloud, multi cloud, private cloud and edge services, modern infrastructure, modern mainframe, and managed edge services, and cloud and moder",
+  "dates": [
+   [
+    "2027-02-26 05:00:00-05:00",
+    null,
+    null
+   ],
+   [
+    "2006-04-28 01:00:00-04:00",
+    16200.0,
+    5600.0
+   ]
+  ]
+ },
+ "4704.T": {
+  "last": [
+   "2026-12-24",
+   8176.0,
+   7475.0
+  ],
+  "longName": "Trend Micro Incorporated",
+  "marketCap": 1064147091456,
+  "website": "https://www.trendmicro.com",
+  "irWebsite": "http://www.trendmicro.com/us/about-us/investor-relations/index.html",
+  "currency": "JPY",
+  "exchangeTimezoneName": "Asia/Tokyo",
+  "totalRevenue": 297143992320,
+  "lastFiscalYearEnd": 1767139200,
+  "longBusinessSummary": "Trend Micro Incorporated develops and sells security-related software for computers and the internet in Japan, the Americas, Europe, and the Asia Pacific. It offers platforms, such as vision one platform, cyber risk exposure management, security operations, cloud security, endpoint security, network",
+  "dates": [
+   [
+    "2027-02-24 05:00:00-05:00",
+    41.23,
+    null
+   ],
+   [
+    "2026-11-09 19:00:00-05:00",
+    60.87,
+    66.29
+   ],
+   [
+    "2026-08-12 20:00:00-04:00",
+    63.05,
+    26.84
+   ],
+   [
+    "2026-05-13 20:00:00-04:00",
+    79.38,
+    90.14
+   ],
+   [
+    "2026-02-17 21:00:00-05:00",
+    49.88,
+    57.56
+   ],
+   [
+    "2025-11-12 01:00:00-05:00",
+    76.32,
+    95.72
+   ],
+   [
+    "2025-08-06 20:00:00-04:00",
+    75.0,
+    41.68
+   ],
+   [
+    "2025-05-08 02:00:00-04:00",
+    76.83,
+    67.46
+   ],
+   [
+    "2025-02-17 19:00:00-05:00",
+    83.06,
+    60.57
+   ],
+   [
+    "2024-11-12 04:00:00-05:00",
+    83.36,
+    65.33
+   ],
+   [
+    "2024-08-07 20:00:00-04:00",
+    72.71,
+    53.84
+   ],
+   [
+    "2024-05-07 20:00:00-04:00",
+    75.02,
+    79.31
+   ]
+  ]
+ },
+ "3692.T": {
+  "last": [
+   "2026-12-24",
+   8490.0,
+   6230.0
+  ],
+  "longName": "FFRI Security, Inc.",
+  "marketCap": 67151695872,
+  "website": "https://www.ffri.jp",
+  "irWebsite": null,
+  "currency": "JPY",
+  "exchangeTimezoneName": "Asia/Tokyo",
+  "totalRevenue": 4386999808,
+  "lastFiscalYearEnd": 1774915200,
+  "longBusinessSummary": "FFRI Security, Inc. engages in research and consulting related to computer security products in Japan. The company is also involved in the information provision and education of computer security and network systems. It engages in the planning, development, sale, leasing, maintenance, management, an",
+  "dates": []
+ },
+ "4498.T": {
+  "last": [
+   "2026-12-24",
+   2877.0,
+   1546.0
+  ],
+  "longName": "Cybertrust Japan Co., Ltd.",
+  "marketCap": 47569481728,
+  "website": "https://www.cybertrust.co.jp",
+  "irWebsite": null,
+  "currency": "JPY",
+  "exchangeTimezoneName": "Asia/Tokyo",
+  "totalRevenue": 8869999616,
+  "lastFiscalYearEnd": 1774915200,
+  "longBusinessSummary": "Cybertrust Japan Co., Ltd. engages in the certification authority and security, IoT, and Linux/OSS businesses in Japan. The company provides trust services, IoT embedded, and server solutions. It also offers commercial digital authentication services covering SSL/TLS server certificate, client certi",
+  "dates": []
+ },
+ "3788.T": {
+  "last": [
+   "2026-12-24",
+   3160.0,
+   1912.0
+  ],
+  "longName": "GMO GlobalSign Holdings K.K.",
+  "marketCap": 36244385792,
+  "website": "https://www.gmogshd.com",
+  "irWebsite": null,
+  "currency": "JPY",
+  "exchangeTimezoneName": "Asia/Tokyo",
+  "totalRevenue": 22206844928,
+  "lastFiscalYearEnd": 1767139200,
+  "longBusinessSummary": "GMO GlobalSign Holdings K.K. provides digital authentication and electronic signature technologies to government agencies and enterprises worldwide. It operates through Digital Certificate and eSignature, Cloud Infrastructure, and Digital Transformation segments. The company provides issue, corporat",
+  "dates": []
+ },
+ "2326.T": {
+  "last": [
+   "2026-12-24",
+   7370.0,
+   5710.0
+  ],
+  "longName": "Digital Arts Inc.",
+  "marketCap": 98938413056,
+  "website": "https://www.daj.jp",
+  "irWebsite": null,
+  "currency": "JPY",
+  "exchangeTimezoneName": "Asia/Tokyo",
+  "totalRevenue": 11866999808,
+  "lastFiscalYearEnd": 1774915200,
+  "longBusinessSummary": "Digital Arts Inc., together with its subsidiaries, develops and markets internet security software and appliances in Japan. The company offers i-FILTER, a web security product; m-FILTER, a mail security product; FinalCode, a file encryption and tracking solution; DigitalArts@Cloud, a comprehensive c",
+  "dates": [
+   [
+    "2027-01-29 05:00:00-05:00",
+    null,
+    null
+   ]
+  ]
+ },
+ "3040.T": {
+  "last": [
+   "2026-12-24",
+   3945.0,
+   2483.0
+  ],
+  "longName": "Soliton Systems K.K.",
+  "marketCap": 73145786368,
+  "website": "https://www.soliton.co.jp",
+  "irWebsite": "http://www.soliton.co.jp/ir/index.html",
+  "currency": "JPY",
+  "exchangeTimezoneName": "Asia/Tokyo",
+  "totalRevenue": 21784000512,
+  "lastFiscalYearEnd": 1767139200,
+  "longBusinessSummary": "Soliton Systems K.K., together with its subsidiaries, engages in the development and sale of IT security-related products in Japan, the United States, and internationally. The company operates through three segments: IT Security, Video Communication, and Eco New Business Development. It offers authe",
+  "dates": []
+ },
+ "4475.T": {
+  "last": [
+   "2026-12-24",
+   3590.0,
+   2442.0
+  ],
+  "longName": "Hennge K.K.",
+  "marketCap": 117201182720,
+  "website": "https://hennge.com/global/",
+  "irWebsite": null,
+  "currency": "JPY",
+  "exchangeTimezoneName": "Asia/Tokyo",
+  "totalRevenue": 12781769728,
+  "lastFiscalYearEnd": 1790726400,
+  "longBusinessSummary": "Hennge K.K. provides cloud security services worldwide. The company offers HENNGE One IdP Edition, an identity and access management solution that offers single sign-on; HENNGE One E-Mail Security Edition, a solution that prevents ransomware, fraud, and targeted attacks to enterprise, as well as sto",
+  "dates": [
+   [
+    "2027-02-03 05:00:00-05:00",
+    null,
+    null
+   ]
+  ]
+ },
+ "4493.T": {
+  "last": [
+   "2026-12-24",
+   2691.0,
+   1721.0
+  ],
+  "longName": "Cyber Security Cloud, Inc.",
+  "marketCap": 27178258432,
+  "website": "https://www.cscloud.co.jp",
+  "irWebsite": null,
+  "currency": "JPY",
+  "exchangeTimezoneName": "Asia/Tokyo",
+  "totalRevenue": 5555854848,
+  "lastFiscalYearEnd": 1767139200,
+  "longBusinessSummary": "Cyber Security Cloud, Inc. provides web application security services in Japan. The company provides Waf Charm, a service that automatically operates a WAF provided in the public cloud using AI and big data; CloudFastener, a fully managed security service that manages and operates various AWS securi",
+  "dates": []
+ },
+ "5599.T": {
+  "last": [
+   "2026-12-24",
+   1829.0,
+   1352.0
+  ],
+  "longName": "S&J Corporation",
+  "marketCap": 10189000704,
+  "website": "https://www.sandj.co.jp",
+  "irWebsite": null,
+  "currency": "JPY",
+  "exchangeTimezoneName": "Asia/Tokyo",
+  "totalRevenue": 2420000000,
+  "lastFiscalYearEnd": 1774915200,
+  "longBusinessSummary": "S&J Corporation provides cybersecurity services in Japan. The company operates through SOC service and Consulting Service segments. The company offers security monitoring solutions, including SOC outsourcing, active directory monitoring service, monitoring service for Microsoft 365 E5, professional ",
+  "dates": []
+ },
+ "4288.T": {
+  "last": [
+   "2026-12-24",
+   642.0,
+   410.0
+  ],
+  "longName": "Asgent, Inc.",
+  "marketCap": 2449561856,
+  "website": "https://www.asgent.com",
+  "irWebsite": "http://www.asgent.com/Investor/investor.html",
+  "currency": "JPY",
+  "exchangeTimezoneName": "Asia/Tokyo",
+  "totalRevenue": 4225997056,
+  "lastFiscalYearEnd": 1269993600,
+  "longBusinessSummary": "Asgent, Inc. engages in the development and distribution of network security solutions for organizations and corporate users in Japan. It offers security operations and monitoring, security audit, security and investigation, information security consulting, and security audit services. The company w",
+  "dates": []
+ },
+ "5133.T": {
+  "last": [
+   "2026-12-24",
+   421.0,
+   388.0
+  ],
+  "longName": "Terilogy Holdings Corporation",
+  "marketCap": 6816087552,
+  "website": "https://www.terilogy-hd.com",
+  "irWebsite": null,
+  "currency": "JPY",
+  "exchangeTimezoneName": "Asia/Tokyo",
+  "totalRevenue": 10949999616,
+  "lastFiscalYearEnd": 1774915200,
+  "longBusinessSummary": "Terilogy Holdings Corporation provides cyber security solutions in Japan and internationally. It operates through Network Category, Security Division, and Solution Services Division segments. The company It also provides switches, routers, wireless LAN, and DNS/DHCP equipment; designs and constructs",
+  "dates": []
+ },
+ "3968.T": {
+  "last": [
+   "2026-12-24",
+   1005.0,
+   776.0
+  ],
+  "longName": "Segue Group Co., Ltd.",
+  "marketCap": 36638556160,
+  "website": "https://segue-g.jp",
+  "irWebsite": null,
+  "currency": "JPY",
+  "exchangeTimezoneName": "Asia/Tokyo",
+  "totalRevenue": 29462298624,
+  "lastFiscalYearEnd": 1767139200,
+  "longBusinessSummary": "Segue Group Co., Ltd., through its subsidiaries, provides design, development, sales, construction, operation, and maintenance services related to IT infrastructure and network security products in Japan and Thailand. The company offers firewall/VPN, UTM, web application firewall, malware countermea",
+  "dates": []
+ },
+ "3774.T": {
+  "last": [
+   "2026-12-24",
+   4196.0,
+   3884.0
+  ],
+  "longName": "Internet Initiative Japan Inc.",
+  "marketCap": 744322105344,
+  "website": "https://www.iij.ad.jp",
+  "irWebsite": "http://www.iij.ad.jp/en/IR/index.html",
+  "currency": "JPY",
+  "exchangeTimezoneName": "Asia/Tokyo",
+  "totalRevenue": 393787998208,
+  "lastFiscalYearEnd": 1774915200,
+  "longBusinessSummary": "Internet Initiative Japan Inc. provides Internet connectivity, WAN, outsourcing, and systems integration services in Japan. The company offers mobile communication and remote access/telework services; WAN/network services, including SDN, multi-cloud network, closed connection, internet VPN, SEIL, re",
+  "dates": [
+   [
+    "2027-02-05 05:00:00-05:00",
+    41.87,
+    null
+   ],
+   [
+    "2026-11-05 19:00:00-05:00",
+    31.44,
+    35.95
+   ],
+   [
+    "2026-08-06 20:00:00-04:00",
+    25.67,
+    24.79
+   ],
+   [
+    "2026-05-13 20:00:00-04:00",
+    34.0,
+    44.65
+   ],
+   [
+    "2026-02-05 17:00:00-05:00",
+    41.0,
+    35.22
+   ],
+   [
+    "2025-11-06 19:00:00-05:00",
+    29.0,
+    35.29
+   ],
+   [
+    "2025-08-06 20:00:00-04:00",
+    27.0,
+    21.35
+   ],
+   [
+    "2025-02-06 19:00:00-05:00",
+    31.7,
+    35.68
+   ],
+   [
+    "2024-11-07 19:00:00-05:00",
+    21.7,
+    23.47
+   ],
+   [
+    "2024-08-06 20:00:00-04:00",
+    14.17,
+    18.78
+   ],
+   [
+    "2024-02-06 19:00:00-05:00",
+    30.31,
+    26.32
+   ],
+   [
+    "2023-08-08 00:00:00-04:00",
+    23.1,
+    20.01
+   ]
+  ]
+ },
+ "4307.T": {
+  "last": [
+   "2026-12-24",
+   7424.0,
+   6135.0
+  ],
+  "longName": "Nomura Research Institute, Ltd.",
+  "marketCap": 4095372951552,
+  "website": "https://www.nri.com",
+  "irWebsite": "http://www.nri.co.jp/ir/english/index.html",
+  "currency": "JPY",
+  "exchangeTimezoneName": "Asia/Tokyo",
+  "totalRevenue": 847548973056,
+  "lastFiscalYearEnd": 1774915200,
+  "longBusinessSummary": "Nomura Research Institute, Ltd. engages in the provision of consulting, financial information technology (IT) solutions, Industrial IT solutions, and IT Infrastructure services in Japan and internationally. The Consulting segment offers management, organizational reform, and system consulting servic",
+  "dates": [
+   [
+    "2027-01-28 05:00:00-05:00",
+    50.7,
+    null
+   ],
+   [
+    "2026-10-28 20:00:00-04:00",
+    55.1,
+    55.19
+   ],
+   [
+    "2026-07-29 20:00:00-04:00",
+    51.91,
+    51.42
+   ],
+   [
+    "2026-04-24 02:00:00-04:00",
+    33.9,
+    -118.59
+   ],
+   [
+    "2026-01-29 01:00:00-05:00",
+    50.7,
+    51.68
+   ],
+   [
+    "2025-10-29 20:00:00-04:00",
+    45.81,
+    48.1
+   ],
+   [
+    "2025-07-28 02:00:00-04:00",
+    41.95,
+    45.43
+   ],
+   [
+    "2025-04-24 02:00:00-04:00",
+    34.15,
+    38.42
+   ],
+   [
+    "2025-01-30 01:00:00-05:00",
+    41.86,
+    45.71
+   ],
+   [
+    "2024-10-30 02:00:00-04:00",
+    40.27,
+    40.93
+   ],
+   [
+    "2024-07-25 02:00:00-04:00",
+    35.67,
+    38.51
+   ],
+   [
+    "2024-04-25 02:00:00-04:00",
+    38.49,
+    32.2
+   ]
+  ]
+ },
+ "3626.T": {
+  "last": [
+   "2026-12-24",
+   4386.0,
+   4234.0
+  ],
+  "longName": "TISI Inc.",
+  "marketCap": 921834225664,
+  "website": "https://www.tisi.jp",
+  "irWebsite": "http://www.itholdings.co.jp/e/investors/",
+  "currency": "JPY",
+  "exchangeTimezoneName": "Asia/Tokyo",
+  "totalRevenue": 615107002368,
+  "lastFiscalYearEnd": 1774915200,
+  "longBusinessSummary": "TISI Inc. provides information technology (IT) services in Japan and internationally. It operates through Offering Service Business, Business Process Management, Financial IT Business, Industrial IT Business, and Wide-area IT Solutions segments. The company provides knowledge-intensive IT services; ",
+  "dates": [
+   [
+    "2027-02-03 05:00:00-05:00",
+    68.8,
+    null
+   ],
+   [
+    "2026-11-04 01:00:00-05:00",
+    65.81,
+    59.71
+   ],
+   [
+    "2026-07-29 20:00:00-04:00",
+    54.07,
+    67.41
+   ],
+   [
+    "2026-05-07 20:00:00-04:00",
+    57.74,
+    37.86
+   ],
+   [
+    "2026-02-03 01:00:00-05:00",
+    59.54,
+    63.95
+   ],
+   [
+    "2025-10-30 20:00:00-04:00",
+    50.48,
+    49.08
+   ],
+   [
+    "2025-07-30 02:00:00-04:00",
+    46.99,
+    54.02
+   ],
+   [
+    "2025-05-07 20:00:00-04:00",
+    59.33,
+    66.87
+   ],
+   [
+    "2025-02-03 19:00:00-05:00",
+    52.07,
+    58.69
+   ],
+   [
+    "2024-10-30 20:00:00-04:00",
+    45.52,
+    43.78
+   ],
+   [
+    "2024-07-29 20:00:00-04:00",
+    39.34,
+    45.66
+   ],
+   [
+    "2024-05-07 20:00:00-04:00",
+    51.53,
+    69.75
+   ]
+  ]
+ },
+ "8056.T": {
+  "last": [
+   "2026-12-24",
+   5438.0,
+   4830.0
+  ],
+  "longName": "BIPROGY Inc.",
+  "marketCap": 525569916928,
+  "website": "https://www.biprogy.com",
+  "irWebsite": null,
+  "currency": "JPY",
+  "exchangeTimezoneName": "Asia/Tokyo",
+  "totalRevenue": 429683998720,
+  "lastFiscalYearEnd": 1774915200,
+  "longBusinessSummary": "BIPROGY Inc. provides cloud computing and outsourcing services in Japan. It also engages in the sale/rental of computer and network system; development and sale of software; and provision of system related services. In addition, the company provides digital transformation, workstyle reforms, artific",
+  "dates": [
+   [
+    "2027-02-03 05:00:00-05:00",
+    76.33,
+    null
+   ],
+   [
+    "2026-11-04 19:00:00-05:00",
+    94.3,
+    68.99
+   ],
+   [
+    "2026-08-04 20:00:00-04:00",
+    62.13,
+    46.42
+   ],
+   [
+    "2026-04-29 20:00:00-04:00",
+    81.92,
+    92.72
+   ],
+   [
+    "2026-02-03 19:00:00-05:00",
+    59.25,
+    71.32
+   ],
+   [
+    "2025-11-04 19:00:00-05:00",
+    85.64,
+    97.18
+   ],
+   [
+    "2025-07-30 20:00:00-04:00",
+    53.1,
+    59.42
+   ],
+   [
+    "2025-04-30 02:00:00-04:00",
+    97.99,
+    96.54
+   ],
+   [
+    "2025-02-03 19:00:00-05:00",
+    55.24,
+    57.86
+   ],
+   [
+    "2024-10-31 20:00:00-04:00",
+    80.92,
+    69.59
+   ],
+   [
+    "2024-07-28 20:00:00-04:00",
+    36.47,
+    48.66
+   ],
+   [
+    "2024-04-30 02:00:00-04:00",
+    65.65,
+    70.52
+   ]
+  ]
+ },
+ "4258.T": {
+  "last": [
+   "2026-12-24",
+   9170.0,
+   5370.0
+  ],
+  "longName": "AMIYA Corporation",
+  "marketCap": 73887580160,
+  "website": "https://www.amiya.co.jp",
+  "irWebsite": null,
+  "currency": "JPY",
+  "exchangeTimezoneName": "Asia/Tokyo",
+  "totalRevenue": 7043999744,
+  "lastFiscalYearEnd": 1767139200,
+  "longBusinessSummary": "AMIYA Corporation develops, manufactures, and sells cybersecurity products and services. The company designs and operates information security and network infrastructure products; develops and sells security and Saas cloud network products; and detects, assesses, and operates cyber security products",
+  "dates": []
+ },
+ "4494.T": {
+  "last": null,
+  "longName": null,
+  "marketCap": null,
+  "website": null,
+  "irWebsite": null,
+  "currency": null,
+  "exchangeTimezoneName": null,
+  "totalRevenue": null,
+  "lastFiscalYearEnd": null,
+  "longBusinessSummary": "",
+  "dates": []
+ },
+ "4398.T": {
+  "last": [
+   "2026-12-24",
+   3475.0,
+   2206.0
+  ],
+  "longName": "BroadBand Security, Inc.",
+  "marketCap": 15359062016,
+  "website": "https://www.bbsec.co.jp",
+  "irWebsite": null,
+  "currency": "JPY",
+  "exchangeTimezoneName": "Asia/Tokyo",
+  "totalRevenue": 6874999808,
+  "lastFiscalYearEnd": 1782777600,
+  "longBusinessSummary": "BroadBand Security, Inc. provides security services in Japan. The company offers security consulting, auditing/evaluation, industry-specific consulting, cybersecurity support and risk assessment services; web application and API, and smartphone app vulnerability assessment, as well as IoT security d",
+  "dates": []
+ },
+ "6050.T": {
+  "last": [
+   "2026-12-24",
+   1171.0,
+   1039.0
+  ],
+  "longName": "E-Guardian Inc.",
+  "marketCap": 13578734592,
+  "website": "https://www.e-guardian.co.jp",
+  "irWebsite": "http://www.e-guardian.co.jp/eng/corporate/ir/finance.html",
+  "currency": "JPY",
+  "exchangeTimezoneName": "Asia/Tokyo",
+  "totalRevenue": 11294083072,
+  "lastFiscalYearEnd": 1790726400,
+  "longBusinessSummary": "E-Guardian Inc. provides Internet security services in Japan, Singapore, and internationally. The company offers consulting, AI solutions, cyber security, debugging, rating, web content monitoring, advertisement review and operation support, customer support, social media, and global services. It al",
+  "dates": []
+ },
+ "5246.T": {
+  "last": [
+   "2026-12-24",
+   1050.0,
+   767.0
+  ],
+  "longName": "ELEMENTS, Inc.",
+  "marketCap": 28586788864,
+  "website": "https://elementsinc.jp",
+  "irWebsite": null,
+  "currency": "JPY",
+  "exchangeTimezoneName": "Asia/Tokyo",
+  "totalRevenue": 5503000064,
+  "lastFiscalYearEnd": 1764460800,
+  "longBusinessSummary": "ELEMENTS, Inc., together with its subsidiaries, provides data-based personal authentication and optimization solutions as backend-as-a-service to service providers across various industries in Japan. The company offers LIQUID eKYC and Polarise eKYC, an online identity verification service; LIQUID Au",
+  "dates": []
+ },
+ "3697.T": {
+  "last": [
+   "2026-12-24",
+   1262.0,
+   1034.5
+  ],
+  "longName": "SHIFT Inc.",
+  "marketCap": 322588639232,
+  "website": "https://www.shiftinc.jp",
+  "irWebsite": null,
+  "currency": "JPY",
+  "exchangeTimezoneName": "Asia/Tokyo",
+  "totalRevenue": 161599995904,
+  "lastFiscalYearEnd": 1788134400,
+  "longBusinessSummary": "SHIFT Inc. provides software quality assurance and testing solutions in Japan. The company offers CAT, a software test management tool to evaluate software testing aptitude; a quality platform; and software consulting services. The company also engages in the nursery business; support services for t",
+  "dates": [
+   [
+    "2027-01-14 05:00:00-05:00",
+    11.46,
+    null
+   ],
+   [
+    "2026-10-15 02:00:00-04:00",
+    16.42,
+    13.4
+   ],
+   [
+    "2026-07-15 02:00:00-04:00",
+    10.88,
+    null
+   ],
+   [
+    "2025-07-08 20:00:00-04:00",
+    12.64,
+    6.8
+   ],
+   [
+    "2025-01-13 19:00:00-05:00",
+    7.18,
+    7.5
+   ],
+   [
+    "2024-10-09 20:00:00-04:00",
+    12.59,
+    9.17
+   ],
+   [
+    "2024-07-09 20:00:00-04:00",
+    9.27,
+    1.2
+   ],
+   [
+    "2024-04-10 20:00:00-04:00",
+    8.36,
+    7.13
+   ],
+   [
+    "2024-01-11 19:00:00-05:00",
+    5.7,
+    4.15
+   ],
+   [
+    "2023-10-11 20:00:00-04:00",
+    6.8,
+    8.6
+   ],
+   [
+    "2023-07-12 20:00:00-04:00",
+    5.79,
+    6.78
+   ],
+   [
+    "2023-04-09 20:00:00-04:00",
+    5.56,
+    3.6
+   ]
+  ]
+ },
+ "4847.T": {
+  "last": [
+   "2026-12-24",
+   3610.0,
+   1564.0
+  ],
+  "longName": "Intelligent Wave Inc.",
+  "marketCap": 94524440576,
+  "website": "https://www.iwi.co.jp",
+  "irWebsite": null,
+  "currency": "JPY",
+  "exchangeTimezoneName": "Asia/Tokyo",
+  "totalRevenue": 18139545600,
+  "lastFiscalYearEnd": 1782777600,
+  "longBusinessSummary": "Intelligent Wave Inc. provides system development services and system products in Japan and internationally. The company's technology is used primarily in online transaction processing systems for credit cards. It offers financial system solutions, including NET+1, a software product for handling on",
+  "dates": []
+ },
+ "3683.T": {
+  "last": [
+   "2026-12-24",
+   930.0,
+   933.0
+  ],
+  "longName": "Cyberlinks Co., Ltd.",
+  "marketCap": 10457516032,
+  "website": "https://www.cyber-l.co.jp",
+  "irWebsite": null,
+  "currency": "JPY",
+  "exchangeTimezoneName": "Asia/Tokyo",
+  "totalRevenue": 19438000128,
+  "lastFiscalYearEnd": 1767139200,
+  "longBusinessSummary": "Cyberlinks Co., Ltd. provides various cloud services primarily in Japan. It operates through four segments: Distribution Cloud, Government Cloud, Trust, and Mobile Network. The company offers Cloud EDI platform, cloud-based headquarters core system, ID-POS analysis service, shelf allocation manageme",
+  "dates": []
+ },
+ "436A.T": {
+  "last": [
+   "2026-12-24",
+   1517.0,
+   1676.0
+  ],
+  "longName": "Cybersolutions Inc.",
+  "marketCap": 24152991744,
+  "website": "https://www.cybersolutions.co.jp",
+  "irWebsite": null,
+  "currency": "JPY",
+  "exchangeTimezoneName": "Asia/Tokyo",
+  "totalRevenue": 2748000000,
+  "lastFiscalYearEnd": 1714435200,
+  "longBusinessSummary": "Cybersolutions Inc. engages in the digital communication and cybersecurity business in Japan. It provides planning, development, sales, and support of business communication services, such as email, business chat, groupware, and software packages; general consulting on messaging systems; initial con",
+  "dates": []
+ },
+ "3371.T": {
+  "last": [
+   "2026-12-24",
+   2276.0,
+   1931.0
+  ],
+  "longName": "Softcreate Holdings Corp.",
+  "marketCap": 57500061696,
+  "website": "https://www.softcreate-holdings.co.jp",
+  "irWebsite": null,
+  "currency": "JPY",
+  "exchangeTimezoneName": "Asia/Tokyo",
+  "totalRevenue": 36138000384,
+  "lastFiscalYearEnd": 1774915200,
+  "longBusinessSummary": "Softcreate Holdings Corp., through its subsidiaries, provides system integration and other IT-related services in Japan. It operates through the EC Solution Business and IT Solutions Business segments. The company offers EC solutions, comprising EC site design and construction, business consulting, ",
+  "dates": []
+ },
+ "3762.T": {
+  "last": [
+   "2026-12-24",
+   3210.0,
+   3140.0
+  ],
+  "longName": "TechMatrix Corporation",
+  "marketCap": 126595334144,
+  "website": "https://www.techmatrix.co.jp",
+  "irWebsite": null,
+  "currency": "JPY",
+  "exchangeTimezoneName": "Asia/Tokyo",
+  "totalRevenue": 77354999808,
+  "lastFiscalYearEnd": 1774915200,
+  "longBusinessSummary": "TechMatrix Corporation engages in the information infrastructure and application service business in Japan. The company provides security products, such as for next-generation endpoint protection and next-generation firewalls, SASE and ZTNA authentication, and EDR, XDR, and SOAR solutions. It also p",
+  "dates": []
+ },
+ "4166.T": {
+  "last": [
+   "2026-12-24",
+   711.0,
+   642.0
+  ],
+  "longName": "Cacco Inc.",
+  "marketCap": 1970224384,
+  "website": "https://cacco.co.jp",
+  "irWebsite": null,
+  "currency": "JPY",
+  "exchangeTimezoneName": "Asia/Tokyo",
+  "totalRevenue": 956752000,
+  "lastFiscalYearEnd": 1767139200,
+  "longBusinessSummary": "Cacco Inc. provides SaaS-type algorithm solutions in Japan. It offers fraud detection services in e-commerce and finance fields, payment consulting services, and business optimization solutions through data science, as well as engages in the discovery of indicators for problem solving. The company's",
+  "dates": []
+ },
+ "153A.T": {
+  "last": [
+   "2026-12-24",
+   2969.0,
+   2247.0
+  ],
+  "longName": "Caulis Inc.",
+  "marketCap": 18842462208,
+  "website": "https://www.caulis.jp",
+  "irWebsite": null,
+  "currency": "JPY",
+  "exchangeTimezoneName": "Asia/Tokyo",
+  "totalRevenue": 1546760960,
+  "lastFiscalYearEnd": 1767139200,
+  "longBusinessSummary": "Caulis Inc. engages in the development and provision of unauthorized access detection services in Japan. The company offers Fraud Alert, a cloud-based unauthorized access detection service for businesses; Grid Data KYA, a service that verifies identity using electricity contract information; phishin",
+  "dates": []
+ },
+ "4441.T": {
+  "last": [
+   "2026-12-24",
+   1499.0,
+   1402.0
+  ],
+  "longName": "Tobila Systems Inc.",
+  "marketCap": 15448619008,
+  "website": "https://tobila.com",
+  "irWebsite": null,
+  "currency": "JPY",
+  "exchangeTimezoneName": "Asia/Tokyo",
+  "totalRevenue": 3712000000,
+  "lastFiscalYearEnd": 1793404800,
+  "longBusinessSummary": "Tobila Systems Inc. develops and sells nuisance call filter products in Japan. The company offers spam call filter products for mobiles, landlines, and business phones. It also provides TobilaPhone Biz, a service that enables the use of convenient functions required for office phones by simply addin",
+  "dates": []
+ },
+ "338A.T": {
+  "last": [
+   "2026-12-23",
+   4630.0,
+   3495.0
+  ],
+  "longName": "ZenmuTech, Inc.",
+  "marketCap": 12621379584,
+  "website": "https://www.zenmutech.com",
+  "irWebsite": null,
+  "currency": "JPY",
+  "exchangeTimezoneName": "Asia/Tokyo",
+  "totalRevenue": 911000000,
+  "lastFiscalYearEnd": 1767139200,
+  "longBusinessSummary": "ZenmuTech, Inc. provides information security solutions in Japan. The company offers ZENMU Virtual Drive, a software that harnesses secret-sharing technology to enable secure and effortless PC usage; ZENMU Engine (SDK) for data protection and authentication purposes; and QueryAhead, a secure computa",
+  "dates": []
+ },
+ "9250.T": {
+  "last": [
+   "2026-12-24",
+   1029.0,
+   965.0
+  ],
+  "longName": "GRCS Inc.",
+  "marketCap": 2210216960,
+  "website": "https://www.grcs.co.jp",
+  "irWebsite": null,
+  "currency": "JPY",
+  "exchangeTimezoneName": "Asia/Tokyo",
+  "totalRevenue": 3531580928,
+  "lastFiscalYearEnd": 1764460800,
+  "longBusinessSummary": "GRCS Inc. engages in security-related solutions business in Japan. The company offers Enterprise Risk MT, an ERM tool that provides company-wide risk management; Supplier Risk MT, a cloud application that streamlines external contractor management and business partner management; OneTrust, a data pr",
+  "dates": []
+ },
+ "3042.T": {
+  "last": [
+   "2026-12-24",
+   836.0,
+   725.0
+  ],
+  "longName": "SecuAvail Inc.",
+  "marketCap": 6169305600,
+  "website": "https://www.secuavail.com",
+  "irWebsite": "http://www.secuavail.com/IR/index.html",
+  "currency": "JPY",
+  "exchangeTimezoneName": "Asia/Tokyo",
+  "totalRevenue": 1227000064,
+  "lastFiscalYearEnd": 1774915200,
+  "longBusinessSummary": "SecuAvail Inc. engages in the provision of system security solutions in Japan. It operates in Information Security Business and Human Resource Service Business segments. The company is involved in the design, construction, operation, monitoring, sales, and log analysis of computer network security s",
+  "dates": []
+ },
+ "3927.T": {
+  "last": [
+   "2026-12-24",
+   844.0,
+   775.0
+  ],
+  "longName": "Fuva Brain Limited",
+  "marketCap": 4527119872,
+  "website": "https://www.fuva-brain.co.jp",
+  "irWebsite": null,
+  "currency": "JPY",
+  "exchangeTimezoneName": "Asia/Tokyo",
+  "totalRevenue": 6432999936,
+  "lastFiscalYearEnd": 1774915200,
+  "longBusinessSummary": "Fuva Brain Limited provides cyber security solutions in Japan. The company offers gateway network security products comprising Eye 247 safety zone USAVVI and FSAVVI, which are multi-layered security products; ASH series, which prevents the spread of infection and secondary damage in the event of a",
+  "dates": []
+ },
+ "2467.T": {
+  "last": null,
+  "longName": null,
+  "marketCap": null,
+  "website": null,
+  "irWebsite": null,
+  "currency": null,
+  "exchangeTimezoneName": null,
+  "totalRevenue": null,
+  "lastFiscalYearEnd": null,
+  "longBusinessSummary": "",
+  "dates": []
+ },
+ "3920.T": {
+  "last": [
+   "2026-12-24",
+   1471.0,
+   1484.0
+  ],
+  "longName": "Internetworking and Broadband Consulting Co.,Ltd.",
+  "marketCap": 8186110464,
+  "website": "https://www.ibc21.co.jp",
+  "irWebsite": null,
+  "currency": "JPY",
+  "exchangeTimezoneName": "Asia/Tokyo",
+  "totalRevenue": 2686746880,
+  "lastFiscalYearEnd": 1790726400,
+  "longBusinessSummary": "Internetworking and Broadband Consulting Co.,Ltd. engages in the development, sale, and support of IT system performance monitoring tools in Japan. The company is also involved in the IoT security platform development; design, construction, and consulting of IT systems; and sale of various devices a",
+  "dates": []
+ },
+ "9735.T": {
+  "last": [
+   "2026-12-24",
+   7667.0,
+   7307.0
+  ],
+  "longName": "SECOM CO., LTD.",
+  "marketCap": 2997341126656,
+  "website": "https://www.secom.co.jp",
+  "irWebsite": "http://www.secom.co.jp/english/ir/",
+  "currency": "JPY",
+  "exchangeTimezoneName": "Asia/Tokyo",
+  "totalRevenue": 1285686951936,
+  "lastFiscalYearEnd": 1774915200,
+  "longBusinessSummary": "SECOM CO., LTD., together with its subsidiaries, provides security services in Japan and internationally. The company operates through Security Services, Fire Protection Services, Medical Services, Insurance Services, Geospatial Information Services, BPO and ICT Services, and Others segment. Its Sec",
+  "dates": [
+   [
+    "2027-02-10 05:00:00-05:00",
+    null,
+    null
+   ],
+   [
+    "2024-02-07 19:00:00-05:00",
+    61.55,
+    64.43
+   ],
+   [
+    "2023-05-10 20:00:00-04:00",
+    51.1,
+    56.12
+   ],
+   [
+    "2023-02-08 19:00:00-05:00",
+    58.05,
+    64.8
+   ],
+   [
+    "2022-11-09 19:00:00-05:00",
+    50.55,
+    48.34
+   ],
+   [
+    "2022-05-11 20:00:00-04:00",
+    46.9,
+    47.75
+   ],
+   [
+    "2022-02-09 19:00:00-05:00",
+    59.8,
+    57.9
+   ],
+   [
+    "2021-11-09 19:00:00-05:00",
+    38.7,
+    55.25
+   ],
+   [
+    "2021-05-13 02:00:00-04:00",
+    56.05,
+    47.06
+   ],
+   [
+    "2021-02-04 19:00:00-05:00",
+    54.5,
+    49.89
+   ],
+   [
+    "2020-11-09 00:00:00-05:00",
+    48.0,
+    30.27
+   ],
+   [
+    "2020-05-11 20:00:00-04:00",
+    55.15,
+    48.7
+   ]
+  ]
+ },
+ "2331.T": {
+  "last": [
+   "2026-12-24",
+   1479.5,
+   1392.0
+  ],
+  "longName": "Alsok Co.,Ltd.",
+  "marketCap": 705931313152,
+  "website": "https://www.alsok.co.jp",
+  "irWebsite": null,
+  "currency": "JPY",
+  "exchangeTimezoneName": "Asia/Tokyo",
+  "totalRevenue": 619520983040,
+  "lastFiscalYearEnd": 1774915200,
+  "longBusinessSummary": "Alsok Co.,Ltd. engages in the electronic, stationed, and transportation security services in Japan and internationally. The company offers home security systems and services, such as housework contracting and safety confirmation services for senior citizens; stalker countermeasures for women; and lo",
+  "dates": [
+   [
+    "2027-02-02 05:00:00-05:00",
+    null,
+    null
+   ],
+   [
+    "2024-01-30 19:00:00-05:00",
+    12.2,
+    13.16
+   ],
+   [
+    "2023-01-30 19:00:00-05:00",
+    13.64,
+    11.9
+   ],
+   [
+    "2022-10-27 22:00:00-04:00",
+    13.32,
+    10.49
+   ],
+   [
+    "2022-05-13 00:00:00-04:00",
+    16.52,
+    11.51
+   ],
+   [
+    "2022-01-28 00:00:00-05:00",
+    12.44,
+    13.91
+   ],
+   [
+    "2021-10-28 22:00:00-04:00",
+    12.06,
+    19.75
+   ],
+   [
+    "2021-05-10 20:00:00-04:00",
+    15.78,
+    17.97
+   ],
+   [
+    "2021-01-28 19:00:00-05:00",
+    13.04,
+    11.77
+   ],
+   [
+    "2020-10-29 20:00:00-04:00",
+    11.06,
+    10.78
+   ],
+   [
+    "2020-01-30 19:00:00-05:00",
+    11.26,
+    11.85
+   ],
+   [
+    "2019-07-30 20:00:00-04:00",
+    7.45,
+    8.98
+   ]
+  ]
+ },
+ "3916.T": {
+  "last": [
+   "2026-12-24",
+   1219.0,
+   1043.0
+  ],
+  "longName": "Digital Information Technologies Corporation",
+  "marketCap": 35915235328,
+  "website": "https://www.ditgroup.jp",
+  "irWebsite": null,
+  "currency": "JPY",
+  "exchangeTimezoneName": "Asia/Tokyo",
+  "totalRevenue": 25542000640,
+  "lastFiscalYearEnd": 1782777600,
+  "longBusinessSummary": "Digital Information Technologies Corporation operates as an information services company. The company focuses on commissioned development projects for end-users and information systems in various fields, including finance, pharmaceuticals, telecommunications, distribution, transportation, manufactur",
+  "dates": []
+ },
+ "9449.T": {
+  "last": [
+   "2026-12-24",
+   3399.0,
+   3160.0
+  ],
+  "longName": "GMO internet group, Inc.",
+  "marketCap": 306679873536,
+  "website": "https://group.gmo",
+  "irWebsite": "http://ir.gmo.jp/en/",
+  "currency": "JPY",
+  "exchangeTimezoneName": "Asia/Tokyo",
+  "totalRevenue": 312721997824,
+  "lastFiscalYearEnd": 1767139200,
+  "longBusinessSummary": "GMO internet group, Inc. provides various internet services in Japan and internationally. It operates through Internet Infrastructure Business, Internet Security Business, Internet Advertising and Media Business, Internet Financial Business, Crypto Asset Business, and Others Segments. The company of",
+  "dates": [
+   [
+    "2027-02-11 05:00:00-05:00",
+    null,
+    null
+   ],
+   [
+    "2023-02-12 19:00:00-05:00",
+    42.62,
+    -5.82
+   ],
+   [
+    "2022-11-13 19:00:00-05:00",
+    31.35,
+    -14.94
+   ],
+   [
+    "2022-02-09 19:00:00-05:00",
+    37.84,
+    38.38
+   ],
+   [
+    "2021-11-10 19:00:00-05:00",
+    39.99,
+    32.55
+   ],
+   [
+    "2021-08-09 20:00:00-04:00",
+    42.93,
+    36.99
+   ],
+   [
+    "2021-02-12 01:00:00-05:00",
+    25.73,
+    32.29
+   ],
+   [
+    "2020-11-10 19:00:00-05:00",
+    26.9,
+    23.36
+   ],
+   [
+    "2020-08-10 20:00:00-04:00",
+    19.74,
+    17.43
+   ],
+   [
+    "2020-05-11 20:00:00-04:00",
+    30.34,
+    19.92
+   ],
+   [
+    "2020-02-11 19:00:00-05:00",
+    13.3,
+    15.24
+   ],
+   [
+    "2019-11-11 19:00:00-05:00",
+    9.65,
+    22.74
+   ]
+  ]
+ },
+ "4768.T": {
+  "last": [
+   "2026-12-24",
+   4175.0,
+   3902.0
+  ],
+  "longName": "Otsuka Corporation",
+  "marketCap": 1583164948480,
+  "website": "https://www.otsuka-shokai.co.jp",
+  "irWebsite": "http://www.otsuka-shokai.co.jp/english/ir/index.html",
+  "currency": "JPY",
+  "exchangeTimezoneName": "Asia/Tokyo",
+  "totalRevenue": 1411380936704,
+  "lastFiscalYearEnd": 1767139200,
+  "longBusinessSummary": "Otsuka Corporation, together with its subsidiaries, provides information services in Japan. It operates through System Integration Business, and Service and Support Business segments. The System Integration Business segment offers computers, copiers, and communication equipment and software, as well",
+  "dates": [
+   [
+    "2027-02-02 05:00:00-05:00",
+    45.02,
+    null
+   ],
+   [
+    "2026-10-29 20:00:00-04:00",
+    31.21,
+    33.74
+   ],
+   [
+    "2026-08-03 02:00:00-04:00",
+    47.02,
+    53.52
+   ],
+   [
+    "2026-04-29 20:00:00-04:00",
+    40.16,
+    44.01
+   ],
+   [
+    "2026-02-02 01:00:00-05:00",
+    44.99,
+    46.87
+   ],
+   [
+    "2025-10-30 20:00:00-04:00",
+    42.63,
+    32.71
+   ],
+   [
+    "2025-08-01 02:00:00-04:00",
+    59.24,
+    51.78
+   ],
+   [
+    "2025-04-30 02:00:00-04:00",
+    42.19,
+    38.22
+   ],
+   [
+    "2025-02-02 19:00:00-05:00",
+    37.67,
+    44.44
+   ],
+   [
+    "2024-10-30 20:00:00-04:00",
+    23.05,
+    25.58
+   ],
+   [
+    "2024-07-31 20:00:00-04:00",
+    39.47,
+    9.42
+   ],
+   [
+    "2024-04-29 20:00:00-04:00",
+    32.49,
+    30.8
+   ]
+  ]
+ },
+ "6835.T": {
+  "last": [
+   "2026-12-24",
+   281.0,
+   237.0
+  ],
+  "longName": "Allied Telesis Holdings K.K.",
+  "marketCap": 28946399232,
+  "website": "https://www.at-global.com",
+  "irWebsite": "http://ir.at-global.com/en/stock02.html",
+  "currency": "JPY",
+  "exchangeTimezoneName": "Asia/Tokyo",
+  "totalRevenue": 50135273472,
+  "lastFiscalYearEnd": 1767139200,
+  "longBusinessSummary": "Allied Telesis Holdings K.K., together with its subsidiaries, engages in the research, development, manufacture, and sale of information and communication, and network-related products in Japan, the United States, the rest of the Americas, Europe, the Middle East, Africa, the rest of Asia, and Ocean",
+  "dates": [
+   [
+    "2015-11-10 19:00:00-05:00",
+    -5.08,
+    -3.5
+   ],
+   [
+    "2015-05-12 20:00:00-04:00",
+    -13.09,
+    -14.9
+   ],
+   [
+    "2014-11-10 19:00:00-05:00",
+    -5.01,
+    -1.08
+   ],
+   [
+    "2014-08-10 20:00:00-04:00",
+    -1.43,
+    -2.68
+   ],
+   [
+    "2014-05-11 20:00:00-04:00",
+    -12.22,
+    -16.2
+   ],
+   [
+    "2013-11-11 19:00:00-05:00",
+    -7.02,
+    -11.65
+   ],
+   [
+    "2013-08-08 20:00:00-04:00",
+    -0.47,
+    0.15
+   ],
+   [
+    "2013-05-09 20:00:00-04:00",
+    -11.59,
+    -8.72
+   ],
+   [
+    "2013-02-11 19:00:00-05:00",
+    17.97,
+    28.86
+   ],
+   [
+    "2012-11-11 19:00:00-05:00",
+    -2.32,
+    -11.87
+   ],
+   [
+    "2012-08-08 20:00:00-04:00",
+    3.13,
+    -2.34
+   ],
+   [
+    "2012-05-10 20:00:00-04:00",
+    -0.93,
+    -8.37
+   ]
+  ]
+ },
+ "9433.T": {
+  "last": [
+   "2026-12-24",
+   2889.0,
+   2777.0
+  ],
+  "longName": "KDDI Corporation",
+  "marketCap": 10641688494080,
+  "website": "https://www.kddi.com",
+  "irWebsite": "http://www.kddi.com/english/corporate/ir/index.html",
+  "currency": "JPY",
+  "exchangeTimezoneName": "Asia/Tokyo",
+  "totalRevenue": 6208721256448,
+  "lastFiscalYearEnd": 1774915200,
+  "longBusinessSummary": "KDDI Corporation engages in the provision of mobile telecommunications services in Japan and internationally. It operates in two segments, Personal Services and Business Services. The Personal Services segment offers 5G telecommunication services and other services, such as finance, energy, and LX t",
+  "dates": [
+   [
+    "2027-02-12 05:00:00-05:00",
+    49.57,
+    null
+   ],
+   [
+    "2026-11-06 01:00:00-05:00",
+    51.12,
+    45.49
+   ],
+   [
+    "2026-08-07 02:00:00-04:00",
+    44.37,
+    51.34
+   ],
+   [
+    "2026-05-12 02:00:00-04:00",
+    140.66,
+    42.45
+   ],
+   [
+    "2026-03-31 02:00:00-04:00",
+    51.4,
+    44.15
+   ],
+   [
+    "2025-11-06 01:00:00-05:00",
+    48.14,
+    53.94
+   ],
+   [
+    "2025-08-01 02:00:00-04:00",
+    46.8,
+    43.01
+   ],
+   [
+    "2025-05-14 02:00:00-04:00",
+    44.31,
+    37.57
+   ],
+   [
+    "2025-02-05 01:00:00-05:00",
+    46.59,
+    46.16
+   ],
+   [
+    "2024-10-31 20:00:00-04:00",
+    43.97,
+    43.12
+   ],
+   [
+    "2024-08-01 22:00:00-04:00",
+    44.32,
+    42.49
+   ],
+   [
+    "2024-05-10 02:00:00-04:00",
+    34.04,
+    22.45
+   ]
+  ]
+ },
+ "9889.T": {
+  "last": [
+   "2026-12-24",
+   2190.0,
+   2091.0
+  ],
+  "longName": "JBCC Holdings Inc.",
+  "marketCap": 132374290432,
+  "website": "https://www.jbcchd.co.jp",
+  "irWebsite": null,
+  "currency": "JPY",
+  "exchangeTimezoneName": "Asia/Tokyo",
+  "totalRevenue": 77870997504,
+  "lastFiscalYearEnd": 1774915200,
+  "longBusinessSummary": "JBCC Holdings Inc., through its subsidiaries, provides information technology (IT) services in Japan. It operates through Information Solutions Business; and Product Development and Manufacturing Business segments. The Information Solutions segment provides building, operation, and maintenance servi",
+  "dates": [
+   [
+    "2012-01-30 19:00:00-05:00",
+    3.99,
+    -2.93
+   ],
+   [
+    "2011-07-27 20:00:00-04:00",
+    2.32,
+    0.95
+   ],
+   [
+    "2011-04-27 20:00:00-04:00",
+    4.05,
+    -0.99
+   ],
+   [
+    "2011-01-26 19:00:00-05:00",
+    1.02,
+    2.84
+   ]
+  ]
+ },
+ "4264.T": {
+  "last": [
+   "2026-12-24",
+   1157.0,
+   1112.0
+  ],
+  "longName": "Secure, Inc.",
+  "marketCap": 7190792192,
+  "website": "https://www.secureinc.co.jp",
+  "irWebsite": null,
+  "currency": "JPY",
+  "exchangeTimezoneName": "Asia/Tokyo",
+  "totalRevenue": 8462000128,
+  "lastFiscalYearEnd": 1767139200,
+  "longBusinessSummary": "Secure, Inc. engages in the security solution business in Japan. The company provides access control systems, such as card readers, fingerprint and facial recognition for offices, stores, factories, etc.; surveillance camera systems, that comprises various devices with AI and image recognition appli",
+  "dates": []
+ },
+ "3676.T": {
+  "last": [
+   "2026-12-11",
+   NaN,
+   1051.0
+  ],
+  "longName": "Digital Hearts Holdings Co Ltd",
+  "marketCap": 23458338816,
+  "website": "https://www.digitalhearts-hd.com",
+  "irWebsite": null,
+  "currency": "JPY",
+  "exchangeTimezoneName": "Asia/Tokyo",
+  "totalRevenue": 39649001472,
+  "lastFiscalYearEnd": 1774915200,
+  "longBusinessSummary": "DIGITAL HEARTS HOLDINGS Co., Ltd., together with its subsidiaries, engages in debugging, media, and other businesses. It provides debug testing and reporting services for consumer games, mobile and online games, arcade games, etc.; one-stop solutions, such as translation, LQA, and marketing support ",
+  "dates": []
+ },
+ "4417.T": {
+  "last": [
+   "2026-12-24",
+   8450.0,
+   8490.0
+  ],
+  "longName": "Global Security Experts Inc.",
+  "marketCap": 127194742784,
+  "website": "https://www.gsx.co.jp",
+  "irWebsite": null,
+  "currency": "JPY",
+  "exchangeTimezoneName": "Asia/Tokyo",
+  "totalRevenue": 12211999744,
+  "lastFiscalYearEnd": 1774915200,
+  "longBusinessSummary": "Global Security Experts Inc. operates as a cybersecurity education company in Japan. It offers one-stop cybersecurity support for mid-sized, small, and medium-sized enterprises; security training for personnel at IT companies and system integrators; and security personnel through a security personne",
+  "dates": []
+ },
+ "3857.T": {
+  "last": null,
+  "longName": null,
+  "marketCap": null,
+  "website": null,
+  "irWebsite": null,
+  "currency": null,
+  "exchangeTimezoneName": null,
+  "totalRevenue": null,
+  "lastFiscalYearEnd": null,
+  "longBusinessSummary": "",
+  "dates": []
+ }
+}
