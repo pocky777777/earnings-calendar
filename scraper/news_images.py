@@ -201,6 +201,23 @@ INDUSTRY_TABLES = {
         (r"株(?!式会社)|決算|ETF|投資家|stocks?\b|shares|investors|earnings", "chart1 chart2 newyork retail_street"),
         (r"消費|物価|統計|年末商戦|holiday|consumer|spending|retail sales", "retail_street retail_mall retail_register"),
     ]], {}, "retail_street retail_shelf retail_mall retail_fruit retail_box retail_register retail_clothes2".split()),
+    "trade": ([(re.compile(p, re.I), v.split()) for p, v in [
+        (r"スエズ|紅海|ホルムズ|海峡|運河|パナマ|Suez|Red Sea|Hormuz|canal|strait", "trade_crane1 trade_barge port"),
+        (r"造船|ドック|船台|shipbuild|shipyard", "trade_yard trade_crane2"),
+        (r"LNG|ＬＮＧ|液化天然ガス", "trade_lng1 trade_lng2"),
+        (r"タンカー|原油|石油|tanker|crude|\boil\b", "trade_tanker1 trade_tanker2 trade_lng1"),
+        (r"ばら積み|バルチック|dry bulk|bulker|Baltic", "trade_wheat ship trade_yokohama"),
+        (r"鉄鉱石|iron ore|BHP|リオ・?ティント|Rio Tinto|ヴァーレ|\bVale\b", "quantum_mine port"),
+        (r"石炭|原料炭|\bcoal\b", "quantum_mine trade_crane2"),
+        (r"銅|非鉄|copper|Freeport|グレンコア|Glencore", "quantum_mine coins"),
+        (r"金(?:価格|相場|先物)|gold|Newmont|Barrick", "coins dollar"),
+        (r"関税|規制|制裁|訴訟|tariff|sanction|USTR|lawsuit|court", "gavel port capitol"),
+        (r"トランプ|Trump|White House", "whitehouse capitol"),
+        (r"物流|宅配|倉庫|トラック|ヤマト|佐川|日本通運|NIPPON EXPRESS|フェデックス|logistics|truck|FedEx|\bUPS\b|DHL|parcel", "retail_box trade_yokohama retail_box"),
+        (r"商社|三菱商事|三井物産|伊藤忠|住友商事|丸紅|豊田通商|双日|兼松|trading house|Mitsubishi Corp|Mitsui & Co|Itochu|Marubeni", "tokyo1 tokyo2 bank_nihonbashi"),
+        (r"コンテナ|海運|運賃|郵船|商船三井|川崎汽船|マースク|container|freight|shipping|Maersk|Hapag", "trade_crane1 trade_barge trade_crane2 port ship"),
+        (r"株(?!式会社)|決算|ETF|投資家|stocks?\b|shares|investors|earnings", "chart1 chart2 newyork tokyo1"),
+    ]], {}, "trade_crane1 trade_yokohama trade_crane2 trade_wheat trade_tanker2 trade_barge ship".split()),
 }
 
 

@@ -4415,6 +4415,285 @@
    "source_name": "M&A Online",
    "source": "https://maonline.jp/news/20261130m",
    "checked": "2026-12-24"
+  },
+  {
+   "id": "tr-imo-dec",
+   "industry": "trade",
+   "companies": [
+    "9101",
+    "9104",
+    "9107",
+    "MAERSK-B.CO"
+   ],
+   "kind": "council",
+   "title": "船の温室効果ガスに料金をかける仕組み、採択を見送り",
+   "short": "船の環境ルール見送り",
+   "note": "各国の意見が割れ、12月4日に予定していた特別の会合は中止になりました。環境に良い船の注文を急ぐ理由は、いったん弱まります。",
+   "date": "2026-12-04",
+   "tz": "Europe/London",
+   "result": "国際海事機関（IMO）が採択を見送り、話し合いを2027年に続けることになった",
+   "source_name": "SWZ Maritime",
+   "source": "https://swzmaritime.nl/news/2026/12/07/imo-postpones-net-zero-framework-again/",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "tr-mol-split",
+   "industry": "trade",
+   "companies": [
+    "9104"
+   ],
+   "kind": "step",
+   "title": "商船三井が1株を3株に分割",
+   "short": "商船三井の株式分割",
+   "note": "株の値段が3分の1ほどになり、少ないお金で買えるようになります。会社の価値は変わりません。",
+   "date": "2027-01-01",
+   "tz": "Asia/Tokyo",
+   "source_name": "くらしとお金の経済メディア LIMO",
+   "source": "https://finance.limo.media/articles/1085?page=1",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "tr-301c",
+   "industry": "trade",
+   "companies": [
+    "9101",
+    "9104",
+    "7003"
+   ],
+   "kind": "policy",
+   "title": "米国の追加関税の案、意見の締め切り",
+   "short": "米関税の意見締め切り",
+   "note": "日本を含む14の国と地域からの品物に、追加の関税をかける案です。日本は最大15%とされています。",
+   "date": "2027-01-05",
+   "tz": "America/New_York",
+   "source_name": "Thompson Hine（法律事務所）",
+   "source": "https://www.thompsonhine.com/insights/ustr-issues-section-301-determinations-and-proposed-actions-against-14-economies-for-structural-excess-capacity-and-production-in-manufacturing-sectors/",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "tr-portfee",
+   "industry": "trade",
+   "companies": [
+    "1919.HK",
+    "ZIM",
+    "7003",
+    "329180.KS"
+   ],
+   "kind": "policy",
+   "title": "中国に関わる船への米国の入港料、停止の期限",
+   "short": "米国の入港料の停止期限",
+   "note": "米国は中国でつくった船などへの入港料を止めています。延長されなければ、運賃と、中国以外の造船会社への注文に影響します。",
+   "date": "2027-01-09",
+   "time": "23:59",
+   "tz": "America/New_York",
+   "source_name": "Holland & Knight（法律事務所）",
+   "source": "https://www.hklaw.com/en/insights/publications/2026/11/ustr-extends-section-301-maritime-fee",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "tr-maersk-suez",
+   "industry": "trade",
+   "companies": [
+    "MAERSK-B.CO",
+    "HLAG.DE"
+   ],
+   "kind": "step",
+   "title": "マースクとハパックロイドの3つの航路がスエズ運河へ",
+   "short": "3航路がスエズへ",
+   "note": "アジアと欧州を結ぶ3つの航路の、最後の1つがスエズ運河を通る予定の日です。紅海の安全しだいで変わります。",
+   "date": "2027-01-14",
+   "tz": "Europe/Copenhagen",
+   "source_name": "Edge Consultancy",
+   "source": "https://edgeconsultancykw.com/suez-canal-authority-says-maersk-plans-full-return-q1-2027/",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "tr-bhp-q2",
+   "industry": "trade",
+   "companies": [
+    "BHP",
+    "8031",
+    "8058"
+   ],
+   "kind": "stats",
+   "title": "BHPが10〜12月の生産量を発表",
+   "short": "BHPの生産量",
+   "note": "鉄鉱石と銅がどれだけ掘れたかが分かります。同じ鉱山に出資する三井物産と三菱商事にも関わります。",
+   "date": "2027-01-21",
+   "time": "08:30",
+   "tz": "Australia/Sydney",
+   "source_name": "BHP",
+   "source": "https://www.bhp.com/investor-centre/financial-calendar",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "tr-301h",
+   "industry": "trade",
+   "companies": [
+    "9101",
+    "9104",
+    "7003"
+   ],
+   "kind": "policy",
+   "title": "米国の追加関税の案、公聴会が始まる",
+   "short": "米関税の公聴会",
+   "note": "会社や団体の意見を聞く会です。最終の決定はこのあとになります。荷物の量と運賃に関わります。",
+   "date": "2027-01-25",
+   "tz": "America/New_York",
+   "source_name": "Thompson Hine（法律事務所）",
+   "source": "https://www.thompsonhine.com/insights/ustr-issues-section-301-determinations-and-proposed-actions-against-14-economies-for-structural-excess-capacity-and-production-in-manufacturing-sectors/",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "tr-sanritsu",
+   "industry": "trade",
+   "companies": [
+    "9364",
+    "9366"
+   ],
+   "kind": "deal",
+   "title": "上組によるサンリツの株の買い付け（TOB）が終わる予定",
+   "short": "サンリツのTOB終了",
+   "note": "買い付けの値段は1株3,300円です。上組は、サンリツを完全な子会社にすることをめざしています。",
+   "date": "2027-02-09",
+   "tz": "Asia/Tokyo",
+   "source_name": "LNEWS",
+   "source": "https://www.lnews.jp/2026/12/s1223605.html",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "tr-suez-full",
+   "industry": "trade",
+   "companies": [
+    "MAERSK-B.CO",
+    "HLAG.DE",
+    "9101",
+    "9104",
+    "9107"
+   ],
+   "kind": "step",
+   "title": "マースクのすべての航路がスエズ運河に戻る見込み",
+   "short": "マースクのスエズ全面復帰",
+   "note": "スエズ運河庁の説明で、マースクはまだ発表していません。近道に戻ると船が余りやすくなり、運賃の下げにつながります。",
+   "approx": "2027年1〜3月",
+   "from": "2027-01-01",
+   "to": "2027-03-31",
+   "source_name": "Edge Consultancy",
+   "source": "https://edgeconsultancykw.com/suez-canal-authority-says-maersk-plans-full-return-q1-2027/",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "tr-angloteck",
+   "industry": "trade",
+   "companies": [
+    "AAL.L",
+    "TECK",
+    "8053",
+    "5713"
+   ],
+   "kind": "merger",
+   "title": "アングロ・アメリカンとテックの合併が完了する見込み",
+   "short": "アングロとテックの合併",
+   "note": "残るのは中国の承認だけとされます。テックの銅山には、住友商事と住友金属鉱山が出資しています。",
+   "approx": "2027年3月までに",
+   "from": "2027-01-01",
+   "to": "2027-03-31",
+   "source_name": "Critical Minerals Journal",
+   "source": "https://www.criticalmineralsjournal.com/p/china-holds-the-last-approval-on-the-us-54-billion-anglo-teck-merger",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "tr-mepc86",
+   "industry": "trade",
+   "companies": [
+    "9101",
+    "9104",
+    "9107"
+   ],
+   "kind": "council",
+   "title": "国際海事機関（IMO）の環境の会合（MEPC 86）",
+   "short": "IMOの環境の会合",
+   "note": "船の温室効果ガスを減らす仕組みを話し合う、1日だけの会合です。",
+   "date": "2027-04-08",
+   "tz": "Europe/London",
+   "source_name": "SWZ Maritime",
+   "source": "https://swzmaritime.nl/news/2026/12/07/imo-postpones-net-zero-framework-again/",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "tr-bhp-q3",
+   "industry": "trade",
+   "companies": [
+    "BHP",
+    "8031",
+    "8058"
+   ],
+   "kind": "stats",
+   "title": "BHPが1〜3月の生産量を発表",
+   "short": "BHPの生産量",
+   "note": "雨の多い季節なので、オーストラリアの鉄鉱石の積み出しが減りやすい時期です。",
+   "date": "2027-04-20",
+   "time": "08:30",
+   "tz": "Australia/Sydney",
+   "source_name": "BHP",
+   "source": "https://www.bhp.com/investor-centre/financial-calendar",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "tr-glen-q1",
+   "industry": "trade",
+   "companies": [
+    "GLEN.L"
+   ],
+   "kind": "stats",
+   "title": "グレンコアが1〜3月の生産量を発表",
+   "short": "グレンコアの生産量",
+   "note": "銅と石炭の掘れた量が分かります。",
+   "date": "2027-04-28",
+   "time": "07:00",
+   "tz": "Europe/London",
+   "source_name": "グレンコア",
+   "source": "https://www.glencore.com/media-and-insights/news/2027-corporate-calendar",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "tr-bariship",
+   "industry": "trade",
+   "companies": [
+    "7014",
+    "7018",
+    "6016",
+    "6023"
+   ],
+   "kind": "event",
+   "title": "国内最大級の船の見本市「バリシップ」（愛媛県今治市）",
+   "short": "バリシップ",
+   "note": "造船とエンジンの会社が集まる、2年に1度の見本市です。新しい燃料の船の発表が出やすい場です。",
+   "date": "2027-05-20",
+   "date_end": "2027-05-22",
+   "tz": "Asia/Tokyo",
+   "source_name": "バリシップ",
+   "source": "https://www.bariship.com/en/about/",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "tr-mepc87",
+   "industry": "trade",
+   "companies": [
+    "9101",
+    "9104",
+    "9107"
+   ],
+   "kind": "council",
+   "title": "国際海事機関（IMO）の環境の会合（MEPC 87）",
+   "short": "IMOの環境の会合",
+   "note": "見送りになった仕組みの採択を、もう一度めざす会合になる見込みです。",
+   "date": "2027-10-11",
+   "date_end": "2027-10-14",
+   "tz": "Europe/London",
+   "source_name": "SWZ Maritime",
+   "source": "https://swzmaritime.nl/news/2026/12/07/imo-postpones-net-zero-framework-again/",
+   "checked": "2026-12-24"
   }
  ]
 }
