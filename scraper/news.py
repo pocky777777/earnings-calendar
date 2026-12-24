@@ -229,6 +229,25 @@ RETAIL_TOPICS = [
     ("値上げ・店", re.compile(r"値上げ|値下げ|価格|出店|店舗|PB|無人|セルフレジ|prices?\b|pricing|stores?\b", re.I)),
 ]
 
+# 鉄道・航空・旅行のニュース。会社の決算、運賃、訪日客、再編を選び、遅れや事故の速報、車両の撮影、セールの宣伝は載せない
+RAIL_JA = re.compile(r"鉄道(?:会社|各社|大手|株|事業|運賃|業界)|私鉄|(?:JR|ＪＲ)(?:東日本|東海|西日本|九州|北海道|四国|貨物|東(?=[がはのも、])|西(?=[がはのも、])|各社|グループ)|新幹線|リニア(?:中央)?|東京メトロ|地下鉄|運賃(?:改定|値上げ|の値上げ|引き上げ)|"
+                     r"東急(?:電鉄)?(?=[がはの、])|阪急阪神|近鉄|東武(?:鉄道)?(?=[がはの、])|小田急|京王(?:電鉄)?(?=[がはの、])|京成|京急|相鉄|西武(?:HD|ホールディングス|鉄道)|京阪(?:HD|ホールディングス)|NANKAI|南海電|名鉄|西鉄|"
+                     r"航空(?:会社|各社|大手|株|券|業界|需要|燃料|機)|(?<![A-Za-z])(?:JAL|ANA|LCC)(?![A-Za-z])|ＪＡＬ|ＡＮＡ|日本航空|全日空|スカイマーク|スターフライヤー|(?:デルタ|ユナイテッド|アメリカン|サウスウエスト|大韓|シンガポール|キャセイパシフィック|カンタス)航空|ルフトハンザ|ライアンエアー|燃油サーチャージ|羽田空港|成田空港|関西空港|関空|"
+                     r"訪日(?:客|外国人|外客)|インバウンド|ホテル(?:株|大手|各社|業界|運営|の宿泊料|宿泊料|需要|開業|事業)|宿泊(?:税|料|者数|需要)|旅行(?:会社|大手|各社|需要|支出|予約)|HIS(?=[がはの、（])|エアトリ|共立メンテナンス|ドーミーイン|藤田観光|帝国ホテル|プリンスホテル|マリオット|ヒルトン|エアビー|ブッキング・ホールディングス|エクスペディア|クルーズ(?:船|会社|大手)|日本車両|アルストム|ユニオン・パシフィック", re.I)
+RAIL_EN = re.compile(r"\bairlines?\b|\bairfares?\b|\bair travel\b|\bjet fuel\b|\brail(?:road|way)s?\b|\bhigh[- ]speed rail\b|\bshinkansen\b|\bbullet trains?\b|\bhotel (?:chain|operator|stocks?|demand|owner|giant)s?\b|\bcruise (?:line|operator|stock|ship operator)s?\b|\btravel (?:demand|stocks?|spending|bookings?)\b|\btourism\b|"
+                     r"\bDelta (?:Air|Airlines|shares|profit|CEO|forecasts?|sees)\b|\bUnited Airlines\b|\bAmerican Airlines\b|\bSouthwest Airlines\b|\bJetBlue\b|\bAlaska Air(?:lines)?\b|\bRyanair\b|\bLufthansa\b|\beasyJet\b|\bBritish Airways\b|\bAir France\b|\bQantas\b|\bCathay Pacific\b|\bSingapore Airlines\b|\bKorean Air\b|\bJapan Airlines\b|\bAll Nippon Airways\b|\bAerCap\b|"
+                     r"\bUnion Pacific\b|\bNorfolk Southern\b|\bCSX\b|\bCanadian (?:National|Pacific)\b|\bAlstom\b|\bWabtec\b|\bBooking Holdings\b|\bBooking\.com\b|\bAirbnb\b|\bExpedia\b|\bMarriott\b|\bHilton\b|\bHyatt\b|\bRoyal Caribbean\b|\bCarnival Corp|\bTrip\.com\b", re.I)
+RAIL_NOISE = re.compile(r"人身事故|運転(?:見合わせ|再開|取りやめ)|遅(?:延|れ)(?:が|の|、|発生|情報)|運休|脱線|衝突|墜落|不時着|緊急着陸|引き返|踏切|遮断機|痴漢|盗撮|逮捕|容疑|書類送検|死亡|けが|事故|火災|クマ|大雪|台風|撮り鉄|鉄道ファン|鉄道模型|プラレール|駅弁|スタンプラリー|ラッピング|引退|ラストラン|撮影会|お得|セール(?!ス)|クーポン|キャンペーン|プレゼント|福袋|割引きっぷ|青春18|グッズ|コラボ|イベント|レビュー|乗ってみた|泊まってみた|おすすめ|オススメ|ランキング|客室乗務員の|ディナー|ビュッフェ|アフタヌーンティー|宿泊プラン|求人|募集|戦闘機|航空自衛隊|防衛航空|ライオンズ|タイガース|宝塚歌劇|バファローズ|選手権|駅伝|[0-9０-９]+歳|"
+                        r"\bcrash|\bderail|\bkilled\b|\bdead\b|\bdies\b|\binjur|\bemergency landing\b|\bturbulence\b.*\binjur|\bunruly\b|\barrest|\bpassenger (?:removed|sues)\b|\bbest (?:hotels?|deals?|time)\b|\bpromo\b|\bcoupons?\b|\bpoints? and miles\b|\bcredit card offers?\b|\bParis Hilton\b|\bPerez Hilton\b|\bwhat to pack\b|\bmarket size\b|class action|law firm|shareholder alert", re.I)
+RAIL_TOPICS = [
+    ("買収・再編", re.compile(r"買収|TOB|ＴＯＢ|MBO|ＭＢＯ|統合|合併|出資|提携|上場|売却|子会社|\bacqui|\bmerger|\bmerge\b|takeover|\bbuyout|\bto buy\b|\bIPO\b|bankrupt|\bstake\b", re.I)),
+    ("運賃・燃料", re.compile(r"運賃|値上げ|値下げ|サーチャージ|燃油|燃料|原油|料金|airfares?|\bfares?\b|fuel|\boil\b|\bpric", re.I)),
+    ("株価・決算", TOPICS[1][1]),
+    ("訪日客・旅行", re.compile(r"訪日|インバウンド|観光|旅行|宿泊|ホテル|クルーズ|旅館|民泊|HIS|hotel|travel|touris|cruise|Airbnb|Booking|Expedia|Marriott|Hilton|Hyatt", re.I)),
+    ("航空", re.compile(r"航空|空港|JAL|ANA|ＪＡＬ|ＡＮＡ|LCC|羽田|成田|便|airline|airport|flight|\bjet|\bAir\b|Ryanair|Lufthansa|Qantas|Delta", re.I)),
+    ("鉄道・再開発", re.compile(r"鉄道|新幹線|リニア|私鉄|地下鉄|メトロ|JR|ＪＲ|駅|再開発|ダイヤ|電鉄|東急|小田急|京王|西武|\brail|train|Union Pacific|Norfolk|CSX|Alstom", re.I)),
+]
+
 # 半導体・AI 以外の業種のニュースのページ。ファイルは、見出しが news_業種.json、今日のポイントが digest_業種.json、
 # 日ごとの記録が data/news_業種/ と 業種-news/ にある（業種の名前は companies.json の industries の id）
 # noise（任意）に当たる見出しは載せない
@@ -291,6 +310,10 @@ INDUSTRY_NEWS = {
     "retail": {
         "ja": RETAIL_JA, "en": RETAIL_EN, "noise": RETAIL_NOISE, "topics": RETAIL_TOPICS, "about": "小売と外食の会社の決算と値上げ、食品の消費税、買収、毎月の消費の統計",
         "title": "小売株・外食株・消費税・買収", "examples": "消費税・政策、株価・決算、売上・消費の統計",
+    },
+    "rail": {
+        "ja": RAIL_JA, "en": RAIL_EN, "noise": RAIL_NOISE, "topics": RAIL_TOPICS, "about": "鉄道・航空・ホテルと旅行の会社の決算、運賃の改定、訪日客の数、買収と再編",
+        "title": "鉄道株・航空株・運賃・訪日客", "examples": "運賃・燃料、訪日客・旅行、株価・決算",
     },
 }
 

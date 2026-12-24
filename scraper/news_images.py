@@ -201,6 +201,19 @@ INDUSTRY_TABLES = {
         (r"株(?!式会社)|決算|ETF|投資家|stocks?\b|shares|investors|earnings", "chart1 chart2 newyork retail_street"),
         (r"消費|物価|統計|年末商戦|holiday|consumer|spending|retail sales", "retail_street retail_mall retail_register"),
     ]], {}, "retail_street retail_shelf retail_mall retail_fruit retail_box retail_register retail_clothes2".split()),
+    "rail": ([(re.compile(p, re.I), v.split()) for p, v in [
+        (r"合併|審査|訴訟|規制|政府|国交省|認可|関税|merger|lawsuit|court|regulat|\bSTB\b|tariff", "gavel rail_freight capitol rail_track"),
+        (r"燃油|燃料|原油|jet fuel|\boil\b", "air_engine air_wing air_wing2"),
+        (r"空港|airport|羽田|成田|関空", "air_port air_wing2"),
+        (r"航空|JAL|ANA|ＪＡＬ|ＡＮＡ|LCC|スカイマーク|airline|flight|Delta|Boeing|Ryanair|Lufthansa|Qantas|airfare", "air_wing air_wing2 air_port air_engine"),
+        (r"クルーズ|cruise|Carnival|Royal Caribbean", "ship port"),
+        (r"ホテル|旅館|宿泊|民泊|hotel|Airbnb|Marriott|Hilton|Hyatt", "trip_ryokan newyork retail_street"),
+        (r"バス|タクシー|\bbus\b", "rail_bus rail_station"),
+        (r"貨物|Union Pacific|Norfolk|CSX|Canadian|freight|railroad", "rail_freight rail_track"),
+        (r"新幹線|リニア|JR|ＪＲ|鉄道|私鉄|地下鉄|メトロ|電鉄|駅|rail|train", "rail_station rail_track tokyo2 tokyo1"),
+        (r"訪日|インバウンド|観光|旅行|travel|touris", "trip_ryokan retail_street air_port rail_station"),
+        (r"株(?!式会社)|決算|ETF|投資家|stocks?\b|shares|investors|earnings", "chart1 chart2 newyork tokyo1"),
+    ]], {}, "rail_station air_wing trip_ryokan rail_track air_port rail_bus air_wing2 tokyo2".split()),
 }
 
 
