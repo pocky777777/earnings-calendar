@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-24T08:25:53Z",
+ "generated_at": "2026-12-24T08:27:46Z",
  "last_day": {
   "jp": "2026-12-24",
   "us": "2026-12-23"
@@ -134,6 +134,15 @@
    "ret": 0.0313,
    "diff": -0.0015,
    "turnover": 1.0339,
+   "money": false
+  },
+  {
+   "id": "rail",
+   "name": "鉄道・航空",
+   "companies": 112,
+   "ret": 0.0189,
+   "diff": -0.0164,
+   "turnover": 0.9984,
    "money": false
   }
  ],
