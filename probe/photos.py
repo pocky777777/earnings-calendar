@@ -1,7 +1,7 @@
 import json, time, io, requests, os
 from PIL import Image
 UA={'User-Agent':'earnings-calendar-bot/0.2 (+https://github.com/pocky777777/earnings-calendar)'}
-Q=['Shinkansen train','commuter train Tokyo','railway station platform Japan','railway tracks','train cab signal railway','locomotive freight train','container train','subway train','airliner takeoff','airplane wing window','airport terminal interior','airport departure board','Haneda airport','aircraft hangar','city bus Japan','hotel lobby','hotel room','suitcase luggage','cruise ship','ryokan hot spring']
+Q=['Tokyo train','Yamanote line','railway Japan train','airplane sky','passenger aircraft','jet engine','railroad crossing','high speed train','hotel building','passport','bus interior','taxi cab Japan','Mount Fuji train','cable car tram']
 os.makedirs('probe/ph',exist_ok=True); out=[]; seen=set()
 for q in Q:
     try:
