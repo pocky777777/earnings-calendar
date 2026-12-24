@@ -1,0 +1,16 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//hitokuchi-kessan//earnings-calendar//JA
+CALSCALE:GREGORIAN
+X-WR-CALNAME:Dウェーブ・クオンタムの決算予定
+X-WR-TIMEZONE:Asia/Tokyo
+REFRESH-INTERVAL;VALUE=DURATION:PT12H
+BEGIN:VEVENT
+UID:qr-qubits@hitokuchi-kessan
+DTSTAMP:20261224T032229Z
+DTSTART;VALUE=DATE:20270208
+DTEND;VALUE=DATE:20270210
+SUMMARY:催し・見本市：Dウェーブ・クオンタム Qubits 2027
+URL:https://hitokuchi-kessan.com/quantum-pipeline.html#qr-qubits
+END:VEVENT
+END:VCALENDAR

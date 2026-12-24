@@ -118,6 +118,23 @@
      ]
     },
     {
+     "id": "quantum",
+     "art": "quantum",
+     "title": "レアアースの輸出規制、停止を半年延長へ",
+     "point": "米国のレアアース株は、発表のあと上げ幅を縮めました。",
+     "body": "米国の政府は23日、中国との貿易の休戦を来年7月10日まで延ばすと発表しました。中国がレアアースの追加の輸出規制を止めている状態も続きます。一方でロイターは同じ日、米国の半導体の法案への対抗策として、中国が輸出をより広く止めることを検討していると報じました。法案は大統領の判断待ちです。",
+     "links": [
+      {
+       "source": "ABCニュース（AP通信）",
+       "url": "https://abcnews.com/US/wireStory/trump-administration-us-china-agreed-extend-trade-truce-139154848"
+      },
+      {
+       "source": "Kitco（ロイター）",
+       "url": "https://www.kitco.com/news/off-the-wire/2026-12-23/china-weighs-broader-rare-earth-export-curbs-showdown-over-us-chip"
+      }
+     ]
+    },
+    {
      "id": "space",
      "art": "shield",
      "title": "防衛費は過去最大の見通し",
@@ -127,23 +144,6 @@
       {
        "source": "共同通信（OANDA）",
        "url": "https://www.oanda.jp/lab-education/market_news/kn_2026122301000368/"
-      }
-     ]
-    },
-    {
-     "id": "chip",
-     "art": "ship",
-     "title": "米国の輸出規制と中国の対抗策",
-     "point": "法案は米議会を通り、大統領の判断待ちです。",
-     "body": "半導体の対中輸出を厳しくする法案が米議会を通り、トランプ大統領の判断を待っています。大統領は大きな貿易戦争を招くおそれがあると話しました。中国は、レアアースの全面的な輸出禁止を検討していると伝えられています。",
-     "links": [
-      {
-       "source": "財経新聞",
-       "url": "https://www.zaikei.co.jp/article/20261224/884148.html"
-      },
-      {
-       "source": "Quartz",
-       "url": "https://qz.com/trump-warns-ai-chip-export-bill-trade-war-122326"
       }
      ]
     }

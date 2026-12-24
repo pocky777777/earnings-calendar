@@ -142,6 +142,20 @@ def test_cyber_news_rules():
     assert pick("トヨタ自動車、新型SUVを来春に発売すると発表") is None
 
 
+def test_quantum_news_rules():
+    from scraper.news import Rules, load_config
+    r = Rules(load_config(), "quantum")
+    pick = lambda t, lang="ja": r.pick(lang, "nikkei.com" if lang == "ja" else "reuters.com", "https://example.com/a", t)
+    got = pick("東洋エンジニアリング、南鳥島のレアアース泥の採鉱装置を受注")
+    assert got and got["topic"] == "レアアース・鉱物" and "6330" in got["companies"]
+    assert pick("中国、レアアースの輸出規制を延長")["topic"] == "輸出規制・政策"
+    assert pick("理研、新しい量子コンピュータを公開")["topic"] == "量子コンピュータ"
+    assert pick("Infleqtion to acquire Rydberg Technologies in quantum sensing deal", "en")["topic"] == "買収・提携・上場"
+    assert pick("映画『クオンタム・オブ・ソレス』を放送") is None
+    assert pick("A quantum leap for school lunches", "en") is None
+    assert pick("トヨタ自動車、新型SUVを来春に発売すると発表") is None
+
+
 def test_every_industry_has_the_same_depth():
     """どの業種にも、解説・ニュースの決まりがそろっていて、解説に出てくる会社はサイトにある。"""
     from datetime import date

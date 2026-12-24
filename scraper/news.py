@@ -189,6 +189,25 @@ CYBER_TOPICS = [
     ("弱点・対策", re.compile(r"脆弱性|ゼロデイ|対策|修正|更新|vulnerab|zero[- ]day|patch|flaw|\bbugs?\b", re.I)),
 ]
 
+# 量子・レアアースのニュース。量子コンピュータと暗号の話と、レアアース・磁石・重要な鉱物の話を選ぶ
+QUANTUM_JA = re.compile(r"量子(?:コンピュータ|計算機|計算|ビット|技術|通信|暗号|センサ|関連|分野|産業|超越|ゲート|アニーリング|企業|銘柄|チップ|誤り)|耐量子|ポスト量子|光量子|"
+                        r"レアアース|希土類|レアメタル|重要鉱物|南鳥島|ネオジム|ジスプロシウム|テルビウム|ガリウム(?!ひ素)|ゲルマニウム|アンチモン|永久磁石|都市鉱山|深海(?:採掘|資源|鉱物)|海底(?:資源|鉱物)|"
+                        r"フィックスターズ|東洋エンジ|第一稀元素|アサカ理研", re.I)
+QUANTUM_EN = re.compile(r"\bquantum (?:comput|processor|chip|technolog|network|comm|sensor|sensing|stock|error|advantage|startup|firm|compan|industry|encrypt|hardware|software)|\bqubits?\b|\bpost[- ]quantum\b|"
+                        r"\bIonQ\b|\bRigetti\b|\bD-Wave\b|\bQuantinuum\b|\bInfleqtion\b|\bPasqal\b|\bPsiQuantum\b|"
+                        r"\brare[- ]earths?\b|\bcritical minerals?\b|\bneodymium\b|\bdysprosium\b|\bterbium\b|\bgallium\b|\bgermanium\b|\bpermanent magnets?\b|\bdeep[- ]sea mining\b|\bseabed mining\b|"
+                        r"\bMP Materials\b|\bLynas\b|\bEnergy Fuels\b", re.I)
+QUANTUM_NOISE = re.compile(r"量子力学(?:で|的)|量子ドット(?:テレビ|液晶)|量子もつれ婚|量子医科学|スピリチュアル|占い|アニメ|ゲーム(?!理論)|映画|小説|募集|求人|セミナー|ウェビナー|クオンタム・オブ・|"
+                           r"\bquantum (?:leap|healing|of solace|break)\b|\bQuantumania\b|\bmovie\b|class action|law firm|shareholder alert|market size|magnet (?:school|fishing)", re.I)
+QUANTUM_TOPICS = [
+    ("買収・提携・上場", re.compile(r"買収|TOB|ＴＯＢ|合併|出資|提携|上場|\bacqui|\bmerger|takeover|\bbuyout|\bto buy\b|\bIPO\b|partner|\bstake\b", re.I)),
+    ("株価・決算", TOPICS[1][1]),
+    ("輸出規制・政策", re.compile(r"輸出|規制|禁輸|制裁|関税|政府|首相|大臣|経産省|内閣府|法案|予算|補助|会談|安全保障|備蓄|export|curbs?|\bban\b|tariff|sanction|government|Pentagon|Trump|congress|senat|policy|stockpil|Beijing|\bG7\b", re.I)),
+    ("レアアース・鉱物", re.compile(r"レアアース|希土類|レアメタル|鉱物|鉱山|南鳥島|磁石|ネオジム|ガリウム|ゲルマニウム|海底|深海|rare[- ]earth|mineral|\bmin(?:e|es|ing|er)\b|magnet|gallium|germanium|seabed", re.I)),
+    ("耐量子暗号", re.compile(r"暗号|encrypt|cryptograph|post[- ]quantum", re.I)),
+    ("量子コンピュータ", re.compile(r"量子|quantum|qubit", re.I)),
+]
+
 # 半導体・AI 以外の業種のニュースのページ。ファイルは、見出しが news_業種.json、今日のポイントが digest_業種.json、
 # 日ごとの記録が data/news_業種/ と 業種-news/ にある（業種の名前は companies.json の industries の id）
 # noise（任意）に当たる見出しは載せない
@@ -235,6 +254,10 @@ INDUSTRY_NEWS = {
     "cyber": {
         "ja": CYBER_JA, "en": CYBER_EN, "noise": CYBER_NOISE, "topics": CYBER_TOPICS, "about": "サイバー攻撃の被害、国の対策、セキュリティ会社の決算と買収",
         "title": "サイバー攻撃・国の対策・セキュリティ株", "examples": "攻撃・被害、国の対策・政策、株価・決算",
+    },
+    "quantum": {
+        "ja": QUANTUM_JA, "en": QUANTUM_EN, "noise": QUANTUM_NOISE, "topics": QUANTUM_TOPICS, "about": "量子コンピュータの開発と会社、レアアースの輸出規制、南鳥島の開発、磁石と重要な鉱物",
+        "title": "量子コンピュータ・レアアース・輸出規制", "examples": "量子コンピュータ、輸出規制・政策、レアアース・鉱物",
     },
     "energy": {
         "ja": ENERGY_JA, "en": ENERGY_EN, "noise": ENERGY_NOISE, "topics": ENERGY_TOPICS, "about": "原発の再稼働、データセンターの電力需要、送電網、再エネ、原油とガス",

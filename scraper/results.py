@@ -54,6 +54,8 @@ EXCHANGES = {
     ".MC": ("Europe/Madrid", "09:00", "17:30"),
     ".CO": ("Europe/Copenhagen", "09:00", "17:00"),
     ".HE": ("Europe/Helsinki", "10:00", "18:30"),
+    ".AX": ("Australia/Sydney", "10:00", "16:00"),
+    ".BR": ("Europe/Brussels", "09:00", "17:30"),
     ".SI": ("Asia/Singapore", "09:00", "17:00"),
     "": ("America/New_York", "09:30", "16:00"),
 }

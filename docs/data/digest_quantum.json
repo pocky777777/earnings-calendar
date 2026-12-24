@@ -1,0 +1,58 @@
+{
+ "updated_at": "2026-12-24T03:15:00Z",
+ "points": [
+  {
+   "title": "中国のレアアース輸出規制の停止、来年7月10日まで延長へ",
+   "body": "米国の政府は23日、中国との貿易の休戦を1月10日から半年延ばすと発表しました。中国がレアアースの追加の規制を止めている状態も続きます。同じ日に、中国が輸出をより広く止めることを検討しているとロイターが報じ、上がっていた米国のレアアース株は、発表のあと上げ幅を縮めました。",
+   "companies": [
+    "MP",
+    "USAR",
+    "LYC.AX"
+   ],
+   "links": [
+    {
+     "source": "ABCニュース（AP通信）",
+     "url": "https://abcnews.com/US/wireStory/trump-administration-us-china-agreed-extend-trade-truce-139154848"
+    },
+    {
+     "source": "Kitco（ロイター）",
+     "url": "https://www.kitco.com/news/off-the-wire/2026-12-23/china-weighs-broader-rare-earth-export-curbs-showdown-over-us-chip"
+    }
+   ]
+  },
+  {
+   "title": "量子の専業の株が22日にそろって下落",
+   "body": "イオンキュー、リゲッティ、Dウェーブ、インフレクションは、米国の22日の終値でそろって約9〜11%下げました。12月に入って上げ下げが大きくなっています。インフレクションは同じ日に、量子のセンサーを作る米リドバーグ・テクノロジーズを買収すると発表しました。",
+   "companies": [
+    "IONQ",
+    "RGTI",
+    "INFQ"
+   ],
+   "links": [
+    {
+     "source": "インフレクションの開示（SEC）",
+     "url": "https://www.sec.gov/Archives/edgar/data/0002007825/000162828026080778/infq-20261222.htm"
+    }
+   ]
+  },
+  {
+   "title": "南鳥島沖のレアアース、2月から本格的な試験",
+   "body": "海洋研究開発機構は2027年2月から約1か月、深さ約6,000mの海底から泥を引き上げる試験をします。政府は2027年度からの5年間で約3,000億円を投じる方向と報じられています。来年度の予算案は25日に閣議決定の予定です。",
+   "companies": [
+    "6330",
+    "6269",
+    "1885"
+   ],
+   "links": [
+    {
+     "source": "海洋研究開発機構",
+     "url": "https://www.jamstec.go.jp/j/about/press_release/20260724/"
+    },
+    {
+     "source": "琉球新報（共同通信）",
+     "url": "https://ryukyushimpo.jp/economics/entry-5626197.html"
+    }
+   ]
+  }
+ ]
+}

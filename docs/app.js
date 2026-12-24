@@ -54,13 +54,20 @@
     { step: "③ 中身を守る", cats: ["データ・メールを守る"], grow: 1 },
     { step: "④ 見張る・まとめて引き受ける", cats: ["監視・診断・運用", "大手IT・警備"], grow: 2 },
   ];
+  const QUANTUM_STAGES = [
+    { step: "量子 ① 部品をそろえる", cats: ["量子を支える装置・部品"], grow: 1 },
+    { step: "量子 ② 機械をつくる", cats: ["量子コンピュータをつくる"], grow: 1 },
+    { step: "量子 ③ 使えるようにする", cats: ["量子のソフト・通信・暗号"], grow: 1 },
+    { step: "レアアース ① 掘る・分ける", cats: ["レアアースを掘る・精製する"], grow: 1 },
+    { step: "レアアース ② 磁石にする・運ぶ", cats: ["磁石・調達・リサイクル"], grow: 1 },
+  ];
   const BANK_STAGES = [
     { step: "① 集めて貸す", cats: ["大手銀行", "地方銀行・ネット銀行"], grow: 2 },
     { step: "② 支払う・借りる", cats: ["カード・決済・ローン"], grow: 1 },
     { step: "③ ふやす", cats: ["証券・資産運用"], grow: 1 },
     { step: "④ 備える", cats: ["保険"], grow: 1 },
   ];
-  const STAGES = { car: CAR_STAGES, robot: ROBOT_STAGES, bio: BIO_STAGES, ent: ENT_STAGES, space: SPACE_STAGES, energy: ENERGY_STAGES, cyber: CYBER_STAGES, bank: BANK_STAGES }[INDUSTRY] || [
+  const STAGES = { car: CAR_STAGES, robot: ROBOT_STAGES, bio: BIO_STAGES, ent: ENT_STAGES, space: SPACE_STAGES, energy: ENERGY_STAGES, cyber: CYBER_STAGES, quantum: QUANTUM_STAGES, bank: BANK_STAGES }[INDUSTRY] || [
     { step: "① 買う", cats: ["AIの買い手"], grow: 1 },
     { step: "② つなぐ・動かす", cats: ["AIサーバー・ネットワーク", "光・電線", "電力・冷却"], grow: 3 },
     { step: "③ 頭脳と記憶", cats: ["AI半導体", "メモリ・素材"], grow: 2 },
@@ -68,6 +75,31 @@
   ];
   const SVG_HEAD = '<svg width="56" height="56" viewBox="0 0 64 64" fill="none" stroke="#12306e" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">';
   const CAT_INFO = {
+    "量子コンピュータをつくる": {
+      short: "量子コンピュータ", sub: "",
+      desc: "量子コンピュータの機械を作る会社。専業の会社は売上がまだ小さく、国の支援や技術の発表で株価が大きく動きます。",
+      icon: '<path d="M14 8h36M18 8v10h28V8M22 18v10h20V18M26 28v10h12V28" fill="#eaf0ff"/><path d="M32 38v8"/><rect x="24" y="46" width="16" height="12" rx="2" fill="#e8711a" stroke="none"/>',
+    },
+    "量子のソフト・通信・暗号": {
+      short: "ソフト・通信・暗号", sub: "量子向け",
+      desc: "量子コンピュータを使うためのソフトと、量子の時代に備える通信と暗号の会社。日本では、ほかの事業が本業の会社が多い分野です。",
+      icon: '<rect x="8" y="12" width="48" height="34" rx="3" fill="#eaf0ff"/><path d="M4 54h56M20 24l-7 6 7 6M44 24l7 6-7 6"/><circle cx="32" cy="30" r="5" fill="#e8711a" stroke="none"/>',
+    },
+    "量子を支える装置・部品": {
+      short: "装置・部品", sub: "量子向け",
+      desc: "レーザー、冷凍機、計測器など、量子コンピュータを組み立てるのに欠かせない道具の会社。どの方式が勝っても仕事が入りやすい分野です。",
+      icon: '<rect x="6" y="24" width="24" height="16" rx="2" fill="#eaf0ff"/><path d="M30 32h12M54 14L42 50M10 52h44"/><circle cx="48" cy="32" r="5" fill="#e8711a" stroke="none"/>',
+    },
+    "レアアースを掘る・精製する": {
+      short: "掘る・精製する", sub: "レアアース",
+      desc: "鉱山や深い海からレアアースを掘り、使える形に分ける会社。中国の輸出規制と、南鳥島の開発のニュースで動きます。",
+      icon: '<path d="M4 54h56L42 18l-10 14-8-8z" fill="#eaf0ff"/><path d="M12 10l14 14M8 16c4-6 10-9 17-8"/><circle cx="38" cy="45" r="5" fill="#e8711a" stroke="none"/>',
+    },
+    "磁石・調達・リサイクル": {
+      short: "磁石・調達・再利用", sub: "レアアース",
+      desc: "レアアースで強い磁石を作る会社、海外から運ぶ商社、使い終わった製品から取り出す会社です。",
+      icon: '<path d="M14 10h12v24a6 6 0 0 0 12 0V10h12v24a18 18 0 0 1-36 0z" fill="#eaf0ff"/><rect x="14" y="10" width="12" height="9" fill="#e8711a" stroke="none"/><rect x="38" y="10" width="12" height="9" fill="#e8711a" stroke="none"/>',
+    },
     "大手銀行": {
       short: "大手銀行", sub: "",
       desc: "国の金利の影響をいちばん受けやすい、規模の大きな銀行グループ。金利が上がると貸し出しの利息が増えます。",
@@ -509,6 +541,7 @@
   const MARKETS = [["all", "すべて"], ["JP", "日本株"], ["US", "米国株"], ["INTL", "海外株"]];
   // 決算以外の予定の呼び方（業種ごと。scraper/milestones.py の WORDS と合わせる）
   const MS_WORDS = {
+    quantum: { only: "輸出規制・試験だけ", badge: "規制・試験", legend: "レアアースの輸出規制の期限、南鳥島の採鉱試験、量子の会議など、決算以外の予定", group: "輸出規制・試験・会議など", month: "輸出規制・試験などの予定", count: "規制・試験など" },
     bank: { only: "金利・統計だけ", badge: "金利・統計", legend: "日銀とFRBの会合、米国の統計、銀行の統合など、決算以外の予定", group: "日銀・統計・統合など", month: "日銀・統計などの予定", count: "日銀・統計など" },
     cyber: { only: "法律・催しだけ", badge: "法律・催し", legend: "サイバー防衛の法律や制度、大きな展示会など、決算以外の予定", group: "法律・制度・催しなど", month: "法律・催しなどの予定", count: "法律・催しなど" },
     energy: { only: "原発・制度だけ", badge: "原発・制度", legend: "原発の再稼働や審査、電力の入札、産油国の会合など、決算以外の予定", group: "原発・規制・産油国の会合など", month: "原発・制度などの予定", count: "原発・制度など" },

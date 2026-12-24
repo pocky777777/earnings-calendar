@@ -126,6 +126,19 @@
         "証券・資産運用",
         "カード・決済・ローン"
       ]
+    },
+    {
+      "id": "quantum",
+      "name": "量子・レアアース",
+      "page": "quantum.html",
+      "label": "量子コンピュータ・レアアース関連",
+      "categories": [
+        "量子コンピュータをつくる",
+        "量子のソフト・通信・暗号",
+        "量子を支える装置・部品",
+        "レアアースを掘る・精製する",
+        "磁石・調達・リサイクル"
+      ]
     }
   ],
   "companies": [
@@ -1101,7 +1114,10 @@
           "url": "https://www.shinetsu.co.jp/jp/ir/ir-calendar/"
         }
       ],
-      "about": "半導体の材料になるシリコンウエハーで世界首位。塩化ビニル樹脂でも世界大手です。"
+      "about": "半導体の材料になるシリコンウエハーで世界首位。塩化ビニル樹脂でも世界大手です。",
+      "also": {
+        "quantum": "磁石・調達・リサイクル"
+      }
     },
     {
       "id": "3436",
@@ -1259,7 +1275,8 @@
       "about": "電力の送電・変電設備とITの大手。データセンターの電力インフラの需要を受けます。",
       "also": {
         "robot": "工場・物流の自動化",
-        "energy": "発電・送電の設備"
+        "energy": "発電・送電の設備",
+        "quantum": "量子コンピュータをつくる"
       }
     },
     {
@@ -1298,7 +1315,8 @@
       "manual_reason": "会社のサイトが自動取得を断っているか、予定のページから決算日を機械で読めないため、Yahoo Finance の確定日と、週2回の確認（manual_dates.json）で補う（2026-12-23 確認）",
       "about": "電子部品と電池の大手。スマホ用の小型電池やセンサーに強みがあります。",
       "also": {
-        "robot": "関節・部品"
+        "robot": "関節・部品",
+        "quantum": "磁石・調達・リサイクル"
       }
     },
     {
@@ -1637,7 +1655,10 @@
           "url": "https://www.mitsui-kinzoku.com/toushi/event/",
           "next_only": true
         }
-      ]
+      ],
+      "also": {
+        "quantum": "磁石・調達・リサイクル"
+      }
     },
     {
       "id": "6890",
@@ -2278,7 +2299,8 @@
       ],
       "about": "通信大手。子会社のNTTモビリティが、自動運転バス・タクシーの導入と遠隔からの運行の支援を手がけます。",
       "also": {
-        "cyber": "大手IT・警備"
+        "cyber": "大手IT・警備",
+        "quantum": "量子コンピュータをつくる"
       }
     },
     {
@@ -3706,7 +3728,8 @@
       "about": "国内最大手のITサービス会社。ロボットとAIをつなぐ共通の制御基盤を、国内のロボット大手やエヌビディアと進めています。",
       "also": {
         "space": "防衛の大手",
-        "cyber": "大手IT・警備"
+        "cyber": "大手IT・警備",
+        "quantum": "量子コンピュータをつくる"
       }
     },
     {
@@ -3941,7 +3964,10 @@
           "next_only": true
         }
       ],
-      "about": "米国でレアアースを掘り、磁石まで作る会社。強力な磁石は、ロボットのモーターに欠かせません。"
+      "about": "米国でレアアースを掘り、磁石まで作る会社。強力な磁石は、ロボットのモーターに欠かせません。",
+      "also": {
+        "quantum": "レアアースを掘る・精製する"
+      }
     },
     {
       "id": "CGNX",
@@ -9131,7 +9157,8 @@
       "manual_reason": "会社のサイトが自動取得を断っているか、予定のページから決算日を機械で読めないため、Yahoo Finance の確定日と、週2回の確認（manual_dates.json）で補う（2026-12-23 確認）",
       "about": "防衛のレーダーや通信、人工衛星、海底ケーブルを作るIT大手。防衛事業の売上が伸びています。",
       "also": {
-        "cyber": "大手IT・警備"
+        "cyber": "大手IT・警備",
+        "quantum": "量子のソフト・通信・暗号"
       }
     },
     {
@@ -9966,7 +9993,8 @@
       "manual_reason": "会社のサイトが自動取得を断っているか、予定のページから決算日を機械で読めないため、Yahoo Finance の確定日と、週2回の確認（manual_dates.json）で補う（2026-12-23 確認）",
       "about": "光を測るセンサーの世界大手。宇宙の観測装置や、衛星の光センサーに使われています。",
       "also": {
-        "energy": "原子力・核融合"
+        "energy": "原子力・核融合",
+        "quantum": "量子を支える装置・部品"
       }
     },
     {
@@ -12858,7 +12886,10 @@
       "manual": true,
       "manual_reason": "会社のサイトが自動取得を断っているか、予定のページから決算日を機械で読めないため、Yahoo Finance の確定日と、週2回の確認（manual_dates.json）で補う（2026-12-24 確認）",
       "estimate": false,
-      "about": "スイスの会社。量子コンピュータでも破られにくい暗号を入れた半導体を作っています。値動きが大きい小型株です。"
+      "about": "スイスの会社。量子コンピュータでも破られにくい暗号を入れた半導体を作っています。値動きが大きい小型株です。",
+      "also": {
+        "quantum": "量子のソフト・通信・暗号"
+      }
     },
     {
       "id": "ARQQ",
@@ -12880,7 +12911,10 @@
       "manual": true,
       "manual_reason": "会社のサイトが自動取得を断っているか、予定のページから決算日を機械で読めないため、Yahoo Finance の確定日と、週2回の確認（manual_dates.json）で補う（2026-12-24 確認）",
       "estimate": false,
-      "about": "英国の会社。量子コンピュータでも破られにくい暗号の鍵を、ソフトで配るサービスを開発しています。"
+      "about": "英国の会社。量子コンピュータでも破られにくい暗号の鍵を、ソフトで配るサービスを開発しています。",
+      "also": {
+        "quantum": "量子のソフト・通信・暗号"
+      }
     },
     {
       "id": "4498",
@@ -12900,7 +12934,10 @@
       ],
       "manual": true,
       "manual_reason": "会社のサイトが自動取得を断っているか、予定のページから決算日を機械で読めないため、Yahoo Finance の確定日と、週2回の確認（manual_dates.json）で補う（2026-12-24 確認）",
-      "about": "サイトや端末、本人が「本物」だと証明する電子証明書の会社。安全な基本ソフト（Linux）の長期サポートも手がけます。SBテクノロジーのグループ会社です。"
+      "about": "サイトや端末、本人が「本物」だと証明する電子証明書の会社。安全な基本ソフト（Linux）の長期サポートも手がけます。SBテクノロジーのグループ会社です。",
+      "also": {
+        "quantum": "量子のソフト・通信・暗号"
+      }
     },
     {
       "id": "3788",
@@ -13741,7 +13778,10 @@
       ],
       "manual": true,
       "manual_reason": "会社のサイトが自動取得を断っているか、予定のページから決算日を機械で読めないため、Yahoo Finance の確定日と、週2回の確認（manual_dates.json）で補う（2026-12-24 確認）",
-      "about": "企業向けのITの大手。攻撃の見張りと対応、暗号の技術に強く、量子コンピュータの開発でも先頭を走ります。"
+      "about": "企業向けのITの大手。攻撃の見張りと対応、暗号の技術に強く、量子コンピュータの開発でも先頭を走ります。",
+      "also": {
+        "quantum": "量子コンピュータをつくる"
+      }
     },
     {
       "id": "3774",
@@ -16346,6 +16386,1104 @@
       "manual": true,
       "manual_reason": "会社のサイトが自動取得を断っているか、予定のページから決算日を機械で読めないため、Yahoo Finance の確定日と、週2回の確認（manual_dates.json）で補う（2026-12-24 確認）",
       "about": "スイスの再保険の大手。世界の自然災害の損失の集計を発表することでも知られます。"
+    },
+    {
+      "id": "IONQ",
+      "name": "イオンキュー",
+      "name_en": "IonQ",
+      "market": "US",
+      "role": "leader",
+      "industry": "quantum",
+      "category": "量子コンピュータをつくる",
+      "lang": "en",
+      "tz": "America/New_York",
+      "usual_time": "16:05",
+      "ir_url": "https://investors.ionq.com/",
+      "sources": [
+        {
+          "url": "https://investors.ionq.com/"
+        }
+      ],
+      "manual": true,
+      "manual_reason": "会社のサイトが自動取得を断っているか、予定のページから決算日を機械で読めないため、Yahoo Finance の確定日と、週2回の確認（manual_dates.json）で補う（2026-12-24 確認）",
+      "about": "電気を帯びた原子（イオン）を使う量子コンピュータの会社。量子の専業では売上が最も大きく、2026年に半導体工場のスカイウォーターを買収しました。"
+    },
+    {
+      "id": "QNT",
+      "name": "クオンティニュアム",
+      "name_en": "Quantinuum",
+      "market": "US",
+      "role": "leader",
+      "industry": "quantum",
+      "category": "量子コンピュータをつくる",
+      "lang": "en",
+      "tz": "America/New_York",
+      "usual_time": "16:05",
+      "ir_url": "https://www.quantinuum.com/",
+      "sources": [
+        {
+          "url": "https://www.quantinuum.com/"
+        }
+      ],
+      "manual": true,
+      "manual_reason": "会社のサイトが自動取得を断っているか、予定のページから決算日を機械で読めないため、Yahoo Finance の確定日と、週2回の確認（manual_dates.json）で補う（2026-12-24 確認）",
+      "estimate": false,
+      "about": "ハネウェルから生まれた量子コンピュータの会社。イオンを使う方式で、計算の正確さに強みがあります。2026年6月に上場しました。"
+    },
+    {
+      "id": "RGTI",
+      "name": "リゲッティ・コンピューティング",
+      "name_en": "Rigetti Computing",
+      "market": "US",
+      "role": "leader",
+      "industry": "quantum",
+      "category": "量子コンピュータをつくる",
+      "lang": "en",
+      "tz": "America/New_York",
+      "usual_time": "16:05",
+      "ir_url": "https://investors.rigetti.com/",
+      "sources": [
+        {
+          "url": "https://investors.rigetti.com/"
+        }
+      ],
+      "manual": true,
+      "manual_reason": "会社のサイトが自動取得を断っているか、予定のページから決算日を機械で読めないため、Yahoo Finance の確定日と、週2回の確認（manual_dates.json）で補う（2026-12-24 確認）",
+      "about": "超伝導の回路を使う量子コンピュータの会社。チップを自社の工場で作ります。売上がまだ小さく、値動きの大きい株です。"
+    },
+    {
+      "id": "QBTS",
+      "name": "Dウェーブ・クオンタム",
+      "name_en": "D-Wave Quantum",
+      "market": "US",
+      "role": "leader",
+      "industry": "quantum",
+      "category": "量子コンピュータをつくる",
+      "lang": "en",
+      "tz": "America/New_York",
+      "usual_time": "07:00",
+      "ir_url": "https://ir.dwavequantum.com/",
+      "sources": [
+        {
+          "url": "https://ir.dwavequantum.com/"
+        }
+      ],
+      "manual": true,
+      "manual_reason": "会社のサイトが自動取得を断っているか、予定のページから決算日を機械で読めないため、Yahoo Finance の確定日と、週2回の確認（manual_dates.json）で補う（2026-12-24 確認）",
+      "about": "組み合わせの問題を解くのが得意な「アニーリング方式」の先駆け。買収で、汎用の量子コンピュータにも広げています。"
+    },
+    {
+      "id": "INFQ",
+      "name": "インフレクション",
+      "name_en": "Infleqtion",
+      "market": "US",
+      "role": "leader",
+      "industry": "quantum",
+      "category": "量子コンピュータをつくる",
+      "lang": "en",
+      "tz": "America/New_York",
+      "usual_time": "16:05",
+      "ir_url": "https://ir.infleqtion.com/",
+      "sources": [
+        {
+          "url": "https://ir.infleqtion.com/"
+        }
+      ],
+      "manual": true,
+      "manual_reason": "会社のサイトが自動取得を断っているか、予定のページから決算日を機械で読めないため、Yahoo Finance の確定日と、週2回の確認（manual_dates.json）で補う（2026-12-24 確認）",
+      "about": "レーザーで並べた原子を使う量子コンピュータと、精密な時計やセンサーの会社。2026年2月に上場しました。"
+    },
+    {
+      "id": "QUBT",
+      "name": "クオンタム・コンピューティング",
+      "name_en": "Quantum Computing Inc.",
+      "market": "US",
+      "role": "leader",
+      "industry": "quantum",
+      "category": "量子コンピュータをつくる",
+      "lang": "en",
+      "tz": "America/New_York",
+      "usual_time": "16:05",
+      "ir_url": "https://quantumcomputinginc.com/",
+      "sources": [
+        {
+          "url": "https://quantumcomputinginc.com/"
+        }
+      ],
+      "manual": true,
+      "manual_reason": "会社のサイトが自動取得を断っているか、予定のページから決算日を機械で読めないため、Yahoo Finance の確定日と、週2回の確認（manual_dates.json）で補う（2026-12-24 確認）",
+      "about": "光を使う量子の機器と部品の会社。買収で売上を増やしていますが、赤字が続いています。"
+    },
+    {
+      "id": "XNDU",
+      "name": "ザナドゥ",
+      "name_en": "Xanadu Quantum Technologies",
+      "market": "INTL",
+      "role": "leader",
+      "industry": "quantum",
+      "category": "量子コンピュータをつくる",
+      "lang": "en",
+      "tz": "America/New_York",
+      "usual_time": "16:30",
+      "ir_url": "https://www.xanadu.ai/",
+      "sources": [
+        {
+          "url": "https://www.xanadu.ai/"
+        }
+      ],
+      "manual": true,
+      "manual_reason": "会社のサイトが自動取得を断っているか、予定のページから決算日を機械で読めないため、Yahoo Finance の確定日と、週2回の確認（manual_dates.json）で補う（2026-12-24 確認）",
+      "about": "カナダの会社。光の粒を使う量子コンピュータを開発しています。2026年3月に米国で上場しました。"
+    },
+    {
+      "id": "IQMX",
+      "name": "IQM",
+      "name_en": "IQM Quantum Computers",
+      "market": "INTL",
+      "role": "leader",
+      "industry": "quantum",
+      "category": "量子コンピュータをつくる",
+      "lang": "en",
+      "tz": "America/New_York",
+      "usual_time": "07:00",
+      "ir_url": "https://www.meetiqm.com/",
+      "sources": [
+        {
+          "url": "https://www.meetiqm.com/"
+        }
+      ],
+      "manual": true,
+      "manual_reason": "会社のサイトが自動取得を断っているか、予定のページから決算日を機械で読めないため、Yahoo Finance の確定日と、週2回の確認（manual_dates.json）で補う（2026-12-24 確認）",
+      "estimate": false,
+      "yahoo": false,
+      "about": "フィンランドの会社。超伝導の量子コンピュータを、大学や研究所に機械ごと納めます。2026年7月に米国で上場しました。"
+    },
+    {
+      "id": "PSQL",
+      "name": "パスカル",
+      "name_en": "Pasqal",
+      "market": "INTL",
+      "role": "leader",
+      "industry": "quantum",
+      "category": "量子コンピュータをつくる",
+      "lang": "en",
+      "tz": "America/New_York",
+      "usual_time": "07:00",
+      "ir_url": "https://www.pasqal.com/",
+      "sources": [
+        {
+          "url": "https://www.pasqal.com/"
+        }
+      ],
+      "manual": true,
+      "manual_reason": "会社のサイトが自動取得を断っているか、予定のページから決算日を機械で読めないため、Yahoo Finance の確定日と、週2回の確認（manual_dates.json）で補う（2026-12-24 確認）",
+      "estimate": false,
+      "about": "フランスの会社。レーザーで並べた原子を使う方式です。ノーベル賞を受けたアラン・アスペ氏が創業に加わり、2026年8月に米国で上場しました。"
+    },
+    {
+      "id": "HQ",
+      "name": "ホライズン・クオンタム",
+      "name_en": "Horizon Quantum",
+      "market": "INTL",
+      "role": "leader",
+      "industry": "quantum",
+      "category": "量子のソフト・通信・暗号",
+      "lang": "en",
+      "tz": "America/New_York",
+      "usual_time": "07:00",
+      "ir_url": "https://www.horizonquantum.com/",
+      "sources": [
+        {
+          "url": "https://www.horizonquantum.com/"
+        }
+      ],
+      "manual": true,
+      "manual_reason": "会社のサイトが自動取得を断っているか、予定のページから決算日を機械で読めないため、Yahoo Finance の確定日と、週2回の確認（manual_dates.json）で補う（2026-12-24 確認）",
+      "estimate": false,
+      "about": "シンガポールの会社。機械ではなく、量子コンピュータを動かすソフトを作る道具を開発しています。2026年3月に米国で上場しました。"
+    },
+    {
+      "id": "BTQ",
+      "name": "BTQテクノロジーズ",
+      "name_en": "BTQ Technologies",
+      "market": "INTL",
+      "role": "leader",
+      "industry": "quantum",
+      "category": "量子のソフト・通信・暗号",
+      "lang": "en",
+      "tz": "America/New_York",
+      "usual_time": "17:00",
+      "ir_url": "https://www.btq.com/",
+      "sources": [
+        {
+          "url": "https://www.btq.com/"
+        }
+      ],
+      "manual": true,
+      "manual_reason": "会社のサイトが自動取得を断っているか、予定のページから決算日を機械で読めないため、Yahoo Finance の確定日と、週2回の確認（manual_dates.json）で補う（2026-12-24 確認）",
+      "about": "カナダの会社。量子コンピュータでも破られにくい暗号を、暗号資産や決済に使う技術を開発しています。"
+    },
+    {
+      "id": "3687",
+      "name": "フィックスターズ",
+      "name_en": "Fixstars",
+      "market": "JP",
+      "role": "leader",
+      "industry": "quantum",
+      "category": "量子のソフト・通信・暗号",
+      "lang": "ja",
+      "tz": "Asia/Tokyo",
+      "ir_url": "https://www.fixstars.com/ja/ir",
+      "sources": [
+        {
+          "url": "https://www.fixstars.com/ja/ir/calendar",
+          "render": true,
+          "next_only": true
+        }
+      ],
+      "about": "プログラムを速く動かす技術の会社。Dウェーブと早くから組み、量子コンピュータを使うための環境「Fixstars Amplify」を提供しています。"
+    },
+    {
+      "id": "3915",
+      "name": "テラスカイ",
+      "name_en": "TerraSky",
+      "market": "JP",
+      "role": "leader",
+      "industry": "quantum",
+      "category": "量子のソフト・通信・暗号",
+      "lang": "ja",
+      "tz": "Asia/Tokyo",
+      "ir_url": "https://www.terrasky.co.jp/ir/",
+      "sources": [
+        {
+          "url": "https://www.terrasky.co.jp/ir/"
+        }
+      ],
+      "manual": true,
+      "manual_reason": "会社のサイトが自動取得を断っているか、予定のページから決算日を機械で読めないため、Yahoo Finance の確定日と、週2回の確認（manual_dates.json）で補う（2026-12-24 確認）",
+      "about": "セールスフォースの導入支援が本業。子会社のキュエミックス（Quemix）が、材料の計算などに使う量子コンピュータのソフトを開発しています。"
+    },
+    {
+      "id": "4736",
+      "name": "日本ラッド",
+      "name_en": "Nippon RAD",
+      "market": "JP",
+      "role": "leader",
+      "industry": "quantum",
+      "category": "量子のソフト・通信・暗号",
+      "lang": "ja",
+      "tz": "Asia/Tokyo",
+      "ir_url": "https://www.nippon-rad.co.jp/ir/",
+      "sources": [
+        {
+          "url": "https://www.nippon-rad.co.jp/ir/schedule.php",
+          "next_only": true
+        }
+      ],
+      "about": "企業や工場向けのシステム開発の会社。量子コンピュータの活用を研究していて、関連株として動くことがあります。"
+    },
+    {
+      "id": "6597",
+      "name": "HPCシステムズ",
+      "name_en": "HPC Systems",
+      "market": "JP",
+      "role": "leader",
+      "industry": "quantum",
+      "category": "量子のソフト・通信・暗号",
+      "lang": "ja",
+      "tz": "Asia/Tokyo",
+      "ir_url": "https://www.hpc.co.jp/",
+      "sources": [
+        {
+          "url": "https://www.hpc.co.jp/"
+        }
+      ],
+      "manual": true,
+      "manual_reason": "会社のサイトが自動取得を断っているか、予定のページから決算日を機械で読めないため、Yahoo Finance の確定日と、週2回の確認（manual_dates.json）で補う（2026-12-24 確認）",
+      "about": "科学計算用のコンピュータの会社。理化学研究所に、量子計算の誤りを見積もる研究用のシステムを納めました。"
+    },
+    {
+      "id": "KEYS",
+      "name": "キーサイト・テクノロジー",
+      "name_en": "Keysight Technologies",
+      "market": "US",
+      "role": "leader",
+      "industry": "quantum",
+      "category": "量子を支える装置・部品",
+      "lang": "en",
+      "tz": "America/New_York",
+      "usual_time": "16:05",
+      "ir_url": "https://investor.keysight.com/",
+      "sources": [
+        {
+          "url": "https://investor.keysight.com/"
+        }
+      ],
+      "manual": true,
+      "manual_reason": "会社のサイトが自動取得を断っているか、予定のページから決算日を機械で読めないため、Yahoo Finance の確定日と、週2回の確認（manual_dates.json）で補う（2026-12-24 確認）",
+      "about": "電子計測器の世界大手。量子コンピュータを動かす信号の装置と、設計のソフトも手がけます。売上の中心は通信と半導体向けです。"
+    },
+    {
+      "id": "FORM",
+      "name": "フォームファクター",
+      "name_en": "FormFactor",
+      "market": "US",
+      "role": "leader",
+      "industry": "quantum",
+      "category": "量子を支える装置・部品",
+      "lang": "en",
+      "tz": "America/New_York",
+      "usual_time": "16:05",
+      "ir_url": "https://investors.formfactor.com/",
+      "sources": [
+        {
+          "url": "https://investors.formfactor.com/"
+        }
+      ],
+      "manual": true,
+      "manual_reason": "会社のサイトが自動取得を断っているか、予定のページから決算日を機械で読めないため、Yahoo Finance の確定日と、週2回の確認（manual_dates.json）で補う（2026-12-24 確認）",
+      "about": "半導体の検査に使うプローブカードの大手。量子のチップを極低温で調べる装置と冷凍機も作ります。"
+    },
+    {
+      "id": "OXIG.L",
+      "name": "オックスフォード・インストゥルメンツ",
+      "name_en": "Oxford Instruments",
+      "market": "INTL",
+      "role": "leader",
+      "industry": "quantum",
+      "category": "量子を支える装置・部品",
+      "lang": "en",
+      "tz": "Europe/London",
+      "usual_time": "07:00",
+      "ir_url": "https://www.oxinst.com/investors",
+      "sources": [
+        {
+          "url": "https://www.oxinst.com/investors/financial-calendar",
+          "style": "calendar",
+          "next_only": true
+        }
+      ],
+      "about": "英国の科学機器の会社。量子のチップや材料の研究に使う、加工と観察の装置を作ります。決算は年2回です。"
+    },
+    {
+      "id": "6864",
+      "name": "エヌエフホールディングス",
+      "name_en": "NF Holdings",
+      "market": "JP",
+      "role": "leader",
+      "industry": "quantum",
+      "category": "量子を支える装置・部品",
+      "lang": "ja",
+      "tz": "Asia/Tokyo",
+      "ir_url": "https://www.nfhd.co.jp/",
+      "sources": [
+        {
+          "url": "https://www.nfhd.co.jp/"
+        }
+      ],
+      "manual": true,
+      "manual_reason": "会社のサイトが自動取得を断っているか、予定のページから決算日を機械で読めないため、Yahoo Finance の確定日と、週2回の確認（manual_dates.json）で補う（2026-12-24 確認）",
+      "about": "計測器と電源の会社。量子コンピュータのかすかな信号を読み取る、雑音の少ない増幅器と電源で知られています。"
+    },
+    {
+      "id": "6521",
+      "name": "オキサイド",
+      "name_en": "Oxide",
+      "market": "JP",
+      "role": "leader",
+      "industry": "quantum",
+      "category": "量子を支える装置・部品",
+      "lang": "ja",
+      "tz": "Asia/Tokyo",
+      "usual_time": "12:00",
+      "ir_url": "https://www.opt-oxide.com/ir/",
+      "sources": [
+        {
+          "url": "https://www.opt-oxide.com/ir/calendar/",
+          "render": true,
+          "next_only": true
+        }
+      ],
+      "about": "光を操る結晶とレーザーの会社。主力は半導体の検査装置向けで、量子コンピュータ向けのレーザーも売っています。"
+    },
+    {
+      "id": "6777",
+      "name": "santec Holdings",
+      "name_en": "santec Holdings",
+      "market": "JP",
+      "role": "leader",
+      "industry": "quantum",
+      "category": "量子を支える装置・部品",
+      "lang": "ja",
+      "tz": "Asia/Tokyo",
+      "ir_url": "https://www.santec.com/jp/ir/",
+      "sources": [
+        {
+          "url": "https://www.santec.com/jp/ir/ircalendar.html",
+          "next_only": true
+        }
+      ],
+      "about": "光の通信と計測の部品の会社。光の形を自在に変える部品が、原子を並べる量子コンピュータの研究に使われています。"
+    },
+    {
+      "id": "7713",
+      "name": "シグマ光機",
+      "name_en": "Sigma Koki",
+      "market": "JP",
+      "role": "leader",
+      "industry": "quantum",
+      "category": "量子を支える装置・部品",
+      "lang": "ja",
+      "tz": "Asia/Tokyo",
+      "usual_time": "15:00",
+      "ir_url": "https://www.sigma-koki.com/ir/",
+      "sources": [
+        {
+          "url": "https://www.sigma-koki.com/ir/calendar/",
+          "next_only": true
+        }
+      ],
+      "about": "鏡やレンズなど、レーザーの実験に使う光学部品の会社。国の量子の研究開発にも参加しています。"
+    },
+    {
+      "id": "6728",
+      "name": "アルバック",
+      "name_en": "ULVAC",
+      "market": "JP",
+      "role": "leader",
+      "industry": "quantum",
+      "category": "量子を支える装置・部品",
+      "lang": "ja",
+      "tz": "Asia/Tokyo",
+      "ir_url": "https://www.ulvac.co.jp/",
+      "sources": [
+        {
+          "url": "https://www.ulvac.co.jp/"
+        }
+      ],
+      "manual": true,
+      "manual_reason": "会社のサイトが自動取得を断っているか、予定のページから決算日を機械で読めないため、Yahoo Finance の確定日と、週2回の確認（manual_dates.json）で補う（2026-12-24 確認）",
+      "about": "真空装置の大手。グループで、超伝導の量子コンピュータを冷やす国産の冷凍機を開発しています。売上の中心は半導体と画面の製造装置です。"
+    },
+    {
+      "id": "4091",
+      "name": "日本酸素ホールディングス",
+      "name_en": "Nippon Sanso Holdings",
+      "market": "JP",
+      "role": "leader",
+      "industry": "quantum",
+      "category": "量子を支える装置・部品",
+      "lang": "ja",
+      "tz": "Asia/Tokyo",
+      "ir_url": "https://www.nipponsanso-hd.co.jp/ir/",
+      "sources": [
+        {
+          "url": "https://www.nipponsanso-hd.co.jp/ir/calendar.html",
+          "next_only": true
+        }
+      ],
+      "about": "産業用ガスの世界大手。極低温の技術を生かし、国の事業で量子コンピュータを冷やす技術を開発しています。"
+    },
+    {
+      "id": "2693",
+      "name": "YKT",
+      "name_en": "YKT",
+      "market": "JP",
+      "role": "leader",
+      "industry": "quantum",
+      "category": "量子を支える装置・部品",
+      "lang": "ja",
+      "tz": "Asia/Tokyo",
+      "ir_url": "https://www.ykt.co.jp/",
+      "sources": [
+        {
+          "url": "https://www.ykt.co.jp/"
+        }
+      ],
+      "manual": true,
+      "manual_reason": "会社のサイトが自動取得を断っているか、予定のページから決算日を機械で読めないため、Yahoo Finance の確定日と、週2回の確認（manual_dates.json）で補う（2026-12-24 確認）",
+      "about": "工作機械などの輸入商社。子会社が光の増幅器やレーザーを輸入していて、量子の関連株として動くことがあります。"
+    },
+    {
+      "id": "USAR",
+      "name": "USAレアアース",
+      "name_en": "USA Rare Earth",
+      "market": "US",
+      "role": "leader",
+      "industry": "quantum",
+      "category": "レアアースを掘る・精製する",
+      "lang": "en",
+      "tz": "America/New_York",
+      "usual_time": "16:05",
+      "ir_url": "https://investors.usare.com/",
+      "sources": [
+        {
+          "url": "https://investors.usare.com/"
+        }
+      ],
+      "manual": true,
+      "manual_reason": "会社のサイトが自動取得を断っているか、予定のページから決算日を機械で読めないため、Yahoo Finance の確定日と、週2回の確認（manual_dates.json）で補う（2026-12-24 確認）",
+      "about": "磁石の工場を米国オクラホマ州で動かし始めた会社。2026年にブラジルの鉱山会社セラ・ベルデと一緒になり、鉱山から磁石までをつなげました。"
+    },
+    {
+      "id": "UUUU",
+      "name": "エナジー・フューエルズ",
+      "name_en": "Energy Fuels",
+      "market": "US",
+      "role": "leader",
+      "industry": "quantum",
+      "category": "レアアースを掘る・精製する",
+      "lang": "en",
+      "tz": "America/New_York",
+      "usual_time": "16:05",
+      "ir_url": "https://www.energyfuels.com/",
+      "sources": [
+        {
+          "url": "https://www.energyfuels.com/"
+        }
+      ],
+      "manual": true,
+      "manual_reason": "会社のサイトが自動取得を断っているか、予定のページから決算日を機械で読めないため、Yahoo Finance の確定日と、週2回の確認（manual_dates.json）で補う（2026-12-24 確認）",
+      "about": "米国のウランの会社。ユタ州の工場でレアアースも分離します。ドイツの磁石大手VACを買収する予定です。"
+    },
+    {
+      "id": "NB",
+      "name": "ニオコープ",
+      "name_en": "NioCorp Developments",
+      "market": "US",
+      "role": "leader",
+      "industry": "quantum",
+      "category": "レアアースを掘る・精製する",
+      "lang": "en",
+      "tz": "America/New_York",
+      "usual_time": "16:30",
+      "ir_url": "https://www.niocorp.com/",
+      "sources": [
+        {
+          "url": "https://www.niocorp.com/"
+        }
+      ],
+      "manual": true,
+      "manual_reason": "会社のサイトが自動取得を断っているか、予定のページから決算日を機械で読めないため、Yahoo Finance の確定日と、週2回の確認（manual_dates.json）で補う（2026-12-24 確認）",
+      "about": "米国ネブラスカ州で、ニオブやスカンジウム、レアアースの鉱山を開発中の会社。まだ本業の売上はありません。"
+    },
+    {
+      "id": "CRML",
+      "name": "クリティカル・メタルズ",
+      "name_en": "Critical Metals",
+      "market": "US",
+      "role": "leader",
+      "industry": "quantum",
+      "category": "レアアースを掘る・精製する",
+      "lang": "en",
+      "tz": "America/New_York",
+      "usual_time": "08:00",
+      "ir_url": "https://www.criticalmetalscorp.com/",
+      "sources": [
+        {
+          "url": "https://www.criticalmetalscorp.com/"
+        }
+      ],
+      "manual": true,
+      "manual_reason": "会社のサイトが自動取得を断っているか、予定のページから決算日を機械で読めないため、Yahoo Finance の確定日と、週2回の確認（manual_dates.json）で補う（2026-12-24 確認）",
+      "estimate": false,
+      "yahoo": false,
+      "about": "グリーンランドのレアアース鉱山「タンブリーズ」を開発する会社。生産はまだで、ニュースで大きく動きます。"
+    },
+    {
+      "id": "ALOY",
+      "name": "リアロイズ",
+      "name_en": "REalloys",
+      "market": "US",
+      "role": "leader",
+      "industry": "quantum",
+      "category": "レアアースを掘る・精製する",
+      "lang": "en",
+      "tz": "America/New_York",
+      "usual_time": "08:00",
+      "ir_url": "https://www.realloys.com/investors",
+      "sources": [
+        {
+          "url": "https://www.realloys.com/investors"
+        }
+      ],
+      "manual": true,
+      "manual_reason": "会社のサイトが自動取得を断っているか、予定のページから決算日を機械で読めないため、Yahoo Finance の確定日と、週2回の確認（manual_dates.json）で補う（2026-12-24 確認）",
+      "about": "レアアースを磁石用の金属に加工する米国の会社。カナダの工場から材料を受け取る計画です。"
+    },
+    {
+      "id": "TMC",
+      "name": "ザ・メタルズ・カンパニー",
+      "name_en": "TMC the metals company",
+      "market": "US",
+      "role": "leader",
+      "industry": "quantum",
+      "category": "レアアースを掘る・精製する",
+      "lang": "en",
+      "tz": "America/New_York",
+      "usual_time": "16:05",
+      "ir_url": "https://investors.metals.co/",
+      "sources": [
+        {
+          "url": "https://investors.metals.co/"
+        }
+      ],
+      "manual": true,
+      "manual_reason": "会社のサイトが自動取得を断っているか、予定のページから決算日を機械で読めないため、Yahoo Finance の確定日と、週2回の確認（manual_dates.json）で補う（2026-12-24 確認）",
+      "about": "太平洋の深い海の底から、ニッケルやコバルトを含む石を採る計画の会社。米国の当局が許可を審査しています。"
+    },
+    {
+      "id": "LYC.AX",
+      "name": "ライナス・レアアース",
+      "name_en": "Lynas Rare Earths",
+      "market": "INTL",
+      "role": "leader",
+      "industry": "quantum",
+      "category": "レアアースを掘る・精製する",
+      "lang": "en",
+      "tz": "Australia/Sydney",
+      "usual_time": "10:00",
+      "ir_url": "https://lynasrareearths.com/investors-media/",
+      "sources": [
+        {
+          "url": "https://lynasrareearths.com/investors-media/"
+        }
+      ],
+      "manual": true,
+      "manual_reason": "会社のサイトが自動取得を断っているか、予定のページから決算日を機械で読めないため、Yahoo Finance の確定日と、週2回の確認（manual_dates.json）で補う（2026-12-24 確認）",
+      "about": "オーストラリアの会社。中国以外で最大のレアアースの生産者で、日本には双日などを通じて届きます。決算は年2回で、間の四半期は売上だけを報告します。"
+    },
+    {
+      "id": "ILU.AX",
+      "name": "アイルカ・リソーシズ",
+      "name_en": "Iluka Resources",
+      "market": "INTL",
+      "role": "leader",
+      "industry": "quantum",
+      "category": "レアアースを掘る・精製する",
+      "lang": "en",
+      "tz": "Australia/Sydney",
+      "usual_time": "10:00",
+      "ir_url": "https://www.iluka.com/investors-media/",
+      "sources": [
+        {
+          "url": "https://www.iluka.com/investors-media/"
+        }
+      ],
+      "manual": true,
+      "manual_reason": "会社のサイトが自動取得を断っているか、予定のページから決算日を機械で読めないため、Yahoo Finance の確定日と、週2回の確認（manual_dates.json）で補う（2026-12-24 確認）",
+      "about": "オーストラリアの鉱山会社。国の融資を受けて、レアアースの精製工場を建てています。いまの収入の柱はジルコンなどの鉱物砂です。"
+    },
+    {
+      "id": "600111.SS",
+      "name": "北方稀土",
+      "name_en": "China Northern Rare Earth",
+      "market": "INTL",
+      "role": "leader",
+      "industry": "quantum",
+      "category": "レアアースを掘る・精製する",
+      "lang": "en",
+      "tz": "Asia/Shanghai",
+      "usual_time": "18:00",
+      "ir_url": "https://www.reht.com/",
+      "sources": [
+        {
+          "url": "https://www.reht.com/"
+        }
+      ],
+      "manual": true,
+      "manual_reason": "会社のサイトが自動取得を断っているか、予定のページから決算日を機械で読めないため、Yahoo Finance の確定日と、週2回の確認（manual_dates.json）で補う（2026-12-24 確認）",
+      "late_days": 100,
+      "about": "世界最大級のレアアース会社。内モンゴルの鉱山から、精製と磁石の材料までを手がけます。値段の流れを見る目安になります。"
+    },
+    {
+      "id": "SOLB.BR",
+      "name": "ソルベイ",
+      "name_en": "Solvay",
+      "market": "INTL",
+      "role": "leader",
+      "industry": "quantum",
+      "category": "レアアースを掘る・精製する",
+      "lang": "en",
+      "tz": "Europe/Brussels",
+      "usual_time": "07:00",
+      "ir_url": "https://www.solvay.com/en/investors",
+      "sources": [
+        {
+          "url": "https://www.solvay.com/en/investors/financial-calendar-events-presentations",
+          "style": "calendar",
+          "next_only": true
+        }
+      ],
+      "about": "ベルギーの化学大手。フランスの工場でレアアースを分離し、磁石向けにも広げています。売上の中心はソーダ灰などの素材です。"
+    },
+    {
+      "id": "6330",
+      "name": "東洋エンジニアリング",
+      "name_en": "Toyo Engineering",
+      "market": "JP",
+      "role": "leader",
+      "industry": "quantum",
+      "category": "レアアースを掘る・精製する",
+      "lang": "ja",
+      "tz": "Asia/Tokyo",
+      "usual_time": "11:30",
+      "ir_url": "https://www.toyo-eng.com/jp/ja/",
+      "sources": [
+        {
+          "url": "https://www.toyo-eng.com/jp/ja/"
+        }
+      ],
+      "manual": true,
+      "manual_reason": "会社のサイトが自動取得を断っているか、予定のページから決算日を機械で読めないため、Yahoo Finance の確定日と、週2回の確認（manual_dates.json）で補う（2026-12-24 確認）",
+      "about": "プラント建設の会社。南鳥島沖の深い海から、レアアースを含む泥を吸い上げる装置の開発に加わり、関連株の代表とされています。"
+    },
+    {
+      "id": "6269",
+      "name": "三井海洋開発",
+      "name_en": "MODEC",
+      "market": "JP",
+      "role": "leader",
+      "industry": "quantum",
+      "category": "レアアースを掘る・精製する",
+      "lang": "ja",
+      "tz": "Asia/Tokyo",
+      "ir_url": "https://www.modec.com/jp/ir/",
+      "sources": [
+        {
+          "url": "https://www.modec.com/jp/ir/calendar/",
+          "next_only": true
+        }
+      ],
+      "about": "海の上で石油を生産する船の世界大手。東京大学などの南鳥島のレアアース泥の研究会に加わっています。利益の中心は石油の設備です。"
+    },
+    {
+      "id": "1885",
+      "name": "東亜建設工業",
+      "name_en": "TOA Corporation",
+      "market": "JP",
+      "role": "leader",
+      "industry": "quantum",
+      "category": "レアアースを掘る・精製する",
+      "lang": "ja",
+      "tz": "Asia/Tokyo",
+      "usual_time": "13:00",
+      "ir_url": "https://www.toa-const.co.jp/ir/",
+      "sources": [
+        {
+          "url": "https://www.toa-const.co.jp/ir/"
+        }
+      ],
+      "manual": true,
+      "manual_reason": "会社のサイトが自動取得を断っているか、予定のページから決算日を機械で読めないため、Yahoo Finance の確定日と、週2回の確認（manual_dates.json）で補う（2026-12-24 確認）",
+      "about": "海の工事に強い建設会社。海底のレアアースの泥をほぐす技術を開発していて、2026年7月に海洋資源の専門部署を作りました。"
+    },
+    {
+      "id": "5715",
+      "name": "古河機械金属",
+      "name_en": "Furukawa",
+      "market": "JP",
+      "role": "leader",
+      "industry": "quantum",
+      "category": "レアアースを掘る・精製する",
+      "lang": "ja",
+      "tz": "Asia/Tokyo",
+      "ir_url": "https://www.furukawakk.co.jp/ir/",
+      "sources": [
+        {
+          "url": "https://www.furukawakk.co.jp/ir/calendar.html",
+          "next_only": true
+        }
+      ],
+      "about": "削岩機やトラックのクレーン、銅の会社。東京大学などの南鳥島のレアアース泥の研究会に加わっています。"
+    },
+    {
+      "id": "7746",
+      "name": "岡本硝子",
+      "name_en": "Okamoto Glass",
+      "market": "JP",
+      "role": "leader",
+      "industry": "quantum",
+      "category": "レアアースを掘る・精製する",
+      "lang": "ja",
+      "tz": "Asia/Tokyo",
+      "ir_url": "https://ogc-jp.com/irinfo/",
+      "sources": [
+        {
+          "url": "https://ogc-jp.com/irinfo/"
+        }
+      ],
+      "manual": true,
+      "manual_reason": "会社のサイトが自動取得を断っているか、予定のページから決算日を機械で読めないため、Yahoo Finance の確定日と、週2回の確認（manual_dates.json）で補う（2026-12-24 確認）",
+      "about": "特殊なガラスの会社。深海を観測する「江戸っ子1号」のガラス球を作り、南鳥島の話題で動きやすい株です。"
+    },
+    {
+      "id": "9768",
+      "name": "いであ",
+      "name_en": "IDEA Consultants",
+      "market": "JP",
+      "role": "leader",
+      "industry": "quantum",
+      "category": "レアアースを掘る・精製する",
+      "lang": "ja",
+      "tz": "Asia/Tokyo",
+      "usual_time": "16:00",
+      "ir_url": "https://ideacon.jp/ir/",
+      "sources": [
+        {
+          "url": "https://ideacon.jp/ir/"
+        }
+      ],
+      "manual": true,
+      "manual_reason": "会社のサイトが自動取得を断っているか、予定のページから決算日を機械で読めないため、Yahoo Finance の確定日と、週2回の確認（manual_dates.json）で補う（2026-12-24 確認）",
+      "about": "環境の調査とコンサルの会社。海の調査に強く、海底の資源の開発で調査の仕事が増えるとみられています。"
+    },
+    {
+      "id": "5541",
+      "name": "大平洋金属",
+      "name_en": "Pacific Metals",
+      "market": "JP",
+      "role": "leader",
+      "industry": "quantum",
+      "category": "レアアースを掘る・精製する",
+      "lang": "ja",
+      "tz": "Asia/Tokyo",
+      "usual_time": "15:00",
+      "ir_url": "https://www.pacific-metals.co.jp/ir/",
+      "sources": [
+        {
+          "url": "https://www.pacific-metals.co.jp/ir/"
+        }
+      ],
+      "manual": true,
+      "manual_reason": "会社のサイトが自動取得を断っているか、予定のページから決算日を機械で読めないため、Yahoo Finance の確定日と、週2回の確認（manual_dates.json）で補う（2026-12-24 確認）",
+      "about": "青森県八戸市でニッケルを精錬してきた会社。ザ・メタルズ・カンパニーと組み、海底の石から金属を取り出す試験をしています。"
+    },
+    {
+      "id": "NEO.TO",
+      "name": "ネオ・パフォーマンス・マテリアルズ",
+      "name_en": "Neo Performance Materials",
+      "market": "INTL",
+      "role": "leader",
+      "industry": "quantum",
+      "category": "磁石・調達・リサイクル",
+      "lang": "en",
+      "tz": "America/Toronto",
+      "usual_time": "17:00",
+      "ir_url": "https://www.neomaterials.com/investors/",
+      "sources": [
+        {
+          "url": "https://www.neomaterials.com/investors/"
+        }
+      ],
+      "manual": true,
+      "manual_reason": "会社のサイトが自動取得を断っているか、予定のページから決算日を機械で読めないため、Yahoo Finance の確定日と、週2回の確認（manual_dates.json）で補う（2026-12-24 確認）",
+      "about": "カナダの会社。エストニアに、中国以外では数少ないレアアース磁石の工場を持っています。"
+    },
+    {
+      "id": "300748.SZ",
+      "name": "JLマグ（金力永磁）",
+      "name_en": "JL MAG Rare-Earth",
+      "market": "INTL",
+      "role": "leader",
+      "industry": "quantum",
+      "category": "磁石・調達・リサイクル",
+      "lang": "en",
+      "tz": "Asia/Shanghai",
+      "usual_time": "18:00",
+      "ir_url": "https://www.jlmag.com.cn/en/",
+      "sources": [
+        {
+          "url": "https://www.jlmag.com.cn/en/"
+        }
+      ],
+      "manual": true,
+      "manual_reason": "会社のサイトが自動取得を断っているか、予定のページから決算日を機械で読めないため、Yahoo Finance の確定日と、週2回の確認（manual_dates.json）で補う（2026-12-24 確認）",
+      "late_days": 100,
+      "about": "レアアース磁石の中国大手。電気自動車やエアコンのモーター、ロボット向けに売っています。"
+    },
+    {
+      "id": "2768",
+      "name": "双日",
+      "name_en": "Sojitz",
+      "market": "JP",
+      "role": "leader",
+      "industry": "quantum",
+      "category": "磁石・調達・リサイクル",
+      "lang": "ja",
+      "tz": "Asia/Tokyo",
+      "usual_time": "12:00",
+      "ir_url": "https://www.sojitz.com/jp/ir/",
+      "sources": [
+        {
+          "url": "https://www.sojitz.com/jp/ir/meetings/calendar/",
+          "next_only": true
+        }
+      ],
+      "about": "総合商社。国の機関JOGMECと一緒にライナスに出資し、レアアースを日本に運んでいます。利益の中心は石炭や自動車、化学品です。"
+    },
+    {
+      "id": "8053",
+      "name": "住友商事",
+      "name_en": "Sumitomo Corporation",
+      "market": "JP",
+      "role": "leader",
+      "industry": "quantum",
+      "category": "磁石・調達・リサイクル",
+      "lang": "ja",
+      "tz": "Asia/Tokyo",
+      "usual_time": "12:00",
+      "ir_url": "https://www.sumitomocorp.com/ja/jp/ir",
+      "sources": [
+        {
+          "url": "https://www.sumitomocorp.com/ja/jp/ir/calendar",
+          "next_only": true
+        }
+      ],
+      "about": "総合商社。米国のMPマテリアルズのレアアースを、日本で売る権利を持っています。全体の利益に占める割合は小さめです。"
+    },
+    {
+      "id": "8015",
+      "name": "豊田通商",
+      "name_en": "Toyota Tsusho",
+      "market": "JP",
+      "role": "leader",
+      "industry": "quantum",
+      "category": "磁石・調達・リサイクル",
+      "lang": "ja",
+      "tz": "Asia/Tokyo",
+      "usual_time": "15:00",
+      "ir_url": "https://www.toyota-tsusho.com/ir/",
+      "sources": [
+        {
+          "url": "https://www.toyota-tsusho.com/ir/"
+        }
+      ],
+      "manual": true,
+      "manual_reason": "会社のサイトが自動取得を断っているか、予定のページから決算日を機械で読めないため、Yahoo Finance の確定日と、週2回の確認（manual_dates.json）で補う（2026-12-24 確認）",
+      "about": "トヨタグループの商社。アフリカのナミビアで、磁石を熱に強くするレアアースの鉱山を調べています。"
+    },
+    {
+      "id": "3036",
+      "name": "アルコニックス",
+      "name_en": "ALCONIX",
+      "market": "JP",
+      "role": "leader",
+      "industry": "quantum",
+      "category": "磁石・調達・リサイクル",
+      "lang": "ja",
+      "tz": "Asia/Tokyo",
+      "usual_time": "12:30",
+      "ir_url": "https://www.alconix.com/ir/",
+      "sources": [
+        {
+          "url": "https://www.alconix.com/ir/"
+        }
+      ],
+      "manual": true,
+      "manual_reason": "会社のサイトが自動取得を断っているか、予定のページから決算日を機械で読めないため、Yahoo Finance の確定日と、週2回の確認（manual_dates.json）で補う（2026-12-24 確認）",
+      "about": "レアメタルやレアアースに強い非鉄金属の商社。電子部品の材料を作る会社もグループに持っています。"
+    },
+    {
+      "id": "5724",
+      "name": "アサカ理研",
+      "name_en": "Asaka Riken",
+      "market": "JP",
+      "role": "leader",
+      "industry": "quantum",
+      "category": "磁石・調達・リサイクル",
+      "lang": "ja",
+      "tz": "Asia/Tokyo",
+      "usual_time": "15:00",
+      "ir_url": "https://www.asaka.co.jp/investor/",
+      "sources": [
+        {
+          "url": "https://www.asaka.co.jp/investor/ircalendar/",
+          "next_only": true
+        }
+      ],
+      "about": "電子部品のくずから金などを取り出す福島県の会社。電池や光学ガラスから、レアアースなどを回収する技術も開発しています。"
+    },
+    {
+      "id": "4082",
+      "name": "第一稀元素化学工業",
+      "name_en": "Daiichi Kigenso Kagaku Kogyo",
+      "market": "JP",
+      "role": "leader",
+      "industry": "quantum",
+      "category": "磁石・調達・リサイクル",
+      "lang": "ja",
+      "tz": "Asia/Tokyo",
+      "ir_url": "https://www.dkkk.co.jp/",
+      "sources": [
+        {
+          "url": "https://www.dkkk.co.jp/"
+        }
+      ],
+      "manual": true,
+      "manual_reason": "会社のサイトが自動取得を断っているか、予定のページから決算日を機械で読めないため、Yahoo Finance の確定日と、週2回の確認（manual_dates.json）で補う（2026-12-24 確認）",
+      "about": "ジルコニウムの材料の世界大手。車の排ガスをきれいにする触媒などに使われ、混ぜるレアアースの値段と調達で業績が動きます。"
+    },
+    {
+      "id": "4125",
+      "name": "三和油化工業",
+      "name_en": "Sanwayuka Industry",
+      "market": "JP",
+      "role": "leader",
+      "industry": "quantum",
+      "category": "磁石・調達・リサイクル",
+      "lang": "ja",
+      "tz": "Asia/Tokyo",
+      "ir_url": "https://www.sanwayuka.co.jp/ir/",
+      "sources": [
+        {
+          "url": "https://www.sanwayuka.co.jp/ir/calendar/",
+          "next_only": true
+        }
+      ],
+      "about": "工場の廃液を再利用する会社。電子部品などからレアアースを取り出す技術を開発しています。"
+    },
+    {
+      "id": "5471",
+      "name": "大同特殊鋼",
+      "name_en": "Daido Steel",
+      "market": "JP",
+      "role": "leader",
+      "industry": "quantum",
+      "category": "磁石・調達・リサイクル",
+      "lang": "ja",
+      "tz": "Asia/Tokyo",
+      "usual_time": "13:00",
+      "ir_url": "https://www.daido.co.jp/ir/",
+      "sources": [
+        {
+          "url": "https://www.daido.co.jp/ir/information/calendar/index.html",
+          "style": "calendar",
+          "next_only": true
+        }
+      ],
+      "about": "特殊鋼の世界大手。手に入りにくい重レアアースを使わない磁石を、車のモーター向けに作っています。"
+    },
+    {
+      "id": "5482",
+      "name": "愛知製鋼",
+      "name_en": "Aichi Steel",
+      "market": "JP",
+      "role": "leader",
+      "industry": "quantum",
+      "category": "磁石・調達・リサイクル",
+      "lang": "ja",
+      "tz": "Asia/Tokyo",
+      "usual_time": "14:40",
+      "ir_url": "https://www.aichi-steel.co.jp/ir/",
+      "sources": [
+        {
+          "url": "https://www.aichi-steel.co.jp/ir/"
+        }
+      ],
+      "manual": true,
+      "manual_reason": "会社のサイトが自動取得を断っているか、予定のページから決算日を機械で読めないため、Yahoo Finance の確定日と、週2回の確認（manual_dates.json）で補う（2026-12-24 確認）",
+      "about": "トヨタグループの鉄鋼会社。重レアアースのジスプロシウムを使わない磁石「マグファイン」を作っています。"
     }
   ]
 }

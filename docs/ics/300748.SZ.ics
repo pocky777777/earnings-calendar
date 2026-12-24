@@ -1,0 +1,16 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//hitokuchi-kessan//earnings-calendar//JA
+CALSCALE:GREGORIAN
+X-WR-CALNAME:JLマグ（金力永磁）の決算予定
+X-WR-TIMEZONE:Asia/Tokyo
+REFRESH-INTERVAL;VALUE=DURATION:PT12H
+BEGIN:VEVENT
+UID:qr-cn0110@hitokuchi-kessan
+DTSTAMP:20261224T032229Z
+DTSTART;VALUE=DATE:20270710
+DTEND;VALUE=DATE:20270711
+SUMMARY:予算・政策：JLマグ（金力永磁） 中国の輸出規制の期限
+URL:https://hitokuchi-kessan.com/quantum-pipeline.html#qr-cn0110
+END:VEVENT
+END:VCALENDAR

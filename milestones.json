@@ -3554,6 +3554,318 @@
    "source_name": "日本M&Aセンター",
    "source": "https://www.nihon-ma.co.jp/news/20260325_8331-32/",
    "checked": "2026-12-24"
+  },
+  {
+   "id": "qr-jam",
+   "industry": "quantum",
+   "companies": [
+    "6330",
+    "6269",
+    "1885",
+    "5715",
+    "7746"
+   ],
+   "kind": "data",
+   "title": "南鳥島沖で採った泥の分析結果を発表",
+   "short": "南鳥島の泥の分析",
+   "note": "2026年1〜2月に深さ約6,000mから吸い上げた泥の結果です。",
+   "date": "2026-07-24",
+   "tz": "Asia/Tokyo",
+   "result": "約50トンを引き上げ、レアアースの約54%が貴重な中・重レアアースだった",
+   "source_name": "海洋研究開発機構（JAMSTEC）",
+   "source": "https://www.jamstec.go.jp/j/about/press_release/20260724/",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "qr-qbi",
+   "industry": "quantum",
+   "companies": [
+    "IONQ",
+    "IBM"
+   ],
+   "kind": "ruling",
+   "title": "米国防総省の研究機関、量子の計画の最終段階に4社を追加",
+   "short": "DARPAの最終段階",
+   "note": "2033年までに役に立つ量子コンピュータが作れるかを、国が確かめる計画です。",
+   "date": "2026-10-07",
+   "tz": "America/New_York",
+   "result": "イオンキューとIBM、未上場の2社が最終段階に進んだ",
+   "source_name": "DARPA",
+   "source": "https://www.darpa.mil/news/2026/four-more-teams-enter-quantum-benchmarking-initiative-final-stage",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "qr-noaa",
+   "industry": "quantum",
+   "companies": [
+    "TMC",
+    "5541"
+   ],
+   "kind": "ruling",
+   "title": "米当局、深い海の採掘の申請を「要件を満たす」と認める",
+   "short": "深海の採掘の審査",
+   "note": "許可そのものではなく、次は環境への影響の審査です。",
+   "date": "2026-12-15",
+   "tz": "America/New_York",
+   "result": "申請が認められ、環境の審査に進んだ。許可の時期は未定",
+   "source_name": "gCaptain",
+   "source": "https://gcaptain.com/the-metals-company-says-deep-sea-mining-bid-clears-noaa-certification/",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "qr-budget27",
+   "industry": "quantum",
+   "companies": [
+    "6330",
+    "6269",
+    "1885",
+    "7746"
+   ],
+   "kind": "policy",
+   "title": "2027年度の予算案を閣議決定（量子とレアアースの予算も決まる）",
+   "short": "2027年度の予算案",
+   "note": "政府は南鳥島の開発に、2027年度からの5年間で約3,000億円を投じる方向と報じられています。",
+   "date": "2026-12-25",
+   "tz": "Asia/Tokyo",
+   "source_name": "共同通信（OANDA）",
+   "source": "https://www.oanda.jp/lab-education/market_news/kn_2026122301000368/",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "qr-dfars",
+   "industry": "quantum",
+   "companies": [
+    "MP",
+    "USAR",
+    "UUUU",
+    "NEO.TO",
+    "ALOY"
+   ],
+   "kind": "policy",
+   "title": "米軍の装備で、中国などで採れたレアアースの磁石が使えなくなる",
+   "short": "米軍の磁石の新しい決まり",
+   "note": "これまでは溶かす工程からが対象でした。1月1日からは、鉱山で掘る段階までさかのぼります。",
+   "date": "2027-01-01",
+   "tz": "America/New_York",
+   "time": "00:00",
+   "source_name": "米国の調達規則（DFARS）",
+   "source": "https://acquisition.gov/dfars/252.225-7052-restriction-acquisition-certain-magnets-tantalum-and-tungsten.",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "qr-match",
+   "industry": "quantum",
+   "companies": [
+    "MP",
+    "LYC.AX",
+    "USAR",
+    "600111.SS"
+   ],
+   "kind": "policy",
+   "title": "米国の半導体の輸出規制の法案、大統領が判断する期限",
+   "short": "輸出規制の法案の期限",
+   "note": "中国は、成立したらレアアースの輸出を広く止めることを検討していると報じられています。数え方により2日になります。",
+   "date": "2027-01-01",
+   "tz": "America/New_York",
+   "source_name": "Admiral Markets",
+   "source": "https://admiralmarkets.com/analytics/traders-blog/will-trump-sign-chip-export-bill",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "qr-cn0110",
+   "industry": "quantum",
+   "companies": [
+    "MP",
+    "LYC.AX",
+    "600111.SS",
+    "300748.SZ",
+    "4063",
+    "6762"
+   ],
+   "kind": "policy",
+   "title": "中国、レアアースの追加の輸出規制を止めている期間が終わる",
+   "short": "中国の輸出規制の期限",
+   "note": "2025年10月に決めた、外国で作った製品にも及ぶ広い規制です。米国の政府が12月23日、期限を1月10日から半年延ばすと発表しました。",
+   "date": "2027-07-10",
+   "tz": "Asia/Shanghai",
+   "source_name": "ABCニュース（AP通信）",
+   "source": "https://abcnews.com/US/wireStory/trump-administration-us-china-agreed-extend-trade-truce-139154848",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "qr-cn0127",
+   "industry": "quantum",
+   "companies": [
+    "3036"
+   ],
+   "kind": "policy",
+   "title": "中国、ガリウムなどの対米禁輸を止めている期間が終わる",
+   "short": "ガリウムなどの期限",
+   "note": "ガリウム、ゲルマニウム、アンチモンは、半導体や光の部品の材料です。米中の休戦の延長に、この期限も入るかは確かめられていません。",
+   "date": "2027-01-27",
+   "tz": "Asia/Shanghai",
+   "source_name": "APAエンジニアリング（中国商務省の公告59号）",
+   "source": "https://apaengineering.com/compliance-news/china-rare-earth-export-control-pause-to-10-jan-2027",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "qr-minami",
+   "industry": "quantum",
+   "companies": [
+    "6330",
+    "6269",
+    "1885",
+    "5715",
+    "7746",
+    "9768"
+   ],
+   "kind": "launch",
+   "title": "南鳥島沖で、レアアースの泥の本格的な採鉱試験が始まる",
+   "short": "南鳥島の採鉱試験",
+   "note": "約1か月の予定です。1日350トンを引き上げる力があるかが見どころです。",
+   "approx": "2027年2月から約1か月",
+   "from": "2027-02-01",
+   "to": "2027-03-15",
+   "source_name": "海洋研究開発機構（JAMSTEC）",
+   "source": "https://www.jamstec.go.jp/j/about/press_release/20260724/",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "qr-qubits",
+   "industry": "quantum",
+   "companies": [
+    "QBTS"
+   ],
+   "kind": "event",
+   "title": "Dウェーブの利用者の会議「Qubits 2027」（米フロリダ州）",
+   "short": "Qubits 2027",
+   "note": "新しい機械の計画や、企業が使った例が発表されます。",
+   "date": "2027-02-08",
+   "date_end": "2027-02-09",
+   "tz": "America/New_York",
+   "source_name": "The Quantum Insider",
+   "source": "https://thequantuminsider.com/2026/12/21/d-wave-seven-investor-industry-events-q1-2027/",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "qr-gtc",
+   "industry": "quantum",
+   "companies": [
+    "IONQ",
+    "QNT",
+    "INFQ"
+   ],
+   "kind": "event",
+   "title": "エヌビディアの開発者会議「GTC」（サンノゼ）",
+   "short": "エヌビディアのGTC",
+   "note": "2025年には量子の日が設けられました。量子の会社との提携が出ると、関連株が動くことがあります。",
+   "date": "2027-03-15",
+   "date_end": "2027-03-18",
+   "tz": "America/Los_Angeles",
+   "source_name": "エヌビディア",
+   "source": "https://www.nvidia.com/gtc/home.html",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "qr-fuji1000",
+   "industry": "quantum",
+   "companies": [
+    "6702"
+   ],
+   "kind": "launch",
+   "title": "富士通と理化学研究所、1,000量子ビット級の機械を公開する目標",
+   "short": "富士通の1,000量子ビット",
+   "note": "いまの256量子ビットの約4倍の大きさです。両者は2026年度中の公開を目指しています。",
+   "approx": "2027年3月まで（目標）",
+   "from": "2027-01-04",
+   "to": "2027-03-31",
+   "source_name": "電波新聞",
+   "source": "https://dempa-digital.com/article/723950",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "qr-namibia",
+   "industry": "quantum",
+   "companies": [
+    "8015"
+   ],
+   "kind": "deal",
+   "title": "豊田通商、ナミビアのレアアース鉱山の事業化を判断する時期",
+   "short": "ナミビアの鉱山の判断",
+   "note": "磁石を熱に強くする重レアアースの鉱山です。国の機関JOGMECも出資しています。",
+   "approx": "2027年3月まで",
+   "from": "2027-01-04",
+   "to": "2027-03-31",
+   "source_name": "豊田通商",
+   "source": "https://www.toyota-tsusho.com/press/detail/260730_006883.html",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "qr-vac",
+   "industry": "quantum",
+   "companies": [
+    "UUUU"
+   ],
+   "kind": "deal",
+   "title": "エナジー・フューエルズ、ドイツの磁石大手VACの買収が終わる見込み",
+   "short": "VACの買収",
+   "note": "約19億ドルの買収です。鉱山から磁石までを1社でそろえる狙いです。",
+   "approx": "2027年の早い時期",
+   "from": "2027-01-04",
+   "to": "2027-04-30",
+   "source_name": "Insider Monkey",
+   "source": "https://www.insidermonkey.com/news/8-best-rare-earth-stocks-to-buy-for-2027-1874702/?singlepage=1",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "qr-helios",
+   "industry": "quantum",
+   "companies": [
+    "QNT"
+   ],
+   "kind": "launch",
+   "title": "クオンティニュアム、シンガポールで量子コンピュータを動かし始める予定",
+   "short": "シンガポールの新しい機械",
+   "note": "主力の「ヘリオス」です。海外の売上が増えるかが見どころです。",
+   "approx": "2027年春",
+   "from": "2027-03-01",
+   "to": "2027-05-31",
+   "source_name": "Quantum Computing Report",
+   "source": "https://quantumcomputingreport.com/quantinuum-reports-q3-2026-results-revenue-soars-233-to-9-1m-full-year-outlook-raised-and-back-to-back-logical-fidelity-records/",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "qr-q2b",
+   "industry": "quantum",
+   "companies": [],
+   "kind": "event",
+   "title": "量子の実用化の会議「Q2B Tokyo」（東京）",
+   "short": "Q2B Tokyo",
+   "note": "国内外の量子の会社と、使う側の企業が集まります。",
+   "date": "2027-06-01",
+   "date_end": "2027-06-02",
+   "tz": "Asia/Tokyo",
+   "source_name": "Quantum Computing Report",
+   "source": "https://quantumcomputingreport.com/conferences/",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "qr-tmcstart",
+   "industry": "quantum",
+   "companies": [
+    "TMC",
+    "5541"
+   ],
+   "kind": "launch",
+   "title": "ザ・メタルズ・カンパニー、海底から石を採る設備を動かし始める目標",
+   "short": "深海の採掘の設備",
+   "note": "許可が出ることが前提です。環境への影響を心配する声も多くあります。",
+   "approx": "2027年10〜12月（目標）",
+   "from": "2027-10-01",
+   "to": "2027-12-31",
+   "source_name": "gCaptain",
+   "source": "https://gcaptain.com/the-metals-company-says-deep-sea-mining-bid-clears-noaa-certification/",
+   "checked": "2026-12-24"
   }
  ]
 }

@@ -110,7 +110,7 @@ def test_every_company_in_every_industry_has_an_automatic_way():
     none = [c["id"] for c in companies if c.get("manual") and not yahoo.usable(c)]
     # 上場したばかり、または Yahoo の日付が発表日と違う会社（韓国の会社は報告書の提出日になる）。
     # 週2回の定期タスクが会社の発表で確かめる
-    assert len([i for i in none if not i.endswith((".KS", ".KQ"))]) <= 10, none
+    assert len([i for i in none if not i.endswith((".KS", ".KQ"))]) <= 12, none
 
 
 def test_todo_lists_only_companies_that_need_a_person():
