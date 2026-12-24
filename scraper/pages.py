@@ -29,7 +29,7 @@ BRAND = "ひとくち決算カレンダー"
 YOUTUBE = "https://www.youtube.com/@hitokuchi_kessan"
 ANALYSIS = DOCS / "data" / "analysis.json"   # 決算の解説（毎週月曜に更新。scraper/analysis.py が作る）
 MORE = DOCS / "data" / "analysis_more.json"   # 半導体以外の業種の決算の解説 {業種: {updated, items, sources}}。形は analysis.json と同じ
-ASSET_V = "20261224z3"   # style.css を変えたら上げる（ブラウザの古いキャッシュを使わせないため。docs/index.html も同じ値に）
+ASSET_V = "20261224j3"   # style.css を変えたら上げる（ブラウザの古いキャッシュを使わせないため。docs/index.html も同じ値に）
 # AdSense のコード。全ページの head に入れる（docs/index.html は手書きで同じもの、docs/ads.txt も同じIDに）。
 # my.html だけは入れない。共有リンク（my.html#c=7203,NVDA）に会社のコードが入り、外部に送らないと決めているため
 ADSENSE = '<script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-8999542425749563" crossorigin="anonymous"></script>'
@@ -327,9 +327,8 @@ def page_shell(title: str, description: str, canonical: str, body: str, depth: s
         </div>
       </nav>
       <form class="search" id="search" role="search">
-        <input type="search" id="search-input" list="company-names" placeholder="会社名・コードで探す…" aria-label="会社を探す" autocomplete="off">
-        <datalist id="company-names"></datalist>
-        <span class="search-msg" id="search-msg" role="status"></span>
+        <input type="search" id="search-input" placeholder="会社名・コードで探す…" aria-label="会社を探す" autocomplete="off">
+        <div class="search-panel" id="search-panel" hidden></div>
       </form>
     </div>{switch}
   </header>
@@ -1101,12 +1100,24 @@ def calendar_ics(data: dict, today: date, label: str = "AI半導体・データ�
     return "\r\n".join(lines) + "\r\n"
 
 
+def search_file(data: dict, docs: Path) -> None:
+    """上の帯の検索（docs/site.js）が読む会社の一覧。会社は [コード, 社名, 英語名, 読み, 載る業種の番号]。"""
+    from scraper.kana import reading, readings
+    table, ids = readings(), list(INDUSTRY_NAV)
+    companies = [[c["id"], c["name"], c.get("name_en") or "", reading(c, table),
+                  [ids.index(i) for i in dict.fromkeys([c.get("industry", "chip"), *(c.get("also") or {})])]] for c in data["companies"]]
+    out = {"industries": [{"id": i, "name": n["name"], "home": n["home"] or "./"} for i, n in INDUSTRY_NAV.items()], "companies": companies}
+    (docs / "data").mkdir(exist_ok=True)
+    (docs / "data" / "search.json").write_text(json.dumps(out, ensure_ascii=False, separators=(",", ":")) + "\n", encoding="utf-8")
+
+
 def my_files(data: dict, by_company: dict[str, list[dict]], today: date, docs: Path, results: dict, plans: list[dict]) -> None:
     """マイ銘柄のページ（docs/my.js）が読む軽いデータと、会社ごとに購読できる予定表（docs/ics/<コード>.ics）。
 
     サーバーがないので「選んだ会社だけの予定表」は作れない。代わりに1社1つの予定表を置き、入れたい会社の分だけ購読してもらう。
     """
     names = {i["id"]: i["name"] for i in data.get("industries") or []}
+    search_file(data, docs)
     folder = docs / "ics"
     folder.mkdir(parents=True, exist_ok=True)
     of_company: dict[str, list[dict]] = {}

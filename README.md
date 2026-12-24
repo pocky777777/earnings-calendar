@@ -50,6 +50,7 @@ GitHub Actions（毎晩 21:17 JST）
 - 1日に入りきらない会社は、★ → よく検索される主な会社（`scraper/kessan.py` の `FAMOUS`。`docs/data/famous.json` に書き出す）→ けん引役の順に先に出します。
 - 決算の解説とニュースは、スマホの幅（640px以下）だけたたみます。解説は `data-fold` を付けた部分を `docs/site.js` が、ニュースは1日5本を超えた分を `docs/news.js` がたたみます。
 - 業種の切り替えには、業種の印（`docs/img/icon/<業種のid>.svg`）を名前の左に小さく付けます。「探す」には虫めがねを付けます。
+- 検索は、押すと全社が社名の読みの50音順に並び、業種で絞り込めます。読みは `scraper/kana.py` が作り、漢字や、つづり通りに読まない英字の社名は `name_kana.json` に書きます（会社を足すときに書き忘れると `tests/test_kana.py` が知らせます）。
 - 業種の並びの右端の「全業種」を押すと、全部の業種が一覧で開きます。一覧の「固定」を押した業種は、どのページでも並びの先頭に出ます（`docs/industries.js`。保存はブラウザの中だけ）。固定があるときは、いま見ている業種をそのすぐ後ろに置きます。
 - 注目銘柄の「明日・1週間・半年・長期」は上に付いてくる切り替えで、いま見ている所に色が付きます（`docs/site.js` の `data-spy`）。
 - 書体は Zen Kaku Gothic New（Google Fonts）。
@@ -260,6 +261,7 @@ XやLINEにリンクを貼ったときに出る画像は `scraper/og.py` が作�
 | 場所 | 書くもの |
 |---|---|
 | `companies.json` | `industries` に業種、会社ごとに `industry` と `category`。両方の業種に載せる会社は `also` |
+| `name_kana.json` | 漢字などの社名の読み（カタカナ。検索の50音順に使う） |
 | `news_config.json` | `company_aliases`（全社） |
 | `scraper/pages.py` | `INDUSTRY_NAV`、`INDUSTRY_PAGE`、`CAT_DESC`、`index_page` の紹介文 |
 | `docs/index.html`・`docs/app.js` | 業種の切り替え、`STAGES`、`CAT_INFO` |

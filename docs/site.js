@@ -16,7 +16,6 @@
       const open = button.getAttribute("aria-expanded") !== "true";
       closeAll();
       set(button, panel, open);
-      if (open) panel.querySelector("input")?.focus();
     });
   }
   document.addEventListener("click", (e) => {
@@ -87,34 +86,153 @@
   window.addEventListener("hashchange", showHash);
 
   // ---------- 会社の検索 ----------
-  // 全業種の会社から探す。一覧は、検索の欄に触れたときに初めて読む
+  // 全業種の会社を社名の読みの50音順に並べ、業種で絞り込める。データは data/search.json（scraper/pages.py が作る）で、初めて開いたときに読む
   const form = $("search");
   if (!form) return;
   const input = $("search-input");
-  const msg = $("search-msg");
-  const plain = (s) => s.toLowerCase().replace(/[（）()\s]/g, "");
-  let companies = null;
-  const load = () => (companies ||= fetch(new URL("data/my.json", base), { cache: "no-cache" })
-    .then((r) => { if (!r.ok) throw new Error(r.status); return r.json(); })
-    .then((d) => {
-      $("company-names").replaceChildren(...d.companies.map((c) => new Option("", `${c.name}（${c.id}）`)));
-      return d.companies;
-    })
-    .catch(() => { companies = null; return null; }));
-  input.addEventListener("focus", load);
-  input.addEventListener("input", () => { msg.textContent = ""; });
-  const find = async () => {
-    const q = plain(input.value);
-    if (!q) return;
-    const list = await load();
-    if (!list) { msg.textContent = "会社の一覧を読み込めませんでした。もう一度お試しください。"; return; }
-    const hit = list.find((c) => plain(c.name + c.id) === q)
-      || list.find((c) => plain(c.id) === q || plain(c.name) === q)
-      || list.find((c) => [c.name, c.id, c.en || ""].some((x) => plain(x).includes(q)));
-    if (hit) location.href = new URL(`c/${encodeURIComponent(hit.id)}.html`, base);
-    else msg.textContent = "見つかりませんでした。別の名前かコードで探してください。";
+  const box = $("search-panel");
+  const el = (tag, cls, text) => {
+    const n = document.createElement(tag);
+    if (cls) n.className = cls;
+    if (text != null) n.textContent = text;
+    return n;
   };
-  form.addEventListener("submit", (e) => { e.preventDefault(); find(); });
-  // 候補を選んだら、そのまま会社のページへ
-  input.addEventListener("change", () => { if (/（.+）$/.test(input.value)) find(); });
+  // ひらがな・カタカナ、全角・半角、大文字・小文字、「ニッポン」と「ニホン」の違いを無くして比べる
+  const plain = (s) => s.normalize("NFKC").toLowerCase().replace(/[ぁ-ゖ]/g, (c) => String.fromCharCode(c.charCodeAt(0) + 0x60))
+    .replace(/[()\s・.\-]/g, "").replace(/ニッポン/g, "ニホン");
+  const SMALL = "ァィゥェォッャュョヮ", LARGE = "アイウエオツヤユヨワ";
+  const ROWS = ["アイウエオ", "カキクケコ", "サシスセソ", "タチツテト", "ナニヌネノ", "ハヒフヘホ", "マミムメモ", "ヤユヨ", "ラリルレロ", "ワヲン"];
+  const hira = (c) => String.fromCharCode(c.charCodeAt(0) - 0x60);
+  // 見出しの字（濁点と小さい字は元の字に入れる。ガ→カ、ヴ→ウ）
+  const headOf = (kana) => {
+    const c = (kana[0] || "").normalize("NFD")[0] || "";
+    return LARGE[SMALL.indexOf(c)] || c;
+  };
+
+  let view = null;   // 読み込みが済んだら { show }
+  let loading = null;
+  const build = (d) => {
+    const order = new Intl.Collator("ja");
+    const rows = d.companies.map(([id, name, en, kana, inds]) => {
+      const li = el("li");
+      const a = el("a");
+      a.href = new URL(`c/${encodeURIComponent(id)}.html`, base);
+      const label = el("span", "sr-name", name);
+      if (/^[A-Za-z]/.test(name)) label.append(el("small", "", kana));   // 英字の社名は、並んでいる場所が分かるよう読みを添える
+      a.append(label, el("span", "sr-code", id));
+      li.append(a);
+      return { li, id: plain(id), name: plain(name), kana: plain(kana), en: plain(en), sort: kana, head: headOf(kana), inds: inds.map((i) => d.industries[i].id) };
+    }).sort((a, b) => order.compare(a.sort, b.sort));
+
+    const select = el("select");
+    select.setAttribute("aria-label", "業種で絞り込む");
+    select.append(new Option(`すべての業種（${rows.length}社）`, ""), ...d.industries.map((i) =>
+      new Option(`${i.name}（${rows.filter((r) => r.inds.includes(i.id)).length}社）`, i.id)));
+    const go = el("a", "sr-go");
+    const jump = el("div", "sr-jump");
+    jump.setAttribute("role", "group");
+    jump.setAttribute("aria-label", "50音で移動");
+    const list = el("div", "sr-list");
+    const none = el("p", "sr-none");
+    none.setAttribute("role", "status");
+    const all = el("button", "btn", "すべての業種から探す");
+    all.type = "button";
+
+    const jumps = ROWS.map((row) => {
+      const b = el("button", "", hira(row[0]));
+      b.type = "button";
+      b.setAttribute("aria-label", `${hira(row[0])}行へ`);
+      b.addEventListener("click", () => {
+        const h = [...list.querySelectorAll("h3")].find((x) => row.includes(x.dataset.head));
+        if (h) list.scrollTop = h.nextElementSibling.offsetTop - h.offsetHeight;
+      });
+      jump.append(b);
+      return [row, b];
+    });
+
+    // 打った言葉に近い順: コードか名前がぴったり → 先頭が同じ → 途中に含む
+    const rank = (r, q) => {
+      const keys = [r.id, r.name, r.kana, r.en];
+      return keys.includes(q) ? 0 : keys.some((k) => k.startsWith(q)) ? 1 : keys.some((k) => k.includes(q)) ? 2 : 9;
+    };
+    const show = () => {
+      const q = plain(input.value);
+      const ind = d.industries.find((i) => i.id === select.value);
+      const inside = ind ? rows.filter((r) => r.inds.includes(ind.id)) : rows;
+      const hit = q ? inside.map((r) => [rank(r, q), r]).filter(([n]) => n < 9).sort((a, b) => a[0] - b[0]).map(([, r]) => r) : inside;
+      go.hidden = !ind;
+      if (ind) {
+        go.href = new URL(ind.home, base);
+        go.textContent = `${ind.name}の決算カレンダーを開く`;
+      }
+      jump.hidden = Boolean(q);
+      const parts = [];
+      if (q) {
+        const ul = el("ul");
+        ul.append(...hit.map((r) => r.li));
+        parts.push(ul);
+      } else {
+        const groups = new Map();
+        for (const r of hit) groups.has(r.head) ? groups.get(r.head).push(r.li) : groups.set(r.head, [r.li]);
+        for (const [head, lis] of groups) {
+          const h = el("h3", "", hira(head));
+          h.dataset.head = head;
+          const ul = el("ul");
+          ul.append(...lis);
+          parts.push(h, ul);
+        }
+        for (const [row, b] of jumps) b.disabled = ![...groups.keys()].some((k) => row.includes(k));
+      }
+      list.replaceChildren(...parts);
+      list.scrollTop = 0;
+      list.hidden = !hit.length;
+      none.textContent = hit.length ? "" : ind ? `「${ind.name}」には見つかりませんでした。` : "見つかりませんでした。別の名前かコードで探してください。";
+      none.hidden = Boolean(hit.length);
+      all.hidden = Boolean(hit.length) || !ind;
+    };
+    select.addEventListener("change", show);
+    all.addEventListener("click", () => { select.value = ""; show(); input.focus(); });
+    box.replaceChildren(select, go, jump, none, all, list);
+    show();
+    return { show };
+  };
+  const load = () => {
+    if (view || loading) return loading;
+    box.replaceChildren(el("p", "sr-none", "会社の一覧を読み込んでいます…"));
+    return (loading = fetch(new URL("data/search.json", base), { cache: "no-cache" })
+      .then((r) => { if (!r.ok) throw new Error(r.status); return r.json(); })
+      .then((d) => { view = build(d); })
+      .catch(() => { box.replaceChildren(el("p", "sr-none", "会社の一覧を読み込めませんでした。もう一度お試しください。")); })
+      .finally(() => { loading = null; }));
+  };
+  const openSearch = (on) => {
+    box.hidden = !on;
+    if (on) load();
+  };
+  input.addEventListener("focus", () => openSearch(true));
+  input.addEventListener("input", () => { openSearch(true); view?.show(); });
+  document.addEventListener("click", (e) => { if (!form.contains(e.target) && !e.target.closest(".find-btn")) openSearch(false); });
+  document.addEventListener("focusin", (e) => { if (!form.contains(e.target) && !e.target.closest(".find-btn")) openSearch(false); });
+  document.querySelector(".find-btn")?.addEventListener("click", (e) => openSearch(e.currentTarget.getAttribute("aria-expanded") === "true"));
+  form.addEventListener("submit", async (e) => {
+    e.preventDefault();
+    if (!input.value.trim()) return;
+    openSearch(true);
+    await load();
+    view?.show();
+    box.querySelector(".sr-list a")?.click();
+  });
+  form.addEventListener("keydown", (e) => {
+    if (e.key === "Escape" && !box.hidden) {   // 1回目は一覧だけを閉じる
+      openSearch(false);
+      return;
+    }
+    if (e.key !== "ArrowDown" && e.key !== "ArrowUp" || e.target.tagName === "SELECT" || e.isComposing) return;
+    const links = [...box.querySelectorAll(".sr-list a")];
+    const at = links.indexOf(e.target);
+    if (at < 0 && e.target !== input) return;
+    e.preventDefault();
+    const next = at + (e.key === "ArrowDown" ? 1 : -1);
+    next < 0 ? input.focus() : links[next]?.focus();
+  });
 })();

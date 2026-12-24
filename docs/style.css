@@ -51,7 +51,22 @@ h2 { font-size: 18px; margin: 0; }
 .search { position: relative; flex: 0 1 300px; }
 .search input { width: 100%; height: 44px; padding: 0 14px 0 42px; font: inherit; font-size: 16px; color: inherit; background: var(--surface) var(--find) 12px 50% / 20px no-repeat; border: 1px solid #8a94a8; border-radius: 4px; }
 .search input::placeholder { color: var(--muted); opacity: 1; }
-.search-msg:not(:empty) { position: absolute; z-index: 20; top: 100%; left: 0; right: 0; margin-top: 4px; padding: 8px 12px; font-size: 14px; background: var(--surface); border: 1px solid var(--line); border-radius: 4px; }
+.search-panel { position: absolute; z-index: 20; top: 100%; right: 0; width: 440px; margin-top: 6px; padding: 12px; background: var(--surface); border: 1px solid var(--navy); border-radius: 6px; box-shadow: 0 10px 28px rgba(20, 32, 58, .16); }
+.search-panel select { display: block; width: 100%; height: 44px; padding: 0 10px; font: inherit; font-size: 16px; color: inherit; background: var(--surface); border: 1px solid #8a94a8; border-radius: 4px; }
+.sr-go { display: flex; align-items: center; min-height: 44px; font-weight: 700; color: var(--navy); text-underline-offset: 4px; }
+.sr-jump { display: grid; grid-template-columns: repeat(10, 1fr); margin-top: 4px; }
+.sr-jump button { min-height: 44px; padding: 0; border: 0; background: none; color: var(--navy); font-weight: 700; }
+.sr-jump button:hover:enabled { background: var(--sub); }
+.sr-jump button:disabled { color: #a3adbb; font-weight: 400; cursor: default; }
+.sr-list { position: relative; max-height: min(420px, 55vh); overflow-y: auto; overscroll-behavior: contain; margin-top: 4px; border-top: 1px solid var(--line); }
+.sr-list h3 { position: sticky; top: 0; margin: 0; padding: 2px 8px; font-size: 14px; color: var(--navy); background: var(--sub); }
+.sr-list ul { list-style: none; margin: 0; padding: 0; }
+.sr-list a { display: flex; align-items: center; justify-content: space-between; gap: 12px; min-height: 44px; padding: 4px 8px; color: var(--ink); line-height: 1.4; text-decoration: none; border-bottom: 1px solid var(--line-2); }
+.sr-list a:hover { background: var(--sub); }
+.sr-list a:focus-visible, .sr-jump button:focus-visible { outline-offset: -3px; }
+.sr-name small { display: block; font-size: 13px; color: var(--muted); }
+.sr-code { flex: none; font-size: 13px; color: var(--muted); }
+.sr-none { margin: 10px 0; font-size: 14px; }
 
 /* 業種の切り替え。いま大きく動いている業種には、movers.js が市場平均との差を付ける */
 .ind-row { display: flex; }
@@ -493,6 +508,8 @@ dialog dd { margin: 0; }
   .head-btns [aria-expanded="true"] { font-weight: 700; text-decoration: underline; text-underline-offset: 6px; }
   .tabs, .search { display: none; flex: 1 0 100%; }
   .search.open { display: block; padding: 4px 0 8px; }
+  .search-panel { position: static; width: auto; margin-top: 8px; padding: 0; border: 0; box-shadow: none; }
+  .sr-list { max-height: 50vh; }
   .tabs.open { display: grid; grid-template-columns: 1fr 1fr; gap: 0 16px; padding: 4px 0 8px; }
   .tabs a { border-top: 1px solid var(--line); }
   .more-btn { display: none; }
