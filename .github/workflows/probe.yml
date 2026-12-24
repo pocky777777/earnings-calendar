@@ -1,5 +1,5 @@
-name: probe-trade3
-on: { push: { branches: [probe-trade3], paths: ["probe/*.py"] } }
+name: probe-trade4
+on: { push: { branches: [probe-trade4], paths: ["probe/*.py"] } }
 permissions: { contents: write }
 jobs:
   p:
