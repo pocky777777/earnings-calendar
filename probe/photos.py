@@ -1,11 +1,11 @@
 import json, time, io, requests, os
 from PIL import Image
 UA={'User-Agent':'earnings-calendar-bot/0.2 (+https://github.com/pocky777777/earnings-calendar)'}
-Q=['padlock macro','combination lock dial','padlock on fence','laptop keyboard dark','computer keyboard backlit','ethernet cables switch','server room','network operations center','security camera wall','fingerprint','key lock door macro','binary code screen','source code screen','router antenna','cyber security operations','vault door bank','enigma machine rotor','smart card chip','surveillance cameras','hacker keyboard']
-os.makedirs('probe/ph',exist_ok=True); out=[]; seen=set()
+Q=['padlock door','padlock gate','key in lock','keyhole','Enigma machine','cipher machine','patch panel cables','ethernet cable','network rack','server rack cables','fingerprint scanner','door keypad','security token','computer code screen','USB flash drive','circuit board macro','network switch lights','satellite dish night','bank vault','surveillance camera pole']
+os.makedirs('probe/ph2',exist_ok=True); out=[]; seen=set()
 for q in Q:
     try:
-        r=requests.get('https://commons.wikimedia.org/w/api.php',params={'action':'query','format':'json','generator':'search','gsrsearch':f'{q} filetype:bitmap haslicense:unrestricted','gsrnamespace':6,'gsrlimit':8,'prop':'imageinfo','iiprop':'url|extmetadata|size','iiurlwidth':640},headers=UA,timeout=30).json()
+        r=requests.get('https://commons.wikimedia.org/w/api.php',params={'action':'query','format':'json','generator':'search','gsrsearch':f'{q} filetype:bitmap ','gsrnamespace':6,'gsrlimit':8,'prop':'imageinfo','iiprop':'url|extmetadata|size','iiurlwidth':640},headers=UA,timeout=30).json()
     except Exception as e: print(q,e); continue
     k=0
     for p in (r.get('query') or {}).get('pages',{}).values():
@@ -18,8 +18,8 @@ for q in Q:
         w,h=im.size; t=1.5
         if w/h>t: x=(w-h*t)/2; im=im.crop((int(x),0,int(w-x),h))
         else: y=(h-w/t)/2; im=im.crop((0,int(y),w,int(h-y)))
-        im=im.resize((288,192),Image.LANCZOS); im.save(f'probe/ph/{len(out)}.webp',quality=80); k+=1
+        im=im.resize((288,192),Image.LANCZOS); im.save(f'probe/ph2/{len(out)}.webp',quality=80); k+=1
         out.append({'q':q,'title':p['title'],'license':lic,'author':m.get('Artist',{}).get('value','')[:300],'source':i['descriptionurl']})
 sheet=Image.new('RGB',(288*8,192*((len(out)+7)//8)))
-for n in range(len(out)): sheet.paste(Image.open(f'probe/ph/{n}.webp'),(n%8*288,n//8*192))
-sheet.save('probe/sheet.jpg',quality=80); json.dump(out,open('probe/photos.json','w'),ensure_ascii=False,indent=1)
+for n in range(len(out)): sheet.paste(Image.open(f'probe/ph2/{n}.webp'),(n%8*288,n//8*192))
+sheet.save('probe/sheet2.jpg',quality=80); json.dump(out,open('probe/ph2otos.json','w'),ensure_ascii=False,indent=1)
