@@ -1,4 +1,5 @@
 """自動では決算日が決まらない会社を並べる。週2回の定期タスクが、会社の発表で確かめる相手を決めるために使う。
+予想の日が近い会社は、毎週の点検（audit.py）がまとめて確かめるので、ここには社数だけを出す。
 
 使い方: python -m scraper.todo
 """
@@ -40,6 +41,8 @@ def todo(companies: list[dict], data: dict, today: date) -> dict[str, list[str]]
 if __name__ == "__main__":
     found = todo(json.loads(CONFIG.read_text(encoding="utf-8"))["companies"],
                  json.loads(DATA.read_text(encoding="utf-8")), datetime.now(JST).date())
+    near = found.pop("予想の日が近いのに未確定")
+    print(f"（予想の日が近いのに未確定の{len(near)}社は、毎週土曜の点検で確かめるので、ここでは調べない）")
     for title, rows in found.items():
         print(f"## {title}（{len(rows)}社）")
         print("\n".join(f"- {r}" for r in rows) or "- なし")
