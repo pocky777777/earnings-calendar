@@ -16,7 +16,8 @@ from scraper import matome, pages as p
 FIRST = (2026, 10)   # これより前の月は作らない
 AHEAD = 3            # 何か月先まで作るか
 SPARE_DAYS = 2       # 「今日」「明日」のページに、更新が遅れたときのため何日先の分まで入れておくか
-FILTER_FROM = 6      # 「今日」「明日」の会社がこれ以上のとき、業種での絞り込みを出す
+GROUP_FROM = 10      # 「今日」「明日」の会社がこれ以上のとき、業種ごとに分けて、業種を選ぶ欄を出す
+GROUP_TOP = 3        # そのとき、業種ごとにはじめから見せる会社の数
 MIN_EVENTS = 10      # 予定がこれより少ない先の月は、まだ作らない（中身の薄いページを増やさない）
 
 # 「主な会社」に先に出す、よく検索される会社。並びは出す優先順
@@ -191,7 +192,7 @@ def day_switch(b: Book, d: date, word: str) -> str:
     return f'<nav class="day-switch" aria-label="今日と明日の切り替え">{"".join(out)}</nav>'
 
 
-def day_row(b: Book, e: dict) -> str:
+def day_row(b: Book, e: dict, rest: bool = False) -> str:
     """「今日」「明日」の一覧の1社。左に時刻、右に結果か前回の成績。"""
     c, r = b.comp[e["company"]], b.result(e)
     t = (e.get("jst") or "")[11:16]
@@ -209,24 +210,34 @@ def day_row(b: Book, e: dict) -> str:
         sub = matome.sentence(m) + (f" {m['comment']}" if m.get("comment") else "")
         src = matome.source_link(m)
         mark = mark if e["status"] == "done" else '<span class="badge b-done">発表済み</span>'
-    inds = " ".join([c.get("industry", "chip"), *(c.get("also") or {})])
-    return (f'<li data-inds="{p.esc(inds)}"><span class="dr-time">{when}</span>'
+    return (f'<li{" class=" + chr(34) + "rest" + chr(34) if rest else ""}><span class="dr-time">{when}</span>'
             f'<span class="dr-main"><a href="../c/{p.esc(c["id"])}.html">{p.esc(c["name"])}</a>'
             f'<span class="muted small">{p.esc(c["id"])}・{p.MARKET_SHORT.get(c["market"], "")}・{p.esc(c["category"])}</span>'
             + (f'<span class="small">{p.esc(sub)}</span>' if sub else "") + f"{src}</span>{mark}</li>")
 
 
-def day_filter(b: Book, evs: list[dict]) -> str:
-    """業種での絞り込み。会社が少ない日は出さない。"""
-    if len(evs) < FILTER_FROM:
-        return ""
-    n: dict[str, int] = {}
+def day_groups(b: Book, evs: list[dict]) -> str:
+    """会社が多い日の一覧。業種ごとに分け、はじめは主な会社だけを見せる。上の欄で選ぶと、その業種の全社だけになる。
+    複数の業種に載る会社はどちらにも出す（業種を選んだときの社数と合わせるため）。"""
+    of: dict[str, list[dict]] = {}
     for e in evs:
         c = b.comp[e["company"]]
         for i in {c.get("industry", "chip"), *(c.get("also") or {})}:
-            n[i] = n.get(i, 0) + 1
-    opts = "".join(f'<option value="{i}">{p.INDUSTRY_NAV[i]["name"]}（{n[i]}社）</option>' for i in p.INDUSTRY_NAV if i in n)
-    return f'<label class="day-filter">業種で絞り込む<select data-day-filter><option value="">すべての業種（{len(evs)}社）</option>{opts}</select></label>'
+            of.setdefault(i, []).append(e)
+    opts, out = [], []
+    for i, nav in p.INDUSTRY_NAV.items():
+        if not (xs := of.get(i)):
+            continue
+        opts.append(f'<option value="{i}">{nav["name"]}（{len(xs)}社）</option>')
+        best = sorted(xs, key=lambda e: (b.rank.get(e["company"], len(FAMOUS)), e["status"] == "estimated"))[:GROUP_TOP if len(xs) > GROUP_TOP + 1 else len(xs)]
+        rows = "".join(day_row(b, e, rest=e not in best) for e in xs)   # 時刻の順のまま、主な会社のほかを畳んでおく
+        rest = len(xs) - len(best)
+        more = f'<button type="button" class="day-more" data-day-more>ほか{rest}社を見る</button>' if rest else ""
+        out.append(f"""
+      <section class="panel" data-day-ind="{i}"><div class="panel-head"><h2 class="day-ind"><img src="../img/icon/{i}.svg" alt="" width="24" height="24">{nav["name"]}</h2><span class="muted small">{len(xs)}社</span></div>
+        <ul class="day-list{" folded" if rest else ""}">{rows}</ul>{more}</section>""")
+    return (f'<div class="day-filter"><label for="day-ind">業種</label><select id="day-ind" data-day-filter><option value="">すべての業種（{len(evs)}社）</option>{"".join(opts)}</select>'
+            f'<p data-day-none role="status" hidden></p></div>{"".join(out)}')
 
 
 def day_title(d: date, word: str) -> str:
@@ -266,15 +277,19 @@ def day_body(b: Book, d: date, word: str) -> str:
     shown = d if evs else next(iter(ahead), None)
     items = evs or ahead.get(shown, [])
     out = []
-    if len(items) > 15 and len(fam := b.famous(items, 10)) >= 3:
-        out.append(f"""
-      <section class="panel" data-day-main><div class="panel-head"><h2>主な会社</h2></div><ul class="day-list">{"".join(day_row(b, e) for e in fam)}</ul></section>""")
     if items:
         head = f"{word}決算を発表する会社" if evs else f"次の決算発表（{p.md(shown)}・{p.DOW[shown.weekday()]}）"
-        out.append(f"""
+        note = """<p class="note">「未確認」は、発表の時刻を確かめられていない会社です。「例年」の時刻は、いつもの発表時刻から出した目安です。「前回」は前回の1株利益が市場予想を上回ったかどうか、「平均」は過去の決算での値動きの大きさです。「予想」の日付は、前年の同じ時期や Yahoo Finance の予定日から出した目安です。</p>"""
+        if len(items) >= GROUP_FROM:
+            out.append(f"""
+      <h2 class="day-h">{head}<span class="muted small">{len(items)}社</span></h2>
+      {day_groups(b, items)}
+      {note}""")
+        else:
+            out.append(f"""
       <section class="panel"><div class="panel-head"><h2>{head}</h2><span class="muted small">{len(items)}社</span></div>
-        {day_filter(b, items)}<ul class="day-list" data-day-list>{"".join(day_row(b, e) for e in items)}</ul>
-        <p class="note">「未確認」は、発表の時刻を確かめられていない会社です。「例年」の時刻は、いつもの発表時刻から出した目安です。「前回」は前回の1株利益が市場予想を上回ったかどうか、「平均」は過去の決算での値動きの大きさです。「予想」の日付は、前年の同じ時期や Yahoo Finance の予定日から出した目安です。</p></section>""")
+        <ul class="day-list">{"".join(day_row(b, e) for e in items)}</ul>
+        {note}</section>""")
     if this := [x for x in b.plans if x.get("day") == d.isoformat()]:
         out.append(f"""
       <section class="panel"><div class="panel-head"><h2>{word}の、決算以外の予定</h2></div>
@@ -300,6 +315,28 @@ def day_body(b: Book, d: date, word: str) -> str:
 DAY_SCRIPT = """<script>
 (() => {
   const box = document.getElementById("day-box");
+  // 業種ごとの表示。選んだ業種は、今日と明日を行き来しても残す（このタブの中だけ）
+  const KEY = "day-industry";
+  const keep = (v) => { try { v ? sessionStorage.setItem(KEY, v) : sessionStorage.removeItem(KEY); } catch { /* 保存できなくても使える */ } };
+  const kept = () => { try { return JSON.parse(sessionStorage.getItem(KEY) || "null"); } catch { return null; } };
+  const open = (b, on) => { b.previousElementSibling.classList.toggle("folded", !on); b.hidden = on; };
+  const pick = (id) => {
+    for (const s of box.querySelectorAll("[data-day-ind]")) {
+      s.hidden = Boolean(id) && s.dataset.dayInd !== id;
+      const b = s.querySelector("[data-day-more]");
+      if (b) open(b, Boolean(id));
+    }
+  };
+  const restore = () => {
+    const select = box.querySelector("[data-day-filter]"), was = kept();
+    if (!select || !was) return;
+    const has = [...select.options].some((o) => o.value === was.id);
+    select.value = has ? was.id : "";
+    pick(select.value);
+    const none = box.querySelector("[data-day-none]");
+    none.hidden = has;
+    none.textContent = has ? "" : `${was.name}の決算発表はないため、すべての業種を出しています。`;
+  };
   const show = () => {
     const now = new Date(Date.now() + 9 * 3600e3).toISOString().slice(0, 10);
     if (now <= box.dataset.on) return;
@@ -307,13 +344,24 @@ DAY_SCRIPT = """<script>
     box.replaceChildren(t.content.cloneNode(true));
     box.dataset.on = now;
     document.title = t.dataset.title;
+    restore();
   };
-  box.addEventListener("change", (e) => {   // 業種での絞り込み
+  box.addEventListener("change", (e) => {
     if (!e.target.matches("[data-day-filter]")) return;
-    const main = box.querySelector("[data-day-main]");
-    if (main) main.hidden = Boolean(e.target.value);
-    for (const li of box.querySelectorAll("[data-day-list] > li")) li.hidden = Boolean(e.target.value) && !li.dataset.inds.split(" ").includes(e.target.value);
+    const o = e.target.selectedOptions[0];
+    keep(o.value && JSON.stringify({ id: o.value, name: o.text.split("（")[0] }));
+    box.querySelector("[data-day-none]").hidden = true;
+    pick(o.value);
+    const bar = e.target.closest(".day-filter");
+    if (bar.getBoundingClientRect().top <= 1) bar.previousElementSibling.scrollIntoView();   // 下のほうで選び直したら、一覧の始まりへ戻す
   });
+  box.addEventListener("click", (e) => {
+    const b = e.target.closest("[data-day-more]");
+    if (!b) return;
+    open(b, true);
+    b.previousElementSibling.querySelector(".rest a").focus({ preventScroll: true });
+  });
+  restore();
   show();
   document.addEventListener("visibilitychange", show);
   window.addEventListener("pageshow", show);

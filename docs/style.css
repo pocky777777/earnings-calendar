@@ -796,8 +796,19 @@ a.btn-analysis, a.btn-analysis:hover { color: #fff; }
 .day-switch b { font-size: 18px; }
 .day-switch a[aria-current] { background: var(--navy); color: #fff; }
 .day-switch a:focus-visible { outline-offset: -4px; }
-.day-filter { display: flex; flex-wrap: wrap; align-items: center; gap: 6px 12px; padding: 12px 16px; border-bottom: 1px solid var(--line); }
-.day-filter select { flex: 0 1 320px; min-width: 0; height: 44px; padding: 0 10px; font: inherit; font-size: 16px; color: inherit; background: var(--surface); border: 1px solid #8a94a8; border-radius: 4px; }
+/* 会社が多い日: 業種を選ぶ欄は、下へ進んでも上に残す */
+.day-h { display: flex; align-items: baseline; gap: 12px; margin: 0; font-size: 20px; }
+.day-filter { position: sticky; top: 0; z-index: 5; display: flex; flex-wrap: wrap; align-items: center; gap: 6px 12px; padding: 8px 0; background: var(--bg); }
+.day-filter label { font-weight: 700; color: var(--navy); }
+.day-filter select { flex: 0 1 360px; min-width: 0; height: 48px; padding: 0 10px; font: inherit; font-size: 16px; font-weight: 700; color: var(--navy); background: var(--surface); border: 1px solid var(--navy); border-radius: 4px; }
+.day-filter p { flex: 1 0 100%; margin: 0; font-size: 14px; }
+.day-ind { display: flex; align-items: center; gap: 8px; }
+.day-ind img { border-radius: 6px; }
+.day-list.folded .rest { display: none; }
+.day-more { display: block; width: 100%; min-height: 48px; border: 0; background: var(--sub); color: var(--navy); font-weight: 700; }
+.day-more:hover { text-decoration: underline; text-underline-offset: 4px; }
+.day-more:focus-visible { outline-offset: -3px; }
+@media (max-width: 640px) { .day-filter select { flex: 1 1 0; } }
 .day-list { list-style: none; margin: 0; padding: 0; }
 .day-list li { display: grid; grid-template-columns: 64px minmax(0, 1fr) auto; align-items: start; gap: 0 12px; padding: 12px 16px; border-bottom: 1px solid var(--line-2); }
 .dr-time { display: flex; flex-direction: column; line-height: 1.5; }

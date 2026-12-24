@@ -41,6 +41,21 @@ def test_estimated_dates_are_not_stated_as_certain():
     assert "確定している会社はありません。この日ごろと予想しているのは、Bの1社です。" in lead(evs[1:])
 
 
+def test_busy_days_are_grouped_by_industry():
+    """会社が多い日は業種ごとに分け、選ぶ欄の社数と、その業種に出る会社の数が合うこと。"""
+    import re
+    comps = [{"id": f"x{i}", "name": f"X{i}", "market": "JP", "category": "x", "industry": "bio" if i < 8 else "car",
+              **({"also": {"chip": "x"}} if i == 0 else {})} for i in range(12)]
+    evs = [{"company": c["id"], "date": "2027-02-12", "status": "confirmed"} for c in comps]
+    page = lambda n: kessan.day_body(kessan.Book({"companies": comps, "events": evs[:n]}, {}, date(2027, 2, 12), "", []), date(2027, 2, 12), "今日")
+    assert "<select" not in page(kessan.GROUP_FROM - 1)
+    html = page(12)
+    assert "すべての業種（12社）" in html and "ほか5社を見る" in html
+    for i, n in (("chip", 1), ("car", 4), ("bio", 8)):
+        assert re.search(rf'value="{i}">[^<]+（{n}社）', html)
+        assert html.split(f'data-day-ind="{i}"')[1].split("</section>")[0].count("<li") == n
+
+
 def test_month_pages_change_from_plan_to_result(tmp_path, monkeypatch):
     monkeypatch.setattr(kessan, "MIN_EVENTS", 1)
     k = make(tmp_path, date(2026, 11, 24), results={"6857|2026-10-28": {
