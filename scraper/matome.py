@@ -312,7 +312,7 @@ def section(c: dict, items: dict[str, dict]) -> str:
              f'<tbody>{"".join(map(row, d["metrics"]))}</tbody></table>')
     comment = f'<p><b>ひとこと</b>　{p.esc(d["comment"])}</p>' if d.get("comment") else ""
     deep = "".join(f"<h3>{p.esc(h)}</h3><p>{p.esc(t)}</p>" for h, t in d.get("deep", []))
-    src = [["決算短信", d["source"]], *d.get("sources", [])]
+    src = [["決算短信" if ".pdf" in d["source"].lower() else "数字の出典", d["source"]], *d.get("sources", [])]
     links = " ・ ".join(f'<a href="{p.esc(u)}" rel="noopener" target="_blank">{p.esc(n)}</a>' for n, u in src)
     return f"""
       <section class="panel" aria-labelledby="mt-h">
