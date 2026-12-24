@@ -1,17 +1,36 @@
 {
- "updated_at": "2026-12-24T03:17:00Z",
+ "updated_at": "2026-12-24T08:46:52Z",
  "points": [
   {
-   "title": "米JPモルガンとバンク・オブ・アメリカ、2027年の資本の上積みは見送りに",
-   "body": "米国の中央銀行FRBが、大手2行に求める資本の上積みを2027年は増やさないと決めたと、22日に報じられました。2028年1月から新しいルールで必要な額が下がる見込みのため、1年だけ上げるのは無駄が大きいと説明しています。貸し出しや自社株買いに回せるお金が減らずに済みます。",
+   "title": "日銀の植田総裁、AIの動きが利上げを判断する重要な材料に",
+   "body": "日銀の植田総裁は24日、経団連の会合で「AIと日本経済」をテーマに講演しました。世界でAI向けの需要が増えて半導体が値上がりし、物価を押し上げていると説明し、今後の利上げを考えるうえでAIをめぐる動きが重要になると述べました。利上げの時期や幅を決めた発言ではありません。",
+   "companies": [
+    "8306",
+    "8316",
+    "8411"
+   ],
+   "links": [
+    {
+     "source": "NHK",
+     "url": "https://news.web.nhk/newsweb/na/nd-20261224de96851"
+    },
+    {
+     "source": "LIV PLUS",
+     "url": "https://liv-plus.jp/money_news/56481/"
+    }
+   ]
+  },
+  {
+   "title": "米国の物価の伸びが3年ぶりの高さ、1月の利上げ予想は約85%",
+   "body": "米国の11月のコアPCE物価は前の年より3.4%上がり、10月の3.3%から伸びが強まりました。市場では、1月26〜27日の会合で0.25%の利上げがある確率を約85%と見ています。3月も50%を超え、来年の初めに2回続くとの見方が強まっています。",
    "companies": [
     "JPM",
     "BAC"
    ],
    "links": [
     {
-     "source": "Quartz",
-     "url": "https://qz.com/fed-jpmorgan-bank-of-america-capital-surcharges-2027-122226"
+     "source": "ニューズウィーク日本版",
+     "url": "https://www.newsweekjapan.jp/articles/-/344320"
     }
    ]
   },
@@ -27,22 +46,6 @@
     {
      "source": "株のたぐブログ",
      "url": "https://kabu.tagu-blog.com/megabank-stock-fall-boj-rate-hike-1-5-2026-12/"
-    }
-   ]
-  },
-  {
-   "title": "米国の銀行株、12日続けて下げる場面も",
-   "body": "米国の銀行株をまとめたETFは15日まで12営業日続けて下げ、2005〜06年にできてから初めての長さになりました。JPモルガンやゴールドマン・サックスも最近の高値から20%以上安い水準です。利上げのほか、企業の買収や上場の減速、AIへの投資の勢いが弱まったことが理由に挙げられています。",
-   "companies": [
-    "JPM",
-    "BAC",
-    "GS",
-    "MS"
-   ],
-   "links": [
-    {
-     "source": "Kitco（ロイター配信）",
-     "url": "https://www.kitco.com/news/off-the-wire/2026-12-17/us-bank-stocks-endure-worst-rout-decades-pitfalls-multiply"
     }
    ]
   }

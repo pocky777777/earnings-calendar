@@ -1,67 +1,45 @@
 {
- "updated_at": "2026-12-23T21:44:15Z",
+ "updated_at": "2026-12-24T08:46:52Z",
  "points": [
   {
-   "title": "米中、貿易の休戦を来年7月10日まで6か月延長",
-   "body": "米国のベッセント財務長官とグリア通商代表が23日、1月10日に切れる予定だった中国との貿易の休戦を延ばすと発表しました。中国によるレアアースの輸出規制の停止も続きます。半導体の輸出規制法案への報復が心配されていたなかでの発表で、レアアース関連株は上げ幅を縮めました。",
+   "title": "日経平均は418円高の6万615円、半導体株に買い戻し",
+   "body": "24日の日経平均は418円76銭上がり、60,615円39銭で終わりました。前日の米国株の反発に加え、トランプ大統領が半導体の輸出規制法案への拒否権をにおわせたことで、東京エレクトロンやアドバンテストが買われました。一方、キオクシアは下げ、規制の業績への影響を心配する売りも残りました。",
    "companies": [
-    "NVDA"
+    "8035",
+    "6857",
+    "285A"
    ],
    "links": [
     {
-     "source": "MLQ.ai",
-     "url": "https://mlq.ai/news/us-and-china-extend-their-trade-truce-by-six-months-to-july-10/"
-    },
-    {
-     "source": "StockTitan",
-     "url": "https://www.stocktitan.net/articles/stock-market-today-live-december-23-2026"
+     "source": "財経新聞",
+     "url": "https://www.zaikei.co.jp/article/20261224/884266.html"
     }
    ]
   },
   {
-   "title": "米国株は反発、エヌビディアが4.4%上昇",
-   "body": "23日の米国株は、前日に売られた半導体株を中心に買い戻されました。S&P500に連動するETFは0.8%、ナスダック100のETFは1.2%の上昇です。エヌビディアは4.4%上がり、前日の下げをほぼ取り戻しました。半導体株のETFは1.8%高で、前日の4.7%安に比べると戻りは一部です。",
+   "title": "SKハイニックス、AIと半導体のファンドに100億ドルを出資へ",
+   "body": "韓国のSKハイニックスは24日、AIと半導体に投資する外部のファンドを作り、これから1年で100億ドルを現金で分けて出すと届け出ました。AI産業の長い目での成長を取り込むねらいです。金額や期間は、事業の環境しだいで変わることがあります。",
    "companies": [
-    "NVDA"
+    "SKHY"
    ],
    "links": [
     {
-     "source": "StockTitan",
-     "url": "https://www.stocktitan.net/articles/stock-market-today-live-december-23-2026"
+     "source": "The Korea Herald",
+     "url": "https://www.koreaherald.com/article/10979275"
     }
    ]
   },
   {
-   "title": "トランプ大統領、半導体の輸出規制法案は「貿易戦争を招く」と警告",
-   "body": "トランプ大統領は米紙の取材に、議会が可決した法案が大規模な貿易戦争につながるおそれがあると話し、拒否権を使う可能性が出てきました。判断の期限は年末ごろです。法案は両院とも全会一致で通っており、拒否権を覆せる票数がありますが、今の議会の会期は残りわずかです。",
+   "title": "中国、米国の半導体規制に対抗しレアアースの全面禁輸も検討と報道",
+   "body": "ロイターによると、中国政府は米国の半導体規制法案への報復として、レアアースの新しい輸出制限を検討しています。全面的な禁輸のほか、中国産のレアアースを使った外国製の半導体製造装置まで管理を広げる案もあります。実施を決めたかどうかは確認されていません。",
    "companies": [
-    "NVDA",
-    "AMD",
+    "8035",
     "ASML"
    ],
    "links": [
     {
-     "source": "Axios",
-     "url": "https://www.axios.com/2026/12/23/trump-china-chips-veto"
-    },
-    {
-     "source": "Quartz",
-     "url": "https://qz.com/trump-warns-ai-chip-export-bill-trade-war-122326"
-    }
-   ]
-  },
-  {
-   "title": "赤沢経産相、米国の半導体規制に懸念 日本の装置各社にも影響",
-   "body": "赤沢経済産業相が、米国の法案は他国が輸出管理を自分で決める権利を損なうおそれがあると述べました。成立すると、日本などの同盟国は150日以内に規制をそろえるよう求められます。東京エレクトロンとSCREEN、KOKUSAI ELECTRICは、売上の3分の1以上を中国が占めています。",
-   "companies": [
-    "8035",
-    "7735",
-    "6525"
-   ],
-   "links": [
-    {
-     "source": "The Inference",
-     "url": "https://theinference.org/article/japan-pushes-back-on-us-chip-curbs-as-the-match-act-s-150-day-clock-starts"
+     "source": "ニューズウィーク日本版",
+     "url": "https://www.newsweekjapan.jp/articles/-/344296"
     }
    ]
   }
