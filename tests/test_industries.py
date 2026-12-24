@@ -54,7 +54,30 @@ def test_every_section_can_switch_industry():
             assert re.search(r'aria-current="true"><img[^>]+>([^<]+)<', sw)[1] == INDUSTRY_NAV[ind]["name"]
     h = page_shell("題", "説明", SITE + "c/TSLA.html", "", industry="car")
     assert 'href="../car.html#month"' in h and 'href="../car-week.html"' in h
-    assert 'href="../c/" aria-current' not in h and 'aria-current="true">会社一覧' in h
+    assert 'href="../c/" aria-current' not in h and 'aria-current="true">銘柄一覧' in h
+
+
+def test_menu_is_the_same_on_every_page():
+    """メニューの項目と並びが、カレンダーでもほかのページでも、どの業種でも同じこと。"""
+    import re
+
+    from scraper.pages import DOCS, INDUSTRY_NAV, SITE, industry_page, page_shell, section_url
+    index = (DOCS / "index.html").read_text(encoding="utf-8")
+
+    def names(h):
+        return re.findall(r"<(?:a|button) [^>]*>([^<]+)</", h[h.index('<nav class="tabs"'):h.index("</nav>")])
+    want = names(index)
+    assert want[:2] == ["カレンダー", "今日・明日の決算"] and "今週の決算" not in want
+    for ind in CFG["industries"]:
+        if ind["id"] != "chip":
+            assert names(industry_page(index, ind, 10)) == want
+        for sec in ("week.html", "news.html", "c/"):
+            assert names(page_shell("題", "説明", SITE + section_url(sec, ind["id"]), "", industry=ind["id"])) == want
+        if "pipeline" in INDUSTRY_NAV[ind["id"]] and ind["id"] != "chip":   # 業種だけのページは、カレンダーの上から行ける
+            h = industry_page(index, ind, 10)
+            assert f'href="{ind["id"]}-pipeline.html"' in h[h.index('class="own-pages"'):h.index('id="soon"')]
+    for path in ("kessan/today.html", "picks.html", "my.html", "about.html"):
+        assert names(page_shell("題", "説明", SITE + path, "", industry="")) == want
 
 
 def test_every_header_has_the_list_of_all_industries():

@@ -68,7 +68,7 @@ def test_menu_links_leave_the_current_page():
     from scraper.pages import page_shell
     for depth in ("", "../"):
         h = page_shell("題", "説明", "https://example.com/", "", depth=depth)
-        for view in ("month", "week", "map"):
+        for view in ("month", "map"):
             assert f'href="{depth or "./"}#{view}"' in h
         assert 'href="#' not in h and 'href=""' not in h
 
@@ -77,8 +77,9 @@ def test_menu_marks_the_current_page():
     """カレンダー以外のページでも、メニューに今いるページの印が1つだけ付くこと。"""
     import re
     from scraper.pages import SITE, page_shell
-    for path, name in {"analysis.html": "決算の解説", "news.html": "ニュース", "week.html": "今週の決算",
-                       "ranking.html": "株価の反応", "c/": "会社一覧", "c/NVDA.html": "会社一覧"}.items():
+    for path, name in {"analysis.html": "決算の解説", "news.html": "ニュース", "week.html": "カレンダー",
+                       "ranking.html": "株価の反応", "c/": "銘柄一覧", "c/NVDA.html": "銘柄一覧",
+                       "kessan/today.html": "今日・明日の決算", "kessan/tomorrow.html": "今日・明日の決算", "kessan/": "カレンダー"}.items():
         h = page_shell("題", "説明", SITE + path, "", depth="../" if path.startswith("c/") else "")
         tabs = h[h.index('<nav class="tabs"'):h.index("</nav>")]
         assert re.findall(r'<a [^>]*aria-current="\w+">([^<]+)</a>', tabs) == [name]

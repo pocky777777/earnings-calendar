@@ -30,7 +30,7 @@ BRAND = "ひとくち決算カレンダー"
 YOUTUBE = "https://www.youtube.com/@hitokuchi_kessan"
 ANALYSIS = DOCS / "data" / "analysis.json"   # 決算の解説（毎週月曜に更新。scraper/analysis.py が作る）
 MORE = DOCS / "data" / "analysis_more.json"   # 半導体以外の業種の決算の解説 {業種: {updated, items, sources}}。形は analysis.json と同じ
-ASSET_V = "20261224re"   # style.css を変えたら上げる（ブラウザの古いキャッシュを使わせないため。docs/index.html も同じ値に）
+ASSET_V = "20261224mn"   # style.css を変えたら上げる（ブラウザの古いキャッシュを使わせないため。docs/index.html も同じ値に）
 # AdSense のコード。全ページの head に入れる（docs/index.html は手書きで同じもの、docs/ads.txt も同じIDに）。
 # my.html だけは入れない。共有リンク（my.html#c=7203,NVDA）に会社のコードが入り、外部に送らないと決めているため
 ADSENSE = '<script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-8999542425749563" crossorigin="anonymous"></script>'
@@ -243,11 +243,15 @@ INDUSTRY_NAV = {
     "rail": {"name": "鉄道・航空", "home": "rail.html", "pre": "rail-", "list": "c/rail.html", "news": "鉄道・航空・旅行ニュース", "brand": "鉄道・航空・旅行関連", "short": "鉄道・航空関連",
              "pipeline": "運賃・訪日客の予定"},
 }
+# メニュー。どのページ・どの業種でも同じ項目を同じ順に出す（docs/index.html も同じ並び。tests/test_industries.py が見る）。
+# 業種によってあったりなかったりするページ（決算以外の予定・薬の解説）と、カレンダーと重なる週のページは、ここに入れない
+MENU = [("#month", "カレンダー"), ("kessan/today.html", "今日・明日の決算"), ("picks.html", "注目銘柄"), ("my.html", "マイ銘柄"), ("news.html", "ニュース")]
+MENU_MORE = [("analysis.html", "決算の解説"), ("ranking.html", "株価の反応"), ("c/", "銘柄一覧"), ("#map", "業界マップ")]
 SECTIONS = ("analysis.html", "news.html", "week.html", "ranking.html", "pipeline.html", "guide.html")
 
 
 def section_of(path: str, industry: str) -> str:
-    """そのページがメニューのどの項目の中にあるか（会社ごとのページは会社一覧、日ごとのニュースはニュース、速報は決算の解説）。"""
+    """そのページがメニューのどの項目の中にあるか（会社ごとのページは銘柄一覧、日ごとのニュースはニュース、速報は決算の解説）。"""
     path = path.removeprefix(INDUSTRY_NAV[industry]["pre"])
     if path in SECTIONS:
         return path
@@ -264,7 +268,7 @@ def section_url(section: str, industry: str) -> str:
 
 def industry_switch(path: str, industry: str, depth: str) -> str:
     """見出しの下の業種の切り替え。同じ種類のページの、ほかの業種に移る。「全業種」の一覧と固定は docs/industries.js。"""
-    sec = section_of(path, industry) if industry else "week.html"   # 全業種のページからは、その業種の今週の決算へ
+    sec = section_of(path, industry) if industry else ""   # 全業種のページからは、その業種のカレンダーへ
     links = "".join(f'\n          <a href="{depth}{section_url(sec, i)}" data-industry-link="{i}"{" aria-current=" + chr(34) + "true" + chr(34) if i == industry else ""}><img src="{depth}img/icon/{i}.svg" alt="" width="20" height="20">{n["name"]}</a>'
                     for i, n in INDUSTRY_NAV.items())
     return f"""
@@ -279,6 +283,39 @@ def industry_switch(path: str, industry: str, depth: str) -> str:
     <script src="{depth}industries.js?v={ASSET_V}"></script>"""
 
 
+def menu(path: str, industry: str, depth: str) -> str:
+    """上の帯のメニュー。industry が空なら業種をまたぐページで、行き先は半導体・AI のページにする。"""
+    ind = industry or "chip"
+    here = section_of(path, ind) if industry else path
+    if path in ("kessan/today.html", "kessan/tomorrow.html"):
+        here = "kessan/today.html"
+    elif here in ("week.html", "pipeline.html", "guide.html") or path.startswith("kessan/"):
+        here = "#month"   # 週・月ごとの決算と、業種ごとの予定のページは、カレンダーの仲間
+
+    def item(link: str, name: str) -> str:
+        if link.startswith("#"):
+            url = INDUSTRY_NAV[ind]["home"] + link
+        else:
+            url = link if link in ("kessan/today.html", "picks.html", "my.html") else section_url(link, ind)
+        cur = "" if here != link else ' aria-current="page"' if path == url else ' aria-current="true"'
+        return f'<a href="{depth}{url}"{cur}>{name}</a>'
+
+    top = "".join(f"\n        {item(*x)}" for x in MENU)
+    more = "".join(f"\n          {item(*x)}" for x in MENU_MORE)
+    return f"""<nav class="tabs" id="site-menu" aria-label="メニュー">{top}
+        <button type="button" class="more-btn" data-opens="more-list" aria-expanded="false" aria-controls="more-list">もっと見る</button>
+        <div class="more-list" id="more-list">{more}
+          <a href="{YOUTUBE}" class="yt-link" target="_blank" rel="noopener">YouTube</a>
+        </div>
+      </nav>"""
+
+
+def own_pages(industry: str, depth: str) -> str:
+    """その業種にだけあるページ（決算以外の予定、薬の解説）へのリンク。"""
+    nav = INDUSTRY_NAV[industry]
+    return "".join(f'<a href="{depth}{nav["pre"]}{k}.html">{nav[k]}</a>' for k in ("pipeline", "guide") if k in nav)
+
+
 def page_shell(title: str, description: str, canonical: str, body: str, depth: str = "../", jsonld: list | None = None,
                image: str | None = None, industry: str = "chip") -> str:
     depth = depth or "./"   # 空のままだと「#month」がカレンダーではなく今のページの中を指し、押しても動かない
@@ -288,16 +325,7 @@ def page_shell(title: str, description: str, canonical: str, body: str, depth: s
     industry = industry or "chip"
     nav = INDUSTRY_NAV[industry]
     home = depth + nav["home"]
-    here = "" if whole else section_of(path, industry)
-
-    def cur(link: str) -> str:
-        """メニューの、今いるページの項目に付ける印（青い下線）。"""
-        if here != link:
-            return ""
-        return ' aria-current="page"' if path == section_url(link, industry) else ' aria-current="true"'
-
-    def item(link: str, name: str) -> str:
-        return f'<a href="{depth}{section_url(link, industry)}"{cur(link)}>{name}</a>'
+    own = "" if whole else (own_pages(industry, depth) + f'<a href="{depth}{section_url("week.html", industry)}">今週の決算</a>').replace("</a><a", "</a> ・ <a")
 
     ld = "".join(f'\n  <script type="application/ld+json">{json.dumps(x, ensure_ascii=False)}</script>' for x in (jsonld or []))
     return f"""<!DOCTYPE html>
@@ -336,22 +364,7 @@ def page_shell(title: str, description: str, canonical: str, body: str, depth: s
         <button type="button" data-opens="search" aria-expanded="false" aria-controls="search" class="find-btn">探す</button>
         <button type="button" data-opens="site-menu" aria-expanded="false" aria-controls="site-menu">メニュー</button>
       </div>
-      <nav class="tabs" id="site-menu" aria-label="メニュー">
-        <a href="{home}#month">カレンダー</a>
-        <a href="{depth}my.html"{' aria-current="page"' if path == "my.html" else ""}>マイ銘柄</a>
-        <a href="{depth}picks.html"{' aria-current="page"' if path == "picks.html" else ""}>注目銘柄</a>
-        {item("analysis.html", "決算の解説")}
-        {item("news.html", "ニュース")}
-        <button type="button" class="more-btn" data-opens="more-list" aria-expanded="false" aria-controls="more-list">もっと見る</button>
-        <div class="more-list" id="more-list">
-{f"          {item('pipeline.html', nav['pipeline'])}" + chr(10) if "pipeline" in nav else ""}{f"          {item('guide.html', nav['guide'])}" + chr(10) if "guide" in nav else ""}          <a href="{home}#week">近日の決算予定</a>
-          <a href="{home}#map">業界マップ</a>
-          {item("c/", "会社一覧")}
-          {item("week.html", "今週の決算")}
-          {item("ranking.html", "株価の反応")}
-          <a href="{YOUTUBE}" class="yt-link" target="_blank" rel="noopener">YouTube</a>
-        </div>
-      </nav>
+      {menu(path, "" if whole else industry, depth)}
       <form class="search" id="search" role="search">
         <input type="search" id="search-input" placeholder="会社名・コードで探す…" aria-label="会社を探す" autocomplete="off">
         <div class="search-panel" id="search-panel" hidden></div>
@@ -366,7 +379,7 @@ def page_shell(title: str, description: str, canonical: str, body: str, depth: s
       <p>日付は各社のIRページから毎日自動で取得しています。会社が日付を出しているか確かめられないときは、Yahoo Finance の決算予定日などをもとに「予想」として出します。会社の都合で変わることがあるので、最終確認は出典でお願いします。投資の助言ではありません。</p>
       <p><a href="{YOUTUBE}" target="_blank" rel="noopener">YouTube「ひとくち決算」</a>で、決算から見る値動きを短い動画で解説しています。</p>
       <p>決算の中身と日本株への影響は<a href="{depth}{section_url("analysis.html", industry)}">決算の解説ページ</a>にまとめています。</p>
-      <p>全業種の決算予定：<a href="{depth}kessan/today.html">今日の決算</a> ・ <a href="{depth}kessan/tomorrow.html">明日の決算</a> ・ <a href="{depth}kessan/">今週の決算</a> ・ <a href="{depth}kessan/next-week.html">来週の決算</a> ・ <a href="{depth}kessan/{datetime.now(JST):%Y-%m}.html">今月の決算</a></p>
+{f"      <p>{nav['name']}のページ：{own}</p>" + chr(10) if own else ""}      <p>全業種の決算予定：<a href="{depth}kessan/today.html">今日の決算</a> ・ <a href="{depth}kessan/tomorrow.html">明日の決算</a> ・ <a href="{depth}kessan/">今週の決算</a> ・ <a href="{depth}kessan/next-week.html">来週の決算</a> ・ <a href="{depth}kessan/{datetime.now(JST):%Y-%m}.html">今月の決算</a></p>
       <p class="footer-links"><a href="{depth}about.html">運営者情報・お問い合わせ</a> ・ <a href="{depth}privacy.html">プライバシーポリシー・免責事項</a></p>
     </div>
   </footer>
@@ -536,7 +549,7 @@ def company_page(c: dict, events: list[dict], peers: list[tuple[dict, dict | Non
         "@context": "https://schema.org", "@type": "BreadcrumbList",
         "itemListElement": [
             {"@type": "ListItem", "position": 1, "name": "カレンダー", "item": SITE},
-            {"@type": "ListItem", "position": 2, "name": "会社一覧", "item": f"{SITE}c/"},
+            {"@type": "ListItem", "position": 2, "name": "銘柄一覧", "item": f"{SITE}c/"},
             {"@type": "ListItem", "position": 3, "name": f"{name}の決算発表日", "item": f"{SITE}c/{code}.html"},
         ]}]
     if faq:
@@ -548,7 +561,7 @@ def company_page(c: dict, events: list[dict], peers: list[tuple[dict, dict | Non
         f'<span class="muted small">{(" " + (e.get("approx") or jp_date(place(e)))) if e else " 未定"}</span></li>'
         for p, e in peers
     )
-    body = f"""    <nav class="crumbs small"><a href="{home}">カレンダー</a> › <a href="{lst}">会社一覧</a> › {esc(name)}</nav>
+    body = f"""    <nav class="crumbs small"><a href="{home}">カレンダー</a> › <a href="{lst}">銘柄一覧</a> › {esc(name)}</nav>
     <h1>{esc(name)}（{esc(code)}）の{topic}はいつ？</h1>
     <p class="answer">{esc(answer)}</p>
     <p class="lead">{esc(c["name_en"])} ・ {market} ・ {esc(c["category"])}{"（業界をけん引する会社）" if c.get("role") == "leader" else ""}</p>
@@ -1306,7 +1319,7 @@ def index_page(data: dict, nexts: dict[str, dict | None], generated: str, indust
         <div class="panel-head"><h2 id="g-{esc(cat)}">{esc(cat)}</h2><span class="muted small">{"会社と次回の決算 ／ 新薬の状況" if stages and industry == "bio" else f"{len(items)}社"}</span></div>
         <ul class="peer-list">{lis}</ul>
       </section>""")
-    body = f"""    <nav class="crumbs small"><a href="../{nav["home"]}">カレンダー</a> › 会社一覧</nav>
+    body = f"""    <nav class="crumbs small"><a href="../{nav["home"]}">カレンダー</a> › 銘柄一覧</nav>
     <h1>{nav["name"]}株の決算発表日の一覧</h1>
     <p class="lead">{nav["brand"]}の日米と海外{len(data["companies"])}社の、次回の決算発表日の一覧です（{esc(generated)} 時点）。</p>
     <div class="index-grid">{"".join(groups)}
@@ -1594,9 +1607,7 @@ def industry_page(index: str, ind: dict, n: int, image: str | None = None) -> st
     nav = INDUSTRY_NAV[ind["id"]]
     if "pipeline" in nav:   # 決算以外の予定も出す業種
         index = index.replace(f'<body data-industry="{ind["id"]}">', f'<body data-industry="{ind["id"]}" data-milestones>')
-        guide = f'          <a href="{nav["pre"]}guide.html">{nav["guide"]}</a>\n' if "guide" in nav else ""
-        first = '        <div class="more-list" id="more-list">\n'
-        index = index.replace(first, f'{first}          <a href="{nav["pre"]}pipeline.html">{nav["pipeline"]}</a>\n{guide}', 1)
+        put(r'<nav class="own-pages" hidden></nav>', f'<nav class="own-pages" aria-label="{esc(nav["name"])}だけのページ">{own_pages(ind["id"], "")}</nav>')
     index = index.replace('<a href="news.html">AI半導体ニュース', f'<a href="news.html">{nav["news"]}')
     index = re.sub(r'href="(analysis|news|week|ranking)\.html"', rf'href="{nav["pre"]}\1.html"', index)
     index = index.replace('href="c/"', f'href="{nav["list"]}"')

@@ -24,7 +24,7 @@
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Zen+Kaku+Gothic+New:wght@400;700&amp;display=swap">
-  <link rel="stylesheet" href="style.css?v=20261224re">
+  <link rel="stylesheet" href="style.css?v=20261224mn">
   <script src="analytics.js" defer></script>
   <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-8999542425749563" crossorigin="anonymous"></script>
   <script type="application/ld+json">
@@ -43,18 +43,16 @@
       </div>
       <nav class="tabs" id="site-menu" aria-label="メニュー">
         <a href="#month" data-view="month week">カレンダー</a>
-        <a href="my.html">マイ銘柄</a>
+        <a href="kessan/today.html">今日・明日の決算</a>
         <a href="picks.html">注目銘柄</a>
-        <a href="realestate-analysis.html">決算の解説</a>
+        <a href="my.html">マイ銘柄</a>
         <a href="realestate-news.html">ニュース</a>
         <button type="button" class="more-btn" data-opens="more-list" aria-expanded="false" aria-controls="more-list">もっと見る</button>
         <div class="more-list" id="more-list">
-          <a href="realestate-pipeline.html">税制・統計の予定</a>
-          <a href="#map" data-view="map">業界マップ</a>
-          <a href="#list" data-view="list">銘柄一覧</a>
-          <a href="c/realestate.html">会社別</a>
-          <a href="realestate-week.html">今週の決算</a>
+          <a href="realestate-analysis.html">決算の解説</a>
           <a href="realestate-ranking.html">株価の反応</a>
+          <a href="c/realestate.html">銘柄一覧</a>
+          <a href="#map" data-view="map">業界マップ</a>
           <a href="https://www.youtube.com/@hitokuchi_kessan" class="yt-link" target="_blank" rel="noopener">YouTube</a>
         </div>
       </nav>
@@ -86,11 +84,14 @@
       </div>
       <div class="wrap" id="ind-panel" hidden></div>
     </nav>
-    <script src="industries.js?v=20261224re"></script>
+    <script src="industries.js?v=20261224mn"></script>
   </header>
 
   <main class="wrap main">
     <h1 class="topic">不動産・建設株の決算発表日カレンダー</h1>
+    <nav class="own-pages" aria-label="不動産・建設だけのページ"><a href="realestate-pipeline.html">税制・統計の予定</a></nav>
+    <!-- 今日・明日の決算（全業種。app.js が入れる） -->
+    <section class="soon" id="soon" aria-label="今日・明日の決算" hidden></section>
     <p class="loading" id="loading">読み込み中…</p>
 
     <!-- 月間（これから8週間） -->
@@ -137,7 +138,7 @@
       </div>
     </section>
 
-    <!-- 週間（近日の決算予定） -->
+    <!-- 週間 -->
     <section id="view-week" class="view" hidden aria-label="週間">
       <div class="toolbar">
         <nav class="switch" aria-label="表示の切り替え"><a href="#month">月間</a><a href="#week" aria-current="page">週間</a></nav>
@@ -208,19 +209,6 @@
       </section>
     </section>
 
-    <!-- 銘柄一覧 -->
-    <section id="view-list" class="view" hidden aria-label="銘柄一覧">
-      <div class="toolbar"><h2>銘柄一覧</h2><button type="button" class="btn" data-filter-toggle aria-expanded="false">絞り込み</button></div>
-      <div class="filters" data-filters hidden></div>
-      <section class="panel" aria-labelledby="list-title">
-        <div class="panel-head">
-          <h2 id="list-title">掲載銘柄と取得状況</h2>
-          <span class="muted small" id="updated"></span>
-        </div>
-        <div class="scroll-x"><table class="status-table" id="status"></table></div>
-      </section>
-    </section>
-
     <!-- いま動いている業種（movers.js が入れる。大きい動きは上の業種の並びにも数字が付く） -->
     <section class="movers" id="movers" aria-labelledby="movers-title"></section>
 
@@ -250,15 +238,15 @@
         <li>投資の助言ではありません。</li>
       </ul>
       <p>YouTube「<a href="https://www.youtube.com/@hitokuchi_kessan" target="_blank" rel="noopener">ひとくち決算</a>」で、決算書から読み解く値動きを短い動画で解説しています。</p>
-      <p>カレンダーアプリで購読：<a href="realestate.ics">全社の決算予定（.ics）</a>（GoogleカレンダーやiPhoneの「照会するカレンダー」にこのURLを追加すると、毎晩の更新が自動で反映されます）。気になる会社だけ入れたいときは、銘柄の詳細や一覧の☆を押して、<a href="my.html">★マイ銘柄</a>のページから入れてください。</p>
+      <p>カレンダーアプリで購読：<a href="realestate.ics">全社の決算予定（.ics）</a>（GoogleカレンダーやiPhoneの「照会するカレンダー」にこのURLを追加すると、毎晩の更新が自動で反映されます）。気になる会社だけ入れたいときは、銘柄の詳細の☆を押して、<a href="my.html">★マイ銘柄</a>のページから入れてください。</p>
       <p>全業種の決算予定：<a href="kessan/today.html">今日の決算</a> ・ <a href="kessan/tomorrow.html">明日の決算</a> ・ <a href="kessan/">今週の決算</a> ・ <a href="kessan/next-week.html">来週の決算</a> ・ <a href="kessan/#months">月ごとの決算予定</a></p>
-      <p><a href="c/realestate.html">会社ごとの決算発表日</a> ・ <a href="realestate-analysis.html">決算の解説</a> ・ <a href="realestate-week.html">今週の決算発表スケジュール</a> ・ <a href="realestate-ranking.html">決算後の株価の反応ランキング</a> ・ <a href="realestate-news.html">不動産・建設ニュースまとめ</a> ・ <a href="https://github.com/pocky777777/earnings-calendar">ソースコード（GitHub）</a></p>
+      <p><a href="c/realestate.html">銘柄一覧（会社ごとの決算発表日）</a> ・ <a href="realestate-analysis.html">決算の解説</a> ・ <a href="realestate-week.html">今週の決算発表スケジュール</a> ・ <a href="realestate-ranking.html">決算後の株価の反応ランキング</a> ・ <a href="realestate-news.html">不動産・建設ニュースまとめ</a> ・ <a href="https://github.com/pocky777777/earnings-calendar">ソースコード（GitHub）</a></p>
       <p class="footer-links"><a href="about.html">運営者情報・お問い合わせ</a> ・ <a href="privacy.html">プライバシーポリシー・免責事項</a></p>
     </div>
   </footer>
 
-  <script src="site.js?v=20261224re"></script>
-  <script src="app.js?v=20261224re"></script>
-  <script src="movers.js?v=20261224re"></script>
+  <script src="site.js?v=20261224mn"></script>
+  <script src="app.js?v=20261224mn"></script>
+  <script src="movers.js?v=20261224mn"></script>
 </body>
 </html>

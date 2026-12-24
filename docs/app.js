@@ -1,5 +1,5 @@
 // 決算カレンダーの画面。data/earnings.json を読んで描画する（ライブラリなし）。
-// 表示は「週間」「月間」「業界マップ」「銘柄一覧」の4つ。URLの # で切り替える。
+// 表示は「週間」「月間」「業界マップ」の3つ。URLの # で切り替える。
 (() => {
   "use strict";
 
@@ -9,7 +9,8 @@
   const STORE_KEY = "earnings-calendar-filters-v2" + (INDUSTRY === "chip" ? "" : "-" + INDUSTRY);
   const OPEN_KEY = "earnings-calendar-filters-open";   // 絞り込みを開いたままにするか
   const FAV_KEY = "earnings-calendar-favorites";
-  const VIEWS = ["week", "month", "map", "list"];
+  const VIEWS = ["week", "month", "map"];
+  const INDUSTRY_NAME = document.querySelector(`[data-industry-link="${INDUSTRY}"]`)?.textContent.trim();
   const FIXED_HOLIDAYS = ["01-01", "02-11", "02-23", "04-29", "05-03", "05-04", "05-05", "08-11", "11-03", "11-23"];
   const CAL_WEEKS = 8;      // 月間に並べる週の数
   const CELL_MAX = 5;       // 月間の1日に出す名前の数（これを超えたら1つ減らして「ほかN社」）
@@ -892,7 +893,7 @@
     }
   }
 
-  // ---------- 週間（近日の決算予定） ----------
+  // ---------- 週間 ----------
   const listEnd = () => new Date(state.listStart.getFullYear(), state.listStart.getMonth() + 3, 0);   // 2か月先の月末まで
 
   // 社数の見出し。3週間に半分以上が集まるときは、それを言う
@@ -985,7 +986,7 @@
     // 何日も続く催しは、始まりの日（もう始まっていれば最初の日）にだけ出す
     const msOf = (k) => (byMs[k] || []).filter((m) => m.day === k || k === from);
     const keys = [...new Set([...Object.keys(by), ...Object.keys(byMs)])].filter((k) => k >= from && k <= to && (by[k] || msOf(k).length)).sort();
-    $("week-title").textContent = base ? "近日の決算予定" : `${md(state.listStart)}からの決算`;
+    $("week-title").textContent = base ? "今日からの決算" : `${md(state.listStart)}からの決算`;
     renderChart(by, next);
     const none = state.milestones.length && state.show !== "earnings" ? "予定はありません" : "決算はありません";
     const out = [];
@@ -1195,41 +1196,30 @@
     $("timeline").replaceChildren(head, ...body);
   }
 
-  // ---------- 銘柄一覧 ----------
-  function renderList() {
-    const t = state.data.generated_at;
-    $("updated").textContent = t
-      ? `最終更新 ${new Date(t).toLocaleString("ja-JP", { timeZone: "Asia/Tokyo" })}（日本時間）`
-      : "";
-    const today = todayJST();
-    const bio = !!state.stages;   // 創薬は、社名の右に「新薬の状況」の欄を作る（コードと市場は社名の下にまとめる）
-    const head = el("tr", {}, (bio ? ["銘柄", "新薬の状況", "次回の決算", "自動取得", "最終成功"] : ["コード", "銘柄", "市場", "カテゴリ", "次回の決算", "自動取得", "最終成功"]).map((h) => el("th", {}, h)));
-    const body = state.data.companies.filter((c) => companyVisible(c)).map((c) => {
-      const st = state.data.status?.[c.id] || {};
-      const next = nextEventOf(c.id, today);
-      const okCell = st.ok === true ? el("span", { class: "ok", title: st.message || "" }, st.source ? "成功" : "成功（Yahoo）")
-        : st.ok === false && st.yahoo ? el("span", { class: "ok", title: `会社のページから読めなかったため、Yahoo Finance で確認しました。${st.message || ""}` }, "成功（Yahoo）")
-        : st.ok === false ? el("span", { class: "ng", title: st.message || "" }, "失敗（前回の値を表示中）")
-        : el("span", { class: "na", title: st.message || "" }, st.checked_at ? "週2回確認" : "未実行");
-      const name = [favButton(c, renderList), " ", el("a", { href: `c/${encodeURIComponent(c.id)}.html` }, c.name)];
-      const category = `${c.category}${c.role === "leader" ? "（けん引役）" : ""}`;
-      return el("tr", {},
-        ...(bio ? [
-          el("td", { class: "st-name" }, name, el("p", { class: "muted small" }, `${c.id} ・ ${marketLabel(c)}`), el("p", { class: "muted small" }, category)),
-          el("td", { class: "st-stage" }, stageBlock(c) || el("p", { class: "muted small" }, NO_STAGE)),
-        ] : [el("td", { class: "mono" }, c.id), el("td", {}, name), el("td", {}, marketLabel(c)), el("td", {}, category)]),
-        el("td", { class: "st-next" }, next ? [whenText(next), " ", badge(next)] : "—"),
-        el("td", {}, okCell),
-        el("td", {}, st.last_success ? new Date(st.last_success).toLocaleDateString("ja-JP") : "—"));
-    });
-    if (state.stages && !$("stage-guide")) {
-      $("status").closest(".scroll-x").before(el("details", { class: "more wide", id: "stage-guide" },
-        el("summary", {}, "薬の絵の見方（オレンジの枠が今の段階）"),
-        el("div", { class: "next-body" }, el("div", { html: state.stages.road }),
-          el("p", { class: "small" }, "会社ごとに、注目される新薬を1つ選んで、今の段階を示しています。ほかの薬は別の段階にいることがあります。"))));
-    }
-    $("status").classList.toggle("with-stage", bio);
-    $("status").replaceChildren(el("thead", {}, head), el("tbody", {}, body));
+  // ---------- 今日・明日の決算（カレンダーの上。全業種） ----------
+  // 絞り込みには合わせない。この業種の会社があれば先に出し、なければ全業種の主な会社を出す
+  function renderSoon() {
+    const box = $("soon");
+    box.hidden = !["month", "week"].includes(state.view);
+    if (box.hidden) return;
+    const { events, names } = state.whole;
+    const fame = (e) => { const i = state.famous.indexOf(e.company); return i < 0 ? Infinity : i; };
+    const own = (e) => Boolean(state.companies[e.company]);
+    const card = (word, n, page) => {
+      const d = addDays(todayJST(), n);
+      const evs = events.filter((e) => !e.approx && placeDate(e) === ymd(d))
+        .sort((a, b) => own(b) - own(a) || (fame(a) === fame(b) ? 0 : fame(a) - fame(b)));
+      const guess = evs.filter((e) => e.status === "estimated").length;
+      const mine = evs.filter(own).length;
+      const who = evs.slice(0, 3).map((e) => names[e.company].split("（")[0]).join("、");
+      return el("a", { class: "soon-card", href: `kessan/${page}` },
+        el("span", { class: "soon-day" }, el("b", {}, word), ` ${mdw(d)}`),
+        el("span", { class: "soon-num" }, evs.length ? [el("b", {}, evs.length), "社"] : "発表なし", guess ? el("small", {}, guess === evs.length ? "（予想）" : `（うち予想${guess}）`) : null),
+        evs.length ? el("span", { class: "soon-who" }, who + (evs.length > 3 ? " ほか" : "")) : null,
+        evs.length && INDUSTRY_NAME ? el("span", { class: "soon-own" }, `${INDUSTRY_NAME}は${mine ? `${mine}社` : "なし"}`) : null);
+    };
+    box.replaceChildren(el("h2", {}, "今日・明日の決算", el("span", {}, "全業種")),
+      el("div", { class: "soon-row" }, card("今日", 0, "today.html"), card("明日", 1, "tomorrow.html")));
   }
 
   // ---------- 詳細 ----------
@@ -1329,11 +1319,16 @@
       else a.removeAttribute("aria-current");
     }
     renderFilters();
-    ({ week: renderWeek, month: renderMonth, map: renderMap, list: renderList })[state.view]();
+    ({ week: renderWeek, month: renderMonth, map: renderMap })[state.view]();
+    renderSoon();
   }
 
   function route() {
     const v = location.hash.replace("#", "");
+    if (v === "list") {   // 前にあった「銘柄一覧」の表示。今は別のページ
+      location.replace(document.querySelector(".more-list a[href^='c/']").href);
+      return;
+    }
     state.view = VIEWS.includes(v) ? v : "month";
     renderView();
   }
@@ -1428,6 +1423,7 @@
       return;
     }
     $("loading").remove();
+    state.whole = { events: state.data.events, names: Object.fromEntries(state.data.companies.map((c) => [c.id, c.name])) };
     pickIndustry();
     state.data.categories ||= [...new Set(state.data.companies.map((c) => c.category))];
     state.companies = Object.fromEntries(state.data.companies.map((c) => [c.id, c]));

@@ -135,7 +135,7 @@
     const list = favs.map((id) => byId.get(id)).filter(Boolean);
     if (!list.length) {
       $("my-list").replaceChildren(el("section", { class: "panel my-cal" }, el("h2", {}, "まだ会社がありません"),
-        el("p", {}, "上の欄で会社を探して「☆ 足す」を押してください。カレンダーの銘柄一覧や、会社ごとのページの☆からも足せます。")));
+        el("p", {}, "上の欄で会社を探して「☆ 足す」を押してください。カレンダーで開く銘柄の詳細や、会社ごとのページの☆からも足せます。")));
       return;
     }
     const key = (c) => nextOf(c)?.day || "9999";

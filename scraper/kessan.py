@@ -16,6 +16,7 @@ from scraper import pages as p
 FIRST = (2026, 10)   # これより前の月は作らない
 AHEAD = 3            # 何か月先まで作るか
 SPARE_DAYS = 2       # 「今日」「明日」のページに、更新が遅れたときのため何日先の分まで入れておくか
+FILTER_FROM = 6      # 「今日」「明日」の会社がこれ以上のとき、業種での絞り込みを出す
 MIN_EVENTS = 10      # 予定がこれより少ない先の月は、まだ作らない（中身の薄いページを増やさない）
 
 # 「主な会社」に先に出す、よく検索される会社。並びは出す優先順
@@ -178,6 +179,50 @@ def week(b: Book, start: date, word: str, file: str, image: str | None, pick: di
                         url, page, jsonld=ld, image=image, industry="")
 
 
+def day_switch(b: Book, d: date, word: str) -> str:
+    """「今日」「明日」のページの上の切り替え。日付と社数を書き、開く前に多い少ないが分かるようにする。"""
+    today = d - timedelta(days=1 if word == "明日" else 0)
+    out = []
+    for w, file, day_ in (("今日", "today.html", today), ("明日", "tomorrow.html", today + timedelta(days=1))):
+        n = sum(p.place(e) == day_ and not undated(e) for e in b.events)
+        cur = ' aria-current="page"' if w == word else ""
+        out.append(f'<a href="{file}"{cur}><b>{w}</b><span>{p.md(day_)}（{p.DOW[day_.weekday()]}）</span><span>{f"{n}社" if n else "発表なし"}</span></a>')
+    return f'<nav class="day-switch" aria-label="今日と明日の切り替え">{"".join(out)}</nav>'
+
+
+def day_row(b: Book, e: dict) -> str:
+    """「今日」「明日」の一覧の1社。左に時刻、右に結果か前回の成績。"""
+    c, r = b.comp[e["company"]], b.result(e)
+    t = (e.get("jst") or "")[11:16]
+    when = f'<b>{int(t[:2])}{t[2:]}</b>{"<small>例年</small>" if e.get("jst_guess") else ""}' if t else "<small>時刻<br>未確認</small>"
+    if e["status"] == "done":
+        mark = p.result_badge(r) if r else p.badge(e)
+        sub = f'発表後の株価 {p.pct(r["change"])}' if r and "change" in r else ""
+    else:
+        mark = p.badge(e)
+        prev = next((x for x in reversed(b.by_c.get(c["id"], [])) if x["date"] < e["date"]), None)
+        a = b.avg(c["id"])
+        sub = "・".join(x for x in (f"前回は{p.VERDICT[prev['eps']][0]}" if prev and prev.get("eps") else "", f"値動きは平均±{a * 100:.1f}%" if a else "") if x)
+    inds = " ".join([c.get("industry", "chip"), *(c.get("also") or {})])
+    return (f'<li data-inds="{p.esc(inds)}"><span class="dr-time">{when}</span>'
+            f'<span class="dr-main"><a href="../c/{p.esc(c["id"])}.html">{p.esc(c["name"])}</a>'
+            f'<span class="muted small">{p.esc(c["id"])}・{p.MARKET_SHORT.get(c["market"], "")}・{p.esc(c["category"])}</span>'
+            + (f'<span class="small">{p.esc(sub)}</span>' if sub else "") + f"</span>{mark}</li>")
+
+
+def day_filter(b: Book, evs: list[dict]) -> str:
+    """業種での絞り込み。会社が少ない日は出さない。"""
+    if len(evs) < FILTER_FROM:
+        return ""
+    n: dict[str, int] = {}
+    for e in evs:
+        c = b.comp[e["company"]]
+        for i in {c.get("industry", "chip"), *(c.get("also") or {})}:
+            n[i] = n.get(i, 0) + 1
+    opts = "".join(f'<option value="{i}">{p.INDUSTRY_NAV[i]["name"]}（{n[i]}社）</option>' for i in p.INDUSTRY_NAV if i in n)
+    return f'<label class="day-filter">業種で絞り込む<select data-day-filter><option value="">すべての業種（{len(evs)}社）</option>{opts}</select></label>'
+
+
 def day_title(d: date, word: str) -> str:
     return f"{word}の決算発表（{d.month}月{d.day}日・{p.DOW[d.weekday()]}）｜日本株・米国株の一覧と時刻｜{p.BRAND}"
 
@@ -217,13 +262,13 @@ def day_body(b: Book, d: date, word: str) -> str:
     out = []
     if len(items) > 15 and len(fam := b.famous(items, 10)) >= 3:
         out.append(f"""
-      <section class="panel"><div class="panel-head"><h2>主な会社</h2></div><ul class="peer-list wk-list">{"".join(b.item(e) for e in fam)}</ul></section>""")
+      <section class="panel" data-day-main><div class="panel-head"><h2>主な会社</h2></div><ul class="day-list">{"".join(day_row(b, e) for e in fam)}</ul></section>""")
     if items:
         head = f"{word}決算を発表する会社" if evs else f"次の決算発表（{p.md(shown)}・{p.DOW[shown.weekday()]}）"
         out.append(f"""
       <section class="panel"><div class="panel-head"><h2>{head}</h2><span class="muted small">{len(items)}社</span></div>
-        <ul class="peer-list wk-list">{"".join(b.item(e) for e in items)}</ul>
-        <p class="note">時刻のない会社は、発表の時刻を確かめられていません。「前回」は前回の1株利益が市場予想を上回ったかどうか、「平均」は過去の決算での値動きの大きさ、「株価」は発表後の値動きです。「予想」の日付は、前年の同じ時期や Yahoo Finance の予定日から出した目安です。</p></section>""")
+        {day_filter(b, items)}<ul class="day-list" data-day-list>{"".join(day_row(b, e) for e in items)}</ul>
+        <p class="note">「未確認」は、発表の時刻を確かめられていない会社です。「例年」の時刻は、いつもの発表時刻から出した目安です。「前回」は前回の1株利益が市場予想を上回ったかどうか、「平均」は過去の決算での値動きの大きさです。「予想」の日付は、前年の同じ時期や Yahoo Finance の予定日から出した目安です。</p></section>""")
     if this := [x for x in b.plans if x.get("day") == d.isoformat()]:
         out.append(f"""
       <section class="panel"><div class="panel-head"><h2>{word}の、決算以外の予定</h2></div>
@@ -238,7 +283,8 @@ def day_body(b: Book, d: date, word: str) -> str:
     if rows:
         out.append(f"""
       <section class="panel"><div class="panel-head"><h2>そのあとの決算発表</h2></div><ul class="peer-list wk-list">{"".join(rows)}</ul></section>""")
-    return f"""<h1>{word}の決算発表（{p.md(d)}・{p.DOW[d.weekday()]}）</h1>
+    return f"""{day_switch(b, d, word)}
+    <h1>{word}の決算発表（{p.md(d)}・{p.DOW[d.weekday()]}）</h1>
     <p class="lead">{p.esc(day_lead(b, d, word))}日付と時刻は日本時間です（{p.esc(b.generated)} 時点）。</p>
     <div class="company-main">{"".join(out)}
     </div>"""
@@ -256,6 +302,12 @@ DAY_SCRIPT = """<script>
     box.dataset.on = now;
     document.title = t.dataset.title;
   };
+  box.addEventListener("change", (e) => {   // 業種での絞り込み
+    if (!e.target.matches("[data-day-filter]")) return;
+    const main = box.querySelector("[data-day-main]");
+    if (main) main.hidden = Boolean(e.target.value);
+    for (const li of box.querySelectorAll("[data-day-list] > li")) li.hidden = Boolean(e.target.value) && !li.dataset.inds.split(" ").includes(e.target.value);
+  });
   show();
   document.addEventListener("visibilitychange", show);
   window.addEventListener("pageshow", show);

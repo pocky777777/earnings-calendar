@@ -41,14 +41,14 @@ h2 { font-size: 18px; margin: 0; }
 .brand { text-decoration: none; }
 .brand-name { margin: 0; font-size: 22px; font-weight: 700; line-height: 1.4; color: var(--navy); white-space: nowrap; }
 .head-btns { display: none; }
-.tabs { position: relative; display: flex; flex: 1 1 auto; gap: 0 22px; }
+.tabs { position: relative; display: flex; flex: 1 1 auto; gap: 0 18px; }
 .tabs a, .more-btn { display: inline-flex; align-items: center; min-height: 44px; padding: 0; border: 0; background: none; color: var(--ink); text-decoration: none; white-space: nowrap; }
 .tabs a:hover, .more-btn:hover { color: var(--navy); text-decoration: underline; text-underline-offset: 6px; }
 .tabs a[aria-current], .tabs:has(.more-list [aria-current]) .more-btn { color: var(--navy); font-weight: 700; }
 .more-btn::after { content: ""; width: 7px; height: 7px; margin: -4px 2px 0 8px; border: solid currentColor; border-width: 0 2px 2px 0; transform: rotate(45deg); }
 .more-list { display: none; }
 .more-list.open { position: absolute; z-index: 20; top: 100%; left: max(0px, min(420px, 100% - 300px)); display: grid; grid-template-columns: repeat(2, max-content); gap: 0 32px; padding: 10px 20px; background: var(--surface); border: 1px solid var(--navy); border-radius: 6px; box-shadow: 0 10px 28px rgba(20, 32, 58, .16); }
-.search { position: relative; flex: 0 1 300px; }
+.search { position: relative; flex: 0 1 260px; }
 .search input { width: 100%; height: 44px; padding: 0 14px 0 42px; font: inherit; font-size: 16px; color: inherit; background: var(--surface) var(--find) 12px 50% / 20px no-repeat; border: 1px solid #8a94a8; border-radius: 4px; }
 .search input::placeholder { color: var(--muted); opacity: 1; }
 .search-panel { position: absolute; z-index: 20; top: 100%; right: 0; width: 440px; margin-top: 6px; padding: 12px; background: var(--surface); border: 1px solid var(--navy); border-radius: 6px; box-shadow: 0 10px 28px rgba(20, 32, 58, .16); }
@@ -249,6 +249,29 @@ button.cal-date:hover .cal-num { text-decoration: underline; }
 .results-links a { display: inline-flex; align-items: center; min-height: 44px; font-weight: 700; color: var(--navy); }
 
 /* 週間（社数の棒グラフと、日付順の予定） */
+/* その業種にだけあるページ（決算以外の予定・薬の解説）。メニューには入れず、カレンダーの上に出す */
+.own-pages { display: flex; flex-wrap: wrap; gap: 0 20px; margin: 0 0 6px; }
+.own-pages a { display: inline-flex; align-items: center; min-height: 44px; font-weight: 700; color: var(--navy); text-underline-offset: 4px; }
+/* 今日・明日の決算（カレンダーの上） */
+.soon { margin: 0 0 24px; }
+.soon h2 { display: flex; align-items: baseline; gap: 10px; margin: 0 0 8px; }
+.soon h2 span { font-size: 13px; font-weight: 400; color: var(--muted); }
+.soon-row { display: grid; grid-template-columns: 1fr 1fr; border: 1px solid var(--navy); border-radius: 6px; overflow: hidden; }
+.soon-card { display: grid; grid-template-columns: auto minmax(0, 1fr) auto; align-items: baseline; align-content: start; gap: 2px 16px; padding: 12px 18px; color: var(--ink); text-decoration: none; }
+.soon-card + .soon-card { border-left: 1px solid var(--line); }
+.soon-card:hover { background: var(--sub); color: var(--ink); }
+.soon-card:focus-visible { outline-offset: -3px; }
+.soon-day b { font-size: 16px; color: var(--navy); }
+.soon-num b { margin-right: 2px; font-size: 24px; line-height: 1.3; color: var(--navy); }
+.soon-num small { font-size: 13px; color: var(--muted); }
+.soon-who { grid-column: 1 / -1; font-weight: 700; line-height: 1.5; }
+.soon-own { grid-column: 3; grid-row: 1; font-size: 13px; color: var(--muted); }
+@media (max-width: 640px) {
+  .soon { margin-bottom: 18px; }
+  .soon-card { display: flex; flex-direction: column; align-items: flex-start; gap: 0; padding: 10px 12px; }
+  .soon-who { font-size: 14px; }
+}
+
 .chart-title { margin: 0; font-size: 18px; font-weight: 700; }
 .chart-note { margin: 0; font-size: 14px; color: var(--muted); }
 .chart { display: flex; align-items: flex-end; gap: 5px; height: 178px; padding-top: 28px; cursor: pointer; }
@@ -659,24 +682,7 @@ a.btn-analysis, a.btn-analysis:hover { color: #fff; }
 .co-stage p { margin: 0; }
 .co-stage .co-drug { display: flex; flex-wrap: wrap; gap: 0 8px; align-items: baseline; }
 /* 創薬の銘柄一覧: 社名の右に「新薬の状況」。スマホでは社名の下に画面の幅いっぱいで出す */
-#status.with-stage td { vertical-align: top; }
-#status.with-stage .st-name { white-space: normal; min-width: 150px; font-weight: 700; }
-#status.with-stage .st-name p { margin: 2px 0 0; font-weight: 400; }
-#status.with-stage .st-stage { width: 460px; white-space: normal; }
-#status.with-stage .st-stage p { margin: 0; }
-#status.with-stage .co-stage { width: 440px; margin: 0; }
-#status.with-stage .co-drug b { font-size: 15px; }
 @media (max-width: 640px) {
-  #status.with-stage { display: block; min-width: 0; }
-  #status.with-stage thead { display: none; }
-  #status.with-stage tbody { display: block; }
-  #status.with-stage tr { display: grid; grid-template-columns: minmax(0, 1fr) auto; gap: 8px 12px; padding: 14px 14px; border-bottom: 1px solid var(--line); }
-  #status.with-stage td { display: none; padding: 0; border: 0; }
-  #status.with-stage .st-name, #status.with-stage .st-stage, #status.with-stage .st-next { display: block; min-width: 0; }
-  #status.with-stage .st-next { grid-column: 2; grid-row: 1; text-align: right; white-space: normal; word-break: keep-all; max-width: 150px; }
-  #status.with-stage .st-stage { grid-column: 1 / -1; width: auto; }
-  #status.with-stage .st-stage::before { content: "新薬の状況"; display: block; font-size: 13px; color: var(--muted); margin-bottom: 2px; }
-  #status.with-stage .co-stage { width: auto; }
 }
 .stage-cell { display: flex; align-items: center; gap: 8px; min-width: 0; }
 .stage-pic { flex: none; display: grid; place-items: center; width: 40px; height: 40px; border-radius: 8px; background: var(--orange-soft); }
@@ -787,6 +793,21 @@ a.btn-analysis, a.btn-analysis:hover { color: #fff; }
 .next-body.ks-links { margin: 0; }
 .ks-links .btn { text-decoration: none; }
 .ks-links [aria-current] { background: var(--navy); border-color: var(--navy); color: #fff; }
+/* 今日・明日のページ: 上の切り替えと、時刻を左に置いた一覧 */
+.day-switch { display: grid; grid-template-columns: 1fr 1fr; max-width: 560px; margin: 12px 0 20px; border: 1px solid var(--navy); border-radius: 6px; overflow: hidden; }
+.day-switch a { display: flex; flex-wrap: wrap; justify-content: center; align-items: baseline; gap: 0 10px; min-height: 56px; padding: 12px 8px; color: var(--navy); text-decoration: none; }
+.day-switch b { font-size: 18px; }
+.day-switch a[aria-current] { background: var(--navy); color: #fff; }
+.day-switch a:focus-visible { outline-offset: -4px; }
+.day-filter { display: flex; flex-wrap: wrap; align-items: center; gap: 6px 12px; padding: 12px 16px; border-bottom: 1px solid var(--line); }
+.day-filter select { flex: 0 1 320px; min-width: 0; height: 44px; padding: 0 10px; font: inherit; font-size: 16px; color: inherit; background: var(--surface); border: 1px solid #8a94a8; border-radius: 4px; }
+.day-list { list-style: none; margin: 0; padding: 0; }
+.day-list li { display: grid; grid-template-columns: 64px minmax(0, 1fr) auto; align-items: start; gap: 0 12px; padding: 12px 16px; border-bottom: 1px solid var(--line-2); }
+.dr-time { display: flex; flex-direction: column; line-height: 1.5; }
+.dr-time b { font-size: 18px; color: var(--navy); }
+.dr-time small { font-size: 13px; color: var(--muted); }
+.dr-main { display: flex; flex-direction: column; }
+.dr-main a { font-size: 16px; font-weight: 700; }
 .ks-date { flex: 0 0 104px; color: var(--navy); font-weight: 700; }
 .ks-two { display: grid; grid-template-columns: 1fr 1fr; }
 .ks-grid { width: 100%; table-layout: fixed; border-collapse: collapse; }
