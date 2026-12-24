@@ -48,7 +48,7 @@ def test_day_is_japan_time_and_today_has_no_page(tmp_path):
 def test_old_days_survive_after_news_json_drops_them(tmp_path):
     (tmp_path / "data").mkdir()
     a, b = item(1, "2026-12-21T01:00:00Z"), item(2, "2026-12-21T09:00:00Z")
-    go(tmp_path, "2026-12-21T10:00:00Z", [a, b], digest("2026-12-21T08:43:00Z", "夕方"), {"https://a/1": "訳です"}, {"https://a/1": 2})
+    go(tmp_path, "2026-12-21T10:00:00Z", [a, b], digest("2026-12-21T08:43:00Z", "夕方"), {"https://a/1": "訳です", "https://a/2": "訳2です"}, {"https://a/1": 2, "https://a/2": 2})
     go(tmp_path, "2026-12-28T05:00:00Z", [b])   # a だけ7日を過ぎて消えた
     d = read(tmp_path, "2026-12-21")
     assert [i["url"] for i in d["items"]] == ["https://a/2", "https://a/1"]

@@ -131,7 +131,7 @@ def test_translation_and_digest_on_page():
     digest = {"updated_at": "2026-12-22T03:00:00Z", "points": [
         {"title": "新しいAI半導体", "body": "<b>本文</b>", "companies": ["NVDA"], "links": [{"source": "CNBC", "url": "https://a/1"}]}]}
     comps = [{"id": "NVDA", "name": "エヌビディア"}]
-    h = news_page(store, comps, digest, {"https://a/1": "エヌビディアが新しいAI半導体を発表"})
+    h = news_page(store, comps, digest, {"https://a/1": "エヌビディアが新しいAI半導体を発表"}, {"https://a/1": 2})
     assert ">エヌビディアが新しいAI半導体を発表</a>" in h
     assert '<div class="news-orig" lang="en">Nvidia unveils new AI chip</div>' in h
     assert "今日のポイント" in h and "&lt;b&gt;本文" in h
@@ -182,3 +182,12 @@ def test_digest_apply():
     k = [key(i["url"]) for i in a]
     bad = apply([f"{k[0]} 3", f"{k[0]} 訳した見出し", f"{k[1]} English", "zzz 2", ""], a, trans, imp)
     assert imp == {a[0]["url"]: 3} and trans == {a[0]["url"]: "訳した見出し"} and bad == [f"{k[1]} English", "zzz 2"]
+
+
+def test_english_waits_for_translation():
+    from scraper.news import on_page, shown
+    a = _many(2, lang="en")
+    u = [i["url"] for i in a]
+    assert shown(a, {}) == []   # 重要度のない英語は「新着」にしない
+    imp = dict.fromkeys(u, 2)
+    assert shown(a, imp) == a and on_page(a, imp, {u[0]: "訳"}) == a[:1]

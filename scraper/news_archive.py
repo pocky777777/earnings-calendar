@@ -13,7 +13,7 @@ from datetime import date, datetime, time, timedelta
 from pathlib import Path
 
 from scraper import news_images
-from scraper.news import (INDUSTRY_NEWS, _t, digest_panel, filters_html, load_json, news_li, notes_html, shown, topic_order)
+from scraper.news import (INDUSTRY_NEWS, _t, digest_panel, filters_html, load_json, news_li, notes_html, on_page, topic_order)
 from scraper.pages import BRAND, DOCS, DOW, INDUSTRY_NAV, JST, SITE, esc, jp_date, news_urls, page_shell
 
 
@@ -147,10 +147,12 @@ def update(store: dict, companies: list[dict], digest: dict, trans: dict, import
     today = _day(store["generated_at"])
     days = [load_json(p, {}) for p in sorted(data.glob("????-??-??.json"), reverse=True)]
     days = [x for x in days if x["items"] and date.fromisoformat(x["date"]) < today]
+    # データには全部の見出しを残し、ページには選んだものだけを載せる
+    days = [dict(x, items=on_page(x["items"], {i["url"]: i["imp"] for i in x["items"] if "imp" in i},
+                                  {i["url"]: i["ja"] for i in x["items"] if "ja" in i})) for x in days]
+    days = [x for x in days if x["items"]]
     if not days:
         return []
-    # データには全部の見出しを残し、ページには選んだものだけを載せる
-    days = [dict(x, items=shown(x["items"], {i["url"]: i["imp"] for i in x["items"] if "imp" in i})) for x in days]
     comp = {c["id"]: c["name"] for c in companies}
     dates = [date.fromisoformat(x["date"]) for x in days]
     out.mkdir(exist_ok=True)

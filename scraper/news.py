@@ -515,7 +515,7 @@ def _hm(t: datetime) -> str:
 
 
 def shown(items: list[dict], importance: dict) -> list[dict]:
-    """ページに載せる見出し。重要度が中以上のものと、まだ重要度のない新しいもの数本。並びは items のまま。"""
+    """載せると決めた見出し。重要度が中以上のものと、まだ重要度のない新しい日本語のもの数本。並びは items のまま。"""
     keep: set[str] = set()
     days: dict[date, list[dict]] = {}
     for i in items:
@@ -526,9 +526,14 @@ def shown(items: list[dict], importance: dict) -> list[dict]:
         small.sort(key=lambda i: i["seen"], reverse=True)
         small.sort(key=lambda i: (i["lang"] != "ja", -len(i["others"])))   # 訳のいらない日本語を先に
         keep |= {i["url"] for i in main + small[:max(0, MIN_DAY - len(main))]}
-    new = sorted((i for i in items if i["url"] not in importance), key=lambda i: i["seen"], reverse=True)
+    new = sorted((i for i in items if i["url"] not in importance and i["lang"] == "ja"), key=lambda i: i["seen"], reverse=True)
     keep |= {i["url"] for i in new[:NEW_MAX]}
     return [i for i in items if i["url"] in keep]
+
+
+def on_page(items: list[dict], importance: dict, trans: dict) -> list[dict]:
+    """いまページに出す見出し。英語のものは、日本語訳が付くまで出さない。"""
+    return [i for i in shown(items, importance) if i["lang"] != "en" or trans.get(i["url"])]
 
 
 def digest_panel(digest: dict, comp: dict[str, str], heading: str, root: str = "") -> str:
@@ -590,7 +595,7 @@ def filters_html(order: list[str] = TOPIC_ORDER) -> str:
 def notes_html(industry: str = "chip") -> str:
     credit_html = "".join(f'<li><a href="{esc(c["source"])}" target="_blank" rel="noopener">{esc(c["title"])}</a>（{esc(c["author"])}、{esc(c["license"])}）</li>'
                           for c in news_images.credits_for(industry).values())
-    return f"""      <p class="note">見出しを押すと元の記事が開きます（会員限定の記事もあります）。時刻は記事が見つかった日本時間で、公開から少し遅れることがあります。話題と会社名は見出しの言葉から自動で付けているので、まちがうことがあります。集めた見出しのうち、業界や会社の動きに関わるものを選んで載せ、論評や読み物などは原則として省いています。「重要」は業界全体や多くの銘柄に関わるものの目安です。「新着」はまだ選び分けていない新しい見出しで、数本だけ載せています。ニュースのデータは <a href="https://www.gdeltproject.org/" target="_blank" rel="noopener">The GDELT Project</a> を利用しています。</p>
+    return f"""      <p class="note">見出しを押すと元の記事が開きます（会員限定の記事もあります）。時刻は記事が見つかった日本時間で、公開から少し遅れることがあります。話題と会社名は見出しの言葉から自動で付けているので、まちがうことがあります。集めた見出しのうち、業界や会社の動きに関わるものを選んで載せ、論評や読み物などは原則として省いています。「重要」は業界全体や多くの銘柄に関わるものの目安です。「新着」はまだ選び分けていない新しい日本語の見出しで、数本だけ載せています。ニュースのデータは <a href="https://www.gdeltproject.org/" target="_blank" rel="noopener">The GDELT Project</a> を利用しています。</p>
       <details class="note news-credits"><summary>見出しの横の写真について</summary><p>内容に合わせて自動で選んだイメージ画像で、記事の写真ではありません。写っている製品・建物・場所が、その記事のものとは限りません。すべて Wikimedia Commons の、自由に使える写真（CC0・パブリックドメイン）を小さく切り抜いて使っています。</p><ul>{credit_html}</ul></details>"""
 
 
@@ -600,7 +605,7 @@ def news_page(store: dict, companies: list[dict], digest: dict | None = None, tr
     importance = importance or {}
     comp = {c["id"]: c["name"] for c in companies}
     gen = _t(store["generated_at"]).astimezone(JST)
-    items = shown(sorted(store["items"], key=lambda i: i["seen"], reverse=True), importance)
+    items = on_page(sorted(store["items"], key=lambda i: i["seen"], reverse=True), importance, trans)
     order = topic_order(industry)
     images = news_images.assign(items, trans, industry)
     nav = INDUSTRY_NAV[industry]
@@ -649,7 +654,7 @@ def news_page(store: dict, companies: list[dict], digest: dict | None = None, tr
                 f"{own['examples']}などの話題ごとに絞り込め、関連する会社の決算発表日も確認できます。")
     body = f"""    <nav class="crumbs small"><a href="./{nav["home"]}">カレンダー</a> › {name}</nav>
     <h1>{name}</h1>
-    <p class="lead">国内外の媒体から、{lead}に関する見出しを2時間ごとに集め、大事なものを選んで載せています。最終更新は{when}（日本時間）、このページには新しいものから7日分を載せ、それより前は<a href="{pre}news/">日ごとのページ</a>に残します。会社名を押すと決算発表日のページが開きます。</p>
+    <p class="lead">国内外の媒体から、{lead}に関する大事な見出しを選んで載せています。「今日のポイント」と海外ニュースの日本語訳の更新は、平日は朝7時ごろと夕方18時ごろ、土日祝は夕方18時ごろです。最終更新は{when}（日本時間）、このページには新しいものから7日分を載せ、それより前は<a href="{pre}news/">日ごとのページ</a>に残します。会社名を押すと決算発表日のページが開きます。</p>
     <div class="company-main flat">{digest_html(digest or {}, comp, _t(store["generated_at"]))}{summary}{filters_html(order)}{day_html}{archive_html}
 {notes_html(industry)}
     </div>
