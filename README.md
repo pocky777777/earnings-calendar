@@ -278,7 +278,7 @@ XやLINEにリンクを貼ったときに出る画像は `scraper/og.py` が作�
 
 サイバーセキュリティ（`cyber.html`、`cyber-pipeline.html`）には、サイバー防衛の法律と制度・新しい暗号の決まり・大きな展示会・買収の完了時期を出す。`kind` は policy・event・deal。施行の日が政令で決まったら `approx` を `date` に直す。
 
-量子・レアアース（`quantum.html`、`quantum-pipeline.html`）には、中国の輸出規制の期限・南鳥島の採鉱試験・米国の政策・量子の会議と新しい機械の稼働を出す。`kind` は policy・launch（試験や稼働の開始）・ruling・deal・event。輸出規制の停止は期限の直前に延長されることが多いので、期限が近づいたら `result` を書き、新しい期限を足す。
+量子・レアアース（`quantum.html`、`quantum-pipeline.html`）には、中国の輸出規制の期限・南鳥島の採鉱試験・米国の政策・量子の会議と新しい機械の稼働を出す。`kind` は policy・step（試験・稼働の開始・事業化の判断）・ruling・deal・event。輸出規制の停止は期限の直前に延長されることが多いので、期限が近づいたら `result` を書き、新しい期限を足す。
 
 銀行・保険（`bank.html`、`bank-pipeline.html`）には、日銀の会合とFOMC・米国の雇用統計と物価・銀行や保険会社の統合・規制の始まる日を出す。`kind` は central（金融政策の会合）・stats（経済の統計）・merger（統合・合併）・policy。会合や統計は、日銀・FRB・米労働省が次の日程を出したら足し、終わったら `result` に結果を書く。
 

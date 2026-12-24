@@ -1280,7 +1280,7 @@
    "companies": [
     "6702"
    ],
-   "kind": "launch",
+   "kind": "step",
    "title": "富士通と理化学研究所、1,000量子ビット級の機械を公開する目標",
    "short": "富士通の1,000量子ビット",
    "note": "いまの256量子ビットの約4倍の大きさです。両者は2026年度中の公開を目指しています。",
@@ -1290,7 +1290,7 @@
    "source_name": "電波新聞",
    "source": "https://dempa-digital.com/article/723950",
    "checked": "2026-12-24",
-   "kind_name": "打ち上げ",
+   "kind_name": "開発の節目",
    "start": "2027-01-04",
    "end": "2027-03-31",
    "state": "plan"
@@ -1301,7 +1301,7 @@
    "companies": [
     "8015"
    ],
-   "kind": "deal",
+   "kind": "step",
    "title": "豊田通商、ナミビアのレアアース鉱山の事業化を判断する時期",
    "short": "ナミビアの鉱山の判断",
    "note": "磁石を熱に強くする重レアアースの鉱山です。国の機関JOGMECも出資しています。",
@@ -1311,7 +1311,7 @@
    "source_name": "豊田通商",
    "source": "https://www.toyota-tsusho.com/press/detail/260730_006883.html",
    "checked": "2026-12-24",
-   "kind_name": "買収・裁判",
+   "kind_name": "開発の節目",
    "start": "2027-01-04",
    "end": "2027-03-31",
    "state": "plan"
@@ -2132,7 +2132,7 @@
     "7746",
     "9768"
    ],
-   "kind": "launch",
+   "kind": "step",
    "title": "南鳥島沖で、レアアースの泥の本格的な採鉱試験が始まる",
    "short": "南鳥島の採鉱試験",
    "note": "約1か月の予定です。1日350トンを引き上げる力があるかが見どころです。",
@@ -2142,7 +2142,7 @@
    "source_name": "海洋研究開発機構（JAMSTEC）",
    "source": "https://www.jamstec.go.jp/j/about/press_release/20260724/",
    "checked": "2026-12-24",
-   "kind_name": "打ち上げ",
+   "kind_name": "開発の節目",
    "start": "2027-02-01",
    "end": "2027-03-15",
    "state": "plan"
@@ -2724,7 +2724,7 @@
    "companies": [
     "QNT"
    ],
-   "kind": "launch",
+   "kind": "step",
    "title": "クオンティニュアム、シンガポールで量子コンピュータを動かし始める予定",
    "short": "シンガポールの新しい機械",
    "note": "主力の「ヘリオス」です。海外の売上が増えるかが見どころです。",
@@ -2734,7 +2734,7 @@
    "source_name": "Quantum Computing Report",
    "source": "https://quantumcomputingreport.com/quantinuum-reports-q3-2026-results-revenue-soars-233-to-9-1m-full-year-outlook-raised-and-back-to-back-logical-fidelity-records/",
    "checked": "2026-12-24",
-   "kind_name": "打ち上げ",
+   "kind_name": "開発の節目",
    "start": "2027-03-01",
    "end": "2027-05-31",
    "state": "plan"
@@ -4883,7 +4883,7 @@
     "TMC",
     "5541"
    ],
-   "kind": "launch",
+   "kind": "step",
    "title": "ザ・メタルズ・カンパニー、海底から石を採る設備を動かし始める目標",
    "short": "深海の採掘の設備",
    "note": "許可が出ることが前提です。環境への影響を心配する声も多くあります。",
@@ -4893,7 +4893,7 @@
    "source_name": "gCaptain",
    "source": "https://gcaptain.com/the-metals-company-says-deep-sea-mining-bid-clears-noaa-certification/",
    "checked": "2026-12-24",
-   "kind_name": "打ち上げ",
+   "kind_name": "開発の節目",
    "start": "2027-10-01",
    "end": "2027-12-31",
    "state": "plan"
