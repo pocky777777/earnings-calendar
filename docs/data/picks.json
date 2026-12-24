@@ -6,72 +6,144 @@
    "stocks": [
     {
      "company": "7201",
-     "title": "トヨタとの提携交渉、ホンダとの統合協議の再開が報じられ急伸",
+     "art": "cars",
+     "title": "トヨタ、ホンダとの協議が報じられ急伸",
+     "point": "エンジン調達の提携と、統合協議の再開。どちらも報道の段階です。",
      "move": "+10.7%",
      "when": "24日午前10時半ごろ",
      "body": "日本経済新聞は、日産がハイブリッド車のエンジンの調達でトヨタと提携交渉を始め、出資の受け入れも考えていると報じました。英フィナンシャル・タイムズは、約2年前に破談になったホンダとの統合協議が再開したと伝えています。どちらもまだ報道の段階です。",
      "watch": "会社が正式に発表するか。日産は2027年に多額の借金の返済を控えています。",
-     "related": ["7203", "7267"],
+     "related": [
+      "7203",
+      "7267"
+     ],
      "links": [
-      {"source": "Investing.com（フィスコ）", "url": "https://jp.investing.com/news/stock-market-news/article-1798452"},
-      {"source": "レスポンス", "url": "https://response.jp/article/2026/12/24/420633.html"}
+      {
+       "source": "Investing.com（フィスコ）",
+       "url": "https://jp.investing.com/news/stock-market-news/article-1798452"
+      },
+      {
+       "source": "レスポンス",
+       "url": "https://response.jp/article/2026/12/24/420633.html"
+      }
      ]
     },
     {
      "company": "NVDA",
-     "title": "スペースXが2,500億ドル分のAI半導体を注文、と米紙が報道",
+     "art": "chip",
+     "title": "スペースXがAI半導体を大量注文と報道",
+     "point": "金額は約2,500億ドル。会社の開示では、まだ確かめられていません。",
      "move": "+4.4%",
      "when": "米国23日の終値",
      "body": "2027年に届ける分として、スペースXがエヌビディアの半導体を約2,500億ドル注文したと、ニューヨーク・タイムズが報じました。来年の売上の市場予想の約3分の1にあたる大きさです。会社の開示では、まだ確かめられていません。スペースXの株も約3%上がりました。",
      "watch": "どちらかの会社が金額を認めるか。1社に売上がかたよる心配も指摘されています。",
-     "related": ["SPCX", "6857", "4062"],
+     "related": [
+      "SPCX",
+      "6857",
+      "4062"
+     ],
      "links": [
-      {"source": "Yahoo Finance", "url": "https://finance.yahoo.com/markets/stocks/articles/stock-market-today-dec-23-231010383.html"},
-      {"source": "The Inference", "url": "https://theinference.org/article/spacex-reportedly-ordered-250-billion-of-nvidia-chips-for-2027-about-a-third-of-nvidia-s-sales"}
+      {
+       "source": "Yahoo Finance",
+       "url": "https://finance.yahoo.com/markets/stocks/articles/stock-market-today-dec-23-231010383.html"
+      },
+      {
+       "source": "The Inference",
+       "url": "https://theinference.org/article/spacex-reportedly-ordered-250-billion-of-nvidia-chips-for-2027-about-a-third-of-nvidia-s-sales"
+      }
      ]
     },
     {
      "company": "6525",
-     "title": "韓国に新工場の土地を約50億円で取得",
+     "art": "factory",
+     "title": "韓国で新工場の土地を取得へ",
+     "point": "AI向けなどの半導体をつくる装置の生産を増やします。",
+     "num": {
+      "value": "約50億円",
+      "label": "土地の取得額"
+     },
      "body": "23日、韓国の平沢（ピョンテク）市に約4万平方メートルの土地を買うと発表しました。取得は2027年7月ごろの予定で、AI向けなどの半導体をつくる装置の生産を増やします。工場を建てる計画の中身は、まだ決まっていません。",
      "watch": "売上の3分の1以上を中国が占めます。米国の新しい輸出規制の法律が成立するかで、見方が変わります。",
-     "related": ["8035", "7735"],
+     "related": [
+      "8035",
+      "7735"
+     ],
      "links": [
-      {"source": "JapanIR（会社の開示）", "url": "https://japanir.jp/en/company/company-6525/ir/6525-20261223-02_wp_business_update/"},
-      {"source": "The Inference（中国の割合）", "url": "https://theinference.org/article/japan-pushes-back-on-us-chip-curbs-as-the-match-act-s-150-day-clock-starts"}
+      {
+       "source": "JapanIR（会社の開示）",
+       "url": "https://japanir.jp/en/company/company-6525/ir/6525-20261223-02_wp_business_update/"
+      },
+      {
+       "source": "The Inference（中国の割合）",
+       "url": "https://theinference.org/article/japan-pushes-back-on-us-chip-curbs-as-the-match-act-s-150-day-clock-starts"
+      }
      ]
     },
     {
      "company": "4552",
-     "title": "イタリアの製薬会社と資本業務提携、約33億円を調達",
+     "art": "vials",
+     "title": "イタリアの製薬会社と資本業務提携",
+     "point": "難病の薬を日本以外で開発・販売する権利を渡します。",
+     "num": {
+      "value": "約33億円",
+      "label": "新しい株での調達額"
+     },
      "body": "23日、イタルファルマコと提携し、難病のムコ多糖症1型の薬「JR-171」を日本以外で開発・販売する権利を渡すと発表しました。新しい株を1株522円で割り当て、別の薬の治験などに使います。24日の株価は、高く始まったあと売りに押されました。",
      "watch": "権利の対価の金額は公表されていません。払い込みは1月15日から2月26日の予定です。",
      "links": [
-      {"source": "日本インタビュ新聞社", "url": "https://www.media-ir.com/news/?p=192487"},
-      {"source": "財経新聞（フィスコ）", "url": "https://www.zaikei.co.jp/article/20261224/884134.html"}
+      {
+       "source": "日本インタビュ新聞社",
+       "url": "https://www.media-ir.com/news/?p=192487"
+      },
+      {
+       "source": "財経新聞（フィスコ）",
+       "url": "https://www.zaikei.co.jp/article/20261224/884134.html"
+      }
      ]
     }
    ],
    "industries": [
     {
      "id": "car",
-     "title": "国内の自動車大手に再編の報道",
+     "art": "robotaxi",
+     "title": "国内大手に再編の報道",
+     "point": "日産をめぐり、トヨタとホンダの両方の名前が挙がりました。",
      "body": "日産をめぐって、トヨタとホンダの両方の名前が挙がりました。ハイブリッド車の部品を共同で使う動きが広がると、部品の会社の取引先も変わります。",
-     "links": [{"source": "レスポンス", "url": "https://response.jp/article/2026/12/24/420633.html"}]
+     "links": [
+      {
+       "source": "レスポンス",
+       "url": "https://response.jp/article/2026/12/24/420633.html"
+      }
+     ]
     },
     {
      "id": "space",
-     "title": "25日に来年度の予算案、防衛費は過去最大の見通し",
+     "art": "shield",
+     "title": "防衛費は過去最大の見通し",
+     "point": "来年度の予算案は、25日に閣議決定の予定です。",
      "body": "防衛省の予算は、米軍再編の経費なども含めて13兆円を超える方向と報じられています。今年度の当初予算は約9兆円でした。25日に閣議決定の予定です。",
-     "links": [{"source": "共同通信（OANDA）", "url": "https://www.oanda.jp/lab-education/market_news/kn_2026122301000368/"}]
+     "links": [
+      {
+       "source": "共同通信（OANDA）",
+       "url": "https://www.oanda.jp/lab-education/market_news/kn_2026122301000368/"
+      }
+     ]
     },
     {
      "id": "chip",
-     "title": "米国の輸出規制法案と、中国の対抗策",
+     "art": "ship",
+     "title": "米国の輸出規制と中国の対抗策",
+     "point": "法案は米議会を通り、大統領の判断待ちです。",
      "body": "半導体の対中輸出を厳しくする法案が米議会を通り、トランプ大統領の判断を待っています。大統領は大きな貿易戦争を招くおそれがあると話しました。中国は、レアアースの全面的な輸出禁止を検討していると伝えられています。",
      "links": [
-      {"source": "財経新聞", "url": "https://www.zaikei.co.jp/article/20261224/884148.html"},
-      {"source": "Quartz", "url": "https://qz.com/trump-warns-ai-chip-export-bill-trade-war-122326"}
+      {
+       "source": "財経新聞",
+       "url": "https://www.zaikei.co.jp/article/20261224/884148.html"
+      },
+      {
+       "source": "Quartz",
+       "url": "https://qz.com/trump-warns-ai-chip-export-bill-trade-war-122326"
+      }
      ]
     }
    ]
@@ -83,69 +155,177 @@
   "stocks": [
    {
     "company": "TSM",
-    "title": "2027年の設備投資の計画が、装置株の物差しになる",
+    "art": "wafer",
+    "title": "2027年の投資額が装置株の物差しに",
+    "point": "1月中旬の決算で、2027年の投資の計画が出る見込みです。",
+    "num": {
+     "value": "800億〜850億ドル",
+     "label": "JPモルガンがみる2027年の投資額"
+    },
+    "worry": "期待が高く、よい決算でも下がることがある",
     "why": "1月中旬の決算で、2027年にいくら投資するかを示す見込みです。JPモルガンは800億〜850億ドルとみています。この金額が、日本の製造装置や素材の会社の受注の目安になります。",
     "risk": "期待が高いため、よい決算でも下がることがあります。10月の決算は予想を超えましたが、株価は利益率の見通しを受けて下がりました。",
-    "related": ["8035", "6146", "4063"],
-    "links": [{"source": "BigGo Finance", "url": "https://finance.biggo.com/news/43120743-4d3f-459c-b373-463ef432d41f"}]
+    "related": [
+     "8035",
+     "6146",
+     "4063"
+    ],
+    "links": [
+     {
+      "source": "BigGo Finance",
+      "url": "https://finance.biggo.com/news/43120743-4d3f-459c-b373-463ef432d41f"
+     }
+    ]
    },
    {
     "company": "8035",
-    "title": "過去最高益の見通しと、米国の対中規制の綱引き",
+    "art": "fab",
+    "title": "過去最高益の見通しと対中規制",
+    "point": "2月の決算で、AI向けの受注の勢いが分かります。",
+    "num": {
+     "value": "+87%",
+     "label": "今期の経常利益の見通し（前の期比）"
+    },
+    "worry": "売上の3分の1以上が中国",
     "why": "今期の経常利益は前の期より87%多く、過去最高になる見通しです。2月5日の決算で、AI向けやメモリー向けの受注がどこまで続くかが分かります。",
     "risk": "売上の3分の1以上を中国が占めます。米国の法律が成立すると、日本にも150日以内に規制をそろえるよう圧力がかかります。",
-    "related": ["7735", "6525"],
+    "related": [
+     "7735",
+     "6525"
+    ],
     "links": [
-     {"source": "株探（今期の予想）", "url": "https://kabutan.jp/news/?b=k202610300239"},
-     {"source": "The Inference（規制の影響）", "url": "https://theinference.org/article/japan-pushes-back-on-us-chip-curbs-as-the-match-act-s-150-day-clock-starts"}
+     {
+      "source": "株探（今期の予想）",
+      "url": "https://kabutan.jp/news/?b=k202610300239"
+     },
+     {
+      "source": "The Inference（規制の影響）",
+      "url": "https://theinference.org/article/japan-pushes-back-on-us-chip-curbs-as-the-match-act-s-150-day-clock-starts"
+     }
     ]
    },
    {
     "company": "7011",
-    "title": "防衛予算、H3ロケット2回、ガスタービンが重なる半年",
+    "art": "rocket",
+    "title": "防衛・ロケット・発電が重なる半年",
+    "point": "H3ロケットの打ち上げが1月と2月に続きます。",
+    "num": {
+     "value": "8兆円",
+     "label": "今期の受注の見通し（7兆円から上げ）"
+    },
+    "worry": "期待はかなり株価に入っている",
     "why": "国の防衛費が大きく増えるうえ、H3ロケットの打ち上げが1月と2月に続きます。発電用のガスタービンも好調で、今期の受注の見通しを7兆円から8兆円に上げました。",
     "risk": "11月は見通しを上げた決算のあとに株価が下がる場面があり、期待はかなり株価に入っています。打ち上げの延期や失敗も起こりえます。",
-    "related": ["7013", "7012", "GEV"],
+    "related": [
+     "7013",
+     "7012",
+     "GEV"
+    ],
     "links": [
-     {"source": "stockexpress（決算）", "url": "https://stockexpress.jp/mitsubishiheavyindustries20261106/"},
-     {"source": "JAXA（H3の12号機）", "url": "https://www.jaxa.jp/press/2026/12/20261222-1_j.html"}
+     {
+      "source": "stockexpress（決算）",
+      "url": "https://stockexpress.jp/mitsubishiheavyindustries20261106/"
+     },
+     {
+      "source": "JAXA（H3の12号機）",
+      "url": "https://www.jaxa.jp/press/2026/12/20261222-1_j.html"
+     }
     ]
    },
    {
     "company": "4502",
-    "title": "乾癬の飲み薬「ザソシチニブ」、米国の判断は1〜3月",
+    "art": "capsules",
+    "title": "乾癬の飲み薬、米国の判断が近い",
+    "point": "次の主力候補「ザソシチニブ」が優先審査に入っています。",
+    "num": {
+     "value": "1〜3月",
+     "label": "米国の承認の判断"
+    },
+    "worry": "承認されない、または延びることがある",
     "why": "次の主力候補の薬です。大きな治験では、16週後に約7割の患者で皮膚の症状がほぼ消えました。米国で優先審査に入っていて、判断の時期は2027年1〜3月です。",
     "risk": "承認されないことや、判断が延びることがあります。今期の業績への影響は小さいと会社は説明しています。",
-    "links": [{"source": "武田薬品", "url": "https://www.takeda.com/newsroom/newsreleases/2026/fda-priority-review-zasocitinib-psoriasis/"}]
+    "links": [
+     {
+      "source": "武田薬品",
+      "url": "https://www.takeda.com/newsroom/newsreleases/2026/fda-priority-review-zasocitinib-psoriasis/"
+     }
+    ]
    },
    {
     "company": "7974",
-    "title": "年末商戦の結果と、4月の映画「ゼルダの伝説」",
+    "art": "controller",
+    "title": "年末商戦の結果と「ゼルダ」の映画",
+    "point": "2月の決算で、Switch 2の年末の台数が分かります。",
+    "num": {
+     "value": "1,650万台",
+     "label": "Switch 2の通期の計画"
+    },
+    "worry": "メモリーの値上がりが利益を圧迫",
     "why": "2月4日の決算で、年末にSwitch 2が何台売れたかが分かります。通期の計画は1,650万台で、9月までの半年は649万台でした。4月29日には実写映画「ゼルダの伝説」が日本で公開されます。",
     "risk": "メモリーの値上がりが、本体の利益を圧迫します。11月は利益が増えた決算でも、翌日に7.9%下がりました（相場全体も急落した日でした）。",
-    "related": ["6758"],
+    "related": [
+     "6758"
+    ],
     "links": [
-     {"source": "GameBusiness.jp（決算）", "url": "https://www.gamebusiness.jp/article/2026/11/05/28555.html"},
-     {"source": "ファミ通（映画）", "url": "https://www.famitsu.com/article/202612/98269"}
+     {
+      "source": "GameBusiness.jp（決算）",
+      "url": "https://www.gamebusiness.jp/article/2026/11/05/28555.html"
+     },
+     {
+      "source": "ファミ通（映画）",
+      "url": "https://www.famitsu.com/article/202612/98269"
+     }
     ]
    },
    {
     "company": "GEV",
-    "title": "ガスタービンは2032年分の枠まで予約",
+    "art": "turbine",
+    "title": "ガスタービンは2032年分まで予約",
+    "point": "データセンターの電力不足で、注文が増えています。",
+    "num": {
+     "value": "1,970億ドル",
+     "label": "9月末の受注残"
+    },
+    "worry": "売上になるのは何年も先",
     "why": "データセンターの電力不足で注文が増えています。受注残は9月末で1,970億ドル。社長は、2027年に少なくとも2,500億ドルになると話しました。1月27日の決算で2027年の見通しを出すかが注目されます。",
     "risk": "売上になるのは何年も先です。データセンターへの投資が細ると、見方が大きく変わります。",
-    "related": ["7011", "5631", "6501"],
-    "links": [{"source": "Yahoo Finance", "url": "https://finance.yahoo.com/markets/stocks/articles/ge-vernova-eyes-over-250-160502324.html"}]
+    "related": [
+     "7011",
+     "5631",
+     "6501"
+    ],
+    "links": [
+     {
+      "source": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/markets/stocks/articles/ge-vernova-eyes-over-250-160502324.html"
+     }
+    ]
    },
    {
     "company": "TSLA",
-    "title": "個人の車が無人タクシーに加わるのは4〜6月ごろ",
+    "art": "robotaxi",
+    "title": "個人の車が無人タクシーに加わる計画",
+    "point": "ハンドルのない「サイバーキャブ」の納車も始まりました。",
+    "num": {
+     "value": "4〜6月ごろ",
+     "label": "個人のモデルYが参加できる時期"
+    },
+    "worry": "計画はこれまで何度も遅れてきた",
     "why": "ハンドルのない「サイバーキャブ」を個人に初めて納めました。4〜6月ごろには、個人が持つモデルYも無人タクシーに参加できるようにする計画です。1月の決算では、2027年の投資の額も注目されます。",
     "risk": "計画はこれまで何度も遅れてきました。米当局は、サイバーキャブが安全基準を満たすと判断した根拠の説明を求めています。",
-    "related": ["6902", "6723"],
+    "related": [
+     "6902",
+     "6723"
+    ],
     "links": [
-     {"source": "Yahoo Finance（納車）", "url": "https://finance.yahoo.com/markets/article/tesla-delivers-first-cybercab-to-private-individual-180521479.html"},
-     {"source": "TradingKey（7〜9月の説明会）", "url": "https://www.newsbreak.com/tradingkey-331884976/4959611529169-tesla-tsla-q3-2026-earnings-call-fsd-robotaxi-and-optimus-ramp"}
+     {
+      "source": "Yahoo Finance（納車）",
+      "url": "https://finance.yahoo.com/markets/article/tesla-delivers-first-cybercab-to-private-individual-180521479.html"
+     },
+     {
+      "source": "TradingKey（7〜9月の説明会）",
+      "url": "https://www.newsbreak.com/tradingkey-331884976/4959611529169-tesla-tsla-q3-2026-earnings-call-fsd-robotaxi-and-optimus-ramp"
+     }
     ]
    }
   ]
@@ -156,66 +336,166 @@
   "stocks": [
    {
     "company": "NVDA",
-    "title": "新しい半導体「Rubin」で、来期も7割の増収を見込む",
+    "art": "datacenter",
+    "title": "新しい半導体「Rubin」の本格出荷",
+    "point": "来期も大きな増収を見込んでいます。",
+    "num": {
+     "value": "+70〜75%",
+     "label": "来期の売上の会社見通し"
+    },
+    "worry": "粗利益率は下がる見通し",
     "why": "出荷が始まったばかりのRubinは、最初の四半期で約200億ドルを売り上げました。会社は、2028年1月までの1年の売上が70〜75%増えるとみています。",
     "risk": "部品の値上がりで、粗利益率は8〜10月の74.8%から71〜72%に下がる見通しです。中国への輸出規制と、大口の客が自社で半導体をつくる動きも重しです。",
-    "related": ["6857", "4062"],
-    "links": [{"source": "BizCrush", "url": "https://bizcru.sh/en/news/article/20261118-8468"}]
+    "related": [
+     "6857",
+     "4062"
+    ],
+    "links": [
+     {
+      "source": "BizCrush",
+      "url": "https://bizcru.sh/en/news/article/20261118-8468"
+     }
+    ]
    },
    {
     "company": "LLY",
-    "title": "次の肥満症の薬「レタトルチド」を米国で申請へ",
+    "art": "pen",
+    "title": "次の肥満症の薬を米国で申請へ",
+    "point": "「レタトルチド」は、今の主力薬より体重が減りました。",
+    "num": {
+     "value": "25.7%",
+     "label": "80週後の体重の減り方（今の薬は20.3%）"
+    },
+    "worry": "副作用で治験をやめた人は今の薬より多い",
     "why": "自社の今の主力薬と直接比べた治験で、80週後の体重の減り方が25.7%と、今の薬の20.3%を上回りました。2027年3月末までに米国で承認を申請する予定です。",
     "risk": "副作用で治験をやめた人は7.9%で、今の薬の3.9%より多くいました。承認が2027年中に出るかは分かりません。",
-    "related": ["NVO", "4519"],
+    "related": [
+     "NVO",
+     "4519"
+    ],
     "links": [
-     {"source": "Patient Care", "url": "https://www.patientcareonline.com/view/retatrutide-first-to-top-tirzepatide-for-weight-loss-in-phase-3-trial"},
-     {"source": "BigGo Finance", "url": "https://finance.biggo.com/news/153a4acb-7cb0-47dc-ad06-274cf5c7845e"}
+     {
+      "source": "Patient Care",
+      "url": "https://www.patientcareonline.com/view/retatrutide-first-to-top-tirzepatide-for-weight-loss-in-phase-3-trial"
+     },
+     {
+      "source": "BigGo Finance",
+      "url": "https://finance.biggo.com/news/153a4acb-7cb0-47dc-ad06-274cf5c7845e"
+     }
     ]
    },
    {
     "company": "219A",
-    "title": "iPS細胞の心臓の治療、2027年内の承認が目標",
+    "art": "heart",
+    "title": "iPS細胞の心臓の治療、承認が目標",
+    "point": "重い心不全の治療「HS-001」。審査は短くなる見込みです。",
+    "num": {
+     "value": "2027年内",
+     "label": "会社が目標にする承認の時期"
+    },
+    "worry": "治験は10人で、値動きがとても大きい",
     "why": "重い心不全の治療「HS-001」について、会社は2027年内の承認を目標にしています。国の「先駆的」な製品の指定を受けていて、審査は通常の12か月から6か月ほどに縮まる見込みです。",
     "risk": "治験は10人で、比べる相手の患者はいません。申請の時期は後ろにずれています。ノボ ノルディスクとの提携は終わり、新しい提携先は決まっていません。値動きがとても大きい銘柄です。",
-    "links": [{"source": "ログミーファイナンス", "url": "https://finance.logmi.jp/articles/386270"}]
+    "links": [
+     {
+      "source": "ログミーファイナンス",
+      "url": "https://finance.logmi.jp/articles/386270"
+     }
+    ]
    },
    {
     "company": "RKLB",
-    "title": "中型ロケット「ニュートロン」がついに飛ぶか",
+    "art": "rocket-night",
+    "title": "新型ロケット「ニュートロン」初飛行へ",
+    "point": "スペースXの主力ロケットに挑む中型機です。",
+    "num": {
+     "value": "1〜3月",
+     "label": "タンクの試験を終える予定"
+    },
+    "worry": "日付は未定で、赤字が続いている",
     "why": "スペースXの主力ロケットに挑む新型機です。1〜3月にタンクの試験を終えたあと、初打ち上げの時期をくわしく示すとしています。",
     "risk": "打ち上げの日付はまだ出ていません。2026年10月にもタンクの不具合で延期しました。初飛行は失敗することも多く、赤字が続いています。",
-    "related": ["SPCX"],
-    "links": [{"source": "Yahoo Finance", "url": "https://finance.yahoo.com/technology/articles/rocket-lab-wont-set-neutron-165001133.html"}]
+    "related": [
+     "SPCX"
+    ],
+    "links": [
+     {
+      "source": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/technology/articles/rocket-lab-wont-set-neutron-165001133.html"
+     }
+    ]
    },
    {
     "company": "6324",
-    "title": "人型ロボットの量産が、関節の部品の注文になるか",
+    "art": "robot",
+    "title": "人型ロボットの量産が注文になるか",
+    "point": "関節に入る「減速機」の大手です。",
+    "num": {
+     "value": "504億円",
+     "label": "4〜9月の受注（前の年より約7割増）"
+    },
+    "worry": "いまの伸びは産業用ロボットなどが中心",
     "why": "ロボットの関節に入る減速機の大手です。4〜9月の受注は504億円で、前の年より約7割増えました。テスラは人型ロボットを、2027年の終わりごろから社外に届ける計画です。",
     "risk": "いまの伸びは国内と欧州の産業用ロボットや、半導体製造装置向けが中心です。テスラがこの会社の部品を使うという発表はありません。11月は大幅な増益でも株価が下がりました。",
-    "related": ["6268", "6954"],
+    "related": [
+     "6268",
+     "6954"
+    ],
     "links": [
-     {"source": "会社の決算短信", "url": "https://finance-frontend-pc-dist.west.edge.storage-yahoo.jp/disclosure/20261111/20261106567186.pdf"},
-     {"source": "TradingKey（テスラの計画）", "url": "https://www.newsbreak.com/tradingkey-331884976/4959611529169-tesla-tsla-q3-2026-earnings-call-fsd-robotaxi-and-optimus-ramp"}
+     {
+      "source": "会社の決算短信",
+      "url": "https://finance-frontend-pc-dist.west.edge.storage-yahoo.jp/disclosure/20261111/20261106567186.pdf"
+     },
+     {
+      "source": "TradingKey（テスラの計画）",
+      "url": "https://www.newsbreak.com/tradingkey-331884976/4959611529169-tesla-tsla-q3-2026-earnings-call-fsd-robotaxi-and-optimus-ramp"
+     }
     ]
    },
    {
     "company": "9697",
-    "title": "モンハンとバイオハザードの大型作が2027年に",
+    "art": "game-tv",
+    "title": "モンハンとバイオの大型作",
+    "point": "発売日の発表が、来期の業績を考える材料になります。",
+    "num": {
+     "value": "2027年",
+     "label": "2つの大型作の発売時期"
+    },
+    "worry": "発売の時期で、売上の入る期が変わる",
     "why": "「モンスターハンターワイルズ」の大型追加作品と、「バイオハザード RE:ベロニカ」を2027年に出します。発売日の発表が、来期の業績を考える材料になります。",
     "risk": "発売の時期で、売上がどの期に入るかが変わります。10月は5割を超える増益でも、見通しを変えなかったため翌日に12.4%下がりました。",
     "links": [
-     {"source": "gamebiz（モンハン）", "url": "https://gamebiz.jp/news/427295"},
-     {"source": "gamebiz（決算）", "url": "https://gamebiz.jp/news/434660"}
+     {
+      "source": "gamebiz（モンハン）",
+      "url": "https://gamebiz.jp/news/427295"
+     },
+     {
+      "source": "gamebiz（決算）",
+      "url": "https://gamebiz.jp/news/434660"
+     }
     ]
    },
    {
     "company": "9504",
-    "title": "島根原発3号機、福島の事故のあと初の新設になるか",
+    "art": "nuclear",
+    "title": "島根原発3号機、合格に向けて前進",
+    "point": "動けば、福島の事故のあと初めての新しい原発になります。",
+    "num": {
+     "value": "2030年度まで",
+     "label": "営業運転の目標"
+    },
+    "worry": "利益に効くのは先の話",
     "why": "建設中の島根原発3号機は、9月に国の審査で一通りの説明を終えました。合格して動けば、福島の事故のあとに新しく動き出す最初の原発になります。",
     "risk": "営業運転の目標は2030年度までで、利益に効くのは先の話です。審査や地元の同意、工事が延びることもあります。",
-    "related": ["6501"],
-    "links": [{"source": "熊本日日新聞（共同通信）", "url": "https://kumanichi.com/articles/2034615"}]
+    "related": [
+     "6501"
+    ],
+    "links": [
+     {
+      "source": "熊本日日新聞（共同通信）",
+      "url": "https://kumanichi.com/articles/2034615"
+     }
+    ]
    }
   ]
  }

@@ -21,6 +21,8 @@ from scraper import pages as p
 
 PICKS = p.DOCS / "data" / "picks.json"
 MOVERS = p.DOCS / "data" / "movers.json"
+ART = p.DOCS / "img" / "art"     # 絵。原稿の art に、拡張子を除いた名前を書く
+INDUSTRY_ART = {"chip": "chip", "car": "robotaxi", "robot": "robot", "bio": "lab", "ent": "controller", "space": "satellite", "energy": "grid", "cyber": "cyber"}
 KEEP_DAYS = 8       # 今日と、「これまでに取り上げた銘柄」に出す7日分
 STALE_CHECK = 14    # 半年・1年の銘柄は、これより長く見直していなければ --check が知らせる
 NEWS_HOURS = 48     # 業種ごとのニュースは、これより古いものを出さない
@@ -50,8 +52,17 @@ def problems(data: dict, ids: set[str], industries: set[str], today: date) -> li
             out.append(f"{where}: links に媒体名とURLが要ります")
         if m := ADVICE.search(texts(x)):
             out.append(f"{where}: 売り買いを勧める言葉があります（{m.group()}）")
-        if len(x.get("title", "")) > 40 or not x.get("title"):
-            out.append(f"{where}: title は40字まで")
+        if not 1 <= len(x.get("title", "")) <= 28:
+            out.append(f"{where}: title は28字まで（いま{len(x.get('title', ''))}字）")
+
+    def look(where: str, x: dict) -> None:
+        """カードの表に出すもの。長い説明は「くわしく」の中に入るので、ここは短くする。"""
+        if not (ART / f"{x.get('art')}.svg").exists():
+            out.append(f"{where}: art は docs/img/art にある名前にしてください（{'・'.join(sorted(f.stem for f in ART.glob('*.svg')))}）")
+        if not 10 <= len(x.get("point", "")) <= 45:
+            out.append(f"{where}: point は10〜45字（いま{len(x.get('point', ''))}字）")
+        if "num" in x and (not 1 <= len(x["num"].get("value", "")) <= 12 or not 1 <= len(x["num"].get("label", "")) <= 28):
+            out.append(f"{where}: num は value 12字まで、label 28字まで")
 
     def company(where: str, x: dict) -> None:
         if bad := [c for c in [x.get("company"), *x.get("related", [])] if c not in ids]:
@@ -73,6 +84,8 @@ def problems(data: dict, ids: set[str], industries: set[str], today: date) -> li
             out.append("今日の stocks は2〜5社")
         if not 1 <= len(d.get("industries", [])) <= 3:
             out.append("今日の industries は1〜3つ")
+        for x in [*d.get("stocks", []), *d.get("industries", [])]:
+            look(f"{d['date']} {x.get('company') or x.get('id')}", x)
     for d in days:
         for x in d.get("stocks", []):
             w = f"{d['date']} {x.get('company')}"
@@ -103,6 +116,9 @@ def problems(data: dict, ids: set[str], industries: set[str], today: date) -> li
             w = f"{name} {x.get('company')}"
             company(w, x)
             links(w, x)
+            look(w, x)
+            if not 5 <= len(x.get("worry", "")) <= 25:
+                out.append(f"{w}: worry（心配な点を一言で）は5〜25字")
             if any(not 30 <= len(x.get(k, "")) <= 200 for k in ("why", "risk")):
                 out.append(f"{w}: why と risk は30〜200字")
     return out
@@ -134,12 +150,24 @@ class Page:
         """掲載をやめた会社は出さない。"""
         return [x for x in xs if x["company"] in self.comp]
 
-    def head(self, x: dict, extra: str = "") -> str:
-        i = x["company"]
+    def card(self, x: dict, who: str, stat: str, more: str, cls: str = "", lines: str = "") -> str:
+        """絵・見出し・ひとことを表に出し、長い説明は「くわしく」の中に入れる。"""
+        return (f'<li class="pk-card {cls}"><img src="img/art/{p.esc(x.get("art", "chart"))}.svg" alt="" width="640" height="400"{"" if cls == "pk-lead" else " loading=lazy"}>'
+                f'<div class="pk-body"><p class="pk-co">{who}</p><h3>{p.esc(x["title"])}</h3>{stat}<p>{p.esc(x.get("point", ""))}</p>{lines}</div>'
+                f'<details class="pk-more"><summary>くわしく<span class="sr">（{p.esc(x["title"])}）</span></summary><div>{more}{self.foot(x)}</div></details></li>')
+
+    def who(self, i: str) -> str:
         c = self.comp[i]
         ind = p.INDUSTRY_NAV[c.get("industry", "chip")]["name"]
-        return (f'<p class="pk-co">{self.link(i)}<span class="muted small">{p.esc(i)}・{p.MARKET_NAME[c["market"]]}・{ind}</span>{extra}</p>'
-                f'<h3>{p.esc(x["title"])}</h3>')
+        return f'{self.link(i)}<span class="muted small">{p.esc(i)}・{ind}</span>'
+
+    @staticmethod
+    def stat(x: dict) -> str:
+        """大きく見せる数字。値動きがあれば値動き、なければ num。"""
+        if x.get("move"):
+            return f'<p class="pk-num"><b class="{"down" if x["move"].startswith("−") else "up"}">{p.esc(x["move"])}</b><span>{p.esc(x["when"])}</span></p>'
+        n = x.get("num")
+        return f'<p class="pk-num"><b>{p.esc(n["value"])}</b><span>{p.esc(n["label"])}</span></p>' if n else ""
 
     def foot(self, x: dict) -> str:
         rel = "・".join(self.link(i) for i in x.get("related", []) if i in self.comp)
@@ -172,14 +200,12 @@ class Page:
         word = "今日" if day == self.today else "直近"
         lis = []
         for x in self.known(d["stocks"]):
-            way = "down" if x.get("move", "").startswith("−") else "up"
-            move = f'<span class="pk-move"><b class="{way}">{p.esc(x["move"])}</b> <span class="muted small">{p.esc(x["when"])}</span></span>' if x.get("move") else ""
             e = self.earnings(x["company"])
-            lis.append(f'<li>{self.head(x, move)}<p>{p.esc(x["body"])}</p>'
-                       f'<p class="pk-see"><b>このあと見るところ</b>{p.esc(x["watch"])}{f"{e}です。" if e else ""}</p>{self.foot(x)}</li>')
-        return (f'{word}の注目銘柄', f"""
-      <section class="panel" aria-labelledby="today-h"><div class="panel-head"><h2 id="today-h">{word}の注目銘柄</h2><span class="muted small">{md(day)}</span></div>
-        <ol class="pk-list">{"".join(lis)}</ol></section>""")
+            more = f'<p>{p.esc(x["body"])}</p><p class="pk-see"><b>このあと見るところ</b>{p.esc(x["watch"])}{f"{e}です。" if e else ""}</p>'
+            lis.append(self.card(x, self.who(x["company"]), self.stat(x), more, "" if lis else "pk-lead"))
+        return (word, f"""
+      <section class="pk-sec" aria-labelledby="today-h"><div class="pk-h"><h2 id="today-h">{word}の注目銘柄</h2><span class="muted small">{md(day)}</span></div>
+        <ul class="pk-cards">{"".join(lis)}</ul></section>""")
 
     def industries_html(self) -> str:
         d = self.picks["days"][0]
@@ -190,12 +216,11 @@ class Page:
             if not nav:
                 continue
             r = self.rows.get(x["id"])
-            way = "up" if r and r["diff"] > 0 else "down"
-            num = (f'<span class="pk-move"><b class="{way}">{p.pct(r["diff"]).replace("-", "−")}</b> <span class="muted small">市場平均との差（5営業日）</span></span>') if r else ""
-            lis.append(f'<li><p class="pk-co"><a href="{nav["home"] or "./"}">{nav["name"]}</a>{num}</p><h3>{p.esc(x["title"])}</h3><p>{p.esc(x["body"])}</p>{self.foot(x)}</li>')
+            num = (f'<p class="pk-num"><b class="{"up" if r["diff"] > 0 else "down"}">{p.pct(r["diff"]).replace("-", "−")}</b><span>市場平均との差（5営業日）</span></p>') if r else ""
+            lis.append(self.card(x, f'<a href="{nav["home"] or "./"}">{nav["name"]}</a>', num, f'<p>{p.esc(x["body"])}</p>', "pk-row"))
         return f"""
-      <section class="panel" id="industries" aria-labelledby="ind-h"><div class="panel-head"><h2 id="ind-h">{word}の注目業種</h2></div>
-        <ul class="pk-list">{"".join(lis)}</ul></section>"""
+      <section class="pk-sec" id="industries" aria-labelledby="ind-h"><div class="pk-h"><h2 id="ind-h">{word}の注目業種</h2></div>
+        <ul class="pk-cards">{"".join(lis)}</ul></section>"""
 
     def news_html(self) -> str:
         """業種ごとに、いちばん大きいニュースを1本ずつ。ニュースのページの「今日のポイント」の先頭を使う。"""
@@ -205,9 +230,10 @@ class Page:
             if not g.get("points") or self.now - _t(g["updated_at"]) > timedelta(hours=NEWS_HOURS):
                 continue
             t = _t(g["updated_at"]).astimezone(p.JST)
-            lis.append(f'<li><span class="pk-ind">{nav["name"]}</span><a href="{nav["pre"]}news.html">{p.esc(g["points"][0]["title"])}</a><span class="muted small">{t.month}/{t.day}</span></li>')
+            lis.append(f'<li><img src="img/art/{INDUSTRY_ART.get(i, "chart")}.svg" alt="" width="640" height="400" loading="lazy"><div><p class="small"><b>{nav["name"]}</b> <span class="muted">{t.month}/{t.day}</span></p>'
+                       f'<a href="{nav["pre"]}news.html">{p.esc(g["points"][0]["title"])}</a></div></li>')
         return f"""
-      <section class="panel" aria-labelledby="news-h"><div class="panel-head"><h2 id="news-h">業種ごとの大きなニュース</h2></div>
+      <section class="pk-sec" aria-labelledby="news-h"><div class="pk-h"><h2 id="news-h">業種ごとの大きなニュース</h2></div>
         <ul class="pk-news">{"".join(lis)}</ul></section>""" if lis else ""
 
     def movers_html(self) -> str:
@@ -220,11 +246,11 @@ class Page:
             return ""
         return f"""
         <section class="panel" aria-labelledby="mv-h"><div class="panel-head"><h2 id="mv-h">1日で大きく動いた会社</h2></div>
-          <h3 class="ms-sub">上がった</h3><ul class="peer-list pk-mv">{up or "<li>なし</li>"}</ul>
-          <h3 class="ms-sub">下がった</h3><ul class="peer-list pk-mv">{down or "<li>なし</li>"}</ul>
+          <div class="pk-two"><div><h3 class="ms-sub">上がった</h3><ul class="peer-list pk-mv">{up or "<li>なし</li>"}</ul></div>
+          <div><h3 class="ms-sub">下がった</h3><ul class="peer-list pk-mv">{down or "<li>なし</li>"}</ul></div></div>
           <p class="note">掲載している会社の、日付の日の終値と前の日の終値を比べたものです。株価は Yahoo Finance のデータによります。</p></section>"""
 
-    def term_html(self, key: str, name: str) -> str:
+    def term_html(self, key: str, name: str, side: str = "") -> str:
         part = self.picks[key]
         until = date.fromisoformat(part["until"])
         lis = []
@@ -232,13 +258,13 @@ class Page:
             # 4つまで。日付が決まっているものを先に選び、日付順に戻す
             four = sorted(sorted(self.dates(x["company"], until), key=lambda r: (not DATED.match(r[1]), r[0]))[:4])
             ds = "".join(f"<li><span>{p.esc(w)}</span>{p.esc(t)}</li>" for _, w, t in four)
-            lis.append(f'<li>{self.head(x)}<p>{p.esc(x["why"])}</p>'
-                       f'<div data-fold="心配な点と日程"><p class="pk-risk"><b>心配な点</b>{p.esc(x["risk"])}</p>'
-                       + (f'<ul class="pk-dates">{ds}</ul>' if ds else "") + self.foot(x) + "</div></li>")
+            more = (f'<p>{p.esc(x["why"])}</p><p class="pk-risk"><b>心配な点</b>{p.esc(x["risk"])}</p>' + (f'<ul class="pk-dates">{ds}</ul>' if ds else ""))
+            worry = f'<p class="pk-worry"><b>心配</b>{p.esc(x["worry"])}</p>' if x.get("worry") else ""
+            lis.append(self.card(x, self.who(x["company"]), self.stat(x), more, "pk-row", worry))
         c = date.fromisoformat(part["checked"])
         return f"""
-      <section class="panel" id="{key}" aria-labelledby="{key}-h"><div class="panel-head"><h2 id="{key}-h">{name}で注目の銘柄</h2><span class="muted small">{until.year}年{until.month}月まで・{md(c)}に見直し</span></div>
-        <ul class="pk-list">{"".join(lis)}</ul></section>"""
+      <section class="pk-sec" id="{key}" aria-labelledby="{key}-h"><div class="pk-h"><h2 id="{key}-h">{name}で注目の銘柄</h2><span class="muted small">{until.year}年{until.month}月まで・{md(c)}に見直し</span></div>
+        <ul class="pk-cards">{"".join(lis)}</ul>{side}</section>"""
 
     def plan_html(self) -> str:
         """半年の銘柄の予定を、日付が決まっているものだけ1本の並びにする。"""
@@ -246,8 +272,7 @@ class Page:
         rows = sorted((d, w, t, x["company"]) for x in self.known(self.picks["half"]["stocks"]) for d, w, t in self.dates(x["company"], until) if DATED.match(w))
         lis = "".join(f'<li><span>{int(d[5:7])}/{int(d[8:])}</span><div>{self.link(i)}<br>{p.esc(t)}</div></li>' for d, _, t, i in rows[:12])
         return f"""
-        <section class="panel" aria-labelledby="pl-h"><div class="panel-head"><h2 id="pl-h">半年の銘柄の日程</h2></div>
-          <ul class="pk-plan">{lis}</ul></section>""" if lis else ""
+        <div class="pk-plan-box"><h3>半年の銘柄の日程</h3><ol class="pk-plan pk-line">{lis}</ol></div>""" if lis else ""
 
     def past_html(self) -> str:
         rows = "".join(f'<li><span>{int(d["date"][5:7])}/{int(d["date"][8:])}</span><div>'
@@ -262,7 +287,7 @@ class Page:
         day = date.fromisoformat(d["date"])
         names = [self.name(x["company"]) for x in self.known(d["stocks"])]
         t = _t(self.picks["updated_at"]).astimezone(p.JST)
-        title = f"{word}と注目業種（{day.month}/{day.day}）｜半年・1年で注目の日本株・米国株｜{p.BRAND}"
+        title = f"{word}の注目銘柄と注目業種（{day.month}/{day.day}）｜半年・1年で注目の日本株・米国株｜{p.BRAND}"
         desc = (f"{md(day)}の注目銘柄は{'、'.join(names)}。何が起きたかと、このあと見るところを短くまとめました。"
                 "半年・1年で注目の銘柄は、決算や新薬の承認、打ち上げなどの日程と、心配な点も一緒に載せています。")
         url = f"{p.SITE}picks.html"
@@ -270,18 +295,15 @@ class Page:
             {"@type": "ListItem", "position": 1, "name": "カレンダー", "item": p.SITE},
             {"@type": "ListItem", "position": 2, "name": "注目銘柄", "item": url}]}]
         body = f"""    <nav class="crumbs small"><a href="./">カレンダー</a> › 注目銘柄</nav>
-    <h1>{word}と注目業種</h1>
-    <p class="lead">大きなニュースや、これからの節目がある銘柄を、全業種からまとめています（{t.month}月{t.day}日 {t.hour}:{t:%M} 時点、日本時間）。</p>
-    <nav class="ks-links" aria-label="このページの中"><a class="btn" href="#today-h">{word[:2]}</a><a class="btn" href="#industries">業種</a><a class="btn" href="#half">半年</a><a class="btn" href="#year">1年</a></nav>
-    <div class="company-grid flat">
-      <div class="company-main">{today_part}{self.industries_html()}{self.news_html()}{self.term_html("half", "半年")}{self.term_html("year", "1年")}{self.past_html()}
-      </div>
-      <aside class="company-side">{self.plan_html()}{self.movers_html()}
+    <h1>{word}の注目銘柄と注目業種</h1>
+    <p class="lead">大きなニュースや、これからの節目がある銘柄を、全業種からまとめています（{t.month}月{t.day}日 {t.hour}:{t:%M} 時点、日本時間）。「注目」は大きく動く可能性があるという意味で、値上がりの予想や、売り買いのすすめではありません。</p>
+    <nav class="ks-links" aria-label="このページの中"><a class="btn" href="#today-h">{word}</a><a class="btn" href="#industries">業種</a><a class="btn" href="#half">半年</a><a class="btn" href="#year">1年</a></nav>
+    <div class="pk-page">{today_part}{self.industries_html()}{self.news_html()}{self.term_html("half", "半年", self.plan_html())}{self.term_html("year", "1年")}
+      <div class="pk-two pk-end">{self.movers_html()}{self.past_html()}
         <section class="panel" aria-labelledby="how-h"><div class="panel-head"><h2 id="how-h">選び方</h2></div>
           <div class="next-body"><p>今日の銘柄は、業績や事業に関わる新しい発表・報道があった会社から選んでいます。上がった会社だけでなく、下がった会社も載せます。</p>
-          <p>半年・1年の銘柄は、決算、承認、発売、打ち上げなど、時期の分かる節目がある会社から、業種がかたよらないように選んでいます。</p>
-          <p>「注目」は、大きく動く可能性があるという意味です。値上がりの予想や、売り買いのすすめではありません。投資の判断はご自身でお願いします。</p></div></section>
-      </aside>
+          <p>半年・1年の銘柄は、決算、承認、発売、打ち上げなど、時期の分かる節目がある会社から、業種がかたよらないように選んでいます。</p></div></section>
+      </div>
     </div>"""
         return p.page_shell(title, desc, url, body, depth="", jsonld=ld, image=image, industry="")
 

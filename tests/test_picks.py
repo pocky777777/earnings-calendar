@@ -1,6 +1,7 @@
 """注目銘柄のページ（scraper/picks.py）。ネットワークは使わない。"""
 import copy
 import json
+import re
 from datetime import date, datetime, timedelta, timezone
 
 from scraper import movers as mv
@@ -68,3 +69,21 @@ def test_every_menu_has_the_page():
     assert '<a href="picks.html">注目銘柄</a>' in index
     for n in INDUSTRY_NAV.values():
         assert "picks.html" in (DOCS / (n["home"] or "index.html")).read_text(encoding="utf-8")
+
+
+def test_cards_need_a_picture_and_short_words():
+    bad = copy.deepcopy(PICKS)
+    bad["days"][0]["stocks"][0]["art"] = "nope"
+    bad["days"][0]["industries"][0]["point"] = "長" * 46
+    del bad["half"]["stocks"][0]["worry"]
+    out = "\n".join(pk.problems(bad, IDS, INDS, DAY))
+    for word in ("art は", "point は", "worry"):
+        assert word in out
+
+
+def test_pictures_exist_and_long_text_is_folded():
+    h = page()
+    assert all((DOCS / s).exists() for s in re.findall(r'<img src="([^"]+)"', h))
+    x = PICKS["days"][0]["stocks"][0]
+    assert h.index(x["point"]) < h.index("<details") < h.index(x["body"])
+    assert all((pk.ART / f"{a}.svg").exists() for a in [*pk.INDUSTRY_ART.values(), "chart"])

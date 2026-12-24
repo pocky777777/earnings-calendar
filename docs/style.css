@@ -758,35 +758,98 @@ a.btn-analysis, a.btn-analysis:hover { color: #fff; }
 .wk-day { scroll-margin-top: 12px; }
 @media (max-width: 640px) { .ks-two { grid-template-columns: 1fr; } .ks-date { flex-basis: 100%; } }
 
-/* 注目銘柄（picks.html） */
-.pk-list { list-style: none; margin: 0; padding: 0; }
-.pk-list > li { padding: 18px 0; border-bottom: 1px solid var(--line); }
-.pk-list > li:last-child { border-bottom: 0; }
-.pk-list p { margin: 0 0 8px; line-height: 1.8; max-width: 46em; }
-.pk-list h3 { margin: 2px 0 6px; font-size: 18px; line-height: 1.5; color: var(--navy); }
-.pk-list .pk-co { display: flex; flex-wrap: wrap; align-items: baseline; gap: 0 10px; margin: 0; max-width: none; }
+/* 注目銘柄（picks.html）。絵の付いたカード。長い説明は「くわしく」の中 */
+.sr { position: absolute; width: 1px; height: 1px; overflow: hidden; clip-path: inset(50%); }
+.pk-sec { margin: 0 0 56px; }
+.pk-h { display: flex; flex-wrap: wrap; align-items: baseline; justify-content: space-between; gap: 0 16px; margin: 0 0 16px; }
+.pk-h h2 { font-size: 26px; line-height: 1.4; color: var(--navy); }
+.pk-cards { list-style: none; margin: 0; padding: 0; display: grid; grid-template-columns: repeat(6, minmax(0, 1fr)); gap: 32px 24px; }
+.pk-card { grid-column: span 2; display: flex; flex-direction: column; min-width: 0; }
+.pk-card > img { display: block; width: 100%; height: auto; aspect-ratio: 16 / 9; object-fit: cover; border-radius: 10px; }
+.pk-body { flex: 1; padding: 14px 0 6px; }
+.pk-body p { margin: 0; line-height: 1.7; text-wrap: pretty; word-break: auto-phrase; }
+.pk-card h3 { margin: 4px 0 8px; font-size: 19px; line-height: 1.45; color: var(--ink); text-wrap: pretty; word-break: auto-phrase; }
+.pk-body .pk-co { display: flex; flex-wrap: wrap; align-items: baseline; gap: 0 10px; }
 .pk-co > a { font-weight: 700; }
-.pk-move { margin-left: auto; white-space: nowrap; }
-.pk-move b { font-size: 20px; }
-.pk-see b, .pk-risk b { display: block; font-size: 14px; }
-.pk-see b { color: var(--navy); }
+.pk-body .pk-num { display: flex; flex-wrap: wrap; align-items: baseline; gap: 0 10px; margin: 0 0 6px; }
+.pk-num b { font-size: 26px; line-height: 1.3; color: var(--navy); }
+.pk-num b.up { color: var(--red); }
+.pk-num b.down { color: var(--blue); }
+.pk-num span { font-size: 13px; color: var(--muted); }
+.pk-body .pk-worry { margin-top: 8px; font-size: 14px; }
+.pk-worry b { margin-right: 8px; padding: 1px 8px; border-radius: 4px; background: var(--amber-bg); color: var(--amber-ink); font-size: 13px; }
+.pk-more summary { display: inline-flex; align-items: center; min-height: 44px; color: var(--blue); font-weight: 700; cursor: pointer; list-style: none; }
+.pk-more summary::-webkit-details-marker { display: none; }
+.pk-more summary::after { content: ""; width: 7px; height: 7px; margin: -4px 0 0 10px; border: solid currentColor; border-width: 0 2px 2px 0; transform: rotate(45deg); }
+.pk-more[open] summary::after { margin-top: 4px; transform: rotate(225deg); }
+.pk-more p { margin: 0 0 12px; line-height: 1.8; }
+.pk-see b, .pk-risk b { display: block; font-size: 14px; color: var(--navy); }
 .pk-risk b { color: var(--amber-ink); }
-.pk-dates { list-style: none; margin: 0 0 8px; padding: 10px 14px; background: var(--sub); border-radius: 6px; }
-.pk-dates li { display: grid; grid-template-columns: 172px minmax(0, 1fr); gap: 0 12px; padding: 3px 0; }
+/* いちばん上の1社は大きく */
+.pk-lead { grid-column: 1 / -1; display: grid; grid-template-columns: minmax(0, 1.25fr) minmax(0, 1fr); grid-template-rows: 1fr auto; column-gap: 36px; background: var(--sub); border-radius: 14px; overflow: hidden; }
+.pk-lead > img { grid-row: 1 / 3; height: 100%; min-height: 380px; max-height: 400px; border-radius: 0; }
+.pk-lead > .pk-body { align-self: end; padding: 28px 32px 6px 0; }
+.pk-lead > .pk-more { padding: 0 32px 22px 0; }
+.pk-lead h3 { margin: 8px 0 12px; font-size: 30px; line-height: 1.4; }
+.pk-lead .pk-num b { font-size: 40px; }
+.pk-lead .pk-body > p:last-child { font-size: 16px; }
+.pk-dates { list-style: none; margin: 0 0 12px; padding: 10px 14px; background: var(--sub); border-radius: 6px; }
+.pk-dates li { padding: 4px 0; }
+.pk-dates span { display: block; font-size: 13px; }
 .pk-dates span, .pk-plan > li > span { font-weight: 700; color: var(--navy); }
-.pk-news { list-style: none; margin: 0; padding: 0; }
-.pk-news li { display: grid; grid-template-columns: 132px minmax(0, 1fr) auto; gap: 0 12px; align-items: baseline; padding: 10px 0; border-bottom: 1px solid var(--line-2); }
-.pk-ind { font-weight: 700; }
+.pk-news { list-style: none; margin: 0; padding: 0; display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 20px 32px; }
+.pk-news li { display: grid; grid-template-columns: 112px minmax(0, 1fr); gap: 0 16px; align-items: center; }
+.pk-news img { display: block; width: 100%; height: 72px; object-fit: cover; border-radius: 8px; }
+.pk-news p { margin: 0; }
+.pk-news a { color: var(--ink); font-weight: 700; line-height: 1.5; text-decoration: none; }
+.pk-news a:hover { color: var(--blue); text-decoration: underline; }
 .pk-plan { list-style: none; margin: 0; padding: 0; }
 .pk-plan > li { display: grid; grid-template-columns: 48px minmax(0, 1fr); gap: 0 8px; padding: 8px 0; border-bottom: 1px solid var(--line-2); }
+.pk-plan-box { margin-top: 36px; padding: 22px 26px; background: var(--sub); border-radius: 14px; }
+.pk-plan-box h3 { margin: 0 0 14px; font-size: 18px; color: var(--navy); }
+.pk-line { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 20px 24px; }
+.pk-line > li { display: block; padding: 10px 0 0; border: 0; border-top: 3px solid var(--navy); font-size: 14px; }
+.pk-line > li > span { font-size: 20px; }
+.pk-two { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 24px 40px; }
 .pk-mv li > a { margin-right: auto; }
 .pk-mv b { min-width: 64px; text-align: right; }
 #industries, #half, #year, #today-h { scroll-margin-top: 12px; }
+@media (min-width: 901px) {
+  /* 最後の段に1社だけ残ったら、横長にして空きをなくす */
+  .pk-row:last-child:nth-child(3n+1) { grid-column: 1 / -1; display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); grid-template-rows: 1fr auto; column-gap: 24px; }
+  .pk-row:last-child:nth-child(3n+1) > img { grid-row: 1 / 3; }
+  .pk-row:last-child:nth-child(3n+1) > :not(img) { grid-column: 2 / -1; }
+  .pk-row:last-child:nth-child(3n+1) > .pk-body { padding-top: 0; }
+}
+@media (max-width: 900px) {
+  .pk-card { grid-column: span 3; }
+  .pk-lead { grid-column: 1 / -1; }
+  .pk-line { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+}
 @media (max-width: 640px) {
-  .pk-move { margin-left: 0; width: 100%; }
-  .pk-dates li { grid-template-columns: minmax(0, 1fr); padding: 5px 0; }
-  .pk-news li { grid-template-columns: minmax(0, 1fr) auto; }
-  .pk-news a { grid-column: 1 / -1; grid-row: 2; }
+  .pk-sec { margin-bottom: 40px; }
+  .pk-h h2 { font-size: 22px; }
+  .pk-card { grid-column: 1 / -1; }
+  .pk-cards { gap: 24px; }
+  .pk-lead { display: flex; }
+  .pk-lead > img { min-height: 0; height: auto; }
+  .pk-lead > .pk-body { align-self: auto; padding: 16px 18px 4px; }
+  .pk-lead > .pk-more { padding: 0 18px 10px; }
+  .pk-lead h3 { font-size: 23px; }
+  .pk-lead .pk-num b { font-size: 32px; }
+  /* 業種・半年・1年は、絵を左に小さく置いて縦を短くする */
+  .pk-row { display: grid; grid-template-columns: 108px minmax(0, 1fr); gap: 0 14px; padding-bottom: 12px; border-bottom: 1px solid var(--line-2); }
+  .pk-row > img { height: 108px; aspect-ratio: auto; }
+  .pk-row > .pk-body { padding: 0; }
+  .pk-row h3 { font-size: 17px; }
+  .pk-row .pk-num b { font-size: 21px; }
+  .pk-row > .pk-more { grid-column: 1 / -1; }
+  .pk-row > .pk-more:not([open]) { padding-left: 122px; }
+  .pk-news { grid-template-columns: minmax(0, 1fr); gap: 16px; }
+  .pk-news li { grid-template-columns: 88px minmax(0, 1fr); }
+  .pk-news img { height: 62px; }
+  .pk-plan-box { padding: 18px; }
+  .pk-two { grid-template-columns: minmax(0, 1fr); }
 }
 
 /* マイ銘柄（my.html）と、会社のページの★ */
