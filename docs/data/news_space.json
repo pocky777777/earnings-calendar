@@ -1,7 +1,7 @@
 {
  "cursor": {
-  "en": "2026-12-23T23:00:00Z",
-  "ja": "2026-12-23T22:45:00Z"
+  "en": "2026-12-24T01:00:00Z",
+  "ja": "2026-12-24T00:45:00Z"
  },
  "items": [
   {
@@ -702,7 +702,9 @@
     "SPCX"
    ],
    "seen": "2026-12-23T20:15:00Z",
-   "others": []
+   "others": [
+    "BBC"
+   ]
   },
   {
    "title": "「日本版DOGE」で国の80基金から3.5兆円を国庫へ…消費税減税と防衛費に活用",
@@ -762,7 +764,19 @@
    ],
    "seen": "2026-12-23T22:00:00Z",
    "others": []
+  },
+  {
+   "title": "SpaceX says it deliberately slowed Starlink in Ukraine 'to prevent misuse'",
+   "url": "https://www.theverge.com/news/1062395/spacex-starlink-ukraine-slowdown",
+   "source": "The Verge",
+   "lang": "en",
+   "topic": "衛星・月・宇宙開発",
+   "companies": [
+    "SPCX"
+   ],
+   "seen": "2026-12-24T00:30:00Z",
+   "others": []
   }
  ],
- "generated_at": "2026-12-23T22:52:34Z"
+ "generated_at": "2026-12-24T01:02:42Z"
 }

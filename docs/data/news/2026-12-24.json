@@ -2,6 +2,60 @@
  "date": "2026-12-24",
  "items": [
   {
+   "title": "SK hynix to invest $10 bln in AI, semiconductor fund",
+   "url": "https://www.koreaherald.com/article/10979275",
+   "source": "The Korea Herald",
+   "lang": "en",
+   "topic": "メモリ",
+   "companies": [
+    "SKHY"
+   ],
+   "seen": "2026-12-24T01:00:00Z",
+   "others": []
+  },
+  {
+   "title": "中国が米半導体規制法案に反発 政府がレアアースの新規制検討か 業界団体が報復求める",
+   "url": "https://www.sankei.com/article/20261224-J3SU4KSN65IDLFJXILTYGYOJVU/",
+   "source": "産経新聞",
+   "lang": "ja",
+   "topic": "規制・政策",
+   "companies": [],
+   "seen": "2026-12-24T00:45:00Z",
+   "others": []
+  },
+  {
+   "title": "【データセンターカフェ】Granite、デンマークのコペンハーゲンにコンテナ型データセンターを設置",
+   "url": "https://cloud.watch.impress.co.jp/docs/dccafe/2167464.html",
+   "source": "Impress Watch",
+   "lang": "ja",
+   "topic": "データセンター・電力",
+   "companies": [],
+   "seen": "2026-12-24T00:30:00Z",
+   "others": []
+  },
+  {
+   "title": "Used GTX 1650 Found To Be Using Double-Sided Tape As Thermal Pads For VRAM During Repaste, Highlighting The Risks Of Buying Second-Hand GPUs",
+   "url": "https://wccftech.com/double-sided-tape-used-as-thermal-pads-msi-gtx-1650/",
+   "source": "Wccftech",
+   "lang": "en",
+   "topic": "製品・企業",
+   "companies": [],
+   "seen": "2026-12-23T23:45:00Z",
+   "others": []
+  },
+  {
+   "title": "米国株式市場＝反発、エヌビディアがけん引 インフレへの警戒で不安定な値動き",
+   "url": "https://www.newsweekjapan.jp/articles/-/344336",
+   "source": "ニューズウィーク日本版",
+   "lang": "ja",
+   "topic": "株価・決算",
+   "companies": [
+    "NVDA"
+   ],
+   "seen": "2026-12-23T23:15:00Z",
+   "others": []
+  },
+  {
    "title": "US: Wall Street ends higher on Nvidia but trade choppy as inflation data spurs caution",
    "url": "https://www.businesstimes.com.sg/companies-markets/us-wall-street-ends-higher-nvidia-trade-choppy-inflation-data-spurs-caution",
    "source": "The Business Times",

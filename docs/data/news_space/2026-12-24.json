@@ -2,6 +2,18 @@
  "date": "2026-12-24",
  "items": [
   {
+   "title": "SpaceX says it deliberately slowed Starlink in Ukraine 'to prevent misuse'",
+   "url": "https://www.theverge.com/news/1062395/spacex-starlink-ukraine-slowdown",
+   "source": "The Verge",
+   "lang": "en",
+   "topic": "衛星・月・宇宙開発",
+   "companies": [
+    "SPCX"
+   ],
+   "seen": "2026-12-24T00:30:00Z",
+   "others": []
+  },
+  {
    "title": "SpaceX Stock Pops Amid Double-Catch Milestone: Nvidia Report",
    "url": "https://www.investors.com:443/research/ibd-stock-of-the-day/spacex-stock-up-5-percent-dec-23-nvidia-interdependence-musk-huang/",
    "source": "Investor's Business Daily",
@@ -70,7 +82,9 @@
     "SPCX"
    ],
    "seen": "2026-12-23T20:15:00Z",
-   "others": [],
+   "others": [
+    "BBC"
+   ],
    "ja": "スペースX、ウクライナでスターリンクの速度を落としたと説明 無断のドローン利用が理由",
    "imp": 2
   },
