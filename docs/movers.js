@@ -1,5 +1,5 @@
 // いま動いている業種。data/movers.json（scraper/movers.py が作る）を読み、
-// 業種の切り替えに印（▲▼と数字、横ばいは →）を付け、カレンダーのページでは下に最大3つを並べる。読めないとき・古いときは何も出さない。
+// 業種の切り替えに印（▲▼と数字、横ばいは横線）を付け、カレンダーのページでは下に最大3つを並べる。読めないとき・古いときは何も出さない。
 (async () => {
   "use strict";
   const base = new URL(".", document.currentScript.src);
@@ -26,13 +26,13 @@
   const day = (s) => { const [, m, d] = s.split("-"); return `${+m}/${+d}`; };
   const top = data.top.map((id) => data.industries.find((r) => r.id === id)).filter(Boolean);
 
-  // 業種の切り替えの印。一定以上動いた業種はすべて ▲▼ と数字、それより小さい業種は横ばいの →（数字がまだない業種は何も付けない）
+  // 業種の切り替えの印。一定以上動いた業種はすべて ▲▼ と数字、それより小さい業種は横ばいの横線（線は style.css で引く。数字がまだない業種は何も付けない）
   for (const r of data.industries) {
     const a = document.querySelector(`[data-industry-link="${r.id}"]`);
     if (!a) continue;
     const flat = Math.abs(r.diff) < FLAT;
     const up = r.diff > 0;
-    const mark = el("small", `mv-mark ${flat ? "flat" : up ? "up" : "down"}`, flat ? "→" : `${up ? "▲" : "▼"}${pct(r.diff)}`);
+    const mark = el("small", `mv-mark ${flat ? "flat" : up ? "up" : "down"}`, flat ? "" : `${up ? "▲" : "▼"}${pct(r.diff)}`);
     mark.title = `${flat ? `横ばい（${pct(r.diff)}）。` : ""}直近5営業日の、市場平均との差`;
     if (flat) {
       mark.setAttribute("role", "img");
@@ -73,6 +73,6 @@
   const how = el("details", "movers-how small muted");
   const last = [["jp", "日本株"], ["us", "米国株"]].filter(([k]) => data.last_day[k]).map(([k, n]) => `${n}は${day(data.last_day[k])}`).join("、");
   how.append(el("summary", "", "数字の見方"),
-    el("p", "", `業種ごとに、載せている会社の真ん中の値（中央値）を出しています。大きい数字は、その国の株価指数と比べた5営業日の値動きの差です。赤は市場平均より上、青は下。業種の並びの → は横ばい（差が1%未満）です。「値動き」は差を取る前の、5営業日の動きそのものです。売買代金は、その前の20営業日のふだんの日と比べて何倍かで、1.2倍以上を太字にしています。${last}の終値までで計算し、朝と夕方に更新します。株価データは Yahoo Finance。過去の値動きの集計で、これからの値上がりや売買のタイミングを示すものではありません。`));
+    el("p", "", `業種ごとに、載せている会社の真ん中の値（中央値）を出しています。大きい数字は、その国の株価指数と比べた5営業日の値動きの差です。赤は市場平均より上、青は下。業種の並びの灰色の横線は横ばい（差が1%未満）です。「値動き」は差を取る前の、5営業日の動きそのものです。売買代金は、その前の20営業日のふだんの日と比べて何倍かで、1.2倍以上を太字にしています。${last}の終値までで計算し、朝と夕方に更新します。株価データは Yahoo Finance。過去の値動きの集計で、これからの値上がりや売買のタイミングを示すものではありません。`));
   box.append(how);
 })();
