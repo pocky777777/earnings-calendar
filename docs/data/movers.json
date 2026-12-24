@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-24T04:10:51Z",
+ "generated_at": "2026-12-24T04:24:28Z",
  "last_day": {
   "jp": "2026-12-23",
   "us": "2026-12-23"
@@ -49,19 +49,19 @@
   {
    "id": "ent",
    "name": "エンタメ",
-   "companies": 104,
-   "ret": 0.0297,
-   "diff": -0.0092,
-   "turnover": 1.0592,
+   "companies": 105,
+   "ret": 0.0299,
+   "diff": -0.009,
+   "turnover": 1.053,
    "money": false
   },
   {
    "id": "space",
    "name": "宇宙・防衛",
-   "companies": 101,
-   "ret": 0.0743,
-   "diff": 0.0263,
-   "turnover": 1.2707,
+   "companies": 100,
+   "ret": 0.0747,
+   "diff": 0.0269,
+   "turnover": 1.2695,
    "money": true
   },
   {
