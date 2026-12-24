@@ -1,7 +1,7 @@
 {
  "cursor": {
-  "en": "2026-12-24T07:45:00Z",
-  "ja": "2026-12-24T07:30:00Z"
+  "en": "2026-12-24T08:15:00Z",
+  "ja": "2026-12-24T08:00:00Z"
  },
  "items": [
   {
@@ -3634,7 +3634,20 @@
    "companies": [],
    "seen": "2026-12-24T07:45:00Z",
    "others": []
+  },
+  {
+   "title": "AIエージェントが偶然発見、中国アリババの公開コードに禁輸対象のNVIDIAチップ使用の痕跡",
+   "url": "https://japan.cnet.com/article/35256945/",
+   "source": "CNET Japan",
+   "lang": "ja",
+   "topic": "製品・企業",
+   "companies": [
+    "NVDA",
+    "BABA"
+   ],
+   "seen": "2026-12-24T08:00:00Z",
+   "others": []
   }
  ],
- "generated_at": "2026-12-24T07:46:29Z"
+ "generated_at": "2026-12-24T08:08:15Z"
 }
