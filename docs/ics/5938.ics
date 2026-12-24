@@ -1,0 +1,64 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//hitokuchi-kessan//earnings-calendar//JA
+CALSCALE:GREGORIAN
+X-WR-CALNAME:LIXILの決算予定
+X-WR-TIMEZONE:Asia/Tokyo
+REFRESH-INTERVAL;VALUE=DURATION:PT12H
+BEGIN:VEVENT
+UID:5938-2026-10-30@hitokuchi-kessan
+DTSTAMP:20261224T081852Z
+DTSTART;VALUE=DATE:20261030
+DTEND;VALUE=DATE:20261031
+SUMMARY:LIXIL（5938）決算［発表済み］
+URL:https://hitokuchi-kessan.com/c/5938.html
+END:VEVENT
+BEGIN:VEVENT
+UID:re-jp2612@hitokuchi-kessan
+DTSTAMP:20261224T081852Z
+DTSTART;VALUE=DATE:20261225
+DTEND;VALUE=DATE:20261226
+SUMMARY:経済の統計：LIXIL 日本の住宅着工（11月分）
+URL:https://hitokuchi-kessan.com/realestate-pipeline.html#re-jp2612
+END:VEVENT
+BEGIN:VEVENT
+UID:re-jp2701@hitokuchi-kessan
+DTSTAMP:20261224T081852Z
+DTSTART;VALUE=DATE:20270129
+DTEND;VALUE=DATE:20270130
+SUMMARY:経済の統計：LIXIL 日本の住宅着工（12月分）
+URL:https://hitokuchi-kessan.com/realestate-pipeline.html#re-jp2701
+END:VEVENT
+BEGIN:VEVENT
+UID:re-jp2702@hitokuchi-kessan
+DTSTAMP:20261224T081852Z
+DTSTART;VALUE=DATE:20270226
+DTEND;VALUE=DATE:20270227
+SUMMARY:経済の統計：LIXIL 日本の住宅着工（1月分）
+URL:https://hitokuchi-kessan.com/realestate-pipeline.html#re-jp2702
+END:VEVENT
+BEGIN:VEVENT
+UID:re-kenzai@hitokuchi-kessan
+DTSTAMP:20261224T081852Z
+DTSTART;VALUE=DATE:20270302
+DTEND;VALUE=DATE:20270306
+SUMMARY:催し・見本市：LIXIL 建築・建材展
+URL:https://hitokuchi-kessan.com/realestate-pipeline.html#re-kenzai
+END:VEVENT
+BEGIN:VEVENT
+UID:re-jp2703@hitokuchi-kessan
+DTSTAMP:20261224T081852Z
+DTSTART;VALUE=DATE:20270331
+DTEND;VALUE=DATE:20270401
+SUMMARY:経済の統計：LIXIL 日本の住宅着工（2月分）
+URL:https://hitokuchi-kessan.com/realestate-pipeline.html#re-jp2703
+END:VEVENT
+BEGIN:VEVENT
+UID:re-jp2704@hitokuchi-kessan
+DTSTAMP:20261224T081852Z
+DTSTART;VALUE=DATE:20270430
+DTEND;VALUE=DATE:20270501
+SUMMARY:経済の統計：LIXIL 日本の住宅着工（3月分）
+URL:https://hitokuchi-kessan.com/realestate-pipeline.html#re-jp2704
+END:VEVENT
+END:VCALENDAR

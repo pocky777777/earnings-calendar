@@ -1,0 +1,56 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//hitokuchi-kessan//earnings-calendar//JA
+CALSCALE:GREGORIAN
+X-WR-CALNAME:パルトグループの決算予定
+X-WR-TIMEZONE:Asia/Tokyo
+REFRESH-INTERVAL;VALUE=DURATION:PT12H
+BEGIN:VEVENT
+UID:PHM-2026-10-22@hitokuchi-kessan
+DTSTAMP:20261224T081852Z
+DTSTART;VALUE=DATE:20261022
+DTEND;VALUE=DATE:20261023
+SUMMARY:パルトグループ（PHM）決算 19:30頃［発表済み］
+URL:https://hitokuchi-kessan.com/c/PHM.html
+END:VEVENT
+BEGIN:VEVENT
+UID:PHM-2027-01-28@hitokuchi-kessan
+DTSTAMP:20261224T081852Z
+DTSTART;VALUE=DATE:20270128
+DTEND;VALUE=DATE:20270129
+SUMMARY:パルトグループ（PHM）決算 20:30頃［予想］
+URL:https://hitokuchi-kessan.com/c/PHM.html
+END:VEVENT
+BEGIN:VEVENT
+UID:re-us2701@hitokuchi-kessan
+DTSTAMP:20261224T081852Z
+DTSTART;VALUE=DATE:20270120
+DTEND;VALUE=DATE:20270121
+SUMMARY:経済の統計：パルトグループ 米国の住宅着工（12月分）
+URL:https://hitokuchi-kessan.com/realestate-pipeline.html#re-us2701
+END:VEVENT
+BEGIN:VEVENT
+UID:re-us2702@hitokuchi-kessan
+DTSTAMP:20261224T081852Z
+DTSTART;VALUE=DATE:20270218
+DTEND;VALUE=DATE:20270219
+SUMMARY:経済の統計：パルトグループ 米国の住宅着工（1月分）
+URL:https://hitokuchi-kessan.com/realestate-pipeline.html#re-us2702
+END:VEVENT
+BEGIN:VEVENT
+UID:re-us2703@hitokuchi-kessan
+DTSTAMP:20261224T081852Z
+DTSTART;VALUE=DATE:20270317
+DTEND;VALUE=DATE:20270318
+SUMMARY:経済の統計：パルトグループ 米国の住宅着工（2月分）
+URL:https://hitokuchi-kessan.com/realestate-pipeline.html#re-us2703
+END:VEVENT
+BEGIN:VEVENT
+UID:re-us2704@hitokuchi-kessan
+DTSTAMP:20261224T081852Z
+DTSTART;VALUE=DATE:20270420
+DTEND;VALUE=DATE:20270421
+SUMMARY:経済の統計：パルトグループ 米国の住宅着工（3月分）
+URL:https://hitokuchi-kessan.com/realestate-pipeline.html#re-us2704
+END:VEVENT
+END:VCALENDAR

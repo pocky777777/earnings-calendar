@@ -242,3 +242,16 @@ def test_food_news_rules():
     assert pick("ライオンの赤ちゃん、動物園で公開") is None
     assert pick("カルビー、期間限定のポテトチップスを新発売") is None
     assert pick("三菱重工、新型ロケットの打ち上げに成功") is None
+
+
+def test_realestate_news_rules():
+    from scraper.news import Rules, load_config
+    r = Rules(load_config(), "realestate")
+    pick = lambda t, lang="ja": r.pick(lang, "nikkei.com" if lang == "ja" else "reuters.com", "https://example.com/a", t)
+    got = pick("三井不動産、日本橋の再開発ビルを着工")
+    assert got and "8801" in got["companies"]
+    assert pick("大手ゼネコン4社、通期の利益予想を上方修正")
+    assert pick("Lennar shares fall as housing market weakens", "en")["companies"] == ["LEN"]
+    assert pick("鹿島アントラーズ、来季の新監督を発表") is None
+    assert pick("ソニー、新型ゲーム機を来春に発売すると発表") is None
+    assert pick("Boeing wins new order from Gulf airline", "en") is None

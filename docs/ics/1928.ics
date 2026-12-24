@@ -1,0 +1,72 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//hitokuchi-kessan//earnings-calendar//JA
+CALSCALE:GREGORIAN
+X-WR-CALNAME:積水ハウスの決算予定
+X-WR-TIMEZONE:Asia/Tokyo
+REFRESH-INTERVAL;VALUE=DURATION:PT12H
+BEGIN:VEVENT
+UID:1928-2026-09-10@hitokuchi-kessan
+DTSTAMP:20261224T081852Z
+DTSTART;VALUE=DATE:20260910
+DTEND;VALUE=DATE:20260911
+SUMMARY:積水ハウス（1928）決算 13:00頃［発表済み］
+URL:https://hitokuchi-kessan.com/c/1928.html
+END:VEVENT
+BEGIN:VEVENT
+UID:1928-2026-12-10@hitokuchi-kessan
+DTSTAMP:20261224T081852Z
+DTSTART;VALUE=DATE:20261210
+DTEND;VALUE=DATE:20261211
+SUMMARY:積水ハウス（1928）決算 13:00頃［発表済み］
+URL:https://hitokuchi-kessan.com/c/1928.html
+END:VEVENT
+BEGIN:VEVENT
+UID:1928-2027-03-04@hitokuchi-kessan
+DTSTAMP:20261224T081852Z
+DTSTART;VALUE=DATE:20270304
+DTEND;VALUE=DATE:20270305
+SUMMARY:積水ハウス（1928）決算 13:00頃［予想］
+URL:https://hitokuchi-kessan.com/c/1928.html
+END:VEVENT
+BEGIN:VEVENT
+UID:re-jp2612@hitokuchi-kessan
+DTSTAMP:20261224T081852Z
+DTSTART;VALUE=DATE:20261225
+DTEND;VALUE=DATE:20261226
+SUMMARY:経済の統計：積水ハウス 日本の住宅着工（11月分）
+URL:https://hitokuchi-kessan.com/realestate-pipeline.html#re-jp2612
+END:VEVENT
+BEGIN:VEVENT
+UID:re-jp2701@hitokuchi-kessan
+DTSTAMP:20261224T081852Z
+DTSTART;VALUE=DATE:20270129
+DTEND;VALUE=DATE:20270130
+SUMMARY:経済の統計：積水ハウス 日本の住宅着工（12月分）
+URL:https://hitokuchi-kessan.com/realestate-pipeline.html#re-jp2701
+END:VEVENT
+BEGIN:VEVENT
+UID:re-jp2702@hitokuchi-kessan
+DTSTAMP:20261224T081852Z
+DTSTART;VALUE=DATE:20270226
+DTEND;VALUE=DATE:20270227
+SUMMARY:経済の統計：積水ハウス 日本の住宅着工（1月分）
+URL:https://hitokuchi-kessan.com/realestate-pipeline.html#re-jp2702
+END:VEVENT
+BEGIN:VEVENT
+UID:re-jp2703@hitokuchi-kessan
+DTSTAMP:20261224T081852Z
+DTSTART;VALUE=DATE:20270331
+DTEND;VALUE=DATE:20270401
+SUMMARY:経済の統計：積水ハウス 日本の住宅着工（2月分）
+URL:https://hitokuchi-kessan.com/realestate-pipeline.html#re-jp2703
+END:VEVENT
+BEGIN:VEVENT
+UID:re-jp2704@hitokuchi-kessan
+DTSTAMP:20261224T081852Z
+DTSTART;VALUE=DATE:20270430
+DTEND;VALUE=DATE:20270501
+SUMMARY:経済の統計：積水ハウス 日本の住宅着工（3月分）
+URL:https://hitokuchi-kessan.com/realestate-pipeline.html#re-jp2704
+END:VEVENT
+END:VCALENDAR

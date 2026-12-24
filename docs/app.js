@@ -80,7 +80,12 @@
     { step: "④ 暮らしを整える", cats: ["日用品・化粧品"], grow: 1 },
     { step: "⑤ 店に届ける", cats: ["食品・日用品の卸"], grow: 1 },
   ];
-  const STAGES = { food: FOOD_STAGES, car: CAR_STAGES, robot: ROBOT_STAGES, bio: BIO_STAGES, ent: ENT_STAGES, space: SPACE_STAGES, energy: ENERGY_STAGES, cyber: CYBER_STAGES, quantum: QUANTUM_STAGES, bank: BANK_STAGES, retail: RETAIL_STAGES }[INDUSTRY] || [
+  const REALESTATE_STAGES = [
+    { step: "① 材料と機械", cats: ["建材・住宅設備・建機"], grow: 1 },
+    { step: "② 建てる", cats: ["ゼネコン・土木", "設備工事・プラント"], grow: 2 },
+    { step: "③ 売る・貸す", cats: ["住宅・マンション", "総合不動産・ビル"], grow: 2 },
+  ];
+  const STAGES = { realestate: REALESTATE_STAGES, food: FOOD_STAGES, car: CAR_STAGES, robot: ROBOT_STAGES, bio: BIO_STAGES, ent: ENT_STAGES, space: SPACE_STAGES, energy: ENERGY_STAGES, cyber: CYBER_STAGES, quantum: QUANTUM_STAGES, bank: BANK_STAGES, retail: RETAIL_STAGES }[INDUSTRY] || [
     { step: "① 買う", cats: ["AIの買い手"], grow: 1 },
     { step: "② つなぐ・動かす", cats: ["AIサーバー・ネットワーク", "光・電線", "電力・冷却"], grow: 3 },
     { step: "③ 頭脳と記憶", cats: ["AI半導体", "メモリ・素材"], grow: 2 },
@@ -88,6 +93,31 @@
   ];
   const SVG_HEAD = '<svg width="56" height="56" viewBox="0 0 64 64" fill="none" stroke="#12306e" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">';
   const CAT_INFO = {
+    "総合不動産・ビル": {
+      short: "総合不動産・ビル", sub: "駐車場・モールも",
+      desc: "オフィスビルや商業施設を持って貸し、街の再開発を手がける会社。借金が多いので、金利と賃料の値上げで株価が動きます。",
+      icon: '<path d="M12 56V20h18v36M30 56V8h22v48" fill="#eaf0ff"/><path d="M6 56h52M18 28h6M18 38h6M37 18h8M37 28h8"/><rect x="37" y="42" width="9" height="14" fill="#e8711a" stroke="none"/>',
+    },
+    "住宅・マンション": {
+      short: "住宅・マンション", sub: "賃貸・中古も",
+      desc: "家やマンションを建てて売る会社と、賃貸を管理する会社。住宅ローンの金利と、材料や土地の値段が利益に響きます。",
+      icon: '<path d="M8 30L32 10l24 20"/><path d="M14 27v29h36V27L32 12z" fill="#eaf0ff"/><rect x="26" y="38" width="12" height="18" fill="#e8711a" stroke="none"/>',
+    },
+    "ゼネコン・土木": {
+      short: "ゼネコン・土木", sub: "設計も",
+      desc: "ビル、工場、道路、トンネルなどの工事をまとめて請け負う会社。工事の利益率と、受注した工事の残りの量が見どころです。",
+      icon: '<path d="M20 58V12M14 58h12M8 16h48M20 8l28 8M20 8l-10 8"/><path d="M46 16v14"/><rect x="38" y="30" width="16" height="12" fill="#e8711a" stroke="none"/><path d="M34 58h22V48H34z" fill="#eaf0ff"/>',
+    },
+    "設備工事・プラント": {
+      short: "設備工事・プラント", sub: "空調・電気・通信",
+      desc: "空調、電気、通信の工事と、工場を建てる会社。データセンターと半導体の工場の建設で、仕事が増えています。",
+      icon: '<circle cx="32" cy="32" r="22" fill="#eaf0ff"/><path d="M32 32c-2-9 1-15 8-15 3 6-1 12-8 15zM32 32c9 2 13 8 10 14-7 0-11-6-10-14zM32 32c-7 6-14 6-18 0 4-6 11-5 18 0z"/><circle cx="32" cy="32" r="4.5" fill="#e8711a" stroke="none"/>',
+    },
+    "建材・住宅設備・建機": {
+      short: "建材・設備・建機", sub: "セメント・塗料も",
+      desc: "窓、トイレ、エアコン、セメント、塗料、建設機械の会社。新築の家の数と、米国の住宅市場が売上を左右します。",
+      icon: '<path d="M10 24h24v18H10z" fill="#eaf0ff"/><path d="M34 30h10l8-16M52 14l6 12-10 4M8 50h30"/><circle cx="14" cy="50" r="6" fill="#e8711a" stroke="none"/><circle cx="32" cy="50" r="6" fill="#e8711a" stroke="none"/>',
+    },
     "スーパー・コンビニ": {
       short: "スーパー・コンビニ", sub: "ディスカウント含む",
       desc: "毎日の食品と日用品を売る会社。値上げ、お米や電気の値段、食品の消費税の引き下げが利益に響きます。",
@@ -609,6 +639,7 @@
   const MARKETS = [["all", "すべて"], ["JP", "日本株"], ["US", "米国株"], ["INTL", "海外株"]];
   // 決算以外の予定の呼び方（業種ごと。scraper/milestones.py の WORDS と合わせる）
   const MS_WORDS = {
+    realestate: { only: "税制・統計だけ", badge: "税制・統計", legend: "不動産の税制、住宅着工や公示地価の統計、買収など、決算以外の予定", group: "税制・住宅の統計・買収など", month: "税制・統計などの予定", count: "税制・統計など" },
     food: { only: "税金・値上げだけ", badge: "税金・値上げ", legend: "たばこ税と消費税の変更、小麦の値段の見直し、物価の統計、見本市など、決算以外の予定", group: "税金・小麦の値段・統計など", month: "税金・値上げなどの予定", count: "税金・値上げなど" },
     retail: { only: "消費税・統計だけ", badge: "消費税・統計", legend: "食品の消費税の引き下げ、毎月の売上の統計、買収など、決算以外の予定", group: "消費税・売上の統計・買収など", month: "消費税・統計などの予定", count: "消費税・統計など" },
     quantum: { only: "輸出規制・試験だけ", badge: "規制・試験", legend: "レアアースの輸出規制の期限、南鳥島の採鉱試験、量子の会議など、決算以外の予定", group: "輸出規制・試験・会議など", month: "輸出規制・試験などの予定", count: "規制・試験など" },

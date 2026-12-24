@@ -68,6 +68,21 @@ KEEP_APART = 6   # 直近のこの本数で使った画像は、ほかに候補�
 
 # 半導体・AI 以外の業種の表 {業種: (言葉の表, 話題ごとの画像, どれにも当たらないときの画像)}
 INDUSTRY_TABLES = {
+    "realestate": ([(re.compile(p, re.I), v.split()) for p, v in [
+        (r"税制|減税|規制|法案|国交省|政府|\btax\b|congress|senat", "diet capitol tokyo1"),
+        (r"住宅ローン|金利|日銀|利上げ|国債|mortgage|yields?|\bFed\b", "coins bank_yen bank_nihonbashi dollar"),
+        (r"データセンター|data cent", "dcsite dc1 re_rebar"),
+        (r"ショベル|建機|コマツ|日立建機|クボタ|excavator|Caterpillar|rental", "re_dig re_drill re_dump"),
+        (r"道路|橋|トンネル|リニア|土木|舗装|\broads?\b|bridge|tunnel|infrastructure", "re_pave re_road1 re_road2 re_dump"),
+        (r"セメント|砂利|鉄筋|資材|cement|aggregates|materials", "re_mixer re_dump re_rebar"),
+        (r"再開発|渋谷|新宿|品川|八重洲|日本橋|redevelop", "re_crane1 re_crane2 re_crane3"),
+        (r"ゼネコン|建設|工事|鹿島|大成|大林|清水|construction", "re_crane1 re_steel re_scaffold re_rebar re_crane3"),
+        (r"中国|香港|恒大|万科|China|Hong Kong|Evergrande|Vanke", "shanghai beijing china"),
+        (r"米住宅|米国|\bU\.?S\.?\b|homebuild|housing|home (?:sales|prices)|Lennar|Horton", "newyork re_rebar dollar"),
+        (r"住宅|戸建|マンション|家賃|homes?\b", "re_roof1 re_roof2 re_scaffold tokyo2"),
+        (r"株(?!式会社)|決算|ETF|REIT|投資家|stocks?\b|shares|investors|earnings", "chart1 chart2 tokyo1 re_crane3"),
+        (r"オフィス|ビル|地価|賃料|不動産|office|property|real estate", "tokyo1 tokyo2 re_crane3 bank_manhattan"),
+    ]], {}, "re_crane1 re_crane3 tokyo1 re_steel tokyo2 re_dig re_scaffold re_rebar".split()),
     "car": ([(re.compile(p, re.I), v.split()) for p, v in [
         (r"株|決算|ETF|投資家|stocks?\b|shares|investors|earnings", "chart1 chart2 newyork coins"),
         (r"提訴|訴訟|裁判|捜査|法案|lawsuit|probe|investigat|\bbills?\b", "gavel capitol"),

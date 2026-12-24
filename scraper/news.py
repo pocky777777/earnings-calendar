@@ -229,6 +229,22 @@ RETAIL_TOPICS = [
     ("値上げ・店", re.compile(r"値上げ|値下げ|価格|出店|店舗|PB|無人|セルフレジ|prices?\b|pricing|stores?\b", re.I)),
 ]
 
+# 不動産・建設のニュース。会社の決算と受注、再開発、地価と住宅の統計、金利と税制を選び、物件の宣伝と事件・事故は載せない
+REALESTATE_JA = re.compile(r"不動産(?:業|株|大手|各社|会社|市況|投資|価格|市場|融資|取引|テック)|(?:公示|基準|路線|商業)地?価|地価|住宅(?:ローン|着工|価格|大手|各社|メーカー|市場|市況|販売|減税)|(?:新築|中古|分譲)(?:マンション|住宅|戸建)|マンション(?:価格|市場|販売|の?転売|規制|発売)|オフィス(?:ビル|賃料|空室|市況|市場)|空室率|再開発|ゼネコン|建設(?:業|株|大手|各社|会社|受注|費|コスト|投資|現場|機械|需要|技能|人材)|工事費|資材(?:高|価格)|(?:J-?|Ｊ)?REIT|リート指数|"
+                           r"三井不動産?|三菱地所|菱地所|住友不(?:動産)?|住不|東急不(?:動産)?|野村不(?:動産)?|ヒューリック|東京建物|霞ヶ関キャピタル|大和ハウス|積水ハウス|積ハウス|住友林業|住友林|大東建(?:託)?|飯田(?:GHD|グループ)|オープンハウス|レオパレス|鹿島(?:が|は|、|の|建設)|大成建(?:設)?|大林組|清水建(?:設)?|竹中工務店|インフロニア|長谷工|戸田建(?:設)?|熊谷組|五洋建(?:設)?|西松建(?:設)?|高砂熱(?:学)?|日揮|千代田化工?|TOTO|ＴＯＴＯ|LIXIL|ＬＩＸＩＬ|リンナイ|太平洋セメント|ダイキン|日立建機|クボタ|コマツ(?!ナ)")
+REALESTATE_EN = re.compile(r"\breal estate\b|\bhomebuild(?:er|ing)|\bhousing (?:market|starts?|stocks?|prices?|bubble|crisis|demand|supply)\b|\bhome (?:sales|prices?|builders?)\b|\bmortgage(?:s| rates?)?\b|\boffice (?:market|vacanc|rents?|buildings?|towers?)|\bREITs?\b|\bconstruction (?:spending|sector|stocks?|industry|costs?|firms?|compan)|\bproperty (?:developers?|market|sector|crisis|stocks?|prices?)\b|"
+                           r"\bLennar\b|\bD\.?R\.? Horton\b|\bPulteGroup\b|\bToll Brothers\b|\bKB Home\b|\bCBRE\b|\bJones Lang LaSalle\b|\bPrologis\b|\bSimon Property\b|\bZillow\b|\bVonovia\b|\bEvergrande\b|\bVanke\b|\bCountry Garden\b|\bSun Hung Kai\b|\bSherwin-Williams\b|\bUnited Rentals\b|\bVulcan Materials\b|\bHolcim\b|\bHeidelberg Materials\b|\bSaint-Gobain\b|\bDaikin\b|\bMitsui Fudosan\b|\bMitsubishi Estate\b|\bDaiwa House\b|\bSekisui House\b|\bKajima\b|\bObayashi\b", re.I)
+REALESTATE_NOISE = re.compile(r"モデルルーム|内覧|間取り|住みたい|住みやすい|引っ越し|インテリア|収納|リノベ術|おすすめ|オススメ|ランキング|キャンペーン|プレゼント|セール(?!ス)|コラボ|求人|募集|逮捕|容疑|死亡|転落|火災|事故(?!物件)|強盗|詐欺|鹿島アントラーズ|鹿島(?:が|は|の|、)?(?:J1|Ｊ１|優勝|監督|選手|勝利|鬼木)|サッカー|ラグビー|野球|献血|"
+                              r"\blisted for\b|\bfor sale\b|\bmansion\b|\bcelebrity\b|\bfirst[- ]time buyer tips\b|\bhow to\b|\bbest mortgage\b|\bmortgage rates today\b|\brefinance rates\b|\bfor (?:January|February|March|April|May|June|July|August|September|October|November|December) \d|\bmarket size\b|class action|law firm|shareholder alert|\bmurder|\barrest|\bfire kills\b|\bplayers?\b|\bfootball\b", re.I)
+REALESTATE_TOPICS = [
+    ("買収・再編", re.compile(r"買収|TOB|ＴＯＢ|MBO|ＭＢＯ|統合|合併|出資|提携|上場|売却|\bacqui|\bmerger|takeover|\bbuyout|\bto buy\b|\bIPO\b|bankrupt|倒産|破綻", re.I)),
+    ("金利・住宅ローン", re.compile(r"金利|利上げ|利下げ|住宅ローン|日銀|国債|mortgage|interest rates?|\bFed\b|yields?", re.I)),
+    ("税制・規制", re.compile(r"税制|減税|増税|課税|規制|法案|法改正|政府|国交省|国土交通|補助|関税|tariff|\btax|regulat|zoning|senat|congress|Trump", re.I)),
+    ("株価・決算", TOPICS[1][1]),
+    ("再開発・工事", re.compile(r"再開発|着工(?!件数|戸数)|竣工|完成|受注|工事|建設|ゼネコン|データセンター|リニア|万博|construction|data cent(?:er|re)|builds?\b|project", re.I)),
+    ("地価・住宅市場", re.compile(r"地価|マンション|住宅|戸建|賃料|家賃|空室|オフィス|housing|homes?\b|rents?\b|property|office|vacanc", re.I)),
+]
+
 # 半導体・AI 以外の業種のニュースのページ。ファイルは、見出しが news_業種.json、今日のポイントが digest_業種.json、
 # 日ごとの記録が data/news_業種/ と 業種-news/ にある（業種の名前は companies.json の industries の id）
 # noise（任意）に当たる見出しは載せない
@@ -310,6 +326,10 @@ INDUSTRY_NEWS = {
     "retail": {
         "ja": RETAIL_JA, "en": RETAIL_EN, "noise": RETAIL_NOISE, "topics": RETAIL_TOPICS, "about": "小売と外食の会社の決算と値上げ、食品の消費税、買収、毎月の消費の統計",
         "title": "小売株・外食株・消費税・買収", "examples": "消費税・政策、株価・決算、売上・消費の統計",
+    },
+    "realestate": {
+        "ja": REALESTATE_JA, "en": REALESTATE_EN, "noise": REALESTATE_NOISE, "topics": REALESTATE_TOPICS, "about": "不動産と建設の会社の決算と受注、再開発、地価と住宅市場、住宅ローンの金利と税制",
+        "title": "不動産株・建設株・地価・住宅ローン", "examples": "金利・住宅ローン、株価・決算、再開発・工事",
     },
     "food": {
         "ja": FOOD_JA, "en": FOOD_EN, "noise": FOOD_NOISE, "topics": FOOD_TOPICS, "about": "食品・飲料・たばこ・日用品・化粧品の会社の決算と値上げ、原料の値段、税金の変更、買収",

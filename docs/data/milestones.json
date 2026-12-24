@@ -737,6 +737,33 @@
    "state": "plan"
   },
   {
+   "id": "re-jp2612",
+   "industry": "realestate",
+   "companies": [
+    "1925",
+    "1928",
+    "3291",
+    "1911",
+    "5938"
+   ],
+   "kind": "stats",
+   "title": "日本の住宅着工の統計（11月分）",
+   "short": "日本の住宅着工（11月分）",
+   "note": "10月は前の年の同じ月より10.0%減りました。減り方が小さくなるかが見どころです。",
+   "date": "2026-12-25",
+   "time": "14:00",
+   "tz": "Asia/Tokyo",
+   "source_name": "e-Stat（国土交通省）",
+   "source": "https://www.e-stat.go.jp/release-calendar/statistics/00600120",
+   "checked": "2026-12-24",
+   "kind_name": "経済の統計",
+   "day": "2026-12-25",
+   "start": "2026-12-25",
+   "until": "2026-12-25",
+   "end": "2026-12-25",
+   "state": "plan"
+  },
+  {
    "id": "sp-budget27",
    "industry": "space",
    "companies": [
@@ -2008,6 +2035,33 @@
    "state": "plan"
   },
   {
+   "id": "re-us2701",
+   "industry": "realestate",
+   "companies": [
+    "DHI",
+    "LEN",
+    "PHM",
+    "BLDR",
+    "1911"
+   ],
+   "kind": "stats",
+   "title": "米国の住宅着工件数（12月分）",
+   "short": "米国の住宅着工（12月分）",
+   "note": "米国で新しく建て始めた家の数です。米国の住宅会社と、米国で家を売る日本の住宅会社の株が動きやすくなります。",
+   "date": "2027-01-20",
+   "time": "08:30",
+   "tz": "America/New_York",
+   "source_name": "米国勢調査局",
+   "source": "https://www.census.gov/construction/soc/schedule.html",
+   "checked": "2026-12-24",
+   "kind_name": "経済の統計",
+   "day": "2027-01-20",
+   "start": "2027-01-20",
+   "until": "2027-01-20",
+   "end": "2027-01-20",
+   "state": "plan"
+  },
+  {
    "id": "sp-starliner1",
    "industry": "space",
    "companies": [
@@ -2290,6 +2344,33 @@
    "state": "plan"
   },
   {
+   "id": "re-jp2701",
+   "industry": "realestate",
+   "companies": [
+    "1925",
+    "1928",
+    "3291",
+    "1911",
+    "5938"
+   ],
+   "kind": "stats",
+   "title": "日本の住宅着工の統計（12月分）",
+   "short": "日本の住宅着工（12月分）",
+   "note": "2026年の1年間の合計も分かります。住宅会社と、窓やトイレの会社の売上の先ぶれです。",
+   "date": "2027-01-29",
+   "time": "14:00",
+   "tz": "Asia/Tokyo",
+   "source_name": "e-Stat（国土交通省）",
+   "source": "https://www.e-stat.go.jp/release-calendar/statistics/00600120",
+   "checked": "2026-12-24",
+   "kind_name": "経済の統計",
+   "day": "2027-01-29",
+   "start": "2027-01-29",
+   "until": "2027-01-29",
+   "end": "2027-01-29",
+   "state": "plan"
+  },
+  {
    "id": "rt-jp2701",
    "industry": "retail",
    "companies": [
@@ -2496,6 +2577,28 @@
    "kind_name": "買収・裁判",
    "start": "2027-02-01",
    "end": "2027-05-31",
+   "state": "plan"
+  },
+  {
+   "id": "re-subaru",
+   "industry": "realestate",
+   "companies": [
+    "5076"
+   ],
+   "kind": "deal",
+   "title": "前田道路による、スバル興業の株の買い付けの期限",
+   "short": "スバル興業の買い付けの期限",
+   "note": "インフロニアの子会社の前田道路が、東宝の子会社で道路の維持をするスバル興業を買います。成立すると、スバル興業は上場廃止になる見込みです。",
+   "date": "2027-02-02",
+   "tz": "Asia/Tokyo",
+   "source_name": "ビジネス+IT",
+   "source": "https://www.sbbit.jp/article/cont1/189188",
+   "checked": "2026-12-24",
+   "kind_name": "買収・裁判",
+   "day": "2027-02-02",
+   "start": "2027-02-02",
+   "until": "2027-02-02",
+   "end": "2027-02-02",
    "state": "plan"
   },
   {
@@ -2833,6 +2936,33 @@
    "state": "plan"
   },
   {
+   "id": "re-us2702",
+   "industry": "realestate",
+   "companies": [
+    "DHI",
+    "LEN",
+    "PHM",
+    "BLDR",
+    "1911"
+   ],
+   "kind": "stats",
+   "title": "米国の住宅着工件数（1月分）",
+   "short": "米国の住宅着工（1月分）",
+   "note": "米国で新しく建て始めた家の数です。米国の住宅会社と、米国で家を売る日本の住宅会社の株が動きやすくなります。",
+   "date": "2027-02-18",
+   "time": "08:30",
+   "tz": "America/New_York",
+   "source_name": "米国勢調査局",
+   "source": "https://www.census.gov/construction/soc/schedule.html",
+   "checked": "2026-12-24",
+   "kind_name": "経済の統計",
+   "day": "2027-02-18",
+   "start": "2027-02-18",
+   "until": "2027-02-18",
+   "end": "2027-02-18",
+   "state": "plan"
+  },
+  {
    "id": "en-ferc-02",
    "industry": "energy",
    "companies": [
@@ -2967,6 +3097,33 @@
    "start": "2027-02-24",
    "until": "2027-02-24",
    "end": "2027-02-24",
+   "state": "plan"
+  },
+  {
+   "id": "re-jp2702",
+   "industry": "realestate",
+   "companies": [
+    "1925",
+    "1928",
+    "3291",
+    "1911",
+    "5938"
+   ],
+   "kind": "stats",
+   "title": "日本の住宅着工の統計（1月分）",
+   "short": "日本の住宅着工（1月分）",
+   "note": "住宅会社と、窓やトイレの会社の売上の先ぶれになる統計です。",
+   "date": "2027-02-26",
+   "time": "14:00",
+   "tz": "Asia/Tokyo",
+   "source_name": "e-Stat（国土交通省）",
+   "source": "https://www.e-stat.go.jp/release-calendar/statistics/00600120",
+   "checked": "2026-12-24",
+   "kind_name": "経済の統計",
+   "day": "2027-02-26",
+   "start": "2027-02-26",
+   "until": "2027-02-26",
+   "end": "2027-02-26",
    "state": "plan"
   },
   {
@@ -3292,6 +3449,32 @@
    "start": "2027-03-02",
    "until": "2027-03-02",
    "end": "2027-03-02",
+   "state": "plan"
+  },
+  {
+   "id": "re-kenzai",
+   "industry": "realestate",
+   "companies": [
+    "5332",
+    "5938",
+    "4206",
+    "5929"
+   ],
+   "kind": "event",
+   "title": "建築・建材展2027（東京ビッグサイト）",
+   "short": "建築・建材展",
+   "note": "窓や壁、床などの新しい材料が並ぶ、日本経済新聞社の展示会です。",
+   "date": "2027-03-02",
+   "date_end": "2027-03-05",
+   "tz": "Asia/Tokyo",
+   "source_name": "日経メッセ",
+   "source": "https://messe.nikkei.co.jp/en/ac/",
+   "checked": "2026-12-24",
+   "kind_name": "催し・見本市",
+   "day": "2027-03-02",
+   "start": "2027-03-02",
+   "until": "2027-03-05",
+   "end": "2027-03-05",
    "state": "plan"
   },
   {
@@ -3686,6 +3869,58 @@
    "state": "plan"
   },
   {
+   "id": "re-chika",
+   "industry": "realestate",
+   "companies": [
+    "8801",
+    "8802",
+    "8830",
+    "3289"
+   ],
+   "kind": "stats",
+   "title": "公示地価の発表（2027年1月1日時点の土地の値段）",
+   "short": "公示地価の発表",
+   "note": "国が年に1度、全国の土地の値段を発表します。例年3月の下旬に出ます。",
+   "approx": "2027年3月下旬（例年）",
+   "from": "2027-03-16",
+   "to": "2027-03-31",
+   "tz": "Asia/Tokyo",
+   "source_name": "国土交通省",
+   "source": "https://www.mlit.go.jp/totikensangyo/totikensangyo_fr4_000444.html",
+   "checked": "2026-12-24",
+   "kind_name": "経済の統計",
+   "start": "2027-03-16",
+   "end": "2027-03-31",
+   "state": "plan"
+  },
+  {
+   "id": "re-us2703",
+   "industry": "realestate",
+   "companies": [
+    "DHI",
+    "LEN",
+    "PHM",
+    "BLDR",
+    "1911"
+   ],
+   "kind": "stats",
+   "title": "米国の住宅着工件数（2月分）",
+   "short": "米国の住宅着工（2月分）",
+   "note": "米国で新しく建て始めた家の数です。米国の住宅会社と、米国で家を売る日本の住宅会社の株が動きやすくなります。",
+   "date": "2027-03-17",
+   "time": "08:30",
+   "tz": "America/New_York",
+   "source_name": "米国勢調査局",
+   "source": "https://www.census.gov/construction/soc/schedule.html",
+   "checked": "2026-12-24",
+   "kind_name": "経済の統計",
+   "day": "2027-03-17",
+   "start": "2027-03-17",
+   "until": "2027-03-17",
+   "end": "2027-03-17",
+   "state": "plan"
+  },
+  {
    "id": "bk-boj2703",
    "industry": "bank",
    "companies": [
@@ -3861,6 +4096,30 @@
    "state": "plan"
   },
   {
+   "id": "re-tax",
+   "industry": "realestate",
+   "companies": [
+    "8801",
+    "8830",
+    "1925"
+   ],
+   "kind": "policy",
+   "title": "2027年度の税制改正の法律が国会で成立する見込み",
+   "short": "税制改正の法律",
+   "note": "新築マンションの短期の転売への課税の強化や、不動産を買うときの税金の軽減の延長が含まれます。成立は例年3月の末ごろです。",
+   "approx": "2027年3月下旬（例年）",
+   "from": "2027-03-20",
+   "to": "2027-03-31",
+   "tz": "Asia/Tokyo",
+   "source_name": "税制改正大綱の解説（税理士事務所の速報）",
+   "source": "https://iwatani-gontax.jp/chinajp/4103/",
+   "checked": "2026-12-24",
+   "kind_name": "予算・政策",
+   "start": "2027-03-20",
+   "end": "2027-03-31",
+   "state": "plan"
+  },
+  {
    "id": "fda-enflonsia",
    "industry": "bio",
    "companies": [
@@ -3969,6 +4228,33 @@
    "start": "2027-03-30",
    "until": "2027-03-30",
    "end": "2027-03-30",
+   "state": "plan"
+  },
+  {
+   "id": "re-jp2703",
+   "industry": "realestate",
+   "companies": [
+    "1925",
+    "1928",
+    "3291",
+    "1911",
+    "5938"
+   ],
+   "kind": "stats",
+   "title": "日本の住宅着工の統計（2月分）",
+   "short": "日本の住宅着工（2月分）",
+   "note": "住宅会社と、窓やトイレの会社の売上の先ぶれになる統計です。",
+   "date": "2027-03-31",
+   "time": "14:00",
+   "tz": "Asia/Tokyo",
+   "source_name": "e-Stat（国土交通省）",
+   "source": "https://www.e-stat.go.jp/release-calendar/statistics/00600120",
+   "checked": "2026-12-24",
+   "kind_name": "経済の統計",
+   "day": "2027-03-31",
+   "start": "2027-03-31",
+   "until": "2027-03-31",
+   "end": "2027-03-31",
    "state": "plan"
   },
   {
@@ -4513,6 +4799,33 @@
    "state": "plan"
   },
   {
+   "id": "re-us2704",
+   "industry": "realestate",
+   "companies": [
+    "DHI",
+    "LEN",
+    "PHM",
+    "BLDR",
+    "1911"
+   ],
+   "kind": "stats",
+   "title": "米国の住宅着工件数（3月分）",
+   "short": "米国の住宅着工（3月分）",
+   "note": "米国で新しく建て始めた家の数です。米国の住宅会社と、米国で家を売る日本の住宅会社の株が動きやすくなります。",
+   "date": "2027-04-20",
+   "time": "08:30",
+   "tz": "America/New_York",
+   "source_name": "米国勢調査局",
+   "source": "https://www.census.gov/construction/soc/schedule.html",
+   "checked": "2026-12-24",
+   "kind_name": "経済の統計",
+   "day": "2027-04-20",
+   "start": "2027-04-20",
+   "until": "2027-04-20",
+   "end": "2027-04-20",
+   "state": "plan"
+  },
+  {
    "id": "bk-boj2704",
    "industry": "bank",
    "companies": [
@@ -4632,6 +4945,33 @@
    "start": "2027-04-29",
    "until": "2027-04-29",
    "end": "2027-04-29",
+   "state": "plan"
+  },
+  {
+   "id": "re-jp2704",
+   "industry": "realestate",
+   "companies": [
+    "1925",
+    "1928",
+    "3291",
+    "1911",
+    "5938"
+   ],
+   "kind": "stats",
+   "title": "日本の住宅着工の統計（3月分）",
+   "short": "日本の住宅着工（3月分）",
+   "note": "2026年度の合計も分かります。",
+   "date": "2027-04-30",
+   "time": "14:00",
+   "tz": "Asia/Tokyo",
+   "source_name": "e-Stat（国土交通省）",
+   "source": "https://www.e-stat.go.jp/release-calendar/statistics/00600120",
+   "checked": "2026-12-24",
+   "kind_name": "経済の統計",
+   "day": "2027-04-30",
+   "start": "2027-04-30",
+   "until": "2027-04-30",
+   "end": "2027-04-30",
    "state": "plan"
   },
   {
@@ -5679,6 +6019,31 @@
    "state": "plan"
   },
   {
+   "id": "re-jbosaka",
+   "industry": "realestate",
+   "companies": [
+    "1812",
+    "1802",
+    "6305"
+   ],
+   "kind": "event",
+   "title": "建設の総合展「JAPAN BUILD」大阪",
+   "short": "JAPAN BUILD 大阪",
+   "note": "建設の現場で使うロボットやAIが並ぶ展示会です。会場はインテックス大阪です。",
+   "date": "2027-08-25",
+   "date_end": "2027-08-27",
+   "tz": "Asia/Tokyo",
+   "source_name": "JAPAN BUILD",
+   "source": "https://www.japan-build.jp/hub/en-gb/about/jdx.html",
+   "checked": "2026-12-24",
+   "kind_name": "催し・見本市",
+   "day": "2027-08-25",
+   "start": "2027-08-25",
+   "until": "2027-08-27",
+   "end": "2027-08-27",
+   "state": "plan"
+  },
+  {
    "id": "en-toyshow",
    "industry": "ent",
    "companies": [
@@ -5936,6 +6301,31 @@
    "start": "2027-12-17",
    "until": "2027-12-17",
    "end": "2027-12-17",
+   "state": "plan"
+  },
+  {
+   "id": "re-flip",
+   "industry": "realestate",
+   "companies": [
+    "8830",
+    "3231",
+    "8801",
+    "8804"
+   ],
+   "kind": "policy",
+   "title": "新築マンションを買ってすぐ売ると、税金が重くなる予定",
+   "short": "マンション転売の課税強化",
+   "note": "買った年の翌年の末までに売った場合が対象です。与党の税制改正大綱の方針で、国会で法律が成立すると決まります。",
+   "date": "2028-01-01",
+   "tz": "Asia/Tokyo",
+   "source_name": "税制改正大綱の解説（税理士事務所の速報）",
+   "source": "https://iwatani-gontax.jp/chinajp/4103/",
+   "checked": "2026-12-24",
+   "kind_name": "予算・政策",
+   "day": "2028-01-01",
+   "start": "2028-01-01",
+   "until": "2028-01-01",
+   "end": "2028-01-01",
    "state": "plan"
   },
   {
