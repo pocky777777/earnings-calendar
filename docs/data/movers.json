@@ -1,21 +1,21 @@
 {
- "generated_at": "2026-12-24T08:27:46Z",
+ "generated_at": "2026-12-24T08:55:34Z",
  "last_day": {
   "jp": "2026-12-24",
   "us": "2026-12-23"
  },
  "top": [
-  "bio",
   "space",
-  "food"
+  "bio",
+  "robot"
  ],
  "industries": [
   {
    "id": "chip",
    "name": "半導体・AI",
    "companies": 75,
-   "ret": 0.0202,
-   "diff": -0.0204,
+   "ret": 0.0181,
+   "diff": -0.0232,
    "turnover": 0.9596,
    "money": false
   },
@@ -23,80 +23,80 @@
    "id": "car",
    "name": "自動運転",
    "companies": 83,
-   "ret": 0.0675,
-   "diff": 0.0145,
-   "turnover": 1.0619,
+   "ret": 0.0689,
+   "diff": 0.0203,
+   "turnover": 1.0628,
    "money": false
   },
   {
    "id": "robot",
    "name": "フィジカルAI",
    "companies": 94,
-   "ret": 0.0576,
-   "diff": 0.0199,
-   "turnover": 1.2336,
+   "ret": 0.0635,
+   "diff": 0.0264,
+   "turnover": 1.2223,
    "money": true
   },
   {
    "id": "bio",
    "name": "創薬",
    "companies": 73,
-   "ret": 0.0154,
+   "ret": 0.0156,
    "diff": -0.0353,
-   "turnover": 1.0706,
+   "turnover": 1.0619,
    "money": false
   },
   {
    "id": "ent",
    "name": "エンタメ",
    "companies": 105,
-   "ret": 0.0337,
-   "diff": 0.0029,
-   "turnover": 0.999,
+   "ret": 0.0361,
+   "diff": 0.005,
+   "turnover": 1.0013,
    "money": false
   },
   {
    "id": "space",
    "name": "宇宙・防衛",
    "companies": 101,
-   "ret": 0.0752,
-   "diff": 0.028,
-   "turnover": 1.2823,
+   "ret": 0.0807,
+   "diff": 0.031,
+   "turnover": 1.2781,
    "money": true
   },
   {
    "id": "energy",
    "name": "電力・エネルギー",
    "companies": 131,
-   "ret": 0.043,
-   "diff": 0.0073,
-   "turnover": 1.0583,
+   "ret": 0.0481,
+   "diff": 0.0082,
+   "turnover": 1.056,
    "money": false
   },
   {
    "id": "cyber",
    "name": "サイバーセキュリティ",
    "companies": 90,
-   "ret": 0.0652,
-   "diff": 0.0218,
-   "turnover": 1.3688,
+   "ret": 0.0655,
+   "diff": 0.0225,
+   "turnover": 1.351,
    "money": true
   },
   {
    "id": "bank",
    "name": "銀行・保険",
    "companies": 120,
-   "ret": 0.0432,
-   "diff": -0.0006,
-   "turnover": 0.9874,
+   "ret": 0.0435,
+   "diff": -0.001,
+   "turnover": 0.986,
    "money": false
   },
   {
    "id": "quantum",
    "name": "量子・レアアース",
    "companies": 66,
-   "ret": 0.0464,
-   "diff": 0.0158,
+   "ret": 0.0463,
+   "diff": 0.013,
    "turnover": 1.2892,
    "money": true
   },
@@ -104,55 +104,23 @@
    "id": "retail",
    "name": "小売・外食",
    "companies": 121,
-   "ret": 0.0108,
-   "diff": -0.0258,
+   "ret": 0.0132,
+   "diff": -0.0256,
    "turnover": 0.9371,
-   "money": false
-  },
-  {
-   "id": "trade",
-   "name": "商社・海運",
-   "companies": 166,
-   "ret": 0.03,
-   "diff": -0.0017,
-   "turnover": 0.9279,
    "money": false
   },
   {
    "id": "food",
    "name": "食品・日用品",
    "companies": 150,
-   "ret": 0.0047,
-   "diff": -0.0316,
-   "turnover": 0.9571,
-   "money": false
-  },
-  {
-   "id": "realestate",
-   "name": "不動産・建設",
-   "companies": 144,
-   "ret": 0.0313,
-   "diff": -0.0015,
-   "turnover": 1.0339,
-   "money": false
-  },
-  {
-   "id": "rail",
-   "name": "鉄道・航空",
-   "companies": 112,
-   "ret": 0.0189,
-   "diff": -0.0164,
-   "turnover": 0.9984,
+   "ret": 0.005,
+   "diff": -0.0324,
+   "turnover": 0.9499,
    "money": false
   }
  ],
  "stocks": {
   "up": [
-   {
-    "id": "9366",
-    "change": 0.2589,
-    "day": "2026-12-24"
-   },
    {
     "id": "ALOY",
     "change": 0.1848,
@@ -172,6 +140,11 @@
     "id": "7201",
     "change": 0.1275,
     "day": "2026-12-24"
+   },
+   {
+    "id": "EOSE",
+    "change": 0.1221,
+    "day": "2026-12-23"
    }
   ],
   "down": [
