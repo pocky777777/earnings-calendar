@@ -58,3 +58,10 @@ def test_files_are_valid():
     ids = {c["id"] for c in m.todays(DAY)}
     assert {"8227", "8276"} <= ids
     assert m.main(["--check"]) == 0
+
+
+def test_source_is_shown_with_the_summary():
+    d = {**m.parse(COVER, DAY), "source": "https://example.com/tanshin.pdf"}
+    assert 'href="https://example.com/tanshin.pdf"' in m.source_link(d) and "決算短信（PDF）" in m.source_link(d)
+    html = m.section({"id": "1", "name": "会社"}, {"1|2026-12-24": d})
+    assert "引用元：" in html and 'href="https://example.com/tanshin.pdf"' in html

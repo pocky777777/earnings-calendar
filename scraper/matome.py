@@ -301,6 +301,17 @@ def collect(day: date) -> int:
 
 # ---- 画面 ----
 
+def source_name(url: str) -> str:
+    return "決算短信（PDF）" if ".pdf" in url.lower() else "数字の出典"
+
+
+def source_link(d: dict) -> str:
+    """「今日の決算」の一覧で、まとめの下に出す引用元。"""
+    from scraper import pages as p
+    return (f'<span class="small">引用元：<a href="{p.esc(d["source"])}" rel="noopener" target="_blank" style="font-size:inherit;font-weight:400">'
+            f'{source_name(d["source"])}</a></span>')
+
+
 def section(c: dict, items: dict[str, dict]) -> str:
     """会社ページの「決算のまとめ」。"""
     from scraper import pages as p
@@ -312,13 +323,13 @@ def section(c: dict, items: dict[str, dict]) -> str:
              f'<tbody>{"".join(map(row, d["metrics"]))}</tbody></table>')
     comment = f'<p><b>ひとこと</b>　{p.esc(d["comment"])}</p>' if d.get("comment") else ""
     deep = "".join(f"<h3>{p.esc(h)}</h3><p>{p.esc(t)}</p>" for h, t in d.get("deep", []))
-    src = [["決算短信" if ".pdf" in d["source"].lower() else "数字の出典", d["source"]], *d.get("sources", [])]
+    src = [[source_name(d["source"]), d["source"]], *d.get("sources", [])]
     links = " ・ ".join(f'<a href="{p.esc(u)}" rel="noopener" target="_blank">{p.esc(n)}</a>' for n, u in src)
     return f"""
       <section class="panel" aria-labelledby="mt-h">
         <div class="panel-head"><h2 id="mt-h">決算のまとめ</h2><span class="muted small">{p.jp_date(date.fromisoformat(day))}発表</span></div>
         <div class="next-body"><p>{p.esc(sentence(d))}</p>{comment}{deep}{table}
-          <p class="small">出典：{links}</p>
+          <p class="small">引用元：{links}</p>
         </div>
       </section>"""
 

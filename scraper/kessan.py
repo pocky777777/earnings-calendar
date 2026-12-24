@@ -204,14 +204,16 @@ def day_row(b: Book, e: dict) -> str:
         prev = next((x for x in reversed(b.by_c.get(c["id"], [])) if x["date"] < e["date"]), None)
         a = b.avg(c["id"])
         sub = "・".join(x for x in (f"前回は{p.VERDICT[prev['eps']][0]}" if prev and prev.get("eps") else "", f"値動きは平均±{a * 100:.1f}%" if a else "") if x)
+    src = ""
     if m := b.matome.get(f"{e['company']}|{e['date']}"):   # 当日のまとめがあれば、前回の成績より先に見せる
         sub = matome.sentence(m) + (f" {m['comment']}" if m.get("comment") else "")
+        src = matome.source_link(m)
         mark = mark if e["status"] == "done" else '<span class="badge b-done">発表済み</span>'
     inds = " ".join([c.get("industry", "chip"), *(c.get("also") or {})])
     return (f'<li data-inds="{p.esc(inds)}"><span class="dr-time">{when}</span>'
             f'<span class="dr-main"><a href="../c/{p.esc(c["id"])}.html">{p.esc(c["name"])}</a>'
             f'<span class="muted small">{p.esc(c["id"])}・{p.MARKET_SHORT.get(c["market"], "")}・{p.esc(c["category"])}</span>'
-            + (f'<span class="small">{p.esc(sub)}</span>' if sub else "") + f"</span>{mark}</li>")
+            + (f'<span class="small">{p.esc(sub)}</span>' if sub else "") + f"{src}</span>{mark}</li>")
 
 
 def day_filter(b: Book, evs: list[dict]) -> str:
