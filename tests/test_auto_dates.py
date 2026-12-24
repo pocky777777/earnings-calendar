@@ -177,3 +177,16 @@ def test_estimate_avoids_exchange_holidays():
     assert day(date(2027, 2, 9), "Asia/Hong_Kong") == date(2027, 2, 5)
     assert day(date(2027, 1, 11), "Asia/Tokyo") == date(2027, 1, 8)        # 成人の日
     assert day(date(2027, 1, 18), "America/New_York") == date(2027, 1, 15)  # キング牧師の日
+
+
+def test_yahoo_estimate_survives_handwritten_past_dates():
+    """過去の決算日だけを手で書いた会社でも、Yahoo の予定日が消えて前年からの推定に戻らない（高島屋）。"""
+    guess = {"company": "X", "date": "2027-01-29", "time": None, "tz": "Europe/Berlin", "label": None,
+             "status": "estimated", "via": "yahoo", "basis": yahoo.BASIS, "source": "y"}
+    past = Candidate(date=date(2026, 2, 5), context="s")
+    out = estimate(merge([guess], CO, [past], TODAY, NOW), CO, TODAY)
+    assert [(e["date"], e.get("via")) for e in out if e["status"] == "estimated"] == [("2027-01-29", "yahoo")]
+    # 会社の日付が分かったら、そちらに置き換える
+    told = Candidate(date=date(2027, 1, 29), context="s")
+    ev = [e for e in merge(out, CO, [past, told], TODAY, NOW) if e["date"] == "2027-01-29"]
+    assert ev[0]["status"] == "confirmed" and "basis" not in ev[0] and "via" not in ev[0]

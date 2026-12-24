@@ -115,9 +115,9 @@ def merge(events: list[dict], company: dict, cands: list[Candidate], today: date
     """1社分の取得結果を既存のイベントに混ぜる。
     - 過去の日付は「実績(done)」として履歴に残す（消さない）
     - 未来の予定が新しく取れたら、その会社の未来の予定はそれで置き換える（日程変更に対応）
-    - 取れなかった場合は既存の予定をそのまま残す"""
+    - 取れなかった場合は既存の予定をそのまま残す（Yahoo の予定日も残す。過去の決算日を手で書いた会社で消えないように）"""
     cid, tz = company["id"], company["tz"]
-    mine = [e for e in events if e["company"] == cid and e["status"] != "estimated"]
+    mine = [e for e in events if e["company"] == cid and (e["status"] != "estimated" or e.get("via") == "yahoo")]
     others = [e for e in events if e["company"] != cid]
     by_date = {e["date"]: e for e in mine}
 
@@ -141,6 +141,7 @@ def merge(events: list[dict], company: dict, cands: list[Candidate], today: date
             "checked_at": now,
         })
         ev.pop("via", None)
+        ev.pop("basis", None)
         by_date[key] = ev
 
     for ev in by_date.values():
