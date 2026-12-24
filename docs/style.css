@@ -521,6 +521,7 @@ dialog dd { margin: 0; }
   .status-table { min-width: 560px; }
   .company-page h1 { font-size: 20px; }
   .next-date { font-size: 21px; }
+  .wk-list li > span { white-space: normal; }   /* 長い業種名と時刻が右で切れないように折り返す */
   .wk-extra { margin-left: 0; width: 100%; white-space: normal; }
   .rank-table td, .rank-table th { padding: 8px 8px; }
 }

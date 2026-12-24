@@ -1,4 +1,4 @@
-"""全業種をまとめた「今週の決算」「来週の決算」「月ごとの決算予定」のページ（docs/kessan/）を作る。
+"""全業種をまとめた「今日の決算」「明日の決算」「今週の決算」「来週の決算」「月ごとの決算予定」のページ（docs/kessan/）を作る。
 
 week.html などは業種ごとのページ。こちらは「今週の決算」「2月の決算発表予定」のように、
 業種を決めずに検索する人のためのページで、全社を日本時間の日付順に並べる。
@@ -15,6 +15,7 @@ from scraper import pages as p
 
 FIRST = (2026, 10)   # これより前の月は作らない
 AHEAD = 3            # 何か月先まで作るか
+SPARE_DAYS = 2       # 「今日」「明日」のページに、更新が遅れたときのため何日先の分まで入れておくか
 MIN_EVENTS = 10      # 予定がこれより少ない先の月は、まだ作らない（中身の薄いページを増やさない）
 
 # 「主な会社」に先に出す、よく検索される会社。並びは出す優先順
@@ -101,7 +102,7 @@ def by_day(b: Book, evs: list[dict]) -> str:
 
 def links(b: Book, here: str) -> str:
     """今週・来週・月ごとのページの行き来。"""
-    rows = [("./", "今週"), ("next-week.html", "来週")] + [(file_of(m), f"{m[0]}年{m[1]}月") for m in b.months]
+    rows = [("today.html", "今日"), ("tomorrow.html", "明日"), ("./", "今週"), ("next-week.html", "来週")] + [(file_of(m), f"{m[0]}年{m[1]}月") for m in b.months]
     return '<nav class="ks-links" id="months" aria-label="ほかの期間">' + "".join(
         f'<a class="btn" href="{h}"{" aria-current=" + chr(34) + "page" + chr(34) if h == here else ""}>{n}</a>' for h, n in rows) + "</nav>"
 
@@ -173,6 +174,113 @@ def week(b: Book, start: date, word: str, file: str, image: str | None, pick: di
       {by_industry("week.html", "業種ごとに見る")}
     </div>"""
     return p.page_shell(title, lead + "日本株・米国株・海外株の決算スケジュールを日本時間でまとめ、前回の結果と過去の値動きも載せています。毎晩更新。",
+                        url, page, jsonld=ld, image=image, industry="")
+
+
+def day_title(d: date, word: str) -> str:
+    return f"{word}の決算発表（{d.month}月{d.day}日・{p.DOW[d.weekday()]}）｜日本株・米国株の一覧と時刻｜{p.BRAND}"
+
+
+def day_lead(b: Book, d: date, word: str) -> str:
+    """見出しの下の答え。日付が「予想」の会社は、発表があると言い切らずに分けて書く。"""
+    evs = [e for e in b.events if p.place(e) == d and not undated(e)]
+    sure, guess = [e for e in evs if e["status"] != "estimated"], [e for e in evs if e["status"] == "estimated"]
+
+    def who(xs: list[dict]) -> str:
+        fam = b.famous(xs, 5)
+        names = [b.name(e) for e in (fam + [e for e in xs if e not in fam])[:5]]
+        return f"{'、'.join(names)}{'など' if len(xs) > len(names) else 'の'}{len(xs)}社"
+
+    on = f"{word}（{p.md(d)}・{p.DOW[d.weekday()]}）"
+    if sure:
+        return f"{on}に決算発表があるのは、{who(sure)}です。" + (f"ほかに、日付が予想の会社が{len(guess)}社あります。" if guess else "")
+    if guess:
+        return f"{on}に決算発表の日付が確定している会社はありません。この日ごろと予想しているのは、{who(guess)}です。"
+    lead = f"{on}に決算を発表する会社は、掲載している{len(b.comp)}社の中にはありません。"
+    after = [e for e in b.events if p.place(e) > d and not undated(e)]
+    if after:
+        nxt = p.place(after[0])
+        lead += f"次の決算発表は{p.md(nxt)}（{p.DOW[nxt.weekday()]}）の{who([e for e in after if p.place(e) == nxt])}です。"
+    return lead
+
+
+def day_body(b: Book, d: date, word: str) -> str:
+    """1日分の見出しと一覧。決算がない日は、次に決算がある日の一覧を見せる。"""
+    evs = [e for e in b.events if p.place(e) == d and not undated(e)]
+    ahead: dict[date, list[dict]] = {}
+    for e in b.events:
+        if p.place(e) > d and not undated(e) and (p.place(e) in ahead or len(ahead) < 5):
+            ahead.setdefault(p.place(e), []).append(e)
+    shown = d if evs else next(iter(ahead), None)
+    items = evs or ahead.get(shown, [])
+    out = []
+    if len(items) > 15 and len(fam := b.famous(items, 10)) >= 3:
+        out.append(f"""
+      <section class="panel"><div class="panel-head"><h2>主な会社</h2></div><ul class="peer-list wk-list">{"".join(b.item(e) for e in fam)}</ul></section>""")
+    if items:
+        head = f"{word}決算を発表する会社" if evs else f"次の決算発表（{p.md(shown)}・{p.DOW[shown.weekday()]}）"
+        out.append(f"""
+      <section class="panel"><div class="panel-head"><h2>{head}</h2><span class="muted small">{len(items)}社</span></div>
+        <ul class="peer-list wk-list">{"".join(b.item(e) for e in items)}</ul>
+        <p class="note">時刻のない会社は、発表の時刻を確かめられていません。「前回」は前回の1株利益が市場予想を上回ったかどうか、「平均」は過去の決算での値動きの大きさ、「株価」は発表後の値動きです。「予想」の日付は、前年の同じ時期や Yahoo Finance の予定日から出した目安です。</p></section>""")
+    if this := [x for x in b.plans if x.get("day") == d.isoformat()]:
+        out.append(f"""
+      <section class="panel"><div class="panel-head"><h2>{word}の、決算以外の予定</h2></div>
+        <div class="wk-body">{p.plan_rows(this, {k: c["name"] for k, c in b.comp.items()}, "../")}</div></section>""")
+    rows = []
+    for x, xs in ahead.items():
+        if x == shown:
+            continue
+        when, names = f"{p.md(x)}（{p.DOW[x.weekday()]}）", [b.name(e) for e in b.famous(xs, 3)] or [b.name(e) for e in xs[:3]]
+        link = f'<a href="{file_of((x.year, x.month))}#d{x.isoformat()}">{when}</a>' if (x.year, x.month) in b.months else when
+        rows.append(f'<li>{link}<span class="muted small">{p.esc("、".join(names))}{" ほか" if len(xs) > len(names) else ""}</span><span class="wk-extra">{len(xs)}社</span></li>')
+    if rows:
+        out.append(f"""
+      <section class="panel"><div class="panel-head"><h2>そのあとの決算発表</h2></div><ul class="peer-list wk-list">{"".join(rows)}</ul></section>""")
+    return f"""<h1>{word}の決算発表（{p.md(d)}・{p.DOW[d.weekday()]}）</h1>
+    <p class="lead">{p.esc(day_lead(b, d, word))}日付と時刻は日本時間です（{p.esc(b.generated)} 時点）。</p>
+    <div class="company-main">{"".join(out)}
+    </div>"""
+
+
+# 開いた時点の日本時間の日付に合う中身へ入れ替える。開いたままのスマホのタブが翌日に戻ってきたときも同じ
+DAY_SCRIPT = """<script>
+(() => {
+  const box = document.getElementById("day-box");
+  const show = () => {
+    const now = new Date(Date.now() + 9 * 3600e3).toISOString().slice(0, 10);
+    if (now <= box.dataset.on) return;
+    const t = document.querySelector(`template[data-on="${now}"]`) || document.querySelector('template[data-on="late"]');
+    box.replaceChildren(t.content.cloneNode(true));
+    box.dataset.on = now;
+    document.title = t.dataset.title;
+  };
+  show();
+  document.addEventListener("visibilitychange", show);
+  window.addEventListener("pageshow", show);
+})();
+</script>"""
+
+
+def day(b: Book, word: str, file: str, image: str | None) -> str:
+    """「今日の決算」「明日の決算」のページ。作った日の分のほかに翌日からの分も <template> で持ち、
+    日付が変わった直後や更新が遅れた日にも、違う日の一覧を「今日」と見せない。"""
+    off = 1 if word == "明日" else 0
+    d = b.today + timedelta(days=off)
+    spare = "".join(f'\n    <template data-on="{(on := b.today + timedelta(days=i)).isoformat()}" data-title="{p.esc(day_title(on + timedelta(days=off), word))}">'
+                    f'{day_body(b, on + timedelta(days=off), word)}</template>' for i in range(1, SPARE_DAYS + 1))
+    url = f"{p.SITE}kessan/{file}"
+    crumb, ld = crumbs(f"{word}の決算", url)
+    page = f"""    {crumb}
+    <div id="day-box" data-on="{b.today.isoformat()}">{day_body(b, d, word)}</div>{spare}
+    <template data-on="late" data-title="{word}の決算発表｜{p.BRAND}"><h1>{word}の決算発表</h1>
+    <p class="lead">ページの更新が遅れているため、{word}の一覧を出せません。<a href="../">カレンダー</a>か、下の月ごとのページで日付を確かめてください。</p></template>
+    {DAY_SCRIPT}
+    {links(b, file)}
+    <div class="company-main">
+      {by_industry("week.html", "業種ごとに今週の決算を見る")}
+    </div>"""
+    return p.page_shell(day_title(d, word), day_lead(b, d, word) + "日本株・米国株・海外株の決算発表を日本時間でまとめ、前回の結果と過去の値動きも載せています。毎日更新。",
                         url, page, jsonld=ld, image=image, industry="")
 
 
@@ -271,6 +379,9 @@ def build(data: dict, results: dict, today: date, generated: str, out: Path, doc
         return p.share_image(out, name, {"top": "日本株・米国株・海外株", "title": title, "label": label, "badge": "", "lines": lines, "brand": p.BRAND})
 
     made, pick = {}, pickup(b, docs)
+    for word, file, d in (("今日", "today.html", today), ("明日", "tomorrow.html", today + timedelta(days=1))):
+        evs = [e for e in b.events if p.place(e) == d and not undated(e)]
+        made[file] = day(b, word, file, card(f"all-{file[:-5]}", f"{word}の決算発表", f"{p.md(d)}（{p.DOW[d.weekday()]}）", evs))
     for word, file, start in (("今週", "index.html", ws), ("来週", "next-week.html", ws + timedelta(days=7))):
         end = start + timedelta(days=6)
         evs = [e for e in b.events if start <= p.place(e) <= end and not undated(e)]

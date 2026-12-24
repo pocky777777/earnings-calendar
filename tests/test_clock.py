@@ -19,10 +19,17 @@ def test_last_slot():
 
 
 def test_due():
-    assert due(at(8, 45), [run(at(8, 44), "push")], [run(at(21, 0, 21), "schedule")]) == ["update.yml"]
-    assert due(at(8, 45), [run(at(8, 44))], [run(at(8, 40), "push")]) == ["update.yml"]   # push の回はテストだけ
-    assert due(at(10, 45), [run(at(8, 44))], [run(at(8, 46))]) == ["news.yml"]
-    assert due(at(9, 45), [run(at(8, 44))], [run(at(8, 46))]) == []
+    assert due(at(8, 45), [run(at(8, 44), "push")], [run(at(21, 0, 21), "schedule")], [run(at(15, 5, 21))]) == ["update.yml"]
+    assert due(at(8, 45), [run(at(8, 44))], [run(at(8, 40), "push")], [run(at(15, 5, 21))]) == ["update.yml"]   # push の回はテストだけ
+    assert due(at(10, 45), [run(at(8, 44))], [run(at(8, 46))], [run(at(15, 5, 21))]) == ["news.yml"]
+    assert due(at(9, 45), [run(at(8, 44))], [run(at(8, 46))], [run(at(15, 5, 21))]) == []
+
+
+def test_pages_are_remade_once_after_midnight_in_japan():
+    news, update = [run(at(15, 1))], [run(at(8, 46))]
+    assert due(at(15, 10), news, update, [run(at(15, 5, 21))]) == ["pages.yml"]
+    assert due(at(16, 10), news, update, [run(at(15, 10))]) == []
+    assert due(at(14, 50), [run(at(14, 1))], update, [run(at(15, 5, 21))]) == []
 
 
 def test_clock_needs_a_wait_timer():

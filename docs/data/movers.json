@@ -1,168 +1,177 @@
 {
- "generated_at": "2026-12-24T05:58:09Z",
+ "generated_at": "2026-12-24T08:18:23Z",
  "last_day": {
-  "jp": "2026-12-23",
+  "jp": "2026-12-24",
   "us": "2026-12-23"
  },
  "top": [
   "bio",
-  "retail",
-  "space"
+  "space",
+  "food"
  ],
  "industries": [
   {
    "id": "chip",
    "name": "半導体・AI",
    "companies": 75,
-   "ret": 0.0355,
-   "diff": 0.0009,
-   "turnover": 1.014,
+   "ret": 0.0202,
+   "diff": -0.0163,
+   "turnover": 0.9596,
    "money": false
   },
   {
    "id": "car",
    "name": "自動運転",
    "companies": 83,
-   "ret": 0.0602,
-   "diff": 0.0126,
-   "turnover": 1.0694,
+   "ret": 0.0675,
+   "diff": 0.0145,
+   "turnover": 1.0619,
    "money": false
   },
   {
    "id": "robot",
    "name": "フィジカルAI",
    "companies": 94,
-   "ret": 0.0562,
-   "diff": 0.0148,
-   "turnover": 1.2442,
+   "ret": 0.0576,
+   "diff": 0.0199,
+   "turnover": 1.2336,
    "money": true
   },
   {
    "id": "bio",
    "name": "創薬",
    "companies": 73,
-   "ret": 0.0157,
-   "diff": -0.0345,
-   "turnover": 1.0871,
+   "ret": 0.0154,
+   "diff": -0.0353,
+   "turnover": 1.0706,
    "money": false
   },
   {
    "id": "ent",
    "name": "エンタメ",
    "companies": 105,
-   "ret": 0.0299,
-   "diff": -0.009,
-   "turnover": 1.053,
+   "ret": 0.0337,
+   "diff": 0.0029,
+   "turnover": 0.999,
    "money": false
   },
   {
    "id": "space",
    "name": "宇宙・防衛",
    "companies": 101,
-   "ret": 0.0743,
-   "diff": 0.0263,
-   "turnover": 1.2707,
+   "ret": 0.0752,
+   "diff": 0.028,
+   "turnover": 1.2823,
    "money": true
   },
   {
    "id": "energy",
    "name": "電力・エネルギー",
    "companies": 131,
-   "ret": 0.0494,
-   "diff": 0.0082,
-   "turnover": 1.085,
+   "ret": 0.043,
+   "diff": 0.0073,
+   "turnover": 1.0583,
    "money": false
   },
   {
    "id": "cyber",
    "name": "サイバーセキュリティ",
    "companies": 90,
-   "ret": 0.0687,
-   "diff": 0.0221,
-   "turnover": 1.391,
+   "ret": 0.0652,
+   "diff": 0.0218,
+   "turnover": 1.3688,
    "money": true
   },
   {
    "id": "bank",
    "name": "銀行・保険",
    "companies": 120,
-   "ret": 0.0438,
-   "diff": -0.0049,
-   "turnover": 1.0391,
+   "ret": 0.0432,
+   "diff": -0.0006,
+   "turnover": 0.9874,
    "money": false
   },
   {
    "id": "quantum",
    "name": "量子・レアアース",
    "companies": 66,
-   "ret": 0.0623,
-   "diff": 0.0203,
-   "turnover": 1.2966,
+   "ret": 0.0464,
+   "diff": 0.0158,
+   "turnover": 1.2892,
    "money": true
   },
   {
    "id": "retail",
    "name": "小売・外食",
    "companies": 121,
-   "ret": 0.0046,
-   "diff": -0.0386,
-   "turnover": 0.9681,
+   "ret": 0.0108,
+   "diff": -0.0258,
+   "turnover": 0.9371,
+   "money": false
+  },
+  {
+   "id": "food",
+   "name": "食品・日用品",
+   "companies": 150,
+   "ret": 0.0047,
+   "diff": -0.0316,
+   "turnover": 0.9571,
    "money": false
   }
  ],
  "stocks": {
   "up": [
    {
-    "id": "NB",
-    "change": 0.1705,
-    "day": "2026-12-22"
-   },
-   {
     "id": "ALOY",
-    "change": 0.1516,
-    "day": "2026-12-22"
+    "change": 0.1848,
+    "day": "2026-12-23"
    },
    {
-    "id": "MP",
-    "change": 0.1395,
-    "day": "2026-12-22"
+    "id": "CRML",
+    "change": 0.1429,
+    "day": "2026-12-23"
    },
    {
-    "id": "NEO.TO",
-    "change": 0.1328,
-    "day": "2026-12-22"
+    "id": "688017.SS",
+    "change": 0.1353,
+    "day": "2026-12-24"
    },
    {
-    "id": "AVEX",
-    "change": 0.0916,
-    "day": "2026-12-22"
+    "id": "7201",
+    "change": 0.1275,
+    "day": "2026-12-24"
+   },
+   {
+    "id": "EOSE",
+    "change": 0.1221,
+    "day": "2026-12-23"
    }
   ],
   "down": [
    {
+    "id": "338A",
+    "change": -0.1512,
+    "day": "2026-12-24"
+   },
+   {
     "id": "4588",
-    "change": -0.1836,
+    "change": -0.1499,
+    "day": "2026-12-24"
+   },
+   {
+    "id": "DJT",
+    "change": -0.124,
     "day": "2026-12-23"
    },
    {
-    "id": "4498",
-    "change": -0.1531,
-    "day": "2026-12-23"
+    "id": "4593",
+    "change": -0.1145,
+    "day": "2026-12-24"
    },
    {
-    "id": "LAES",
-    "change": -0.1119,
-    "day": "2026-12-22"
-   },
-   {
-    "id": "RGTI",
-    "change": -0.1088,
-    "day": "2026-12-22"
-   },
-   {
-    "id": "QBTS",
-    "change": -0.1058,
-    "day": "2026-12-22"
+    "id": "4582",
+    "change": -0.1028,
+    "day": "2026-12-24"
    }
   ]
  }
