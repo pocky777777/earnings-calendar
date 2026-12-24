@@ -12,6 +12,7 @@ import json
 import re
 import sys
 import time
+import urllib.error
 import urllib.request
 from pathlib import Path
 
@@ -19,7 +20,7 @@ from .pages import SITE
 
 DOCS = Path(__file__).resolve().parent.parent / "docs"
 KEY = "d74178e1dceaf65b411fece5def840b1"
-ENDPOINT = "https://api.indexnow.org/indexnow"
+ENDPOINT = "https://www.bing.com/indexnow"   # 受け取った先が、ほかの対応エンジンにも伝える
 LIMIT = 10000   # 1回に送れるURLの上限
 
 
@@ -73,8 +74,12 @@ def send(urls: list[str]) -> None:
     for i in range(0, len(urls), LIMIT):
         body = {"host": host, "key": KEY, "keyLocation": f"{SITE}{KEY}.txt", "urlList": urls[i:i + LIMIT]}
         req = urllib.request.Request(ENDPOINT, json.dumps(body).encode(), {"Content-Type": "application/json; charset=utf-8"})
-        with urllib.request.urlopen(req, timeout=60) as r:   # 200と202が成功。400番台は例外になって止まる
-            print(f"{len(body['urlList'])}ページを知らせました（HTTP {r.status}）")
+        try:
+            with urllib.request.urlopen(req, timeout=60) as r:   # 200と202が成功
+                print(f"{len(body['urlList'])}ページを知らせました（HTTP {r.status}）")
+        except urllib.error.HTTPError as e:   # 403は合言葉のファイルを確かめられなかったとき
+            print(f"断られました（HTTP {e.code}）: {e.read().decode('utf-8', 'replace')[:500]}")
+            raise
 
 
 def main(argv: list[str]) -> int:
