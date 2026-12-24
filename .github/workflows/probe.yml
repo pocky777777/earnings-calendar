@@ -1,0 +1,47 @@
+name: probe-quantum
+on: { push: { branches: [probe-quantum], paths: ["probe/*.py"] } }
+permissions: { contents: write }
+jobs:
+  ir:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    strategy: { fail-fast: false, matrix: { p: [0,1,2,3,4,5,6,7,8,9] } }
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with: { python-version: "3.12" }
+      - run: pip install -q -r requirements.txt && python -m playwright install --with-deps chromium > /dev/null 2>&1
+      - run: PYTHONPATH=. timeout 600 python probe/ir.py ${{ matrix.p }} 10 || true
+      - uses: actions/upload-artifact@v4
+        with: { name: "ir${{ matrix.p }}", path: "probe/ir_*.json" }
+  yahoo:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with: { python-version: "3.12" }
+      - run: pip install -q -r requirements.txt && python probe/run.py
+      - uses: actions/upload-artifact@v4
+        with: { name: yahoo, path: "probe/out.json" }
+  photos:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with: { python-version: "3.12" }
+      - run: pip install -q -r requirements.txt && python probe/photos.py
+      - uses: actions/upload-artifact@v4
+        with: { name: photos, path: "probe/[ps]*" }
+  save:
+    needs: [ir, photos, yahoo]
+    if: always()
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/download-artifact@v4
+        with: { path: probe/got }
+      - run: |
+          git config user.name x; git config user.email x@users.noreply.github.com
+          git add probe; git commit -qm out; git push
