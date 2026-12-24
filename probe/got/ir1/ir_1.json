@@ -1,0 +1,210 @@
+{
+ "6864": {
+  "pages": [
+   {
+    "url": "https://www.nfhd.co.jp/ir/ir_news/index.html",
+    "render": false,
+    "e": "HTTP 404: https://www.nfhd.co.jp/ir/ir_news/index.html"
+   },
+   {
+    "url": "https://www.nfhd.co.jp/ir/ir_news/index.html",
+    "render": true,
+    "e": "HTTP 404: https://www.nfhd.co.jp/ir/ir_news/index.html"
+   },
+   {
+    "url": "https://www.nfhd.co.jp/ir/index.html",
+    "render": false,
+    "e": "HTTP 404: https://www.nfhd.co.jp/ir/index.html"
+   },
+   {
+    "url": "https://www.nfhd.co.jp/ir/index.html",
+    "render": true,
+    "e": "HTTP 404: https://www.nfhd.co.jp/ir/index.html"
+   }
+  ],
+  "ir": [
+   "https://www.nfhd.co.jp/ir/ir_news/index.html",
+   "https://www.nfhd.co.jp/ir/index.html"
+  ],
+  "err": [
+   "HTTP 404: https://www.nfhd.co.jp/ir/ir_news/index.html",
+   "HTTP 404: https://www.nfhd.co.jp/ir/index.html"
+  ]
+ },
+ "6330": {
+  "pages": [],
+  "ir": []
+ },
+ "4082": {
+  "pages": [],
+  "fatal": "接続できませんでした: HTTPSConnectionPool(host='www.dkkk.co.jp', port=443): Max retries exceeded with url: / (Caused by ConnectTimeoutError(<HTTPSConnection(host='www.dkkk.co.jp', port=443) at 0x7f9ef4a72930>, "
+ },
+ "5698": {
+  "pages": [
+   {
+    "url": "https://www.envipro.jp/ir/calendar/",
+    "render": false,
+    "a": [],
+    "b": [],
+    "lines": [
+     "決算 通期 第１四半期 第２四半期 第３四半期",
+     "その他 決算説明会 決算説明会",
+     "2027年2月予定 ： 期第2四半期決算発表"
+    ]
+   },
+   {
+    "url": "https://www.envipro.jp/ir/calendar/",
+    "render": true,
+    "a": [],
+    "b": [],
+    "lines": [
+     "決算 通期 第１四半期 第２四半期 第３四半期",
+     "その他 決算説明会 決算説明会",
+     "2027年2月予定 ： 期第2四半期決算発表"
+    ]
+   },
+   {
+    "url": "https://www.envipro.jp/ir/",
+    "render": false,
+    "a": [
+     "2026-02-12",
+     "2026-05-14",
+     "2026-08-13",
+     "2026-11-12"
+    ],
+    "b": [
+     "2026-08-31"
+    ],
+    "lines": [
+     "最新決算説明動画",
+     "最新決算発表",
+     "2026.11.12 2027年６月期第１四半期決算短信〔日本基準〕(連結) PDF 2026.11.12 2027年６月期第１四半期 決算説明資料 PDF 2026.10.28 譲渡制限付株式報酬としての自己株式の処分の払込完了に関するお",
+     "最新決算説明動画",
+     "2026.08.31 2026年６月期 決算説明",
+     "決算説明動画一覧",
+     "最新決算発表",
+     "決算短信 2027年６月期第１四半期決算短信〔日本基準〕(連結) PDF （538.06 KB）",
+     "決算説明資料 2027年６月期第１四半期 決算説明資料 PDF （1.26 MB）",
+     "決算説明動画を見る",
+     "決算短信等",
+     "決算説明資料等",
+     "決算説明動画"
+    ]
+   },
+   {
+    "url": "https://www.envipro.jp/ir/",
+    "render": true,
+    "a": [
+     "2026-02-12",
+     "2026-05-14",
+     "2026-08-13",
+     "2026-11-12"
+    ],
+    "b": [
+     "2026-08-31"
+    ],
+    "lines": [
+     "最新決算説明動画",
+     "最新決算発表",
+     "2026.11.12 2027年６月期第１四半期決算短信〔日本基準〕(連結) PDF 2026.11.12 2027年６月期第１四半期 決算説明資料 PDF 2026.10.28 譲渡制限付株式報酬としての自己株式の処分の払込完了に関するお",
+     "最新決算説明動画",
+     "2026.08.31 2026年６月期 決算説明",
+     "決算説明動画一覧",
+     "最新決算発表",
+     "決算短信 2027年６月期第１四半期決算短信〔日本基準〕(連結) PDF （538.06 KB）",
+     "決算説明資料 2027年６月期第１四半期 決算説明資料 PDF （1.26 MB）",
+     "決算説明動画を見る",
+     "決算短信等",
+     "決算説明資料等",
+     "決算説明動画"
+    ]
+   },
+   {
+    "url": "https://www.envipro.jp/ir/at-a-glance/",
+    "render": false,
+    "a": [],
+    "b": [],
+    "lines": []
+   },
+   {
+    "url": "https://www.envipro.jp/ir/at-a-glance/",
+    "render": true,
+    "a": [],
+    "b": [],
+    "lines": []
+   }
+  ],
+  "ir": [
+   "https://www.envipro.jp/ir/",
+   "https://www.envipro.jp/ir/at-a-glance/"
+  ]
+ },
+ "IQMX": {
+  "pages": [],
+  "fatal": "接続できませんでした: HTTPSConnectionPool(host='investors.meetiqm.com', port=443): Max retries exceeded with url: / (Caused by NameResolutionError(\"HTTPSConnection(host='investors.meetiqm.com', port=443): Faile"
+ },
+ "TMC": {
+  "pages": [
+   {
+    "url": "https://investors.metals.co/news-events/press-releases",
+    "render": false,
+    "a": [],
+    "b": [],
+    "lines": []
+   },
+   {
+    "url": "https://investors.metals.co/news-events/press-releases",
+    "render": true,
+    "a": [],
+    "b": [],
+    "lines": []
+   },
+   {
+    "url": "https://investors.metals.co/news-events/events-and-presentations",
+    "render": false,
+    "a": [],
+    "b": [],
+    "lines": []
+   },
+   {
+    "url": "https://investors.metals.co/news-events/events-and-presentations",
+    "render": true,
+    "a": [],
+    "b": [],
+    "lines": []
+   },
+   {
+    "url": "https://investors.metals.co/",
+    "render": false,
+    "a": [],
+    "b": [],
+    "lines": []
+   },
+   {
+    "url": "https://investors.metals.co/",
+    "render": true,
+    "a": [],
+    "b": [],
+    "lines": []
+   },
+   {
+    "url": "https://investors.metals.co/resources/investor-faqs",
+    "render": false,
+    "a": [],
+    "b": [],
+    "lines": []
+   },
+   {
+    "url": "https://investors.metals.co/resources/investor-faqs",
+    "render": true,
+    "a": [],
+    "b": [],
+    "lines": []
+   }
+  ],
+  "ir": [
+   "https://investors.metals.co/",
+   "https://investors.metals.co/resources/investor-faqs"
+  ]
+ }
+}

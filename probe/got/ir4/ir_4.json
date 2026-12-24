@@ -1,0 +1,248 @@
+{
+ "3915": {
+  "pages": [],
+  "fatal": "HTTP 403: https://www.terrasky.co.jp/ir/"
+ },
+ "5715": {
+  "pages": [
+   {
+    "url": "https://www.furukawakk.co.jp/ir/calendar.html",
+    "render": false,
+    "a": [
+     "2026-02-09",
+     "2026-05-12",
+     "2026-05-13",
+     "2026-08-07",
+     "2026-08-13",
+     "2026-11-12",
+     "2027-02-12"
+    ],
+    "b": [],
+    "lines": [
+     "2月12日（金） 2027年3月期 第3四半期決算発表（予定）",
+     "11月30日（月） 2027年3月期 第2四半期アナリスト向け説明会 時間：14時00分～15時00分 開催形式：オンライン（Zoom ウェビナー） 登壇者：中戸川 稔（代表取締役社長） / 今野 光一郎（取締役・上級執行役員）/玉利 健一",
+     "11月12日（木） 2027年3月期 第2四半期決算発表（15時30分 予定）",
+     "08月13日（木） 2027年3月期 第1四半期決算発表",
+     "05月12日（火） 2026年3月期 決算発表",
+     "02月09日（月） 2026年3月期 第3四半期決算発表",
+     "11月07日（金） 2026年3月期 第2四半期決算発表 08月07日（木） 2026年3月期 第1四半期決算発表 05月30日（金） 2025年3月期 アナリスト向け説明会 05月13日（火） 2025年3月期 決算発表",
+     "2月10日（月） 2025年3月期 第3四半期決算発表",
+     "11月11日（月） 2025年3月期 第2四半期決算発表",
+     "08月07日（水） 2025年3月期 第1四半期決算発表",
+     "05月13日（月） 2024年3月期 決算発表",
+     "02月09日（金） 2024年3月期 第3四半期決算発表",
+     "11月09日（木） 2024年3月期 第2四半期決算発表",
+     "08月09日（水） 2024年3月期 第1四半期決算発表"
+    ]
+   },
+   {
+    "url": "https://www.furukawakk.co.jp/ir/policy/governance.html",
+    "render": false,
+    "a": [],
+    "b": [],
+    "lines": []
+   },
+   {
+    "url": "https://www.furukawakk.co.jp/ir/policy/governance.html",
+    "render": true,
+    "a": [],
+    "b": [],
+    "lines": []
+   },
+   {
+    "url": "https://www.furukawakk.co.jp/ir/policy/audit.html",
+    "render": false,
+    "a": [],
+    "b": [],
+    "lines": [
+     "監査役・監査役会 監査役は、監査役会が定めた監査の方針に従い、取締役会、経営会議、経営役員会等の重要な会議に出席するほか、取締役等から営業の報告を聴取し、また事業所、子会社を調査し、取締役等の職務執行を監査しています。 監査役は、監査方針の"
+    ]
+   },
+   {
+    "url": "https://www.furukawakk.co.jp/ir/policy/audit.html",
+    "render": true,
+    "a": [],
+    "b": [],
+    "lines": [
+     "監査役・監査役会 監査役は、監査役会が定めた監査の方針に従い、取締役会、経営会議、経営役員会等の重要な会議に出席するほか、取締役等から営業の報告を聴取し、また事業所、子会社を調査し、取締役等の職務執行を監査しています。 監査役は、監査方針の"
+    ]
+   }
+  ],
+  "ir": [
+   "https://www.furukawakk.co.jp/ir/policy/governance.html",
+   "https://www.furukawakk.co.jp/ir/policy/audit.html"
+  ]
+ },
+ "5711": {
+  "pages": [
+   {
+    "url": "https://www.mmc.co.jp/ja/ir/calendar.html",
+    "render": false,
+    "e": "HTTP 404: https://www.mmc.co.jp/ja/ir/calendar.html"
+   },
+   {
+    "url": "https://www.mmc.co.jp/ja/ir/calendar.html",
+    "render": true,
+    "e": "HTTP 404: https://www.mmc.co.jp/ja/ir/calendar.html"
+   },
+   {
+    "url": "https://www.mmc.co.jp/corporate/ja/ir/",
+    "render": false,
+    "a": [
+     "2027-02-10"
+    ],
+    "b": [
+     "2026-11-11",
+     "2027-02-10"
+    ],
+    "lines": [
+     "決算短信",
+     "決算説明資料・補足資料",
+     "2026年12月9日 2027年3月期中間報告書",
+     "2026年11月11日 半期報告書-第102期(2026/04/01-2027/03/31) （171KB）",
+     "2027年3月期 第2四半期決算短信〔日本基準〕（連結） （281KB）",
+     "2027年3月期 第2四半期決算補足説明資料 （1,832KB）",
+     "2027年2月10日",
+     "IR決算説明会（15：30開示予定）",
+     "決算短信",
+     "決算説明資料・補足資料"
+    ]
+   },
+   {
+    "url": "https://www.mmc.co.jp/ja/ir/policy/strategy.html",
+    "render": false,
+    "e": "HTTP 404: https://www.mmc.co.jp/ja/ir/policy/strategy.html"
+   },
+   {
+    "url": "https://www.mmc.co.jp/ja/ir/policy/strategy.html",
+    "render": true,
+    "e": "HTTP 404: https://www.mmc.co.jp/ja/ir/policy/strategy.html"
+   }
+  ],
+  "ir": [
+   "https://www.mmc.co.jp/corporate/ja/ir/",
+   "https://www.mmc.co.jp/ja/ir/policy/strategy.html"
+  ],
+  "err": [
+   "HTTP 404: https://www.mmc.co.jp/ja/ir/policy/strategy.html"
+  ]
+ },
+ "RGTI": {
+  "pages": [],
+  "fatal": "HTTP 403: https://investors.rigetti.com/"
+ },
+ "KEYS": {
+  "pages": [
+   {
+    "url": "https://investor.keysight.com/investor-news-and-events/financial-press-releases/default.aspx",
+    "render": false,
+    "a": [
+     "2026-02-23",
+     "2026-05-19",
+     "2026-08-18"
+    ],
+    "b": [
+     "2026-02-23",
+     "2026-05-19",
+     "2026-08-18",
+     "2026-11-19"
+    ],
+    "lines": []
+   },
+   {
+    "url": "https://investor.keysight.com/investor-news-and-events/financial-press-releases/default.aspx",
+    "render": true,
+    "a": [
+     "2026-02-23",
+     "2026-05-19",
+     "2026-08-18"
+    ],
+    "b": [
+     "2026-02-23",
+     "2026-05-19",
+     "2026-08-18",
+     "2026-11-19"
+    ],
+    "lines": []
+   },
+   {
+    "url": "https://investor.keysight.com/investor-news-and-events/upcoming-events/default.aspx",
+    "render": false,
+    "a": [],
+    "b": [],
+    "lines": []
+   },
+   {
+    "url": "https://investor.keysight.com/investor-news-and-events/upcoming-events/default.aspx",
+    "render": true,
+    "a": [],
+    "b": [],
+    "lines": []
+   },
+   {
+    "url": "https://investor.keysight.com/investor-news-and-events/prior-presentations-and-webcasts/default.aspx",
+    "render": false,
+    "a": [],
+    "b": [],
+    "lines": []
+   },
+   {
+    "url": "https://investor.keysight.com/investor-news-and-events/prior-presentations-and-webcasts/default.aspx",
+    "render": true,
+    "a": [],
+    "b": [
+     "2026-02-23",
+     "2026-05-19",
+     "2026-08-18",
+     "2026-11-19"
+    ],
+    "lines": []
+   },
+   {
+    "url": "https://www.keysight.com/us/en/events.html",
+    "render": false,
+    "e": "HTTP 403: https://www.keysight.com/us/en/events.html"
+   }
+  ],
+  "ir": [
+   "https://investor.keysight.com/investor-relations/default.aspx",
+   "https://investor.keysight.com/investor-relations/why-keysight/default.aspx"
+  ]
+ },
+ "ARU.AX": {
+  "pages": [
+   {
+    "url": "https://www.arultd.com/investor-centre/",
+    "render": false,
+    "a": [],
+    "b": [],
+    "lines": []
+   },
+   {
+    "url": "https://www.arultd.com/investor-centre/",
+    "render": true,
+    "a": [],
+    "b": [],
+    "lines": []
+   },
+   {
+    "url": "https://www.arultd.com/investor/investor-centre/",
+    "render": false,
+    "a": [],
+    "b": [],
+    "lines": []
+   },
+   {
+    "url": "https://www.arultd.com/investor/investor-centre/",
+    "render": true,
+    "a": [],
+    "b": [],
+    "lines": []
+   }
+  ],
+  "ir": [
+   "https://www.arultd.com/investor-centre/",
+   "https://www.arultd.com/investor/investor-centre/"
+  ]
+ }
+}
