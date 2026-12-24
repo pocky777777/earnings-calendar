@@ -13,7 +13,7 @@ from datetime import date, datetime, time, timedelta
 from pathlib import Path
 
 from scraper import news_images
-from scraper.news import (IMP_NAME, INDUSTRY_NEWS, _t, digest_panel, filters_html, load_json, news_li, notes_html, topic_order)
+from scraper.news import (INDUSTRY_NEWS, _t, digest_panel, filters_html, load_json, news_li, notes_html, shown, topic_order)
 from scraper.pages import BRAND, DOCS, DOW, INDUSTRY_NAV, JST, SITE, esc, jp_date, news_urls, page_shell
 
 
@@ -98,16 +98,16 @@ def day_page(day: dict, comp: dict[str, str], older: date | None, newer: date | 
     desc = f"{ymd}の{about}のニュース{len(items)}本のまとめ。" + "".join(f"{h}。" for h in heads)
     body = f"""    <nav class="crumbs small"><a href="../{nav["home"]}">カレンダー</a> › <a href="../{pre}news.html">{news}</a> › {d.month}月{d.day}日</nav>
     <h1>{ymd}（{DOW[d.weekday()]}）の{news}</h1>
-    <p class="lead">この日に国内外の媒体が伝えた、{about}に関する見出し{len(items)}本です。会社名を押すと決算発表日のページが開きます。最新のニュースは<a href="../{pre}news.html">{news}</a>で見られます。</p>
+    <p class="lead">この日に国内外の媒体が伝えた、{about}に関する主な見出し{len(items)}本です。会社名を押すと決算発表日のページが開きます。最新のニュースは<a href="../{pre}news.html">{news}</a>で見られます。</p>
     <div class="company-main flat">{pager}{digest_panel(day.get("digest", {}), comp, "この日のポイント", "../")}
       <section class="panel" aria-labelledby="sum-h">
         <div class="panel-head"><h2 id="sum-h">この日のまとめ</h2><span class="muted small">{len(items)}本</span></div>
         <div class="next-body"><p>{esc(t_txt)}</p>{f'<p class="news-cos"><span class="muted small">よく出た会社</span>{co_html}</p>' if co_html else ""}</div>
-      </section>{filters_html(topic_order(industry))}{section("big-h", f"重要度 {IMP_NAME[3]}のニュース", big)}{section("rest-h", "そのほかのニュース" if big else "この日のニュース", rest)}
+      </section>{filters_html(topic_order(industry))}{section("big-h", "重要なニュース", big)}{section("rest-h", "そのほかのニュース" if big else "この日のニュース", rest)}
       {pager}
 {notes_html(industry)}
     </div>
-    <script src="../news.js?v=3" defer></script>"""
+    <script src="../news.js?v=4" defer></script>"""
     return page_shell(title, desc, f"{SITE}{pre}news/{d}.html", body, industry=industry)
 
 
@@ -149,6 +149,8 @@ def update(store: dict, companies: list[dict], digest: dict, trans: dict, import
     days = [x for x in days if x["items"] and date.fromisoformat(x["date"]) < today]
     if not days:
         return []
+    # データには全部の見出しを残し、ページには選んだものだけを載せる
+    days = [dict(x, items=shown(x["items"], {i["url"]: i["imp"] for i in x["items"] if "imp" in i})) for x in days]
     comp = {c["id"]: c["name"] for c in companies}
     dates = [date.fromisoformat(x["date"]) for x in days]
     out.mkdir(exist_ok=True)

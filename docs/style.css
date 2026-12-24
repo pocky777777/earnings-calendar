@@ -554,8 +554,7 @@ dialog dd { margin: 0; }
 .digest h3::before { content: counter(d) ". "; color: var(--orange); }
 .digest p { margin: 0; line-height: 1.8; }
 .imp-3 { color: #fff; background: var(--orange); font-weight: 700; }
-.imp-2 { color: var(--amber-ink); background: var(--amber-bg); }
-.imp-1 { color: var(--muted); background: var(--line-2); }
+.imp-0 { color: var(--amber-ink); background: var(--amber-bg); }
 
 /* 決算の解説（カレンダーのダイアログ・会社ページ・analysis.html で共通） */
 .row-analysis { display: block; width: calc(100% - 24px); min-height: 36px; margin: 6px 12px 10px; padding: 4px 12px; text-align: center; font-size: 13px; font-weight: 700; color: var(--blue); background: #eef3ff; border: 1px solid #c5d3f6; border-radius: 6px; }

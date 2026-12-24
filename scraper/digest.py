@@ -1,24 +1,54 @@
 """「今日のポイント」（半導体は docs/data/digest.json、ほかの業種は digest_car.json など）、見出しの日本語訳（docs/data/news_ja.json）、
 重要度（docs/data/news_importance.json）の下ごしらえと点検。
 
-どのファイルも定期タスクが1日2回書く。ページにするのは scraper/news.py。
+どのファイルも定期タスクが平日は1日2回、土日祝は1回書く。先に重要度を付け、ページに載る見出し（news.shown）だけを訳す。ページにするのは scraper/news.py。
 ニュースの見出し（news.json）は GitHub Actions が2時間ごとに書くので、ぶつからないようファイルを分けている。
 
 使い方:
-    python -m scraper.digest --todo    # まだ訳・重要度が付いていない見出しと、直近24時間の見出しを出す
+    python -m scraper.digest --todo        # 重要度が付いていない見出しを「記号 見出し」で出す
+    python -m scraper.digest --apply FILE  # 「記号 3」（重要度）か「記号 日本語の訳」を1行ずつ書いたファイルを取り込む
+    python -m scraper.digest --translate   # ページに載る見出しのうち訳のないものと、直近24時間の中以上の見出しを出す
     python -m scraper.digest --check   # 形を点検し、一覧から消えた見出しの訳・重要度を取り除く
 """
 from __future__ import annotations
 
+import hashlib
 import json
 import re
 import sys
 from datetime import datetime, timedelta, timezone
+from pathlib import Path
 
-from scraper.news import COMPANIES, IMP_NAME, IMPORTANCE, INDUSTRY_NEWS, TRANS, _t, digest_path, load_json, store_path
+from scraper.news import COMPANIES, IMP_NAME, IMPORTANCE, INDUSTRY_NEWS, TRANS, _t, digest_path, load_json, shown, store_path
 from scraper.pages import INDUSTRY_NAV
 
 JA = re.compile(r"[ぁ-んァ-ヶ一-龠]")
+
+
+def key(url: str) -> str:
+    """見出しを指す短い記号。長いURLを何度も書かずに済ませる。"""
+    return hashlib.sha1(url.encode()).hexdigest()[:8]
+
+
+def apply(lines: list[str], items: list[dict], trans: dict, importance: dict) -> list[str]:
+    """「記号 3」「記号 訳」の行を trans と importance に足し、読めなかった行を返す。"""
+    urls = {key(i["url"]): i["url"] for i in items}
+    bad = []
+    for line in filter(None, (x.strip() for x in lines)):
+        k, _, v = line.partition(" ")
+        v = v.strip()
+        if k in urls and v in ("1", "2", "3"):
+            importance[urls[k]] = int(v)
+        elif k in urls and JA.search(v):
+            trans[urls[k]] = v
+        else:
+            bad.append(line)
+    return bad
+
+
+def save(trans: dict, importance: dict) -> None:
+    TRANS.write_text(json.dumps(trans, ensure_ascii=False, indent=1) + "\n", encoding="utf-8")
+    IMPORTANCE.write_text(json.dumps(importance, ensure_ascii=False, indent=1) + "\n", encoding="utf-8")
 
 
 def problems(digest: dict, trans: dict, ids: set[str], importance: dict | None = None) -> list[str]:
@@ -52,22 +82,29 @@ def main(argv: list[str]) -> int:
     items = list({i["url"]: i for k in industries for i in stores[k]}.values())   # いくつかの業種に載る見出しは1回だけ
     trans = load_json(TRANS, {})
     importance = load_json(IMPORTANCE, {})
+    visible = {k: shown(stores[k], importance) for k in industries}
+    untranslated = list({i["url"]: i for k in industries for i in visible[k] if i["lang"] == "en" and i["url"] not in trans}.values())
     if "--todo" in argv:
-        now = datetime.now(timezone.utc)
-        print("## 訳していない見出し")
-        for i in items:
-            if i["lang"] == "en" and i["url"] not in trans:
-                print(json.dumps({"url": i["url"], "title": i["title"]}, ensure_ascii=False))
-        print("## 重要度が付いていない見出し")
         for i in items:
             if i["url"] not in importance:
-                print(json.dumps({"url": i["url"], "title": i["title"]}, ensure_ascii=False))
+                print(key(i["url"]), i["title"])
+        return 0
+    if "--apply" in argv:
+        bad = apply(Path(argv[argv.index("--apply") + 1]).read_text(encoding="utf-8").splitlines(), items, trans, importance)
+        save(trans, importance)
+        print("\n".join(["読めなかった行:", *bad]) if bad else "取り込みました")
+        return 1 if bad else 0
+    if "--translate" in argv:
+        now = datetime.now(timezone.utc)
+        print("## 訳していない見出し")
+        for i in untranslated:
+            print(key(i["url"]), i["title"])
         for k in industries:   # 「今日のポイント」は業種ごとに、その業種の見出しから書く
-            print(f"## 直近24時間の見出し：{INDUSTRY_NAV[k]['name']}（ポイントは {digest_path(k).name}）")
-            for i in sorted(stores[k], key=lambda i: i["seen"], reverse=True):
-                if now - _t(i["seen"]) > timedelta(hours=24):
-                    continue
-                print(f"{i['seen']} [{i['topic']}] {trans.get(i['url'], i['title'])}（{i['source']}、ほか{len(i['others'])}媒体）{i['url']}")
+            print(f"## 直近24時間の中以上の見出し：{INDUSTRY_NAV[k]['name']}（ポイントは {digest_path(k).name}）")
+            for i in sorted(visible[k], key=lambda i: i["seen"], reverse=True):
+                imp = importance.get(i["url"], 0)
+                if imp >= 2 and now - _t(i["seen"]) <= timedelta(hours=24):
+                    print(f"{'【重要】' if imp == 3 else ''}{trans.get(i['url'], i['title'])}（{i['source']}、ほか{len(i['others'])}媒体）{i['url']}")
         return 0
     urls = {i["url"] for i in items}
     trans = {u: t for u, t in trans.items() if u in urls}
@@ -82,10 +119,8 @@ def main(argv: list[str]) -> int:
     if bad:
         print("\n".join(bad))
         return 1
-    TRANS.write_text(json.dumps(trans, ensure_ascii=False, indent=1) + "\n", encoding="utf-8")
-    IMPORTANCE.write_text(json.dumps(importance, ensure_ascii=False, indent=1) + "\n", encoding="utf-8")
-    left = sum(i["lang"] == "en" and i["url"] not in trans for i in items)
-    print(f"点検OK。訳 {len(trans)}本、まだ訳していない見出し {left}本、"
+    save(trans, importance)
+    print(f"点検OK。訳 {len(trans)}本、ページに載るのに訳していない見出し {len(untranslated)}本、"
           f"重要度なし {sum(i['url'] not in importance for i in items)}本")
     return 0
 

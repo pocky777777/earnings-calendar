@@ -7,6 +7,7 @@
   const days = [...document.querySelectorAll(".news-day")];
   // スマホでは、1日あたり重要度の高い順に FIRST 本だけを先に出す（幅の判定は style.css）
   const FIRST = 5;
+  const rank = (li) => Number(li.dataset.imp) || 2;   // 新着（0）は、埋もれないように中と同じ扱い
   const opened = new Set();
   const more = new Map(days.map((day) => {
     const b = document.createElement("button");
@@ -37,7 +38,7 @@
         if (show) shown.push(li);
       }
       const n = shown.length;
-      const first = new Set([...shown].sort((a, b) => b.dataset.imp - a.dataset.imp).slice(0, FIRST));
+      const first = new Set([...shown].sort((a, b) => rank(b) - rank(a)).slice(0, FIRST));
       const folded = !opened.has(day) && n > FIRST + 1;
       for (const li of shown) li.classList.toggle("folded", folded && !first.has(li));
       more.get(day).hidden = !folded;

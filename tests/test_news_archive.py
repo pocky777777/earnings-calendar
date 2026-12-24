@@ -36,7 +36,7 @@ def test_day_is_japan_time_and_today_has_no_page(tmp_path):
     assert days == [date(2026, 12, 21)]
     assert not (tmp_path / "news" / "2026-12-22.html").exists()
     h = (tmp_path / "news" / "2026-12-21.html").read_text(encoding="utf-8")
-    assert "新しいAI半導体を発表" in h and "21日のポイント" in h and "重要度 大" in h
+    assert "新しいAI半導体を発表" in h and "21日のポイント" in h and "重要なニュース" in h
     assert 'src="../img/news/' in h and 'href="../c/NVDA.html"' in h and 'src="../news.js' in h
     assert 'href="../news.html" aria-current="true"' in h
     for _ in range(2):   # 何度動かしても、サイトマップに重ねて載せない

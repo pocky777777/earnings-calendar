@@ -154,6 +154,31 @@ def test_importance():
     a = dict(_item("半導体の大きなニュースです", "NHK", "https://a/1"), others=[])
     b = dict(_item("半導体のまだ判定していない話", "NHK", "https://a/2"), others=[])
     h = news_page({"generated_at": "2026-12-22T04:00:00Z", "items": [a, b]}, [], importance={"https://a/1": 3})
-    assert 'data-imp="3"' in h and '<span class="badge imp-3">重要度 大</span>' in h
-    assert 'data-imp="0"><a' in h   # 未判定はバッジなし
+    assert 'data-imp="3"' in h and '<span class="badge imp-3">重要</span>' in h
+    assert '<span class="badge imp-0">新着</span>' in h   # 未判定は新着
     assert any("重要度" in p for p in problems({}, {}, set(), {"https://a/1": 5}))
+
+
+def _many(n, day=22, lang="ja"):
+    return [dict(_item(f"半導体の見出し{day}-{k}", "NHK", f"https://a/{day}/{k}"), lang=lang, others=[], seen=f"2026-12-{day}T0{k}:00:00Z") for k in range(n)]
+
+
+def test_shown_drops_small_and_limits_new():
+    from scraper.news import NEW_MAX, shown
+    a = _many(9)
+    urls = [i["url"] for i in a]
+    assert shown(a, {u: 2 if k < 4 else 1 for k, u in enumerate(urls)}) == a[:4]   # 「小」は載せない
+    assert shown(a, {}) == a[-NEW_MAX:]   # 重要度がまだない見出しは新しいものだけ
+    quiet = shown(a, {u: 3 if k == 0 else 1 for k, u in enumerate(urls)})   # 少ない日は「小」で補う
+    assert quiet == [a[0], a[7], a[8]]
+    h = news_page({"generated_at": "2026-12-22T12:00:00Z", "items": a}, [], importance=dict.fromkeys(urls, 2))
+    assert 'class="badge imp-' not in h and "中以上" not in h   # 「中」は表示しない
+
+
+def test_digest_apply():
+    from scraper.digest import apply, key
+    a = _many(2, lang="en")
+    trans, imp = {}, {}
+    k = [key(i["url"]) for i in a]
+    bad = apply([f"{k[0]} 3", f"{k[0]} 訳した見出し", f"{k[1]} English", "zzz 2", ""], a, trans, imp)
+    assert imp == {a[0]["url"]: 3} and trans == {a[0]["url"]: "訳した見出し"} and bad == [f"{k[1]} English", "zzz 2"]
