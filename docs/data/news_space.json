@@ -1,7 +1,7 @@
 {
  "cursor": {
-  "en": "2026-12-24T02:15:00Z",
-  "ja": "2026-12-24T02:00:00Z"
+  "en": "2026-12-24T03:15:00Z",
+  "ja": "2026-12-24T03:00:00Z"
  },
  "items": [
   {
@@ -790,7 +790,32 @@
    ],
    "seen": "2026-12-24T01:30:00Z",
    "others": []
+  },
+  {
+   "title": "Palantir, Disney Among 9 On Best Stock Lists",
+   "url": "https://www.investors.com/research/palantir-disney-among-9-on-best-stock-lists/",
+   "source": "Investor's Business Daily",
+   "lang": "en",
+   "topic": "株価・決算",
+   "companies": [
+    "DIS",
+    "PLTR"
+   ],
+   "seen": "2026-12-24T02:45:00Z",
+   "others": []
+  },
+  {
+   "title": "SpaceX「我々ほどウクライナを支援してきた企業は他にない」--スターリンク制限の経緯を説明",
+   "url": "https://japan.cnet.com/article/35256910/",
+   "source": "CNET Japan",
+   "lang": "ja",
+   "topic": "衛星・月・宇宙開発",
+   "companies": [
+    "SPCX"
+   ],
+   "seen": "2026-12-24T03:00:00Z",
+   "others": []
   }
  ],
- "generated_at": "2026-12-24T02:08:28Z"
+ "generated_at": "2026-12-24T03:13:49Z"
 }
