@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-23T22:07:54Z",
+ "generated_at": "2026-12-24T02:20:49Z",
  "last_day": {
   "jp": "2026-12-23",
   "us": "2026-12-23"
@@ -15,16 +15,16 @@
    "name": "半導体・AI",
    "companies": 75,
    "ret": 0.0427,
-   "diff": -0.0041,
-   "turnover": 1.011,
+   "diff": 0.0031,
+   "turnover": 1.0166,
    "money": false
   },
   {
    "id": "car",
    "name": "自動運転",
    "companies": 83,
-   "ret": 0.0629,
-   "diff": 0.0206,
+   "ret": 0.0614,
+   "diff": 0.0205,
    "turnover": 1.0864,
    "money": false
   },
@@ -32,46 +32,102 @@
    "id": "robot",
    "name": "フィジカルAI",
    "companies": 94,
-   "ret": 0.0664,
-   "diff": 0.0181,
-   "turnover": 1.2442,
+   "ret": 0.0637,
+   "diff": 0.0189,
+   "turnover": 1.2663,
    "money": true
   },
   {
    "id": "bio",
    "name": "創薬",
    "companies": 73,
-   "ret": 0.0174,
+   "ret": 0.0129,
    "diff": -0.0359,
-   "turnover": 1.1099,
+   "turnover": 1.1395,
    "money": false
   },
   {
    "id": "ent",
    "name": "エンタメ",
    "companies": 105,
-   "ret": 0.0312,
-   "diff": -0.0158,
-   "turnover": 1.0434,
+   "ret": 0.0266,
+   "diff": -0.0125,
+   "turnover": 1.053,
    "money": false
   },
   {
    "id": "space",
    "name": "宇宙・防衛",
    "companies": 101,
-   "ret": 0.0767,
-   "diff": 0.0207,
-   "turnover": 1.2915,
+   "ret": 0.0681,
+   "diff": 0.0232,
+   "turnover": 1.3509,
    "money": true
   },
   {
    "id": "energy",
    "name": "電力・エネルギー",
    "companies": 131,
-   "ret": 0.0584,
-   "diff": 0.008,
-   "turnover": 1.0975,
+   "ret": 0.0493,
+   "diff": 0.0092,
+   "turnover": 1.1249,
    "money": false
   }
- ]
+ ],
+ "stocks": {
+  "up": [
+   {
+    "id": "MP",
+    "change": 0.1395,
+    "day": "2026-12-22"
+   },
+   {
+    "id": "AVEX",
+    "change": 0.0916,
+    "day": "2026-12-22"
+   },
+   {
+    "id": "034020.KS",
+    "change": 0.0771,
+    "day": "2026-12-23"
+   },
+   {
+    "id": "462870.KS",
+    "change": 0.0579,
+    "day": "2026-12-23"
+   },
+   {
+    "id": "GFUZ",
+    "change": 0.0564,
+    "day": "2026-12-22"
+   }
+  ],
+  "down": [
+   {
+    "id": "4588",
+    "change": -0.1836,
+    "day": "2026-12-23"
+   },
+   {
+    "id": "COHR",
+    "change": -0.1262,
+    "day": "2026-12-22"
+   },
+   {
+    "id": "DJT",
+    "change": -0.1037,
+    "day": "2026-12-22"
+   },
+   {
+    "id": "SERV",
+    "change": -0.0966,
+    "day": "2026-12-22"
+   },
+   {
+    "id": "SMR",
+    "change": -0.093,
+    "day": "2026-12-22"
+   }
+  ]
+ }
 }
