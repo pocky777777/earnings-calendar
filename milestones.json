@@ -3866,6 +3866,555 @@
    "source_name": "gCaptain",
    "source": "https://gcaptain.com/the-metals-company-says-deep-sea-mining-bid-clears-noaa-certification/",
    "checked": "2026-12-24"
+  },
+  {
+   "id": "rt-taxlaw",
+   "industry": "retail",
+   "companies": [
+    "8267",
+    "3382",
+    "8194",
+    "417A",
+    "7550"
+   ],
+   "kind": "policy",
+   "title": "食品の消費税を1%に下げる法律が成立",
+   "short": "食品の減税の法律が成立",
+   "note": "食品を売る店には追い風と見られます。店内での食事は10%のままなので、外食には不利になる心配があります。",
+   "date": "2026-12-14",
+   "result": "法律が成立し、2027年4月1日から2年間、食品の消費税が8%から1%に下がることが決まった",
+   "tz": "Asia/Tokyo",
+   "source_name": "OANDA",
+   "source": "https://www.oanda.jp/lab-education/market_news/20261214_food_tax_law_enacted/",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "rt-taxcut",
+   "industry": "retail",
+   "companies": [
+    "8267",
+    "3382",
+    "8194",
+    "417A",
+    "7550",
+    "3197"
+   ],
+   "kind": "policy",
+   "title": "食品の消費税が8%から1%に下がる",
+   "short": "食品の消費税が1%に",
+   "note": "2029年3月31日までの2年間です。持ち帰りの弁当は1%、店内での食事とお酒は10%です。3月は食品の買い控え、4月はまとめ買いが起きるかもしれません。",
+   "date": "2027-04-01",
+   "tz": "Asia/Tokyo",
+   "source_name": "国税庁",
+   "source": "https://www.nta.go.jp/taxes/shiraberu/zeimokubetsu/shohi/keigenzeiritsu/pdf/0026008-127_leaflet.pdf",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "rt-taxend",
+   "industry": "retail",
+   "companies": [
+    "8267",
+    "3382",
+    "8194",
+    "417A"
+   ],
+   "kind": "policy",
+   "title": "食品の消費税1%が終わる予定",
+   "short": "食品の消費税1%の終わり",
+   "note": "終わったあとの税率と、所得の低い人への支援の仕組みが、これからの議論になります。",
+   "date": "2029-03-31",
+   "tz": "Asia/Tokyo",
+   "source_name": "国税庁",
+   "source": "https://www.nta.go.jp/taxes/shiraberu/zeimokubetsu/shohi/keigenzeiritsu/pdf/0026008-127_leaflet.pdf",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "rt-taxfree",
+   "industry": "retail",
+   "companies": [
+    "3099",
+    "8233",
+    "3086",
+    "8242",
+    "3088",
+    "7532"
+   ],
+   "kind": "policy",
+   "title": "免税の仕組みが変わる（出国のときに消費税を返す方式）",
+   "short": "免税の仕組みが変わる",
+   "note": "訪日客はいったん消費税を払い、出国のときに返してもらいます。百貨店やドラッグストアの売上に関わります。",
+   "date": "2026-11-01",
+   "result": "新しい方式が始まった。11月は百貨店の免税の売上が前の年を下回った",
+   "tz": "Asia/Tokyo",
+   "source_name": "観光庁",
+   "source": "https://www.mlit.go.jp/kankocho/tax-free/page01_000001_00021.html",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "rt-us2701",
+   "industry": "retail",
+   "companies": [
+    "WMT",
+    "COST",
+    "TGT",
+    "HD",
+    "TJX"
+   ],
+   "kind": "stats",
+   "title": "米国の小売売上高（12月分）",
+   "short": "米国の小売売上高（12月分）",
+   "note": "米国の家計がどれだけ物を買ったかが分かる統計です。年末商戦の結果が見えます。",
+   "date": "2027-01-15",
+   "time": "08:30",
+   "tz": "America/New_York",
+   "source_name": "米国勢調査局",
+   "source": "https://www.census.gov/retail/release_schedule.html",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "rt-us2702",
+   "industry": "retail",
+   "companies": [
+    "WMT",
+    "COST",
+    "TGT",
+    "HD",
+    "TJX"
+   ],
+   "kind": "stats",
+   "title": "米国の小売売上高（1月分）",
+   "short": "米国の小売売上高（1月分）",
+   "note": "米国の家計がどれだけ物を買ったかが分かる統計です。強いと小売株の追い風ですが、金利が上がる理由にもなります。",
+   "date": "2027-02-17",
+   "time": "08:30",
+   "tz": "America/New_York",
+   "source_name": "米国勢調査局",
+   "source": "https://www.census.gov/retail/release_schedule.html",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "rt-us2703",
+   "industry": "retail",
+   "companies": [
+    "WMT",
+    "COST",
+    "TGT",
+    "HD",
+    "TJX"
+   ],
+   "kind": "stats",
+   "title": "米国の小売売上高（2月分）",
+   "short": "米国の小売売上高（2月分）",
+   "note": "米国の家計がどれだけ物を買ったかが分かる統計です。強いと小売株の追い風ですが、金利が上がる理由にもなります。",
+   "date": "2027-03-16",
+   "time": "08:30",
+   "tz": "America/New_York",
+   "source_name": "米国勢調査局",
+   "source": "https://www.census.gov/retail/release_schedule.html",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "rt-us2704",
+   "industry": "retail",
+   "companies": [
+    "WMT",
+    "COST",
+    "TGT",
+    "HD",
+    "TJX"
+   ],
+   "kind": "stats",
+   "title": "米国の小売売上高（3月分）",
+   "short": "米国の小売売上高（3月分）",
+   "note": "米国の家計がどれだけ物を買ったかが分かる統計です。強いと小売株の追い風ですが、金利が上がる理由にもなります。",
+   "date": "2027-04-16",
+   "time": "08:30",
+   "tz": "America/New_York",
+   "source_name": "米国勢調査局",
+   "source": "https://www.census.gov/retail/release_schedule.html",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "rt-us2705",
+   "industry": "retail",
+   "companies": [
+    "WMT",
+    "COST",
+    "TGT",
+    "HD",
+    "TJX"
+   ],
+   "kind": "stats",
+   "title": "米国の小売売上高（4月分）",
+   "short": "米国の小売売上高（4月分）",
+   "note": "米国の家計がどれだけ物を買ったかが分かる統計です。強いと小売株の追い風ですが、金利が上がる理由にもなります。",
+   "date": "2027-05-14",
+   "time": "08:30",
+   "tz": "America/New_York",
+   "source_name": "米国勢調査局",
+   "source": "https://www.census.gov/retail/release_schedule.html",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "rt-us2706",
+   "industry": "retail",
+   "companies": [
+    "WMT",
+    "COST",
+    "TGT",
+    "HD",
+    "TJX"
+   ],
+   "kind": "stats",
+   "title": "米国の小売売上高（5月分）",
+   "short": "米国の小売売上高（5月分）",
+   "note": "米国の家計がどれだけ物を買ったかが分かる統計です。強いと小売株の追い風ですが、金利が上がる理由にもなります。",
+   "date": "2027-06-16",
+   "time": "08:30",
+   "tz": "America/New_York",
+   "source_name": "米国勢調査局",
+   "source": "https://www.census.gov/retail/release_schedule.html",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "rt-jp2612",
+   "industry": "retail",
+   "companies": [
+    "8267",
+    "3382",
+    "7532",
+    "9831",
+    "3088"
+   ],
+   "kind": "stats",
+   "title": "商業動態統計（11月分の速報）",
+   "short": "商業動態統計（11月分）",
+   "note": "日本の小売店の売上をまとめた国の統計。スーパー、コンビニ、ドラッグストア、家電量販店などに分けて出ます。",
+   "date": "2026-12-28",
+   "time": "08:50",
+   "tz": "Asia/Tokyo",
+   "source_name": "e-Stat",
+   "source": "https://www.e-stat.go.jp/release-calendar/statistics/00550030",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "rt-jp2701",
+   "industry": "retail",
+   "companies": [
+    "8267",
+    "3382",
+    "7532",
+    "9831",
+    "3088"
+   ],
+   "kind": "stats",
+   "title": "商業動態統計（12月分の速報）",
+   "short": "商業動態統計（12月分）",
+   "note": "日本の小売店の売上をまとめた国の統計。スーパー、コンビニ、ドラッグストア、家電量販店などに分けて出ます。",
+   "date": "2027-01-29",
+   "time": "08:50",
+   "tz": "Asia/Tokyo",
+   "source_name": "e-Stat",
+   "source": "https://www.e-stat.go.jp/release-calendar/statistics/00550030",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "rt-jp2702",
+   "industry": "retail",
+   "companies": [
+    "8267",
+    "3382",
+    "7532",
+    "9831",
+    "3088"
+   ],
+   "kind": "stats",
+   "title": "商業動態統計（1月分の速報）",
+   "short": "商業動態統計（1月分）",
+   "note": "日本の小売店の売上をまとめた国の統計。スーパー、コンビニ、ドラッグストア、家電量販店などに分けて出ます。",
+   "date": "2027-02-26",
+   "time": "08:50",
+   "tz": "Asia/Tokyo",
+   "source_name": "e-Stat",
+   "source": "https://www.e-stat.go.jp/release-calendar/statistics/00550030",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "rt-jp2703",
+   "industry": "retail",
+   "companies": [
+    "8267",
+    "3382",
+    "7532",
+    "9831",
+    "3088"
+   ],
+   "kind": "stats",
+   "title": "商業動態統計（2月分の速報）",
+   "short": "商業動態統計（2月分）",
+   "note": "日本の小売店の売上をまとめた国の統計。スーパー、コンビニ、ドラッグストア、家電量販店などに分けて出ます。",
+   "date": "2027-03-31",
+   "time": "08:50",
+   "tz": "Asia/Tokyo",
+   "source_name": "e-Stat",
+   "source": "https://www.e-stat.go.jp/release-calendar/statistics/00550030",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "rt-ka2701",
+   "industry": "retail",
+   "companies": [
+    "8267",
+    "9843",
+    "9983",
+    "7550"
+   ],
+   "kind": "stats",
+   "title": "家計調査（11月分）",
+   "short": "家計調査（11月分）",
+   "note": "日本の家庭が何にいくら使ったかの統計。食費や外食、服への支出が分かります。",
+   "date": "2027-01-08",
+   "time": "08:30",
+   "tz": "Asia/Tokyo",
+   "source_name": "e-Stat",
+   "source": "https://www.e-stat.go.jp/release-calendar/statistics/00200561",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "rt-ka2702",
+   "industry": "retail",
+   "companies": [
+    "8267",
+    "9843",
+    "9983",
+    "7550"
+   ],
+   "kind": "stats",
+   "title": "家計調査（12月分）",
+   "short": "家計調査（12月分）",
+   "note": "日本の家庭が何にいくら使ったかの統計。食費や外食、服への支出が分かります。",
+   "date": "2027-02-05",
+   "time": "08:30",
+   "tz": "Asia/Tokyo",
+   "source_name": "e-Stat",
+   "source": "https://www.e-stat.go.jp/release-calendar/statistics/00200561",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "rt-ka2703",
+   "industry": "retail",
+   "companies": [
+    "8267",
+    "9843",
+    "9983",
+    "7550"
+   ],
+   "kind": "stats",
+   "title": "家計調査（1月分）",
+   "short": "家計調査（1月分）",
+   "note": "日本の家庭が何にいくら使ったかの統計。食費や外食、服への支出が分かります。",
+   "date": "2027-03-09",
+   "time": "08:30",
+   "tz": "Asia/Tokyo",
+   "source_name": "e-Stat",
+   "source": "https://www.e-stat.go.jp/release-calendar/statistics/00200561",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "rt-ka2704",
+   "industry": "retail",
+   "companies": [
+    "8267",
+    "9843",
+    "9983",
+    "7550"
+   ],
+   "kind": "stats",
+   "title": "家計調査（2月分）",
+   "short": "家計調査（2月分）",
+   "note": "日本の家庭が何にいくら使ったかの統計。食費や外食、服への支出が分かります。",
+   "date": "2027-04-06",
+   "time": "08:30",
+   "tz": "Asia/Tokyo",
+   "source_name": "e-Stat",
+   "source": "https://www.e-stat.go.jp/release-calendar/statistics/00200561",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "rt-uq2701",
+   "industry": "retail",
+   "companies": [
+    "9983"
+   ],
+   "kind": "stats",
+   "title": "国内ユニクロの売上（12月分）",
+   "short": "ユニクロの月の売上（12月分）",
+   "note": "毎月の売上が前の年と比べて出ます。引け後の発表で、翌日の株価が動きやすい数字です。",
+   "date": "2027-01-05",
+   "time": "15:30",
+   "tz": "Asia/Tokyo",
+   "source_name": "ファーストリテイリング",
+   "source": "https://www.fastretailing.com/jp/ir/calendar/",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "rt-uq2702",
+   "industry": "retail",
+   "companies": [
+    "9983"
+   ],
+   "kind": "stats",
+   "title": "国内ユニクロの売上（1月分）",
+   "short": "ユニクロの月の売上（1月分）",
+   "note": "毎月の売上が前の年と比べて出ます。引け後の発表で、翌日の株価が動きやすい数字です。",
+   "date": "2027-02-02",
+   "time": "15:30",
+   "tz": "Asia/Tokyo",
+   "source_name": "ファーストリテイリング",
+   "source": "https://www.fastretailing.com/jp/ir/calendar/",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "rt-uq2703",
+   "industry": "retail",
+   "companies": [
+    "9983"
+   ],
+   "kind": "stats",
+   "title": "国内ユニクロの売上（2月分）",
+   "short": "ユニクロの月の売上（2月分）",
+   "note": "毎月の売上が前の年と比べて出ます。引け後の発表で、翌日の株価が動きやすい数字です。",
+   "date": "2027-03-02",
+   "time": "15:30",
+   "tz": "Asia/Tokyo",
+   "source_name": "ファーストリテイリング",
+   "source": "https://www.fastretailing.com/jp/ir/calendar/",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "rt-uq2704",
+   "industry": "retail",
+   "companies": [
+    "9983"
+   ],
+   "kind": "stats",
+   "title": "国内ユニクロの売上（3月分）",
+   "short": "ユニクロの月の売上（3月分）",
+   "note": "毎月の売上が前の年と比べて出ます。引け後の発表で、翌日の株価が動きやすい数字です。",
+   "date": "2027-04-02",
+   "time": "15:30",
+   "tz": "Asia/Tokyo",
+   "source_name": "ファーストリテイリング",
+   "source": "https://www.fastretailing.com/jp/ir/calendar/",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "rt-uq2705",
+   "industry": "retail",
+   "companies": [
+    "9983"
+   ],
+   "kind": "stats",
+   "title": "国内ユニクロの売上（4月分）",
+   "short": "ユニクロの月の売上（4月分）",
+   "note": "毎月の売上が前の年と比べて出ます。引け後の発表で、翌日の株価が動きやすい数字です。",
+   "date": "2027-05-07",
+   "time": "15:30",
+   "tz": "Asia/Tokyo",
+   "source_name": "ファーストリテイリング",
+   "source": "https://www.fastretailing.com/jp/ir/calendar/",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "rt-uq2706",
+   "industry": "retail",
+   "companies": [
+    "9983"
+   ],
+   "kind": "stats",
+   "title": "国内ユニクロの売上（5月分）",
+   "short": "ユニクロの月の売上（5月分）",
+   "note": "毎月の売上が前の年と比べて出ます。引け後の発表で、翌日の株価が動きやすい数字です。",
+   "date": "2027-06-02",
+   "time": "15:30",
+   "tz": "Asia/Tokyo",
+   "source_name": "ファーストリテイリング",
+   "source": "https://www.fastretailing.com/jp/ir/calendar/",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "rt-nrf",
+   "industry": "retail",
+   "companies": [
+    "WMT",
+    "TGT",
+    "COST"
+   ],
+   "kind": "event",
+   "title": "小売業の世界最大の見本市「NRF」（ニューヨーク）",
+   "short": "小売の見本市「NRF」",
+   "note": "店で使うAIやロボット、レジの新しい技術が並び、大手の経営者が話します。",
+   "date": "2027-01-10",
+   "date_end": "2027-01-12",
+   "tz": "America/New_York",
+   "source_name": "全米小売業協会",
+   "source": "https://nrfbigshow.nrf.com/attend/retails-big-show-overview",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "rt-smts",
+   "industry": "retail",
+   "companies": [
+    "8267",
+    "8194",
+    "417A",
+    "3222"
+   ],
+   "kind": "event",
+   "title": "スーパーマーケット・トレードショー（幕張）",
+   "short": "スーパーの見本市",
+   "note": "スーパーの新しい商品と店の技術が集まる、国内最大級の見本市です。",
+   "date": "2027-02-17",
+   "date_end": "2027-02-19",
+   "tz": "Asia/Tokyo",
+   "source_name": "スーパーマーケット・トレードショー",
+   "source": "https://www.smts.jp/pdf/smts2027_guide.pdf",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "rt-sei",
+   "industry": "retail",
+   "companies": [
+    "3382"
+   ],
+   "kind": "deal",
+   "title": "セブン＆アイ、米国のコンビニ子会社の上場の目標",
+   "short": "米国のコンビニ子会社の上場",
+   "note": "2026年4月に、早くても2027年度に延ばすと発表しました。上場で入るお金は、株主に返すお金のもとになります。",
+   "approx": "早くて2027年度",
+   "from": "2027-04-01",
+   "to": "2028-03-31",
+   "source_name": "激流オンライン",
+   "source": "https://gekiryu-online.jp/2026/04/237085",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "rt-ichi",
+   "industry": "retail",
+   "companies": [
+    "7550",
+    "3197"
+   ],
+   "kind": "deal",
+   "title": "投資会社KKRが、CoCo壱番屋の会社の株の買い付けを始める予定",
+   "short": "壱番屋の買い付け",
+   "note": "1株1,250円で、成立すると壱番屋は上場廃止になります。外食の会社を投資会社が買う動きが続いています。",
+   "approx": "2027年1月下旬",
+   "from": "2027-01-20",
+   "to": "2027-01-31",
+   "source_name": "M&A Online",
+   "source": "https://maonline.jp/news/20261130m",
+   "checked": "2026-12-24"
   }
  ]
 }

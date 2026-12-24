@@ -1,0 +1,56 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//hitokuchi-kessan//earnings-calendar//JA
+CALSCALE:GREGORIAN
+X-WR-CALNAME:ライフコーポレーションの決算予定
+X-WR-TIMEZONE:Asia/Tokyo
+REFRESH-INTERVAL;VALUE=DURATION:PT12H
+BEGIN:VEVENT
+UID:8194-2026-10-08@hitokuchi-kessan
+DTSTAMP:20261224T033201Z
+DTSTART;VALUE=DATE:20261008
+DTEND;VALUE=DATE:20261009
+SUMMARY:ライフコーポレーション（8194）決算 11:30［発表済み］
+URL:https://hitokuchi-kessan.com/c/8194.html
+END:VEVENT
+BEGIN:VEVENT
+UID:8194-2027-01-12@hitokuchi-kessan
+DTSTAMP:20261224T033201Z
+DTSTART;VALUE=DATE:20270112
+DTEND;VALUE=DATE:20270113
+SUMMARY:ライフコーポレーション（8194）決算 11:30頃［予想］
+URL:https://hitokuchi-kessan.com/c/8194.html
+END:VEVENT
+BEGIN:VEVENT
+UID:rt-taxlaw@hitokuchi-kessan
+DTSTAMP:20261224T033201Z
+DTSTART;VALUE=DATE:20261214
+DTEND;VALUE=DATE:20261215
+SUMMARY:予算・政策：ライフコーポレーション 食品の減税の法律が成立［終了］
+URL:https://hitokuchi-kessan.com/retail-pipeline.html#rt-taxlaw
+END:VEVENT
+BEGIN:VEVENT
+UID:rt-smts@hitokuchi-kessan
+DTSTAMP:20261224T033201Z
+DTSTART;VALUE=DATE:20270217
+DTEND;VALUE=DATE:20270220
+SUMMARY:催し・見本市：ライフコーポレーション スーパーの見本市
+URL:https://hitokuchi-kessan.com/retail-pipeline.html#rt-smts
+END:VEVENT
+BEGIN:VEVENT
+UID:rt-taxcut@hitokuchi-kessan
+DTSTAMP:20261224T033201Z
+DTSTART;VALUE=DATE:20270401
+DTEND;VALUE=DATE:20270402
+SUMMARY:予算・政策：ライフコーポレーション 食品の消費税が1%に
+URL:https://hitokuchi-kessan.com/retail-pipeline.html#rt-taxcut
+END:VEVENT
+BEGIN:VEVENT
+UID:rt-taxend@hitokuchi-kessan
+DTSTAMP:20261224T033201Z
+DTSTART;VALUE=DATE:20290331
+DTEND;VALUE=DATE:20290401
+SUMMARY:予算・政策：ライフコーポレーション 食品の消費税1%の終わり
+URL:https://hitokuchi-kessan.com/retail-pipeline.html#rt-taxend
+END:VEVENT
+END:VCALENDAR

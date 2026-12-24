@@ -187,6 +187,20 @@ INDUSTRY_TABLES = {
         (r"株(?!式会社)|決算|ETF|投資家|stocks?\b|shares|investors|earnings", "chart1 chart2 newyork bank_nyse"),
         (r"円|金利|国債|yen|yields?", "bank_yen coins dollar"),
     ]], {}, "coins bank_yen cyber_vault1 bank_nihonbashi dollar bank_manhattan tokyo2 cyber_vault2".split()),
+    "retail": ([(re.compile(p, re.I), v.split()) for p, v in [
+        (r"すし|寿司|スシロー|くら寿司|はま寿司|sushi", "retail_sushi retail_kitchen"),
+        (r"マクドナルド|ハンバーガー|モスバーガー|バーガー|McDonald|burger|Chipotle|Wendy", "retail_burger retail_kitchen"),
+        (r"消費税|減税|レジ|\btax\b", "retail_register diet retail_vege coins"),
+        (r"関税|最高裁|訴訟|裁判|tariff|lawsuit|court", "gavel port capitol"),
+        (r"通販|ＥＣ|(?<![A-Za-z])EC(?![A-Za-z])|アマゾン|配送|宅配|ZOZO|メルカリ|アスクル|楽天|Amazon|e-commerce|online|delivery|eBay|Shopee|Temu", "retail_box phone retail_street"),
+        (r"外食|牛丼|ファミレス|居酒屋|ラーメン|カフェ|コーヒー|すかいらーく|ゼンショー|吉野家|サイゼリヤ|restaurant|Starbucks|coffee|dining|pizza", "retail_restaurant retail_kitchen retail_bread"),
+        (r"百貨店|高島屋|三越|伊勢丹|大丸|免税|インバウンド|訪日|高級ブランド|department store|Macy|luxury|LVMH|Herm", "retail_mall retail_street retail_clothes2"),
+        (r"衣料|アパレル|ユニクロ|ファストリ|ファーストリテイリング|しまむら|ワークマン|無印|良品計画|Uniqlo|Inditex|Zara|H&M|Nike|Adidas|Lululemon|apparel|fashion|cloth", "retail_clothes1 retail_clothes2"),
+        (r"野菜|果物|コメ|食品|食料|米価|grocer|food", "retail_vege retail_fruit retail_bread retail_shelf"),
+        (r"スーパー|コンビニ|イオン|セブン|ドラッグ|ドンキ|トライアル|Walmart|Costco|Target|Kroger|supermarket", "retail_shelf retail_fruit retail_vege retail_bread"),
+        (r"株(?!式会社)|決算|ETF|投資家|stocks?\b|shares|investors|earnings", "chart1 chart2 newyork retail_street"),
+        (r"消費|物価|統計|年末商戦|holiday|consumer|spending|retail sales", "retail_street retail_mall retail_register"),
+    ]], {}, "retail_street retail_shelf retail_mall retail_fruit retail_box retail_register retail_clothes2".split()),
 }
 
 

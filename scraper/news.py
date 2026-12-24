@@ -208,6 +208,25 @@ QUANTUM_TOPICS = [
     ("量子コンピュータ", re.compile(r"量子|quantum|qubit", re.I)),
 ]
 
+# 小売・外食のニュース。会社の決算と値上げ、消費税、買収、消費の統計を選び、新商品・セール・閉店の街ネタは載せない
+RETAIL_JA = re.compile(r"小売(?:業|株|大手|各社|売上|販売)|(?:外食|飲食)(?:産業|業界|株|大手|各社|チェーン|企業|支援|店の倒産)|百貨店|コンビニ(?:大手|各社|業界|の売上|既存店|3社|３社|売上高)|スーパー(?:大手|各社|業界|の売上|既存店|売上高|マーケット)|ドラッグストア|ネット通販|既存店(?:売上|客数)|免税(?:売上|販売|制度)|個人消費|消費支出|"
+                       r"(?:食料品|食品|飲食料品)の?消費税|消費(?:税)?減税|"
+                       r"イオン(?:が|は|、|の|HD|株|グループ)|セブン(?:＆|&|-|‐|－|ー|・)?(?:アイ|イレブン)|ローソン|ファミリーマート|ファミマ|ファーストリテイリング|ファストリ|ユニクロ|ニトリ|良品計画|無印良品|しまむら|ドン・?キホーテ|PPIH|パンパシ|トライアル(?:HD|ホールディングス)|三越伊勢丹|高島屋|大丸松坂屋|Jフロント|Ｊフロント|ヤマダHD|ビックカメラ|ツルハ|マツキヨ|ウエルシア|スギ薬局|コスモス薬品|"
+                       r"メルカリ|ZOZO|楽天(?:グループ|市場)|すかいらーく|ガスト|ゼンショー|すき家|吉野家|松屋フーズ|スシロー|くら寿司|サイゼリヤ|丸亀製麺|トリドール|マクドナルド|壱番屋|ココイチ|ワタミ|スターバックス|スタバ|ウォルマート|コストコ|ナイキ", re.I)
+RETAIL_EN = re.compile(r"\bretail(?:ers?| sales| stocks?| giant| chain| industry)\b|\bconsumer (?:spending|confidence)\b|\bholiday (?:sales|spending|shopping)\b|\bsame[- ]store sales\b|\brestaurant (?:chains?|stocks?|industry|sales)\b|\bfast[- ]food\b|\bdepartment stores?\b|\bsupermarkets?\b|\bgrocer(?:s|y chain|y stores?|y sales)\b|\be-?commerce\b|"
+                       r"\bWalmart\b|\bCostco\b|\bTarget Corp|\bHome Depot\b|\bLowe['’]s\b|\bKroger\b|\bTJX\b|\bNike\b|\bLululemon\b|\bStarbucks\b|\bMcDonald['’]s\b|\bChipotle\b|\bYum (?:Brands|China)\b|\bDoorDash\b|\beBay\b|\bUniqlo\b|\bFast Retailing\b|\b(?:7|Seven)[- ]Eleven\b|\bSeven (?:&|and) i\b|\bInditex\b|\bZara\b|\bH&M\b|\bLVMH\b|\bJD\.com\b|\bPinduoduo\b|\bPDD Holdings\b|\bCoupang\b|\bTesco\b|\bCarrefour\b|\bSushiro\b", re.I)
+RETAIL_NOISE = re.compile(r"新(?:商品|メニュー|作)|期間限定|数量限定|キャンペーン|クーポン|福袋|セール(?!ス)|コラボ|食べ放題|おすすめ|オススメ|ランキング|食べてみた|買ってみた|レビュー|開店|オープン(?!AI)|閉店|求人|募集|万引|強盗|窃盗|逮捕|事故|火災|クマ|レシピ|グルメ|プレゼント|お得|半額|イオンモール|イオンシネマ|イオン(?:注入|電池|交換|液体|チャネル)|リチウムイオン|マイナスイオン|献血|イベント|[0-9０-９]+歳|"
+                          r"\bdeals?\b(?= (?:on|of the|at|from|you|under)|$)|\bbest (?:deals?|gifts?|sneakers?|items?|products?)|\bcoupons?\b|\bpromo codes?\b|\brecalls?\b|\bmenu items?\b|\bnew menu\b|\brecipes?\b|\bsneakers? (?:release|drop)|\bshooting\b|\bshoplift|\barrest|\bstore hours\b|\bopen on Christmas\b|\bwhat to buy\b|\bmarket size\b|class action|law firm|shareholder alert|\bplayers?\b|\bbasketball\b|\bfootball\b", re.I)
+RETAIL_TOPICS = [
+    ("買収・再編", re.compile(r"買収|TOB|ＴＯＢ|MBO|ＭＢＯ|統合|合併|出資|提携|上場|売却|\bacqui|\bmerger|takeover|\bbuyout|\bto buy\b|\bIPO\b|bankrupt|layoffs?|job cuts", re.I)),
+    ("消費税・政策", re.compile(r"消費(?:税|減税)|軽減税率|減税|免税|関税|最低賃金|規制|政府|補助|経産省|公取委|公正取引|薬価|tariff|\btax|regulat|minimum wage|Trump|senat|congress|antitrust", re.I)),
+    ("株価・決算", TOPICS[1][1]),
+    ("売上・消費の統計", re.compile(r"既存店|売上高|販売額|個人消費|消費支出|訪日|インバウンド|月次|retail sales|consumer (?:spending|confidence)|holiday|same[- ]store|spending", re.I)),
+    ("外食", re.compile(r"外食|飲食|すかいらーく|ゼンショー|すき家|吉野家|松屋|スシロー|くら寿司|サイゼリヤ|丸亀|トリドール|マクドナルド|スタバ|スターバックス|居酒屋|restaurant|fast[- ]food|Starbucks|McDonald|Chipotle|Yum |DoorDash", re.I)),
+    ("ネット通販", re.compile(r"ネット通販|EC|ＥＣ|メルカリ|ZOZO|楽天|アマゾン|e-?commerce|online|Amazon|eBay|Coupang|JD\.com|PDD|Pinduoduo", re.I)),
+    ("値上げ・店", re.compile(r"値上げ|値下げ|価格|出店|店舗|PB|無人|セルフレジ|prices?\b|pricing|stores?\b", re.I)),
+]
+
 # 半導体・AI 以外の業種のニュースのページ。ファイルは、見出しが news_業種.json、今日のポイントが digest_業種.json、
 # 日ごとの記録が data/news_業種/ と 業種-news/ にある（業種の名前は companies.json の industries の id）
 # noise（任意）に当たる見出しは載せない
@@ -267,6 +286,10 @@ INDUSTRY_NEWS = {
         "ja": BANK_JA, "en": BANK_EN, "noise": BANK_NOISE, "topics": BANK_TOPICS, "about": "日銀やFRBの金利の判断、銀行の統合、保険・証券・決済の会社の決算と買収",
         "title": "金利・銀行の統合・保険と証券の株", "examples": "金利・中央銀行、買収・統合、株価・決算",
     },
+    "retail": {
+        "ja": RETAIL_JA, "en": RETAIL_EN, "noise": RETAIL_NOISE, "topics": RETAIL_TOPICS, "about": "小売と外食の会社の決算と値上げ、食品の消費税、買収、毎月の消費の統計",
+        "title": "小売株・外食株・消費税・買収", "examples": "消費税・政策、株価・決算、売上・消費の統計",
+    },
 }
 
 
@@ -296,7 +319,7 @@ def _alias_regex(alias: str) -> re.Pattern:
     if re.fullmatch(r"[\x20-\x7e]+", alias):
         flags = 0 if len(alias) <= 5 else re.I   # 短い名前（Meta, Intel, Dell など）は大文字小文字も合わせる
         return re.compile(rf"(?<![A-Za-z0-9]){a}(?![A-Za-z0-9])", flags)
-    if alias in ("メタ", "ロシュ", "シスコ"):   # 「メタバース」「ゼロシュガー」「サンフランシスコ」などに当たらないように
+    if alias in ("メタ", "ロシュ", "シスコ", "ガスト", "カスミ", "ツルハ", "テスコ", "ナイキ", "ニトリ", "ノジマ", "コメリ", "コメダ", "ジンズ", "パルコ", "スタバ"):   # 「メタバース」「ゼロシュガー」「サンフランシスコ」「ニトリル」などに当たらないように
         return re.compile(rf"(?<![ァ-ヶー]){a}(?![ァ-ヶー])")
     return re.compile(a)
 

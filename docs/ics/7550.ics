@@ -1,0 +1,72 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//hitokuchi-kessan//earnings-calendar//JA
+CALSCALE:GREGORIAN
+X-WR-CALNAME:ゼンショーホールディングスの決算予定
+X-WR-TIMEZONE:Asia/Tokyo
+REFRESH-INTERVAL;VALUE=DURATION:PT12H
+BEGIN:VEVENT
+UID:7550-2026-11-12@hitokuchi-kessan
+DTSTAMP:20261224T033201Z
+DTSTART;VALUE=DATE:20261112
+DTEND;VALUE=DATE:20261113
+SUMMARY:ゼンショーホールディングス（7550）決算 15:30［発表済み］
+URL:https://hitokuchi-kessan.com/c/7550.html
+END:VEVENT
+BEGIN:VEVENT
+UID:7550-2027-02-10@hitokuchi-kessan
+DTSTAMP:20261224T033201Z
+DTSTART;VALUE=DATE:20270210
+DTEND;VALUE=DATE:20270211
+SUMMARY:ゼンショーホールディングス（7550）決算［予想］
+URL:https://hitokuchi-kessan.com/c/7550.html
+END:VEVENT
+BEGIN:VEVENT
+UID:rt-taxlaw@hitokuchi-kessan
+DTSTAMP:20261224T033201Z
+DTSTART;VALUE=DATE:20261214
+DTEND;VALUE=DATE:20261215
+SUMMARY:予算・政策：ゼンショーホールディングス 食品の減税の法律が成立［終了］
+URL:https://hitokuchi-kessan.com/retail-pipeline.html#rt-taxlaw
+END:VEVENT
+BEGIN:VEVENT
+UID:rt-ka2701@hitokuchi-kessan
+DTSTAMP:20261224T033201Z
+DTSTART;VALUE=DATE:20270108
+DTEND;VALUE=DATE:20270109
+SUMMARY:経済の統計：ゼンショーホールディングス 家計調査（11月分）
+URL:https://hitokuchi-kessan.com/retail-pipeline.html#rt-ka2701
+END:VEVENT
+BEGIN:VEVENT
+UID:rt-ka2702@hitokuchi-kessan
+DTSTAMP:20261224T033201Z
+DTSTART;VALUE=DATE:20270205
+DTEND;VALUE=DATE:20270206
+SUMMARY:経済の統計：ゼンショーホールディングス 家計調査（12月分）
+URL:https://hitokuchi-kessan.com/retail-pipeline.html#rt-ka2702
+END:VEVENT
+BEGIN:VEVENT
+UID:rt-ka2703@hitokuchi-kessan
+DTSTAMP:20261224T033201Z
+DTSTART;VALUE=DATE:20270309
+DTEND;VALUE=DATE:20270310
+SUMMARY:経済の統計：ゼンショーホールディングス 家計調査（1月分）
+URL:https://hitokuchi-kessan.com/retail-pipeline.html#rt-ka2703
+END:VEVENT
+BEGIN:VEVENT
+UID:rt-taxcut@hitokuchi-kessan
+DTSTAMP:20261224T033201Z
+DTSTART;VALUE=DATE:20270401
+DTEND;VALUE=DATE:20270402
+SUMMARY:予算・政策：ゼンショーホールディングス 食品の消費税が1%に
+URL:https://hitokuchi-kessan.com/retail-pipeline.html#rt-taxcut
+END:VEVENT
+BEGIN:VEVENT
+UID:rt-ka2704@hitokuchi-kessan
+DTSTAMP:20261224T033201Z
+DTSTART;VALUE=DATE:20270406
+DTEND;VALUE=DATE:20270407
+SUMMARY:経済の統計：ゼンショーホールディングス 家計調査（2月分）
+URL:https://hitokuchi-kessan.com/retail-pipeline.html#rt-ka2704
+END:VEVENT
+END:VCALENDAR

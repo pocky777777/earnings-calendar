@@ -200,3 +200,16 @@ def test_bank_news_rules():
     assert pick("オリックス・バファローズ、新外国人投手を獲得") is None
     assert pick("Volunteers pack holiday meals at the city food bank", "en") is None
     assert pick("トヨタ自動車、新型SUVを来春に発売すると発表") is None
+
+
+def test_retail_news_rules():
+    from scraper.news import Rules, load_config
+    r = Rules(load_config(), "retail")
+    pick = lambda t, lang="ja": r.pick(lang, "nikkei.com" if lang == "ja" else "reuters.com", "https://example.com/a", t)
+    got = pick("ニトリ、都心の小型店を2倍に")
+    assert got and "9843" in got["companies"]
+    assert pick("食品の消費税1%、レジの改修急ぐスーパー")
+    assert pick("Walmart raises outlook as holiday sales grow", "en")["companies"] == ["WMT"]
+    assert not (pick("ニトリル手袋の値上がりが続く") or {"companies": []})["companies"]   # 「ニトリ」に当たらない
+    assert pick("三菱重工、新型ロケットの打ち上げに成功") is None
+    assert pick("Boeing wins new order from Gulf airline", "en") is None

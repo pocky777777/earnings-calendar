@@ -67,7 +67,13 @@
     { step: "③ ふやす", cats: ["証券・資産運用"], grow: 1 },
     { step: "④ 備える", cats: ["保険"], grow: 1 },
   ];
-  const STAGES = { car: CAR_STAGES, robot: ROBOT_STAGES, bio: BIO_STAGES, ent: ENT_STAGES, space: SPACE_STAGES, energy: ENERGY_STAGES, cyber: CYBER_STAGES, quantum: QUANTUM_STAGES, bank: BANK_STAGES }[INDUSTRY] || [
+  const RETAIL_STAGES = [
+    { step: "① 毎日の買い物", cats: ["スーパー・コンビニ", "ドラッグストア"], grow: 2 },
+    { step: "② 暮らしの買い物", cats: ["衣料・家具・専門店"], grow: 1 },
+    { step: "③ 特別な買い物・ネット", cats: ["百貨店・ネット通販"], grow: 1 },
+    { step: "④ 外で食べる", cats: ["外食チェーン"], grow: 1 },
+  ];
+  const STAGES = { car: CAR_STAGES, robot: ROBOT_STAGES, bio: BIO_STAGES, ent: ENT_STAGES, space: SPACE_STAGES, energy: ENERGY_STAGES, cyber: CYBER_STAGES, quantum: QUANTUM_STAGES, bank: BANK_STAGES, retail: RETAIL_STAGES }[INDUSTRY] || [
     { step: "① 買う", cats: ["AIの買い手"], grow: 1 },
     { step: "② つなぐ・動かす", cats: ["AIサーバー・ネットワーク", "光・電線", "電力・冷却"], grow: 3 },
     { step: "③ 頭脳と記憶", cats: ["AI半導体", "メモリ・素材"], grow: 2 },
@@ -75,6 +81,31 @@
   ];
   const SVG_HEAD = '<svg width="56" height="56" viewBox="0 0 64 64" fill="none" stroke="#12306e" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">';
   const CAT_INFO = {
+    "スーパー・コンビニ": {
+      short: "スーパー・コンビニ", sub: "ディスカウント含む",
+      desc: "毎日の食品と日用品を売る会社。値上げ、お米や電気の値段、食品の消費税の引き下げが利益に響きます。",
+      icon: '<path d="M8 14h8l7 28h26l6-20H19"/><path d="M19 22h36l-6 20H23z" fill="#eaf0ff"/><circle cx="27" cy="51" r="4" fill="#e8711a" stroke="none"/><circle cx="45" cy="51" r="4" fill="#e8711a" stroke="none"/>',
+    },
+    "ドラッグストア": {
+      short: "ドラッグストア", sub: "調剤薬局も",
+      desc: "薬と化粧品に加えて、食品でも客を集める会社。合併と、国が決める薬の値段の見直しが大きな材料です。",
+      icon: '<rect x="8" y="22" width="48" height="34" rx="3" fill="#eaf0ff"/><path d="M4 22l6-12h44l6 12zM40 56V40h10v16"/><path d="M22 32v14M15 39h14" stroke="#e8711a" stroke-width="5"/>',
+    },
+    "衣料・家具・専門店": {
+      short: "衣料・家具・専門店", sub: "家電・中古品も",
+      desc: "服、家具、家電、ホームセンター、中古品などの店。毎月の売上の発表と円相場で、株価がよく動きます。",
+      icon: '<path d="M22 12l-14 9 6 11 6-3v25h24V29l6 3 6-11-14-9c-2 5-5 7-10 7s-8-2-10-7z" fill="#eaf0ff"/><circle cx="32" cy="36" r="5" fill="#e8711a" stroke="none"/>',
+    },
+    "百貨店・ネット通販": {
+      short: "百貨店・ネット通販", sub: "フリマアプリも",
+      desc: "百貨店は訪日客と高額品、ネット通販は取扱高の伸びが見どころ。株高のときに高額品が売れやすくなります。",
+      icon: '<path d="M14 22h36l4 34H10z" fill="#eaf0ff"/><path d="M23 28v-8a9 9 0 0 1 18 0v8"/><circle cx="32" cy="42" r="5" fill="#e8711a" stroke="none"/>',
+    },
+    "外食チェーン": {
+      short: "外食チェーン", sub: "",
+      desc: "回転ずし、牛丼、ファミレス、カフェなどの会社。客の数、食材と人件費、海外の出店が利益を左右します。",
+      icon: '<path d="M8 32h48c0 13-9 22-24 22S8 45 8 32z" fill="#eaf0ff"/><path d="M22 58h20M36 32l14-22M43 32l13-18"/><circle cx="24" cy="26" r="6" fill="#e8711a" stroke="none"/>',
+    },
     "量子コンピュータをつくる": {
       short: "量子コンピュータ", sub: "",
       desc: "量子コンピュータの機械を作る会社。専業の会社は売上がまだ小さく、国の支援や技術の発表で株価が大きく動きます。",
@@ -541,6 +572,7 @@
   const MARKETS = [["all", "すべて"], ["JP", "日本株"], ["US", "米国株"], ["INTL", "海外株"]];
   // 決算以外の予定の呼び方（業種ごと。scraper/milestones.py の WORDS と合わせる）
   const MS_WORDS = {
+    retail: { only: "消費税・統計だけ", badge: "消費税・統計", legend: "食品の消費税の引き下げ、毎月の売上の統計、買収など、決算以外の予定", group: "消費税・売上の統計・買収など", month: "消費税・統計などの予定", count: "消費税・統計など" },
     quantum: { only: "輸出規制・試験だけ", badge: "規制・試験", legend: "レアアースの輸出規制の期限、南鳥島の採鉱試験、量子の会議など、決算以外の予定", group: "輸出規制・試験・会議など", month: "輸出規制・試験などの予定", count: "規制・試験など" },
     bank: { only: "金利・統計だけ", badge: "金利・統計", legend: "日銀とFRBの会合、米国の統計、銀行の統合など、決算以外の予定", group: "日銀・統計・統合など", month: "日銀・統計などの予定", count: "日銀・統計など" },
     cyber: { only: "法律・催しだけ", badge: "法律・催し", legend: "サイバー防衛の法律や制度、大きな展示会など、決算以外の予定", group: "法律・制度・催しなど", month: "法律・催しなどの予定", count: "法律・催しなど" },
