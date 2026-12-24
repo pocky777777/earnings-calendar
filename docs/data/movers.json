@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-24T08:55:34Z",
+ "generated_at": "2026-12-24T09:48:32Z",
  "last_day": {
   "jp": "2026-12-24",
   "us": "2026-12-23"
@@ -25,7 +25,7 @@
    "companies": 83,
    "ret": 0.0689,
    "diff": 0.0203,
-   "turnover": 1.0628,
+   "turnover": 1.064,
    "money": false
   },
   {
@@ -52,7 +52,7 @@
    "companies": 105,
    "ret": 0.0361,
    "diff": 0.005,
-   "turnover": 1.0013,
+   "turnover": 1.0016,
    "money": false
   },
   {
@@ -88,7 +88,7 @@
    "companies": 120,
    "ret": 0.0435,
    "diff": -0.001,
-   "turnover": 0.986,
+   "turnover": 0.9847,
    "money": false
   },
   {
@@ -110,6 +110,15 @@
    "money": false
   },
   {
+   "id": "trade",
+   "name": "商社・海運",
+   "companies": 166,
+   "ret": 0.0315,
+   "diff": -0.0014,
+   "turnover": 0.9275,
+   "money": false
+  },
+  {
    "id": "food",
    "name": "食品・日用品",
    "companies": 150,
@@ -117,10 +126,33 @@
    "diff": -0.0324,
    "turnover": 0.9499,
    "money": false
+  },
+  {
+   "id": "realestate",
+   "name": "不動産・建設",
+   "companies": 144,
+   "ret": 0.0336,
+   "diff": -0.0014,
+   "turnover": 1.0302,
+   "money": false
+  },
+  {
+   "id": "rail",
+   "name": "鉄道・航空",
+   "companies": 112,
+   "ret": 0.0212,
+   "diff": -0.0164,
+   "turnover": 0.9907,
+   "money": false
   }
  ],
  "stocks": {
   "up": [
+   {
+    "id": "9366",
+    "change": 0.2589,
+    "day": "2026-12-24"
+   },
    {
     "id": "ALOY",
     "change": 0.1848,
@@ -140,11 +172,6 @@
     "id": "7201",
     "change": 0.1275,
     "day": "2026-12-24"
-   },
-   {
-    "id": "EOSE",
-    "change": 0.1221,
-    "day": "2026-12-23"
    }
   ],
   "down": [
