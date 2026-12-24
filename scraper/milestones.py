@@ -38,8 +38,11 @@ KINDS = {   # 種類: (表示名, いつもの現地の時刻)。審査の期限
     "release": ("発売・公開", "00:00"),   # 米国だけの公開日が、日本の翌日にずれないように0時にする
     "event": ("催し・見本市", "08:00"),
     "deal": ("買収・裁判", "12:00"),
+    "central": ("金融政策の会合", "12:00"),
+    "stats": ("経済の統計", "08:30"),
+    "merger": ("統合・合併", "12:00"),
 }
-NO_COMPANY = ("meeting", "event", "panel", "policy", "council", "auction")   # 会社を書かなくてよい種類
+NO_COMPANY = ("meeting", "event", "panel", "policy", "council", "auction", "central", "stats")   # 会社を書かなくてよい種類
 
 # 業種ごとの言葉（画面の docs/app.js の MS_WORDS と合わせる）。業種を足すときはここに1つ足す
 WORDS = {
@@ -49,6 +52,7 @@ WORDS = {
     "ent": {"what": "発売・公開", "list": "新作の発売・公開、催し、裁判など", "ask": "の新作や催しなどの予定", "title": False},
     "cyber": {"what": "法律・催し", "list": "法律・制度・展示会など", "ask": "に関わる法律・制度・催しの予定", "title": False},
     "energy": {"what": "原発・制度", "list": "原発・規制・産油国の会合など", "ask": "に関わる原発・制度の予定", "title": False},
+    "bank": {"what": "日銀・統計", "list": "日銀とFRBの会合・経済の統計・銀行の統合など", "ask": "に関わる金利・統計・統合の予定", "title": False},
 }
 STALE = 30   # この日数より長く出典を見直していない予定は --todo に出す
 

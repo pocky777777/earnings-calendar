@@ -113,6 +113,19 @@
         "監視・診断・運用",
         "大手IT・警備"
       ]
+    },
+    {
+      "id": "bank",
+      "name": "銀行・保険",
+      "page": "bank.html",
+      "label": "銀行・保険関連",
+      "categories": [
+        "大手銀行",
+        "地方銀行・ネット銀行",
+        "保険",
+        "証券・資産運用",
+        "カード・決済・ローン"
+      ]
     }
   ],
   "companies": [
@@ -2310,7 +2323,10 @@
       ],
       "manual": true,
       "manual_reason": "会社のサイトが自動取得を断っているか、予定のページから決算日を機械で読めないため、Yahoo Finance の確定日と、週2回の確認（manual_dates.json）で補う（2026-12-23 確認）",
-      "about": "損害保険の大手。ティアフォーの筆頭株主で、自動運転向けの保険も手がけます。"
+      "about": "損害保険の大手3社の一つ。米国などの海外の保険にも力を入れ、自動運転のティアフォーの筆頭株主でもあります。",
+      "also": {
+        "bank": "保険"
+      }
     },
     {
       "id": "4440",
@@ -13867,6 +13883,2469 @@
         }
       ],
       "about": "警備の国内2位。会社や工場の警備と一緒に、ネットワークの見張りも引き受けています。"
+    },
+    {
+      "id": "8306",
+      "name": "三菱UFJフィナンシャル・グループ",
+      "name_en": "Mitsubishi UFJ Financial Group",
+      "market": "JP",
+      "role": "leader",
+      "industry": "bank",
+      "category": "大手銀行",
+      "lang": "ja",
+      "tz": "Asia/Tokyo",
+      "ir_url": "https://www.mufg.jp/ir/",
+      "sources": [
+        {
+          "url": "https://www.mufg.jp/ir/"
+        }
+      ],
+      "manual": true,
+      "manual_reason": "会社のサイトが自動取得を断っているか、予定のページから決算日を機械で読めないため、Yahoo Finance の確定日と、週2回の確認（manual_dates.json）で補う（2026-12-24 確認）",
+      "about": "国内最大の銀行グループ。米モルガン・スタンレーに出資し、海外の利益も大きい会社です。日銀が利上げすると、貸し出しの利息が増えます。"
+    },
+    {
+      "id": "8316",
+      "name": "三井住友フィナンシャルグループ",
+      "name_en": "Sumitomo Mitsui Financial Group",
+      "market": "JP",
+      "role": "leader",
+      "industry": "bank",
+      "category": "大手銀行",
+      "lang": "ja",
+      "tz": "Asia/Tokyo",
+      "ir_url": "https://www.smfg.co.jp/investor/",
+      "sources": [
+        {
+          "url": "https://www.smfg.co.jp/investor/calendar/",
+          "next_only": true
+        }
+      ],
+      "about": "3メガバンクの一つ。個人向けの金融アプリ「オリーブ」で預金を集め、三井住友カードも傘下に持ちます。3メガの中では決算の発表が早めです。"
+    },
+    {
+      "id": "8411",
+      "name": "みずほフィナンシャルグループ",
+      "name_en": "Mizuho Financial Group",
+      "market": "JP",
+      "role": "leader",
+      "industry": "bank",
+      "category": "大手銀行",
+      "lang": "ja",
+      "tz": "Asia/Tokyo",
+      "ir_url": "https://www.mizuho-fg.co.jp/investors/",
+      "sources": [
+        {
+          "url": "https://www.mizuho-fg.co.jp/investors/"
+        }
+      ],
+      "manual": true,
+      "manual_reason": "会社のサイトが自動取得を断っているか、予定のページから決算日を機械で読めないため、Yahoo Finance の確定日と、週2回の確認（manual_dates.json）で補う（2026-12-24 確認）",
+      "about": "3メガバンクの一つ。銀行・信託・証券を一体で運営し、大企業との取引に強い会社です。"
+    },
+    {
+      "id": "8308",
+      "name": "りそなホールディングス",
+      "name_en": "Resona Holdings",
+      "market": "JP",
+      "role": "leader",
+      "industry": "bank",
+      "category": "大手銀行",
+      "lang": "ja",
+      "tz": "Asia/Tokyo",
+      "ir_url": "https://www.resona-gr.co.jp/holdings/investors/",
+      "sources": [
+        {
+          "url": "https://www.resona-gr.co.jp/holdings/investors/"
+        }
+      ],
+      "manual": true,
+      "manual_reason": "会社のサイトが自動取得を断っているか、予定のページから決算日を機械で読めないため、Yahoo Finance の確定日と、週2回の確認（manual_dates.json）で補う（2026-12-24 確認）",
+      "about": "個人と中小企業への貸し出しが中心の銀行グループ。国内の比重が高いので、日銀の利上げの影響が利益に出やすい会社です。"
+    },
+    {
+      "id": "8309",
+      "name": "三井住友トラストグループ",
+      "name_en": "Sumitomo Mitsui Trust Group",
+      "market": "JP",
+      "role": "leader",
+      "industry": "bank",
+      "category": "大手銀行",
+      "lang": "ja",
+      "tz": "Asia/Tokyo",
+      "ir_url": "https://www.smtg.jp/investors/",
+      "sources": [
+        {
+          "url": "https://www.smtg.jp/investors/"
+        }
+      ],
+      "manual": true,
+      "manual_reason": "会社のサイトが自動取得を断っているか、予定のページから決算日を機械で読めないため、Yahoo Finance の確定日と、週2回の確認（manual_dates.json）で補う（2026-12-24 確認）",
+      "about": "国内最大の信託銀行グループ。年金などのお金の管理や、不動産の仲介の手数料が収入の柱です。"
+    },
+    {
+      "id": "7182",
+      "name": "ゆうちょ銀行",
+      "name_en": "Japan Post Bank",
+      "market": "JP",
+      "role": "leader",
+      "industry": "bank",
+      "category": "大手銀行",
+      "lang": "ja",
+      "tz": "Asia/Tokyo",
+      "ir_url": "https://www.jp-bank.japanpost.jp/ir/",
+      "sources": [
+        {
+          "url": "https://www.jp-bank.japanpost.jp/ir/calendar/ir_cld_index.html",
+          "next_only": true
+        }
+      ],
+      "about": "全国の郵便局で預金を集め、国債などで運用する銀行。貸し出しが少ないので、国債の利回りが利益を左右します。"
+    },
+    {
+      "id": "6178",
+      "name": "日本郵政",
+      "name_en": "Japan Post Holdings",
+      "market": "JP",
+      "role": "leader",
+      "industry": "bank",
+      "category": "大手銀行",
+      "lang": "ja",
+      "tz": "Asia/Tokyo",
+      "ir_url": "https://www.japanpost.jp/ir/",
+      "sources": [
+        {
+          "url": "https://www.japanpost.jp/ir/"
+        }
+      ],
+      "manual": true,
+      "manual_reason": "会社のサイトが自動取得を断っているか、予定のページから決算日を機械で読めないため、Yahoo Finance の確定日と、週2回の確認（manual_dates.json）で補う（2026-12-24 確認）",
+      "about": "日本郵便、ゆうちょ銀行、かんぽ生命を束ねる会社。利益の多くを、銀行と保険の2社が稼いでいます。"
+    },
+    {
+      "id": "8304",
+      "name": "あおぞら銀行",
+      "name_en": "Aozora Bank",
+      "market": "JP",
+      "role": "leader",
+      "industry": "bank",
+      "category": "大手銀行",
+      "lang": "ja",
+      "tz": "Asia/Tokyo",
+      "ir_url": "https://www.aozorabank.co.jp/corp/ir/",
+      "sources": [
+        {
+          "url": "https://www.aozorabank.co.jp/corp/ir/"
+        }
+      ],
+      "manual": true,
+      "manual_reason": "会社のサイトが自動取得を断っているか、予定のページから決算日を機械で読めないため、Yahoo Finance の確定日と、週2回の確認（manual_dates.json）で補う（2026-12-24 確認）",
+      "about": "企業の買収や不動産向けの貸し出しに強い銀行。大和証券グループと資本提携しています。"
+    },
+    {
+      "id": "8303",
+      "name": "SBI新生銀行",
+      "name_en": "SBI Shinsei Bank",
+      "market": "JP",
+      "role": "leader",
+      "industry": "bank",
+      "category": "大手銀行",
+      "lang": "ja",
+      "tz": "Asia/Tokyo",
+      "usual_time": "10:00",
+      "ir_url": "https://corp.sbishinseibank.co.jp/ja/ir.html",
+      "sources": [
+        {
+          "url": "https://corp.sbishinseibank.co.jp/ja/ir.html"
+        }
+      ],
+      "manual": true,
+      "manual_reason": "会社のサイトが自動取得を断っているか、予定のページから決算日を機械で読めないため、Yahoo Finance の確定日と、週2回の確認（manual_dates.json）で補う（2026-12-24 確認）",
+      "about": "SBIグループの銀行。SBI証券の口座とつながる預金で残高を伸ばしています。2025年12月に再び上場しました。"
+    },
+    {
+      "id": "7186",
+      "name": "横浜フィナンシャルグループ",
+      "name_en": "Yokohama Financial Group",
+      "market": "JP",
+      "role": "leader",
+      "industry": "bank",
+      "category": "地方銀行・ネット銀行",
+      "lang": "ja",
+      "tz": "Asia/Tokyo",
+      "ir_url": "https://www.yokohama-fg.jp/ir/",
+      "sources": [
+        {
+          "url": "https://www.yokohama-fg.jp/ir/"
+        }
+      ],
+      "manual": true,
+      "manual_reason": "会社のサイトが自動取得を断っているか、予定のページから決算日を機械で読めないため、Yahoo Finance の確定日と、週2回の確認（manual_dates.json）で補う（2026-12-24 確認）",
+      "about": "横浜銀行や東日本銀行などを束ねる、地方銀行の最大手の一つ。2025年10月にコンコルディアFGから名前を変えました。"
+    },
+    {
+      "id": "5831",
+      "name": "しずおかフィナンシャルグループ",
+      "name_en": "Shizuoka Financial Group",
+      "market": "JP",
+      "role": "leader",
+      "industry": "bank",
+      "category": "地方銀行・ネット銀行",
+      "lang": "ja",
+      "tz": "Asia/Tokyo",
+      "ir_url": "https://www.shizuoka-fg.co.jp/ir/",
+      "sources": [
+        {
+          "url": "https://www.shizuoka-fg.co.jp/ir/ir-calendar.html",
+          "next_only": true
+        }
+      ],
+      "about": "静岡銀行を中心とする金融グループ。財務の堅さで知られる地方銀行の代表格です。"
+    },
+    {
+      "id": "8331",
+      "name": "千葉銀行",
+      "name_en": "Chiba Bank",
+      "market": "JP",
+      "role": "leader",
+      "industry": "bank",
+      "category": "地方銀行・ネット銀行",
+      "lang": "ja",
+      "tz": "Asia/Tokyo",
+      "ir_url": "https://www.chibabank.co.jp/investor",
+      "sources": [
+        {
+          "url": "https://www.chibabank.co.jp/investor"
+        }
+      ],
+      "manual": true,
+      "manual_reason": "会社のサイトが自動取得を断っているか、予定のページから決算日を機械で読めないため、Yahoo Finance の確定日と、週2回の確認（manual_dates.json）で補う（2026-12-24 確認）",
+      "about": "千葉県が地盤の大手地方銀行。2027年4月に千葉興業銀行と「ちばフィナンシャルグループ」をつくる予定です。"
+    },
+    {
+      "id": "8354",
+      "name": "ふくおかフィナンシャルグループ",
+      "name_en": "Fukuoka Financial Group",
+      "market": "JP",
+      "role": "leader",
+      "industry": "bank",
+      "category": "地方銀行・ネット銀行",
+      "lang": "ja",
+      "tz": "Asia/Tokyo",
+      "ir_url": "https://www.fukuoka-fg.com/investor/",
+      "sources": [
+        {
+          "url": "https://www.fukuoka-fg.com/investor/"
+        }
+      ],
+      "manual": true,
+      "manual_reason": "会社のサイトが自動取得を断っているか、予定のページから決算日を機械で読めないため、Yahoo Finance の確定日と、週2回の確認（manual_dates.json）で補う（2026-12-24 確認）",
+      "about": "福岡銀行、熊本銀行、十八親和銀行などを束ねる、九州最大の銀行グループ。ネット専業の「みんなの銀行」も運営しています。"
+    },
+    {
+      "id": "7167",
+      "name": "めぶきフィナンシャルグループ",
+      "name_en": "Mebuki Financial Group",
+      "market": "JP",
+      "role": "leader",
+      "industry": "bank",
+      "category": "地方銀行・ネット銀行",
+      "lang": "ja",
+      "tz": "Asia/Tokyo",
+      "usual_time": "12:00",
+      "ir_url": "https://www.mebuki-fg.co.jp/shareholder/",
+      "sources": [
+        {
+          "url": "https://www.mebuki-fg.co.jp/shareholder/calender/",
+          "next_only": true
+        }
+      ],
+      "about": "茨城の常陽銀行と栃木の足利銀行の持ち株会社。北関東の企業と個人への貸し出しが中心です。"
+    },
+    {
+      "id": "5844",
+      "name": "京都フィナンシャルグループ",
+      "name_en": "Kyoto Financial Group",
+      "market": "JP",
+      "role": "leader",
+      "industry": "bank",
+      "category": "地方銀行・ネット銀行",
+      "lang": "ja",
+      "tz": "Asia/Tokyo",
+      "ir_url": "https://www.kyoto-fg.co.jp/ir/",
+      "sources": [
+        {
+          "url": "https://www.kyoto-fg.co.jp/ir/"
+        }
+      ],
+      "manual": true,
+      "manual_reason": "会社のサイトが自動取得を断っているか、予定のページから決算日を機械で読めないため、Yahoo Finance の確定日と、週2回の確認（manual_dates.json）で補う（2026-12-24 確認）",
+      "about": "京都銀行の持ち株会社。任天堂など京都の有名企業の株を多く持つことで知られ、株の配当と売却も利益を支えます。"
+    },
+    {
+      "id": "5838",
+      "name": "楽天銀行",
+      "name_en": "Rakuten Bank",
+      "market": "JP",
+      "role": "leader",
+      "industry": "bank",
+      "category": "地方銀行・ネット銀行",
+      "lang": "ja",
+      "tz": "Asia/Tokyo",
+      "usual_time": "15:35",
+      "ir_url": "https://www.rakuten-bank.co.jp/corp/investors/",
+      "sources": [
+        {
+          "url": "https://www.rakuten-bank.co.jp/corp/investors/"
+        }
+      ],
+      "manual": true,
+      "manual_reason": "会社のサイトが自動取得を断っているか、予定のページから決算日を機械で読めないため、Yahoo Finance の確定日と、週2回の確認（manual_dates.json）で補う（2026-12-24 確認）",
+      "about": "国内最大級のネット銀行。2026年10月に、楽天カードと楽天証券ホールディングスを子会社にしました。"
+    },
+    {
+      "id": "7173",
+      "name": "東京きらぼしフィナンシャルグループ",
+      "name_en": "Tokyo Kiraboshi Financial Group",
+      "market": "JP",
+      "role": "leader",
+      "industry": "bank",
+      "category": "地方銀行・ネット銀行",
+      "lang": "ja",
+      "tz": "Asia/Tokyo",
+      "ir_url": "https://www.tokyokiraboshifg.co.jp/ir/",
+      "sources": [
+        {
+          "url": "https://www.tokyokiraboshifg.co.jp/ir/"
+        }
+      ],
+      "manual": true,
+      "manual_reason": "会社のサイトが自動取得を断っているか、予定のページから決算日を機械で読めないため、Yahoo Finance の確定日と、週2回の確認（manual_dates.json）で補う（2026-12-24 確認）",
+      "about": "東京が地盤のきらぼし銀行と、デジタル専業のUI銀行を持つグループ。都内の中小企業への貸し出しが柱です。"
+    },
+    {
+      "id": "8334",
+      "name": "群馬銀行",
+      "name_en": "Gunma Bank",
+      "market": "JP",
+      "role": "leader",
+      "industry": "bank",
+      "category": "地方銀行・ネット銀行",
+      "lang": "ja",
+      "tz": "Asia/Tokyo",
+      "ir_url": "https://www.gunmabank.co.jp/ir/",
+      "sources": [
+        {
+          "url": "https://www.gunmabank.co.jp/ir/calendar/",
+          "next_only": true
+        }
+      ],
+      "about": "群馬県が地盤の地方銀行。2027年4月に第四北越FGと統合する予定で、群馬銀行の株は3月30日に上場廃止になる見込みです。"
+    },
+    {
+      "id": "7327",
+      "name": "第四北越フィナンシャルグループ",
+      "name_en": "Daishi Hokuetsu Financial Group",
+      "market": "JP",
+      "role": "leader",
+      "industry": "bank",
+      "category": "地方銀行・ネット銀行",
+      "lang": "ja",
+      "tz": "Asia/Tokyo",
+      "usual_time": "13:00",
+      "ir_url": "https://www.dhfg.co.jp/financial/ir/",
+      "sources": [
+        {
+          "url": "https://www.dhfg.co.jp/financial/ir/calendar/",
+          "next_only": true
+        }
+      ],
+      "about": "新潟県の第四北越銀行の持ち株会社。2027年4月に群馬銀行と統合し、「群馬新潟フィナンシャルグループ」になる予定です。"
+    },
+    {
+      "id": "8359",
+      "name": "八十二長野銀行",
+      "name_en": "Hachijuni Nagano Bank",
+      "market": "JP",
+      "role": "leader",
+      "industry": "bank",
+      "category": "地方銀行・ネット銀行",
+      "lang": "ja",
+      "tz": "Asia/Tokyo",
+      "ir_url": "https://www.82nagano-bank.co.jp/ir/",
+      "sources": [
+        {
+          "url": "https://www.82nagano-bank.co.jp/ir/"
+        }
+      ],
+      "manual": true,
+      "manual_reason": "会社のサイトが自動取得を断っているか、予定のページから決算日を機械で読めないため、Yahoo Finance の確定日と、週2回の確認（manual_dates.json）で補う（2026-12-24 確認）",
+      "about": "長野県の八十二銀行と長野銀行が、2026年1月に合併してできた地方銀行です。"
+    },
+    {
+      "id": "8410",
+      "name": "セブン銀行",
+      "name_en": "Seven Bank",
+      "market": "JP",
+      "role": "leader",
+      "industry": "bank",
+      "category": "地方銀行・ネット銀行",
+      "lang": "ja",
+      "tz": "Asia/Tokyo",
+      "ir_url": "https://www.sevenbank.co.jp/ir/",
+      "sources": [
+        {
+          "url": "https://www.sevenbank.co.jp/ir/"
+        }
+      ],
+      "manual": true,
+      "manual_reason": "会社のサイトが自動取得を断っているか、予定のページから決算日を機械で読めないため、Yahoo Finance の確定日と、週2回の確認（manual_dates.json）で補う（2026-12-24 確認）",
+      "about": "セブン-イレブンなどに置いたATMの利用手数料で稼ぐ銀行。米国やアジアでもATMを運営しています。"
+    },
+    {
+      "id": "7337",
+      "name": "ひろぎんホールディングス",
+      "name_en": "Hirogin Holdings",
+      "market": "JP",
+      "role": "leader",
+      "industry": "bank",
+      "category": "地方銀行・ネット銀行",
+      "lang": "ja",
+      "tz": "Asia/Tokyo",
+      "usual_time": "14:30",
+      "ir_url": "https://www.hirogin-hd.co.jp/ir/",
+      "sources": [
+        {
+          "url": "https://www.hirogin-hd.co.jp/ir/"
+        }
+      ],
+      "manual": true,
+      "manual_reason": "会社のサイトが自動取得を断っているか、予定のページから決算日を機械で読めないため、Yahoo Finance の確定日と、週2回の確認（manual_dates.json）で補う（2026-12-24 確認）",
+      "about": "広島銀行の持ち株会社。自動車や造船など、瀬戸内の製造業との取引が多いグループです。"
+    },
+    {
+      "id": "8418",
+      "name": "山口フィナンシャルグループ",
+      "name_en": "Yamaguchi Financial Group",
+      "market": "JP",
+      "role": "leader",
+      "industry": "bank",
+      "category": "地方銀行・ネット銀行",
+      "lang": "ja",
+      "tz": "Asia/Tokyo",
+      "ir_url": "https://www.ymfg.co.jp/ja/ir/",
+      "sources": [
+        {
+          "url": "https://www.ymfg.co.jp/ja/ir/calendar.html",
+          "next_only": true
+        }
+      ],
+      "about": "山口銀行、広島のもみじ銀行、北九州銀行の持ち株会社です。"
+    },
+    {
+      "id": "5830",
+      "name": "いよぎんホールディングス",
+      "name_en": "Iyogin Holdings",
+      "market": "JP",
+      "role": "leader",
+      "industry": "bank",
+      "category": "地方銀行・ネット銀行",
+      "lang": "ja",
+      "tz": "Asia/Tokyo",
+      "usual_time": "13:30",
+      "ir_url": "https://www.iyogin-hd.co.jp/ir/",
+      "sources": [
+        {
+          "url": "https://www.iyogin-hd.co.jp/ir/ircalender.html",
+          "next_only": true
+        }
+      ],
+      "about": "愛媛県の伊予銀行の持ち株会社。瀬戸内の海運会社への船の融資に強いのが特徴です。"
+    },
+    {
+      "id": "5832",
+      "name": "ちゅうぎんフィナンシャルグループ",
+      "name_en": "Chugin Financial Group",
+      "market": "JP",
+      "role": "leader",
+      "industry": "bank",
+      "category": "地方銀行・ネット銀行",
+      "lang": "ja",
+      "tz": "Asia/Tokyo",
+      "usual_time": "14:00",
+      "ir_url": "https://www.chugin-fg.co.jp/ir/",
+      "sources": [
+        {
+          "url": "https://www.chugin-fg.co.jp/ir/"
+        }
+      ],
+      "manual": true,
+      "manual_reason": "会社のサイトが自動取得を断っているか、予定のページから決算日を機械で読めないため、Yahoo Finance の確定日と、週2回の確認（manual_dates.json）で補う（2026-12-24 確認）",
+      "about": "岡山県の中国銀行の持ち株会社です。"
+    },
+    {
+      "id": "8377",
+      "name": "ほくほくフィナンシャルグループ",
+      "name_en": "Hokuhoku Financial Group",
+      "market": "JP",
+      "role": "leader",
+      "industry": "bank",
+      "category": "地方銀行・ネット銀行",
+      "lang": "ja",
+      "tz": "Asia/Tokyo",
+      "usual_time": "14:30",
+      "ir_url": "https://www.hokuhoku-fg.co.jp/ir/",
+      "sources": [
+        {
+          "url": "https://www.hokuhoku-fg.co.jp/ir/"
+        }
+      ],
+      "manual": true,
+      "manual_reason": "会社のサイトが自動取得を断っているか、予定のページから決算日を機械で読めないため、Yahoo Finance の確定日と、週2回の確認（manual_dates.json）で補う（2026-12-24 確認）",
+      "about": "富山の北陸銀行と北海道銀行の持ち株会社。離れた2つの地域で営業しています。"
+    },
+    {
+      "id": "7189",
+      "name": "西日本フィナンシャルホールディングス",
+      "name_en": "Nishi-Nippon Financial Holdings",
+      "market": "JP",
+      "role": "leader",
+      "industry": "bank",
+      "category": "地方銀行・ネット銀行",
+      "lang": "ja",
+      "tz": "Asia/Tokyo",
+      "ir_url": "https://www.nnfh.co.jp/shareholder/",
+      "sources": [
+        {
+          "url": "https://www.nnfh.co.jp/shareholder/ir_calendar.html",
+          "next_only": true
+        }
+      ],
+      "about": "福岡の西日本シティ銀行と長崎銀行の持ち株会社です。"
+    },
+    {
+      "id": "7180",
+      "name": "九州フィナンシャルグループ",
+      "name_en": "Kyushu Financial Group",
+      "market": "JP",
+      "role": "leader",
+      "industry": "bank",
+      "category": "地方銀行・ネット銀行",
+      "lang": "ja",
+      "tz": "Asia/Tokyo",
+      "usual_time": "13:00",
+      "ir_url": "https://www.kyushu-fg.co.jp/ir/",
+      "sources": [
+        {
+          "url": "https://www.kyushu-fg.co.jp/ir/"
+        }
+      ],
+      "manual": true,
+      "manual_reason": "会社のサイトが自動取得を断っているか、予定のページから決算日を機械で読めないため、Yahoo Finance の確定日と、週2回の確認（manual_dates.json）で補う（2026-12-24 確認）",
+      "about": "熊本の肥後銀行と鹿児島銀行の持ち株会社。熊本ではTSMCの工場の進出に伴う資金の需要があります。"
+    },
+    {
+      "id": "8358",
+      "name": "スルガ銀行",
+      "name_en": "Suruga Bank",
+      "market": "JP",
+      "role": "leader",
+      "industry": "bank",
+      "category": "地方銀行・ネット銀行",
+      "lang": "ja",
+      "tz": "Asia/Tokyo",
+      "usual_time": "13:00",
+      "ir_url": "https://www.surugabank.co.jp/surugabank/investors/",
+      "sources": [
+        {
+          "url": "https://www.surugabank.co.jp/surugabank/investors/irCalendar/",
+          "next_only": true
+        }
+      ],
+      "about": "静岡県と神奈川県が地盤の銀行。個人向けのローンに特化し、クレディセゾンと資本業務提携しています。"
+    },
+    {
+      "id": "8524",
+      "name": "北洋銀行",
+      "name_en": "North Pacific Bank",
+      "market": "JP",
+      "role": "leader",
+      "industry": "bank",
+      "category": "地方銀行・ネット銀行",
+      "lang": "ja",
+      "tz": "Asia/Tokyo",
+      "usual_time": "14:00",
+      "ir_url": "https://www.hokuyobank.co.jp/ir/",
+      "sources": [
+        {
+          "url": "https://www.hokuyobank.co.jp/ir/library/calendar.html",
+          "next_only": true
+        }
+      ],
+      "about": "北海道で最大の銀行。ラピダスの半導体工場など、道内の大型投資に伴う資金の需要があります。"
+    },
+    {
+      "id": "8766",
+      "name": "東京海上ホールディングス",
+      "name_en": "Tokio Marine Holdings",
+      "market": "JP",
+      "role": "leader",
+      "industry": "bank",
+      "category": "保険",
+      "lang": "ja",
+      "tz": "Asia/Tokyo",
+      "ir_url": "https://www.tokiomarinehd.com/ir/",
+      "sources": [
+        {
+          "url": "https://www.tokiomarinehd.com/ir/"
+        }
+      ],
+      "manual": true,
+      "manual_reason": "会社のサイトが自動取得を断っているか、予定のページから決算日を機械で読めないため、Yahoo Finance の確定日と、週2回の確認（manual_dates.json）で補う（2026-12-24 確認）",
+      "about": "損害保険の国内最大手。米国などの海外の保険事業が、利益の大きな柱です。自然災害の多さと、持ち合い株の売却が利益を動かします。"
+    },
+    {
+      "id": "8725",
+      "name": "MS&ADインシュアランスグループホールディングス",
+      "name_en": "MS&AD Insurance Group",
+      "market": "JP",
+      "role": "leader",
+      "industry": "bank",
+      "category": "保険",
+      "lang": "ja",
+      "tz": "Asia/Tokyo",
+      "ir_url": "https://www.ms-ad-hd.com/ja/ir.html",
+      "sources": [
+        {
+          "url": "https://www.ms-ad-hd.com/ja/ir.html"
+        }
+      ],
+      "manual": true,
+      "manual_reason": "会社のサイトが自動取得を断っているか、予定のページから決算日を機械で読めないため、Yahoo Finance の確定日と、週2回の確認（manual_dates.json）で補う（2026-12-24 確認）",
+      "about": "三井住友海上とあいおいニッセイ同和損保を持つ損保大手。2社は2027年4月に合併する予定です。"
+    },
+    {
+      "id": "8750",
+      "name": "第一ライフグループ",
+      "name_en": "Daiichi Life Group",
+      "market": "JP",
+      "role": "leader",
+      "industry": "bank",
+      "category": "保険",
+      "lang": "ja",
+      "tz": "Asia/Tokyo",
+      "usual_time": "14:30",
+      "ir_url": "https://www.daiichilife-group.com/investor/",
+      "sources": [
+        {
+          "url": "https://www.daiichilife-group.com/investor/"
+        }
+      ],
+      "manual": true,
+      "manual_reason": "会社のサイトが自動取得を断っているか、予定のページから決算日を機械で読めないため、Yahoo Finance の確定日と、週2回の確認（manual_dates.json）で補う（2026-12-24 確認）",
+      "about": "第一生命の持ち株会社。2026年4月に第一生命ホールディングスから名前を変えました。金利が上がると、運用の利息が増えます。"
+    },
+    {
+      "id": "8795",
+      "name": "T&Dホールディングス",
+      "name_en": "T&D Holdings",
+      "market": "JP",
+      "role": "leader",
+      "industry": "bank",
+      "category": "保険",
+      "lang": "ja",
+      "tz": "Asia/Tokyo",
+      "usual_time": "14:00",
+      "ir_url": "https://www.td-holdings.co.jp/ir/",
+      "sources": [
+        {
+          "url": "https://www.td-holdings.co.jp/ir/"
+        }
+      ],
+      "manual": true,
+      "manual_reason": "会社のサイトが自動取得を断っているか、予定のページから決算日を機械で読めないため、Yahoo Finance の確定日と、週2回の確認（manual_dates.json）で補う（2026-12-24 確認）",
+      "about": "太陽生命、大同生命、T&Dフィナンシャル生命の持ち株会社。家庭向けと、中小企業の経営者向けの保険に強いグループです。"
+    },
+    {
+      "id": "7181",
+      "name": "かんぽ生命保険",
+      "name_en": "Japan Post Insurance",
+      "market": "JP",
+      "role": "leader",
+      "industry": "bank",
+      "category": "保険",
+      "lang": "ja",
+      "tz": "Asia/Tokyo",
+      "ir_url": "https://www.jp-life.japanpost.jp/IR/",
+      "sources": [
+        {
+          "url": "https://www.jp-life.japanpost.jp/IR/"
+        }
+      ],
+      "manual": true,
+      "manual_reason": "会社のサイトが自動取得を断っているか、予定のページから決算日を機械で読めないため、Yahoo Finance の確定日と、週2回の確認（manual_dates.json）で補う（2026-12-24 確認）",
+      "about": "全国の郵便局で保険を売る生命保険会社。国債を多く持つので、金利の動きが利益に響きます。"
+    },
+    {
+      "id": "8729",
+      "name": "ソニーフィナンシャルグループ",
+      "name_en": "Sony Financial Group",
+      "market": "JP",
+      "role": "leader",
+      "industry": "bank",
+      "category": "保険",
+      "lang": "ja",
+      "tz": "Asia/Tokyo",
+      "usual_time": "11:30",
+      "ir_url": "https://www.sonyfg.co.jp/ja/ir/",
+      "sources": [
+        {
+          "url": "https://www.sonyfg.co.jp/ja/ir/"
+        }
+      ],
+      "manual": true,
+      "manual_reason": "会社のサイトが自動取得を断っているか、予定のページから決算日を機械で読めないため、Yahoo Finance の確定日と、週2回の確認（manual_dates.json）で補う（2026-12-24 確認）",
+      "about": "ソニー生命、ソニー損保、ソニー銀行の持ち株会社。2025年9月にソニーグループから分かれて上場しました。"
+    },
+    {
+      "id": "7157",
+      "name": "ライフネット生命保険",
+      "name_en": "Lifenet Insurance",
+      "market": "JP",
+      "role": "leader",
+      "industry": "bank",
+      "category": "保険",
+      "lang": "ja",
+      "tz": "Asia/Tokyo",
+      "ir_url": "https://ir.lifenet-seimei.co.jp/ja/",
+      "sources": [
+        {
+          "url": "https://ir.lifenet-seimei.co.jp/ja/"
+        }
+      ],
+      "manual": true,
+      "manual_reason": "会社のサイトが自動取得を断っているか、予定のページから決算日を機械で読めないため、Yahoo Finance の確定日と、週2回の確認（manual_dates.json）で補う（2026-12-24 確認）",
+      "about": "インターネットで保険を売る生命保険会社。KDDIなどと組んで契約を増やしています。"
+    },
+    {
+      "id": "8715",
+      "name": "アニコムホールディングス",
+      "name_en": "Anicom Holdings",
+      "market": "JP",
+      "role": "leader",
+      "industry": "bank",
+      "category": "保険",
+      "lang": "ja",
+      "tz": "Asia/Tokyo",
+      "ir_url": "https://www.anicom.co.jp/ir/",
+      "sources": [
+        {
+          "url": "https://www.anicom.co.jp/ir/"
+        }
+      ],
+      "manual": true,
+      "manual_reason": "会社のサイトが自動取得を断っているか、予定のページから決算日を機械で読めないため、Yahoo Finance の確定日と、週2回の確認（manual_dates.json）で補う（2026-12-24 確認）",
+      "about": "ペット保険の国内最大手。動物病院や、ペットの健康のサービスも手がけます。"
+    },
+    {
+      "id": "8604",
+      "name": "野村ホールディングス",
+      "name_en": "Nomura Holdings",
+      "market": "JP",
+      "role": "leader",
+      "industry": "bank",
+      "category": "証券・資産運用",
+      "lang": "ja",
+      "tz": "Asia/Tokyo",
+      "ir_url": "https://www.nomuraholdings.com/jp/investor/",
+      "sources": [
+        {
+          "url": "https://www.nomuraholdings.com/jp/investor/"
+        }
+      ],
+      "manual": true,
+      "manual_reason": "会社のサイトが自動取得を断っているか、予定のページから決算日を機械で読めないため、Yahoo Finance の確定日と、週2回の確認（manual_dates.json）で補う（2026-12-24 確認）",
+      "about": "国内最大の証券会社。株式市場が活発だと手数料が増えます。大手金融の中では決算の発表が早めです。"
+    },
+    {
+      "id": "8601",
+      "name": "大和証券グループ本社",
+      "name_en": "Daiwa Securities Group",
+      "market": "JP",
+      "role": "leader",
+      "industry": "bank",
+      "category": "証券・資産運用",
+      "lang": "ja",
+      "tz": "Asia/Tokyo",
+      "usual_time": "11:30",
+      "ir_url": "https://www.daiwa-grp.jp/ir/",
+      "sources": [
+        {
+          "url": "https://www.daiwa-grp.jp/ir/"
+        }
+      ],
+      "manual": true,
+      "manual_reason": "会社のサイトが自動取得を断っているか、予定のページから決算日を機械で読めないため、Yahoo Finance の確定日と、週2回の確認（manual_dates.json）で補う（2026-12-24 確認）",
+      "about": "国内2位の証券会社。オリックス銀行を約3,700億円で買い、銀行の事業を広げる計画を2026年4月に発表しました。"
+    },
+    {
+      "id": "8473",
+      "name": "SBIホールディングス",
+      "name_en": "SBI Holdings",
+      "market": "JP",
+      "role": "leader",
+      "industry": "bank",
+      "category": "証券・資産運用",
+      "lang": "ja",
+      "tz": "Asia/Tokyo",
+      "usual_time": "10:10",
+      "ir_url": "https://www.sbigroup.co.jp/investors/",
+      "sources": [
+        {
+          "url": "https://www.sbigroup.co.jp/investors/"
+        }
+      ],
+      "manual": true,
+      "manual_reason": "会社のサイトが自動取得を断っているか、予定のページから決算日を機械で読めないため、Yahoo Finance の確定日と、週2回の確認（manual_dates.json）で補う（2026-12-24 確認）",
+      "about": "ネット証券最大手のSBI証券を中心に、銀行、保険、暗号資産まで手がける会社。取引の時間中に決算を出します。"
+    },
+    {
+      "id": "8697",
+      "name": "日本取引所グループ",
+      "name_en": "Japan Exchange Group",
+      "market": "JP",
+      "role": "leader",
+      "industry": "bank",
+      "category": "証券・資産運用",
+      "lang": "ja",
+      "tz": "Asia/Tokyo",
+      "usual_time": "12:00",
+      "ir_url": "https://www.jpx.co.jp/corporate/investor-relations/",
+      "sources": [
+        {
+          "url": "https://www.jpx.co.jp/corporate/investor-relations/ir-calendar/index.html",
+          "next_only": true
+        }
+      ],
+      "about": "東京証券取引所と大阪取引所を運営する会社。株の売買代金が増えるほど、手数料が増えます。"
+    },
+    {
+      "id": "8628",
+      "name": "松井証券",
+      "name_en": "Matsui Securities",
+      "market": "JP",
+      "role": "leader",
+      "industry": "bank",
+      "category": "証券・資産運用",
+      "lang": "ja",
+      "tz": "Asia/Tokyo",
+      "usual_time": "11:30",
+      "ir_url": "https://www.matsui.co.jp/company/ir/",
+      "sources": [
+        {
+          "url": "https://www.matsui.co.jp/company/ir/schedule/",
+          "next_only": true
+        }
+      ],
+      "about": "日本で最初に本格的なネット取引を始めた証券会社。個人の株の売買の多さが利益に直結します。"
+    },
+    {
+      "id": "8698",
+      "name": "マネックスグループ",
+      "name_en": "Monex Group",
+      "market": "JP",
+      "role": "leader",
+      "industry": "bank",
+      "category": "証券・資産運用",
+      "lang": "ja",
+      "tz": "Asia/Tokyo",
+      "ir_url": "https://www.monexgroup.jp/jp/investor.html",
+      "sources": [
+        {
+          "url": "https://www.monexgroup.jp/jp/investor.html"
+        }
+      ],
+      "manual": true,
+      "manual_reason": "会社のサイトが自動取得を断っているか、予定のページから決算日を機械で読めないため、Yahoo Finance の確定日と、週2回の確認（manual_dates.json）で補う（2026-12-24 確認）",
+      "about": "マネックス証券にドコモと共同で出資し、暗号資産のコインチェックを傘下に持つ金融グループです。"
+    },
+    {
+      "id": "8616",
+      "name": "東海東京フィナンシャル・ホールディングス",
+      "name_en": "Tokai Tokyo Financial Holdings",
+      "market": "JP",
+      "role": "leader",
+      "industry": "bank",
+      "category": "証券・資産運用",
+      "lang": "ja",
+      "tz": "Asia/Tokyo",
+      "usual_time": "11:00",
+      "ir_url": "https://www.tokaitokyo-fh.jp/investors/",
+      "sources": [
+        {
+          "url": "https://www.tokaitokyo-fh.jp/investors/"
+        }
+      ],
+      "manual": true,
+      "manual_reason": "会社のサイトが自動取得を断っているか、予定のページから決算日を機械で読めないため、Yahoo Finance の確定日と、週2回の確認（manual_dates.json）で補う（2026-12-24 確認）",
+      "about": "名古屋を地盤とする準大手の証券会社。地方銀行と共同でつくった証券会社を各地に持ちます。"
+    },
+    {
+      "id": "8609",
+      "name": "岡三証券グループ",
+      "name_en": "Okasan Securities Group",
+      "market": "JP",
+      "role": "leader",
+      "industry": "bank",
+      "category": "証券・資産運用",
+      "lang": "ja",
+      "tz": "Asia/Tokyo",
+      "usual_time": "11:30",
+      "ir_url": "https://www.okasan.jp/ir/",
+      "sources": [
+        {
+          "url": "https://www.okasan.jp/ir/"
+        }
+      ],
+      "manual": true,
+      "manual_reason": "会社のサイトが自動取得を断っているか、予定のページから決算日を機械で読めないため、Yahoo Finance の確定日と、週2回の確認（manual_dates.json）で補う（2026-12-24 確認）",
+      "about": "対面での営業に強い、独立系の準大手の証券会社です。"
+    },
+    {
+      "id": "7177",
+      "name": "GMOフィナンシャルホールディングス",
+      "name_en": "GMO Financial Holdings",
+      "market": "JP",
+      "role": "leader",
+      "industry": "bank",
+      "category": "証券・資産運用",
+      "lang": "ja",
+      "tz": "Asia/Tokyo",
+      "ir_url": "https://www.gmofh.com/ir/",
+      "sources": [
+        {
+          "url": "https://www.gmofh.com/ir/"
+        }
+      ],
+      "manual": true,
+      "manual_reason": "会社のサイトが自動取得を断っているか、予定のページから決算日を機械で読めないため、Yahoo Finance の確定日と、週2回の確認（manual_dates.json）で補う（2026-12-24 確認）",
+      "about": "FXのGMOクリック証券と、暗号資産のGMOコインを持つ会社。相場の動きが激しいほど、取引が増えます。"
+    },
+    {
+      "id": "8591",
+      "name": "オリックス",
+      "name_en": "ORIX",
+      "market": "JP",
+      "role": "leader",
+      "industry": "bank",
+      "category": "カード・決済・ローン",
+      "lang": "ja",
+      "tz": "Asia/Tokyo",
+      "ir_url": "https://www.orix.co.jp/grp/company/ir/",
+      "sources": [
+        {
+          "url": "https://www.orix.co.jp/grp/company/ir/calendar/",
+          "next_only": true
+        }
+      ],
+      "about": "リースから始まり、不動産、空港の運営、再生可能エネルギー、企業への投資まで手がける金融大手です。"
+    },
+    {
+      "id": "8253",
+      "name": "クレディセゾン",
+      "name_en": "Credit Saison",
+      "market": "JP",
+      "role": "leader",
+      "industry": "bank",
+      "category": "カード・決済・ローン",
+      "lang": "ja",
+      "tz": "Asia/Tokyo",
+      "ir_url": "https://corporate.saisoncard.co.jp/ir/",
+      "sources": [
+        {
+          "url": "https://corporate.saisoncard.co.jp/ir/"
+        }
+      ],
+      "manual": true,
+      "manual_reason": "会社のサイトが自動取得を断っているか、予定のページから決算日を機械で読めないため、Yahoo Finance の確定日と、週2回の確認（manual_dates.json）で補う（2026-12-24 確認）",
+      "about": "セゾンカードの会社。不動産向けの金融と、インドなど海外での貸し出しが利益を伸ばしています。"
+    },
+    {
+      "id": "8570",
+      "name": "イオンフィナンシャルサービス",
+      "name_en": "AEON Financial Service",
+      "market": "JP",
+      "role": "leader",
+      "industry": "bank",
+      "category": "カード・決済・ローン",
+      "lang": "ja",
+      "tz": "Asia/Tokyo",
+      "ir_url": "https://www.aeonfinancial.co.jp/ir/",
+      "sources": [
+        {
+          "url": "https://www.aeonfinancial.co.jp/ir/"
+        }
+      ],
+      "manual": true,
+      "manual_reason": "会社のサイトが自動取得を断っているか、予定のページから決算日を機械で読めないため、Yahoo Finance の確定日と、週2回の確認（manual_dates.json）で補う（2026-12-24 確認）",
+      "about": "イオンカードとイオン銀行の会社。タイやマレーシアなどアジアでもローンを広げています。2月決算なので、発表は1月・4月・7月・10月です。"
+    },
+    {
+      "id": "8572",
+      "name": "アコム",
+      "name_en": "ACOM",
+      "market": "JP",
+      "role": "leader",
+      "industry": "bank",
+      "category": "カード・決済・ローン",
+      "lang": "ja",
+      "tz": "Asia/Tokyo",
+      "ir_url": "https://www.acom.co.jp/corp/ir/",
+      "sources": [
+        {
+          "url": "https://www.acom.co.jp/corp/ir/"
+        }
+      ],
+      "manual": true,
+      "manual_reason": "会社のサイトが自動取得を断っているか、予定のページから決算日を機械で読めないため、Yahoo Finance の確定日と、週2回の確認（manual_dates.json）で補う（2026-12-24 確認）",
+      "about": "三菱UFJグループの消費者金融の大手。ほかの金融機関のローンの保証も請け負います。"
+    },
+    {
+      "id": "547A",
+      "name": "ムニノバホールディングス",
+      "name_en": "Muninova Holdings",
+      "market": "JP",
+      "role": "leader",
+      "industry": "bank",
+      "category": "カード・決済・ローン",
+      "lang": "ja",
+      "tz": "Asia/Tokyo",
+      "usual_time": "11:30",
+      "ir_url": "https://www.ir-aiful.com/",
+      "sources": [
+        {
+          "url": "https://www.ir-aiful.com/ir/investor/calendar.html",
+          "next_only": true
+        }
+      ],
+      "about": "消費者金融のアイフルが2026年4月につくった持ち株会社。上場しているのは、アイフル（旧コード8515）からこの会社に変わりました。"
+    },
+    {
+      "id": "8593",
+      "name": "三菱HCキャピタル",
+      "name_en": "Mitsubishi HC Capital",
+      "market": "JP",
+      "role": "leader",
+      "industry": "bank",
+      "category": "カード・決済・ローン",
+      "lang": "ja",
+      "tz": "Asia/Tokyo",
+      "ir_url": "https://www.mitsubishi-hc-capital.com/investors/",
+      "sources": [
+        {
+          "url": "https://www.mitsubishi-hc-capital.com/investors/"
+        }
+      ],
+      "manual": true,
+      "manual_reason": "会社のサイトが自動取得を断っているか、予定のページから決算日を機械で読めないため、Yahoo Finance の確定日と、週2回の確認（manual_dates.json）で補う（2026-12-24 確認）",
+      "about": "三菱グループと日立の流れをくむリースの大手。航空機やコンテナも世界で貸し出しています。"
+    },
+    {
+      "id": "8439",
+      "name": "東京センチュリー",
+      "name_en": "Tokyo Century",
+      "market": "JP",
+      "role": "leader",
+      "industry": "bank",
+      "category": "カード・決済・ローン",
+      "lang": "ja",
+      "tz": "Asia/Tokyo",
+      "ir_url": "https://www.tokyocentury.co.jp/jp/ir/",
+      "sources": [
+        {
+          "url": "https://www.tokyocentury.co.jp/jp/ir/"
+        }
+      ],
+      "manual": true,
+      "manual_reason": "会社のサイトが自動取得を断っているか、予定のページから決算日を機械で読めないため、Yahoo Finance の確定日と、週2回の確認（manual_dates.json）で補う（2026-12-24 確認）",
+      "about": "伊藤忠商事やNTTと関係の深いリースの大手。航空機と、北米での車やIT機器のリースに強い会社です。"
+    },
+    {
+      "id": "8424",
+      "name": "芙蓉総合リース",
+      "name_en": "Fuyo General Lease",
+      "market": "JP",
+      "role": "leader",
+      "industry": "bank",
+      "category": "カード・決済・ローン",
+      "lang": "ja",
+      "tz": "Asia/Tokyo",
+      "usual_time": "14:00",
+      "ir_url": "https://www.fgl.co.jp/ir/",
+      "sources": [
+        {
+          "url": "https://www.fgl.co.jp/ir/"
+        }
+      ],
+      "manual": true,
+      "manual_reason": "会社のサイトが自動取得を断っているか、予定のページから決算日を機械で読めないため、Yahoo Finance の確定日と、週2回の確認（manual_dates.json）で補う（2026-12-24 確認）",
+      "about": "みずほグループと関係の深いリース会社。不動産や再生可能エネルギーにも力を入れています。"
+    },
+    {
+      "id": "8425",
+      "name": "みずほリース",
+      "name_en": "Mizuho Leasing",
+      "market": "JP",
+      "role": "leader",
+      "industry": "bank",
+      "category": "カード・決済・ローン",
+      "lang": "ja",
+      "tz": "Asia/Tokyo",
+      "ir_url": "https://www.mizuho-ls.co.jp/ja/ir.html",
+      "sources": [
+        {
+          "url": "https://www.mizuho-ls.co.jp/ja/ir/calendar.html",
+          "next_only": true
+        }
+      ],
+      "about": "みずほフィナンシャルグループのリース会社。丸紅とも資本提携しています。"
+    },
+    {
+      "id": "3769",
+      "name": "GMOペイメントゲートウェイ",
+      "name_en": "GMO Payment Gateway",
+      "market": "JP",
+      "role": "leader",
+      "industry": "bank",
+      "category": "カード・決済・ローン",
+      "lang": "ja",
+      "tz": "Asia/Tokyo",
+      "ir_url": "https://www.gmo-pg.com/ir/",
+      "sources": [
+        {
+          "url": "https://www.gmo-pg.com/ir/calendar/",
+          "next_only": true
+        }
+      ],
+      "about": "ネット通販や公共料金の支払いを裏で処理する、決済代行の国内最大手。支払いの件数が増えるほど売上が伸びます。"
+    },
+    {
+      "id": "8584",
+      "name": "ジャックス",
+      "name_en": "JACCS",
+      "market": "JP",
+      "role": "leader",
+      "industry": "bank",
+      "category": "カード・決済・ローン",
+      "lang": "ja",
+      "tz": "Asia/Tokyo",
+      "usual_time": "15:00",
+      "ir_url": "https://www.jaccs.co.jp/corporate/ir/",
+      "sources": [
+        {
+          "url": "https://www.jaccs.co.jp/corporate/ir/"
+        }
+      ],
+      "manual": true,
+      "manual_reason": "会社のサイトが自動取得を断っているか、予定のページから決算日を機械で読めないため、Yahoo Finance の確定日と、週2回の確認（manual_dates.json）で補う（2026-12-24 確認）",
+      "about": "三菱UFJグループと関係の深い信販会社。車やバイク、住宅のリフォームなどの分割払いに強く、東南アジアにも進出しています。"
+    },
+    {
+      "id": "8585",
+      "name": "オリエントコーポレーション",
+      "name_en": "Orient Corporation",
+      "market": "JP",
+      "role": "leader",
+      "industry": "bank",
+      "category": "カード・決済・ローン",
+      "lang": "ja",
+      "tz": "Asia/Tokyo",
+      "ir_url": "https://www.orico.co.jp/company/ir/",
+      "sources": [
+        {
+          "url": "https://www.orico.co.jp/company/ir/calendar/",
+          "next_only": true
+        }
+      ],
+      "about": "みずほグループの信販会社「オリコ」。車のローンと、銀行のローンの保証が柱です。"
+    },
+    {
+      "id": "7199",
+      "name": "プレミアグループ",
+      "name_en": "Premium Group",
+      "market": "JP",
+      "role": "leader",
+      "industry": "bank",
+      "category": "カード・決済・ローン",
+      "lang": "ja",
+      "tz": "Asia/Tokyo",
+      "ir_url": "https://ir.premium-group.co.jp/ja/",
+      "sources": [
+        {
+          "url": "https://ir.premium-group.co.jp/ja/calendar.html",
+          "next_only": true
+        }
+      ],
+      "about": "中古車のローンと、故障したときの修理の保証を手がける会社です。"
+    },
+    {
+      "id": "7164",
+      "name": "全国保証",
+      "name_en": "Zenkoku Hosho",
+      "market": "JP",
+      "role": "leader",
+      "industry": "bank",
+      "category": "カード・決済・ローン",
+      "lang": "ja",
+      "tz": "Asia/Tokyo",
+      "ir_url": "https://www.zenkoku.co.jp/ir/",
+      "sources": [
+        {
+          "url": "https://www.zenkoku.co.jp/ir/"
+        }
+      ],
+      "manual": true,
+      "manual_reason": "会社のサイトが自動取得を断っているか、予定のページから決算日を機械で読めないため、Yahoo Finance の確定日と、週2回の確認（manual_dates.json）で補う（2026-12-24 確認）",
+      "about": "住宅ローンの保証の国内最大手。銀行に代わって返せなくなったときの負担を引き受け、保証料を受け取ります。"
+    },
+    {
+      "id": "JPM",
+      "name": "JPモルガン・チェース",
+      "name_en": "JPMorgan Chase",
+      "market": "US",
+      "role": "leader",
+      "industry": "bank",
+      "category": "大手銀行",
+      "lang": "en",
+      "tz": "America/New_York",
+      "usual_time": "06:45",
+      "ir_url": "https://www.jpmorganchase.com/ir",
+      "sources": [
+        {
+          "url": "https://www.jpmorganchase.com/ir"
+        }
+      ],
+      "manual": true,
+      "manual_reason": "会社のサイトが自動取得を断っているか、予定のページから決算日を機械で読めないため、Yahoo Finance の確定日と、週2回の確認（manual_dates.json）で補う（2026-12-24 確認）",
+      "about": "米国最大の銀行。毎回の決算シーズンの最初に発表し、景気と個人の返済の様子を知る手がかりになります。"
+    },
+    {
+      "id": "BAC",
+      "name": "バンク・オブ・アメリカ",
+      "name_en": "Bank of America",
+      "market": "US",
+      "role": "leader",
+      "industry": "bank",
+      "category": "大手銀行",
+      "lang": "en",
+      "tz": "America/New_York",
+      "usual_time": "06:45",
+      "ir_url": "https://investor.bankofamerica.com/",
+      "sources": [
+        {
+          "url": "https://investor.bankofamerica.com/"
+        }
+      ],
+      "manual": true,
+      "manual_reason": "会社のサイトが自動取得を断っているか、予定のページから決算日を機械で読めないため、Yahoo Finance の確定日と、週2回の確認（manual_dates.json）で補う（2026-12-24 確認）",
+      "about": "米国2位の銀行。個人の預金が多く、金利の動きが利益に出やすい会社です。"
+    },
+    {
+      "id": "WFC",
+      "name": "ウェルズ・ファーゴ",
+      "name_en": "Wells Fargo",
+      "market": "US",
+      "role": "leader",
+      "industry": "bank",
+      "category": "大手銀行",
+      "lang": "en",
+      "tz": "America/New_York",
+      "usual_time": "07:00",
+      "ir_url": "https://www.wellsfargo.com/about/investor-relations/",
+      "sources": [
+        {
+          "url": "https://www.wellsfargo.com/about/investor-relations/"
+        }
+      ],
+      "manual": true,
+      "manual_reason": "会社のサイトが自動取得を断っているか、予定のページから決算日を機械で読めないため、Yahoo Finance の確定日と、週2回の確認（manual_dates.json）で補う（2026-12-24 確認）",
+      "about": "米国の大手4行の一つ。住宅ローンなど、国内の個人と企業への貸し出しが中心です。"
+    },
+    {
+      "id": "C",
+      "name": "シティグループ",
+      "name_en": "Citigroup",
+      "market": "US",
+      "role": "leader",
+      "industry": "bank",
+      "category": "大手銀行",
+      "lang": "en",
+      "tz": "America/New_York",
+      "usual_time": "08:00",
+      "ir_url": "https://www.citigroup.com/global/investors",
+      "sources": [
+        {
+          "url": "https://www.citigroup.com/global/investors"
+        }
+      ],
+      "manual": true,
+      "manual_reason": "会社のサイトが自動取得を断っているか、予定のページから決算日を機械で読めないため、Yahoo Finance の確定日と、週2回の確認（manual_dates.json）で補う（2026-12-24 確認）",
+      "about": "世界中で企業のお金の決済を担う米銀大手。フレイザー最高経営責任者のもとで事業の組み替えを進めてきました。"
+    },
+    {
+      "id": "GS",
+      "name": "ゴールドマン・サックス",
+      "name_en": "Goldman Sachs",
+      "market": "US",
+      "role": "leader",
+      "industry": "bank",
+      "category": "大手銀行",
+      "lang": "en",
+      "tz": "America/New_York",
+      "usual_time": "07:30",
+      "ir_url": "https://www.goldmansachs.com/investor-relations/",
+      "sources": [
+        {
+          "url": "https://www.goldmansachs.com/investor-relations/"
+        }
+      ],
+      "manual": true,
+      "manual_reason": "会社のサイトが自動取得を断っているか、予定のページから決算日を機械で読めないため、Yahoo Finance の確定日と、週2回の確認（manual_dates.json）で補う（2026-12-24 確認）",
+      "about": "企業の買収の助言や株の引き受け、売買に強い投資銀行。大型の上場や買収が増えると利益が伸びます。"
+    },
+    {
+      "id": "MS",
+      "name": "モルガン・スタンレー",
+      "name_en": "Morgan Stanley",
+      "market": "US",
+      "role": "leader",
+      "industry": "bank",
+      "category": "大手銀行",
+      "lang": "en",
+      "tz": "America/New_York",
+      "usual_time": "07:30",
+      "ir_url": "https://www.morganstanley.com/about-us-ir",
+      "sources": [
+        {
+          "url": "https://www.morganstanley.com/about-us-ir"
+        }
+      ],
+      "manual": true,
+      "manual_reason": "会社のサイトが自動取得を断っているか、予定のページから決算日を機械で読めないため、Yahoo Finance の確定日と、週2回の確認（manual_dates.json）で補う（2026-12-24 確認）",
+      "about": "投資銀行と、富裕層の資産運用の2本柱の会社。三菱UFJフィナンシャル・グループが大株主です。"
+    },
+    {
+      "id": "USB",
+      "name": "USバンコープ",
+      "name_en": "U.S. Bancorp",
+      "market": "US",
+      "role": "leader",
+      "industry": "bank",
+      "category": "大手銀行",
+      "lang": "en",
+      "tz": "America/New_York",
+      "usual_time": "06:45",
+      "ir_url": "https://ir.usbank.com/",
+      "sources": [
+        {
+          "url": "https://ir.usbank.com/"
+        }
+      ],
+      "manual": true,
+      "manual_reason": "会社のサイトが自動取得を断っているか、予定のページから決算日を機械で読めないため、Yahoo Finance の確定日と、週2回の確認（manual_dates.json）で補う（2026-12-24 確認）",
+      "about": "米国の大手地方銀行の一つ。カードの決済の事業も持ちます。"
+    },
+    {
+      "id": "PNC",
+      "name": "PNCファイナンシャル",
+      "name_en": "PNC Financial Services",
+      "market": "US",
+      "role": "leader",
+      "industry": "bank",
+      "category": "大手銀行",
+      "lang": "en",
+      "tz": "America/New_York",
+      "usual_time": "06:30",
+      "ir_url": "https://investor.pnc.com/",
+      "sources": [
+        {
+          "url": "https://investor.pnc.com/"
+        }
+      ],
+      "manual": true,
+      "manual_reason": "会社のサイトが自動取得を断っているか、予定のページから決算日を機械で読めないため、Yahoo Finance の確定日と、週2回の確認（manual_dates.json）で補う（2026-12-24 確認）",
+      "about": "ピッツバーグに本社を置く米国の大手地方銀行。2026年にファーストバンクを買収し、西部へ広げています。"
+    },
+    {
+      "id": "TFC",
+      "name": "トゥルイスト・ファイナンシャル",
+      "name_en": "Truist Financial",
+      "market": "US",
+      "role": "leader",
+      "industry": "bank",
+      "category": "大手銀行",
+      "lang": "en",
+      "tz": "America/New_York",
+      "usual_time": "06:00",
+      "ir_url": "https://ir.truist.com/",
+      "sources": [
+        {
+          "url": "https://ir.truist.com/"
+        }
+      ],
+      "manual": true,
+      "manual_reason": "会社のサイトが自動取得を断っているか、予定のページから決算日を機械で読めないため、Yahoo Finance の確定日と、週2回の確認（manual_dates.json）で補う（2026-12-24 確認）",
+      "about": "米国南東部に強い大手地方銀行です。"
+    },
+    {
+      "id": "FITB",
+      "name": "フィフス・サード・バンコープ",
+      "name_en": "Fifth Third Bancorp",
+      "market": "US",
+      "role": "leader",
+      "industry": "bank",
+      "category": "大手銀行",
+      "lang": "en",
+      "tz": "America/New_York",
+      "usual_time": "06:30",
+      "ir_url": "https://ir.53.com/",
+      "sources": [
+        {
+          "url": "https://ir.53.com/"
+        }
+      ],
+      "manual": true,
+      "manual_reason": "会社のサイトが自動取得を断っているか、予定のページから決算日を機械で読めないため、Yahoo Finance の確定日と、週2回の確認（manual_dates.json）で補う（2026-12-24 確認）",
+      "about": "オハイオ州の地方銀行。2026年2月にコメリカを買収し、テキサス州などへ営業の地域を広げました。"
+    },
+    {
+      "id": "SCHW",
+      "name": "チャールズ・シュワブ",
+      "name_en": "Charles Schwab",
+      "market": "US",
+      "role": "leader",
+      "industry": "bank",
+      "category": "証券・資産運用",
+      "lang": "en",
+      "tz": "America/New_York",
+      "usual_time": "08:30",
+      "ir_url": "https://www.aboutschwab.com/investor-relations",
+      "sources": [
+        {
+          "url": "https://www.aboutschwab.com/investor-relations"
+        }
+      ],
+      "manual": true,
+      "manual_reason": "会社のサイトが自動取得を断っているか、予定のページから決算日を機械で読めないため、Yahoo Finance の確定日と、週2回の確認（manual_dates.json）で補う（2026-12-24 確認）",
+      "about": "個人の投資家に使われる米国のネット証券の最大手。預かったお金の利息が収入の柱です。"
+    },
+    {
+      "id": "BLK",
+      "name": "ブラックロック",
+      "name_en": "BlackRock",
+      "market": "US",
+      "role": "leader",
+      "industry": "bank",
+      "category": "証券・資産運用",
+      "lang": "en",
+      "tz": "America/New_York",
+      "usual_time": "06:00",
+      "ir_url": "https://ir.blackrock.com/",
+      "sources": [
+        {
+          "url": "https://ir.blackrock.com/"
+        }
+      ],
+      "manual": true,
+      "manual_reason": "会社のサイトが自動取得を断っているか、予定のページから決算日を機械で読めないため、Yahoo Finance の確定日と、週2回の確認（manual_dates.json）で補う（2026-12-24 確認）",
+      "about": "世界最大の資産運用会社。「iシェアーズ」のETFで知られ、市場に入ってくるお金の量が決算で分かります。"
+    },
+    {
+      "id": "BX",
+      "name": "ブラックストーン",
+      "name_en": "Blackstone",
+      "market": "US",
+      "role": "leader",
+      "industry": "bank",
+      "category": "証券・資産運用",
+      "lang": "en",
+      "tz": "America/New_York",
+      "usual_time": "07:00",
+      "ir_url": "https://ir.blackstone.com/",
+      "sources": [
+        {
+          "url": "https://ir.blackstone.com/"
+        }
+      ],
+      "manual": true,
+      "manual_reason": "会社のサイトが自動取得を断っているか、予定のページから決算日を機械で読めないため、Yahoo Finance の確定日と、週2回の確認（manual_dates.json）で補う（2026-12-24 確認）",
+      "about": "不動産や未公開の企業に投資する世界最大級の投資会社。データセンターへの投資も大きい会社です。"
+    },
+    {
+      "id": "KKR",
+      "name": "KKR",
+      "name_en": "KKR",
+      "market": "US",
+      "role": "leader",
+      "industry": "bank",
+      "category": "証券・資産運用",
+      "lang": "en",
+      "tz": "America/New_York",
+      "usual_time": "07:00",
+      "ir_url": "https://ir.kkr.com/",
+      "sources": [
+        {
+          "url": "https://ir.kkr.com/"
+        }
+      ],
+      "manual": true,
+      "manual_reason": "会社のサイトが自動取得を断っているか、予定のページから決算日を機械で読めないため、Yahoo Finance の確定日と、週2回の確認（manual_dates.json）で補う（2026-12-24 確認）",
+      "about": "企業を買って育てる投資会社の大手。日本企業の買収にも積極的です。"
+    },
+    {
+      "id": "HOOD",
+      "name": "ロビンフッド・マーケッツ",
+      "name_en": "Robinhood Markets",
+      "market": "US",
+      "role": "leader",
+      "industry": "bank",
+      "category": "証券・資産運用",
+      "lang": "en",
+      "tz": "America/New_York",
+      "usual_time": "16:05",
+      "ir_url": "https://investors.robinhood.com/",
+      "sources": [
+        {
+          "url": "https://investors.robinhood.com/"
+        }
+      ],
+      "manual": true,
+      "manual_reason": "会社のサイトが自動取得を断っているか、予定のページから決算日を機械で読めないため、Yahoo Finance の確定日と、週2回の確認（manual_dates.json）で補う（2026-12-24 確認）",
+      "about": "若い個人の投資家に人気のスマホ証券。株、オプション、暗号資産の売買の盛り上がりが業績に直結します。"
+    },
+    {
+      "id": "COIN",
+      "name": "コインベース・グローバル",
+      "name_en": "Coinbase Global",
+      "market": "US",
+      "role": "leader",
+      "industry": "bank",
+      "category": "証券・資産運用",
+      "lang": "en",
+      "tz": "America/New_York",
+      "usual_time": "16:05",
+      "ir_url": "https://investor.coinbase.com/",
+      "sources": [
+        {
+          "url": "https://investor.coinbase.com/"
+        }
+      ],
+      "manual": true,
+      "manual_reason": "会社のサイトが自動取得を断っているか、予定のページから決算日を機械で読めないため、Yahoo Finance の確定日と、週2回の確認（manual_dates.json）で補う（2026-12-24 確認）",
+      "about": "米国最大の暗号資産の取引所。ビットコインの値段と売買の量で業績が大きく変わります。"
+    },
+    {
+      "id": "IBKR",
+      "name": "インタラクティブ・ブローカーズ",
+      "name_en": "Interactive Brokers",
+      "market": "US",
+      "role": "leader",
+      "industry": "bank",
+      "category": "証券・資産運用",
+      "lang": "en",
+      "tz": "America/New_York",
+      "usual_time": "16:05",
+      "ir_url": "https://investors.interactivebrokers.com/",
+      "sources": [
+        {
+          "url": "https://investors.interactivebrokers.com/"
+        }
+      ],
+      "manual": true,
+      "manual_reason": "会社のサイトが自動取得を断っているか、予定のページから決算日を機械で読めないため、Yahoo Finance の確定日と、週2回の確認（manual_dates.json）で補う（2026-12-24 確認）",
+      "about": "世界中の市場を1つの口座で取引できるネット証券。取引の多い個人と、小さな運用会社に使われています。"
+    },
+    {
+      "id": "CME",
+      "name": "CMEグループ",
+      "name_en": "CME Group",
+      "market": "US",
+      "role": "leader",
+      "industry": "bank",
+      "category": "証券・資産運用",
+      "lang": "en",
+      "tz": "America/New_York",
+      "usual_time": "07:00",
+      "ir_url": "https://investor.cmegroup.com/",
+      "sources": [
+        {
+          "url": "https://investor.cmegroup.com/"
+        }
+      ],
+      "manual": true,
+      "manual_reason": "会社のサイトが自動取得を断っているか、予定のページから決算日を機械で読めないため、Yahoo Finance の確定日と、週2回の確認（manual_dates.json）で補う（2026-12-24 確認）",
+      "about": "金利や株価指数、原油などの先物の世界最大の取引所。相場が荒れるほど、取引の手数料が増えます。"
+    },
+    {
+      "id": "ICE",
+      "name": "インターコンチネンタル取引所",
+      "name_en": "Intercontinental Exchange",
+      "market": "US",
+      "role": "leader",
+      "industry": "bank",
+      "category": "証券・資産運用",
+      "lang": "en",
+      "tz": "America/New_York",
+      "usual_time": "07:30",
+      "ir_url": "https://ir.theice.com/",
+      "sources": [
+        {
+          "url": "https://ir.theice.com/"
+        }
+      ],
+      "manual": true,
+      "manual_reason": "会社のサイトが自動取得を断っているか、予定のページから決算日を機械で読めないため、Yahoo Finance の確定日と、週2回の確認（manual_dates.json）で補う（2026-12-24 確認）",
+      "about": "ニューヨーク証券取引所の親会社。原油の先物と、住宅ローンの手続きのシステムも手がけます。"
+    },
+    {
+      "id": "NDAQ",
+      "name": "ナスダック",
+      "name_en": "Nasdaq",
+      "market": "US",
+      "role": "leader",
+      "industry": "bank",
+      "category": "証券・資産運用",
+      "lang": "en",
+      "tz": "America/New_York",
+      "usual_time": "07:00",
+      "ir_url": "https://ir.nasdaq.com/",
+      "sources": [
+        {
+          "url": "https://ir.nasdaq.com/"
+        }
+      ],
+      "manual": true,
+      "manual_reason": "会社のサイトが自動取得を断っているか、予定のページから決算日を機械で読めないため、Yahoo Finance の確定日と、週2回の確認（manual_dates.json）で補う（2026-12-24 確認）",
+      "about": "ナスダック市場を運営する会社。金融機関向けの不正対策のソフトが、第2の柱です。"
+    },
+    {
+      "id": "SPGI",
+      "name": "S&Pグローバル",
+      "name_en": "S&P Global",
+      "market": "US",
+      "role": "leader",
+      "industry": "bank",
+      "category": "証券・資産運用",
+      "lang": "en",
+      "tz": "America/New_York",
+      "usual_time": "07:15",
+      "ir_url": "https://investor.spglobal.com/",
+      "sources": [
+        {
+          "url": "https://investor.spglobal.com/"
+        }
+      ],
+      "manual": true,
+      "manual_reason": "会社のサイトが自動取得を断っているか、予定のページから決算日を機械で読めないため、Yahoo Finance の確定日と、週2回の確認（manual_dates.json）で補う（2026-12-24 確認）",
+      "about": "社債などの格付けと、S&P500の指数を手がける会社。企業の借り入れが増えると格付けの収入が伸びます。"
+    },
+    {
+      "id": "V",
+      "name": "ビザ",
+      "name_en": "Visa",
+      "market": "US",
+      "role": "leader",
+      "industry": "bank",
+      "category": "カード・決済・ローン",
+      "lang": "en",
+      "tz": "America/New_York",
+      "usual_time": "16:05",
+      "ir_url": "https://investor.visa.com/",
+      "sources": [
+        {
+          "url": "https://investor.visa.com/"
+        }
+      ],
+      "manual": true,
+      "manual_reason": "会社のサイトが自動取得を断っているか、予定のページから決算日を機械で読めないため、Yahoo Finance の確定日と、週2回の確認（manual_dates.json）で補う（2026-12-24 確認）",
+      "about": "世界最大のカード決済網の会社。お金は貸さず、支払いの量に応じて手数料を受け取ります。世界の消費の強さが分かる決算です。"
+    },
+    {
+      "id": "MA",
+      "name": "マスターカード",
+      "name_en": "Mastercard",
+      "market": "US",
+      "role": "leader",
+      "industry": "bank",
+      "category": "カード・決済・ローン",
+      "lang": "en",
+      "tz": "America/New_York",
+      "usual_time": "08:00",
+      "ir_url": "https://investor.mastercard.com/",
+      "sources": [
+        {
+          "url": "https://investor.mastercard.com/"
+        }
+      ],
+      "manual": true,
+      "manual_reason": "会社のサイトが自動取得を断っているか、予定のページから決算日を機械で読めないため、Yahoo Finance の確定日と、週2回の確認（manual_dates.json）で補う（2026-12-24 確認）",
+      "about": "ビザに次ぐカード決済網の会社。海外旅行など、国をまたぐ支払いが増えると利益が伸びます。"
+    },
+    {
+      "id": "AXP",
+      "name": "アメリカン・エキスプレス",
+      "name_en": "American Express",
+      "market": "US",
+      "role": "leader",
+      "industry": "bank",
+      "category": "カード・決済・ローン",
+      "lang": "en",
+      "tz": "America/New_York",
+      "usual_time": "07:00",
+      "ir_url": "https://ir.americanexpress.com/",
+      "sources": [
+        {
+          "url": "https://ir.americanexpress.com/"
+        }
+      ],
+      "manual": true,
+      "manual_reason": "会社のサイトが自動取得を断っているか、予定のページから決算日を機械で読めないため、Yahoo Finance の確定日と、週2回の確認（manual_dates.json）で補う（2026-12-24 確認）",
+      "about": "富裕層に強いカード会社。自社でカードを出してお金も貸すので、お金に余裕のある人の消費の様子が分かります。"
+    },
+    {
+      "id": "COF",
+      "name": "キャピタル・ワン",
+      "name_en": "Capital One",
+      "market": "US",
+      "role": "leader",
+      "industry": "bank",
+      "category": "カード・決済・ローン",
+      "lang": "en",
+      "tz": "America/New_York",
+      "usual_time": "16:05",
+      "ir_url": "https://investor.capitalone.com/",
+      "sources": [
+        {
+          "url": "https://investor.capitalone.com/"
+        }
+      ],
+      "manual": true,
+      "manual_reason": "会社のサイトが自動取得を断っているか、予定のページから決算日を機械で読めないため、Yahoo Finance の確定日と、週2回の確認（manual_dates.json）で補う（2026-12-24 確認）",
+      "about": "米国のカード大手。2025年にディスカバーを買収し、自前の決済網を手に入れました。返済の遅れの割合が注目されます。"
+    },
+    {
+      "id": "PYPL",
+      "name": "ペイパル",
+      "name_en": "PayPal",
+      "market": "US",
+      "role": "leader",
+      "industry": "bank",
+      "category": "カード・決済・ローン",
+      "lang": "en",
+      "tz": "America/New_York",
+      "usual_time": "07:00",
+      "ir_url": "https://investor.pypl.com/",
+      "sources": [
+        {
+          "url": "https://investor.pypl.com/"
+        }
+      ],
+      "manual": true,
+      "manual_reason": "会社のサイトが自動取得を断っているか、予定のページから決算日を機械で読めないため、Yahoo Finance の確定日と、週2回の確認（manual_dates.json）で補う（2026-12-24 確認）",
+      "about": "ネット決済の草分け。個人どうしの送金アプリ「ベンモ」も運営しています。"
+    },
+    {
+      "id": "XYZ",
+      "name": "ブロック",
+      "name_en": "Block",
+      "market": "US",
+      "role": "leader",
+      "industry": "bank",
+      "category": "カード・決済・ローン",
+      "lang": "en",
+      "tz": "America/New_York",
+      "usual_time": "16:05",
+      "ir_url": "https://investors.block.xyz/",
+      "sources": [
+        {
+          "url": "https://investors.block.xyz/"
+        }
+      ],
+      "manual": true,
+      "manual_reason": "会社のサイトが自動取得を断っているか、予定のページから決算日を機械で読めないため、Yahoo Finance の確定日と、週2回の確認（manual_dates.json）で補う（2026-12-24 確認）",
+      "about": "お店のカード端末「スクエア」と、送金アプリ「キャッシュアップ」の会社。旧社名はスクエアです。"
+    },
+    {
+      "id": "AFRM",
+      "name": "アファーム",
+      "name_en": "Affirm",
+      "market": "US",
+      "role": "leader",
+      "industry": "bank",
+      "category": "カード・決済・ローン",
+      "lang": "en",
+      "tz": "America/New_York",
+      "usual_time": "16:05",
+      "ir_url": "https://investors.affirm.com/",
+      "sources": [
+        {
+          "url": "https://investors.affirm.com/"
+        }
+      ],
+      "manual": true,
+      "manual_reason": "会社のサイトが自動取得を断っているか、予定のページから決算日を機械で読めないため、Yahoo Finance の確定日と、週2回の確認（manual_dates.json）で補う（2026-12-24 確認）",
+      "about": "買い物の後払い・分割払いの米国の大手。アマゾンなどのネット通販で使えます。"
+    },
+    {
+      "id": "SOFI",
+      "name": "ソーファイ・テクノロジーズ",
+      "name_en": "SoFi Technologies",
+      "market": "US",
+      "role": "leader",
+      "industry": "bank",
+      "category": "カード・決済・ローン",
+      "lang": "en",
+      "tz": "America/New_York",
+      "usual_time": "07:00",
+      "ir_url": "https://investors.sofi.com/",
+      "sources": [
+        {
+          "url": "https://investors.sofi.com/"
+        }
+      ],
+      "manual": true,
+      "manual_reason": "会社のサイトが自動取得を断っているか、予定のページから決算日を機械で読めないため、Yahoo Finance の確定日と、週2回の確認（manual_dates.json）で補う（2026-12-24 確認）",
+      "about": "スマホで預金、ローン、投資をまとめて使える米国のネット銀行。会員の伸びが注目されます。"
+    },
+    {
+      "id": "CRCL",
+      "name": "サークル・インターネット・グループ",
+      "name_en": "Circle Internet Group",
+      "market": "US",
+      "role": "leader",
+      "industry": "bank",
+      "category": "カード・決済・ローン",
+      "lang": "en",
+      "tz": "America/New_York",
+      "usual_time": "07:00",
+      "ir_url": "https://investor.circle.com/",
+      "sources": [
+        {
+          "url": "https://investor.circle.com/"
+        }
+      ],
+      "manual": true,
+      "manual_reason": "会社のサイトが自動取得を断っているか、予定のページから決算日を機械で読めないため、Yahoo Finance の確定日と、週2回の確認（manual_dates.json）で補う（2026-12-24 確認）",
+      "about": "ドルと同じ値段になるよう作られた暗号資産「USDC」を発行する会社。裏付けの米国債の利息が収入の柱です。"
+    },
+    {
+      "id": "PAYP",
+      "name": "PayPay",
+      "name_en": "PayPay",
+      "market": "US",
+      "role": "leader",
+      "industry": "bank",
+      "category": "カード・決済・ローン",
+      "lang": "en",
+      "tz": "America/New_York",
+      "usual_time": "16:05",
+      "ir_url": "https://ir.paypay.ne.jp/jp/",
+      "sources": [
+        {
+          "url": "https://ir.paypay.ne.jp/jp/"
+        }
+      ],
+      "manual": true,
+      "manual_reason": "会社のサイトが自動取得を断っているか、予定のページから決算日を機械で読めないため、Yahoo Finance の確定日と、週2回の確認（manual_dates.json）で補う（2026-12-24 確認）",
+      "about": "日本最大のスマホ決済の会社。2026年3月に米国のナスダック市場に上場しました。銀行、カード、証券も手がけます。"
+    },
+    {
+      "id": "BRK-B",
+      "name": "バークシャー・ハサウェイ",
+      "name_en": "Berkshire Hathaway",
+      "market": "US",
+      "role": "leader",
+      "industry": "bank",
+      "category": "保険",
+      "lang": "en",
+      "tz": "America/New_York",
+      "usual_time": "08:00",
+      "ir_url": "https://www.berkshirehathaway.com/",
+      "sources": [
+        {
+          "url": "https://www.berkshirehathaway.com/"
+        }
+      ],
+      "manual": true,
+      "manual_reason": "会社のサイトが自動取得を断っているか、予定のページから決算日を機械で読めないため、Yahoo Finance の確定日と、週2回の確認（manual_dates.json）で補う（2026-12-24 確認）",
+      "about": "ウォーレン・バフェット氏が育てた会社。保険を中心に鉄道や電力も持ち、日本の5大商社の大株主です。決算は土曜日に出ることが多い会社です。"
+    },
+    {
+      "id": "PGR",
+      "name": "プログレッシブ",
+      "name_en": "Progressive",
+      "market": "US",
+      "role": "leader",
+      "industry": "bank",
+      "category": "保険",
+      "lang": "en",
+      "tz": "America/New_York",
+      "usual_time": "08:00",
+      "ir_url": "https://investors.progressive.com/",
+      "sources": [
+        {
+          "url": "https://investors.progressive.com/"
+        }
+      ],
+      "manual": true,
+      "manual_reason": "会社のサイトが自動取得を断っているか、予定のページから決算日を機械で読めないため、Yahoo Finance の確定日と、週2回の確認（manual_dates.json）で補う（2026-12-24 確認）",
+      "about": "米国の自動車保険の大手。毎月、契約数と利益を発表する珍しい会社です。"
+    },
+    {
+      "id": "CB",
+      "name": "チャブ",
+      "name_en": "Chubb",
+      "market": "US",
+      "role": "leader",
+      "industry": "bank",
+      "category": "保険",
+      "lang": "en",
+      "tz": "America/New_York",
+      "usual_time": "16:05",
+      "ir_url": "https://investors.chubb.com/",
+      "sources": [
+        {
+          "url": "https://investors.chubb.com/"
+        }
+      ],
+      "manual": true,
+      "manual_reason": "会社のサイトが自動取得を断っているか、予定のページから決算日を機械で読めないため、Yahoo Finance の確定日と、週2回の確認（manual_dates.json）で補う（2026-12-24 確認）",
+      "about": "世界で事業を広げる損害保険の大手。バークシャー・ハサウェイが株を持っています。"
+    },
+    {
+      "id": "TRV",
+      "name": "トラベラーズ",
+      "name_en": "Travelers",
+      "market": "US",
+      "role": "leader",
+      "industry": "bank",
+      "category": "保険",
+      "lang": "en",
+      "tz": "America/New_York",
+      "usual_time": "06:55",
+      "ir_url": "https://investor.travelers.com/",
+      "sources": [
+        {
+          "url": "https://investor.travelers.com/"
+        }
+      ],
+      "manual": true,
+      "manual_reason": "会社のサイトが自動取得を断っているか、予定のページから決算日を機械で読めないため、Yahoo Finance の確定日と、週2回の確認（manual_dates.json）で補う（2026-12-24 確認）",
+      "about": "米国の損害保険の大手。保険会社の中で発表が早く、業界の決算を占う会社として見られます。"
+    },
+    {
+      "id": "ALL",
+      "name": "オールステート",
+      "name_en": "Allstate",
+      "market": "US",
+      "role": "leader",
+      "industry": "bank",
+      "category": "保険",
+      "lang": "en",
+      "tz": "America/New_York",
+      "usual_time": "16:15",
+      "ir_url": "https://www.allstateinvestors.com/",
+      "sources": [
+        {
+          "url": "https://www.allstateinvestors.com/"
+        }
+      ],
+      "manual": true,
+      "manual_reason": "会社のサイトが自動取得を断っているか、予定のページから決算日を機械で読めないため、Yahoo Finance の確定日と、週2回の確認（manual_dates.json）で補う（2026-12-24 確認）",
+      "about": "米国の自動車保険と住宅保険の大手。毎月、自然災害の損失を発表します。"
+    },
+    {
+      "id": "AIG",
+      "name": "アメリカン・インターナショナル・グループ",
+      "name_en": "American International Group",
+      "market": "US",
+      "role": "leader",
+      "industry": "bank",
+      "category": "保険",
+      "lang": "en",
+      "tz": "America/New_York",
+      "usual_time": "16:15",
+      "ir_url": "https://investors.aig.com/",
+      "sources": [
+        {
+          "url": "https://investors.aig.com/"
+        }
+      ],
+      "manual": true,
+      "manual_reason": "会社のサイトが自動取得を断っているか、予定のページから決算日を機械で読めないため、Yahoo Finance の確定日と、週2回の確認（manual_dates.json）で補う（2026-12-24 確認）",
+      "about": "企業向けの保険に強い米国の損害保険の大手。2008年の金融危機で国に救われ、その後立て直しました。"
+    },
+    {
+      "id": "MET",
+      "name": "メットライフ",
+      "name_en": "MetLife",
+      "market": "US",
+      "role": "leader",
+      "industry": "bank",
+      "category": "保険",
+      "lang": "en",
+      "tz": "America/New_York",
+      "usual_time": "16:15",
+      "ir_url": "https://investor.metlife.com/",
+      "sources": [
+        {
+          "url": "https://investor.metlife.com/"
+        }
+      ],
+      "manual": true,
+      "manual_reason": "会社のサイトが自動取得を断っているか、予定のページから決算日を機械で読めないため、Yahoo Finance の確定日と、週2回の確認（manual_dates.json）で補う（2026-12-24 確認）",
+      "about": "米国の生命保険の大手。日本でも大きな事業を持ちます。"
+    },
+    {
+      "id": "PRU",
+      "name": "プルデンシャル・ファイナンシャル",
+      "name_en": "Prudential Financial",
+      "market": "US",
+      "role": "leader",
+      "industry": "bank",
+      "category": "保険",
+      "lang": "en",
+      "tz": "America/New_York",
+      "usual_time": "16:15",
+      "ir_url": "https://investor.prudential.com/",
+      "sources": [
+        {
+          "url": "https://investor.prudential.com/"
+        }
+      ],
+      "manual": true,
+      "manual_reason": "会社のサイトが自動取得を断っているか、予定のページから決算日を機械で読めないため、Yahoo Finance の確定日と、週2回の確認（manual_dates.json）で補う（2026-12-24 確認）",
+      "about": "米国の生命保険の大手。日本のプルデンシャル生命とジブラルタ生命の親会社です。"
+    },
+    {
+      "id": "AFL",
+      "name": "アフラック",
+      "name_en": "Aflac",
+      "market": "US",
+      "role": "leader",
+      "industry": "bank",
+      "category": "保険",
+      "lang": "en",
+      "tz": "America/New_York",
+      "usual_time": "16:05",
+      "ir_url": "https://investors.aflac.com/",
+      "sources": [
+        {
+          "url": "https://investors.aflac.com/"
+        }
+      ],
+      "manual": true,
+      "manual_reason": "会社のサイトが自動取得を断っているか、予定のページから決算日を機械で読めないため、Yahoo Finance の確定日と、週2回の確認（manual_dates.json）で補う（2026-12-24 確認）",
+      "about": "がん保険で知られる米国の会社。利益の多くを日本で稼ぐので、円とドルの動きも業績に響きます。"
+    },
+    {
+      "id": "HSBC",
+      "name": "HSBCホールディングス",
+      "name_en": "HSBC Holdings",
+      "market": "INTL",
+      "role": "leader",
+      "industry": "bank",
+      "category": "大手銀行",
+      "lang": "en",
+      "tz": "Asia/Hong_Kong",
+      "usual_time": "12:00",
+      "ir_url": "https://www.hsbc.com/investors",
+      "sources": [
+        {
+          "url": "https://www.hsbc.com/investors"
+        }
+      ],
+      "manual": true,
+      "manual_reason": "会社のサイトが自動取得を断っているか、予定のページから決算日を機械で読めないため、Yahoo Finance の確定日と、週2回の確認（manual_dates.json）で補う（2026-12-24 確認）",
+      "about": "ロンドンに本社を置き、香港とアジアで大きく稼ぐ欧州最大級の銀行。アジアの富裕層向けの事業が伸びています。"
+    },
+    {
+      "id": "UBS",
+      "name": "UBSグループ",
+      "name_en": "UBS Group",
+      "market": "INTL",
+      "role": "leader",
+      "industry": "bank",
+      "category": "証券・資産運用",
+      "lang": "en",
+      "tz": "Europe/Zurich",
+      "usual_time": "06:45",
+      "ir_url": "https://www.ubs.com/global/en/investor-relations.html",
+      "sources": [
+        {
+          "url": "https://www.ubs.com/global/en/investor-relations.html"
+        }
+      ],
+      "manual": true,
+      "manual_reason": "会社のサイトが自動取得を断っているか、予定のページから決算日を機械で読めないため、Yahoo Finance の確定日と、週2回の確認（manual_dates.json）で補う（2026-12-24 確認）",
+      "about": "スイスの金融大手で、富裕層の資産運用では世界最大級。2023年にクレディ・スイスを救済して買収しました。"
+    },
+    {
+      "id": "BCS",
+      "name": "バークレイズ",
+      "name_en": "Barclays",
+      "market": "INTL",
+      "role": "leader",
+      "industry": "bank",
+      "category": "大手銀行",
+      "lang": "en",
+      "tz": "Europe/London",
+      "usual_time": "07:00",
+      "ir_url": "https://home.barclays/investor-relations/",
+      "sources": [
+        {
+          "url": "https://home.barclays/investor-relations/"
+        }
+      ],
+      "manual": true,
+      "manual_reason": "会社のサイトが自動取得を断っているか、予定のページから決算日を機械で読めないため、Yahoo Finance の確定日と、週2回の確認（manual_dates.json）で補う（2026-12-24 確認）",
+      "about": "英国の大手銀行。国内の銀行とカードに加え、米国でも投資銀行を手がけます。"
+    },
+    {
+      "id": "DB",
+      "name": "ドイツ銀行",
+      "name_en": "Deutsche Bank",
+      "market": "INTL",
+      "role": "leader",
+      "industry": "bank",
+      "category": "大手銀行",
+      "lang": "en",
+      "tz": "Europe/Berlin",
+      "usual_time": "07:00",
+      "ir_url": "https://investor-relations.db.com/",
+      "sources": [
+        {
+          "url": "https://investor-relations.db.com/"
+        }
+      ],
+      "manual": true,
+      "manual_reason": "会社のサイトが自動取得を断っているか、予定のページから決算日を機械で読めないため、Yahoo Finance の確定日と、週2回の確認（manual_dates.json）で補う（2026-12-24 確認）",
+      "about": "ドイツ最大の銀行。債券や為替の売買に強く、欧州の金利の動きが利益に響きます。"
+    },
+    {
+      "id": "SAN",
+      "name": "サンタンデール銀行",
+      "name_en": "Banco Santander",
+      "market": "INTL",
+      "role": "leader",
+      "industry": "bank",
+      "category": "大手銀行",
+      "lang": "en",
+      "tz": "Europe/Madrid",
+      "usual_time": "07:00",
+      "ir_url": "https://www.santander.com/en/shareholders-and-investors",
+      "sources": [
+        {
+          "url": "https://www.santander.com/en/shareholders-and-investors"
+        }
+      ],
+      "manual": true,
+      "manual_reason": "会社のサイトが自動取得を断っているか、予定のページから決算日を機械で読めないため、Yahoo Finance の確定日と、週2回の確認（manual_dates.json）で補う（2026-12-24 確認）",
+      "about": "スペインの大手銀行。中南米でも稼ぎ、2026年8月に米ウェブスターを買収して米国の事業を広げました。"
+    },
+    {
+      "id": "BNP.PA",
+      "name": "BNPパリバ",
+      "name_en": "BNP Paribas",
+      "market": "INTL",
+      "role": "leader",
+      "industry": "bank",
+      "category": "大手銀行",
+      "lang": "en",
+      "tz": "Europe/Paris",
+      "usual_time": "07:00",
+      "ir_url": "https://invest.bnpparibas/en/",
+      "sources": [
+        {
+          "url": "https://invest.bnpparibas/en/"
+        }
+      ],
+      "manual": true,
+      "manual_reason": "会社のサイトが自動取得を断っているか、予定のページから決算日を機械で読めないため、Yahoo Finance の確定日と、週2回の確認（manual_dates.json）で補う（2026-12-24 確認）",
+      "about": "フランス最大の銀行。ユーロ圏でも最大級の規模です。"
+    },
+    {
+      "id": "ING",
+      "name": "INGグループ",
+      "name_en": "ING Group",
+      "market": "INTL",
+      "role": "leader",
+      "industry": "bank",
+      "category": "大手銀行",
+      "lang": "en",
+      "tz": "Europe/Amsterdam",
+      "usual_time": "07:00",
+      "ir_url": "https://www.ing.com/Investors.htm",
+      "sources": [
+        {
+          "url": "https://www.ing.com/Investors.htm"
+        }
+      ],
+      "manual": true,
+      "manual_reason": "会社のサイトが自動取得を断っているか、予定のページから決算日を機械で読めないため、Yahoo Finance の確定日と、週2回の確認（manual_dates.json）で補う（2026-12-24 確認）",
+      "about": "オランダの大手銀行。欧州の各国でネット銀行を広げています。"
+    },
+    {
+      "id": "RY",
+      "name": "カナダロイヤル銀行",
+      "name_en": "Royal Bank of Canada",
+      "market": "INTL",
+      "role": "leader",
+      "industry": "bank",
+      "category": "大手銀行",
+      "lang": "en",
+      "tz": "America/Toronto",
+      "usual_time": "06:00",
+      "ir_url": "https://www.rbc.com/investor-relations/",
+      "sources": [
+        {
+          "url": "https://www.rbc.com/investor-relations/"
+        }
+      ],
+      "manual": true,
+      "manual_reason": "会社のサイトが自動取得を断っているか、予定のページから決算日を機械で読めないため、Yahoo Finance の確定日と、週2回の確認（manual_dates.json）で補う（2026-12-24 確認）",
+      "about": "カナダ最大の銀行。10月決算なので、ほかの大手と違う2月・5月・8月・12月ごろに発表します。"
+    },
+    {
+      "id": "TD",
+      "name": "トロント・ドミニオン銀行",
+      "name_en": "Toronto-Dominion Bank",
+      "market": "INTL",
+      "role": "leader",
+      "industry": "bank",
+      "category": "大手銀行",
+      "lang": "en",
+      "tz": "America/Toronto",
+      "usual_time": "06:30",
+      "ir_url": "https://www.td.com/ca/en/about-td/for-investors/investor-relations",
+      "sources": [
+        {
+          "url": "https://www.td.com/ca/en/about-td/for-investors/investor-relations"
+        }
+      ],
+      "manual": true,
+      "manual_reason": "会社のサイトが自動取得を断っているか、予定のページから決算日を機械で読めないため、Yahoo Finance の確定日と、週2回の確認（manual_dates.json）で補う（2026-12-24 確認）",
+      "about": "カナダ2位の銀行。米国の東海岸にも多くの店を持ちます。"
+    },
+    {
+      "id": "1398.HK",
+      "name": "中国工商銀行",
+      "name_en": "ICBC",
+      "market": "INTL",
+      "role": "leader",
+      "industry": "bank",
+      "category": "大手銀行",
+      "lang": "en",
+      "tz": "Asia/Hong_Kong",
+      "usual_time": "17:00",
+      "ir_url": "https://www.icbc-ltd.com/en/",
+      "sources": [
+        {
+          "url": "https://www.icbc-ltd.com/en/"
+        }
+      ],
+      "manual": true,
+      "manual_reason": "会社のサイトが自動取得を断っているか、予定のページから決算日を機械で読めないため、Yahoo Finance の確定日と、週2回の確認（manual_dates.json）で補う（2026-12-24 確認）",
+      "about": "総資産で世界最大の銀行。中国の不動産と景気の様子が、貸し倒れの数字に出ます。"
+    },
+    {
+      "id": "D05.SI",
+      "name": "DBSグループ",
+      "name_en": "DBS Group",
+      "market": "INTL",
+      "role": "leader",
+      "industry": "bank",
+      "category": "大手銀行",
+      "lang": "en",
+      "tz": "Asia/Singapore",
+      "usual_time": "07:00",
+      "ir_url": "https://www.dbs.com/investors/",
+      "sources": [
+        {
+          "url": "https://www.dbs.com/investors/"
+        }
+      ],
+      "manual": true,
+      "manual_reason": "会社のサイトが自動取得を断っているか、予定のページから決算日を機械で読めないため、Yahoo Finance の確定日と、週2回の確認（manual_dates.json）で補う（2026-12-24 確認）",
+      "about": "シンガポールに本社を置く、東南アジア最大の銀行。富裕層の資産運用が伸びています。"
+    },
+    {
+      "id": "HDB",
+      "name": "HDFC銀行",
+      "name_en": "HDFC Bank",
+      "market": "INTL",
+      "role": "leader",
+      "industry": "bank",
+      "category": "大手銀行",
+      "lang": "en",
+      "tz": "Asia/Kolkata",
+      "usual_time": "15:30",
+      "ir_url": "https://www.hdfcbank.com/personal/about-us/investor-relations",
+      "sources": [
+        {
+          "url": "https://www.hdfcbank.com/personal/about-us/investor-relations"
+        }
+      ],
+      "manual": true,
+      "manual_reason": "会社のサイトが自動取得を断っているか、予定のページから決算日を機械で読めないため、Yahoo Finance の確定日と、週2回の確認（manual_dates.json）で補う（2026-12-24 確認）",
+      "about": "インド最大の民間の銀行。住宅ローンの会社と合併し、伸びるインドの消費を映します。土曜日の発表が多い会社です。"
+    },
+    {
+      "id": "105560.KS",
+      "name": "KBフィナンシャルグループ",
+      "name_en": "KB Financial Group",
+      "market": "INTL",
+      "role": "leader",
+      "industry": "bank",
+      "category": "大手銀行",
+      "lang": "en",
+      "tz": "Asia/Seoul",
+      "usual_time": "16:00",
+      "ir_url": "https://www.kbfg.com/eng/main.htm",
+      "sources": [
+        {
+          "url": "https://www.kbfg.com/eng/main.htm"
+        }
+      ],
+      "manual": true,
+      "manual_reason": "会社のサイトが自動取得を断っているか、予定のページから決算日を機械で読めないため、Yahoo Finance の確定日と、週2回の確認（manual_dates.json）で補う（2026-12-24 確認）",
+      "about": "韓国最大級の銀行グループ。国民銀行が中心で、株主への還元を増やす動きが注目されています。"
+    },
+    {
+      "id": "NU",
+      "name": "ヌー・ホールディングス",
+      "name_en": "Nu Holdings",
+      "market": "INTL",
+      "role": "leader",
+      "industry": "bank",
+      "category": "地方銀行・ネット銀行",
+      "lang": "en",
+      "tz": "America/New_York",
+      "usual_time": "16:05",
+      "ir_url": "https://international.nubank.com.br/investors/",
+      "sources": [
+        {
+          "url": "https://international.nubank.com.br/investors/"
+        }
+      ],
+      "manual": true,
+      "manual_reason": "会社のサイトが自動取得を断っているか、予定のページから決算日を機械で読めないため、Yahoo Finance の確定日と、週2回の確認（manual_dates.json）で補う（2026-12-24 確認）",
+      "about": "ブラジル発の世界最大級のネット銀行「ヌーバンク」。メキシコやコロンビアにも広げています。"
+    },
+    {
+      "id": "0388.HK",
+      "name": "香港取引所",
+      "name_en": "Hong Kong Exchanges and Clearing",
+      "market": "INTL",
+      "role": "leader",
+      "industry": "bank",
+      "category": "証券・資産運用",
+      "lang": "en",
+      "tz": "Asia/Hong_Kong",
+      "usual_time": "12:00",
+      "ir_url": "https://www.hkexgroup.com/Investor-Relations",
+      "sources": [
+        {
+          "url": "https://www.hkexgroup.com/Investor-Relations"
+        }
+      ],
+      "manual": true,
+      "manual_reason": "会社のサイトが自動取得を断っているか、予定のページから決算日を機械で読めないため、Yahoo Finance の確定日と、週2回の確認（manual_dates.json）で補う（2026-12-24 確認）",
+      "about": "香港の株式市場を運営する会社。中国企業の上場の多さと、売買の活発さが利益を動かします。"
+    },
+    {
+      "id": "ALV.DE",
+      "name": "アリアンツ",
+      "name_en": "Allianz",
+      "market": "INTL",
+      "role": "leader",
+      "industry": "bank",
+      "category": "保険",
+      "lang": "en",
+      "tz": "Europe/Berlin",
+      "usual_time": "07:00",
+      "ir_url": "https://www.allianz.com/en/investor_relations.html",
+      "sources": [
+        {
+          "url": "https://www.allianz.com/en/investor_relations.html"
+        }
+      ],
+      "manual": true,
+      "manual_reason": "会社のサイトが自動取得を断っているか、予定のページから決算日を機械で読めないため、Yahoo Finance の確定日と、週2回の確認（manual_dates.json）で補う（2026-12-24 確認）",
+      "about": "ドイツに本社を置く世界最大級の保険会社。債券の運用で有名なピムコも傘下に持ちます。"
+    },
+    {
+      "id": "CS.PA",
+      "name": "アクサ",
+      "name_en": "AXA",
+      "market": "INTL",
+      "role": "leader",
+      "industry": "bank",
+      "category": "保険",
+      "lang": "en",
+      "tz": "Europe/Paris",
+      "usual_time": "07:00",
+      "ir_url": "https://www.axa.com/en/investor",
+      "sources": [
+        {
+          "url": "https://www.axa.com/en/investor"
+        }
+      ],
+      "manual": true,
+      "manual_reason": "会社のサイトが自動取得を断っているか、予定のページから決算日を機械で読めないため、Yahoo Finance の確定日と、週2回の確認（manual_dates.json）で補う（2026-12-24 確認）",
+      "about": "フランスの保険大手。日本でもアクサ生命とアクサ損保を運営しています。くわしい決算は年2回です。"
+    },
+    {
+      "id": "MUV2.DE",
+      "name": "ミュンヘン再保険",
+      "name_en": "Munich Re",
+      "market": "INTL",
+      "role": "leader",
+      "industry": "bank",
+      "category": "保険",
+      "lang": "en",
+      "tz": "Europe/Berlin",
+      "usual_time": "07:30",
+      "ir_url": "https://www.munichre.com/en/company/investors.html",
+      "sources": [
+        {
+          "url": "https://www.munichre.com/en/company/investors.html"
+        }
+      ],
+      "manual": true,
+      "manual_reason": "会社のサイトが自動取得を断っているか、予定のページから決算日を機械で読めないため、Yahoo Finance の確定日と、週2回の確認（manual_dates.json）で補う（2026-12-24 確認）",
+      "about": "保険会社のための保険「再保険」の世界最大手の一つ。大きな災害が多いと利益が減り、その後の保険料が上がります。"
+    },
+    {
+      "id": "SREN.SW",
+      "name": "スイス・リー",
+      "name_en": "Swiss Re",
+      "market": "INTL",
+      "role": "leader",
+      "industry": "bank",
+      "category": "保険",
+      "lang": "en",
+      "tz": "Europe/Zurich",
+      "usual_time": "06:45",
+      "ir_url": "https://www.swissre.com/investors.html",
+      "sources": [
+        {
+          "url": "https://www.swissre.com/investors.html"
+        }
+      ],
+      "manual": true,
+      "manual_reason": "会社のサイトが自動取得を断っているか、予定のページから決算日を機械で読めないため、Yahoo Finance の確定日と、週2回の確認（manual_dates.json）で補う（2026-12-24 確認）",
+      "about": "スイスの再保険の大手。世界の自然災害の損失の集計を発表することでも知られます。"
     }
   ]
 }

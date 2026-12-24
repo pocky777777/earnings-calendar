@@ -3008,6 +3008,552 @@
    "source_name": "欧州委員会",
    "source": "https://digital-strategy.ec.europa.eu/en/factpages/cyber-resilience-act-implementation",
    "checked": "2026-12-24"
+  },
+  {
+   "id": "bk-fomc2612",
+   "industry": "bank",
+   "companies": [
+    "JPM",
+    "BAC",
+    "WFC",
+    "C",
+    "GS"
+   ],
+   "kind": "central",
+   "title": "米国の中央銀行FRBが0.25%の利上げ",
+   "short": "FRBが利上げ",
+   "note": "米国の利上げが続くと、銀行の貸し出しの伸びが鈍り、返せない人が増える心配も出てきます。",
+   "date": "2026-12-09",
+   "tz": "America/New_York",
+   "result": "政策金利を4.00〜4.25%に引き上げた。翌日、米国の大手銀行の株価指数は8月の高値から一時20%超の下げになった",
+   "source_name": "The Private Banker",
+   "source": "https://leprivatebanker.com/2026/12/12/kbw-bank-index-falls-more-than-20-below-its-august-peak-as-fed-hikes-and-new-capital-rules-fail-to-stem-the-slide/",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "bk-boj2612",
+   "industry": "bank",
+   "companies": [
+    "8306",
+    "8316",
+    "8411",
+    "8308",
+    "5838"
+   ],
+   "kind": "central",
+   "title": "日銀が0.25%の利上げ、政策金利は1.5%に",
+   "short": "日銀が1.5%に利上げ",
+   "note": "短い期間の金利が上がると、銀行は変動金利の貸し出しの利息が増えます。",
+   "date": "2026-12-18",
+   "tz": "Asia/Tokyo",
+   "result": "政策金利を1.25%から1.5%へ。長い期間の金利が下がっていたため、3メガバンクの株は9月より13〜17%安い水準だった",
+   "source_name": "株のたぐブログ",
+   "source": "https://kabu.tagu-blog.com/megabank-stock-fall-boj-rate-hike-1-5-2026-12/",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "bk-boj2701",
+   "industry": "bank",
+   "companies": [
+    "8306",
+    "8316",
+    "8411",
+    "8308",
+    "5838"
+   ],
+   "kind": "central",
+   "title": "日銀の金融政策決定会合（1月）",
+   "short": "日銀会合（1月）",
+   "note": "経済と物価の新しい見通し（展望レポート）も出ます。結果は2日目の昼ごろに出て、15時半から総裁の会見があります。",
+   "date": "2027-01-21",
+   "date_end": "2027-01-22",
+   "tz": "Asia/Tokyo",
+   "source_name": "日本銀行",
+   "source": "https://www.boj.or.jp/en/mopo/mpmsche_minu/index.htm",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "bk-boj2703",
+   "industry": "bank",
+   "companies": [
+    "8306",
+    "8316",
+    "8411",
+    "8308",
+    "5838"
+   ],
+   "kind": "central",
+   "title": "日銀の金融政策決定会合（3月）",
+   "short": "日銀会合（3月）",
+   "note": "春の賃上げの結果が見え始めるころの会合です。結果は2日目の昼ごろに出て、15時半から総裁の会見があります。",
+   "date": "2027-03-17",
+   "date_end": "2027-03-18",
+   "tz": "Asia/Tokyo",
+   "source_name": "日本銀行",
+   "source": "https://www.boj.or.jp/en/mopo/mpmsche_minu/index.htm",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "bk-boj2704",
+   "industry": "bank",
+   "companies": [
+    "8306",
+    "8316",
+    "8411",
+    "8308",
+    "5838"
+   ],
+   "kind": "central",
+   "title": "日銀の金融政策決定会合（4月）",
+   "short": "日銀会合（4月）",
+   "note": "経済と物価の新しい見通し（展望レポート）も出ます。結果は2日目の昼ごろに出て、15時半から総裁の会見があります。",
+   "date": "2027-04-27",
+   "date_end": "2027-04-28",
+   "tz": "Asia/Tokyo",
+   "source_name": "日本銀行",
+   "source": "https://www.boj.or.jp/en/mopo/mpmsche_minu/index.htm",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "bk-boj2706",
+   "industry": "bank",
+   "companies": [
+    "8306",
+    "8316",
+    "8411",
+    "8308",
+    "5838"
+   ],
+   "kind": "central",
+   "title": "日銀の金融政策決定会合（6月）",
+   "short": "日銀会合（6月）",
+   "note": "夏に向けた金利の道すじを占う会合です。結果は2日目の昼ごろに出て、15時半から総裁の会見があります。",
+   "date": "2027-06-10",
+   "date_end": "2027-06-11",
+   "tz": "Asia/Tokyo",
+   "source_name": "日本銀行",
+   "source": "https://www.boj.or.jp/en/mopo/mpmsche_minu/index.htm",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "bk-bojop",
+   "industry": "bank",
+   "companies": [
+    "8306",
+    "8316",
+    "8411",
+    "8308",
+    "5838"
+   ],
+   "kind": "central",
+   "title": "日銀が12月の会合の「主な意見」を公表",
+   "short": "日銀の主な意見",
+   "note": "利上げを決めた会合で、委員がどんな意見を出したかが分かります。次の利上げの時期を占う材料です。",
+   "date": "2026-12-28",
+   "tz": "Asia/Tokyo",
+   "source_name": "日本銀行",
+   "source": "https://www.boj.or.jp/en/mopo/mpmsche_minu/index.htm",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "bk-sakura",
+   "industry": "bank",
+   "companies": [
+    "7186",
+    "5831",
+    "8331",
+    "8354"
+   ],
+   "kind": "stats",
+   "title": "日銀の地域経済報告「さくらレポート」と支店長会議",
+   "short": "さくらレポート",
+   "note": "全国の景気と賃上げの広がりを日銀がまとめます。1月の会合の判断材料になります。",
+   "date": "2027-01-07",
+   "tz": "Asia/Tokyo",
+   "source_name": "日本銀行",
+   "source": "https://www.boj.or.jp/announcements/calendar/",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "bk-fomc2701",
+   "industry": "bank",
+   "companies": [
+    "JPM",
+    "BAC",
+    "WFC",
+    "C",
+    "GS"
+   ],
+   "kind": "central",
+   "title": "米国の金利を決める会合「FOMC」（1月）",
+   "short": "FOMC（1月）",
+   "note": "結果は日本時間で最終日の翌日の未明に出ます。",
+   "date": "2027-01-26",
+   "date_end": "2027-01-27",
+   "tz": "America/New_York",
+   "time": "14:00",
+   "source_name": "米連邦準備制度理事会（FRB）",
+   "source": "https://www.federalreserve.gov/monetarypolicy/fomccalendars.htm",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "bk-fomc2703",
+   "industry": "bank",
+   "companies": [
+    "JPM",
+    "BAC",
+    "WFC",
+    "C",
+    "GS"
+   ],
+   "kind": "central",
+   "title": "米国の金利を決める会合「FOMC」（3月）",
+   "short": "FOMC（3月）",
+   "note": "参加者の金利の見通しも出ます。結果は日本時間で最終日の翌日の未明に出ます。",
+   "date": "2027-03-16",
+   "date_end": "2027-03-17",
+   "tz": "America/New_York",
+   "time": "14:00",
+   "source_name": "米連邦準備制度理事会（FRB）",
+   "source": "https://www.federalreserve.gov/monetarypolicy/fomccalendars.htm",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "bk-fomc2704",
+   "industry": "bank",
+   "companies": [
+    "JPM",
+    "BAC",
+    "WFC",
+    "C",
+    "GS"
+   ],
+   "kind": "central",
+   "title": "米国の金利を決める会合「FOMC」（4月）",
+   "short": "FOMC（4月）",
+   "note": "結果は日本時間で最終日の翌日の未明に出ます。",
+   "date": "2027-04-27",
+   "date_end": "2027-04-28",
+   "tz": "America/New_York",
+   "time": "14:00",
+   "source_name": "米連邦準備制度理事会（FRB）",
+   "source": "https://www.federalreserve.gov/monetarypolicy/fomccalendars.htm",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "bk-fomc2706",
+   "industry": "bank",
+   "companies": [
+    "JPM",
+    "BAC",
+    "WFC",
+    "C",
+    "GS"
+   ],
+   "kind": "central",
+   "title": "米国の金利を決める会合「FOMC」（6月）",
+   "short": "FOMC（6月）",
+   "note": "参加者の金利の見通しも出ます。結果は日本時間で最終日の翌日の未明に出ます。",
+   "date": "2027-06-08",
+   "date_end": "2027-06-09",
+   "tz": "America/New_York",
+   "time": "14:00",
+   "source_name": "米連邦準備制度理事会（FRB）",
+   "source": "https://www.federalreserve.gov/monetarypolicy/fomccalendars.htm",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "bk-job2701",
+   "industry": "bank",
+   "companies": [
+    "JPM",
+    "BAC",
+    "WFC"
+   ],
+   "kind": "stats",
+   "title": "米国の雇用統計（12月分）",
+   "short": "米雇用統計（12月分）",
+   "note": "米国の景気の強さが分かる、市場がいちばん注目する統計の一つです。米国の金利と銀行株が動きやすい日です。",
+   "date": "2027-01-08",
+   "tz": "America/New_York",
+   "time": "08:30",
+   "source_name": "米労働省",
+   "source": "https://www.bls.gov/schedule/news_release/empSit.htm",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "bk-job2702",
+   "industry": "bank",
+   "companies": [
+    "JPM",
+    "BAC",
+    "WFC"
+   ],
+   "kind": "stats",
+   "title": "米国の雇用統計（1月分）",
+   "short": "米雇用統計（1月分）",
+   "note": "米国の景気の強さが分かる、市場がいちばん注目する統計の一つです。米国の金利と銀行株が動きやすい日です。",
+   "date": "2027-02-05",
+   "tz": "America/New_York",
+   "time": "08:30",
+   "source_name": "米労働省",
+   "source": "https://www.bls.gov/schedule/news_release/empSit.htm",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "bk-job2703",
+   "industry": "bank",
+   "companies": [
+    "JPM",
+    "BAC",
+    "WFC"
+   ],
+   "kind": "stats",
+   "title": "米国の雇用統計（2月分）",
+   "short": "米雇用統計（2月分）",
+   "note": "米国の景気の強さが分かる、市場がいちばん注目する統計の一つです。米国の金利と銀行株が動きやすい日です。",
+   "date": "2027-03-05",
+   "tz": "America/New_York",
+   "time": "08:30",
+   "source_name": "米労働省",
+   "source": "https://www.bls.gov/schedule/news_release/empSit.htm",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "bk-job2704",
+   "industry": "bank",
+   "companies": [
+    "JPM",
+    "BAC",
+    "WFC"
+   ],
+   "kind": "stats",
+   "title": "米国の雇用統計（3月分）",
+   "short": "米雇用統計（3月分）",
+   "note": "米国の景気の強さが分かる、市場がいちばん注目する統計の一つです。米国の金利と銀行株が動きやすい日です。",
+   "date": "2027-04-02",
+   "tz": "America/New_York",
+   "time": "08:30",
+   "source_name": "米労働省",
+   "source": "https://www.bls.gov/schedule/news_release/empSit.htm",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "bk-job2705",
+   "industry": "bank",
+   "companies": [
+    "JPM",
+    "BAC",
+    "WFC"
+   ],
+   "kind": "stats",
+   "title": "米国の雇用統計（4月分）",
+   "short": "米雇用統計（4月分）",
+   "note": "米国の景気の強さが分かる、市場がいちばん注目する統計の一つです。米国の金利と銀行株が動きやすい日です。",
+   "date": "2027-05-07",
+   "tz": "America/New_York",
+   "time": "08:30",
+   "source_name": "米労働省",
+   "source": "https://www.bls.gov/schedule/news_release/empSit.htm",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "bk-cpi2701",
+   "industry": "bank",
+   "companies": [
+    "JPM",
+    "BAC",
+    "WFC"
+   ],
+   "kind": "stats",
+   "title": "米国の消費者物価指数（12月分）",
+   "short": "米消費者物価（12月分）",
+   "note": "物価の上がり方が強いと、米国の利上げが続くとの見方が強まります。",
+   "date": "2027-01-13",
+   "tz": "America/New_York",
+   "time": "08:30",
+   "source_name": "米労働省",
+   "source": "https://www.bls.gov/schedule/news_release/cpi.htm",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "bk-cpi2702",
+   "industry": "bank",
+   "companies": [
+    "JPM",
+    "BAC",
+    "WFC"
+   ],
+   "kind": "stats",
+   "title": "米国の消費者物価指数（1月分）",
+   "short": "米消費者物価（1月分）",
+   "note": "物価の上がり方が強いと、米国の利上げが続くとの見方が強まります。",
+   "date": "2027-02-11",
+   "tz": "America/New_York",
+   "time": "08:30",
+   "source_name": "米労働省",
+   "source": "https://www.bls.gov/schedule/news_release/cpi.htm",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "bk-cpi2703",
+   "industry": "bank",
+   "companies": [
+    "JPM",
+    "BAC",
+    "WFC"
+   ],
+   "kind": "stats",
+   "title": "米国の消費者物価指数（2月分）",
+   "short": "米消費者物価（2月分）",
+   "note": "物価の上がり方が強いと、米国の利上げが続くとの見方が強まります。",
+   "date": "2027-03-10",
+   "tz": "America/New_York",
+   "time": "08:30",
+   "source_name": "米労働省",
+   "source": "https://www.bls.gov/schedule/news_release/cpi.htm",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "bk-cpi2704",
+   "industry": "bank",
+   "companies": [
+    "JPM",
+    "BAC",
+    "WFC"
+   ],
+   "kind": "stats",
+   "title": "米国の消費者物価指数（3月分）",
+   "short": "米消費者物価（3月分）",
+   "note": "物価の上がり方が強いと、米国の利上げが続くとの見方が強まります。",
+   "date": "2027-04-13",
+   "tz": "America/New_York",
+   "time": "08:30",
+   "source_name": "米労働省",
+   "source": "https://www.bls.gov/schedule/news_release/cpi.htm",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "bk-gunma",
+   "industry": "bank",
+   "companies": [
+    "8334",
+    "7327"
+   ],
+   "kind": "merger",
+   "title": "群馬銀行の株が上場廃止になる見込み（第四北越FGとの統合のため）",
+   "short": "群馬銀行が上場廃止へ",
+   "note": "群馬銀行の株1株に、第四北越フィナンシャルグループの株1.125株が割り当てられます。",
+   "date": "2027-03-30",
+   "tz": "Asia/Tokyo",
+   "source_name": "日本M&Aセンター",
+   "source": "https://www.nihon-ma.co.jp/news/20260326_8334-45/",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "bk-gunniigata",
+   "industry": "bank",
+   "companies": [
+    "8334",
+    "7327"
+   ],
+   "kind": "merger",
+   "title": "群馬銀行と第四北越FGが統合し「群馬新潟フィナンシャルグループ」に",
+   "short": "群馬・新潟の銀行が統合",
+   "note": "県をまたぐ大型の地方銀行のグループができます。",
+   "date": "2027-04-01",
+   "tz": "Asia/Tokyo",
+   "source_name": "新潟日報",
+   "source": "https://www.niigata-nippo.co.jp/articles/-/803522",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "bk-chiba",
+   "industry": "bank",
+   "companies": [
+    "8331"
+   ],
+   "kind": "merger",
+   "title": "千葉銀行と千葉興業銀行が「ちばフィナンシャルグループ」をつくる予定",
+   "short": "千葉の2行が統合",
+   "note": "新しい持ち株会社の下に2つの銀行が並びます。千葉銀行の株は、新しい会社の株に置き換わります。",
+   "date": "2027-04-01",
+   "tz": "Asia/Tokyo",
+   "source_name": "日本M&Aセンター",
+   "source": "https://www.nihon-ma.co.jp/news/20260325_8331-32/",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "bk-msad",
+   "industry": "bank",
+   "companies": [
+    "8725"
+   ],
+   "kind": "merger",
+   "title": "三井住友海上とあいおいニッセイ同和損保が合併する予定",
+   "short": "損保2社が合併",
+   "note": "MS&ADの中核の2社が1つになり、国内で最大級の損害保険会社ができます。",
+   "date": "2027-04-01",
+   "tz": "Asia/Tokyo",
+   "source_name": "The社史",
+   "source": "https://the-shashi.com/tse/8725/decisions/ms-aioi-merger-2025/",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "bk-crypto",
+   "industry": "bank",
+   "companies": [
+    "8473",
+    "8698",
+    "7177",
+    "COIN"
+   ],
+   "kind": "policy",
+   "title": "暗号資産を株と同じ法律で規制する、改正金融商品取引法の施行の期限",
+   "short": "暗号資産の新しい規制",
+   "note": "2026年7月23日に公布され、1年以内に始まります。インサイダー取引の禁止などが加わります。始まる日は政令で決まります。",
+   "approx": "2027年7月23日まで",
+   "from": "2027-01-04",
+   "to": "2027-07-23",
+   "source_name": "Pacific Meta",
+   "source": "https://pacific-meta.co.jp/magazine/business/150862/",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "bk-capital",
+   "industry": "bank",
+   "companies": [
+    "JPM",
+    "BAC",
+    "WFC",
+    "C",
+    "GS"
+   ],
+   "kind": "policy",
+   "title": "米国、大手銀行が積んでおく資本の新しいルールが始まる",
+   "short": "米国の銀行の資本ルール",
+   "note": "2026年12月に決まりました。FRBの見積もりでは、最大手が求められる資本は約4%減ります。貸し出しや自社株買いの余裕が増えます。",
+   "date": "2028-01-01",
+   "tz": "America/New_York",
+   "source_name": "The Private Banker",
+   "source": "https://leprivatebanker.com/2026/12/12/kbw-bank-index-falls-more-than-20-below-its-august-peak-as-fed-hikes-and-new-capital-rules-fail-to-stem-the-slide/",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "bk-chibadel",
+   "industry": "bank",
+   "companies": [
+    "8331"
+   ],
+   "kind": "merger",
+   "title": "千葉銀行の株が上場廃止になる予定（持ち株会社に変わるため）",
+   "short": "千葉銀行が上場廃止へ",
+   "note": "千葉銀行の株1株が、4月1日に上場する「ちばフィナンシャルグループ」の株1株に置き換わります。",
+   "date": "2027-03-30",
+   "tz": "Asia/Tokyo",
+   "source_name": "日本M&Aセンター",
+   "source": "https://www.nihon-ma.co.jp/news/20260325_8331-32/",
+   "checked": "2026-12-24"
   }
  ]
 }

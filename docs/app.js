@@ -54,7 +54,13 @@
     { step: "③ 中身を守る", cats: ["データ・メールを守る"], grow: 1 },
     { step: "④ 見張る・まとめて引き受ける", cats: ["監視・診断・運用", "大手IT・警備"], grow: 2 },
   ];
-  const STAGES = { car: CAR_STAGES, robot: ROBOT_STAGES, bio: BIO_STAGES, ent: ENT_STAGES, space: SPACE_STAGES, energy: ENERGY_STAGES, cyber: CYBER_STAGES }[INDUSTRY] || [
+  const BANK_STAGES = [
+    { step: "① 集めて貸す", cats: ["大手銀行", "地方銀行・ネット銀行"], grow: 2 },
+    { step: "② 支払う・借りる", cats: ["カード・決済・ローン"], grow: 1 },
+    { step: "③ ふやす", cats: ["証券・資産運用"], grow: 1 },
+    { step: "④ 備える", cats: ["保険"], grow: 1 },
+  ];
+  const STAGES = { car: CAR_STAGES, robot: ROBOT_STAGES, bio: BIO_STAGES, ent: ENT_STAGES, space: SPACE_STAGES, energy: ENERGY_STAGES, cyber: CYBER_STAGES, bank: BANK_STAGES }[INDUSTRY] || [
     { step: "① 買う", cats: ["AIの買い手"], grow: 1 },
     { step: "② つなぐ・動かす", cats: ["AIサーバー・ネットワーク", "光・電線", "電力・冷却"], grow: 3 },
     { step: "③ 頭脳と記憶", cats: ["AI半導体", "メモリ・素材"], grow: 2 },
@@ -62,6 +68,31 @@
   ];
   const SVG_HEAD = '<svg width="56" height="56" viewBox="0 0 64 64" fill="none" stroke="#12306e" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">';
   const CAT_INFO = {
+    "大手銀行": {
+      short: "大手銀行", sub: "",
+      desc: "国の金利の影響をいちばん受けやすい、規模の大きな銀行グループ。金利が上がると貸し出しの利息が増えます。",
+      icon: '<path d="M6 24L32 9l26 15z" fill="#eaf0ff"/><path d="M12 24v24M24 24v24M40 24v24M52 24v24M6 54h52M10 48h44"/><circle cx="32" cy="18" r="3.5" fill="#e8711a" stroke="none"/>',
+    },
+    "地方銀行・ネット銀行": {
+      short: "地銀・ネット銀行", sub: "",
+      desc: "地域の会社や家庭にお金を貸す銀行と、店舗を持たないネットの銀行。県をまたぐ統合が続いています。",
+      icon: '<rect x="14" y="26" width="36" height="28" fill="#eaf0ff"/><path d="M10 26l4-12h36l4 12zM6 54h52"/><rect x="27" y="38" width="10" height="16" fill="#e8711a" stroke="none"/><path d="M19 34h4M41 34h4"/>',
+    },
+    "保険": {
+      short: "保険", sub: "損害保険と生命保険",
+      desc: "事故や災害に備える損害保険と、生命保険の会社。集めた保険料の運用と、大きな災害の支払いで利益が動きます。",
+      icon: '<path d="M8 34a24 24 0 0 1 48 0q-6-6-12 0-6-6-12 0-6-6-12 0-6-6-12 0z" fill="#eaf0ff"/><path d="M32 10V6M32 34v16a5 5 0 0 0 10 0"/><circle cx="42" cy="50" r="3.5" fill="#e8711a" stroke="none"/>',
+    },
+    "証券・資産運用": {
+      short: "証券・運用", sub: "取引所も",
+      desc: "株の売買の仲介や会社の上場の手伝い、お金の運用を行う会社と取引所。株の売買が増えると手数料が増えます。",
+      icon: '<rect x="8" y="10" width="48" height="36" rx="3" fill="#eaf0ff"/><path d="M15 38l10-10 8 6 15-16M40 18h8v8M22 56h20"/><circle cx="33" cy="34" r="3.5" fill="#e8711a" stroke="none"/>',
+    },
+    "カード・決済・ローン": {
+      short: "カード・ローン", sub: "リースも",
+      desc: "買い物の支払い、分割払い、ローン、リースの会社。使われた金額と、返せない人の割合が業績を左右します。",
+      icon: '<rect x="6" y="15" width="52" height="35" rx="4" fill="#eaf0ff"/><path d="M6 25h52M14 41h12"/><rect x="42" y="36" width="9" height="7" rx="1" fill="#e8711a" stroke="none"/>',
+    },
     "端末・ネットワークを守る": {
       short: "端末・ネットワーク", sub: "",
       desc: "パソコンやサーバー、会社の通信を攻撃から守る会社。大きな事件や国の警告が出ると、まとめて動きやすい分野です。",
@@ -478,6 +509,7 @@
   const MARKETS = [["all", "すべて"], ["JP", "日本株"], ["US", "米国株"], ["INTL", "海外株"]];
   // 決算以外の予定の呼び方（業種ごと。scraper/milestones.py の WORDS と合わせる）
   const MS_WORDS = {
+    bank: { only: "金利・統計だけ", badge: "金利・統計", legend: "日銀とFRBの会合、米国の統計、銀行の統合など、決算以外の予定", group: "日銀・統計・統合など", month: "日銀・統計などの予定", count: "日銀・統計など" },
     cyber: { only: "法律・催しだけ", badge: "法律・催し", legend: "サイバー防衛の法律や制度、大きな展示会など、決算以外の予定", group: "法律・制度・催しなど", month: "法律・催しなどの予定", count: "法律・催しなど" },
     energy: { only: "原発・制度だけ", badge: "原発・制度", legend: "原発の再稼働や審査、電力の入札、産油国の会合など、決算以外の予定", group: "原発・規制・産油国の会合など", month: "原発・制度などの予定", count: "原発・制度など" },
     space: { only: "打ち上げ・国会だけ", badge: "打ち上げ・国会", legend: "ロケットの打ち上げや、国会・予算・政策など、決算以外の予定", group: "打ち上げ・国会など", month: "打ち上げ・国会などの予定", count: "打ち上げ・国会など" },

@@ -1,0 +1,136 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//hitokuchi-kessan//earnings-calendar//JA
+CALSCALE:GREGORIAN
+X-WR-CALNAME:バンク・オブ・アメリカの決算予定
+X-WR-TIMEZONE:Asia/Tokyo
+REFRESH-INTERVAL;VALUE=DURATION:PT12H
+BEGIN:VEVENT
+UID:BAC-2027-01-15@hitokuchi-kessan
+DTSTAMP:20261224T031952Z
+DTSTART;VALUE=DATE:20270115
+DTEND;VALUE=DATE:20270116
+SUMMARY:バンク・オブ・アメリカ（BAC）決算 20:45
+URL:https://hitokuchi-kessan.com/c/BAC.html
+END:VEVENT
+BEGIN:VEVENT
+UID:bk-fomc2612@hitokuchi-kessan
+DTSTAMP:20261224T031952Z
+DTSTART;VALUE=DATE:20261210
+DTEND;VALUE=DATE:20261211
+SUMMARY:金融政策の会合：バンク・オブ・アメリカ FRBが利上げ［終了］
+URL:https://hitokuchi-kessan.com/bank-pipeline.html#bk-fomc2612
+END:VEVENT
+BEGIN:VEVENT
+UID:bk-job2701@hitokuchi-kessan
+DTSTAMP:20261224T031952Z
+DTSTART;VALUE=DATE:20270108
+DTEND;VALUE=DATE:20270109
+SUMMARY:経済の統計：バンク・オブ・アメリカ 米雇用統計（12月分）
+URL:https://hitokuchi-kessan.com/bank-pipeline.html#bk-job2701
+END:VEVENT
+BEGIN:VEVENT
+UID:bk-cpi2701@hitokuchi-kessan
+DTSTAMP:20261224T031952Z
+DTSTART;VALUE=DATE:20270113
+DTEND;VALUE=DATE:20270114
+SUMMARY:経済の統計：バンク・オブ・アメリカ 米消費者物価（12月分）
+URL:https://hitokuchi-kessan.com/bank-pipeline.html#bk-cpi2701
+END:VEVENT
+BEGIN:VEVENT
+UID:bk-fomc2701@hitokuchi-kessan
+DTSTAMP:20261224T031952Z
+DTSTART;VALUE=DATE:20270127
+DTEND;VALUE=DATE:20270129
+SUMMARY:金融政策の会合：バンク・オブ・アメリカ FOMC（1月）
+URL:https://hitokuchi-kessan.com/bank-pipeline.html#bk-fomc2701
+END:VEVENT
+BEGIN:VEVENT
+UID:bk-job2702@hitokuchi-kessan
+DTSTAMP:20261224T031952Z
+DTSTART;VALUE=DATE:20270205
+DTEND;VALUE=DATE:20270206
+SUMMARY:経済の統計：バンク・オブ・アメリカ 米雇用統計（1月分）
+URL:https://hitokuchi-kessan.com/bank-pipeline.html#bk-job2702
+END:VEVENT
+BEGIN:VEVENT
+UID:bk-cpi2702@hitokuchi-kessan
+DTSTAMP:20261224T031952Z
+DTSTART;VALUE=DATE:20270211
+DTEND;VALUE=DATE:20270212
+SUMMARY:経済の統計：バンク・オブ・アメリカ 米消費者物価（1月分）
+URL:https://hitokuchi-kessan.com/bank-pipeline.html#bk-cpi2702
+END:VEVENT
+BEGIN:VEVENT
+UID:bk-job2703@hitokuchi-kessan
+DTSTAMP:20261224T031952Z
+DTSTART;VALUE=DATE:20270305
+DTEND;VALUE=DATE:20270306
+SUMMARY:経済の統計：バンク・オブ・アメリカ 米雇用統計（2月分）
+URL:https://hitokuchi-kessan.com/bank-pipeline.html#bk-job2703
+END:VEVENT
+BEGIN:VEVENT
+UID:bk-cpi2703@hitokuchi-kessan
+DTSTAMP:20261224T031952Z
+DTSTART;VALUE=DATE:20270310
+DTEND;VALUE=DATE:20270311
+SUMMARY:経済の統計：バンク・オブ・アメリカ 米消費者物価（2月分）
+URL:https://hitokuchi-kessan.com/bank-pipeline.html#bk-cpi2703
+END:VEVENT
+BEGIN:VEVENT
+UID:bk-fomc2703@hitokuchi-kessan
+DTSTAMP:20261224T031952Z
+DTSTART;VALUE=DATE:20270317
+DTEND;VALUE=DATE:20270319
+SUMMARY:金融政策の会合：バンク・オブ・アメリカ FOMC（3月）
+URL:https://hitokuchi-kessan.com/bank-pipeline.html#bk-fomc2703
+END:VEVENT
+BEGIN:VEVENT
+UID:bk-job2704@hitokuchi-kessan
+DTSTAMP:20261224T031952Z
+DTSTART;VALUE=DATE:20270402
+DTEND;VALUE=DATE:20270403
+SUMMARY:経済の統計：バンク・オブ・アメリカ 米雇用統計（3月分）
+URL:https://hitokuchi-kessan.com/bank-pipeline.html#bk-job2704
+END:VEVENT
+BEGIN:VEVENT
+UID:bk-cpi2704@hitokuchi-kessan
+DTSTAMP:20261224T031952Z
+DTSTART;VALUE=DATE:20270413
+DTEND;VALUE=DATE:20270414
+SUMMARY:経済の統計：バンク・オブ・アメリカ 米消費者物価（3月分）
+URL:https://hitokuchi-kessan.com/bank-pipeline.html#bk-cpi2704
+END:VEVENT
+BEGIN:VEVENT
+UID:bk-fomc2704@hitokuchi-kessan
+DTSTAMP:20261224T031952Z
+DTSTART;VALUE=DATE:20270428
+DTEND;VALUE=DATE:20270430
+SUMMARY:金融政策の会合：バンク・オブ・アメリカ FOMC（4月）
+URL:https://hitokuchi-kessan.com/bank-pipeline.html#bk-fomc2704
+END:VEVENT
+BEGIN:VEVENT
+UID:bk-job2705@hitokuchi-kessan
+DTSTAMP:20261224T031952Z
+DTSTART;VALUE=DATE:20270507
+DTEND;VALUE=DATE:20270508
+SUMMARY:経済の統計：バンク・オブ・アメリカ 米雇用統計（4月分）
+URL:https://hitokuchi-kessan.com/bank-pipeline.html#bk-job2705
+END:VEVENT
+BEGIN:VEVENT
+UID:bk-fomc2706@hitokuchi-kessan
+DTSTAMP:20261224T031952Z
+DTSTART;VALUE=DATE:20270609
+DTEND;VALUE=DATE:20270611
+SUMMARY:金融政策の会合：バンク・オブ・アメリカ FOMC（6月）
+URL:https://hitokuchi-kessan.com/bank-pipeline.html#bk-fomc2706
+END:VEVENT
+BEGIN:VEVENT
+UID:bk-capital@hitokuchi-kessan
+DTSTAMP:20261224T031952Z
+DTSTART;VALUE=DATE:20280102
+DTEND;VALUE=DATE:20280103
+SUMMARY:予算・政策：バンク・オブ・アメリカ 米国の銀行の資本ルール
+URL:https://hitokuchi-kessan.com/bank-pipeline.html#bk-capital
+END:VEVENT
+END:VCALENDAR

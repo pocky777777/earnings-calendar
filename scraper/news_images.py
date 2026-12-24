@@ -155,6 +155,24 @@ INDUSTRY_TABLES = {
         (r"脆弱性|ゼロデイ|vulnerab|zero[- ]day|patch|flaw|malware|マルウェア", "light1 light2 board1 laptop"),
         (r"ランサム|不正アクセス|攻撃|流出|漏|ransom|breach|hack|attack", "light2 light1 cyber_lock2 network cyber_cam2"),
     ]], {}, "light1 cyber_lock1 network cyber_cam1 light2 cyber_vault1 laptop cyber_lock2".split()),
+    "bank": ([(re.compile(p, re.I), v.split()) for p, v in [
+        (r"日銀|日本銀行|Bank of Japan|\bBOJ\b", "bank_yen bank_nihonbashi tokyo1 tokyo2"),
+        (r"FRB|ＦＲＢ|FOMC|ＦＯＭＣ|\bFed\b|Federal Reserve", "capitol dollar bank_manhattan"),
+        (r"英中銀|英国|ロンドン|Bank of England|Barclays|HSBC|\bUK\b", "bank_boe eu"),
+        (r"東証|日経平均|取引所グループ|Nikkei", "bank_tse chart1 tokyo1"),
+        (r"保険|損保|生保|東京海上|insur", "bank_umbrella chart2 coins"),
+        (r"カード|決済|キャッシュレス|ビザ|\bVisa\b|Mastercard|American Express|PayPal|credit card|payment", "bank_card phone"),
+        (r"ビットコイン|暗号資産|ステーブルコイン|crypto|bitcoin|stablecoin", "phone cyber_vault2 coins"),
+        (r"規制|訴訟|制裁|処分|lawsuit|regulat|senat|congress|settle|\bfined?\b", "gavel capitol cyber_vault1"),
+        (r"トランプ|Trump|White House", "whitehouse capitol"),
+        (r"欧州|\bEU\b|Europe|ドイツ|Deutsche|UBS|BNP", "eu bank_boe"),
+        (r"シンガポール|DBS|Singapore", "singapore"),
+        (r"中国|香港|China|Hong Kong", "shanghai chart2"),
+        (r"地銀|地方銀行|統合|合併|merger|\bacqui", "bank_nihonbashi cyber_vault1 coins bank_yen"),
+        (r"JPモルガン|ゴールドマン|モルガン・スタンレー|バンク・オブ|米銀|ウォール街|JP ?Morgan|Goldman|Morgan Stanley|Bank of America|Wells Fargo|Citigroup|Wall Street", "bank_nyse bank_manhattan newyork cyber_vault2 dollar"),
+        (r"株(?!式会社)|決算|ETF|投資家|stocks?\b|shares|investors|earnings", "chart1 chart2 newyork bank_nyse"),
+        (r"円|金利|国債|yen|yields?", "bank_yen coins dollar"),
+    ]], {}, "coins bank_yen cyber_vault1 bank_nihonbashi dollar bank_manhattan tokyo2 cyber_vault2".split()),
 }
 
 

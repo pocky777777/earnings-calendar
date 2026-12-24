@@ -192,6 +192,25 @@ CYBER_TOPICS = [
 # 半導体・AI 以外の業種のニュースのページ。ファイルは、見出しが news_業種.json、今日のポイントが digest_業種.json、
 # 日ごとの記録が data/news_業種/ と 業種-news/ にある（業種の名前は companies.json の industries の id）
 # noise（任意）に当たる見出しは載せない
+# 銀行・保険のニュース。金利・銀行・保険・証券・決済の会社の話を選び、詐欺や強盗の事件、キャンペーンの宣伝は載せない
+BANK_JA = re.compile(r"日銀|日本銀行|利上げ|利下げ|政策金利|長期金利|国債(?:利回り|の利回り)|(?<![A-Za-z])FRB(?![A-Za-z])|ＦＲＢ|FOMC|ＦＯＭＣ|雇用統計|消費者物価|住宅ローン|金融庁|金融政策|"
+                     r"メガバンク|地銀|地方銀行|銀行株|銀行(?:の|が|は|に|と|、|大手|グループ|業界|持ち株)|ネット銀行|信託銀行|損保|生保|生命保険|損害保険|保険(?:会社|大手|株|業界|料率)|証券(?:会社|大手|株|業界)|ネット証券|"
+                     r"三菱(?:UFJ|ＵＦＪ)|三井住友(?:FG|ＦＧ|フィナンシャル|銀行|海上|カード)|みずほ|りそな|ゆうちょ|かんぽ生命|東京海上|第一生命|第一ライフ|日本生命|野村(?:HD|ＨＤ|ホールディングス|証券)|大和証券|SBI(?:HD|ホールディングス|新生|証券)|ＳＢＩ|楽天銀行|楽天証券|オリックス|クレディセゾン|PayPay|"
+                     r"JPモルガン|ゴールドマン|モルガン・スタンレー|バンク・オブ・アメリカ|シティグループ|ウェルズ・ファーゴ|ブラックロック|バークシャー|ドイツ銀行|HSBC|UBS|米?ビザ(?:、|と|が|は)(?=.*(?:決済|カード))|マスターカード|ステーブルコイン|キャッシュレス")
+BANK_EN = re.compile(r"\b(?:Federal Reserve|FOMC|Bank of Japan|BOJ|interest rates?|rate (?:hike|cut)s?|Treasury yields?|jobs report|consumer price index|CPI)\b|\bbank (?:stocks?|shares|earnings|merger|regulat\w+|capital)\b|\b(?:big|regional|megabank|investment|Wall Street) banks?\b|\bbanking (?:sector|industry|giant)\b|\binsurers?\b|\binsurance (?:stocks?|giant|industry|premiums?)\b|"
+                     r"\bJP ?Morgan\b|\bBank of America\b|\bBofA\b|\bWells Fargo\b|\bCitigroup\b|\bGoldman Sachs\b|\bMorgan Stanley\b|\bBlackRock\b|\bBlackstone\b|\bBerkshire Hathaway\b|\bCharles Schwab\b|\bRobinhood\b|\bCoinbase\b|\bVisa Inc\b|\bMastercard\b|\bAmerican Express\b|\bPayPal\b|\bSoFi\b|\bCapital One\b|"
+                     r"\bHSBC\b|\bUBS\b|\bBarclays\b|\bDeutsche Bank\b|\bBNP Paribas\b|\bMUFG\b|\bMizuho\b|\bNomura\b|\bstablecoins?\b", re.I)
+BANK_NOISE = re.compile(r"バファローズ|プロ野球|ドラフト|FA宣言|強盗|特殊詐欺|詐欺(?:容疑|の疑い)|闇バイト|ひったくり|着服|血液銀行|人材バンク|キャンペーン|ポイント(?:還元|アップ|付与)|クーポン|お得|募集|求人|セミナー|占い|宝くじ|目標株価|投資判断|レーティング|"
+                        r"\bprice targets?\b|\b(?:upgrades?|downgrades?|initiates?|raises|cuts|lowers|reiterates)\b.*\b(?:rating|target|to (?:buy|sell|hold|neutral|overweight|underweight|outperform))\b|\bbank robber|\bfood banks?\b|\bblood banks?\b|\bWest Bank\b|\bbest (?:credit cards?|savings|CD rates|mortgage)|\bmortgage rates today\b|\bCD rates\b|\bscholarship|\bstadium\b|\bmarathon\b|class action|law firm|shareholder alert|market size", re.I)
+BANK_TOPICS = [
+    ("金利・中央銀行", re.compile(r"日銀|日本銀行|利上げ|利下げ|金利|利回り|FRB|ＦＲＢ|FOMC|ＦＯＭＣ|雇用統計|消費者物価|\bFed\b|Federal Reserve|FOMC|Bank of Japan|\bBOJ\b|interest rates?|rate (?:hike|cut)|yields?|jobs report|\bCPI\b", re.I)),
+    ("買収・統合", re.compile(r"買収|TOB|ＴＯＢ|統合|合併|出資|提携|上場|\bacqui|\bmerger|takeover|\bbuyout|\bto buy\b|\bIPO\b|\bstake\b", re.I)),
+    ("規制・政策", re.compile(r"金融庁|規制|法案|改正|制裁|処分|行政|資本|課徴金|訴訟|regulat|capital (?:rule|requirement|surcharge)|senat|congress|lawsuit|\bfined?\b|settle|Trump|\bSEC\b|\bCFPB\b", re.I)),
+    ("株価・決算", TOPICS[1][1]),
+    ("カード・決済", re.compile(r"決済|カード|キャッシュレス|ステーブルコイン|PayPay|暗号資産|ビットコイン|payments?|credit cards?|\bVisa\b|Mastercard|PayPal|stablecoin|crypto|bitcoin", re.I)),
+    ("保険", re.compile(r"保険|損保|生保|東京海上|生命|insur", re.I)),
+]
+
 INDUSTRY_NEWS = {
     "car": {
         "ja": CAR_JA, "en": CAR_EN, "topics": CAR_TOPICS, "about": "自動運転と無人タクシー、運転支援",
@@ -220,6 +239,10 @@ INDUSTRY_NEWS = {
     "energy": {
         "ja": ENERGY_JA, "en": ENERGY_EN, "noise": ENERGY_NOISE, "topics": ENERGY_TOPICS, "about": "原発の再稼働、データセンターの電力需要、送電網、再エネ、原油とガス",
         "title": "原発・電力需要・再エネ・原油", "examples": "原子力・核融合、データセンターと電力、石油・ガス",
+    },
+    "bank": {
+        "ja": BANK_JA, "en": BANK_EN, "noise": BANK_NOISE, "topics": BANK_TOPICS, "about": "日銀やFRBの金利の判断、銀行の統合、保険・証券・決済の会社の決算と買収",
+        "title": "金利・銀行の統合・保険と証券の株", "examples": "金利・中央銀行、買収・統合、株価・決算",
     },
 }
 

@@ -172,3 +172,17 @@ def test_analysis_from_other_industry_links_to_its_page():
             "verdict": {"grade": "good", "label": "b", "text": "c"}, "reaction": {"grade": "good", "label": "b", "text": "c"}, "result": "d"}
     html = company_analysis({"id": "7203"}, all_analysis({"items": []}, {"car": {"items": [item]}}))
     assert "../car-analysis.html#x1" in html
+
+
+def test_bank_news_rules():
+    from scraper.news import Rules, load_config
+    r = Rules(load_config(), "bank")
+    pick = lambda t, lang="ja": r.pick(lang, "nikkei.com" if lang == "ja" else "reuters.com", "https://example.com/a", t)
+    got = pick("三菱UFJ、中小企業向けの預金サービスを強化")
+    assert got and "8306" in got["companies"]
+    assert pick("日銀、政策金利を1.5%に引き上げ")["topic"] == "金利・中央銀行"
+    assert pick("JPMorgan to buy stake in UK payments firm", "en")["topic"] == "買収・統合"
+    assert pick("東京海上、米保険会社に出資へ最終調整")["topic"] == "買収・統合"
+    assert pick("オリックス・バファローズ、新外国人投手を獲得") is None
+    assert pick("Volunteers pack holiday meals at the city food bank", "en") is None
+    assert pick("トヨタ自動車、新型SUVを来春に発売すると発表") is None
