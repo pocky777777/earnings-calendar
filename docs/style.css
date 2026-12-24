@@ -187,6 +187,8 @@ button.cal-date:hover .cal-num { text-decoration: underline; }
 .cal-key i.ms { background: var(--violet); }
 .cal-key i.done { background: none; box-shadow: inset 0 0 0 1px #a9b3c8; }
 .key-sp { display: none; }
+/* 業種のトップの見出し（何のカレンダーかを1行で） */
+.topic { margin: 0 0 8px; font-size: 14px; font-weight: 500; color: var(--muted); }
 .scope { margin: 4px 0 0; font-size: 14px; color: var(--muted); }
 #month-milestones { margin-top: 20px; padding-top: 20px; border-top: 1px solid var(--line); }
 #month-milestones h2 { font-size: 20px; }

@@ -44,3 +44,18 @@ def test_famous_companies_exist_and_nightly_push_includes_the_pages():
     ids = {c["id"] for c in json.loads((ROOT / "companies.json").read_text(encoding="utf-8"))["companies"]}
     assert set(kessan.FAMOUS) <= ids
     assert "docs/kessan" in (ROOT / "scripts" / "push_data.sh").read_text(encoding="utf-8")
+
+
+def test_industry_pages_say_the_industry_and_answer_first(tmp_path):
+    from scraper.pages import pipeline_page, week_page
+    this = week_page(DATA, {}, date(2027, 2, 24), "今")
+    assert "<title>今週の半導体・AI株の決算予定（2/22〜2/28）" in this
+    assert "半導体・AI株は、エヌビディアの1社です。" in this
+    none = week_page(DATA, {}, date(2027, 2, 17), "今")
+    assert "ありません。次は2027年2月25日（木）のエヌビディアです。" in none
+    past = {"id": "a", "industry": "space", "kind": "launch", "kind_name": "打ち上げ", "companies": [], "title": "古い打ち上げ",
+            "note": "", "source": "https://example.com", "source_name": "x", "state": "check", "day": "2026-12-23", "until": "2026-12-23",
+            "start": "2026-12-23", "end": "2026-12-23", "date": "2026-12-23", "tz": "Asia/Tokyo"}
+    html = pipeline_page({"companies": []}, [past, {**past, "id": "b", "title": "新しい「H3」", "state": "plan", "day": "2027-01-05",
+                         "until": "2027-01-05", "start": "2027-01-05", "end": "2027-01-05", "date": "2027-01-05"}], date(2026, 12, 24), "今", "space")
+    assert "次の打ち上げは、2027年1月5日（火）の「新しい『H3』」です。" in html   # 過ぎた予定を「次」と書かない

@@ -29,7 +29,7 @@ BRAND = "ひとくち決算カレンダー"
 YOUTUBE = "https://www.youtube.com/@hitokuchi_kessan"
 ANALYSIS = DOCS / "data" / "analysis.json"   # 決算の解説（毎週月曜に更新。scraper/analysis.py が作る）
 MORE = DOCS / "data" / "analysis_more.json"   # 半導体以外の業種の決算の解説 {業種: {updated, items, sources}}。形は analysis.json と同じ
-ASSET_V = "20261224t"   # style.css を変えたら上げる（ブラウザの古いキャッシュを使わせないため。docs/index.html も同じ値に）
+ASSET_V = "20261224z1"   # style.css を変えたら上げる（ブラウザの古いキャッシュを使わせないため。docs/index.html も同じ値に）
 # AdSense のコード。全ページの head に入れる（docs/index.html は手書きで同じもの、docs/ads.txt も同じIDに）。
 # my.html だけは入れない。共有リンク（my.html#c=7203,NVDA）に会社のコードが入り、外部に送らないと決めているため
 ADSENSE = '<script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-8999542425749563" crossorigin="anonymous"></script>'
@@ -595,10 +595,11 @@ def company_plans(c: dict, plans: list[dict], industry: str, guide: dict | None 
 PIPELINE_TEXT = {
     "bio": {
         "first": "review",
-        "title": "新薬の承認申請・審査の期限（PDUFA）・治験結果の予定カレンダー",
+        "ask": True,
+        "title": "新薬の治験結果・承認はいつ？承認申請・審査の期限（PDUFA）の予定カレンダー",
         "desc": "製薬会社とバイオ株の、承認申請・FDAの審査の期限（PDUFA）・承認・治験の結果・学会の予定を日本時間で一覧に。",
         "desc_end": "すべて会社や当局の発表へのリンクつき。",
-        "h1": "新薬の申請・承認・治験の予定",
+        "h1": "新薬の治験結果・承認はいつ？申請・審査の予定",
         "lead": "決算以外で、製薬会社やバイオ株が動きやすい予定をまとめています。日付は日本時間です（{generated} 時点）。会社や当局が発表した日付・時期だけを載せ、発表のないものは載せていません。",
         "terms": [
             ("承認申請", "会社が国に「この薬を売りたい」と申し出ることです。申請が受け付けられると審査が始まります。"),
@@ -610,10 +611,11 @@ PIPELINE_TEXT = {
     },
     "space": {
         "first": "launch",
-        "title": "ロケットの打ち上げと、防衛費・国会の予定カレンダー（H3・スターシップ・予算案）",
+        "ask": True,
+        "title": "ロケットの打ち上げ予定はいつ？H3・スターシップと防衛費・国会の予定カレンダー",
         "desc": "ロケットの打ち上げと、防衛費の予算案・国会・宇宙基本計画・米国の予算の予定を、関わる上場企業と一緒に日本時間で一覧に。",
         "desc_end": "出典の発表へのリンクつき。",
-        "h1": "ロケットの打ち上げと、国会・予算の予定",
+        "h1": "ロケットの打ち上げ予定はいつ？国会・予算の予定も",
         "lead": "宇宙株はロケットの打ち上げの成否で、防衛株は国の予算や国会での議論で、決算のほかにも大きく動きます。その予定を、関わる上場企業と一緒にまとめました。日付は日本時間です（{generated} 時点）。",
         # split: 別のまとまりにして出す予定（見出し, 種類）。month / rough は残りの予定の見出し
         "split": ("国会・予算・展示会の予定", ("policy", "meeting")),
@@ -634,11 +636,12 @@ PIPELINE_TEXT = {
     },
     "ent": {
         "first": "release",
+        "ask": True,
         "split": ("催し・見本市と、裁判・会社の分割の予定", ("event", "deal")),
-        "title": "ゲームの発売日・映画の公開日カレンダー（任天堂・スクエニ・東宝・ディズニー）",
+        "title": "新作ゲームの発売日・映画の公開日はいつ？予定カレンダー（任天堂・スクエニ・東宝・ディズニー）",
         "desc": "株価が動きやすい新作ゲームの発売日、映画の公開日、見本市や裁判の予定を、関わる上場企業と一緒に日本時間で一覧に。",
         "desc_end": "出典の発表へのリンクつき。",
-        "h1": "新作ゲームの発売日・映画の公開日と、関わる会社",
+        "h1": "新作ゲームの発売日・映画の公開日はいつ？関わる会社も",
         "lead": "ゲームや映画の会社は、新作の売れ行きや発売の延期でも株価が動きます。決算の数字に関わる大きな新作と、見本市、裁判などの予定を、関わる上場企業と一緒にまとめました。日付は日本時間です（{generated} 時点）。",
         "terms": [
             ("発売日と決算", "新作の売上は、発売した四半期の決算に入ります。発売が次の期にずれると、会社の見通しも変わることがあります。"),
@@ -650,10 +653,10 @@ PIPELINE_TEXT = {
     },
     "energy": {
         "first": "ruling",
-        "title": "原発の再稼働・電力の入札・OPECプラス会合の予定カレンダー",
+        "title": "原発の再稼働はいつ？電力の入札・OPECプラス会合の予定カレンダー",
         "desc": "原発の再稼働と審査、国の電力入札、米国の規制委員会、産油国の会合など、電力株が動きやすい予定を日本時間で一覧に。",
         "desc_end": "出典へのリンクつき。",
-        "h1": "原発の再稼働・電力の制度・産油国の会合の予定",
+        "h1": "原発の再稼働はいつ？電力の制度・産油国の会合の予定も",
         "lead": "電力・エネルギー株は、決算のほかに原発の再稼働や国の決定、原油の生産量を決める会合でも大きく動きます。その予定を、関わる上場企業と一緒にまとめました。日付は日本時間です（{generated} 時点）。",
         "terms": [
             ("容量市場", "4年後に必要な発電能力を、前もって入札で確保する国のしくみです。値段が高いほど、発電所を持つ会社の収入が増えます。"),
@@ -698,10 +701,10 @@ PIPELINE_TEXT = {
     },
     "bank": {
         "first": "central",
-        "title": "日銀の金融政策決定会合・FOMC・米雇用統計の予定カレンダー（日本時間）",
+        "title": "日銀の金融政策決定会合・FOMC・米雇用統計はいつ？予定カレンダー（日本時間）",
         "desc": "日銀の会合、米国のFOMC、雇用統計と消費者物価指数の発表日、地方銀行の統合の日程など、銀行株と保険株が動きやすい予定を日本時間で一覧に。",
         "desc_end": "出典へのリンクつき。",
-        "h1": "日銀の会合・米国の統計・銀行の統合の予定",
+        "h1": "日銀の会合・FOMC・米国の統計はいつ？銀行の統合の予定も",
         "lead": "銀行や保険の株は、決算のほかに金利の動きで大きく変わります。金利を決める会合と、その手がかりになる統計、会社どうしの統合の予定をまとめました。日付は日本時間です（{generated} 時点）。",
         "terms": [
             ("政策金利", "日銀やFRBが決める、短い期間の金利の目安です。上がると、銀行が貸し出しで受け取る利息が増えます。"),
@@ -715,11 +718,11 @@ PIPELINE_TEXT = {
     },
     "retail": {
         "first": "policy",
-        "title": "食品の消費税1%・小売売上高・百貨店売上などの予定カレンダー",
+        "title": "食品の消費税1%はいつから？小売売上高・百貨店売上などの予定カレンダー",
         "desc": "食料品の消費税が1%になる日、米国の小売売上高、小売の展示会、外食の買収など、小売株・外食株が動きやすい予定を日本時間で一覧に。",
         "desc_end": "出典へのリンクつき。",
-        "h1": "小売・外食の消費税・売上の統計・買収などの予定",
-        "lead": "小売・外食株は、決算のほかに税金の変更や消費の統計、買収でも動きます。その予定を、関わる上場企業と一緒にまとめました。日付は日本時間です（{generated} 時点）。",
+        "h1": "食品の消費税1%はいつから？売上の統計・買収の予定も",
+        "lead": "食品の消費税が1%になるのは2027年4月1日からです。小売・外食株は、決算のほかに税金の変更や消費の統計、買収でも動きます。その予定を、関わる上場企業と一緒にまとめました。日付は日本時間です（{generated} 時点）。",
         "terms": [
             ("食品の消費税1%", "2027年4月1日から2年間、食料品の消費税が8%から1%に下がります。店で食べる外食とお酒は10%のままです。"),
             ("既存店売上高", "開店から1年ほどたった店だけの売上です。新しい店の分を除くので、店の実力が分かります。"),
@@ -769,10 +772,15 @@ def pipeline_page(data: dict, plans: list[dict], today: date, generated: str, in
     road = (f"""
     <section class="panel road-panel"><details class="more wide"><summary>薬が発売されるまでの流れを図で見る</summary><div class="next-body">{guide_art.road()}</div></details></section>"""
             if industry == "bio" else "")
+    dated = sorted((x for x in ahead if x.get("day") and x["until"] >= today.isoformat()), key=lambda x: x["day"])
+    # 見出しで「打ち上げはいつ？」のように聞いている業種（ask）は、その種類の予定で答える
+    main = [x for x in dated if x["kind"] == t["first"]] if t.get("ask") else []
+    soon, what = (main, main[0]["kind_name"]) if main else (dated, "予定")
+    answer = f'\n    <p class="answer">次の{what}は、{esc(ms.when(soon[0]))}の「{esc(soon[0]["title"].replace("「", "『").replace("」", "』"))}」です。</p>' if soon else ""
     jump = f'<p class="small"><a href="#pl-{len(groups) - 1}">{esc(split_name)}へ進む（{len(apart)}件）</a></p>' if apart else ""
     terms = "".join(f"<dt>{a}</dt><dd>{b}</dd>" for a, b in t["terms"])
     body = f"""    <nav class="crumbs small"><a href="./{nav["home"]}">カレンダー</a> › {nav["pipeline"]}</nav>
-    <h1>{t["h1"]}</h1>
+    <h1>{t["h1"]}</h1>{answer}
     <p class="lead">{t["lead"].format(generated=esc(generated))}</p>{jump}{road}
     <div class="company-grid">
       <div class="company-main">{secs}
@@ -877,7 +885,7 @@ def analysis_page(analysis: dict, flashes: list[dict] = (), company_names: dict[
     sources = "・".join(f'<a href="{esc(s["url"])}" target="_blank" rel="noopener">{esc(s["name"])}</a>' for s in analysis["sources"])
     names = "、".join(re.split("（", i["name"])[0] for i in done[:4])
     text = {k: v.format(names=names, updated=updated, brand=nav["brand"]) for k, v in ANALYSIS_TEXT["chip" if industry == "chip" else "other"].items()}
-    label = "" if industry == "chip" else f"{nav['name']}の"
+    label = f"{nav['name']}の"
     title = f"{label}決算の解説｜{names}の決算の中身・株価の反応・日本株への影響｜{BRAND}"
     shared_html = f"""
         <section class="panel"><div class="panel-head"><h2>ほかの業種のページにある解説</h2></div><ul class="peer-list an-toc">{toc(sorted(shared, key=lambda i: i["date"], reverse=True))}</ul></section>""" if shared else ""
@@ -971,13 +979,22 @@ def week_page(data: dict, results: dict, today: date, generated: str, image: str
         <p class="note">{note}</p>
       </section>""")
     this_end = ws + timedelta(days=6)
-    title = f"今週の決算発表スケジュール（{md(ws)}〜{md(this_end)}）｜米国株・日本株 {nav["short"]}｜{BRAND}"
-    names = [comp[e["company"]]["name"] for e in data["events"] if ws <= place(e) <= this_end and e["company"] in comp][:6]
+    names = [comp[e["company"]]["name"] for e in data["events"]
+             if ws <= place(e) <= this_end and e["company"] in comp and not (e.get("approx") and e["status"] != "done")][:6]
+    span = f"{ws.month}/{ws.day}〜{this_end.month}/{this_end.day}"
+    title = f"今週の{nav['name']}株の決算予定（{span}）｜日本株・米国株の決算発表スケジュール｜{BRAND}"
+    if names:
+        answer = f"今週（{span}）に決算を発表する{nav['name']}株は、{'、'.join(names)}{'など' if counts['今週'] > len(names) else 'の'}{counts['今週']}社です。"
+    else:
+        later = min((e for e in data["events"] if place(e) > this_end and e["company"] in comp and not e.get("approx") and e["status"] != "done"), key=place, default=None)
+        answer = (f"今週（{span}）に決算を発表する{nav['name']}株は、掲載している{len(comp)}社の中にはありません。"
+                  + (f"次は{jp_date(place(later))}の{comp[later['company']]['name']}です{'（予想）' if later['status'] == 'estimated' else ''}。" if later else ""))
     desc = (f"{md(ws)}〜{md(this_end)}の決算発表予定（日本時間）。"
             + (f"{'、'.join(names)}など{counts['今週']}社。" if names else "")
             + f"米国株・日本株・海外株の{nav['brand']}の決算スケジュールと、前回の決算が市場予想を上回ったかをまとめています。毎晩更新。")
     page = f"""    <nav class="crumbs small"><a href="./{nav["home"]}">カレンダー</a> › 今週の決算</nav>
-    <h1>今週の決算発表スケジュール</h1>
+    <h1>今週の{nav["name"]}株の決算予定</h1>
+    <p class="answer">{esc(answer)}</p>
     <p class="lead">{nav["brand"]}の日米と海外{len(comp)}社のうち、{md(ws)}〜{md(this_end)}に決算を発表する会社です。日付と時刻は日本時間（{esc(generated)} 時点）。</p>
     <div class="company-main">{"".join(sections[1:2] + sections[2:] + sections[:1])}
     </div>"""
@@ -1018,11 +1035,14 @@ def ranking_page(data: dict, results: dict, today: date, generated: str, industr
         f'<td>±{a * 100:.1f}%</td><td>{n}回中{u}回</td></tr>'
         for i, (cid, a, n, u) in enumerate(vol))
     top = ups[0] if ups else None
-    title = f"決算後の株価の反応ランキング｜上がった・下がった銘柄と決算で動きやすい銘柄{"" if industry == "chip" else "（" + nav["brand"] + "）"}｜{BRAND}"
+    title = f"{nav['name']}株 決算後の株価の反応ランキング｜上がった・下がった銘柄と動きやすい銘柄｜{BRAND}"
+    told = [f"いちばん上がったのは{comp[ups[0]['company']]['name']}（{pct(ups[0]['change'])}）" if ups else "",
+            f"いちばん下がったのは{comp[downs[0]['company']]['name']}（{pct(downs[0]['change'])}）" if downs else ""]
+    answer = "直近4か月の決算のあと、" + "、".join(x for x in told if x) + "です。" if ups or downs else ""
     desc = (f"{nav['brand']}の米国株・日本株・海外株で、決算発表のあとに株価が大きく上がった・下がった銘柄のランキング（直近4か月）と、決算で値動きが大きい銘柄のランキング。"
             + (f"直近の上昇1位は{comp[top['company']]['name']}（{pct(top['change'])}）。" if top else "") + "毎晩更新。")
     page = f"""    <nav class="crumbs small"><a href="./{nav["home"]}">カレンダー</a> › 決算後の株価の反応</nav>
-    <h1>決算後の株価の反応ランキング</h1>
+    <h1>{nav["name"]}株 決算後の株価の反応ランキング</h1>{f'{chr(10)}    <p class="answer">{esc(answer)}</p>' if answer else ""}
     <p class="lead">{nav["brand"]}の会社について、決算発表の直前の終値から、発表を織り込んだ最初の終値までの値動きです（{md(since)}以降の決算、{esc(generated)} 時点）。</p>
     <div class="company-main">
       <section class="panel" aria-labelledby="up-h">
@@ -1159,7 +1179,7 @@ def index_page(data: dict, nexts: dict[str, dict | None], generated: str, indust
         <ul class="peer-list">{lis}</ul>
       </section>""")
     body = f"""    <nav class="crumbs small"><a href="../{nav["home"]}">カレンダー</a> › 会社一覧</nav>
-    <h1>会社ごとの決算発表日</h1>
+    <h1>{nav["name"]}株の決算発表日の一覧</h1>
     <p class="lead">{nav["brand"]}の日米と海外{len(data["companies"])}社の、次回の決算発表日の一覧です（{esc(generated)} 時点）。</p>
     <div class="index-grid">{"".join(groups)}
     </div>"""
@@ -1175,7 +1195,7 @@ def index_page(data: dict, nexts: dict[str, dict | None], generated: str, indust
            "quantum": "イオンキューやMPマテリアルズなど米国株と、東洋エンジニアリングやフィックスターズなど日本株、ライナスや北方稀土など海外株",
            "bank": "JPモルガン・チェースやビザなど米国株と、三菱UFJや三井住友、東京海上、野村など日本株、HSBCやアリアンツなど海外株",
            "retail": "ウォルマートやコストコなど米国株と、ファーストリテイリングやイオン、ゼンショーなど日本株、インディテックス（ZARA）など海外株"}[industry]
-    return page_shell(f"米国株・日本株・海外株の決算スケジュール 会社別一覧（{nav['brand'].removesuffix('関連')}{n}社）｜{BRAND}",
+    return page_shell(f"{nav['name']}株の決算発表日はいつ？{n}社の一覧｜日本株・米国株・海外株の決算スケジュール｜{BRAND}",
                       f"{who}、{nav['brand']}{n}社の決算発表日を会社ごとにまとめています。海外の会社も日本時間で表示。",
                       SITE + nav["list"], body, industry=industry)
 
@@ -1404,6 +1424,7 @@ def industry_page(index: str, ind: dict, n: int, image: str | None = None) -> st
         put(r'<meta property="og:image" content="[^"]*">', f'<meta property="og:image" content="{esc(image)}">')
     put(r"<body>", f'<body data-industry="{esc(ind["id"])}">')
     put(r'(?<=id="brand-sub">)[^<]*', esc(ind["label"]))
+    put(r'(?<=<h1 class="topic">)[^<]*', f"{esc(INDUSTRY_NAV[ind['id']]['name'])}株の決算発表日カレンダー")
     put(r'(?<=<h2 id="flow-title">)[^<]*', esc(t["map"]))
     if "map_note" in t:
         put(r"左の会社ほど先にお金を出し、右へ発注が流れます。", esc(t["map_note"]))
