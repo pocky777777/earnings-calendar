@@ -1,0 +1,759 @@
+{
+ "8081": {
+  "pages": [
+   {
+    "url": "https://www.kanaden.co.jp/ir/calendar/",
+    "render": false,
+    "a": [],
+    "b": [],
+    "lines": [
+     "2026年05月 2026年3月期本決算発表 機関投資家向け決算説明会",
+     "2026年08月 2027年3月期第1四半期決算発表",
+     "2026年11月 2027年3月期第2四半期決算発表 機関投資家向け決算説明会 中間配当支払い 株主優待品の発送 中間株主通信発送",
+     "2027年02月 2027年3月期第3四半期決算発表"
+    ]
+   },
+   {
+    "url": "https://www.kanaden.co.jp/ir/calendar/",
+    "render": true,
+    "a": [],
+    "b": [],
+    "lines": [
+     "2026年05月 2026年3月期本決算発表 機関投資家向け決算説明会",
+     "2026年08月 2027年3月期第1四半期決算発表",
+     "2026年11月 2027年3月期第2四半期決算発表 機関投資家向け決算説明会 中間配当支払い 株主優待品の発送 中間株主通信発送",
+     "2027年02月 2027年3月期第3四半期決算発表"
+    ]
+   },
+   {
+    "url": "https://www.kanaden.co.jp/corporate/calendar/",
+    "render": false,
+    "a": [],
+    "b": [],
+    "lines": [
+     "2027年"
+    ]
+   },
+   {
+    "url": "https://www.kanaden.co.jp/corporate/calendar/",
+    "render": true,
+    "a": [],
+    "b": [],
+    "lines": [
+     "2027年"
+    ]
+   },
+   {
+    "url": "https://www.kanaden.co.jp/ir/",
+    "render": false,
+    "a": [],
+    "b": [],
+    "lines": [
+     "最新IR資料 決算短信 有価証券報告書 決算説明会資料 株主通信 カナデンレポート コーポレートガバナンス報告書",
+     "最新決算資料一括ダウンロード",
+     "業績・財務情報 詳細を見る 業績ハイライト 財務諸表 決算短信 有価証券報告書"
+    ]
+   },
+   {
+    "url": "https://www.kanaden.co.jp/ir/",
+    "render": true,
+    "a": [
+     "2026-11-11",
+     "2026-11-16",
+     "2026-11-25"
+    ],
+    "b": [
+     "2026-11-11",
+     "2026-11-16"
+    ],
+    "lines": [
+     "最新IRニュース 2026.11.30 第177期中間 株主通信 PDF （7,052KB） PDF （7,052KB） 2026.11.25 ビデオテクニカ株式会社の株式取得（子会社化）に関するお知らせ PDF （210KB） PDF （",
+     "最新IR資料 決算短信 2027年3月期 第2四半期（中間期）決算短信［日本基準］（連結） PDF （271KB） PDF （271KB） 有価証券報告書 2027年3月期 半期報告書 PDF （114KB） PDF （114KB） 決算説",
+     "最新決算資料一括ダウンロード",
+     "業績・財務情報 詳細を見る 業績ハイライト 財務諸表 決算短信 有価証券報告書"
+    ]
+   },
+   {
+    "url": "https://www.kanaden.co.jp/ir/message/",
+    "render": false,
+    "a": [],
+    "b": [],
+    "lines": []
+   },
+   {
+    "url": "https://www.kanaden.co.jp/ir/message/",
+    "render": true,
+    "a": [],
+    "b": [],
+    "lines": []
+   }
+  ],
+  "ir": [
+   "https://www.kanaden.co.jp/ir/",
+   "https://www.kanaden.co.jp/ir/message/"
+  ]
+ },
+ "8052": {
+  "pages": [],
+  "fatal": "接続できませんでした: HTTPSConnectionPool(host='www.tsubaki.co.jp', port=443): Max retries exceeded with url: / (Caused by ConnectTimeoutError(<HTTPSConnection(host='www.tsubaki.co.jp', port=443) at 0x7f18127f4"
+ },
+ "7476": {
+  "pages": [],
+  "fatal": "HTTP 403: https://www.as-1.co.jp"
+ },
+ "7609": {
+  "pages": [
+   {
+    "url": "https://www.daitron.co.jp/ir/calender.html",
+    "render": false,
+    "a": [
+     "2026-02-17",
+     "2026-05-07",
+     "2026-08-05",
+     "2026-11-04",
+     "2027-02-16",
+     "2027-05-07"
+    ],
+    "b": [
+     "2026-02-05",
+     "2026-02-17",
+     "2026-05-07",
+     "2026-08-03",
+     "2026-08-05",
+     "2026-11-04",
+     "2027-02-05",
+     "2027-02-16",
+     "2027-05-07"
+    ],
+    "lines": [
+     "2027年",
+     "2027年2月5日 2026年12月期 決算公表",
+     "2027年2月16日 2026年12月期 アナリスト・機関投資家向け決算説明会開催",
+     "2027年2月27日 個人投資家向け会社説明会開催（大阪）",
+     "2027年3月29日 有価証券報告書 提出",
+     "2027年3月30日 第75期 定時株主総会開催",
+     "2027年3月末日 株主通信（第75期 年次報告書）発行",
+     "2027年5月7日 2027年12月期 第1四半期決算公表",
+     "2027年6月予定 統合報告書2027発行",
+     "2027年8月3日 2027年12月期 第2四半期（中間期）決算公表",
+     "2027年8月4日 2027年12月期 アナリスト・機関投資家向け中間決算説明会開催",
+     "2027年9月上旬 株主通信（第76期 中間報告書）発行",
+     "2027年11月4日 2027年12月期 第3四半期決算公表",
+     "2026年2月5日 2025年12月期 決算公表"
+    ]
+   },
+   {
+    "url": "https://www.daitron.co.jp/event/",
+    "render": false,
+    "a": [],
+    "b": [],
+    "lines": []
+   },
+   {
+    "url": "https://www.daitron.co.jp/event/",
+    "render": true,
+    "a": [],
+    "b": [],
+    "lines": []
+   },
+   {
+    "url": "https://www.daitron.co.jp/event/whats-new/01320.html",
+    "render": false,
+    "a": [],
+    "b": [],
+    "lines": []
+   },
+   {
+    "url": "https://www.daitron.co.jp/event/whats-new/01320.html",
+    "render": true,
+    "a": [],
+    "b": [],
+    "lines": []
+   },
+   {
+    "url": "https://www.daitron.co.jp/event/whats-new/01263.html",
+    "render": false,
+    "a": [],
+    "b": [],
+    "lines": []
+   },
+   {
+    "url": "https://www.daitron.co.jp/event/whats-new/01263.html",
+    "render": true,
+    "a": [],
+    "b": [],
+    "lines": []
+   }
+  ],
+  "ir": [
+   "https://www.daitron.co.jp/ir/",
+   "https://www.daitron.co.jp/ir/news/"
+  ]
+ },
+ "9934": {
+  "pages": [
+   {
+    "url": "https://www.inaba.co.jp/financer/calendar/",
+    "render": false,
+    "a": [
+     "2026-01-30",
+     "2026-05-15",
+     "2026-06-16",
+     "2026-07-31",
+     "2026-10-30"
+    ],
+    "b": [
+     "2026-01-30",
+     "2026-05-15",
+     "2026-06-16",
+     "2026-07-31",
+     "2026-10-30",
+     "2026-11-16"
+    ],
+    "lines": [
+     "2026年12月01日 中間配当金支払い開始 2026年11月16日 2027年3月期 第2四半期(中間期)Web決算説明会 2026年10月30日 2027年3月期 第2四半期(中間期)決算発表 2026年07月31日 2027年3月期 ",
+     "2026年01月30日 2026年3月期 第3四半期決算発表 2025年12月01日 中間配当金支払い開始 2025年11月17日 2026年3月期 第2四半期(中間期)Web決算説明会 2025年10月31日 2026年3月期 第2四半期"
+    ]
+   },
+   {
+    "url": "https://www.inaba.co.jp/financer/calendar/",
+    "render": true,
+    "a": [
+     "2026-01-30",
+     "2026-05-15",
+     "2026-06-16",
+     "2026-07-31",
+     "2026-10-30"
+    ],
+    "b": [
+     "2026-01-30",
+     "2026-05-15",
+     "2026-06-16",
+     "2026-07-31",
+     "2026-10-30",
+     "2026-11-16"
+    ],
+    "lines": [
+     "2026年12月01日 中間配当金支払い開始 2026年11月16日 2027年3月期 第2四半期(中間期)Web決算説明会 2026年10月30日 2027年3月期 第2四半期(中間期)決算発表 2026年07月31日 2027年3月期 ",
+     "2026年01月30日 2026年3月期 第3四半期決算発表 2025年12月01日 中間配当金支払い開始 2025年11月17日 2026年3月期 第2四半期(中間期)Web決算説明会 2025年10月31日 2026年3月期 第2四半期"
+    ]
+   },
+   {
+    "url": "https://www.inaba.co.jp/financer/individual/",
+    "render": false,
+    "a": [],
+    "b": [],
+    "lines": []
+   },
+   {
+    "url": "https://www.inaba.co.jp/financer/individual/",
+    "render": true,
+    "a": [],
+    "b": [],
+    "lines": []
+   },
+   {
+    "url": "https://www.inaba.co.jp/news/ir/",
+    "render": false,
+    "a": [],
+    "b": [],
+    "lines": []
+   },
+   {
+    "url": "https://www.inaba.co.jp/news/ir/",
+    "render": true,
+    "a": [],
+    "b": [],
+    "lines": [
+     "2027年3月期 第2四半期（中間期）決算説明会（動画配信）",
+     "2027年3月期 第2四半期（中間期）決算説明会資料（書き起こし）",
+     "半期報告書－第79期(2026/04/01－2027/03/31)",
+     "2027年３月期 第２四半期（中間期）決算短信〔日本基準〕（連結）"
+    ]
+   }
+  ],
+  "ir": [
+   "https://www.inaba.co.jp/financer/individual/",
+   "https://www.inaba.co.jp/news/ir/"
+  ]
+ },
+ "2615.TW": {
+  "pages": [],
+  "ir": []
+ },
+ "INSW": {
+  "pages": [
+   {
+    "url": "https://www.intlseas.com/investor-relations/events-and-presentations/default.aspx",
+    "render": false,
+    "a": [],
+    "b": [],
+    "lines": []
+   },
+   {
+    "url": "https://www.intlseas.com/investor-relations/events-and-presentations/default.aspx",
+    "render": true,
+    "a": [
+     "2026-08-10",
+     "2026-11-05"
+    ],
+    "b": [
+     "2026-02-26",
+     "2026-05-07",
+     "2026-08-10",
+     "2026-11-05"
+    ],
+    "lines": []
+   },
+   {
+    "url": "https://www.intlseas.com/investor-relations/investor-overview/default.aspx",
+    "render": false,
+    "a": [],
+    "b": [],
+    "lines": []
+   },
+   {
+    "url": "https://www.intlseas.com/investor-relations/investor-overview/default.aspx",
+    "render": true,
+    "a": [
+     "2026-08-10",
+     "2026-11-05"
+    ],
+    "b": [
+     "2026-08-10",
+     "2026-11-05"
+    ],
+    "lines": []
+   },
+   {
+    "url": "https://www.intlseas.com/investor-relations/events-and-presentations/default.aspx",
+    "render": false,
+    "a": [],
+    "b": [],
+    "lines": []
+   },
+   {
+    "url": "https://www.intlseas.com/investor-relations/events-and-presentations/default.aspx",
+    "render": true,
+    "a": [
+     "2026-08-10",
+     "2026-11-05"
+    ],
+    "b": [
+     "2026-02-26",
+     "2026-05-07",
+     "2026-08-10",
+     "2026-11-05"
+    ],
+    "lines": []
+   }
+  ],
+  "ir": [
+   "https://www.intlseas.com/investor-relations/investor-overview/default.aspx",
+   "https://www.intlseas.com/investor-relations/events-and-presentations/default.aspx"
+  ]
+ },
+ "KEX": {
+  "pages": [
+   {
+    "url": "https://investors.kirbycorp.com/news-releases",
+    "render": false,
+    "e": "HTTP 403: https://investors.kirbycorp.com/news-releases"
+   },
+   {
+    "url": "https://investors.kirbycorp.com/events-and-presentations",
+    "render": false,
+    "e": "HTTP 403: https://investors.kirbycorp.com/events-and-presentations"
+   },
+   {
+    "url": "https://investors.kirbycorp.com/events-and-presentations/presentations",
+    "render": false,
+    "e": "HTTP 403: https://investors.kirbycorp.com/events-and-presentations/presentations"
+   },
+   {
+    "url": "https://investors.kirbycorp.com/",
+    "render": false,
+    "e": "HTTP 403: https://investors.kirbycorp.com/"
+   }
+  ],
+  "ir": [
+   "https://investors.kirbycorp.com/",
+   "https://investors.kirbycorp.com/shareholder-services/investor-faqs"
+  ],
+  "err": [
+   "HTTP 403: https://investors.kirbycorp.com/",
+   "HTTP 403: https://investors.kirbycorp.com/shareholder-services/investor-faqs"
+  ]
+ },
+ "9028": {
+  "pages": [
+   {
+    "url": "https://www.zero-group.co.jp/ir/event/",
+    "render": false,
+    "a": [
+     "2026-02-12",
+     "2026-05-14",
+     "2026-08-06",
+     "2026-11-12",
+     "2027-02-10"
+    ],
+    "b": [
+     "2026-02-12",
+     "2026-02-24",
+     "2026-05-14",
+     "2026-08-06",
+     "2026-08-24",
+     "2026-11-12",
+     "2027-02-10"
+    ],
+    "lines": [
+     "決算発表 配当基準日 株主総会 報告書発行",
+     "8月 期末決算発表",
+     "11月 第１四半期決算発表",
+     "2月 第２四半期決算発表",
+     "5月 第３四半期決算発表",
+     "2027年（令和9年）",
+     "2027年2月10日 2027年6月期第2四半期決算発表",
+     "2026年11月12日 2027年6月期第1四半期決算発表",
+     "2026年8月24日 2026年6月期決算説明会（於 東京証券会館）",
+     "2026年8月6日 2026年6月期決算発表",
+     "2026年5月14日 2026年6月期第3四半期決算発表",
+     "2026年2月24日 2026年6月期第2四半期決算説明会（於 東京証券会館）",
+     "2026年2月12日 2026年6月期第2四半期決算発表",
+     "2025年11月13日 2026年6月期第1四半期決算発表"
+    ]
+   },
+   {
+    "url": "https://www.zero-group.co.jp/en/ir/event/",
+    "render": false,
+    "a": [],
+    "b": [],
+    "lines": []
+   },
+   {
+    "url": "https://www.zero-group.co.jp/en/ir/event/",
+    "render": true,
+    "a": [],
+    "b": [],
+    "lines": []
+   },
+   {
+    "url": "https://www.zero-group.co.jp/ir/",
+    "render": false,
+    "a": [
+     "2026-08-28",
+     "2026-11-12",
+     "2027-02-10"
+    ],
+    "b": [
+     "2026-08-28",
+     "2026-09-30",
+     "2026-11-12",
+     "2027-02-10"
+    ],
+    "lines": [
+     "2026年11月12日 決算 2027年6月期第1四半期決算説明資料を掲載いたしました",
+     "2026年11月12日 決算 2027年6月期第1四半期決算短信を掲載いたしました",
+     "2026年09月30日 決算 第80期有価証券報告書を掲載いたしました",
+     "2027年2月10日 2027年6月期 第2四半期決算発表",
+     "2026年09月30日 第80期有価証券報告書 2026年09月3日 第80回定時株主総会その他の電子提供措置事項（交付書面省略事項） 2026年09月3日 第80回定時株主総会招集ご通知 2026年08月28日 2026年6月期決算説明会",
+     "IR資料 決算短信 決算説明資料 有価証券報告書 株主通信 株主総会関係資料"
+    ]
+   },
+   {
+    "url": "https://www.zero-group.co.jp/ir/strategy/",
+    "render": false,
+    "a": [],
+    "b": [],
+    "lines": []
+   },
+   {
+    "url": "https://www.zero-group.co.jp/ir/strategy/",
+    "render": true,
+    "a": [],
+    "b": [],
+    "lines": []
+   }
+  ],
+  "ir": [
+   "https://www.zero-group.co.jp/ir/",
+   "https://www.zero-group.co.jp/ir/strategy/"
+  ]
+ },
+ "9304": {
+  "pages": [
+   {
+    "url": "https://www.shibusawa.co.jp/ir",
+    "render": false,
+    "a": [
+     "2026-11-25"
+    ],
+    "b": [
+     "2026-11-25"
+    ],
+    "lines": [
+     "最新決算資料",
+     "2026.11.25 2027年３月期 第２四半期（中間期）決算説明会 主な質疑応答",
+     "2026.11.25 2027年３月期 第２四半期（中間期）決算説明会 動画",
+     "2026.11.25 2027年３月期 第２四半期（中間期）決算説明会資料（スクリプト付）",
+     "有価証券報告書や決算情報などを掲載しています。"
+    ]
+   },
+   {
+    "url": "https://www.shibusawa.co.jp/ir",
+    "render": true,
+    "e": "表示できませんでした: Page.goto: Timeout 25000ms exceeded.\nCall log:\n  - navigating to \"https://www.shibusawa.co.jp/ir\", waiting u"
+   },
+   {
+    "url": "https://www.shibusawa.co.jp/2027%e5%b9%b4%ef%bc%93%e6%9c%88%e6%9c%9f%e3%80%80%e7%ac%ac%ef%bc%92%e5%9b%9b%e5%8d%8a%e6%9c%9f%ef%bc%88%e4%b8%ad%e9%96%93%e6%9c%9f%ef%bc%89%e6%b1%ba%e7%ae%97%e8%aa%ac%e6%98%8e%e4%bc%9a-%e4%b8%bb/",
+    "render": false,
+    "a": [],
+    "b": [],
+    "lines": []
+   },
+   {
+    "url": "https://www.shibusawa.co.jp/2027%e5%b9%b4%ef%bc%93%e6%9c%88%e6%9c%9f%e3%80%80%e7%ac%ac%ef%bc%92%e5%9b%9b%e5%8d%8a%e6%9c%9f%ef%bc%88%e4%b8%ad%e9%96%93%e6%9c%9f%ef%bc%89%e6%b1%ba%e7%ae%97%e8%aa%ac%e6%98%8e%e4%bc%9a-%e4%b8%bb/",
+    "render": true,
+    "e": "表示できませんでした: Page.goto: Download is starting\nCall log:\n  - navigating to \"https://www.shibusawa.co.jp/2027%e5%b9%b4%ef%bc"
+   }
+  ],
+  "ir": [
+   "https://www.shibusawa.co.jp/ir",
+   "https://www.shibusawa.co.jp/2027%e5%b9%b4%ef%bc%93%e6%9c%88%e6%9c%9f%e3%80%80%e7%ac%ac%ef%bc%92%e5%9b%9b%e5%8d%8a%e6%9c%9f%ef%bc%88%e4%b8%ad%e9%96%93%e6%9c%9f%ef%bc%89%e6%b1%ba%e7%ae%97%e8%aa%ac%e6%98%8e%e4%bc%9a-%e4%b8%bb/"
+  ]
+ },
+ "9381": {
+  "pages": [
+   {
+    "url": "https://www.ait-jp.com/ir/calendar/",
+    "render": false,
+    "a": [
+     "2026-01-14",
+     "2026-04-14",
+     "2026-07-15",
+     "2026-10-09",
+     "2027-01-14"
+    ],
+    "b": [
+     "2026-01-14",
+     "2026-04-14",
+     "2026-07-15",
+     "2026-10-09",
+     "2027-01-14"
+    ],
+    "lines": [
+     "2027年",
+     "2027年1月14日 2027年2月期 第3四半期決算発表",
+     "2026年10月9日 2027年2月期 第2四半期決算発表",
+     "2026年7月15日 2027年2月期 第1四半期決算発表",
+     "2026年4月14日 2026年2月期 決算発表",
+     "2026年1月14日 2026年2月期 第3四半期決算発表",
+     "2025年10月10日 2026年2月期 第2四半期決算発表",
+     "2025年7月15日 2026年2月期 第1四半期決算発表",
+     "2025年4月14日 2025年2月期 決算発表",
+     "2025年1月14日 2025年2月期 第3四半期決算発表",
+     "2024年10月10日 2025年2月期 第2四半期決算発表",
+     "2024年7月16日 2025年2月期 第1四半期決算発表",
+     "2024年4月15日 2024年2月期 決算発表",
+     "2024年1月11日 2024年2月期 第3四半期決算発表"
+    ]
+   },
+   {
+    "url": "https://www.ait-jp.com/ir/",
+    "render": false,
+    "a": [],
+    "b": [],
+    "lines": [
+     "【決算】2027年2月期 第2四半期(中間期）決算短信",
+     "【決算】2027年2月期 第2四半期(中間期）決算補足資料",
+     "【決算】2027年2月期 第1四半期決算短信"
+    ]
+   },
+   {
+    "url": "https://www.ait-jp.com/ir/",
+    "render": true,
+    "a": [],
+    "b": [],
+    "lines": [
+     "【決算】2027年2月期 第2四半期(中間期）決算短信",
+     "【決算】2027年2月期 第2四半期(中間期）決算補足資料",
+     "【決算】2027年2月期 第1四半期決算短信"
+    ]
+   },
+   {
+    "url": "https://www.ait-jp.com/ir/news_yeararchive/",
+    "render": false,
+    "a": [],
+    "b": [],
+    "lines": []
+   },
+   {
+    "url": "https://www.ait-jp.com/ir/news_yeararchive/",
+    "render": true,
+    "a": [],
+    "b": [],
+    "lines": []
+   },
+   {
+    "url": "https://www.ait-jp.com/import_schedule/",
+    "render": false,
+    "a": [],
+    "b": [],
+    "lines": []
+   },
+   {
+    "url": "https://www.ait-jp.com/import_schedule/",
+    "render": true,
+    "a": [],
+    "b": [],
+    "lines": []
+   }
+  ],
+  "ir": [
+   "https://www.ait-jp.com/ir/",
+   "https://www.ait-jp.com/ir/news_yeararchive/"
+  ]
+ },
+ "EXPD": {
+  "pages": [],
+  "fatal": "HTTP 403: http://investor.expeditors.com/index.asp"
+ },
+ "5707": {
+  "pages": [
+   {
+    "url": "https://www.toho-zinc.co.jp/ir/calendar.html",
+    "render": false,
+    "a": [
+     "2026-02-13",
+     "2026-05-14",
+     "2026-08-14",
+     "2026-11-13"
+    ],
+    "b": [
+     "2026-02-13",
+     "2026-05-14",
+     "2026-08-14",
+     "2026-11-13"
+    ],
+    "lines": [
+     "2026年2月13日 2026年3月期第3四半期決算発表",
+     "2026年5月14日 2026年3月期決算発表",
+     "2026年8月14日 2027年3月期第1四半期決算発表",
+     "2026年11月13日 2027年3月期第2四半期決算発表",
+     "2025年2月14日 2025年3月期第3四半期決算発表",
+     "2025年5月15日 2025年3月期決算発表",
+     "2025年8月14日 2026年3月期第1四半期決算発表",
+     "2025年11月13日 2026年3月期第2四半期決算発表",
+     "2024年2月14日 2024年3月期第3四半期決算発表",
+     "2024年5月13日 2024年3月期決算発表",
+     "2024年8月9日 2025年3月期第1四半期決算発表",
+     "2024年11月14日 2025年3月期第2四半期決算発表",
+     "2023年2月13日 2023年3月期第3四半期決算発表",
+     "2023年5月12日 2023年3月期決算発表"
+    ]
+   },
+   {
+    "url": "https://www.toho-zinc.co.jp/ir/calendar.html",
+    "render": true,
+    "a": [
+     "2026-02-13",
+     "2026-05-14",
+     "2026-08-14",
+     "2026-11-13"
+    ],
+    "b": [
+     "2026-02-13",
+     "2026-05-14",
+     "2026-08-14",
+     "2026-11-13"
+    ],
+    "lines": [
+     "2026年2月13日 2026年3月期第3四半期決算発表",
+     "2026年5月14日 2026年3月期決算発表",
+     "2026年8月14日 2027年3月期第1四半期決算発表",
+     "2026年11月13日 2027年3月期第2四半期決算発表",
+     "2025年2月14日 2025年3月期第3四半期決算発表",
+     "2025年5月15日 2025年3月期決算発表",
+     "2025年8月14日 2026年3月期第1四半期決算発表",
+     "2025年11月13日 2026年3月期第2四半期決算発表",
+     "2024年2月14日 2024年3月期第3四半期決算発表",
+     "2024年5月13日 2024年3月期決算発表",
+     "2024年8月9日 2025年3月期第1四半期決算発表",
+     "2024年11月14日 2025年3月期第2四半期決算発表",
+     "2023年2月13日 2023年3月期第3四半期決算発表",
+     "2023年5月12日 2023年3月期決算発表"
+    ]
+   },
+   {
+    "url": "https://www.toho-zinc.co.jp/ir/",
+    "render": false,
+    "a": [
+     "2026-11-13",
+     "2026-11-20"
+    ],
+    "b": [
+     "2026-11-13",
+     "2026-11-19",
+     "2026-11-20"
+    ],
+    "lines": [
+     "2026年11月20日 「 ログミーによる2027年3月期第2四半期決算説明会の書き起こし記事掲載のお知らせ 」 を掲載しました。",
+     "2026年11月19日 「 第128期（2027年3月期）半期報告書 」を掲載しました。",
+     "2026年11月13日 「 2027年3月期（FY2026）第2四半期決算説明資料 」を掲載しました。",
+     "決算短信",
+     "決算説明会資料"
+    ]
+   },
+   {
+    "url": "https://www.toho-zinc.co.jp/ir/",
+    "render": true,
+    "a": [
+     "2026-11-13",
+     "2026-11-20"
+    ],
+    "b": [
+     "2026-11-13",
+     "2026-11-19",
+     "2026-11-20"
+    ],
+    "lines": [
+     "2026年11月20日 「 ログミーによる2027年3月期第2四半期決算説明会の書き起こし記事掲載のお知らせ 」 を掲載しました。",
+     "2026年11月19日 「 第128期（2027年3月期）半期報告書 」を掲載しました。",
+     "2026年11月13日 「 2027年3月期（FY2026）第2四半期決算説明資料 」を掲載しました。",
+     "決算短信",
+     "決算説明会資料"
+    ]
+   },
+   {
+    "url": "https://www.toho-zinc.co.jp/ir/library/report.html",
+    "render": false,
+    "a": [],
+    "b": [],
+    "lines": [
+     "2027年3月期",
+     "（2026年4月1日～2027年3月31日）",
+     "IR資料 決算短信 決算説明会資料 有価証券報告書 報告書 アニュアルレポート"
+    ]
+   },
+   {
+    "url": "https://www.toho-zinc.co.jp/ir/library/report.html",
+    "render": true,
+    "a": [],
+    "b": [],
+    "lines": [
+     "2027年3月期",
+     "（2026年4月1日～2027年3月31日）",
+     "IR資料 決算短信 決算説明会資料 有価証券報告書 報告書 アニュアルレポート"
+    ]
+   }
+  ],
+  "ir": [
+   "https://www.toho-zinc.co.jp/ir/",
+   "https://www.toho-zinc.co.jp/ir/library/report.html"
+  ]
+ },
+ "S32.AX": {
+  "pages": [],
+  "fatal": "HTTP 403: https://www.south32.net"
+ }
+}
