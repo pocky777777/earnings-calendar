@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-24T02:58:55Z",
+ "generated_at": "2026-12-24T03:50:16Z",
  "last_day": {
   "jp": "2026-12-23",
   "us": "2026-12-23"
@@ -81,6 +81,15 @@
    "diff": 0.0221,
    "turnover": 1.391,
    "money": true
+  },
+  {
+   "id": "bank",
+   "name": "銀行・保険",
+   "companies": 120,
+   "ret": 0.0438,
+   "diff": -0.0049,
+   "turnover": 1.0391,
+   "money": false
   }
  ],
  "stocks": {
