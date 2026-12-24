@@ -48,3 +48,7 @@ jobs:
         continue-on-error: true
       - name: ページを作り直し、変わっていたらコミット（GitHub Pages が自動で更新される）
         run: bash scripts/push_data.sh "決算予定日を更新 $(date -u +%Y-%m-%d)"
+
+  notify:   # 増えた・変わったページを Bing などに知らせる
+    needs: update
+    uses: ./.github/workflows/indexnow.yml

@@ -1,0 +1,36 @@
+name: 検索エンジンに知らせる
+
+# 増えたページと中身が変わったページを Bing などに知らせる（scraper/indexnow.py）。
+# 「決算予定日の更新」のあとに毎回動く。Actions 画面から手動でも実行できる。
+on:
+  workflow_call: {}
+  workflow_dispatch: {}
+
+permissions:
+  contents: read
+
+jobs:
+  indexnow:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    concurrency:
+      group: indexnow
+    steps:
+      - uses: actions/checkout@v4
+        with: { ref: main }   # 直前の更新でできたページも含める
+      - uses: actions/setup-python@v5
+        with: { python-version: "3.12" }
+      - run: pip install -r requirements.txt
+      - name: 前回知らせたときの指紋を取り出す
+        uses: actions/cache/restore@v4
+        with:
+          path: indexnow.json
+          key: indexnow-${{ github.run_id }}-${{ github.run_attempt }}
+          restore-keys: indexnow-
+      - name: 変わったページを知らせる
+        run: python -m scraper.indexnow indexnow.json
+      - name: 今回の指紋をしまう
+        uses: actions/cache/save@v4
+        with:
+          path: indexnow.json
+          key: indexnow-${{ github.run_id }}-${{ github.run_attempt }}

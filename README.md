@@ -322,3 +322,7 @@ XやLINEにリンクを貼ったときに出る画像は `scraper/og.py` が作�
 - 決まったら消さずに `result` を書く。日付を過ぎても `result` がないものは「結果を確認中」と出る。FDAは期限より早く決めることがある。
 - 出典を見直したら `checked` を今日にする。`python -m scraper.milestones --todo` で、結果待ち・もうすぐ・30日以上見直していないものが並ぶ。点検は `--check`。
 - ほかの業種でも使うときは `INDUSTRY_NAV` に `pipeline`（メニューの名前）を足し、`milestones.json` の `industry` をその業種にする。
+
+### 検索エンジンへのお知らせ（IndexNow）
+
+決算予定日の更新のあと、増えたページと本文が変わったページだけを Bing などに自動で知らせる（`scraper/indexnow.py`、Actions の「検索エンジンに知らせる」）。対象はサイトマップから取るので、ページや業種を足しても直すところはない。`docs/<合言葉>.txt` はサイトの持ち主の確認に使うので消さない。Google は対応していない。
