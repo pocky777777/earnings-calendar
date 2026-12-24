@@ -9,7 +9,8 @@
    "topic": "攻撃・被害",
    "companies": [],
    "seen": "2026-12-22T13:45:00Z",
-   "others": []
+   "others": [],
+   "imp": 1
   },
   {
    "title": "「NHK ONE」へ不正アクセス、1871件の個人情報漏洩 メールアドレスや電話番号",
@@ -19,7 +20,8 @@
    "topic": "攻撃・被害",
    "companies": [],
    "seen": "2026-12-22T13:00:00Z",
-   "others": []
+   "others": [],
+   "imp": 1
   },
   {
    "title": "Hyundai Card vice chairman apologizes for data breach, vows security overhaul",
@@ -29,7 +31,9 @@
    "topic": "攻撃・被害",
    "companies": [],
    "seen": "2026-12-22T12:15:00Z",
-   "others": []
+   "others": [],
+   "ja": "現代カードの副会長、情報漏えいを謝罪 セキュリティの全面見直しを約束",
+   "imp": 2
   },
   {
    "title": "Eurostar confirms pre-Christmas data breach, admits some passenger data stolen",
@@ -39,7 +43,9 @@
    "topic": "攻撃・被害",
    "companies": [],
    "seen": "2026-12-22T11:45:00Z",
-   "others": []
+   "others": [],
+   "ja": "ユーロスター、クリスマス前の情報漏えいを確認 一部の乗客のデータが盗まれる",
+   "imp": 2
   },
   {
    "title": "French global investment firm Ardian suffers cyberattack, Korean individuals may be affected",
@@ -49,7 +55,9 @@
    "topic": "攻撃・被害",
    "companies": [],
    "seen": "2026-12-22T11:45:00Z",
-   "others": []
+   "others": [],
+   "ja": "仏投資会社アルディアンにサイバー攻撃 韓国の個人にも影響のおそれ",
+   "imp": 2
   },
   {
    "title": "読む政治：能動的サイバー防御「国内通信」監視へ、急ピッチで進んだ議論",
@@ -59,7 +67,8 @@
    "topic": "国の対策・政策",
    "companies": [],
    "seen": "2026-12-22T11:30:00Z",
-   "others": []
+   "others": [],
+   "imp": 1
   },
   {
    "title": "『NHK ONE』不正アクセスを確認 パスワードが不正に再設定…1871件の個人情報が漏えい",
@@ -73,7 +82,8 @@
     "南日本新聞",
     "千葉日報",
     "agara.co.jp"
-   ]
+   ],
+   "imp": 2
   },
   {
    "title": "スターバックス、会員サービスに不正アクセス データ93万件読み取り",
@@ -83,7 +93,8 @@
    "topic": "攻撃・被害",
    "companies": [],
    "seen": "2026-12-22T10:45:00Z",
-   "others": []
+   "others": [],
+   "imp": 2
   },
   {
    "title": "多要素認証導入済みの被害組織、その97％で認証突破。ランサムウェア攻撃が突きつける厳しい現実",
@@ -93,7 +104,8 @@
    "topic": "攻撃・被害",
    "companies": [],
    "seen": "2026-12-22T10:15:00Z",
-   "others": []
+   "others": [],
+   "imp": 1
   },
   {
    "title": "シーメンスとベリサーブ、製造業のサイバーセキュリティ強化で協業拡大",
@@ -105,7 +117,8 @@
     "SIE.DE"
    ],
    "seen": "2026-12-22T10:15:00Z",
-   "others": []
+   "others": [],
+   "imp": 2
   },
   {
    "title": "KDDIアイレット、AIでウェブアプリケーションの脆弱性を診断--攻撃者視点の検証を短期間・低コストで",
@@ -117,7 +130,8 @@
     "9433"
    ],
    "seen": "2026-12-22T10:15:00Z",
-   "others": []
+   "others": [],
+   "imp": 1
   },
   {
    "title": "HMRC failed to tell 8.5m taxpayers that hackers stole their data",
@@ -127,7 +141,9 @@
    "topic": "攻撃・被害",
    "companies": [],
    "seen": "2026-12-22T09:45:00Z",
-   "others": []
+   "others": [],
+   "ja": "英歳入関税庁、ハッカーによるデータの盗難を納税者850万人に知らせず",
+   "imp": 2
   },
   {
    "title": "マイナポータルの電子申請に不正アクセス、原因は調査中！ サンタの煙突と何の関係が？ \"入れるか\"だけ見ていたら間違い",
@@ -137,7 +153,8 @@
    "topic": "攻撃・被害",
    "companies": [],
    "seen": "2026-12-22T09:45:00Z",
-   "others": []
+   "others": [],
+   "imp": 1
   },
   {
    "title": "US Postal Service tackles cyber incident in wake of hacking group claims",
@@ -147,7 +164,9 @@
    "topic": "攻撃・被害",
    "companies": [],
    "seen": "2026-12-22T09:30:00Z",
-   "others": []
+   "others": [],
+   "ja": "米郵政公社、サイバー事案に対応 ハッカー集団の主張を受けて",
+   "imp": 2
   },
   {
    "title": "耐量子暗号への移行をサポートする高性能ハードウェアセキュリティモジュール「FortiHSM」",
@@ -157,7 +176,8 @@
    "topic": "AI・量子",
    "companies": [],
    "seen": "2026-12-22T09:30:00Z",
-   "others": []
+   "others": [],
+   "imp": 2
   },
   {
    "title": "マイナポータル、不正アクセスで引っ越しやパスポートの手続きが停止に--「外部との通信を遮断」とデジタル相",
@@ -167,7 +187,8 @@
    "topic": "攻撃・被害",
    "companies": [],
    "seen": "2026-12-22T08:15:00Z",
-   "others": []
+   "others": [],
+   "imp": 3
   },
   {
    "title": "カインズに不正アクセス、会員情報が最大約176万件流出か 非会員の購入履歴も",
@@ -177,7 +198,8 @@
    "topic": "攻撃・被害",
    "companies": [],
    "seen": "2026-12-22T08:15:00Z",
-   "others": []
+   "others": [],
+   "imp": 2
   },
   {
    "title": "サイバー攻撃対策、大規模の通信会社に要請へ 総務省が法令整備",
@@ -187,7 +209,8 @@
    "topic": "国の対策・政策",
    "companies": [],
    "seen": "2026-12-22T08:00:00Z",
-   "others": []
+   "others": [],
+   "imp": 2
   },
   {
    "title": "Holiday surge, cyberthreats expose Philippine banks' technology gaps",
@@ -197,7 +220,8 @@
    "topic": "製品・企業",
    "companies": [],
    "seen": "2026-12-22T07:45:00Z",
-   "others": []
+   "others": [],
+   "imp": 1
   },
   {
    "title": "サイバー攻撃対処、国内通信を分析対象に 政府が法整備へ議論開始",
@@ -207,7 +231,8 @@
    "topic": "国の対策・政策",
    "companies": [],
    "seen": "2026-12-22T07:15:00Z",
-   "others": []
+   "others": [],
+   "imp": 1
   },
   {
    "title": "KDDIアイレット、AIを活用して短期間で脆弱性を診断できる新サービスを提供",
@@ -219,7 +244,8 @@
     "9433"
    ],
    "seen": "2026-12-22T06:00:00Z",
-   "others": []
+   "others": [],
+   "imp": 1
   },
   {
    "title": "'Protect yourself online' Albanese warns after Australia records 70% rise in cyber-attacks",
@@ -229,7 +255,9 @@
    "topic": "攻撃・被害",
    "companies": [],
    "seen": "2026-12-22T05:00:00Z",
-   "others": []
+   "others": [],
+   "ja": "「ネット上で自分の身を守って」 豪首相が警告 サイバー攻撃が70%増",
+   "imp": 2
   },
   {
    "title": "Why do some organisations take so long to disclose data breaches, and are they obliged to go public?",
@@ -239,7 +267,8 @@
    "topic": "攻撃・被害",
    "companies": [],
    "seen": "2026-12-22T05:00:00Z",
-   "others": []
+   "others": [],
+   "imp": 1
   },
   {
    "title": "Honlynn invests in Cloud Intelligent Operation, partners with CyCraft to expand AI cybersecurity footprint",
@@ -249,7 +278,9 @@
    "topic": "買収・提携",
    "companies": [],
    "seen": "2026-12-22T04:45:00Z",
-   "others": []
+   "others": [],
+   "ja": "Honlynn、Cloud Intelligent Operationに出資 CyCraftと組みAIセキュリティ事業を拡大",
+   "imp": 2
   },
   {
    "title": "Australia's Albanese vows to protect supply chains amid wave of cyberattacks",
@@ -259,7 +290,8 @@
    "topic": "攻撃・被害",
    "companies": [],
    "seen": "2026-12-22T04:45:00Z",
-   "others": []
+   "others": [],
+   "imp": 1
   },
   {
    "title": "「不正アクセス受けた」企業13.2％ 2年で4ポイントの急増 対策は「ソフト導入」",
@@ -269,7 +301,8 @@
    "topic": "攻撃・被害",
    "companies": [],
    "seen": "2026-12-22T04:15:00Z",
-   "others": []
+   "others": [],
+   "imp": 1
   },
   {
    "title": "三井住友信託銀行、約377万件の顧客情報漏えいのおそれ 850件はキャッシュカードの暗証番号も",
@@ -279,7 +312,8 @@
    "topic": "攻撃・被害",
    "companies": [],
    "seen": "2026-12-22T04:00:00Z",
-   "others": []
+   "others": [],
+   "imp": 3
   },
   {
    "title": "カロリー管理アプリのYazioに不正アクセス、2650万人超に影響か 体重・身長・食事目標も流出",
@@ -289,7 +323,8 @@
    "topic": "攻撃・被害",
    "companies": [],
    "seen": "2026-12-22T03:45:00Z",
-   "others": []
+   "others": [],
+   "imp": 2
   },
   {
    "title": "サイバー防御強化へ有識者会議",
@@ -299,7 +334,8 @@
    "topic": "製品・企業",
    "companies": [],
    "seen": "2026-12-22T03:00:00Z",
-   "others": []
+   "others": [],
+   "imp": 1
   },
   {
    "title": "サイバー防御強化へ有識者会議 初会合で国内通信の監視を検討",
@@ -314,7 +350,8 @@
     "山形新聞",
     "shikoku-np.co.jp",
     "中日新聞"
-   ]
+   ],
+   "imp": 3
   }
  ]
 }

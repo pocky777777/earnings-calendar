@@ -1,7 +1,7 @@
 {
  "cursor": {
-  "en": "2026-12-24T08:30:00Z",
-  "ja": "2026-12-24T08:15:00Z"
+  "en": "2026-12-24T08:45:00Z",
+  "ja": "2026-12-24T08:30:00Z"
  },
  "items": [
   {
@@ -477,7 +477,19 @@
    "companies": [],
    "seen": "2026-12-24T08:30:00Z",
    "others": []
+  },
+  {
+   "title": "Goldman Sachs to take control of Tmap Mobility in W600b deal",
+   "url": "https://www.koreaherald.com/article/10980044",
+   "source": "The Korea Herald",
+   "lang": "en",
+   "topic": "製品・企業",
+   "companies": [
+    "GS"
+   ],
+   "seen": "2026-12-24T08:45:00Z",
+   "others": []
   }
  ],
- "generated_at": "2026-12-24T08:26:24Z"
+ "generated_at": "2026-12-24T08:47:56Z"
 }

@@ -11,7 +11,8 @@
     "3086"
    ],
    "seen": "2026-12-24T08:15:00Z",
-   "others": []
+   "others": [],
+   "imp": 2
   },
   {
    "title": "'Sixty litres of custard': Woolworths' 'weird' Christmas Eve bargains after weeks of cyber-attack drama",
@@ -21,7 +22,8 @@
    "topic": "攻撃・被害",
    "companies": [],
    "seen": "2026-12-24T08:00:00Z",
-   "others": []
+   "others": [],
+   "imp": 1
   },
   {
    "title": "サイバー攻撃被害、前年比２倍超 ２６年企業、ＡＩ悪用が本格化",
@@ -32,8 +34,10 @@
    "companies": [],
    "seen": "2026-12-24T07:00:00Z",
    "others": [
-    "toonippo.co.jp"
-   ]
+    "toonippo.co.jp",
+    "北國新聞"
+   ],
+   "imp": 2
   },
   {
    "title": "ジャックスの業務委託先に不正アクセス 免許証画像など漏えい",
@@ -43,7 +47,8 @@
    "topic": "攻撃・被害",
    "companies": [],
    "seen": "2026-12-24T06:15:00Z",
-   "others": []
+   "others": [],
+   "imp": 2
   },
   {
    "title": "Australian government services go dark on holiday cyberattack fears",
@@ -53,7 +58,8 @@
    "topic": "国の対策・政策",
    "companies": [],
    "seen": "2026-12-24T05:45:00Z",
-   "others": []
+   "others": [],
+   "imp": 1
   },
   {
    "title": "フォーティネット、AWS環境全体におけるAI保護などの新機能を発表",
@@ -66,7 +72,8 @@
     "FTNT"
    ],
    "seen": "2026-12-24T05:30:00Z",
-   "others": []
+   "others": [],
+   "imp": 2
   },
   {
    "title": "フランスで記者情報１５万件流出 サイバー攻撃、１９歳男拘束",
@@ -76,7 +83,8 @@
    "topic": "攻撃・被害",
    "companies": [],
    "seen": "2026-12-24T05:15:00Z",
-   "others": []
+   "others": [],
+   "imp": 2
   },
   {
    "title": "AI attacks drive enterprise cybersecurity upgrades, CHT says",
@@ -86,7 +94,9 @@
    "topic": "AI・量子",
    "companies": [],
    "seen": "2026-12-24T05:00:00Z",
-   "others": []
+   "others": [],
+   "ja": "AIを使った攻撃が企業のセキュリティ強化を後押し 中華電信",
+   "imp": 2
   },
   {
    "title": "2027年のサイバー攻撃は「信頼」を突く 家族の声、AIアシスタント…ランサム被害は半期で過去最多",
@@ -96,7 +106,8 @@
    "topic": "AI・量子",
    "companies": [],
    "seen": "2026-12-24T05:00:00Z",
-   "others": []
+   "others": [],
+   "imp": 1
   },
   {
    "title": "競輪で不正アクセス、２４日中止 ネット投票の顧客情報漏えいか",
@@ -109,7 +120,8 @@
    "others": [
     "北國新聞",
     "山形新聞"
-   ]
+   ],
+   "imp": 1
   },
   {
    "title": "【競輪】不正アクセスで24日の全ての開催を中止順延 顧客情報が漏洩した可能性も - スポニチ Sponichi Annex ギャンブル",
@@ -119,7 +131,8 @@
    "topic": "攻撃・被害",
    "companies": [],
    "seen": "2026-12-24T03:45:00Z",
-   "others": []
+   "others": [],
+   "imp": 1
   },
   {
    "title": "【競輪】不正アクセスによる24日の開催中止・順延を受けてJKA会長がコメント発表「深くおわび」 - スポニチ Sponichi Annex ギャンブル",
@@ -129,7 +142,8 @@
    "topic": "攻撃・被害",
    "companies": [],
    "seen": "2026-12-24T03:45:00Z",
-   "others": []
+   "others": [],
+   "imp": 1
   },
   {
    "title": "競輪、不正アクセスで12月24日の全レース中止 会員情報流出の恐れ",
@@ -139,7 +153,8 @@
    "topic": "攻撃・被害",
    "companies": [],
    "seen": "2026-12-24T03:00:00Z",
-   "others": []
+   "others": [],
+   "imp": 2
   },
   {
    "title": "きょうの競輪レースすべて中止 JKAが発表 車両情報システムサーバーに不正アクセス受け 顧客の個人情報漏えいか",
@@ -152,7 +167,8 @@
    "others": [
     "agara.co.jp",
     "千葉日報"
-   ]
+   ],
+   "imp": 1
   },
   {
    "title": "1Password is ditching corporate Linux PCs after a fake LinkedIn job test let hackers breach its live systems for 24 minutes",
@@ -162,7 +178,9 @@
    "topic": "攻撃・被害",
    "companies": [],
    "seen": "2026-12-24T02:30:00Z",
-   "others": []
+   "others": [],
+   "ja": "1Password、社内のLinux PCを廃止へ 偽のLinkedInの採用試験から24分間、稼働中のシステムに侵入される",
+   "imp": 2
   },
   {
    "title": "競輪が不正アクセスで開催中止に 全国8ヵ所で順延、公式サイトもサービス停止",
@@ -172,7 +190,8 @@
    "topic": "攻撃・被害",
    "companies": [],
    "seen": "2026-12-24T02:30:00Z",
-   "others": []
+   "others": [],
+   "imp": 1
   },
   {
    "title": "お名前.com、全面復旧の翌日にまた不正アクセス",
@@ -182,7 +201,8 @@
    "topic": "攻撃・被害",
    "companies": [],
    "seen": "2026-12-24T02:30:00Z",
-   "others": []
+   "others": [],
+   "imp": 1
   },
   {
    "title": "「アイドルマスター ミリオンライブ！」に不正アクセス 最大約50万アカウントの情報漏えい、購入履歴など",
@@ -192,7 +212,8 @@
    "topic": "攻撃・被害",
    "companies": [],
    "seen": "2026-12-24T02:30:00Z",
-   "others": []
+   "others": [],
+   "imp": 2
   },
   {
    "title": "ドスパラ、727万5328人分の情報漏えいのおそれ",
@@ -202,7 +223,8 @@
    "topic": "攻撃・被害",
    "companies": [],
    "seen": "2026-12-24T02:30:00Z",
-   "others": []
+   "others": [],
+   "imp": 1
   },
   {
    "title": "No new cyber defence laws needed for now, but authorities should make fuller use of existing powers: Experts",
@@ -212,7 +234,8 @@
    "topic": "国の対策・政策",
    "companies": [],
    "seen": "2026-12-24T01:30:00Z",
-   "others": []
+   "others": [],
+   "imp": 1
   },
   {
    "title": "SCS評価制度で「星」を取得した翌日から起こること--Continuous Auditとトラストセンター",
@@ -222,7 +245,8 @@
    "topic": "製品・企業",
    "companies": [],
    "seen": "2026-12-24T01:00:00Z",
-   "others": []
+   "others": [],
+   "imp": 1
   },
   {
    "title": "CrowdStrike sees Japan as key market amid AI cyberattacks surge: CEO",
@@ -234,7 +258,9 @@
     "CRWD"
    ],
    "seen": "2026-12-24T01:00:00Z",
-   "others": []
+   "others": [],
+   "ja": "クラウドストライクのCEO、AIを使ったサイバー攻撃の急増で日本を重要市場と位置づけ",
+   "imp": 2
   },
   {
    "title": "サイバー犯罪者の追跡における実際の捜査、ボランティアの専門知識、そしてAIの役割",
@@ -244,7 +270,8 @@
    "topic": "AI・量子",
    "companies": [],
    "seen": "2026-12-24T00:30:00Z",
-   "others": []
+   "others": [],
+   "imp": 1
   },
   {
    "title": "GMO「お名前.com」で再び不正アクセス 認証情報流出の恐れ、一部パスワードを無効化",
@@ -254,7 +281,8 @@
    "topic": "攻撃・被害",
    "companies": [],
    "seen": "2026-12-23T23:30:00Z",
-   "others": []
+   "others": [],
+   "imp": 2
   },
   {
    "title": "サントリー、約3000人の個人情報流出 従業員や家族約13万人分も流出の恐れ",
@@ -264,7 +292,8 @@
    "topic": "攻撃・被害",
    "companies": [],
    "seen": "2026-12-23T23:30:00Z",
-   "others": []
+   "others": [],
+   "imp": 1
   },
   {
    "title": "サイバー攻撃から復旧の「Notta」、無料ユーザーにも補償 有料版を7日間提供",
@@ -274,7 +303,8 @@
    "topic": "攻撃・被害",
    "companies": [],
    "seen": "2026-12-23T23:30:00Z",
-   "others": []
+   "others": [],
+   "imp": 1
   },
   {
    "title": "ドスパラ、727万人超の個人情報流出か 銀行口座情報も",
@@ -284,7 +314,8 @@
    "topic": "攻撃・被害",
    "companies": [],
    "seen": "2026-12-23T23:30:00Z",
-   "others": []
+   "others": [],
+   "imp": 2
   },
   {
    "title": "2027年、サイバー攻撃さらに激しく 被害後の「復旧力」が企業を守る",
@@ -294,7 +325,8 @@
    "topic": "攻撃・被害",
    "companies": [],
    "seen": "2026-12-23T20:45:00Z",
-   "others": []
+   "others": [],
+   "imp": 1
   },
   {
    "title": "Palo Alto Networks to acquire Terra Security to tackle AI security threats",
@@ -306,7 +338,9 @@
     "PANW"
    ],
    "seen": "2026-12-23T18:45:00Z",
-   "others": []
+   "others": [],
+   "ja": "パロアルトネットワークス、AIによる脅威への対策でテラ・セキュリティを買収へ",
+   "imp": 3
   },
   {
    "title": "Cloudflare reports 3,000% jump in cyberattack response calls in December as AI hacking takes off",
@@ -318,7 +352,9 @@
     "NET"
    ],
    "seen": "2026-12-23T18:45:00Z",
-   "others": []
+   "others": [],
+   "ja": "クラウドフレア、12月のサイバー攻撃の対応依頼が3000%増 AIを使った攻撃が拡大",
+   "imp": 2
   },
   {
    "title": "Will cyberattacks make cash king once again?",
@@ -328,7 +364,8 @@
    "topic": "攻撃・被害",
    "companies": [],
    "seen": "2026-12-23T18:30:00Z",
-   "others": []
+   "others": [],
+   "imp": 1
   },
   {
    "title": "Finishing work for Christmas? Just make sure you don't fall for one of these last-minute phishing scams",
@@ -338,7 +375,8 @@
    "topic": "製品・企業",
    "companies": [],
    "seen": "2026-12-23T18:15:00Z",
-   "others": []
+   "others": [],
+   "imp": 1
   },
   {
    "title": "ケンタッキー、アプリ会員の個人情報流出か 最大約1745万人分を調査",
@@ -348,7 +386,8 @@
    "topic": "攻撃・被害",
    "companies": [],
    "seen": "2026-12-23T17:15:00Z",
-   "others": []
+   "others": [],
+   "imp": 1
   },
   {
    "title": "Guitar Center Black Friday data breach sees more than 4.3 million customers have info stolen",
@@ -358,7 +397,9 @@
    "topic": "攻撃・被害",
    "companies": [],
    "seen": "2026-12-23T17:00:00Z",
-   "others": []
+   "others": [],
+   "ja": "ギター・センター、ブラックフライデーの情報漏えいで顧客430万人超の情報が盗まれる",
+   "imp": 2
   },
   {
    "title": "インプレス、「Watch+」「インプレスID」の会員情報も漏洩の可能性 不正アクセスで",
@@ -368,12 +409,30 @@
    "topic": "攻撃・被害",
    "companies": [],
    "seen": "2026-12-23T15:15:00Z",
-   "others": []
+   "others": [],
+   "imp": 1
   }
  ],
  "digest": {
-  "updated_at": "2026-12-24T02:06:00Z",
+  "updated_at": "2026-12-24T08:46:52Z",
   "points": [
+   {
+    "title": "大丸松坂屋と競輪で不正アクセス、24日の競輪は全レース中止",
+    "body": "大丸松坂屋百貨店は24日、外商の客向けサイトで最大57万1,999件の情報が見られた可能性があると発表しました。同じ日に競輪を統括するJKAも、基幹システムのサーバーへの不正アクセスを公表し、この日の全8開催を中止して順延しました。ネット投票の会員の情報がもれた可能性があり、範囲を調べています。",
+    "companies": [
+     "3086"
+    ],
+    "links": [
+     {
+      "source": "WWDJAPAN",
+      "url": "https://www.wwdjapan.com/articles/2583105"
+     },
+     {
+      "source": "ASCII.jp",
+      "url": "https://ascii.jp/elem/000/004/463/4463817/"
+     }
+    ]
+   },
    {
     "title": "能動的サイバー防御、国内の通信も対象にする議論が始まる",
     "body": "政府は、サイバー攻撃の兆しをつかむために国内どうしの通信も分析できるようにする検討を始め、有識者会議の初会合を開きました。いまの法律で分析できるのは、海外が関わる通信です。通信会社や、国のサイバー防衛の仕事を受ける会社に関わる話です。",
@@ -408,24 +467,6 @@
      {
       "source": "TechCrunch",
       "url": "https://techcrunch.com/2026/12/23/palo-alto-networks-to-acquire-terra-security-to-tackle-ai-security-threats/"
-     }
-    ]
-   },
-   {
-    "title": "新しい暗号への切り替え、日本の関連株が急騰",
-    "body": "米国の政府機関とアマゾン、グーグル、マイクロソフトなど8社が2日、量子コンピュータでも破られにくい「耐量子暗号」への切り替えを急ぐよう呼びかけました。日本では電子証明書のサイバートラストが買われ、22日に3,070円の上場来高値をつけました。",
-    "companies": [
-     "4498",
-     "3788"
-    ],
-    "links": [
-     {
-      "source": "MarketScreener",
-      "url": "https://www.marketscreener.com/news/post-quantum-cryptography-eight-tech-giants-call-for-faster-migration-ce7851dddd8bf624"
-     },
-     {
-      "source": "jkn.co.kr（日本語版）",
-      "url": "https://news.jkn.co.kr/editions/japanese/post/1186430"
      }
     ]
    }

@@ -2,6 +2,20 @@
  "date": "2026-12-24",
  "items": [
   {
+   "title": "Goldman Sachs to take control of Tmap Mobility in W600b deal",
+   "url": "https://www.koreaherald.com/article/10980044",
+   "source": "The Korea Herald",
+   "lang": "en",
+   "topic": "製品・企業",
+   "companies": [
+    "GS"
+   ],
+   "seen": "2026-12-24T08:45:00Z",
+   "others": [],
+   "ja": "ゴールドマン・サックス、Tmapモビリティの経営権を取得へ 6000億ウォンの取引",
+   "imp": 2
+  },
+  {
    "title": "Bank of Japan's Ueda highlights AI as key factor affecting rate-hike schedule",
    "url": "https://www.businesstimes.com.sg/companies-markets/banking-finance/bank-japans-ueda-highlights-ai-key-factor-affecting-rate-hike-schedule",
    "source": "The Business Times",
@@ -9,7 +23,8 @@
    "topic": "金利・中央銀行",
    "companies": [],
    "seen": "2026-12-24T08:30:00Z",
-   "others": []
+   "others": [],
+   "imp": 1
   },
   {
    "title": "楽天証券「iSPEED」、iOS18未満のiPhoneで利用不可に 12月24日夕方から",
@@ -19,7 +34,8 @@
    "topic": "製品・企業",
    "companies": [],
    "seen": "2026-12-24T08:00:00Z",
-   "others": []
+   "others": [],
+   "imp": 1
   },
   {
    "title": "楽天証券に弁護団が集団訴訟提起 お詫び金2000円は「あまりにも低廉」、「これで問題を終わらせてはいけない」",
@@ -29,7 +45,8 @@
    "topic": "規制・政策",
    "companies": [],
    "seen": "2026-12-24T07:15:00Z",
-   "others": []
+   "others": [],
+   "imp": 1
   },
   {
    "title": "ＡＩ巡る動向、利上げ判断に重要／日銀総裁、物価の上昇圧力に",
@@ -39,7 +56,8 @@
    "topic": "金利・中央銀行",
    "companies": [],
    "seen": "2026-12-24T07:15:00Z",
-   "others": []
+   "others": [],
+   "imp": 3
   },
   {
    "title": "チューリッヒ保険会社、神奈川県と長崎県の「チューリッヒの森」活動で合計37名による森林ボランティアを実施：紀伊民報AGARA",
@@ -49,7 +67,8 @@
    "topic": "保険",
    "companies": [],
    "seen": "2026-12-24T05:30:00Z",
-   "others": []
+   "others": [],
+   "imp": 1
   },
   {
    "title": "ドコモSMTBネット銀行、iOS 18.7.7未満でアプリの提供終了 24日から",
@@ -59,7 +78,8 @@
    "topic": "製品・企業",
    "companies": [],
    "seen": "2026-12-24T05:30:00Z",
-   "others": []
+   "others": [],
+   "imp": 1
   },
   {
    "title": "Japan moving to new phase in digital finance, BOJ executive says",
@@ -69,7 +89,9 @@
    "topic": "金利・中央銀行",
    "companies": [],
    "seen": "2026-12-24T04:15:00Z",
-   "others": []
+   "others": [],
+   "ja": "日本のデジタル金融は新たな段階へ 日銀幹部",
+   "imp": 2
   },
   {
    "title": "外為12時 円相場、小幅安 米連続利上げ観測で 取引は低調",
@@ -79,7 +101,8 @@
    "topic": "金利・中央銀行",
    "companies": [],
    "seen": "2026-12-24T03:45:00Z",
-   "others": []
+   "others": [],
+   "imp": 1
   },
   {
    "title": "栃木県の足利銀行、ニラ栽培で農業参入 子会社が農地取得、新技術を推進 後継者不足など 地域課題の解決探る",
@@ -91,7 +114,8 @@
     "7167"
    ],
    "seen": "2026-12-24T00:45:00Z",
-   "others": []
+   "others": [],
+   "imp": 1
   },
   {
    "title": "ＮＹ外為市場＝ドル小幅高、米指標受けＦＲＢ利上げ継続観測強まる",
@@ -101,7 +125,8 @@
    "topic": "金利・中央銀行",
    "companies": [],
    "seen": "2026-12-23T23:15:00Z",
-   "others": []
+   "others": [],
+   "imp": 2
   },
   {
    "title": "月々3万円安い「50年住宅ローン」の盲点…10年後、家を売るのに250万円が必要になるワケ",
@@ -111,7 +136,8 @@
    "topic": "製品・企業",
    "companies": [],
    "seen": "2026-12-23T22:30:00Z",
-   "others": []
+   "others": [],
+   "imp": 1
   },
   {
    "title": "【市場反応】米・11月コアPCE価格指数は予想外に加速、3年ぶりの高水準、来年の利上げ織り込むドル買い加速",
@@ -121,7 +147,8 @@
    "topic": "金利・中央銀行",
    "companies": [],
    "seen": "2026-12-23T22:30:00Z",
-   "others": []
+   "others": [],
+   "imp": 1
   },
   {
    "title": "Goldman Sachs' once-hot stock has cooled off. What could drive a rebound in 2027",
@@ -133,7 +160,8 @@
     "GS"
    ],
    "seen": "2026-12-23T21:15:00Z",
-   "others": []
+   "others": [],
+   "imp": 1
   },
   {
    "title": "米ＦＲＢ、来年初めに追加利上げ2回との観測強まる コアＰＣＥ加速",
@@ -143,7 +171,8 @@
    "topic": "金利・中央銀行",
    "companies": [],
    "seen": "2026-12-23T18:30:00Z",
-   "others": []
+   "others": [],
+   "imp": 3
   },
   {
    "title": "ロンドン外為23日 ユーロ、対ドルで下落 米追加利上げ観測が重荷",
@@ -153,7 +182,8 @@
    "topic": "金利・中央銀行",
    "companies": [],
    "seen": "2026-12-23T18:00:00Z",
-   "others": []
+   "others": [],
+   "imp": 1
   },
   {
    "title": "長野県版「スーパーアプリ」構築へ調印式 八十二長野銀行、信越放送、信濃毎日新聞社が長野市で",
@@ -165,7 +195,8 @@
     "8359"
    ],
    "seen": "2026-12-23T17:00:00Z",
-   "others": []
+   "others": [],
+   "imp": 1
   },
   {
    "title": "日銀の利上げは高市政権の倒閣運動？ 現役世代の負担増を指摘",
@@ -175,23 +206,43 @@
    "topic": "金利・中央銀行",
    "companies": [],
    "seen": "2026-12-23T15:30:00Z",
-   "others": []
+   "others": [],
+   "imp": 1
   }
  ],
  "digest": {
-  "updated_at": "2026-12-24T03:17:00Z",
+  "updated_at": "2026-12-24T08:46:52Z",
   "points": [
    {
-    "title": "米JPモルガンとバンク・オブ・アメリカ、2027年の資本の上積みは見送りに",
-    "body": "米国の中央銀行FRBが、大手2行に求める資本の上積みを2027年は増やさないと決めたと、22日に報じられました。2028年1月から新しいルールで必要な額が下がる見込みのため、1年だけ上げるのは無駄が大きいと説明しています。貸し出しや自社株買いに回せるお金が減らずに済みます。",
+    "title": "日銀の植田総裁、AIの動きが利上げを判断する重要な材料に",
+    "body": "日銀の植田総裁は24日、経団連の会合で「AIと日本経済」をテーマに講演しました。世界でAI向けの需要が増えて半導体が値上がりし、物価を押し上げていると説明し、今後の利上げを考えるうえでAIをめぐる動きが重要になると述べました。利上げの時期や幅を決めた発言ではありません。",
+    "companies": [
+     "8306",
+     "8316",
+     "8411"
+    ],
+    "links": [
+     {
+      "source": "NHK",
+      "url": "https://news.web.nhk/newsweb/na/nd-20261224de96851"
+     },
+     {
+      "source": "LIV PLUS",
+      "url": "https://liv-plus.jp/money_news/56481/"
+     }
+    ]
+   },
+   {
+    "title": "米国の物価の伸びが3年ぶりの高さ、1月の利上げ予想は約85%",
+    "body": "米国の11月のコアPCE物価は前の年より3.4%上がり、10月の3.3%から伸びが強まりました。市場では、1月26〜27日の会合で0.25%の利上げがある確率を約85%と見ています。3月も50%を超え、来年の初めに2回続くとの見方が強まっています。",
     "companies": [
      "JPM",
      "BAC"
     ],
     "links": [
      {
-      "source": "Quartz",
-      "url": "https://qz.com/fed-jpmorgan-bank-of-america-capital-surcharges-2027-122226"
+      "source": "ニューズウィーク日本版",
+      "url": "https://www.newsweekjapan.jp/articles/-/344320"
      }
     ]
    },
@@ -207,22 +258,6 @@
      {
       "source": "株のたぐブログ",
       "url": "https://kabu.tagu-blog.com/megabank-stock-fall-boj-rate-hike-1-5-2026-12/"
-     }
-    ]
-   },
-   {
-    "title": "米国の銀行株、12日続けて下げる場面も",
-    "body": "米国の銀行株をまとめたETFは15日まで12営業日続けて下げ、2005〜06年にできてから初めての長さになりました。JPモルガンやゴールドマン・サックスも最近の高値から20%以上安い水準です。利上げのほか、企業の買収や上場の減速、AIへの投資の勢いが弱まったことが理由に挙げられています。",
-    "companies": [
-     "JPM",
-     "BAC",
-     "GS",
-     "MS"
-    ],
-    "links": [
-     {
-      "source": "Kitco（ロイター配信）",
-      "url": "https://www.kitco.com/news/off-the-wire/2026-12-17/us-bank-stocks-endure-worst-rout-decades-pitfalls-multiply"
      }
     ]
    }

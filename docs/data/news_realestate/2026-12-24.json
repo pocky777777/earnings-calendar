@@ -9,7 +9,8 @@
    "topic": "株価・決算",
    "companies": [],
    "seen": "2026-12-24T04:15:00Z",
-   "others": []
+   "others": [],
+   "imp": 1
   },
   {
    "title": "【ダイキン】「第21回日本ファシリティマネジメント大賞」で優秀FM賞を受賞：紀伊民報AGARA",
@@ -21,7 +22,8 @@
     "6367"
    ],
    "seen": "2026-12-24T03:15:00Z",
-   "others": []
+   "others": [],
+   "imp": 1
   },
   {
    "title": "月々3万円安い「50年住宅ローン」の盲点…10年後、家を売るのに250万円が必要になるワケ",
@@ -31,7 +33,8 @@
    "topic": "金利・住宅ローン",
    "companies": [],
    "seen": "2026-12-23T22:30:00Z",
-   "others": []
+   "others": [],
+   "imp": 1
   },
   {
    "title": "Housing market likely to remain subdued in 2027",
@@ -41,7 +44,9 @@
    "topic": "地価・住宅市場",
    "companies": [],
    "seen": "2026-12-23T19:30:00Z",
-   "others": []
+   "others": [],
+   "ja": "住宅市場、2027年も低調が続く見通し",
+   "imp": 2
   },
   {
    "title": "米新築住宅販売、11月は11.1％減の56.2万戸 4年超ぶり低水準",
@@ -51,7 +56,8 @@
    "topic": "地価・住宅市場",
    "companies": [],
    "seen": "2026-12-23T18:30:00Z",
-   "others": []
+   "others": [],
+   "imp": 2
   },
   {
    "title": "U.S. new home sales drop to more than four-year low in November",
@@ -61,12 +67,38 @@
    "topic": "地価・住宅市場",
    "companies": [],
    "seen": "2026-12-23T17:00:00Z",
-   "others": []
+   "others": [],
+   "imp": 1
   }
  ],
  "digest": {
-  "updated_at": "2026-12-24T08:20:00Z",
+  "updated_at": "2026-12-24T08:46:52Z",
   "points": [
+   {
+    "title": "阪急、大阪梅田駅の一帯の再開発に約8,200億円",
+    "body": "阪急電鉄と阪急阪神不動産は23日、大阪梅田駅のまわりを建て替える計画の実施を決めました。駅の改装、ホテル跡地の活用、阪急三番街の改修などをまとめて進めます。2029年に着工し、2039年に全体が完成する予定です。UR都市機構と東宝も加わります。阪急阪神HDは、4〜12月の決算で撤去に関わる引当金を計上する予定です。",
+    "companies": [
+     "9042",
+     "9602"
+    ],
+    "links": [
+     {
+      "source": "ビジネス+IT",
+      "url": "https://www.sbbit.jp/article/cont1/189616"
+     }
+    ]
+   },
+   {
+    "title": "香港のオアシス、日本のREIT3つに最大2,740億円の買い付け",
+    "body": "香港の投資会社オアシスが22日、東急リアル・エステート、福岡リート、コンフォリア・レジデンシャルの3つの不動産投資信託に、同時に買い付けを始めると発表しました。すでに持つ分と合わせて、それぞれ最大49%の保有をめざします。期間は2027年2月の中旬までです。",
+    "companies": [],
+    "links": [
+     {
+      "source": "Traders Union",
+      "url": "https://tradersunion.com/news/institutions/show/4815569-oasis-japanese-reits-tender-offers/"
+     }
+    ]
+   },
    {
     "title": "日銀が政策金利を1.5%に。不動産株には逆風",
     "body": "日銀は12月の会合で、政策金利を約1.5%に上げました。約31年ぶりの高さです。不動産会社は借金でビルを建てるので、利息が増えます。東証の不動産業の株価指数は、12月18日の時点で年の初めを下回っていました。一方で、東京のビルの空きは少なく、賃料は上がっています。",
@@ -83,41 +115,6 @@
      {
       "source": "東急リバブル",
       "url": "https://www.livable.co.jp/solution/news/f_news/"
-     }
-    ]
-   },
-   {
-    "title": "新築マンションの短期の転売、税金を重くする方針",
-    "body": "与党が12月18日に決めた税制改正の大綱に入りました。買った年の翌年の末までに売ると税金が重くなり、2028年1月1日以後に売る分から始まる予定です。国会で法律が成立すると決まります。",
-    "companies": [
-     "8830",
-     "3231",
-     "8801"
-    ],
-    "links": [
-     {
-      "source": "税理士事務所の速報",
-      "url": "https://iwatani-gontax.jp/chinajp/4103/"
-     }
-    ]
-   },
-   {
-    "title": "米国の住宅会社、注文が2割ほど減る",
-    "body": "9〜11月の家の注文は、レナーが20%、KBホームが24%減りました。利益率も下がっています。米国で家を多く売る住友林業や積水ハウスの、次の決算を見る手がかりになります。",
-    "companies": [
-     "LEN",
-     "KBH",
-     "1911",
-     "1928"
-    ],
-    "links": [
-     {
-      "source": "レナー",
-      "url": "https://newsroom.lennar.com/2026-12-16-Lennar-Reports-Fourth-Quarter-and-Fiscal-2026-Results"
-     },
-     {
-      "source": "KBホーム",
-      "url": "https://www.prnewswire.com/news-releases/kb-home-reports-2026-fourth-quarter-and-full-year-results-302973236.html"
      }
     ]
    }

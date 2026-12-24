@@ -9,7 +9,8 @@
    "topic": "再エネ・蓄電池",
    "companies": [],
    "seen": "2026-12-24T07:45:00Z",
-   "others": []
+   "others": [],
+   "imp": 1
   },
   {
    "title": "WKG expects slight revenue growth in 2027 as AI power demand lifts generator orders",
@@ -19,7 +20,9 @@
    "topic": "データセンターと電力",
    "companies": [],
    "seen": "2026-12-24T05:00:00Z",
-   "others": []
+   "others": [],
+   "ja": "WKG、2027年は小幅な増収を予想 AIの電力需要で発電機の受注が増加",
+   "imp": 2
   },
   {
    "title": "浜岡原発の審査停止/規制委 再発防止など報告命令",
@@ -29,7 +32,8 @@
    "topic": "原子力・核融合",
    "companies": [],
    "seen": "2026-12-24T02:30:00Z",
-   "others": []
+   "others": [],
+   "imp": 3
   },
   {
    "title": "規制委審査、課題浮き彫り 中部電不正見抜けず―他原発の調査否定：時事ドットコム",
@@ -39,7 +43,8 @@
    "topic": "原子力・核融合",
    "companies": [],
    "seen": "2026-12-24T00:15:00Z",
-   "others": []
+   "others": [],
+   "imp": 2
   },
   {
    "title": "Oil prices drop about 3% after Trump rules out immediate military action against Iran",
@@ -49,7 +54,9 @@
    "topic": "石油・ガス",
    "companies": [],
    "seen": "2026-12-23T23:15:00Z",
-   "others": []
+   "others": [],
+   "ja": "原油価格が約3%下落 トランプ氏がイランへの即時の軍事行動を否定",
+   "imp": 3
   },
   {
    "title": "NYダウ反発325ドル高、原油安を好感 米中貿易休戦の延長も支え",
@@ -59,7 +66,8 @@
    "topic": "石油・ガス",
    "companies": [],
    "seen": "2026-12-23T22:00:00Z",
-   "others": []
+   "others": [],
+   "imp": 2
   },
   {
    "title": "中部電力は原発事業者に値するのか 浜岡原発データ改ざんを招いた倫理観や組織風土、どうチェックする？",
@@ -71,7 +79,8 @@
     "9502"
    ],
    "seen": "2026-12-23T21:45:00Z",
-   "others": []
+   "others": [],
+   "imp": 1
   },
   {
    "title": "NY商品、原油反落 中東情勢悪化の懸念が後退 金反発",
@@ -81,7 +90,8 @@
    "topic": "石油・ガス",
    "companies": [],
    "seen": "2026-12-23T21:45:00Z",
-   "others": []
+   "others": [],
+   "imp": 2
   },
   {
    "title": "Power grid bottlenecks are already slowing China's massive 34-gigawatt AI data center buildout in Inner Mongolia — substation lags threaten goals despite 300 gigawatts of power capacity",
@@ -95,5 +105,38 @@
    "ja": "送電網の詰まりが中国・内モンゴルの34ギガワットのAIデータセンター建設を遅らせる 変電所の整備が追いつかず",
    "imp": 2
   }
- ]
+ ],
+ "digest": {
+  "updated_at": "2026-12-24T08:46:52Z",
+  "points": [
+   {
+    "title": "原油が約3%下落、イランへの軍事行動の心配がやわらぐ",
+    "body": "23日の原油の先物は、ニューヨークの昼の時点でブレントが2.9%安の1バレル91.17ドル、WTIが3.2%安の81.61ドルでした。トランプ大統領が、イランへの軍事行動は当面考えていないと話したためです。米国の原油の在庫が予想に反して増えたことも、値下がりにつながりました。",
+    "companies": [
+     "1605",
+     "5020",
+     "XOM"
+    ],
+    "links": [
+     {
+      "source": "The Korea Times",
+      "url": "https://www.koreatimes.co.kr/world/20261224/oil-prices-drop-about-3-after-trump-rules-out-immediate-military-action-against-iran"
+     }
+    ]
+   },
+   {
+    "title": "浜岡原発のデータ不正、規制委が追加検査を決定",
+    "body": "原子力規制委員会は23日、中部電力が浜岡原発の審査でデータを改ざんしていた問題で、追加の検査をすると決めました。改善が確かめられるまで、再稼働に必要な審査はしません。",
+    "companies": [
+     "9502"
+    ],
+    "links": [
+     {
+      "source": "NHK",
+      "url": "https://news.web.nhk/newsweb/na/nd-20261223de96151"
+     }
+    ]
+   }
+  ]
+ }
 }
