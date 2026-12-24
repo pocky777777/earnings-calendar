@@ -11,7 +11,7 @@ from calendar import monthrange
 from datetime import date, timedelta
 from pathlib import Path
 
-from scraper import pages as p
+from scraper import matome, pages as p
 
 FIRST = (2026, 10)   # これより前の月は作らない
 AHEAD = 3            # 何か月先まで作るか
@@ -55,6 +55,7 @@ class Book:
         for r in sorted(results.values(), key=lambda r: r["date"]):
             self.by_c.setdefault(r["company"], []).append(r)
         self.months = months(today, self.events)
+        self.matome: dict[str, dict] = {}   # 当日の決算のまとめ（build が入れる）
         self.rank = {c: i for i, c in enumerate(FAMOUS)}
 
     def avg(self, cid: str, least: int = 2) -> float | None:
@@ -203,6 +204,9 @@ def day_row(b: Book, e: dict) -> str:
         prev = next((x for x in reversed(b.by_c.get(c["id"], [])) if x["date"] < e["date"]), None)
         a = b.avg(c["id"])
         sub = "・".join(x for x in (f"前回は{p.VERDICT[prev['eps']][0]}" if prev and prev.get("eps") else "", f"値動きは平均±{a * 100:.1f}%" if a else "") if x)
+    if m := b.matome.get(f"{e['company']}|{e['date']}"):   # 当日のまとめがあれば、前回の成績より先に見せる
+        sub = matome.sentence(m) + (f" {m['comment']}" if m.get("comment") else "")
+        mark = mark if e["status"] == "done" else '<span class="badge b-done">発表済み</span>'
     inds = " ".join([c.get("industry", "chip"), *(c.get("also") or {})])
     return (f'<li data-inds="{p.esc(inds)}"><span class="dr-time">{when}</span>'
             f'<span class="dr-main"><a href="../c/{p.esc(c["id"])}.html">{p.esc(c["name"])}</a>'
@@ -422,6 +426,7 @@ def month(b: Book, ym: tuple[int, int], image: str | None) -> str:
 def build(data: dict, results: dict, today: date, generated: str, out: Path, docs: Path, plans: list[dict] = ()) -> list[str]:
     """ページを書き出し、docs から見た URL（サイトマップ用）を返す。"""
     b = Book(data, results, today, generated, plans)
+    b.matome = matome.load(docs / "data" / "matome")
     folder = docs / "kessan"
     folder.mkdir(parents=True, exist_ok=True)
     ws = p.week_start(today)

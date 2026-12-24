@@ -409,7 +409,7 @@ def report_link(c: dict, nxt: dict | None) -> str:
 
 def company_page(c: dict, events: list[dict], peers: list[tuple[dict, dict | None]], today: date, generated: str,
                  results: dict | None = None, analysis: dict | None = None, image: str | None = None,
-                 flash: dict | None = None, plans: list[dict] = (), guide: dict | None = None, stage: dict | None = None) -> str:
+                 flash: dict | None = None, plans: list[dict] = (), guide: dict | None = None, stage: dict | None = None, matome_html: str = "") -> str:
     results = results or {}
     industry = c.get("industry", "chip")   # その会社が主に載っている業種
     home = "../" + INDUSTRY_NAV[industry]["home"]
@@ -566,7 +566,7 @@ def company_page(c: dict, events: list[dict], peers: list[tuple[dict, dict | Non
     <p class="answer">{esc(answer)}</p>
     <p class="lead">{esc(c["name_en"])} ・ {market} ・ {esc(c["category"])}{"（業界をけん引する会社）" if c.get("role") == "leader" else ""}</p>
     <div class="company-grid flat co">
-      <div class="company-main">{past_html}{company_plans(c, plans, industry, guide, stage)}
+      <div class="company-main">{matome_html}{past_html}{company_plans(c, plans, industry, guide, stage)}
 {company_analysis(c, analysis, flash)}
 {faq_block}
       </div>
@@ -1630,7 +1630,8 @@ def build(data: dict, today: date, out: Path = OUT, docs: Path = DOCS, results: 
         by_company.setdefault(e["company"], []).append(e)
     nexts = {c["id"]: next_event(by_company.get(c["id"], []), today) for c in data["companies"]}
 
-    from scraper import flash   # flash.py もこのファイルの部品を使うので、ここで読む
+    from scraper import flash, matome   # flash.py もこのファイルの部品を使うので、ここで読む
+    summaries = matome.load(docs / "data" / "matome")
     flashes = flash.build(data, results or {}, docs)
     latest_flash = {f["company"]: f for f in reversed(flashes)}
     written = [docs / "flash" / f"{flash.key(f)}.html" for f in flashes]
@@ -1643,7 +1644,7 @@ def build(data: dict, today: date, out: Path = OUT, docs: Path = DOCS, results: 
         peers.sort(key=lambda pe: place(pe[1]) if pe[1] else date.max)
         path = out / f"{c['id']}.html"
         path.write_text(company_page(c, by_company.get(c["id"], []), peers, today, generated, results, everything,
-                                     share_image(out, c["id"], company_card(c, nexts[c["id"]])), latest_flash.get(c["id"]), plans, guide_of.get(c["id"]), (stages or {}).get(c["id"])), encoding="utf-8")
+                                     share_image(out, c["id"], company_card(c, nexts[c["id"]])), latest_flash.get(c["id"]), plans, guide_of.get(c["id"]), (stages or {}).get(c["id"]), matome.section(c, summaries)), encoding="utf-8")
         written.append(path)
         ids.append(c["id"])
     (out / "index.html").write_text(index_page(members["chip"], nexts, generated), encoding="utf-8")

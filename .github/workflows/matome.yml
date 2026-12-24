@@ -1,0 +1,56 @@
+name: 当日の決算のまとめ
+
+# 今日決算を発表した日本の会社の短信を読み、短いまとめを作る（scraper/matome.py）。
+# 時刻を見て動かすのは scraper/clock.py（日本時間の17時45分すぎと19時15分すぎ）。
+# docs/data/matome/<日付>.json を手で足したときは、ページだけ作り直す。
+on:
+  workflow_dispatch: {}
+  push:
+    branches: [main]
+    paths: ["docs/data/matome/20*.json"]
+
+permissions:
+  contents: write
+
+concurrency:
+  group: matome
+
+jobs:
+  matome:
+    runs-on: ubuntu-latest
+    timeout-minutes: 40
+    steps:
+      - uses: actions/checkout@v4
+        with: { ref: main }
+      - uses: actions/setup-python@v5
+        with: { python-version: "3.12" }
+      - run: pip install -r requirements.txt
+      - name: 手で書いた分の点検
+        run: python -m scraper.matome --check
+      - name: 短信を読む
+        if: github.event_name != 'push'
+        run: |
+          sudo apt-get install -y -q poppler-utils poppler-data > /dev/null
+          python -m playwright install --with-deps chromium > /dev/null
+          python -m scraper.matome
+      - name: ページを作り直してコミット（GitHub Pages が自動で更新される）
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          auto=docs/data/matome/auto.json
+          cp $auto "$RUNNER_TEMP/auto.json"
+          for i in 1 2 3 4 5; do
+            git fetch -q origin main && git reset -q --hard origin/main
+            if [ "$GITHUB_EVENT_NAME" != push ]; then cp "$RUNNER_TEMP/auto.json" $auto; fi
+            python -m scraper.pages
+            git add docs
+            git diff --cached --quiet && exit 0
+            git commit -q -m "決算のまとめを更新 $(TZ=Asia/Tokyo date +'%Y-%m-%d %H:%M')"
+            git push origin HEAD:main && exit 0
+            sleep 5
+          done
+          exit 1
+
+  notify:   # 変わったページを Bing などに知らせる
+    needs: matome
+    uses: ./.github/workflows/indexnow.yml

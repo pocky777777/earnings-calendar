@@ -1,7 +1,7 @@
 """自動更新を時間どおりに動かすための見張り。GitHub Actions の中で動く。
 
 GitHub の予約実行（schedule）は、混んでいると何時間も遅れたり飛んだりする。そこで、
-動いた処理のついでに「更新が古くなっていないか」を見て、古ければ news.yml / update.yml / pages.yml を直接動かす。
+動いた処理のついでに「更新が古くなっていないか」を見て、古ければ news.yml / update.yml / pages.yml / matome.yml を直接動かす。
 
 - news.yml の最後に毎回呼ばれる（「今日のポイント」の push（平日は朝と夕方、土日祝は夕方）でも動くので、そのときは必ず見張りが入る）。
 - clock.yml は約1時間ごとに自分をもう一度動かす時計。待ち時間は GitHub の Environment「hourly-clock」の
@@ -22,6 +22,7 @@ MIN_WAIT = 30   # 分。これより短い設定では時計を回さない
 NEWS_EVERY = timedelta(minutes=100)   # 1時間ごとの見張りで、ほぼ2時間おきになる
 UPDATE_AT = (time(8, 30), time(21, 30))   # UTC。日本時間 17:30（日本株の発表のあと）と 6:30（米国株の取引のあと）
 MIDNIGHT = (time(15, 0),)   # UTC。日本時間の0時。「今日の決算」などのページを新しい日付で作り直す
+MATOME_AT = (time(8, 45), time(10, 15))   # UTC。日本時間 17:45 と 19:15。当日の決算のまとめを作る
 ALIVE = {"queued", "waiting", "pending", "requested", "in_progress"}
 
 
@@ -35,7 +36,7 @@ def last_slot(now: datetime, at: tuple[time, ...] = UPDATE_AT) -> datetime:
     return max(s for s in slots if s <= now)
 
 
-def due(now: datetime, news: list[dict], update: list[dict], pages: list[dict]) -> list[str]:
+def due(now: datetime, news: list[dict], update: list[dict], pages: list[dict], matome: list[dict] | None = None) -> list[str]:
     """いま動かすべき処理。引数は GitHub の実行の一覧（失敗も1回と数え、続けて何度も動かさない）。"""
     out = []
     if not any(now - _t(r["created_at"]) < NEWS_EVERY for r in news):
@@ -45,6 +46,10 @@ def due(now: datetime, news: list[dict], update: list[dict], pages: list[dict]) 
         out.append("update.yml")
     if not any(_t(r["created_at"]) >= last_slot(now, MIDNIGHT) for r in pages):
         out.append("pages.yml")
+    # push で動いた回はページを作り直しただけなので、短信を読んだことにしない。夜中の分は翌日の回に任せる
+    slot = last_slot(now, MATOME_AT)
+    if matome is not None and now - slot < timedelta(hours=4) and slot.weekday() < 5 and not any(_t(r["created_at"]) >= slot for r in matome if r["event"] != "push"):
+        out.append("matome.yml")
     return out
 
 
@@ -73,7 +78,7 @@ def runs(workflow: str) -> list[dict]:
 
 def main() -> int:
     now = datetime.now(timezone.utc)
-    todo = due(now, runs("news.yml"), runs("update.yml"), runs("pages.yml"))
+    todo = due(now, runs("news.yml"), runs("update.yml"), runs("pages.yml"), runs("matome.yml"))
     try:
         ready = clock_ready(api(f"environments/{ENVIRONMENT}"))
     except urllib.error.HTTPError as e:

@@ -341,6 +341,14 @@ XやLINEにリンクを貼ったときに出る画像は `scraper/og.py` が作�
 - 出典を見直したら `checked` を今日にする。`python -m scraper.milestones --todo` で、結果待ち・もうすぐ・30日以上見直していないものが並ぶ。点検は `--check`。
 - ほかの業種でも使うときは `INDUSTRY_NAV` に `pipeline`（メニューの名前）を足し、`milestones.json` の `industry` をその業種にする。
 
+### 当日の決算のまとめ
+
+日本の会社は、発表の当日に会社ページと「今日の決算」へ短いまとめを出す。数字は会社のIRページにある短信から機械で読み、文は型で作る（`scraper/matome.py`、Actions の「当日の決算のまとめ」、平日の17時45分すぎと19時15分すぎ）。短信の日付が発表日と違うものと、前年比の検算が合わないものは載せない。
+
+- 自動の分は `docs/data/matome/auto.json`。手で直さない。
+- 自動で読めない会社の数字と、注目度の高い会社のひとこと・くわしいまとめは `docs/data/matome/<発表日>.json` に書く。push するとページが作り直される。残りは `python -m scraper.matome --todo`、点検は `--check`。
+- `metrics` と `forecast` は [名前, 百万円, 前年比%]。`forecast_before` は修正前の営業利益の予想（百万円）で、書くと「上方修正」「下方修正」と出る。`comment` は140字まで。`deep` は [見出し, 文] の並びで、`sources`（[名前, URL]）が必要。
+
 ### 検索エンジンへのお知らせ（IndexNow）
 
 決算予定日の更新のあと、増えたページと本文が変わったページだけを Bing などに自動で知らせる（`scraper/indexnow.py`、Actions の「検索エンジンに知らせる」）。対象はサイトマップから取るので、ページや業種を足しても直すところはない。`docs/<合言葉>.txt` はサイトの持ち主の確認に使うので消さない。Google は対応していない。

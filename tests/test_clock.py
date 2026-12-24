@@ -43,3 +43,12 @@ def test_only_one_clock():
     runs = [{"id": 5, "status": "in_progress"}, {"id": 4, "status": "completed"}]
     assert not clock_alive(runs, "5")
     assert clock_alive(runs + [{"id": 6, "status": "waiting"}], "5")
+
+
+def test_matome_runs_twice_on_weekday_evenings():
+    base = lambda h: ([run(at(h))], [run(at(8, 46))], [run(at(15, 5, 21))])   # 12/22 は火曜
+    assert due(at(9), *base(8), []) == ["matome.yml"]
+    assert due(at(9), *base(8), [run(at(8, 50))]) == []
+    assert due(at(9), *base(8), [run(at(8, 50), "push")]) == ["matome.yml"]
+    assert due(at(10, 30), *base(10), [run(at(8, 50))]) == ["matome.yml"]
+    assert due(at(14, 50), *base(14), []) == []   # 4時間たったら、その日はもう動かさない
