@@ -681,9 +681,6 @@ a.btn-analysis, a.btn-analysis:hover { color: #fff; }
 .co-stage { margin: 6px 0 4px; white-space: normal; }
 .co-stage p { margin: 0; }
 .co-stage .co-drug { display: flex; flex-wrap: wrap; gap: 0 8px; align-items: baseline; }
-/* 創薬の銘柄一覧: 社名の右に「新薬の状況」。スマホでは社名の下に画面の幅いっぱいで出す */
-@media (max-width: 640px) {
-}
 .stage-cell { display: flex; align-items: center; gap: 8px; min-width: 0; }
 .stage-pic { flex: none; display: grid; place-items: center; width: 40px; height: 40px; border-radius: 8px; background: var(--orange-soft); }
 .stage-pic svg { display: block; width: 30px; height: 30px; }
@@ -791,6 +788,7 @@ a.btn-analysis, a.btn-analysis:hover { color: #fff; }
 /* 全業種の今週・来週・月ごとの決算（docs/kessan/） */
 .ks-links { display: flex; flex-wrap: wrap; gap: 8px; margin: 0 0 16px; }
 .next-body.ks-links { margin: 0; }
+#day-box ~ .ks-links { margin-top: 16px; }
 .ks-links .btn { text-decoration: none; }
 .ks-links [aria-current] { background: var(--navy); border-color: var(--navy); color: #fff; }
 /* 今日・明日のページ: 上の切り替えと、時刻を左に置いた一覧 */
