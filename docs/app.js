@@ -73,7 +73,14 @@
     { step: "③ 特別な買い物・ネット", cats: ["百貨店・ネット通販"], grow: 1 },
     { step: "④ 外で食べる", cats: ["外食チェーン"], grow: 1 },
   ];
-  const STAGES = { car: CAR_STAGES, robot: ROBOT_STAGES, bio: BIO_STAGES, ent: ENT_STAGES, space: SPACE_STAGES, energy: ENERGY_STAGES, cyber: CYBER_STAGES, quantum: QUANTUM_STAGES, bank: BANK_STAGES, retail: RETAIL_STAGES }[INDUSTRY] || [
+  const FOOD_STAGES = [
+    { step: "① 原料をつくる", cats: ["肉・魚・食品の原料"], grow: 1 },
+    { step: "② 食べ物にする", cats: ["調味料・加工食品", "お菓子・パン・乳製品"], grow: 2 },
+    { step: "③ 飲む・楽しむ", cats: ["飲料・お酒・たばこ"], grow: 1 },
+    { step: "④ 暮らしを整える", cats: ["日用品・化粧品"], grow: 1 },
+    { step: "⑤ 店に届ける", cats: ["食品・日用品の卸"], grow: 1 },
+  ];
+  const STAGES = { food: FOOD_STAGES, car: CAR_STAGES, robot: ROBOT_STAGES, bio: BIO_STAGES, ent: ENT_STAGES, space: SPACE_STAGES, energy: ENERGY_STAGES, cyber: CYBER_STAGES, quantum: QUANTUM_STAGES, bank: BANK_STAGES, retail: RETAIL_STAGES }[INDUSTRY] || [
     { step: "① 買う", cats: ["AIの買い手"], grow: 1 },
     { step: "② つなぐ・動かす", cats: ["AIサーバー・ネットワーク", "光・電線", "電力・冷却"], grow: 3 },
     { step: "③ 頭脳と記憶", cats: ["AI半導体", "メモリ・素材"], grow: 2 },
@@ -351,6 +358,36 @@
       desc: "周りを見て、考えて動くための半導体、AI、センサーの会社。",
       icon: '<path d="M6 32s10-16 26-16 26 16 26 16-10 16-26 16S6 32 6 32z" fill="#eaf0ff"/><rect x="24" y="24" width="16" height="16" rx="2" fill="#e8711a" stroke="none"/><path d="M28 18v6M36 18v6M28 40v6M36 40v6"/>',
     },
+    "飲料・お酒・たばこ": {
+      short: "飲料・お酒・たばこ", sub: "コーヒー・水も",
+      desc: "お茶、ビール、たばこなどの会社。値上げのあとに売れる量が減らないかと、天気、税金の変更が利益を動かします。",
+      icon: '<path d="M12 18h30l-4 40H16z" fill="#eaf0ff"/><path d="M42 26h8a5 5 0 0 1 5 5v8a8 8 0 0 1-8 8h-7"/><circle cx="21" cy="14" r="6" fill="#e8711a" stroke="none"/><circle cx="33" cy="13" r="7" fill="#e8711a" stroke="none"/>',
+    },
+    "調味料・加工食品": {
+      short: "調味料・加工食品", sub: "即席めん・冷凍食品",
+      desc: "しょうゆ、即席めん、冷凍食品などの会社。原料の値段と円安を、値上げで取り戻せるかが見どころです。",
+      icon: '<path d="M24 6h16v12l8 10v30H16V28l8-10z" fill="#eaf0ff"/><rect x="16" y="34" width="32" height="14" fill="#e8711a" stroke="none"/><path d="M24 12h16"/>',
+    },
+    "お菓子・パン・乳製品": {
+      short: "お菓子・パン・乳製品", sub: "チョコ・アイスも",
+      desc: "チョコレート、スナック、パン、牛乳、ヨーグルトの会社。カカオ、小麦、お米の値段が利益を左右します。",
+      icon: '<path d="M8 28c0-10 8-16 24-16s24 6 24 16c0 4-3 6-6 6v18H14V34c-3 0-6-2-6-6z" fill="#eaf0ff"/><path d="M24 22l-4 8M34 22l-4 8M44 22l-4 8" stroke="#e8711a" stroke-width="4"/>',
+    },
+    "肉・魚・食品の原料": {
+      short: "肉・魚・食品の原料", sub: "小麦粉・油・砂糖も",
+      desc: "肉、魚、小麦粉、油、砂糖、種などの会社。穀物や魚の相場と、国が決める小麦の値段に業績が左右されます。",
+      icon: '<path d="M6 32c10-16 28-18 40-6l12-10v32L46 38C34 50 16 48 6 32z" fill="#eaf0ff"/><circle cx="18" cy="30" r="4" fill="#e8711a" stroke="none"/><path d="M28 24c4 5 4 11 0 16"/>',
+    },
+    "日用品・化粧品": {
+      short: "日用品・化粧品", sub: "洗剤・おむつも",
+      desc: "洗剤、おむつ、化粧品の会社。値上げと、中国や訪日客への売れ行きが株価を動かします。",
+      icon: '<path d="M20 24h24l4 34H16z" fill="#eaf0ff"/><path d="M26 24v-8h12v8M32 16V8h12"/><circle cx="32" cy="42" r="7" fill="#e8711a" stroke="none"/>',
+    },
+    "食品・日用品の卸": {
+      short: "食品・日用品の卸", sub: "店へ届ける会社",
+      desc: "メーカーと店の間で、食品や日用品を集めて届ける会社。利益の幅がうすく、値上げと配送の費用が業績を左右します。",
+      icon: '<path d="M4 18h34v28H4z" fill="#eaf0ff"/><path d="M38 26h12l10 10v10H38"/><circle cx="16" cy="48" r="6" fill="#e8711a" stroke="none"/><circle cx="48" cy="48" r="6" fill="#e8711a" stroke="none"/>',
+    },
   };
 
   const state = {
@@ -572,6 +609,7 @@
   const MARKETS = [["all", "すべて"], ["JP", "日本株"], ["US", "米国株"], ["INTL", "海外株"]];
   // 決算以外の予定の呼び方（業種ごと。scraper/milestones.py の WORDS と合わせる）
   const MS_WORDS = {
+    food: { only: "税金・値上げだけ", badge: "税金・値上げ", legend: "たばこ税と消費税の変更、小麦の値段の見直し、物価の統計、見本市など、決算以外の予定", group: "税金・小麦の値段・統計など", month: "税金・値上げなどの予定", count: "税金・値上げなど" },
     retail: { only: "消費税・統計だけ", badge: "消費税・統計", legend: "食品の消費税の引き下げ、毎月の売上の統計、買収など、決算以外の予定", group: "消費税・売上の統計・買収など", month: "消費税・統計などの予定", count: "消費税・統計など" },
     quantum: { only: "輸出規制・試験だけ", badge: "規制・試験", legend: "レアアースの輸出規制の期限、南鳥島の採鉱試験、量子の会議など、決算以外の予定", group: "輸出規制・試験・会議など", month: "輸出規制・試験などの予定", count: "規制・試験など" },
     bank: { only: "金利・統計だけ", badge: "金利・統計", legend: "日銀とFRBの会合、米国の統計、銀行の統合など、決算以外の予定", group: "日銀・統計・統合など", month: "日銀・統計などの予定", count: "日銀・統計など" },

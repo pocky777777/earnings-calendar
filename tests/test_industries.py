@@ -227,3 +227,18 @@ def test_retail_news_rules():
     assert pick("【実食レポ】くら寿司「年末年始」フェア8品を食べ比べ") is None
     assert pick("三菱重工、新型ロケットの打ち上げに成功") is None
     assert pick("Boeing wins new order from Gulf airline", "en") is None
+
+
+def test_food_news_rules():
+    from scraper.news import Rules, load_config
+    r = Rules(load_config(), "food")
+    pick = lambda t, lang="ja": r.pick(lang, "nikkei.com" if lang == "ja" else "reuters.com", "https://example.com/a", t)
+    assert pick("ＪＴ、通期純利益を6620億円に上方修正")["companies"] == ["2914"]
+    assert pick("カカオ価格が下落、菓子メーカーの利益に追い風")
+    assert "KO" in pick("Coca-Cola raises outlook after profit beats estimates", "en")["companies"]
+    assert "KO" not in (pick("コカ・コーラ ボトラーズジャパン、通期の利益予想を引き上げ") or {"companies": []})["companies"]
+    assert pick("日本ハム、新外国人投手を獲得") is None
+    assert pick("明治大学が箱根駅伝の予選会を突破") is None
+    assert pick("ライオンの赤ちゃん、動物園で公開") is None
+    assert pick("カルビー、期間限定のポテトチップスを新発売") is None
+    assert pick("三菱重工、新型ロケットの打ち上げに成功") is None

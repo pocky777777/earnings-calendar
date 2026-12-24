@@ -4415,6 +4415,229 @@
    "source_name": "M&A Online",
    "source": "https://maonline.jp/news/20261130m",
    "checked": "2026-12-24"
+  },
+  {
+   "id": "fd-tob27",
+   "industry": "food",
+   "companies": [
+    "2914",
+    "PM",
+    "BATS.L"
+   ],
+   "kind": "policy",
+   "title": "たばこ税が1本0.5円上がる（1回目）",
+   "short": "たばこの増税（1回目）",
+   "note": "1箱20本で10円の増税です。加熱式も対象です。会社がどれだけ値上げするかで、JTの国内の利益が変わります。",
+   "date": "2027-04-01",
+   "tz": "Asia/Tokyo",
+   "source_name": "財務省",
+   "source": "https://www.mof.go.jp/tax_policy/publication/brochure/zeisei2025_pdf/zeisei25_05.pdf",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "fd-tob28",
+   "industry": "food",
+   "companies": [
+    "2914",
+    "PM",
+    "BATS.L"
+   ],
+   "kind": "policy",
+   "title": "たばこ税が1本0.5円上がる（2回目）",
+   "short": "たばこの増税（2回目）",
+   "note": "2027年から3年続けて上がる、2回目の増税です。",
+   "date": "2028-04-01",
+   "tz": "Asia/Tokyo",
+   "source_name": "財務省",
+   "source": "https://www.mof.go.jp/tax_policy/publication/brochure/zeisei2025_pdf/zeisei25_05.pdf",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "fd-tob29",
+   "industry": "food",
+   "companies": [
+    "2914",
+    "PM",
+    "BATS.L"
+   ],
+   "kind": "policy",
+   "title": "たばこ税が1本0.5円上がる（3回目）",
+   "short": "たばこの増税（3回目）",
+   "note": "3回の合計で、1箱20本あたり30円の増税になります。",
+   "date": "2029-04-01",
+   "tz": "Asia/Tokyo",
+   "source_name": "財務省",
+   "source": "https://www.mof.go.jp/tax_policy/publication/brochure/zeisei2025_pdf/zeisei25_05.pdf",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "fd-taxcut",
+   "industry": "food",
+   "companies": [
+    "2897",
+    "2269",
+    "2212",
+    "2282",
+    "2587",
+    "9869"
+   ],
+   "kind": "policy",
+   "title": "食品の消費税が8%から1%に下がる",
+   "short": "食品の消費税が1%に",
+   "note": "2029年3月31日までの2年間です。お酒は10%のままです。3月は買い控え、4月はまとめ買いが起きるかもしれません。減税の前に値上げをする会社が多くなっています。",
+   "date": "2027-04-01",
+   "tz": "Asia/Tokyo",
+   "source_name": "国税庁",
+   "source": "https://www.nta.go.jp/taxes/shiraberu/zeimokubetsu/shohi/keigenzeiritsu/pdf/0026008-127_leaflet.pdf",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "fd-wheat10",
+   "industry": "food",
+   "companies": [
+    "2002",
+    "2001",
+    "2004",
+    "2212",
+    "2897"
+   ],
+   "kind": "policy",
+   "title": "輸入小麦の値段が12%上がった（10月の見直し）",
+   "short": "輸入小麦の値上げ",
+   "note": "1トン62,520円から70,020円になりました。小麦粉、パン、めんの会社の費用が増えます。",
+   "date": "2026-10-01",
+   "result": "10月から12.0%の値上げになった",
+   "tz": "Asia/Tokyo",
+   "source_name": "農林水産省",
+   "source": "https://www.maff.go.jp/j/press/nousan/boeki/260909.html",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "fd-wheat4",
+   "industry": "food",
+   "companies": [
+    "2002",
+    "2001",
+    "2004",
+    "2212",
+    "2897",
+    "2875"
+   ],
+   "kind": "policy",
+   "title": "輸入小麦の値段の発表（2027年4月からの分）",
+   "short": "輸入小麦の値段の発表",
+   "note": "例年、3月の上旬から中旬に発表され、4月から変わります。日付はこれまでの流れから見た目安です。",
+   "approx": "例年3月上旬〜中旬",
+   "from": "2027-03-01",
+   "to": "2027-03-15",
+   "tz": "Asia/Tokyo",
+   "source_name": "農林水産省（前回の発表）",
+   "source": "https://www.maff.go.jp/j/press/nousan/boeki/260909.html",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "fd-cpi2701",
+   "industry": "food",
+   "companies": [
+    "2897",
+    "2212",
+    "2269"
+   ],
+   "kind": "stats",
+   "title": "全国の消費者物価指数（12月分）",
+   "short": "物価の統計（12月分）",
+   "note": "食品の値段が前の年からどれだけ上がったかが分かります。8時30分の発表です。",
+   "date": "2027-01-22",
+   "tz": "Asia/Tokyo",
+   "source_name": "e-Stat（政府統計の総合窓口）",
+   "source": "https://www.e-stat.go.jp/release-calendar/statistics/00200573",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "fd-cpi2702",
+   "industry": "food",
+   "companies": [
+    "2897",
+    "2212",
+    "2269"
+   ],
+   "kind": "stats",
+   "title": "全国の消費者物価指数（1月分）",
+   "short": "物価の統計（1月分）",
+   "note": "食品の値段が前の年からどれだけ上がったかが分かります。8時30分の発表です。",
+   "date": "2027-02-19",
+   "tz": "Asia/Tokyo",
+   "source_name": "e-Stat（政府統計の総合窓口）",
+   "source": "https://www.e-stat.go.jp/release-calendar/statistics/00200573",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "fd-cpi2703",
+   "industry": "food",
+   "companies": [
+    "2897",
+    "2212",
+    "2269"
+   ],
+   "kind": "stats",
+   "title": "全国の消費者物価指数（2月分）",
+   "short": "物価の統計（2月分）",
+   "note": "食品の値段が前の年からどれだけ上がったかが分かります。8時30分の発表です。",
+   "date": "2027-03-19",
+   "tz": "Asia/Tokyo",
+   "source_name": "e-Stat（政府統計の総合窓口）",
+   "source": "https://www.e-stat.go.jp/release-calendar/statistics/00200573",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "fd-foodex",
+   "industry": "food",
+   "companies": [],
+   "kind": "event",
+   "title": "食品・飲料の国際的な見本市「FOODEX JAPAN」（東京ビッグサイト）",
+   "short": "FOODEX JAPAN",
+   "note": "3月12日まで。世界の食品と飲料の会社が集まり、日本の食品の輸出の話題も出ます。",
+   "date": "2027-03-09",
+   "tz": "Asia/Tokyo",
+   "source_name": "J-Net21（中小機構）",
+   "source": "https://j-net21.smrj.go.jp/snavi2/articles/194320",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "fd-mkc",
+   "industry": "food",
+   "companies": [
+    "ULVR.L",
+    "MKC"
+   ],
+   "kind": "deal",
+   "title": "ユニリーバの食品の事業が、米国のマコーミックと一緒になる予定",
+   "short": "ユニリーバの食品とマコーミックの統合",
+   "note": "マヨネーズの「ヘルマン」や「クノール」が移ります。各国の当局と、マコーミックの株主の承認が必要です。",
+   "approx": "2027年の半ば",
+   "from": "2027-05-01",
+   "to": "2027-08-31",
+   "tz": "Europe/London",
+   "source_name": "Retail Gazette",
+   "source": "https://www.retailgazette.co.uk/blog/2026/04/unilever-seals-45bn-mccormick-food-merger-as-it-sharpens-focus-health-and-beauty/",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "fd-kmb",
+   "industry": "food",
+   "companies": [
+    "KMB"
+   ],
+   "kind": "deal",
+   "title": "キンバリー・クラークが、タイレノールのケンビューを買収",
+   "short": "キンバリーのケンビュー買収",
+   "note": "「クリネックス」と「タイレノール」「バンドエイド」が1つの会社になりました。",
+   "date": "2026-11-02",
+   "result": "買収が終わった。3年以内に約19億ドルの費用を減らす計画",
+   "tz": "America/New_York",
+   "source_name": "Finviz（会社の発表）",
+   "source": "https://finviz.com/news/413289/kimberly-clark-completes-acquisition-of-kenvue-creating-the-preeminent-global-consumer-health-and-wellness-leader",
+   "checked": "2026-12-24"
   }
  ]
 }

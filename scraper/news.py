@@ -251,6 +251,25 @@ BANK_TOPICS = [
     ("保険", re.compile(r"保険|損保|生保|東京海上|生命|insur", re.I)),
 ]
 
+# 食品・日用品のニュース。会社の決算と値上げ、原料の値段、税金、買収を選び、新商品・レシピ・回収・食中毒の話は載せない
+FOOD_JA = re.compile(r"食品(?:株|大手|各社|業界|メーカー|の値上げ|値上げ|の消費税|卸|最大手)|飲食料品|飲料(?:大手|メーカー|各社|の値上げ)|食料品の?消費税|ビール(?:大手|各社|[0-9４四]社|販売|市場|会社|の販売)|酒税|酒類|たばこ(?:税|大手|の?値上げ|会社|増税)|たばこの?増税|加熱式たばこ|"
+                     r"(?:製粉|製パン|製菓|菓子|乳業|化粧品|日用品|製糖|水産|食肉|即席めん|即席麺|冷凍食品|紙おむつ|洗剤)(?:大手|各社|業界|メーカー|最大手|株|市場|の値上げ|会社)|(?:輸入)?小麦(?:価格|の?売り?渡|粉|相場|先物)|カカオ(?:豆|の?価格|相場|先物|高)|コーヒー豆|大豆(?:価格|相場|先物)|生乳|乳価|鶏卵|卵(?:の?価格|の?値)|食用油|マグロ|まぐろ|食料自給|"
+                     r"日本たばこ|(?<![A-Za-zＡ-Ｚ])(?:JT|ＪＴ)(?:が|は|、|の|株)|アサヒ(?:グループ|ビール|飲料|GHD|ＧＨＤ)|キリン(?:HD|ＨＤ|ホールディングス|ビール|ビバレッジ)|サッポロ(?:HD|ＨＤ|ホールディングス|ビール)|サントリー|伊藤園|コカ・コーラ|味の素|キッコーマン|キユーピー|キューピー|カゴメ|ハウス食品|日清食品|日清食|東洋水産|ニチレイ|明治(?:HD|ＨＤ|ホールディングス)|森永(?:乳業|製菓)|雪印メグミルク|ヤクルト本社|カルビー|江崎グリコ|山崎製パン|日本ハム(?:が|は|、)(?=.*(?:決算|益|売上|値上げ|株|買収|工場))|伊藤ハム|プリマハム|ニッスイ|マルハニチロ|Umios|日清製粉|ニップン|不二製油|日清オイリオ|"
+                     r"花王|ユニ・?チャーム|ライオン(?:が|は|、)(?=.*(?:決算|益|売上|値上げ|株|買収|洗剤|歯))|資生堂|コーセー|ポーラ・?オルビス|小林製薬|アース製薬|ピジョン|大王製紙|王子(?:HD|ＨＤ|ホールディングス)|PALTAC|ネスレ|ユニリーバ|ペプシコ|P&G|Ｐ＆Ｇ|P＆G|ロレアル|エスティローダー|エスティ・ローダー|ダノン|モンデリーズ|ハインツ|フィリップ・?モリス|ハイネケン|インベブ|ディアジオ", re.I)
+FOOD_EN = re.compile(r"\bpackaged[- ]food\b|\bfood (?:maker|company|companies|giant|stocks?|prices?|inflation)\b|\bconsumer (?:goods|staples|products)\b|\b(?:cocoa|coffee|wheat|sugar|soybean|corn|beef|egg) (?:prices?|futures)\b|\b(?:beer|spirits|soda|snack|tobacco|cigarette|cosmetics|beauty|chocolate|candy|meat|dairy|beverage) (?:maker|company|companies|giant|group|stocks?|sales|industry|demand)s?\b|\bmeatpack|"
+                     r"\bCoca-Cola\b|\bPepsiCo\b|\bProcter & Gamble\b|\bP&G\b|\bNestl[eé]\b|\bUnilever\b|\bL['’]Or[eé]al\b|\bEst[eé]e Lauder\b|\bMondelez\b|\bHershey\b|\bKraft Heinz\b|\bGeneral Mills\b|\bConagra\b|\bMcCormick\b|\bTyson Foods\b|\bPhilip Morris\b|\bAltria\b|\bBritish American Tobacco\b|\bAB InBev\b|\bAnheuser-Busch\b|\bHeineken\b|\bDiageo\b|\bPernod\b|\bDanone\b|\bKimberly-Clark\b|\bColgate\b|\bKeurig\b|\bMonster Beverage\b|\bConstellation Brands\b|\be\.l\.f\.|\bCoty\b|\bReckitt\b|\bHaleon\b|\bHenkel\b|\bBeiersdorf\b|\bAsahi (?:Group|Breweries)\b|\bKirin Holdings\b|\bSuntory\b|\bJapan Tobacco\b|\bShiseido\b|\bUnicharm\b|\bKao Corp|\bAjinomoto\b|\bKikkoman\b|\bNissin\b|\bSamyang\b|\bAmorepacific\b|\bMoutai\b", re.I)
+FOOD_NOISE = re.compile(r"プロ野球|スポニチ|日刊スポーツ|スポーツ報知|ファイターズ|新庄|投手|打点|本塁打|契約更改|球団|球場|サッカー|ラグビー|駅伝|箱根|マラソン|バレーボール|Ｖリーグ|Vリーグ|SVリーグ|明治(?:大学?|神宮|時代|安田|維新)|明大|新(?:商品|発売|作|フレーバー|味)|期間限定|数量限定|限定(?:品|発売|デザイン|パッケージ)|新登場|キャンペーン|プレゼント|クーポン|コラボ|レシピ|食べ比べ|飲み比べ|実食|食べてみた|飲んでみた|レビュー|おすすめ|オススメ|ランキング|お得|半額|福袋|セール(?!ス)|グッズ|自主回収|リコール|異物|食中毒|逮捕|万引|窃盗|強盗|火災|求人|工場見学|イベント|CM(?:に|出演|公開)|ＣＭ|出演|女優|俳優|アイドル|アンバサダー|起用|インスタ|美容液.*発売|発売(?:へ|する|開始|決定)$|献血|クリスマスケーキ|"
+                        r"\brecipes?\b|\brecalls?\b|\bbest (?:deals?|gifts?|snacks?|beers?|products?|makeup|skincare)|\bcoupons?\b|\bbowl game\b|\bstadium\b|\bplayers?\b|\bfootball\b|\bbasketball\b|\bcoach\b|\bNASCAR\b|\bHersheypark\b|\bHershey (?:Bears|Theatre|Medical)|\bClint Dyson\b|\bnew flavou?rs?\b|\blimited[- ]edition\b|\btaste test\b|\bshooting\b|\barrest|class action|law firm|shareholder alert|\bmarket size\b|\bprice targets?\b|\bNissin (?:Kogyo|Electric)\b", re.I)
+FOOD_TOPICS = [
+    ("買収・再編", re.compile(r"買収|TOB|ＴＯＢ|MBO|ＭＢＯ|統合|合併|出資|提携|上場|売却|分社|\bacqui|\bmerger|takeover|\bbuyout|\bto buy\b|\bIPO\b|spin[- ]?off|\bsplit|layoffs?|job cuts", re.I)),
+    ("税金・政策", re.compile(r"消費(?:税|減税)|酒税|たばこ税|増税|減税|関税|規制|政府|農水省|厚労省|補助|公取委|tariff|\btax|regulat|\bFDA\b|\bban\b|Trump|senat|congress|antitrust", re.I)),
+    ("値上げ・原料の値段", re.compile(r"値上げ|値下げ|価格|相場|先物|高騰|原料|円安|prices?\b|pricing|futures|inflation|costs?\b", re.I)),
+    ("株価・決算", TOPICS[1][1]),
+    ("お酒・飲料・たばこ", re.compile(r"ビール|酒|飲料|たばこ|JT|ＪＴ|アサヒ|キリン|サッポロ|サントリー|伊藤園|beer|spirits|soda|tobacco|cigarette|Coca-Cola|Pepsi|Philip Morris|InBev|Heineken|Diageo", re.I)),
+    ("日用品・化粧品", re.compile(r"化粧品|日用品|洗剤|おむつ|花王|資生堂|ユニ・?チャーム|コーセー|ライオン|cosmetics|beauty|Procter|P&G|Unilever|Or[eé]al|Lauder|Kimberly|Colgate", re.I)),
+    ("食品", re.compile(r"食品|菓子|パン|乳業|製粉|水産|食肉|food|snack|chocolate|cocoa|meat|dairy|Nestl|Mondelez|Hershey", re.I)),
+]
+
 INDUSTRY_NEWS = {
     "car": {
         "ja": CAR_JA, "en": CAR_EN, "topics": CAR_TOPICS, "about": "自動運転と無人タクシー、運転支援",
@@ -291,6 +310,10 @@ INDUSTRY_NEWS = {
     "retail": {
         "ja": RETAIL_JA, "en": RETAIL_EN, "noise": RETAIL_NOISE, "topics": RETAIL_TOPICS, "about": "小売と外食の会社の決算と値上げ、食品の消費税、買収、毎月の消費の統計",
         "title": "小売株・外食株・消費税・買収", "examples": "消費税・政策、株価・決算、売上・消費の統計",
+    },
+    "food": {
+        "ja": FOOD_JA, "en": FOOD_EN, "noise": FOOD_NOISE, "topics": FOOD_TOPICS, "about": "食品・飲料・たばこ・日用品・化粧品の会社の決算と値上げ、原料の値段、税金の変更、買収",
+        "title": "食品株・飲料株・日用品株・値上げ", "examples": "値上げ・原料の値段、株価・決算、税金・政策",
     },
 }
 

@@ -152,6 +152,20 @@
         "百貨店・ネット通販",
         "外食チェーン"
       ]
+    },
+    {
+      "id": "food",
+      "name": "食品・日用品",
+      "page": "food.html",
+      "label": "食品・飲料・たばこ・日用品関連",
+      "categories": [
+        "飲料・お酒・たばこ",
+        "調味料・加工食品",
+        "お菓子・パン・乳製品",
+        "肉・魚・食品の原料",
+        "日用品・化粧品",
+        "食品・日用品の卸"
+      ]
     }
   ],
   "companies": [
@@ -1250,7 +1264,10 @@
           "url": "https://www.ajinomoto.co.jp/company/jp/ir/event/ircalendar.html"
         }
       ],
-      "about": "調味料の会社ですが、パッケージ基板に使う絶縁フィルム（ABF）でほぼ世界のシェアを持っています。"
+      "about": "調味料の会社ですが、パッケージ基板に使う絶縁フィルム（ABF）でほぼ世界のシェアを持っています。",
+      "also": {
+        "food": "調味料・加工食品"
+      }
     },
     {
       "id": "6981",
@@ -19916,6 +19933,3030 @@
       "manual": true,
       "manual_reason": "会社のサイトが自動取得を断っているか、予定のページから決算日を機械で読めないため、Yahoo Finance の確定日と、週2回の確認（manual_dates.json）で補う（2026-12-24 確認）",
       "about": "「バーガーキング」などを持つカナダの会社です。"
+    },
+    {
+      "id": "2502",
+      "name": "アサヒグループホールディングス",
+      "name_en": "Asahi Group Holdings",
+      "market": "JP",
+      "role": "leader",
+      "industry": "food",
+      "category": "飲料・お酒・たばこ",
+      "lang": "ja",
+      "tz": "Asia/Tokyo",
+      "usual_time": "11:30",
+      "ir_url": "https://www.asahigroup-holdings.com/en/ir/event/calendar.html",
+      "sources": [
+        {
+          "url": "https://www.asahigroup-holdings.com/en/ir/event/calendar.html"
+        }
+      ],
+      "manual": true,
+      "manual_reason": "会社のサイトが自動取得を断っているか、予定のページから決算日を機械で読めないため、Yahoo Finance の予定日と、会社の発表の確認（manual_dates.json）で補う（2026-12-24 確認）",
+      "about": "「スーパードライ」のビールの大手。欧州やオーストラリアのビール会社も持ち、海外の売上が大きい会社です。"
+    },
+    {
+      "id": "2503",
+      "name": "キリンホールディングス",
+      "name_en": "Kirin Holdings",
+      "market": "JP",
+      "role": "leader",
+      "industry": "food",
+      "category": "飲料・お酒・たばこ",
+      "lang": "ja",
+      "tz": "Asia/Tokyo",
+      "ir_url": "https://www.kirinholdings.com/jp/investors/library/calendar/",
+      "sources": [
+        {
+          "url": "https://www.kirinholdings.com/jp/investors/library/calendar/",
+          "next_only": true
+        }
+      ],
+      "about": "ビールと飲料に加えて、医薬品の協和キリンと、化粧品・健康食品のファンケルを持つ会社です。"
+    },
+    {
+      "id": "2501",
+      "name": "サッポロビール",
+      "name_en": "Sapporo Breweries",
+      "market": "JP",
+      "role": "leader",
+      "industry": "food",
+      "category": "飲料・お酒・たばこ",
+      "lang": "ja",
+      "tz": "Asia/Tokyo",
+      "ir_url": "https://www.sapporobreweries.com/ir/event/calendar/",
+      "sources": [
+        {
+          "url": "https://www.sapporobreweries.com/ir/event/calendar/"
+        }
+      ],
+      "manual": true,
+      "manual_reason": "会社のサイトが自動取得を断っているか、予定のページから決算日を機械で読めないため、Yahoo Finance の予定日と、会社の発表の確認（manual_dates.json）で補う（2026-12-24 確認）",
+      "about": "「黒ラベル」「ヱビス」のビール会社。不動産の事業を売り、お酒に集中しています。"
+    },
+    {
+      "id": "2587",
+      "name": "サントリー食品インターナショナル",
+      "name_en": "Suntory Beverage & Food",
+      "market": "JP",
+      "role": "leader",
+      "industry": "food",
+      "category": "飲料・お酒・たばこ",
+      "lang": "ja",
+      "tz": "Asia/Tokyo",
+      "usual_time": "14:00",
+      "ir_url": "https://www.suntory.co.jp/softdrink/",
+      "sources": [
+        {
+          "url": "https://www.suntory.co.jp/softdrink/"
+        }
+      ],
+      "manual": true,
+      "manual_reason": "会社のサイトが自動取得を断っているか、予定のページから決算日を機械で読めないため、Yahoo Finance の予定日と、会社の発表の確認（manual_dates.json）で補う（2026-12-24 確認）",
+      "about": "「天然水」「BOSS」「伊右衛門」の飲料の大手。欧州とアジアでも売っています。"
+    },
+    {
+      "id": "2579",
+      "name": "コカ・コーラ ボトラーズジャパンホールディングス",
+      "name_en": "Coca-Cola Bottlers Japan",
+      "market": "JP",
+      "role": "leader",
+      "industry": "food",
+      "category": "飲料・お酒・たばこ",
+      "lang": "ja",
+      "tz": "Asia/Tokyo",
+      "ir_url": "https://www.ccbj-holdings.com/ir/calendar/",
+      "sources": [
+        {
+          "url": "https://www.ccbj-holdings.com/ir/calendar/"
+        }
+      ],
+      "manual": true,
+      "manual_reason": "会社のサイトが自動取得を断っているか、予定のページから決算日を機械で読めないため、Yahoo Finance の予定日と、会社の発表の確認（manual_dates.json）で補う（2026-12-24 確認）",
+      "about": "日本のコカ・コーラの製品の約9割をつくって売る会社。自動販売機の採算が課題です。"
+    },
+    {
+      "id": "2593",
+      "name": "伊藤園",
+      "name_en": "Ito En",
+      "market": "JP",
+      "role": "leader",
+      "industry": "food",
+      "category": "飲料・お酒・たばこ",
+      "lang": "ja",
+      "tz": "Asia/Tokyo",
+      "ir_url": "https://www.itoen.co.jp/ir/schedule/",
+      "sources": [
+        {
+          "url": "https://www.itoen.co.jp/ir/schedule/"
+        }
+      ],
+      "manual": true,
+      "manual_reason": "会社のサイトが自動取得を断っているか、予定のページから決算日を機械で読めないため、Yahoo Finance の予定日と、会社の発表の確認（manual_dates.json）で補う（2026-12-24 確認）",
+      "about": "「お〜いお茶」の会社。抹茶と緑茶の世界での人気と、茶葉の値段が利益を動かします。"
+    },
+    {
+      "id": "2590",
+      "name": "ダイドーグループホールディングス",
+      "name_en": "DyDo Group Holdings",
+      "market": "JP",
+      "role": "leader",
+      "industry": "food",
+      "category": "飲料・お酒・たばこ",
+      "lang": "ja",
+      "tz": "Asia/Tokyo",
+      "ir_url": "https://www.dydo-ghd.co.jp/ir/event/calendar",
+      "sources": [
+        {
+          "url": "https://www.dydo-ghd.co.jp/ir/event/calendar"
+        }
+      ],
+      "manual": true,
+      "manual_reason": "会社のサイトが自動取得を断っているか、予定のページから決算日を機械で読めないため、Yahoo Finance の予定日と、会社の発表の確認（manual_dates.json）で補う（2026-12-24 確認）",
+      "about": "自動販売機が中心の飲料の会社。トルコなど海外の飲料も手がけます。"
+    },
+    {
+      "id": "2531",
+      "name": "宝ホールディングス",
+      "name_en": "Takara Holdings",
+      "market": "JP",
+      "role": "leader",
+      "industry": "food",
+      "category": "飲料・お酒・たばこ",
+      "lang": "ja",
+      "tz": "Asia/Tokyo",
+      "ir_url": "https://ir.takara.co.jp/ja/Library/IRCalendar.html",
+      "sources": [
+        {
+          "url": "https://ir.takara.co.jp/ja/Library/IRCalendar.html",
+          "next_only": true
+        }
+      ],
+      "about": "焼酎・日本酒の宝酒造、バイオのタカラバイオと、海外の日本食の卸を持つ会社です。"
+    },
+    {
+      "id": "2533",
+      "name": "オエノンホールディングス",
+      "name_en": "Oenon Holdings",
+      "market": "JP",
+      "role": "leader",
+      "industry": "food",
+      "category": "飲料・お酒・たばこ",
+      "lang": "ja",
+      "tz": "Asia/Tokyo",
+      "ir_url": "https://www.oenon.jp/ir/information/calendar/",
+      "sources": [
+        {
+          "url": "https://www.oenon.jp/ir/information/calendar/"
+        }
+      ],
+      "manual": true,
+      "manual_reason": "会社のサイトが自動取得を断っているか、予定のページから決算日を機械で読めないため、Yahoo Finance の予定日と、会社の発表の確認（manual_dates.json）で補う（2026-12-24 確認）",
+      "about": "焼酎「鍛高譚」や、店のブランドのお酒をつくる会社です。"
+    },
+    {
+      "id": "2594",
+      "name": "キーコーヒー",
+      "name_en": "Key Coffee",
+      "market": "JP",
+      "role": "leader",
+      "industry": "food",
+      "category": "飲料・お酒・たばこ",
+      "lang": "ja",
+      "tz": "Asia/Tokyo",
+      "usual_time": "14:00",
+      "ir_url": "https://www.keycoffee.co.jp/company/",
+      "sources": [
+        {
+          "url": "https://www.keycoffee.co.jp/company/"
+        }
+      ],
+      "manual": true,
+      "manual_reason": "会社のサイトが自動取得を断っているか、予定のページから決算日を機械で読めないため、Yahoo Finance の予定日と、会社の発表の確認（manual_dates.json）で補う（2026-12-24 確認）",
+      "about": "喫茶店や家庭向けのコーヒーの会社。コーヒー豆の相場と円安が利益に響きます。"
+    },
+    {
+      "id": "2588",
+      "name": "プレミアムウォーターホールディングス",
+      "name_en": "Premium Water Holdings",
+      "market": "JP",
+      "role": "leader",
+      "industry": "food",
+      "category": "飲料・お酒・たばこ",
+      "lang": "ja",
+      "tz": "Asia/Tokyo",
+      "usual_time": "15:00",
+      "ir_url": "https://premiumwater-hd.co.jp/ir/schedule/",
+      "sources": [
+        {
+          "url": "https://premiumwater-hd.co.jp/ir/schedule/",
+          "next_only": true
+        }
+      ],
+      "about": "天然水の宅配（ウォーターサーバー）の国内最大手です。"
+    },
+    {
+      "id": "2585",
+      "name": "ライフドリンク カンパニー",
+      "name_en": "Lifedrink Company",
+      "market": "JP",
+      "role": "leader",
+      "industry": "food",
+      "category": "飲料・お酒・たばこ",
+      "lang": "ja",
+      "tz": "Asia/Tokyo",
+      "ir_url": "https://www.ld-company.com/ir/",
+      "sources": [
+        {
+          "url": "https://www.ld-company.com/ir/"
+        }
+      ],
+      "manual": true,
+      "manual_reason": "会社のサイトが自動取得を断っているか、予定のページから決算日を機械で読めないため、Yahoo Finance の予定日と、会社の発表の確認（manual_dates.json）で補う（2026-12-24 確認）",
+      "about": "安い水やお茶、炭酸水を自社の工場で大量につくる会社。スーパーやネット通販に出しています。"
+    },
+    {
+      "id": "2914",
+      "name": "JT（日本たばこ産業）",
+      "name_en": "Japan Tobacco",
+      "market": "JP",
+      "role": "leader",
+      "industry": "food",
+      "category": "飲料・お酒・たばこ",
+      "lang": "ja",
+      "tz": "Asia/Tokyo",
+      "ir_url": "https://www.jt.com",
+      "sources": [
+        {
+          "url": "https://www.jt.com"
+        }
+      ],
+      "manual": true,
+      "manual_reason": "会社のサイトが自動取得を断っているか、予定のページから決算日を機械で読めないため、Yahoo Finance の予定日と、会社の発表の確認（manual_dates.json）で補う（2026-12-24 確認）",
+      "about": "たばこの世界大手で、利益のほとんどを海外のたばこが稼ぎます。配当の多さで個人の投資家に人気です。"
+    },
+    {
+      "id": "KO",
+      "name": "コカ・コーラ",
+      "name_en": "The Coca-Cola Company",
+      "market": "US",
+      "role": "leader",
+      "industry": "food",
+      "category": "飲料・お酒・たばこ",
+      "lang": "en",
+      "tz": "America/New_York",
+      "usual_time": "06:55",
+      "ir_url": "https://investors.coca-colacompany.com/",
+      "sources": [
+        {
+          "url": "https://investors.coca-colacompany.com/"
+        }
+      ],
+      "manual": true,
+      "manual_reason": "会社のサイトが自動取得を断っているか、予定のページから決算日を機械で読めないため、Yahoo Finance の予定日と、会社の発表の確認（manual_dates.json）で補う（2026-12-24 確認）",
+      "about": "世界最大の飲料会社。値上げと販売の量の両方が伸びるかが見どころです。"
+    },
+    {
+      "id": "PEP",
+      "name": "ペプシコ",
+      "name_en": "PepsiCo",
+      "market": "US",
+      "role": "leader",
+      "industry": "food",
+      "category": "飲料・お酒・たばこ",
+      "lang": "en",
+      "tz": "America/New_York",
+      "usual_time": "06:00",
+      "ir_url": "https://www.pepsico.com/investors",
+      "sources": [
+        {
+          "url": "https://www.pepsico.com/investors"
+        }
+      ],
+      "manual": true,
+      "manual_reason": "会社のサイトが自動取得を断っているか、予定のページから決算日を機械で読めないため、Yahoo Finance の予定日と、会社の発表の確認（manual_dates.json）で補う（2026-12-24 確認）",
+      "about": "「ペプシ」と、ポテトチップスの「レイズ」の会社。スナックの値下げと客の戻りが注目点です。"
+    },
+    {
+      "id": "KDP",
+      "name": "キューリグ・ドクターペッパー",
+      "name_en": "Keurig Dr Pepper",
+      "market": "US",
+      "role": "leader",
+      "industry": "food",
+      "category": "飲料・お酒・たばこ",
+      "lang": "en",
+      "tz": "America/New_York",
+      "usual_time": "06:00",
+      "ir_url": "https://investors.keurigdrpepper.com/",
+      "sources": [
+        {
+          "url": "https://investors.keurigdrpepper.com/"
+        }
+      ],
+      "manual": true,
+      "manual_reason": "会社のサイトが自動取得を断っているか、予定のページから決算日を機械で読めないため、Yahoo Finance の予定日と、会社の発表の確認（manual_dates.json）で補う（2026-12-24 確認）",
+      "about": "コーヒーマシンの「キューリグ」と「ドクターペッパー」の会社です。"
+    },
+    {
+      "id": "MNST",
+      "name": "モンスター・ビバレッジ",
+      "name_en": "Monster Beverage",
+      "market": "US",
+      "role": "leader",
+      "industry": "food",
+      "category": "飲料・お酒・たばこ",
+      "lang": "en",
+      "tz": "America/New_York",
+      "usual_time": "16:05",
+      "ir_url": "https://investors.monsterbevcorp.com/",
+      "sources": [
+        {
+          "url": "https://investors.monsterbevcorp.com/"
+        }
+      ],
+      "manual": true,
+      "manual_reason": "会社のサイトが自動取得を断っているか、予定のページから決算日を機械で読めないため、Yahoo Finance の予定日と、会社の発表の確認（manual_dates.json）で補う（2026-12-24 確認）",
+      "about": "エナジードリンク「モンスターエナジー」の会社です。"
+    },
+    {
+      "id": "CELH",
+      "name": "セルシウス・ホールディングス",
+      "name_en": "Celsius Holdings",
+      "market": "US",
+      "role": "leader",
+      "industry": "food",
+      "category": "飲料・お酒・たばこ",
+      "lang": "en",
+      "tz": "America/New_York",
+      "usual_time": "06:00",
+      "ir_url": "https://ir.celsiusholdingsinc.com/",
+      "sources": [
+        {
+          "url": "https://ir.celsiusholdingsinc.com/"
+        }
+      ],
+      "manual": true,
+      "manual_reason": "会社のサイトが自動取得を断っているか、予定のページから決算日を機械で読めないため、Yahoo Finance の予定日と、会社の発表の確認（manual_dates.json）で補う（2026-12-24 確認）",
+      "about": "砂糖を使わないエナジー飲料「セルシウス」で伸びた米国の会社です。"
+    },
+    {
+      "id": "STZ",
+      "name": "コンステレーション・ブランズ",
+      "name_en": "Constellation Brands",
+      "market": "US",
+      "role": "leader",
+      "industry": "food",
+      "category": "飲料・お酒・たばこ",
+      "lang": "en",
+      "tz": "America/New_York",
+      "usual_time": "16:05",
+      "ir_url": "https://ir.cbrands.com/",
+      "sources": [
+        {
+          "url": "https://ir.cbrands.com/"
+        }
+      ],
+      "manual": true,
+      "manual_reason": "会社のサイトが自動取得を断っているか、予定のページから決算日を機械で読めないため、Yahoo Finance の予定日と、会社の発表の確認（manual_dates.json）で補う（2026-12-24 確認）",
+      "about": "メキシコのビール「コロナ」「モデロ」を米国で売る会社です。"
+    },
+    {
+      "id": "BF-B",
+      "name": "ブラウン・フォーマン",
+      "name_en": "Brown-Forman",
+      "market": "US",
+      "role": "leader",
+      "industry": "food",
+      "category": "飲料・お酒・たばこ",
+      "lang": "en",
+      "tz": "America/New_York",
+      "usual_time": "08:00",
+      "ir_url": "https://investors.brown-forman.com/",
+      "sources": [
+        {
+          "url": "https://investors.brown-forman.com/"
+        }
+      ],
+      "manual": true,
+      "manual_reason": "会社のサイトが自動取得を断っているか、予定のページから決算日を機械で読めないため、Yahoo Finance の予定日と、会社の発表の確認（manual_dates.json）で補う（2026-12-24 確認）",
+      "about": "ウイスキー「ジャックダニエル」の会社です。"
+    },
+    {
+      "id": "PM",
+      "name": "フィリップ・モリス・インターナショナル",
+      "name_en": "Philip Morris International",
+      "market": "US",
+      "role": "leader",
+      "industry": "food",
+      "category": "飲料・お酒・たばこ",
+      "lang": "en",
+      "tz": "America/New_York",
+      "usual_time": "07:00",
+      "ir_url": "https://www.pmi.com/investor-relations",
+      "sources": [
+        {
+          "url": "https://www.pmi.com/investor-relations"
+        }
+      ],
+      "manual": true,
+      "manual_reason": "会社のサイトが自動取得を断っているか、予定のページから決算日を機械で読めないため、Yahoo Finance の予定日と、会社の発表の確認（manual_dates.json）で補う（2026-12-24 確認）",
+      "about": "加熱式たばこ「アイコス」とニコチンパウチ「ジン」の会社。JTの最大の競争相手です。"
+    },
+    {
+      "id": "MO",
+      "name": "アルトリア・グループ",
+      "name_en": "Altria Group",
+      "market": "US",
+      "role": "leader",
+      "industry": "food",
+      "category": "飲料・お酒・たばこ",
+      "lang": "en",
+      "tz": "America/New_York",
+      "usual_time": "07:00",
+      "ir_url": "https://investor.altria.com/",
+      "sources": [
+        {
+          "url": "https://investor.altria.com/"
+        }
+      ],
+      "manual": true,
+      "manual_reason": "会社のサイトが自動取得を断っているか、予定のページから決算日を機械で読めないため、Yahoo Finance の予定日と、会社の発表の確認（manual_dates.json）で補う（2026-12-24 確認）",
+      "about": "米国で「マールボロ」を売る会社。配当の多さで知られます。"
+    },
+    {
+      "id": "ABI.BR",
+      "name": "アンハイザー・ブッシュ・インベブ",
+      "name_en": "Anheuser-Busch InBev",
+      "market": "INTL",
+      "role": "leader",
+      "industry": "food",
+      "category": "飲料・お酒・たばこ",
+      "lang": "en",
+      "tz": "Europe/Brussels",
+      "usual_time": "07:00",
+      "ir_url": "https://www.ab-inbev.com/investors",
+      "sources": [
+        {
+          "url": "https://www.ab-inbev.com/investors"
+        }
+      ],
+      "manual": true,
+      "manual_reason": "会社のサイトが自動取得を断っているか、予定のページから決算日を機械で読めないため、Yahoo Finance の予定日と、会社の発表の確認（manual_dates.json）で補う（2026-12-24 確認）",
+      "about": "「バドワイザー」「コロナ」を持つ、世界最大のビール会社です。"
+    },
+    {
+      "id": "HEIA.AS",
+      "name": "ハイネケン",
+      "name_en": "Heineken",
+      "market": "INTL",
+      "role": "leader",
+      "industry": "food",
+      "category": "飲料・お酒・たばこ",
+      "lang": "en",
+      "tz": "Europe/Amsterdam",
+      "usual_time": "08:00",
+      "ir_url": "https://www.theheinekencompany.com/investors",
+      "sources": [
+        {
+          "url": "https://www.theheinekencompany.com/investors"
+        }
+      ],
+      "manual": true,
+      "manual_reason": "会社のサイトが自動取得を断っているか、予定のページから決算日を機械で読めないため、Yahoo Finance の予定日と、会社の発表の確認（manual_dates.json）で補う（2026-12-24 確認）",
+      "about": "オランダの、世界2位のビール会社です。"
+    },
+    {
+      "id": "CARL-B.CO",
+      "name": "カールスバーグ",
+      "name_en": "Carlsberg",
+      "market": "INTL",
+      "role": "leader",
+      "industry": "food",
+      "category": "飲料・お酒・たばこ",
+      "lang": "en",
+      "tz": "Europe/Copenhagen",
+      "usual_time": "07:30",
+      "ir_url": "https://www.carlsberggroup.com/investor-relations/",
+      "sources": [
+        {
+          "url": "https://www.carlsberggroup.com/investor-relations/"
+        }
+      ],
+      "manual": true,
+      "manual_reason": "会社のサイトが自動取得を断っているか、予定のページから決算日を機械で読めないため、Yahoo Finance の予定日と、会社の発表の確認（manual_dates.json）で補う（2026-12-24 確認）",
+      "about": "デンマークのビールの大手。英国の飲料の会社も買収しました。"
+    },
+    {
+      "id": "DGE.L",
+      "name": "ディアジオ",
+      "name_en": "Diageo",
+      "market": "INTL",
+      "role": "leader",
+      "industry": "food",
+      "category": "飲料・お酒・たばこ",
+      "lang": "en",
+      "tz": "Europe/London",
+      "usual_time": "07:00",
+      "ir_url": "https://www.diageo.com/en/investors/results-reports-and-events/financial-calendar",
+      "sources": [
+        {
+          "url": "https://www.diageo.com/en/investors/results-reports-and-events/financial-calendar"
+        }
+      ],
+      "manual": true,
+      "manual_reason": "会社のサイトが自動取得を断っているか、予定のページから決算日を機械で読めないため、Yahoo Finance の予定日と、会社の発表の確認（manual_dates.json）で補う（2026-12-24 確認）",
+      "about": "「ジョニー・ウォーカー」「ギネス」を持つ、英国のお酒の大手です。"
+    },
+    {
+      "id": "RI.PA",
+      "name": "ペルノ・リカール",
+      "name_en": "Pernod Ricard",
+      "market": "INTL",
+      "role": "leader",
+      "industry": "food",
+      "category": "飲料・お酒・たばこ",
+      "lang": "en",
+      "tz": "Europe/Paris",
+      "usual_time": "07:30",
+      "ir_url": "https://www.pernod-ricard.com/en/investors",
+      "sources": [
+        {
+          "url": "https://www.pernod-ricard.com/en/investors"
+        }
+      ],
+      "manual": true,
+      "manual_reason": "会社のサイトが自動取得を断っているか、予定のページから決算日を機械で読めないため、Yahoo Finance の予定日と、会社の発表の確認（manual_dates.json）で補う（2026-12-24 確認）",
+      "about": "「シーバスリーガル」などを持つ、フランスのお酒の大手です。"
+    },
+    {
+      "id": "600519.SS",
+      "name": "貴州茅台酒",
+      "name_en": "Kweichow Moutai",
+      "market": "INTL",
+      "role": "leader",
+      "industry": "food",
+      "category": "飲料・お酒・たばこ",
+      "lang": "en",
+      "tz": "Asia/Shanghai",
+      "usual_time": "18:00",
+      "ir_url": "https://www.moutaichina.com/",
+      "sources": [
+        {
+          "url": "https://www.moutaichina.com/"
+        }
+      ],
+      "manual": true,
+      "manual_reason": "会社のサイトが自動取得を断っているか、予定のページから決算日を機械で読めないため、Yahoo Finance の予定日と、会社の発表の確認（manual_dates.json）で補う（2026-12-24 確認）",
+      "about": "中国の高級な蒸留酒「マオタイ酒」の会社。中国の景気の体温計とされます。"
+    },
+    {
+      "id": "9633.HK",
+      "name": "農夫山泉",
+      "name_en": "Nongfu Spring",
+      "market": "INTL",
+      "role": "leader",
+      "industry": "food",
+      "category": "飲料・お酒・たばこ",
+      "lang": "en",
+      "tz": "Asia/Hong_Kong",
+      "usual_time": "18:00",
+      "ir_url": "https://en.nongfuspring.com/investor.html",
+      "sources": [
+        {
+          "url": "https://en.nongfuspring.com/investor.html"
+        }
+      ],
+      "manual": true,
+      "manual_reason": "会社のサイトが自動取得を断っているか、予定のページから決算日を機械で読めないため、Yahoo Finance の予定日と、会社の発表の確認（manual_dates.json）で補う（2026-12-24 確認）",
+      "about": "中国最大の水とお茶の飲料会社です。"
+    },
+    {
+      "id": "BATS.L",
+      "name": "ブリティッシュ・アメリカン・タバコ",
+      "name_en": "British American Tobacco",
+      "market": "INTL",
+      "role": "leader",
+      "industry": "food",
+      "category": "飲料・お酒・たばこ",
+      "lang": "en",
+      "tz": "Europe/London",
+      "usual_time": "07:00",
+      "ir_url": "https://www.bat.com/investors-and-reporting",
+      "sources": [
+        {
+          "url": "https://www.bat.com/investors-and-reporting"
+        }
+      ],
+      "manual": true,
+      "manual_reason": "会社のサイトが自動取得を断っているか、予定のページから決算日を機械で読めないため、Yahoo Finance の予定日と、会社の発表の確認（manual_dates.json）で補う（2026-12-24 確認）",
+      "about": "「ケント」「ラッキー・ストライク」や加熱式の「グロー」の英国の会社です。"
+    },
+    {
+      "id": "033780.KS",
+      "name": "KT&G",
+      "name_en": "KT&G",
+      "market": "INTL",
+      "role": "leader",
+      "industry": "food",
+      "category": "飲料・お酒・たばこ",
+      "lang": "en",
+      "tz": "Asia/Seoul",
+      "usual_time": "15:00",
+      "ir_url": "https://en.ktng.com/",
+      "sources": [
+        {
+          "url": "https://en.ktng.com/"
+        }
+      ],
+      "manual": true,
+      "manual_reason": "会社のサイトが自動取得を断っているか、予定のページから決算日を機械で読めないため、Yahoo Finance の予定日と、会社の発表の確認（manual_dates.json）で補う（2026-12-24 確認）",
+      "backfill": false,
+      "about": "韓国のたばこの最大手。高麗人参の健康食品も売っています。"
+    },
+    {
+      "id": "2801",
+      "name": "キッコーマン",
+      "name_en": "Kikkoman",
+      "market": "JP",
+      "role": "leader",
+      "industry": "food",
+      "category": "調味料・加工食品",
+      "lang": "ja",
+      "tz": "Asia/Tokyo",
+      "ir_url": "https://www.kikkoman.com/jp/ir/schedule.html",
+      "sources": [
+        {
+          "url": "https://www.kikkoman.com/jp/ir/schedule.html",
+          "next_only": true
+        }
+      ],
+      "about": "しょうゆの最大手。利益の多くを、米国などの海外のしょうゆと食品の卸が稼ぎます。"
+    },
+    {
+      "id": "2809",
+      "name": "キユーピー",
+      "name_en": "Kewpie",
+      "market": "JP",
+      "role": "leader",
+      "industry": "food",
+      "category": "調味料・加工食品",
+      "lang": "ja",
+      "tz": "Asia/Tokyo",
+      "ir_url": "https://www.kewpie.com/ir/calendar/",
+      "sources": [
+        {
+          "url": "https://www.kewpie.com/ir/calendar/",
+          "next_only": true
+        }
+      ],
+      "about": "マヨネーズとドレッシングの最大手。卵と油の値段が利益を動かします。11月決算です。"
+    },
+    {
+      "id": "2811",
+      "name": "カゴメ",
+      "name_en": "Kagome",
+      "market": "JP",
+      "role": "leader",
+      "industry": "food",
+      "category": "調味料・加工食品",
+      "lang": "ja",
+      "tz": "Asia/Tokyo",
+      "ir_url": "https://www.kagome.co.jp/company/ir/calender/",
+      "sources": [
+        {
+          "url": "https://www.kagome.co.jp/company/ir/calender/",
+          "next_only": true
+        }
+      ],
+      "about": "トマトのケチャップと「野菜生活」の会社。世界のトマト加工品の値段が海外の利益に響きます。"
+    },
+    {
+      "id": "2810",
+      "name": "ハウス食品グループ本社",
+      "name_en": "House Foods Group",
+      "market": "JP",
+      "role": "leader",
+      "industry": "food",
+      "category": "調味料・加工食品",
+      "lang": "ja",
+      "tz": "Asia/Tokyo",
+      "usual_time": "14:00",
+      "ir_url": "https://housefoods-group.com/ir/ir_calender/",
+      "sources": [
+        {
+          "url": "https://housefoods-group.com/ir/ir_calender/"
+        }
+      ],
+      "manual": true,
+      "manual_reason": "会社のサイトが自動取得を断っているか、予定のページから決算日を機械で読めないため、Yahoo Finance の予定日と、会社の発表の確認（manual_dates.json）で補う（2026-12-24 確認）",
+      "about": "「バーモントカレー」の会社。カレーのCoCo壱番屋や、米国の豆腐も手がけてきました。"
+    },
+    {
+      "id": "2804",
+      "name": "ブルドックソース",
+      "name_en": "Bull-Dog Sauce",
+      "market": "JP",
+      "role": "leader",
+      "industry": "food",
+      "category": "調味料・加工食品",
+      "lang": "ja",
+      "tz": "Asia/Tokyo",
+      "usual_time": "15:00",
+      "ir_url": "https://ir.bulldog.co.jp/ja/ir/calendar.html",
+      "sources": [
+        {
+          "url": "https://ir.bulldog.co.jp/ja/ir/calendar.html",
+          "next_only": true
+        }
+      ],
+      "about": "とんかつソースなど、ソースの最大手です。"
+    },
+    {
+      "id": "2805",
+      "name": "ヱスビー食品",
+      "name_en": "S&B Foods",
+      "market": "JP",
+      "role": "leader",
+      "industry": "food",
+      "category": "調味料・加工食品",
+      "lang": "ja",
+      "tz": "Asia/Tokyo",
+      "usual_time": "14:00",
+      "ir_url": "https://www.sbfoods.co.jp/company/",
+      "sources": [
+        {
+          "url": "https://www.sbfoods.co.jp/company/"
+        }
+      ],
+      "manual": true,
+      "manual_reason": "会社のサイトが自動取得を断っているか、予定のページから決算日を機械で読めないため、Yahoo Finance の予定日と、会社の発表の確認（manual_dates.json）で補う（2026-12-24 確認）",
+      "about": "香辛料とカレーの会社。赤い缶のカレー粉で知られます。"
+    },
+    {
+      "id": "2819",
+      "name": "エバラ食品工業",
+      "name_en": "Ebara Foods Industry",
+      "market": "JP",
+      "role": "leader",
+      "industry": "food",
+      "category": "調味料・加工食品",
+      "lang": "ja",
+      "tz": "Asia/Tokyo",
+      "ir_url": "https://www.ebarafoods.com/company/ir/calendar",
+      "sources": [
+        {
+          "url": "https://www.ebarafoods.com/company/ir/calendar",
+          "render": true,
+          "next_only": true
+        }
+      ],
+      "about": "「黄金の味」など、焼肉のたれの大手です。"
+    },
+    {
+      "id": "2815",
+      "name": "アリアケジャパン",
+      "name_en": "Ariake Japan",
+      "market": "JP",
+      "role": "leader",
+      "industry": "food",
+      "category": "調味料・加工食品",
+      "lang": "ja",
+      "tz": "Asia/Tokyo",
+      "ir_url": "https://www.ariakejapan.com/ja/ir/event/calendar.html",
+      "sources": [
+        {
+          "url": "https://www.ariakejapan.com/ja/ir/event/calendar.html"
+        }
+      ],
+      "manual": true,
+      "manual_reason": "会社のサイトが自動取得を断っているか、予定のページから決算日を機械で読めないため、Yahoo Finance の予定日と、会社の発表の確認（manual_dates.json）で補う（2026-12-24 確認）",
+      "about": "鶏や豚のだし（天然の調味料）の最大手。ラーメン店や食品会社に売っています。"
+    },
+    {
+      "id": "4526",
+      "name": "理研ビタミン",
+      "name_en": "Riken Vitamin",
+      "market": "JP",
+      "role": "leader",
+      "industry": "food",
+      "category": "調味料・加工食品",
+      "lang": "ja",
+      "tz": "Asia/Tokyo",
+      "ir_url": "https://www.rikenvitamin.jp/corporate/ir/calendar/",
+      "sources": [
+        {
+          "url": "https://www.rikenvitamin.jp/corporate/ir/calendar/",
+          "next_only": true
+        }
+      ],
+      "about": "「ふえるわかめちゃん」「ノンオイル青じそ」と、食品の改良剤の会社です。"
+    },
+    {
+      "id": "2871",
+      "name": "ニチレイ",
+      "name_en": "Nichirei",
+      "market": "JP",
+      "role": "leader",
+      "industry": "food",
+      "category": "調味料・加工食品",
+      "lang": "ja",
+      "tz": "Asia/Tokyo",
+      "ir_url": "https://www.nichirei.co.jp/ir/calendar",
+      "sources": [
+        {
+          "url": "https://www.nichirei.co.jp/ir/calendar",
+          "next_only": true
+        }
+      ],
+      "about": "冷凍食品と、冷凍倉庫の最大手。炒飯やから揚げの値上げと数量が見どころです。"
+    },
+    {
+      "id": "2875",
+      "name": "東洋水産",
+      "name_en": "Toyo Suisan",
+      "market": "JP",
+      "role": "leader",
+      "industry": "food",
+      "category": "調味料・加工食品",
+      "lang": "ja",
+      "tz": "Asia/Tokyo",
+      "usual_time": "12:00",
+      "ir_url": "https://www.maruchan.co.jp/ir/event/calendar/",
+      "sources": [
+        {
+          "url": "https://www.maruchan.co.jp/ir/event/calendar/"
+        }
+      ],
+      "manual": true,
+      "manual_reason": "会社のサイトが自動取得を断っているか、予定のページから決算日を機械で読めないため、Yahoo Finance の予定日と、会社の発表の確認（manual_dates.json）で補う（2026-12-24 確認）",
+      "about": "「マルちゃん」の即席めんの会社。米国とメキシコのラーメンが利益の柱です。"
+    },
+    {
+      "id": "2897",
+      "name": "日清食品ホールディングス",
+      "name_en": "Nissin Foods Holdings",
+      "market": "JP",
+      "role": "leader",
+      "industry": "food",
+      "category": "調味料・加工食品",
+      "lang": "ja",
+      "tz": "Asia/Tokyo",
+      "usual_time": "13:15",
+      "ir_url": "https://www.nissin.com/jp/company/ir/calendar/",
+      "sources": [
+        {
+          "url": "https://www.nissin.com/jp/company/ir/calendar/",
+          "next_only": true
+        }
+      ],
+      "about": "「カップヌードル」の会社。国内の値上げと、米国の即席めんの競争が注目点です。"
+    },
+    {
+      "id": "2908",
+      "name": "フジッコ",
+      "name_en": "Fujicco",
+      "market": "JP",
+      "role": "leader",
+      "industry": "food",
+      "category": "調味料・加工食品",
+      "lang": "ja",
+      "tz": "Asia/Tokyo",
+      "ir_url": "https://www.fujicco.co.jp/corp/ir/calendar.html",
+      "sources": [
+        {
+          "url": "https://www.fujicco.co.jp/corp/ir/calendar.html",
+          "next_only": true
+        }
+      ],
+      "about": "昆布と煮豆、「カスピ海ヨーグルト」の会社です。"
+    },
+    {
+      "id": "2831",
+      "name": "はごろもフーズ",
+      "name_en": "Hagoromo Foods",
+      "market": "JP",
+      "role": "leader",
+      "industry": "food",
+      "category": "調味料・加工食品",
+      "lang": "ja",
+      "tz": "Asia/Tokyo",
+      "ir_url": "https://corp.hagoromofoods.co.jp/ir/",
+      "sources": [
+        {
+          "url": "https://corp.hagoromofoods.co.jp/ir/"
+        }
+      ],
+      "manual": true,
+      "manual_reason": "会社のサイトが自動取得を断っているか、予定のページから決算日を機械で読めないため、Yahoo Finance の予定日と、会社の発表の確認（manual_dates.json）で補う（2026-12-24 確認）",
+      "about": "「シーチキン」の会社。まぐろの値段と円安が利益に響きます。"
+    },
+    {
+      "id": "2820",
+      "name": "やまみ",
+      "name_en": "Yamami",
+      "market": "JP",
+      "role": "leader",
+      "industry": "food",
+      "category": "調味料・加工食品",
+      "lang": "ja",
+      "tz": "Asia/Tokyo",
+      "ir_url": "http://www.yamami.co.jp/IR/calendar.php",
+      "sources": [
+        {
+          "url": "http://www.yamami.co.jp/IR/calendar.php"
+        }
+      ],
+      "manual": true,
+      "manual_reason": "会社のサイトが自動取得を断っているか、予定のページから決算日を機械で読めないため、Yahoo Finance の予定日と、会社の発表の確認（manual_dates.json）で補う（2026-12-24 確認）",
+      "about": "機械で大量につくる豆腐の会社。物価高で売れ行きが伸びています。"
+    },
+    {
+      "id": "2910",
+      "name": "ロック・フィールド",
+      "name_en": "Rock Field",
+      "market": "JP",
+      "role": "leader",
+      "industry": "food",
+      "category": "調味料・加工食品",
+      "lang": "ja",
+      "tz": "Asia/Tokyo",
+      "usual_time": "15:00",
+      "ir_url": "https://www.rockfield.co.jp/ir/calendar/",
+      "sources": [
+        {
+          "url": "https://www.rockfield.co.jp/ir/calendar/",
+          "render": true,
+          "next_only": true
+        }
+      ],
+      "about": "百貨店の惣菜の店「RF1」の会社です。"
+    },
+    {
+      "id": "2915",
+      "name": "ケンコーマヨネーズ",
+      "name_en": "Kenko Mayonnaise",
+      "market": "JP",
+      "role": "leader",
+      "industry": "food",
+      "category": "調味料・加工食品",
+      "lang": "ja",
+      "tz": "Asia/Tokyo",
+      "ir_url": "https://www.kenkomayo.co.jp/ir/kabushiki/calender",
+      "sources": [
+        {
+          "url": "https://www.kenkomayo.co.jp/ir/kabushiki/calender",
+          "next_only": true
+        }
+      ],
+      "about": "外食やコンビニ向けのマヨネーズ、サラダ、卵の加工品の大手です。"
+    },
+    {
+      "id": "2918",
+      "name": "わらべや日洋ホールディングス",
+      "name_en": "Warabeya Nichiyo Holdings",
+      "market": "JP",
+      "role": "leader",
+      "industry": "food",
+      "category": "調味料・加工食品",
+      "lang": "ja",
+      "tz": "Asia/Tokyo",
+      "ir_url": "https://www.warabeya.co.jp/ja/ir/calendar.html",
+      "sources": [
+        {
+          "url": "https://www.warabeya.co.jp/ja/ir/calendar.html",
+          "next_only": true
+        }
+      ],
+      "about": "セブン‐イレブンの弁当とおにぎりをつくる最大手です。"
+    },
+    {
+      "id": "2922",
+      "name": "なとり",
+      "name_en": "Natori",
+      "market": "JP",
+      "role": "leader",
+      "industry": "food",
+      "category": "調味料・加工食品",
+      "lang": "ja",
+      "tz": "Asia/Tokyo",
+      "usual_time": "15:00",
+      "ir_url": "https://www.natori.co.jp/corporate/ir/calendar.html",
+      "sources": [
+        {
+          "url": "https://www.natori.co.jp/corporate/ir/calendar.html"
+        }
+      ],
+      "manual": true,
+      "manual_reason": "会社のサイトが自動取得を断っているか、予定のページから決算日を機械で読めないため、Yahoo Finance の予定日と、会社の発表の確認（manual_dates.json）で補う（2026-12-24 確認）",
+      "about": "「チーズ鱈」など、おつまみの最大手です。"
+    },
+    {
+      "id": "2923",
+      "name": "サトウ食品",
+      "name_en": "Sato Foods",
+      "market": "JP",
+      "role": "leader",
+      "industry": "food",
+      "category": "調味料・加工食品",
+      "lang": "ja",
+      "tz": "Asia/Tokyo",
+      "ir_url": "https://www.satosyokuhin.co.jp/ir",
+      "sources": [
+        {
+          "url": "https://www.satosyokuhin.co.jp/ir"
+        }
+      ],
+      "manual": true,
+      "manual_reason": "会社のサイトが自動取得を断っているか、予定のページから決算日を機械で読めないため、Yahoo Finance の予定日と、会社の発表の確認（manual_dates.json）で補う（2026-12-24 確認）",
+      "about": "「サトウのごはん」と切り餅の会社。お米の値段が利益を左右します。"
+    },
+    {
+      "id": "2931",
+      "name": "ユーグレナ",
+      "name_en": "Euglena",
+      "market": "JP",
+      "role": "leader",
+      "industry": "food",
+      "category": "調味料・加工食品",
+      "lang": "ja",
+      "tz": "Asia/Tokyo",
+      "ir_url": "https://www.euglena.jp/ir/calender/",
+      "sources": [
+        {
+          "url": "https://www.euglena.jp/ir/calender/",
+          "next_only": true
+        }
+      ],
+      "about": "ミドリムシの健康食品と化粧品、バイオ燃料の会社です。"
+    },
+    {
+      "id": "KHC",
+      "name": "クラフト・ハインツ",
+      "name_en": "Kraft Heinz",
+      "market": "US",
+      "role": "leader",
+      "industry": "food",
+      "category": "調味料・加工食品",
+      "lang": "en",
+      "tz": "America/New_York",
+      "usual_time": "07:00",
+      "ir_url": "https://ir.kraftheinzcompany.com/",
+      "sources": [
+        {
+          "url": "https://ir.kraftheinzcompany.com/"
+        }
+      ],
+      "manual": true,
+      "manual_reason": "会社のサイトが自動取得を断っているか、予定のページから決算日を機械で読めないため、Yahoo Finance の予定日と、会社の発表の確認（manual_dates.json）で補う（2026-12-24 確認）",
+      "about": "ケチャップの「ハインツ」とチーズの「クラフト」の会社。2社に分ける計画を止め、立て直しを急いでいます。"
+    },
+    {
+      "id": "GIS",
+      "name": "ゼネラル・ミルズ",
+      "name_en": "General Mills",
+      "market": "US",
+      "role": "leader",
+      "industry": "food",
+      "category": "調味料・加工食品",
+      "lang": "en",
+      "tz": "America/New_York",
+      "usual_time": "07:00",
+      "ir_url": "https://investors.generalmills.com/",
+      "sources": [
+        {
+          "url": "https://investors.generalmills.com/"
+        }
+      ],
+      "manual": true,
+      "manual_reason": "会社のサイトが自動取得を断っているか、予定のページから決算日を機械で読めないため、Yahoo Finance の予定日と、会社の発表の確認（manual_dates.json）で補う（2026-12-24 確認）",
+      "about": "シリアルの「チェリオス」や「ハーゲンダッツ」（米国の外など）、犬の餌の会社です。"
+    },
+    {
+      "id": "CAG",
+      "name": "コナグラ・ブランズ",
+      "name_en": "Conagra Brands",
+      "market": "US",
+      "role": "leader",
+      "industry": "food",
+      "category": "調味料・加工食品",
+      "lang": "en",
+      "tz": "America/New_York",
+      "usual_time": "07:30",
+      "ir_url": "https://www.conagrabrands.com/investor-relations",
+      "sources": [
+        {
+          "url": "https://www.conagrabrands.com/investor-relations"
+        }
+      ],
+      "manual": true,
+      "manual_reason": "会社のサイトが自動取得を断っているか、予定のページから決算日を機械で読めないため、Yahoo Finance の予定日と、会社の発表の確認（manual_dates.json）で補う（2026-12-24 確認）",
+      "about": "冷凍食品とスナックの米国の大手です。"
+    },
+    {
+      "id": "MKC",
+      "name": "マコーミック",
+      "name_en": "McCormick",
+      "market": "US",
+      "role": "leader",
+      "industry": "food",
+      "category": "調味料・加工食品",
+      "lang": "en",
+      "tz": "America/New_York",
+      "usual_time": "06:30",
+      "ir_url": "https://ir.mccormick.com/",
+      "sources": [
+        {
+          "url": "https://ir.mccormick.com/"
+        }
+      ],
+      "manual": true,
+      "manual_reason": "会社のサイトが自動取得を断っているか、予定のページから決算日を機械で読めないため、Yahoo Finance の予定日と、会社の発表の確認（manual_dates.json）で補う（2026-12-24 確認）",
+      "about": "香辛料の世界最大手。ユニリーバの食品事業との統合を進めています。"
+    },
+    {
+      "id": "NESN.SW",
+      "name": "ネスレ",
+      "name_en": "Nestlé",
+      "market": "INTL",
+      "role": "leader",
+      "industry": "food",
+      "category": "調味料・加工食品",
+      "lang": "en",
+      "tz": "Europe/Zurich",
+      "usual_time": "07:15",
+      "ir_url": "https://www.nestle.com/investors",
+      "sources": [
+        {
+          "url": "https://www.nestle.com/investors"
+        }
+      ],
+      "manual": true,
+      "manual_reason": "会社のサイトが自動取得を断っているか、予定のページから決算日を機械で読めないため、Yahoo Finance の予定日と、会社の発表の確認（manual_dates.json）で補う（2026-12-24 確認）",
+      "about": "世界最大の食品会社。「ネスカフェ」「キットカット」、水とペットフードも持ちます。"
+    },
+    {
+      "id": "BN.PA",
+      "name": "ダノン",
+      "name_en": "Danone",
+      "market": "INTL",
+      "role": "leader",
+      "industry": "food",
+      "category": "調味料・加工食品",
+      "lang": "en",
+      "tz": "Europe/Paris",
+      "usual_time": "07:30",
+      "ir_url": "https://www.danone.com/investors/publications-and-events/financial-calendar.html",
+      "sources": [
+        {
+          "url": "https://www.danone.com/investors/publications-and-events/financial-calendar.html"
+        }
+      ],
+      "manual": true,
+      "manual_reason": "会社のサイトが自動取得を断っているか、予定のページから決算日を機械で読めないため、Yahoo Finance の予定日と、会社の発表の確認（manual_dates.json）で補う（2026-12-24 確認）",
+      "about": "ヨーグルトと粉ミルク、水「エビアン」のフランスの会社です。"
+    },
+    {
+      "id": "003230.KS",
+      "name": "三養食品",
+      "name_en": "Samyang Foods",
+      "market": "INTL",
+      "role": "leader",
+      "industry": "food",
+      "category": "調味料・加工食品",
+      "lang": "en",
+      "tz": "Asia/Seoul",
+      "usual_time": "15:30",
+      "ir_url": "https://www.samyangfoods.com/eng/index.do",
+      "sources": [
+        {
+          "url": "https://www.samyangfoods.com/eng/index.do"
+        }
+      ],
+      "manual": true,
+      "manual_reason": "会社のサイトが自動取得を断っているか、予定のページから決算日を機械で読めないため、Yahoo Finance の予定日と、会社の発表の確認（manual_dates.json）で補う（2026-12-24 確認）",
+      "backfill": false,
+      "about": "激辛の「ブルダック炒め麺」が世界で売れ、急に伸びた韓国の会社です。"
+    },
+    {
+      "id": "2269",
+      "name": "明治ホールディングス",
+      "name_en": "Meiji Holdings",
+      "market": "JP",
+      "role": "leader",
+      "industry": "food",
+      "category": "お菓子・パン・乳製品",
+      "lang": "ja",
+      "tz": "Asia/Tokyo",
+      "ir_url": "https://www.meiji.com",
+      "sources": [
+        {
+          "url": "https://www.meiji.com"
+        }
+      ],
+      "manual": true,
+      "manual_reason": "会社のサイトが自動取得を断っているか、予定のページから決算日を機械で読めないため、Yahoo Finance の予定日と、会社の発表の確認（manual_dates.json）で補う（2026-12-24 確認）",
+      "about": "チョコレート、ヨーグルト、牛乳の大手で、薬とワクチンも手がけます。カカオの値段が利益に響きます。"
+    },
+    {
+      "id": "2264",
+      "name": "森永乳業",
+      "name_en": "Morinaga Milk Industry",
+      "market": "JP",
+      "role": "leader",
+      "industry": "food",
+      "category": "お菓子・パン・乳製品",
+      "lang": "ja",
+      "tz": "Asia/Tokyo",
+      "ir_url": "https://www.morinagamilk.co.jp/ir/calendar/",
+      "sources": [
+        {
+          "url": "https://www.morinagamilk.co.jp/ir/calendar/"
+        }
+      ],
+      "manual": true,
+      "manual_reason": "会社のサイトが自動取得を断っているか、予定のページから決算日を機械で読めないため、Yahoo Finance の予定日と、会社の発表の確認（manual_dates.json）で補う（2026-12-24 確認）",
+      "about": "「ビヒダス」「ピノ」の会社。海外にビフィズス菌の素材も売っています。"
+    },
+    {
+      "id": "2270",
+      "name": "雪印メグミルク",
+      "name_en": "Megmilk Snow Brand",
+      "market": "JP",
+      "role": "leader",
+      "industry": "food",
+      "category": "お菓子・パン・乳製品",
+      "lang": "ja",
+      "tz": "Asia/Tokyo",
+      "usual_time": "11:00",
+      "ir_url": "https://www.meg-snow.com/ir/other/calendar/",
+      "sources": [
+        {
+          "url": "https://www.meg-snow.com/ir/other/calendar/",
+          "next_only": true
+        }
+      ],
+      "about": "牛乳とチーズの大手。「6Pチーズ」「恵」で知られます。"
+    },
+    {
+      "id": "2267",
+      "name": "ヤクルト本社",
+      "name_en": "Yakult Honsha",
+      "market": "JP",
+      "role": "leader",
+      "industry": "food",
+      "category": "お菓子・パン・乳製品",
+      "lang": "ja",
+      "tz": "Asia/Tokyo",
+      "ir_url": "https://www.yakult.co.jp/company/ir/",
+      "sources": [
+        {
+          "url": "https://www.yakult.co.jp/company/ir/"
+        }
+      ],
+      "manual": true,
+      "manual_reason": "会社のサイトが自動取得を断っているか、予定のページから決算日を機械で読めないため、Yahoo Finance の予定日と、会社の発表の確認（manual_dates.json）で補う（2026-12-24 確認）",
+      "about": "乳酸菌飲料「ヤクルト」の会社。国内の「ヤクルト1000」と、中国・アジアの本数が見どころです。"
+    },
+    {
+      "id": "2229",
+      "name": "カルビー",
+      "name_en": "Calbee",
+      "market": "JP",
+      "role": "leader",
+      "industry": "food",
+      "category": "お菓子・パン・乳製品",
+      "lang": "ja",
+      "tz": "Asia/Tokyo",
+      "usual_time": "12:00",
+      "ir_url": "https://www.calbee.co.jp/ir/calendar/",
+      "sources": [
+        {
+          "url": "https://www.calbee.co.jp/ir/calendar/",
+          "next_only": true
+        }
+      ],
+      "about": "ポテトチップスと「フルグラ」の最大手。じゃがいもの出来と、海外の売上が注目点です。"
+    },
+    {
+      "id": "2201",
+      "name": "森永製菓",
+      "name_en": "Morinaga & Co.",
+      "market": "JP",
+      "role": "leader",
+      "industry": "food",
+      "category": "お菓子・パン・乳製品",
+      "lang": "ja",
+      "tz": "Asia/Tokyo",
+      "ir_url": "https://www.morinaga.co.jp/company/ir/index.html?tab=tab2",
+      "sources": [
+        {
+          "url": "https://www.morinaga.co.jp/company/ir/index.html?tab=tab2",
+          "next_only": true
+        }
+      ],
+      "about": "「ハイチュウ」「inゼリー」の会社。米国のハイチュウが成長の柱です。"
+    },
+    {
+      "id": "2206",
+      "name": "江崎グリコ",
+      "name_en": "Ezaki Glico",
+      "market": "JP",
+      "role": "leader",
+      "industry": "food",
+      "category": "お菓子・パン・乳製品",
+      "lang": "ja",
+      "tz": "Asia/Tokyo",
+      "ir_url": "https://www.glico.com/global/ir/ircalendar/",
+      "sources": [
+        {
+          "url": "https://www.glico.com/global/ir/ircalendar/"
+        }
+      ],
+      "manual": true,
+      "manual_reason": "会社のサイトが自動取得を断っているか、予定のページから決算日を機械で読めないため、Yahoo Finance の予定日と、会社の発表の確認（manual_dates.json）で補う（2026-12-24 確認）",
+      "about": "「ポッキー」とアイス、「アーモンド効果」の会社です。"
+    },
+    {
+      "id": "2212",
+      "name": "山崎製パン",
+      "name_en": "Yamazaki Baking",
+      "market": "JP",
+      "role": "leader",
+      "industry": "food",
+      "category": "お菓子・パン・乳製品",
+      "lang": "ja",
+      "tz": "Asia/Tokyo",
+      "ir_url": "https://www.yamazakipan.co.jp/corporate/",
+      "sources": [
+        {
+          "url": "https://www.yamazakipan.co.jp/corporate/"
+        }
+      ],
+      "manual": true,
+      "manual_reason": "会社のサイトが自動取得を断っているか、予定のページから決算日を機械で読めないため、Yahoo Finance の予定日と、会社の発表の確認（manual_dates.json）で補う（2026-12-24 確認）",
+      "about": "パンの最大手。小麦の値段と、パンの値上げが利益を動かします。"
+    },
+    {
+      "id": "2222",
+      "name": "寿スピリッツ",
+      "name_en": "Kotobuki Spirits",
+      "market": "JP",
+      "role": "leader",
+      "industry": "food",
+      "category": "お菓子・パン・乳製品",
+      "lang": "ja",
+      "tz": "Asia/Tokyo",
+      "ir_url": "https://www.kotobukispirits.co.jp/ja/ir/calendar.html",
+      "sources": [
+        {
+          "url": "https://www.kotobukispirits.co.jp/ja/ir/calendar.html"
+        }
+      ],
+      "manual": true,
+      "manual_reason": "会社のサイトが自動取得を断っているか、予定のページから決算日を機械で読めないため、Yahoo Finance の予定日と、会社の発表の確認（manual_dates.json）で補う（2026-12-24 確認）",
+      "about": "「ルタオ」「東京ミルクチーズ工場」などの土産の菓子の会社。訪日客の買い物で伸びました。"
+    },
+    {
+      "id": "2220",
+      "name": "亀田製菓",
+      "name_en": "Kameda Seika",
+      "market": "JP",
+      "role": "leader",
+      "industry": "food",
+      "category": "お菓子・パン・乳製品",
+      "lang": "ja",
+      "tz": "Asia/Tokyo",
+      "ir_url": "https://www.kamedaseika.co.jp/ir/calendar/",
+      "sources": [
+        {
+          "url": "https://www.kamedaseika.co.jp/ir/calendar/",
+          "next_only": true
+        }
+      ],
+      "about": "「亀田の柿の種」「ハッピーターン」の米菓の最大手。お米の値段が利益に響きます。"
+    },
+    {
+      "id": "2211",
+      "name": "不二家",
+      "name_en": "Fujiya",
+      "market": "JP",
+      "role": "leader",
+      "industry": "food",
+      "category": "お菓子・パン・乳製品",
+      "lang": "ja",
+      "tz": "Asia/Tokyo",
+      "ir_url": "https://www.fujiya-peko.co.jp/company/ir/calendar.html",
+      "sources": [
+        {
+          "url": "https://www.fujiya-peko.co.jp/company/ir/calendar.html"
+        }
+      ],
+      "manual": true,
+      "manual_reason": "会社のサイトが自動取得を断っているか、予定のページから決算日を機械で読めないため、Yahoo Finance の予定日と、会社の発表の確認（manual_dates.json）で補う（2026-12-24 確認）",
+      "about": "「ミルキー」「カントリーマアム」と、ペコちゃんの洋菓子の店の会社です。"
+    },
+    {
+      "id": "2208",
+      "name": "ブルボン",
+      "name_en": "Bourbon",
+      "market": "JP",
+      "role": "leader",
+      "industry": "food",
+      "category": "お菓子・パン・乳製品",
+      "lang": "ja",
+      "tz": "Asia/Tokyo",
+      "ir_url": "https://www.bourbon.co.jp/ir/stock/calendar.html",
+      "sources": [
+        {
+          "url": "https://www.bourbon.co.jp/ir/stock/calendar.html",
+          "next_only": true
+        }
+      ],
+      "about": "「アルフォート」「ルマンド」の新潟の菓子の会社です。"
+    },
+    {
+      "id": "2217",
+      "name": "モロゾフ",
+      "name_en": "Morozoff",
+      "market": "JP",
+      "role": "leader",
+      "industry": "food",
+      "category": "お菓子・パン・乳製品",
+      "lang": "ja",
+      "tz": "Asia/Tokyo",
+      "ir_url": "https://www.morozoff.co.jp/company_ir/",
+      "sources": [
+        {
+          "url": "https://www.morozoff.co.jp/company_ir/"
+        }
+      ],
+      "manual": true,
+      "manual_reason": "会社のサイトが自動取得を断っているか、予定のページから決算日を機械で読めないため、Yahoo Finance の予定日と、会社の発表の確認（manual_dates.json）で補う（2026-12-24 確認）",
+      "about": "神戸のチョコレートとプリンの会社。バレンタインの売上が大きい会社です。"
+    },
+    {
+      "id": "2209",
+      "name": "井村屋グループ",
+      "name_en": "Imuraya Group",
+      "market": "JP",
+      "role": "leader",
+      "industry": "food",
+      "category": "お菓子・パン・乳製品",
+      "lang": "ja",
+      "tz": "Asia/Tokyo",
+      "ir_url": "https://www.imuraya-group.com/ir/calendar",
+      "sources": [
+        {
+          "url": "https://www.imuraya-group.com/ir/calendar",
+          "next_only": true
+        }
+      ],
+      "about": "「あずきバー」と肉まん・あんまんの三重県の会社です。"
+    },
+    {
+      "id": "2216",
+      "name": "カンロ",
+      "name_en": "Kanro",
+      "market": "JP",
+      "role": "leader",
+      "industry": "food",
+      "category": "お菓子・パン・乳製品",
+      "lang": "ja",
+      "tz": "Asia/Tokyo",
+      "usual_time": "13:30",
+      "ir_url": "https://www.kanro.co.jp/ir/calendar/",
+      "sources": [
+        {
+          "url": "https://www.kanro.co.jp/ir/calendar/"
+        }
+      ],
+      "manual": true,
+      "manual_reason": "会社のサイトが自動取得を断っているか、予定のページから決算日を機械で読めないため、Yahoo Finance の予定日と、会社の発表の確認（manual_dates.json）で補う（2026-12-24 確認）",
+      "about": "「ピュレグミ」と、のど飴の会社。グミの人気で伸びています。"
+    },
+    {
+      "id": "2226",
+      "name": "湖池屋",
+      "name_en": "Koikeya",
+      "market": "JP",
+      "role": "leader",
+      "industry": "food",
+      "category": "お菓子・パン・乳製品",
+      "lang": "ja",
+      "tz": "Asia/Tokyo",
+      "usual_time": "13:15",
+      "ir_url": "https://koike-ya.com/ir/event.html",
+      "sources": [
+        {
+          "url": "https://koike-ya.com/ir/event.html",
+          "render": true,
+          "next_only": true
+        }
+      ],
+      "about": "「ポリンキー」「カラムーチョ」のポテトチップスの会社です。"
+    },
+    {
+      "id": "2268",
+      "name": "B-R サーティワン アイスクリーム",
+      "name_en": "B-R 31 Ice Cream",
+      "market": "JP",
+      "role": "leader",
+      "industry": "food",
+      "category": "お菓子・パン・乳製品",
+      "lang": "ja",
+      "tz": "Asia/Tokyo",
+      "ir_url": "https://www.31ice.co.jp/contents/company/ir/calendar/",
+      "sources": [
+        {
+          "url": "https://www.31ice.co.jp/contents/company/ir/calendar/"
+        }
+      ],
+      "manual": true,
+      "manual_reason": "会社のサイトが自動取得を断っているか、予定のページから決算日を機械で読めないため、Yahoo Finance の予定日と、会社の発表の確認（manual_dates.json）で補う（2026-12-24 確認）",
+      "about": "アイスクリームの店「サーティワン」の会社。暑い夏に売上が伸びます。"
+    },
+    {
+      "id": "MDLZ",
+      "name": "モンデリーズ・インターナショナル",
+      "name_en": "Mondelez International",
+      "market": "US",
+      "role": "leader",
+      "industry": "food",
+      "category": "お菓子・パン・乳製品",
+      "lang": "en",
+      "tz": "America/New_York",
+      "usual_time": "16:05",
+      "ir_url": "https://ir.mondelezinternational.com/",
+      "sources": [
+        {
+          "url": "https://ir.mondelezinternational.com/"
+        }
+      ],
+      "manual": true,
+      "manual_reason": "会社のサイトが自動取得を断っているか、予定のページから決算日を機械で読めないため、Yahoo Finance の予定日と、会社の発表の確認（manual_dates.json）で補う（2026-12-24 確認）",
+      "about": "「オレオ」「リッツ」「キャドバリー」の会社。カカオの値段が利益を大きく動かします。"
+    },
+    {
+      "id": "HSY",
+      "name": "ハーシー",
+      "name_en": "The Hershey Company",
+      "market": "US",
+      "role": "leader",
+      "industry": "food",
+      "category": "お菓子・パン・乳製品",
+      "lang": "en",
+      "tz": "America/New_York",
+      "usual_time": "07:00",
+      "ir_url": "https://investors.thehersheycompany.com/",
+      "sources": [
+        {
+          "url": "https://investors.thehersheycompany.com/"
+        }
+      ],
+      "manual": true,
+      "manual_reason": "会社のサイトが自動取得を断っているか、予定のページから決算日を機械で読めないため、Yahoo Finance の予定日と、会社の発表の確認（manual_dates.json）で補う（2026-12-24 確認）",
+      "about": "米国のチョコレートの最大手。カカオの値段の動きに利益が左右されます。"
+    },
+    {
+      "id": "LISN.SW",
+      "name": "リンツ&シュプルングリー",
+      "name_en": "Lindt & Sprüngli",
+      "market": "INTL",
+      "role": "leader",
+      "industry": "food",
+      "category": "お菓子・パン・乳製品",
+      "lang": "en",
+      "tz": "Europe/Zurich",
+      "usual_time": "07:00",
+      "ir_url": "https://www.lindt-spruengli.com/investors",
+      "sources": [
+        {
+          "url": "https://www.lindt-spruengli.com/investors"
+        }
+      ],
+      "manual": true,
+      "manual_reason": "会社のサイトが自動取得を断っているか、予定のページから決算日を機械で読めないため、Yahoo Finance の予定日と、会社の発表の確認（manual_dates.json）で補う（2026-12-24 確認）",
+      "about": "スイスの高級チョコレートの会社です。"
+    },
+    {
+      "id": "BARN.SW",
+      "name": "バリー・カレボー",
+      "name_en": "Barry Callebaut",
+      "market": "INTL",
+      "role": "leader",
+      "industry": "food",
+      "category": "お菓子・パン・乳製品",
+      "lang": "en",
+      "tz": "Europe/Zurich",
+      "usual_time": "07:00",
+      "ir_url": "https://www.barry-callebaut.com/en/about-us/investors",
+      "sources": [
+        {
+          "url": "https://www.barry-callebaut.com/en/about-us/investors"
+        }
+      ],
+      "manual": true,
+      "manual_reason": "会社のサイトが自動取得を断っているか、予定のページから決算日を機械で読めないため、Yahoo Finance の予定日と、会社の発表の確認（manual_dates.json）で補う（2026-12-24 確認）",
+      "about": "菓子の会社にチョコレートを売る、世界最大のチョコレートの原料の会社です。"
+    },
+    {
+      "id": "2282",
+      "name": "日本ハム",
+      "name_en": "NH Foods",
+      "market": "JP",
+      "role": "leader",
+      "industry": "food",
+      "category": "肉・魚・食品の原料",
+      "lang": "ja",
+      "tz": "Asia/Tokyo",
+      "ir_url": "https://www.nipponham.co.jp/corporate/ir/events/calendar/",
+      "sources": [
+        {
+          "url": "https://www.nipponham.co.jp/corporate/ir/events/calendar/"
+        }
+      ],
+      "manual": true,
+      "manual_reason": "会社のサイトが自動取得を断っているか、予定のページから決算日を機械で読めないため、Yahoo Finance の予定日と、会社の発表の確認（manual_dates.json）で補う（2026-12-24 確認）",
+      "about": "ハムと食肉の最大手。「シャウエッセン」と、プロ野球のチームと球場でも知られます。"
+    },
+    {
+      "id": "2296",
+      "name": "伊藤ハム米久ホールディングス",
+      "name_en": "Itoham Yonekyu Holdings",
+      "market": "JP",
+      "role": "leader",
+      "industry": "food",
+      "category": "肉・魚・食品の原料",
+      "lang": "ja",
+      "tz": "Asia/Tokyo",
+      "usual_time": "12:00",
+      "ir_url": "https://www.itoham-yonekyu-holdings.com/ir/schedule.html",
+      "sources": [
+        {
+          "url": "https://www.itoham-yonekyu-holdings.com/ir/schedule.html"
+        }
+      ],
+      "manual": true,
+      "manual_reason": "会社のサイトが自動取得を断っているか、予定のページから決算日を機械で読めないため、Yahoo Finance の予定日と、会社の発表の確認（manual_dates.json）で補う（2026-12-24 確認）",
+      "about": "ハムと食肉の大手。輸入の牛肉の値段が利益に響きます。"
+    },
+    {
+      "id": "2281",
+      "name": "プリマハム",
+      "name_en": "Prima Meat Packers",
+      "market": "JP",
+      "role": "leader",
+      "industry": "food",
+      "category": "肉・魚・食品の原料",
+      "lang": "ja",
+      "tz": "Asia/Tokyo",
+      "ir_url": "https://www.primaham.co.jp",
+      "sources": [
+        {
+          "url": "https://www.primaham.co.jp"
+        }
+      ],
+      "manual": true,
+      "manual_reason": "会社のサイトが自動取得を断っているか、予定のページから決算日を機械で読めないため、Yahoo Finance の予定日と、会社の発表の確認（manual_dates.json）で補う（2026-12-24 確認）",
+      "about": "「香薫」のソーセージの会社。コンビニ向けの惣菜も大きい会社です。"
+    },
+    {
+      "id": "2288",
+      "name": "丸大食品",
+      "name_en": "Marudai Food",
+      "market": "JP",
+      "role": "leader",
+      "industry": "food",
+      "category": "肉・魚・食品の原料",
+      "lang": "ja",
+      "tz": "Asia/Tokyo",
+      "usual_time": "15:00",
+      "ir_url": "https://www.marudai.jp/corporate/ir/calendar.html",
+      "sources": [
+        {
+          "url": "https://www.marudai.jp/corporate/ir/calendar.html"
+        }
+      ],
+      "manual": true,
+      "manual_reason": "会社のサイトが自動取得を断っているか、予定のページから決算日を機械で読めないため、Yahoo Finance の予定日と、会社の発表の確認（manual_dates.json）で補う（2026-12-24 確認）",
+      "about": "ハムと、「スンドゥブ」などのレトルト食品の会社です。"
+    },
+    {
+      "id": "2292",
+      "name": "S FOODS",
+      "name_en": "S Foods",
+      "market": "JP",
+      "role": "leader",
+      "industry": "food",
+      "category": "肉・魚・食品の原料",
+      "lang": "ja",
+      "tz": "Asia/Tokyo",
+      "ir_url": "https://www.sfoods.co.jp",
+      "sources": [
+        {
+          "url": "https://www.sfoods.co.jp"
+        }
+      ],
+      "manual": true,
+      "manual_reason": "会社のサイトが自動取得を断っているか、予定のページから決算日を機械で読めないため、Yahoo Finance の予定日と、会社の発表の確認（manual_dates.json）で補う（2026-12-24 確認）",
+      "about": "牛肉などの食肉の卸と加工の大手。「こてっちゃん」で知られます。"
+    },
+    {
+      "id": "1332",
+      "name": "ニッスイ",
+      "name_en": "Nissui",
+      "market": "JP",
+      "role": "leader",
+      "industry": "food",
+      "category": "肉・魚・食品の原料",
+      "lang": "ja",
+      "tz": "Asia/Tokyo",
+      "usual_time": "12:00",
+      "ir_url": "https://www.nissui.co.jp/ir/calendar/index.html",
+      "sources": [
+        {
+          "url": "https://www.nissui.co.jp/ir/calendar/index.html",
+          "next_only": true
+        }
+      ],
+      "about": "水産の大手。魚の養殖と加工、冷凍食品、医薬品の原料を世界で手がけます。"
+    },
+    {
+      "id": "1333",
+      "name": "Umios（旧マルハニチロ）",
+      "name_en": "Umios",
+      "market": "JP",
+      "role": "leader",
+      "industry": "food",
+      "category": "肉・魚・食品の原料",
+      "lang": "ja",
+      "tz": "Asia/Tokyo",
+      "ir_url": "https://www.umios.com/jp/corporate/ir/calendar/",
+      "sources": [
+        {
+          "url": "https://www.umios.com/jp/corporate/ir/calendar/",
+          "next_only": true
+        }
+      ],
+      "about": "水産の世界最大手。2026年にマルハニチロから社名を変えました。魚、冷凍食品、缶詰の会社です。"
+    },
+    {
+      "id": "1301",
+      "name": "極洋",
+      "name_en": "Kyokuyo",
+      "market": "JP",
+      "role": "leader",
+      "industry": "food",
+      "category": "肉・魚・食品の原料",
+      "lang": "ja",
+      "tz": "Asia/Tokyo",
+      "usual_time": "11:30",
+      "ir_url": "https://www.kyokuyo.co.jp/ir/calendar/index.html",
+      "sources": [
+        {
+          "url": "https://www.kyokuyo.co.jp/ir/calendar/index.html"
+        }
+      ],
+      "manual": true,
+      "manual_reason": "会社のサイトが自動取得を断っているか、予定のページから決算日を機械で読めないため、Yahoo Finance の予定日と、会社の発表の確認（manual_dates.json）で補う（2026-12-24 確認）",
+      "about": "水産物の買い付けと、すし種などの加工の会社です。"
+    },
+    {
+      "id": "2002",
+      "name": "日清製粉グループ本社",
+      "name_en": "Nisshin Seifun Group",
+      "market": "JP",
+      "role": "leader",
+      "industry": "food",
+      "category": "肉・魚・食品の原料",
+      "lang": "ja",
+      "tz": "Asia/Tokyo",
+      "ir_url": "https://www.nisshin.com/ir/schedule/",
+      "sources": [
+        {
+          "url": "https://www.nisshin.com/ir/schedule/",
+          "next_only": true
+        }
+      ],
+      "about": "小麦粉の最大手。国が決める小麦の値段と、米国やオーストラリアの製粉が利益を動かします。"
+    },
+    {
+      "id": "2001",
+      "name": "ニップン",
+      "name_en": "Nippn",
+      "market": "JP",
+      "role": "leader",
+      "industry": "food",
+      "category": "肉・魚・食品の原料",
+      "lang": "ja",
+      "tz": "Asia/Tokyo",
+      "ir_url": "https://www.nippn.co.jp/ir/investors/calender/index.html",
+      "sources": [
+        {
+          "url": "https://www.nippn.co.jp/ir/investors/calender/index.html",
+          "next_only": true
+        }
+      ],
+      "about": "小麦粉の国内2位。パスタの「オーマイ」と冷凍食品も手がけます。"
+    },
+    {
+      "id": "2004",
+      "name": "昭和産業",
+      "name_en": "Showa Sangyo",
+      "market": "JP",
+      "role": "leader",
+      "industry": "food",
+      "category": "肉・魚・食品の原料",
+      "lang": "ja",
+      "tz": "Asia/Tokyo",
+      "ir_url": "https://www.showa-sangyo.co.jp/corporate/ir/calendar/",
+      "sources": [
+        {
+          "url": "https://www.showa-sangyo.co.jp/corporate/ir/calendar/",
+          "next_only": true
+        }
+      ],
+      "about": "小麦粉、油、天ぷら粉、糖をまとめて扱う会社です。"
+    },
+    {
+      "id": "2607",
+      "name": "不二製油",
+      "name_en": "Fuji Oil",
+      "market": "JP",
+      "role": "leader",
+      "industry": "food",
+      "category": "肉・魚・食品の原料",
+      "lang": "ja",
+      "tz": "Asia/Tokyo",
+      "ir_url": "https://www.fujioil.co.jp/ir/other/calendar/",
+      "sources": [
+        {
+          "url": "https://www.fujioil.co.jp/ir/other/calendar/",
+          "next_only": true
+        }
+      ],
+      "about": "業務用のチョコレートと植物の油、大豆の素材の大手。カカオの値段の影響を強く受けます。"
+    },
+    {
+      "id": "2602",
+      "name": "日清オイリオグループ",
+      "name_en": "Nisshin OilliO Group",
+      "market": "JP",
+      "role": "leader",
+      "industry": "food",
+      "category": "肉・魚・食品の原料",
+      "lang": "ja",
+      "tz": "Asia/Tokyo",
+      "usual_time": "12:00",
+      "ir_url": "https://www.nisshin-oillio.com/inv/calendar/",
+      "sources": [
+        {
+          "url": "https://www.nisshin-oillio.com/inv/calendar/",
+          "render": true,
+          "next_only": true
+        }
+      ],
+      "about": "家庭用の油の最大手。大豆と菜種の値段と円相場が利益を動かします。"
+    },
+    {
+      "id": "2613",
+      "name": "J-オイルミルズ",
+      "name_en": "J-Oil Mills",
+      "market": "JP",
+      "role": "leader",
+      "industry": "food",
+      "category": "肉・魚・食品の原料",
+      "lang": "ja",
+      "tz": "Asia/Tokyo",
+      "ir_url": "https://www.j-oil.com/ir/ir_calendar.html",
+      "sources": [
+        {
+          "url": "https://www.j-oil.com/ir/ir_calendar.html",
+          "render": true,
+          "next_only": true
+        }
+      ],
+      "about": "「AJINOMOTO」の油の会社。業務用の油が大きい会社です。"
+    },
+    {
+      "id": "2612",
+      "name": "かどや製油",
+      "name_en": "Kadoya Sesame Mills",
+      "market": "JP",
+      "role": "leader",
+      "industry": "food",
+      "category": "肉・魚・食品の原料",
+      "lang": "ja",
+      "tz": "Asia/Tokyo",
+      "ir_url": "https://www.kadoya.com/ir/",
+      "sources": [
+        {
+          "url": "https://www.kadoya.com/ir/"
+        }
+      ],
+      "manual": true,
+      "manual_reason": "会社のサイトが自動取得を断っているか、予定のページから決算日を機械で読めないため、Yahoo Finance の予定日と、会社の発表の確認（manual_dates.json）で補う（2026-12-24 確認）",
+      "about": "ごま油の最大手。ごまの値段と、海外の売上が注目点です。"
+    },
+    {
+      "id": "2117",
+      "name": "ウェルネオシュガー",
+      "name_en": "WELLNEO SUGAR",
+      "market": "JP",
+      "role": "leader",
+      "industry": "food",
+      "category": "肉・魚・食品の原料",
+      "lang": "ja",
+      "tz": "Asia/Tokyo",
+      "usual_time": "13:00",
+      "ir_url": "https://www.wellneo-sugar.co.jp",
+      "sources": [
+        {
+          "url": "https://www.wellneo-sugar.co.jp"
+        }
+      ],
+      "manual": true,
+      "manual_reason": "会社のサイトが自動取得を断っているか、予定のページから決算日を機械で読めないため、Yahoo Finance の予定日と、会社の発表の確認（manual_dates.json）で補う（2026-12-24 確認）",
+      "about": "「カップ印」の砂糖の大手です。"
+    },
+    {
+      "id": "2109",
+      "name": "DM三井製糖",
+      "name_en": "Mitsui DM Sugar",
+      "market": "JP",
+      "role": "leader",
+      "industry": "food",
+      "category": "肉・魚・食品の原料",
+      "lang": "ja",
+      "tz": "Asia/Tokyo",
+      "usual_time": "15:00",
+      "ir_url": "https://www.msdm-hd.com/ir/calendar/",
+      "sources": [
+        {
+          "url": "https://www.msdm-hd.com/ir/calendar/"
+        }
+      ],
+      "manual": true,
+      "manual_reason": "会社のサイトが自動取得を断っているか、予定のページから決算日を機械で読めないため、Yahoo Finance の予定日と、会社の発表の確認（manual_dates.json）で補う（2026-12-24 確認）",
+      "about": "「スプーン印」の砂糖の最大手です。"
+    },
+    {
+      "id": "2108",
+      "name": "日本甜菜製糖",
+      "name_en": "Nippon Beet Sugar",
+      "market": "JP",
+      "role": "leader",
+      "industry": "food",
+      "category": "肉・魚・食品の原料",
+      "lang": "ja",
+      "tz": "Asia/Tokyo",
+      "usual_time": "14:00",
+      "ir_url": "https://www.nitten.co.jp/ir/calendar/",
+      "sources": [
+        {
+          "url": "https://www.nitten.co.jp/ir/calendar/",
+          "next_only": true
+        }
+      ],
+      "about": "北海道のてんさいから砂糖をつくる会社です。"
+    },
+    {
+      "id": "2053",
+      "name": "中部飼料",
+      "name_en": "Chubu Shiryo",
+      "market": "JP",
+      "role": "leader",
+      "industry": "food",
+      "category": "肉・魚・食品の原料",
+      "lang": "ja",
+      "tz": "Asia/Tokyo",
+      "usual_time": "14:00",
+      "ir_url": "https://www.chubushiryo.co.jp/ir/",
+      "sources": [
+        {
+          "url": "https://www.chubushiryo.co.jp/ir/",
+          "next_only": true
+        }
+      ],
+      "about": "鶏、豚、牛、魚の餌の大手です。"
+    },
+    {
+      "id": "2060",
+      "name": "フィード・ワン",
+      "name_en": "Feed One",
+      "market": "JP",
+      "role": "leader",
+      "industry": "food",
+      "category": "肉・魚・食品の原料",
+      "lang": "ja",
+      "tz": "Asia/Tokyo",
+      "ir_url": "https://www.feed-one.co.jp/ir/calendar.html",
+      "sources": [
+        {
+          "url": "https://www.feed-one.co.jp/ir/calendar.html",
+          "next_only": true
+        }
+      ],
+      "about": "家畜と魚の餌の大手。とうもろこしの値段と円相場が響きます。"
+    },
+    {
+      "id": "1377",
+      "name": "サカタのタネ",
+      "name_en": "Sakata Seed",
+      "market": "JP",
+      "role": "leader",
+      "industry": "food",
+      "category": "肉・魚・食品の原料",
+      "lang": "ja",
+      "tz": "Asia/Tokyo",
+      "ir_url": "https://corporate.sakataseed.co.jp/ir/other/calendar.html",
+      "sources": [
+        {
+          "url": "https://corporate.sakataseed.co.jp/ir/other/calendar.html",
+          "next_only": true
+        }
+      ],
+      "about": "野菜と花の種の大手。ブロッコリーの種は世界で高い割合を持ちます。"
+    },
+    {
+      "id": "1379",
+      "name": "ホクト",
+      "name_en": "Hokuto",
+      "market": "JP",
+      "role": "leader",
+      "industry": "food",
+      "category": "肉・魚・食品の原料",
+      "lang": "ja",
+      "tz": "Asia/Tokyo",
+      "usual_time": "15:00",
+      "ir_url": "https://www.hokto-kinoko.co.jp/corporate/ir/calendar/",
+      "sources": [
+        {
+          "url": "https://www.hokto-kinoko.co.jp/corporate/ir/calendar/",
+          "style": "calendar",
+          "next_only": true
+        }
+      ],
+      "about": "きのこの最大手。鍋の季節の冬に利益が集まります。"
+    },
+    {
+      "id": "1375",
+      "name": "ユキグニファクトリー",
+      "name_en": "YUKIGUNI FACTORY",
+      "market": "JP",
+      "role": "leader",
+      "industry": "food",
+      "category": "肉・魚・食品の原料",
+      "lang": "ja",
+      "tz": "Asia/Tokyo",
+      "ir_url": "https://www.yukiguni-factory.co.jp/ir/calendar/",
+      "sources": [
+        {
+          "url": "https://www.yukiguni-factory.co.jp/ir/calendar/"
+        }
+      ],
+      "manual": true,
+      "manual_reason": "会社のサイトが自動取得を断っているか、予定のページから決算日を機械で読めないため、Yahoo Finance の予定日と、会社の発表の確認（manual_dates.json）で補う（2026-12-24 確認）",
+      "about": "「雪国まいたけ」の会社。きのこの値段で利益が動きます。"
+    },
+    {
+      "id": "1384",
+      "name": "ホクリヨウ",
+      "name_en": "Hokuryo",
+      "market": "JP",
+      "role": "leader",
+      "industry": "food",
+      "category": "肉・魚・食品の原料",
+      "lang": "ja",
+      "tz": "Asia/Tokyo",
+      "ir_url": "https://www.hokuryo.co.jp/ir/calendar/",
+      "sources": [
+        {
+          "url": "https://www.hokuryo.co.jp/ir/calendar/"
+        }
+      ],
+      "manual": true,
+      "manual_reason": "会社のサイトが自動取得を断っているか、予定のページから決算日を機械で読めないため、Yahoo Finance の予定日と、会社の発表の確認（manual_dates.json）で補う（2026-12-24 確認）",
+      "about": "北海道の卵の最大手。卵の値段で利益が大きく動きます。"
+    },
+    {
+      "id": "TSN",
+      "name": "タイソン・フーズ",
+      "name_en": "Tyson Foods",
+      "market": "US",
+      "role": "leader",
+      "industry": "food",
+      "category": "肉・魚・食品の原料",
+      "lang": "en",
+      "tz": "America/New_York",
+      "usual_time": "07:30",
+      "ir_url": "https://ir.tyson.com/",
+      "sources": [
+        {
+          "url": "https://ir.tyson.com/"
+        }
+      ],
+      "manual": true,
+      "manual_reason": "会社のサイトが自動取得を断っているか、予定のページから決算日を機械で読めないため、Yahoo Finance の予定日と、会社の発表の確認（manual_dates.json）で補う（2026-12-24 確認）",
+      "about": "米国の食肉の最大手。牛肉の仕入れの高さが重荷になっています。"
+    },
+    {
+      "id": "JBS",
+      "name": "JBS",
+      "name_en": "JBS",
+      "market": "US",
+      "role": "leader",
+      "industry": "food",
+      "category": "肉・魚・食品の原料",
+      "lang": "en",
+      "tz": "America/New_York",
+      "usual_time": "17:00",
+      "ir_url": "https://ir.jbsglobal.com/",
+      "sources": [
+        {
+          "url": "https://ir.jbsglobal.com/"
+        }
+      ],
+      "manual": true,
+      "manual_reason": "会社のサイトが自動取得を断っているか、予定のページから決算日を機械で読めないため、Yahoo Finance の予定日と、会社の発表の確認（manual_dates.json）で補う（2026-12-24 確認）",
+      "about": "世界最大の食肉の会社。ブラジル生まれで、米国に上場しています。"
+    },
+    {
+      "id": "ADM",
+      "name": "アーチャー・ダニエルズ・ミッドランド",
+      "name_en": "Archer-Daniels-Midland",
+      "market": "US",
+      "role": "leader",
+      "industry": "food",
+      "category": "肉・魚・食品の原料",
+      "lang": "en",
+      "tz": "America/New_York",
+      "usual_time": "07:00",
+      "ir_url": "https://investors.adm.com/",
+      "sources": [
+        {
+          "url": "https://investors.adm.com/"
+        }
+      ],
+      "manual": true,
+      "manual_reason": "会社のサイトが自動取得を断っているか、予定のページから決算日を機械で読めないため、Yahoo Finance の予定日と、会社の発表の確認（manual_dates.json）で補う（2026-12-24 確認）",
+      "about": "穀物の世界大手。とうもろこし、大豆、バイオ燃料の値段で利益が動きます。"
+    },
+    {
+      "id": "BG",
+      "name": "ブンゲ・グローバル",
+      "name_en": "Bunge Global",
+      "market": "US",
+      "role": "leader",
+      "industry": "food",
+      "category": "肉・魚・食品の原料",
+      "lang": "en",
+      "tz": "America/New_York",
+      "usual_time": "06:00",
+      "ir_url": "https://investors.bunge.com/",
+      "sources": [
+        {
+          "url": "https://investors.bunge.com/"
+        }
+      ],
+      "manual": true,
+      "manual_reason": "会社のサイトが自動取得を断っているか、予定のページから決算日を機械で読めないため、Yahoo Finance の予定日と、会社の発表の確認（manual_dates.json）で補う（2026-12-24 確認）",
+      "about": "大豆など穀物の世界大手。2025年に同業のバイテラと一緒になりました。"
+    },
+    {
+      "id": "4452",
+      "name": "花王",
+      "name_en": "Kao",
+      "market": "JP",
+      "role": "leader",
+      "industry": "food",
+      "category": "日用品・化粧品",
+      "lang": "ja",
+      "tz": "Asia/Tokyo",
+      "ir_url": "https://www.kao.com/jp/investor-relations/",
+      "sources": [
+        {
+          "url": "https://www.kao.com/jp/investor-relations/",
+          "style": "calendar",
+          "next_only": true
+        }
+      ],
+      "about": "洗剤の「アタック」、おむつの「メリーズ」、化粧品の会社。配当を30年以上続けて増やしてきました。"
+    },
+    {
+      "id": "8113",
+      "name": "ユニ・チャーム",
+      "name_en": "Unicharm",
+      "market": "JP",
+      "role": "leader",
+      "industry": "food",
+      "category": "日用品・化粧品",
+      "lang": "ja",
+      "tz": "Asia/Tokyo",
+      "ir_url": "https://www.unicharm.co.jp/ja/ir/calendar.html",
+      "sources": [
+        {
+          "url": "https://www.unicharm.co.jp/ja/ir/calendar.html",
+          "next_only": true
+        }
+      ],
+      "about": "おむつ、生理用品、ペットの用品の大手。中国とアジアの売れ行きが注目点です。"
+    },
+    {
+      "id": "4912",
+      "name": "ライオン",
+      "name_en": "Lion",
+      "market": "JP",
+      "role": "leader",
+      "industry": "food",
+      "category": "日用品・化粧品",
+      "lang": "ja",
+      "tz": "Asia/Tokyo",
+      "ir_url": "https://www.lion.co.jp/ja/ir/calendar/",
+      "sources": [
+        {
+          "url": "https://www.lion.co.jp/ja/ir/calendar/",
+          "next_only": true
+        }
+      ],
+      "about": "歯みがき粉と洗剤の大手。「クリニカ」「システマ」「トップ」で知られます。"
+    },
+    {
+      "id": "4911",
+      "name": "資生堂",
+      "name_en": "Shiseido",
+      "market": "JP",
+      "role": "leader",
+      "industry": "food",
+      "category": "日用品・化粧品",
+      "lang": "ja",
+      "tz": "Asia/Tokyo",
+      "ir_url": "https://corp.shiseido.com/jp/ir/library/calendar/",
+      "sources": [
+        {
+          "url": "https://corp.shiseido.com/jp/ir/library/calendar/"
+        }
+      ],
+      "manual": true,
+      "manual_reason": "会社のサイトが自動取得を断っているか、予定のページから決算日を機械で読めないため、Yahoo Finance の予定日と、会社の発表の確認（manual_dates.json）で補う（2026-12-24 確認）",
+      "about": "化粧品の国内最大手。中国と免税店の売上と、米国の事業の立て直しが見どころです。"
+    },
+    {
+      "id": "4922",
+      "name": "コーセーホールディングス",
+      "name_en": "KOSE Holdings",
+      "market": "JP",
+      "role": "leader",
+      "industry": "food",
+      "category": "日用品・化粧品",
+      "lang": "ja",
+      "tz": "Asia/Tokyo",
+      "ir_url": "https://koseholdings.co.jp/ja/ir/calendar/",
+      "sources": [
+        {
+          "url": "https://koseholdings.co.jp/ja/ir/calendar/",
+          "render": true,
+          "next_only": true
+        }
+      ],
+      "about": "化粧品の大手。「雪肌精」「コスメデコルテ」と、米国の「タルト」を持ちます。"
+    },
+    {
+      "id": "4927",
+      "name": "ポーラ・オルビスホールディングス",
+      "name_en": "Pola Orbis Holdings",
+      "market": "JP",
+      "role": "leader",
+      "industry": "food",
+      "category": "日用品・化粧品",
+      "lang": "ja",
+      "tz": "Asia/Tokyo",
+      "ir_url": "https://www.po-holdings.co.jp",
+      "sources": [
+        {
+          "url": "https://www.po-holdings.co.jp"
+        }
+      ],
+      "manual": true,
+      "manual_reason": "会社のサイトが自動取得を断っているか、予定のページから決算日を機械で読めないため、Yahoo Finance の予定日と、会社の発表の確認（manual_dates.json）で補う（2026-12-24 確認）",
+      "about": "高い化粧品の「ポーラ」と、通販の「オルビス」の会社です。"
+    },
+    {
+      "id": "4967",
+      "name": "小林製薬",
+      "name_en": "Kobayashi Pharmaceutical",
+      "market": "JP",
+      "role": "leader",
+      "industry": "food",
+      "category": "日用品・化粧品",
+      "lang": "ja",
+      "tz": "Asia/Tokyo",
+      "ir_url": "https://www.kobayashi.co.jp/ir/calender/",
+      "sources": [
+        {
+          "url": "https://www.kobayashi.co.jp/ir/calender/"
+        }
+      ],
+      "manual": true,
+      "manual_reason": "会社のサイトが自動取得を断っているか、予定のページから決算日を機械で読めないため、Yahoo Finance の予定日と、会社の発表の確認（manual_dates.json）で補う（2026-12-24 確認）",
+      "about": "「熱さまシート」「ブルーレット」の会社。紅麹の健康被害からの立て直しが続いています。"
+    },
+    {
+      "id": "4985",
+      "name": "アース製薬",
+      "name_en": "Earth Corporation",
+      "market": "JP",
+      "role": "leader",
+      "industry": "food",
+      "category": "日用品・化粧品",
+      "lang": "ja",
+      "tz": "Asia/Tokyo",
+      "ir_url": "https://corp.earth.jp/jp/ir/calendar/index.html",
+      "sources": [
+        {
+          "url": "https://corp.earth.jp/jp/ir/calendar/index.html",
+          "next_only": true
+        }
+      ],
+      "about": "殺虫剤の最大手。入浴剤の「バスクリン」、口をゆすぐ「モンダミン」も持ちます。"
+    },
+    {
+      "id": "4951",
+      "name": "エステー",
+      "name_en": "S.T. Corporation",
+      "market": "JP",
+      "role": "leader",
+      "industry": "food",
+      "category": "日用品・化粧品",
+      "lang": "ja",
+      "tz": "Asia/Tokyo",
+      "ir_url": "https://www.st-c.co.jp/ir/",
+      "sources": [
+        {
+          "url": "https://www.st-c.co.jp/ir/"
+        }
+      ],
+      "manual": true,
+      "manual_reason": "会社のサイトが自動取得を断っているか、予定のページから決算日を機械で読めないため、Yahoo Finance の予定日と、会社の発表の確認（manual_dates.json）で補う（2026-12-24 確認）",
+      "about": "消臭剤の「消臭力」と、防虫剤の「ムシューダ」の会社です。"
+    },
+    {
+      "id": "7956",
+      "name": "ピジョン",
+      "name_en": "Pigeon",
+      "market": "JP",
+      "role": "leader",
+      "industry": "food",
+      "category": "日用品・化粧品",
+      "lang": "ja",
+      "tz": "Asia/Tokyo",
+      "ir_url": "https://www.pigeon.co.jp/ir/calendar/",
+      "sources": [
+        {
+          "url": "https://www.pigeon.co.jp/ir/calendar/"
+        }
+      ],
+      "manual": true,
+      "manual_reason": "会社のサイトが自動取得を断っているか、予定のページから決算日を機械で読めないため、Yahoo Finance の予定日と、会社の発表の確認（manual_dates.json）で補う（2026-12-24 確認）",
+      "about": "哺乳びんの最大手。中国の赤ちゃんの数と、売上の回復が見どころです。"
+    },
+    {
+      "id": "3880",
+      "name": "大王製紙",
+      "name_en": "Daio Paper",
+      "market": "JP",
+      "role": "leader",
+      "industry": "food",
+      "category": "日用品・化粧品",
+      "lang": "ja",
+      "tz": "Asia/Tokyo",
+      "ir_url": "https://www.daio-paper.co.jp/ir/calendar/",
+      "sources": [
+        {
+          "url": "https://www.daio-paper.co.jp/ir/calendar/",
+          "next_only": true
+        }
+      ],
+      "about": "「エリエール」のティッシュとおむつ、段ボールの会社です。"
+    },
+    {
+      "id": "3861",
+      "name": "王子ホールディングス",
+      "name_en": "Oji Holdings",
+      "market": "JP",
+      "role": "leader",
+      "industry": "food",
+      "category": "日用品・化粧品",
+      "lang": "ja",
+      "tz": "Asia/Tokyo",
+      "ir_url": "https://www.ojiholdings.co.jp/ir/calendar/",
+      "sources": [
+        {
+          "url": "https://www.ojiholdings.co.jp/ir/calendar/"
+        }
+      ],
+      "manual": true,
+      "manual_reason": "会社のサイトが自動取得を断っているか、予定のページから決算日を機械で読めないため、Yahoo Finance の予定日と、会社の発表の確認（manual_dates.json）で補う（2026-12-24 確認）",
+      "about": "製紙の国内最大手。「ネピア」のティッシュと、段ボール、パルプの会社です。"
+    },
+    {
+      "id": "4919",
+      "name": "ミルボン",
+      "name_en": "Milbon",
+      "market": "JP",
+      "role": "leader",
+      "industry": "food",
+      "category": "日用品・化粧品",
+      "lang": "ja",
+      "tz": "Asia/Tokyo",
+      "ir_url": "https://www.milbon.com/ja/ir/library/calendar.html",
+      "sources": [
+        {
+          "url": "https://www.milbon.com/ja/ir/library/calendar.html",
+          "next_only": true
+        }
+      ],
+      "about": "美容室向けの髪の化粧品の最大手です。"
+    },
+    {
+      "id": "4928",
+      "name": "ノエビアホールディングス",
+      "name_en": "Noevir Holdings",
+      "market": "JP",
+      "role": "leader",
+      "industry": "food",
+      "category": "日用品・化粧品",
+      "lang": "ja",
+      "tz": "Asia/Tokyo",
+      "ir_url": "https://www.noevirholdings.co.jp/ir/calendar/index.htm",
+      "sources": [
+        {
+          "url": "https://www.noevirholdings.co.jp/ir/calendar/index.htm",
+          "style": "calendar",
+          "next_only": true
+        }
+      ],
+      "about": "高い基礎化粧品と、「常盤薬品」「なめらか本舗」の会社です。"
+    },
+    {
+      "id": "4931",
+      "name": "新日本製薬",
+      "name_en": "Shinnihonseiyaku",
+      "market": "JP",
+      "role": "leader",
+      "industry": "food",
+      "category": "日用品・化粧品",
+      "lang": "ja",
+      "tz": "Asia/Tokyo",
+      "ir_url": "https://corporate.shinnihonseiyaku.co.jp/en/ir/calender/",
+      "sources": [
+        {
+          "url": "https://corporate.shinnihonseiyaku.co.jp/en/ir/calender/"
+        }
+      ],
+      "manual": true,
+      "manual_reason": "会社のサイトが自動取得を断っているか、予定のページから決算日を機械で読めないため、Yahoo Finance の予定日と、会社の発表の確認（manual_dates.json）で補う（2026-12-24 確認）",
+      "about": "1つで済む化粧品「パーフェクトワン」を通販で売る福岡の会社です。"
+    },
+    {
+      "id": "4933",
+      "name": "I-ne",
+      "name_en": "I-ne",
+      "market": "JP",
+      "role": "leader",
+      "industry": "food",
+      "category": "日用品・化粧品",
+      "lang": "ja",
+      "tz": "Asia/Tokyo",
+      "ir_url": "https://i-ne.co.jp/ir/calendar/",
+      "sources": [
+        {
+          "url": "https://i-ne.co.jp/ir/calendar/",
+          "next_only": true
+        }
+      ],
+      "about": "シャンプーの「BOTANIST」と、美容の家電「SALONIA」の会社です。"
+    },
+    {
+      "id": "6630",
+      "name": "ヤーマン",
+      "name_en": "YA-MAN",
+      "market": "JP",
+      "role": "leader",
+      "industry": "food",
+      "category": "日用品・化粧品",
+      "lang": "ja",
+      "tz": "Asia/Tokyo",
+      "ir_url": "https://www.ya-man.co.jp/ir-info/ir-calendar/",
+      "sources": [
+        {
+          "url": "https://www.ya-man.co.jp/ir-info/ir-calendar/"
+        }
+      ],
+      "manual": true,
+      "manual_reason": "会社のサイトが自動取得を断っているか、予定のページから決算日を機械で読めないため、Yahoo Finance の予定日と、会社の発表の確認（manual_dates.json）で補う（2026-12-24 確認）",
+      "about": "美顔器の大手。中国の客の買い物で売上が大きく動きます。"
+    },
+    {
+      "id": "7874",
+      "name": "レック",
+      "name_en": "LEC",
+      "market": "JP",
+      "role": "leader",
+      "industry": "food",
+      "category": "日用品・化粧品",
+      "lang": "ja",
+      "tz": "Asia/Tokyo",
+      "ir_url": "https://www.lecinc.co.jp/ir/",
+      "sources": [
+        {
+          "url": "https://www.lecinc.co.jp/ir/"
+        }
+      ],
+      "manual": true,
+      "manual_reason": "会社のサイトが自動取得を断っているか、予定のページから決算日を機械で読めないため、Yahoo Finance の予定日と、会社の発表の確認（manual_dates.json）で補う（2026-12-24 確認）",
+      "about": "「激落ちくん」のスポンジと、殺虫剤の「バルサン」の会社です。"
+    },
+    {
+      "id": "7947",
+      "name": "エフピコ",
+      "name_en": "FP Corporation",
+      "market": "JP",
+      "role": "leader",
+      "industry": "food",
+      "category": "日用品・化粧品",
+      "lang": "ja",
+      "tz": "Asia/Tokyo",
+      "usual_time": "15:00",
+      "ir_url": "https://www.fpco.jp/ir/calendar.html",
+      "sources": [
+        {
+          "url": "https://www.fpco.jp/ir/calendar.html",
+          "next_only": true
+        }
+      ],
+      "about": "スーパーの食品トレーと弁当の容器の最大手です。"
+    },
+    {
+      "id": "7965",
+      "name": "象印マホービン",
+      "name_en": "Zojirushi",
+      "market": "JP",
+      "role": "leader",
+      "industry": "food",
+      "category": "日用品・化粧品",
+      "lang": "ja",
+      "tz": "Asia/Tokyo",
+      "ir_url": "https://www.zojirushi.co.jp/ir/schedule/",
+      "sources": [
+        {
+          "url": "https://www.zojirushi.co.jp/ir/schedule/",
+          "render": true,
+          "next_only": true
+        }
+      ],
+      "about": "炊飯器と水筒の大手。海外でも人気があります。"
+    },
+    {
+      "id": "PG",
+      "name": "P&G（プロクター・アンド・ギャンブル）",
+      "name_en": "Procter & Gamble",
+      "market": "US",
+      "role": "leader",
+      "industry": "food",
+      "category": "日用品・化粧品",
+      "lang": "en",
+      "tz": "America/New_York",
+      "usual_time": "07:00",
+      "ir_url": "https://www.pginvestor.com/events-and-presentations/default.aspx",
+      "sources": [
+        {
+          "url": "https://www.pginvestor.com/events-and-presentations/default.aspx",
+          "render": true,
+          "next_only": true
+        }
+      ],
+      "about": "「アリエール」「パンパース」「SK-II」の、世界最大の日用品の会社です。"
+    },
+    {
+      "id": "CL",
+      "name": "コルゲート・パーモリーブ",
+      "name_en": "Colgate-Palmolive",
+      "market": "US",
+      "role": "leader",
+      "industry": "food",
+      "category": "日用品・化粧品",
+      "lang": "en",
+      "tz": "America/New_York",
+      "usual_time": "07:00",
+      "ir_url": "https://investor.colgatepalmolive.com/",
+      "sources": [
+        {
+          "url": "https://investor.colgatepalmolive.com/"
+        }
+      ],
+      "manual": true,
+      "manual_reason": "会社のサイトが自動取得を断っているか、予定のページから決算日を機械で読めないため、Yahoo Finance の予定日と、会社の発表の確認（manual_dates.json）で補う（2026-12-24 確認）",
+      "about": "歯みがき粉の世界最大手です。"
+    },
+    {
+      "id": "KMB",
+      "name": "キンバリー・クラーク",
+      "name_en": "Kimberly-Clark",
+      "market": "US",
+      "role": "leader",
+      "industry": "food",
+      "category": "日用品・化粧品",
+      "lang": "en",
+      "tz": "America/New_York",
+      "usual_time": "06:30",
+      "ir_url": "https://investor.kimberly-clark.com/",
+      "sources": [
+        {
+          "url": "https://investor.kimberly-clark.com/"
+        }
+      ],
+      "manual": true,
+      "manual_reason": "会社のサイトが自動取得を断っているか、予定のページから決算日を機械で読めないため、Yahoo Finance の予定日と、会社の発表の確認（manual_dates.json）で補う（2026-12-24 確認）",
+      "about": "「クリネックス」「ハギーズ」の会社。2026年11月に「タイレノール」のケンビューを買収しました。"
+    },
+    {
+      "id": "CHD",
+      "name": "チャーチ・アンド・ドワイト",
+      "name_en": "Church & Dwight",
+      "market": "US",
+      "role": "leader",
+      "industry": "food",
+      "category": "日用品・化粧品",
+      "lang": "en",
+      "tz": "America/New_York",
+      "usual_time": "07:00",
+      "ir_url": "https://investor.churchdwight.com/",
+      "sources": [
+        {
+          "url": "https://investor.churchdwight.com/"
+        }
+      ],
+      "manual": true,
+      "manual_reason": "会社のサイトが自動取得を断っているか、予定のページから決算日を機械で読めないため、Yahoo Finance の予定日と、会社の発表の確認（manual_dates.json）で補う（2026-12-24 確認）",
+      "about": "重曹の「アーム・アンド・ハンマー」などの米国の日用品の会社です。"
+    },
+    {
+      "id": "CLX",
+      "name": "クロロックス",
+      "name_en": "Clorox",
+      "market": "US",
+      "role": "leader",
+      "industry": "food",
+      "category": "日用品・化粧品",
+      "lang": "en",
+      "tz": "America/New_York",
+      "usual_time": "16:10",
+      "ir_url": "https://investors.thecloroxcompany.com/",
+      "sources": [
+        {
+          "url": "https://investors.thecloroxcompany.com/"
+        }
+      ],
+      "manual": true,
+      "manual_reason": "会社のサイトが自動取得を断っているか、予定のページから決算日を機械で読めないため、Yahoo Finance の予定日と、会社の発表の確認（manual_dates.json）で補う（2026-12-24 確認）",
+      "about": "漂白剤とごみ袋、猫の砂の米国の会社です。"
+    },
+    {
+      "id": "EL",
+      "name": "エスティローダー",
+      "name_en": "The Estée Lauder Companies",
+      "market": "US",
+      "role": "leader",
+      "industry": "food",
+      "category": "日用品・化粧品",
+      "lang": "en",
+      "tz": "America/New_York",
+      "usual_time": "06:45",
+      "ir_url": "https://www.elcompanies.com/en/investors",
+      "sources": [
+        {
+          "url": "https://www.elcompanies.com/en/investors"
+        }
+      ],
+      "manual": true,
+      "manual_reason": "会社のサイトが自動取得を断っているか、予定のページから決算日を機械で読めないため、Yahoo Finance の予定日と、会社の発表の確認（manual_dates.json）で補う（2026-12-24 確認）",
+      "about": "高級な化粧品の米国の大手。中国と免税店の売上が回復するかが見どころです。"
+    },
+    {
+      "id": "COTY",
+      "name": "コティ",
+      "name_en": "Coty",
+      "market": "US",
+      "role": "leader",
+      "industry": "food",
+      "category": "日用品・化粧品",
+      "lang": "en",
+      "tz": "America/New_York",
+      "usual_time": "16:15",
+      "ir_url": "https://investors.coty.com/",
+      "sources": [
+        {
+          "url": "https://investors.coty.com/"
+        }
+      ],
+      "manual": true,
+      "manual_reason": "会社のサイトが自動取得を断っているか、予定のページから決算日を機械で読めないため、Yahoo Finance の予定日と、会社の発表の確認（manual_dates.json）で補う（2026-12-24 確認）",
+      "about": "香水と化粧品の会社です。"
+    },
+    {
+      "id": "ELF",
+      "name": "e.l.f.ビューティー",
+      "name_en": "e.l.f. Beauty",
+      "market": "US",
+      "role": "leader",
+      "industry": "food",
+      "category": "日用品・化粧品",
+      "lang": "en",
+      "tz": "America/New_York",
+      "usual_time": "16:05",
+      "ir_url": "https://investor.elfbeauty.com/",
+      "sources": [
+        {
+          "url": "https://investor.elfbeauty.com/"
+        }
+      ],
+      "manual": true,
+      "manual_reason": "会社のサイトが自動取得を断っているか、予定のページから決算日を機械で読めないため、Yahoo Finance の予定日と、会社の発表の確認（manual_dates.json）で補う（2026-12-24 確認）",
+      "about": "安い化粧品で若い人に人気の、米国の会社です。"
+    },
+    {
+      "id": "OR.PA",
+      "name": "ロレアル",
+      "name_en": "L'Oréal",
+      "market": "INTL",
+      "role": "leader",
+      "industry": "food",
+      "category": "日用品・化粧品",
+      "lang": "en",
+      "tz": "Europe/Paris",
+      "usual_time": "18:00",
+      "ir_url": "https://www.loreal-finance.com/eng/financial-calendar",
+      "sources": [
+        {
+          "url": "https://www.loreal-finance.com/eng/financial-calendar"
+        }
+      ],
+      "manual": true,
+      "manual_reason": "会社のサイトが自動取得を断っているか、予定のページから決算日を機械で読めないため、Yahoo Finance の予定日と、会社の発表の確認（manual_dates.json）で補う（2026-12-24 確認）",
+      "about": "世界最大の化粧品の会社。「ランコム」「キールズ」などを持ちます。"
+    },
+    {
+      "id": "ULVR.L",
+      "name": "ユニリーバ",
+      "name_en": "Unilever",
+      "market": "INTL",
+      "role": "leader",
+      "industry": "food",
+      "category": "日用品・化粧品",
+      "lang": "en",
+      "tz": "Europe/London",
+      "usual_time": "07:00",
+      "ir_url": "https://www.unilever.com/investors/",
+      "sources": [
+        {
+          "url": "https://www.unilever.com/investors/"
+        }
+      ],
+      "manual": true,
+      "manual_reason": "会社のサイトが自動取得を断っているか、予定のページから決算日を機械で読めないため、Yahoo Finance の予定日と、会社の発表の確認（manual_dates.json）で補う（2026-12-24 確認）",
+      "about": "「ダヴ」「ラックス」の会社。食品の事業を切り離し、米国のマコーミックと統合させます。"
+    },
+    {
+      "id": "RKT.L",
+      "name": "レキット",
+      "name_en": "Reckitt",
+      "market": "INTL",
+      "role": "leader",
+      "industry": "food",
+      "category": "日用品・化粧品",
+      "lang": "en",
+      "tz": "Europe/London",
+      "usual_time": "07:00",
+      "ir_url": "https://www.reckitt.com/investors/financial-calendar/",
+      "sources": [
+        {
+          "url": "https://www.reckitt.com/investors/financial-calendar/",
+          "render": true,
+          "style": "calendar",
+          "next_only": true
+        }
+      ],
+      "about": "「ミューズ」「フィニッシュ」の英国の日用品の会社です。"
+    },
+    {
+      "id": "HLN.L",
+      "name": "ヘイリオン",
+      "name_en": "Haleon",
+      "market": "INTL",
+      "role": "leader",
+      "industry": "food",
+      "category": "日用品・化粧品",
+      "lang": "en",
+      "tz": "Europe/London",
+      "usual_time": "07:00",
+      "ir_url": "https://www.haleon.com/investors",
+      "sources": [
+        {
+          "url": "https://www.haleon.com/investors"
+        }
+      ],
+      "manual": true,
+      "manual_reason": "会社のサイトが自動取得を断っているか、予定のページから決算日を機械で読めないため、Yahoo Finance の予定日と、会社の発表の確認（manual_dates.json）で補う（2026-12-24 確認）",
+      "about": "「シュミテクト」「ボルタレン」の、英国の家庭用の薬と歯みがき粉の会社です。"
+    },
+    {
+      "id": "BEI.DE",
+      "name": "バイヤスドルフ",
+      "name_en": "Beiersdorf",
+      "market": "INTL",
+      "role": "leader",
+      "industry": "food",
+      "category": "日用品・化粧品",
+      "lang": "en",
+      "tz": "Europe/Berlin",
+      "usual_time": "07:30",
+      "ir_url": "https://www.beiersdorf.com/investor-relations",
+      "sources": [
+        {
+          "url": "https://www.beiersdorf.com/investor-relations"
+        }
+      ],
+      "manual": true,
+      "manual_reason": "会社のサイトが自動取得を断っているか、予定のページから決算日を機械で読めないため、Yahoo Finance の予定日と、会社の発表の確認（manual_dates.json）で補う（2026-12-24 確認）",
+      "about": "「ニベア」のドイツの会社です。"
+    },
+    {
+      "id": "HEN3.DE",
+      "name": "ヘンケル",
+      "name_en": "Henkel",
+      "market": "INTL",
+      "role": "leader",
+      "industry": "food",
+      "category": "日用品・化粧品",
+      "lang": "en",
+      "tz": "Europe/Berlin",
+      "usual_time": "07:30",
+      "ir_url": "https://www.henkel.com/investors-and-analysts/events",
+      "sources": [
+        {
+          "url": "https://www.henkel.com/investors-and-analysts/events"
+        }
+      ],
+      "manual": true,
+      "manual_reason": "会社のサイトが自動取得を断っているか、予定のページから決算日を機械で読めないため、Yahoo Finance の予定日と、会社の発表の確認（manual_dates.json）で補う（2026-12-24 確認）",
+      "about": "接着剤と洗剤、髪の化粧品のドイツの会社です。"
+    },
+    {
+      "id": "ESSITY-B.ST",
+      "name": "エシティ",
+      "name_en": "Essity",
+      "market": "INTL",
+      "role": "leader",
+      "industry": "food",
+      "category": "日用品・化粧品",
+      "lang": "en",
+      "tz": "Europe/Stockholm",
+      "usual_time": "07:00",
+      "ir_url": "https://www.essity.com/investors/calendar/",
+      "sources": [
+        {
+          "url": "https://www.essity.com/investors/calendar/"
+        }
+      ],
+      "manual": true,
+      "manual_reason": "会社のサイトが自動取得を断っているか、予定のページから決算日を機械で読めないため、Yahoo Finance の予定日と、会社の発表の確認（manual_dates.json）で補う（2026-12-24 確認）",
+      "about": "ティッシュと大人用のおむつの、スウェーデンの会社です。"
+    },
+    {
+      "id": "090430.KS",
+      "name": "アモーレパシフィック",
+      "name_en": "Amorepacific",
+      "market": "INTL",
+      "role": "leader",
+      "industry": "food",
+      "category": "日用品・化粧品",
+      "lang": "en",
+      "tz": "Asia/Seoul",
+      "usual_time": "15:30",
+      "ir_url": "https://www.apgroup.com/int/en/investors/investors.html",
+      "sources": [
+        {
+          "url": "https://www.apgroup.com/int/en/investors/investors.html"
+        }
+      ],
+      "manual": true,
+      "manual_reason": "会社のサイトが自動取得を断っているか、予定のページから決算日を機械で読めないため、Yahoo Finance の予定日と、会社の発表の確認（manual_dates.json）で補う（2026-12-24 確認）",
+      "backfill": false,
+      "about": "「ラネージュ」「イニスフリー」などを持つ、韓国の化粧品の大手です。"
+    },
+    {
+      "id": "278470.KS",
+      "name": "APR",
+      "name_en": "APR",
+      "market": "INTL",
+      "role": "leader",
+      "industry": "food",
+      "category": "日用品・化粧品",
+      "lang": "en",
+      "tz": "Asia/Seoul",
+      "usual_time": "15:30",
+      "ir_url": "https://www.apr-in.com/",
+      "sources": [
+        {
+          "url": "https://www.apr-in.com/"
+        }
+      ],
+      "manual": true,
+      "manual_reason": "会社のサイトが自動取得を断っているか、予定のページから決算日を機械で読めないため、Yahoo Finance の予定日と、会社の発表の確認（manual_dates.json）で補う（2026-12-24 確認）",
+      "backfill": false,
+      "about": "「メディキューブ」の美容液と美顔器が世界で売れ、急に伸びた韓国の会社です。"
+    },
+    {
+      "id": "2733",
+      "name": "あらた",
+      "name_en": "Arata",
+      "market": "JP",
+      "role": "leader",
+      "industry": "food",
+      "category": "食品・日用品の卸",
+      "lang": "ja",
+      "tz": "Asia/Tokyo",
+      "ir_url": "https://www.arata-gr.jp",
+      "sources": [
+        {
+          "url": "https://www.arata-gr.jp"
+        }
+      ],
+      "manual": true,
+      "manual_reason": "会社のサイトが自動取得を断っているか、予定のページから決算日を機械で読めないため、Yahoo Finance の予定日と、会社の発表の確認（manual_dates.json）で補う（2026-12-24 確認）",
+      "about": "日用品と化粧品、ペットの用品の卸の大手です。"
+    },
+    {
+      "id": "9869",
+      "name": "加藤産業",
+      "name_en": "Kato Sangyo",
+      "market": "JP",
+      "role": "leader",
+      "industry": "food",
+      "category": "食品・日用品の卸",
+      "lang": "ja",
+      "tz": "Asia/Tokyo",
+      "ir_url": "https://www.katosangyo.co.jp/irinfo/calendar/",
+      "sources": [
+        {
+          "url": "https://www.katosangyo.co.jp/irinfo/calendar/"
+        }
+      ],
+      "manual": true,
+      "manual_reason": "会社のサイトが自動取得を断っているか、予定のページから決算日を機械で読めないため、Yahoo Finance の予定日と、会社の発表の確認（manual_dates.json）で補う（2026-12-24 確認）",
+      "about": "スーパー向けの食品の卸の大手。ジャムの「カンピー」も売っています。"
+    },
+    {
+      "id": "8043",
+      "name": "スターゼン",
+      "name_en": "Starzen",
+      "market": "JP",
+      "role": "leader",
+      "industry": "food",
+      "category": "食品・日用品の卸",
+      "lang": "ja",
+      "tz": "Asia/Tokyo",
+      "ir_url": "https://www.starzen.co.jp/ir/calendar.html",
+      "sources": [
+        {
+          "url": "https://www.starzen.co.jp/ir/calendar.html",
+          "render": true,
+          "next_only": true
+        }
+      ],
+      "about": "食肉の卸の最大手。スーパーと外食に肉を届けます。"
+    },
+    {
+      "id": "8142",
+      "name": "トーホー",
+      "name_en": "Toho (food service)",
+      "market": "JP",
+      "role": "leader",
+      "industry": "food",
+      "category": "食品・日用品の卸",
+      "lang": "ja",
+      "tz": "Asia/Tokyo",
+      "ir_url": "https://www.to-ho.co.jp/ir/calendar.html",
+      "sources": [
+        {
+          "url": "https://www.to-ho.co.jp/ir/calendar.html"
+        }
+      ],
+      "manual": true,
+      "manual_reason": "会社のサイトが自動取得を断っているか、予定のページから決算日を機械で読めないため、Yahoo Finance の予定日と、会社の発表の確認（manual_dates.json）で補う（2026-12-24 確認）",
+      "about": "外食の店向けの食材の卸の最大手です。神戸の会社です。"
     }
   ]
 }

@@ -1,0 +1,40 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//hitokuchi-kessan//earnings-calendar//JA
+CALSCALE:GREGORIAN
+X-WR-CALNAME:明治ホールディングスの決算予定
+X-WR-TIMEZONE:Asia/Tokyo
+REFRESH-INTERVAL;VALUE=DURATION:PT12H
+BEGIN:VEVENT
+UID:fd-cpi2701@hitokuchi-kessan
+DTSTAMP:20261224T081553Z
+DTSTART;VALUE=DATE:20270122
+DTEND;VALUE=DATE:20270123
+SUMMARY:経済の統計：明治ホールディングス 物価の統計（12月分）
+URL:https://hitokuchi-kessan.com/food-pipeline.html#fd-cpi2701
+END:VEVENT
+BEGIN:VEVENT
+UID:fd-cpi2702@hitokuchi-kessan
+DTSTAMP:20261224T081553Z
+DTSTART;VALUE=DATE:20270219
+DTEND;VALUE=DATE:20270220
+SUMMARY:経済の統計：明治ホールディングス 物価の統計（1月分）
+URL:https://hitokuchi-kessan.com/food-pipeline.html#fd-cpi2702
+END:VEVENT
+BEGIN:VEVENT
+UID:fd-cpi2703@hitokuchi-kessan
+DTSTAMP:20261224T081553Z
+DTSTART;VALUE=DATE:20270319
+DTEND;VALUE=DATE:20270320
+SUMMARY:経済の統計：明治ホールディングス 物価の統計（2月分）
+URL:https://hitokuchi-kessan.com/food-pipeline.html#fd-cpi2703
+END:VEVENT
+BEGIN:VEVENT
+UID:fd-taxcut@hitokuchi-kessan
+DTSTAMP:20261224T081553Z
+DTSTART;VALUE=DATE:20270401
+DTEND;VALUE=DATE:20270402
+SUMMARY:予算・政策：明治ホールディングス 食品の消費税が1%に
+URL:https://hitokuchi-kessan.com/food-pipeline.html#fd-taxcut
+END:VEVENT
+END:VCALENDAR

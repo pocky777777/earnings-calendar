@@ -201,6 +201,22 @@ INDUSTRY_TABLES = {
         (r"株(?!式会社)|決算|ETF|投資家|stocks?\b|shares|investors|earnings", "chart1 chart2 newyork retail_street"),
         (r"消費|物価|統計|年末商戦|holiday|consumer|spending|retail sales", "retail_street retail_mall retail_register"),
     ]], {}, "retail_street retail_shelf retail_mall retail_fruit retail_box retail_register retail_clothes2".split()),
+    "food": ([(re.compile(p, re.I), v.split()) for p, v in [
+        (r"消費税|減税|増税|たばこ税|酒税|\btax\b", "coins diet retail_register"),
+        (r"関税|訴訟|裁判|tariff|lawsuit|court", "gavel port capitol"),
+        (r"化粧品|日用品|洗剤|歯|おむつ|花王|資生堂|ライオン|ユニ・?チャーム|コーセー|cosmetics|beauty|Procter|P&G|Unilever|Colgate|Kimberly|Lauder|Or[eé]al", "food_tooth retail_shelf retail_box"),
+        (r"コーヒー|coffee|Keurig|Starbucks|ネスレ|Nestl", "food_coffee"),
+        (r"カカオ|チョコ|菓子|cocoa|chocolate|Hershey|Mondelez|candy|snack|明治|森永|グリコ|カルビー", "food_choco retail_shelf"),
+        (r"ウイスキー|焼酎|spirits|whisk|Diageo|Pernod|Brown-Forman|酒税|酒類|サントリー", "food_whisky food_wine"),
+        (r"ワイン|ビール|アサヒ|キリン|サッポロ|beer|wine|Heineken|InBev|Constellation", "food_wine food_whisky"),
+        (r"飲料|自販機|伊藤園|コカ・コーラ|ペプシ|Coca-Cola|Pepsi|soda|beverage", "food_vending food_cola"),
+        (r"乳業|牛乳|チーズ|乳価|生乳|雪印|ヤクルト|dairy|cheese|milk|Danone", "food_cheese"),
+        (r"水産|魚|マグロ|まぐろ|ニッスイ|マルハ|Umios|極洋|fish|seafood", "food_fish"),
+        (r"小麦|製粉|パン|大豆|穀物|wheat|corn|soy|grain|Bunge|Archer", "food_wheat retail_bread"),
+        (r"即席|ラーメン|カップ|日清食|東洋水産|三養|noodle|ramen|Nissin|Samyang", "food_noodle"),
+        (r"株(?!式会社)|決算|投資家|stocks?\b|shares|investors|earnings", "chart1 chart2 newyork retail_shelf"),
+        (r"食品|値上げ|物価|food|inflation|prices?\b", "retail_shelf retail_vege food_noodle food_wheat"),
+    ]], {}, "retail_shelf food_vending food_wheat food_noodle food_coffee food_fish food_choco food_cheese".split()),
 }
 
 

@@ -17902,5 +17902,1462 @@
     "url": "https://finance.yahoo.com/"
    }
   ]
+ },
+ "food": {
+  "updated": "2026-12-24",
+  "items": [
+   {
+    "id": "fd_pep3",
+    "date": "2026-10-08",
+    "name": "ペプシコ（6〜9月期）",
+    "when": "10/8（木）米国の取引前に発表",
+    "kind": "earnings",
+    "companies": [
+     "PEP"
+    ],
+    "done": true,
+    "watch": [
+     "スナックの売れる量",
+     "通期の見通し"
+    ],
+    "impact": [
+     {
+      "names": [
+       {
+        "name": "コカ・コーラ",
+        "id": "KO"
+       },
+       {
+        "name": "キューリグ・ドクターペッパー",
+        "id": "KDP"
+       }
+      ],
+      "reason": "米国の飲料"
+     },
+     {
+      "names": [
+       {
+        "name": "カルビー",
+        "id": "2229"
+       },
+       {
+        "name": "モンデリーズ・インターナショナル",
+        "id": "MDLZ"
+       }
+      ],
+      "reason": "スナック菓子"
+     }
+    ],
+    "verdict": {
+     "grade": "mixed",
+     "label": "予想超え、通期の利益は下げた",
+     "text": "1株利益2.34ドルで、予想の2.29ドルを上回った。通期の1株利益の伸びは2.5〜3.5%に下げた"
+    },
+    "reaction": {
+     "grade": "good",
+     "label": "上げた",
+     "text": "当日は+3.7%"
+    },
+    "result": "売上は5.6%増。通期の利益の見通しは下げたが、海外の伸びが好まれて株価は上げた。"
+   },
+   {
+    "id": "fd_pm3",
+    "date": "2026-10-21",
+    "name": "フィリップ・モリス・インターナショナル（7〜9月期）",
+    "when": "10/21（水）米国の取引前に発表",
+    "kind": "earnings",
+    "companies": [
+     "PM"
+    ],
+    "done": true,
+    "watch": [
+     "アイコスとジンの伸び",
+     "為替の影響"
+    ],
+    "impact": [
+     {
+      "names": [
+       {
+        "name": "JT（日本たばこ産業）",
+        "id": "2914"
+       },
+       {
+        "name": "ブリティッシュ・アメリカン・タバコ",
+        "id": "BATS.L"
+       },
+       {
+        "name": "アルトリア・グループ",
+        "id": "MO"
+       }
+      ],
+      "reason": "世界のたばこの大手"
+     }
+    ],
+    "verdict": {
+     "grade": "good",
+     "label": "売上は過去最高",
+     "text": "調整後の1株利益2.36ドルは前の年より5.4%増。売上は114億ドル"
+    },
+    "reaction": {
+     "grade": "bad",
+     "label": "下げた",
+     "text": "当日は−1.2%"
+    },
+    "result": "本業の売上は7.1%伸びた。投資先の株の評価を見直したため、最終的な1株利益は4.9%減った。"
+   },
+   {
+    "id": "fd_nesn3",
+    "date": "2026-10-22",
+    "name": "ネスレ（1〜9月の売上）",
+    "when": "10/22（木）の午後（日本時間）に発表",
+    "kind": "earnings",
+    "companies": [
+     "NESN.SW"
+    ],
+    "done": true,
+    "watch": [
+     "売れる量の回復",
+     "コーヒーと菓子"
+    ],
+    "impact": [
+     {
+      "names": [
+       {
+        "name": "ダノン",
+        "id": "BN.PA"
+       },
+       {
+        "name": "ユニリーバ",
+        "id": "ULVR.L"
+       },
+       {
+        "name": "モンデリーズ・インターナショナル",
+        "id": "MDLZ"
+       }
+      ],
+      "reason": "世界の食品の大手"
+     },
+     {
+      "names": [
+       {
+        "name": "キーコーヒー",
+        "id": "2594"
+       }
+      ],
+      "reason": "コーヒー豆の値段"
+     }
+    ],
+    "verdict": {
+     "grade": "good",
+     "label": "売れる量の伸びが加速",
+     "text": "1〜9月の本業の売上は3.7%増。7〜9月だけでは4%増で、量と品ぞろえの伸びが2.8%"
+    },
+    "reaction": {
+     "grade": "good",
+     "label": "上げた",
+     "text": "当日は+1.1%"
+    },
+    "result": "値上げに頼らず、量で伸びる形に変わってきた。通期の見通しは3〜4%増のまま。"
+   },
+   {
+    "id": "fd_pg1",
+    "date": "2026-10-22",
+    "name": "P&G（7〜9月期）",
+    "when": "10/22（木）米国の取引前に発表",
+    "kind": "earnings",
+    "companies": [
+     "PG"
+    ],
+    "done": true,
+    "watch": [
+     "売れる量が戻るか",
+     "原料と関税の負担"
+    ],
+    "impact": [
+     {
+      "names": [
+       {
+        "name": "コルゲート・パーモリーブ",
+        "id": "CL"
+       },
+       {
+        "name": "キンバリー・クラーク",
+        "id": "KMB"
+       },
+       {
+        "name": "クロロックス",
+        "id": "CLX"
+       }
+      ],
+      "reason": "米国の日用品"
+     },
+     {
+      "names": [
+       {
+        "name": "花王",
+        "id": "4452"
+       },
+       {
+        "name": "ユニ・チャーム",
+        "id": "8113"
+       },
+       {
+        "name": "ライオン",
+        "id": "4912"
+       }
+      ],
+      "reason": "日本の日用品の大手"
+     }
+    ],
+    "verdict": {
+     "grade": "good",
+     "label": "売上4%増、予想超え",
+     "text": "1株利益2.00ドルで、予想の1.89ドルを上回った。通期の利益の見通しは変えず"
+    },
+    "reaction": {
+     "grade": "good",
+     "label": "大きく上げた",
+     "text": "当日は+5.6%"
+    },
+    "result": "本業の売上が4%伸び、株価は5%を超えて上げた。通期の1株利益の伸びは0〜3%の見通し。"
+   },
+   {
+    "id": "fd_ko3",
+    "date": "2026-10-27",
+    "name": "コカ・コーラ（7〜9月期）",
+    "when": "10/27（火）米国の取引前に発表",
+    "kind": "earnings",
+    "companies": [
+     "KO"
+    ],
+    "done": true,
+    "watch": [
+     "値上げと量の両立",
+     "通期の見通し"
+    ],
+    "impact": [
+     {
+      "names": [
+       {
+        "name": "ペプシコ",
+        "id": "PEP"
+       },
+       {
+        "name": "キューリグ・ドクターペッパー",
+        "id": "KDP"
+       },
+       {
+        "name": "モンスター・ビバレッジ",
+        "id": "MNST"
+       }
+      ],
+      "reason": "米国の飲料"
+     },
+     {
+      "names": [
+       {
+        "name": "コカ・コーラ ボトラーズジャパンホールディングス",
+        "id": "2579"
+       }
+      ],
+      "reason": "日本でコカ・コーラをつくる会社"
+     }
+    ],
+    "verdict": {
+     "grade": "good",
+     "label": "通期の見通しを上げた",
+     "text": "1株利益0.91ドルで、予想の0.88ドルを上回った。売上は7%増"
+    },
+    "reaction": {
+     "grade": "bad",
+     "label": "下げた",
+     "text": "当日は−1.6%"
+    },
+    "result": "通期の1株利益の伸びを、9〜10%から11%以上に引き上げた。株価は上げずに終わった。"
+   },
+   {
+    "id": "fd_jt3",
+    "date": "2026-10-30",
+    "name": "JT（1〜9月期）",
+    "when": "10/29（木）に発表 → 10/30に反応",
+    "kind": "earnings",
+    "companies": [
+     "2914"
+    ],
+    "done": true,
+    "watch": [
+     "海外の値上げ",
+     "配当を増やすか"
+    ],
+    "impact": [
+     {
+      "names": [
+       {
+        "name": "フィリップ・モリス・インターナショナル",
+        "id": "PM"
+       },
+       {
+        "name": "ブリティッシュ・アメリカン・タバコ",
+        "id": "BATS.L"
+       }
+      ],
+      "reason": "世界のたばこの大手"
+     }
+    ],
+    "verdict": {
+     "grade": "good",
+     "label": "通期を上方修正、配当は据え置き",
+     "text": "営業利益9,477億円、前の年より24.2%増。通期の純利益は6,620億円の見込み"
+    },
+    "reaction": {
+     "grade": "bad",
+     "label": "下げた",
+     "text": "翌日は−2.1%"
+    },
+    "result": "通期の営業利益を1兆410億円に引き上げた。配当は272円のままで、物足りないとの見方もあり、翌日は下げた。"
+   },
+   {
+    "id": "fd_mdlz3",
+    "date": "2026-10-30",
+    "name": "モンデリーズ（7〜9月期）",
+    "when": "10/29（木）米国の引け後 → 10/30に反応",
+    "kind": "earnings",
+    "companies": [
+     "MDLZ"
+    ],
+    "done": true,
+    "watch": [
+     "カカオの値下がりの効果",
+     "売れる量"
+    ],
+    "impact": [
+     {
+      "names": [
+       {
+        "name": "ハーシー",
+        "id": "HSY"
+       },
+       {
+        "name": "リンツ&シュプルングリー",
+        "id": "LISN.SW"
+       },
+       {
+        "name": "バリー・カレボー",
+        "id": "BARN.SW"
+       }
+      ],
+      "reason": "チョコレートの大手"
+     },
+     {
+      "names": [
+       {
+        "name": "明治ホールディングス",
+        "id": "2269"
+       },
+       {
+        "name": "不二製油",
+        "id": "2607"
+       }
+      ],
+      "reason": "カカオを多く使う日本の会社"
+     }
+    ],
+    "verdict": {
+     "grade": "mixed",
+     "label": "利益は予想超え、売上は少し届かず",
+     "text": "調整後の1株利益0.78ドルは予想の0.71ドルを上回った。売上は2.3%増"
+    },
+    "reaction": {
+     "grade": "good",
+     "label": "上げた",
+     "text": "翌日は+3.9%"
+    },
+    "result": "カカオなどの費用が下がり、利益が戻ってきた。通期の見通しは変えなかった。"
+   },
+   {
+    "id": "fd_el1",
+    "date": "2026-11-02",
+    "name": "エスティローダー（7〜9月期）",
+    "when": "11/2（月）米国の取引前に発表",
+    "kind": "earnings",
+    "companies": [
+     "EL"
+    ],
+    "done": true,
+    "watch": [
+     "中国と免税店",
+     "通期の見通し"
+    ],
+    "impact": [
+     {
+      "names": [
+       {
+        "name": "ロレアル",
+        "id": "OR.PA"
+       },
+       {
+        "name": "コティ",
+        "id": "COTY"
+       }
+      ],
+      "reason": "世界の化粧品"
+     },
+     {
+      "names": [
+       {
+        "name": "資生堂",
+        "id": "4911"
+       },
+       {
+        "name": "コーセーホールディングス",
+        "id": "4922"
+       }
+      ],
+      "reason": "中国で化粧品を売る日本の会社"
+     }
+    ],
+    "verdict": {
+     "grade": "good",
+     "label": "予想を0.21ドル上回る",
+     "text": "1株利益0.72ドルで、予想の0.51ドルを上回った。通期の見通しも引き上げ"
+    },
+    "reaction": {
+     "grade": "bad",
+     "label": "下げた",
+     "text": "当日は−4.1%"
+    },
+    "result": "見通しを上げたが、株価は下げた。"
+   },
+   {
+    "id": "fd_kao3",
+    "date": "2026-11-06",
+    "name": "花王（1〜9月期）",
+    "when": "11/5（木）に発表 → 11/6に反応",
+    "kind": "earnings",
+    "companies": [
+     "4452"
+    ],
+    "done": true,
+    "watch": [
+     "値上げのあとの売れる量",
+     "化粧品の利益"
+    ],
+    "impact": [
+     {
+      "names": [
+       {
+        "name": "ライオン",
+        "id": "4912"
+       },
+       {
+        "name": "ユニ・チャーム",
+        "id": "8113"
+       },
+       {
+        "name": "P&G（プロクター・アンド・ギャンブル）",
+        "id": "PG"
+       }
+      ],
+      "reason": "洗剤とおむつの大手"
+     },
+     {
+      "names": [
+       {
+        "name": "資生堂",
+        "id": "4911"
+       }
+      ],
+      "reason": "化粧品"
+     }
+    ],
+    "verdict": {
+     "grade": "good",
+     "label": "営業利益28%増",
+     "text": "営業利益1,465億円、純利益1,050億円で24%増。通期の予想は変えず"
+    },
+    "reaction": {
+     "grade": "bad",
+     "label": "下げた",
+     "text": "翌日は−2.3%"
+    },
+    "result": "通期の営業利益の予想1,900億円に対して、77%まで進んだ。発表の翌日は下げ、その次の日に戻した。"
+   },
+   {
+    "id": "fd_uni3",
+    "date": "2026-11-09",
+    "name": "ユニ・チャーム（1〜9月期）",
+    "when": "11/6（金）16時ごろ発表 → 11/9に反応",
+    "kind": "earnings",
+    "companies": [
+     "8113"
+    ],
+    "done": true,
+    "watch": [
+     "中国とアジアの売れ行き",
+     "原料の値段"
+    ],
+    "impact": [
+     {
+      "names": [
+       {
+        "name": "花王",
+        "id": "4452"
+       },
+       {
+        "name": "キンバリー・クラーク",
+        "id": "KMB"
+       },
+       {
+        "name": "ピジョン",
+        "id": "7956"
+       }
+      ],
+      "reason": "おむつと赤ちゃんの用品"
+     }
+    ],
+    "verdict": {
+     "grade": "mixed",
+     "label": "売上は伸び、純利益は減った",
+     "text": "売上は5.1%増の7,293億円、純利益は6.6%減の567億円"
+    },
+    "reaction": {
+     "grade": "good",
+     "label": "上げた",
+     "text": "翌日は+3.1%"
+    },
+    "result": "本業の利益は3.3%増えた。8月に下げた通期の予想（純利益700億円）は、そのまま。"
+   },
+   {
+    "id": "fd_nis2",
+    "date": "2026-11-09",
+    "name": "ニッスイ（4〜9月期）",
+    "when": "11/6（金）の取引時間中に発表",
+    "kind": "earnings",
+    "companies": [
+     "1332"
+    ],
+    "done": true,
+    "watch": [
+     "魚の値段",
+     "海外の冷凍食品"
+    ],
+    "impact": [
+     {
+      "names": [
+       {
+        "name": "Umios（旧マルハニチロ）",
+        "id": "1333"
+       },
+       {
+        "name": "極洋",
+        "id": "1301"
+       }
+      ],
+      "reason": "水産の大手"
+     },
+     {
+      "names": [
+       {
+        "name": "ニチレイ",
+        "id": "2871"
+       }
+      ],
+      "reason": "冷凍食品"
+     }
+    ],
+    "verdict": {
+     "grade": "mixed",
+     "label": "営業利益は最高、純利益は減った",
+     "text": "営業利益212億円で7.0%増。純利益は136億円で5.1%減"
+    },
+    "reaction": {
+     "grade": "bad",
+     "label": "急落",
+     "text": "発表をはさんだ2日間で−8.2%"
+    },
+    "result": "水産の利益が4割伸びた。売上と営業利益は中間期で最高だったが、発表の日に株価は大きく下げた。"
+   },
+   {
+    "id": "fd_sam3",
+    "date": "2026-11-09",
+    "name": "三養食品（7〜9月期）",
+    "when": "11/6（金）に発表",
+    "kind": "earnings",
+    "companies": [
+     "003230.KS"
+    ],
+    "done": true,
+    "watch": [
+     "ブルダックの輸出",
+     "新しい工場"
+    ],
+    "impact": [
+     {
+      "names": [
+       {
+        "name": "日清食品ホールディングス",
+        "id": "2897"
+       },
+       {
+        "name": "東洋水産",
+        "id": "2875"
+       }
+      ],
+      "reason": "米国で即席めんを売る日本の会社"
+     }
+    ],
+    "verdict": {
+     "grade": "good",
+     "label": "営業利益50%増",
+     "text": "営業利益1,962億ウォンで49.9%増。海外の売上は29.4%増"
+    },
+    "reaction": {
+     "grade": "bad",
+     "label": "急落",
+     "text": "発表をはさんだ2日間で−6.1%"
+    },
+    "result": "売上は25%増の7,918億ウォン。大きく伸びたが、株価は下げた。"
+   },
+   {
+    "id": "fd_aji2",
+    "date": "2026-11-10",
+    "name": "味の素（4〜9月期）",
+    "when": "11/9（月）15:30に発表 → 11/10に反応",
+    "kind": "earnings",
+    "companies": [
+     "2802"
+    ],
+    "done": true,
+    "watch": [
+     "半導体向けの素材ABF",
+     "冷凍食品の立て直し"
+    ],
+    "impact": [
+     {
+      "names": [
+       {
+        "name": "キッコーマン",
+        "id": "2801"
+       },
+       {
+        "name": "ニチレイ",
+        "id": "2871"
+       }
+      ],
+      "reason": "調味料と冷凍食品"
+     }
+    ],
+    "verdict": {
+     "grade": "good",
+     "label": "事業利益25%増、通期を上方修正",
+     "text": "事業利益1,086億円、純利益733億円で43.1%増"
+    },
+    "reaction": {
+     "grade": "bad",
+     "label": "下げた",
+     "text": "翌日は−1.9%"
+    },
+    "result": "通期の事業利益を80億円引き上げ、2,100億円にした。発表の前に上げていて、翌日は下げた。"
+   },
+   {
+    "id": "fd_shi3",
+    "date": "2026-11-11",
+    "name": "資生堂（1〜9月期）",
+    "when": "11/10（火）に発表 → 11/11に反応",
+    "kind": "earnings",
+    "companies": [
+     "4911"
+    ],
+    "done": true,
+    "watch": [
+     "中国と免税店",
+     "米国の立て直し"
+    ],
+    "impact": [
+     {
+      "names": [
+       {
+        "name": "コーセーホールディングス",
+        "id": "4922"
+       },
+       {
+        "name": "ポーラ・オルビスホールディングス",
+        "id": "4927"
+       },
+       {
+        "name": "エスティローダー",
+        "id": "EL"
+       }
+      ],
+      "reason": "化粧品の大手"
+     }
+    ],
+    "verdict": {
+     "grade": "good",
+     "label": "本業の利益が2倍以上に",
+     "text": "コア営業利益675億円で、前の年の300億円から大きく増えた。通期の純利益は620億円に上方修正"
+    },
+    "reaction": {
+     "grade": "good",
+     "label": "上げた",
+     "text": "翌日は+2.9%"
+    },
+    "result": "円安と関税の払い戻しなど、一度きりの要因も利益を押し上げた。株価は続けて上げた。"
+   },
+   {
+    "id": "fd_nissin2",
+    "date": "2026-11-12",
+    "name": "日清食品ホールディングス（4〜9月期）",
+    "when": "11/11（水）の取引時間中に発表",
+    "kind": "earnings",
+    "companies": [
+     "2897"
+    ],
+    "done": true,
+    "watch": [
+     "米国の即席めん",
+     "国内の値上げ"
+    ],
+    "impact": [
+     {
+      "names": [
+       {
+        "name": "東洋水産",
+        "id": "2875"
+       },
+       {
+        "name": "三養食品",
+        "id": "003230.KS"
+       }
+      ],
+      "reason": "即席めんの大手"
+     }
+    ],
+    "verdict": {
+     "grade": "mixed",
+     "label": "売上は伸び、純利益は減った",
+     "text": "純利益220億円で2.5%減。7〜9月だけでは23%減"
+    },
+    "reaction": {
+     "grade": "bad",
+     "label": "急落",
+     "text": "発表をはさんだ2日間で−8.3%"
+    },
+    "result": "売上は9.5%増の4,087億円だったが、7〜9月の純利益の落ち込みが嫌われ、株価は大きく下げた。"
+   },
+   {
+    "id": "fd_kir3",
+    "date": "2026-11-12",
+    "name": "キリンホールディングス（1〜9月期）",
+    "when": "11/11（水）15:30ごろ発表 → 11/12に反応",
+    "kind": "earnings",
+    "companies": [
+     "2503"
+    ],
+    "done": true,
+    "watch": [
+     "ビールと飲料の量",
+     "医薬品と健康食品"
+    ],
+    "impact": [
+     {
+      "names": [
+       {
+        "name": "アサヒグループホールディングス",
+        "id": "2502"
+       },
+       {
+        "name": "サッポロビール",
+        "id": "2501"
+       },
+       {
+        "name": "サントリー食品インターナショナル",
+        "id": "2587"
+       }
+      ],
+      "reason": "国内のビールと飲料の大手"
+     }
+    ],
+    "verdict": {
+     "grade": "good",
+     "label": "純利益43%増",
+     "text": "純利益1,473億円、売上は過去最高の1兆8,515億円"
+    },
+    "reaction": {
+     "grade": "good",
+     "label": "上げた",
+     "text": "翌日は+1.3%"
+    },
+    "result": "売上は5.4%増。株価は発表のあと2日続けて上げた。"
+   },
+   {
+    "id": "fd_mei2",
+    "date": "2026-11-13",
+    "name": "明治ホールディングス（4〜9月期）",
+    "when": "11/12（木）に発表 → 11/13に反応",
+    "kind": "earnings",
+    "companies": [
+     "2269"
+    ],
+    "done": true,
+    "watch": [
+     "カカオの値段",
+     "ヨーグルトの量"
+    ],
+    "impact": [
+     {
+      "names": [
+       {
+        "name": "森永乳業",
+        "id": "2264"
+       },
+       {
+        "name": "雪印メグミルク",
+        "id": "2270"
+       },
+       {
+        "name": "ヤクルト本社",
+        "id": "2267"
+       }
+      ],
+      "reason": "乳製品の大手"
+     },
+     {
+      "names": [
+       {
+        "name": "江崎グリコ",
+        "id": "2206"
+       },
+       {
+        "name": "森永製菓",
+        "id": "2201"
+       }
+      ],
+      "reason": "菓子の大手"
+     }
+    ],
+    "verdict": {
+     "grade": "good",
+     "label": "営業利益17%増",
+     "text": "営業利益479億円、純利益290億円で35.2%増"
+    },
+    "reaction": {
+     "grade": "good",
+     "label": "上げた",
+     "text": "翌日は+3.4%"
+    },
+    "result": "売上の予想だけを引き上げ、通期の営業利益1,000億円は変えなかった。株価は続けて上げた。"
+   },
+   {
+    "id": "fd_asa3",
+    "date": "2026-11-16",
+    "name": "アサヒグループホールディングス（1〜9月期）",
+    "when": "11/13（金）の取引時間中に発表",
+    "kind": "earnings",
+    "companies": [
+     "2502"
+    ],
+    "done": true,
+    "watch": [
+     "サイバー攻撃からの回復",
+     "欧州のビール"
+    ],
+    "impact": [
+     {
+      "names": [
+       {
+        "name": "キリンホールディングス",
+        "id": "2503"
+       },
+       {
+        "name": "サッポロビール",
+        "id": "2501"
+       },
+       {
+        "name": "サントリー食品インターナショナル",
+        "id": "2587"
+       }
+      ],
+      "reason": "国内のビールと飲料の大手"
+     }
+    ],
+    "verdict": {
+     "grade": "good",
+     "label": "純利益55%増、過去最高",
+     "text": "純利益1,595億円、売上は7.1%増の2兆3,086億円"
+    },
+    "reaction": {
+     "grade": "good",
+     "label": "大きく上げた",
+     "text": "発表をはさんだ2日間で+5.5%"
+    },
+    "result": "前の年のサイバー攻撃の影響がうすれ、資産の売却の利益も加わった。通期の純利益は1,940億円の見込み。"
+   },
+   {
+    "id": "fd_yak2",
+    "date": "2026-11-16",
+    "name": "ヤクルト本社（4〜9月期）",
+    "when": "11/13（金）に発表 → 11/16に反応",
+    "kind": "earnings",
+    "companies": [
+     "2267"
+    ],
+    "done": true,
+    "watch": [
+     "国内のヤクルト1000",
+     "中国とアジアの本数"
+    ],
+    "impact": [
+     {
+      "names": [
+       {
+        "name": "明治ホールディングス",
+        "id": "2269"
+       },
+       {
+        "name": "ダノン",
+        "id": "BN.PA"
+       }
+      ],
+      "reason": "ヨーグルトと乳酸菌"
+     }
+    ],
+    "verdict": {
+     "grade": "bad",
+     "label": "売上は増え、利益は減った",
+     "text": "営業利益235億円で6.9%減。国内の乳製品の本数は8.3%減"
+    },
+    "reaction": {
+     "grade": "good",
+     "label": "上げた",
+     "text": "翌日は+1.0%"
+    },
+    "result": "海外は本数と円安で伸びたが、国内の落ち込みを埋められなかった。株価は少し上げた。"
+   },
+   {
+    "id": "fd_ito2",
+    "date": "2026-12-02",
+    "name": "伊藤園（5〜10月期）",
+    "when": "12/1（火）に発表 → 12/2に反応",
+    "kind": "earnings",
+    "companies": [
+     "2593"
+    ],
+    "done": true,
+    "watch": [
+     "抹茶と緑茶の輸出",
+     "茶葉の値段"
+    ],
+    "impact": [
+     {
+      "names": [
+       {
+        "name": "コカ・コーラ ボトラーズジャパンホールディングス",
+        "id": "2579"
+       },
+       {
+        "name": "サントリー食品インターナショナル",
+        "id": "2587"
+       },
+       {
+        "name": "ダイドーグループホールディングス",
+        "id": "2590"
+       }
+      ],
+      "reason": "国内の飲料"
+     }
+    ],
+    "verdict": {
+     "grade": "good",
+     "label": "営業利益22%増、通期を上方修正",
+     "text": "営業利益170億円。通期の営業利益は200億円から220億円に"
+    },
+    "reaction": {
+     "grade": "good",
+     "label": "大きく上げた",
+     "text": "翌日は+6.1%"
+    },
+    "result": "売上は前の年とほぼ同じだったが、利益が伸びた。株価は6%上げた。"
+   },
+   {
+    "id": "fd_gis2",
+    "date": "2026-12-17",
+    "name": "ゼネラル・ミルズ（9〜11月期）",
+    "when": "12/17（木）米国の取引前に発表",
+    "kind": "earnings",
+    "companies": [
+     "GIS"
+    ],
+    "done": true,
+    "watch": [
+     "値下げのあとの量",
+     "原料の費用"
+    ],
+    "impact": [
+     {
+      "names": [
+       {
+        "name": "クラフト・ハインツ",
+        "id": "KHC"
+       },
+       {
+        "name": "コナグラ・ブランズ",
+        "id": "CAG"
+       }
+      ],
+      "reason": "米国の加工食品"
+     }
+    ],
+    "verdict": {
+     "grade": "mixed",
+     "label": "利益は予想超え、売上は4%減",
+     "text": "1株利益1.06ドルで、予想の0.94ドルを上回った。売上は47億ドル"
+    },
+    "reaction": {
+     "grade": "good",
+     "label": "上げた",
+     "text": "当日は+1.7%"
+    },
+    "result": "通期の1株利益3.00〜3.20ドルは変えず、低いほうに寄りそうだと説明した。株価は当日上げ、翌日に下げた。"
+   },
+   {
+    "id": "fd_cag2",
+    "date": "2027-01-06",
+    "name": "コナグラ・ブランズ（9〜11月期）",
+    "when": "1/6（水）の夜（日本時間）",
+    "kind": "earnings",
+    "companies": [
+     "CAG"
+    ],
+    "done": false,
+    "watch": [
+     "冷凍食品の量",
+     "値下げの負担"
+    ],
+    "impact": [
+     {
+      "names": [
+       {
+        "name": "ゼネラル・ミルズ",
+        "id": "GIS"
+       },
+       {
+        "name": "クラフト・ハインツ",
+        "id": "KHC"
+       }
+      ],
+      "reason": "米国の加工食品"
+     }
+    ]
+   },
+   {
+    "id": "fd_stz3",
+    "date": "2027-01-07",
+    "name": "コンステレーション・ブランズ（9〜11月期）",
+    "when": "1/7（木）の朝（日本時間）",
+    "kind": "earnings",
+    "companies": [
+     "STZ"
+    ],
+    "done": false,
+    "watch": [
+     "コロナとモデロの売れる量",
+     "通期の見通し"
+    ],
+    "impact": [
+     {
+      "names": [
+       {
+        "name": "アンハイザー・ブッシュ・インベブ",
+        "id": "ABI.BR"
+       },
+       {
+        "name": "ブラウン・フォーマン",
+        "id": "BF-B"
+       }
+      ],
+      "reason": "米国でお酒を売る会社"
+     }
+    ]
+   },
+   {
+    "id": "fd_kew4",
+    "date": "2027-01-14",
+    "name": "キユーピー（11月期通期）",
+    "when": "1/14（木）",
+    "kind": "earnings",
+    "companies": [
+     "2809"
+    ],
+    "done": false,
+    "watch": [
+     "新しい1年の見通し",
+     "卵と油の値段"
+    ],
+    "impact": [
+     {
+      "names": [
+       {
+        "name": "カゴメ",
+        "id": "2811"
+       },
+       {
+        "name": "キッコーマン",
+        "id": "2801"
+       },
+       {
+        "name": "日清オイリオグループ",
+        "id": "2602"
+       }
+      ],
+      "reason": "調味料と油"
+     }
+    ]
+   },
+   {
+    "id": "fd_pg2",
+    "date": "2027-01-22",
+    "name": "P&G（10〜12月期）",
+    "when": "1/22（金）の夜（日本時間）",
+    "kind": "earnings",
+    "companies": [
+     "PG"
+    ],
+    "done": false,
+    "watch": [
+     "売れる量",
+     "通期の見通し"
+    ],
+    "impact": [
+     {
+      "names": [
+       {
+        "name": "コルゲート・パーモリーブ",
+        "id": "CL"
+       },
+       {
+        "name": "キンバリー・クラーク",
+        "id": "KMB"
+       }
+      ],
+      "reason": "米国の日用品"
+     },
+     {
+      "names": [
+       {
+        "name": "花王",
+        "id": "4452"
+       },
+       {
+        "name": "ユニ・チャーム",
+        "id": "8113"
+       }
+      ],
+      "reason": "日本の日用品の大手"
+     }
+    ]
+   },
+   {
+    "id": "fd_sei3",
+    "date": "2027-01-28",
+    "name": "日清製粉グループ本社（4〜12月期）",
+    "when": "1/28（木）",
+    "kind": "earnings",
+    "companies": [
+     "2002"
+    ],
+    "done": false,
+    "watch": [
+     "小麦の値上げの転嫁",
+     "海外の製粉"
+    ],
+    "impact": [
+     {
+      "names": [
+       {
+        "name": "ニップン",
+        "id": "2001"
+       },
+       {
+        "name": "山崎製パン",
+        "id": "2212"
+       }
+      ],
+      "reason": "小麦粉とパン"
+     }
+    ]
+   },
+   {
+    "id": "fd_nissin3",
+    "date": "2027-02-05",
+    "name": "日清食品ホールディングス（4〜12月期）",
+    "when": "2/5（金）",
+    "kind": "earnings",
+    "companies": [
+     "2897"
+    ],
+    "done": false,
+    "watch": [
+     "米国の売れ行きの回復",
+     "通期の見通し"
+    ],
+    "impact": [
+     {
+      "names": [
+       {
+        "name": "東洋水産",
+        "id": "2875"
+       },
+       {
+        "name": "三養食品",
+        "id": "003230.KS"
+       }
+      ],
+      "reason": "即席めんの大手"
+     }
+    ]
+   },
+   {
+    "id": "fd_kao4",
+    "date": "2027-02-09",
+    "name": "花王（12月期通期）",
+    "when": "2/9（火）",
+    "kind": "earnings",
+    "companies": [
+     "4452"
+    ],
+    "done": false,
+    "watch": [
+     "新しい1年の見通し",
+     "配当を増やすか"
+    ],
+    "impact": [
+     {
+      "names": [
+       {
+        "name": "ライオン",
+        "id": "4912"
+       },
+       {
+        "name": "ユニ・チャーム",
+        "id": "8113"
+       }
+      ],
+      "reason": "日用品の大手"
+     },
+     {
+      "names": [
+       {
+        "name": "資生堂",
+        "id": "4911"
+       }
+      ],
+      "reason": "化粧品"
+     }
+    ]
+   },
+   {
+    "id": "fd_pep4",
+    "date": "2027-02-10",
+    "name": "ペプシコ（9〜12月期）",
+    "when": "2/10（水）の夜（日本時間）",
+    "kind": "earnings",
+    "companies": [
+     "PEP"
+    ],
+    "done": false,
+    "watch": [
+     "スナックの量",
+     "新しい1年の見通し"
+    ],
+    "impact": [
+     {
+      "names": [
+       {
+        "name": "コカ・コーラ",
+        "id": "KO"
+       },
+       {
+        "name": "キューリグ・ドクターペッパー",
+        "id": "KDP"
+       }
+      ],
+      "reason": "米国の飲料"
+     }
+    ]
+   },
+   {
+    "id": "fd_jt4",
+    "date": "2027-02-10",
+    "name": "JT（12月期通期）",
+    "when": "2月上旬から中旬の見込み",
+    "kind": "earnings",
+    "companies": [
+     "2914"
+    ],
+    "done": false,
+    "watch": [
+     "新しい1年の配当",
+     "4月のたばこの増税"
+    ],
+    "impact": [
+     {
+      "names": [
+       {
+        "name": "フィリップ・モリス・インターナショナル",
+        "id": "PM"
+       },
+       {
+        "name": "ブリティッシュ・アメリカン・タバコ",
+        "id": "BATS.L"
+       }
+      ],
+      "reason": "世界のたばこの大手"
+     }
+    ]
+   },
+   {
+    "id": "fd_kir4",
+    "date": "2027-02-15",
+    "name": "キリンホールディングス（12月期通期）",
+    "when": "2/15（月）",
+    "kind": "earnings",
+    "companies": [
+     "2503"
+    ],
+    "done": false,
+    "watch": [
+     "新しい1年の見通し",
+     "値上げのあとの量"
+    ],
+    "impact": [
+     {
+      "names": [
+       {
+        "name": "アサヒグループホールディングス",
+        "id": "2502"
+       },
+       {
+        "name": "サッポロビール",
+        "id": "2501"
+       }
+      ],
+      "reason": "ビールの大手"
+     }
+    ]
+   },
+   {
+    "id": "fd_nesn4",
+    "date": "2027-02-18",
+    "name": "ネスレ（12月期通期）",
+    "when": "2/18（木）の午後（日本時間）",
+    "kind": "earnings",
+    "companies": [
+     "NESN.SW"
+    ],
+    "done": false,
+    "watch": [
+     "売れる量",
+     "新しい1年の見通し"
+    ],
+    "impact": [
+     {
+      "names": [
+       {
+        "name": "ダノン",
+        "id": "BN.PA"
+       },
+       {
+        "name": "モンデリーズ・インターナショナル",
+        "id": "MDLZ"
+       },
+       {
+        "name": "ユニリーバ",
+        "id": "ULVR.L"
+       }
+      ],
+      "reason": "世界の食品の大手"
+     }
+    ]
+   }
+  ],
+  "sources": [
+   {
+    "name": "JTの7〜9月の決算レポート",
+    "url": "https://www.jti.co.jp/investors/library/presentation/pdf/20261029_03.pdf"
+   },
+   {
+    "name": "ペプシコの決算（INDmoney）",
+    "url": "https://www.indmoney.com/blog/us-stocks/pepsico-q3-earnings-analysis"
+   },
+   {
+    "name": "フィリップ・モリスの決算（Tobacco Insider）",
+    "url": "https://tobaccoinsider.com/philip-morris-international-pmi-q3-2026-results/"
+   },
+   {
+    "name": "ネスレの1〜9月の売上（FoodNavigator）",
+    "url": "https://www.foodnavigator.com/Article/2026/10/22/nestle-reports-strong-q3-as-volume-growth-accelerates/"
+   },
+   {
+    "name": "P&Gの決算",
+    "url": "https://www.pginvestor.com/news/news-details/2026/PG-Announces-Fiscal-Year-2027-First-Quarter-Results/"
+   },
+   {
+    "name": "モンデリーズの決算（Zacks）",
+    "url": "https://www.zacks.com/stock/news/3019728/mondelez-q3-earnings-beat-estimates-on-lower-costs,-revenues-miss"
+   },
+   {
+    "name": "花王の決算の分析（kabutabi）",
+    "url": "https://note.com/kabutabi2000/n/nf967d3ced5dc"
+   },
+   {
+    "name": "ユニ・チャームの決算（たぐブログ）",
+    "url": "https://kabu.tagu-blog.com/unicharm-8113-q3-2026-raw-materials-dividend-22/"
+   },
+   {
+    "name": "ニッスイの決算（日本食糧新聞）",
+    "url": "https://news.nissyoku.co.jp/news/yamamoto20261109012108360"
+   },
+   {
+    "name": "三養食品の決算（MoneyToday）",
+    "url": "https://www.mt.co.kr/en/living/2026/11/06/2026110615451469302"
+   },
+   {
+    "name": "味の素の決算短信",
+    "url": "https://news.ajinomoto.co.jp/2026/11/2026_11_09_02.pdf"
+   },
+   {
+    "name": "資生堂の決算短信",
+    "url": "https://corp.shiseido.com/jp/ir/pdf/ir20261110_306.pdf"
+   },
+   {
+    "name": "日清食品HDの決算（日本食糧新聞）",
+    "url": "https://news.nissyoku.co.jp/news/yamamotok20261111063624424"
+   },
+   {
+    "name": "ビール大手の決算（熊本日日新聞）",
+    "url": "https://kumanichi.com/articles/2057452"
+   },
+   {
+    "name": "明治HDの決算短信",
+    "url": "https://www.meiji.com/pdf/investor/library/settlement_2027_r02.pdf"
+   },
+   {
+    "name": "アサヒの決算（LIMO）",
+    "url": "https://finance.limo.media/articles/1086?page=1"
+   },
+   {
+    "name": "ヤクルトの決算（日本食糧新聞）",
+    "url": "https://news.nissyoku.co.jp/news/ozawa20261116102308929"
+   },
+   {
+    "name": "伊藤園の決算（たぐブログ）",
+    "url": "https://kabu.tagu-blog.com/itoen-2593-h1-2027-vending-profit/"
+   },
+   {
+    "name": "ゼネラル・ミルズの決算（Finviz）",
+    "url": "https://finviz.com/news/434683/general-mills-shares-rise-2-as-second-quarter-adjusted-earnings-exceed-estimates-and-full-year-guidance-is-maintained"
+   }
+  ]
  }
 }

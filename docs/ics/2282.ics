@@ -1,0 +1,16 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//hitokuchi-kessan//earnings-calendar//JA
+CALSCALE:GREGORIAN
+X-WR-CALNAME:日本ハムの決算予定
+X-WR-TIMEZONE:Asia/Tokyo
+REFRESH-INTERVAL;VALUE=DURATION:PT12H
+BEGIN:VEVENT
+UID:fd-taxcut@hitokuchi-kessan
+DTSTAMP:20261224T081553Z
+DTSTART;VALUE=DATE:20270401
+DTEND;VALUE=DATE:20270402
+SUMMARY:予算・政策：日本ハム 食品の消費税が1%に
+URL:https://hitokuchi-kessan.com/food-pipeline.html#fd-taxcut
+END:VEVENT
+END:VCALENDAR

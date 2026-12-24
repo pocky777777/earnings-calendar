@@ -1,0 +1,16 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//hitokuchi-kessan//earnings-calendar//JA
+CALSCALE:GREGORIAN
+X-WR-CALNAME:キンバリー・クラークの決算予定
+X-WR-TIMEZONE:Asia/Tokyo
+REFRESH-INTERVAL;VALUE=DURATION:PT12H
+BEGIN:VEVENT
+UID:fd-kmb@hitokuchi-kessan
+DTSTAMP:20261224T081553Z
+DTSTART;VALUE=DATE:20261103
+DTEND;VALUE=DATE:20261104
+SUMMARY:買収・裁判：キンバリー・クラーク キンバリーのケンビュー買収［終了］
+URL:https://hitokuchi-kessan.com/food-pipeline.html#fd-kmb
+END:VEVENT
+END:VCALENDAR
