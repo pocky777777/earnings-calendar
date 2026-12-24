@@ -268,7 +268,9 @@ def estimate(events: list[dict], company: dict, today: date) -> list[dict]:
     # 会社の日付が分かったら、同じ決算の Yahoo の予想は消す
     events = [e for e in events if not (e["company"] == cid and e["status"] == "estimated" and any(_days(e, d) <= QUARTER for d in confirmed))]
     mine = [e for e in events if e["company"] == cid]
-    history = sorted(date.fromisoformat(e["date"]) for e in mine if e["status"] == "done")
+    # irregular は、事故などで例年より大きく遅れた発表の日。次の年の目安には使わない
+    history = sorted(date.fromisoformat(e["date"]) for e in mine
+                     if e["status"] == "done" and e["date"] not in company.get("irregular", []))
     if not history or company.get("estimate") is False:   # 上場したばかりなどで、目安を出せない会社は「未定」のままにする
         return events
     target = history[-1] + timedelta(days=91)

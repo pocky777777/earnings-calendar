@@ -20054,6 +20054,7 @@
     },
     {
       "id": "2502",
+      "irregular": ["2026-03-10"],
       "name": "アサヒグループホールディングス",
       "name_en": "Asahi Group Holdings",
       "market": "JP",
@@ -20609,6 +20610,7 @@
     },
     {
       "id": "600519.SS",
+      "late_days": 100,
       "name": "貴州茅台酒",
       "name_en": "Kweichow Moutai",
       "market": "INTL",
