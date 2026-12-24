@@ -245,6 +245,30 @@ REALESTATE_TOPICS = [
     ("地価・住宅市場", re.compile(r"地価|マンション|住宅|戸建|賃料|家賃|空室|オフィス|housing|homes?\b|rents?\b|property|office|vacanc", re.I)),
 ]
 
+# 商社・海運のニュース。商社の投資と自社株買い、運賃と海の通り道、造船、物流、資源の値段の話を選び、事故や地元の催し、荷物の届け方の案内は載せない
+TRADE_JA = re.compile(r"(?:総合|大手|専門|５大|5大|五大)?商社(?:株|大手|が|は|の|、|各社|マン)|三菱商事|三井物産|伊藤忠|住友商事|丸紅|豊田通商|双日|兼松|阪和興業|長瀬産業|稲畑産業|"
+                      r"海運|日本郵船|商船三井|川崎汽船|コンテナ(?:船|運賃|貨物|市況|輸送)|タンカー|ばら積み|バルチック|(?:海上|船舶)(?:運賃|輸送|保険)|運賃(?:指数|市況|上昇|下落|値上げ)|スエズ|ホルムズ|紅海|パナマ運河|国際海事機関|"
+                      r"造船|名村|三井E&S|三井Ｅ＆Ｓ|ジャパンエンジン|LNG船|ＬＮＧ船|マースク|ハパック|"
+                      r"物流(?:大手|会社|業界|株|費|危機|施設|企業|最大手|の)|宅配(?:大手|便|各社)|ヤマト(?:HD|ＨＤ|ホールディングス|運輸)|佐川急便|SGホールディングス|ＳＧホールディングス|NIPPON EXPRESS|日本通運|NXHD|ＮＸ|福山通運|西濃運輸|セイノー|上組|三菱倉庫|三井倉庫|住友倉庫|フェデックス|"
+                      r"鉄鉱石|銅(?:価格|相場|鉱山|先物|製錬)|原料炭|石炭(?:価格|市況|鉱山)|資源(?:価格|高|株|大手|メジャー)|金(?:価格|相場|先物)|非鉄(?!道)|住友金属鉱山|三菱マテリアル|リオ・?ティント|BHP|ＢＨＰ|グレンコア|アングロ・アメリカン|フリーポート|ヴァーレ")
+TRADE_EN = re.compile(r"\b(?:shipping|container|freight|charter|tanker|bulker) (?:rates?|stocks?|lines?|giants?|companies|firms?|index|market|costs?|industry)\b|\bcontainer ?ships?\b|\bcontainer (?:line|volumes?)\b|\btankers?\b|\bdry bulk\b|\bBaltic (?:Dry|Exchange|index)\b|\bSuez\b|\bRed Sea\b|\bHormuz\b|\bPanama Canal\b|\bshipbuild\w*|\bshipyards?\b|\bLNG carriers?\b|"
+                      r"\biron ore\b|\bcopper (?:prices?|mines?|miners?|futures|output|supply|demand|smelt\w*|concentrate)\b|\bcoking coal\b|\bgold (?:prices?|miners?|futures)\b|\bmining (?:giants?|companies|company|stocks?|deals?|group)\b|\b(?:global |big )?miners?\b|\btrading houses?\b|\blogistics (?:firm|company|giant|group|provider)s?\b|\bfreight (?:forwarder|broker)s?\b|\btrucking\b|"
+                      r"\bMitsubishi Corp|\bMitsui & Co|\bItochu\b|\bMarubeni\b|\bSumitomo Corp|\bSojitz\b|\bMaersk\b|\bHapag|\bCOSCO\b|\bEvergreen Marine\b|\bHMM\b|\bZIM\b|\bNippon Yusen\b|\bNYK\b|\bMitsui O\.?S\.?K|\bFedEx\b|\bUPS\b|\bDHL\b|\bDSV\b|\bC\.?H\.? Robinson\b|\bBHP\b|\bRio Tinto\b|\bGlencore\b|\bAnglo American\b|\bAnglo Teck\b|\bFreeport[- ]McMoRan\b|\bNewmont\b|\bBarrick\b", re.I)
+TRADE_NOISE = re.compile(r"石綿|アスベスト|商社マン|宇宙戦艦|戦艦|ヤマト(?:運輸)?を(?:装|名乗)|日本郵船歴史|氷川丸|就活|採用|転職|年収|平均給与|インターン|求人|新卒|内定|人事異動|見学|体験|イベント|展示会のお知らせ|進水式を見|一般公開|寄贈|ボランティア|サッカー|野球|ラグビー|バレー|陸上部|駅伝|逮捕|窃盗|詐欺|不審メール|なりすまし|横転|追突|衝突事故|死亡|けが|[0-9０-９]+歳|"
+                         r"コンテナ(?:ハウス|ホテル|ガーデン)|配達状況|再配達の方法|送料無料|年末年始の(?:営業|配達)|金メダル|銅メダル|銅像|金相場占い|きょうの(?:金|星)|オススメ|おすすめ|ランキング|"
+                         r"\bminers?\b.*\b(?:trapped|killed|rescued|dead|bitcoin|crypto)|\b(?:bitcoin|crypto\w*|asteroid|data) min(?:er|ing)|\bfood container|\bholiday (?:hours|deadlines?|shipping)|\bshipping deadlines?|\bis (?:UPS|FedEx) (?:open|delivering|running)|\bopen on Christmas|\b(?:driver|worker)s? (?:killed|dies|arrested|shot)|\bporch pirate|\bscam|class action|law firm|shareholder alert|market size|\bUPS(?: battery| system)|\bcollege\b|\bfootball\b", re.I)
+TRADE_TOPICS = [
+    ("買収・再編", re.compile(r"買収|TOB|ＴＯＢ|MBO|ＭＢＯ|統合|合併|出資|提携|上場(?!来)|売却|子会社|\bacqui|\bmerger|takeover|\bbuyout|\bto buy\b|\bIPO\b|\bstake\b", re.I)),
+    ("海の通り道・中東", re.compile(r"スエズ|ホルムズ|紅海|パナマ|フーシ|イラン|中東|海峡|運河|Suez|Red Sea|Hormuz|Panama|Houthi|\bIran|strait|canal", re.I)),
+    ("関税・政策", re.compile(r"関税|規制|制裁|政府|国交省|経産省|法案|予算|補助|国際海事機関|IMO|トランプ|tariff|sanction|regulat|Trump|USTR|senat|congress|port fees?|\bIMO\b", re.I)),
+    ("造船", re.compile(r"造船|船台|受注残|名村|三井E&S|ジャパンエンジン|shipbuild|shipyard", re.I)),
+    ("運賃・海運", re.compile(r"海運|運賃|コンテナ|タンカー|バルチック|ばら積み|郵船|商船三井|川崎汽船|マースク|freight|shipping|tanker|container|Baltic|Maersk|Hapag|bulk", re.I)),
+    ("資源の値段", re.compile(r"銅|鉄鉱石|石炭|原料炭|金(?:価格|相場|先物)|非鉄(?!道)|資源|鉱山|copper|iron ore|coal|gold|min(?:er|ing|e)s?\b|metals?", re.I)),
+    ("株価・決算", TOPICS[1][1]),
+    ("物流", re.compile(r"物流|宅配|倉庫|トラック|ヤマト|佐川|日本通運|フェデックス|logistics|trucking|FedEx|\bUPS\b|DHL|parcel|delivery", re.I)),
+    ("商社の投資", re.compile(r"商社|三菱商事|三井物産|伊藤忠|住友商事|丸紅|豊田通商|双日|兼松|trading house|Mitsubishi|Mitsui|Itochu|Marubeni|Sumitomo", re.I)),
+]
+
 # 半導体・AI 以外の業種のニュースのページ。ファイルは、見出しが news_業種.json、今日のポイントが digest_業種.json、
 # 日ごとの記録が data/news_業種/ と 業種-news/ にある（業種の名前は companies.json の industries の id）
 # noise（任意）に当たる見出しは載せない
@@ -287,6 +311,10 @@ FOOD_TOPICS = [
 ]
 
 INDUSTRY_NEWS = {
+    "trade": {
+        "ja": TRADE_JA, "en": TRADE_EN, "noise": TRADE_NOISE, "topics": TRADE_TOPICS, "about": "商社の投資と自社株買い、船の運賃とスエズ・ホルムズの状況、造船、物流の買収、銅や鉄鉱石の値段",
+        "title": "商社株・海運株・運賃・資源", "examples": "海の通り道・中東、運賃・海運、買収・再編",
+    },
     "car": {
         "ja": CAR_JA, "en": CAR_EN, "topics": CAR_TOPICS, "about": "自動運転と無人タクシー、運転支援",
         "title": "無人タクシー・運転支援・LiDAR", "examples": "規制・安全、株価・決算、センサー",

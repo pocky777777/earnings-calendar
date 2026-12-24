@@ -1,0 +1,81 @@
+{
+ "date": "2026-12-24",
+ "items": [
+  {
+   "title": "日本郵船社長に伴野拓司専務執行役員 曽我氏は会長に、M&Aで収益基盤",
+   "url": "https://www.nikkei.com/article/DGXZQOUC111L80R11C26A2000000/",
+   "source": "日本経済新聞",
+   "lang": "ja",
+   "topic": "運賃・海運",
+   "companies": [
+    "9101"
+   ],
+   "seen": "2026-12-24T04:15:00Z",
+   "others": []
+  },
+  {
+   "title": "The Middle East's recovery hinges on Hormuz",
+   "url": "https://www.businesstimes.com.sg/opinion-features/middle-easts-recovery-hinges-hormuz",
+   "source": "The Business Times",
+   "lang": "en",
+   "topic": "海の通り道・中東",
+   "companies": [],
+   "seen": "2026-12-24T00:15:00Z",
+   "others": []
+  }
+ ],
+ "digest": {
+  "updated_at": "2026-12-24T08:00:00Z",
+  "points": [
+   {
+    "title": "三井物産、自社株買いを合わせて7,000億円に",
+    "body": "三井物産は18日、いまの自社株買いを1,000億円増やし、2027年4月からさらに4,000億円を買うと発表しました。17日と21日の終値を比べると、株価は約6.4%上がりました。三菱商事も1兆円の自社株買いを進めていて、大手商社の株主への還元が大きくなっています。",
+    "companies": [
+     "8031",
+     "8058",
+     "8001"
+    ],
+    "links": [
+     {
+      "source": "タグの株ブログ",
+      "url": "https://kabu.tagu-blog.com/mitsui-co-buyback-700-billion-yen-2026-12/"
+     }
+    ]
+   },
+   {
+    "title": "上組、サンリツを1株3,300円で買い付けへ",
+    "body": "港の荷役の最大手の上組が22日、精密な機械の梱包と物流のサンリツを、完全な子会社にすると発表しました。買い付けの総額は約192億円で、期間は2027年2月9日までです。サンリツの株には買い注文が集まっています。",
+    "companies": [
+     "9364",
+     "9366"
+    ],
+    "links": [
+     {
+      "source": "LNEWS",
+      "url": "https://www.lnews.jp/2026/12/s1223605.html"
+     }
+    ]
+   },
+   {
+    "title": "コンテナの運賃が3週続けて上昇、中東の海は不安が残る",
+    "body": "調査会社ドリューリーの指数は17日の時点で、40フィートのコンテナ1本あたり4,609ドルと、3週続けて上がりました。22日には、アラブ首長国連邦の沖でマースクの船に破片が当たる被害もありました。スエズ運河に戻る船は増えていて、進めば船が余り、運賃を下げる力になります。",
+    "companies": [
+     "MAERSK-B.CO",
+     "9101",
+     "9104",
+     "9107"
+    ],
+    "links": [
+     {
+      "source": "Admiral Markets",
+      "url": "https://admiralmarkets.com/education/articles/shares/maersk-stock-maersk-b-ship-hit-uae-freight-rates"
+     },
+     {
+      "source": "EFインターナショナル",
+      "url": "https://www.ef-international.com/container-market-report/202612"
+     }
+    ]
+   }
+  ]
+ }
+}

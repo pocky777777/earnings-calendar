@@ -214,6 +214,22 @@ def test_bank_news_rules():
     assert pick("トヨタ自動車、新型SUVを来春に発売すると発表") is None
 
 
+def test_trade_news_rules():
+    from scraper.news import Rules, load_config
+    r = Rules(load_config(), "trade")
+    pick = lambda t, lang="ja": r.pick(lang, "nikkei.com" if lang == "ja" else "reuters.com", "https://example.com/a", t)
+    got = pick("三菱商事、1兆円の自社株買いを発表")
+    assert got and "8058" in got["companies"]
+    assert pick("上組、サンリツをTOBで完全子会社化へ")["topic"] == "買収・再編"
+    assert pick("コンテナ船各社、スエズ運河への復帰を急ぐ")["topic"] == "海の通り道・中東"
+    assert pick("Maersk raises outlook as container freight rates climb", "en")["companies"] == ["MAERSK-B.CO"]
+    assert pick("Copper prices hit record as mine supply tightens", "en")["topic"] == "資源の値段"
+    assert pick("元商社マンが教える面接のコツ、就活生に人気") is None
+    assert pick("Bitcoin miners rally as crypto prices jump", "en") is None
+    assert pick("UPS holiday shipping deadlines: when to send your gifts", "en") is None
+    assert pick("ニトリ、都心の小型店を2倍に") is None
+
+
 def test_retail_news_rules():
     from scraper.news import Rules, load_config
     r = Rules(load_config(), "retail")

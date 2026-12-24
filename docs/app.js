@@ -85,7 +85,13 @@
     { step: "② 建てる", cats: ["ゼネコン・土木", "設備工事・プラント"], grow: 2 },
     { step: "③ 売る・貸す", cats: ["住宅・マンション", "総合不動産・ビル"], grow: 2 },
   ];
-  const STAGES = { realestate: REALESTATE_STAGES, food: FOOD_STAGES, car: CAR_STAGES, robot: ROBOT_STAGES, bio: BIO_STAGES, ent: ENT_STAGES, space: SPACE_STAGES, energy: ENERGY_STAGES, cyber: CYBER_STAGES, quantum: QUANTUM_STAGES, bank: BANK_STAGES, retail: RETAIL_STAGES }[INDUSTRY] || [
+  const TRADE_STAGES = [
+    { step: "① 掘る", cats: ["資源・鉱山"], grow: 1 },
+    { step: "② 買い手につなぐ", cats: ["総合商社", "専門商社"], grow: 2 },
+    { step: "③ 船で運ぶ", cats: ["海運", "造船・船のエンジン"], grow: 2 },
+    { step: "④ 陸で運ぶ・預ける", cats: ["物流・倉庫"], grow: 1 },
+  ];
+  const STAGES = { trade: TRADE_STAGES, realestate: REALESTATE_STAGES, food: FOOD_STAGES, car: CAR_STAGES, robot: ROBOT_STAGES, bio: BIO_STAGES, ent: ENT_STAGES, space: SPACE_STAGES, energy: ENERGY_STAGES, cyber: CYBER_STAGES, quantum: QUANTUM_STAGES, bank: BANK_STAGES, retail: RETAIL_STAGES }[INDUSTRY] || [
     { step: "① 買う", cats: ["AIの買い手"], grow: 1 },
     { step: "② つなぐ・動かす", cats: ["AIサーバー・ネットワーク", "光・電線", "電力・冷却"], grow: 3 },
     { step: "③ 頭脳と記憶", cats: ["AI半導体", "メモリ・素材"], grow: 2 },
@@ -93,6 +99,36 @@
   ];
   const SVG_HEAD = '<svg width="56" height="56" viewBox="0 0 64 64" fill="none" stroke="#12306e" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">';
   const CAT_INFO = {
+    "総合商社": {
+      short: "総合商社", sub: "5大商社など",
+      desc: "資源から食品、発電、コンビニまで何でも手がける大きな商社。銅や鉄鉱石の値段と円相場で利益が動き、自社株買いも注目されます。",
+      icon: '<rect x="10" y="26" width="20" height="30" fill="#eaf0ff"/><rect x="34" y="10" width="20" height="46"/><path d="M4 56h56M16 34h8M16 42h8M40 18h8M40 26h8M40 34h8"/><rect x="40" y="44" width="8" height="12" fill="#e8711a" stroke="none"/>',
+    },
+    "専門商社": {
+      short: "専門商社", sub: "鉄・化学・電子部品・薬",
+      desc: "鉄、化学品、機械、電子部品、薬など、決まった分野の品物を仕入れて売る会社。配当が高めの会社が多くあります。",
+      icon: '<path d="M32 8l22 11v25L32 56 10 44V19z" fill="#eaf0ff"/><path d="M10 19l22 12 22-12M32 31v25"/><path d="M21 13l22 12v9" stroke="#e8711a" stroke-width="4"/>',
+    },
+    "海運": {
+      short: "海運", sub: "コンテナ・タンカー",
+      desc: "コンテナや鉄鉱石、原油、自動車を船で運ぶ会社。運賃の上げ下げと、スエズ運河などの通りやすさで利益が大きく変わります。",
+      icon: '<path d="M6 40h52l-7 14H14z" fill="#eaf0ff"/><rect x="14" y="26" width="12" height="14"/><rect x="26" y="26" width="12" height="14" fill="#e8711a" stroke="none"/><rect x="26" y="12" width="12" height="14"/><path d="M44 40V20h8v20"/>',
+    },
+    "造船・船のエンジン": {
+      short: "造船・船のエンジン", sub: "舶用の機器も",
+      desc: "船と、船のエンジンや機器をつくる会社。注文は数年先まで埋まり、国の支援と鉄の値段が見どころです。",
+      icon: '<path d="M32 10v44M20 22h24"/><circle cx="32" cy="9" r="4" fill="#e8711a" stroke="none"/><path d="M10 36c2 12 10 18 22 18s20-6 22-18M10 36l-4 8M10 36l8 5M54 36l4 8M54 36l-8 5"/>',
+    },
+    "物流・倉庫": {
+      short: "物流・倉庫", sub: "宅配・港の荷役も",
+      desc: "荷物の配達、倉庫、港の荷役、輸出入の手配をする会社。運賃の値上げと人件費、企業どうしの買収が材料です。",
+      icon: '<rect x="4" y="18" width="34" height="28" fill="#eaf0ff"/><path d="M38 28h12l10 10v8H38z"/><circle cx="17" cy="49" r="5" fill="#e8711a" stroke="none"/><circle cx="48" cy="49" r="5" fill="#e8711a" stroke="none"/>',
+    },
+    "資源・鉱山": {
+      short: "資源・鉱山", sub: "鉄鉱石・銅・金・石炭",
+      desc: "鉄鉱石、銅、金、石炭を掘る会社。日本の商社も同じ鉱山に出資していて、資源の値段で一緒に動きやすくなります。",
+      icon: '<path d="M4 54l18-32 10 16 8-12 20 28z" fill="#eaf0ff"/><path d="M36 8c10 0 16 4 20 12M50 8L30 28" stroke="#e8711a" stroke-width="4"/>',
+    },
     "総合不動産・ビル": {
       short: "総合不動産・ビル", sub: "駐車場・モールも",
       desc: "オフィスビルや商業施設を持って貸し、街の再開発を手がける会社。借金が多いので、金利と賃料の値上げで株価が動きます。",
@@ -639,6 +675,7 @@
   const MARKETS = [["all", "すべて"], ["JP", "日本株"], ["US", "米国株"], ["INTL", "海外株"]];
   // 決算以外の予定の呼び方（業種ごと。scraper/milestones.py の WORDS と合わせる）
   const MS_WORDS = {
+    trade: { only: "運河・関税だけ", badge: "運河・関税", legend: "スエズ運河の再開、米国の関税、船の環境の国際会議、買収など、決算以外の予定", group: "運河・関税・国際会議など", month: "運河・関税などの予定", count: "運河・関税など" },
     realestate: { only: "税制・統計だけ", badge: "税制・統計", legend: "不動産の税制、住宅着工や公示地価の統計、買収など、決算以外の予定", group: "税制・住宅の統計・買収など", month: "税制・統計などの予定", count: "税制・統計など" },
     food: { only: "税金・値上げだけ", badge: "税金・値上げ", legend: "たばこ税と消費税の変更、小麦の値段の見直し、物価の統計、見本市など、決算以外の予定", group: "税金・小麦の値段・統計など", month: "税金・値上げなどの予定", count: "税金・値上げなど" },
     retail: { only: "消費税・統計だけ", badge: "消費税・統計", legend: "食品の消費税の引き下げ、毎月の売上の統計、買収など、決算以外の予定", group: "消費税・売上の統計・買収など", month: "消費税・統計などの予定", count: "消費税・統計など" },

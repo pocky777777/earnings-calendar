@@ -154,6 +154,20 @@
       ]
     },
     {
+      "id": "trade",
+      "name": "商社・海運",
+      "page": "trade.html",
+      "label": "商社・海運・物流・資源関連",
+      "categories": [
+        "総合商社",
+        "専門商社",
+        "海運",
+        "造船・船のエンジン",
+        "物流・倉庫",
+        "資源・鉱山"
+      ]
+    },
+    {
       "id": "food",
       "name": "食品・日用品",
       "page": "food.html",
@@ -1704,7 +1718,8 @@
         }
       ],
       "also": {
-        "quantum": "磁石・調達・リサイクル"
+        "quantum": "磁石・調達・リサイクル",
+        "trade": "資源・鉱山"
       }
     },
     {
@@ -2374,7 +2389,8 @@
       "backfill": false,
       "about": "半導体商社の大手。自動運転バス「EVO」の導入と運行の支援を各地で進めています。",
       "also": {
-        "robot": "ロボットの頭脳と目"
+        "robot": "ロボットの頭脳と目",
+        "trade": "専門商社"
       }
     },
     {
@@ -12151,7 +12167,10 @@
           "next_only": true
         }
       ],
-      "about": "家庭用のLPガスとカセットこんろの大手。水素でも国内の中心で、コスモエネルギーの大株主です。"
+      "about": "家庭用のLPガスとカセットこんろの大手。水素でも国内の中心で、コスモエネルギーの大株主です。",
+      "also": {
+        "trade": "専門商社"
+      }
     },
     {
       "id": "XOM",
@@ -17283,7 +17302,10 @@
           "next_only": true
         }
       ],
-      "about": "削岩機やトラックのクレーン、銅の会社。東京大学などの南鳥島のレアアース泥の研究会に加わっています。"
+      "about": "削岩機やトラックのクレーン、銅の会社。東京大学などの南鳥島のレアアース泥の研究会に加わっています。",
+      "also": {
+        "trade": "資源・鉱山"
+      }
     },
     {
       "id": "7746",
@@ -17408,7 +17430,10 @@
           "next_only": true
         }
       ],
-      "about": "総合商社。国の機関JOGMECと一緒にライナスに出資し、レアアースを日本に運んでいます。利益の中心は石炭や自動車、化学品です。"
+      "about": "総合商社。国の機関JOGMECと一緒にライナスに出資し、レアアースを日本に運んでいます。利益の中心は石炭や自動車、化学品です。",
+      "also": {
+        "trade": "総合商社"
+      }
     },
     {
       "id": "8053",
@@ -17428,7 +17453,10 @@
           "next_only": true
         }
       ],
-      "about": "総合商社。米国のMPマテリアルズのレアアースを、日本で売る権利を持っています。全体の利益に占める割合は小さめです。"
+      "about": "総合商社。米国のMPマテリアルズのレアアースを、日本で売る権利を持っています。全体の利益に占める割合は小さめです。",
+      "also": {
+        "trade": "総合商社"
+      }
     },
     {
       "id": "8015",
@@ -17449,7 +17477,10 @@
       ],
       "manual": true,
       "manual_reason": "会社のサイトが自動取得を断っているか、予定のページから決算日を機械で読めないため、Yahoo Finance の確定日と、週2回の確認（manual_dates.json）で補う（2026-12-24 確認）",
-      "about": "トヨタグループの商社。アフリカのナミビアで、磁石を熱に強くするレアアースの鉱山を調べています。"
+      "about": "トヨタグループの商社。アフリカのナミビアで、磁石を熱に強くするレアアースの鉱山を調べています。",
+      "also": {
+        "trade": "総合商社"
+      }
     },
     {
       "id": "3036",
@@ -17470,7 +17501,10 @@
       ],
       "manual": true,
       "manual_reason": "会社のサイトが自動取得を断っているか、予定のページから決算日を機械で読めないため、Yahoo Finance の確定日と、週2回の確認（manual_dates.json）で補う（2026-12-24 確認）",
-      "about": "レアメタルやレアアースに強い非鉄金属の商社。電子部品の材料を作る会社もグループに持っています。"
+      "about": "レアメタルやレアアースに強い非鉄金属の商社。電子部品の材料を作る会社もグループに持っています。",
+      "also": {
+        "trade": "専門商社"
+      }
     },
     {
       "id": "5724",
@@ -25617,6 +25651,3209 @@
       "manual": true,
       "manual_reason": "会社のサイトが自動取得を断っているか、予定のページから決算日を機械で読めないため、Yahoo Finance の確定日と、週2回の確認（manual_dates.json）で補う（2026-12-24 確認）",
       "about": "窓ガラスや断熱材、石こうボードの世界大手。欧州の建物の改修の需要が見どころです。"
+    },
+    {
+      "id": "8058",
+      "name": "三菱商事",
+      "name_en": "Mitsubishi Corporation",
+      "market": "JP",
+      "role": "leader",
+      "industry": "trade",
+      "category": "総合商社",
+      "lang": "ja",
+      "tz": "Asia/Tokyo",
+      "usual_time": "14:00",
+      "ir_url": "https://www.mitsubishicorp.com",
+      "sources": [
+        {
+          "url": "https://www.mitsubishicorp.com"
+        }
+      ],
+      "manual": true,
+      "manual_reason": "会社のサイトが自動取得を断っているか、予定のページから決算日を機械で読めないため、Yahoo Finance の確定日と、週2回の確認（manual_dates.json）で補う（2026-12-24 確認）",
+      "about": "総合商社の最大手のひとつ。銅や液化天然ガス（LNG）などの資源に強く、コンビニのローソンにも出資しています。"
+    },
+    {
+      "id": "8001",
+      "name": "伊藤忠商事",
+      "name_en": "ITOCHU",
+      "market": "JP",
+      "role": "leader",
+      "industry": "trade",
+      "category": "総合商社",
+      "lang": "ja",
+      "tz": "Asia/Tokyo",
+      "usual_time": "13:00",
+      "ir_url": "https://www.itochu.co.jp",
+      "sources": [
+        {
+          "url": "https://www.itochu.co.jp"
+        }
+      ],
+      "manual": true,
+      "manual_reason": "会社のサイトが自動取得を断っているか、予定のページから決算日を機械で読めないため、Yahoo Finance の確定日と、週2回の確認（manual_dates.json）で補う（2026-12-24 確認）",
+      "about": "食料、繊維、情報通信など資源以外に強い総合商社。ファミリーマートの親会社です。"
+    },
+    {
+      "id": "8031",
+      "name": "三井物産",
+      "name_en": "Mitsui & Co.",
+      "market": "JP",
+      "role": "leader",
+      "industry": "trade",
+      "category": "総合商社",
+      "lang": "ja",
+      "tz": "Asia/Tokyo",
+      "usual_time": "12:00",
+      "ir_url": "https://www.mitsui.com/jp/ja/ir/calendar/index.html",
+      "sources": [
+        {
+          "url": "https://www.mitsui.com/jp/ja/ir/calendar/index.html",
+          "next_only": true,
+          "render": true
+        }
+      ],
+      "about": "鉄鉱石と液化天然ガス（LNG）に強い総合商社。資源の値段と円相場で利益が大きく動きます。"
+    },
+    {
+      "id": "8002",
+      "name": "丸紅",
+      "name_en": "Marubeni",
+      "market": "JP",
+      "role": "leader",
+      "industry": "trade",
+      "category": "総合商社",
+      "lang": "ja",
+      "tz": "Asia/Tokyo",
+      "usual_time": "11:00",
+      "ir_url": "https://www.marubeni.com/jp/ir/event/",
+      "sources": [
+        {
+          "url": "https://www.marubeni.com/jp/ir/event/"
+        }
+      ],
+      "manual": true,
+      "manual_reason": "会社のサイトが自動取得を断っているか、予定のページから決算日を機械で読めないため、Yahoo Finance の確定日と、週2回の確認（manual_dates.json）で補う（2026-12-24 確認）",
+      "about": "穀物と電力に強い総合商社。銅の鉱山や農業用品、飛行機のリースも手がけます。"
+    },
+    {
+      "id": "8020",
+      "name": "兼松",
+      "name_en": "Kanematsu",
+      "market": "JP",
+      "role": "leader",
+      "industry": "trade",
+      "category": "総合商社",
+      "lang": "ja",
+      "tz": "Asia/Tokyo",
+      "ir_url": "https://www.kanematsu.co.jp/ir/calendar",
+      "sources": [
+        {
+          "url": "https://www.kanematsu.co.jp/ir/calendar"
+        }
+      ],
+      "manual": true,
+      "manual_reason": "会社のサイトが自動取得を断っているか、予定のページから決算日を機械で読めないため、Yahoo Finance の確定日と、週2回の確認（manual_dates.json）で補う（2026-12-24 確認）",
+      "about": "電子・IT、食料、鉄鋼、車両・航空を4つの柱にする中堅の商社です。"
+    },
+    {
+      "id": "8078",
+      "name": "阪和興業",
+      "name_en": "Hanwa",
+      "market": "JP",
+      "role": "leader",
+      "industry": "trade",
+      "category": "専門商社",
+      "lang": "ja",
+      "tz": "Asia/Tokyo",
+      "ir_url": "https://www.hanwa.co.jp/ir/calendar",
+      "sources": [
+        {
+          "url": "https://www.hanwa.co.jp/ir/calendar",
+          "next_only": true,
+          "style": "calendar"
+        }
+      ],
+      "about": "鉄鋼が主力の独立系の商社。ステンレスなどの金属や食品、エネルギーも扱います。"
+    },
+    {
+      "id": "8012",
+      "name": "長瀬産業",
+      "name_en": "Nagase",
+      "market": "JP",
+      "role": "leader",
+      "industry": "trade",
+      "category": "専門商社",
+      "lang": "ja",
+      "tz": "Asia/Tokyo",
+      "ir_url": "https://www.nagase.co.jp/ir/stock-information/calendar/",
+      "sources": [
+        {
+          "url": "https://www.nagase.co.jp/ir/stock-information/calendar/",
+          "next_only": true
+        }
+      ],
+      "about": "化学品の商社で最大級。半導体の材料や食品の素材も扱い、製造の会社も持ちます。"
+    },
+    {
+      "id": "8098",
+      "name": "稲畑産業",
+      "name_en": "Inabata",
+      "market": "JP",
+      "role": "leader",
+      "industry": "trade",
+      "category": "専門商社",
+      "lang": "ja",
+      "tz": "Asia/Tokyo",
+      "ir_url": "https://www.inabata.co.jp/investor/event/calendar/",
+      "sources": [
+        {
+          "url": "https://www.inabata.co.jp/investor/event/calendar/",
+          "next_only": true
+        }
+      ],
+      "about": "住友化学と関係の深い化学品の商社。液晶や半導体の材料と、合成樹脂が柱です。"
+    },
+    {
+      "id": "9962",
+      "name": "ミスミグループ本社",
+      "name_en": "MISUMI Group",
+      "market": "JP",
+      "role": "leader",
+      "industry": "trade",
+      "category": "専門商社",
+      "lang": "ja",
+      "tz": "Asia/Tokyo",
+      "ir_url": "https://www.misumi.co.jp/ir",
+      "sources": [
+        {
+          "url": "https://www.misumi.co.jp/ir",
+          "next_only": true
+        }
+      ],
+      "about": "工場で使う部品を、標準品にしてネットで売る会社。機械の部品の型も自社でつくります。"
+    },
+    {
+      "id": "7459",
+      "name": "メディパルホールディングス",
+      "name_en": "Medipal Holdings",
+      "market": "JP",
+      "role": "leader",
+      "industry": "trade",
+      "category": "専門商社",
+      "lang": "ja",
+      "tz": "Asia/Tokyo",
+      "ir_url": "https://www.medipal.co.jp/ir/calendar/",
+      "sources": [
+        {
+          "url": "https://www.medipal.co.jp/ir/calendar/"
+        }
+      ],
+      "manual": true,
+      "manual_reason": "会社のサイトが自動取得を断っているか、予定のページから決算日を機械で読めないため、Yahoo Finance の確定日と、週2回の確認（manual_dates.json）で補う（2026-12-24 確認）",
+      "about": "医薬品の卸の大手。化粧品・日用品の卸のPALTACも子会社です。"
+    },
+    {
+      "id": "9987",
+      "name": "スズケン",
+      "name_en": "Suzuken",
+      "market": "JP",
+      "role": "leader",
+      "industry": "trade",
+      "category": "専門商社",
+      "lang": "ja",
+      "tz": "Asia/Tokyo",
+      "ir_url": "https://www.suzuken.co.jp/ir/calendar.html",
+      "sources": [
+        {
+          "url": "https://www.suzuken.co.jp/ir/calendar.html"
+        }
+      ],
+      "manual": true,
+      "manual_reason": "会社のサイトが自動取得を断っているか、予定のページから決算日を機械で読めないため、Yahoo Finance の確定日と、週2回の確認（manual_dates.json）で補う（2026-12-24 確認）",
+      "about": "医薬品の卸の大手。薬の製造や、希少な病気の薬の物流も手がけます。"
+    },
+    {
+      "id": "2784",
+      "name": "アルフレッサ ホールディングス",
+      "name_en": "Alfresa Holdings",
+      "market": "JP",
+      "role": "leader",
+      "industry": "trade",
+      "category": "専門商社",
+      "lang": "ja",
+      "tz": "Asia/Tokyo",
+      "ir_url": "https://www.alfresa.com",
+      "sources": [
+        {
+          "url": "https://www.alfresa.com"
+        }
+      ],
+      "manual": true,
+      "manual_reason": "会社のサイトが自動取得を断っているか、予定のページから決算日を機械で読めないため、Yahoo Finance の確定日と、週2回の確認（manual_dates.json）で補う（2026-12-24 確認）",
+      "about": "医薬品の卸の大手。薬の値段の見直しと、病院との価格交渉が利益を左右します。"
+    },
+    {
+      "id": "8129",
+      "name": "東邦ホールディングス",
+      "name_en": "Toho Holdings",
+      "market": "JP",
+      "role": "leader",
+      "industry": "trade",
+      "category": "専門商社",
+      "lang": "ja",
+      "tz": "Asia/Tokyo",
+      "ir_url": "https://ir.tohohd.co.jp/ja/ircalendar.html",
+      "sources": [
+        {
+          "url": "https://ir.tohohd.co.jp/ja/ircalendar.html"
+        }
+      ],
+      "manual": true,
+      "manual_reason": "会社のサイトが自動取得を断っているか、予定のページから決算日を機械で読めないため、Yahoo Finance の確定日と、週2回の確認（manual_dates.json）で補う（2026-12-24 確認）",
+      "about": "医薬品の卸の大手。調剤薬局と、病院や薬局向けのシステムも持ちます。"
+    },
+    {
+      "id": "7433",
+      "name": "伯東",
+      "name_en": "Hakuto",
+      "market": "JP",
+      "role": "leader",
+      "industry": "trade",
+      "category": "専門商社",
+      "lang": "ja",
+      "tz": "Asia/Tokyo",
+      "ir_url": "https://www.hakuto.co.jp/irinfo/ircalendar/",
+      "sources": [
+        {
+          "url": "https://www.hakuto.co.jp/irinfo/ircalendar/",
+          "next_only": true
+        }
+      ],
+      "about": "電子部品と半導体の製造装置を扱う商社。工業用の薬品も自社でつくります。"
+    },
+    {
+      "id": "2760",
+      "name": "東京エレクトロン デバイス",
+      "name_en": "Tokyo Electron Device",
+      "market": "JP",
+      "role": "leader",
+      "industry": "trade",
+      "category": "専門商社",
+      "lang": "ja",
+      "tz": "Asia/Tokyo",
+      "ir_url": "https://www.teldevice.co.jp/ir/schedule/",
+      "sources": [
+        {
+          "url": "https://www.teldevice.co.jp/ir/schedule/",
+          "next_only": true,
+          "render": true
+        }
+      ],
+      "about": "東京エレクトロン系の半導体の商社。ネットワーク機器やAI向けのサーバーも扱います。"
+    },
+    {
+      "id": "8154",
+      "name": "加賀電子",
+      "name_en": "Kaga Electronics",
+      "market": "JP",
+      "role": "leader",
+      "industry": "trade",
+      "category": "専門商社",
+      "lang": "ja",
+      "tz": "Asia/Tokyo",
+      "ir_url": "https://www.taxan.co.jp/jp/ir/calendar.html",
+      "sources": [
+        {
+          "url": "https://www.taxan.co.jp/jp/ir/calendar.html",
+          "next_only": true
+        }
+      ],
+      "about": "電子部品の商社。電子機器の製造を請け負う事業も世界で展開しています。"
+    },
+    {
+      "id": "8051",
+      "name": "山善",
+      "name_en": "Yamazen",
+      "market": "JP",
+      "role": "leader",
+      "industry": "trade",
+      "category": "専門商社",
+      "lang": "ja",
+      "tz": "Asia/Tokyo",
+      "ir_url": "https://www.yamazen.co.jp",
+      "sources": [
+        {
+          "url": "https://www.yamazen.co.jp"
+        }
+      ],
+      "manual": true,
+      "manual_reason": "会社のサイトが自動取得を断っているか、予定のページから決算日を機械で読めないため、Yahoo Finance の確定日と、週2回の確認（manual_dates.json）で補う（2026-12-24 確認）",
+      "about": "工作機械と工具の商社。家電や家具などの生活用品も企画して売ります。"
+    },
+    {
+      "id": "8074",
+      "name": "ユアサ商事",
+      "name_en": "Yuasa Trading",
+      "market": "JP",
+      "role": "leader",
+      "industry": "trade",
+      "category": "専門商社",
+      "lang": "ja",
+      "tz": "Asia/Tokyo",
+      "ir_url": "https://www.yuasa.co.jp/ir/calendar/",
+      "sources": [
+        {
+          "url": "https://www.yuasa.co.jp/ir/calendar/"
+        }
+      ],
+      "manual": true,
+      "manual_reason": "会社のサイトが自動取得を断っているか、予定のページから決算日を機械で読めないため、Yahoo Finance の確定日と、週2回の確認（manual_dates.json）で補う（2026-12-24 確認）",
+      "about": "工作機械、住宅設備、建設機械を扱う商社です。"
+    },
+    {
+      "id": "9830",
+      "name": "トラスコ中山",
+      "name_en": "TRUSCO Nakayama",
+      "market": "JP",
+      "role": "leader",
+      "industry": "trade",
+      "category": "専門商社",
+      "lang": "ja",
+      "tz": "Asia/Tokyo",
+      "ir_url": "https://www.trusco.co.jp",
+      "sources": [
+        {
+          "url": "https://www.trusco.co.jp"
+        }
+      ],
+      "manual": true,
+      "manual_reason": "会社のサイトが自動取得を断っているか、予定のページから決算日を機械で読めないため、Yahoo Finance の確定日と、週2回の確認（manual_dates.json）で補う（2026-12-24 確認）",
+      "about": "工場で使う工具と消耗品の卸。大きな在庫と物流センターに投資を続けています。"
+    },
+    {
+      "id": "8032",
+      "name": "日本紙パルプ商事",
+      "name_en": "Japan Pulp and Paper",
+      "market": "JP",
+      "role": "leader",
+      "industry": "trade",
+      "category": "専門商社",
+      "lang": "ja",
+      "tz": "Asia/Tokyo",
+      "ir_url": "https://www.kamipa.co.jp/ir/calendar/",
+      "sources": [
+        {
+          "url": "https://www.kamipa.co.jp/ir/calendar/"
+        }
+      ],
+      "manual": true,
+      "manual_reason": "会社のサイトが自動取得を断っているか、予定のページから決算日を機械で読めないため、Yahoo Finance の確定日と、週2回の確認（manual_dates.json）で補う（2026-12-24 確認）",
+      "about": "紙の商社の最大手。古紙の再利用や製紙、不動産も手がけます。"
+    },
+    {
+      "id": "8014",
+      "name": "蝶理",
+      "name_en": "Chori",
+      "market": "JP",
+      "role": "leader",
+      "industry": "trade",
+      "category": "専門商社",
+      "lang": "ja",
+      "tz": "Asia/Tokyo",
+      "ir_url": "https://www.chori.co.jp/ir/calendar.html",
+      "sources": [
+        {
+          "url": "https://www.chori.co.jp/ir/calendar.html"
+        }
+      ],
+      "manual": true,
+      "manual_reason": "会社のサイトが自動取得を断っているか、予定のページから決算日を機械で読めないため、Yahoo Finance の確定日と、週2回の確認（manual_dates.json）で補う（2026-12-24 確認）",
+      "about": "繊維と化学品の商社で、東レのグループ会社です。"
+    },
+    {
+      "id": "8037",
+      "name": "カメイ",
+      "name_en": "Kamei",
+      "market": "JP",
+      "role": "leader",
+      "industry": "trade",
+      "category": "専門商社",
+      "lang": "ja",
+      "tz": "Asia/Tokyo",
+      "ir_url": "https://www.kamei.co.jp/ir/ir_event.html",
+      "sources": [
+        {
+          "url": "https://www.kamei.co.jp/ir/ir_event.html",
+          "next_only": true
+        }
+      ],
+      "about": "東北が地盤の商社。燃料の販売のほか、食品、住宅、自動車、薬局も手がけます。"
+    },
+    {
+      "id": "167A",
+      "name": "リョーサン菱洋ホールディングス",
+      "name_en": "Ryoyo Ryosan Holdings",
+      "market": "JP",
+      "role": "leader",
+      "industry": "trade",
+      "category": "専門商社",
+      "lang": "ja",
+      "tz": "Asia/Tokyo",
+      "ir_url": "https://www.rr-hds.co.jp/ir/calendar/",
+      "sources": [
+        {
+          "url": "https://www.rr-hds.co.jp/ir/calendar/"
+        }
+      ],
+      "manual": true,
+      "manual_reason": "会社のサイトが自動取得を断っているか、予定のページから決算日を機械で読めないため、Yahoo Finance の確定日と、週2回の確認（manual_dates.json）で補う（2026-12-24 確認）",
+      "about": "半導体の商社の2社が2024年に一緒になってできた会社。AI向けの機器も扱います。"
+    },
+    {
+      "id": "8159",
+      "name": "立花エレテック",
+      "name_en": "Tachibana Eletech",
+      "market": "JP",
+      "role": "leader",
+      "industry": "trade",
+      "category": "専門商社",
+      "lang": "ja",
+      "tz": "Asia/Tokyo",
+      "ir_url": "https://www.tachibana.co.jp/ir/calendar/",
+      "sources": [
+        {
+          "url": "https://www.tachibana.co.jp/ir/calendar/"
+        }
+      ],
+      "manual": true,
+      "manual_reason": "会社のサイトが自動取得を断っているか、予定のページから決算日を機械で読めないため、Yahoo Finance の確定日と、週2回の確認（manual_dates.json）で補う（2026-12-24 確認）",
+      "about": "三菱電機系の工場の自動化の機器や、半導体を扱う技術の商社です。"
+    },
+    {
+      "id": "9902",
+      "name": "日伝",
+      "name_en": "Nichiden",
+      "market": "JP",
+      "role": "leader",
+      "industry": "trade",
+      "category": "専門商社",
+      "lang": "ja",
+      "tz": "Asia/Tokyo",
+      "ir_url": "https://www.nichiden.com/ir/calendar/",
+      "sources": [
+        {
+          "url": "https://www.nichiden.com/ir/calendar/"
+        }
+      ],
+      "manual": true,
+      "manual_reason": "会社のサイトが自動取得を断っているか、予定のページから決算日を機械で読めないため、Yahoo Finance の確定日と、週2回の確認（manual_dates.json）で補う（2026-12-24 確認）",
+      "about": "ベアリングやチェーンなど、機械を動かす部品の専門の商社です。"
+    },
+    {
+      "id": "8103",
+      "name": "明和産業",
+      "name_en": "Meiwa",
+      "market": "JP",
+      "role": "leader",
+      "industry": "trade",
+      "category": "専門商社",
+      "lang": "ja",
+      "tz": "Asia/Tokyo",
+      "ir_url": "https://www.meiwa.co.jp/ir/event/",
+      "sources": [
+        {
+          "url": "https://www.meiwa.co.jp/ir/event/"
+        }
+      ],
+      "manual": true,
+      "manual_reason": "会社のサイトが自動取得を断っているか、予定のページから決算日を機械で読めないため、Yahoo Finance の確定日と、週2回の確認（manual_dates.json）で補う（2026-12-24 確認）",
+      "about": "三菱系の化学品の商社。潤滑油、電池の材料、レアアースなどを扱います。"
+    },
+    {
+      "id": "8131",
+      "name": "ミツウロコグループホールディングス",
+      "name_en": "Mitsuuroko Group Holdings",
+      "market": "JP",
+      "role": "leader",
+      "industry": "trade",
+      "category": "専門商社",
+      "lang": "ja",
+      "tz": "Asia/Tokyo",
+      "ir_url": "https://www.mitsuuroko.com/ir/calender/",
+      "sources": [
+        {
+          "url": "https://www.mitsuuroko.com/ir/calender/"
+        }
+      ],
+      "manual": true,
+      "manual_reason": "会社のサイトが自動取得を断っているか、予定のページから決算日を機械で読めないため、Yahoo Finance の確定日と、週2回の確認（manual_dates.json）で補う（2026-12-24 確認）",
+      "about": "LPガスと電力の販売が柱の会社。飲料や食品の事業もあります。"
+    },
+    {
+      "id": "3107",
+      "name": "ダイワボウホールディングス",
+      "name_en": "Daiwabo Holdings",
+      "market": "JP",
+      "role": "leader",
+      "industry": "trade",
+      "category": "専門商社",
+      "lang": "ja",
+      "tz": "Asia/Tokyo",
+      "ir_url": "https://www.daiwabo-holdings.com/ja/ir/calendar.html",
+      "sources": [
+        {
+          "url": "https://www.daiwabo-holdings.com/ja/ir/calendar.html"
+        }
+      ],
+      "manual": true,
+      "manual_reason": "会社のサイトが自動取得を断っているか、予定のページから決算日を機械で読めないため、Yahoo Finance の確定日と、週2回の確認（manual_dates.json）で補う（2026-12-24 確認）",
+      "about": "パソコンなどIT機器の卸の大手。企業と学校の買い替えの時期に売上が増えます。"
+    },
+    {
+      "id": "8081",
+      "name": "カナデン",
+      "name_en": "Kanaden",
+      "market": "JP",
+      "role": "leader",
+      "industry": "trade",
+      "category": "専門商社",
+      "lang": "ja",
+      "tz": "Asia/Tokyo",
+      "ir_url": "https://www.kanaden.co.jp/ir/calendar/",
+      "sources": [
+        {
+          "url": "https://www.kanaden.co.jp/ir/calendar/"
+        }
+      ],
+      "manual": true,
+      "manual_reason": "会社のサイトが自動取得を断っているか、予定のページから決算日を機械で読めないため、Yahoo Finance の確定日と、週2回の確認（manual_dates.json）で補う（2026-12-24 確認）",
+      "about": "三菱電機系の電機の商社。工場の自動化の機器やビルの設備を扱います。"
+    },
+    {
+      "id": "8084",
+      "name": "RYODEN",
+      "name_en": "RYODEN",
+      "market": "JP",
+      "role": "leader",
+      "industry": "trade",
+      "category": "専門商社",
+      "lang": "ja",
+      "tz": "Asia/Tokyo",
+      "ir_url": "https://ir.ryoden.co.jp/calendar/",
+      "sources": [
+        {
+          "url": "https://ir.ryoden.co.jp/calendar/",
+          "next_only": true,
+          "render": true
+        }
+      ],
+      "about": "三菱電機系の商社。工場の自動化の機器、冷暖房、半導体を扱います。"
+    },
+    {
+      "id": "8093",
+      "name": "極東貿易",
+      "name_en": "Kyokuto Boeki Kaisha",
+      "market": "JP",
+      "role": "leader",
+      "industry": "trade",
+      "category": "専門商社",
+      "lang": "ja",
+      "tz": "Asia/Tokyo",
+      "ir_url": "https://www.kbk.co.jp/ja/ir/calendar/",
+      "sources": [
+        {
+          "url": "https://www.kbk.co.jp/ja/ir/calendar/"
+        }
+      ],
+      "manual": true,
+      "manual_reason": "会社のサイトが自動取得を断っているか、予定のページから決算日を機械で読めないため、Yahoo Finance の確定日と、週2回の確認（manual_dates.json）で補う（2026-12-24 確認）",
+      "about": "重い電機や計測の機器、ねじなどを扱う機械の商社です。"
+    },
+    {
+      "id": "8101",
+      "name": "GSIクレオス",
+      "name_en": "GSI Creos",
+      "market": "JP",
+      "role": "leader",
+      "industry": "trade",
+      "category": "専門商社",
+      "lang": "ja",
+      "tz": "Asia/Tokyo",
+      "ir_url": "https://www.gsi.co.jp/ja/ir/calendar.html",
+      "sources": [
+        {
+          "url": "https://www.gsi.co.jp/ja/ir/calendar.html"
+        }
+      ],
+      "manual": true,
+      "manual_reason": "会社のサイトが自動取得を断っているか、予定のページから決算日を機械で読めないため、Yahoo Finance の確定日と、週2回の確認（manual_dates.json）で補う（2026-12-24 確認）",
+      "about": "繊維の素材と、化学品や模型用の塗料などを扱う商社です。"
+    },
+    {
+      "id": "8137",
+      "name": "サンワテクノス",
+      "name_en": "Sun-Wa Technos",
+      "market": "JP",
+      "role": "leader",
+      "industry": "trade",
+      "category": "専門商社",
+      "lang": "ja",
+      "tz": "Asia/Tokyo",
+      "ir_url": "https://www.sunwa.co.jp/ir/event/calendar/",
+      "sources": [
+        {
+          "url": "https://www.sunwa.co.jp/ir/event/calendar/",
+          "next_only": true
+        }
+      ],
+      "about": "電機、電子部品、機械の3つを扱う商社。工場の自動化に強みがあります。"
+    },
+    {
+      "id": "8057",
+      "name": "内田洋行",
+      "name_en": "Uchida Yoko",
+      "market": "JP",
+      "role": "leader",
+      "industry": "trade",
+      "category": "専門商社",
+      "lang": "ja",
+      "tz": "Asia/Tokyo",
+      "ir_url": "https://www.uchida.co.jp/company/ir/event/calendar.html",
+      "sources": [
+        {
+          "url": "https://www.uchida.co.jp/company/ir/event/calendar.html"
+        }
+      ],
+      "manual": true,
+      "manual_reason": "会社のサイトが自動取得を断っているか、予定のページから決算日を機械で読めないため、Yahoo Finance の確定日と、週2回の確認（manual_dates.json）で補う（2026-12-24 確認）",
+      "about": "学校のICT、オフィスづくり、企業向けのソフトを手がける商社です。"
+    },
+    {
+      "id": "8065",
+      "name": "佐藤商事",
+      "name_en": "Sato Shoji",
+      "market": "JP",
+      "role": "leader",
+      "industry": "trade",
+      "category": "専門商社",
+      "lang": "ja",
+      "tz": "Asia/Tokyo",
+      "ir_url": "https://www.satoshoji.co.jp/ja/ir/calendar.html",
+      "sources": [
+        {
+          "url": "https://www.satoshoji.co.jp/ja/ir/calendar.html"
+        }
+      ],
+      "manual": true,
+      "manual_reason": "会社のサイトが自動取得を断っているか、予定のページから決算日を機械で読めないため、Yahoo Finance の確定日と、週2回の確認（manual_dates.json）で補う（2026-12-24 確認）",
+      "about": "鉄鋼と非鉄の金属、電子の材料などを扱う商社です。"
+    },
+    {
+      "id": "3151",
+      "name": "バイタルケーエスケー・ホールディングス",
+      "name_en": "Vital KSK Holdings",
+      "market": "JP",
+      "role": "leader",
+      "industry": "trade",
+      "category": "専門商社",
+      "lang": "ja",
+      "tz": "Asia/Tokyo",
+      "ir_url": "https://www.vitalksk.co.jp/ir/ircalendar/",
+      "sources": [
+        {
+          "url": "https://www.vitalksk.co.jp/ir/ircalendar/"
+        }
+      ],
+      "manual": true,
+      "manual_reason": "会社のサイトが自動取得を断っているか、予定のページから決算日を機械で読めないため、Yahoo Finance の確定日と、週2回の確認（manual_dates.json）で補う（2026-12-24 確認）",
+      "about": "東北と関西が地盤の医薬品の卸です。"
+    },
+    {
+      "id": "7476",
+      "name": "アズワン",
+      "name_en": "AS ONE",
+      "market": "JP",
+      "role": "leader",
+      "industry": "trade",
+      "category": "専門商社",
+      "lang": "ja",
+      "tz": "Asia/Tokyo",
+      "ir_url": "https://www.as-1.co.jp",
+      "sources": [
+        {
+          "url": "https://www.as-1.co.jp"
+        }
+      ],
+      "manual": true,
+      "manual_reason": "会社のサイトが自動取得を断っているか、予定のページから決算日を機械で読めないため、Yahoo Finance の確定日と、週2回の確認（manual_dates.json）で補う（2026-12-24 確認）",
+      "about": "研究所と病院で使う機器や消耗品をカタログとネットで売る会社です。"
+    },
+    {
+      "id": "9960",
+      "name": "東テク",
+      "name_en": "TOTECH",
+      "market": "JP",
+      "role": "leader",
+      "industry": "trade",
+      "category": "専門商社",
+      "lang": "ja",
+      "tz": "Asia/Tokyo",
+      "ir_url": "https://www.totech.co.jp/ir/calendar",
+      "sources": [
+        {
+          "url": "https://www.totech.co.jp/ir/calendar"
+        }
+      ],
+      "manual": true,
+      "manual_reason": "会社のサイトが自動取得を断っているか、予定のページから決算日を機械で読めないため、Yahoo Finance の確定日と、週2回の確認（manual_dates.json）で補う（2026-12-24 確認）",
+      "about": "ビルの空調機器の商社。空調を自動で動かす仕組みの工事と保守も手がけます。"
+    },
+    {
+      "id": "9837",
+      "name": "モリト",
+      "name_en": "Morito",
+      "market": "JP",
+      "role": "leader",
+      "industry": "trade",
+      "category": "専門商社",
+      "lang": "ja",
+      "tz": "Asia/Tokyo",
+      "ir_url": "https://www.morito.co.jp/ir/calendar/",
+      "sources": [
+        {
+          "url": "https://www.morito.co.jp/ir/calendar/",
+          "next_only": true
+        }
+      ],
+      "about": "服や靴のボタン、ホック、面ファスナーなどの付属品の商社です。"
+    },
+    {
+      "id": "7609",
+      "name": "ダイトロン",
+      "name_en": "Daitron",
+      "market": "JP",
+      "role": "leader",
+      "industry": "trade",
+      "category": "専門商社",
+      "lang": "ja",
+      "tz": "Asia/Tokyo",
+      "ir_url": "https://www.daitron.co.jp/ir/calender.html",
+      "sources": [
+        {
+          "url": "https://www.daitron.co.jp/ir/calender.html"
+        }
+      ],
+      "manual": true,
+      "manual_reason": "会社のサイトが自動取得を断っているか、予定のページから決算日を機械で読めないため、Yahoo Finance の確定日と、週2回の確認（manual_dates.json）で補う（2026-12-24 確認）",
+      "about": "電子部品と半導体・電子機器の製造装置の商社。自社の製品も増やしています。"
+    },
+    {
+      "id": "2737",
+      "name": "トーメンデバイス",
+      "name_en": "Tomen Devices",
+      "market": "JP",
+      "role": "leader",
+      "industry": "trade",
+      "category": "専門商社",
+      "lang": "ja",
+      "tz": "Asia/Tokyo",
+      "ir_url": "https://www.tomendevices.co.jp/ir/calendar.html",
+      "sources": [
+        {
+          "url": "https://www.tomendevices.co.jp/ir/calendar.html"
+        }
+      ],
+      "manual": true,
+      "manual_reason": "会社のサイトが自動取得を断っているか、予定のページから決算日を機械で読めないため、Yahoo Finance の確定日と、週2回の確認（manual_dates.json）で補う（2026-12-24 確認）",
+      "about": "サムスン電子の半導体を主に扱う、豊田通商系の商社です。"
+    },
+    {
+      "id": "7637",
+      "name": "白銅",
+      "name_en": "Hakudo",
+      "market": "JP",
+      "role": "leader",
+      "industry": "trade",
+      "category": "専門商社",
+      "lang": "ja",
+      "tz": "Asia/Tokyo",
+      "ir_url": "https://www.hakudo.co.jp/ir/calendar/",
+      "sources": [
+        {
+          "url": "https://www.hakudo.co.jp/ir/calendar/",
+          "next_only": true
+        }
+      ],
+      "about": "アルミ、ステンレス、銅などの金属を、1個から切って早く届ける商社。半導体の製造装置の向けが多い会社です。"
+    },
+    {
+      "id": "9934",
+      "name": "因幡電機産業",
+      "name_en": "Inaba Denki Sangyo",
+      "market": "JP",
+      "role": "leader",
+      "industry": "trade",
+      "category": "専門商社",
+      "lang": "ja",
+      "tz": "Asia/Tokyo",
+      "ir_url": "https://www.inaba.co.jp/financer/calendar/",
+      "sources": [
+        {
+          "url": "https://www.inaba.co.jp/financer/calendar/"
+        }
+      ],
+      "manual": true,
+      "manual_reason": "会社のサイトが自動取得を断っているか、予定のページから決算日を機械で読めないため、Yahoo Finance の確定日と、週2回の確認（manual_dates.json）で補う（2026-12-24 確認）",
+      "about": "電線や照明などの電設の材料の商社。エアコンの配管の部品を自社でつくります。"
+    },
+    {
+      "id": "9880",
+      "name": "イノテック",
+      "name_en": "Innotech",
+      "market": "JP",
+      "role": "leader",
+      "industry": "trade",
+      "category": "専門商社",
+      "lang": "ja",
+      "tz": "Asia/Tokyo",
+      "ir_url": "https://www.innotech.co.jp/ir/calendar/",
+      "sources": [
+        {
+          "url": "https://www.innotech.co.jp/ir/calendar/",
+          "next_only": true,
+          "render": true
+        }
+      ],
+      "about": "半導体の設計のソフトと検査の装置を扱う会社です。"
+    },
+    {
+      "id": "9824",
+      "name": "泉州電業",
+      "name_en": "Senshu Electric",
+      "market": "JP",
+      "role": "leader",
+      "industry": "trade",
+      "category": "専門商社",
+      "lang": "ja",
+      "tz": "Asia/Tokyo",
+      "ir_url": "https://www.senden.co.jp/financer/calendar/",
+      "sources": [
+        {
+          "url": "https://www.senden.co.jp/financer/calendar/"
+        }
+      ],
+      "manual": true,
+      "manual_reason": "会社のサイトが自動取得を断っているか、予定のページから決算日を機械で読めないため、Yahoo Finance の確定日と、週2回の確認（manual_dates.json）で補う（2026-12-24 確認）",
+      "about": "電線の専門の商社。工場、建設、半導体の製造装置の向けが柱です。"
+    },
+    {
+      "id": "8151",
+      "name": "東陽テクニカ",
+      "name_en": "TOYO Corporation",
+      "market": "JP",
+      "role": "leader",
+      "industry": "trade",
+      "category": "専門商社",
+      "lang": "ja",
+      "tz": "Asia/Tokyo",
+      "usual_time": "16:00",
+      "ir_url": "https://www.toyo.co.jp/ir/calendar/",
+      "sources": [
+        {
+          "url": "https://www.toyo.co.jp/ir/calendar/",
+          "next_only": true,
+          "render": true
+        }
+      ],
+      "about": "海外の先端の計測機器を扱う技術の商社。自動車、電池、通信の開発で使われます。"
+    },
+    {
+      "id": "9101",
+      "name": "日本郵船",
+      "name_en": "Nippon Yusen (NYK)",
+      "market": "JP",
+      "role": "leader",
+      "industry": "trade",
+      "category": "海運",
+      "lang": "ja",
+      "tz": "Asia/Tokyo",
+      "usual_time": "12:00",
+      "ir_url": "https://www.nyk.com/ir/schedule/",
+      "sources": [
+        {
+          "url": "https://www.nyk.com/ir/schedule/",
+          "next_only": true
+        }
+      ],
+      "about": "海運で国内最大手のひとつ。自動車船、LNG船、ばら積み船に加え、コンテナ船のONEと、物流の郵船ロジスティクスを持ちます。"
+    },
+    {
+      "id": "9104",
+      "name": "商船三井",
+      "name_en": "Mitsui O.S.K. Lines",
+      "market": "JP",
+      "role": "leader",
+      "industry": "trade",
+      "category": "海運",
+      "lang": "ja",
+      "tz": "Asia/Tokyo",
+      "usual_time": "12:00",
+      "ir_url": "https://ir.mol.co.jp/ja/ir/calendar.html",
+      "sources": [
+        {
+          "url": "https://ir.mol.co.jp/ja/ir/calendar.html",
+          "next_only": true
+        }
+      ],
+      "about": "LNG船とタンカーに強い海運大手。海の上の設備や不動産も手がけ、ONEに出資しています。"
+    },
+    {
+      "id": "9107",
+      "name": "川崎汽船",
+      "name_en": "Kawasaki Kisen (K LINE)",
+      "market": "JP",
+      "role": "leader",
+      "industry": "trade",
+      "category": "海運",
+      "lang": "ja",
+      "tz": "Asia/Tokyo",
+      "ir_url": "https://www.kline.co.jp/ja/ir/calendar.html",
+      "sources": [
+        {
+          "url": "https://www.kline.co.jp/ja/ir/calendar.html",
+          "next_only": true
+        }
+      ],
+      "about": "鉄鉱石などのばら積み船と自動車船が柱の海運大手。ONEからの利益と、大きな株主還元で注目されます。"
+    },
+    {
+      "id": "9110",
+      "name": "NSユナイテッド海運",
+      "name_en": "NS United Kaiun",
+      "market": "JP",
+      "role": "leader",
+      "industry": "trade",
+      "category": "海運",
+      "lang": "ja",
+      "tz": "Asia/Tokyo",
+      "usual_time": "14:30",
+      "ir_url": "https://www.nsuship.co.jp/ja/ir/events.html",
+      "sources": [
+        {
+          "url": "https://www.nsuship.co.jp/ja/ir/events.html",
+          "next_only": true
+        }
+      ],
+      "about": "日本製鉄と関係の深い海運会社。鉄鉱石や石炭を運ぶ長い契約が多く、業績が比較的安定しています。"
+    },
+    {
+      "id": "9119",
+      "name": "飯野海運",
+      "name_en": "Iino Kaiun",
+      "market": "JP",
+      "role": "leader",
+      "industry": "trade",
+      "category": "海運",
+      "lang": "ja",
+      "tz": "Asia/Tokyo",
+      "ir_url": "https://www.iino.co.jp",
+      "sources": [
+        {
+          "url": "https://www.iino.co.jp"
+        }
+      ],
+      "manual": true,
+      "manual_reason": "会社のサイトが自動取得を断っているか、予定のページから決算日を機械で読めないため、Yahoo Finance の確定日と、週2回の確認（manual_dates.json）で補う（2026-12-24 確認）",
+      "about": "ケミカル船やガス船の海運と、東京・内幸町などのオフィスビルが2本の柱です。"
+    },
+    {
+      "id": "9115",
+      "name": "明海グループ",
+      "name_en": "Meiji Shipping Group",
+      "market": "JP",
+      "role": "leader",
+      "industry": "trade",
+      "category": "海運",
+      "lang": "ja",
+      "tz": "Asia/Tokyo",
+      "ir_url": "https://www.meiji-group.com/investors/",
+      "sources": [
+        {
+          "url": "https://www.meiji-group.com/investors/"
+        }
+      ],
+      "manual": true,
+      "manual_reason": "会社のサイトが自動取得を断っているか、予定のページから決算日を機械で読めないため、Yahoo Finance の確定日と、週2回の確認（manual_dates.json）で補う（2026-12-24 確認）",
+      "about": "大型のタンカーなどを船会社に長く貸す会社。ホテルも持ちます。"
+    },
+    {
+      "id": "9130",
+      "name": "共栄タンカー",
+      "name_en": "Kyoei Tanker",
+      "market": "JP",
+      "role": "leader",
+      "industry": "trade",
+      "category": "海運",
+      "lang": "ja",
+      "tz": "Asia/Tokyo",
+      "ir_url": "https://www.kyoeitanker.co.jp/ir/calendar.html",
+      "sources": [
+        {
+          "url": "https://www.kyoeitanker.co.jp/ir/calendar.html"
+        }
+      ],
+      "manual": true,
+      "manual_reason": "会社のサイトが自動取得を断っているか、予定のページから決算日を機械で読めないため、Yahoo Finance の確定日と、週2回の確認（manual_dates.json）で補う（2026-12-24 確認）",
+      "about": "日本郵船系のタンカーの会社。長い契約で原油などを運びます。"
+    },
+    {
+      "id": "9127",
+      "name": "玉井商船",
+      "name_en": "Tamai Steamship",
+      "market": "JP",
+      "role": "leader",
+      "industry": "trade",
+      "category": "海運",
+      "lang": "ja",
+      "tz": "Asia/Tokyo",
+      "ir_url": "https://www.tamaiship.co.jp/ir/index.html",
+      "sources": [
+        {
+          "url": "https://www.tamaiship.co.jp/ir/index.html"
+        }
+      ],
+      "manual": true,
+      "manual_reason": "会社のサイトが自動取得を断っているか、予定のページから決算日を機械で読めないため、Yahoo Finance の確定日と、週2回の確認（manual_dates.json）で補う（2026-12-24 確認）",
+      "about": "ばら積み船で穀物やボーキサイトなどを運ぶ小型の海運会社です。"
+    },
+    {
+      "id": "9171",
+      "name": "栗林商船",
+      "name_en": "Kuribayashi Steamship",
+      "market": "JP",
+      "role": "leader",
+      "industry": "trade",
+      "category": "海運",
+      "lang": "ja",
+      "tz": "Asia/Tokyo",
+      "ir_url": "https://www.kuribayashishosen.com/ir/calendar.html",
+      "sources": [
+        {
+          "url": "https://www.kuribayashishosen.com/ir/calendar.html"
+        }
+      ],
+      "manual": true,
+      "manual_reason": "会社のサイトが自動取得を断っているか、予定のページから決算日を機械で読めないため、Yahoo Finance の確定日と、週2回の確認（manual_dates.json）で補う（2026-12-24 確認）",
+      "about": "北海道と本州を結ぶ貨物船の会社。トラックから船への切り替えの受け皿です。"
+    },
+    {
+      "id": "9308",
+      "name": "乾汽船",
+      "name_en": "Inui Global Logistics",
+      "market": "JP",
+      "role": "leader",
+      "industry": "trade",
+      "category": "海運",
+      "lang": "ja",
+      "tz": "Asia/Tokyo",
+      "ir_url": "https://www.inui.co.jp/ir/library/calendar.html",
+      "sources": [
+        {
+          "url": "https://www.inui.co.jp/ir/library/calendar.html",
+          "next_only": true,
+          "render": true
+        }
+      ],
+      "about": "小型のばら積み船の会社。運賃の市況で利益が大きく動き、東京・勝どきの不動産も持ちます。"
+    },
+    {
+      "id": "MAERSK-B.CO",
+      "name": "マースク",
+      "name_en": "A.P. Moller - Maersk",
+      "market": "INTL",
+      "role": "leader",
+      "industry": "trade",
+      "category": "海運",
+      "lang": "en",
+      "tz": "Europe/Copenhagen",
+      "usual_time": "06:30",
+      "ir_url": "http://investor.maersk.com/news-releases/news-release-details/financial-calendar-2027",
+      "sources": [
+        {
+          "url": "http://investor.maersk.com/news-releases/news-release-details/financial-calendar-2027",
+          "next_only": true,
+          "style": "calendar"
+        }
+      ],
+      "about": "デンマークのコンテナ船の世界大手。港と陸の物流も持ち、海運の先行きを知る目安の会社です。"
+    },
+    {
+      "id": "HLAG.DE",
+      "name": "ハパックロイド",
+      "name_en": "Hapag-Lloyd",
+      "market": "INTL",
+      "role": "leader",
+      "industry": "trade",
+      "category": "海運",
+      "lang": "en",
+      "tz": "Europe/Berlin",
+      "usual_time": "07:00",
+      "ir_url": "https://www.hapag-lloyd.com",
+      "sources": [
+        {
+          "url": "https://www.hapag-lloyd.com"
+        }
+      ],
+      "manual": true,
+      "manual_reason": "会社のサイトが自動取得を断っているか、予定のページから決算日を機械で読めないため、Yahoo Finance の確定日と、週2回の確認（manual_dates.json）で補う（2026-12-24 確認）",
+      "about": "ドイツのコンテナ船の大手。イスラエルのジムの買収を進めています。"
+    },
+    {
+      "id": "ZIM",
+      "name": "ジム（ZIM）",
+      "name_en": "ZIM Integrated Shipping",
+      "market": "INTL",
+      "role": "leader",
+      "industry": "trade",
+      "category": "海運",
+      "lang": "en",
+      "tz": "America/New_York",
+      "usual_time": "07:00",
+      "ir_url": "https://www.zim.com",
+      "sources": [
+        {
+          "url": "https://www.zim.com"
+        }
+      ],
+      "manual": true,
+      "manual_reason": "会社のサイトが自動取得を断っているか、予定のページから決算日を機械で読めないため、Yahoo Finance の確定日と、週2回の確認（manual_dates.json）で補う（2026-12-24 確認）",
+      "about": "イスラエルのコンテナ船の会社。ハパックロイドが1株35ドルで買うことで合意し、イスラエル政府の審査が続いています。"
+    },
+    {
+      "id": "2603.TW",
+      "name": "エバーグリーン（長栄海運）",
+      "name_en": "Evergreen Marine",
+      "market": "INTL",
+      "role": "leader",
+      "industry": "trade",
+      "category": "海運",
+      "lang": "en",
+      "tz": "Asia/Taipei",
+      "usual_time": "15:00",
+      "ir_url": "https://www.evergreen-marine.com",
+      "sources": [
+        {
+          "url": "https://www.evergreen-marine.com"
+        }
+      ],
+      "manual": true,
+      "manual_reason": "会社のサイトが自動取得を断っているか、予定のページから決算日を機械で読めないため、Yahoo Finance の確定日と、週2回の確認（manual_dates.json）で補う（2026-12-24 確認）",
+      "about": "台湾のコンテナ船の大手。毎月の売上を発表します。"
+    },
+    {
+      "id": "2609.TW",
+      "name": "ヤンミン（陽明海運）",
+      "name_en": "Yang Ming Marine",
+      "market": "INTL",
+      "role": "leader",
+      "industry": "trade",
+      "category": "海運",
+      "lang": "en",
+      "tz": "Asia/Taipei",
+      "usual_time": "15:00",
+      "ir_url": "https://www.yml.com.tw/simplified_version/about_us/about_us06.html",
+      "sources": [
+        {
+          "url": "https://www.yml.com.tw/simplified_version/about_us/about_us06.html"
+        }
+      ],
+      "manual": true,
+      "manual_reason": "会社のサイトが自動取得を断っているか、予定のページから決算日を機械で読めないため、Yahoo Finance の確定日と、週2回の確認（manual_dates.json）で補う（2026-12-24 確認）",
+      "about": "台湾のコンテナ船の大手。台湾政府が出資しています。"
+    },
+    {
+      "id": "2615.TW",
+      "name": "ワンハイ（万海航運）",
+      "name_en": "Wan Hai Lines",
+      "market": "INTL",
+      "role": "leader",
+      "industry": "trade",
+      "category": "海運",
+      "lang": "en",
+      "tz": "Asia/Taipei",
+      "usual_time": "15:00",
+      "ir_url": "https://www.wanhai.com",
+      "sources": [
+        {
+          "url": "https://www.wanhai.com"
+        }
+      ],
+      "manual": true,
+      "manual_reason": "会社のサイトが自動取得を断っているか、予定のページから決算日を機械で読めないため、Yahoo Finance の確定日と、週2回の確認（manual_dates.json）で補う（2026-12-24 確認）",
+      "about": "台湾のコンテナ船の会社。アジアの中の航路に強みがあります。"
+    },
+    {
+      "id": "1919.HK",
+      "name": "コスコ海運（中遠海運控股）",
+      "name_en": "COSCO Shipping Holdings",
+      "market": "INTL",
+      "role": "leader",
+      "industry": "trade",
+      "category": "海運",
+      "lang": "en",
+      "tz": "Asia/Hong_Kong",
+      "usual_time": "18:00",
+      "ir_url": "https://hold.coscoshipping.com",
+      "sources": [
+        {
+          "url": "https://hold.coscoshipping.com"
+        }
+      ],
+      "manual": true,
+      "manual_reason": "会社のサイトが自動取得を断っているか、予定のページから決算日を機械で読めないため、Yahoo Finance の確定日と、週2回の確認（manual_dates.json）で補う（2026-12-24 確認）",
+      "about": "中国の国有のコンテナ船の最大手。港の会社も持ち、香港のOOCLも傘下です。"
+    },
+    {
+      "id": "011200.KS",
+      "name": "HMM",
+      "name_en": "HMM",
+      "market": "INTL",
+      "role": "leader",
+      "industry": "trade",
+      "category": "海運",
+      "lang": "en",
+      "tz": "Asia/Seoul",
+      "usual_time": "15:00",
+      "ir_url": "https://www.hmm21.com",
+      "sources": [
+        {
+          "url": "https://www.hmm21.com"
+        }
+      ],
+      "manual": true,
+      "manual_reason": "会社のサイトが自動取得を断っているか、予定のページから決算日を機械で読めないため、Yahoo Finance の確定日と、週2回の確認（manual_dates.json）で補う（2026-12-24 確認）",
+      "backfill": false,
+      "about": "韓国最大のコンテナ船の会社。国の金融機関が大株主で、売却の話が続いています。"
+    },
+    {
+      "id": "MATX",
+      "name": "マトソン",
+      "name_en": "Matson",
+      "market": "US",
+      "role": "leader",
+      "industry": "trade",
+      "category": "海運",
+      "lang": "en",
+      "tz": "America/New_York",
+      "usual_time": "16:05",
+      "ir_url": "https://www.matson.com",
+      "sources": [
+        {
+          "url": "https://www.matson.com"
+        }
+      ],
+      "manual": true,
+      "manual_reason": "会社のサイトが自動取得を断っているか、予定のページから決算日を機械で読めないため、Yahoo Finance の確定日と、週2回の確認（manual_dates.json）で補う（2026-12-24 確認）",
+      "about": "米国の海運会社。ハワイ・グアムと、中国から米国西海岸への速い便が柱です。"
+    },
+    {
+      "id": "DAC",
+      "name": "ダナオス",
+      "name_en": "Danaos",
+      "market": "INTL",
+      "role": "leader",
+      "industry": "trade",
+      "category": "海運",
+      "lang": "en",
+      "tz": "America/New_York",
+      "usual_time": "16:30",
+      "ir_url": "https://danaos.irwebpage.com/inv.html",
+      "sources": [
+        {
+          "url": "https://danaos.irwebpage.com/inv.html"
+        }
+      ],
+      "manual": true,
+      "manual_reason": "会社のサイトが自動取得を断っているか、予定のページから決算日を機械で読めないため、Yahoo Finance の確定日と、週2回の確認（manual_dates.json）で補う（2026-12-24 確認）",
+      "about": "ギリシャのコンテナ船を貸す会社。長い契約で売上の先が見えやすい会社です。"
+    },
+    {
+      "id": "GSL",
+      "name": "グローバル・シップ・リース",
+      "name_en": "Global Ship Lease",
+      "market": "INTL",
+      "role": "leader",
+      "industry": "trade",
+      "category": "海運",
+      "lang": "en",
+      "tz": "America/New_York",
+      "usual_time": "07:00",
+      "ir_url": "https://www.globalshiplease.com",
+      "sources": [
+        {
+          "url": "https://www.globalshiplease.com"
+        }
+      ],
+      "manual": true,
+      "manual_reason": "会社のサイトが自動取得を断っているか、予定のページから決算日を機械で読めないため、Yahoo Finance の確定日と、週2回の確認（manual_dates.json）で補う（2026-12-24 確認）",
+      "about": "中型のコンテナ船を船会社に貸す会社です。"
+    },
+    {
+      "id": "SBLK",
+      "name": "スターバルク・キャリアーズ",
+      "name_en": "Star Bulk Carriers",
+      "market": "INTL",
+      "role": "leader",
+      "industry": "trade",
+      "category": "海運",
+      "lang": "en",
+      "tz": "America/New_York",
+      "usual_time": "16:30",
+      "ir_url": "https://www.starbulk.com/en/investor-relations",
+      "sources": [
+        {
+          "url": "https://www.starbulk.com/en/investor-relations"
+        }
+      ],
+      "manual": true,
+      "manual_reason": "会社のサイトが自動取得を断っているか、予定のページから決算日を機械で読めないため、Yahoo Finance の確定日と、週2回の確認（manual_dates.json）で補う（2026-12-24 確認）",
+      "about": "ギリシャのばら積み船の大手。鉄鉱石、石炭、穀物を運びます。"
+    },
+    {
+      "id": "GNK",
+      "name": "ジェンコ・シッピング",
+      "name_en": "Genco Shipping & Trading",
+      "market": "US",
+      "role": "leader",
+      "industry": "trade",
+      "category": "海運",
+      "lang": "en",
+      "tz": "America/New_York",
+      "usual_time": "16:30",
+      "ir_url": "https://www.gencoshipping.com",
+      "sources": [
+        {
+          "url": "https://www.gencoshipping.com"
+        }
+      ],
+      "manual": true,
+      "manual_reason": "会社のサイトが自動取得を断っているか、予定のページから決算日を機械で読めないため、Yahoo Finance の確定日と、週2回の確認（manual_dates.json）で補う（2026-12-24 確認）",
+      "about": "米国に本社があるばら積み船の会社です。"
+    },
+    {
+      "id": "CMBT",
+      "name": "CMBテック",
+      "name_en": "CMB.TECH",
+      "market": "INTL",
+      "role": "leader",
+      "industry": "trade",
+      "category": "海運",
+      "lang": "en",
+      "tz": "America/New_York",
+      "usual_time": "02:00",
+      "ir_url": "https://www.cmb.tech",
+      "sources": [
+        {
+          "url": "https://www.cmb.tech"
+        }
+      ],
+      "manual": true,
+      "manual_reason": "会社のサイトが自動取得を断っているか、予定のページから決算日を機械で読めないため、Yahoo Finance の確定日と、週2回の確認（manual_dates.json）で補う（2026-12-24 確認）",
+      "about": "ベルギーの海運会社。ばら積み船のゴールデン・オーシャンと合併し、水素とアンモニアの船にも投資しています。"
+    },
+    {
+      "id": "FRO",
+      "name": "フロントライン",
+      "name_en": "Frontline",
+      "market": "INTL",
+      "role": "leader",
+      "industry": "trade",
+      "category": "海運",
+      "lang": "en",
+      "tz": "America/New_York",
+      "usual_time": "02:00",
+      "ir_url": "https://www.frontlineplc.cy/calendar/",
+      "sources": [
+        {
+          "url": "https://www.frontlineplc.cy/calendar/",
+          "next_only": true,
+          "style": "calendar"
+        }
+      ],
+      "about": "原油タンカーの世界大手。中東の情勢と原油の動きで運賃が大きく変わります。"
+    },
+    {
+      "id": "DHT",
+      "name": "DHTホールディングス",
+      "name_en": "DHT Holdings",
+      "market": "INTL",
+      "role": "leader",
+      "industry": "trade",
+      "category": "海運",
+      "lang": "en",
+      "tz": "America/New_York",
+      "usual_time": "16:30",
+      "ir_url": "https://www.dhtankers.com",
+      "sources": [
+        {
+          "url": "https://www.dhtankers.com"
+        }
+      ],
+      "manual": true,
+      "manual_reason": "会社のサイトが自動取得を断っているか、予定のページから決算日を機械で読めないため、Yahoo Finance の確定日と、週2回の確認（manual_dates.json）で補う（2026-12-24 確認）",
+      "about": "大型の原油タンカー（VLCC）だけを持つ会社です。"
+    },
+    {
+      "id": "STNG",
+      "name": "スコルピオ・タンカーズ",
+      "name_en": "Scorpio Tankers",
+      "market": "INTL",
+      "role": "leader",
+      "industry": "trade",
+      "category": "海運",
+      "lang": "en",
+      "tz": "America/New_York",
+      "usual_time": "07:00",
+      "ir_url": "https://www.scorpiotankers.com",
+      "sources": [
+        {
+          "url": "https://www.scorpiotankers.com"
+        }
+      ],
+      "manual": true,
+      "manual_reason": "会社のサイトが自動取得を断っているか、予定のページから決算日を機械で読めないため、Yahoo Finance の確定日と、週2回の確認（manual_dates.json）で補う（2026-12-24 確認）",
+      "about": "ガソリンや軽油を運ぶ石油製品タンカーの大手です。"
+    },
+    {
+      "id": "TNK",
+      "name": "ティーケイ・タンカーズ",
+      "name_en": "Teekay Tankers",
+      "market": "US",
+      "role": "leader",
+      "industry": "trade",
+      "category": "海運",
+      "lang": "en",
+      "tz": "America/New_York",
+      "usual_time": "17:00",
+      "ir_url": "https://www.teekay.com",
+      "sources": [
+        {
+          "url": "https://www.teekay.com"
+        }
+      ],
+      "manual": true,
+      "manual_reason": "会社のサイトが自動取得を断っているか、予定のページから決算日を機械で読めないため、Yahoo Finance の確定日と、週2回の確認（manual_dates.json）で補う（2026-12-24 確認）",
+      "about": "中型の原油タンカーの会社です。"
+    },
+    {
+      "id": "INSW",
+      "name": "インターナショナル・シーウェイズ",
+      "name_en": "International Seaways",
+      "market": "US",
+      "role": "leader",
+      "industry": "trade",
+      "category": "海運",
+      "lang": "en",
+      "tz": "America/New_York",
+      "usual_time": "06:45",
+      "ir_url": "https://www.intlseas.com",
+      "sources": [
+        {
+          "url": "https://www.intlseas.com"
+        }
+      ],
+      "manual": true,
+      "manual_reason": "会社のサイトが自動取得を断っているか、予定のページから決算日を機械で読めないため、Yahoo Finance の確定日と、週2回の確認（manual_dates.json）で補う（2026-12-24 確認）",
+      "about": "原油と石油製品のタンカーを持つ米国の会社です。"
+    },
+    {
+      "id": "HAFN",
+      "name": "ハフニア",
+      "name_en": "Hafnia",
+      "market": "INTL",
+      "role": "leader",
+      "industry": "trade",
+      "category": "海運",
+      "lang": "en",
+      "tz": "Europe/Oslo",
+      "usual_time": "07:30",
+      "ir_url": "https://investor.hafnia.com/events-and-presentations/default.aspx",
+      "sources": [
+        {
+          "url": "https://investor.hafnia.com/events-and-presentations/default.aspx",
+          "next_only": true,
+          "render": true,
+          "style": "calendar"
+        }
+      ],
+      "about": "石油製品と化学品のタンカーの世界大手です。"
+    },
+    {
+      "id": "BWLP",
+      "name": "BW LPG",
+      "name_en": "BW LPG",
+      "market": "INTL",
+      "role": "leader",
+      "industry": "trade",
+      "category": "海運",
+      "lang": "en",
+      "tz": "Europe/Oslo",
+      "usual_time": "07:30",
+      "ir_url": "https://www.bwlpg.com",
+      "sources": [
+        {
+          "url": "https://www.bwlpg.com"
+        }
+      ],
+      "manual": true,
+      "manual_reason": "会社のサイトが自動取得を断っているか、予定のページから決算日を機械で読めないため、Yahoo Finance の確定日と、週2回の確認（manual_dates.json）で補う（2026-12-24 確認）",
+      "about": "LPガスを運ぶ大型船の世界最大手です。"
+    },
+    {
+      "id": "WAWI.OL",
+      "name": "ワレニウス・ウィルヘルムセン",
+      "name_en": "Wallenius Wilhelmsen",
+      "market": "INTL",
+      "role": "leader",
+      "industry": "trade",
+      "category": "海運",
+      "lang": "en",
+      "tz": "Europe/Oslo",
+      "usual_time": "07:00",
+      "ir_url": "https://www.walleniuswilhelmsen.com/who-we-are/investors",
+      "sources": [
+        {
+          "url": "https://www.walleniuswilhelmsen.com/who-we-are/investors",
+          "next_only": true,
+          "style": "calendar"
+        }
+      ],
+      "about": "ノルウェーの自動車船の世界大手。日本の3社の競争相手です。"
+    },
+    {
+      "id": "KEX",
+      "name": "カービー",
+      "name_en": "Kirby",
+      "market": "US",
+      "role": "leader",
+      "industry": "trade",
+      "category": "海運",
+      "lang": "en",
+      "tz": "America/New_York",
+      "usual_time": "07:00",
+      "ir_url": "https://kirbycorp.com",
+      "sources": [
+        {
+          "url": "https://kirbycorp.com"
+        }
+      ],
+      "manual": true,
+      "manual_reason": "会社のサイトが自動取得を断っているか、予定のページから決算日を機械で読めないため、Yahoo Finance の確定日と、週2回の確認（manual_dates.json）で補う（2026-12-24 確認）",
+      "about": "米国の川と沿岸で石油製品や化学品を運ぶ、はしけの最大手です。"
+    },
+    {
+      "id": "7014",
+      "name": "名村造船所",
+      "name_en": "Namura Shipbuilding",
+      "market": "JP",
+      "role": "leader",
+      "industry": "trade",
+      "category": "造船・船のエンジン",
+      "lang": "ja",
+      "tz": "Asia/Tokyo",
+      "ir_url": "https://www.namura.co.jp/ja/ir/ircalendar.html",
+      "sources": [
+        {
+          "url": "https://www.namura.co.jp/ja/ir/ircalendar.html",
+          "next_only": true
+        }
+      ],
+      "about": "ばら積み船が主力の造船会社。函館どつくと佐世保重工業も傘下で、国の造船の支援の対象に選ばれました。"
+    },
+    {
+      "id": "7003",
+      "name": "三井E&S",
+      "name_en": "MITSUI E&S",
+      "market": "JP",
+      "role": "leader",
+      "industry": "trade",
+      "category": "造船・船のエンジン",
+      "lang": "ja",
+      "tz": "Asia/Tokyo",
+      "ir_url": "https://www.mes.co.jp/ir/schedule/",
+      "sources": [
+        {
+          "url": "https://www.mes.co.jp/ir/schedule/"
+        }
+      ],
+      "manual": true,
+      "manual_reason": "会社のサイトが自動取得を断っているか、予定のページから決算日を機械で読めないため、Yahoo Finance の確定日と、週2回の確認（manual_dates.json）で補う（2026-12-24 確認）",
+      "about": "船の大型エンジンと、港のコンテナ用クレーンの会社。クレーンは米国の脱中国の動きでも注目されます。"
+    },
+    {
+      "id": "6016",
+      "name": "ジャパンエンジンコーポレーション",
+      "name_en": "Japan Engine Corporation",
+      "market": "JP",
+      "role": "leader",
+      "industry": "trade",
+      "category": "造船・船のエンジン",
+      "lang": "ja",
+      "tz": "Asia/Tokyo",
+      "ir_url": "https://www.j-eng.co.jp/investors/other/ir-calendar.html",
+      "sources": [
+        {
+          "url": "https://www.j-eng.co.jp/investors/other/ir-calendar.html"
+        }
+      ],
+      "manual": true,
+      "manual_reason": "会社のサイトが自動取得を断っているか、予定のページから決算日を機械で読めないため、Yahoo Finance の確定日と、週2回の確認（manual_dates.json）で補う（2026-12-24 確認）",
+      "about": "船の大型エンジンを自社で開発する会社。アンモニアや水素を燃やすエンジンが注目されます。"
+    },
+    {
+      "id": "6018",
+      "name": "阪神内燃機工業",
+      "name_en": "The Hanshin Diesel Works",
+      "market": "JP",
+      "role": "leader",
+      "industry": "trade",
+      "category": "造船・船のエンジン",
+      "lang": "ja",
+      "tz": "Asia/Tokyo",
+      "ir_url": "https://www.hanshin-dw.co.jp/ir/schedule/",
+      "sources": [
+        {
+          "url": "https://www.hanshin-dw.co.jp/ir/schedule/",
+          "next_only": true,
+          "render": true
+        }
+      ],
+      "about": "国内の海を走る貨物船向けのエンジンの会社です。"
+    },
+    {
+      "id": "6022",
+      "name": "赤阪鐵工所",
+      "name_en": "Akasaka Diesels",
+      "market": "JP",
+      "role": "leader",
+      "industry": "trade",
+      "category": "造船・船のエンジン",
+      "lang": "ja",
+      "tz": "Asia/Tokyo",
+      "ir_url": "https://www.akasaka-diesel.jp/ir_info/memo/",
+      "sources": [
+        {
+          "url": "https://www.akasaka-diesel.jp/ir_info/memo/"
+        }
+      ],
+      "manual": true,
+      "manual_reason": "会社のサイトが自動取得を断っているか、予定のページから決算日を機械で読めないため、Yahoo Finance の確定日と、週2回の確認（manual_dates.json）で補う（2026-12-24 確認）",
+      "about": "静岡県焼津市にある、中小型の船のエンジンの会社です。"
+    },
+    {
+      "id": "7018",
+      "name": "内海造船",
+      "name_en": "Naikai Zosen",
+      "market": "JP",
+      "role": "leader",
+      "industry": "trade",
+      "category": "造船・船のエンジン",
+      "lang": "ja",
+      "tz": "Asia/Tokyo",
+      "ir_url": "https://www.naikaizosen.co.jp/ir/",
+      "sources": [
+        {
+          "url": "https://www.naikaizosen.co.jp/ir/"
+        }
+      ],
+      "manual": true,
+      "manual_reason": "会社のサイトが自動取得を断っているか、予定のページから決算日を機械で読めないため、Yahoo Finance の確定日と、週2回の確認（manual_dates.json）で補う（2026-12-24 確認）",
+      "about": "広島県にあるカナデビア系の造船会社。フェリーやコンテナ船をつくります。"
+    },
+    {
+      "id": "6023",
+      "name": "ダイハツインフィニアース",
+      "name_en": "Daihatsu Infinearth",
+      "market": "JP",
+      "role": "leader",
+      "industry": "trade",
+      "category": "造船・船のエンジン",
+      "lang": "ja",
+      "tz": "Asia/Tokyo",
+      "ir_url": "https://www.d-infi.com/ir/stock/calendar.html",
+      "sources": [
+        {
+          "url": "https://www.d-infi.com/ir/stock/calendar.html",
+          "next_only": true
+        }
+      ],
+      "about": "船の発電用エンジンの大手。旧社名はダイハツディーゼルで、データセンターなどの非常用の発電機もつくります。"
+    },
+    {
+      "id": "4617",
+      "name": "中国塗料",
+      "name_en": "Chugoku Marine Paints",
+      "market": "JP",
+      "role": "leader",
+      "industry": "trade",
+      "category": "造船・船のエンジン",
+      "lang": "ja",
+      "tz": "Asia/Tokyo",
+      "ir_url": "https://www.cmp.co.jp/ir/calendar.html",
+      "sources": [
+        {
+          "url": "https://www.cmp.co.jp/ir/calendar.html"
+        }
+      ],
+      "manual": true,
+      "manual_reason": "会社のサイトが自動取得を断っているか、予定のページから決算日を機械で読めないため、Yahoo Finance の確定日と、週2回の確認（manual_dates.json）で補う（2026-12-24 確認）",
+      "about": "船の底に塗る塗料の世界大手。貝などを付きにくくして、船の燃費を良くします。"
+    },
+    {
+      "id": "6814",
+      "name": "古野電気",
+      "name_en": "Furuno Electric",
+      "market": "JP",
+      "role": "leader",
+      "industry": "trade",
+      "category": "造船・船のエンジン",
+      "lang": "ja",
+      "tz": "Asia/Tokyo",
+      "ir_url": "https://www.furuno.co.jp/ir/calendar/",
+      "sources": [
+        {
+          "url": "https://www.furuno.co.jp/ir/calendar/",
+          "next_only": true
+        }
+      ],
+      "about": "魚群探知機を世界で初めて実用化した会社。船のレーダーなどの電子機器の世界大手です。"
+    },
+    {
+      "id": "6356",
+      "name": "日本ギア工業",
+      "name_en": "Nippon Gear",
+      "market": "JP",
+      "role": "leader",
+      "industry": "trade",
+      "category": "造船・船のエンジン",
+      "lang": "ja",
+      "tz": "Asia/Tokyo",
+      "ir_url": "https://www.nippon-gear.jp/ir/schedule/",
+      "sources": [
+        {
+          "url": "https://www.nippon-gear.jp/ir/schedule/",
+          "next_only": true
+        }
+      ],
+      "about": "発電所などのバルブを動かす装置や、船と産業用の歯車の会社です。"
+    },
+    {
+      "id": "329180.KS",
+      "name": "HD現代重工業",
+      "name_en": "HD Hyundai Heavy Industries",
+      "market": "INTL",
+      "role": "leader",
+      "industry": "trade",
+      "category": "造船・船のエンジン",
+      "lang": "en",
+      "tz": "Asia/Seoul",
+      "usual_time": "14:00",
+      "ir_url": "https://www.hhi.co.kr",
+      "sources": [
+        {
+          "url": "https://www.hhi.co.kr"
+        }
+      ],
+      "manual": true,
+      "manual_reason": "会社のサイトが自動取得を断っているか、予定のページから決算日を機械で読めないため、Yahoo Finance の確定日と、週2回の確認（manual_dates.json）で補う（2026-12-24 確認）",
+      "backfill": false,
+      "about": "世界最大の造船会社。LNG船や軍艦、船のエンジンをつくります。"
+    },
+    {
+      "id": "009540.KS",
+      "name": "HD韓国造船海洋",
+      "name_en": "HD Korea Shipbuilding & Offshore Engineering",
+      "market": "INTL",
+      "role": "leader",
+      "industry": "trade",
+      "category": "造船・船のエンジン",
+      "lang": "en",
+      "tz": "Asia/Seoul",
+      "usual_time": "14:00",
+      "ir_url": "https://www.hdksoe.co.kr",
+      "sources": [
+        {
+          "url": "https://www.hdksoe.co.kr"
+        }
+      ],
+      "manual": true,
+      "manual_reason": "会社のサイトが自動取得を断っているか、予定のページから決算日を機械で読めないため、Yahoo Finance の確定日と、週2回の確認（manual_dates.json）で補う（2026-12-24 確認）",
+      "backfill": false,
+      "about": "HD現代重工業などの造船会社をまとめる会社です。"
+    },
+    {
+      "id": "042660.KS",
+      "name": "ハンファオーシャン",
+      "name_en": "Hanwha Ocean",
+      "market": "INTL",
+      "role": "leader",
+      "industry": "trade",
+      "category": "造船・船のエンジン",
+      "lang": "en",
+      "tz": "Asia/Seoul",
+      "usual_time": "14:00",
+      "ir_url": "https://www.hanwhaocean.com",
+      "sources": [
+        {
+          "url": "https://www.hanwhaocean.com"
+        }
+      ],
+      "manual": true,
+      "manual_reason": "会社のサイトが自動取得を断っているか、予定のページから決算日を機械で読めないため、Yahoo Finance の確定日と、週2回の確認（manual_dates.json）で補う（2026-12-24 確認）",
+      "backfill": false,
+      "about": "韓国の造船の大手で、旧社名は大宇造船海洋。潜水艦に強く、米国の造船所にも投資しています。"
+    },
+    {
+      "id": "010140.KS",
+      "name": "サムスン重工業",
+      "name_en": "Samsung Heavy Industries",
+      "market": "INTL",
+      "role": "leader",
+      "industry": "trade",
+      "category": "造船・船のエンジン",
+      "lang": "en",
+      "tz": "Asia/Seoul",
+      "usual_time": "14:00",
+      "ir_url": "https://www.samsungshi.com",
+      "sources": [
+        {
+          "url": "https://www.samsungshi.com"
+        }
+      ],
+      "manual": true,
+      "manual_reason": "会社のサイトが自動取得を断っているか、予定のページから決算日を機械で読めないため、Yahoo Finance の確定日と、週2回の確認（manual_dates.json）で補う（2026-12-24 確認）",
+      "backfill": false,
+      "about": "韓国の造船の大手。海の上でガスを液化する大型の設備に強みがあります。"
+    },
+    {
+      "id": "9147",
+      "name": "NIPPON EXPRESSホールディングス",
+      "name_en": "Nippon Express Holdings",
+      "market": "JP",
+      "role": "leader",
+      "industry": "trade",
+      "category": "物流・倉庫",
+      "lang": "ja",
+      "tz": "Asia/Tokyo",
+      "ir_url": "https://www.nipponexpress-holdings.com/ja/ir/event/calendar/",
+      "sources": [
+        {
+          "url": "https://www.nipponexpress-holdings.com/ja/ir/event/calendar/"
+        }
+      ],
+      "manual": true,
+      "manual_reason": "会社のサイトが自動取得を断っているか、予定のページから決算日を機械で読めないため、Yahoo Finance の確定日と、週2回の確認（manual_dates.json）で補う（2026-12-24 確認）",
+      "about": "日本通運を中心とする国内最大手の物流会社。飛行機と船の輸出入の手配を世界で広げています。"
+    },
+    {
+      "id": "9064",
+      "name": "ヤマトホールディングス",
+      "name_en": "Yamato Holdings",
+      "market": "JP",
+      "role": "leader",
+      "industry": "trade",
+      "category": "物流・倉庫",
+      "lang": "ja",
+      "tz": "Asia/Tokyo",
+      "ir_url": "https://www.yamato-hd.co.jp/investors/calendar.html",
+      "sources": [
+        {
+          "url": "https://www.yamato-hd.co.jp/investors/calendar.html"
+        }
+      ],
+      "manual": true,
+      "manual_reason": "会社のサイトが自動取得を断っているか、予定のページから決算日を機械で読めないため、Yahoo Finance の確定日と、週2回の確認（manual_dates.json）で補う（2026-12-24 確認）",
+      "about": "宅急便のヤマト運輸の親会社。運賃の値上げと、企業向けの物流の伸びが見どころです。"
+    },
+    {
+      "id": "9143",
+      "name": "SGホールディングス",
+      "name_en": "SG Holdings",
+      "market": "JP",
+      "role": "leader",
+      "industry": "trade",
+      "category": "物流・倉庫",
+      "lang": "ja",
+      "tz": "Asia/Tokyo",
+      "ir_url": "https://www.sg-hldgs.co.jp/ir/calendar/",
+      "sources": [
+        {
+          "url": "https://www.sg-hldgs.co.jp/ir/calendar/",
+          "next_only": true,
+          "render": true
+        }
+      ],
+      "about": "佐川急便の親会社。企業どうしの荷物に強く、低温の物流や海外にも広げています。"
+    },
+    {
+      "id": "9075",
+      "name": "福山通運",
+      "name_en": "Fukuyama Transporting",
+      "market": "JP",
+      "role": "leader",
+      "industry": "trade",
+      "category": "物流・倉庫",
+      "lang": "ja",
+      "tz": "Asia/Tokyo",
+      "ir_url": "https://www.fukutsu.co.jp/ir/",
+      "sources": [
+        {
+          "url": "https://www.fukutsu.co.jp/ir/"
+        }
+      ],
+      "manual": true,
+      "manual_reason": "会社のサイトが自動取得を断っているか、予定のページから決算日を機械で読めないため、Yahoo Finance の確定日と、週2回の確認（manual_dates.json）で補う（2026-12-24 確認）",
+      "about": "企業の荷物をまとめて運ぶトラックの大手です。"
+    },
+    {
+      "id": "9076",
+      "name": "セイノーホールディングス",
+      "name_en": "Seino Holdings",
+      "market": "JP",
+      "role": "leader",
+      "industry": "trade",
+      "category": "物流・倉庫",
+      "lang": "ja",
+      "tz": "Asia/Tokyo",
+      "ir_url": "https://www.seino.co.jp/seino/shd/ir/",
+      "sources": [
+        {
+          "url": "https://www.seino.co.jp/seino/shd/ir/",
+          "next_only": true
+        }
+      ],
+      "about": "西濃運輸の親会社。企業の荷物をまとめて運ぶトラックの大手で、自動車の販売も手がけます。"
+    },
+    {
+      "id": "9065",
+      "name": "山九",
+      "name_en": "Sankyu",
+      "market": "JP",
+      "role": "leader",
+      "industry": "trade",
+      "category": "物流・倉庫",
+      "lang": "ja",
+      "tz": "Asia/Tokyo",
+      "ir_url": "https://www.sankyu.co.jp/ir/finance/ir-calendar.html",
+      "sources": [
+        {
+          "url": "https://www.sankyu.co.jp/ir/finance/ir-calendar.html",
+          "next_only": true
+        }
+      ],
+      "about": "製鉄所や化学の工場の設備の工事と保守、港の物流を手がける会社です。"
+    },
+    {
+      "id": "9069",
+      "name": "センコーグループホールディングス",
+      "name_en": "SENKO Group Holdings",
+      "market": "JP",
+      "role": "leader",
+      "industry": "trade",
+      "category": "物流・倉庫",
+      "lang": "ja",
+      "tz": "Asia/Tokyo",
+      "ir_url": "https://www.senkogrouphd.co.jp",
+      "sources": [
+        {
+          "url": "https://www.senkogrouphd.co.jp"
+        }
+      ],
+      "manual": true,
+      "manual_reason": "会社のサイトが自動取得を断っているか、予定のページから決算日を機械で読めないため、Yahoo Finance の確定日と、週2回の確認（manual_dates.json）で補う（2026-12-24 確認）",
+      "about": "住宅の部材や小売の物流に強い会社。買収で生活支援などの事業も広げています。"
+    },
+    {
+      "id": "9301",
+      "name": "三菱倉庫",
+      "name_en": "Mitsubishi Logistics",
+      "market": "JP",
+      "role": "leader",
+      "industry": "trade",
+      "category": "物流・倉庫",
+      "lang": "ja",
+      "tz": "Asia/Tokyo",
+      "ir_url": "https://www.mitsubishi-logistics.co.jp",
+      "sources": [
+        {
+          "url": "https://www.mitsubishi-logistics.co.jp"
+        }
+      ],
+      "manual": true,
+      "manual_reason": "会社のサイトが自動取得を断っているか、予定のページから決算日を機械で読めないため、Yahoo Finance の確定日と、週2回の確認（manual_dates.json）で補う（2026-12-24 確認）",
+      "about": "倉庫と港の大手。オフィスビルなどの不動産の利益が大きく、含み益でも注目されます。"
+    },
+    {
+      "id": "9302",
+      "name": "三井倉庫ホールディングス",
+      "name_en": "Mitsui-Soko Holdings",
+      "market": "JP",
+      "role": "leader",
+      "industry": "trade",
+      "category": "物流・倉庫",
+      "lang": "ja",
+      "tz": "Asia/Tokyo",
+      "ir_url": "https://www.mitsui-soko.com/ir/calendar/",
+      "sources": [
+        {
+          "url": "https://www.mitsui-soko.com/ir/calendar/",
+          "next_only": true
+        }
+      ],
+      "about": "倉庫、港、家電や医薬品の物流を手がける大手です。"
+    },
+    {
+      "id": "9303",
+      "name": "住友倉庫",
+      "name_en": "Sumitomo Warehouse",
+      "market": "JP",
+      "role": "leader",
+      "industry": "trade",
+      "category": "物流・倉庫",
+      "lang": "ja",
+      "tz": "Asia/Tokyo",
+      "ir_url": "https://www.sumitomo-soko.co.jp/ir/calendar.html",
+      "sources": [
+        {
+          "url": "https://www.sumitomo-soko.co.jp/ir/calendar.html"
+        }
+      ],
+      "manual": true,
+      "manual_reason": "会社のサイトが自動取得を断っているか、予定のページから決算日を機械で読めないため、Yahoo Finance の確定日と、週2回の確認（manual_dates.json）で補う（2026-12-24 確認）",
+      "about": "倉庫と港の大手。大阪などに不動産を多く持ちます。"
+    },
+    {
+      "id": "9364",
+      "name": "上組",
+      "name_en": "Kamigumi",
+      "market": "JP",
+      "role": "leader",
+      "industry": "trade",
+      "category": "物流・倉庫",
+      "lang": "ja",
+      "tz": "Asia/Tokyo",
+      "ir_url": "https://www.kamigumi.co.jp/ir/calendar/",
+      "sources": [
+        {
+          "url": "https://www.kamigumi.co.jp/ir/calendar/",
+          "next_only": true
+        }
+      ],
+      "about": "港で荷物を積み下ろしする港湾運送の最大手。12月に梱包と物流のサンリツの買収を発表しました。"
+    },
+    {
+      "id": "9366",
+      "name": "サンリツ",
+      "name_en": "Sanritsu",
+      "market": "JP",
+      "role": "leader",
+      "industry": "trade",
+      "category": "物流・倉庫",
+      "lang": "ja",
+      "tz": "Asia/Tokyo",
+      "ir_url": "https://www.srt.co.jp/ir",
+      "sources": [
+        {
+          "url": "https://www.srt.co.jp/ir",
+          "next_only": true
+        }
+      ],
+      "about": "精密な機械の梱包と物流の会社。上組が1株3,300円で株の買い付け（TOB）を行っています。"
+    },
+    {
+      "id": "9072",
+      "name": "ニッコンホールディングス",
+      "name_en": "Nikkon Holdings",
+      "market": "JP",
+      "role": "leader",
+      "industry": "trade",
+      "category": "物流・倉庫",
+      "lang": "ja",
+      "tz": "Asia/Tokyo",
+      "ir_url": "https://www.nikkon-hd.co.jp/ir/",
+      "sources": [
+        {
+          "url": "https://www.nikkon-hd.co.jp/ir/"
+        }
+      ],
+      "manual": true,
+      "manual_reason": "会社のサイトが自動取得を断っているか、予定のページから決算日を機械で読めないため、Yahoo Finance の確定日と、週2回の確認（manual_dates.json）で補う（2026-12-24 確認）",
+      "about": "旧社名は日本梱包運輸倉庫。ホンダなど自動車の物流と倉庫に強い会社です。"
+    },
+    {
+      "id": "9090",
+      "name": "AZ-COM丸和ホールディングス",
+      "name_en": "AZ-COM MARUWA Holdings",
+      "market": "JP",
+      "role": "leader",
+      "industry": "trade",
+      "category": "物流・倉庫",
+      "lang": "ja",
+      "tz": "Asia/Tokyo",
+      "ir_url": "https://www.az-com-maruwa-hd.co.jp/ir/calendar.html",
+      "sources": [
+        {
+          "url": "https://www.az-com-maruwa-hd.co.jp/ir/calendar.html"
+        }
+      ],
+      "manual": true,
+      "manual_reason": "会社のサイトが自動取得を断っているか、予定のページから決算日を機械で読めないため、Yahoo Finance の確定日と、週2回の確認（manual_dates.json）で補う（2026-12-24 確認）",
+      "about": "アマゾンなどネット通販の配達と、小売の物流に強い会社です。"
+    },
+    {
+      "id": "2384",
+      "name": "SBSホールディングス",
+      "name_en": "SBS Holdings",
+      "market": "JP",
+      "role": "leader",
+      "industry": "trade",
+      "category": "物流・倉庫",
+      "lang": "ja",
+      "tz": "Asia/Tokyo",
+      "ir_url": "https://www.sbs-group.co.jp/sbshlds/ir/calendar/",
+      "sources": [
+        {
+          "url": "https://www.sbs-group.co.jp/sbshlds/ir/calendar/",
+          "next_only": true
+        }
+      ],
+      "about": "企業の物流部門を買収して大きくなった会社。東芝やリコーの物流子会社が傘下です。"
+    },
+    {
+      "id": "9319",
+      "name": "中央倉庫",
+      "name_en": "Chuo Warehouse",
+      "market": "JP",
+      "role": "leader",
+      "industry": "trade",
+      "category": "物流・倉庫",
+      "lang": "ja",
+      "tz": "Asia/Tokyo",
+      "ir_url": "https://www.chuosoko.co.jp/ir/calendar/",
+      "sources": [
+        {
+          "url": "https://www.chuosoko.co.jp/ir/calendar/"
+        }
+      ],
+      "manual": true,
+      "manual_reason": "会社のサイトが自動取得を断っているか、予定のページから決算日を機械で読めないため、Yahoo Finance の確定日と、週2回の確認（manual_dates.json）で補う（2026-12-24 確認）",
+      "about": "京都が地盤の倉庫会社です。"
+    },
+    {
+      "id": "9368",
+      "name": "キムラユニティー",
+      "name_en": "Kimura Unity",
+      "market": "JP",
+      "role": "leader",
+      "industry": "trade",
+      "category": "物流・倉庫",
+      "lang": "ja",
+      "tz": "Asia/Tokyo",
+      "ir_url": "https://www.kimura-unity.co.jp/ir/ir_event.html",
+      "sources": [
+        {
+          "url": "https://www.kimura-unity.co.jp/ir/ir_event.html"
+        }
+      ],
+      "manual": true,
+      "manual_reason": "会社のサイトが自動取得を断っているか、予定のページから決算日を機械で読めないため、Yahoo Finance の確定日と、週2回の確認（manual_dates.json）で補う（2026-12-24 確認）",
+      "about": "トヨタの部品の包装と物流が主力の会社。車の整備やリースも手がけます。"
+    },
+    {
+      "id": "9037",
+      "name": "ハマキョウレックス",
+      "name_en": "Hamakyorex",
+      "market": "JP",
+      "role": "leader",
+      "industry": "trade",
+      "category": "物流・倉庫",
+      "lang": "ja",
+      "tz": "Asia/Tokyo",
+      "ir_url": "https://www.hamakyorex.co.jp/ir/calendar/index.html",
+      "sources": [
+        {
+          "url": "https://www.hamakyorex.co.jp/ir/calendar/index.html"
+        }
+      ],
+      "manual": true,
+      "manual_reason": "会社のサイトが自動取得を断っているか、予定のページから決算日を機械で読めないため、Yahoo Finance の確定日と、週2回の確認（manual_dates.json）で補う（2026-12-24 確認）",
+      "about": "企業の物流センターの運営を引き受ける会社。トラックの輸送も持ちます。"
+    },
+    {
+      "id": "9039",
+      "name": "サカイ引越センター",
+      "name_en": "Sakai Moving Service",
+      "market": "JP",
+      "role": "leader",
+      "industry": "trade",
+      "category": "物流・倉庫",
+      "lang": "ja",
+      "tz": "Asia/Tokyo",
+      "ir_url": "https://www.hikkoshi-sakai.co.jp/ir/etc/calendar.html",
+      "sources": [
+        {
+          "url": "https://www.hikkoshi-sakai.co.jp/ir/etc/calendar.html"
+        }
+      ],
+      "manual": true,
+      "manual_reason": "会社のサイトが自動取得を断っているか、予定のページから決算日を機械で読めないため、Yahoo Finance の確定日と、週2回の確認（manual_dates.json）で補う（2026-12-24 確認）",
+      "about": "引っ越しの最大手。3月と4月に売上が集中します。"
+    },
+    {
+      "id": "9028",
+      "name": "ゼロ",
+      "name_en": "ZERO",
+      "market": "JP",
+      "role": "leader",
+      "industry": "trade",
+      "category": "物流・倉庫",
+      "lang": "ja",
+      "tz": "Asia/Tokyo",
+      "ir_url": "https://www.zero-group.co.jp/ir/event/",
+      "sources": [
+        {
+          "url": "https://www.zero-group.co.jp/ir/event/",
+          "next_only": true
+        }
+      ],
+      "about": "新車と中古車を運ぶ車両の輸送の大手です。"
+    },
+    {
+      "id": "9060",
+      "name": "日本ロジテム",
+      "name_en": "Japan Logistic Systems",
+      "market": "JP",
+      "role": "leader",
+      "industry": "trade",
+      "category": "物流・倉庫",
+      "lang": "ja",
+      "tz": "Asia/Tokyo",
+      "ir_url": "https://www.logitem.co.jp/ir/calendar.html",
+      "sources": [
+        {
+          "url": "https://www.logitem.co.jp/ir/calendar.html"
+        }
+      ],
+      "manual": true,
+      "manual_reason": "会社のサイトが自動取得を断っているか、予定のページから決算日を機械で読めないため、Yahoo Finance の確定日と、週2回の確認（manual_dates.json）で補う（2026-12-24 確認）",
+      "about": "食品などの輸送と物流センターの会社。ベトナムなどアジアにも出ています。"
+    },
+    {
+      "id": "9068",
+      "name": "丸全昭和運輸",
+      "name_en": "Maruzen Showa Unyu",
+      "market": "JP",
+      "role": "leader",
+      "industry": "trade",
+      "category": "物流・倉庫",
+      "lang": "ja",
+      "tz": "Asia/Tokyo",
+      "ir_url": "https://www.maruzenshowa.co.jp/ir/event/",
+      "sources": [
+        {
+          "url": "https://www.maruzenshowa.co.jp/ir/event/",
+          "next_only": true,
+          "render": true
+        }
+      ],
+      "about": "京浜の工場地帯が地盤の、工場の物流と港の会社です。"
+    },
+    {
+      "id": "9312",
+      "name": "ケイヒン",
+      "name_en": "Keihin",
+      "market": "JP",
+      "role": "leader",
+      "industry": "trade",
+      "category": "物流・倉庫",
+      "lang": "ja",
+      "tz": "Asia/Tokyo",
+      "ir_url": "https://www.keihin.co.jp/ir/car/",
+      "sources": [
+        {
+          "url": "https://www.keihin.co.jp/ir/car/",
+          "next_only": true
+        }
+      ],
+      "about": "京浜が地盤の倉庫と港の会社です。"
+    },
+    {
+      "id": "9324",
+      "name": "安田倉庫",
+      "name_en": "Yasuda Logistics",
+      "market": "JP",
+      "role": "leader",
+      "industry": "trade",
+      "category": "物流・倉庫",
+      "lang": "ja",
+      "tz": "Asia/Tokyo",
+      "ir_url": "https://www.yasuda-soko.co.jp/ir/tabid/135/Default.aspx",
+      "sources": [
+        {
+          "url": "https://www.yasuda-soko.co.jp/ir/tabid/135/Default.aspx",
+          "next_only": true
+        }
+      ],
+      "about": "医薬品の物流とIT機器の設置の支援に力を入れる倉庫会社です。"
+    },
+    {
+      "id": "9380",
+      "name": "東海運",
+      "name_en": "Azuma Shipping",
+      "market": "JP",
+      "role": "leader",
+      "industry": "trade",
+      "category": "物流・倉庫",
+      "lang": "ja",
+      "tz": "Asia/Tokyo",
+      "ir_url": "https://www.azumaship.co.jp/ir/calendar.html",
+      "sources": [
+        {
+          "url": "https://www.azumaship.co.jp/ir/calendar.html"
+        }
+      ],
+      "manual": true,
+      "manual_reason": "会社のサイトが自動取得を断っているか、予定のページから決算日を機械で読めないため、Yahoo Finance の確定日と、週2回の確認（manual_dates.json）で補う（2026-12-24 確認）",
+      "about": "太平洋セメント系の物流会社。セメントの船の輸送と港の荷役が柱です。"
+    },
+    {
+      "id": "9381",
+      "name": "エーアイテイー",
+      "name_en": "AIT",
+      "market": "JP",
+      "role": "leader",
+      "industry": "trade",
+      "category": "物流・倉庫",
+      "lang": "ja",
+      "tz": "Asia/Tokyo",
+      "ir_url": "https://www.ait-jp.com/ir/calendar/",
+      "sources": [
+        {
+          "url": "https://www.ait-jp.com/ir/calendar/",
+          "next_only": true
+        }
+      ],
+      "about": "中国から日本への衣料品や雑貨の海の輸送を手配する会社です。"
+    },
+    {
+      "id": "FDX",
+      "name": "フェデックス",
+      "name_en": "FedEx",
+      "market": "US",
+      "role": "leader",
+      "industry": "trade",
+      "category": "物流・倉庫",
+      "lang": "en",
+      "tz": "America/New_York",
+      "usual_time": "16:05",
+      "ir_url": "https://investors.fedex.com/phoenix.zhtml?c=73289&p=irol-IRHome",
+      "sources": [
+        {
+          "url": "https://investors.fedex.com/phoenix.zhtml?c=73289&p=irol-IRHome"
+        }
+      ],
+      "manual": true,
+      "manual_reason": "会社のサイトが自動取得を断っているか、予定のページから決算日を機械で読めないため、Yahoo Finance の確定日と、週2回の確認（manual_dates.json）で補う（2026-12-24 確認）",
+      "about": "米国の宅配の大手。業績は世界の景気を知る目安とされ、貨物トラックの部門を2026年に切り離しました。"
+    },
+    {
+      "id": "UPS",
+      "name": "UPS",
+      "name_en": "United Parcel Service",
+      "market": "US",
+      "role": "leader",
+      "industry": "trade",
+      "category": "物流・倉庫",
+      "lang": "en",
+      "tz": "America/New_York",
+      "usual_time": "06:00",
+      "ir_url": "http://www.investors.ups.com/news-events/ir-calendar",
+      "sources": [
+        {
+          "url": "http://www.investors.ups.com/news-events/ir-calendar",
+          "next_only": true,
+          "style": "calendar"
+        }
+      ],
+      "about": "米国の宅配の最大手。アマゾンの荷物を減らして、利益の多い荷物に絞っています。"
+    },
+    {
+      "id": "ODFL",
+      "name": "オールド・ドミニオン",
+      "name_en": "Old Dominion Freight Line",
+      "market": "US",
+      "role": "leader",
+      "industry": "trade",
+      "category": "物流・倉庫",
+      "lang": "en",
+      "tz": "America/New_York",
+      "usual_time": "06:55",
+      "ir_url": "https://www.odfl.com/Company/company.html",
+      "sources": [
+        {
+          "url": "https://www.odfl.com/Company/company.html"
+        }
+      ],
+      "manual": true,
+      "manual_reason": "会社のサイトが自動取得を断っているか、予定のページから決算日を機械で読めないため、Yahoo Finance の確定日と、週2回の確認（manual_dates.json）で補う（2026-12-24 確認）",
+      "about": "企業の小口の荷物をまとめて運ぶ米国のトラックの大手。利益率の高さで知られます。"
+    },
+    {
+      "id": "XPO",
+      "name": "XPO",
+      "name_en": "XPO",
+      "market": "US",
+      "role": "leader",
+      "industry": "trade",
+      "category": "物流・倉庫",
+      "lang": "en",
+      "tz": "America/New_York",
+      "usual_time": "06:55",
+      "ir_url": "https://www.xpo.com",
+      "sources": [
+        {
+          "url": "https://www.xpo.com"
+        }
+      ],
+      "manual": true,
+      "manual_reason": "会社のサイトが自動取得を断っているか、予定のページから決算日を機械で読めないため、Yahoo Finance の確定日と、週2回の確認（manual_dates.json）で補う（2026-12-24 確認）",
+      "about": "米国の小口の荷物をまとめて運ぶトラックの大手です。"
+    },
+    {
+      "id": "SAIA",
+      "name": "サイア",
+      "name_en": "Saia",
+      "market": "US",
+      "role": "leader",
+      "industry": "trade",
+      "category": "物流・倉庫",
+      "lang": "en",
+      "tz": "America/New_York",
+      "usual_time": "06:45",
+      "ir_url": "https://www.saia.com",
+      "sources": [
+        {
+          "url": "https://www.saia.com"
+        }
+      ],
+      "manual": true,
+      "manual_reason": "会社のサイトが自動取得を断っているか、予定のページから決算日を機械で読めないため、Yahoo Finance の確定日と、週2回の確認（manual_dates.json）で補う（2026-12-24 確認）",
+      "about": "米国の小口の荷物をまとめて運ぶトラックの会社。拠点を全米に広げています。"
+    },
+    {
+      "id": "JBHT",
+      "name": "JBハント",
+      "name_en": "J.B. Hunt Transport Services",
+      "market": "US",
+      "role": "leader",
+      "industry": "trade",
+      "category": "物流・倉庫",
+      "lang": "en",
+      "tz": "America/New_York",
+      "usual_time": "16:05",
+      "ir_url": "https://www.jbhunt.com",
+      "sources": [
+        {
+          "url": "https://www.jbhunt.com"
+        }
+      ],
+      "manual": true,
+      "manual_reason": "会社のサイトが自動取得を断っているか、予定のページから決算日を機械で読めないため、Yahoo Finance の確定日と、週2回の確認（manual_dates.json）で補う（2026-12-24 確認）",
+      "about": "米国のトラックの大手。鉄道とトラックを組み合わせた輸送に強く、決算の発表が早い会社です。"
+    },
+    {
+      "id": "CHRW",
+      "name": "CHロビンソン",
+      "name_en": "C.H. Robinson Worldwide",
+      "market": "US",
+      "role": "leader",
+      "industry": "trade",
+      "category": "物流・倉庫",
+      "lang": "en",
+      "tz": "America/New_York",
+      "usual_time": "16:15",
+      "ir_url": "https://investor.chrobinson.com/phoenix.zhtml?c=97366&p=irol-IRHome",
+      "sources": [
+        {
+          "url": "https://investor.chrobinson.com/phoenix.zhtml?c=97366&p=irol-IRHome"
+        }
+      ],
+      "manual": true,
+      "manual_reason": "会社のサイトが自動取得を断っているか、予定のページから決算日を機械で読めないため、Yahoo Finance の確定日と、週2回の確認（manual_dates.json）で補う（2026-12-24 確認）",
+      "about": "荷主とトラックをつなぐ米国の貨物の仲介の最大手。AIの活用で利益を伸ばしています。"
+    },
+    {
+      "id": "EXPD",
+      "name": "エクスペディターズ",
+      "name_en": "Expeditors International",
+      "market": "US",
+      "role": "leader",
+      "industry": "trade",
+      "category": "物流・倉庫",
+      "lang": "en",
+      "tz": "America/New_York",
+      "usual_time": "08:30",
+      "ir_url": "https://investor.expeditors.com/index.asp",
+      "sources": [
+        {
+          "url": "https://investor.expeditors.com/index.asp"
+        }
+      ],
+      "manual": true,
+      "manual_reason": "会社のサイトが自動取得を断っているか、予定のページから決算日を機械で読めないため、Yahoo Finance の確定日と、週2回の確認（manual_dates.json）で補う（2026-12-24 確認）",
+      "about": "飛行機と船の輸出入の手配をする米国の大手です。"
+    },
+    {
+      "id": "GXO",
+      "name": "GXOロジスティクス",
+      "name_en": "GXO Logistics",
+      "market": "US",
+      "role": "leader",
+      "industry": "trade",
+      "category": "物流・倉庫",
+      "lang": "en",
+      "tz": "America/New_York",
+      "usual_time": "16:30",
+      "ir_url": "https://www.gxo.com",
+      "sources": [
+        {
+          "url": "https://www.gxo.com"
+        }
+      ],
+      "manual": true,
+      "manual_reason": "会社のサイトが自動取得を断っているか、予定のページから決算日を機械で読めないため、Yahoo Finance の確定日と、週2回の確認（manual_dates.json）で補う（2026-12-24 確認）",
+      "about": "企業の物流センターの運営を引き受ける世界大手。ロボットの導入に積極的です。"
+    },
+    {
+      "id": "DHL.DE",
+      "name": "DHLグループ",
+      "name_en": "DHL Group",
+      "market": "INTL",
+      "role": "leader",
+      "industry": "trade",
+      "category": "物流・倉庫",
+      "lang": "en",
+      "tz": "Europe/Berlin",
+      "usual_time": "07:00",
+      "ir_url": "https://group.dhl.com/en/investors/events/calendar.html",
+      "sources": [
+        {
+          "url": "https://group.dhl.com/en/investors/events/calendar.html",
+          "next_only": true,
+          "style": "calendar"
+        }
+      ],
+      "about": "ドイツの物流の世界最大手。国際宅配と、ドイツ国内の郵便も手がけます。"
+    },
+    {
+      "id": "DSV.CO",
+      "name": "DSV",
+      "name_en": "DSV",
+      "market": "INTL",
+      "role": "leader",
+      "industry": "trade",
+      "category": "物流・倉庫",
+      "lang": "en",
+      "tz": "Europe/Copenhagen",
+      "usual_time": "07:30",
+      "ir_url": "https://investor.dsv.com/index.cfm",
+      "sources": [
+        {
+          "url": "https://investor.dsv.com/index.cfm"
+        }
+      ],
+      "manual": true,
+      "manual_reason": "会社のサイトが自動取得を断っているか、予定のページから決算日を機械で読めないため、Yahoo Finance の確定日と、週2回の確認（manual_dates.json）で補う（2026-12-24 確認）",
+      "about": "デンマークの輸出入の手配の世界最大手。2025年にドイツのシェンカーを買いました。"
+    },
+    {
+      "id": "KNIN.SW",
+      "name": "キューネ・アンド・ナーゲル",
+      "name_en": "Kuehne+Nagel",
+      "market": "INTL",
+      "role": "leader",
+      "industry": "trade",
+      "category": "物流・倉庫",
+      "lang": "en",
+      "tz": "Europe/Zurich",
+      "usual_time": "06:30",
+      "ir_url": "https://www.kuehne-nagel.com/company/investor-relations/financial-performance",
+      "sources": [
+        {
+          "url": "https://www.kuehne-nagel.com/company/investor-relations/financial-performance",
+          "next_only": true,
+          "style": "calendar"
+        }
+      ],
+      "about": "スイスの物流の大手。海と空の輸出入の手配で世界上位です。"
+    },
+    {
+      "id": "2618.HK",
+      "name": "京東物流（JDロジスティクス）",
+      "name_en": "JD Logistics",
+      "market": "INTL",
+      "role": "leader",
+      "industry": "trade",
+      "category": "物流・倉庫",
+      "lang": "en",
+      "tz": "Asia/Hong_Kong",
+      "usual_time": "16:30",
+      "ir_url": "https://ir.jdl.com",
+      "sources": [
+        {
+          "url": "https://ir.jdl.com"
+        }
+      ],
+      "manual": true,
+      "manual_reason": "会社のサイトが自動取得を断っているか、予定のページから決算日を機械で読めないため、Yahoo Finance の確定日と、週2回の確認（manual_dates.json）で補う（2026-12-24 確認）",
+      "about": "中国のネット通販の京東（JD）の物流会社。無人の倉庫とロボットに力を入れています。"
+    },
+    {
+      "id": "6936.HK",
+      "name": "SFホールディング（順豊）",
+      "name_en": "S.F. Holding",
+      "market": "INTL",
+      "role": "leader",
+      "industry": "trade",
+      "category": "物流・倉庫",
+      "lang": "en",
+      "tz": "Asia/Hong_Kong",
+      "usual_time": "18:00",
+      "ir_url": "https://www.sf-express.com",
+      "sources": [
+        {
+          "url": "https://www.sf-express.com"
+        }
+      ],
+      "manual": true,
+      "manual_reason": "会社のサイトが自動取得を断っているか、予定のページから決算日を機械で読めないため、Yahoo Finance の確定日と、週2回の確認（manual_dates.json）で補う（2026-12-24 確認）",
+      "late_days": 100,
+      "about": "中国の宅配の最大手。貨物の飛行機と専用の空港を持ちます。"
+    },
+    {
+      "id": "ZTO",
+      "name": "ZTOエクスプレス（中通快逓）",
+      "name_en": "ZTO Express",
+      "market": "INTL",
+      "role": "leader",
+      "industry": "trade",
+      "category": "物流・倉庫",
+      "lang": "en",
+      "tz": "America/New_York",
+      "usual_time": "17:00",
+      "ir_url": "https://www.zto.com",
+      "sources": [
+        {
+          "url": "https://www.zto.com"
+        }
+      ],
+      "manual": true,
+      "manual_reason": "会社のサイトが自動取得を断っているか、予定のページから決算日を機械で読めないため、Yahoo Finance の確定日と、週2回の確認（manual_dates.json）で補う（2026-12-24 確認）",
+      "about": "中国の宅配で、荷物の数が最も多い会社です。"
+    },
+    {
+      "id": "5713",
+      "name": "住友金属鉱山",
+      "name_en": "Sumitomo Metal Mining",
+      "market": "JP",
+      "role": "leader",
+      "industry": "trade",
+      "category": "資源・鉱山",
+      "lang": "ja",
+      "tz": "Asia/Tokyo",
+      "ir_url": "https://www.smm.co.jp/ir/calendar/",
+      "sources": [
+        {
+          "url": "https://www.smm.co.jp/ir/calendar/",
+          "next_only": true
+        }
+      ],
+      "about": "国内でただ一つの大きな金山、菱刈鉱山を持つ会社。銅とニッケル、電池の材料も手がけます。"
+    },
+    {
+      "id": "5711",
+      "name": "三菱マテリアル",
+      "name_en": "Mitsubishi Materials",
+      "market": "JP",
+      "role": "leader",
+      "industry": "trade",
+      "category": "資源・鉱山",
+      "lang": "ja",
+      "tz": "Asia/Tokyo",
+      "ir_url": "https://ir.mmc.co.jp/ja/ir/calendar.html",
+      "sources": [
+        {
+          "url": "https://ir.mmc.co.jp/ja/ir/calendar.html",
+          "next_only": true
+        }
+      ],
+      "about": "銅の製錬と、銅の製品、超硬工具の会社。製錬の採算の悪化への対応が課題です。"
+    },
+    {
+      "id": "5714",
+      "name": "DOWAホールディングス",
+      "name_en": "DOWA Holdings",
+      "market": "JP",
+      "role": "leader",
+      "industry": "trade",
+      "category": "資源・鉱山",
+      "lang": "ja",
+      "tz": "Asia/Tokyo",
+      "ir_url": "https://hd.dowa.co.jp/ja/ir/schedule.html",
+      "sources": [
+        {
+          "url": "https://hd.dowa.co.jp/ja/ir/schedule.html",
+          "next_only": true
+        }
+      ],
+      "about": "亜鉛や銀の製錬と、使い終わった電子機器からの金属の回収、廃棄物の処理が柱です。"
+    },
+    {
+      "id": "1515",
+      "name": "日鉄鉱業",
+      "name_en": "Nittetsu Mining",
+      "market": "JP",
+      "role": "leader",
+      "industry": "trade",
+      "category": "資源・鉱山",
+      "lang": "ja",
+      "tz": "Asia/Tokyo",
+      "ir_url": "https://www.nittetsukou.co.jp/ir/",
+      "sources": [
+        {
+          "url": "https://www.nittetsukou.co.jp/ir/",
+          "next_only": true
+        }
+      ],
+      "about": "国内の石灰石の最大手。チリの銅山も持ち、新しい鉱山を立ち上げています。"
+    },
+    {
+      "id": "5857",
+      "name": "AREホールディングス",
+      "name_en": "ARE Holdings",
+      "market": "JP",
+      "role": "leader",
+      "industry": "trade",
+      "category": "資源・鉱山",
+      "lang": "ja",
+      "tz": "Asia/Tokyo",
+      "ir_url": "https://www.are-holdings.com/ir/calendar/",
+      "sources": [
+        {
+          "url": "https://www.are-holdings.com/ir/calendar/",
+          "next_only": true
+        }
+      ],
+      "about": "金や銀など貴金属の回収と精錬の会社。北米でも金の精錬を手がけ、金の値段で業績が動きます。"
+    },
+    {
+      "id": "1518",
+      "name": "三井松島ホールディングス",
+      "name_en": "Mitsui Matsushima Holdings",
+      "market": "JP",
+      "role": "leader",
+      "industry": "trade",
+      "category": "資源・鉱山",
+      "lang": "ja",
+      "tz": "Asia/Tokyo",
+      "ir_url": "https://www.mitsui-matsushima.co.jp/ir/calendar/",
+      "sources": [
+        {
+          "url": "https://www.mitsui-matsushima.co.jp/ir/calendar/"
+        }
+      ],
+      "manual": true,
+      "manual_reason": "会社のサイトが自動取得を断っているか、予定のページから決算日を機械で読めないため、Yahoo Finance の確定日と、週2回の確認（manual_dates.json）で補う（2026-12-24 確認）",
+      "about": "石炭から始まり、買収でストローや電子部品など生活に近い事業へ移った会社です。"
+    },
+    {
+      "id": "5707",
+      "name": "東邦亜鉛",
+      "name_en": "Toho Zinc",
+      "market": "JP",
+      "role": "leader",
+      "industry": "trade",
+      "category": "資源・鉱山",
+      "lang": "ja",
+      "tz": "Asia/Tokyo",
+      "ir_url": "https://www.toho-zinc.co.jp/ir/calendar.html",
+      "sources": [
+        {
+          "url": "https://www.toho-zinc.co.jp/ir/calendar.html"
+        }
+      ],
+      "manual": true,
+      "manual_reason": "会社のサイトが自動取得を断っているか、予定のページから決算日を機械で読めないため、Yahoo Finance の確定日と、週2回の確認（manual_dates.json）で補う（2026-12-24 確認）",
+      "about": "鉛と銀の製錬やリサイクルの会社。亜鉛の製錬から退き、立て直しを進めています。"
+    },
+    {
+      "id": "BHP",
+      "name": "BHP",
+      "name_en": "BHP Group",
+      "market": "INTL",
+      "role": "leader",
+      "industry": "trade",
+      "category": "資源・鉱山",
+      "lang": "en",
+      "tz": "Australia/Sydney",
+      "usual_time": "08:00",
+      "ir_url": "https://www.bhp.com",
+      "sources": [
+        {
+          "url": "https://www.bhp.com"
+        }
+      ],
+      "manual": true,
+      "manual_reason": "会社のサイトが自動取得を断っているか、予定のページから決算日を機械で読めないため、Yahoo Finance の確定日と、週2回の確認（manual_dates.json）で補う（2026-12-24 確認）",
+      "about": "オーストラリアの世界最大の鉱山会社。鉄鉱石と銅が柱で、三井物産や三菱商事と一緒に鉱山を持ちます。"
+    },
+    {
+      "id": "RIO",
+      "name": "リオ・ティント",
+      "name_en": "Rio Tinto",
+      "market": "INTL",
+      "role": "leader",
+      "industry": "trade",
+      "category": "資源・鉱山",
+      "lang": "en",
+      "tz": "Europe/London",
+      "usual_time": "06:00",
+      "ir_url": "https://www.riotinto.com/investors-87.aspx",
+      "sources": [
+        {
+          "url": "https://www.riotinto.com/investors-87.aspx"
+        }
+      ],
+      "manual": true,
+      "manual_reason": "会社のサイトが自動取得を断っているか、予定のページから決算日を機械で読めないため、Yahoo Finance の確定日と、週2回の確認（manual_dates.json）で補う（2026-12-24 確認）",
+      "about": "鉄鉱石の世界大手。銅とアルミ、リチウムにも広げ、日本の商社とも鉱山を持ちます。"
+    },
+    {
+      "id": "VALE",
+      "name": "ヴァーレ",
+      "name_en": "Vale",
+      "market": "INTL",
+      "role": "leader",
+      "industry": "trade",
+      "category": "資源・鉱山",
+      "lang": "en",
+      "tz": "America/Sao_Paulo",
+      "usual_time": "19:00",
+      "ir_url": "https://vale.com",
+      "sources": [
+        {
+          "url": "https://vale.com"
+        }
+      ],
+      "manual": true,
+      "manual_reason": "会社のサイトが自動取得を断っているか、予定のページから決算日を機械で読めないため、Yahoo Finance の確定日と、週2回の確認（manual_dates.json）で補う（2026-12-24 確認）",
+      "about": "ブラジルの鉄鉱石の世界大手。三井物産が株主です。"
+    },
+    {
+      "id": "FMG.AX",
+      "name": "フォーテスキュー",
+      "name_en": "Fortescue",
+      "market": "INTL",
+      "role": "leader",
+      "industry": "trade",
+      "category": "資源・鉱山",
+      "lang": "en",
+      "tz": "Australia/Sydney",
+      "usual_time": "08:30",
+      "ir_url": "https://www.fortescue.com",
+      "sources": [
+        {
+          "url": "https://www.fortescue.com"
+        }
+      ],
+      "manual": true,
+      "manual_reason": "会社のサイトが自動取得を断っているか、予定のページから決算日を機械で読めないため、Yahoo Finance の確定日と、週2回の確認（manual_dates.json）で補う（2026-12-24 確認）",
+      "about": "オーストラリアの鉄鉱石の大手。中国向けがほとんどで、丸紅などとも関わりがあります。"
+    },
+    {
+      "id": "S32.AX",
+      "name": "サウス32",
+      "name_en": "South32",
+      "market": "INTL",
+      "role": "leader",
+      "industry": "trade",
+      "category": "資源・鉱山",
+      "lang": "en",
+      "tz": "Australia/Sydney",
+      "usual_time": "08:30",
+      "ir_url": "https://www.south32.net",
+      "sources": [
+        {
+          "url": "https://www.south32.net"
+        }
+      ],
+      "manual": true,
+      "manual_reason": "会社のサイトが自動取得を断っているか、予定のページから決算日を機械で読めないため、Yahoo Finance の確定日と、週2回の確認（manual_dates.json）で補う（2026-12-24 確認）",
+      "about": "BHPから分かれた資源の会社。アルミの原料、マンガン、亜鉛などを掘ります。"
+    },
+    {
+      "id": "GLEN.L",
+      "name": "グレンコア",
+      "name_en": "Glencore",
+      "market": "INTL",
+      "role": "leader",
+      "industry": "trade",
+      "category": "資源・鉱山",
+      "lang": "en",
+      "tz": "Europe/London",
+      "usual_time": "07:00",
+      "ir_url": "https://www.glencore.com",
+      "sources": [
+        {
+          "url": "https://www.glencore.com"
+        }
+      ],
+      "manual": true,
+      "manual_reason": "会社のサイトが自動取得を断っているか、予定のページから決算日を機械で読めないため、Yahoo Finance の確定日と、週2回の確認（manual_dates.json）で補う（2026-12-24 確認）",
+      "about": "スイスの資源の大手で、資源の売買でも世界最大級。銅と石炭が柱です。"
+    },
+    {
+      "id": "AAL.L",
+      "name": "アングロ・アメリカン",
+      "name_en": "Anglo American",
+      "market": "INTL",
+      "role": "leader",
+      "industry": "trade",
+      "category": "資源・鉱山",
+      "lang": "en",
+      "tz": "Europe/London",
+      "usual_time": "07:00",
+      "ir_url": "https://www.angloamerican.com",
+      "sources": [
+        {
+          "url": "https://www.angloamerican.com"
+        }
+      ],
+      "manual": true,
+      "manual_reason": "会社のサイトが自動取得を断っているか、予定のページから決算日を機械で読めないため、Yahoo Finance の確定日と、週2回の確認（manual_dates.json）で補う（2026-12-24 確認）",
+      "about": "銅と鉄鉱石の大手。カナダのテックとの合併を進め、中国の承認を待っています。三菱商事や三井物産とチリの銅山を持ちます。"
+    },
+    {
+      "id": "TECK",
+      "name": "テック・リソーシズ",
+      "name_en": "Teck Resources",
+      "market": "INTL",
+      "role": "leader",
+      "industry": "trade",
+      "category": "資源・鉱山",
+      "lang": "en",
+      "tz": "America/New_York",
+      "usual_time": "06:00",
+      "ir_url": "https://www.teck.com/Generic.aspx?PAGE=Teck+Site/Investors&portalName=tc",
+      "sources": [
+        {
+          "url": "https://www.teck.com/Generic.aspx?PAGE=Teck+Site/Investors&portalName=tc"
+        }
+      ],
+      "manual": true,
+      "manual_reason": "会社のサイトが自動取得を断っているか、予定のページから決算日を機械で読めないため、Yahoo Finance の確定日と、週2回の確認（manual_dates.json）で補う（2026-12-24 確認）",
+      "about": "カナダの銅と亜鉛の大手。アングロ・アメリカンとの合併を進め、住友商事や住友金属鉱山とチリの銅山を持ちます。"
+    },
+    {
+      "id": "ANTO.L",
+      "name": "アントファガスタ",
+      "name_en": "Antofagasta",
+      "market": "INTL",
+      "role": "leader",
+      "industry": "trade",
+      "category": "資源・鉱山",
+      "lang": "en",
+      "tz": "Europe/London",
+      "usual_time": "07:00",
+      "ir_url": "https://www.antofagasta.co.uk",
+      "sources": [
+        {
+          "url": "https://www.antofagasta.co.uk"
+        }
+      ],
+      "manual": true,
+      "manual_reason": "会社のサイトが自動取得を断っているか、予定のページから決算日を機械で読めないため、Yahoo Finance の確定日と、週2回の確認（manual_dates.json）で補う（2026-12-24 確認）",
+      "about": "チリの銅の大手。丸紅がチリの銅山に一緒に出資しています。"
+    },
+    {
+      "id": "FCX",
+      "name": "フリーポート・マクモラン",
+      "name_en": "Freeport-McMoRan",
+      "market": "US",
+      "role": "leader",
+      "industry": "trade",
+      "category": "資源・鉱山",
+      "lang": "en",
+      "tz": "America/New_York",
+      "usual_time": "08:00",
+      "ir_url": "https://www.fcx.com/ir/index.htm",
+      "sources": [
+        {
+          "url": "https://www.fcx.com/ir/index.htm"
+        }
+      ],
+      "manual": true,
+      "manual_reason": "会社のサイトが自動取得を断っているか、予定のページから決算日を機械で読めないため、Yahoo Finance の確定日と、週2回の確認（manual_dates.json）で補う（2026-12-24 確認）",
+      "about": "米国の銅の最大手。インドネシアの巨大な銅と金の鉱山グラスベルグを持ちます。"
+    },
+    {
+      "id": "SCCO",
+      "name": "サザン・コッパー",
+      "name_en": "Southern Copper",
+      "market": "US",
+      "role": "leader",
+      "industry": "trade",
+      "category": "資源・鉱山",
+      "lang": "en",
+      "tz": "America/New_York",
+      "usual_time": "16:30",
+      "ir_url": "https://www.southerncoppercorp.com/ENG/invrel/Pages/Home.aspx",
+      "sources": [
+        {
+          "url": "https://www.southerncoppercorp.com/ENG/invrel/Pages/Home.aspx"
+        }
+      ],
+      "manual": true,
+      "manual_reason": "会社のサイトが自動取得を断っているか、予定のページから決算日を機械で読めないため、Yahoo Finance の確定日と、週2回の確認（manual_dates.json）で補う（2026-12-24 確認）",
+      "about": "メキシコとペルーで銅を掘る世界大手です。"
+    },
+    {
+      "id": "NEM",
+      "name": "ニューモント",
+      "name_en": "Newmont",
+      "market": "US",
+      "role": "leader",
+      "industry": "trade",
+      "category": "資源・鉱山",
+      "lang": "en",
+      "tz": "America/New_York",
+      "usual_time": "16:05",
+      "ir_url": "https://www.newmont.com/our-investors",
+      "sources": [
+        {
+          "url": "https://www.newmont.com/our-investors"
+        }
+      ],
+      "manual": true,
+      "manual_reason": "会社のサイトが自動取得を断っているか、予定のページから決算日を機械で読めないため、Yahoo Finance の確定日と、週2回の確認（manual_dates.json）で補う（2026-12-24 確認）",
+      "about": "金を掘る会社で世界最大。金の値段が上がると利益が大きく増えます。"
+    },
+    {
+      "id": "B",
+      "name": "バリック・マイニング",
+      "name_en": "Barrick Mining",
+      "market": "INTL",
+      "role": "leader",
+      "industry": "trade",
+      "category": "資源・鉱山",
+      "lang": "en",
+      "tz": "America/New_York",
+      "usual_time": "06:00",
+      "ir_url": "https://barrick.com",
+      "sources": [
+        {
+          "url": "https://barrick.com"
+        }
+      ],
+      "manual": true,
+      "manual_reason": "会社のサイトが自動取得を断っているか、予定のページから決算日を機械で読めないため、Yahoo Finance の確定日と、週2回の確認（manual_dates.json）で補う（2026-12-24 確認）",
+      "about": "カナダの金の大手で、銅も増やしています。旧社名はバリック・ゴールドです。"
+    },
+    {
+      "id": "AEM",
+      "name": "アグニコ・イーグル",
+      "name_en": "Agnico Eagle Mines",
+      "market": "INTL",
+      "role": "leader",
+      "industry": "trade",
+      "category": "資源・鉱山",
+      "lang": "en",
+      "tz": "America/New_York",
+      "usual_time": "17:00",
+      "ir_url": "https://www.agnicoeagle.com",
+      "sources": [
+        {
+          "url": "https://www.agnicoeagle.com"
+        }
+      ],
+      "manual": true,
+      "manual_reason": "会社のサイトが自動取得を断っているか、予定のページから決算日を機械で読めないため、Yahoo Finance の確定日と、週2回の確認（manual_dates.json）で補う（2026-12-24 確認）",
+      "about": "カナダの金の大手。カナダやフィンランドなど政治の安定した国で掘ります。"
+    },
+    {
+      "id": "2899.HK",
+      "name": "紫金鉱業",
+      "name_en": "Zijin Mining",
+      "market": "INTL",
+      "role": "leader",
+      "industry": "trade",
+      "category": "資源・鉱山",
+      "lang": "en",
+      "tz": "Asia/Hong_Kong",
+      "usual_time": "18:00",
+      "ir_url": "https://www.zjky.cn/english/tabid/938/Default.aspx",
+      "sources": [
+        {
+          "url": "https://www.zjky.cn/english/tabid/938/Default.aspx"
+        }
+      ],
+      "manual": true,
+      "manual_reason": "会社のサイトが自動取得を断っているか、予定のページから決算日を機械で読めないため、Yahoo Finance の確定日と、週2回の確認（manual_dates.json）で補う（2026-12-24 確認）",
+      "about": "中国の銅と金の最大手。世界の鉱山を次々に買っています。"
+    },
+    {
+      "id": "1088.HK",
+      "name": "中国神華能源",
+      "name_en": "China Shenhua Energy",
+      "market": "INTL",
+      "role": "leader",
+      "industry": "trade",
+      "category": "資源・鉱山",
+      "lang": "en",
+      "tz": "Asia/Hong_Kong",
+      "usual_time": "18:00",
+      "ir_url": "https://www.csec.com/htmlen/investor/index_investor.html",
+      "sources": [
+        {
+          "url": "https://www.csec.com/htmlen/investor/index_investor.html"
+        }
+      ],
+      "manual": true,
+      "manual_reason": "会社のサイトが自動取得を断っているか、予定のページから決算日を機械で読めないため、Yahoo Finance の確定日と、週2回の確認（manual_dates.json）で補う（2026-12-24 確認）",
+      "late_days": 70,
+      "about": "中国の石炭の最大手。鉄道、港、発電所も持ちます。"
+    },
+    {
+      "id": "BTU",
+      "name": "ピーボディ・エナジー",
+      "name_en": "Peabody Energy",
+      "market": "US",
+      "role": "leader",
+      "industry": "trade",
+      "category": "資源・鉱山",
+      "lang": "en",
+      "tz": "America/New_York",
+      "usual_time": "08:00",
+      "ir_url": "https://www.peabodyenergy.com/content/105/Investors",
+      "sources": [
+        {
+          "url": "https://www.peabodyenergy.com/content/105/Investors"
+        }
+      ],
+      "manual": true,
+      "manual_reason": "会社のサイトが自動取得を断っているか、予定のページから決算日を機械で読めないため、Yahoo Finance の確定日と、週2回の確認（manual_dates.json）で補う（2026-12-24 確認）",
+      "about": "米国の石炭の最大手。オーストラリアで製鉄用の石炭も掘ります。"
     }
   ]
 }
