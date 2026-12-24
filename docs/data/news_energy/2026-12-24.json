@@ -2,6 +2,41 @@
  "date": "2026-12-24",
  "items": [
   {
+   "title": "東京ガス、顧客情報約4万5000件が流出 住所・電話番号・取引内容など",
+   "url": "https://japan.cnet.com/article/35256964/",
+   "source": "CNET Japan",
+   "lang": "ja",
+   "topic": "製品・企業",
+   "companies": [
+    "9531"
+   ],
+   "seen": "2026-12-24T13:00:00Z",
+   "others": []
+  },
+  {
+   "title": "Utility sues 14 landowners to force high-voltage power line for Meta's $50 billion Hyperion AI data center — Entergy initially offered farmers less than $2,000 for power lines",
+   "url": "https://www.tomshardware.com/tech-industry/data-centers/utility-sues-14-landowners-to-power-metas-usd50-billion-hyperion-ai-data-center-entergy-initially-offered-farmers-less-than-usd2-000-for-power-lines",
+   "source": "Tom's Hardware",
+   "lang": "en",
+   "topic": "データセンターと電力",
+   "companies": [
+    "META",
+    "ETR"
+   ],
+   "seen": "2026-12-24T12:45:00Z",
+   "others": []
+  },
+  {
+   "title": "２号機海側に汚染土壌 最大毎時８８ミリシーベルト―福島第１原発：時事ドットコム",
+   "url": "https://www.jiji.com/jc/article?k=2026122401141&g=soc",
+   "source": "時事通信",
+   "lang": "ja",
+   "topic": "原子力・核融合",
+   "companies": [],
+   "seen": "2026-12-24T12:45:00Z",
+   "others": []
+  },
+  {
    "title": "三菱重工、山口・下関へ1000億円造船投資で調印式 建造能力倍増",
    "url": "https://www.nikkei.com/article/DGXZQOCC244500U6A221C2000000/",
    "source": "日本経済新聞",
@@ -23,7 +58,9 @@
     "7011"
    ],
    "seen": "2026-12-24T10:15:00Z",
-   "others": []
+   "others": [
+    "shikoku-np.co.jp"
+   ]
   },
   {
    "title": "蓄電池に21.9兆円、17分野の官民投資5年計画 政府支出は2割",

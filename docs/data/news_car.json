@@ -1,7 +1,7 @@
 {
  "cursor": {
-  "en": "2026-12-24T11:30:00Z",
-  "ja": "2026-12-24T11:15:00Z"
+  "en": "2026-12-24T13:15:00Z",
+  "ja": "2026-12-24T13:00:00Z"
  },
  "items": [
   {
@@ -132,7 +132,19 @@
    "companies": [],
    "seen": "2026-12-24T06:00:00Z",
    "others": []
+  },
+  {
+   "title": "Tesla Makes Its First Cybercab Delivery To An External Customer",
+   "url": "https://www.engadget.com/2356143/tesla-first-cybercab-delivery-external-customer/",
+   "source": "Engadget",
+   "lang": "en",
+   "topic": "無人タクシー・バス",
+   "companies": [
+    "TSLA"
+   ],
+   "seen": "2026-12-24T12:30:00Z",
+   "others": []
   }
  ],
- "generated_at": "2026-12-24T11:25:22Z"
+ "generated_at": "2026-12-24T13:06:23Z"
 }

@@ -1,7 +1,7 @@
 {
  "cursor": {
-  "en": "2026-12-24T11:30:00Z",
-  "ja": "2026-12-24T11:15:00Z"
+  "en": "2026-12-24T13:15:00Z",
+  "ja": "2026-12-24T13:00:00Z"
  },
  "items": [
   {
@@ -1222,7 +1222,27 @@
    "companies": [],
    "seen": "2026-12-24T11:15:00Z",
    "others": []
+  },
+  {
+   "title": "JKAシステムに不正アクセス、別府競輪など開催中止 サテライト宇佐も車券発売休止",
+   "url": "https://www.oita-press.co.jp/1010000000/2026/12/24/JDC2026122401031",
+   "source": "大分合同新聞",
+   "lang": "ja",
+   "topic": "攻撃・被害",
+   "companies": [],
+   "seen": "2026-12-24T12:15:00Z",
+   "others": []
+  },
+  {
+   "title": "日本政府、国連サイバー犯罪防止条約に署名 昨年は見送り",
+   "url": "https://japan.cnet.com/article/35256966/",
+   "source": "CNET Japan",
+   "lang": "ja",
+   "topic": "国の対策・政策",
+   "companies": [],
+   "seen": "2026-12-24T13:00:00Z",
+   "others": []
   }
  ],
- "generated_at": "2026-12-24T11:25:26Z"
+ "generated_at": "2026-12-24T13:06:34Z"
 }
