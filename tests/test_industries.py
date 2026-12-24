@@ -263,6 +263,8 @@ def test_food_news_rules():
 def test_realestate_news_rules():
     from scraper.news import Rules, load_config
     r = Rules(load_config(), "realestate")
+    assert r.companies("キュウソネコカミ、カワクボタクロウが脱退") == []   # 人の名前
+    assert r.companies("クボタ、農機の新製品を発表") == ["6326"]
     pick = lambda t, lang="ja": r.pick(lang, "nikkei.com" if lang == "ja" else "reuters.com", "https://example.com/a", t)
     got = pick("三井不動産、日本橋の再開発ビルを着工")
     assert got and "8801" in got["companies"]
