@@ -32,6 +32,7 @@ ROOT = Path(__file__).resolve().parent.parent
 DATA = ROOT / "docs" / "data" / "earnings.json"
 REPORT = ROOT / "verify_report.md"
 API = "https://api.jquants.com/v2/fins/earnings-date"
+QUARTER_DAYS = 45   # 定期点検では、大きくずれた予想も拾うため広めに見る
 NEAR_DAYS = 20   # 同じ四半期の決算とみなす日数の幅
 
 
@@ -130,7 +131,7 @@ def differs(event: dict, schedule: dict[tuple[str, str], dict]) -> str | None:
     """これからの予定が J-Quants と違うとき、その種類。J-Quants の日付は返さない。"""
     here = date.fromisoformat(event["date"])
     days = [date.fromisoformat(r["SchDate"]) for r in schedule.values() if r.get("SchDate")]
-    near = [d for d in days if abs((d - here).days) <= NEAR_DAYS]
+    near = [d for d in days if abs((d - here).days) <= QUARTER_DAYS]
     if not near or here in near:
         return None   # 該当なしか、同じ日
     if event.get("approx"):
