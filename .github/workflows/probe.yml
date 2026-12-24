@@ -1,5 +1,5 @@
-name: probe-trade2
-on: { push: { branches: [probe-trade2], paths: ["probe/*.py"] } }
+name: probe-trade3
+on: { push: { branches: [probe-trade3], paths: ["probe/*.py"] } }
 permissions: { contents: write }
 jobs:
   p:
@@ -9,13 +9,8 @@ jobs:
       - uses: actions/checkout@v4
       - uses: actions/setup-python@v5
         with: { python-version: "3.12" }
-      - run: pip install -q -r requirements.txt pillow && python -m playwright install --with-deps chromium
-      - run: |
-          mkdir -p probe/ph3
-          for n in 0 1 2; do PYTHONPATH=. timeout 500 python probe/irbank2.py $n & done
-          PYTHONPATH=. timeout 400 python probe/run.py || true
-          for n in 0 1 2 3 4 5; do PYTHONPATH=. timeout 800 python probe/ir.py $n 6 & done
-          wait
+      - run: pip install -q -r requirements.txt pillow
+      - run: mkdir -p probe/ph3 && PYTHONPATH=. timeout 300 python probe/photos.py
       - if: always()
         run: |
           git config user.name x; git config user.email x@users.noreply.github.com
