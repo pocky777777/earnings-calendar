@@ -1,13 +1,13 @@
 {
- "generated_at": "2026-12-24T03:50:16Z",
+ "generated_at": "2026-12-24T04:10:51Z",
  "last_day": {
   "jp": "2026-12-23",
   "us": "2026-12-23"
  },
  "top": [
   "bio",
-  "space",
-  "cyber"
+  "retail",
+  "space"
  ],
  "industries": [
   {
@@ -49,10 +49,10 @@
   {
    "id": "ent",
    "name": "エンタメ",
-   "companies": 105,
-   "ret": 0.0299,
-   "diff": -0.009,
-   "turnover": 1.053,
+   "companies": 104,
+   "ret": 0.0297,
+   "diff": -0.0092,
+   "turnover": 1.0592,
    "money": false
   },
   {
@@ -90,10 +90,38 @@
    "diff": -0.0049,
    "turnover": 1.0391,
    "money": false
+  },
+  {
+   "id": "quantum",
+   "name": "量子・レアアース",
+   "companies": 66,
+   "ret": 0.0623,
+   "diff": 0.0203,
+   "turnover": 1.3199,
+   "money": true
+  },
+  {
+   "id": "retail",
+   "name": "小売・外食",
+   "companies": 121,
+   "ret": 0.0046,
+   "diff": -0.0386,
+   "turnover": 0.9681,
+   "money": false
   }
  ],
  "stocks": {
   "up": [
+   {
+    "id": "NB",
+    "change": 0.1705,
+    "day": "2026-12-22"
+   },
+   {
+    "id": "ALOY",
+    "change": 0.1516,
+    "day": "2026-12-22"
+   },
    {
     "id": "MP",
     "change": 0.1395,
@@ -105,18 +133,8 @@
     "day": "2026-12-22"
    },
    {
-    "id": "YUBICO.ST",
-    "change": 0.0794,
-    "day": "2026-12-22"
-   },
-   {
-    "id": "034020.KS",
-    "change": 0.0771,
-    "day": "2026-12-23"
-   },
-   {
-    "id": "462870.KS",
-    "change": 0.0579,
+    "id": "5724",
+    "change": 0.0798,
     "day": "2026-12-23"
    }
   ],
@@ -137,13 +155,13 @@
     "day": "2026-12-22"
    },
    {
-    "id": "DJT",
-    "change": -0.1037,
+    "id": "RGTI",
+    "change": -0.1088,
     "day": "2026-12-22"
    },
    {
-    "id": "SERV",
-    "change": -0.0966,
+    "id": "QBTS",
+    "change": -0.1058,
     "day": "2026-12-22"
    }
   ]
