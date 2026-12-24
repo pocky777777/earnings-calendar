@@ -307,7 +307,7 @@ def section(c: dict, items: dict[str, dict]) -> str:
     if not (hit := latest(items, c["id"])):
         return ""
     day, d = hit
-    row = lambda x: f"<tr><td>{p.esc(x[0])}</td><td style="white-space:nowrap">{yen(x[1])}</td><td>{p.esc(pct(x[2]).strip('（）').removeprefix('前年比')) or '—'}</td></tr>"
+    row = lambda x: f"<tr><td>{p.esc(x[0])}</td><td style='white-space:nowrap'>{yen(x[1])}</td><td>{p.esc(pct(x[2]).strip('（）').removeprefix('前年比')) or '—'}</td></tr>"
     table = (f'<table class="past-table"><thead><tr><th>{p.esc(d["period"])}</th><th>金額</th><th>前年比</th></tr></thead>'
              f'<tbody>{"".join(map(row, d["metrics"]))}</tbody></table>')
     comment = f'<p><b>ひとこと</b>　{p.esc(d["comment"])}</p>' if d.get("comment") else ""
