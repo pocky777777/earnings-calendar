@@ -29,7 +29,7 @@ BRAND = "ひとくち決算カレンダー"
 YOUTUBE = "https://www.youtube.com/@hitokuchi_kessan"
 ANALYSIS = DOCS / "data" / "analysis.json"   # 決算の解説（毎週月曜に更新。scraper/analysis.py が作る）
 MORE = DOCS / "data" / "analysis_more.json"   # 半導体以外の業種の決算の解説 {業種: {updated, items, sources}}。形は analysis.json と同じ
-ASSET_V = "20261224z1"   # style.css を変えたら上げる（ブラウザの古いキャッシュを使わせないため。docs/index.html も同じ値に）
+ASSET_V = "20261224i2"   # style.css を変えたら上げる（ブラウザの古いキャッシュを使わせないため。docs/index.html も同じ値に）
 # AdSense のコード。全ページの head に入れる（docs/index.html は手書きで同じもの、docs/ads.txt も同じIDに）。
 # my.html だけは入れない。共有リンク（my.html#c=7203,NVDA）に会社のコードが入り、外部に送らないと決めているため
 ADSENSE = '<script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-8999542425749563" crossorigin="anonymous"></script>'
@@ -237,16 +237,20 @@ def section_url(section: str, industry: str) -> str:
 
 
 def industry_switch(path: str, industry: str, depth: str) -> str:
-    """見出しの下の業種の切り替え。同じ種類のページの、ほかの業種に移る。"""
+    """見出しの下の業種の切り替え。同じ種類のページの、ほかの業種に移る。「全業種」の一覧と固定は docs/industries.js。"""
     sec = section_of(path, industry) if industry else "week.html"   # 全業種のページからは、その業種の今週の決算へ
-    links = "".join(f'\n        <a href="{depth}{section_url(sec, i)}" data-industry-link="{i}"{" aria-current=" + chr(34) + "true" + chr(34) if i == industry else ""}><img src="{depth}img/icon/{i}.svg" alt="" width="20" height="20">{n["name"]}</a>'
+    links = "".join(f'\n          <a href="{depth}{section_url(sec, i)}" data-industry-link="{i}"{" aria-current=" + chr(34) + "true" + chr(34) if i == industry else ""}><img src="{depth}img/icon/{i}.svg" alt="" width="20" height="20">{n["name"]}</a>'
                     for i, n in INDUSTRY_NAV.items())
     return f"""
     <nav class="industries" aria-label="業種の切り替え">
-      <div class="wrap">{links}
+      <div class="wrap ind-row">
+        <div class="ind-strip">{links}
+        </div>
+        <button type="button" class="ind-all" aria-expanded="false" aria-controls="ind-panel">全業種</button>
       </div>
-      <script>(function (n) {{ var a = n.querySelector("[aria-current]"); if (a) n.scrollLeft = a.offsetLeft - n.offsetLeft - (n.clientWidth - a.offsetWidth) / 2; }})(document.querySelector(".industries .wrap"));</script>
-    </nav>"""
+      <div class="wrap" id="ind-panel" hidden></div>
+    </nav>
+    <script src="{depth}industries.js?v={ASSET_V}"></script>"""
 
 
 def page_shell(title: str, description: str, canonical: str, body: str, depth: str = "../", jsonld: list | None = None,

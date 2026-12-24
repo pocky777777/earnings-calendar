@@ -40,12 +40,7 @@
     }
     a.append(mark);
   }
-  // 数字の分だけ並びが長くなるので、今の業種が見えるところまで動かし直す（スマホ）
-  const cur = document.querySelector(".industries [aria-current]");
-  if (cur) {
-    const strip = cur.parentElement;
-    strip.scrollLeft = cur.offsetLeft - strip.offsetLeft - (strip.clientWidth - cur.offsetWidth) / 2;
-  }
+  window.IndustryNav?.refresh();   // 数字の分だけ並びが長くなるので、今の業種が見えるところまで動かし直す
   if (!box) return;
 
   const head = el("div", "movers-head");

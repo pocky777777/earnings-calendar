@@ -57,6 +57,16 @@ def test_every_section_can_switch_industry():
     assert 'href="../c/" aria-current' not in h and 'aria-current="true">会社一覧' in h
 
 
+def test_every_header_has_the_list_of_all_industries():
+    """「全業種」のボタンと一覧の入れ物が、カレンダーとほかのページの両方にあること。"""
+    from scraper.pages import ASSET_V, DOCS, SITE, page_shell
+    index = (DOCS / "index.html").read_text(encoding="utf-8")
+    for h, depth in [(index, ""), (page_shell("題", "説明", SITE + "c/TSLA.html", "", industry="car"), "../"),
+                     (page_shell("題", "説明", SITE + "my.html", "", depth="", industry=""), "./")]:
+        assert 'aria-controls="ind-panel"' in h and 'id="ind-panel" hidden' in h and 'class="ind-strip"' in h
+        assert f'<script src="{depth}industries.js?v={ASSET_V}"></script>' in h
+
+
 def test_car_news_rules():
     from scraper.news import Rules, load_config
     r = Rules(load_config(), "car")
