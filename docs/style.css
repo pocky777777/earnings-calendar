@@ -64,6 +64,7 @@ h2 { font-size: 18px; margin: 0; }
 .mv-mark { margin-left: 6px; font-size: 13px; font-weight: 400; }
 .mv-mark.up, .up { color: var(--red); }
 .mv-mark.down, .down { color: var(--blue); }
+.mv-mark.flat { color: var(--muted); font-family: system-ui, sans-serif; font-size: 16px; font-weight: 700; line-height: 1; }
 
 .main { padding-top: 24px; padding-bottom: 48px; min-height: 80vh; }
 .view { display: flex; flex-direction: column; gap: 14px; }
