@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-24T08:18:23Z",
+ "generated_at": "2026-12-24T08:23:00Z",
  "last_day": {
   "jp": "2026-12-24",
   "us": "2026-12-23"
@@ -116,6 +116,15 @@
    "ret": 0.0047,
    "diff": -0.0316,
    "turnover": 0.9571,
+   "money": false
+  },
+  {
+   "id": "realestate",
+   "name": "不動産・建設",
+   "companies": 144,
+   "ret": 0.0313,
+   "diff": -0.0015,
+   "turnover": 1.0339,
    "money": false
   }
  ],
