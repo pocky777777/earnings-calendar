@@ -11,7 +11,9 @@
     "RBLX"
    ],
    "seen": "2026-12-24T17:00:00Z",
-   "others": []
+   "others": [],
+   "ja": "ロブロックス、テキサス州の子どもの安全をめぐる訴訟で7500万ドルを支払い和解へ",
+   "imp": 2
   },
   {
    "title": "2027 toy stock picks: Mattel, Five Below and Spin Master",
@@ -23,7 +25,27 @@
     "MAT"
    ],
    "seen": "2026-12-24T16:30:00Z",
-   "others": []
+   "others": [],
+   "ja": "2027年の玩具関連の注目株：マテル、ファイブ・ビロー、スピン・マスター",
+   "imp": 1
   }
- ]
+ ],
+ "digest": {
+  "updated_at": "2026-12-24T21:53:41Z",
+  "points": [
+   {
+    "title": "ロブロックス、子どもの安全をめぐる訴訟で7,500万ドルを支払い和解へ",
+    "body": "ゲームのロブロックスは、子どもを守る対策が不十分だとしてテキサス州が起こした訴訟で、7,500万ドルを払って和解することになりました。年齢確認の強化や、13歳未満の利用時間の制限なども求められます。数日前には、米連邦取引委員会なども同社を訴えています。",
+    "companies": [
+     "RBLX"
+    ],
+    "links": [
+     {
+      "source": "TechCrunch",
+      "url": "https://techcrunch.com/2026/12/24/roblox-to-pay-75m-to-settle-texas-child-safety-lawsuit/"
+     }
+    ]
+   }
+  ]
+ }
 }

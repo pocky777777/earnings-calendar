@@ -9,7 +9,8 @@
    "topic": "再エネ・蓄電池",
    "companies": [],
    "seen": "2026-12-24T19:15:00Z",
-   "others": []
+   "others": [],
+   "imp": 1
   },
   {
    "title": "US proposes rules on importing parts for power grids",
@@ -19,7 +20,9 @@
    "topic": "製品・企業",
    "companies": [],
    "seen": "2026-12-24T18:00:00Z",
-   "others": []
+   "others": [],
+   "ja": "米国、送電網向け部品の輸入に関する規則案を公表",
+   "imp": 3
   },
   {
    "title": "北陸電力の松田社長「火力燃料の安定調達模索」 石炭調達の分散も",
@@ -31,7 +34,28 @@
     "9505"
    ],
    "seen": "2026-12-24T15:30:00Z",
-   "others": []
+   "others": [],
+   "imp": 2
   }
- ]
+ ],
+ "digest": {
+  "updated_at": "2026-12-24T21:53:41Z",
+  "points": [
+   {
+    "title": "米国、中国製などの変圧器の輸入を禁じる規則案",
+    "body": "米エネルギー省は23日、外国製の変圧器など、送電網の重要な部品の一部の輸入を禁じる規則案を発表しました。中国やロシアなどに関わる機器が対象で、8月の大統領令を実行に移すものです。電機メーカーなどの業界団体は、危険の大きさに応じた慎重な対応を求めています。",
+    "companies": [
+     "GEV",
+     "ETN",
+     "HUBB"
+    ],
+    "links": [
+     {
+      "source": "Taipei Times",
+      "url": "https://www.taipeitimes.com/News/biz/archives/2026/12/25/2003870046"
+     }
+    ]
+   }
+  ]
+ }
 }

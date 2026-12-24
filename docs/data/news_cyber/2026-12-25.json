@@ -9,7 +9,9 @@
    "topic": "攻撃・被害",
    "companies": [],
    "seen": "2026-12-24T20:15:00Z",
-   "others": []
+   "others": [],
+   "ja": "カナダの銀行、サイバー攻撃の警告を受け現金不足への不安の解消に努める",
+   "imp": 2
   },
   {
    "title": "AI that's weaponized makes cybersecurity 2027's top play: Heitzmann",
@@ -19,7 +21,8 @@
    "topic": "AI・量子",
    "companies": [],
    "seen": "2026-12-24T17:30:00Z",
-   "others": []
+   "others": [],
+   "imp": 1
   },
   {
    "title": "DigiCert website hit in supply chain attack — hackers use credit card skimmer to plant malicious code which stole payment card data",
@@ -29,7 +32,9 @@
    "topic": "攻撃・被害",
    "companies": [],
    "seen": "2026-12-24T17:00:00Z",
-   "others": []
+   "others": [],
+   "ja": "デジサートのサイトがサプライチェーン攻撃の被害 カード情報を盗む不正コードを仕込まれる",
+   "imp": 2
   },
   {
    "title": "Hacker couple stole CEO's business phone number by sweet-talking the carrier's customer service agent",
@@ -39,7 +44,8 @@
    "topic": "攻撃・被害",
    "companies": [],
    "seen": "2026-12-24T16:00:00Z",
-   "others": []
+   "others": [],
+   "imp": 1
   },
   {
    "title": "Taiwan Costco says 870 members' records accessed in data breach",
@@ -51,7 +57,9 @@
     "COST"
    ],
    "seen": "2026-12-24T15:30:00Z",
-   "others": []
+   "others": [],
+   "ja": "台湾のコストコ、データ侵害で会員870人の記録が閲覧されたと発表",
+   "imp": 1
   },
   {
    "title": "２４日に予定していた全国すべての競輪中止に 不正アクセスに伴い",
@@ -61,7 +69,24 @@
    "topic": "攻撃・被害",
    "companies": [],
    "seen": "2026-12-24T15:15:00Z",
-   "others": []
+   "others": [],
+   "imp": 2
   }
- ]
+ ],
+ "digest": {
+  "updated_at": "2026-12-24T21:53:41Z",
+  "points": [
+   {
+    "title": "日本KFC、最大約1,745万人分の顧客情報が流出した可能性",
+    "body": "日本KFCは23日、外部の事業者のデータ分析サービスが不正アクセスを受けたと発表しました。アプリ会員の氏名や電話番号、プリペイド式のKFCカードの番号と暗証番号などが流出した可能性があります。クレジットカードの番号は含まれないとしています。流出の有無と範囲は調査中です。",
+    "companies": [],
+    "links": [
+     {
+      "source": "ASCII.jp",
+      "url": "https://ascii.jp/elem/000/004/464/4464124/"
+     }
+    ]
+   }
+  ]
+ }
 }

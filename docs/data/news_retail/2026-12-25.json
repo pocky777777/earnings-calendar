@@ -2,6 +2,30 @@
  "date": "2026-12-25",
  "items": [
   {
+   "title": "【中島健人】新ビジュアル 全国の『ファミリーマート』に登場！ 中島「(2027年は) ワールドツアーへと挑戦していきたい」",
+   "url": "https://www.j-cast.com/news/provider/biznews365/25072da5b2294b3d5a35783a3dbbb18d",
+   "source": "j-cast.com",
+   "lang": "ja",
+   "topic": "製品・企業",
+   "companies": [],
+   "seen": "2026-12-24T21:45:00Z",
+   "others": [],
+   "imp": 1
+  },
+  {
+   "title": "中島健人、「ファミマの無限クリーム」再びで新ビジュアル公開 2026年の活動に手応え「アイドルとしてできることをすべてやり切った」",
+   "url": "https://www.toonippo.co.jp/articles/-/2431768",
+   "source": "toonippo.co.jp",
+   "lang": "ja",
+   "topic": "製品・企業",
+   "companies": [],
+   "seen": "2026-12-24T21:15:00Z",
+   "others": [
+    "山形新聞"
+   ],
+   "imp": 1
+  },
+  {
    "title": "Taiwan Costco says 870 members' records accessed in data breach",
    "url": "https://focustaiwan.tw/business/202612240017",
    "source": "Focus Taiwan",
@@ -11,7 +35,28 @@
     "COST"
    ],
    "seen": "2026-12-24T15:30:00Z",
-   "others": []
+   "others": [],
+   "ja": "台湾のコストコ、データ侵害で会員870人の記録が閲覧されたと発表",
+   "imp": 1
   }
- ]
+ ],
+ "digest": {
+  "updated_at": "2026-12-24T21:53:41Z",
+  "points": [
+   {
+    "title": "メルカリ、格安スマホ「メルカリモバイル」を来年6月末で終了",
+    "body": "メルカリは、格安スマホの「メルカリモバイル」を2027年6月30日で終えると発表しました。新しい申し込みは24日に締め切りました。2025年3月に始め、余ったデータ量を売り買いできるのが特徴でした。乗り換え先として、インターネットイニシアティブの「IIJmio」を案内しています。",
+    "companies": [
+     "4385",
+     "3774"
+    ],
+    "links": [
+     {
+      "source": "ASCII.jp",
+      "url": "https://ascii.jp/elem/000/004/464/4464145/"
+     }
+    ]
+   }
+  ]
+ }
 }

@@ -2,6 +2,18 @@
  "date": "2026-12-25",
  "items": [
   {
+   "title": "Christmas Eve spacewalk disrupted by 'finicky' connector on International Space Station",
+   "url": "https://www.bbc.co.uk/news/articles/c6999rjzyrnlo",
+   "source": "BBC",
+   "lang": "en",
+   "topic": "衛星・月・宇宙開発",
+   "companies": [],
+   "seen": "2026-12-24T22:00:00Z",
+   "others": [],
+   "ja": "国際宇宙ステーションのクリスマスイブの船外活動、扱いにくいコネクターで作業に支障",
+   "imp": 1
+  },
+  {
    "title": "Dow Jones Futures: Market Makes Bullish Move Into Christmas; Amazon, SpaceX, Visa Lead 10 Stocks Near Buy Points",
    "url": "https://www.investors.com/market-trend/stock-market-today/dow-jones-futures-bullish-move-into-christmas-amazon-spacex-visa-near-buy-points/",
    "source": "Investor's Business Daily",
@@ -12,7 +24,9 @@
     "SPCX"
    ],
    "seen": "2026-12-24T21:15:00Z",
-   "others": []
+   "others": [],
+   "ja": "ダウ先物：相場は強い動きでクリスマスへ アマゾン、スペースX、ビザなど10銘柄が買い場の水準に接近",
+   "imp": 1
   },
   {
    "title": "Belgium transfers 10 F-16 fighter jets to Ukraine",
@@ -22,7 +36,9 @@
    "topic": "装備・受注",
    "companies": [],
    "seen": "2026-12-24T19:15:00Z",
-   "others": []
+   "others": [],
+   "ja": "ベルギー、ウクライナにF-16戦闘機10機を引き渡し",
+   "imp": 1
   },
   {
    "title": "Stock Market Rises Amid Inflation Data, China Trade News; Anthropic, SpaceX In Focus: Weekly Review",
@@ -35,7 +51,8 @@
     "SPCX"
    ],
    "seen": "2026-12-24T17:30:00Z",
-   "others": []
+   "others": [],
+   "imp": 1
   },
   {
    "title": "A spacecraft looked back at Earth to see how to spot oceans on exoplanets",
@@ -45,7 +62,8 @@
    "topic": "製品・企業",
    "companies": [],
    "seen": "2026-12-24T16:30:00Z",
-   "others": []
+   "others": [],
+   "imp": 1
   },
   {
    "title": "Nasa shares image of 'Christmas Tree' star cluster on holiday eve",
@@ -55,7 +73,8 @@
    "topic": "衛星・月・宇宙開発",
    "companies": [],
    "seen": "2026-12-24T15:15:00Z",
-   "others": []
+   "others": [],
+   "imp": 1
   }
  ]
 }

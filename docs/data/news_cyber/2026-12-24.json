@@ -9,7 +9,9 @@
    "topic": "攻撃・被害",
    "companies": [],
    "seen": "2026-12-24T14:15:00Z",
-   "others": []
+   "others": [],
+   "ja": "イケア、外部委託先のデータ漏えいで一部の顧客情報が流出したと確認",
+   "imp": 2
   },
   {
    "title": "日本政府、国連サイバー犯罪防止条約に署名 昨年は見送り",
@@ -19,7 +21,8 @@
    "topic": "国の対策・政策",
    "companies": [],
    "seen": "2026-12-24T13:00:00Z",
-   "others": []
+   "others": [],
+   "imp": 2
   },
   {
    "title": "JKAシステムに不正アクセス、別府競輪など開催中止 サテライト宇佐も車券発売休止",
@@ -29,7 +32,8 @@
    "topic": "攻撃・被害",
    "companies": [],
    "seen": "2026-12-24T12:15:00Z",
-   "others": []
+   "others": [],
+   "imp": 2
   },
   {
    "title": "Cyberattacks on NHG Health affect 1.1 million people",
@@ -39,7 +43,9 @@
    "topic": "攻撃・被害",
    "companies": [],
    "seen": "2026-12-24T11:15:00Z",
-   "others": []
+   "others": [],
+   "ja": "シンガポールの医療機関NHGヘルスへのサイバー攻撃、110万人に影響",
+   "imp": 2
   },
   {
    "title": "「日本版DBS」25日開始 子どもに関わる職業、性犯罪歴確認 システムに脆弱性で一部延期",
@@ -49,7 +55,8 @@
    "topic": "弱点・対策",
    "companies": [],
    "seen": "2026-12-24T10:45:00Z",
-   "others": []
+   "others": [],
+   "imp": 2
   },
   {
    "title": "Interpol to target cybercrime tools as global data breaches mount",
@@ -59,7 +66,8 @@
    "topic": "攻撃・被害",
    "companies": [],
    "seen": "2026-12-24T10:45:00Z",
-   "others": []
+   "others": [],
+   "imp": 1
   },
   {
    "title": "クライアント証明書による端末認証、情報システム担当者の8割が不正アクセス対策として有効と評価～サイバートラスト調査",
@@ -71,7 +79,8 @@
     "4498"
    ],
    "seen": "2026-12-24T10:30:00Z",
-   "others": []
+   "others": [],
+   "imp": 1
   },
   {
    "title": "Joshin、個人情報の漏洩のべ38万件 不正アクセス最終調査で",
@@ -81,7 +90,8 @@
    "topic": "攻撃・被害",
    "companies": [],
    "seen": "2026-12-24T10:00:00Z",
-   "others": []
+   "others": [],
+   "imp": 2
   },
   {
    "title": "電子チケットの「LivePocket」、委託先への不正アクセスで約1040万件のメアドが漏えいの恐れ",
@@ -91,7 +101,8 @@
    "topic": "攻撃・被害",
    "companies": [],
    "seen": "2026-12-24T10:00:00Z",
-   "others": []
+   "others": [],
+   "imp": 2
   },
   {
    "title": "耐量子計算機暗号とは 量子計算機でも解読困難な暗号技術",
@@ -101,7 +112,8 @@
    "topic": "AI・量子",
    "companies": [],
    "seen": "2026-12-24T09:30:00Z",
-   "others": []
+   "others": [],
+   "imp": 1
   },
   {
    "title": "アクリート、Forward Edge-AI Japan、ゲットワークスの3社、コンテナ型データセンターに耐量子暗号（PQC）ソリューション「Isidore Quantum(R)」を導入",
@@ -111,7 +123,8 @@
    "topic": "AI・量子",
    "companies": [],
    "seen": "2026-12-24T09:30:00Z",
-   "others": []
+   "others": [],
+   "imp": 1
   },
   {
    "title": "ケンタッキーフライドチキン、最大約1745万人分の顧客情報流出か 外部事業者に不正アクセス",
@@ -121,7 +134,8 @@
    "topic": "攻撃・被害",
    "companies": [],
    "seen": "2026-12-24T09:30:00Z",
-   "others": []
+   "others": [],
+   "imp": 2
   },
   {
    "title": "AIによるサイバー攻撃で「紙」に再び脚光 ゼロックス株価が5日で2倍超に",
@@ -131,7 +145,8 @@
    "topic": "株価・決算",
    "companies": [],
    "seen": "2026-12-24T09:15:00Z",
-   "others": []
+   "others": [],
+   "imp": 2
   },
   {
    "title": "大丸松坂屋に不正アクセス 外商顧客ら最大57万件の個人情報が漏洩か",

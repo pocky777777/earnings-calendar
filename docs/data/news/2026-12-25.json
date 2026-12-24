@@ -2,6 +2,29 @@
  "date": "2026-12-25",
  "items": [
   {
+   "title": "AI tech companies now seek up to 7-year long-term memory supply agreements, report says — customers from mobile, automotive industries also locking down multi-year contracts to secure memory chips",
+   "url": "https://www.tomshardware.com/tech-industry/semiconductors/ai-tech-companies-now-seek-up-to-7-year-long-term-memory-supply-agreements-report-says-customers-from-mobile-automotive-industries-also-locking-down-multi-year-contracts-to-secure-memory-chips",
+   "source": "Tom's Hardware",
+   "lang": "en",
+   "topic": "メモリ",
+   "companies": [],
+   "seen": "2026-12-24T21:30:00Z",
+   "others": [],
+   "ja": "AI企業が最長7年のメモリー供給契約を求めると報道 スマホや自動車の顧客も複数年契約で確保へ",
+   "imp": 3
+  },
+  {
+   "title": "Buyer opens used MSI GTX 1650 to find double-sided tape 'cooling' the VRAM chips — uneven strips sit atop leftover thermal pad material",
+   "url": "https://www.tomshardware.com/pc-components/gpus/used-msi-geforce-gtx-1650-teardown-uncovers-double-sided-tape-cooling-the-vram-uneven-strips-sit-atop-worn-thermal-pads",
+   "source": "Tom's Hardware",
+   "lang": "en",
+   "topic": "データセンター・電力",
+   "companies": [],
+   "seen": "2026-12-24T21:30:00Z",
+   "others": [],
+   "imp": 1
+  },
+  {
    "title": "South Korean memory giant SK Hynix earmarks $10B for AI expansion",
    "url": "https://www.theregister.com/systems/2026/12/24/south-korean-memory-giant-sk-hynix-earmarks-10b-for-ai-expansion/5318424",
    "source": "The Register",
@@ -11,7 +34,9 @@
     "SKHY"
    ],
    "seen": "2026-12-24T20:15:00Z",
-   "others": []
+   "others": [],
+   "ja": "韓国メモリー大手SKハイニックス、AI事業の拡大に100億ドルを充てる",
+   "imp": 3
   },
   {
    "title": "Japan's NTT to install speedier fiber-optic cables for AI data centers",
@@ -21,7 +46,9 @@
    "topic": "データセンター・電力",
    "companies": [],
    "seen": "2026-12-24T20:15:00Z",
-   "others": []
+   "others": [],
+   "ja": "NTT、AIデータセンター向けにより高速な光ファイバーケーブルを敷設へ",
+   "imp": 2
   },
   {
    "title": "Tokyo startup Atom teams with chipmaker Renesas on robots made in Japan, not China",
@@ -33,7 +60,9 @@
     "6723"
    ],
    "seen": "2026-12-24T20:15:00Z",
-   "others": []
+   "others": [],
+   "ja": "東京の新興企業アトム、ルネサスと提携 中国製ではなく日本製のロボットをめざす",
+   "imp": 2
   },
   {
    "title": "Data Centers Eye Fuel Cells, Batteries Over Generator Backlash",
@@ -43,7 +72,9 @@
    "topic": "データセンター・電力",
    "companies": [],
    "seen": "2026-12-24T19:15:00Z",
-   "others": []
+   "others": [],
+   "ja": "データセンター、発電機への反発を受け燃料電池や蓄電池に注目",
+   "imp": 2
   },
   {
    "title": "Interview: Faster chip iterations squeeze validation cycles; Keysight's David Lo says data transmission is AI's scaling bottleneck",
@@ -55,7 +86,8 @@
     "KEYS"
    ],
    "seen": "2026-12-24T18:30:00Z",
-   "others": []
+   "others": [],
+   "imp": 1
   },
   {
    "title": "Intel Open Image Denoise 3.0 Alpha Brings AI-Powered Ray Reconstruction, With AMD and NVIDIA GPU Support Coming Soon",
@@ -69,7 +101,8 @@
     "INTC"
    ],
    "seen": "2026-12-24T18:30:00Z",
-   "others": []
+   "others": [],
+   "imp": 1
   },
   {
    "title": "SK hynix seeks to build new office in Seoul's Gangnam district",
@@ -81,7 +114,8 @@
     "SKHY"
    ],
    "seen": "2026-12-24T17:45:00Z",
-   "others": []
+   "others": [],
+   "imp": 1
   },
   {
    "title": "Stock Market: Micron, Advanced Micro Devices Among Top IBD 50 Performers In 2026",
@@ -93,7 +127,8 @@
     "MU"
    ],
    "seen": "2026-12-24T17:30:00Z",
-   "others": []
+   "others": [],
+   "imp": 1
   },
   {
    "title": "China's chipmaking equipment imports hit a record $31.5 billion — US suppliers pivot to Southeast Asia as tight ASML supply limits lithography buys",
@@ -105,7 +140,9 @@
     "ASML"
    ],
    "seen": "2026-12-24T16:45:00Z",
-   "others": []
+   "others": [],
+   "ja": "中国の半導体製造装置の輸入が過去最高の315億ドルに 米国勢は東南アジアへ軸足、ASMLの供給不足で露光装置の購入は限られる",
+   "imp": 2
   },
   {
    "title": "Export control loophole lets Chinese firms rent AI GPUs inside the US — ex-White House official warns Northern Virginia could become a Chinese AI hub",
@@ -115,7 +152,9 @@
    "topic": "規制・政策",
    "companies": [],
    "seen": "2026-12-24T16:45:00Z",
-   "others": []
+   "others": [],
+   "ja": "輸出規制の抜け穴で、中国企業が米国内のAI向けGPUを借りられる状態に 元ホワイトハウス高官、バージニア州北部が中国のAI拠点になりうると警告",
+   "imp": 2
   },
   {
    "title": "Samsung and SK hynix show two routes beyond today's DRAM limitations at IEDM 2026 — 16 stacked cells from one, a capacitor-less cell from the other",
@@ -128,7 +167,9 @@
     "005930.KS"
    ],
    "seen": "2026-12-24T16:45:00Z",
-   "others": []
+   "others": [],
+   "ja": "サムスンとSKハイニックス、DRAMの限界を超える2つの道をIEDM 2026で発表 16層に積んだセルと、キャパシターのないセル",
+   "imp": 2
   },
   {
    "title": "Broadcom Stock Called 'Winner' In AI Race Vs. Nvidia",
@@ -141,7 +182,8 @@
     "AVGO"
    ],
    "seen": "2026-12-24T16:15:00Z",
-   "others": []
+   "others": [],
+   "imp": 1
   },
   {
    "title": "Michael Burry buys Broadcom, says it is 'natural winner as Nvidia's reign fades'",
@@ -154,7 +196,57 @@
     "AVGO"
    ],
    "seen": "2026-12-24T15:45:00Z",
-   "others": []
+   "others": [],
+   "ja": "マイケル・バーリ氏がブロードコム株を購入 「エヌビディアの支配が薄れるなかでの自然な勝者」",
+   "imp": 2
   }
- ]
+ ],
+ "digest": {
+  "updated_at": "2026-12-24T21:53:41Z",
+  "points": [
+   {
+    "title": "メモリーの供給契約、AI企業が最長7年を求めると報道",
+    "body": "AI関連の企業が、メモリーを確保するため最長7年の供給契約を求めていると報じられました。SKハイニックスは14社と契約し、2027年と2028年の生産の半分以上が埋まっています。サムスン電子は大口の10社と契約を済ませ、さらに10社と交渉中です。マイクロンも29件の契約を公表しています。",
+    "companies": [
+     "SKHY",
+     "005930.KS",
+     "MU"
+    ],
+    "links": [
+     {
+      "source": "Tom's Hardware",
+      "url": "https://www.tomshardware.com/tech-industry/semiconductors/ai-tech-companies-now-seek-up-to-7-year-long-term-memory-supply-agreements-report-says-customers-from-mobile-automotive-industries-also-locking-down-multi-year-contracts-to-secure-memory-chips"
+     }
+    ]
+   },
+   {
+    "title": "米国の半導体輸出規制法案、トランプ大統領の判断は1月1日が期限",
+    "body": "中国向けの規制を強める法案は21日に大統領へ届き、署名か拒否権かを決める期限は1月1日です。AI半導体の追跡を企業に義務づけ、製造装置の対中輸出を抑えるよう同盟国にも求める内容です。何もしなければ成立します。拒否権が使われても、議会は3分の2以上の賛成で覆せます。",
+    "companies": [
+     "NVDA",
+     "AMD",
+     "8035"
+    ],
+    "links": [
+     {
+      "source": "ニューズウィーク日本版",
+      "url": "https://www.newsweekjapan.jp/articles/-/344428"
+     }
+    ]
+   },
+   {
+    "title": "ルネサス、人型ロボット向けの半導体を新興企業アトムと開発へ",
+    "body": "ルネサスエレクトロニクスは24日、国産の人型ロボットを作る新興企業アトムと、ロボット向け半導体の開発で合意しました。ルネサスの半導体工場でロボットを使うことにも取り組みます。アトムは2025年11月の設立で、2027年度に年200台、2030年度に1万台の生産・販売を目標にしています。",
+    "companies": [
+     "6723"
+    ],
+    "links": [
+     {
+      "source": "ニューズウィーク日本版",
+      "url": "https://www.newsweekjapan.jp/articles/-/344431"
+     }
+    ]
+   }
+  ]
+ }
 }
