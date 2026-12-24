@@ -152,6 +152,19 @@
         "百貨店・ネット通販",
         "外食チェーン"
       ]
+    },
+    {
+      "id": "realestate",
+      "name": "不動産・建設",
+      "page": "realestate.html",
+      "label": "不動産・建設関連",
+      "categories": [
+        "総合不動産・ビル",
+        "住宅・マンション",
+        "ゼネコン・土木",
+        "設備工事・プラント",
+        "建材・住宅設備・建機"
+      ]
     }
   ],
   "companies": [
@@ -2235,7 +2248,10 @@
           "url": "https://ir.komatsu.com/ja-jp/ir/event/calendar.html"
         }
       ],
-      "about": "建設機械の世界大手。鉱山で走る無人ダンプトラックを実用化していて、導入は累計1,000台に達しました。"
+      "about": "建設機械の世界大手。鉱山で走る無人ダンプトラックを実用化していて、導入は累計1,000台に達しました。",
+      "also": {
+        "realestate": "建材・住宅設備・建機"
+      }
     },
     {
       "id": "593A",
@@ -5803,7 +5819,10 @@
           "url": "https://www.agc.com/ir/"
         }
       ],
-      "about": "ガラスの大手。日米欧でバイオ医薬品の製造を請け負っています。"
+      "about": "ガラスの大手。日米欧でバイオ医薬品の製造を請け負っています。",
+      "also": {
+        "realestate": "建材・住宅設備・建機"
+      }
     },
     {
       "id": "2183",
@@ -11138,7 +11157,10 @@
       "manual": true,
       "manual_reason": "会社のサイトが自動取得を断っているか、予定のページから決算日を機械で読めないため、Yahoo Finance の確定日と、週2回の確認（manual_dates.json）で補う（2026-12-23 確認）",
       "usual_time": "13:00",
-      "about": "東京電力系の電気工事の大手。データセンターや送配電線の工事が増えています。"
+      "about": "東京電力系の電気工事の大手。データセンターや送配電線の工事が増えています。",
+      "also": {
+        "realestate": "設備工事・プラント"
+      }
     },
     {
       "id": "1944",
@@ -11158,7 +11180,10 @@
       ],
       "manual": true,
       "manual_reason": "会社のサイトが自動取得を断っているか、予定のページから決算日を機械で読めないため、Yahoo Finance の確定日と、週2回の確認（manual_dates.json）で補う（2026-12-23 確認）",
-      "about": "関西電力系の電気工事の大手。ビルや工場、データセンターの電気設備を手がけます。"
+      "about": "関西電力系の電気工事の大手。ビルや工場、データセンターの電気設備を手がけます。",
+      "also": {
+        "realestate": "設備工事・プラント"
+      }
     },
     {
       "id": "1959",
@@ -11178,7 +11203,10 @@
       ],
       "manual": true,
       "manual_reason": "会社のサイトが自動取得を断っているか、予定のページから決算日を機械で読めないため、Yahoo Finance の確定日と、週2回の確認（manual_dates.json）で補う（2026-12-23 確認）",
-      "about": "旧・九電工。九州電力系の電気工事の大手で、半導体工場やデータセンターの工事が伸びています。"
+      "about": "旧・九電工。九州電力系の電気工事の大手で、半導体工場やデータセンターの工事が伸びています。",
+      "also": {
+        "realestate": "設備工事・プラント"
+      }
     },
     {
       "id": "1941",
@@ -11199,7 +11227,10 @@
       "manual": true,
       "manual_reason": "会社のサイトが自動取得を断っているか、予定のページから決算日を機械で読めないため、Yahoo Finance の確定日と、週2回の確認（manual_dates.json）で補う（2026-12-23 確認）",
       "usual_time": "15:00",
-      "about": "中国電力系の電気工事の会社。中国地方の配電線と、ビルや工場の電気設備を手がけます。"
+      "about": "中国電力系の電気工事の会社。中国地方の配電線と、ビルや工場の電気設備を手がけます。",
+      "also": {
+        "realestate": "設備工事・プラント"
+      }
     },
     {
       "id": "1939",
@@ -11219,7 +11250,10 @@
       ],
       "manual": true,
       "manual_reason": "会社のサイトが自動取得を断っているか、予定のページから決算日を機械で読めないため、Yahoo Finance の確定日と、週2回の確認（manual_dates.json）で補う（2026-12-23 確認）",
-      "about": "四国電力系の電気工事の会社。首都圏や関西の大型工事も増やしています。"
+      "about": "四国電力系の電気工事の会社。首都圏や関西の大型工事も増やしています。",
+      "also": {
+        "realestate": "設備工事・プラント"
+      }
     },
     {
       "id": "ETN",
@@ -11261,7 +11295,10 @@
       ],
       "manual": true,
       "manual_reason": "会社のサイトが自動取得を断っているか、予定のページから決算日を機械で読めないため、Yahoo Finance の確定日と、週2回の確認（manual_dates.json）で補う（2026-12-23 確認）",
-      "about": "米国最大の送電線の工事会社。電力網の増強とデータセンター、再エネの工事で受注残が膨らんでいます。"
+      "about": "米国最大の送電線の工事会社。電力網の増強とデータセンター、再エネの工事で受注残が膨らんでいます。",
+      "also": {
+        "realestate": "設備工事・プラント"
+      }
     },
     {
       "id": "HUBB",
@@ -11345,7 +11382,10 @@
       ],
       "manual": true,
       "manual_reason": "会社のサイトが自動取得を断っているか、予定のページから決算日を機械で読めないため、Yahoo Finance の確定日と、週2回の確認（manual_dates.json）で補う（2026-12-23 確認）",
-      "about": "建設機械の世界最大手。データセンターの自家発電に使う大型エンジンとガスタービンの受注が急に増えています。"
+      "about": "建設機械の世界最大手。データセンターの自家発電に使う大型エンジンとガスタービンの受注が急に増えています。",
+      "also": {
+        "realestate": "建材・住宅設備・建機"
+      }
     },
     {
       "id": "CMI",
@@ -11617,7 +11657,10 @@
           "next_only": true
         }
       ],
-      "about": "住宅と樹脂の大手。薄くて曲がる次世代の太陽電池「ペロブスカイト」の量産を進めています。"
+      "about": "住宅と樹脂の大手。薄くて曲がる次世代の太陽電池「ペロブスカイト」の量産を進めています。",
+      "also": {
+        "realestate": "建材・住宅設備・建機"
+      }
     },
     {
       "id": "350A",
@@ -17158,7 +17201,10 @@
       ],
       "manual": true,
       "manual_reason": "会社のサイトが自動取得を断っているか、予定のページから決算日を機械で読めないため、Yahoo Finance の確定日と、週2回の確認（manual_dates.json）で補う（2026-12-24 確認）",
-      "about": "プラント建設の会社。南鳥島沖の深い海から、レアアースを含む泥を吸い上げる装置の開発に加わり、関連株の代表とされています。"
+      "about": "プラント建設の会社。南鳥島沖の深い海から、レアアースを含む泥を吸い上げる装置の開発に加わり、関連株の代表とされています。",
+      "also": {
+        "realestate": "設備工事・プラント"
+      }
     },
     {
       "id": "6269",
@@ -17198,7 +17244,10 @@
       ],
       "manual": true,
       "manual_reason": "会社のサイトが自動取得を断っているか、予定のページから決算日を機械で読めないため、Yahoo Finance の確定日と、週2回の確認（manual_dates.json）で補う（2026-12-24 確認）",
-      "about": "海の工事に強い建設会社。海底のレアアースの泥をほぐす技術を開発していて、2026年7月に海洋資源の専門部署を作りました。"
+      "about": "海の工事に強い建設会社。海底のレアアースの泥をほぐす技術を開発していて、2026年7月に海洋資源の専門部署を作りました。",
+      "also": {
+        "realestate": "ゼネコン・土木"
+      }
     },
     {
       "id": "5715",
@@ -18661,7 +18710,10 @@
       ],
       "manual": true,
       "manual_reason": "会社のサイトが自動取得を断っているか、予定のページから決算日を機械で読めないため、Yahoo Finance の確定日と、週2回の確認（manual_dates.json）で補う（2026-12-24 確認）",
-      "about": "世界最大のホームセンター。住宅ローンの金利が下がると、改装の需要が増えやすくなります。"
+      "about": "世界最大のホームセンター。住宅ローンの金利が下がると、改装の需要が増えやすくなります。",
+      "also": {
+        "realestate": "建材・住宅設備・建機"
+      }
     },
     {
       "id": "LOW",
@@ -18682,7 +18734,10 @@
       ],
       "manual": true,
       "manual_reason": "会社のサイトが自動取得を断っているか、予定のページから決算日を機械で読めないため、Yahoo Finance の確定日と、週2回の確認（manual_dates.json）で補う（2026-12-24 確認）",
-      "about": "米国2位のホームセンターです。"
+      "about": "米国2位のホームセンターです。",
+      "also": {
+        "realestate": "建材・住宅設備・建機"
+      }
     },
     {
       "id": "TJX",
@@ -19916,6 +19971,2609 @@
       "manual": true,
       "manual_reason": "会社のサイトが自動取得を断っているか、予定のページから決算日を機械で読めないため、Yahoo Finance の確定日と、週2回の確認（manual_dates.json）で補う（2026-12-24 確認）",
       "about": "「バーガーキング」などを持つカナダの会社です。"
+    },
+    {
+      "id": "8801",
+      "name": "三井不動産",
+      "name_en": "Mitsui Fudosan",
+      "market": "JP",
+      "role": "leader",
+      "industry": "realestate",
+      "category": "総合不動産・ビル",
+      "lang": "ja",
+      "tz": "Asia/Tokyo",
+      "ir_url": "https://www.mitsuifudosan.co.jp/corporate/ir/",
+      "sources": [
+        {
+          "url": "https://www.mitsuifudosan.co.jp/corporate/ir/calendar/",
+          "next_only": true
+        }
+      ],
+      "about": "国内最大級の不動産会社。日本橋や八重洲のオフィス、「ららぽーと」、マンション、ホテルを手がけます。"
+    },
+    {
+      "id": "8802",
+      "name": "三菱地所",
+      "name_en": "Mitsubishi Estate",
+      "market": "JP",
+      "role": "leader",
+      "industry": "realestate",
+      "category": "総合不動産・ビル",
+      "lang": "ja",
+      "tz": "Asia/Tokyo",
+      "ir_url": "https://www.mec.co.jp/ir/",
+      "sources": [
+        {
+          "url": "https://www.mec.co.jp/ir/calendar/",
+          "next_only": true
+        }
+      ],
+      "about": "東京・丸の内に約30棟のビルを持つ不動産大手。オフィスの賃料の値上げと、海外の物件の売却が利益を動かします。"
+    },
+    {
+      "id": "8830",
+      "name": "住友不動産",
+      "name_en": "Sumitomo Realty & Development",
+      "market": "JP",
+      "role": "leader",
+      "industry": "realestate",
+      "category": "総合不動産・ビル",
+      "lang": "ja",
+      "tz": "Asia/Tokyo",
+      "ir_url": "https://www.sumitomo-rd.co.jp/ir/",
+      "sources": [
+        {
+          "url": "https://www.sumitomo-rd.co.jp/ir/ir_calendar/",
+          "next_only": true
+        }
+      ],
+      "about": "都心に200棟を超えるビルを持ち、賃料の収入が利益の柱です。マンションと「新築そっくりさん」のリフォームも手がけます。"
+    },
+    {
+      "id": "3289",
+      "name": "東急不動産ホールディングス",
+      "name_en": "Tokyu Fudosan Holdings",
+      "market": "JP",
+      "role": "leader",
+      "industry": "realestate",
+      "category": "総合不動産・ビル",
+      "lang": "ja",
+      "tz": "Asia/Tokyo",
+      "ir_url": "https://www.tokyu-fudosan-hd.co.jp/ir/",
+      "sources": [
+        {
+          "url": "https://www.tokyu-fudosan-hd.co.jp/ir/library/calendar/",
+          "next_only": true
+        }
+      ],
+      "about": "渋谷の再開発の会社。仲介の「東急リバブル」、ホテル、再生可能エネルギーの発電所も持っています。"
+    },
+    {
+      "id": "3231",
+      "name": "野村不動産ホールディングス",
+      "name_en": "Nomura Real Estate Holdings",
+      "market": "JP",
+      "role": "leader",
+      "industry": "realestate",
+      "category": "総合不動産・ビル",
+      "lang": "ja",
+      "tz": "Asia/Tokyo",
+      "ir_url": "https://www.nomura-re-hd.co.jp/ir/",
+      "sources": [
+        {
+          "url": "https://www.nomura-re-hd.co.jp/ir/other/ir-event.html",
+          "next_only": true
+        }
+      ],
+      "about": "マンション「プラウド」の会社。マンションの引き渡しの時期で、四半期ごとの利益が大きく変わります。"
+    },
+    {
+      "id": "3003",
+      "name": "ヒューリック",
+      "name_en": "Hulic",
+      "market": "JP",
+      "role": "leader",
+      "industry": "realestate",
+      "category": "総合不動産・ビル",
+      "lang": "ja",
+      "tz": "Asia/Tokyo",
+      "usual_time": "11:00",
+      "ir_url": "https://www.hulic.co.jp/ir/",
+      "sources": [
+        {
+          "url": "https://www.hulic.co.jp/ir/calendar/",
+          "next_only": true,
+          "render": true
+        }
+      ],
+      "about": "銀座など東京の駅に近いビルを多く持つ会社。12月決算で、物件を売って得る利益も大きくなっています。"
+    },
+    {
+      "id": "8804",
+      "name": "東京建物",
+      "name_en": "Tokyo Tatemono",
+      "market": "JP",
+      "role": "leader",
+      "industry": "realestate",
+      "category": "総合不動産・ビル",
+      "lang": "ja",
+      "tz": "Asia/Tokyo",
+      "ir_url": "https://tatemono.com/ir/",
+      "sources": [
+        {
+          "url": "https://tatemono.com/ir/calendar.html",
+          "next_only": true
+        }
+      ],
+      "about": "八重洲の再開発とマンション「ブリリア」の会社。12月決算です。"
+    },
+    {
+      "id": "8803",
+      "name": "平和不動産",
+      "name_en": "Heiwa Real Estate",
+      "market": "JP",
+      "role": "leader",
+      "industry": "realestate",
+      "category": "総合不動産・ビル",
+      "lang": "ja",
+      "tz": "Asia/Tokyo",
+      "ir_url": "https://www.heiwa-net.co.jp/ir/",
+      "sources": [
+        {
+          "url": "https://www.heiwa-net.co.jp/ir/"
+        }
+      ],
+      "manual": true,
+      "manual_reason": "会社のサイトが自動取得を断っているか、予定のページから決算日を機械で読めないため、Yahoo Finance の確定日と、週2回の確認（manual_dates.json）で補う（2026-12-24 確認）",
+      "about": "東京証券取引所の建物の大家さん。日本橋兜町と札幌で再開発を進めています。"
+    },
+    {
+      "id": "8818",
+      "name": "京阪神ビルディング",
+      "name_en": "Keihanshin Building",
+      "market": "JP",
+      "role": "leader",
+      "industry": "realestate",
+      "category": "総合不動産・ビル",
+      "lang": "ja",
+      "tz": "Asia/Tokyo",
+      "ir_url": "https://www.keihanshin.co.jp/ir/",
+      "sources": [
+        {
+          "url": "https://www.keihanshin.co.jp/ir/events/",
+          "next_only": true,
+          "render": true
+        }
+      ],
+      "about": "大阪を中心に、データセンターのビルとオフィス、場外馬券売り場の建物を貸しています。"
+    },
+    {
+      "id": "2337",
+      "name": "いちご",
+      "name_en": "Ichigo",
+      "market": "JP",
+      "role": "leader",
+      "industry": "realestate",
+      "category": "総合不動産・ビル",
+      "lang": "ja",
+      "tz": "Asia/Tokyo",
+      "ir_url": "https://www.ichigo.gr.jp/ir/",
+      "sources": [
+        {
+          "url": "https://www.ichigo.gr.jp/ir/",
+          "next_only": true
+        }
+      ],
+      "about": "古いビルやホテルを直して価値を上げる会社。太陽光の発電所も持っています。2月決算です。"
+    },
+    {
+      "id": "8934",
+      "name": "サンフロンティア不動産",
+      "name_en": "Sun Frontier Fudousan",
+      "market": "JP",
+      "role": "leader",
+      "industry": "realestate",
+      "category": "総合不動産・ビル",
+      "lang": "ja",
+      "tz": "Asia/Tokyo",
+      "ir_url": "https://www.sunfrt.co.jp/ir/",
+      "sources": [
+        {
+          "url": "https://www.sunfrt.co.jp/ir/ir_calender/",
+          "next_only": true
+        }
+      ],
+      "about": "東京都心の中小のビルを買い、改装してから売る会社。ホテルの運営も伸ばしています。"
+    },
+    {
+      "id": "3498",
+      "name": "霞ヶ関キャピタル",
+      "name_en": "Kasumigaseki Capital",
+      "market": "JP",
+      "role": "leader",
+      "industry": "realestate",
+      "category": "総合不動産・ビル",
+      "lang": "ja",
+      "tz": "Asia/Tokyo",
+      "ir_url": "https://kasumigaseki.co.jp/ir/",
+      "sources": [
+        {
+          "url": "https://kasumigaseki.co.jp/ir/schedule/",
+          "next_only": true,
+          "render": true
+        }
+      ],
+      "about": "冷凍冷蔵の倉庫やホテルを企画して、投資家に売る会社。成長が速い分、株価の動きも大きくなります。8月決算です。"
+    },
+    {
+      "id": "8923",
+      "name": "トーセイ",
+      "name_en": "Tosei",
+      "market": "JP",
+      "role": "leader",
+      "industry": "realestate",
+      "category": "総合不動産・ビル",
+      "lang": "ja",
+      "tz": "Asia/Tokyo",
+      "usual_time": "14:00",
+      "ir_url": "https://www.toseicorp.co.jp/ir/",
+      "sources": [
+        {
+          "url": "https://www.toseicorp.co.jp/ir/ir-calendar/",
+          "next_only": true
+        }
+      ],
+      "about": "中古のビルやマンションを直して売る会社。不動産ファンドの運用も手がけます。11月決算です。"
+    },
+    {
+      "id": "4666",
+      "name": "パーク24",
+      "name_en": "PARK24",
+      "market": "JP",
+      "role": "leader",
+      "industry": "realestate",
+      "category": "総合不動産・ビル",
+      "lang": "ja",
+      "tz": "Asia/Tokyo",
+      "ir_url": "https://www.park24.co.jp/ir/",
+      "sources": [
+        {
+          "url": "https://www.park24.co.jp/ir/calendar.html",
+          "next_only": true
+        }
+      ],
+      "about": "時間貸しの駐車場「タイムズ」とカーシェアの会社。10月決算です。"
+    },
+    {
+      "id": "2353",
+      "name": "日本駐車場開発",
+      "name_en": "Nippon Parking Development",
+      "market": "JP",
+      "role": "leader",
+      "industry": "realestate",
+      "category": "総合不動産・ビル",
+      "lang": "ja",
+      "tz": "Asia/Tokyo",
+      "ir_url": "https://n-p-d.co.jp/ir/",
+      "sources": [
+        {
+          "url": "https://n-p-d.co.jp/ir/"
+        }
+      ],
+      "manual": true,
+      "manual_reason": "会社のサイトが自動取得を断っているか、予定のページから決算日を機械で読めないため、Yahoo Finance の確定日と、週2回の確認（manual_dates.json）で補う（2026-12-24 確認）",
+      "about": "ビルの空いた駐車場を借りて貸し出す会社。スキー場と遊園地も運営します。7月決算です。"
+    },
+    {
+      "id": "3252",
+      "name": "地主",
+      "name_en": "JINUSHI",
+      "market": "JP",
+      "role": "leader",
+      "industry": "realestate",
+      "category": "総合不動産・ビル",
+      "lang": "ja",
+      "tz": "Asia/Tokyo",
+      "ir_url": "https://www.jinushi-jp.com/ir.html",
+      "sources": [
+        {
+          "url": "https://www.jinushi-jp.com/ir/calendar.html",
+          "next_only": true
+        }
+      ],
+      "about": "建物を持たず、土地だけを店などに長く貸す会社。貸した土地を自社のファンドに売って利益を出します。12月決算です。"
+    },
+    {
+      "id": "CBRE",
+      "name": "CBREグループ",
+      "name_en": "CBRE Group",
+      "market": "US",
+      "role": "leader",
+      "industry": "realestate",
+      "category": "総合不動産・ビル",
+      "lang": "en",
+      "tz": "America/New_York",
+      "usual_time": "06:55",
+      "ir_url": "https://ir.cbre.com/",
+      "sources": [
+        {
+          "url": "https://ir.cbre.com/"
+        }
+      ],
+      "manual": true,
+      "manual_reason": "会社のサイトが自動取得を断っているか、予定のページから決算日を機械で読めないため、Yahoo Finance の確定日と、週2回の確認（manual_dates.json）で補う（2026-12-24 確認）",
+      "about": "世界最大の不動産サービス会社。オフィスや倉庫の仲介と管理を行い、データセンターの管理も増えています。"
+    },
+    {
+      "id": "JLL",
+      "name": "ジョーンズ・ラング・ラサール",
+      "name_en": "Jones Lang LaSalle",
+      "market": "US",
+      "role": "leader",
+      "industry": "realestate",
+      "category": "総合不動産・ビル",
+      "lang": "en",
+      "tz": "America/New_York",
+      "usual_time": "07:30",
+      "ir_url": "https://ir.jll.com/",
+      "sources": [
+        {
+          "url": "https://ir.jll.com/"
+        }
+      ],
+      "manual": true,
+      "manual_reason": "会社のサイトが自動取得を断っているか、予定のページから決算日を機械で読めないため、Yahoo Finance の確定日と、週2回の確認（manual_dates.json）で補う（2026-12-24 確認）",
+      "about": "CBREと並ぶ、不動産の仲介と管理の世界大手。商業用の不動産の売買が増えると手数料が伸びます。"
+    },
+    {
+      "id": "PLD",
+      "name": "プロロジス",
+      "name_en": "Prologis",
+      "market": "US",
+      "role": "leader",
+      "industry": "realestate",
+      "category": "総合不動産・ビル",
+      "lang": "en",
+      "tz": "America/New_York",
+      "usual_time": "08:00",
+      "ir_url": "https://ir.prologis.com/",
+      "sources": [
+        {
+          "url": "https://ir.prologis.com/"
+        }
+      ],
+      "manual": true,
+      "manual_reason": "会社のサイトが自動取得を断っているか、予定のページから決算日を機械で読めないため、Yahoo Finance の確定日と、週2回の確認（manual_dates.json）で補う（2026-12-24 確認）",
+      "about": "物流の倉庫で世界最大の不動産投資信託。毎回早い時期に決算を出すので、不動産株の手がかりになります。"
+    },
+    {
+      "id": "SPG",
+      "name": "サイモン・プロパティ・グループ",
+      "name_en": "Simon Property Group",
+      "market": "US",
+      "role": "leader",
+      "industry": "realestate",
+      "category": "総合不動産・ビル",
+      "lang": "en",
+      "tz": "America/New_York",
+      "usual_time": "16:05",
+      "ir_url": "https://investors.simon.com/",
+      "sources": [
+        {
+          "url": "https://investors.simon.com/"
+        }
+      ],
+      "manual": true,
+      "manual_reason": "会社のサイトが自動取得を断っているか、予定のページから決算日を機械で読めないため、Yahoo Finance の確定日と、週2回の確認（manual_dates.json）で補う（2026-12-24 確認）",
+      "about": "米国の大型モールとアウトレットを持つ不動産投資信託。日本の「プレミアム・アウトレット」にも出資しています。"
+    },
+    {
+      "id": "0016.HK",
+      "name": "サンフンカイ・プロパティーズ",
+      "name_en": "Sun Hung Kai Properties",
+      "market": "INTL",
+      "role": "leader",
+      "industry": "realestate",
+      "category": "総合不動産・ビル",
+      "lang": "en",
+      "tz": "Asia/Hong_Kong",
+      "usual_time": "16:30",
+      "ir_url": "https://www.shkp.com/en-US/investor-relations",
+      "sources": [
+        {
+          "url": "https://www.shkp.com/en-US/investor-relations"
+        }
+      ],
+      "manual": true,
+      "manual_reason": "会社のサイトが自動取得を断っているか、予定のページから決算日を機械で読めないため、Yahoo Finance の確定日と、週2回の確認（manual_dates.json）で補う（2026-12-24 確認）",
+      "about": "香港で最大級の不動産会社。香港の住宅の値段と金利で業績が動きます。決算は年2回です。"
+    },
+    {
+      "id": "1109.HK",
+      "name": "華潤置地",
+      "name_en": "China Resources Land",
+      "market": "INTL",
+      "role": "leader",
+      "industry": "realestate",
+      "category": "総合不動産・ビル",
+      "lang": "en",
+      "tz": "Asia/Hong_Kong",
+      "usual_time": "12:00",
+      "ir_url": "https://www.crland.com.hk/en/investor/",
+      "sources": [
+        {
+          "url": "https://www.crland.com.hk/en/investor/"
+        }
+      ],
+      "manual": true,
+      "manual_reason": "会社のサイトが自動取得を断っているか、予定のページから決算日を機械で読めないため、Yahoo Finance の確定日と、週2回の確認（manual_dates.json）で補う（2026-12-24 確認）",
+      "about": "中国の国有系の不動産大手。商業施設「万象城」の賃料が利益を支えています。決算は年2回です。"
+    },
+    {
+      "id": "1925",
+      "name": "大和ハウス工業",
+      "name_en": "Daiwa House Industry",
+      "market": "JP",
+      "role": "leader",
+      "industry": "realestate",
+      "category": "住宅・マンション",
+      "lang": "ja",
+      "tz": "Asia/Tokyo",
+      "usual_time": "14:00",
+      "ir_url": "https://www.daiwahouse.co.jp/ir/",
+      "sources": [
+        {
+          "url": "https://www.daiwahouse.co.jp/ir/calender/",
+          "next_only": true
+        }
+      ],
+      "about": "住宅の最大手。物流の倉庫と商業施設の建設が利益の柱で、米国の住宅とデータセンターも伸ばしています。"
+    },
+    {
+      "id": "1928",
+      "name": "積水ハウス",
+      "name_en": "Sekisui House",
+      "market": "JP",
+      "role": "leader",
+      "industry": "realestate",
+      "category": "住宅・マンション",
+      "lang": "ja",
+      "tz": "Asia/Tokyo",
+      "usual_time": "13:00",
+      "ir_url": "https://www.sekisuihouse.co.jp/company/financial/",
+      "sources": [
+        {
+          "url": "https://www.sekisuihouse.co.jp/company/financial/"
+        }
+      ],
+      "manual": true,
+      "manual_reason": "会社のサイトが自動取得を断っているか、予定のページから決算日を機械で読めないため、Yahoo Finance の確定日と、週2回の確認（manual_dates.json）で補う（2026-12-24 確認）",
+      "about": "注文住宅の大手。米国の住宅会社を買収し、海外の売上が増えました。1月決算です。"
+    },
+    {
+      "id": "1911",
+      "name": "住友林業",
+      "name_en": "Sumitomo Forestry",
+      "market": "JP",
+      "role": "leader",
+      "industry": "realestate",
+      "category": "住宅・マンション",
+      "lang": "ja",
+      "tz": "Asia/Tokyo",
+      "ir_url": "https://sfc.jp/information/ir/",
+      "sources": [
+        {
+          "url": "https://sfc.jp/information/ir/calendar/",
+          "next_only": true
+        }
+      ],
+      "about": "木の家の会社。利益の多くを米国の住宅で稼ぐので、米国の住宅ローン金利に左右されます。12月決算です。"
+    },
+    {
+      "id": "1878",
+      "name": "大東建託",
+      "name_en": "Daito Trust Construction",
+      "market": "JP",
+      "role": "leader",
+      "industry": "realestate",
+      "category": "住宅・マンション",
+      "lang": "ja",
+      "tz": "Asia/Tokyo",
+      "usual_time": "11:00",
+      "ir_url": "https://www.kentaku.co.jp/corporate/ir/",
+      "sources": [
+        {
+          "url": "https://www.kentaku.co.jp/corporate/ir/"
+        }
+      ],
+      "manual": true,
+      "manual_reason": "会社のサイトが自動取得を断っているか、予定のページから決算日を機械で読めないため、Yahoo Finance の確定日と、週2回の確認（manual_dates.json）で補う（2026-12-24 確認）",
+      "about": "賃貸のアパートを建て、まとめて借り上げて管理する会社。管理する部屋の数は国内で最大級です。"
+    },
+    {
+      "id": "3291",
+      "name": "飯田グループホールディングス",
+      "name_en": "Iida Group Holdings",
+      "market": "JP",
+      "role": "leader",
+      "industry": "realestate",
+      "category": "住宅・マンション",
+      "lang": "ja",
+      "tz": "Asia/Tokyo",
+      "ir_url": "https://www.ighd.co.jp/ir/news.html",
+      "sources": [
+        {
+          "url": "https://www.ighd.co.jp/ir/news.html",
+          "next_only": true,
+          "render": true
+        }
+      ],
+      "about": "建売住宅で国内最大手。土地と建物を安くまとめて作り、年に4万戸ほどを売ります。"
+    },
+    {
+      "id": "3288",
+      "name": "オープンハウスグループ",
+      "name_en": "Open House Group",
+      "market": "JP",
+      "role": "leader",
+      "industry": "realestate",
+      "category": "住宅・マンション",
+      "lang": "ja",
+      "tz": "Asia/Tokyo",
+      "ir_url": "https://openhouse-group.co.jp/ir/",
+      "sources": [
+        {
+          "url": "https://openhouse-group.co.jp/ir/calendar.html",
+          "next_only": true
+        }
+      ],
+      "about": "都心の小さめの土地に建てる一戸建てで伸びた会社。9月決算です。"
+    },
+    {
+      "id": "3465",
+      "name": "ケイアイスター不動産",
+      "name_en": "Ki-Star Real Estate",
+      "market": "JP",
+      "role": "leader",
+      "industry": "realestate",
+      "category": "住宅・マンション",
+      "lang": "ja",
+      "tz": "Asia/Tokyo",
+      "ir_url": "https://ki-group.co.jp/ir/",
+      "sources": [
+        {
+          "url": "https://ki-group.co.jp/ir/"
+        }
+      ],
+      "manual": true,
+      "manual_reason": "会社のサイトが自動取得を断っているか、予定のページから決算日を機械で読めないため、Yahoo Finance の確定日と、週2回の確認（manual_dates.json）で補う（2026-12-24 確認）",
+      "about": "値段を抑えた建売住宅の会社。平屋の住宅にも力を入れています。"
+    },
+    {
+      "id": "8848",
+      "name": "レオパレス21",
+      "name_en": "Leopalace21",
+      "market": "JP",
+      "role": "leader",
+      "industry": "realestate",
+      "category": "住宅・マンション",
+      "lang": "ja",
+      "tz": "Asia/Tokyo",
+      "ir_url": "https://www.leopalace21.co.jp/ir/",
+      "sources": [
+        {
+          "url": "https://www.leopalace21.co.jp/ir/"
+        }
+      ],
+      "manual": true,
+      "manual_reason": "会社のサイトが自動取得を断っているか、予定のページから決算日を機械で読めないため、Yahoo Finance の確定日と、週2回の確認（manual_dates.json）で補う（2026-12-24 確認）",
+      "about": "家具つきの賃貸アパートの会社。入居している部屋の割合を毎月発表します。"
+    },
+    {
+      "id": "8850",
+      "name": "スターツコーポレーション",
+      "name_en": "Starts Corporation",
+      "market": "JP",
+      "role": "leader",
+      "industry": "realestate",
+      "category": "住宅・マンション",
+      "lang": "ja",
+      "tz": "Asia/Tokyo",
+      "ir_url": "https://www.starts.co.jp/investor/",
+      "sources": [
+        {
+          "url": "https://www.starts.co.jp/investor/schedule/",
+          "next_only": true
+        }
+      ],
+      "about": "賃貸の管理と「ピタットハウス」の仲介、建設の会社。高齢者の施設と出版も手がけます。"
+    },
+    {
+      "id": "8892",
+      "name": "エスコン",
+      "name_en": "ES-CON JAPAN",
+      "market": "JP",
+      "role": "leader",
+      "industry": "realestate",
+      "category": "住宅・マンション",
+      "lang": "ja",
+      "tz": "Asia/Tokyo",
+      "ir_url": "https://www.es-conjapan.co.jp/investor/",
+      "sources": [
+        {
+          "url": "https://www.es-conjapan.co.jp/investor/calendar/",
+          "next_only": true,
+          "render": true
+        }
+      ],
+      "about": "中部電力グループの不動産会社。マンションと、北海道の球場のまわりの街づくりを手がけます。"
+    },
+    {
+      "id": "3491",
+      "name": "GA technologies",
+      "name_en": "GA technologies",
+      "market": "JP",
+      "role": "leader",
+      "industry": "realestate",
+      "category": "住宅・マンション",
+      "lang": "ja",
+      "tz": "Asia/Tokyo",
+      "ir_url": "https://www.ga-tech.co.jp/ir/",
+      "sources": [
+        {
+          "url": "https://www.ga-tech.co.jp/ir/calendar/",
+          "next_only": true,
+          "render": true
+        }
+      ],
+      "about": "中古マンションの投資をネットで売る「RENOSY」の会社。10月決算です。"
+    },
+    {
+      "id": "2975",
+      "name": "スター・マイカ・ホールディングス",
+      "name_en": "Star Mica Holdings",
+      "market": "JP",
+      "role": "leader",
+      "industry": "realestate",
+      "category": "住宅・マンション",
+      "lang": "ja",
+      "tz": "Asia/Tokyo",
+      "ir_url": "https://www.starmica-holdings.co.jp/ir/",
+      "sources": [
+        {
+          "url": "https://www.starmica-holdings.co.jp/ir/"
+        }
+      ],
+      "manual": true,
+      "manual_reason": "会社のサイトが自動取得を断っているか、予定のページから決算日を機械で読めないため、Yahoo Finance の確定日と、週2回の確認（manual_dates.json）で補う（2026-12-24 確認）",
+      "about": "人が住んでいる中古マンションを買い、空いたら直して売る会社。11月決算です。"
+    },
+    {
+      "id": "8897",
+      "name": "MIRARTHホールディングス",
+      "name_en": "MIRARTH Holdings",
+      "market": "JP",
+      "role": "leader",
+      "industry": "realestate",
+      "category": "住宅・マンション",
+      "lang": "ja",
+      "tz": "Asia/Tokyo",
+      "ir_url": "https://mirarth.co.jp/ir/",
+      "sources": [
+        {
+          "url": "https://mirarth.co.jp/ir/schedule/",
+          "next_only": true,
+          "render": true
+        }
+      ],
+      "about": "地方の都市に多いマンション「レーベン」の会社。太陽光などの発電も手がけます。"
+    },
+    {
+      "id": "1419",
+      "name": "タマホーム",
+      "name_en": "Tama Home",
+      "market": "JP",
+      "role": "leader",
+      "industry": "realestate",
+      "category": "住宅・マンション",
+      "lang": "ja",
+      "tz": "Asia/Tokyo",
+      "ir_url": "https://www.tamahome.jp/company/ir/",
+      "sources": [
+        {
+          "url": "https://www.tamahome.jp/company/ir/calendar.html",
+          "next_only": true
+        }
+      ],
+      "about": "値段を抑えた注文住宅の会社。5月決算です。"
+    },
+    {
+      "id": "8877",
+      "name": "エスリード",
+      "name_en": "Eslead",
+      "market": "JP",
+      "role": "leader",
+      "industry": "realestate",
+      "category": "住宅・マンション",
+      "lang": "ja",
+      "tz": "Asia/Tokyo",
+      "ir_url": "https://www.eslead.co.jp/ir/",
+      "sources": [
+        {
+          "url": "https://www.eslead.co.jp/ir/calendar/",
+          "next_only": true
+        }
+      ],
+      "about": "大阪を中心にマンションを売る会社です。"
+    },
+    {
+      "id": "1766",
+      "name": "東建コーポレーション",
+      "name_en": "Token Corporation",
+      "market": "JP",
+      "role": "leader",
+      "industry": "realestate",
+      "category": "住宅・マンション",
+      "lang": "ja",
+      "tz": "Asia/Tokyo",
+      "ir_url": "https://www.token.co.jp/ir/",
+      "sources": [
+        {
+          "url": "https://www.token.co.jp/ir/"
+        }
+      ],
+      "manual": true,
+      "manual_reason": "会社のサイトが自動取得を断っているか、予定のページから決算日を機械で読めないため、Yahoo Finance の確定日と、週2回の確認（manual_dates.json）で補う（2026-12-24 確認）",
+      "about": "賃貸のアパートを建てて管理する、名古屋の会社。4月決算です。"
+    },
+    {
+      "id": "8919",
+      "name": "カチタス",
+      "name_en": "KATITAS",
+      "market": "JP",
+      "role": "leader",
+      "industry": "realestate",
+      "category": "住宅・マンション",
+      "lang": "ja",
+      "tz": "Asia/Tokyo",
+      "ir_url": "https://katitas.co.jp/ir/",
+      "sources": [
+        {
+          "url": "https://katitas.co.jp/ir/calendar.html",
+          "next_only": true,
+          "render": true
+        }
+      ],
+      "about": "地方の空き家を買い、直して売る会社。中古住宅の買い取り再販で国内最大手です。"
+    },
+    {
+      "id": "3276",
+      "name": "JPMC",
+      "name_en": "JPMC",
+      "market": "JP",
+      "role": "leader",
+      "industry": "realestate",
+      "category": "住宅・マンション",
+      "lang": "ja",
+      "tz": "Asia/Tokyo",
+      "ir_url": "https://www.jpmc.jp/ir",
+      "sources": [
+        {
+          "url": "https://www.jpmc.jp/ir"
+        }
+      ],
+      "manual": true,
+      "manual_reason": "会社のサイトが自動取得を断っているか、予定のページから決算日を機械で読めないため、Yahoo Finance の確定日と、週2回の確認（manual_dates.json）で補う（2026-12-24 確認）",
+      "about": "大家さんから賃貸の部屋をまとめて借りて、貸し出す会社。12月決算です。"
+    },
+    {
+      "id": "8860",
+      "name": "フジ住宅",
+      "name_en": "Fuji Corporation",
+      "market": "JP",
+      "role": "leader",
+      "industry": "realestate",
+      "category": "住宅・マンション",
+      "lang": "ja",
+      "tz": "Asia/Tokyo",
+      "ir_url": "https://www.fuji-jutaku.co.jp/ir/",
+      "sources": [
+        {
+          "url": "https://www.fuji-jutaku.co.jp/ir/calendar/",
+          "next_only": true,
+          "render": true
+        }
+      ],
+      "about": "大阪府の南部に強い住宅会社。分譲住宅と賃貸アパートを手がけます。"
+    },
+    {
+      "id": "3457",
+      "name": "And Doホールディングス",
+      "name_en": "&Do Holdings",
+      "market": "JP",
+      "role": "leader",
+      "industry": "realestate",
+      "category": "住宅・マンション",
+      "lang": "ja",
+      "tz": "Asia/Tokyo",
+      "ir_url": "https://www.housedo.co.jp/ir/",
+      "sources": [
+        {
+          "url": "https://www.housedo.co.jp/ir/"
+        }
+      ],
+      "manual": true,
+      "manual_reason": "会社のサイトが自動取得を断っているか、予定のページから決算日を機械で読めないため、Yahoo Finance の確定日と、週2回の確認（manual_dates.json）で補う（2026-12-24 確認）",
+      "about": "家を売ったあとも住み続けられる仕組みと、仲介店「ハウスドゥ」の会社。6月決算です。"
+    },
+    {
+      "id": "DHI",
+      "name": "D.R.ホートン",
+      "name_en": "D.R. Horton",
+      "market": "US",
+      "role": "leader",
+      "industry": "realestate",
+      "category": "住宅・マンション",
+      "lang": "en",
+      "tz": "America/New_York",
+      "usual_time": "06:30",
+      "ir_url": "https://investor.drhorton.com/",
+      "sources": [
+        {
+          "url": "https://investor.drhorton.com/"
+        }
+      ],
+      "manual": true,
+      "manual_reason": "会社のサイトが自動取得を断っているか、予定のページから決算日を機械で読めないため、Yahoo Finance の確定日と、週2回の確認（manual_dates.json）で補う（2026-12-24 確認）",
+      "about": "米国で最も多くの家を売る住宅会社。初めて家を買う人向けが多く、住宅ローン金利に敏感です。9月決算です。"
+    },
+    {
+      "id": "LEN",
+      "name": "レナー",
+      "name_en": "Lennar",
+      "market": "US",
+      "role": "leader",
+      "industry": "realestate",
+      "category": "住宅・マンション",
+      "lang": "en",
+      "tz": "America/New_York",
+      "usual_time": "16:30",
+      "ir_url": "https://investors.lennar.com/",
+      "sources": [
+        {
+          "url": "https://investors.lennar.com/"
+        }
+      ],
+      "manual": true,
+      "manual_reason": "会社のサイトが自動取得を断っているか、予定のページから決算日を機械で読めないため、Yahoo Finance の確定日と、週2回の確認（manual_dates.json）で補う（2026-12-24 確認）",
+      "about": "米国2位の住宅会社。値引きをしてでも販売の数を保つ方針で、利益率の低下が心配されています。11月決算です。"
+    },
+    {
+      "id": "PHM",
+      "name": "パルトグループ",
+      "name_en": "PulteGroup",
+      "market": "US",
+      "role": "leader",
+      "industry": "realestate",
+      "category": "住宅・マンション",
+      "lang": "en",
+      "tz": "America/New_York",
+      "usual_time": "06:30",
+      "ir_url": "https://www.pultegroupinc.com/investor-relations/",
+      "sources": [
+        {
+          "url": "https://www.pultegroupinc.com/investor-relations/"
+        }
+      ],
+      "manual": true,
+      "manual_reason": "会社のサイトが自動取得を断っているか、予定のページから決算日を機械で読めないため、Yahoo Finance の確定日と、週2回の確認（manual_dates.json）で補う（2026-12-24 確認）",
+      "about": "米国の住宅大手。家を買い替える人やシニア向けが多く、利益率が高めです。"
+    },
+    {
+      "id": "TOL",
+      "name": "トール・ブラザーズ",
+      "name_en": "Toll Brothers",
+      "market": "US",
+      "role": "leader",
+      "industry": "realestate",
+      "category": "住宅・マンション",
+      "lang": "en",
+      "tz": "America/New_York",
+      "usual_time": "16:30",
+      "ir_url": "https://investors.tollbrothers.com/",
+      "sources": [
+        {
+          "url": "https://investors.tollbrothers.com/"
+        }
+      ],
+      "manual": true,
+      "manual_reason": "会社のサイトが自動取得を断っているか、予定のページから決算日を機械で読めないため、Yahoo Finance の確定日と、週2回の確認（manual_dates.json）で補う（2026-12-24 確認）",
+      "about": "米国の高級住宅の会社。現金で買う客が多く、金利の影響が比較的小さめです。10月決算です。"
+    },
+    {
+      "id": "NVR",
+      "name": "NVR",
+      "name_en": "NVR",
+      "market": "US",
+      "role": "leader",
+      "industry": "realestate",
+      "category": "住宅・マンション",
+      "lang": "en",
+      "tz": "America/New_York",
+      "usual_time": "09:00",
+      "ir_url": "https://www.nvrinc.com/investor-relations/",
+      "sources": [
+        {
+          "url": "https://www.nvrinc.com/investor-relations/"
+        }
+      ],
+      "manual": true,
+      "manual_reason": "会社のサイトが自動取得を断っているか、予定のページから決算日を機械で読めないため、Yahoo Finance の確定日と、週2回の確認（manual_dates.json）で補う（2026-12-24 確認）",
+      "about": "米国東部の住宅会社。土地を持たずに建てるので借金が少なく、株価は1株が数千ドルです。"
+    },
+    {
+      "id": "KBH",
+      "name": "KBホーム",
+      "name_en": "KB Home",
+      "market": "US",
+      "role": "leader",
+      "industry": "realestate",
+      "category": "住宅・マンション",
+      "lang": "en",
+      "tz": "America/New_York",
+      "usual_time": "16:10",
+      "ir_url": "https://investor.kbhome.com/",
+      "sources": [
+        {
+          "url": "https://investor.kbhome.com/"
+        }
+      ],
+      "manual": true,
+      "manual_reason": "会社のサイトが自動取得を断っているか、予定のページから決算日を機械で読めないため、Yahoo Finance の確定日と、週2回の確認（manual_dates.json）で補う（2026-12-24 確認）",
+      "about": "注文を受けてから建てる家が多い、米国の住宅会社。11月決算です。"
+    },
+    {
+      "id": "Z",
+      "name": "ジロー・グループ",
+      "name_en": "Zillow Group",
+      "market": "US",
+      "role": "leader",
+      "industry": "realestate",
+      "category": "住宅・マンション",
+      "lang": "en",
+      "tz": "America/New_York",
+      "usual_time": "16:00",
+      "ir_url": "https://investors.zillowgroup.com/",
+      "sources": [
+        {
+          "url": "https://investors.zillowgroup.com/"
+        }
+      ],
+      "manual": true,
+      "manual_reason": "会社のサイトが自動取得を断っているか、予定のページから決算日を機械で読めないため、Yahoo Finance の確定日と、週2回の確認（manual_dates.json）で補う（2026-12-24 確認）",
+      "about": "米国最大の住宅情報サイト。不動産業者の広告と賃貸の情報で稼ぎます。"
+    },
+    {
+      "id": "VNA.DE",
+      "name": "ボノビア",
+      "name_en": "Vonovia",
+      "market": "INTL",
+      "role": "leader",
+      "industry": "realestate",
+      "category": "住宅・マンション",
+      "lang": "en",
+      "tz": "Europe/Berlin",
+      "usual_time": "07:00",
+      "ir_url": "https://www.vonovia.com/en/investors",
+      "sources": [
+        {
+          "url": "https://www.vonovia.com/en/investors"
+        }
+      ],
+      "manual": true,
+      "manual_reason": "会社のサイトが自動取得を断っているか、予定のページから決算日を機械で読めないため、Yahoo Finance の確定日と、週2回の確認（manual_dates.json）で補う（2026-12-24 確認）",
+      "about": "ドイツなどに約50万戸の賃貸住宅を持つ、欧州最大級の住宅会社。金利が上がると株価が下がりやすくなります。"
+    },
+    {
+      "id": "1812",
+      "name": "鹿島",
+      "name_en": "Kajima",
+      "market": "JP",
+      "role": "leader",
+      "industry": "realestate",
+      "category": "ゼネコン・土木",
+      "lang": "ja",
+      "tz": "Asia/Tokyo",
+      "usual_time": "12:00",
+      "ir_url": "https://www.kajima.co.jp/ir/index-j.html",
+      "sources": [
+        {
+          "url": "https://www.kajima.co.jp/ir/index-j.html"
+        }
+      ],
+      "manual": true,
+      "manual_reason": "会社のサイトが自動取得を断っているか、予定のページから決算日を機械で読めないため、Yahoo Finance の確定日と、週2回の確認（manual_dates.json）で補う（2026-12-24 確認）",
+      "about": "大手ゼネコンの一つ。半導体の工場や都心の再開発の工事が多く、海外の不動産開発も手がけます。"
+    },
+    {
+      "id": "1801",
+      "name": "大成建設",
+      "name_en": "Taisei",
+      "market": "JP",
+      "role": "leader",
+      "industry": "realestate",
+      "category": "ゼネコン・土木",
+      "lang": "ja",
+      "tz": "Asia/Tokyo",
+      "usual_time": "13:00",
+      "ir_url": "https://www.taisei.co.jp/ir/",
+      "sources": [
+        {
+          "url": "https://www.taisei.co.jp/ir/"
+        }
+      ],
+      "manual": true,
+      "manual_reason": "会社のサイトが自動取得を断っているか、予定のページから決算日を機械で読めないため、Yahoo Finance の確定日と、週2回の確認（manual_dates.json）で補う（2026-12-24 確認）",
+      "about": "大手ゼネコンの一つ。国立競技場を建てた会社で、大きな土木の工事にも強みがあります。"
+    },
+    {
+      "id": "1802",
+      "name": "大林組",
+      "name_en": "Obayashi",
+      "market": "JP",
+      "role": "leader",
+      "industry": "realestate",
+      "category": "ゼネコン・土木",
+      "lang": "ja",
+      "tz": "Asia/Tokyo",
+      "usual_time": "12:00",
+      "ir_url": "https://ir.obayashi.co.jp/ja/ir.html",
+      "sources": [
+        {
+          "url": "https://ir.obayashi.co.jp/ja/ir/calendar.html",
+          "next_only": true
+        }
+      ],
+      "about": "大手ゼネコンの一つ。東京スカイツリーを建てた会社で、北米の建設会社の買収で海外を伸ばしています。"
+    },
+    {
+      "id": "1803",
+      "name": "清水建設",
+      "name_en": "Shimizu",
+      "market": "JP",
+      "role": "leader",
+      "industry": "realestate",
+      "category": "ゼネコン・土木",
+      "lang": "ja",
+      "tz": "Asia/Tokyo",
+      "usual_time": "13:00",
+      "ir_url": "https://www.shimz.co.jp/company/ir/",
+      "sources": [
+        {
+          "url": "https://www.shimz.co.jp/company/ir/events/calendar/",
+          "next_only": true
+        }
+      ],
+      "about": "大手ゼネコンの一つ。病院や寺社の建築に強く、洋上風力の工事に使う大型の船も持っています。"
+    },
+    {
+      "id": "5076",
+      "name": "インフロニア・ホールディングス",
+      "name_en": "INFRONEER Holdings",
+      "market": "JP",
+      "role": "leader",
+      "industry": "realestate",
+      "category": "ゼネコン・土木",
+      "lang": "ja",
+      "tz": "Asia/Tokyo",
+      "ir_url": "https://www.infroneer.com/jp/ir/",
+      "sources": [
+        {
+          "url": "https://www.infroneer.com/jp/ir/",
+          "next_only": true
+        }
+      ],
+      "about": "前田建設と前田道路、三井住友建設の親会社。空港や道路を、建てるだけでなく運営もして稼ぎます。"
+    },
+    {
+      "id": "1808",
+      "name": "長谷工コーポレーション",
+      "name_en": "HASEKO",
+      "market": "JP",
+      "role": "leader",
+      "industry": "realestate",
+      "category": "ゼネコン・土木",
+      "lang": "ja",
+      "tz": "Asia/Tokyo",
+      "ir_url": "https://www.haseko.co.jp/hc/ir/",
+      "sources": [
+        {
+          "url": "https://www.haseko.co.jp/hc/ir/calendar.html",
+          "next_only": true
+        }
+      ],
+      "about": "マンションの建設で国内最大手。土地を見つけて、不動産会社に計画ごと提案するのが強みです。"
+    },
+    {
+      "id": "1860",
+      "name": "戸田建設",
+      "name_en": "Toda",
+      "market": "JP",
+      "role": "leader",
+      "industry": "realestate",
+      "category": "ゼネコン・土木",
+      "lang": "ja",
+      "tz": "Asia/Tokyo",
+      "ir_url": "https://www.toda.co.jp/ir/",
+      "sources": [
+        {
+          "url": "https://www.toda.co.jp/ir/"
+        }
+      ],
+      "manual": true,
+      "manual_reason": "会社のサイトが自動取得を断っているか、予定のページから決算日を機械で読めないため、Yahoo Finance の確定日と、週2回の確認（manual_dates.json）で補う（2026-12-24 確認）",
+      "about": "病院や学校の建築に強い準大手のゼネコン。長崎県の沖で、海に浮かべる風力発電も手がけます。"
+    },
+    {
+      "id": "1861",
+      "name": "熊谷組",
+      "name_en": "Kumagai Gumi",
+      "market": "JP",
+      "role": "leader",
+      "industry": "realestate",
+      "category": "ゼネコン・土木",
+      "lang": "ja",
+      "tz": "Asia/Tokyo",
+      "ir_url": "https://www.kumagaigumi.co.jp/ir/",
+      "sources": [
+        {
+          "url": "https://www.kumagaigumi.co.jp/ir/library/stockinfo/calendar/",
+          "next_only": true
+        }
+      ],
+      "about": "トンネルやダムに強い準大手のゼネコン。住友林業と組んで、木の建物も増やしています。"
+    },
+    {
+      "id": "1719",
+      "name": "安藤ハザマ",
+      "name_en": "Hazama Ando",
+      "market": "JP",
+      "role": "leader",
+      "industry": "realestate",
+      "category": "ゼネコン・土木",
+      "lang": "ja",
+      "tz": "Asia/Tokyo",
+      "ir_url": "https://www.ad-hzm.co.jp/ir/",
+      "sources": [
+        {
+          "url": "https://www.ad-hzm.co.jp/ir/"
+        }
+      ],
+      "manual": true,
+      "manual_reason": "会社のサイトが自動取得を断っているか、予定のページから決算日を機械で読めないため、Yahoo Finance の確定日と、週2回の確認（manual_dates.json）で補う（2026-12-24 確認）",
+      "about": "ダムやトンネルに強い準大手のゼネコン。リニア中央新幹線の工事も受けています。"
+    },
+    {
+      "id": "1833",
+      "name": "奥村組",
+      "name_en": "Okumura",
+      "market": "JP",
+      "role": "leader",
+      "industry": "realestate",
+      "category": "ゼネコン・土木",
+      "lang": "ja",
+      "tz": "Asia/Tokyo",
+      "ir_url": "https://www.okumuragumi.co.jp/ir/",
+      "sources": [
+        {
+          "url": "https://www.okumuragumi.co.jp/ir/"
+        }
+      ],
+      "manual": true,
+      "manual_reason": "会社のサイトが自動取得を断っているか、予定のページから決算日を機械で読めないため、Yahoo Finance の確定日と、週2回の確認（manual_dates.json）で補う（2026-12-24 確認）",
+      "about": "トンネルを掘る工法と、免震の建物に強い関西のゼネコンです。"
+    },
+    {
+      "id": "1893",
+      "name": "五洋建設",
+      "name_en": "Penta-Ocean Construction",
+      "market": "JP",
+      "role": "leader",
+      "industry": "realestate",
+      "category": "ゼネコン・土木",
+      "lang": "ja",
+      "tz": "Asia/Tokyo",
+      "ir_url": "https://www.penta-ocean.co.jp/ir/index.html",
+      "sources": [
+        {
+          "url": "https://www.penta-ocean.co.jp/ir/calendar/index.html",
+          "next_only": true
+        }
+      ],
+      "about": "海の土木で国内最大手。港や埋め立て、洋上風力の工事が多く、シンガポールなど海外でも工事をします。"
+    },
+    {
+      "id": "1820",
+      "name": "西松建設",
+      "name_en": "Nishimatsu Construction",
+      "market": "JP",
+      "role": "leader",
+      "industry": "realestate",
+      "category": "ゼネコン・土木",
+      "lang": "ja",
+      "tz": "Asia/Tokyo",
+      "ir_url": "https://www.nishimatsu.co.jp/ir/",
+      "sources": [
+        {
+          "url": "https://www.nishimatsu.co.jp/ir/"
+        }
+      ],
+      "manual": true,
+      "manual_reason": "会社のサイトが自動取得を断っているか、予定のページから決算日を機械で読めないため、Yahoo Finance の確定日と、週2回の確認（manual_dates.json）で補う（2026-12-24 確認）",
+      "about": "ダムやトンネルに強い準大手のゼネコン。伊藤忠商事と組んで、不動産の事業も広げています。"
+    },
+    {
+      "id": "1815",
+      "name": "鉄建建設",
+      "name_en": "Tekken",
+      "market": "JP",
+      "role": "leader",
+      "industry": "realestate",
+      "category": "ゼネコン・土木",
+      "lang": "ja",
+      "tz": "Asia/Tokyo",
+      "ir_url": "https://www.tekken.co.jp/ir/",
+      "sources": [
+        {
+          "url": "https://www.tekken.co.jp/ir/calendar.html",
+          "next_only": true
+        }
+      ],
+      "about": "JR東日本とつながりの深いゼネコン。線路のまわりの工事が得意です。"
+    },
+    {
+      "id": "1879",
+      "name": "新日本建設",
+      "name_en": "Shinnihon",
+      "market": "JP",
+      "role": "leader",
+      "industry": "realestate",
+      "category": "ゼネコン・土木",
+      "lang": "ja",
+      "tz": "Asia/Tokyo",
+      "ir_url": "https://www.shinnihon-c.co.jp/ir/",
+      "sources": [
+        {
+          "url": "https://www.shinnihon-c.co.jp/ir/calendar/",
+          "next_only": true
+        }
+      ],
+      "about": "千葉が地盤の、マンションの建設と分譲の会社です。"
+    },
+    {
+      "id": "1414",
+      "name": "ショーボンドホールディングス",
+      "name_en": "SHO-BOND Holdings",
+      "market": "JP",
+      "role": "leader",
+      "industry": "realestate",
+      "category": "ゼネコン・土木",
+      "lang": "ja",
+      "tz": "Asia/Tokyo",
+      "ir_url": "https://www.sho-bondhd.jp/ir/",
+      "sources": [
+        {
+          "url": "https://www.sho-bondhd.jp/ir/calendar/",
+          "next_only": true,
+          "render": true
+        }
+      ],
+      "about": "古くなった橋や道路の補修を専門にする会社。国の老朽化対策の予算が追い風です。6月決算です。"
+    },
+    {
+      "id": "1870",
+      "name": "矢作建設工業",
+      "name_en": "Yahagi Construction",
+      "market": "JP",
+      "role": "leader",
+      "industry": "realestate",
+      "category": "ゼネコン・土木",
+      "lang": "ja",
+      "tz": "Asia/Tokyo",
+      "ir_url": "https://www.yahagi.co.jp/ir/",
+      "sources": [
+        {
+          "url": "https://www.yahagi.co.jp/ir/ir_calendar/",
+          "next_only": true
+        }
+      ],
+      "about": "愛知の建設会社。物流の倉庫などの土地の開発も手がけます。"
+    },
+    {
+      "id": "1835",
+      "name": "東鉄工業",
+      "name_en": "Totetsu Kogyo",
+      "market": "JP",
+      "role": "leader",
+      "industry": "realestate",
+      "category": "ゼネコン・土木",
+      "lang": "ja",
+      "tz": "Asia/Tokyo",
+      "ir_url": "https://www.totetsu.co.jp/ir",
+      "sources": [
+        {
+          "url": "https://www.totetsu.co.jp/ir"
+        }
+      ],
+      "manual": true,
+      "manual_reason": "会社のサイトが自動取得を断っているか、予定のページから決算日を機械で読めないため、Yahoo Finance の確定日と、週2回の確認（manual_dates.json）で補う（2026-12-24 確認）",
+      "about": "JR東日本の線路の保守を多く受ける、鉄道工事の会社です。"
+    },
+    {
+      "id": "1762",
+      "name": "高松コンストラクショングループ",
+      "name_en": "Takamatsu Construction Group",
+      "market": "JP",
+      "role": "leader",
+      "industry": "realestate",
+      "category": "ゼネコン・土木",
+      "lang": "ja",
+      "tz": "Asia/Tokyo",
+      "ir_url": "https://www.takamatsu-cg.co.jp/ir/index.html",
+      "sources": [
+        {
+          "url": "https://www.takamatsu-cg.co.jp/ir/ircalendar/index.html",
+          "next_only": true
+        }
+      ],
+      "about": "大阪の高松建設と、土木の青木あすなろ建設を持つ会社です。"
+    },
+    {
+      "id": "1926",
+      "name": "ライト工業",
+      "name_en": "Raito Kogyo",
+      "market": "JP",
+      "role": "leader",
+      "industry": "realestate",
+      "category": "ゼネコン・土木",
+      "lang": "ja",
+      "tz": "Asia/Tokyo",
+      "ir_url": "https://www.raito.co.jp/ir/",
+      "sources": [
+        {
+          "url": "https://www.raito.co.jp/ir/ircalendar/",
+          "next_only": true,
+          "render": true
+        }
+      ],
+      "about": "斜面の崩れを防ぐ工事と、地盤を固める工事の大手。災害対策の予算が追い風です。"
+    },
+    {
+      "id": "1852",
+      "name": "淺沼組",
+      "name_en": "Asanuma",
+      "market": "JP",
+      "role": "leader",
+      "industry": "realestate",
+      "category": "ゼネコン・土木",
+      "lang": "ja",
+      "tz": "Asia/Tokyo",
+      "ir_url": "https://www.asanuma.co.jp/ir/",
+      "sources": [
+        {
+          "url": "https://www.asanuma.co.jp/ir/calendar.html",
+          "next_only": true
+        }
+      ],
+      "about": "奈良で生まれた関西のゼネコン。古い建物の改修にも力を入れています。"
+    },
+    {
+      "id": "1882",
+      "name": "東亜道路工業",
+      "name_en": "Toa Road",
+      "market": "JP",
+      "role": "leader",
+      "industry": "realestate",
+      "category": "ゼネコン・土木",
+      "lang": "ja",
+      "tz": "Asia/Tokyo",
+      "ir_url": "https://www.toadoro.co.jp/ir/",
+      "sources": [
+        {
+          "url": "https://www.toadoro.co.jp/ir/"
+        }
+      ],
+      "manual": true,
+      "manual_reason": "会社のサイトが自動取得を断っているか、予定のページから決算日を機械で読めないため、Yahoo Finance の確定日と、週2回の確認（manual_dates.json）で補う（2026-12-24 確認）",
+      "about": "道路の舗装と、その材料を作る会社。アスファルトの値段が利益に響きます。"
+    },
+    {
+      "id": "1899",
+      "name": "福田組",
+      "name_en": "Fukuda",
+      "market": "JP",
+      "role": "leader",
+      "industry": "realestate",
+      "category": "ゼネコン・土木",
+      "lang": "ja",
+      "tz": "Asia/Tokyo",
+      "ir_url": "https://www.fkd.co.jp/ir/",
+      "sources": [
+        {
+          "url": "https://www.fkd.co.jp/ir/calendar/",
+          "next_only": true
+        }
+      ],
+      "about": "新潟の建設会社。道路の舗装会社も持っています。12月決算です。"
+    },
+    {
+      "id": "1871",
+      "name": "ピーエス・コンストラクション",
+      "name_en": "PS Construction",
+      "market": "JP",
+      "role": "leader",
+      "industry": "realestate",
+      "category": "ゼネコン・土木",
+      "lang": "ja",
+      "tz": "Asia/Tokyo",
+      "ir_url": "https://www.psc.co.jp/about/ir/",
+      "sources": [
+        {
+          "url": "https://www.psc.co.jp/about/ir/calendar.html",
+          "next_only": true
+        }
+      ],
+      "about": "橋や建物に使う、力の強いコンクリートの工事の会社。大成建設の子会社です。"
+    },
+    {
+      "id": "9621",
+      "name": "建設技術研究所",
+      "name_en": "CTI Engineering",
+      "market": "JP",
+      "role": "leader",
+      "industry": "realestate",
+      "category": "ゼネコン・土木",
+      "lang": "ja",
+      "tz": "Asia/Tokyo",
+      "ir_url": "https://www.ctie.co.jp/ir/",
+      "sources": [
+        {
+          "url": "https://www.ctie.co.jp/ir/"
+        }
+      ],
+      "manual": true,
+      "manual_reason": "会社のサイトが自動取得を断っているか、予定のページから決算日を機械で読めないため、Yahoo Finance の確定日と、週2回の確認（manual_dates.json）で補う（2026-12-24 確認）",
+      "about": "川や道路、防災の計画と設計をする会社。仕事の多くは国や自治体からです。12月決算です。"
+    },
+    {
+      "id": "DG.PA",
+      "name": "ヴァンシ",
+      "name_en": "Vinci",
+      "market": "INTL",
+      "role": "leader",
+      "industry": "realestate",
+      "category": "ゼネコン・土木",
+      "lang": "en",
+      "tz": "Europe/Paris",
+      "usual_time": "17:45",
+      "ir_url": "https://www.vinci.com/en/investors",
+      "sources": [
+        {
+          "url": "https://www.vinci.com/en/investors"
+        }
+      ],
+      "manual": true,
+      "manual_reason": "会社のサイトが自動取得を断っているか、予定のページから決算日を機械で読めないため、Yahoo Finance の確定日と、週2回の確認（manual_dates.json）で補う（2026-12-24 確認）",
+      "about": "フランスの建設の世界大手。高速道路と空港の運営で、利益の多くを稼ぎます。"
+    },
+    {
+      "id": "ACS.MC",
+      "name": "ACS",
+      "name_en": "ACS",
+      "market": "INTL",
+      "role": "leader",
+      "industry": "realestate",
+      "category": "ゼネコン・土木",
+      "lang": "en",
+      "tz": "Europe/Madrid",
+      "usual_time": "18:00",
+      "ir_url": "https://www.grupoacs.com/shareholders-investors/",
+      "sources": [
+        {
+          "url": "https://www.grupoacs.com/shareholders-investors/"
+        }
+      ],
+      "manual": true,
+      "manual_reason": "会社のサイトが自動取得を断っているか、予定のページから決算日を機械で読めないため、Yahoo Finance の確定日と、週2回の確認（manual_dates.json）で補う（2026-12-24 確認）",
+      "about": "スペインの建設の世界大手。米国の子会社ターナーが、データセンターの工事を多く受けています。"
+    },
+    {
+      "id": "J",
+      "name": "ジェイコブズ・ソリューションズ",
+      "name_en": "Jacobs Solutions",
+      "market": "US",
+      "role": "leader",
+      "industry": "realestate",
+      "category": "ゼネコン・土木",
+      "lang": "en",
+      "tz": "America/New_York",
+      "usual_time": "16:15",
+      "ir_url": "https://invest.jacobs.com/",
+      "sources": [
+        {
+          "url": "https://invest.jacobs.com/"
+        }
+      ],
+      "manual": true,
+      "manual_reason": "会社のサイトが自動取得を断っているか、予定のページから決算日を機械で読めないため、Yahoo Finance の確定日と、週2回の確認（manual_dates.json）で補う（2026-12-24 確認）",
+      "about": "水道や交通、データセンターなどを設計する米国の会社。9月決算です。"
+    },
+    {
+      "id": "ACM",
+      "name": "エイコム",
+      "name_en": "AECOM",
+      "market": "US",
+      "role": "leader",
+      "industry": "realestate",
+      "category": "ゼネコン・土木",
+      "lang": "en",
+      "tz": "America/New_York",
+      "usual_time": "16:15",
+      "ir_url": "https://investors.aecom.com/",
+      "sources": [
+        {
+          "url": "https://investors.aecom.com/"
+        }
+      ],
+      "manual": true,
+      "manual_reason": "会社のサイトが自動取得を断っているか、予定のページから決算日を機械で読めないため、Yahoo Finance の確定日と、週2回の確認（manual_dates.json）で補う（2026-12-24 確認）",
+      "about": "道路や水道、環境の設計と工事の管理をする米国の大手。9月決算です。"
+    },
+    {
+      "id": "1969",
+      "name": "高砂熱学工業",
+      "name_en": "Takasago Thermal Engineering",
+      "market": "JP",
+      "role": "leader",
+      "industry": "realestate",
+      "category": "設備工事・プラント",
+      "lang": "ja",
+      "tz": "Asia/Tokyo",
+      "ir_url": "https://www.tte-net.com/ir/",
+      "sources": [
+        {
+          "url": "https://www.tte-net.com/ir/calendar/",
+          "next_only": true,
+          "render": true
+        }
+      ],
+      "about": "空調の工事の最大手。半導体の工場とデータセンターの仕事が増えています。"
+    },
+    {
+      "id": "1721",
+      "name": "コムシスホールディングス",
+      "name_en": "COMSYS Holdings",
+      "market": "JP",
+      "role": "leader",
+      "industry": "realestate",
+      "category": "設備工事・プラント",
+      "lang": "ja",
+      "tz": "Asia/Tokyo",
+      "ir_url": "https://www.comsys-hd.co.jp/ir/",
+      "sources": [
+        {
+          "url": "https://www.comsys-hd.co.jp/ir/schedule.html",
+          "next_only": true,
+          "render": true
+        }
+      ],
+      "about": "NTTなどの通信の工事の大手。データセンターや太陽光の工事も増やしています。"
+    },
+    {
+      "id": "1951",
+      "name": "エクシオグループ",
+      "name_en": "EXEO Group",
+      "market": "JP",
+      "role": "leader",
+      "industry": "realestate",
+      "category": "設備工事・プラント",
+      "lang": "ja",
+      "tz": "Asia/Tokyo",
+      "ir_url": "https://www.exeo.co.jp/ir/",
+      "sources": [
+        {
+          "url": "https://www.exeo.co.jp/ir/kabu/ir-calendar.html",
+          "next_only": true
+        }
+      ],
+      "about": "通信の工事の大手。データセンターなど、街の設備の工事も伸ばしています。"
+    },
+    {
+      "id": "1417",
+      "name": "ミライト・ワン",
+      "name_en": "MIRAIT ONE",
+      "market": "JP",
+      "role": "leader",
+      "industry": "realestate",
+      "category": "設備工事・プラント",
+      "lang": "ja",
+      "tz": "Asia/Tokyo",
+      "ir_url": "https://ir.mirait-one.com/",
+      "sources": [
+        {
+          "url": "https://ir.mirait-one.com/"
+        }
+      ],
+      "manual": true,
+      "manual_reason": "会社のサイトが自動取得を断っているか、予定のページから決算日を機械で読めないため、Yahoo Finance の確定日と、週2回の確認（manual_dates.json）で補う（2026-12-24 確認）",
+      "about": "通信の工事の大手の一つ。道路の舗装や地図を測る会社も買い、街づくりに広げています。"
+    },
+    {
+      "id": "1961",
+      "name": "三機工業",
+      "name_en": "Sanki Engineering",
+      "market": "JP",
+      "role": "leader",
+      "industry": "realestate",
+      "category": "設備工事・プラント",
+      "lang": "ja",
+      "tz": "Asia/Tokyo",
+      "ir_url": "https://www.sanki.co.jp/ir/",
+      "sources": [
+        {
+          "url": "https://www.sanki.co.jp/ir/calendar/",
+          "next_only": true
+        }
+      ],
+      "about": "空調と水処理の設備の会社。工場とデータセンターの仕事が増えています。"
+    },
+    {
+      "id": "1980",
+      "name": "ダイダン",
+      "name_en": "Dai-Dan",
+      "market": "JP",
+      "role": "leader",
+      "industry": "realestate",
+      "category": "設備工事・プラント",
+      "lang": "ja",
+      "tz": "Asia/Tokyo",
+      "ir_url": "https://www.daidan.co.jp/ir/",
+      "sources": [
+        {
+          "url": "https://www.daidan.co.jp/ir/calendar/",
+          "next_only": true
+        }
+      ],
+      "about": "電気・空調・水道の設備をまとめて手がける会社。工場と病院に強みがあります。"
+    },
+    {
+      "id": "1979",
+      "name": "大気社",
+      "name_en": "Taikisha",
+      "market": "JP",
+      "role": "leader",
+      "industry": "realestate",
+      "category": "設備工事・プラント",
+      "lang": "ja",
+      "tz": "Asia/Tokyo",
+      "usual_time": "12:00",
+      "ir_url": "https://www.taikisha-group.com/ir/",
+      "sources": [
+        {
+          "url": "https://www.taikisha-group.com/ir/calendar/",
+          "next_only": true
+        }
+      ],
+      "about": "空調の工事と、自動車の工場の塗装設備の世界大手です。"
+    },
+    {
+      "id": "1950",
+      "name": "日本電設工業",
+      "name_en": "Nippon Densetsu Kogyo",
+      "market": "JP",
+      "role": "leader",
+      "industry": "realestate",
+      "category": "設備工事・プラント",
+      "lang": "ja",
+      "tz": "Asia/Tokyo",
+      "ir_url": "https://www.densetsuko.co.jp/company/ir/",
+      "sources": [
+        {
+          "url": "https://www.densetsuko.co.jp/company/ir/"
+        }
+      ],
+      "manual": true,
+      "manual_reason": "会社のサイトが自動取得を断っているか、予定のページから決算日を機械で読めないため、Yahoo Finance の確定日と、週2回の確認（manual_dates.json）で補う（2026-12-24 確認）",
+      "about": "鉄道の電気の工事の最大手。JR東日本の仕事が柱です。"
+    },
+    {
+      "id": "1946",
+      "name": "トーエネック",
+      "name_en": "Toenec",
+      "market": "JP",
+      "role": "leader",
+      "industry": "realestate",
+      "category": "設備工事・プラント",
+      "lang": "ja",
+      "tz": "Asia/Tokyo",
+      "ir_url": "https://www.toenec.co.jp/ir/",
+      "sources": [
+        {
+          "url": "https://www.toenec.co.jp/ir/calendar/",
+          "next_only": true
+        }
+      ],
+      "about": "中部電力グループの電気工事の会社です。"
+    },
+    {
+      "id": "1952",
+      "name": "新日本空調",
+      "name_en": "Shin Nippon Air Technologies",
+      "market": "JP",
+      "role": "leader",
+      "industry": "realestate",
+      "category": "設備工事・プラント",
+      "lang": "ja",
+      "tz": "Asia/Tokyo",
+      "ir_url": "https://www.snk.co.jp/ir/",
+      "sources": [
+        {
+          "url": "https://www.snk.co.jp/ir/calendar.html",
+          "next_only": true
+        }
+      ],
+      "about": "三井系の空調の工事の会社。原子力の施設の空調にも強みがあります。"
+    },
+    {
+      "id": "1982",
+      "name": "日比谷総合設備",
+      "name_en": "Hibiya Engineering",
+      "market": "JP",
+      "role": "leader",
+      "industry": "realestate",
+      "category": "設備工事・プラント",
+      "lang": "ja",
+      "tz": "Asia/Tokyo",
+      "ir_url": "https://www.hibiya-eng.co.jp/ir/",
+      "sources": [
+        {
+          "url": "https://www.hibiya-eng.co.jp/ir/calendar.html",
+          "next_only": true
+        }
+      ],
+      "about": "NTTの建物の空調と水道の工事に強い会社です。"
+    },
+    {
+      "id": "1963",
+      "name": "日揮ホールディングス",
+      "name_en": "JGC Holdings",
+      "market": "JP",
+      "role": "leader",
+      "industry": "realestate",
+      "category": "設備工事・プラント",
+      "lang": "ja",
+      "tz": "Asia/Tokyo",
+      "ir_url": "https://www.jgc.com/jp/ir/",
+      "sources": [
+        {
+          "url": "https://www.jgc.com/jp/ir/ir-calendar/",
+          "next_only": true
+        }
+      ],
+      "about": "液化天然ガスの工場などを建てる、プラントの国内最大手。海外の大きな工事の損益で業績が振れます。"
+    },
+    {
+      "id": "6366",
+      "name": "千代田化工建設",
+      "name_en": "Chiyoda",
+      "market": "JP",
+      "role": "leader",
+      "industry": "realestate",
+      "category": "設備工事・プラント",
+      "lang": "ja",
+      "tz": "Asia/Tokyo",
+      "ir_url": "https://www.chiyodacorp.com/jp/ir/",
+      "sources": [
+        {
+          "url": "https://www.chiyodacorp.com/jp/ir/"
+        }
+      ],
+      "manual": true,
+      "manual_reason": "会社のサイトが自動取得を断っているか、予定のページから決算日を機械で読めないため、Yahoo Finance の確定日と、週2回の確認（manual_dates.json）で補う（2026-12-24 確認）",
+      "about": "液化天然ガスの工場を建てる会社。三菱商事の支援を受けて立て直しを進めてきました。"
+    },
+    {
+      "id": "1934",
+      "name": "ユアテック",
+      "name_en": "Yurtec",
+      "market": "JP",
+      "role": "leader",
+      "industry": "realestate",
+      "category": "設備工事・プラント",
+      "lang": "ja",
+      "tz": "Asia/Tokyo",
+      "ir_url": "https://www.yurtec.co.jp/ir/",
+      "sources": [
+        {
+          "url": "https://www.yurtec.co.jp/ir/"
+        }
+      ],
+      "manual": true,
+      "manual_reason": "会社のサイトが自動取得を断っているか、予定のページから決算日を機械で読めないため、Yahoo Finance の確定日と、週2回の確認（manual_dates.json）で補う（2026-12-24 確認）",
+      "about": "東北電力グループの電気工事の会社です。"
+    },
+    {
+      "id": "6379",
+      "name": "レイズネクスト",
+      "name_en": "RAIZNEXT",
+      "market": "JP",
+      "role": "leader",
+      "industry": "realestate",
+      "category": "設備工事・プラント",
+      "lang": "ja",
+      "tz": "Asia/Tokyo",
+      "ir_url": "https://www.raiznext.co.jp/ir/index.html",
+      "sources": [
+        {
+          "url": "https://www.raiznext.co.jp/ir/calendar.html",
+          "next_only": true,
+          "render": true
+        }
+      ],
+      "about": "石油の精製所などの設備を点検して直す会社。ENEOSの仕事が柱です。"
+    },
+    {
+      "id": "EME",
+      "name": "エムコア・グループ",
+      "name_en": "EMCOR Group",
+      "market": "US",
+      "role": "leader",
+      "industry": "realestate",
+      "category": "設備工事・プラント",
+      "lang": "en",
+      "tz": "America/New_York",
+      "usual_time": "07:30",
+      "ir_url": "https://ir.emcorgroup.com/",
+      "sources": [
+        {
+          "url": "https://ir.emcorgroup.com/"
+        }
+      ],
+      "manual": true,
+      "manual_reason": "会社のサイトが自動取得を断っているか、予定のページから決算日を機械で読めないため、Yahoo Finance の確定日と、週2回の確認（manual_dates.json）で補う（2026-12-24 確認）",
+      "about": "電気と空調の工事の米国大手。データセンターの工事で受注が増えています。"
+    },
+    {
+      "id": "FIX",
+      "name": "コンフォート・システムズUSA",
+      "name_en": "Comfort Systems USA",
+      "market": "US",
+      "role": "leader",
+      "industry": "realestate",
+      "category": "設備工事・プラント",
+      "lang": "en",
+      "tz": "America/New_York",
+      "usual_time": "16:15",
+      "ir_url": "https://investors.comfortsystemsusa.com/",
+      "sources": [
+        {
+          "url": "https://investors.comfortsystemsusa.com/"
+        }
+      ],
+      "manual": true,
+      "manual_reason": "会社のサイトが自動取得を断っているか、予定のページから決算日を機械で読めないため、Yahoo Finance の確定日と、週2回の確認（manual_dates.json）で補う（2026-12-24 確認）",
+      "about": "空調と電気の工事の米国の会社。データセンターの需要で株価が大きく伸びました。"
+    },
+    {
+      "id": "FLR",
+      "name": "フルア",
+      "name_en": "Fluor",
+      "market": "US",
+      "role": "leader",
+      "industry": "realestate",
+      "category": "設備工事・プラント",
+      "lang": "en",
+      "tz": "America/New_York",
+      "usual_time": "06:30",
+      "ir_url": "https://investor.fluor.com/",
+      "sources": [
+        {
+          "url": "https://investor.fluor.com/"
+        }
+      ],
+      "manual": true,
+      "manual_reason": "会社のサイトが自動取得を断っているか、予定のページから決算日を機械で読めないため、Yahoo Finance の確定日と、週2回の確認（manual_dates.json）で補う（2026-12-24 確認）",
+      "about": "工場や発電所を設計して建てる米国の大手。小型の原子炉の会社ニュースケールの株も持っていました。"
+    },
+    {
+      "id": "5332",
+      "name": "TOTO",
+      "name_en": "TOTO",
+      "market": "JP",
+      "role": "leader",
+      "industry": "realestate",
+      "category": "建材・住宅設備・建機",
+      "lang": "ja",
+      "tz": "Asia/Tokyo",
+      "ir_url": "https://jp.toto.com/company/ir/",
+      "sources": [
+        {
+          "url": "https://jp.toto.com/company/ir/calendar/",
+          "next_only": true,
+          "render": true
+        }
+      ],
+      "about": "トイレ「ウォシュレット」の会社。半導体の製造装置に使うセラミックも、利益の柱に育っています。"
+    },
+    {
+      "id": "5938",
+      "name": "LIXIL",
+      "name_en": "LIXIL",
+      "market": "JP",
+      "role": "leader",
+      "industry": "realestate",
+      "category": "建材・住宅設備・建機",
+      "lang": "ja",
+      "tz": "Asia/Tokyo",
+      "ir_url": "https://www.lixil.com/jp/investor/",
+      "sources": [
+        {
+          "url": "https://www.lixil.com/jp/investor/"
+        }
+      ],
+      "manual": true,
+      "manual_reason": "会社のサイトが自動取得を断っているか、予定のページから決算日を機械で読めないため、Yahoo Finance の確定日と、週2回の確認（manual_dates.json）で補う（2026-12-24 確認）",
+      "about": "窓やトイレ、キッチンの国内最大手。国の断熱リフォームの補助金が追い風です。"
+    },
+    {
+      "id": "5947",
+      "name": "リンナイ",
+      "name_en": "Rinnai",
+      "market": "JP",
+      "role": "leader",
+      "industry": "realestate",
+      "category": "建材・住宅設備・建機",
+      "lang": "ja",
+      "tz": "Asia/Tokyo",
+      "ir_url": "https://www.rinnai.co.jp/ir/",
+      "sources": [
+        {
+          "url": "https://www.rinnai.co.jp/ir/calendar/",
+          "next_only": true
+        }
+      ],
+      "about": "給湯器とガスコンロの大手。売上の半分ほどは海外です。"
+    },
+    {
+      "id": "5233",
+      "name": "太平洋セメント",
+      "name_en": "Taiheiyo Cement",
+      "market": "JP",
+      "role": "leader",
+      "industry": "realestate",
+      "category": "建材・住宅設備・建機",
+      "lang": "ja",
+      "tz": "Asia/Tokyo",
+      "ir_url": "https://www.taiheiyo-cement.co.jp/ir/",
+      "sources": [
+        {
+          "url": "https://www.taiheiyo-cement.co.jp/ir/"
+        }
+      ],
+      "manual": true,
+      "manual_reason": "会社のサイトが自動取得を断っているか、予定のページから決算日を機械で読めないため、Yahoo Finance の確定日と、週2回の確認（manual_dates.json）で補う（2026-12-24 確認）",
+      "about": "セメントの国内最大手。米国の西海岸のセメントが、利益の大きな部分を占めます。"
+    },
+    {
+      "id": "5232",
+      "name": "住友大阪セメント",
+      "name_en": "Sumitomo Osaka Cement",
+      "market": "JP",
+      "role": "leader",
+      "industry": "realestate",
+      "category": "建材・住宅設備・建機",
+      "lang": "ja",
+      "tz": "Asia/Tokyo",
+      "ir_url": "https://www.soc.co.jp/ir/",
+      "sources": [
+        {
+          "url": "https://www.soc.co.jp/ir/"
+        }
+      ],
+      "manual": true,
+      "manual_reason": "会社のサイトが自動取得を断っているか、予定のページから決算日を機械で読めないため、Yahoo Finance の確定日と、週2回の確認（manual_dates.json）で補う（2026-12-24 確認）",
+      "about": "セメントの大手の一つ。半導体の製造装置の部品も作っています。"
+    },
+    {
+      "id": "5929",
+      "name": "三和ホールディングス",
+      "name_en": "Sanwa Holdings",
+      "market": "JP",
+      "role": "leader",
+      "industry": "realestate",
+      "category": "建材・住宅設備・建機",
+      "lang": "ja",
+      "tz": "Asia/Tokyo",
+      "usual_time": "11:00",
+      "ir_url": "https://www.sanwa-hldgs.co.jp/ir/",
+      "sources": [
+        {
+          "url": "https://www.sanwa-hldgs.co.jp/ir/ir_calendar.html",
+          "next_only": true
+        }
+      ],
+      "about": "シャッターの世界大手。米国の車庫のドアと欧州の産業用ドアで、多くの利益を稼ぎます。"
+    },
+    {
+      "id": "5911",
+      "name": "横河ブリッジホールディングス",
+      "name_en": "Yokogawa Bridge Holdings",
+      "market": "JP",
+      "role": "leader",
+      "industry": "realestate",
+      "category": "建材・住宅設備・建機",
+      "lang": "ja",
+      "tz": "Asia/Tokyo",
+      "ir_url": "https://www.ybhd.co.jp/ir/",
+      "sources": [
+        {
+          "url": "https://www.ybhd.co.jp/ir/"
+        }
+      ],
+      "manual": true,
+      "manual_reason": "会社のサイトが自動取得を断っているか、予定のページから決算日を機械で読めないため、Yahoo Finance の確定日と、週2回の確認（manual_dates.json）で補う（2026-12-24 確認）",
+      "about": "橋を造る会社の最大手。物流の倉庫などに使う建物「システム建築」も伸ばしています。"
+    },
+    {
+      "id": "6367",
+      "name": "ダイキン工業",
+      "name_en": "Daikin Industries",
+      "market": "JP",
+      "role": "leader",
+      "industry": "realestate",
+      "category": "建材・住宅設備・建機",
+      "lang": "ja",
+      "tz": "Asia/Tokyo",
+      "ir_url": "https://www.daikin.co.jp/investor",
+      "sources": [
+        {
+          "url": "https://www.daikin.co.jp/investor"
+        }
+      ],
+      "manual": true,
+      "manual_reason": "会社のサイトが自動取得を断っているか、予定のページから決算日を機械で読めないため、Yahoo Finance の確定日と、週2回の確認（manual_dates.json）で補う（2026-12-24 確認）",
+      "about": "エアコンの世界最大手。米国や欧州、インドの住宅の需要と、データセンターの冷却が見どころです。"
+    },
+    {
+      "id": "4206",
+      "name": "アイカ工業",
+      "name_en": "Aica Kogyo",
+      "market": "JP",
+      "role": "leader",
+      "industry": "realestate",
+      "category": "建材・住宅設備・建機",
+      "lang": "ja",
+      "tz": "Asia/Tokyo",
+      "ir_url": "https://www.aica.co.jp/company/ir/",
+      "sources": [
+        {
+          "url": "https://www.aica.co.jp/company/ir/event/calendar/",
+          "next_only": true
+        }
+      ],
+      "about": "机や壁に貼る化粧板の国内最大手。建物の接着剤も作っています。"
+    },
+    {
+      "id": "6305",
+      "name": "日立建機",
+      "name_en": "Hitachi Construction Machinery",
+      "market": "JP",
+      "role": "leader",
+      "industry": "realestate",
+      "category": "建材・住宅設備・建機",
+      "lang": "ja",
+      "tz": "Asia/Tokyo",
+      "ir_url": "https://www.hitachicm.com/global/ja/ir/",
+      "sources": [
+        {
+          "url": "https://www.hitachicm.com/global/ja/ir/"
+        }
+      ],
+      "manual": true,
+      "manual_reason": "会社のサイトが自動取得を断っているか、予定のページから決算日を機械で読めないため、Yahoo Finance の確定日と、週2回の確認（manual_dates.json）で補う（2026-12-24 確認）",
+      "about": "油圧ショベルの世界大手。鉱山の機械と、部品や修理の売上を伸ばしています。"
+    },
+    {
+      "id": "6326",
+      "name": "クボタ",
+      "name_en": "Kubota",
+      "market": "JP",
+      "role": "leader",
+      "industry": "realestate",
+      "category": "建材・住宅設備・建機",
+      "lang": "ja",
+      "tz": "Asia/Tokyo",
+      "usual_time": "14:00",
+      "ir_url": "https://www.kubota.co.jp/ir/",
+      "sources": [
+        {
+          "url": "https://www.kubota.co.jp/ir/"
+        }
+      ],
+      "manual": true,
+      "manual_reason": "会社のサイトが自動取得を断っているか、予定のページから決算日を機械で読めないため、Yahoo Finance の確定日と、週2回の確認（manual_dates.json）で補う（2026-12-24 確認）",
+      "about": "農業の機械と、小型の建設機械の世界大手。北米の住宅の工事で使われます。12月決算です。"
+    },
+    {
+      "id": "6395",
+      "name": "タダノ",
+      "name_en": "Tadano",
+      "market": "JP",
+      "role": "leader",
+      "industry": "realestate",
+      "category": "建材・住宅設備・建機",
+      "lang": "ja",
+      "tz": "Asia/Tokyo",
+      "ir_url": "https://www.tadano.co.jp/ja/ir/",
+      "sources": [
+        {
+          "url": "https://www.tadano.co.jp/ja/ir/calendar/",
+          "next_only": true
+        }
+      ],
+      "about": "移動式クレーンの世界大手。12月決算です。"
+    },
+    {
+      "id": "5444",
+      "name": "大和工業",
+      "name_en": "Yamato Kogyo",
+      "market": "JP",
+      "role": "leader",
+      "industry": "realestate",
+      "category": "建材・住宅設備・建機",
+      "lang": "ja",
+      "tz": "Asia/Tokyo",
+      "ir_url": "https://www.yamatokogyo.co.jp/ir/",
+      "sources": [
+        {
+          "url": "https://www.yamatokogyo.co.jp/ir/calendar/",
+          "next_only": true,
+          "render": true
+        }
+      ],
+      "about": "ビルの骨組みに使うH形鋼の会社。利益の多くは、米国などの合弁会社から入ります。"
+    },
+    {
+      "id": "5930",
+      "name": "文化シヤッター",
+      "name_en": "Bunka Shutter",
+      "market": "JP",
+      "role": "leader",
+      "industry": "realestate",
+      "category": "建材・住宅設備・建機",
+      "lang": "ja",
+      "tz": "Asia/Tokyo",
+      "ir_url": "https://www.bunka-s.co.jp/ir/",
+      "sources": [
+        {
+          "url": "https://www.bunka-s.co.jp/ir/calendar/",
+          "next_only": true,
+          "render": true
+        }
+      ],
+      "about": "シャッターの国内2位。ドアや、水が入るのを防ぐ止水板も作っています。"
+    },
+    {
+      "id": "5943",
+      "name": "ノーリツ",
+      "name_en": "Noritz",
+      "market": "JP",
+      "role": "leader",
+      "industry": "realestate",
+      "category": "建材・住宅設備・建機",
+      "lang": "ja",
+      "tz": "Asia/Tokyo",
+      "ir_url": "https://www.noritz.co.jp/ir/",
+      "sources": [
+        {
+          "url": "https://www.noritz.co.jp/ir/"
+        }
+      ],
+      "manual": true,
+      "manual_reason": "会社のサイトが自動取得を断っているか、予定のページから決算日を機械で読めないため、Yahoo Finance の確定日と、週2回の確認（manual_dates.json）で補う（2026-12-24 確認）",
+      "about": "給湯器の大手。12月決算です。"
+    },
+    {
+      "id": "7943",
+      "name": "ニチハ",
+      "name_en": "Nichiha",
+      "market": "JP",
+      "role": "leader",
+      "industry": "realestate",
+      "category": "建材・住宅設備・建機",
+      "lang": "ja",
+      "tz": "Asia/Tokyo",
+      "ir_url": "https://www.nichiha.co.jp/ir/",
+      "sources": [
+        {
+          "url": "https://www.nichiha.co.jp/ir/"
+        }
+      ],
+      "manual": true,
+      "manual_reason": "会社のサイトが自動取得を断っているか、予定のページから決算日を機械で読めないため、Yahoo Finance の確定日と、週2回の確認（manual_dates.json）で補う（2026-12-24 確認）",
+      "about": "住宅の外側の壁の最大手。米国でも店やビルの壁材を売っています。"
+    },
+    {
+      "id": "5393",
+      "name": "ニチアス",
+      "name_en": "Nichias",
+      "market": "JP",
+      "role": "leader",
+      "industry": "realestate",
+      "category": "建材・住宅設備・建機",
+      "lang": "ja",
+      "tz": "Asia/Tokyo",
+      "ir_url": "https://www.nichias.co.jp/ir/index.html",
+      "sources": [
+        {
+          "url": "https://www.nichias.co.jp/ir/calendar.html",
+          "next_only": true,
+          "render": true
+        }
+      ],
+      "about": "工場の配管の断熱材と、建物の床材の会社。半導体の製造装置の部品も伸びています。"
+    },
+    {
+      "id": "6432",
+      "name": "竹内製作所",
+      "name_en": "Takeuchi Mfg.",
+      "market": "JP",
+      "role": "leader",
+      "industry": "realestate",
+      "category": "建材・住宅設備・建機",
+      "lang": "ja",
+      "tz": "Asia/Tokyo",
+      "usual_time": "14:00",
+      "ir_url": "https://www.takeuchi-mfg.co.jp/ir/",
+      "sources": [
+        {
+          "url": "https://www.takeuchi-mfg.co.jp/ir/"
+        }
+      ],
+      "manual": true,
+      "manual_reason": "会社のサイトが自動取得を断っているか、予定のページから決算日を機械で読めないため、Yahoo Finance の確定日と、週2回の確認（manual_dates.json）で補う（2026-12-24 確認）",
+      "about": "小さな油圧ショベルの会社。売上のほとんどが米国と欧州です。2月決算です。"
+    },
+    {
+      "id": "9678",
+      "name": "カナモト",
+      "name_en": "Kanamoto",
+      "market": "JP",
+      "role": "leader",
+      "industry": "realestate",
+      "category": "建材・住宅設備・建機",
+      "lang": "ja",
+      "tz": "Asia/Tokyo",
+      "ir_url": "https://www.kanamoto.co.jp/ir/",
+      "sources": [
+        {
+          "url": "https://www.kanamoto.co.jp/ir/"
+        }
+      ],
+      "manual": true,
+      "manual_reason": "会社のサイトが自動取得を断っているか、予定のページから決算日を機械で読めないため、Yahoo Finance の確定日と、週2回の確認（manual_dates.json）で補う（2026-12-24 確認）",
+      "about": "建設機械のレンタルの大手。北海道が地盤で、10月決算です。"
+    },
+    {
+      "id": "9699",
+      "name": "ニシオホールディングス",
+      "name_en": "Nishio Holdings",
+      "market": "JP",
+      "role": "leader",
+      "industry": "realestate",
+      "category": "建材・住宅設備・建機",
+      "lang": "ja",
+      "tz": "Asia/Tokyo",
+      "ir_url": "https://www.nishio-grp.co.jp/ir/",
+      "sources": [
+        {
+          "url": "https://www.nishio-grp.co.jp/ir/"
+        }
+      ],
+      "manual": true,
+      "manual_reason": "会社のサイトが自動取得を断っているか、予定のページから決算日を機械で読めないため、Yahoo Finance の確定日と、週2回の確認（manual_dates.json）で補う（2026-12-24 確認）",
+      "about": "建設機械のレンタルの大手。大きな催しの設備も貸します。9月決算です。"
+    },
+    {
+      "id": "4612",
+      "name": "日本ペイントホールディングス",
+      "name_en": "Nippon Paint Holdings",
+      "market": "JP",
+      "role": "leader",
+      "industry": "realestate",
+      "category": "建材・住宅設備・建機",
+      "lang": "ja",
+      "tz": "Asia/Tokyo",
+      "ir_url": "https://www.nipponpaint-holdings.com/ir/",
+      "sources": [
+        {
+          "url": "https://www.nipponpaint-holdings.com/ir/"
+        }
+      ],
+      "manual": true,
+      "manual_reason": "会社のサイトが自動取得を断っているか、予定のページから決算日を機械で読めないため、Yahoo Finance の確定日と、週2回の確認（manual_dates.json）で補う（2026-12-24 確認）",
+      "about": "塗料のアジア最大手。中国の住宅の塗り替えと、買収した会社の利益が柱です。12月決算です。"
+    },
+    {
+      "id": "4613",
+      "name": "関西ペイント",
+      "name_en": "Kansai Paint",
+      "market": "JP",
+      "role": "leader",
+      "industry": "realestate",
+      "category": "建材・住宅設備・建機",
+      "lang": "ja",
+      "tz": "Asia/Tokyo",
+      "ir_url": "https://www.kansai.co.jp/ir/",
+      "sources": [
+        {
+          "url": "https://www.kansai.co.jp/ir/"
+        }
+      ],
+      "manual": true,
+      "manual_reason": "会社のサイトが自動取得を断っているか、予定のページから決算日を機械で読めないため、Yahoo Finance の確定日と、週2回の確認（manual_dates.json）で補う（2026-12-24 確認）",
+      "about": "塗料の国内大手。インドとアフリカの建物用の塗料に強みがあります。"
+    },
+    {
+      "id": "5463",
+      "name": "丸一鋼管",
+      "name_en": "Maruichi Steel Tube",
+      "market": "JP",
+      "role": "leader",
+      "industry": "realestate",
+      "category": "建材・住宅設備・建機",
+      "lang": "ja",
+      "tz": "Asia/Tokyo",
+      "ir_url": "https://www.maruichikokan.co.jp/ir/",
+      "sources": [
+        {
+          "url": "https://www.maruichikokan.co.jp/ir/ir-calendar/",
+          "next_only": true,
+          "render": true
+        }
+      ],
+      "about": "建物に使う鋼のパイプの国内最大手。半導体の工場向けのステンレス管も作ります。"
+    },
+    {
+      "id": "SHW",
+      "name": "シャーウィン・ウィリアムズ",
+      "name_en": "Sherwin-Williams",
+      "market": "US",
+      "role": "leader",
+      "industry": "realestate",
+      "category": "建材・住宅設備・建機",
+      "lang": "en",
+      "tz": "America/New_York",
+      "usual_time": "07:00",
+      "ir_url": "https://investors.sherwin-williams.com/",
+      "sources": [
+        {
+          "url": "https://investors.sherwin-williams.com/"
+        }
+      ],
+      "manual": true,
+      "manual_reason": "会社のサイトが自動取得を断っているか、予定のページから決算日を機械で読めないため、Yahoo Finance の確定日と、週2回の確認（manual_dates.json）で補う（2026-12-24 確認）",
+      "about": "塗料の世界最大手。米国の住宅の塗り替えの需要が見どころです。"
+    },
+    {
+      "id": "CRH",
+      "name": "CRH",
+      "name_en": "CRH",
+      "market": "US",
+      "role": "leader",
+      "industry": "realestate",
+      "category": "建材・住宅設備・建機",
+      "lang": "en",
+      "tz": "America/New_York",
+      "usual_time": "06:45",
+      "ir_url": "https://www.crh.com/investors/",
+      "sources": [
+        {
+          "url": "https://www.crh.com/investors/"
+        }
+      ],
+      "manual": true,
+      "manual_reason": "会社のサイトが自動取得を断っているか、予定のページから決算日を機械で読めないため、Yahoo Finance の確定日と、週2回の確認（manual_dates.json）で補う（2026-12-24 確認）",
+      "about": "砂利やセメント、道路の舗装の世界大手。売上の多くは米国の道路と建物の工事です。"
+    },
+    {
+      "id": "VMC",
+      "name": "バルカン・マテリアルズ",
+      "name_en": "Vulcan Materials",
+      "market": "US",
+      "role": "leader",
+      "industry": "realestate",
+      "category": "建材・住宅設備・建機",
+      "lang": "en",
+      "tz": "America/New_York",
+      "usual_time": "08:00",
+      "ir_url": "https://ir.vulcanmaterials.com/",
+      "sources": [
+        {
+          "url": "https://ir.vulcanmaterials.com/"
+        }
+      ],
+      "manual": true,
+      "manual_reason": "会社のサイトが自動取得を断っているか、予定のページから決算日を機械で読めないため、Yahoo Finance の確定日と、週2回の確認（manual_dates.json）で補う（2026-12-24 確認）",
+      "about": "建設に使う砂利の米国最大手。道路と、データセンターなどの建設の需要が追い風です。"
+    },
+    {
+      "id": "URI",
+      "name": "ユナイテッド・レンタルズ",
+      "name_en": "United Rentals",
+      "market": "US",
+      "role": "leader",
+      "industry": "realestate",
+      "category": "建材・住宅設備・建機",
+      "lang": "en",
+      "tz": "America/New_York",
+      "usual_time": "16:15",
+      "ir_url": "https://investors.unitedrentals.com/",
+      "sources": [
+        {
+          "url": "https://investors.unitedrentals.com/"
+        }
+      ],
+      "manual": true,
+      "manual_reason": "会社のサイトが自動取得を断っているか、予定のページから決算日を機械で読めないため、Yahoo Finance の確定日と、週2回の確認（manual_dates.json）で補う（2026-12-24 確認）",
+      "about": "建設機械のレンタルの世界最大手。米国の大きな工事の数を映します。"
+    },
+    {
+      "id": "CARR",
+      "name": "キヤリア・グローバル",
+      "name_en": "Carrier Global",
+      "market": "US",
+      "role": "leader",
+      "industry": "realestate",
+      "category": "建材・住宅設備・建機",
+      "lang": "en",
+      "tz": "America/New_York",
+      "usual_time": "06:00",
+      "ir_url": "https://ir.carrier.com/",
+      "sources": [
+        {
+          "url": "https://ir.carrier.com/"
+        }
+      ],
+      "manual": true,
+      "manual_reason": "会社のサイトが自動取得を断っているか、予定のページから決算日を機械で読めないため、Yahoo Finance の確定日と、週2回の確認（manual_dates.json）で補う（2026-12-24 確認）",
+      "about": "エアコンの世界大手。米国の住宅向けと、データセンターの冷却が見どころです。"
+    },
+    {
+      "id": "OTIS",
+      "name": "オーチス・ワールドワイド",
+      "name_en": "Otis Worldwide",
+      "market": "US",
+      "role": "leader",
+      "industry": "realestate",
+      "category": "建材・住宅設備・建機",
+      "lang": "en",
+      "tz": "America/New_York",
+      "usual_time": "06:00",
+      "ir_url": "https://www.otisinvestors.com/",
+      "sources": [
+        {
+          "url": "https://www.otisinvestors.com/"
+        }
+      ],
+      "manual": true,
+      "manual_reason": "会社のサイトが自動取得を断っているか、予定のページから決算日を機械で読めないため、Yahoo Finance の確定日と、週2回の確認（manual_dates.json）で補う（2026-12-24 確認）",
+      "about": "エレベーターの世界最大手。点検と修理が利益の柱で、中国の新築の減少が重荷です。"
+    },
+    {
+      "id": "BLDR",
+      "name": "ビルダーズ・ファーストソース",
+      "name_en": "Builders FirstSource",
+      "market": "US",
+      "role": "leader",
+      "industry": "realestate",
+      "category": "建材・住宅設備・建機",
+      "lang": "en",
+      "tz": "America/New_York",
+      "usual_time": "06:30",
+      "ir_url": "https://investors.bldr.com/",
+      "sources": [
+        {
+          "url": "https://investors.bldr.com/"
+        }
+      ],
+      "manual": true,
+      "manual_reason": "会社のサイトが自動取得を断っているか、予定のページから決算日を機械で読めないため、Yahoo Finance の確定日と、週2回の確認（manual_dates.json）で補う（2026-12-24 確認）",
+      "about": "住宅の木材や窓を建設会社に売る、米国の最大手。米国の新築住宅の数に左右されます。"
+    },
+    {
+      "id": "FERG",
+      "name": "ファーガソン",
+      "name_en": "Ferguson Enterprises",
+      "market": "US",
+      "role": "leader",
+      "industry": "realestate",
+      "category": "建材・住宅設備・建機",
+      "lang": "en",
+      "tz": "America/New_York",
+      "usual_time": "06:45",
+      "ir_url": "https://corporate.ferguson.com/investor/",
+      "sources": [
+        {
+          "url": "https://corporate.ferguson.com/investor/"
+        }
+      ],
+      "manual": true,
+      "manual_reason": "会社のサイトが自動取得を断っているか、予定のページから決算日を機械で読めないため、Yahoo Finance の確定日と、週2回の確認（manual_dates.json）で補う（2026-12-24 確認）",
+      "about": "水道の管や空調の部品を工事の会社に売る、米国の大手です。"
+    },
+    {
+      "id": "HEI.DE",
+      "name": "ハイデルベルク・マテリアルズ",
+      "name_en": "Heidelberg Materials",
+      "market": "INTL",
+      "role": "leader",
+      "industry": "realestate",
+      "category": "建材・住宅設備・建機",
+      "lang": "en",
+      "tz": "Europe/Berlin",
+      "usual_time": "07:00",
+      "ir_url": "https://www.heidelbergmaterials.com/en/investor-relations",
+      "sources": [
+        {
+          "url": "https://www.heidelbergmaterials.com/en/investor-relations"
+        }
+      ],
+      "manual": true,
+      "manual_reason": "会社のサイトが自動取得を断っているか、予定のページから決算日を機械で読めないため、Yahoo Finance の確定日と、週2回の確認（manual_dates.json）で補う（2026-12-24 確認）",
+      "about": "ドイツのセメントの世界大手。二酸化炭素を閉じ込めるセメントの工場も動かしています。"
+    },
+    {
+      "id": "HOLN.SW",
+      "name": "ホルシム",
+      "name_en": "Holcim",
+      "market": "INTL",
+      "role": "leader",
+      "industry": "realestate",
+      "category": "建材・住宅設備・建機",
+      "lang": "en",
+      "tz": "Europe/Zurich",
+      "usual_time": "07:00",
+      "ir_url": "https://www.holcim.com/investors",
+      "sources": [
+        {
+          "url": "https://www.holcim.com/investors"
+        }
+      ],
+      "manual": true,
+      "manual_reason": "会社のサイトが自動取得を断っているか、予定のページから決算日を機械で読めないため、Yahoo Finance の確定日と、週2回の確認（manual_dates.json）で補う（2026-12-24 確認）",
+      "about": "スイスのセメントの世界大手。北米の事業は2025年に「アムライズ」として分けました。"
+    },
+    {
+      "id": "SGO.PA",
+      "name": "サンゴバン",
+      "name_en": "Saint-Gobain",
+      "market": "INTL",
+      "role": "leader",
+      "industry": "realestate",
+      "category": "建材・住宅設備・建機",
+      "lang": "en",
+      "tz": "Europe/Paris",
+      "usual_time": "17:45",
+      "ir_url": "https://www.saint-gobain.com/en/finance",
+      "sources": [
+        {
+          "url": "https://www.saint-gobain.com/en/finance"
+        }
+      ],
+      "manual": true,
+      "manual_reason": "会社のサイトが自動取得を断っているか、予定のページから決算日を機械で読めないため、Yahoo Finance の確定日と、週2回の確認（manual_dates.json）で補う（2026-12-24 確認）",
+      "about": "窓ガラスや断熱材、石こうボードの世界大手。欧州の建物の改修の需要が見どころです。"
     }
   ]
 }
