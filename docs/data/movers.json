@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-24T08:23:00Z",
+ "generated_at": "2026-12-24T08:25:53Z",
  "last_day": {
   "jp": "2026-12-24",
   "us": "2026-12-23"
@@ -15,7 +15,7 @@
    "name": "半導体・AI",
    "companies": 75,
    "ret": 0.0202,
-   "diff": -0.0163,
+   "diff": -0.0204,
    "turnover": 0.9596,
    "money": false
   },
@@ -110,6 +110,15 @@
    "money": false
   },
   {
+   "id": "trade",
+   "name": "商社・海運",
+   "companies": 166,
+   "ret": 0.03,
+   "diff": -0.0017,
+   "turnover": 0.9279,
+   "money": false
+  },
+  {
    "id": "food",
    "name": "食品・日用品",
    "companies": 150,
@@ -131,6 +140,11 @@
  "stocks": {
   "up": [
    {
+    "id": "9366",
+    "change": 0.2589,
+    "day": "2026-12-24"
+   },
+   {
     "id": "ALOY",
     "change": 0.1848,
     "day": "2026-12-23"
@@ -149,11 +163,6 @@
     "id": "7201",
     "change": 0.1275,
     "day": "2026-12-24"
-   },
-   {
-    "id": "EOSE",
-    "change": 0.1221,
-    "day": "2026-12-23"
    }
   ],
   "down": [
