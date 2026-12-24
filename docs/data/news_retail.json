@@ -1,7 +1,7 @@
 {
  "cursor": {
-  "en": "2026-12-24T15:15:00Z",
-  "ja": "2026-12-24T15:00:00Z"
+  "en": "2026-12-24T17:15:00Z",
+  "ja": "2026-12-24T17:00:00Z"
  },
  "items": [
   {
@@ -617,7 +617,19 @@
    "companies": [],
    "seen": "2026-12-24T12:15:00Z",
    "others": []
+  },
+  {
+   "title": "Taiwan Costco says 870 members' records accessed in data breach",
+   "url": "https://focustaiwan.tw/business/202612240017",
+   "source": "Focus Taiwan",
+   "lang": "en",
+   "topic": "ネット通販",
+   "companies": [
+    "COST"
+   ],
+   "seen": "2026-12-24T15:30:00Z",
+   "others": []
   }
  ],
- "generated_at": "2026-12-24T15:07:30Z"
+ "generated_at": "2026-12-24T17:08:19Z"
 }

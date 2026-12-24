@@ -1,7 +1,7 @@
 {
  "cursor": {
-  "en": "2026-12-24T15:15:00Z",
-  "ja": "2026-12-24T15:00:00Z"
+  "en": "2026-12-24T17:15:00Z",
+  "ja": "2026-12-24T17:00:00Z"
  },
  "items": [
   {
@@ -362,7 +362,27 @@
    ],
    "seen": "2026-12-24T14:00:00Z",
    "others": []
+  },
+  {
+   "title": "Stock Market Today: Dow Rises To Kick Off Santa Claus Rally; Rare-Earth Stocks Tumble",
+   "url": "https://www.investors.com/market-trend/stock-market-today/dow-jones-sp500-nasdaq-santa-claus-rally-anthropic-spacex/",
+   "source": "Investor's Business Daily",
+   "lang": "en",
+   "topic": "株価・決算",
+   "companies": [],
+   "seen": "2026-12-24T16:15:00Z",
+   "others": []
+  },
+  {
+   "title": "Rare Earth Stocks Sink As Trump, Congress Head To Showdown Over China",
+   "url": "https://www.investors.com/news/rare-earth-stocks-sink-trump-congress-chip-export-controls-us-china-trade-war/",
+   "source": "Investor's Business Daily",
+   "lang": "en",
+   "topic": "株価・決算",
+   "companies": [],
+   "seen": "2026-12-24T16:15:00Z",
+   "others": []
   }
  ],
- "generated_at": "2026-12-24T15:07:21Z"
+ "generated_at": "2026-12-24T17:08:09Z"
 }
