@@ -46,7 +46,7 @@ h2 { font-size: 18px; margin: 0; }
 .tabs a[aria-current], .tabs:has(.more-list [aria-current]) .more-btn { color: var(--navy); font-weight: 700; }
 .more-btn::after { content: ""; width: 7px; height: 7px; margin: -4px 2px 0 8px; border: solid currentColor; border-width: 0 2px 2px 0; transform: rotate(45deg); }
 .more-list { display: none; }
-.more-list.open { position: absolute; z-index: 20; top: 100%; left: max(0px, min(338px, 100% - 300px)); display: grid; grid-template-columns: repeat(2, max-content); gap: 0 32px; padding: 10px 20px; background: var(--surface); border: 1px solid var(--navy); border-radius: 6px; box-shadow: 0 10px 28px rgba(20, 32, 58, .16); }
+.more-list.open { position: absolute; z-index: 20; top: 100%; left: max(0px, min(420px, 100% - 300px)); display: grid; grid-template-columns: repeat(2, max-content); gap: 0 32px; padding: 10px 20px; background: var(--surface); border: 1px solid var(--navy); border-radius: 6px; box-shadow: 0 10px 28px rgba(20, 32, 58, .16); }
 .search { position: relative; flex: 0 1 300px; }
 .search input { width: 100%; height: 44px; padding: 0 14px; font: inherit; font-size: 16px; color: inherit; background: var(--surface); border: 1px solid #8a94a8; border-radius: 4px; }
 .search input::placeholder { color: var(--muted); opacity: 1; }
@@ -757,6 +757,37 @@ a.btn-analysis, a.btn-analysis:hover { color: #fff; }
 .ks-grid b { font-size: 14px; color: var(--blue); }
 .wk-day { scroll-margin-top: 12px; }
 @media (max-width: 640px) { .ks-two { grid-template-columns: 1fr; } .ks-date { flex-basis: 100%; } }
+
+/* 注目銘柄（picks.html） */
+.pk-list { list-style: none; margin: 0; padding: 0; }
+.pk-list > li { padding: 18px 0; border-bottom: 1px solid var(--line); }
+.pk-list > li:last-child { border-bottom: 0; }
+.pk-list p { margin: 0 0 8px; line-height: 1.8; max-width: 46em; }
+.pk-list h3 { margin: 2px 0 6px; font-size: 18px; line-height: 1.5; color: var(--navy); }
+.pk-list .pk-co { display: flex; flex-wrap: wrap; align-items: baseline; gap: 0 10px; margin: 0; max-width: none; }
+.pk-co > a { font-weight: 700; }
+.pk-move { margin-left: auto; white-space: nowrap; }
+.pk-move b { font-size: 20px; }
+.pk-see b, .pk-risk b { display: block; font-size: 14px; }
+.pk-see b { color: var(--navy); }
+.pk-risk b { color: var(--amber-ink); }
+.pk-dates { list-style: none; margin: 0 0 8px; padding: 10px 14px; background: var(--sub); border-radius: 6px; }
+.pk-dates li { display: grid; grid-template-columns: 172px minmax(0, 1fr); gap: 0 12px; padding: 3px 0; }
+.pk-dates span, .pk-plan > li > span { font-weight: 700; color: var(--navy); }
+.pk-news { list-style: none; margin: 0; padding: 0; }
+.pk-news li { display: grid; grid-template-columns: 132px minmax(0, 1fr) auto; gap: 0 12px; align-items: baseline; padding: 10px 0; border-bottom: 1px solid var(--line-2); }
+.pk-ind { font-weight: 700; }
+.pk-plan { list-style: none; margin: 0; padding: 0; }
+.pk-plan > li { display: grid; grid-template-columns: 48px minmax(0, 1fr); gap: 0 8px; padding: 8px 0; border-bottom: 1px solid var(--line-2); }
+.pk-mv li > a { margin-right: auto; }
+.pk-mv b { min-width: 64px; text-align: right; }
+#industries, #half, #year, #today-h { scroll-margin-top: 12px; }
+@media (max-width: 640px) {
+  .pk-move { margin-left: 0; width: 100%; }
+  .pk-dates li { grid-template-columns: minmax(0, 1fr); padding: 5px 0; }
+  .pk-news li { grid-template-columns: minmax(0, 1fr) auto; }
+  .pk-news a { grid-column: 1 / -1; grid-row: 2; }
+}
 
 /* マイ銘柄（my.html）と、会社のページの★ */
 .co-fav { display: flex; flex-wrap: wrap; align-items: center; gap: 6px 12px; margin: 0 0 16px; }

@@ -29,7 +29,7 @@ BRAND = "ひとくち決算カレンダー"
 YOUTUBE = "https://www.youtube.com/@hitokuchi_kessan"
 ANALYSIS = DOCS / "data" / "analysis.json"   # 決算の解説（毎週月曜に更新。scraper/analysis.py が作る）
 MORE = DOCS / "data" / "analysis_more.json"   # 半導体以外の業種の決算の解説 {業種: {updated, items, sources}}。形は analysis.json と同じ
-ASSET_V = "20261224a"   # style.css を変えたら上げる（ブラウザの古いキャッシュを使わせないため。docs/index.html も同じ値に）
+ASSET_V = "20261224b"   # style.css を変えたら上げる（ブラウザの古いキャッシュを使わせないため。docs/index.html も同じ値に）
 JST = ZoneInfo("Asia/Tokyo")
 DOW = "月火水木金土日"
 OG_DEFAULT = f"{SITE}og.png?v=2"   # 共有したときの画像。会社と今週の決算のページは scraper/og.py が専用の画像を作る
@@ -278,6 +278,7 @@ def page_shell(title: str, description: str, canonical: str, body: str, depth: s
       <nav class="tabs" id="site-menu" aria-label="メニュー">
         <a href="{home}#month">カレンダー</a>
         <a href="{depth}my.html"{' aria-current="page"' if path == "my.html" else ""}>マイ銘柄</a>
+        <a href="{depth}picks.html"{' aria-current="page"' if path == "picks.html" else ""}>注目銘柄</a>
         {item("analysis.html", "決算の解説")}
         {item("news.html", "ニュース")}
         <button type="button" class="more-btn" data-opens="more-list" aria-expanded="false" aria-controls="more-list">もっと見る</button>
@@ -1394,6 +1395,10 @@ def build(data: dict, today: date, out: Path = OUT, docs: Path = DOCS, results: 
     whole = kessan.build(data, results or {}, today, generated, out, docs, plans)
     pages += whole
     written += [docs / (x if x.endswith(".html") else x + "index.html") for x in whole]
+    from scraper import picks   # picks.py もこのファイルの部品を使うので、ここで読む
+    if picks.build(data, today, out, docs, list(plans)):
+        pages.append("picks.html")
+        written.append(docs / "picks.html")
     if guides:
         from scraper import guides as gd   # guides.py もこのファイルの部品を使うので、ここで読む
         made = gd.build(guides, {c["id"]: c["name"] for c in data["companies"]}, nexts, docs)
