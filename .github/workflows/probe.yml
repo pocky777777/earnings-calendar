@@ -1,5 +1,5 @@
-name: probe-trade
-on: { push: { branches: [probe-trade], paths: ["probe/*.py"] } }
+name: probe-trade2
+on: { push: { branches: [probe-trade2], paths: ["probe/*.py"] } }
 permissions: { contents: write }
 jobs:
   p:
@@ -12,7 +12,6 @@ jobs:
       - run: pip install -q -r requirements.txt pillow && python -m playwright install --with-deps chromium
       - run: |
           mkdir -p probe/ph3
-          PYTHONPATH=. timeout 500 python probe/photos.py &
           for n in 0 1 2; do PYTHONPATH=. timeout 500 python probe/irbank2.py $n & done
           PYTHONPATH=. timeout 400 python probe/run.py || true
           for n in 0 1 2 3 4 5; do PYTHONPATH=. timeout 800 python probe/ir.py $n 6 & done

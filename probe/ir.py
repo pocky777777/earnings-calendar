@@ -45,3 +45,4 @@ for cid, url, lang in sites:
     except Exception as e: r['fatal']=str(e)[:200]
     json.dump(res,open(f'probe/ir_{part}.json','w'),ensure_ascii=False,indent=1)
 fetch.close()
+# 2
