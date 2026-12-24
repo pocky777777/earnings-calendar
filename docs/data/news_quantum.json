@@ -1,7 +1,7 @@
 {
  "cursor": {
-  "en": "2026-12-24T13:15:00Z",
-  "ja": "2026-12-24T13:00:00Z"
+  "en": "2026-12-24T15:15:00Z",
+  "ja": "2026-12-24T15:00:00Z"
  },
  "items": [
   {
@@ -350,7 +350,19 @@
    "companies": [],
    "seen": "2026-12-24T09:30:00Z",
    "others": []
+  },
+  {
+   "title": "Trump Calls NVIDIA's Blackwell \"Obsolete in 15 Minutes\" As His Lower-Tier Chip Pitch Collides With Maxed-Out Wafers, Silicon DRM, and China's Rare Earth Deadline",
+   "url": "https://wccftech.com/trump-nvidia-blackwell-obsolete-15-minutes-chip-export-controls-china/",
+   "source": "Wccftech",
+   "lang": "en",
+   "topic": "輸出規制・政策",
+   "companies": [
+    "NVDA"
+   ],
+   "seen": "2026-12-24T14:00:00Z",
+   "others": []
   }
  ],
- "generated_at": "2026-12-24T13:06:37Z"
+ "generated_at": "2026-12-24T15:07:21Z"
 }

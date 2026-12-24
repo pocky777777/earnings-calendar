@@ -1,7 +1,7 @@
 {
  "cursor": {
-  "en": "2026-12-24T13:15:00Z",
-  "ja": "2026-12-24T13:00:00Z"
+  "en": "2026-12-24T15:15:00Z",
+  "ja": "2026-12-24T15:00:00Z"
  },
  "items": [
   {
@@ -144,7 +144,17 @@
    ],
    "seen": "2026-12-24T12:30:00Z",
    "others": []
+  },
+  {
+   "title": "QST targets US robotaxis with parts penetration reaching 65%",
+   "url": "https://www.digitimes.com/news/a20261223PD207/plant-automotive-sales-design-supply-chain.html",
+   "source": "DIGITIMES",
+   "lang": "en",
+   "topic": "無人タクシー・バス",
+   "companies": [],
+   "seen": "2026-12-24T13:45:00Z",
+   "others": []
   }
  ],
- "generated_at": "2026-12-24T13:06:23Z"
+ "generated_at": "2026-12-24T15:07:04Z"
 }

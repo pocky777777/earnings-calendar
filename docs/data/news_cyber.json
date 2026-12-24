@@ -1,7 +1,7 @@
 {
  "cursor": {
-  "en": "2026-12-24T13:15:00Z",
-  "ja": "2026-12-24T13:00:00Z"
+  "en": "2026-12-24T15:15:00Z",
+  "ja": "2026-12-24T15:00:00Z"
  },
  "items": [
   {
@@ -1242,7 +1242,17 @@
    "companies": [],
    "seen": "2026-12-24T13:00:00Z",
    "others": []
+  },
+  {
+   "title": "IKEA confirms some customer details exposed following data breach at third-party provider",
+   "url": "https://www.techradar.com/pro/security/ikea-confirms-some-customer-details-exposed-following-data-breach-at-third-party-provider",
+   "source": "TechRadar",
+   "lang": "en",
+   "topic": "攻撃・被害",
+   "companies": [],
+   "seen": "2026-12-24T14:15:00Z",
+   "others": []
   }
  ],
- "generated_at": "2026-12-24T13:06:34Z"
+ "generated_at": "2026-12-24T15:07:19Z"
 }
