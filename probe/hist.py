@@ -14,4 +14,4 @@ for s in open('probe/syms.txt').read().split():
         r['p']=[[str(d.date()),round(float(c),3)] for d,c in h.items() if c==c]
     except Exception as e: r['err']=str(e)[:120]
     out[s]=r; time.sleep(.4)
-json.dump(out,open('probe/hist.json','w'),ensure_ascii=False)
+json.dump(out,open('probe/hist2.json','w'),ensure_ascii=False)
