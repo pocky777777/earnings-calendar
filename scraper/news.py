@@ -172,6 +172,23 @@ ENERGY_TOPICS = [
     ("政策・料金", re.compile(r"料金|規制|政府|経産省|補助|法案|法律|regulat|government|\bbills?\b|senat|congress|Trump|tariff|\bFERC\b|policy", re.I)),
 ]
 
+# サイバーセキュリティのニュース。攻撃の被害・国の対策・会社の話を選び、製品の宣伝と個人の詐欺の事件は載せない
+CYBER_JA = re.compile(r"サイバー(?:攻撃|セキュリティ|防御|防衛|対処|安全保障|犯罪|被害|空間|部隊|人材)|ランサム|不正アクセス|マルウェア|コンピュータ・?ウイルス|ハッカー|ハッキング|脆弱性|ゼロデイ|ゼロトラスト|フィッシング|情報漏[えい]|個人情報(?:が|の)?(?:流出|漏)|情報セキュリティ|セキュリティ(?:ー)?(?:企業|会社|株|大手|対策|評価|事業|ソフト)|"
+                      r"(?:耐量子|ポスト量子|量子耐性)|電子証明書|SCS評価|"
+                      r"サイバートラスト|FFRI|ＦＦＲＩ|トレンドマイクロ|HENNGE|グローバルサイン|デジタルアーツ|ソリトンシステムズ|クラウドストライク|パロアルト|フォーティネット|ゼットスケーラー|クラウドフレア", re.I)
+CYBER_EN = re.compile(r"\bcyber ?-?(?:security|attacks?|criminals?|crime|defen[cs]e|espionage|threats?|incident|intrusion|insurance)\b|\bransomware\b|\bmalware\b|\bhack(?:ers?|ed|ing)\b|\bdata breach|\bzero[- ]day\b|\bzero[- ]trust\b|\bphishing\b|\bvulnerabilit(?:y|ies)\b|\bpost[- ]quantum\b|"
+                      r"\bCrowdStrike\b|\bPalo Alto Networks\b|\bFortinet\b|\bZscaler\b|\bCloudflare\b|\bSentinelOne\b|\bOkta\b|\bRubrik\b|\bNetskope\b|\bSailPoint\b|\bCheck Point Software\b|\bTrend Micro\b", re.I)
+CYBER_NOISE = re.compile(r"サイバーエージェント|サイバーマンデー|サイバーパンク|サイバーステーション|サイバーローン|ライフハック|募集|求人|セミナー|ウェビナー|無料(?:公開|配布|相談|診断)|映画|アニメ|ゲーム(?!会社)|チート|詐欺電話|闇バイト|小説|無料版|[0-9０-９]歳"
+                         r"\bCyber Monday\b|\bCybertruck\b|\bCyberpunk\b|\blife ?hacks?\b|\bhacks? (?:to|for)\b|\bhackathon|\bgrowth hack|\bmovie\b|\bbest (?:VPN|antivirus)|\bVPN deals?\b|\bcoupon|\bcheat(?:s|ers)?\b|class action|law firm|shareholder alert|market size", re.I)
+CYBER_TOPICS = [
+    ("買収・提携", re.compile(r"買収|TOB|ＴＯＢ|合併|出資|提携|上場|\bacqui|\bmerger|takeover|\bbuyout|\bto buy\b|\bIPO\b|partner", re.I)),
+    ("株価・決算", TOPICS[1][1]),
+    ("国の対策・政策", re.compile(r"能動的サイバー防御|政府|警察庁|防衛省|自衛隊|経産省|総務省|デジタル庁|国家サイバー|法案|法律|規制|制裁|義務|予算|\bNSA\b|\bCISA\b|\bFBI\b|government|sanction|regulat|senat|congress|Pentagon|Trump|policy|\blaws?\b|\bEU\b", re.I)),
+    ("AI・量子", re.compile(r"(?<![A-Za-z])AI(?![A-Za-z])|人工知能|量子|\bAI\b|quantum|Anthropic|OpenAI", re.I)),
+    ("攻撃・被害", re.compile(r"攻撃|被害|流出|漏[えい]|ランサム|不正アクセス|障害|停止|ウイルス|マルウェア|ハッカー|attack|breach|hack|ransom|stolen|leak|malware|outage|intrusion", re.I)),
+    ("弱点・対策", re.compile(r"脆弱性|ゼロデイ|対策|修正|更新|vulnerab|zero[- ]day|patch|flaw|\bbugs?\b", re.I)),
+]
+
 # 半導体・AI 以外の業種のニュースのページ。ファイルは、見出しが news_業種.json、今日のポイントが digest_業種.json、
 # 日ごとの記録が data/news_業種/ と 業種-news/ にある（業種の名前は companies.json の industries の id）
 # noise（任意）に当たる見出しは載せない
@@ -195,6 +212,10 @@ INDUSTRY_NEWS = {
     "space": {
         "ja": SPACE_JA, "en": SPACE_EN, "noise": SPACE_NOISE, "topics": SPACE_TOPICS, "about": "ロケットや衛星、月の探査と、防衛費や防衛の会社",
         "title": "ロケット・衛星・防衛費・防衛株", "examples": "ロケット・打ち上げ、防衛費・政策、株価・決算",
+    },
+    "cyber": {
+        "ja": CYBER_JA, "en": CYBER_EN, "noise": CYBER_NOISE, "topics": CYBER_TOPICS, "about": "サイバー攻撃の被害、国の対策、セキュリティ会社の決算と買収",
+        "title": "サイバー攻撃・国の対策・セキュリティ株", "examples": "攻撃・被害、国の対策・政策、株価・決算",
     },
     "energy": {
         "ja": ENERGY_JA, "en": ENERGY_EN, "noise": ENERGY_NOISE, "topics": ENERGY_TOPICS, "about": "原発の再稼働、データセンターの電力需要、送電網、再エネ、原油とガス",
@@ -229,7 +250,7 @@ def _alias_regex(alias: str) -> re.Pattern:
     if re.fullmatch(r"[\x20-\x7e]+", alias):
         flags = 0 if len(alias) <= 5 else re.I   # 短い名前（Meta, Intel, Dell など）は大文字小文字も合わせる
         return re.compile(rf"(?<![A-Za-z0-9]){a}(?![A-Za-z0-9])", flags)
-    if alias in ("メタ", "ロシュ"):   # 「メタバース」「ゼロシュガー」などに当たらないように
+    if alias in ("メタ", "ロシュ", "シスコ"):   # 「メタバース」「ゼロシュガー」「サンフランシスコ」などに当たらないように
         return re.compile(rf"(?<![ァ-ヶー]){a}(?![ァ-ヶー])")
     return re.compile(a)
 

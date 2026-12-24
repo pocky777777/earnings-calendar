@@ -1,6 +1,33 @@
 {
  "items": [
   {
+   "id": "cy-law10",
+   "industry": "cyber",
+   "companies": [
+    "3692",
+    "4704",
+    "6701",
+    "6702",
+    "9432"
+   ],
+   "kind": "policy",
+   "title": "サイバー対処能力強化法の中心の部分が施行",
+   "short": "サイバー強化法の施行",
+   "note": "電気や水道、鉄道、金融などの会社は、攻撃を受けたら国に報告する義務があります。「能動的サイバー防御」のもとになる法律です。",
+   "date": "2026-10-01",
+   "tz": "Asia/Tokyo",
+   "result": "施行。重要な事業の会社の報告が義務になり、国と企業の協議会も始まった",
+   "source_name": "法改正情報サイト",
+   "source": "https://houkaisei.jp/laws/cyber-taisho-2025/",
+   "checked": "2026-12-24",
+   "kind_name": "予算・政策",
+   "day": "2026-10-01",
+   "start": "2026-10-01",
+   "until": "2026-10-01",
+   "end": "2026-10-01",
+   "state": "done"
+  },
+  {
    "id": "en-nrc-longmott",
    "industry": "energy",
    "companies": [
@@ -89,6 +116,33 @@
    "start": "2026-12-02",
    "until": "2026-12-02",
    "end": "2026-12-02",
+   "state": "done"
+  },
+  {
+   "id": "cy-pqc8",
+   "industry": "cyber",
+   "companies": [
+    "4498",
+    "3788",
+    "LAES",
+    "ARQQ",
+    "NET"
+   ],
+   "kind": "policy",
+   "title": "米政府と大手8社が、新しい暗号への切り替えを急ぐよう呼びかけ",
+   "short": "新しい暗号の共同声明",
+   "note": "量子コンピュータでも破られにくい「耐量子暗号」の話です。アマゾン、アップル、グーグル、マイクロソフトなどが加わりました。",
+   "date": "2026-12-02",
+   "tz": "America/New_York",
+   "result": "米国の国家サイバー長官室、NSA、CISAの宣言に8社が賛同した",
+   "source_name": "MarketScreener",
+   "source": "https://www.marketscreener.com/news/post-quantum-cryptography-eight-tech-giants-call-for-faster-migration-ce7851dddd8bf624",
+   "checked": "2026-12-24",
+   "kind_name": "予算・政策",
+   "day": "2026-12-03",
+   "start": "2026-12-03",
+   "until": "2026-12-03",
+   "end": "2026-12-03",
    "state": "done"
   },
   {
@@ -398,6 +452,32 @@
    "state": "plan"
   },
   {
+   "id": "cy-budget27",
+   "industry": "cyber",
+   "companies": [
+    "3692",
+    "4704",
+    "6701",
+    "6702",
+    "9432"
+   ],
+   "kind": "policy",
+   "title": "2027年度の予算案を閣議決定（サイバー防衛の予算も決まる）",
+   "short": "2027年度の予算案",
+   "note": "警察庁と防衛省、デジタル庁などのサイバー対策にいくら付くかが見どころです。",
+   "date": "2026-12-25",
+   "tz": "Asia/Tokyo",
+   "source_name": "共同通信（OANDA）",
+   "source": "https://www.oanda.jp/lab-education/market_news/kn_2026122301000368/",
+   "checked": "2026-12-24",
+   "kind_name": "予算・政策",
+   "day": "2026-12-25",
+   "start": "2026-12-25",
+   "until": "2026-12-25",
+   "end": "2026-12-25",
+   "state": "plan"
+  },
+  {
    "id": "sp-budget27",
    "industry": "space",
    "companies": [
@@ -420,6 +500,33 @@
    "start": "2026-12-25",
    "until": "2026-12-25",
    "end": "2026-12-25",
+   "state": "plan"
+  },
+  {
+   "id": "cy-cnsa",
+   "industry": "cyber",
+   "companies": [
+    "4498",
+    "LAES",
+    "ARQQ",
+    "CSCO",
+    "PANW"
+   ],
+   "kind": "policy",
+   "title": "米国、国の安全に関わるシステムの新しい製品に、破られにくい暗号を求める",
+   "short": "米国の新しい暗号の要件",
+   "note": "米国の情報機関NSAの決まりです。対応した製品を持つ会社に追い風になります。",
+   "date": "2027-01-01",
+   "tz": "America/New_York",
+   "source_name": "米国家安全保障局（NSA）",
+   "source": "https://www.nsa.gov/Press-Room/Press-Releases-Statements/Press-Release-View/Article/4662430/nsa-advises-immediate-transition-to-post-quantum-cryptography-to-protect-nation/",
+   "checked": "2026-12-24",
+   "time": "00:00",
+   "kind_name": "予算・政策",
+   "day": "2027-01-01",
+   "start": "2027-01-01",
+   "until": "2027-01-01",
+   "end": "2027-01-01",
    "state": "plan"
   },
   {
@@ -957,6 +1064,33 @@
    "kind_name": "予算・政策",
    "start": "2027-01-04",
    "end": "2027-06-17",
+   "state": "plan"
+  },
+  {
+   "id": "cy-law27",
+   "industry": "cyber",
+   "companies": [
+    "3692",
+    "4704",
+    "6701",
+    "6702",
+    "9432",
+    "9433",
+    "9434"
+   ],
+   "kind": "policy",
+   "title": "国が通信の情報を集めて攻撃の兆しを探すしくみの、施行の期限",
+   "short": "通信の情報の利用の期限",
+   "note": "能動的サイバー防御の中心になる部分です。始まる日は、政令でこれから決まります。",
+   "approx": "2027年11月22日まで",
+   "from": "2027-01-04",
+   "to": "2027-11-22",
+   "source_name": "法改正情報サイト",
+   "source": "https://houkaisei.jp/laws/cyber-taisho-2025/",
+   "checked": "2026-12-24",
+   "kind_name": "予算・政策",
+   "start": "2027-01-04",
+   "end": "2027-11-22",
    "state": "plan"
   },
   {
@@ -1879,6 +2013,27 @@
    "state": "plan"
   },
   {
+   "id": "cy-bhasia",
+   "industry": "cyber",
+   "companies": [],
+   "kind": "event",
+   "title": "ハッカーと防御の専門家の国際会議「ブラックハット・アジア」（シンガポール）",
+   "short": "ブラックハット・アジア",
+   "note": "新しい攻撃の手口や弱点が発表されます。",
+   "date": "2027-02-28",
+   "date_end": "2027-03-03",
+   "tz": "Asia/Singapore",
+   "source_name": "Black Hat",
+   "source": "https://blackhat.com/upcoming.html",
+   "checked": "2026-12-24",
+   "kind_name": "催し・見本市",
+   "day": "2027-02-28",
+   "start": "2027-02-28",
+   "until": "2027-03-03",
+   "end": "2027-03-03",
+   "state": "plan"
+  },
+  {
    "id": "fda-povetacicept",
    "industry": "bio",
    "companies": [
@@ -1944,6 +2099,32 @@
    "start": "2027-03-01",
    "until": "2027-03-04",
    "end": "2027-03-04",
+   "state": "plan"
+  },
+  {
+   "id": "cy-scs",
+   "industry": "cyber",
+   "companies": [
+    "3692",
+    "4398",
+    "5599",
+    "4258",
+    "6701",
+    "9433"
+   ],
+   "kind": "policy",
+   "title": "会社のセキュリティ対策を星で示す「SCS評価制度」が始まる",
+   "short": "SCS評価制度の開始",
+   "note": "まず星3つと星4つの受け付けが始まります。取引先に対策を求める会社が増えると、検査や見張りの会社の仕事が増えます。",
+   "approx": "2027年3月ごろ",
+   "from": "2027-03-01",
+   "to": "2027-03-31",
+   "source_name": "情報処理推進機構（IPA）",
+   "source": "https://www.ipa.go.jp/security/scs/faq.html",
+   "checked": "2026-12-24",
+   "kind_name": "予算・政策",
+   "start": "2027-03-01",
+   "end": "2027-03-31",
    "state": "plan"
   },
   {
@@ -2257,6 +2438,27 @@
    "state": "plan"
   },
   {
+   "id": "cy-secdays",
+   "industry": "cyber",
+   "companies": [],
+   "kind": "event",
+   "title": "国内のセキュリティの催し「Security Days Spring」（東京）",
+   "short": "Security Days 東京",
+   "note": "国内外のセキュリティ会社が新しい製品を紹介します。",
+   "date": "2027-03-17",
+   "date_end": "2027-03-19",
+   "tz": "Asia/Tokyo",
+   "source_name": "ナノオプト・メディア",
+   "source": "https://www.f2ff.jp/event/secd",
+   "checked": "2026-12-24",
+   "kind_name": "催し・見本市",
+   "day": "2027-03-17",
+   "start": "2027-03-17",
+   "until": "2027-03-19",
+   "end": "2027-03-19",
+   "state": "plan"
+  },
+  {
    "id": "en-ferc-03",
    "industry": "energy",
    "companies": [
@@ -2462,6 +2664,27 @@
    "start": "2027-04-02",
    "until": "2027-04-07",
    "end": "2027-04-07",
+   "state": "plan"
+  },
+  {
+   "id": "cy-rsac",
+   "industry": "cyber",
+   "companies": [],
+   "kind": "event",
+   "title": "世界最大級のセキュリティの催し「RSAC」（サンフランシスコ）",
+   "short": "RSAC 2027",
+   "note": "大手が新しい製品や提携を発表する場です。AIを使った攻撃と守りが大きなテーマになります。",
+   "date": "2027-04-05",
+   "date_end": "2027-04-08",
+   "tz": "America/Los_Angeles",
+   "source_name": "RSAC",
+   "source": "https://www.rsaconference.com/",
+   "checked": "2026-12-24",
+   "kind_name": "催し・見本市",
+   "day": "2027-04-06",
+   "start": "2027-04-06",
+   "until": "2027-04-09",
+   "end": "2027-04-09",
    "state": "plan"
   },
   {
@@ -3002,6 +3225,27 @@
    "state": "plan"
   },
   {
+   "id": "cy-infosec",
+   "industry": "cyber",
+   "companies": [],
+   "kind": "event",
+   "title": "欧州最大級のセキュリティの催し「インフォセキュリティ・ヨーロッパ」（ロンドン）",
+   "short": "インフォセキュリティ欧州",
+   "note": "欧州の会社と役所の担当者が集まります。",
+   "date": "2027-06-08",
+   "date_end": "2027-06-10",
+   "tz": "Europe/London",
+   "source_name": "Infosecurity Europe",
+   "source": "https://www.infosecurityeurope.com/",
+   "checked": "2026-12-24",
+   "kind_name": "催し・見本市",
+   "day": "2027-06-08",
+   "start": "2027-06-08",
+   "until": "2027-06-10",
+   "end": "2027-06-10",
+   "state": "plan"
+  },
+  {
    "id": "conf-eha-2027",
    "industry": "bio",
    "companies": [],
@@ -3328,6 +3572,49 @@
    "state": "plan"
   },
   {
+   "id": "cy-bhusa",
+   "industry": "cyber",
+   "companies": [],
+   "kind": "event",
+   "title": "ハッカーと防御の専門家の国際会議「ブラックハットUSA」（ラスベガス）",
+   "short": "ブラックハットUSA",
+   "note": "大きな弱点の発表が出やすく、セキュリティ株への関心が高まる時期です。",
+   "date": "2027-07-31",
+   "date_end": "2027-08-05",
+   "tz": "America/Los_Angeles",
+   "source_name": "Black Hat",
+   "source": "https://blackhat.com/upcoming.html",
+   "checked": "2026-12-24",
+   "kind_name": "催し・見本市",
+   "day": "2027-08-01",
+   "start": "2027-08-01",
+   "until": "2027-08-06",
+   "end": "2027-08-06",
+   "state": "plan"
+  },
+  {
+   "id": "cy-crwdzs",
+   "industry": "cyber",
+   "companies": [
+    "CRWD",
+    "ZS"
+   ],
+   "kind": "deal",
+   "title": "クラウドストライクによるゼットスケーラーの買収が終わる見込み",
+   "short": "ゼットスケーラーの買収",
+   "note": "439億ドルの株式交換です。ゼットスケーラーの株主と、各国の当局の承認が要ります。",
+   "approx": "2027年8月〜2028年1月ごろ",
+   "from": "2027-08-01",
+   "to": "2028-01-31",
+   "source_name": "クラウドストライク",
+   "source": "https://ir.crowdstrike.com/news-releases/news-release-details/crowdstrike-acquire-zscaler-bringing-network-security-and-zero",
+   "checked": "2026-12-24",
+   "kind_name": "買収・裁判",
+   "start": "2027-08-01",
+   "end": "2028-01-31",
+   "state": "plan"
+  },
+  {
    "id": "en-onepiece",
    "industry": "ent",
    "companies": [
@@ -3584,6 +3871,30 @@
    "start": "2027-11-24",
    "until": "2027-11-24",
    "end": "2027-11-24",
+   "state": "plan"
+  },
+  {
+   "id": "cy-cra",
+   "industry": "cyber",
+   "companies": [
+    "YSN.DE",
+    "FSECURE.HE",
+    "CHKP"
+   ],
+   "kind": "policy",
+   "title": "EU、ネットにつながる製品に安全の基準を義務づける法律の全面適用",
+   "short": "EUの製品の安全の法律",
+   "note": "「サイバーレジリエンス法」です。EUで売る機器やソフトの会社は、弱点を直し続ける責任を負います。日本のメーカーにも関わります。",
+   "date": "2027-12-11",
+   "tz": "Europe/Brussels",
+   "source_name": "欧州委員会",
+   "source": "https://digital-strategy.ec.europa.eu/en/factpages/cyber-resilience-act-implementation",
+   "checked": "2026-12-24",
+   "kind_name": "予算・政策",
+   "day": "2027-12-11",
+   "start": "2027-12-11",
+   "until": "2027-12-11",
+   "end": "2027-12-11",
    "state": "plan"
   },
   {

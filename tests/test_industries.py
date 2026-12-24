@@ -129,6 +129,19 @@ def test_energy_news_rules():
     assert pick("トヨタ自動車、新型SUVを来春に発売すると発表") is None
 
 
+def test_cyber_news_rules():
+    from scraper.news import Rules, load_config
+    r = Rules(load_config(), "cyber")
+    pick = lambda t, lang="ja": r.pick(lang, "nikkei.com" if lang == "ja" else "reuters.com", "https://example.com/a", t)
+    got = pick("サイバートラスト、耐量子暗号の証明書を金融機関に提供")
+    assert got and got["topic"] == "AI・量子" and "4498" in got["companies"]
+    assert pick("病院にランサムウェア攻撃、電子カルテが停止")["topic"] == "攻撃・被害"
+    assert pick("CrowdStrike to buy Zscaler in $43.9 billion deal", "en")["topic"] == "買収・提携"
+    assert pick("サイバーエージェント、新しいゲームを発表") is None
+    assert pick("Best Cyber Monday deals on laptops", "en") is None
+    assert pick("トヨタ自動車、新型SUVを来春に発売すると発表") is None
+
+
 def test_every_industry_has_the_same_depth():
     """どの業種にも、解説・ニュースの決まりがそろっていて、解説に出てくる会社はサイトにある。"""
     from datetime import date

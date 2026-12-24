@@ -141,6 +141,20 @@ INDUSTRY_TABLES = {
         (r"送電|変圧器|変電|系統|\bgrid\b|transformer|transmission|substation", "energy_line1 energy_line2 energy_trans energy_sub1 substation power1 power2"),
         (r"電気料金|電気代|electricity (?:price|bill)|power (?:price|bill)", "energy_meter"),
     ]], {}, "energy_line1 energy_line2 energy_trans energy_meter energy_turbine power1 power2 substation".split()),
+    "cyber": ([(re.compile(p, re.I), v.split()) for p, v in [
+        (r"株(?!式会社)|決算|ETF|投資家|stocks?\b|shares|investors|earnings", "chart1 chart2 newyork coins"),
+        (r"買収|統合|再編|\bacqui|\bmerger|takeover", "dollar coins cyber_vault2"),
+        (r"起訴|逮捕|提訴|訴訟|裁判|lawsuit|charged|indict|arrest|sentenc", "gavel cyber_lock1"),
+        (r"政府|自衛隊|警察庁|防衛省|能動的|閣議|国会|デジタル庁|経産省", "diet tokyo1 cyber_cam1"),
+        (r"NSA|CISA|FBI|Pentagon|congress|senat|Trump|トランプ|White House|米政府", "capitol whitehouse"),
+        (r"\bEU\b|欧州|Europe", "eu cyber_cam2"),
+        (r"銀行|証券|金融|暗号資産|\bbanks?\b|crypto(?!graph)|financial", "cyber_vault1 cyber_vault2 dollar"),
+        (r"暗号|電子証明書|認証|パスワード|quantum|encrypt|password|passkey|identity", "cyber_lock1 cyber_vault2 cyber_lock2"),
+        (r"スマホ|アプリ|iPhone|Android|\bphones?\b", "phone laptop"),
+        (r"クラウド|データセンター|サーバー|cloud(?!flare)|server|data cent", "dc1 dc2 dc3 network"),
+        (r"脆弱性|ゼロデイ|vulnerab|zero[- ]day|patch|flaw|malware|マルウェア", "light1 light2 board1 laptop"),
+        (r"ランサム|不正アクセス|攻撃|流出|漏|ransom|breach|hack|attack", "light2 light1 cyber_lock2 network cyber_cam2"),
+    ]], {}, "light1 cyber_lock1 network cyber_cam1 light2 cyber_vault1 laptop cyber_lock2".split()),
 }
 
 

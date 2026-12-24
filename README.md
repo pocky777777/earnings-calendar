@@ -271,6 +271,8 @@ XやLINEにリンクを貼ったときに出る画像は `scraper/og.py` が作�
 
 電力・エネルギー（`energy.html`、`energy-pipeline.html`）には、原発の再稼働と審査・電力の入札・米国の規制委員会・産油国の会合を出す。`kind` は restart（発電所の稼働）・ruling（審査・認可・合併の判断）・council（会合）・auction（電力の入札）・policy（法律・政策）。原発は遅れやすいので、`checked` を見て見直す。
 
+サイバーセキュリティ（`cyber.html`、`cyber-pipeline.html`）には、サイバー防衛の法律と制度・新しい暗号の決まり・大きな展示会・買収の完了時期を出す。`kind` は policy・event・deal。施行の日が政令で決まったら `approx` を `date` に直す。
+
 創薬のカレンダーには、決算のほかに承認申請・審査の期限（PDUFA）・承認・治験の結果・学会・国の審議会も出す。元のデータは `milestones.json` で、手で書く。
 
 - 載せるのは会社か当局が発表した日付・時期だけ。まとめサイトは古い日付が残っていることがあるので使わない。`source` に発表のURLを書く。

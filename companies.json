@@ -100,6 +100,19 @@
         "再エネ・蓄電池",
         "石油・天然ガス・燃料"
       ]
+    },
+    {
+      "id": "cyber",
+      "name": "サイバーセキュリティ",
+      "page": "cyber.html",
+      "label": "サイバーセキュリティ関連",
+      "categories": [
+        "端末・ネットワークを守る",
+        "認証・電子証明書",
+        "データ・メールを守る",
+        "監視・診断・運用",
+        "大手IT・警備"
+      ]
     }
   ],
   "companies": [
@@ -165,7 +178,10 @@
       ],
       "manual": true,
       "manual_reason": "会社のサイトが自動取得を断っているか、予定のページから決算日を機械で読めないため、Yahoo Finance の確定日と、週2回の確認（manual_dates.json）で補う（2026-12-23 確認）",
-      "about": "通信用の半導体と、グーグルなど大手IT向けの専用AIチップ（カスタムASIC）を設計する会社。ソフトウェア事業も持ちます。"
+      "about": "通信用の半導体と、グーグルなど大手IT向けの専用AIチップ（カスタムASIC）を設計する会社。ソフトウェア事業も持ちます。",
+      "also": {
+        "cyber": "大手IT・警備"
+      }
     },
     {
       "id": "TSM",
@@ -303,7 +319,8 @@
       ],
       "about": "クラウド（Azure）でAIの計算基盤を提供する会社。データセンターへの設備投資の額が、半導体や電力関連の需要の目安になります。",
       "also": {
-        "ent": "ゲーム会社"
+        "ent": "ゲーム会社",
+        "cyber": "大手IT・警備"
       }
     },
     {
@@ -328,7 +345,8 @@
       "also": {
         "car": "自動運転サービス",
         "robot": "ロボットの頭脳と目",
-        "ent": "映画・テレビ・配信"
+        "ent": "映画・テレビ・配信",
+        "cyber": "大手IT・警備"
       }
     },
     {
@@ -2223,7 +2241,10 @@
           "url": "https://www.softbank.jp/corp/ir/news/calendar/"
         }
       ],
-      "about": "通信大手。子会社のBOLDLYが自動運転バスの運行を支えています。親会社のソフトバンクGとは別の上場会社です。"
+      "about": "通信大手。子会社のBOLDLYが自動運転バスの運行を支えています。親会社のソフトバンクGとは別の上場会社です。",
+      "also": {
+        "cyber": "大手IT・警備"
+      }
     },
     {
       "id": "9432",
@@ -2242,7 +2263,10 @@
           "url": "https://group.ntt/jp/ir/"
         }
       ],
-      "about": "通信大手。子会社のNTTモビリティが、自動運転バス・タクシーの導入と遠隔からの運行の支援を手がけます。"
+      "about": "通信大手。子会社のNTTモビリティが、自動運転バス・タクシーの導入と遠隔からの運行の支援を手がけます。",
+      "also": {
+        "cyber": "大手IT・警備"
+      }
     },
     {
       "id": "3132",
@@ -2836,7 +2860,10 @@
       "about": "カナダのソフト会社。車載コンピューターの基本ソフト「QNX」が、多くの車の運転支援に使われています。",
       "manual": true,
       "manual_reason": "会社のページの日付は「目安」と断り書きがあるため確定として使わない。Yahoo Finance の確定日と、週2回の確認（manual_dates.json）で補う（2026-12-23 確認）",
-      "yahoo": false
+      "yahoo": false,
+      "also": {
+        "cyber": "端末・ネットワークを守る"
+      }
     },
     {
       "id": "TXN",
@@ -3662,7 +3689,8 @@
       "manual_reason": "会社のサイトが自動取得を断っているか、予定のページから決算日を機械で読めないため、Yahoo Finance の確定日と、週2回の確認（manual_dates.json）で補う（2026-12-23 確認）",
       "about": "国内最大手のITサービス会社。ロボットとAIをつなぐ共通の制御基盤を、国内のロボット大手やエヌビディアと進めています。",
       "also": {
-        "space": "防衛の大手"
+        "space": "防衛の大手",
+        "cyber": "大手IT・警備"
       }
     },
     {
@@ -8715,7 +8743,10 @@
       ],
       "manual": true,
       "manual_reason": "会社のサイトが自動取得を断っているか、予定のページから決算日を機械で読めないため、Yahoo Finance の確定日と、週2回の確認（manual_dates.json）で補う（2026-12-23 確認）",
-      "about": "米国の国防総省や情報機関のITを支える会社。無人機への対策などの防衛装備も作っています。"
+      "about": "米国の国防総省や情報機関のITを支える会社。無人機への対策などの防衛装備も作っています。",
+      "also": {
+        "cyber": "監視・診断・運用"
+      }
     },
     {
       "id": "BA.L",
@@ -8799,7 +8830,10 @@
       ],
       "manual": true,
       "manual_reason": "会社のサイトが自動取得を断っているか、予定のページから決算日を機械で読めないため、Yahoo Finance の確定日と、週2回の確認（manual_dates.json）で補う（2026-12-23 確認）",
-      "about": "フランスの防衛・電子機器の大手。レーダーや衛星、サイバー防衛に強い会社です。"
+      "about": "フランスの防衛・電子機器の大手。レーダーや衛星、サイバー防衛に強い会社です。",
+      "also": {
+        "cyber": "データ・メールを守る"
+      }
     },
     {
       "id": "SAAB-B.ST",
@@ -9079,7 +9113,10 @@
       ],
       "manual": true,
       "manual_reason": "会社のサイトが自動取得を断っているか、予定のページから決算日を機械で読めないため、Yahoo Finance の確定日と、週2回の確認（manual_dates.json）で補う（2026-12-23 確認）",
-      "about": "防衛のレーダーや通信、人工衛星、海底ケーブルを作るIT大手。防衛事業の売上が伸びています。"
+      "about": "防衛のレーダーや通信、人工衛星、海底ケーブルを作るIT大手。防衛事業の売上が伸びています。",
+      "also": {
+        "cyber": "大手IT・警備"
+      }
     },
     {
       "id": "KTOS",
@@ -12180,6 +12217,1656 @@
         }
       ],
       "about": "ノルウェーの石油・ガス大手。欧州向けの天然ガスの最大の供給元で、洋上風力も手がけます。"
+    },
+    {
+      "id": "PANW",
+      "name": "パロアルトネットワークス",
+      "name_en": "Palo Alto Networks",
+      "market": "US",
+      "role": "leader",
+      "industry": "cyber",
+      "category": "端末・ネットワークを守る",
+      "lang": "en",
+      "tz": "America/New_York",
+      "usual_time": "16:05",
+      "ir_url": "https://investors.paloaltonetworks.com/",
+      "sources": [
+        {
+          "url": "https://investors.paloaltonetworks.com/"
+        }
+      ],
+      "manual": true,
+      "manual_reason": "会社のサイトが自動取得を断っているか、予定のページから決算日を機械で読めないため、Yahoo Finance の確定日と、週2回の確認（manual_dates.json）で補う（2026-12-24 確認）",
+      "about": "世界最大のサイバーセキュリティ会社。会社の通信を見張るファイアウォールから始まり、クラウドやAIの守り、ログイン管理（サイバーアークを買収）まで1社でそろえます。業界全体の需要の目安になる決算です。"
+    },
+    {
+      "id": "CRWD",
+      "name": "クラウドストライク",
+      "name_en": "CrowdStrike",
+      "market": "US",
+      "role": "leader",
+      "industry": "cyber",
+      "category": "端末・ネットワークを守る",
+      "lang": "en",
+      "tz": "America/New_York",
+      "usual_time": "16:05",
+      "ir_url": "https://ir.crowdstrike.com/",
+      "sources": [
+        {
+          "url": "https://ir.crowdstrike.com/"
+        }
+      ],
+      "manual": true,
+      "manual_reason": "会社のサイトが自動取得を断っているか、予定のページから決算日を機械で読めないため、Yahoo Finance の確定日と、週2回の確認（manual_dates.json）で補う（2026-12-24 確認）",
+      "about": "パソコンやサーバーへの攻撃をAIで見つけて止める「ファルコン」の会社。2026年11月に、通信の守りに強いゼットスケーラーを買収すると発表しました。"
+    },
+    {
+      "id": "FTNT",
+      "name": "フォーティネット",
+      "name_en": "Fortinet",
+      "market": "US",
+      "role": "leader",
+      "industry": "cyber",
+      "category": "端末・ネットワークを守る",
+      "lang": "en",
+      "tz": "America/New_York",
+      "usual_time": "16:05",
+      "ir_url": "https://investor.fortinet.com/",
+      "sources": [
+        {
+          "url": "https://investor.fortinet.com/"
+        }
+      ],
+      "manual": true,
+      "manual_reason": "会社のサイトが自動取得を断っているか、予定のページから決算日を機械で読めないため、Yahoo Finance の確定日と、週2回の確認（manual_dates.json）で補う（2026-12-24 確認）",
+      "about": "通信の出入り口を守る機器「フォーティゲート」の会社。自社で専用の半導体を設計し、中小企業から工場まで幅広く使われています。"
+    },
+    {
+      "id": "ZS",
+      "name": "ゼットスケーラー",
+      "name_en": "Zscaler",
+      "market": "US",
+      "role": "leader",
+      "industry": "cyber",
+      "category": "端末・ネットワークを守る",
+      "lang": "en",
+      "tz": "America/New_York",
+      "usual_time": "16:05",
+      "ir_url": "https://ir.zscaler.com/",
+      "sources": [
+        {
+          "url": "https://ir.zscaler.com/"
+        }
+      ],
+      "manual": true,
+      "manual_reason": "会社のサイトが自動取得を断っているか、予定のページから決算日を機械で読めないため、Yahoo Finance の確定日と、週2回の確認（manual_dates.json）で補う（2026-12-24 確認）",
+      "about": "社員の通信をすべてクラウドで確かめる「ゼロトラスト」の代表的な会社。2026年11月に、クラウドストライクに買収されることで合意しました。"
+    },
+    {
+      "id": "NET",
+      "name": "クラウドフレア",
+      "name_en": "Cloudflare",
+      "market": "US",
+      "role": "leader",
+      "industry": "cyber",
+      "category": "端末・ネットワークを守る",
+      "lang": "en",
+      "tz": "America/New_York",
+      "usual_time": "16:05",
+      "ir_url": "https://cloudflare.net/",
+      "sources": [
+        {
+          "url": "https://cloudflare.net/"
+        }
+      ],
+      "manual": true,
+      "manual_reason": "会社のサイトが自動取得を断っているか、予定のページから決算日を機械で読めないため、Yahoo Finance の確定日と、週2回の確認（manual_dates.json）で補う（2026-12-24 確認）",
+      "about": "世界中のサイトの手前に立ち、大量アクセスの攻撃を防ぎながら表示を速くする会社。AIの通信をさばく役割も広がっています。"
+    },
+    {
+      "id": "S",
+      "name": "センチネルワン",
+      "name_en": "SentinelOne",
+      "market": "US",
+      "role": "leader",
+      "industry": "cyber",
+      "category": "端末・ネットワークを守る",
+      "lang": "en",
+      "tz": "America/New_York",
+      "usual_time": "16:05",
+      "ir_url": "https://investors.sentinelone.com/",
+      "sources": [
+        {
+          "url": "https://investors.sentinelone.com/"
+        }
+      ],
+      "manual": true,
+      "manual_reason": "会社のサイトが自動取得を断っているか、予定のページから決算日を機械で読めないため、Yahoo Finance の確定日と、週2回の確認（manual_dates.json）で補う（2026-12-24 確認）",
+      "about": "AIでパソコンやサーバーへの攻撃を自動で止める会社。クラウドストライクの競争相手です。"
+    },
+    {
+      "id": "NTSK",
+      "name": "ネットスコープ",
+      "name_en": "Netskope",
+      "market": "US",
+      "role": "leader",
+      "industry": "cyber",
+      "category": "端末・ネットワークを守る",
+      "lang": "en",
+      "tz": "America/New_York",
+      "usual_time": "16:05",
+      "ir_url": "https://investors.netskope.com/",
+      "sources": [
+        {
+          "url": "https://investors.netskope.com/"
+        }
+      ],
+      "manual": true,
+      "manual_reason": "会社のサイトが自動取得を断っているか、予定のページから決算日を機械で読めないため、Yahoo Finance の確定日と、週2回の確認（manual_dates.json）で補う（2026-12-24 確認）",
+      "about": "社員がクラウドやAIを使うときの通信を守る会社。2025年9月に上場しました。ゼットスケーラーの競争相手です。"
+    },
+    {
+      "id": "CSCO",
+      "name": "シスコシステムズ",
+      "name_en": "Cisco Systems",
+      "market": "US",
+      "role": "leader",
+      "industry": "cyber",
+      "category": "端末・ネットワークを守る",
+      "lang": "en",
+      "tz": "America/New_York",
+      "usual_time": "16:05",
+      "ir_url": "https://investor.cisco.com/",
+      "sources": [
+        {
+          "url": "https://investor.cisco.com/"
+        }
+      ],
+      "manual": true,
+      "manual_reason": "会社のサイトが自動取得を断っているか、予定のページから決算日を機械で読めないため、Yahoo Finance の確定日と、週2回の確認（manual_dates.json）で補う（2026-12-24 確認）",
+      "about": "通信機器の世界最大手。ログ分析のスプランクを買収し、セキュリティを柱の一つにしています。AIデータセンター向けの機器も伸びています。"
+    },
+    {
+      "id": "FFIV",
+      "name": "F5",
+      "name_en": "F5",
+      "market": "US",
+      "role": "leader",
+      "industry": "cyber",
+      "category": "端末・ネットワークを守る",
+      "lang": "en",
+      "tz": "America/New_York",
+      "usual_time": "16:05",
+      "ir_url": "https://investors.f5.com/",
+      "sources": [
+        {
+          "url": "https://investors.f5.com/"
+        }
+      ],
+      "manual": true,
+      "manual_reason": "会社のサイトが自動取得を断っているか、予定のページから決算日を機械で読めないため、Yahoo Finance の確定日と、週2回の確認（manual_dates.json）で補う（2026-12-24 確認）",
+      "about": "アプリへのアクセスを振り分け、攻撃から守る機器とソフトの会社。銀行や通信会社が多く使っています。"
+    },
+    {
+      "id": "AKAM",
+      "name": "アカマイ・テクノロジーズ",
+      "name_en": "Akamai Technologies",
+      "market": "US",
+      "role": "leader",
+      "industry": "cyber",
+      "category": "端末・ネットワークを守る",
+      "lang": "en",
+      "tz": "America/New_York",
+      "usual_time": "16:05",
+      "ir_url": "https://www.ir.akamai.com/",
+      "sources": [
+        {
+          "url": "https://www.ir.akamai.com/"
+        }
+      ],
+      "manual": true,
+      "manual_reason": "会社のサイトが自動取得を断っているか、予定のページから決算日を機械で読めないため、Yahoo Finance の確定日と、週2回の確認（manual_dates.json）で補う（2026-12-24 確認）",
+      "about": "サイトの配信を速くするサービスの老舗。いまは、大量アクセスの攻撃などを防ぐセキュリティが売上の柱です。"
+    },
+    {
+      "id": "ATEN",
+      "name": "A10ネットワークス",
+      "name_en": "A10 Networks",
+      "market": "US",
+      "role": "leader",
+      "industry": "cyber",
+      "category": "端末・ネットワークを守る",
+      "lang": "en",
+      "tz": "America/New_York",
+      "usual_time": "16:05",
+      "ir_url": "https://investors.a10networks.com/",
+      "sources": [
+        {
+          "url": "https://investors.a10networks.com/"
+        }
+      ],
+      "manual": true,
+      "manual_reason": "会社のサイトが自動取得を断っているか、予定のページから決算日を機械で読めないため、Yahoo Finance の確定日と、週2回の確認（manual_dates.json）で補う（2026-12-24 確認）",
+      "about": "通信会社やデータセンター向けに、通信の振り分けと大量アクセスの攻撃を防ぐ機器を作る会社。日本の通信会社にも売っています。"
+    },
+    {
+      "id": "GEN",
+      "name": "ジェン・デジタル",
+      "name_en": "Gen Digital",
+      "market": "US",
+      "role": "leader",
+      "industry": "cyber",
+      "category": "端末・ネットワークを守る",
+      "lang": "en",
+      "tz": "America/New_York",
+      "usual_time": "16:05",
+      "ir_url": "https://investor.gendigital.com/",
+      "sources": [
+        {
+          "url": "https://investor.gendigital.com/"
+        }
+      ],
+      "manual": true,
+      "manual_reason": "会社のサイトが自動取得を断っているか、予定のページから決算日を機械で読めないため、Yahoo Finance の確定日と、週2回の確認（manual_dates.json）で補う（2026-12-24 確認）",
+      "about": "「ノートン」や「アバスト」など、個人向けのウイルス対策ソフトの最大手です。"
+    },
+    {
+      "id": "CHKP",
+      "name": "チェック・ポイント・ソフトウェア",
+      "name_en": "Check Point Software",
+      "market": "INTL",
+      "role": "leader",
+      "industry": "cyber",
+      "category": "端末・ネットワークを守る",
+      "lang": "en",
+      "tz": "America/New_York",
+      "usual_time": "07:00",
+      "ir_url": "https://www.checkpoint.com/about-us/investor-relations/",
+      "sources": [
+        {
+          "url": "https://www.checkpoint.com/about-us/investor-relations/"
+        }
+      ],
+      "manual": true,
+      "manual_reason": "会社のサイトが自動取得を断っているか、予定のページから決算日を機械で読めないため、Yahoo Finance の確定日と、週2回の確認（manual_dates.json）で補う（2026-12-24 確認）",
+      "about": "イスラエルの老舗。会社の通信を守るファイアウォールを世界に広めた会社で、安定した利益が特徴です。"
+    },
+    {
+      "id": "RDWR",
+      "name": "ラドウェア",
+      "name_en": "Radware",
+      "market": "INTL",
+      "role": "leader",
+      "industry": "cyber",
+      "category": "端末・ネットワークを守る",
+      "lang": "en",
+      "tz": "America/New_York",
+      "usual_time": "06:00",
+      "ir_url": "https://www.radware.com/ir/",
+      "sources": [
+        {
+          "url": "https://www.radware.com/ir/"
+        }
+      ],
+      "manual": true,
+      "manual_reason": "会社のサイトが自動取得を断っているか、予定のページから決算日を機械で読めないため、Yahoo Finance の確定日と、週2回の確認（manual_dates.json）で補う（2026-12-24 確認）",
+      "about": "イスラエルの会社。サイトやサーバーを大量アクセスの攻撃から守ります。"
+    },
+    {
+      "id": "ALLT",
+      "name": "アロット",
+      "name_en": "Allot",
+      "market": "INTL",
+      "role": "leader",
+      "industry": "cyber",
+      "category": "端末・ネットワークを守る",
+      "lang": "en",
+      "tz": "America/New_York",
+      "usual_time": "06:00",
+      "ir_url": "https://investors.allot.com/",
+      "sources": [
+        {
+          "url": "https://investors.allot.com/"
+        }
+      ],
+      "manual": true,
+      "manual_reason": "会社のサイトが自動取得を断っているか、予定のページから決算日を機械で読めないため、Yahoo Finance の確定日と、週2回の確認（manual_dates.json）で補う（2026-12-24 確認）",
+      "about": "イスラエルの会社。携帯電話会社を通じて、スマホの利用者を詐欺サイトなどから守るサービスを売っています。"
+    },
+    {
+      "id": "053800.KQ",
+      "name": "アンラボ",
+      "name_en": "AhnLab",
+      "market": "INTL",
+      "role": "leader",
+      "industry": "cyber",
+      "category": "端末・ネットワークを守る",
+      "lang": "en",
+      "tz": "Asia/Seoul",
+      "usual_time": "10:30",
+      "ir_url": "https://company.ahnlab.com/",
+      "sources": [
+        {
+          "url": "https://company.ahnlab.com/"
+        }
+      ],
+      "manual": true,
+      "manual_reason": "会社のサイトが自動取得を断っているか、予定のページから決算日を機械で読めないため、Yahoo Finance の確定日と、週2回の確認（manual_dates.json）で補う（2026-12-24 確認）",
+      "backfill": false,
+      "about": "韓国最大手のセキュリティ会社。ウイルス対策ソフト「V3」で知られ、ネットワークの守りと中東での事業を広げています。"
+    },
+    {
+      "id": "FSECURE.HE",
+      "name": "エフセキュア",
+      "name_en": "F-Secure",
+      "market": "INTL",
+      "role": "leader",
+      "industry": "cyber",
+      "category": "端末・ネットワークを守る",
+      "lang": "en",
+      "tz": "Europe/Helsinki",
+      "usual_time": "08:00",
+      "ir_url": "https://investors.f-secure.com/en",
+      "sources": [
+        {
+          "url": "https://investors.f-secure.com/en"
+        }
+      ],
+      "manual": true,
+      "manual_reason": "会社のサイトが自動取得を断っているか、予定のページから決算日を機械で読めないため、Yahoo Finance の確定日と、週2回の確認（manual_dates.json）で補う（2026-12-24 確認）",
+      "about": "フィンランドの個人向けセキュリティの会社。通信会社や銀行を通じて、ウイルスや詐欺を防ぐアプリを売っています。"
+    },
+    {
+      "id": "4704",
+      "name": "トレンドマイクロ",
+      "name_en": "Trend Micro",
+      "market": "JP",
+      "role": "leader",
+      "industry": "cyber",
+      "category": "端末・ネットワークを守る",
+      "lang": "ja",
+      "tz": "Asia/Tokyo",
+      "ir_url": "https://www.trendmicro.com/ja_jp/about/investor-relations.html",
+      "sources": [
+        {
+          "url": "https://www.trendmicro.com/ja_jp/about/investor-relations/schedule.html",
+          "next_only": true
+        }
+      ],
+      "about": "「ウイルスバスター」で知られる日本発のセキュリティ大手。いまは企業向けの「Vision One」が柱で、海外の売上も大きい会社です。"
+    },
+    {
+      "id": "3692",
+      "name": "FFRIセキュリティ",
+      "name_en": "FFRI Security",
+      "market": "JP",
+      "role": "leader",
+      "industry": "cyber",
+      "category": "端末・ネットワークを守る",
+      "lang": "ja",
+      "tz": "Asia/Tokyo",
+      "ir_url": "https://www.ffri.jp/ir/",
+      "sources": [
+        {
+          "url": "https://www.ffri.jp/company/ir/calendar",
+          "next_only": true
+        }
+      ],
+      "about": "まだ知られていないウイルスを動きから見つける国産ソフト「yarai」の会社。防衛省など国の仕事が増えていて、サイバー防衛の代表的な銘柄です。"
+    },
+    {
+      "id": "4493",
+      "name": "サイバーセキュリティクラウド",
+      "name_en": "Cyber Security Cloud",
+      "market": "JP",
+      "role": "leader",
+      "industry": "cyber",
+      "category": "端末・ネットワークを守る",
+      "lang": "ja",
+      "tz": "Asia/Tokyo",
+      "ir_url": "https://www.cscloud.co.jp/ir/",
+      "sources": [
+        {
+          "url": "https://www.cscloud.co.jp/ir/"
+        }
+      ],
+      "manual": true,
+      "manual_reason": "会社のサイトが自動取得を断っているか、予定のページから決算日を機械で読めないため、Yahoo Finance の確定日と、週2回の確認（manual_dates.json）で補う（2026-12-24 確認）",
+      "about": "サイトへの攻撃を防ぐ「攻撃遮断くん」と、アマゾンのクラウドの守りを自動で調整する「WafCharm」の会社です。"
+    },
+    {
+      "id": "3916",
+      "name": "デジタル・インフォメーション・テクノロジー",
+      "name_en": "Digital Information Technologies",
+      "market": "JP",
+      "role": "leader",
+      "industry": "cyber",
+      "category": "端末・ネットワークを守る",
+      "lang": "ja",
+      "tz": "Asia/Tokyo",
+      "ir_url": "https://www.ditgroup.jp/ir/",
+      "sources": [
+        {
+          "url": "https://www.ditgroup.jp/ir/"
+        }
+      ],
+      "manual": true,
+      "manual_reason": "会社のサイトが自動取得を断っているか、予定のページから決算日を機械で読めないため、Yahoo Finance の確定日と、週2回の確認（manual_dates.json）で補う（2026-12-24 確認）",
+      "about": "システム開発の会社。サイトが書き換えられた瞬間に元に戻す「WebARGUS」を自社で作っています。"
+    },
+    {
+      "id": "4441",
+      "name": "トビラシステムズ",
+      "name_en": "Tobila Systems",
+      "market": "JP",
+      "role": "leader",
+      "industry": "cyber",
+      "category": "端末・ネットワークを守る",
+      "lang": "ja",
+      "tz": "Asia/Tokyo",
+      "usual_time": "12:00",
+      "ir_url": "https://tobila.com/ir/",
+      "sources": [
+        {
+          "url": "https://tobila.com/ir/"
+        }
+      ],
+      "manual": true,
+      "manual_reason": "会社のサイトが自動取得を断っているか、予定のページから決算日を機械で読めないため、Yahoo Finance の確定日と、週2回の確認（manual_dates.json）で補う（2026-12-24 確認）",
+      "about": "詐欺や迷惑な電話・SMSを自動で止めるしくみの会社。携帯3社のサービスに使われています。"
+    },
+    {
+      "id": "OKTA",
+      "name": "オクタ",
+      "name_en": "Okta",
+      "market": "US",
+      "role": "leader",
+      "industry": "cyber",
+      "category": "認証・電子証明書",
+      "lang": "en",
+      "tz": "America/New_York",
+      "usual_time": "16:05",
+      "ir_url": "https://investor.okta.com/",
+      "sources": [
+        {
+          "url": "https://investor.okta.com/"
+        }
+      ],
+      "manual": true,
+      "manual_reason": "会社のサイトが自動取得を断っているか、予定のページから決算日を機械で読めないため、Yahoo Finance の確定日と、週2回の確認（manual_dates.json）で補う（2026-12-24 確認）",
+      "about": "会社のさまざまなサービスに、1回で安全にログインできるようにする会社。AIが人の代わりに働くときの「身分証」も手がけます。"
+    },
+    {
+      "id": "SAIL",
+      "name": "セイルポイント",
+      "name_en": "SailPoint",
+      "market": "US",
+      "role": "leader",
+      "industry": "cyber",
+      "category": "認証・電子証明書",
+      "lang": "en",
+      "tz": "America/New_York",
+      "usual_time": "07:00",
+      "ir_url": "https://investor.sailpoint.com/",
+      "sources": [
+        {
+          "url": "https://investor.sailpoint.com/"
+        }
+      ],
+      "manual": true,
+      "manual_reason": "会社のサイトが自動取得を断っているか、予定のページから決算日を機械で読めないため、Yahoo Finance の確定日と、週2回の確認（manual_dates.json）で補う（2026-12-24 確認）",
+      "about": "社員やAIに「誰が何を見てよいか」の権限を配り、見張る会社。2025年に再上場しました。"
+    },
+    {
+      "id": "VRSN",
+      "name": "ベリサイン",
+      "name_en": "VeriSign",
+      "market": "US",
+      "role": "leader",
+      "industry": "cyber",
+      "category": "認証・電子証明書",
+      "lang": "en",
+      "tz": "America/New_York",
+      "usual_time": "16:05",
+      "ir_url": "https://investor.verisign.com/",
+      "sources": [
+        {
+          "url": "https://investor.verisign.com/"
+        }
+      ],
+      "manual": true,
+      "manual_reason": "会社のサイトが自動取得を断っているか、予定のページから決算日を機械で読めないため、Yahoo Finance の確定日と、週2回の確認（manual_dates.json）で補う（2026-12-24 確認）",
+      "about": "「.com」と「.net」の住所録を管理する会社。世界中のサイトの登録料が入る、安定した事業です。"
+    },
+    {
+      "id": "YOU",
+      "name": "クリア・セキュア",
+      "name_en": "Clear Secure",
+      "market": "US",
+      "role": "leader",
+      "industry": "cyber",
+      "category": "認証・電子証明書",
+      "lang": "en",
+      "tz": "America/New_York",
+      "usual_time": "07:00",
+      "ir_url": "https://ir.clearme.com/",
+      "sources": [
+        {
+          "url": "https://ir.clearme.com/"
+        }
+      ],
+      "manual": true,
+      "manual_reason": "会社のサイトが自動取得を断っているか、予定のページから決算日を機械で読めないため、Yahoo Finance の確定日と、週2回の確認（manual_dates.json）で補う（2026-12-24 確認）",
+      "about": "顔や指紋で本人を確かめ、空港の検査場を早く通れる「CLEAR」の会社。病院や企業の本人確認にも広げています。"
+    },
+    {
+      "id": "OSPN",
+      "name": "ワンスパン",
+      "name_en": "OneSpan",
+      "market": "US",
+      "role": "leader",
+      "industry": "cyber",
+      "category": "認証・電子証明書",
+      "lang": "en",
+      "tz": "America/New_York",
+      "usual_time": "16:05",
+      "ir_url": "https://investors.onespan.com/",
+      "sources": [
+        {
+          "url": "https://investors.onespan.com/"
+        }
+      ],
+      "manual": true,
+      "manual_reason": "会社のサイトが自動取得を断っているか、予定のページから決算日を機械で読めないため、Yahoo Finance の確定日と、週2回の確認（manual_dates.json）で補う（2026-12-24 確認）",
+      "about": "銀行のログインや振り込みで使う本人確認と、電子署名の会社です。"
+    },
+    {
+      "id": "MITK",
+      "name": "ミテック・システムズ",
+      "name_en": "Mitek Systems",
+      "market": "US",
+      "role": "leader",
+      "industry": "cyber",
+      "category": "認証・電子証明書",
+      "lang": "en",
+      "tz": "America/New_York",
+      "usual_time": "16:05",
+      "ir_url": "https://investors.miteksystems.com/",
+      "sources": [
+        {
+          "url": "https://investors.miteksystems.com/"
+        }
+      ],
+      "manual": true,
+      "manual_reason": "会社のサイトが自動取得を断っているか、予定のページから決算日を機械で読めないため、Yahoo Finance の確定日と、週2回の確認（manual_dates.json）で補う（2026-12-24 確認）",
+      "about": "身分証と顔の写真で本人を確かめる技術の会社。偽の動画や画像の見破りにも力を入れています。"
+    },
+    {
+      "id": "YUBICO.ST",
+      "name": "ユビコ",
+      "name_en": "Yubico",
+      "market": "INTL",
+      "role": "leader",
+      "industry": "cyber",
+      "category": "認証・電子証明書",
+      "lang": "en",
+      "tz": "Europe/Stockholm",
+      "usual_time": "07:00",
+      "ir_url": "https://investors.yubico.com/en/investors/",
+      "sources": [
+        {
+          "url": "https://investors.yubico.com/en/investors/"
+        }
+      ],
+      "manual": true,
+      "manual_reason": "会社のサイトが自動取得を断っているか、予定のページから決算日を機械で読めないため、Yahoo Finance の確定日と、週2回の確認（manual_dates.json）で補う（2026-12-24 確認）",
+      "about": "スウェーデンの会社。USBに差すだけで安全にログインできる鍵「YubiKey」を作っています。"
+    },
+    {
+      "id": "LAES",
+      "name": "シールスク",
+      "name_en": "SEALSQ",
+      "market": "INTL",
+      "role": "leader",
+      "industry": "cyber",
+      "category": "認証・電子証明書",
+      "lang": "en",
+      "tz": "America/New_York",
+      "usual_time": "08:00",
+      "ir_url": "https://www.sealsq.com/investors",
+      "sources": [
+        {
+          "url": "https://www.sealsq.com/investors"
+        }
+      ],
+      "manual": true,
+      "manual_reason": "会社のサイトが自動取得を断っているか、予定のページから決算日を機械で読めないため、Yahoo Finance の確定日と、週2回の確認（manual_dates.json）で補う（2026-12-24 確認）",
+      "estimate": false,
+      "about": "スイスの会社。量子コンピュータでも破られにくい暗号を入れた半導体を作っています。値動きが大きい小型株です。"
+    },
+    {
+      "id": "ARQQ",
+      "name": "アーキット・クオンタム",
+      "name_en": "Arqit Quantum",
+      "market": "INTL",
+      "role": "leader",
+      "industry": "cyber",
+      "category": "認証・電子証明書",
+      "lang": "en",
+      "tz": "America/New_York",
+      "usual_time": "08:00",
+      "ir_url": "https://ir.arqitgroup.com/",
+      "sources": [
+        {
+          "url": "https://ir.arqitgroup.com/"
+        }
+      ],
+      "manual": true,
+      "manual_reason": "会社のサイトが自動取得を断っているか、予定のページから決算日を機械で読めないため、Yahoo Finance の確定日と、週2回の確認（manual_dates.json）で補う（2026-12-24 確認）",
+      "estimate": false,
+      "about": "英国の会社。量子コンピュータでも破られにくい暗号の鍵を、ソフトで配るサービスを開発しています。"
+    },
+    {
+      "id": "4498",
+      "name": "サイバートラスト",
+      "name_en": "Cybertrust Japan",
+      "market": "JP",
+      "role": "leader",
+      "industry": "cyber",
+      "category": "認証・電子証明書",
+      "lang": "ja",
+      "tz": "Asia/Tokyo",
+      "ir_url": "https://www.cybertrust.co.jp/ir/",
+      "sources": [
+        {
+          "url": "https://www.cybertrust.co.jp/ir/"
+        }
+      ],
+      "manual": true,
+      "manual_reason": "会社のサイトが自動取得を断っているか、予定のページから決算日を機械で読めないため、Yahoo Finance の確定日と、週2回の確認（manual_dates.json）で補う（2026-12-24 確認）",
+      "about": "サイトや端末、本人が「本物」だと証明する電子証明書の会社。安全な基本ソフト（Linux）の長期サポートも手がけます。SBテクノロジーのグループ会社です。"
+    },
+    {
+      "id": "3788",
+      "name": "GMOグローバルサイン・ホールディングス",
+      "name_en": "GMO GlobalSign Holdings",
+      "market": "JP",
+      "role": "leader",
+      "industry": "cyber",
+      "category": "認証・電子証明書",
+      "lang": "ja",
+      "tz": "Asia/Tokyo",
+      "ir_url": "https://www.gmogshd.com/ir/",
+      "sources": [
+        {
+          "url": "https://www.gmogshd.com/ir/"
+        }
+      ],
+      "manual": true,
+      "manual_reason": "会社のサイトが自動取得を断っているか、予定のページから決算日を機械で読めないため、Yahoo Finance の確定日と、週2回の確認（manual_dates.json）で補う（2026-12-24 確認）",
+      "about": "世界で使われる電子証明書「グローバルサイン」と、電子契約「GMOサイン」の会社。自治体での利用が増えています。"
+    },
+    {
+      "id": "3040",
+      "name": "ソリトンシステムズ",
+      "name_en": "Soliton Systems",
+      "market": "JP",
+      "role": "leader",
+      "industry": "cyber",
+      "category": "認証・電子証明書",
+      "lang": "ja",
+      "tz": "Asia/Tokyo",
+      "usual_time": "11:30",
+      "ir_url": "https://www.soliton.co.jp/ir/",
+      "sources": [
+        {
+          "url": "https://www.soliton.co.jp/ir/calendar.html",
+          "next_only": true
+        }
+      ],
+      "about": "会社のネットワークにつないでよい人と端末かを確かめる機器の国内大手。役所や学校でも多く使われます。"
+    },
+    {
+      "id": "4475",
+      "name": "HENNGE",
+      "name_en": "HENNGE",
+      "market": "JP",
+      "role": "leader",
+      "industry": "cyber",
+      "category": "認証・電子証明書",
+      "lang": "ja",
+      "tz": "Asia/Tokyo",
+      "ir_url": "https://hennge.com/jp/ir/",
+      "sources": [
+        {
+          "url": "https://hennge.com/jp/ir/calendar/",
+          "next_only": true
+        }
+      ],
+      "about": "会社で使うクラウドのログインとメールの守りをまとめた「HENNGE One」の会社。毎月の利用料が積み上がる事業です。"
+    },
+    {
+      "id": "5246",
+      "name": "ELEMENTS",
+      "name_en": "ELEMENTS",
+      "market": "JP",
+      "role": "leader",
+      "industry": "cyber",
+      "category": "認証・電子証明書",
+      "lang": "ja",
+      "tz": "Asia/Tokyo",
+      "ir_url": "https://elementsinc.jp/ir/",
+      "sources": [
+        {
+          "url": "https://ir.elementsinc.jp/en/calendar/",
+          "style": "calendar",
+          "next_only": true
+        }
+      ],
+      "about": "スマホで身分証と顔を撮って本人を確かめる「LIQUID eKYC」の会社。銀行口座や携帯の契約に使われています。"
+    },
+    {
+      "id": "153A",
+      "name": "カウリス",
+      "name_en": "Caulis",
+      "market": "JP",
+      "role": "leader",
+      "industry": "cyber",
+      "category": "認証・電子証明書",
+      "lang": "ja",
+      "tz": "Asia/Tokyo",
+      "ir_url": "https://www.caulis.jp/ir/",
+      "sources": [
+        {
+          "url": "https://www.caulis.jp/ir/"
+        }
+      ],
+      "manual": true,
+      "manual_reason": "会社のサイトが自動取得を断っているか、予定のページから決算日を機械で読めないため、Yahoo Finance の確定日と、週2回の確認（manual_dates.json）で補う（2026-12-24 確認）",
+      "about": "銀行の口座への不正なログインや、詐欺に使われる口座を見つけるサービスの会社。電力会社のデータも使います。"
+    },
+    {
+      "id": "4166",
+      "name": "かっこ",
+      "name_en": "Cacco",
+      "market": "JP",
+      "role": "leader",
+      "industry": "cyber",
+      "category": "認証・電子証明書",
+      "lang": "ja",
+      "tz": "Asia/Tokyo",
+      "ir_url": "https://cacco.co.jp/ir/",
+      "sources": [
+        {
+          "url": "https://cacco.co.jp/ir/"
+        }
+      ],
+      "manual": true,
+      "manual_reason": "会社のサイトが自動取得を断っているか、予定のページから決算日を機械で読めないため、Yahoo Finance の確定日と、週2回の確認（manual_dates.json）で補う（2026-12-24 確認）",
+      "about": "ネット通販のなりすまし注文を見破る「O-PLUX」の会社です。"
+    },
+    {
+      "id": "3683",
+      "name": "サイバーリンクス",
+      "name_en": "Cyberlinks",
+      "market": "JP",
+      "role": "leader",
+      "industry": "cyber",
+      "category": "認証・電子証明書",
+      "lang": "ja",
+      "tz": "Asia/Tokyo",
+      "usual_time": "14:00",
+      "ir_url": "https://www.cyber-l.co.jp/ir/",
+      "sources": [
+        {
+          "url": "https://www.cyber-l.co.jp/ir/calendar/",
+          "next_only": true
+        }
+      ],
+      "about": "食品の流通と役所向けのシステムの会社。マイナンバーカードを使う電子の証明サービスも手がけます。"
+    },
+    {
+      "id": "3371",
+      "name": "ソフトクリエイトホールディングス",
+      "name_en": "Softcreate Holdings",
+      "market": "JP",
+      "role": "leader",
+      "industry": "cyber",
+      "category": "認証・電子証明書",
+      "lang": "ja",
+      "tz": "Asia/Tokyo",
+      "ir_url": "https://www.softcreate-holdings.co.jp/ir/",
+      "sources": [
+        {
+          "url": "https://www.softcreate-holdings.co.jp/ir/"
+        }
+      ],
+      "manual": true,
+      "manual_reason": "会社のサイトが自動取得を断っているか、予定のページから決算日を機械で読めないため、Yahoo Finance の確定日と、週2回の確認（manual_dates.json）で補う（2026-12-24 確認）",
+      "about": "通販サイトを作るソフトの国内大手。許可していない端末の接続を防ぐ「L2Blocker」も自社で作っています。"
+    },
+    {
+      "id": "RBRK",
+      "name": "ルーブリック",
+      "name_en": "Rubrik",
+      "market": "US",
+      "role": "leader",
+      "industry": "cyber",
+      "category": "データ・メールを守る",
+      "lang": "en",
+      "tz": "America/New_York",
+      "usual_time": "16:05",
+      "ir_url": "https://ir.rubrik.com/",
+      "sources": [
+        {
+          "url": "https://ir.rubrik.com/"
+        }
+      ],
+      "manual": true,
+      "manual_reason": "会社のサイトが自動取得を断っているか、予定のページから決算日を機械で読めないため、Yahoo Finance の確定日と、週2回の確認（manual_dates.json）で補う（2026-12-24 確認）",
+      "about": "データの控えを安全に取り、ランサムウェアに襲われてもすぐ元に戻せるようにする会社です。"
+    },
+    {
+      "id": "CVLT",
+      "name": "コムボルト・システムズ",
+      "name_en": "Commvault Systems",
+      "market": "US",
+      "role": "leader",
+      "industry": "cyber",
+      "category": "データ・メールを守る",
+      "lang": "en",
+      "tz": "America/New_York",
+      "usual_time": "07:00",
+      "ir_url": "https://ir.commvault.com/",
+      "sources": [
+        {
+          "url": "https://ir.commvault.com/"
+        }
+      ],
+      "manual": true,
+      "manual_reason": "会社のサイトが自動取得を断っているか、予定のページから決算日を機械で読めないため、Yahoo Finance の確定日と、週2回の確認（manual_dates.json）で補う（2026-12-24 確認）",
+      "about": "会社のデータの控えと復旧の老舗。クラウド型のサービスへの切り替えが進んでいます。"
+    },
+    {
+      "id": "OTEX",
+      "name": "オープンテキスト",
+      "name_en": "Open Text",
+      "market": "INTL",
+      "role": "leader",
+      "industry": "cyber",
+      "category": "データ・メールを守る",
+      "lang": "en",
+      "tz": "America/New_York",
+      "usual_time": "07:00",
+      "ir_url": "https://investors.opentext.com/",
+      "sources": [
+        {
+          "url": "https://investors.opentext.com/"
+        }
+      ],
+      "manual": true,
+      "manual_reason": "会社のサイトが自動取得を断っているか、予定のページから決算日を機械で読めないため、Yahoo Finance の確定日と、週2回の確認（manual_dates.json）で補う（2026-12-24 確認）",
+      "about": "カナダの大手ソフト会社。会社の書類の管理と、データやメールを守るソフトを売っています。"
+    },
+    {
+      "id": "2326",
+      "name": "デジタルアーツ",
+      "name_en": "Digital Arts",
+      "market": "JP",
+      "role": "leader",
+      "industry": "cyber",
+      "category": "データ・メールを守る",
+      "lang": "ja",
+      "tz": "Asia/Tokyo",
+      "usual_time": "16:00",
+      "ir_url": "https://www.daj.jp/ir/",
+      "sources": [
+        {
+          "url": "https://www.daj.jp/ir/"
+        }
+      ],
+      "manual": true,
+      "manual_reason": "会社のサイトが自動取得を断っているか、予定のページから決算日を機械で読めないため、Yahoo Finance の確定日と、週2回の確認（manual_dates.json）で補う（2026-12-24 確認）",
+      "about": "見せたくないサイトを止める「i-FILTER」と、怪しいメールを止める「m-FILTER」の会社。学校や役所での利用が多く、利益率の高さで知られます。"
+    },
+    {
+      "id": "436A",
+      "name": "サイバーソリューションズ",
+      "name_en": "Cybersolutions",
+      "market": "JP",
+      "role": "leader",
+      "industry": "cyber",
+      "category": "データ・メールを守る",
+      "lang": "ja",
+      "tz": "Asia/Tokyo",
+      "usual_time": "12:00",
+      "ir_url": "https://www.cybersolutions.co.jp/ir/",
+      "sources": [
+        {
+          "url": "https://www.cybersolutions.co.jp/ir/"
+        }
+      ],
+      "manual": true,
+      "manual_reason": "会社のサイトが自動取得を断っているか、予定のページから決算日を機械で読めないため、Yahoo Finance の確定日と、週2回の確認（manual_dates.json）で補う（2026-12-24 確認）",
+      "about": "企業と役所向けのメールの会社。迷惑メールやなりすましを防ぐ機能を付けて売っています。2025年10月に上場しました。"
+    },
+    {
+      "id": "338A",
+      "name": "ZenmuTech",
+      "name_en": "ZenmuTech",
+      "market": "JP",
+      "role": "leader",
+      "industry": "cyber",
+      "category": "データ・メールを守る",
+      "lang": "ja",
+      "tz": "Asia/Tokyo",
+      "ir_url": "https://www.zenmutech.com/ir/",
+      "sources": [
+        {
+          "url": "https://www.zenmutech.com/ir/"
+        }
+      ],
+      "manual": true,
+      "manual_reason": "会社のサイトが自動取得を断っているか、予定のページから決算日を機械で読めないため、Yahoo Finance の確定日と、週2回の確認（manual_dates.json）で補う（2026-12-24 確認）",
+      "about": "データを意味のないかけらに分けて保管する「秘密分散」の会社。パソコンを盗まれても中身が読めません。2025年に上場しました。"
+    },
+    {
+      "id": "3927",
+      "name": "フーバーブレイン",
+      "name_en": "Fuva Brain",
+      "market": "JP",
+      "role": "leader",
+      "industry": "cyber",
+      "category": "データ・メールを守る",
+      "lang": "ja",
+      "tz": "Asia/Tokyo",
+      "usual_time": "11:30",
+      "ir_url": "https://www.fuva-brain.co.jp/ir/",
+      "sources": [
+        {
+          "url": "https://www.fuva-brain.co.jp/ir/calendar/",
+          "render": true,
+          "next_only": true
+        }
+      ],
+      "about": "社員のパソコンの使い方の記録や、情報の持ち出しを防ぐソフトの会社です。"
+    },
+    {
+      "id": "4258",
+      "name": "網屋",
+      "name_en": "Amiya",
+      "market": "JP",
+      "role": "leader",
+      "industry": "cyber",
+      "category": "データ・メールを守る",
+      "lang": "ja",
+      "tz": "Asia/Tokyo",
+      "usual_time": "16:05",
+      "ir_url": "https://www.amiya.co.jp/ir/",
+      "sources": [
+        {
+          "url": "https://www.amiya.co.jp/ir/"
+        }
+      ],
+      "manual": true,
+      "manual_reason": "会社のサイトが自動取得を断っているか、予定のページから決算日を機械で読めないため、Yahoo Finance の確定日と、週2回の確認（manual_dates.json）で補う（2026-12-24 確認）",
+      "about": "誰がどのファイルを開いたかの記録を集めて不正を見つける「ALog」の会社。攻撃を受けた会社の復旧も手伝います。"
+    },
+    {
+      "id": "QLYS",
+      "name": "クオリス",
+      "name_en": "Qualys",
+      "market": "US",
+      "role": "leader",
+      "industry": "cyber",
+      "category": "監視・診断・運用",
+      "lang": "en",
+      "tz": "America/New_York",
+      "usual_time": "16:05",
+      "ir_url": "https://investor.qualys.com/",
+      "sources": [
+        {
+          "url": "https://investor.qualys.com/"
+        }
+      ],
+      "manual": true,
+      "manual_reason": "会社のサイトが自動取得を断っているか、予定のページから決算日を機械で読めないため、Yahoo Finance の確定日と、週2回の確認（manual_dates.json）で補う（2026-12-24 確認）",
+      "about": "会社のシステムの弱点を、クラウドから自動で探すサービスの会社。利益率の高さが特徴です。"
+    },
+    {
+      "id": "TENB",
+      "name": "テナブル",
+      "name_en": "Tenable",
+      "market": "US",
+      "role": "leader",
+      "industry": "cyber",
+      "category": "監視・診断・運用",
+      "lang": "en",
+      "tz": "America/New_York",
+      "usual_time": "16:05",
+      "ir_url": "https://investors.tenable.com/",
+      "sources": [
+        {
+          "url": "https://investors.tenable.com/"
+        }
+      ],
+      "manual": true,
+      "manual_reason": "会社のサイトが自動取得を断っているか、予定のページから決算日を機械で読めないため、Yahoo Finance の確定日と、週2回の確認（manual_dates.json）で補う（2026-12-24 確認）",
+      "about": "システムの弱点を探す「ネサス」で知られる会社。AIの使い方の弱点も調べます。"
+    },
+    {
+      "id": "RPD",
+      "name": "ラピッドセブン",
+      "name_en": "Rapid7",
+      "market": "US",
+      "role": "leader",
+      "industry": "cyber",
+      "category": "監視・診断・運用",
+      "lang": "en",
+      "tz": "America/New_York",
+      "usual_time": "16:05",
+      "ir_url": "https://investors.rapid7.com/",
+      "sources": [
+        {
+          "url": "https://investors.rapid7.com/"
+        }
+      ],
+      "manual": true,
+      "manual_reason": "会社のサイトが自動取得を断っているか、予定のページから決算日を機械で読めないため、Yahoo Finance の確定日と、週2回の確認（manual_dates.json）で補う（2026-12-24 確認）",
+      "about": "弱点の検査と、攻撃の見張りを代わりに行うサービスの会社です。"
+    },
+    {
+      "id": "ESTC",
+      "name": "エラスティック",
+      "name_en": "Elastic",
+      "market": "US",
+      "role": "leader",
+      "industry": "cyber",
+      "category": "監視・診断・運用",
+      "lang": "en",
+      "tz": "America/New_York",
+      "usual_time": "16:05",
+      "ir_url": "https://ir.elastic.co/",
+      "sources": [
+        {
+          "url": "https://ir.elastic.co/"
+        }
+      ],
+      "manual": true,
+      "manual_reason": "会社のサイトが自動取得を断っているか、予定のページから決算日を機械で読めないため、Yahoo Finance の確定日と、週2回の確認（manual_dates.json）で補う（2026-12-24 確認）",
+      "about": "大量の記録から必要な情報をすぐ探し出すソフトの会社。攻撃の痕跡を探す見張りの道具としても使われます。"
+    },
+    {
+      "id": "NTCT",
+      "name": "ネットスカウト・システムズ",
+      "name_en": "NetScout Systems",
+      "market": "US",
+      "role": "leader",
+      "industry": "cyber",
+      "category": "監視・診断・運用",
+      "lang": "en",
+      "tz": "America/New_York",
+      "usual_time": "07:30",
+      "ir_url": "https://ir.netscout.com/",
+      "sources": [
+        {
+          "url": "https://ir.netscout.com/"
+        }
+      ],
+      "manual": true,
+      "manual_reason": "会社のサイトが自動取得を断っているか、予定のページから決算日を機械で読めないため、Yahoo Finance の確定日と、週2回の確認（manual_dates.json）で補う（2026-12-24 確認）",
+      "about": "通信の流れを細かく見て、障害と大量アクセスの攻撃を見つける会社。通信会社が主な客です。"
+    },
+    {
+      "id": "NABL",
+      "name": "エヌエイブル",
+      "name_en": "N-able",
+      "market": "US",
+      "role": "leader",
+      "industry": "cyber",
+      "category": "監視・診断・運用",
+      "lang": "en",
+      "tz": "America/New_York",
+      "usual_time": "07:00",
+      "ir_url": "https://investors.n-able.com/",
+      "sources": [
+        {
+          "url": "https://investors.n-able.com/"
+        }
+      ],
+      "manual": true,
+      "manual_reason": "会社のサイトが自動取得を断っているか、予定のページから決算日を機械で読めないため、Yahoo Finance の確定日と、週2回の確認（manual_dates.json）で補う（2026-12-24 確認）",
+      "about": "中小企業のシステムをまとめて世話する会社向けに、見張りとデータの控えの道具を売る会社です。"
+    },
+    {
+      "id": "TLS",
+      "name": "テロス",
+      "name_en": "Telos",
+      "market": "US",
+      "role": "leader",
+      "industry": "cyber",
+      "category": "監視・診断・運用",
+      "lang": "en",
+      "tz": "America/New_York",
+      "usual_time": "08:00",
+      "ir_url": "https://investors.telos.com/",
+      "sources": [
+        {
+          "url": "https://investors.telos.com/"
+        }
+      ],
+      "manual": true,
+      "manual_reason": "会社のサイトが自動取得を断っているか、予定のページから決算日を機械で読めないため、Yahoo Finance の確定日と、週2回の確認（manual_dates.json）で補う（2026-12-24 確認）",
+      "about": "米国の軍や政府機関のシステムを守る会社。空港の身元確認も手がけます。"
+    },
+    {
+      "id": "BAH",
+      "name": "ブーズ・アレン・ハミルトン",
+      "name_en": "Booz Allen Hamilton",
+      "market": "US",
+      "role": "leader",
+      "industry": "cyber",
+      "category": "監視・診断・運用",
+      "lang": "en",
+      "tz": "America/New_York",
+      "usual_time": "06:45",
+      "ir_url": "https://investors.boozallen.com/",
+      "sources": [
+        {
+          "url": "https://investors.boozallen.com/"
+        }
+      ],
+      "manual": true,
+      "manual_reason": "会社のサイトが自動取得を断っているか、予定のページから決算日を機械で読めないため、Yahoo Finance の確定日と、週2回の確認（manual_dates.json）で補う（2026-12-24 確認）",
+      "about": "米政府向けのコンサルティング大手。軍や情報機関のサイバー防衛とAIを支えています。"
+    },
+    {
+      "id": "CACI",
+      "name": "CACIインターナショナル",
+      "name_en": "CACI International",
+      "market": "US",
+      "role": "leader",
+      "industry": "cyber",
+      "category": "監視・診断・運用",
+      "lang": "en",
+      "tz": "America/New_York",
+      "usual_time": "16:15",
+      "ir_url": "https://investor.caci.com/",
+      "sources": [
+        {
+          "url": "https://investor.caci.com/"
+        }
+      ],
+      "manual": true,
+      "manual_reason": "会社のサイトが自動取得を断っているか、予定のページから決算日を機械で読めないため、Yahoo Finance の確定日と、週2回の確認（manual_dates.json）で補う（2026-12-24 確認）",
+      "about": "米国の軍と情報機関向けに、電子戦やサイバーの技術を提供する会社です。"
+    },
+    {
+      "id": "SAIC",
+      "name": "サイエンス・アプリケーションズ（SAIC）",
+      "name_en": "Science Applications International",
+      "market": "US",
+      "role": "leader",
+      "industry": "cyber",
+      "category": "監視・診断・運用",
+      "lang": "en",
+      "tz": "America/New_York",
+      "usual_time": "07:00",
+      "ir_url": "https://investors.saic.com/",
+      "sources": [
+        {
+          "url": "https://investors.saic.com/"
+        }
+      ],
+      "manual": true,
+      "manual_reason": "会社のサイトが自動取得を断っているか、予定のページから決算日を機械で読めないため、Yahoo Finance の確定日と、週2回の確認（manual_dates.json）で補う（2026-12-24 確認）",
+      "about": "米政府のシステムを作り、守る会社。軍と宇宙の仕事も多く持ちます。"
+    },
+    {
+      "id": "CLBT",
+      "name": "セレブライト",
+      "name_en": "Cellebrite",
+      "market": "INTL",
+      "role": "leader",
+      "industry": "cyber",
+      "category": "監視・診断・運用",
+      "lang": "en",
+      "tz": "America/New_York",
+      "usual_time": "07:00",
+      "ir_url": "https://investors.cellebrite.com/",
+      "sources": [
+        {
+          "url": "https://investors.cellebrite.com/"
+        }
+      ],
+      "manual": true,
+      "manual_reason": "会社のサイトが自動取得を断っているか、予定のページから決算日を機械で読めないため、Yahoo Finance の確定日と、週2回の確認（manual_dates.json）で補う（2026-12-24 確認）",
+      "about": "イスラエルの会社。警察などが、捜査で押さえたスマホの中身を調べる道具を作っています。"
+    },
+    {
+      "id": "CGNT",
+      "name": "コグナイト・ソフトウェア",
+      "name_en": "Cognyte Software",
+      "market": "INTL",
+      "role": "leader",
+      "industry": "cyber",
+      "category": "監視・診断・運用",
+      "lang": "en",
+      "tz": "America/New_York",
+      "usual_time": "07:00",
+      "ir_url": "https://www.cognyte.com/investors/",
+      "sources": [
+        {
+          "url": "https://www.cognyte.com/investors/"
+        }
+      ],
+      "manual": true,
+      "manual_reason": "会社のサイトが自動取得を断っているか、予定のページから決算日を機械で読めないため、Yahoo Finance の確定日と、週2回の確認（manual_dates.json）で補う（2026-12-24 確認）",
+      "about": "イスラエルの会社。警察や情報機関が、大量のデータから犯罪の手がかりを探すソフトを作っています。"
+    },
+    {
+      "id": "NCC.L",
+      "name": "NCCグループ",
+      "name_en": "NCC Group",
+      "market": "INTL",
+      "role": "leader",
+      "industry": "cyber",
+      "category": "監視・診断・運用",
+      "lang": "en",
+      "tz": "Europe/London",
+      "usual_time": "07:00",
+      "ir_url": "https://www.nccgroup.com/investors/",
+      "sources": [
+        {
+          "url": "https://www.nccgroup.com/investors/"
+        }
+      ],
+      "manual": true,
+      "manual_reason": "会社のサイトが自動取得を断っているか、予定のページから決算日を機械で読めないため、Yahoo Finance の確定日と、週2回の確認（manual_dates.json）で補う（2026-12-24 確認）",
+      "about": "英国のセキュリティの検査とコンサルティングの会社。決算は年2回です。"
+    },
+    {
+      "id": "YSN.DE",
+      "name": "セキュネット",
+      "name_en": "secunet Security Networks",
+      "market": "INTL",
+      "role": "leader",
+      "industry": "cyber",
+      "category": "監視・診断・運用",
+      "lang": "en",
+      "tz": "Europe/Berlin",
+      "usual_time": "08:00",
+      "ir_url": "https://www.secunet.com/en/about-us/investors",
+      "sources": [
+        {
+          "url": "https://www.secunet.com/en/about-us/investors"
+        }
+      ],
+      "manual": true,
+      "manual_reason": "会社のサイトが自動取得を断っているか、予定のページから決算日を機械で読めないため、Yahoo Finance の確定日と、週2回の確認（manual_dates.json）で補う（2026-12-24 確認）",
+      "about": "ドイツ政府と軍の、秘密の通信を守る会社。欧州の防衛費の増加が追い風です。"
+    },
+    {
+      "id": "5599",
+      "name": "S&J",
+      "name_en": "S&J",
+      "market": "JP",
+      "role": "leader",
+      "industry": "cyber",
+      "category": "監視・診断・運用",
+      "lang": "ja",
+      "tz": "Asia/Tokyo",
+      "usual_time": "16:00",
+      "ir_url": "https://www.sandj.co.jp/ir/",
+      "sources": [
+        {
+          "url": "https://www.sandj.co.jp/ir/calendar/",
+          "render": true,
+          "next_only": true
+        }
+      ],
+      "about": "会社のシステムを24時間見張り、攻撃を受けたときの対応まで行う会社です。"
+    },
+    {
+      "id": "4398",
+      "name": "ブロードバンドセキュリティ",
+      "name_en": "BroadBand Security",
+      "market": "JP",
+      "role": "leader",
+      "industry": "cyber",
+      "category": "監視・診断・運用",
+      "lang": "ja",
+      "tz": "Asia/Tokyo",
+      "ir_url": "https://www.bbsec.co.jp/ir/",
+      "sources": [
+        {
+          "url": "https://www.bbsec.co.jp/ir/schedule/",
+          "render": true,
+          "next_only": true
+        }
+      ],
+      "about": "システムの弱点の検査と、カード会社の安全基準の審査、24時間の見張りを行う会社です。"
+    },
+    {
+      "id": "3042",
+      "name": "セキュアヴェイル",
+      "name_en": "SecuAvail",
+      "market": "JP",
+      "role": "leader",
+      "industry": "cyber",
+      "category": "監視・診断・運用",
+      "lang": "ja",
+      "tz": "Asia/Tokyo",
+      "ir_url": "https://www.secuavail.com/ir/",
+      "sources": [
+        {
+          "url": "https://www.secuavail.com/ir/"
+        }
+      ],
+      "manual": true,
+      "manual_reason": "会社のサイトが自動取得を断っているか、予定のページから決算日を機械で読めないため、Yahoo Finance の確定日と、週2回の確認（manual_dates.json）で補う（2026-12-24 確認）",
+      "about": "会社のネットワークを24時間見張るサービスと、記録を集めて調べるソフトの会社です。"
+    },
+    {
+      "id": "9250",
+      "name": "GRCS",
+      "name_en": "GRCS",
+      "market": "JP",
+      "role": "leader",
+      "industry": "cyber",
+      "category": "監視・診断・運用",
+      "lang": "ja",
+      "tz": "Asia/Tokyo",
+      "ir_url": "https://www.grcs.co.jp/ir",
+      "sources": [
+        {
+          "url": "https://www.grcs.co.jp/ir"
+        }
+      ],
+      "manual": true,
+      "manual_reason": "会社のサイトが自動取得を断っているか、予定のページから決算日を機械で読めないため、Yahoo Finance の確定日と、週2回の確認（manual_dates.json）で補う（2026-12-24 確認）",
+      "about": "会社の危険の管理を助けるソフトと、セキュリティのコンサルティングの会社です。"
+    },
+    {
+      "id": "3920",
+      "name": "アイビーシー",
+      "name_en": "Internetworking & Broadband Consulting",
+      "market": "JP",
+      "role": "leader",
+      "industry": "cyber",
+      "category": "監視・診断・運用",
+      "lang": "ja",
+      "tz": "Asia/Tokyo",
+      "ir_url": "https://www.ibc21.co.jp/ir/",
+      "sources": [
+        {
+          "url": "https://www.ibc21.co.jp/ir/"
+        }
+      ],
+      "manual": true,
+      "manual_reason": "会社のサイトが自動取得を断っているか、予定のページから決算日を機械で読めないため、Yahoo Finance の確定日と、週2回の確認（manual_dates.json）で補う（2026-12-24 確認）",
+      "about": "会社のネットワークの調子を見張るソフト「System Answer」の会社。ネット家電の守りも手がけます。"
+    },
+    {
+      "id": "4288",
+      "name": "アズジェント",
+      "name_en": "Asgent",
+      "market": "JP",
+      "role": "leader",
+      "industry": "cyber",
+      "category": "監視・診断・運用",
+      "lang": "ja",
+      "tz": "Asia/Tokyo",
+      "ir_url": "https://www.asgent.com/ir/",
+      "sources": [
+        {
+          "url": "https://www.asgent.com/ir/"
+        }
+      ],
+      "manual": true,
+      "manual_reason": "会社のサイトが自動取得を断っているか、予定のページから決算日を機械で読めないため、Yahoo Finance の確定日と、週2回の確認（manual_dates.json）で補う（2026-12-24 確認）",
+      "about": "イスラエルなど海外のセキュリティ製品を日本で売り、見張りのサービスも行う会社です。"
+    },
+    {
+      "id": "5133",
+      "name": "テリロジーホールディングス",
+      "name_en": "Terilogy Holdings",
+      "market": "JP",
+      "role": "leader",
+      "industry": "cyber",
+      "category": "監視・診断・運用",
+      "lang": "ja",
+      "tz": "Asia/Tokyo",
+      "ir_url": "https://www.terilogy-hd.com/ir/",
+      "sources": [
+        {
+          "url": "https://www.terilogy-hd.com/ir/"
+        }
+      ],
+      "manual": true,
+      "manual_reason": "会社のサイトが自動取得を断っているか、予定のページから決算日を機械で読めないため、Yahoo Finance の確定日と、週2回の確認（manual_dates.json）で補う（2026-12-24 確認）",
+      "about": "海外のネットワークとセキュリティの製品を日本で売る会社。闇サイトの情報を調べるサービスもあります。"
+    },
+    {
+      "id": "3968",
+      "name": "セグエグループ",
+      "name_en": "Segue Group",
+      "market": "JP",
+      "role": "leader",
+      "industry": "cyber",
+      "category": "監視・診断・運用",
+      "lang": "ja",
+      "tz": "Asia/Tokyo",
+      "usual_time": "11:30",
+      "ir_url": "https://segue-g.jp/ir/",
+      "sources": [
+        {
+          "url": "https://segue-g.jp/ir/calendar/index.html",
+          "next_only": true
+        }
+      ],
+      "about": "海外のセキュリティ製品の販売と導入の会社。自社製の「RevoWorks」は役所で使われています。"
+    },
+    {
+      "id": "3762",
+      "name": "テクマトリックス",
+      "name_en": "TechMatrix",
+      "market": "JP",
+      "role": "leader",
+      "industry": "cyber",
+      "category": "監視・診断・運用",
+      "lang": "ja",
+      "tz": "Asia/Tokyo",
+      "ir_url": "https://www.techmatrix.co.jp/ir/",
+      "sources": [
+        {
+          "url": "https://www.techmatrix.co.jp/ir/calendar.html",
+          "next_only": true
+        }
+      ],
+      "about": "パロアルトネットワークスなど海外の有力なセキュリティ製品を日本で売る大手。医療の画像の管理も柱です。"
+    },
+    {
+      "id": "6050",
+      "name": "イー・ガーディアン",
+      "name_en": "E-Guardian",
+      "market": "JP",
+      "role": "leader",
+      "industry": "cyber",
+      "category": "監視・診断・運用",
+      "lang": "ja",
+      "tz": "Asia/Tokyo",
+      "ir_url": "https://www.e-guardian.co.jp/ir/",
+      "sources": [
+        {
+          "url": "https://www.e-guardian.co.jp/ir/"
+        }
+      ],
+      "manual": true,
+      "manual_reason": "会社のサイトが自動取得を断っているか、予定のページから決算日を機械で読めないため、Yahoo Finance の確定日と、週2回の確認（manual_dates.json）で補う（2026-12-24 確認）",
+      "about": "SNSやゲームの投稿の見張りの大手。サイトの弱点の検査も手がけます。"
+    },
+    {
+      "id": "IBM",
+      "name": "IBM",
+      "name_en": "IBM",
+      "market": "US",
+      "role": "leader",
+      "industry": "cyber",
+      "category": "大手IT・警備",
+      "lang": "en",
+      "tz": "America/New_York",
+      "usual_time": "16:05",
+      "ir_url": "https://www.ibm.com/investor",
+      "sources": [
+        {
+          "url": "https://www.ibm.com/investor"
+        }
+      ],
+      "manual": true,
+      "manual_reason": "会社のサイトが自動取得を断っているか、予定のページから決算日を機械で読めないため、Yahoo Finance の確定日と、週2回の確認（manual_dates.json）で補う（2026-12-24 確認）",
+      "about": "企業向けのITの大手。攻撃の見張りと対応、暗号の技術に強く、量子コンピュータの開発でも先頭を走ります。"
+    },
+    {
+      "id": "3774",
+      "name": "インターネットイニシアティブ",
+      "name_en": "Internet Initiative Japan (IIJ)",
+      "market": "JP",
+      "role": "leader",
+      "industry": "cyber",
+      "category": "大手IT・警備",
+      "lang": "ja",
+      "tz": "Asia/Tokyo",
+      "usual_time": "12:00",
+      "ir_url": "https://www.iij.ad.jp/ir/",
+      "sources": [
+        {
+          "url": "https://www.iij.ad.jp/ir/ir-event/calendar/",
+          "render": true,
+          "next_only": true
+        }
+      ],
+      "about": "日本で最初の商用インターネットの会社。企業のネットワークとその守りをまとめて引き受けます。"
+    },
+    {
+      "id": "4307",
+      "name": "野村総合研究所",
+      "name_en": "Nomura Research Institute",
+      "market": "JP",
+      "role": "leader",
+      "industry": "cyber",
+      "category": "大手IT・警備",
+      "lang": "ja",
+      "tz": "Asia/Tokyo",
+      "ir_url": "https://www.nri.com/jp/ir/",
+      "sources": [
+        {
+          "url": "https://ir.nri.com/jp/ir/event.html",
+          "next_only": true
+        }
+      ],
+      "about": "証券や金融のシステムとコンサルティングの大手。子会社のNRIセキュアテクノロジーズは、国内有数のセキュリティ会社です。"
+    },
+    {
+      "id": "9433",
+      "name": "KDDI",
+      "name_en": "KDDI",
+      "market": "JP",
+      "role": "leader",
+      "industry": "cyber",
+      "category": "大手IT・警備",
+      "lang": "ja",
+      "tz": "Asia/Tokyo",
+      "usual_time": "15:45",
+      "ir_url": "https://www.kddi.com/corporate/ir/",
+      "sources": [
+        {
+          "url": "https://www.kddi.com/corporate/ir/"
+        }
+      ],
+      "manual": true,
+      "manual_reason": "会社のサイトが自動取得を断っているか、予定のページから決算日を機械で読めないため、Yahoo Finance の確定日と、週2回の確認（manual_dates.json）で補う（2026-12-24 確認）",
+      "late_days": 40,
+      "about": "「au」の通信大手。2025年に、サイバー攻撃の見張りで国内有数のラックを子会社にしました。"
+    },
+    {
+      "id": "9449",
+      "name": "GMOインターネットグループ",
+      "name_en": "GMO Internet Group",
+      "market": "JP",
+      "role": "leader",
+      "industry": "cyber",
+      "category": "大手IT・警備",
+      "lang": "ja",
+      "tz": "Asia/Tokyo",
+      "ir_url": "https://ir.gmo.jp/",
+      "sources": [
+        {
+          "url": "https://ir.gmo.jp/"
+        }
+      ],
+      "manual": true,
+      "manual_reason": "会社のサイトが自動取得を断っているか、予定のページから決算日を機械で読めないため、Yahoo Finance の確定日と、週2回の確認（manual_dates.json）で補う（2026-12-24 確認）",
+      "about": "サイトの住所（ドメイン）やサーバーの国内最大手。電子証明書や、善玉ハッカーによる検査の会社をグループに持ちます。"
+    },
+    {
+      "id": "9889",
+      "name": "JBCCホールディングス",
+      "name_en": "JBCC Holdings",
+      "market": "JP",
+      "role": "leader",
+      "industry": "cyber",
+      "category": "大手IT・警備",
+      "lang": "ja",
+      "tz": "Asia/Tokyo",
+      "usual_time": "11:30",
+      "ir_url": "https://www.jbcchd.co.jp/ir/",
+      "sources": [
+        {
+          "url": "https://www.jbcchd.co.jp/ir/event/calendar/",
+          "next_only": true
+        }
+      ],
+      "about": "中堅企業のシステムを支える会社。クラウドとセキュリティの見張りの、毎月の利用料が伸びています。"
+    },
+    {
+      "id": "9735",
+      "name": "セコム",
+      "name_en": "SECOM",
+      "market": "JP",
+      "role": "leader",
+      "industry": "cyber",
+      "category": "大手IT・警備",
+      "lang": "ja",
+      "tz": "Asia/Tokyo",
+      "ir_url": "https://www.secom.co.jp/corporate/ir/",
+      "sources": [
+        {
+          "url": "https://www.secom.co.jp/corporate/ir/calendar.html",
+          "style": "calendar",
+          "next_only": true
+        }
+      ],
+      "about": "警備の国内最大手。電子証明書やデータセンター、サイバー攻撃への対応も手がけます。"
+    },
+    {
+      "id": "2331",
+      "name": "ALSOK",
+      "name_en": "ALSOK",
+      "market": "JP",
+      "role": "leader",
+      "industry": "cyber",
+      "category": "大手IT・警備",
+      "lang": "ja",
+      "tz": "Asia/Tokyo",
+      "ir_url": "https://www.alsok.co.jp/ir/",
+      "sources": [
+        {
+          "url": "https://www.alsok.co.jp/ir/calendar/",
+          "next_only": true
+        }
+      ],
+      "about": "警備の国内2位。会社や工場の警備と一緒に、ネットワークの見張りも引き受けています。"
     }
   ]
 }

@@ -53,6 +53,7 @@ EXCHANGES = {
     ".TO": ("America/Toronto", "09:30", "16:00"),
     ".MC": ("Europe/Madrid", "09:00", "17:30"),
     ".CO": ("Europe/Copenhagen", "09:00", "17:00"),
+    ".HE": ("Europe/Helsinki", "10:00", "18:30"),
     "": ("America/New_York", "09:30", "16:00"),
 }
 

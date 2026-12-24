@@ -48,7 +48,13 @@
     { step: "② 届ける", cats: ["電力・ガス会社"], grow: 1 },
     { step: "③ 設備をつくる", cats: ["発電・送電の設備"], grow: 1 },
   ];
-  const STAGES = { car: CAR_STAGES, robot: ROBOT_STAGES, bio: BIO_STAGES, ent: ENT_STAGES, space: SPACE_STAGES, energy: ENERGY_STAGES }[INDUSTRY] || [
+  const CYBER_STAGES = [
+    { step: "① 入る人を確かめる", cats: ["認証・電子証明書"], grow: 1 },
+    { step: "② 攻撃を止める", cats: ["端末・ネットワークを守る"], grow: 1 },
+    { step: "③ 中身を守る", cats: ["データ・メールを守る"], grow: 1 },
+    { step: "④ 見張る・まとめて引き受ける", cats: ["監視・診断・運用", "大手IT・警備"], grow: 2 },
+  ];
+  const STAGES = { car: CAR_STAGES, robot: ROBOT_STAGES, bio: BIO_STAGES, ent: ENT_STAGES, space: SPACE_STAGES, energy: ENERGY_STAGES, cyber: CYBER_STAGES }[INDUSTRY] || [
     { step: "① 買う", cats: ["AIの買い手"], grow: 1 },
     { step: "② つなぐ・動かす", cats: ["AIサーバー・ネットワーク", "光・電線", "電力・冷却"], grow: 3 },
     { step: "③ 頭脳と記憶", cats: ["AI半導体", "メモリ・素材"], grow: 2 },
@@ -56,6 +62,31 @@
   ];
   const SVG_HEAD = '<svg width="56" height="56" viewBox="0 0 64 64" fill="none" stroke="#12306e" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">';
   const CAT_INFO = {
+    "端末・ネットワークを守る": {
+      short: "端末・ネットワーク", sub: "",
+      desc: "パソコンやサーバー、会社の通信を攻撃から守る会社。大きな事件や国の警告が出ると、まとめて動きやすい分野です。",
+      icon: '<rect x="8" y="14" width="48" height="30" rx="3" fill="#eaf0ff"/><path d="M4 52h56M26 44v8M38 44v8"/><path d="M32 19l9 3v7c0 5-4 8-9 11-5-3-9-6-9-11v-7z" fill="#e8711a" stroke="none"/>',
+    },
+    "認証・電子証明書": {
+      short: "認証・電子証明書", sub: "",
+      desc: "ログインする人や端末、サイトが本物かを確かめる会社。量子コンピュータに備える新しい暗号への切り替えも関わります。",
+      icon: '<circle cx="22" cy="32" r="13" fill="#eaf0ff"/><path d="M35 32h23v9M49 32v7"/><circle cx="22" cy="32" r="5" fill="#e8711a" stroke="none"/>',
+    },
+    "データ・メールを守る": {
+      short: "データ・メール", sub: "",
+      desc: "データの控えと復旧、情報の持ち出し対策、メールの守りの会社。ランサムウェアの被害が増えると注目されます。",
+      icon: '<rect x="8" y="16" width="48" height="34" rx="3" fill="#eaf0ff"/><path d="M8 20l24 17 24-17"/><circle cx="50" cy="48" r="8" fill="#e8711a" stroke="none"/>',
+    },
+    "監視・診断・運用": {
+      short: "監視・診断・運用", sub: "弱点の検査など",
+      desc: "システムの弱点を探し、24時間見張り、事故の対応を手伝う会社。国の仕事を受ける会社も多い分野です。",
+      icon: '<circle cx="28" cy="28" r="18" fill="#eaf0ff"/><path d="M41 41l15 15M16 28h6l4-8 5 16 4-8h5"/><circle cx="28" cy="28" r="3.5" fill="#e8711a" stroke="none"/>',
+    },
+    "大手IT・警備": {
+      short: "大手IT・警備", sub: "",
+      desc: "通信、IT、警備の大手で、セキュリティの大きな事業や子会社を持つ会社。決算はほかの事業の影響が大きくなります。",
+      icon: '<path d="M12 56V14h24v42M36 28h16v28" fill="#eaf0ff"/><path d="M6 56h52M19 22h10M19 30h10M19 38h10M42 36h4M42 44h4"/><rect x="20" y="46" width="8" height="10" fill="#e8711a" stroke="none"/>',
+    },
     "電力・ガス会社": {
       short: "電力・ガス会社", sub: "",
       desc: "電気とガスを届ける会社。燃料の値段、原発の稼働、データセンターの新設で利益が動きます。",
@@ -447,6 +478,7 @@
   const MARKETS = [["all", "すべて"], ["JP", "日本株"], ["US", "米国株"], ["INTL", "海外株"]];
   // 決算以外の予定の呼び方（業種ごと。scraper/milestones.py の WORDS と合わせる）
   const MS_WORDS = {
+    cyber: { only: "法律・催しだけ", badge: "法律・催し", legend: "サイバー防衛の法律や制度、大きな展示会など、決算以外の予定", group: "法律・制度・催しなど", month: "法律・催しなどの予定", count: "法律・催しなど" },
     energy: { only: "原発・制度だけ", badge: "原発・制度", legend: "原発の再稼働や審査、電力の入札、産油国の会合など、決算以外の予定", group: "原発・規制・産油国の会合など", month: "原発・制度などの予定", count: "原発・制度など" },
     space: { only: "打ち上げ・国会だけ", badge: "打ち上げ・国会", legend: "ロケットの打ち上げや、国会・予算・政策など、決算以外の予定", group: "打ち上げ・国会など", month: "打ち上げ・国会などの予定", count: "打ち上げ・国会など" },
     ent: { only: "発売・公開だけ", badge: "発売・公開", legend: "ゲームの発売、映画の公開、催し、裁判など、決算以外の予定", group: "発売・公開など", month: "発売・公開などの予定", count: "発売・公開など" },
