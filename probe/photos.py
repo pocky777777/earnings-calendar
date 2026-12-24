@@ -1,7 +1,7 @@
 import json, time, io, requests, os
 from PIL import Image
 UA={'User-Agent':'earnings-calendar-bot/0.2 (+https://github.com/pocky777777/earnings-calendar)'}
-Q=['tower crane construction','construction site building Tokyo','excavator','apartment building Japan','condominium tower','office building Tokyo','Marunouchi','Shinjuku skyscrapers','suburban houses aerial','wooden house frame construction','house for sale sign','model house','tunnel construction','bridge construction','concrete mixer truck','rebar construction','scaffolding building','warehouse logistics interior','road paving','Osaka skyline','air conditioner outdoor units','bathroom','house keys','steel beams construction','hard hat construction']
+Q=['crane construction building','construction workers','skyscraper under construction','blueprint architecture','kitchen interior','brick wall','cement plant','bulldozer','dump truck','Tokyo Tower buildings','Yokohama Minato Mirai','apartment complex','roof tiles house','wood lumber stack','steel frame building','elevator','empty room apartment','real estate sign','road construction','dam Japan']
 os.makedirs('probe/ph3',exist_ok=True); out=[]; seen=set()
 for q in Q:
     try:

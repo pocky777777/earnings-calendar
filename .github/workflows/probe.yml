@@ -1,5 +1,5 @@
-name: probe-realestate
-on: { push: { branches: [probe-realestate], paths: ["probe/*.py"] } }
+name: probe-realestate2
+on: { push: { branches: [probe-realestate2], paths: ["probe/*.py"] } }
 permissions: { contents: write }
 jobs:
   p:
