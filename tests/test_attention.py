@@ -55,7 +55,7 @@ def test_hot_theme_lifts_every_company_in_it_and_the_better_theme_counts():
 
 def test_famous_company_gets_points_and_missing_price_keeps_the_last_value():
     out = build([co("A"), co("B"), co("C"), co("D")], {"A": stat(), "B": stat()}, famous=["A"], previous={"C": {"score": 80, "level": "auto"}})
-    assert out["A"]["score"] - out["B"]["score"] == 10
+    assert out["A"]["score"] - out["B"]["score"] == 15
     assert out["C"] == {"score": 80, "level": "deep"} and "D" not in out
 
 

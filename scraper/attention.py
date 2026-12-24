@@ -27,9 +27,9 @@ from scraper.results import DATA, OUT as RESULTS, ROOT, quote_symbol
 
 OUT = ROOT / "attention.json"
 
-WEIGHTS = {"react": 30, "trade": 30, "theme": 20, "move": 10, "famous": 10}
-DEEP = 75           # この点以上は、理由まで踏み込んだまとめを Claude が書く
-COMMENT = 65        # この点以上は、自動のまとめに Claude がひとことを足す
+WEIGHTS = {"react": 25, "trade": 35, "theme": 20, "move": 5, "famous": 15}
+DEEP = 70           # この点以上は、理由まで踏み込んだまとめを Claude が書く
+COMMENT = 60        # この点以上は、自動のまとめに Claude がひとことを足す
 PAST = 8            # 決算での動きやすさに使う、直近の決算の回数
 MIN_PAST = 3        # これより少ない会社は、同じ分類の会社の真ん中の値を使う
 THEME_DAYS = 20
