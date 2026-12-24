@@ -10,7 +10,7 @@ jobs:
       - uses: actions/setup-python@v5
         with: { python-version: "3.12" }
       - run: pip install -q -r requirements.txt pillow
-      - run: PYTHONPATH=. timeout 200 python probe/top.py
+      - run: PYTHONPATH=. timeout 200 python probe/tan2.py
       - if: always()
         run: |
           git config user.name x; git config user.email x@users.noreply.github.com
