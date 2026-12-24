@@ -1,3 +1,4 @@
+import json
 from datetime import date
 
 import pytest
@@ -43,3 +44,19 @@ def test_posts_mark_estimates_and_fit_x():
 def test_weight_counts_like_x():
     assert w.weight("決算 ab") == 7
     assert w.weight("決算\nhttps://hitokuchi-kessan.com/kessan/") == 4 + 1 + 23
+
+
+def test_pickup_shows_on_its_week_and_hides_when_a_date_moves(tmp_path):
+    (tmp_path / "data").mkdir()
+    def pages(today: str, day: str) -> list[bool]:
+        (tmp_path / "data" / "pickup.json").write_text(json.dumps(
+            {"title": "注目決算", "start": "2026-12-28", "end": "2027-01-01", "v": "abc", "picks": [["C0", day]]}), encoding="utf-8")
+        b = book(["2026-12-30", "2026-12-28"], today)
+        data = {"companies": list(b.comp.values()), "events": b.events}
+        for c in data["companies"]:
+            c.update(market="JP", category="x")
+        kessan.build(data, {}, b.today, "", tmp_path / "c", tmp_path)
+        return ["img/pickup/share.png?v=abc" in (t := (tmp_path / "kessan" / n).read_text(encoding="utf-8")) and "square.png" in t for n in ("index.html", "next-week.html")]
+    assert pages("2026-12-27", "2026-12-30") == [False, True]
+    assert pages("2026-12-28", "2026-12-30") == [True, False]
+    assert pages("2026-12-27", "2026-12-29") == [False, False]

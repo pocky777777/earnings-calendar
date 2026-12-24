@@ -6,6 +6,7 @@ week.html などは業種ごとのページ。こちらは「今週の決算」�
 """
 from __future__ import annotations
 
+import json
 from calendar import monthrange
 from datetime import date, timedelta
 from pathlib import Path
@@ -117,7 +118,24 @@ def crumbs(name: str, url: str) -> tuple[str, list[dict]]:
     return f'<nav class="crumbs small"><a href="../">カレンダー</a> › {p.esc(name)}</nav>', ld
 
 
-def week(b: Book, start: date, word: str, file: str, image: str | None) -> str:
+def pickup(b: Book, docs: Path) -> dict | None:
+    """「来週の注目決算」の画像（scraper/weekly_image.py が日曜に作る）。載せた会社の日付があとで変わったら、古い日付を見せないように出さない。"""
+    path = docs / "data" / "pickup.json"
+    if not path.exists():
+        return None
+    x = json.loads(path.read_text(encoding="utf-8"))
+    now = {(e["company"], p.place(e).isoformat()) for e in b.events}
+    return x if all((c, d) in now for c, d in x["picks"]) else None
+
+
+def pickup_html(b: Book, x: dict) -> str:
+    who = "、".join(f"{p.md(date.fromisoformat(d))} {b.comp[c]['name'].split('（')[0]}" for c, d in x["picks"])
+    return f"""
+      <section class="panel" aria-labelledby="pk-h"><div class="panel-head"><h2 id="pk-h">{p.esc(x["title"])}</h2></div>
+        <div class="next-body"><img src="../img/pickup/square.png?v={x["v"]}" width="1080" height="1080" alt="{p.esc(x["title"])}。{p.esc(who)}" style="display:block;width:100%;max-width:560px;height:auto;margin:0 auto;border:1px solid var(--line)"></div></section>"""
+
+
+def week(b: Book, start: date, word: str, file: str, image: str | None, pick: dict | None = None) -> str:
     end = start + timedelta(days=6)
     evs = [e for e in b.events if start <= p.place(e) <= end and not undated(e)]
     span = f"{p.md(start)}〜{p.md(end)}"
@@ -147,7 +165,7 @@ def week(b: Book, start: date, word: str, file: str, image: str | None) -> str:
     <h1>{word}の決算発表予定（{span}）</h1>
     <p class="lead">{p.esc(lead)}日付と時刻は日本時間です（{p.esc(b.generated)} 時点）。</p>
     {links(b, "./" if file == "index.html" else file)}
-    <div class="company-main">
+    <div class="company-main">{pickup_html(b, pick) if pick else ""}
       <section class="panel" aria-labelledby="wk-h"><div class="panel-head"><h2 id="wk-h">日ごとの決算一覧</h2><span class="muted small">{len(evs)}社</span></div>
         <div class="wk-body">{body}</div>
         <p class="note">「前回」は前回の1株利益が市場予想を上回ったかどうか、「平均」は過去の決算での値動きの大きさ、「株価」は発表後の値動きです。「予想」の日付は、会社の発表をまだ確かめられていないため、前年の同じ時期や Yahoo Finance の予定日から出した目安です。</p>
@@ -252,11 +270,13 @@ def build(data: dict, results: dict, today: date, generated: str, out: Path, doc
         lines = [f"{len(evs)}社が発表", "・".join(who) + (" ほか" if len(evs) > len(who) else "")] if evs else ["発表の予定はありません"]
         return p.share_image(out, name, {"top": "日本株・米国株・海外株", "title": title, "label": label, "badge": "", "lines": lines, "brand": p.BRAND})
 
-    made = {}
+    made, pick = {}, pickup(b, docs)
     for word, file, start in (("今週", "index.html", ws), ("来週", "next-week.html", ws + timedelta(days=7))):
         end = start + timedelta(days=6)
         evs = [e for e in b.events if start <= p.place(e) <= end and not undated(e)]
-        made[file] = week(b, start, word, file, card(f"all-{'next-' if word == '来週' else ''}week", f"{word}の決算発表", f"{p.md(start)}〜{p.md(end)}", evs))
+        here = pick if pick and pick["start"] <= start.isoformat() <= pick["end"] else None   # 日曜は来週、月曜からは今週のページに出る
+        image = card(f"all-{'next-' if word == '来週' else ''}week", f"{word}の決算発表", f"{p.md(start)}〜{p.md(end)}", evs)
+        made[file] = week(b, start, word, file, f"{p.SITE}img/pickup/share.png?v={here['v']}" if here else image, here)
     for ym in b.months:
         evs = [e for e in b.events if (p.place(e).year, p.place(e).month) == ym and not undated(e)]
         made[file_of(ym)] = month(b, ym, card(f"{ym[0]}-{ym[1]:02d}-month", f"{ym[1]}月の決算発表", f"{ym[0]}年{ym[1]}月", evs))

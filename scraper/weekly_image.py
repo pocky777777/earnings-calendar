@@ -2,6 +2,7 @@
 
     python -m scraper.weekly_image --list                 候補の会社を日付順に出す
     python -m scraper.weekly_image 原稿.json 出力フォルダ    画像と投稿文を書き出す
+    （--publish を付けると、サイトの「来週の決算」のページに出す画像とデータも docs/ に書く）
 
 原稿は載せる会社とひとことだけを書く。日付・確定/予想・前回の結果・値動きの大きさは earnings.json と results.json から入る。
     {"title": "年末年始の注目決算"（省略可）, "picks": [{"id": "3382", "point": "22字までのひとこと", "source": "確かめた記事のURL"}]}
@@ -10,6 +11,7 @@ from __future__ import annotations
 
 import argparse
 import base64
+import hashlib
 import json
 import re
 import sys
@@ -18,6 +20,8 @@ from datetime import date, datetime, timedelta
 from pathlib import Path
 from tempfile import gettempdir
 from zoneinfo import ZoneInfo
+
+from PIL import Image
 
 from scraper import kessan as k
 from scraper import pages as p
@@ -148,14 +152,42 @@ def html(b: k.Book, title: str, start: date, end: date, total: int, picks: list[
             f'<div class="url"><small>全社の日程は</small>{p.SITE.split("//")[1].strip("/")}</div></footer>')
 
 
-def shoot(text: str, path: Path) -> None:
+def share_html(b: k.Book, title: str, start: date, end: date, picks: list[tuple[dict, str]]) -> str:
+    """リンクを貼ったときの横長の画像。LINE などは真ん中を正方形に切るので、文字を中央に寄せる。"""
+    days: dict[date, list[str]] = {}
+    for e, _ in picks:
+        days.setdefault(p.place(e), []).append(p.esc(short(b, e)) + ("※" if mark(e) == "予想" else ""))
+    rows = "".join(f'<p class="r" style="font-size:{min(38, 560 / (len(d_) + 6)):.0f}px"><b>{d.month}/{d.day}</b>{d_}</p>' for d, v in days.items() for d_ in ["・".join(v)])
+    est = "※は予想日　" if any(mark(e) == "予想" for e, _ in picks) else ""
+    css = """body{width:1200px;height:630px;text-align:center}header{display:block;padding:30px 0 24px}h1{font-size:60px}.span{font-size:32px;margin-top:4px}
+main{justify-content:center;gap:12px;padding:0}.r{font-weight:700;line-height:1.35;white-space:nowrap}.r b{color:#12306e;font-weight:900;margin-right:.6em}
+footer{display:block;padding:14px 0 20px}.url{text-align:center;font-size:28px}.fine{display:inline}"""
+    return (f'<!doctype html><meta charset="utf-8"><style>{fonts()}{CSS}{css}</style><header><h1>{p.esc(title)}</h1><div class="span">{when(start)}〜{when(end)}</div></header>'
+            f'<main>{rows}</main><footer><div class="url"><span class="fine">{est}</span>{p.SITE.split("//")[1].strip("/")}</div></footer>')
+
+
+def publish(square: Path, share: str, title: str, start: date, end: date, picks: list[tuple[dict, str]], docs: Path = p.DOCS) -> None:
+    """サイトに出す画像（色数を絞って軽くする）と、scraper/kessan.py が読むデータを書く。"""
+    folder = docs / "img" / "pickup"
+    folder.mkdir(parents=True, exist_ok=True)
+    wide = square.with_name("リンク用.png")
+    shoot(share, wide, (1200, 630))
+    for src, name, size in ((square, "square.png", (SIZE, SIZE)), (wide, "share.png", (1200, 630))):
+        with Image.open(src) as im:
+            im.convert("RGB").resize(size, Image.Resampling.LANCZOS).quantize(128, dither=Image.Dither.NONE).save(folder / name, optimize=True)
+    v = hashlib.sha256((folder / "square.png").read_bytes() + (folder / "share.png").read_bytes()).hexdigest()[:10]
+    data = {"title": title, "start": start.isoformat(), "end": end.isoformat(), "v": v, "picks": [[e["company"], p.place(e).isoformat()] for e, _ in picks]}
+    (docs / "data" / "pickup.json").write_text(json.dumps(data, ensure_ascii=False, indent=1) + "\n", encoding="utf-8")
+
+
+def shoot(text: str, path: Path, size: tuple[int, int] = (SIZE, SIZE)) -> None:
     from playwright.sync_api import sync_playwright
     with sync_playwright() as pw:
         br = pw.chromium.launch(executable_path=str(CHROME) if CHROME.exists() else None)
-        page = br.new_page(viewport={"width": SIZE, "height": SIZE}, device_scale_factor=SCALE)
+        page = br.new_page(viewport={"width": size[0], "height": size[1]}, device_scale_factor=SCALE)
         page.set_content(text)
         page.evaluate("document.fonts.ready")
-        over = page.evaluate("[...document.querySelectorAll('h1,.name,.point,main,.co')].filter(x=>x.scrollWidth>x.clientWidth+1||(x.matches('main,.co')&&x.scrollHeight>x.clientHeight+3)).map(x=>x.innerText.slice(0,40))")
+        over = page.evaluate("[...document.querySelectorAll('h1,.name,.point,.r,main,.co')].filter(x=>x.scrollWidth>x.clientWidth+1||(x.matches('main,.co')&&x.scrollHeight>x.clientHeight+3)).map(x=>x.innerText.slice(0,40))")
         page.screenshot(path=str(path))
         br.close()
     if over:
@@ -197,6 +229,7 @@ def main() -> None:
     ap.add_argument("note", nargs="?", type=Path)
     ap.add_argument("out", nargs="?", type=Path)
     ap.add_argument("--list", action="store_true")
+    ap.add_argument("--publish", action="store_true")
     ap.add_argument("--today", type=date.fromisoformat, default=datetime.now(ZoneInfo("Asia/Tokyo")).date())
     a = ap.parse_args()
     b = load(a.today)
@@ -219,6 +252,8 @@ def main() -> None:
         x, yt = posts(b, title, start, end, len(evs), picks)
         a.out.mkdir(parents=True, exist_ok=True)
         shoot(html(b, title, start, end, len(evs), picks), a.out / "来週の注目決算.png")
+        if a.publish:
+            publish(a.out / "来週の注目決算.png", share_html(b, title, start, end, picks), title, start, end, picks)
     except ValueError as e:
         sys.exit(str(e))
     (a.out / "投稿文.txt").write_text(f"――― X用 ―――\n{x}\n\n――― YouTube用 ―――\n{yt}\n", encoding="utf-8")
