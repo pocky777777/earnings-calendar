@@ -1,6 +1,6 @@
-"""注目銘柄のページ（docs/picks.html）。今日の注目銘柄と業種、半年・長期の見どころを、全業種からまとめる。
+"""注目銘柄のページ（docs/picks.html）。次の取引日・1週間・半年・長期の注目銘柄を、全業種からまとめる。
 
-文章は docs/data/picks.json に定期タスクが毎朝書く。次の決算日・決算以外の予定・業種の値動き・大きく動いた会社・
+文章は docs/data/picks.json に定期タスクが毎日19時ごろ書く。次の決算日・決算以外の予定・大きく動いた会社・
 業種ごとのニュースは、すでにあるデータから自動で足すので、picks.json には書かない。
 ページは scraper/pages.py の build() からも作るので、日付や予定が変わると1日2回の更新で反映される。
 
@@ -10,6 +10,7 @@
 """
 from __future__ import annotations
 
+import calendar
 import json
 import re
 import sys
@@ -18,14 +19,15 @@ from pathlib import Path
 
 from scraper import milestones as ms
 from scraper import pages as p
+from scraper.kessan import FAMOUS
 
 PICKS = p.DOCS / "data" / "picks.json"
 MOVERS = p.DOCS / "data" / "movers.json"
 ART = p.DOCS / "img" / "art"     # 絵。原稿の art に、拡張子を除いた名前を書く
 ICON = p.DOCS / "img" / "icon"   # 業種の印。名前は業種の id
 INDUSTRY_ART = {"retail": "market", "chip": "chip", "car": "robotaxi", "robot": "robot", "bio": "lab", "ent": "controller", "space": "satellite", "energy": "grid", "cyber": "cyber", "quantum": "quantum", "bank": "bank"}
-KEEP_DAYS = 8       # 今日と、「これまでに取り上げた銘柄」に出す7日分
-STALE_CHECK = 14    # 半年・長期の銘柄は、これより長く見直していなければ --check が知らせる
+KEEP_DAYS = 8       # 先頭の日と、「これまでに取り上げた銘柄」に出す7日分
+STALE_CHECK = {"week": 3, "half": 14, "long": 14}    # 1週間・半年・長期の銘柄は、これより長く見直していなければ --check が知らせる
 NEWS_HOURS = 48     # 業種ごとのニュースは、これより古いものを出さない
 MOVERS_DAYS = 4     # 株価の集計がこれより古ければ出さない
 DATED = re.compile(r"\d+年\d+月\d+日")   # 日にちまで決まっている予定（ms.when と jp_date の形）
@@ -40,11 +42,30 @@ def _t(s: str) -> datetime:
     return datetime.fromisoformat(s.replace("Z", "+00:00"))
 
 
+def next_trading_day(d: date) -> date:
+    """d より後で、東京の株式市場が開く最初の日。"""
+    from scraper.update import business_day_on_or_before
+    d += timedelta(days=1)
+    while business_day_on_or_before(d, "Asia/Tokyo") != d:
+        d += timedelta(days=1)
+    return d
+
+
+def months_later(d: date, n: int) -> date:
+    y, m = divmod(d.month - 1 + n, 12)
+    return date(d.year + y, m + 1, min(d.day, calendar.monthrange(d.year + y, m + 1)[1]))
+
+
+def day_word(day: date, today: date, far: str) -> str:
+    """その日の呼び方。docs/site.js の data-day も同じ決まりで、日付が変わったあとの呼び方を直す。"""
+    return "直近" if day < today else {0: "今日", 1: "明日"}.get((day - today).days, far)
+
+
 def texts(x: dict) -> str:
     return " ".join(v for v in x.values() if isinstance(v, str))
 
 
-def problems(data: dict, ids: set[str], industries: set[str], today: date) -> list[str]:
+def problems(data: dict, ids: set[str], today: date) -> list[str]:
     out = []
 
     def links(where: str, x: dict) -> None:
@@ -58,7 +79,7 @@ def problems(data: dict, ids: set[str], industries: set[str], today: date) -> li
 
     def look(where: str, x: dict) -> None:
         """カードの表に出すもの。長い説明は「くわしく」の中に入るので、ここは短くする。"""
-        if (x.get("id") or x.get("why")) and not (ART / f"{x.get('art')}.svg").exists():
+        if x.get("why") and not (ART / f"{x.get('art')}.svg").exists():
             out.append(f"{where}: art は docs/img/art にある名前にしてください（{'・'.join(sorted(f.stem for f in ART.glob('*.svg')))}）")
         if not 10 <= len(x.get("point", "")) <= 45:
             out.append(f"{where}: point は10〜45字（いま{len(x.get('point', ''))}字）")
@@ -78,15 +99,24 @@ def problems(data: dict, ids: set[str], industries: set[str], today: date) -> li
     dates = [d.get("date", "") for d in days]
     if not days or dates != sorted(set(dates), reverse=True):
         out.append("days は新しい日が先で、同じ日は1つだけにしてください")
-    if dates and dates[0] > today.isoformat():
-        out.append("days の先頭が未来の日付です")
+    if dates:
+        try:
+            first = date.fromisoformat(dates[0])
+            if first != next_trading_day(first - timedelta(days=1)):
+                out.append(f"days の先頭（{first}）は、東京の株式市場が休みの日です")
+            if first > next_trading_day(today):
+                out.append(f"days の先頭は、次の取引日（{next_trading_day(today)}）までにしてください")
+        except ValueError:
+            out.append("days の date は 2026-12-25 の形で書いてください")
     for d in days[:1]:
         if not 2 <= len(d.get("stocks", [])) <= 5:
-            out.append("今日の stocks は2〜5社")
-        if not 1 <= len(d.get("industries", [])) <= 3:
-            out.append("今日の industries は1〜3つ")
-        for x in [*d.get("stocks", []), *d.get("industries", [])]:
-            look(f"{d['date']} {x.get('company') or x.get('id')}", x)
+            out.append("days の先頭の stocks は2〜5社")
+        for x in d.get("stocks", []):
+            look(f"{d['date']} {x.get('company')}", x)
+        for x in d.get("tonight", []):
+            if not 1 <= len(x.get("time", "")) <= 12 or not 5 <= len(x.get("text", "")) <= 60:
+                out.append(f"tonight: time は12字まで、text は5〜60字（{x.get('text', '')}）")
+            links("tonight", {"title": "予定", **x})
     for d in days:
         for x in d.get("stocks", []):
             w = f"{d['date']} {x.get('company')}"
@@ -96,23 +126,19 @@ def problems(data: dict, ids: set[str], industries: set[str], today: date) -> li
                 out.append(f"{w}: body は40〜220字（いま{len(x.get('body', ''))}字）、watch も要ります")
             if ("move" in x) != ("when" in x) or not re.fullmatch(r"[+−]\d+(\.\d+)?%", x.get("move", "+1%")):
                 out.append(f"{w}: move は「+4.4%」「−3.1%」の形で、when（いつの値か）と一緒に書いてください")
-        for x in d.get("industries", []):
-            w = f"{d['date']} {x.get('id')}"
-            links(w, x)
-            if x.get("id") not in industries or not 40 <= len(x.get("body", "")) <= 200:
-                out.append(f"{w}: 業種の id と、40〜200字の body が要ります")
-    for key, name in (("half", "半年"), ("long", "長期")):
+    for key, name in (("week", "1週間"), ("half", "半年"), ("long", "長期")):
         part = data.get(key, {})
         cos = [x.get("company") for x in part.get("stocks", [])]
-        if not 4 <= len(cos) <= 8 or len(cos) != len(set(cos)):
-            out.append(f"{name}: 重なりのない4〜8社にしてください")
+        low, high = (3, 6) if key == "week" else (4, 8)
+        if not low <= len(cos) <= high or len(cos) != len(set(cos)):
+            out.append(f"{name}: 重なりのない{low}〜{high}社にしてください")
         try:
-            if date.fromisoformat(part["until"]) <= today:
+            if key == "long" and date.fromisoformat(part["until"]) <= today:
                 out.append(f"{name}: until が過ぎています")
-            if today - date.fromisoformat(part["checked"]) > timedelta(days=STALE_CHECK):
-                out.append(f"{name}: {STALE_CHECK}日以上見直していません（checked）")
+            if today - date.fromisoformat(part["checked"]) > timedelta(days=STALE_CHECK[key]):
+                out.append(f"{name}: {STALE_CHECK[key]}日より長く見直していません（checked）")
         except (KeyError, ValueError):
-            out.append(f"{name}: until と checked は 2027-06-30 の形で書いてください")
+            out.append(f"{name}: checked（長期は until も）は 2027-06-30 の形で書いてください")
         for x in part.get("stocks", []):
             w = f"{name} {x.get('company')}"
             company(w, x)
@@ -129,6 +155,10 @@ def md(d: date) -> str:
     return f"{d.month}月{d.day}日"
 
 
+def sl(d: date, dow: bool = False) -> str:
+    return f"{d.month}/{d.day}" + (f"・{p.DOW[d.weekday()]}" if dow else "")
+
+
 class Page:
     def __init__(self, picks: dict, data: dict, today: date, plans: list[dict], movers: dict, news: dict[str, dict], now: datetime):
         self.picks, self.today, self.plans, self.now, self.news = picks, today, plans, now, news
@@ -138,7 +168,10 @@ class Page:
             by_c.setdefault(e["company"], []).append(e)
         self.next = {i: p.next_event(by_c.get(i, []), today) for i in self.comp}
         fresh = movers and now - _t(movers["generated_at"]) <= timedelta(days=MOVERS_DAYS)
-        self.rows = {r["id"]: r for r in movers["industries"]} if fresh else {}
+        self.events = data["events"]
+        # 期間は、更新した日から数える
+        self.base = _t(picks["updated_at"]).astimezone(p.JST).date()
+        self.until = {"week": self.base + timedelta(days=7), "half": months_later(self.base, 6), "long": date.fromisoformat(picks["long"]["until"])}
         self.stocks = movers.get("stocks", {}) if fresh else {}
 
     def name(self, i: str) -> str:
@@ -195,10 +228,13 @@ class Page:
                 out.append((x["day"] if x.get("day") else x["end"], ms.when(x), x["title"] + (f"（{x['kind_name']}）" if x["kind"] in ("review", "data") else "")))
         return sorted(out)
 
-    def today_html(self) -> tuple[str, str]:
+    def word(self, far: str = "次の取引日") -> str:
+        day = date.fromisoformat(self.picks["days"][0]["date"])
+        return f'<span data-day="{day}" data-far="{far}">{day_word(day, self.today, far)}</span>'
+
+    def day_html(self) -> str:
         d = self.picks["days"][0]
         day = date.fromisoformat(d["date"])
-        word = "今日" if day == self.today else "直近"
         lis = []
         for x in self.known(d["stocks"]):
             e = self.earnings(x["company"])
@@ -207,24 +243,47 @@ class Page:
             i = self.comp[x["company"]].get("industry", "chip")
             icon = f"icon/{i}" if (ICON / f"{i}.svg").exists() else "art/chart"
             lis.append(self.card(x, self.who(x["company"]), self.stat(x), more, "pk-now", img=icon))
-        return (word, f"""
-      <section class="pk-sec" id="today" aria-labelledby="today-h"><div class="pk-h"><h2 id="today-h">{word}の注目銘柄</h2><span class="muted small">{md(day)}</span></div>
-        <ul class="pk-today">{"".join(lis)}</ul></section>""")
-
-    def industries_html(self) -> str:
-        d = self.picks["days"][0]
-        word = "今日" if d["date"] == self.today.isoformat() else "直近"
-        lis = []
-        for x in d["industries"]:
-            nav = p.INDUSTRY_NAV.get(x["id"])
-            if not nav:
-                continue
-            r = self.rows.get(x["id"])
-            num = (f'<p class="pk-num"><b class="{"up" if r["diff"] > 0 else "down"}">{p.pct(r["diff"]).replace("-", "−")}</b><span>市場平均との差（5営業日）</span></p>') if r else ""
-            lis.append(self.card(x, f'<a href="{nav["home"] or "./"}">{nav["name"]}</a>', num, f'<p>{p.esc(x["body"])}</p>', "pk-row"))
         return f"""
-      <section class="pk-sec" id="industries" aria-labelledby="ind-h"><div class="pk-h"><h2 id="ind-h">{word}の注目業種</h2></div>
-        <ul class="pk-cards">{"".join(lis)}</ul></section>"""
+      <section class="pk-sec" id="day" aria-labelledby="day-h"><div class="pk-h"><h2 id="day-h">{self.word()}（{sl(day, True)}）の注目銘柄</h2></div>
+        <ul class="pk-today">{"".join(lis)}</ul>{self.tonight_html(day)}</section>"""
+
+    def tonight_html(self, day: date) -> str:
+        """取引の始まりまでに入ってくる、夜中の米国の予定。米国の会社の決算は自動で足す。"""
+        rows = [f'<li><span>{p.esc(x["time"])}</span><div>{p.esc(x["text"])}<br><span class="small">出典：'
+                + "・".join(f'<a href="{p.esc(l["url"])}" target="_blank" rel="noopener">{p.esc(l["source"])}</a>' for l in x["links"]) + "</span></div></li>"
+                for x in self.picks["days"][0].get("tonight", [])]
+        start, end = f"{self.base}T18:00", f"{day}T09:00"
+        us = [e["company"] for e in self.events if e.get("jst") and start <= e["jst"][:16] <= end and self.comp.get(e["company"], {}).get("market") == "US"]
+        if us:
+            rows.append(f'<li><span>決算</span><div>{self.names(us)}</div></li>')
+        return f"""
+        <div class="pk-plan-box"><h3>{sl(self.base)}の夜の米国の予定<span class="muted small">日本時間</span></h3><ul class="pk-plan pk-night">{"".join(rows)}</ul></div>""" if rows else ""
+
+    def names(self, ids: list[str], most: int = 4) -> str:
+        """知られた会社を先に、most 社まで。"""
+        ids = sorted(dict.fromkeys(i for i in ids if i in self.comp), key=lambda i: i not in FAMOUS)
+        return "・".join(self.link(i) for i in ids[:most]) + (f" ほか{len(ids) - most}社" if len(ids) > most else "")
+
+    def week_plan_html(self) -> str:
+        """1週間の決算と予定を、全業種から日付順に。"""
+        a, b = (self.base + timedelta(days=1)).isoformat(), self.until["week"].isoformat()
+        days: dict[str, list[str]] = {}
+        for status, label in (("confirmed", "決算"), ("estimated", "決算（予想）")):
+            by: dict[str, list[str]] = {}
+            for e in self.events:
+                d = p.place(e).isoformat()
+                if e["status"] == status and not e.get("approx") and a <= d <= b:
+                    by.setdefault(d, []).append(e["company"])
+            for d, ids in by.items():
+                days.setdefault(d, []).append(f"{label}：{self.names(ids)}")
+        for x in self.plans:
+            if x["state"] == "plan" and x.get("day") and a <= x["day"] <= b:
+                t = p.esc(re.sub(r"（[^（）]*）$", "", x["title"]))   # 同じ予定が業種ごとにあるので、かっこの前でまとめる
+                if t not in days.setdefault(x["day"], []):
+                    days[x["day"]].append(t)
+        lis = "".join(f'<li><span>{sl(date.fromisoformat(d))}<small>（{p.DOW[date.fromisoformat(d).weekday()]}）</small></span><div>{"<br>".join(ts)}</div></li>' for d, ts in sorted(days.items()))
+        return f"""
+        <div class="pk-plan-box"><h3>この1週間の予定</h3><ol class="pk-plan pk-line">{lis}</ol></div>""" if lis else ""
 
     def news_html(self) -> str:
         """業種ごとに、いちばん大きいニュースを1本ずつ。ニュースのページの「今日のポイント」の先頭を使う。"""
@@ -256,7 +315,7 @@ class Page:
 
     def term_html(self, key: str, side: str = "") -> str:
         part = self.picks[key]
-        until = date.fromisoformat(part["until"])
+        until = self.until[key]
         lis = []
         for x in self.known(part["stocks"]):
             # 4つまで。日付が決まっているものを先に選び、日付順に戻す
@@ -267,17 +326,18 @@ class Page:
             lis.append(self.card(x, self.who(x["company"]), self.stat(x), more, "pk-row", worry))
         c = date.fromisoformat(part["checked"])
         if key == "long":
-            head, span = "長期で見る注目・成長銘柄", "数年先まで"
+            head, span = "長期で見る注目・成長銘柄", f"{self.base.year}年〜{until.year}年ごろ"
             note = '<p class="pk-sub muted">数年かけて事業や市場が大きくなると、会社や調査会社が見込んでいる分野の銘柄です。見込みどおりに進むとは限りません。</p>'
         else:
-            head, span, note = "半年で注目の銘柄", f"{until.year}年{until.month}月まで", ""
+            head, note = {"week": "1週間で注目の銘柄", "half": "半年で注目の銘柄"}[key], ""
+            span = f"{sl(self.base)}〜{sl(until)}" if self.base.year == until.year else f"{self.base.year}/{sl(self.base)}〜{until.year}/{sl(until)}"
         return f"""
-      <section class="pk-sec" id="{key}" aria-labelledby="{key}-h"><div class="pk-h"><h2 id="{key}-h">{head}</h2><span class="muted small">{span}・{md(c)}に見直し</span></div>{note}
+      <section class="pk-sec" id="{key}" aria-labelledby="{key}-h"><div class="pk-h"><h2 id="{key}-h">{head}</h2><span class="pk-span"><b>{span}</b><span class="muted small">{sl(c)}に見直し</span></span></div>{note}
         <ul class="pk-cards">{"".join(lis)}</ul>{side}</section>"""
 
     def plan_html(self) -> str:
         """半年の銘柄の予定を、日付が決まっているものだけ1本の並びにする。"""
-        until = date.fromisoformat(self.picks["half"]["until"])
+        until = self.until["half"]
         rows = sorted((d, w, t, x["company"]) for x in self.known(self.picks["half"]["stocks"]) for d, w, t in self.dates(x["company"], until) if DATED.match(w))
         lis = "".join(f'<li><span>{int(d[5:7])}/{int(d[8:])}</span><div>{self.link(i)}<br>{p.esc(t)}</div></li>' for d, _, t, i in rows[:12])
         return f"""
@@ -291,32 +351,34 @@ class Page:
         <ul class="pk-plan">{rows}</ul></section>""" if rows else ""
 
     def html(self, image: str | None = None) -> str:
-        word, today_part = self.today_html()
         d = self.picks["days"][0]
         day = date.fromisoformat(d["date"])
+        word = day_word(day, self.today, "次の取引日")
         names = [self.name(x["company"]) for x in self.known(d["stocks"])]
         t = _t(self.picks["updated_at"]).astimezone(p.JST)
-        title = f"{word}の注目銘柄と注目業種（{day.month}/{day.day}）｜半年・長期で注目の日本株・米国株｜{p.BRAND}"
-        desc = (f"{md(day)}の注目銘柄は{'、'.join(names)}。何が起きたかと、このあと見るところを短くまとめました。"
-                "半年・長期で注目の銘柄は、決算や新薬の承認、打ち上げなどの日程と、心配な点も一緒に載せています。")
+        title = f"{word}（{sl(day)}）の注目銘柄｜1週間・半年・長期で注目の日本株・米国株｜{p.BRAND}"
+        desc = (f"{md(day)}（{p.DOW[day.weekday()]}）の注目銘柄は{'、'.join(names)}。何が起きたかと、このあと見るところを短くまとめました。"
+                "1週間・半年・長期で注目の銘柄は、決算や新薬の承認などの日程と、心配な点も一緒に載せています。毎日19時ごろに更新します。")
         url = f"{p.SITE}picks.html"
         ld = [{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [
             {"@type": "ListItem", "position": 1, "name": "カレンダー", "item": p.SITE},
             {"@type": "ListItem", "position": 2, "name": "注目銘柄", "item": url}]}]
-        tabs = "".join(f'<a href="#{i}"><b>{n}</b><span>{s}</span></a>' for i, n, s in (
-            ("today", word, f"{len(names)}社"), ("industries", "業種", f"{len(d['industries'])}つ"),
-            *((k, n, f"{len(self.known(self.picks[k]['stocks']))}社") for k, n in (("half", "半年"), ("long", "長期")))))
+        half, last = self.until["half"], self.until["long"]
+        tabs = "".join(f'<a href="#{i}"><b>{n}</b><span>{x}</span></a>' for i, n, x in (
+            ("day", self.word(sl(day)), f"{sl(day)}({p.DOW[day.weekday()]})"), ("week", "1週間", f"〜{sl(self.until['week'])}"),
+            ("half", "半年", f"〜{half.year}/{half.month}"), ("long", "長期", f"〜{last.year}年")))
         body = f"""    <nav class="crumbs small"><a href="./">カレンダー</a> › 注目銘柄</nav>
-    <h1>{word}の注目銘柄と注目業種</h1>
+    <h1>{self.word()}（{sl(day, True)}）の注目銘柄</h1>
     <p class="pk-lead-in">大きなニュースや、これからの節目がある銘柄を、全業種からまとめています。</p>
-    <p class="pk-note small muted">{t.month}月{t.day}日 {t.hour}:{t:%M} 時点（日本時間）。値上がりの予想や、売り買いのすすめではありません。</p>
+    <p class="pk-note small muted"><b>{t.year}年{t.month}月{t.day}日 {t.hour}:{t:%M} 更新</b>（日本時間、毎日19時ごろ）。値上がりの予想や、売り買いのすすめではありません。</p>
     <nav class="pk-nav" data-spy aria-label="このページの中"><div>{tabs}</div></nav>
-    <div class="pk-page">{today_part}{self.industries_html()}{self.news_html()}{self.term_html("half", self.plan_html())}{self.term_html("long")}
+    <div class="pk-page">{self.day_html()}{self.term_html("week", self.week_plan_html())}{self.term_html("half", self.plan_html())}{self.term_html("long")}{self.news_html()}
       <div class="pk-two pk-end">{self.movers_html()}{self.past_html()}
         <section class="panel" aria-labelledby="how-h"><div class="panel-head"><h2 id="how-h">選び方</h2></div>
-          <div class="next-body"><p>今日の銘柄は、業績や事業に関わる新しい発表・報道があった会社から選んでいます。上がった会社だけでなく、下がった会社も載せます。</p>
-          <p>半年の銘柄は、決算、承認、発売、打ち上げなど、時期の分かる節目がある会社から選んでいます。</p>
-          <p>長期の銘柄は、会社の目標や受注、市場の予測など、数年先の成長を考える材料がある会社から選んでいます。どちらも、業種がかたよらないようにしています。</p></div></section>
+          <div class="next-body"><p>毎日19時ごろに、次の取引日に向けて選び直します。その日の夕方までの発表や報道から、業績や事業に関わるものがあった会社を選び、下がった会社も載せます。夜中の米国株の動きは入っていません。</p>
+          <p>1週間の銘柄は、更新した日から7日の間に、決算や政策の決定などの予定がある会社から選んでいます。</p>
+          <p>半年の銘柄は、更新した日から6か月の間に、決算、承認、発売、打ち上げなど、時期の分かる節目がある会社から選んでいます。</p>
+          <p>長期の銘柄は、会社の目標や受注、市場の予測など、数年先の成長を考える材料がある会社から選んでいます。どれも、業種がかたよらないようにしています。</p></div></section>
       </div>
     </div>"""
         return p.page_shell(title, desc, url, body, depth="", jsonld=ld, image=image, industry="")
@@ -326,8 +388,8 @@ def card(picks: dict, comp: dict[str, dict]) -> dict:
     d = picks["days"][0]
     day = date.fromisoformat(d["date"])
     names = [comp[x["company"]]["name"].split("（")[0] for x in d["stocks"] if x["company"] in comp]
-    return {"top": "日本株・米国株・海外株", "title": "注目銘柄と注目業種", "label": f"{md(day)}（{p.DOW[day.weekday()]}）", "badge": "",
-            "lines": ["・".join(names[:2]), "半年・長期で注目の銘柄も"], "brand": p.BRAND}
+    return {"top": "日本株・米国株・海外株", "title": "注目銘柄", "label": f"{md(day)}（{p.DOW[day.weekday()]}）", "badge": "",
+            "lines": ["・".join(names[:2]), "1週間・半年・長期で注目の銘柄も"], "brand": p.BRAND}
 
 
 def build(data: dict, today: date, out: Path, docs: Path, plans: list[dict], now: datetime | None = None) -> list[str]:
@@ -345,7 +407,7 @@ def build(data: dict, today: date, out: Path, docs: Path, plans: list[dict], now
 def main(argv: list[str]) -> int:
     today = datetime.now(p.JST).date()
     cfg = json.loads((p.ROOT / "companies.json").read_text(encoding="utf-8"))
-    if bad := problems(load(PICKS, {}), {c["id"] for c in cfg["companies"]}, {i["id"] for i in cfg["industries"]}, today):
+    if bad := problems(load(PICKS, {}), {c["id"] for c in cfg["companies"]}, today):
         print("\n".join(bad))
         return 1
     print("点検OK")

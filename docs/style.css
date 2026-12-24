@@ -834,6 +834,12 @@ a.btn-analysis, a.btn-analysis:hover { color: #fff; }
 .pk-line { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 20px 24px; }
 .pk-line > li { display: block; padding: 10px 0 0; border: 0; border-top: 3px solid var(--navy); font-size: 14px; }
 .pk-line > li > span { font-size: 20px; }
+.pk-line small { font-size: 13px; }
+.pk-plan-box h3 .small { margin-left: 10px; font-weight: 400; }
+.pk-night > li { grid-template-columns: 104px minmax(0, 1fr); }
+.pk-night > li:last-child { border-bottom: 0; }
+.pk-span { display: flex; flex-wrap: wrap; align-items: baseline; gap: 0 10px; color: var(--navy); }
+.pk-nav b span { color: inherit; font-size: inherit; }
 .pk-two { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 24px 40px; }
 .pk-mv li > a { margin-right: auto; }
 .pk-mv b { min-width: 64px; text-align: right; }
@@ -846,10 +852,10 @@ a.btn-analysis, a.btn-analysis:hover { color: #fff; }
 /* 指で押す画面では、押したあとも :hover の色が残るので、マウスのときだけ付ける */
 @media (hover: hover) { .pk-nav a:hover { background: var(--surface); } }
 .pk-nav a[aria-current] { background: var(--navy); color: #fff; }
-.pk-nav a[aria-current] span { color: #dbe4f6; }
+.pk-nav a[aria-current] > span { color: #dbe4f6; }
 .pk-lead-in { margin: 0 0 4px; font-size: 16px; }
 .pk-note { margin: 0 0 12px; }
-#today, #industries, #half, #long { scroll-margin-top: 88px; }
+#day, #week, #half, #long { scroll-margin-top: 88px; }
 @media (min-width: 901px) {
   /* 最後の段に1社だけ残ったら、横長にして空きをなくす */
   .pk-row:last-child:nth-child(3n+1) { grid-column: 1 / -1; display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); grid-template-rows: 1fr auto; column-gap: 24px; }
@@ -883,6 +889,7 @@ a.btn-analysis, a.btn-analysis:hover { color: #fff; }
   .pk-news li { grid-template-columns: 88px minmax(0, 1fr); }
   .pk-news img { height: 62px; }
   .pk-plan-box { padding: 18px; }
+  .pk-night > li { grid-template-columns: 76px minmax(0, 1fr); }
   .pk-two { grid-template-columns: minmax(0, 1fr); }
 }
 

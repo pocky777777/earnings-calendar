@@ -53,6 +53,13 @@
     mark();
   }
 
+  // ---------- 「明日（12/25）」の呼び方を、日付が変わったら「今日」に直す（決まりは scraper/picks.py の day_word と同じ） ----------
+  const today = new Date(Date.now() + 9 * 3600e3).toISOString().slice(0, 10);
+  for (const el of document.querySelectorAll("[data-day]")) {
+    const n = Math.round((new Date(el.dataset.day) - new Date(today)) / 864e5);
+    el.textContent = n < 0 ? "直近" : ["今日", "明日"][n] ?? el.dataset.far;
+  }
+
   // ---------- 長い中身をスマホでたたむ（幅の判定は style.css。パソコンではボタンを出さず、全部見せる） ----------
   const openFold = (box) => { box.classList.add("open"); box.previousElementSibling.setAttribute("aria-expanded", "true"); };
   for (const box of document.querySelectorAll("[data-fold]")) {

@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-24T02:51:00Z",
+ "updated_at": "2026-12-24T04:53:00Z",
  "days": [
   {
    "date": "2026-12-24",
@@ -99,59 +99,126 @@
      ]
     }
    ],
-   "industries": [
+   "tonight": [
     {
-     "id": "cyber",
-     "art": "cyber",
-     "title": "新しい暗号と、国の防御の強化",
-     "point": "耐量子暗号の関連株が動き、国も通信の分析を広げる検討中です。",
-     "body": "米国の政府機関と大手8社が、量子コンピュータでも破られにくい暗号への切り替えを急ぐよう呼びかけ、日本の関連株も動いています。政府は、サイバー攻撃の兆しをつかむため、国内どうしの通信も分析できるようにする検討を始めました。",
+     "time": "25日 3:00",
+     "text": "米国株は、クリスマス前のため3時間早く取引が終わります。",
      "links": [
       {
-       "source": "MarketScreener",
-       "url": "https://www.marketscreener.com/news/post-quantum-cryptography-eight-tech-giants-call-for-faster-migration-ce7851dddd8bf624"
-      },
-      {
-       "source": "秋田魁新報（共同通信）",
-       "url": "https://www.sakigake.jp/news/article/20261222CO0030/"
+       "source": "BBN Times",
+       "url": "https://www.bbntimes.com/global-economy/s-p-500-futures-rise-0-18-to-7-455-25-as-us-china-trade-truce-is-extended-what-to-expect-before-the-christmas-eve-close"
       }
      ]
     },
     {
-     "id": "quantum",
-     "art": "quantum",
-     "title": "レアアースの輸出規制、停止を半年延長へ",
-     "point": "米国のレアアース株は、発表のあと上げ幅を縮めました。",
-     "body": "米国の政府は23日、中国との貿易の休戦を来年7月10日まで延ばすと発表しました。中国がレアアースの追加の輸出規制を止めている状態も続きます。一方でロイターは同じ日、米国の半導体の法案への対抗策として、中国が輸出をより広く止めることを検討していると報じました。法案は大統領の判断待ちです。",
+     "time": "25日",
+     "text": "米国株はクリスマスで休み。次の取引は28日（月）の夜です。",
      "links": [
       {
-       "source": "ABCニュース（AP通信）",
-       "url": "https://abcnews.com/US/wireStory/trump-administration-us-china-agreed-extend-trade-truce-139154848"
-      },
-      {
-       "source": "Kitco（ロイター）",
-       "url": "https://www.kitco.com/news/off-the-wire/2026-12-23/china-weighs-broader-rare-earth-export-curbs-showdown-over-us-chip"
-      }
-     ]
-    },
-    {
-     "id": "space",
-     "art": "shield",
-     "title": "防衛費は過去最大の見通し",
-     "point": "来年度の予算案は、25日に閣議決定の予定です。",
-     "body": "防衛省の予算は、米軍再編の経費なども含めて13兆円を超える方向と報じられています。今年度の当初予算は約9兆円でした。25日に閣議決定の予定です。",
-     "links": [
-      {
-       "source": "共同通信（OANDA）",
-       "url": "https://www.oanda.jp/lab-education/market_news/kn_2026122301000368/"
+       "source": "FourWeekMBA（NYSEの休日）",
+       "url": "https://fourweekmba.com/stock-market-holidays-2026-2027/"
       }
      ]
     }
    ]
   }
  ],
+ "week": {
+  "checked": "2026-12-24",
+  "stocks": [
+   {
+    "company": "7011",
+    "art": "shield",
+    "title": "25日に来年度の予算案、防衛費は過去最大へ",
+    "point": "無人機やミサイル、衛星にいくら付くかが見どころです。",
+    "num": {
+     "value": "13兆円超",
+     "label": "防衛省の予算（報道）"
+    },
+    "worry": "総額はすでに報じられている",
+    "why": "政府は25日に、2027年度の予算案を決める予定です。防衛省の予算は、米軍再編の経費なども含めて13兆円を超える方向と報じられています。三菱重工は、ミサイルや艦船を手がける防衛の大手です。",
+    "risk": "総額の見通しはすでに報じられているので、決定そのものは新しい材料にならないかもしれません。予算が付いても、会社の売上になるまでには時間がかかります。",
+    "related": [
+     "7012",
+     "7013"
+    ],
+    "links": [
+     {
+      "source": "共同通信（OANDA）",
+      "url": "https://www.oanda.jp/lab-education/market_news/kn_2026122301000368/"
+     }
+    ]
+   },
+   {
+    "company": "3086",
+    "art": "market",
+    "title": "大丸・松坂屋とパルコの会社が25日に決算",
+    "point": "上半期の減益から、どこまで持ち直したかを確かめる決算です。",
+    "num": {
+     "value": "−5.6%",
+     "label": "3〜8月の事業利益（前の年比）"
+    },
+    "worry": "営業利益の予想は10月に下げた",
+    "why": "3〜8月は、梅田店の改装や万博の反動などで減益でした。一方で、本業のもうけを示す事業利益の年間予想は、10月に15億円引き上げて535億円にしています。9〜11月の数字で、この予想に届きそうかが見えてきます。",
+    "risk": "営業利益の年間予想は、10月に10億円引き下げています。上半期が4月の予想を上回った分には、費用の時期がずれた影響も含まれます。",
+    "related": [],
+    "links": [
+     {
+      "source": "流通ニュース",
+      "url": "https://www.ryutsuu.biz/accounts/s101343.html"
+     }
+    ]
+   },
+   {
+    "company": "3549",
+    "art": "capsules",
+    "title": "生鮮が伸びるドラッグストアが28日に決算",
+    "point": "肉や野菜などの生鮮の売上が、5〜8月に4割増えました。",
+    "num": {
+     "value": "+42.8%",
+     "label": "5〜8月の生鮮の売上（前の年比）"
+    },
+    "worry": "良い数字はすでに知られている",
+    "why": "5〜8月は売上が13.8%増、営業利益が16.0%増でした。年間では営業利益18.1%増の320億円を見込んでいます。28日の決算で、上半期もこの勢いが続いたかが分かります。",
+    "risk": "年間の予想は、5〜8月の伸び（16.0%増）より高い伸びを見込んでいます。新しい店を増やしているので、費用が先に増えることもあります。",
+    "related": [],
+    "links": [
+     {
+      "source": "流通ニュース",
+      "url": "https://www.ryutsuu.biz/accounts/s100118.html"
+     }
+    ]
+   },
+   {
+    "company": "8306",
+    "art": "bank",
+    "title": "利上げを決めた日銀会合の「主な意見」が28日に",
+    "point": "次の利上げがいつごろになるかを考える材料です。",
+    "num": {
+     "value": "1.5%",
+     "label": "日銀の政策金利（12月に利上げ）"
+    },
+    "worry": "利上げが止まる見方もある",
+    "why": "日銀は12月18日に政策金利を1.5%へ上げました。約31年ぶりの高さで、2人が反対しています。金利が上がると、銀行は貸し出しなどの利益が増えやすくなります。28日に、委員がどんな意見を出したかが公表されます。",
+    "risk": "野村総合研究所の木内氏は、1月に続けて利上げする可能性は低く、AIへの投資が減速すれば利上げが止まることもあるとみています。",
+    "related": [
+     "8316",
+     "8411"
+    ],
+    "links": [
+     {
+      "source": "野村総合研究所",
+      "url": "https://www.nri.com/jp/media/column/kiuchi/20261218_2.html"
+     },
+     {
+      "source": "日本銀行（公表の予定）",
+      "url": "https://www.boj.or.jp/en/mopo/mpmsche_minu/index.htm"
+     }
+    ]
+   }
+  ]
+ },
  "half": {
-  "until": "2027-06-30",
   "checked": "2026-12-24",
   "stocks": [
    {

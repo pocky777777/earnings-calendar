@@ -13,6 +13,7 @@ CFG = json.loads((ROOT / "companies.json").read_text(encoding="utf-8"))
 IDS, INDS = {c["id"] for c in CFG["companies"]}, {i["id"] for i in CFG["industries"]}
 DAY = date.fromisoformat(PICKS["days"][0]["date"])
 NOW = datetime(DAY.year, DAY.month, DAY.day, 3, tzinfo=timezone.utc)
+BASE = datetime.fromisoformat(PICKS["updated_at"].replace("Z", "+00:00")).astimezone(timezone(timedelta(hours=9))).date()
 
 
 def page(picks=PICKS, today=DAY, plans=(), movers=None, news=None):
@@ -20,7 +21,7 @@ def page(picks=PICKS, today=DAY, plans=(), movers=None, news=None):
 
 
 def test_saved_picks_pass_the_check():
-    assert pk.problems(PICKS, IDS, INDS, DAY) == []
+    assert pk.problems(PICKS, IDS, BASE) == []
 
 
 def test_check_stops_advice_unknown_companies_and_old_reviews():
@@ -28,19 +29,67 @@ def test_check_stops_advice_unknown_companies_and_old_reviews():
     bad["days"][0]["stocks"][0]["watch"] = "いまが買い時です"
     bad["half"]["stocks"][0]["company"] = "NOPE"
     del bad["long"]["stocks"][0]["risk"]
-    out = "\n".join(pk.problems(bad, IDS, INDS, DAY + timedelta(days=20)))
+    out = "\n".join(pk.problems(bad, IDS, DAY + timedelta(days=20)))
     for word in ("買い時", "NOPE", "why と risk", "見直していません"):
         assert word in out
 
 
-def test_heading_does_not_call_an_old_day_today():
-    assert "<h1>今日の注目銘柄" in page()
-    assert "<h1>直近の注目銘柄" in page(today=DAY + timedelta(days=1))
+def h1(picks=PICKS, today=DAY):
+    h = page(picks, today)
+    return re.sub(r"<[^>]+>", "", h[h.index("<h1>"):h.index("</h1>")])
+
+
+def dated(day, at="2026-12-24T10:00:00Z"):
+    out = copy.deepcopy(PICKS)
+    out["days"] = [{**out["days"][0], "date": day}]
+    return {**out, "updated_at": at}
+
+
+def test_heading_says_which_day_with_the_date():
+    fri, mon = dated("2026-12-25"), dated("2026-12-28", "2026-12-25T10:00:00Z")
+    assert h1(fri, date(2026, 12, 24)) == "明日（12/25・金）の注目銘柄"
+    assert h1(fri, date(2026, 12, 25)) == "今日（12/25・金）の注目銘柄"
+    assert h1(fri, date(2026, 12, 26)) == "直近（12/25・金）の注目銘柄"
+    assert h1(mon, date(2026, 12, 25)) == "次の取引日（12/28・月）の注目銘柄"
+    h = page(mon, date(2026, 12, 25))   # 日付が変わったあとの呼び方は site.js が直す
+    assert 'data-day="2026-12-28" data-far="次の取引日"' in h and 'data-far="12/28">12/28</span></b><span>12/28(月)' in h
+
+
+def test_periods_are_counted_from_the_day_of_the_update():
+    h = page(dated("2026-12-25"), date(2026, 12, 24))
+    assert "2026年12月24日 19:00 更新" in h
+    assert "<b>12/24〜12/31</b>" in h and "<b>2026/12/24〜2027/6/24</b>" in h
+    assert pk.months_later(date(2026, 8, 31), 6) == date(2027, 2, 28)
+
+
+def test_the_day_must_be_the_next_trading_day():
+    assert pk.next_trading_day(date(2026, 12, 25)) == date(2026, 12, 28)
+    assert pk.next_trading_day(date(2026, 12, 30)) == date(2027, 1, 4)   # 年末年始
+    assert pk.next_trading_day(date(2027, 1, 8)) == date(2027, 1, 12)    # 成人の日
+    check = lambda day, today: "\n".join(pk.problems(dated(day), IDS, today))
+    assert "days の先頭" not in check("2026-12-25", date(2026, 12, 24))
+    assert "次の取引日（2026-12-25）まで" in check("2026-12-28", date(2026, 12, 24))
+    assert "休みの日" in check("2026-12-26", date(2026, 12, 25))
+
+
+def test_tonight_and_the_week_ahead():
+    picks = dated("2026-12-25")
+    src = [{"source": "試し", "url": "https://example.com/"}]
+    picks["days"][0]["tonight"] = [{"time": "22:30", "text": "試しの指標の発表です。", "links": src}]
+    data = json.loads(DATA.read_text(encoding="utf-8"))
+    ev = lambda c, d, jst=None: {"company": c, "date": d, "status": "confirmed", "approx": None, "jst": jst}
+    data["events"] = [ev("NVDA", "2026-12-24", "2026-12-25T06:00"), ev("7203", "2026-12-29", "2026-12-29T15:00"), ev("7267", "2027-01-05", "2027-01-05T15:00")]
+    plan = lambda t: {"companies": [], "state": "plan", "kind": "policy", "kind_name": "政策", "title": t, "day": "2026-12-28", "start": "2026-12-28", "end": "2026-12-28"}
+    h = pk.Page(picks, data, date(2026, 12, 24), [plan("試しの予定（宇宙）"), plan("試しの予定（量子）")], {}, {}, NOW).html()
+    night = h[h.index("夜の米国の予定"):h.index('id="week"')]
+    assert "試しの指標" in night and "エヌビディア" in night
+    week = h[h.index("この1週間の予定"):h.index('id="half"')]
+    assert week.count("試しの予定") == 1 and "トヨタ" in week and "ホンダ" not in week
 
 
 def test_dates_and_past_picks_are_added():
     c = PICKS["half"]["stocks"][0]["company"]
-    end = PICKS["half"]["until"]
+    end = pk.months_later(BASE, 6).isoformat()
     plan = {"companies": [c], "state": "plan", "kind": "launch", "kind_name": "打ち上げ", "title": "試しの予定", "day": end, "until": end, "date": end, "start": end, "end": end}
     h = page(plans=[plan])
     assert "試しの予定" in h and "これまでに取り上げた銘柄" not in h[:h.index("</header>")]
@@ -73,10 +122,10 @@ def test_every_menu_has_the_page():
 
 def test_cards_need_a_picture_and_short_words():
     bad = copy.deepcopy(PICKS)
-    bad["days"][0]["industries"][0]["art"] = "nope"
-    bad["days"][0]["industries"][0]["point"] = "長" * 46
+    bad["week"]["stocks"][0]["art"] = "nope"
+    bad["days"][0]["stocks"][0]["point"] = "長" * 46
     del bad["half"]["stocks"][0]["worry"]
-    out = "\n".join(pk.problems(bad, IDS, INDS, DAY))
+    out = "\n".join(pk.problems(bad, IDS, DAY))
     for word in ("art は", "point は", "worry"):
         assert word in out
 
@@ -93,7 +142,7 @@ def test_pictures_exist_and_long_text_is_folded():
 def test_page_switch_points_to_real_sections_and_icons_are_in_every_header():
     h = page()
     nav = h[h.index('class="pk-nav"'):h.index("</nav>", h.index('class="pk-nav"'))]
-    assert re.findall(r'href="#(\w+)"', nav) == ["today", "industries", "half", "long"]
-    assert all(f'id="{i}"' in h for i in ("today", "industries", "half", "long"))
+    assert re.findall(r'href="#(\w+)"', nav) == ["day", "week", "half", "long"]
+    assert all(f'id="{i}"' in h for i in ("day", "week", "half", "long"))
     index = (DOCS / "index.html").read_text(encoding="utf-8")
     assert all(f'src="./img/icon/{i}.svg"' in h and f'src="img/icon/{i}.svg"' in index for i in INDUSTRY_NAV)
