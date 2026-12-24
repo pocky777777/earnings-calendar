@@ -2,6 +2,125 @@
  "date": "2026-12-24",
  "items": [
   {
+   "title": "アクリート、Forward Edge-AI Japan、ゲットワークスの3社、コンテナ型データセンターに耐量子暗号（PQC）ソリューション「Isidore Quantum(R)」を導入",
+   "url": "https://ascii.jp/elem/000/004/464/4464167/",
+   "source": "ASCII.jp",
+   "lang": "ja",
+   "topic": "データセンター・電力",
+   "companies": [],
+   "seen": "2026-12-24T09:30:00Z",
+   "others": []
+  },
+  {
+   "title": "Samsung plans 1.4nm pilot line in 2027 to challenge TSMC",
+   "url": "https://www.digitimes.com/news/a20261224VL223/samsung-2027-1.4nm-tsmc-production.html",
+   "source": "DIGITIMES",
+   "lang": "en",
+   "topic": "製造・装置",
+   "companies": [
+    "TSM",
+    "005930.KS"
+   ],
+   "seen": "2026-12-24T09:15:00Z",
+   "others": []
+  },
+  {
+   "title": "Kioxia takes NAND flash into orbit, space-based AI exposes a new hardware bottleneck",
+   "url": "https://www.digitimes.com/news/a20261224VL216/hardware-kioxia-nand-flash-data-technology.html",
+   "source": "DIGITIMES",
+   "lang": "en",
+   "topic": "メモリ",
+   "companies": [
+    "285A"
+   ],
+   "seen": "2026-12-24T09:15:00Z",
+   "others": []
+  },
+  {
+   "title": "Injoinic's US$97mn bet on the optical chips China still lacks",
+   "url": "https://www.digitimes.com/news/a20261224VL215/chips-profit-management-revenue-lidar.html",
+   "source": "DIGITIMES",
+   "lang": "en",
+   "topic": "製品・企業",
+   "companies": [],
+   "seen": "2026-12-24T09:15:00Z",
+   "others": []
+  },
+  {
+   "title": "<sub></sub>AI data centers and EU rules drive new breaker investment",
+   "url": "https://www.digitimes.com/news/a20261224PD227/data-investment-equipment-abb-plant.html",
+   "source": "DIGITIMES",
+   "lang": "en",
+   "topic": "データセンター・電力",
+   "companies": [],
+   "seen": "2026-12-24T09:15:00Z",
+   "others": []
+  },
+  {
+   "title": "Taiwan foundry utilization tops 90%, TSMC and UMC raise prices",
+   "url": "https://www.digitimes.com/news/a20261224PD225/tsmc-expansion-capacity-umc-taiwan.html",
+   "source": "DIGITIMES",
+   "lang": "en",
+   "topic": "製造・装置",
+   "companies": [
+    "TSM"
+   ],
+   "seen": "2026-12-24T09:15:00Z",
+   "others": []
+  },
+  {
+   "title": "MCU lead times stretch out, price pressure persists as AI servers, EVs power 2027 growth",
+   "url": "https://www.digitimes.com/news/a20261224PD218/mcu-2027-price-growth-demand.html",
+   "source": "DIGITIMES",
+   "lang": "en",
+   "topic": "製品・企業",
+   "companies": [],
+   "seen": "2026-12-24T09:15:00Z",
+   "others": []
+  },
+  {
+   "title": "G-Tech targets military drones and semiconductor equipment for growth",
+   "url": "https://www.digitimes.com/news/a20261224PD216/military-g-tech-growth-equipment-2027.html",
+   "source": "DIGITIMES",
+   "lang": "en",
+   "topic": "製造・装置",
+   "companies": [],
+   "seen": "2026-12-24T09:15:00Z",
+   "others": []
+  },
+  {
+   "title": "Interview Part 1: Taiwan project for TSMC-donated chip tools delayed to 2031, says NIAR president",
+   "url": "https://www.digitimes.com/news/a20261224PD214/taiwan-equipment-2024-tsri-tsmc.html",
+   "source": "DIGITIMES",
+   "lang": "en",
+   "topic": "製造・装置",
+   "companies": [
+    "TSM"
+   ],
+   "seen": "2026-12-24T09:15:00Z",
+   "others": []
+  },
+  {
+   "title": "米中貿易休戦6カ月再延長、「無用な混乱回避」 半導体巡り新たな摩擦も",
+   "url": "https://www.newsweekjapan.jp/articles/-/344392",
+   "source": "ニューズウィーク日本版",
+   "lang": "ja",
+   "topic": "製品・企業",
+   "companies": [],
+   "seen": "2026-12-24T09:00:00Z",
+   "others": []
+  },
+  {
+   "title": "トランプ氏、半導体は「台湾から供給されている」 「中国製」発言後に言及",
+   "url": "https://japan.focustaiwan.tw/economy/202612240001",
+   "source": "フォーカス台湾",
+   "lang": "ja",
+   "topic": "規制・政策",
+   "companies": [],
+   "seen": "2026-12-24T08:45:00Z",
+   "others": []
+  },
+  {
    "title": "US, China agree to extend trade truce for six months despite chip tensions",
    "url": "https://www.businesstimes.com.sg/international/global/us-china-agree-extend-trade-truce-six-months-despite-chip-tensions",
    "source": "The Business Times",

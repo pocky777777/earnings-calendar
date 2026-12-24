@@ -1,7 +1,7 @@
 {
  "cursor": {
-  "en": "2026-12-24T08:45:00Z",
-  "ja": "2026-12-24T08:30:00Z"
+  "en": "2026-12-24T11:15:00Z",
+  "ja": "2026-12-24T11:00:00Z"
  },
  "items": [
   {
@@ -195,7 +195,19 @@
    "companies": [],
    "seen": "2026-12-24T04:00:00Z",
    "others": []
+  },
+  {
+   "title": "Tesla's Optimus runs into physical AI's factory problem",
+   "url": "https://www.digitimes.com/news/a20261223VL208/tesla-industrial-competition-optimus-manufacturing.html",
+   "source": "DIGITIMES",
+   "lang": "en",
+   "topic": "人型ロボット",
+   "companies": [
+    "TSLA"
+   ],
+   "seen": "2026-12-24T09:15:00Z",
+   "others": []
   }
  ],
- "generated_at": "2026-12-24T08:47:50Z"
+ "generated_at": "2026-12-24T11:05:59Z"
 }

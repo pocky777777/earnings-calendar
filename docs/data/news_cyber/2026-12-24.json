@@ -2,6 +2,108 @@
  "date": "2026-12-24",
  "items": [
   {
+   "title": "Cyberattacks on NHG Health affect 1.1 million people",
+   "url": "https://www.businesstimes.com.sg/companies-markets/cyberattacks-nhg-health-affect-1-1-million-people",
+   "source": "The Business Times",
+   "lang": "en",
+   "topic": "攻撃・被害",
+   "companies": [],
+   "seen": "2026-12-24T11:15:00Z",
+   "others": []
+  },
+  {
+   "title": "「日本版DBS」25日開始 子どもに関わる職業、性犯罪歴確認 システムに脆弱性で一部延期",
+   "url": "https://www.kobe-np.co.jp/news/society/202612/0021169386.shtml",
+   "source": "kobe-np.co.jp",
+   "lang": "ja",
+   "topic": "弱点・対策",
+   "companies": [],
+   "seen": "2026-12-24T10:45:00Z",
+   "others": []
+  },
+  {
+   "title": "Interpol to target cybercrime tools as global data breaches mount",
+   "url": "https://www.channelnewsasia.com/world/interpol-cybercrime-director-neal-jetton-interview-target-hacking-tools-6735551",
+   "source": "CNA",
+   "lang": "en",
+   "topic": "攻撃・被害",
+   "companies": [],
+   "seen": "2026-12-24T10:45:00Z",
+   "others": []
+  },
+  {
+   "title": "クライアント証明書による端末認証、情報システム担当者の8割が不正アクセス対策として有効と評価～サイバートラスト調査",
+   "url": "https://cloud.watch.impress.co.jp/docs/news/2167448.html",
+   "source": "Impress Watch",
+   "lang": "ja",
+   "topic": "攻撃・被害",
+   "companies": [
+    "4498"
+   ],
+   "seen": "2026-12-24T10:30:00Z",
+   "others": []
+  },
+  {
+   "title": "Joshin、個人情報の漏洩のべ38万件 不正アクセス最終調査で",
+   "url": "https://www.nikkei.com/article/DGXZQOUF246ME0U6A221C2000000/",
+   "source": "日本経済新聞",
+   "lang": "ja",
+   "topic": "攻撃・被害",
+   "companies": [],
+   "seen": "2026-12-24T10:00:00Z",
+   "others": []
+  },
+  {
+   "title": "電子チケットの「LivePocket」、委託先への不正アクセスで約1040万件のメアドが漏えいの恐れ",
+   "url": "https://k-tai.watch.impress.co.jp/docs/news/2167805.html",
+   "source": "Impress Watch",
+   "lang": "ja",
+   "topic": "攻撃・被害",
+   "companies": [],
+   "seen": "2026-12-24T10:00:00Z",
+   "others": []
+  },
+  {
+   "title": "耐量子計算機暗号とは 量子計算機でも解読困難な暗号技術",
+   "url": "https://www.nikkei.com/article/DGXZQOSG2476N0U6A221C2000000/",
+   "source": "日本経済新聞",
+   "lang": "ja",
+   "topic": "AI・量子",
+   "companies": [],
+   "seen": "2026-12-24T09:30:00Z",
+   "others": []
+  },
+  {
+   "title": "アクリート、Forward Edge-AI Japan、ゲットワークスの3社、コンテナ型データセンターに耐量子暗号（PQC）ソリューション「Isidore Quantum(R)」を導入",
+   "url": "https://ascii.jp/elem/000/004/464/4464167/",
+   "source": "ASCII.jp",
+   "lang": "ja",
+   "topic": "AI・量子",
+   "companies": [],
+   "seen": "2026-12-24T09:30:00Z",
+   "others": []
+  },
+  {
+   "title": "ケンタッキーフライドチキン、最大約1745万人分の顧客情報流出か 外部事業者に不正アクセス",
+   "url": "https://ascii.jp/elem/000/004/464/4464124/",
+   "source": "ASCII.jp",
+   "lang": "ja",
+   "topic": "攻撃・被害",
+   "companies": [],
+   "seen": "2026-12-24T09:30:00Z",
+   "others": []
+  },
+  {
+   "title": "AIによるサイバー攻撃で「紙」に再び脚光 ゼロックス株価が5日で2倍超に",
+   "url": "https://japan.cnet.com/article/35256960/",
+   "source": "CNET Japan",
+   "lang": "ja",
+   "topic": "株価・決算",
+   "companies": [],
+   "seen": "2026-12-24T09:15:00Z",
+   "others": []
+  },
+  {
    "title": "大丸松坂屋に不正アクセス 外商顧客ら最大57万件の個人情報が漏洩か",
    "url": "https://www.nikkei.com/article/DGXZQOUC247HU0U6A221C2000000/",
    "source": "日本経済新聞",
@@ -35,7 +137,10 @@
    "seen": "2026-12-24T07:00:00Z",
    "others": [
     "toonippo.co.jp",
-    "北國新聞"
+    "北國新聞",
+    "山形新聞",
+    "shikoku-np.co.jp",
+    "中日新聞"
    ],
    "imp": 2
   },

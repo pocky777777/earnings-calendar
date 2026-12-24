@@ -2,6 +2,66 @@
  "date": "2026-12-24",
  "items": [
   {
+   "title": "耐量子計算機暗号とは 量子計算機でも解読困難な暗号技術",
+   "url": "https://www.nikkei.com/article/DGXZQOSG2476N0U6A221C2000000/",
+   "source": "日本経済新聞",
+   "lang": "ja",
+   "topic": "耐量子暗号",
+   "companies": [],
+   "seen": "2026-12-24T09:30:00Z",
+   "others": []
+  },
+  {
+   "title": "アクリート、Forward Edge-AI Japan、ゲットワークスの3社、コンテナ型データセンターに耐量子暗号（PQC）ソリューション「Isidore Quantum(R)」を導入",
+   "url": "https://ascii.jp/elem/000/004/464/4464167/",
+   "source": "ASCII.jp",
+   "lang": "ja",
+   "topic": "耐量子暗号",
+   "companies": [],
+   "seen": "2026-12-24T09:30:00Z",
+   "others": []
+  },
+  {
+   "title": "国内唯一の取扱企業として、中国・清華大学発の量子技術企業Huayi Quantum社製イオントラップ量子コンピュータおよび関連製品を販売開始",
+   "url": "https://ascii.jp/elem/000/004/464/4464165/",
+   "source": "ASCII.jp",
+   "lang": "ja",
+   "topic": "量子コンピュータ",
+   "companies": [],
+   "seen": "2026-12-24T09:30:00Z",
+   "others": []
+  },
+  {
+   "title": "China tightens its rare earth paper trail from mine to port",
+   "url": "https://www.digitimes.com/news/a20261224VL218/materials-production.html",
+   "source": "DIGITIMES",
+   "lang": "en",
+   "topic": "レアアース・鉱物",
+   "companies": [],
+   "seen": "2026-12-24T09:15:00Z",
+   "others": []
+  },
+  {
+   "title": "China's rare earth giants close in on the real chokepoint: separation",
+   "url": "https://www.digitimes.com/news/a20261224VL206/supply-chain-2024.html",
+   "source": "DIGITIMES",
+   "lang": "en",
+   "topic": "レアアース・鉱物",
+   "companies": [],
+   "seen": "2026-12-24T09:15:00Z",
+   "others": []
+  },
+  {
+   "title": "ＭＩＧＡ、重要鉱物開発促進へ保証拡大 民間投資呼び込み―山本長官：時事ドットコム",
+   "url": "https://www.jiji.com/jc/article?k=2026122400718&g=int",
+   "source": "時事通信",
+   "lang": "ja",
+   "topic": "レアアース・鉱物",
+   "companies": [],
+   "seen": "2026-12-24T09:00:00Z",
+   "others": []
+  },
+  {
    "title": "人事、東洋エンジニアリング",
    "url": "https://www.nikkei.com/article/DGXZTSJF50901_U6A221C2000000/",
    "source": "日本経済新聞",
@@ -25,7 +85,10 @@
    "others": [
     "toonippo.co.jp",
     "南日本新聞",
-    "北國新聞"
+    "北國新聞",
+    "山形新聞",
+    "shikoku-np.co.jp",
+    "中日新聞"
    ],
    "imp": 2
   },

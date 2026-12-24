@@ -1,7 +1,7 @@
 {
  "cursor": {
-  "en": "2026-12-24T08:45:00Z",
-  "ja": "2026-12-24T08:30:00Z"
+  "en": "2026-12-24T11:15:00Z",
+  "ja": "2026-12-24T11:00:00Z"
  },
  "items": [
   {
@@ -489,7 +489,62 @@
    ],
    "seen": "2026-12-24T08:45:00Z",
    "others": []
+  },
+  {
+   "title": "（日銀レビュー）進化する決済システムと中央銀行の役割 : 日本銀行 Bank of Japan",
+   "url": "https://www.boj.or.jp/research/wps_rev/rev_2026/rev26j15.htm",
+   "source": "boj.or.jp",
+   "lang": "ja",
+   "topic": "金利・中央銀行",
+   "companies": [],
+   "seen": "2026-12-24T08:45:00Z",
+   "others": []
+  },
+  {
+   "title": "楽天銀行、1年もの円定期預金の特別金利を年1.90％に引き上げ",
+   "url": "https://k-tai.watch.impress.co.jp/docs/news/2167697.html",
+   "source": "Impress Watch",
+   "lang": "ja",
+   "topic": "金利・中央銀行",
+   "companies": [
+    "5838"
+   ],
+   "seen": "2026-12-24T10:00:00Z",
+   "others": []
+  },
+  {
+   "title": "Japan's central bank chief flags AI as key factor in rate hike decisions",
+   "url": "https://asia.nikkei.com/economy/bank-of-japan/japan-s-central-bank-chief-flags-ai-as-key-factor-in-rate-hike-decisions",
+   "source": "Nikkei Asia",
+   "lang": "en",
+   "topic": "金利・中央銀行",
+   "companies": [],
+   "seen": "2026-12-24T10:15:00Z",
+   "others": []
+  },
+  {
+   "title": "大みそか「関西駅伝No.1決定戦」チーム分け＆出場者発表 阪神VSオリックスVS関西ジュニアVS吉本興業VS松竹芸能が激突",
+   "url": "https://www.the-miyanichi.co.jp/oricon/1371743.html",
+   "source": "the-miyanichi.co.jp",
+   "lang": "ja",
+   "topic": "製品・企業",
+   "companies": [
+    "9601",
+    "8591"
+   ],
+   "seen": "2026-12-24T10:30:00Z",
+   "others": []
+  },
+  {
+   "title": "Treasury yields inch lower as investors weigh the state of the economy",
+   "url": "https://www.cnbc.com/2026/12/24/us-treasury-yields-holiday-week.html",
+   "source": "CNBC",
+   "lang": "en",
+   "topic": "金利・中央銀行",
+   "companies": [],
+   "seen": "2026-12-24T10:45:00Z",
+   "others": []
   }
  ],
- "generated_at": "2026-12-24T08:47:56Z"
+ "generated_at": "2026-12-24T11:06:22Z"
 }
