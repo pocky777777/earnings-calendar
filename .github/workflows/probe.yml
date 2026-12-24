@@ -1,0 +1,20 @@
+name: probe-rail
+on: { push: { branches: [probe-rail], paths: ["probe/*.py"] } }
+permissions: { contents: write }
+jobs:
+  p:
+    runs-on: ubuntu-latest
+    timeout-minutes: 40
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with: { python-version: "3.12" }
+      - run: pip install -q -r requirements.txt pillow
+      - run: python -m playwright install --with-deps chromium
+      - run: |
+          PYTHONPATH=. timeout 900 python probe/irbank.py & PYTHONPATH=. timeout 900 python probe/yahoo.py & timeout 600 python probe/photos.py &
+          PYTHONPATH=. timeout 1700 python probe/ir.py & wait
+      - if: always()
+        run: |
+          git config user.name x; git config user.email x@users.noreply.github.com
+          git add probe; git commit -qm out; git push
