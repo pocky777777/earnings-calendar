@@ -1,7 +1,7 @@
 {
  "cursor": {
-  "en": "2026-12-24T03:30:00Z",
-  "ja": "2026-12-24T03:15:00Z"
+  "en": "2026-12-24T06:00:00Z",
+  "ja": "2026-12-24T05:45:00Z"
  },
  "items": [
   {
@@ -933,7 +933,8 @@
    "companies": [],
    "seen": "2026-12-24T02:30:00Z",
    "others": [
-    "agara.co.jp"
+    "agara.co.jp",
+    "千葉日報"
    ]
   },
   {
@@ -985,7 +986,93 @@
    "companies": [],
    "seen": "2026-12-24T03:00:00Z",
    "others": []
+  },
+  {
+   "title": "【競輪】不正アクセスで24日の全ての開催を中止順延 顧客情報が漏洩した可能性も - スポニチ Sponichi Annex ギャンブル",
+   "url": "https://www.sponichi.co.jp/gamble/news/2026/12/24/kiji/20261224s00052000119000c.html",
+   "source": "sponichi.co.jp",
+   "lang": "ja",
+   "topic": "攻撃・被害",
+   "companies": [],
+   "seen": "2026-12-24T03:45:00Z",
+   "others": []
+  },
+  {
+   "title": "【競輪】不正アクセスによる24日の開催中止・順延を受けてJKA会長がコメント発表「深くおわび」 - スポニチ Sponichi Annex ギャンブル",
+   "url": "https://www.sponichi.co.jp/gamble/news/2026/12/24/kiji/20261224s00052000099000c.html",
+   "source": "sponichi.co.jp",
+   "lang": "ja",
+   "topic": "攻撃・被害",
+   "companies": [],
+   "seen": "2026-12-24T03:45:00Z",
+   "others": []
+  },
+  {
+   "title": "競輪で不正アクセス、２４日中止 ネット投票の顧客情報漏えいか",
+   "url": "https://www.okinawatimes.co.jp/articles/-/1995667",
+   "source": "okinawatimes.co.jp",
+   "lang": "ja",
+   "topic": "攻撃・被害",
+   "companies": [],
+   "seen": "2026-12-24T04:00:00Z",
+   "others": [
+    "北國新聞",
+    "山形新聞"
+   ]
+  },
+  {
+   "title": "AI attacks drive enterprise cybersecurity upgrades, CHT says",
+   "url": "https://www.digitimes.com/news/a20261223PD226/cht-cybersecurity-automation-equipment-5g.html",
+   "source": "DIGITIMES",
+   "lang": "en",
+   "topic": "AI・量子",
+   "companies": [],
+   "seen": "2026-12-24T05:00:00Z",
+   "others": []
+  },
+  {
+   "title": "2027年のサイバー攻撃は「信頼」を突く 家族の声、AIアシスタント…ランサム被害は半期で過去最多",
+   "url": "https://j-town.net/provider/biznews365/f3a0159aa77e3a2d463720bb31f15df2/",
+   "source": "j-town.net",
+   "lang": "ja",
+   "topic": "AI・量子",
+   "companies": [],
+   "seen": "2026-12-24T05:00:00Z",
+   "others": []
+  },
+  {
+   "title": "フランスで記者情報１５万件流出 サイバー攻撃、１９歳男拘束",
+   "url": "https://www.chunichi.co.jp:443/article/1357494",
+   "source": "中日新聞",
+   "lang": "ja",
+   "topic": "攻撃・被害",
+   "companies": [],
+   "seen": "2026-12-24T05:15:00Z",
+   "others": []
+  },
+  {
+   "title": "フォーティネット、AWS環境全体におけるAI保護などの新機能を発表",
+   "url": "https://cloud.watch.impress.co.jp/docs/news/2167358.html",
+   "source": "Impress Watch",
+   "lang": "ja",
+   "topic": "AI・量子",
+   "companies": [
+    "AMZN",
+    "FTNT"
+   ],
+   "seen": "2026-12-24T05:30:00Z",
+   "others": []
+  },
+  {
+   "title": "Australian government services go dark on holiday cyberattack fears",
+   "url": "https://www.channelnewsasia.com/world/australia-government-services-down-holiday-cyberattack-fears-6735031",
+   "source": "CNA",
+   "lang": "en",
+   "topic": "国の対策・政策",
+   "companies": [],
+   "seen": "2026-12-24T05:45:00Z",
+   "others": []
   }
  ],
- "generated_at": "2026-12-24T03:33:55Z"
+ "generated_at": "2026-12-24T06:04:00Z"
 }

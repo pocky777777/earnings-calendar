@@ -2,6 +2,129 @@
  "date": "2026-12-24",
  "items": [
   {
+   "title": "Nvidia in crisis, AI fears outweigh fervor: Top tech stories of 2026",
+   "url": "https://asia.nikkei.com/spotlight/most-read-in-2026/nvidia-in-crisis-ai-fears-outweigh-fervor-top-tech-stories-of-2026",
+   "source": "Nikkei Asia",
+   "lang": "en",
+   "topic": "製品・企業",
+   "companies": [
+    "NVDA"
+   ],
+   "seen": "2026-12-24T05:30:00Z",
+   "others": []
+  },
+  {
+   "title": "ASML's next China fight is over the machines it has already sold",
+   "url": "https://www.digitimes.com/news/a20261224VL217/asml-duv-sales-dutch.html",
+   "source": "DIGITIMES",
+   "lang": "en",
+   "topic": "製造・装置",
+   "companies": [
+    "ASML"
+   ],
+   "seen": "2026-12-24T05:00:00Z",
+   "others": []
+  },
+  {
+   "title": "SK Hynix commits US$10 billion to AI and chip fund",
+   "url": "https://www.digitimes.com/news/a20261224VL212/sk-hynix-investment-2027-manufacturing-demand.html",
+   "source": "DIGITIMES",
+   "lang": "en",
+   "topic": "メモリ",
+   "companies": [
+    "SKHY"
+   ],
+   "seen": "2026-12-24T05:00:00Z",
+   "others": []
+  },
+  {
+   "title": "Samsung, SK Hynix reportedly extend memory supply deals to seven years",
+   "url": "https://www.digitimes.com/news/a20261224VL211/samsung-sk-hynix-2028-demand-technology.html",
+   "source": "DIGITIMES",
+   "lang": "en",
+   "topic": "メモリ",
+   "companies": [
+    "SKHY",
+    "005930.KS"
+   ],
+   "seen": "2026-12-24T05:00:00Z",
+   "others": []
+  },
+  {
+   "title": "Trump warns China chip bill could trigger trade war as truce is extended",
+   "url": "https://www.digitimes.com/news/a20261224VL201/donald-trump-war-equipment.html",
+   "source": "DIGITIMES",
+   "lang": "en",
+   "topic": "規制・政策",
+   "companies": [],
+   "seen": "2026-12-24T05:00:00Z",
+   "others": []
+  },
+  {
+   "title": "Analysis: Trump's veto power faces new test as Congress closes ranks on China chip curbs",
+   "url": "https://www.digitimes.com/news/a20261224PD215/president-donald-trump-technology.html",
+   "source": "DIGITIMES",
+   "lang": "en",
+   "topic": "規制・政策",
+   "companies": [],
+   "seen": "2026-12-24T05:00:00Z",
+   "others": []
+  },
+  {
+   "title": "Commentary: China can hit back at US chip export controls by letting its rare earth truce lapse",
+   "url": "https://www.digitimes.com/news/a20261224PD212/beijing-equipment-materials-policy-2026.html",
+   "source": "DIGITIMES",
+   "lang": "en",
+   "topic": "規制・政策",
+   "companies": [],
+   "seen": "2026-12-24T05:00:00Z",
+   "others": []
+  },
+  {
+   "title": "Intel's 2 million GPUs target China's AI market, facing three hurdles",
+   "url": "https://www.digitimes.com/news/a20261224PD201/intel-market-chips-nvidia-capacity.html",
+   "source": "DIGITIMES",
+   "lang": "en",
+   "topic": "製品・企業",
+   "companies": [
+    "INTC"
+   ],
+   "seen": "2026-12-24T05:00:00Z",
+   "others": []
+  },
+  {
+   "title": "South Korea's US$600 billion chip hub faces memory cycle risks",
+   "url": "https://www.digitimes.com/news/a20261223VL219/expansion-production-2027-manufacturing-sk-hynix.html",
+   "source": "DIGITIMES",
+   "lang": "en",
+   "topic": "メモリ",
+   "companies": [],
+   "seen": "2026-12-24T05:00:00Z",
+   "others": []
+  },
+  {
+   "title": "Samsung, LG race for AI data center cooling orders",
+   "url": "https://www.digitimes.com/news/a20261223VL218/samsung-cooling-data-center-lg-lg-electronics.html",
+   "source": "DIGITIMES",
+   "lang": "en",
+   "topic": "データセンター・電力",
+   "companies": [
+    "005930.KS"
+   ],
+   "seen": "2026-12-24T05:00:00Z",
+   "others": []
+  },
+  {
+   "title": "Clevo targets higher notebook shipments and prices in 2027, but PCB and GPU supply is tight",
+   "url": "https://www.digitimes.com/news/a20261223PD240/clevo-2027-growth-pcb-revenue.html",
+   "source": "DIGITIMES",
+   "lang": "en",
+   "topic": "製品・企業",
+   "companies": [],
+   "seen": "2026-12-24T05:00:00Z",
+   "others": []
+  },
+  {
    "title": "SNU plans chip degree with guaranteed jobs",
    "url": "https://www.koreaherald.com/article/10979502",
    "source": "The Korea Herald",
@@ -102,7 +225,9 @@
     "SKHY"
    ],
    "seen": "2026-12-24T01:00:00Z",
-   "others": []
+   "others": [
+    "The Korea Times"
+   ]
   },
   {
    "title": "中国が米半導体規制法案に反発 政府がレアアースの新規制検討か 業界団体が報復求める",
