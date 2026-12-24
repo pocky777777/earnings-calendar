@@ -23,3 +23,4 @@ json.dump(out,open('probe/out.json','w'),ensure_ascii=False,indent=1)
 with open('probe/sites.txt','w') as f:
     for s,r in out.items():
         if s.endswith('.T') and r.get('website'): f.write(f"{s[:-2]} {r['website']} ja\n")
+# 2

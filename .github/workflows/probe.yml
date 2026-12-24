@@ -1,5 +1,5 @@
-name: probe-food
-on: { push: { branches: [probe-food], paths: ["probe/*.py"] } }
+name: probe-food2
+on: { push: { branches: [probe-food2], paths: ["probe/*.py"] } }
 permissions: { contents: write }
 jobs:
   p:
@@ -13,9 +13,8 @@ jobs:
       - run: |
           export PYTHONPATH=.
           for n in 0 1 2; do timeout 500 python probe/irbank2.py $n & done
-          timeout 700 python probe/photos.py &
           timeout 400 python probe/run.py || true
-          for n in 0 1 2 3; do timeout 700 python probe/ir.py $n 4 & done
+          for n in 0 1 2 3 4 5; do timeout 700 python probe/ir.py $n 6 & done
           wait
       - run: |
           git config user.name x; git config user.email x@users.noreply.github.com
