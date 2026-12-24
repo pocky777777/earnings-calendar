@@ -1,7 +1,7 @@
 {
  "cursor": {
-  "en": "2026-12-24T06:00:00Z",
-  "ja": "2026-12-24T05:45:00Z"
+  "en": "2026-12-24T07:45:00Z",
+  "ja": "2026-12-24T07:30:00Z"
  },
  "items": [
   {
@@ -837,7 +837,29 @@
    "companies": [],
    "seen": "2026-12-24T05:15:00Z",
    "others": []
+  },
+  {
+   "title": "小糸製作所、JAXAと月面探査用センサー 30年代の投入視野",
+   "url": "https://www.nikkei.com/article/DGXZQOUC242960U6A221C2000000/",
+   "source": "日本経済新聞",
+   "lang": "ja",
+   "topic": "衛星・月・宇宙開発",
+   "companies": [
+    "7276"
+   ],
+   "seen": "2026-12-24T06:00:00Z",
+   "others": []
+  },
+  {
+   "title": "「非常に物足りない」から「非常によかった」へ 維新・藤田氏、安保3文書改定を振り返る",
+   "url": "https://www.sankei.com/article/20261224-HZXZTAZBHJDC7IGCG2AVMUIWVA/",
+   "source": "産経新聞",
+   "lang": "ja",
+   "topic": "防衛費・政策",
+   "companies": [],
+   "seen": "2026-12-24T06:15:00Z",
+   "others": []
   }
  ],
- "generated_at": "2026-12-24T06:03:58Z"
+ "generated_at": "2026-12-24T07:46:41Z"
 }

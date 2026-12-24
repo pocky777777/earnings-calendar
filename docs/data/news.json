@@ -1,7 +1,7 @@
 {
  "cursor": {
-  "en": "2026-12-24T06:00:00Z",
-  "ja": "2026-12-24T05:45:00Z"
+  "en": "2026-12-24T07:45:00Z",
+  "ja": "2026-12-24T07:30:00Z"
  },
  "items": [
   {
@@ -3478,7 +3478,9 @@
     "SKHY"
    ],
    "seen": "2026-12-24T03:00:00Z",
-   "others": []
+   "others": [
+    "The Business Times"
+   ]
   },
   {
    "title": "米中の「貿易休戦」、半年間延長で合意 先端半導体巡り火種も",
@@ -3612,7 +3614,27 @@
    ],
    "seen": "2026-12-24T05:30:00Z",
    "others": []
+  },
+  {
+   "title": "Trump walks back remarks, says chips 'all come out of Taiwan'",
+   "url": "https://focustaiwan.tw:443/politics/202612240005",
+   "source": "Focus Taiwan",
+   "lang": "en",
+   "topic": "規制・政策",
+   "companies": [],
+   "seen": "2026-12-24T06:30:00Z",
+   "others": []
+  },
+  {
+   "title": "Trump turns Korea's chip boom into a bargaining chip",
+   "url": "https://www.koreaherald.com/article/10979501",
+   "source": "The Korea Herald",
+   "lang": "en",
+   "topic": "規制・政策",
+   "companies": [],
+   "seen": "2026-12-24T07:45:00Z",
+   "others": []
   }
  ],
- "generated_at": "2026-12-24T06:03:47Z"
+ "generated_at": "2026-12-24T07:46:29Z"
 }

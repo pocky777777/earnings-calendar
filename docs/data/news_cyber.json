@@ -1,7 +1,7 @@
 {
  "cursor": {
-  "en": "2026-12-24T06:00:00Z",
-  "ja": "2026-12-24T05:45:00Z"
+  "en": "2026-12-24T07:45:00Z",
+  "ja": "2026-12-24T07:30:00Z"
  },
  "items": [
   {
@@ -1072,7 +1072,29 @@
    "companies": [],
    "seen": "2026-12-24T05:45:00Z",
    "others": []
+  },
+  {
+   "title": "ジャックスの業務委託先に不正アクセス 免許証画像など漏えい",
+   "url": "https://ascii.jp/elem/000/004/464/4464050/",
+   "source": "ASCII.jp",
+   "lang": "ja",
+   "topic": "攻撃・被害",
+   "companies": [],
+   "seen": "2026-12-24T06:15:00Z",
+   "others": []
+  },
+  {
+   "title": "サイバー攻撃被害、前年比２倍超 ２６年企業、ＡＩ悪用が本格化",
+   "url": "https://www.minyu-net.com/newspack/detail/2026122401001000",
+   "source": "福島民友新聞",
+   "lang": "ja",
+   "topic": "攻撃・被害",
+   "companies": [],
+   "seen": "2026-12-24T07:00:00Z",
+   "others": [
+    "toonippo.co.jp"
+   ]
   }
  ],
- "generated_at": "2026-12-24T06:04:00Z"
+ "generated_at": "2026-12-24T07:46:43Z"
 }
