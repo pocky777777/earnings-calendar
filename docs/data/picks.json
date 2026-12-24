@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-24T02:51:00Z",
+ "updated_at": "2026-12-24T03:33:00Z",
  "days": [
   {
    "date": "2026-12-24",
@@ -144,6 +144,23 @@
       {
        "source": "共同通信（OANDA）",
        "url": "https://www.oanda.jp/lab-education/market_news/kn_2026122301000368/"
+      }
+     ]
+    },
+    {
+     "id": "retail",
+     "art": "market",
+     "title": "食品の消費税1%と、百貨店の苦戦",
+     "point": "減税の法律は成立しましたが、イオンの株は下がりました。",
+     "body": "食品の消費税は、2027年4月から2年間、8%から1%に下がります。追い風と見られていたスーパーの株は、法律が成立したあと下げました。百貨店は12月の途中までの売上が、大手3社とも前の年を下回っています。",
+     "links": [
+      {
+       "source": "インベストリーダーズ",
+       "url": "https://jioinc.jp/investleaders/foodtax_toushi/"
+      },
+      {
+       "source": "激流オンライン",
+       "url": "https://gekiryu-online.jp/2026/12/265417"
       }
      ]
     }
