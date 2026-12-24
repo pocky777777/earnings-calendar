@@ -768,6 +768,7 @@ a.btn-analysis, a.btn-analysis:hover { color: #fff; }
 .pk-cards { list-style: none; margin: 0; padding: 0; display: grid; grid-template-columns: repeat(6, minmax(0, 1fr)); gap: 32px 24px; }
 .pk-card { grid-column: span 2; display: flex; flex-direction: column; min-width: 0; }
 .pk-card > img { display: block; width: 100%; height: auto; aspect-ratio: 16 / 9; object-fit: cover; border-radius: 10px; }
+.pk-sub { margin: -8px 0 16px; }
 .pk-body { flex: 1; padding: 14px 0 6px; }
 .pk-body p { margin: 0; line-height: 1.7; text-wrap: pretty; word-break: auto-phrase; }
 .pk-card h3 { margin: 4px 0 8px; font-size: 19px; line-height: 1.45; color: var(--ink); text-wrap: pretty; word-break: auto-phrase; }
@@ -785,7 +786,7 @@ a.btn-analysis, a.btn-analysis:hover { color: #fff; }
 .pk-more summary::after { content: ""; width: 7px; height: 7px; margin: -4px 0 0 10px; border: solid currentColor; border-width: 0 2px 2px 0; transform: rotate(45deg); }
 .pk-more[open] summary::after { margin-top: 4px; transform: rotate(225deg); }
 .pk-more p { margin: 0 0 12px; line-height: 1.8; }
-.pk-see b, .pk-risk b { display: block; font-size: 14px; color: var(--navy); }
+.pk-see b, .pk-risk b, .pk-why b { display: block; font-size: 14px; color: var(--navy); }
 .pk-risk b { color: var(--amber-ink); }
 /* 今日の銘柄。絵は業種の印として小さく、銘柄の横に置く。奇数のときは1社目を横いっぱいにする */
 .pk-today { list-style: none; margin: 0; padding: 0; display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 16px 24px; }
@@ -821,12 +822,13 @@ a.btn-analysis, a.btn-analysis:hover { color: #fff; }
 .pk-nav a { display: flex; flex-direction: column; align-items: center; justify-content: center; min-height: 52px; border-radius: 10px; color: var(--navy); line-height: 1.3; text-decoration: none; transition: background-color 150ms ease-out; }
 .pk-nav b { font-size: 16px; }
 .pk-nav span { font-size: 13px; color: var(--muted); }
-.pk-nav a:hover { background: var(--surface); }
+/* 指で押す画面では、押したあとも :hover の色が残るので、マウスのときだけ付ける */
+@media (hover: hover) { .pk-nav a:hover { background: var(--surface); } }
 .pk-nav a[aria-current] { background: var(--navy); color: #fff; }
 .pk-nav a[aria-current] span { color: #dbe4f6; }
 .pk-lead-in { margin: 0 0 4px; font-size: 16px; }
 .pk-note { margin: 0 0 12px; }
-#today, #industries, #half, #year { scroll-margin-top: 88px; }
+#today, #industries, #half, #long { scroll-margin-top: 88px; }
 @media (min-width: 901px) {
   /* 最後の段に1社だけ残ったら、横長にして空きをなくす */
   .pk-row:last-child:nth-child(3n+1) { grid-column: 1 / -1; display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); grid-template-rows: 1fr auto; column-gap: 24px; }

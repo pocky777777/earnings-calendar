@@ -27,7 +27,7 @@ def test_check_stops_advice_unknown_companies_and_old_reviews():
     bad = copy.deepcopy(PICKS)
     bad["days"][0]["stocks"][0]["watch"] = "いまが買い時です"
     bad["half"]["stocks"][0]["company"] = "NOPE"
-    del bad["year"]["stocks"][0]["risk"]
+    del bad["long"]["stocks"][0]["risk"]
     out = "\n".join(pk.problems(bad, IDS, INDS, DAY + timedelta(days=20)))
     for word in ("買い時", "NOPE", "why と risk", "見直していません"):
         assert word in out
@@ -93,7 +93,7 @@ def test_pictures_exist_and_long_text_is_folded():
 def test_page_switch_points_to_real_sections_and_icons_are_in_every_header():
     h = page()
     nav = h[h.index('class="pk-nav"'):h.index("</nav>", h.index('class="pk-nav"'))]
-    assert re.findall(r'href="#(\w+)"', nav) == ["today", "industries", "half", "year"]
-    assert all(f'id="{i}"' in h for i in ("today", "industries", "half", "year"))
+    assert re.findall(r'href="#(\w+)"', nav) == ["today", "industries", "half", "long"]
+    assert all(f'id="{i}"' in h for i in ("today", "industries", "half", "long"))
     index = (DOCS / "index.html").read_text(encoding="utf-8")
     assert all(f'src="./img/icon/{i}.svg"' in h and f'src="img/icon/{i}.svg"' in index for i in INDUSTRY_NAV)
