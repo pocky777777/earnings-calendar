@@ -198,6 +198,8 @@ def test_bank_news_rules():
     assert pick("JPMorgan to buy stake in UK payments firm", "en")["topic"] == "買収・統合"
     assert pick("東京海上、米保険会社に出資へ最終調整")["topic"] == "買収・統合"
     assert pick("オリックス・バファローズ、新外国人投手を獲得") is None
+    assert pick("オリックス太田椋が増額で更改 来季は100打点目指す（スポニチ）") is None
+    assert pick("オリックス、4〜9月期の純利益が3倍")["companies"] == ["8591"]
     assert pick("Volunteers pack holiday meals at the city food bank", "en") is None
     assert pick("トヨタ自動車、新型SUVを来春に発売すると発表") is None
 
