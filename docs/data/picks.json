@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-24T01:54:00Z",
+ "updated_at": "2026-12-24T02:51:00Z",
  "days": [
   {
    "date": "2026-12-24",
@@ -28,6 +28,32 @@
      ]
     },
     {
+     "company": "4498",
+     "title": "耐量子暗号の関連株、前日の急落から反発",
+     "point": "量子コンピュータでも破られにくい暗号の関連株です。",
+     "move": "+12.0%",
+     "when": "24日午前の終値",
+     "body": "将来の量子コンピュータでも破られにくい「耐量子暗号」の関連株として、12月に入って買われています。22日に3,210円の上場来高値をつけ、23日は15%下げ、24日の午前は2,912円まで戻しました。24日に会社から新しい発表があったかは、確かめられていません。",
+     "watch": "新しい暗号への切り替えが、会社の売上にどれだけつながるか。10月の決算では、年間の業績予想を変えていません。短い間に上げ下げが大きくなっています。",
+     "related": [
+      "3788"
+     ],
+     "links": [
+      {
+       "source": "Yahoo!ファイナンス（株価）",
+       "url": "https://finance.yahoo.co.jp/quote/4498.T"
+      },
+      {
+       "source": "jkn.co.kr（23日の値動き）",
+       "url": "https://news.jkn.co.kr/editions/japanese/post/1189747"
+      },
+      {
+       "source": "EBC（買われた理由と業績）",
+       "url": "https://www.ebc.com/jp/forex/323386.html"
+      }
+     ]
+    },
+    {
      "company": "NVDA",
      "title": "スペースXがAI半導体を大量注文と報道",
      "point": "金額は約2,500億ドル。会社の開示では未確認です。",
@@ -48,31 +74,6 @@
       {
        "source": "The Inference",
        "url": "https://theinference.org/article/spacex-reportedly-ordered-250-billion-of-nvidia-chips-for-2027-about-a-third-of-nvidia-s-sales"
-      }
-     ]
-    },
-    {
-     "company": "6525",
-     "title": "韓国で新工場の土地を取得へ",
-     "point": "AI向けなどの半導体をつくる装置の生産を増やします。",
-     "num": {
-      "value": "約50億円",
-      "label": "土地の取得額"
-     },
-     "body": "23日、韓国の平沢（ピョンテク）市に約4万平方メートルの土地を買うと発表しました。取得は2027年7月ごろの予定で、AI向けなどの半導体をつくる装置の生産を増やします。工場を建てる計画の中身は、まだ決まっていません。",
-     "watch": "売上の3分の1以上を中国が占めます。米国の新しい輸出規制の法律が成立するかで、見方が変わります。",
-     "related": [
-      "8035",
-      "7735"
-     ],
-     "links": [
-      {
-       "source": "JapanIR（会社の開示）",
-       "url": "https://japanir.jp/en/company/company-6525/ir/6525-20261223-02_wp_business_update/"
-      },
-      {
-       "source": "The Inference（中国の割合）",
-       "url": "https://theinference.org/article/japan-pushes-back-on-us-chip-curbs-as-the-match-act-s-150-day-clock-starts"
       }
      ]
     },
@@ -100,15 +101,19 @@
    ],
    "industries": [
     {
-     "id": "car",
-     "art": "robotaxi",
-     "title": "国内大手に再編の報道",
-     "point": "日産をめぐり、トヨタとホンダの両方の名前が挙がりました。",
-     "body": "日産をめぐって、トヨタとホンダの両方の名前が挙がりました。ハイブリッド車の部品を共同で使う動きが広がると、部品の会社の取引先も変わります。",
+     "id": "cyber",
+     "art": "cyber",
+     "title": "新しい暗号と、国の防御の強化",
+     "point": "耐量子暗号の関連株が動き、国も通信の分析を広げる検討中です。",
+     "body": "米国の政府機関と大手8社が、量子コンピュータでも破られにくい暗号への切り替えを急ぐよう呼びかけ、日本の関連株も動いています。政府は、サイバー攻撃の兆しをつかむため、国内どうしの通信も分析できるようにする検討を始めました。",
      "links": [
       {
-       "source": "レスポンス",
-       "url": "https://response.jp/article/2026/12/24/420633.html"
+       "source": "MarketScreener",
+       "url": "https://www.marketscreener.com/news/post-quantum-cryptography-eight-tech-giants-call-for-faster-migration-ce7851dddd8bf624"
+      },
+      {
+       "source": "秋田魁新報（共同通信）",
+       "url": "https://www.sakigake.jp/news/article/20261222CO0030/"
       }
      ]
     },
