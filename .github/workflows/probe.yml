@@ -1,0 +1,22 @@
+name: probe-food
+on: { push: { branches: [probe-food], paths: ["probe/*.py"] } }
+permissions: { contents: write }
+jobs:
+  p:
+    runs-on: ubuntu-latest
+    timeout-minutes: 25
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with: { python-version: "3.12" }
+      - run: pip install -q -r requirements.txt pillow && python -m playwright install --with-deps chromium > /dev/null
+      - run: |
+          export PYTHONPATH=.
+          for n in 0 1 2; do timeout 500 python probe/irbank2.py $n & done
+          timeout 700 python probe/photos.py &
+          timeout 400 python probe/run.py || true
+          for n in 0 1 2 3; do timeout 700 python probe/ir.py $n 4 & done
+          wait
+      - run: |
+          git config user.name x; git config user.email x@users.noreply.github.com
+          git add probe; git commit -qm out; git push
