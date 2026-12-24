@@ -1,5 +1,5 @@
 name: probe-bank
-on: { push: { branches: [probe-bank], paths: ["probe/*.py"] } }
+on: { push: { branches: [probe-bank], paths: ["probe/ir.py"] } }
 permissions: { contents: write }
 jobs:
   all:
