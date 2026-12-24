@@ -18,6 +18,7 @@
   --soft: #e8ecf5;
   --violet: #6b3fa0;
   --font: "Zen Kaku Gothic New", "Noto Sans JP", "Hiragino Sans", "Yu Gothic UI", system-ui, sans-serif;
+  --find: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='%2312306e' stroke-width='2.4' stroke-linecap='round'%3E%3Ccircle cx='10.5' cy='10.5' r='6.5'/%3E%3Cpath d='m15.5 15.5 5 5'/%3E%3C/svg%3E");
   --mono: "Roboto Mono", ui-monospace, "SFMono-Regular", Menlo, monospace;
 }
 
@@ -48,14 +49,15 @@ h2 { font-size: 18px; margin: 0; }
 .more-list { display: none; }
 .more-list.open { position: absolute; z-index: 20; top: 100%; left: max(0px, min(420px, 100% - 300px)); display: grid; grid-template-columns: repeat(2, max-content); gap: 0 32px; padding: 10px 20px; background: var(--surface); border: 1px solid var(--navy); border-radius: 6px; box-shadow: 0 10px 28px rgba(20, 32, 58, .16); }
 .search { position: relative; flex: 0 1 300px; }
-.search input { width: 100%; height: 44px; padding: 0 14px; font: inherit; font-size: 16px; color: inherit; background: var(--surface); border: 1px solid #8a94a8; border-radius: 4px; }
+.search input { width: 100%; height: 44px; padding: 0 14px 0 42px; font: inherit; font-size: 16px; color: inherit; background: var(--surface) var(--find) 12px 50% / 20px no-repeat; border: 1px solid #8a94a8; border-radius: 4px; }
 .search input::placeholder { color: var(--muted); opacity: 1; }
 .search-msg:not(:empty) { position: absolute; z-index: 20; top: 100%; left: 0; right: 0; margin-top: 4px; padding: 8px 12px; font-size: 14px; background: var(--surface); border: 1px solid var(--line); border-radius: 4px; }
 
 /* 業種の切り替え。いま大きく動いている業種には、movers.js が市場平均との差を付ける */
-.industries .wrap { display: flex; gap: 0 26px; overflow-x: auto; scrollbar-width: none; }
+.industries .wrap { display: flex; gap: 0 18px; overflow-x: auto; scrollbar-width: none; }
 .industries .wrap::-webkit-scrollbar { display: none; }
 .industries a { flex: none; display: inline-flex; align-items: center; min-height: 48px; border-bottom: 3px solid transparent; color: var(--muted); text-decoration: none; white-space: nowrap; }
+.industries img { flex: none; width: 20px; height: 20px; margin-right: 6px; border-radius: 5px; }
 .industries a:hover { color: var(--navy); }
 .industries a:focus-visible, .tabs a:focus-visible { outline-offset: -2px; }
 .industries a[aria-current] { color: var(--navy); font-weight: 700; border-bottom-color: var(--navy); }
@@ -465,6 +467,7 @@ dialog dd { margin: 0; }
   .brand-name { font-size: 19px; }
   .head-btns { display: flex; }
   .head-btns button { min-height: 44px; padding: 0 8px; border: 0; background: none; color: var(--navy); }
+  .head-btns .find-btn { padding-left: 30px; background: var(--find) 7px 50% / 19px no-repeat; }
   .head-btns button:last-child { margin-right: -8px; }
   .head-btns [aria-expanded="true"] { font-weight: 700; text-decoration: underline; text-underline-offset: 6px; }
   .tabs, .search { display: none; flex: 1 0 100%; }
@@ -473,7 +476,6 @@ dialog dd { margin: 0; }
   .tabs a { border-top: 1px solid var(--line); }
   .more-btn { display: none; }
   .more-list { display: contents; }
-  .industries .wrap { gap: 0 20px; }
   .yt-banner { flex-wrap: nowrap; gap: 10px; }
   .yt-banner a { flex: none; }
   .row { padding: 10px 12px; min-height: 44px; }
@@ -813,7 +815,18 @@ a.btn-analysis, a.btn-analysis:hover { color: #fff; }
 .pk-two { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 24px 40px; }
 .pk-mv li > a { margin-right: auto; }
 .pk-mv b { min-width: 64px; text-align: right; }
-#industries, #half, #year, #today-h { scroll-margin-top: 12px; }
+/* このページの中の移動。上に付いてきて、いま見ている所に色が付く（site.js の data-spy） */
+.pk-nav { position: sticky; z-index: 10; top: 0; margin: 0 0 28px; padding: 8px 0; background: var(--bg); }
+.pk-nav > div { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 4px; max-width: 640px; padding: 4px; background: var(--soft); border-radius: 14px; }
+.pk-nav a { display: flex; flex-direction: column; align-items: center; justify-content: center; min-height: 52px; border-radius: 10px; color: var(--navy); line-height: 1.3; text-decoration: none; transition: background-color 150ms ease-out; }
+.pk-nav b { font-size: 16px; }
+.pk-nav span { font-size: 13px; color: var(--muted); }
+.pk-nav a:hover { background: var(--surface); }
+.pk-nav a[aria-current] { background: var(--navy); color: #fff; }
+.pk-nav a[aria-current] span { color: #dbe4f6; }
+.pk-lead-in { margin: 0 0 4px; font-size: 16px; }
+.pk-note { margin: 0 0 12px; }
+#today, #industries, #half, #year { scroll-margin-top: 88px; }
 @media (min-width: 901px) {
   /* 最後の段に1社だけ残ったら、横長にして空きをなくす */
   .pk-row:last-child:nth-child(3n+1) { grid-column: 1 / -1; display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); grid-template-rows: 1fr auto; column-gap: 24px; }

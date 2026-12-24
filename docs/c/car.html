@@ -21,17 +21,17 @@
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Zen+Kaku+Gothic+New:wght@400;700&amp;display=swap">
-  <link rel="stylesheet" href="../style.css?v=20261224e">
+  <link rel="stylesheet" href="../style.css?v=20261224f">
   <script src="../analytics.js" defer></script>
-  <script src="../site.js?v=20261224e" defer></script>
-  <script src="../movers.js?v=20261224e" defer></script>
+  <script src="../site.js?v=20261224f" defer></script>
+  <script src="../movers.js?v=20261224f" defer></script>
 </head>
 <body>
   <header class="site-header">
     <div class="wrap header-row">
       <a class="brand" href="../car.html"><span class="brand-name">ひとくち決算カレンダー</span></a>
       <div class="head-btns">
-        <button type="button" data-opens="search" aria-expanded="false" aria-controls="search">探す</button>
+        <button type="button" data-opens="search" aria-expanded="false" aria-controls="search" class="find-btn">探す</button>
         <button type="button" data-opens="site-menu" aria-expanded="false" aria-controls="site-menu">メニュー</button>
       </div>
       <nav class="tabs" id="site-menu" aria-label="メニュー">
@@ -58,14 +58,14 @@
     </div>
     <nav class="industries" aria-label="業種の切り替え">
       <div class="wrap">
-        <a href="../c/" data-industry-link="chip">半導体・AI</a>
-        <a href="../c/car.html" data-industry-link="car" aria-current="true">自動運転</a>
-        <a href="../c/robot.html" data-industry-link="robot">フィジカルAI</a>
-        <a href="../c/bio.html" data-industry-link="bio">創薬</a>
-        <a href="../c/ent.html" data-industry-link="ent">エンタメ</a>
-        <a href="../c/space.html" data-industry-link="space">宇宙・防衛</a>
-        <a href="../c/energy.html" data-industry-link="energy">電力・エネルギー</a>
-        <a href="../c/cyber.html" data-industry-link="cyber">サイバーセキュリティ</a>
+        <a href="../c/" data-industry-link="chip"><img src="../img/icon/chip.svg" alt="" width="20" height="20">半導体・AI</a>
+        <a href="../c/car.html" data-industry-link="car" aria-current="true"><img src="../img/icon/car.svg" alt="" width="20" height="20">自動運転</a>
+        <a href="../c/robot.html" data-industry-link="robot"><img src="../img/icon/robot.svg" alt="" width="20" height="20">フィジカルAI</a>
+        <a href="../c/bio.html" data-industry-link="bio"><img src="../img/icon/bio.svg" alt="" width="20" height="20">創薬</a>
+        <a href="../c/ent.html" data-industry-link="ent"><img src="../img/icon/ent.svg" alt="" width="20" height="20">エンタメ</a>
+        <a href="../c/space.html" data-industry-link="space"><img src="../img/icon/space.svg" alt="" width="20" height="20">宇宙・防衛</a>
+        <a href="../c/energy.html" data-industry-link="energy"><img src="../img/icon/energy.svg" alt="" width="20" height="20">電力・エネルギー</a>
+        <a href="../c/cyber.html" data-industry-link="cyber"><img src="../img/icon/cyber.svg" alt="" width="20" height="20">サイバーセキュリティ</a>
       </div>
       <script>(function (n) { var a = n.querySelector("[aria-current]"); if (a) n.scrollLeft = a.offsetLeft - n.offsetLeft - (n.clientWidth - a.offsetWidth) / 2; })(document.querySelector(".industries .wrap"));</script>
     </nav>

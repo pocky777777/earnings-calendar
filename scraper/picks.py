@@ -208,7 +208,7 @@ class Page:
             icon = f"icon/{i}" if (ICON / f"{i}.svg").exists() else "art/chart"
             lis.append(self.card(x, self.who(x["company"]), self.stat(x), more, "pk-now", img=icon))
         return (word, f"""
-      <section class="pk-sec" aria-labelledby="today-h"><div class="pk-h"><h2 id="today-h">{word}の注目銘柄</h2><span class="muted small">{md(day)}</span></div>
+      <section class="pk-sec" id="today" aria-labelledby="today-h"><div class="pk-h"><h2 id="today-h">{word}の注目銘柄</h2><span class="muted small">{md(day)}</span></div>
         <ul class="pk-today">{"".join(lis)}</ul></section>""")
 
     def industries_html(self) -> str:
@@ -298,10 +298,14 @@ class Page:
         ld = [{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [
             {"@type": "ListItem", "position": 1, "name": "カレンダー", "item": p.SITE},
             {"@type": "ListItem", "position": 2, "name": "注目銘柄", "item": url}]}]
+        tabs = "".join(f'<a href="#{i}"><b>{n}</b><span>{s}</span></a>' for i, n, s in (
+            ("today", word, f"{len(names)}社"), ("industries", "業種", f"{len(d['industries'])}つ"),
+            *((k, n, f"{len(self.known(self.picks[k]['stocks']))}社") for k, n in (("half", "半年"), ("year", "1年")))))
         body = f"""    <nav class="crumbs small"><a href="./">カレンダー</a> › 注目銘柄</nav>
     <h1>{word}の注目銘柄と注目業種</h1>
-    <p class="lead">大きなニュースや、これからの節目がある銘柄を、全業種からまとめています（{t.month}月{t.day}日 {t.hour}:{t:%M} 時点、日本時間）。「注目」は大きく動く可能性があるという意味で、値上がりの予想や、売り買いのすすめではありません。</p>
-    <nav class="ks-links" aria-label="このページの中"><a class="btn" href="#today-h">{word}</a><a class="btn" href="#industries">業種</a><a class="btn" href="#half">半年</a><a class="btn" href="#year">1年</a></nav>
+    <p class="pk-lead-in">大きなニュースや、これからの節目がある銘柄を、全業種からまとめています。</p>
+    <p class="pk-note small muted">{t.month}月{t.day}日 {t.hour}:{t:%M} 時点（日本時間）。値上がりの予想や、売り買いのすすめではありません。</p>
+    <nav class="pk-nav" data-spy aria-label="このページの中"><div>{tabs}</div></nav>
     <div class="pk-page">{today_part}{self.industries_html()}{self.news_html()}{self.term_html("half", "半年", self.plan_html())}{self.term_html("year", "1年")}
       <div class="pk-two pk-end">{self.movers_html()}{self.past_html()}
         <section class="panel" aria-labelledby="how-h"><div class="panel-head"><h2 id="how-h">選び方</h2></div>

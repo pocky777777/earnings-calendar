@@ -49,6 +49,8 @@ GitHub Actions（毎晩 21:17 JST）
 - ▲▼ は値動きだけに使い、決算の良し悪しは「好決算」「予想未達」と文字で書きます。
 - 1日に入りきらない会社は、★ → よく検索される主な会社（`scraper/kessan.py` の `FAMOUS`。`docs/data/famous.json` に書き出す）→ けん引役の順に先に出します。
 - 決算の解説とニュースは、スマホの幅（640px以下）だけたたみます。解説は `data-fold` を付けた部分を `docs/site.js` が、ニュースは1日5本を超えた分を `docs/news.js` がたたみます。
+- 業種の切り替えには、業種の印（`docs/img/icon/<業種のid>.svg`）を名前の左に小さく付けます。「探す」には虫めがねを付けます。
+- 注目銘柄の「今日・業種・半年・1年」は上に付いてくる切り替えで、いま見ている所に色が付きます（`docs/site.js` の `data-spy`）。
 - 書体は Zen Kaku Gothic New（Google Fonts）。
 - 上の帯（メニュー・検索）は全ページ共通で、動きは `docs/site.js`。並びを変えるときは `docs/index.html` と `scraper/pages.py` の `page_shell` の両方を直します。
 - `style.css` や JS を変えたら、`scraper/pages.py` の `ASSET_V` と `docs/index.html` の `?v=` を同じ値に上げます。

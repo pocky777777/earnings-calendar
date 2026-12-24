@@ -88,3 +88,12 @@ def test_pictures_exist_and_long_text_is_folded():
     assert h.index(x["point"]) < h.index("<details") < h.index(x["body"])
     assert all((pk.ART / f"{a}.svg").exists() for a in [*pk.INDUSTRY_ART.values(), "chart"])
     assert INDS <= set(pk.INDUSTRY_ART) and all((pk.ICON / f"{i}.svg").exists() for i in INDS)
+
+
+def test_page_switch_points_to_real_sections_and_icons_are_in_every_header():
+    h = page()
+    nav = h[h.index('class="pk-nav"'):h.index("</nav>", h.index('class="pk-nav"'))]
+    assert re.findall(r'href="#(\w+)"', nav) == ["today", "industries", "half", "year"]
+    assert all(f'id="{i}"' in h for i in ("today", "industries", "half", "year"))
+    index = (DOCS / "index.html").read_text(encoding="utf-8")
+    assert all(f'src="./img/icon/{i}.svg"' in h and f'src="img/icon/{i}.svg"' in index for i in INDUSTRY_NAV)

@@ -51,7 +51,7 @@ def test_every_section_can_switch_industry():
             sw = h[h.index('<nav class="industries"'):h.index("</header>")]
             root = depth or "./"
             assert re.findall(r'href="([^"]+)"', sw) == [root + p for p in paths.values()]
-            assert re.search(r'aria-current="true">([^<]+)<', sw)[1] == INDUSTRY_NAV[ind]["name"]
+            assert re.search(r'aria-current="true"><img[^>]+>([^<]+)<', sw)[1] == INDUSTRY_NAV[ind]["name"]
     h = page_shell("題", "説明", SITE + "c/TSLA.html", "", industry="car")
     assert 'href="../car.html#month"' in h and 'href="../car-week.html"' in h
     assert 'href="../c/" aria-current' not in h and 'aria-current="true">会社一覧' in h

@@ -37,6 +37,22 @@
     if (left >= 0) n.textContent = left ? `あと${left}日` : "今日";
   }
 
+  // ---------- ページの中の移動（注目銘柄）。いま見ている所に印を付ける ----------
+  const spy = document.querySelector("[data-spy]");
+  if (spy) {
+    const items = [...spy.querySelectorAll("a")].map((a) => [a, $(a.hash.slice(1))]).filter(([, s]) => s);
+    let busy = false;
+    const mark = () => {
+      busy = false;
+      const line = spy.offsetHeight + 40;
+      const end = window.innerHeight + window.scrollY >= document.documentElement.scrollHeight - 2;
+      const now = end ? items.at(-1) : items.findLast(([, s]) => s.getBoundingClientRect().top <= line) || items[0];
+      for (const [a] of items) a === now[0] ? a.setAttribute("aria-current", "true") : a.removeAttribute("aria-current");
+    };
+    window.addEventListener("scroll", () => { if (!busy) { busy = true; requestAnimationFrame(mark); } }, { passive: true });
+    mark();
+  }
+
   // ---------- 長い中身をスマホでたたむ（幅の判定は style.css。パソコンではボタンを出さず、全部見せる） ----------
   const openFold = (box) => { box.classList.add("open"); box.previousElementSibling.setAttribute("aria-expanded", "true"); };
   for (const box of document.querySelectorAll("[data-fold]")) {

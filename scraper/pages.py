@@ -29,7 +29,7 @@ BRAND = "ひとくち決算カレンダー"
 YOUTUBE = "https://www.youtube.com/@hitokuchi_kessan"
 ANALYSIS = DOCS / "data" / "analysis.json"   # 決算の解説（毎週月曜に更新。scraper/analysis.py が作る）
 MORE = DOCS / "data" / "analysis_more.json"   # 半導体以外の業種の決算の解説 {業種: {updated, items, sources}}。形は analysis.json と同じ
-ASSET_V = "20261224e"   # style.css を変えたら上げる（ブラウザの古いキャッシュを使わせないため。docs/index.html も同じ値に）
+ASSET_V = "20261224f"   # style.css を変えたら上げる（ブラウザの古いキャッシュを使わせないため。docs/index.html も同じ値に）
 JST = ZoneInfo("Asia/Tokyo")
 DOW = "月火水木金土日"
 OG_DEFAULT = f"{SITE}og.png?v=2"   # 共有したときの画像。会社と今週の決算のページは scraper/og.py が専用の画像を作る
@@ -176,7 +176,7 @@ def next_event(events: list[dict], today: date) -> dict | None:
 
 
 # 業種ごとのページの置き場所。どの業種にも同じ種類のページがあり、名前の前に pre を付けて分ける。
-# 業種を足すときは companies.json の industries と INDUSTRY_PAGE、index.html の切り替えにも足す
+# 業種を足すときは companies.json の industries と INDUSTRY_PAGE、index.html の切り替え、印の絵（docs/img/icon/<id>.svg）も足す
 INDUSTRY_NAV = {
     "chip": {"name": "半導体・AI", "home": "", "pre": "", "list": "c/", "news": "AI半導体ニュース", "brand": "AI半導体・データセンター関連", "short": "AI半導体関連"},
     "car": {"name": "自動運転", "home": "car.html", "pre": "car-", "list": "c/car.html", "news": "自動運転ニュース", "brand": "自動運転関連", "short": "自動運転関連"},
@@ -215,7 +215,7 @@ def section_url(section: str, industry: str) -> str:
 def industry_switch(path: str, industry: str, depth: str) -> str:
     """見出しの下の業種の切り替え。同じ種類のページの、ほかの業種に移る。"""
     sec = section_of(path, industry) if industry else "week.html"   # 全業種のページからは、その業種の今週の決算へ
-    links = "".join(f'\n        <a href="{depth}{section_url(sec, i)}" data-industry-link="{i}"{" aria-current=" + chr(34) + "true" + chr(34) if i == industry else ""}>{n["name"]}</a>'
+    links = "".join(f'\n        <a href="{depth}{section_url(sec, i)}" data-industry-link="{i}"{" aria-current=" + chr(34) + "true" + chr(34) if i == industry else ""}><img src="{depth}img/icon/{i}.svg" alt="" width="20" height="20">{n["name"]}</a>'
                     for i, n in INDUSTRY_NAV.items())
     return f"""
     <nav class="industries" aria-label="業種の切り替え">
@@ -279,7 +279,7 @@ def page_shell(title: str, description: str, canonical: str, body: str, depth: s
     <div class="wrap header-row">
       <a class="brand" href="{home}"><span class="brand-name">{BRAND}</span></a>
       <div class="head-btns">
-        <button type="button" data-opens="search" aria-expanded="false" aria-controls="search">探す</button>
+        <button type="button" data-opens="search" aria-expanded="false" aria-controls="search" class="find-btn">探す</button>
         <button type="button" data-opens="site-menu" aria-expanded="false" aria-controls="site-menu">メニュー</button>
       </div>
       <nav class="tabs" id="site-menu" aria-label="メニュー">

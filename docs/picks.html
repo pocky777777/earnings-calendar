@@ -21,10 +21,10 @@
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Zen+Kaku+Gothic+New:wght@400;700&amp;display=swap">
-  <link rel="stylesheet" href="./style.css?v=20261224e">
+  <link rel="stylesheet" href="./style.css?v=20261224f">
   <script src="./analytics.js" defer></script>
-  <script src="./site.js?v=20261224e" defer></script>
-  <script src="./movers.js?v=20261224e" defer></script>
+  <script src="./site.js?v=20261224f" defer></script>
+  <script src="./movers.js?v=20261224f" defer></script>
   <script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "カレンダー", "item": "https://hitokuchi-kessan.com/"}, {"@type": "ListItem", "position": 2, "name": "注目銘柄", "item": "https://hitokuchi-kessan.com/picks.html"}]}</script>
 </head>
 <body>
@@ -32,7 +32,7 @@
     <div class="wrap header-row">
       <a class="brand" href="./"><span class="brand-name">ひとくち決算カレンダー</span></a>
       <div class="head-btns">
-        <button type="button" data-opens="search" aria-expanded="false" aria-controls="search">探す</button>
+        <button type="button" data-opens="search" aria-expanded="false" aria-controls="search" class="find-btn">探す</button>
         <button type="button" data-opens="site-menu" aria-expanded="false" aria-controls="site-menu">メニュー</button>
       </div>
       <nav class="tabs" id="site-menu" aria-label="メニュー">
@@ -59,14 +59,14 @@
     </div>
     <nav class="industries" aria-label="業種の切り替え">
       <div class="wrap">
-        <a href="./week.html" data-industry-link="chip">半導体・AI</a>
-        <a href="./car-week.html" data-industry-link="car">自動運転</a>
-        <a href="./robot-week.html" data-industry-link="robot">フィジカルAI</a>
-        <a href="./bio-week.html" data-industry-link="bio">創薬</a>
-        <a href="./ent-week.html" data-industry-link="ent">エンタメ</a>
-        <a href="./space-week.html" data-industry-link="space">宇宙・防衛</a>
-        <a href="./energy-week.html" data-industry-link="energy">電力・エネルギー</a>
-        <a href="./cyber-week.html" data-industry-link="cyber">サイバーセキュリティ</a>
+        <a href="./week.html" data-industry-link="chip"><img src="./img/icon/chip.svg" alt="" width="20" height="20">半導体・AI</a>
+        <a href="./car-week.html" data-industry-link="car"><img src="./img/icon/car.svg" alt="" width="20" height="20">自動運転</a>
+        <a href="./robot-week.html" data-industry-link="robot"><img src="./img/icon/robot.svg" alt="" width="20" height="20">フィジカルAI</a>
+        <a href="./bio-week.html" data-industry-link="bio"><img src="./img/icon/bio.svg" alt="" width="20" height="20">創薬</a>
+        <a href="./ent-week.html" data-industry-link="ent"><img src="./img/icon/ent.svg" alt="" width="20" height="20">エンタメ</a>
+        <a href="./space-week.html" data-industry-link="space"><img src="./img/icon/space.svg" alt="" width="20" height="20">宇宙・防衛</a>
+        <a href="./energy-week.html" data-industry-link="energy"><img src="./img/icon/energy.svg" alt="" width="20" height="20">電力・エネルギー</a>
+        <a href="./cyber-week.html" data-industry-link="cyber"><img src="./img/icon/cyber.svg" alt="" width="20" height="20">サイバーセキュリティ</a>
       </div>
       <script>(function (n) { var a = n.querySelector("[aria-current]"); if (a) n.scrollLeft = a.offsetLeft - n.offsetLeft - (n.clientWidth - a.offsetWidth) / 2; })(document.querySelector(".industries .wrap"));</script>
     </nav>
@@ -74,10 +74,11 @@
   <main class="wrap main company-page">
     <nav class="crumbs small"><a href="./">カレンダー</a> › 注目銘柄</nav>
     <h1>今日の注目銘柄と注目業種</h1>
-    <p class="lead">大きなニュースや、これからの節目がある銘柄を、全業種からまとめています（12月24日 10:54 時点、日本時間）。「注目」は大きく動く可能性があるという意味で、値上がりの予想や、売り買いのすすめではありません。</p>
-    <nav class="ks-links" aria-label="このページの中"><a class="btn" href="#today-h">今日</a><a class="btn" href="#industries">業種</a><a class="btn" href="#half">半年</a><a class="btn" href="#year">1年</a></nav>
+    <p class="pk-lead-in">大きなニュースや、これからの節目がある銘柄を、全業種からまとめています。</p>
+    <p class="pk-note small muted">12月24日 10:54 時点（日本時間）。値上がりの予想や、売り買いのすすめではありません。</p>
+    <nav class="pk-nav" data-spy aria-label="このページの中"><div><a href="#today"><b>今日</b><span>4社</span></a><a href="#industries"><b>業種</b><span>3つ</span></a><a href="#half"><b>半年</b><span>7社</span></a><a href="#year"><b>1年</b><span>7社</span></a></div></nav>
     <div class="pk-page">
-      <section class="pk-sec" aria-labelledby="today-h"><div class="pk-h"><h2 id="today-h">今日の注目銘柄</h2><span class="muted small">12月24日</span></div>
+      <section class="pk-sec" id="today" aria-labelledby="today-h"><div class="pk-h"><h2 id="today-h">今日の注目銘柄</h2><span class="muted small">12月24日</span></div>
         <ul class="pk-today"><li class="pk-card pk-now"><img src="img/icon/car.svg" alt=""><div class="pk-body"><p class="pk-co"><a href="c/7201.html">日産自動車</a><span class="muted small">7201・自動運転</span></p><h3>トヨタ、ホンダとの協議が報じられ急伸</h3><p class="pk-num"><b class="up">+10.7%</b><span>24日午前10時半ごろ</span></p><p>エンジン調達の提携と、統合協議の再開。どちらも報道の段階です。</p></div><details class="pk-more"><summary>くわしく<span class="sr">（トヨタ、ホンダとの協議が報じられ急伸）</span></summary><div><p>日本経済新聞は、日産がハイブリッド車のエンジンの調達でトヨタと提携交渉を始め、出資の受け入れも考えていると報じました。英フィナンシャル・タイムズは、約2年前に破談になったホンダとの統合協議が再開したと伝えています。どちらもまだ報道の段階です。</p><p class="pk-see"><b>このあと見るところ</b>会社が正式に発表するか。日産は2027年に多額の借金の返済を控えています。次の決算は2月10日（水）ごろの予想です。</p><p class="small muted">関係する会社：<a href="c/7203.html">トヨタ自動車</a>・<a href="c/7267.html">ホンダ</a><br>出典：<a href="https://jp.investing.com/news/stock-market-news/article-1798452" target="_blank" rel="noopener">Investing.com（フィスコ）</a>・<a href="https://response.jp/article/2026/12/24/420633.html" target="_blank" rel="noopener">レスポンス</a></p></div></details></li><li class="pk-card pk-now"><img src="img/icon/chip.svg" alt=""><div class="pk-body"><p class="pk-co"><a href="c/NVDA.html">エヌビディア</a><span class="muted small">NVDA・半導体・AI</span></p><h3>スペースXがAI半導体を大量注文と報道</h3><p class="pk-num"><b class="up">+4.4%</b><span>米国23日の終値</span></p><p>金額は約2,500億ドル。会社の開示では未確認です。</p></div><details class="pk-more"><summary>くわしく<span class="sr">（スペースXがAI半導体を大量注文と報道）</span></summary><div><p>2027年に届ける分として、スペースXがエヌビディアの半導体を約2,500億ドル注文したと、ニューヨーク・タイムズが報じました。来年の売上の市場予想の約3分の1にあたる大きさです。会社の開示では、まだ確かめられていません。スペースXの株も約3%上がりました。</p><p class="pk-see"><b>このあと見るところ</b>どちらかの会社が金額を認めるか。1社に売上がかたよる心配も指摘されています。次の決算は2月25日（木）ごろの予想です。</p><p class="small muted">関係する会社：<a href="c/SPCX.html">スペースX</a>・<a href="c/6857.html">アドバンテスト</a>・<a href="c/4062.html">イビデン</a><br>出典：<a href="https://finance.yahoo.com/markets/stocks/articles/stock-market-today-dec-23-231010383.html" target="_blank" rel="noopener">Yahoo Finance</a>・<a href="https://theinference.org/article/spacex-reportedly-ordered-250-billion-of-nvidia-chips-for-2027-about-a-third-of-nvidia-s-sales" target="_blank" rel="noopener">The Inference</a></p></div></details></li><li class="pk-card pk-now"><img src="img/icon/chip.svg" alt=""><div class="pk-body"><p class="pk-co"><a href="c/6525.html">KOKUSAI ELECTRIC</a><span class="muted small">6525・半導体・AI</span></p><h3>韓国で新工場の土地を取得へ</h3><p class="pk-num"><b>約50億円</b><span>土地の取得額</span></p><p>AI向けなどの半導体をつくる装置の生産を増やします。</p></div><details class="pk-more"><summary>くわしく<span class="sr">（韓国で新工場の土地を取得へ）</span></summary><div><p>23日、韓国の平沢（ピョンテク）市に約4万平方メートルの土地を買うと発表しました。取得は2027年7月ごろの予定で、AI向けなどの半導体をつくる装置の生産を増やします。工場を建てる計画の中身は、まだ決まっていません。</p><p class="pk-see"><b>このあと見るところ</b>売上の3分の1以上を中国が占めます。米国の新しい輸出規制の法律が成立するかで、見方が変わります。次の決算は2月9日（火）です。</p><p class="small muted">関係する会社：<a href="c/8035.html">東京エレクトロン</a>・<a href="c/7735.html">SCREEN</a><br>出典：<a href="https://japanir.jp/en/company/company-6525/ir/6525-20261223-02_wp_business_update/" target="_blank" rel="noopener">JapanIR（会社の開示）</a>・<a href="https://theinference.org/article/japan-pushes-back-on-us-chip-curbs-as-the-match-act-s-150-day-clock-starts" target="_blank" rel="noopener">The Inference（中国の割合）</a></p></div></details></li><li class="pk-card pk-now"><img src="img/icon/bio.svg" alt=""><div class="pk-body"><p class="pk-co"><a href="c/4552.html">JCRファーマ</a><span class="muted small">4552・創薬</span></p><h3>イタリアの製薬会社と資本業務提携</h3><p class="pk-num"><b>約33億円</b><span>新しい株での調達額</span></p><p>難病の薬を日本以外で開発・販売する権利を渡します。</p></div><details class="pk-more"><summary>くわしく<span class="sr">（イタリアの製薬会社と資本業務提携）</span></summary><div><p>23日、イタルファルマコと提携し、難病のムコ多糖症1型の薬「JR-171」を日本以外で開発・販売する権利を渡すと発表しました。新しい株を1株522円で割り当て、別の薬の治験などに使います。24日の株価は、高く始まったあと売りに押されました。</p><p class="pk-see"><b>このあと見るところ</b>権利の対価の金額は公表されていません。払い込みは1月15日から2月26日の予定です。次の決算は1月27日（水）ごろの予想です。</p><p class="small muted">出典：<a href="https://www.media-ir.com/news/?p=192487" target="_blank" rel="noopener">日本インタビュ新聞社</a>・<a href="https://www.zaikei.co.jp/article/20261224/884134.html" target="_blank" rel="noopener">財経新聞（フィスコ）</a></p></div></details></li></ul></section>
       <section class="pk-sec" id="industries" aria-labelledby="ind-h"><div class="pk-h"><h2 id="ind-h">今日の注目業種</h2></div>
         <ul class="pk-cards"><li class="pk-card pk-row"><img src="img/art/robotaxi.svg" alt="" width=640 height=400 loading=lazy><div class="pk-body"><p class="pk-co"><a href="car.html">自動運転</a></p><h3>国内大手に再編の報道</h3><p class="pk-num"><b class="up">+2.1%</b><span>市場平均との差（5営業日）</span></p><p>日産をめぐり、トヨタとホンダの両方の名前が挙がりました。</p></div><details class="pk-more"><summary>くわしく<span class="sr">（国内大手に再編の報道）</span></summary><div><p>日産をめぐって、トヨタとホンダの両方の名前が挙がりました。ハイブリッド車の部品を共同で使う動きが広がると、部品の会社の取引先も変わります。</p><p class="small muted">出典：<a href="https://response.jp/article/2026/12/24/420633.html" target="_blank" rel="noopener">レスポンス</a></p></div></details></li><li class="pk-card pk-row"><img src="img/art/shield.svg" alt="" width=640 height=400 loading=lazy><div class="pk-body"><p class="pk-co"><a href="space.html">宇宙・防衛</a></p><h3>防衛費は過去最大の見通し</h3><p class="pk-num"><b class="up">+2.3%</b><span>市場平均との差（5営業日）</span></p><p>来年度の予算案は、25日に閣議決定の予定です。</p></div><details class="pk-more"><summary>くわしく<span class="sr">（防衛費は過去最大の見通し）</span></summary><div><p>防衛省の予算は、米軍再編の経費なども含めて13兆円を超える方向と報じられています。今年度の当初予算は約9兆円でした。25日に閣議決定の予定です。</p><p class="small muted">出典：<a href="https://www.oanda.jp/lab-education/market_news/kn_2026122301000368/" target="_blank" rel="noopener">共同通信（OANDA）</a></p></div></details></li><li class="pk-card pk-row"><img src="img/art/ship.svg" alt="" width=640 height=400 loading=lazy><div class="pk-body"><p class="pk-co"><a href="./">半導体・AI</a></p><h3>米国の輸出規制と中国の対抗策</h3><p class="pk-num"><b class="up">+0.3%</b><span>市場平均との差（5営業日）</span></p><p>法案は米議会を通り、大統領の判断待ちです。</p></div><details class="pk-more"><summary>くわしく<span class="sr">（米国の輸出規制と中国の対抗策）</span></summary><div><p>半導体の対中輸出を厳しくする法案が米議会を通り、トランプ大統領の判断を待っています。大統領は大きな貿易戦争を招くおそれがあると話しました。中国は、レアアースの全面的な輸出禁止を検討していると伝えられています。</p><p class="small muted">出典：<a href="https://www.zaikei.co.jp/article/20261224/884148.html" target="_blank" rel="noopener">財経新聞</a>・<a href="https://qz.com/trump-warns-ai-chip-export-bill-trade-war-122326" target="_blank" rel="noopener">Quartz</a></p></div></details></li></ul></section>
