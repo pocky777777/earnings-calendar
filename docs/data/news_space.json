@@ -1,7 +1,7 @@
 {
  "cursor": {
-  "en": "2026-12-24T01:00:00Z",
-  "ja": "2026-12-24T00:45:00Z"
+  "en": "2026-12-24T02:15:00Z",
+  "ja": "2026-12-24T02:00:00Z"
  },
  "items": [
   {
@@ -776,7 +776,21 @@
    ],
    "seen": "2026-12-24T00:30:00Z",
    "others": []
+  },
+  {
+   "title": "Dow Jones Futures Rise: Stocks Rally On China Trade Truce; Anthropic, SpaceX, Nvidia Lead",
+   "url": "https://www.investors.com/market-trend/stock-market-today/dow-jones-futures-us-china-trade-truce-anthropic-spacex-nvidia/",
+   "source": "Investor's Business Daily",
+   "lang": "en",
+   "topic": "株価・決算",
+   "companies": [
+    "NVDA",
+    "ANT",
+    "SPCX"
+   ],
+   "seen": "2026-12-24T01:30:00Z",
+   "others": []
   }
  ],
- "generated_at": "2026-12-24T01:02:42Z"
+ "generated_at": "2026-12-24T02:08:28Z"
 }
