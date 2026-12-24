@@ -215,7 +215,7 @@ RETAIL_JA = re.compile(r"小売(?:業|株|大手|各社|売上|販売)|(?:外食
                        r"メルカリ|ZOZO|楽天(?:グループ|市場)|すかいらーく|ガスト|ゼンショー|すき家|吉野家|松屋フーズ|スシロー|くら寿司|サイゼリヤ|丸亀製麺|トリドール|マクドナルド|壱番屋|ココイチ|ワタミ|スターバックス|スタバ|ウォルマート|コストコ|ナイキ", re.I)
 RETAIL_EN = re.compile(r"\bretail(?:ers?| sales| stocks?| giant| chain| industry)\b|\bconsumer (?:spending|confidence)\b|\bholiday (?:sales|spending|shopping)\b|\bsame[- ]store sales\b|\brestaurant (?:chains?|stocks?|industry|sales)\b|\bfast[- ]food\b|\bdepartment stores?\b|\bsupermarkets?\b|\bgrocer(?:s|y chain|y stores?|y sales)\b|\be-?commerce\b|"
                        r"\bWalmart\b|\bCostco\b|\bTarget Corp|\bHome Depot\b|\bLowe['’]s\b|\bKroger\b|\bTJX\b|\bNike\b|\bLululemon\b|\bStarbucks\b|\bMcDonald['’]s\b|\bChipotle\b|\bYum (?:Brands|China)\b|\bDoorDash\b|\beBay\b|\bUniqlo\b|\bFast Retailing\b|\b(?:7|Seven)[- ]Eleven\b|\bSeven (?:&|and) i\b|\bInditex\b|\bZara\b|\bH&M\b|\bLVMH\b|\bJD\.com\b|\bPinduoduo\b|\bPDD Holdings\b|\bCoupang\b|\bTesco\b|\bCarrefour\b|\bSushiro\b", re.I)
-RETAIL_NOISE = re.compile(r"新(?:商品|メニュー|作)|期間限定|数量限定|キャンペーン|クーポン|福袋|セール(?!ス)|コラボ|食べ放題|おすすめ|オススメ|ランキング|食べてみた|買ってみた|レビュー|開店|オープン(?!AI)|閉店|求人|募集|万引|強盗|窃盗|逮捕|事故|火災|クマ|レシピ|グルメ|プレゼント|お得|半額|イオンモール|イオンシネマ|イオン(?:注入|電池|交換|液体|チャネル)|リチウムイオン|マイナスイオン|献血|イベント|[0-9０-９]+歳|"
+RETAIL_NOISE = re.compile(r"【(?:本日から|きょうから|新発売|実食|吉野家|ガスト|すき家|スシロー)|実食|食べ比べ|新登場|再登場|グッズ|リュック|クッション|限定Tシャツ|トークショー|InBody|gift cards|LeBron|Durant|デュラント|新(?:商品|メニュー|作)|期間限定|数量限定|キャンペーン|クーポン|福袋|セール(?!ス)|コラボ|食べ放題|おすすめ|オススメ|ランキング|食べてみた|買ってみた|レビュー|開店|オープン(?!AI)|閉店|求人|募集|万引|強盗|窃盗|逮捕|事故|火災|クマ|レシピ|グルメ|プレゼント|お得|半額|イオンモール|イオンシネマ|イオン(?:注入|電池|交換|液体|チャネル)|リチウムイオン|マイナスイオン|献血|イベント|[0-9０-９]+歳|"
                           r"\bdeals?\b(?= (?:on|of the|at|from|you|under)|$)|\bbest (?:deals?|gifts?|sneakers?|items?|products?)|\bcoupons?\b|\bpromo codes?\b|\brecalls?\b|\bmenu items?\b|\bnew menu\b|\brecipes?\b|\bsneakers? (?:release|drop)|\bshooting\b|\bshoplift|\barrest|\bstore hours\b|\bopen on Christmas\b|\bwhat to buy\b|\bmarket size\b|class action|law firm|shareholder alert|\bplayers?\b|\bbasketball\b|\bfootball\b", re.I)
 RETAIL_TOPICS = [
     ("買収・再編", re.compile(r"買収|TOB|ＴＯＢ|MBO|ＭＢＯ|統合|合併|出資|提携|上場|売却|\bacqui|\bmerger|takeover|\bbuyout|\bto buy\b|\bIPO\b|bankrupt|layoffs?|job cuts", re.I)),
@@ -321,6 +321,8 @@ def _alias_regex(alias: str) -> re.Pattern:
         return re.compile(rf"(?<![A-Za-z0-9]){a}(?![A-Za-z0-9])", flags)
     if alias in ("メタ", "ロシュ", "シスコ", "ガスト", "カスミ", "ツルハ", "テスコ", "ナイキ", "ニトリ", "ノジマ", "コメリ", "コメダ", "ジンズ", "パルコ", "スタバ"):   # 「メタバース」「ゼロシュガー」「サンフランシスコ」「ニトリル」などに当たらないように
         return re.compile(rf"(?<![ァ-ヶー]){a}(?![ァ-ヶー])")
+    if alias.startswith("イオン"):   # 「タイオン」（ダウンの会社）などに当たらないように
+        return re.compile(rf"(?<![ァ-ヶー]){a}")
     return re.compile(a)
 
 

@@ -211,5 +211,7 @@ def test_retail_news_rules():
     assert pick("食品の消費税1%、レジの改修急ぐスーパー")
     assert pick("Walmart raises outlook as holiday sales grow", "en")["companies"] == ["WMT"]
     assert not (pick("ニトリル手袋の値上がりが続く") or {"companies": []})["companies"]   # 「ニトリ」に当たらない
+    assert not (pick("消費減税で注目、タイオンのインナーダウン") or {"companies": []})["companies"]   # 「イオン」に当たらない
+    assert pick("【実食レポ】くら寿司「年末年始」フェア8品を食べ比べ") is None
     assert pick("三菱重工、新型ロケットの打ち上げに成功") is None
     assert pick("Boeing wins new order from Gulf airline", "en") is None
