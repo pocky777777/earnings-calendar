@@ -28,6 +28,11 @@ def test_parse():
     assert m.parse(COVER.replace("修正の有無：有", "修正の有無：無"), DAY)["revised"] is False
 
 
+def test_parse_reads_japanese_era_years():
+    old = COVER.replace("2027年", "令和９年").replace("2026年", "令和８年")
+    assert m.parse(old, DAY)["period"] == "2027年2月期 第3四半期"
+
+
 def test_parse_refuses_doubtful_numbers():
     assert m.parse(COVER, date(2026, 12, 25)) is None   # 前の決算の短信
     assert m.parse(COVER.replace("6,857 △20.4", "6,857 △10.4"), DAY) is None   # 検算が合わない

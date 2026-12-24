@@ -41,6 +41,7 @@ HEADS = re.compile(rf"{SALES}|コア営業利益|事業利益|調整後\S*利益
 NUM = re.compile(r"△?\d[\d,]*(?:\.\d+)?|(?<!\S)[-－―ー–](?!\S)")
 PERIOD = re.compile(r"^\s*(20\d\d)年\s*(\d+)月期\s*(第\s*\d\s*四半期|中間期)?(?:\s*\(累計\))?")
 NOT_TANSHIN = re.compile(r"補足|説明|訂正|English|英語|動画|summary|presentation", re.I)
+ENGLISH_FILE = re.compile(r"english|_e(n|ng)?\.pdf", re.I)
 NEXT_PAGE = re.compile(r"短信|決算資料|決算情報|決算関連|決算発表|IRライブラリ|IR資料|ライブラリ")
 
 
@@ -85,7 +86,7 @@ def find_pdf(c: dict) -> str | None:
         except F.FetchError:
             continue
         ls = [(urljoin(u, h), t, r) for h, t, r in parser.out if h and not h.startswith(("#", "mailto", "javascript"))]
-        pdf = [(h, t) for h, t, r in ls if ".pdf" in h.lower() and "短信" in t + r and not NOT_TANSHIN.search(t)]
+        pdf = [(h, t) for h, t, r in ls if ".pdf" in h.lower() and "短信" in t + r and not NOT_TANSHIN.search(t) and not ENGLISH_FILE.search(h)]
         if pdf:
             return next((h for h, t in pdf if "短信" in t), pdf[0][0])
         queue = [h for h, t, _ in ls if ".pdf" not in h.lower() and host(h) == host(u) and NEXT_PAGE.search(t)] + queue
@@ -117,6 +118,7 @@ def close_enough(written: float, computed: float) -> bool:
 def parse(text: str, day: date) -> dict | None:
     """短信の表紙の文字から数字を取る。日付か検算が合わなければ None。"""
     ls = [unicodedata.normalize("NFKC", x).replace("−", "△").replace("▲", "△") for x in text.splitlines()]
+    ls = [re.sub(r"令和\s*(\d+)(?=\s*年)", lambda m: str(2018 + int(m.group(1))), x) for x in ls]
     flat = [re.sub(r"\s", "", x) for x in ls]
     if not any(f"{day.year}年{day.month}月{day.day}日" in x for x in flat[:15]):
         return None
@@ -305,7 +307,7 @@ def section(c: dict, items: dict[str, dict]) -> str:
     if not (hit := latest(items, c["id"])):
         return ""
     day, d = hit
-    row = lambda x: f"<tr><td>{p.esc(x[0])}</td><td>{yen(x[1])}</td><td>{p.esc(pct(x[2]).strip('（）').removeprefix('前年比')) or '—'}</td></tr>"
+    row = lambda x: f"<tr><td>{p.esc(x[0])}</td><td style="white-space:nowrap">{yen(x[1])}</td><td>{p.esc(pct(x[2]).strip('（）').removeprefix('前年比')) or '—'}</td></tr>"
     table = (f'<table class="past-table"><thead><tr><th>{p.esc(d["period"])}</th><th>金額</th><th>前年比</th></tr></thead>'
              f'<tbody>{"".join(map(row, d["metrics"]))}</tbody></table>')
     comment = f'<p><b>ひとこと</b>　{p.esc(d["comment"])}</p>' if d.get("comment") else ""
