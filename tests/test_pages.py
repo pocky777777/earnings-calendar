@@ -1,6 +1,7 @@
 """会社ごとのページ（scraper/pages.py）のテスト。ネットワークは使わない。"""
 from datetime import date
 
+from scraper import pages
 from scraper.pages import build
 
 TODAY = date(2026, 11, 24)
@@ -158,3 +159,24 @@ def test_adsense_code_is_on_every_page_but_my():
     assert (docs / "index.html").read_text(encoding="utf-8").count(ADSENSE) == 1
     publisher = (docs / "ads.txt").read_text(encoding="utf-8").split(",")[1].strip()
     assert f"client=ca-{publisher}\"" in ADSENSE
+
+
+def test_report_link_opens_mail_with_company_date_and_url():
+    import html
+    import re
+    from urllib.parse import parse_qs, urlsplit
+
+    def mail(c, nxt):
+        u = urlsplit(html.unescape(re.search(r'href="(mailto:[^"]+)"', pages.report_link(c, nxt)).group(1)))
+        q = parse_qs(u.query)
+        return u.path, q["subject"][0], q["body"][0]
+
+    jp = {"id": "285A", "name": "A&B", "market": "JP"}
+    to, subject, body = mail(jp, {"date": "2027-02-12", "jst": "2027-02-12T15:30", "status": "estimated"})
+    assert to == pages.CONTACT_MAIL
+    assert subject == "日付の間違い：A&B（285A）"
+    assert "2027年2月12日（金） 15:30（予想）" in body and f"{pages.SITE}c/285A.html" in body
+    us = {"id": "MU", "name": "マイクロン", "market": "US"}
+    assert "・日本時間）" in mail(us, {"date": "2027-03-24", "jst": "2027-03-25T05:00", "status": "confirmed"})[2]
+    assert "2月中旬（時期のみ）" in mail(jp, {"date": "2027-02-15", "approx": "2月中旬", "status": "estimated"})[2]
+    assert "まだ分かっていません" in mail(jp, None)[2]

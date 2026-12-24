@@ -14,6 +14,7 @@ import json
 import re
 from datetime import date, datetime, timedelta
 from pathlib import Path
+from urllib.parse import quote
 from zoneinfo import ZoneInfo
 
 from scraper import guide_art
@@ -349,6 +350,25 @@ def page_shell(title: str, description: str, canonical: str, body: str, depth: s
 """
 
 
+def report_link(c: dict, nxt: dict | None) -> str:
+    """「日付の間違いを知らせる」リンク。会社名・いま載せている日付・ページのURLを入れたメールの画面を開く。"""
+    if not nxt:
+        shown = "まだ分かっていません"
+    elif nxt.get("approx"):
+        shown = f"{nxt['approx']}（時期のみ）"
+    else:
+        t = jst_time(nxt)
+        zone = "" if c["market"] == "JP" else "・日本時間" if nxt.get("jst") else "・現地の日付"
+        shown = f"{jp_date(place(nxt))}{' ' + t if t else ''}（{STATUS[nxt['status']][0]}{zone}）"
+    subject = f"日付の間違い：{c['name']}（{c['id']}）"
+    lines = [f"会社：{c['name']}（{c['id']}）", f"いま載っている次の決算発表日：{shown}", f"ページ：{SITE}c/{c['id']}.html", "",
+             "正しい日付：", "確かめられるページのURL（あれば）：", ""]
+    body = "\r\n".join(lines)   # メールの本文の改行は CRLF と決まっている
+    href = f"mailto:{CONTACT_MAIL}?subject={quote(subject, safe='')}&body={quote(body, safe='')}"
+    return (f'<p><a href="{esc(href)}">日付の間違いを知らせる</a></p>'
+            '<p class="small">メールが開かないときは<a href="../about.html">お問い合わせ先</a>へ。</p>')
+
+
 def company_page(c: dict, events: list[dict], peers: list[tuple[dict, dict | None]], today: date, generated: str,
                  results: dict | None = None, analysis: dict | None = None, image: str | None = None,
                  flash: dict | None = None, plans: list[dict] = (), guide: dict | None = None, stage: dict | None = None) -> str:
@@ -430,10 +450,13 @@ def company_page(c: dict, events: list[dict], peers: list[tuple[dict, dict | Non
           <p class="small">{esc(note)}</p>
           {basis}
           <p><a href="{esc(nxt.get("source") or c["ir_url"])}" target="_blank" rel="noopener">{src_label}</a></p>
+          {report_link(c, nxt)}
         </section>"""
     else:
-        next_html = """
-        <section class="co-next"><h2>次の決算発表</h2><p>日付はまだ分かっていません。</p></section>"""
+        next_html = f"""
+        <section class="co-next"><h2>次の決算発表</h2><p>日付はまだ分かっていません。</p>
+          {report_link(c, nxt)}
+        </section>"""
 
     # 過去の決算。値動きは左右に伸びる棒（右の赤=上げ、左の青=下げ）で並べる。棒の長さはこの会社の中での比べやすさで決める
     shown = past[:8]
