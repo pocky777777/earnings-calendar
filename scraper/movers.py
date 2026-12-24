@@ -136,12 +136,12 @@ def run(config: dict, bars: dict[str, Bars], now: datetime) -> dict | None:
     }
 
 
-def fetch_bars(symbols: list[str], period: str = "3mo") -> dict[str, Bars]:
+def fetch_bars(symbols: list[str], period: str = "3mo", adjust: bool = True) -> dict[str, Bars]:
     import yfinance as yf
     out: dict[str, Bars] = {}
     for i in range(0, len(symbols), 100):
         part = symbols[i:i + 100]
-        df = yf.download(part, period=period, interval="1d", auto_adjust=True, group_by="ticker", threads=4, progress=False)
+        df = yf.download(part, period=period, interval="1d", auto_adjust=adjust, group_by="ticker", threads=4, progress=False)
         for s in part:
             if s not in df.columns.get_level_values(0):
                 continue

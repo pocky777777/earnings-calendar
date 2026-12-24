@@ -23,11 +23,14 @@ from scraper.kessan import FAMOUS
 
 PICKS = p.DOCS / "data" / "picks.json"
 MOVERS = p.DOCS / "data" / "movers.json"
+LOG = p.DOCS / "data" / "picks_log.json"   # 選んだ銘柄のその後（scraper/picks_log.py）
 ART = p.DOCS / "img" / "art"     # 絵。原稿の art に、拡張子を除いた名前を書く
 ICON = p.DOCS / "img" / "icon"   # 業種の印。名前は業種の id
 INDUSTRY_ART = {"retail": "market", "chip": "chip", "car": "robotaxi", "robot": "robot", "bio": "lab", "ent": "controller", "space": "satellite", "energy": "grid", "cyber": "cyber", "quantum": "quantum", "bank": "bank"}
 KEEP_DAYS = 8       # 先頭の日と、「これまでに取り上げた銘柄」に出す7日分
 STALE_CHECK = {"week": 3, "half": 14, "long": 14}    # 1週間・半年・長期の銘柄は、これより長く見直していなければ --check が知らせる
+PAST_OPEN, PAST_MAX = 5, 60   # これまでの回を、開いたまま出す数と、たたんで出す分も合わせた数
+COUNT_FROM = 10     # 値動きの記録がこれより少ないあいだは、上がった数・下がった数を出さない
 NEWS_HOURS = 48     # 業種ごとのニュースは、これより古いものを出さない
 MOVERS_DAYS = 4     # 株価の集計がこれより古ければ出さない
 DATED = re.compile(r"\d+年\d+月\d+日")   # 日にちまで決まっている予定（ms.when と jp_date の形）
@@ -151,8 +154,21 @@ def problems(data: dict, ids: set[str], today: date) -> list[str]:
     return out
 
 
+def stamp(data: dict, today: date) -> bool:
+    """これからの取引日に選んだ銘柄に、選んだ時刻（at）を付ける。その後の値動きを、この時刻より後の取引で見るため。"""
+    d = data["days"][0]
+    new = [x for x in d["stocks"] if "at" not in x] if d["date"] > today.isoformat() else []
+    for x in new:
+        x["at"] = data["updated_at"]
+    return bool(new)
+
+
 def md(d: date) -> str:
     return f"{d.month}月{d.day}日"
+
+
+def signed(x: float) -> str:
+    return "0.0%" if round(x, 3) == 0 else p.pct(x).replace("-", "−")
 
 
 def sl(d: date, dow: bool = False) -> str:
@@ -160,7 +176,7 @@ def sl(d: date, dow: bool = False) -> str:
 
 
 class Page:
-    def __init__(self, picks: dict, data: dict, today: date, plans: list[dict], movers: dict, news: dict[str, dict], now: datetime):
+    def __init__(self, picks: dict, data: dict, today: date, plans: list[dict], movers: dict, news: dict[str, dict], now: datetime, log: dict | None = None):
         self.picks, self.today, self.plans, self.now, self.news = picks, today, plans, now, news
         self.comp = {c["id"]: c for c in data["companies"]}
         by_c: dict[str, list[dict]] = {}
@@ -169,6 +185,7 @@ class Page:
         self.next = {i: p.next_event(by_c.get(i, []), today) for i in self.comp}
         fresh = movers and now - _t(movers["generated_at"]) <= timedelta(days=MOVERS_DAYS)
         self.events = data["events"]
+        self.log = (log or {}).get("days", [])
         # 期間は、更新した日から数える
         self.base = _t(picks["updated_at"]).astimezone(p.JST).date()
         self.until = {"week": self.base + timedelta(days=7), "half": months_later(self.base, 6), "long": date.fromisoformat(picks["long"]["until"])}
@@ -259,6 +276,26 @@ class Page:
         return f"""
         <div class="pk-plan-box"><h3>{sl(self.base)}の夜の米国の予定<span class="muted small">日本時間</span></h3><ul class="pk-plan pk-night">{"".join(rows)}</ul></div>""" if rows else ""
 
+    def moved(self, x: dict) -> str:
+        """1社のその後。その日の値動きと、同じ日の市場平均。"""
+        if "change" not in x:
+            return '<b class="muted">結果はこれから</b>'
+        up = "up" if x["change"] > 0 else "down" if x["change"] < 0 else ""
+        market = f'<span class="muted small">市場平均 {signed(x["market"])}</span>' if "market" in x else ""
+        return f'<b class="{up}">{signed(x["change"])}</b>{market}'
+
+    def after_html(self) -> str:
+        """結果が出たいちばん新しい回の、全銘柄のその後。上がった銘柄も下がった銘柄も同じように出す。"""
+        shown = [d for d in self.log if any("change" in x for x in d["stocks"])][:1]
+        lis = "".join(f'<li><div>{self.link(x["company"])}<p>{p.esc(x["title"])}</p></div><p class="pk-moved">{self.moved(x)}</p></li>'
+                      for d in shown for x in self.known(d["stocks"]))
+        when = f'<span class="muted small">{sl(date.fromisoformat(shown[0]["date"]), True)}の分</span>' if shown else ""
+        text = ("選んだあと最初の取引日に、前の日の終値からどう動いたかです（米国株は夜中の取引）。下がった銘柄も、そのまま残します。" if shown else
+                "選んだ銘柄が次の取引日にどう動いたかを、取引が終わったあとにここへ載せます。下がった銘柄も、そのまま残します。")
+        return f"""
+      <section class="pk-sec" id="after" aria-labelledby="after-h"><div class="pk-h"><h2 id="after-h">選んだ銘柄のその後</h2>{when}</div>
+        <p class="pk-sub muted">{text}</p>{f'<ul class="pk-after">{lis}</ul>' if lis else ""}</section>"""
+
     def names(self, ids: list[str], most: int = 4) -> str:
         """知られた会社を先に、most 社まで。"""
         ids = sorted(dict.fromkeys(i for i in ids if i in self.comp), key=lambda i: i not in FAMOUS)
@@ -344,11 +381,24 @@ class Page:
         <div class="pk-plan-box"><h3>半年の銘柄の日程</h3><ol class="pk-plan pk-line">{lis}</ol></div>""" if lis else ""
 
     def past_html(self) -> str:
-        rows = "".join(f'<li><span>{int(d["date"][5:7])}/{int(d["date"][8:])}</span><div>'
-                       + "<br>".join(f'{self.link(x["company"])}：{p.esc(x["title"])}' for x in self.known(d["stocks"])) + "</div></li>" for d in self.picks["days"][1:KEEP_DAYS])
+        """これまでの回。値動きの記録がある日は記録から、ない日は原稿の題名だけを出す。"""
+        first = self.picks["days"][0]["date"]
+        days = {d["date"]: d for d in self.picks["days"][1:KEEP_DAYS]} | {d["date"]: d for d in self.log if d["date"] != first}
+        rows = [f'<li><span>{sl(date.fromisoformat(k))}</span><div>'
+                + "".join(f'<p>{self.link(x["company"])}：{p.esc(x["title"])}{f"<br>{self.moved(x)}" if "at" in x else ""}</p>' for x in self.known(d["stocks"])) + "</div></li>"
+                for k, d in sorted(days.items(), reverse=True)]
+        if not rows:
+            return ""
+        done = [x for d in self.log for x in d["stocks"] if "change" in x]
+        total = ""
+        if len(done) >= COUNT_FROM:
+            up, down = sum(x["change"] > 0 for x in done), sum(x["change"] < 0 for x in done)
+            total = (f'<p class="note">{sl(date.fromisoformat(self.log[-1]["date"]))}の分から{len(done)}件：上がった {up}・下がった {down}・変わらず {len(done) - up - down}。'
+                     f'市場平均より上 {sum(x["change"] > x["market"] for x in done if "market" in x)}件。</p>')
+        more = f'<details class="pk-more"><summary>もっと前の分</summary><ul class="pk-plan pk-past">{"".join(rows[PAST_OPEN:PAST_MAX])}</ul></details>' if rows[PAST_OPEN:] else ""
         return f"""
-      <section class="panel" aria-labelledby="past-h"><div class="panel-head"><h2 id="past-h">これまでに取り上げた銘柄</h2></div>
-        <ul class="pk-plan">{rows}</ul></section>""" if rows else ""
+      <section class="panel" aria-labelledby="past-h"><div class="panel-head"><h2 id="past-h">これまでに取り上げた銘柄</h2></div>{total}
+        <ul class="pk-plan pk-past">{"".join(rows[:PAST_OPEN])}</ul>{more}</section>"""
 
     def html(self, image: str | None = None) -> str:
         d = self.picks["days"][0]
@@ -372,10 +422,11 @@ class Page:
     <p class="pk-lead-in">大きなニュースや、これからの節目がある銘柄を、全業種からまとめています。</p>
     <p class="pk-note small muted"><b>{t.year}年{t.month}月{t.day}日 {t.hour}:{t:%M} 更新</b>（日本時間、毎日19時ごろ）。値上がりの予想や、売り買いのすすめではありません。</p>
     <nav class="pk-nav" data-spy aria-label="このページの中"><div>{tabs}</div></nav>
-    <div class="pk-page">{self.day_html()}{self.term_html("week", self.week_plan_html())}{self.term_html("half", self.plan_html())}{self.term_html("long")}{self.news_html()}
+    <div class="pk-page">{self.day_html()}{self.after_html()}{self.term_html("week", self.week_plan_html())}{self.term_html("half", self.plan_html())}{self.term_html("long")}{self.news_html()}
       <div class="pk-two pk-end">{self.movers_html()}{self.past_html()}
         <section class="panel" aria-labelledby="how-h"><div class="panel-head"><h2 id="how-h">選び方</h2></div>
           <div class="next-body"><p>毎日19時ごろに、次の取引日に向けて選び直します。その日の夕方までの発表や報道から、業績や事業に関わるものがあった会社を選び、下がった会社も載せます。夜中の米国株の動きは入っていません。</p>
+          <p>上がると見込んだ銘柄の一覧ではないので、「その後」には下がった銘柄も並びます。選んだ銘柄と値動きは、あとから消したり書き換えたりしません。株価は Yahoo Finance のデータによります。</p>
           <p>1週間の銘柄は、更新した日から7日の間に、決算や政策の決定などの予定がある会社から選んでいます。</p>
           <p>半年の銘柄は、更新した日から6か月の間に、決算、承認、発売、打ち上げなど、時期の分かる節目がある会社から選んでいます。</p>
           <p>長期の銘柄は、会社の目標や受注、市場の予測など、数年先の成長を考える材料がある会社から選んでいます。どれも、業種がかたよらないようにしています。</p></div></section>
@@ -398,7 +449,7 @@ def build(data: dict, today: date, out: Path, docs: Path, plans: list[dict], now
     if not picks:
         return []
     news = {i: load(docs / "data" / ("digest.json" if i == "chip" else f"digest_{i}.json"), {}) for i in p.INDUSTRY_NAV}
-    pg = Page(picks, data, today, list(plans), load(docs / "data" / "movers.json", {}), news, now or datetime.now(timezone.utc))
+    pg = Page(picks, data, today, list(plans), load(docs / "data" / "movers.json", {}), news, now or datetime.now(timezone.utc), load(docs / "data" / "picks_log.json", {}))
     # 画像の名前は home で終える（pages.py が会社のものでない画像を片づけるため）
     (docs / "picks.html").write_text(pg.html(p.share_image(out, "picks-home", card(picks, pg.comp))), encoding="utf-8")
     return ["picks.html"]
@@ -412,6 +463,9 @@ def main(argv: list[str]) -> int:
         return 1
     print("点検OK")
     if "--check" not in argv:
+        picks = load(PICKS, {})
+        if stamp(picks, today):
+            PICKS.write_text(json.dumps(picks, ensure_ascii=False, indent=1) + "\n", encoding="utf-8")
         build(load(p.DATA, {}), today, p.OUT, p.DOCS, ms.prepare(ms.load(), today))
         print("docs/picks.html を作りました")
     return 0
