@@ -1,57 +1,14 @@
 {
- "updated_at": "2026-12-24T08:46:52Z",
+ "updated_at": "2026-12-24T21:53:41Z",
  "points": [
   {
-   "title": "大丸松坂屋と競輪で不正アクセス、24日の競輪は全レース中止",
-   "body": "大丸松坂屋百貨店は24日、外商の客向けサイトで最大57万1,999件の情報が見られた可能性があると発表しました。同じ日に競輪を統括するJKAも、基幹システムのサーバーへの不正アクセスを公表し、この日の全8開催を中止して順延しました。ネット投票の会員の情報がもれた可能性があり、範囲を調べています。",
-   "companies": [
-    "3086"
-   ],
+   "title": "日本KFC、最大約1,745万人分の顧客情報が流出した可能性",
+   "body": "日本KFCは23日、外部の事業者のデータ分析サービスが不正アクセスを受けたと発表しました。アプリ会員の氏名や電話番号、プリペイド式のKFCカードの番号と暗証番号などが流出した可能性があります。クレジットカードの番号は含まれないとしています。流出の有無と範囲は調査中です。",
+   "companies": [],
    "links": [
-    {
-     "source": "WWDJAPAN",
-     "url": "https://www.wwdjapan.com/articles/2583105"
-    },
     {
      "source": "ASCII.jp",
-     "url": "https://ascii.jp/elem/000/004/463/4463817/"
-    }
-   ]
-  },
-  {
-   "title": "能動的サイバー防御、国内の通信も対象にする議論が始まる",
-   "body": "政府は、サイバー攻撃の兆しをつかむために国内どうしの通信も分析できるようにする検討を始め、有識者会議の初会合を開きました。いまの法律で分析できるのは、海外が関わる通信です。通信会社や、国のサイバー防衛の仕事を受ける会社に関わる話です。",
-   "companies": [
-    "9432",
-    "3692",
-    "6701"
-   ],
-   "links": [
-    {
-     "source": "日本経済新聞",
-     "url": "https://www.nikkei.com/article/DGXZQOUA214FU0R21C26A2000000/"
-    },
-    {
-     "source": "秋田魁新報（共同通信）",
-     "url": "https://www.sakigake.jp/news/article/20261222CO0030/"
-    }
-   ]
-  },
-  {
-   "title": "AIを使った攻撃が増え、パロアルトは検査の新興企業を買収へ",
-   "body": "クラウドフレアは23日、攻撃を受けた会社からの緊急の相談が12月1日から3,000%増えたと明らかにしました。同じ日にパロアルトネットワークスは、AIに模擬の攻撃をさせて弱点を探す米テラ・セキュリティを買うと発表しました。金額は公表していません。",
-   "companies": [
-    "NET",
-    "PANW"
-   ],
-   "links": [
-    {
-     "source": "TechCrunch",
-     "url": "https://techcrunch.com/2026/12/23/cloudflare-reports-3000-jump-in-cyberattack-response-calls-in-december-as-ai-hacking-takes-off/"
-    },
-    {
-     "source": "TechCrunch",
-     "url": "https://techcrunch.com/2026/12/23/palo-alto-networks-to-acquire-terra-security-to-tackle-ai-security-threats/"
+     "url": "https://ascii.jp/elem/000/004/464/4464124/"
     }
    ]
   }

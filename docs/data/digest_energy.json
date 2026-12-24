@@ -1,31 +1,18 @@
 {
- "updated_at": "2026-12-24T08:46:52Z",
+ "updated_at": "2026-12-24T21:53:41Z",
  "points": [
   {
-   "title": "原油が約3%下落、イランへの軍事行動の心配がやわらぐ",
-   "body": "23日の原油の先物は、ニューヨークの昼の時点でブレントが2.9%安の1バレル91.17ドル、WTIが3.2%安の81.61ドルでした。トランプ大統領が、イランへの軍事行動は当面考えていないと話したためです。米国の原油の在庫が予想に反して増えたことも、値下がりにつながりました。",
+   "title": "米国、中国製などの変圧器の輸入を禁じる規則案",
+   "body": "米エネルギー省は23日、外国製の変圧器など、送電網の重要な部品の一部の輸入を禁じる規則案を発表しました。中国やロシアなどに関わる機器が対象で、8月の大統領令を実行に移すものです。電機メーカーなどの業界団体は、危険の大きさに応じた慎重な対応を求めています。",
    "companies": [
-    "1605",
-    "5020",
-    "XOM"
+    "GEV",
+    "ETN",
+    "HUBB"
    ],
    "links": [
     {
-     "source": "The Korea Times",
-     "url": "https://www.koreatimes.co.kr/world/20261224/oil-prices-drop-about-3-after-trump-rules-out-immediate-military-action-against-iran"
-    }
-   ]
-  },
-  {
-   "title": "浜岡原発のデータ不正、規制委が追加検査を決定",
-   "body": "原子力規制委員会は23日、中部電力が浜岡原発の審査でデータを改ざんしていた問題で、追加の検査をすると決めました。改善が確かめられるまで、再稼働に必要な審査はしません。",
-   "companies": [
-    "9502"
-   ],
-   "links": [
-    {
-     "source": "NHK",
-     "url": "https://news.web.nhk/newsweb/na/nd-20261223de96151"
+     "source": "Taipei Times",
+     "url": "https://www.taipeitimes.com/News/biz/archives/2026/12/25/2003870046"
     }
    ]
   }
