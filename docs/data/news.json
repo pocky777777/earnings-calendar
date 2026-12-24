@@ -1,7 +1,7 @@
 {
  "cursor": {
-  "en": "2026-12-24T18:45:00Z",
-  "ja": "2026-12-24T18:30:00Z"
+  "en": "2026-12-24T21:15:00Z",
+  "ja": "2026-12-24T21:00:00Z"
  },
  "items": [
   {
@@ -3994,7 +3994,51 @@
    ],
    "seen": "2026-12-24T18:30:00Z",
    "others": []
+  },
+  {
+   "title": "Data Centers Eye Fuel Cells, Batteries Over Generator Backlash",
+   "url": "https://www.investors.com/news/data-center-dirty-generator-fights-msft-spcx-projects-batteries-fuel-cells/",
+   "source": "Investor's Business Daily",
+   "lang": "en",
+   "topic": "データセンター・電力",
+   "companies": [],
+   "seen": "2026-12-24T19:15:00Z",
+   "others": []
+  },
+  {
+   "title": "Tokyo startup Atom teams with chipmaker Renesas on robots made in Japan, not China",
+   "url": "https://asia.nikkei.com/business/technology/tokyo-startup-atom-teams-with-chipmaker-renesas-on-robots-made-in-japan-not-china",
+   "source": "Nikkei Asia",
+   "lang": "en",
+   "topic": "製品・企業",
+   "companies": [
+    "6723"
+   ],
+   "seen": "2026-12-24T20:15:00Z",
+   "others": []
+  },
+  {
+   "title": "South Korean memory giant SK Hynix earmarks $10B for AI expansion",
+   "url": "https://www.theregister.com/systems/2026/12/24/south-korean-memory-giant-sk-hynix-earmarks-10b-for-ai-expansion/5318424",
+   "source": "The Register",
+   "lang": "en",
+   "topic": "メモリ",
+   "companies": [
+    "SKHY"
+   ],
+   "seen": "2026-12-24T20:15:00Z",
+   "others": []
+  },
+  {
+   "title": "Japan's NTT to install speedier fiber-optic cables for AI data centers",
+   "url": "https://asia.nikkei.com/business/telecommunication/japan-s-ntt-to-install-speedier-fiber-optic-cables-for-ai-data-centers",
+   "source": "Nikkei Asia",
+   "lang": "en",
+   "topic": "データセンター・電力",
+   "companies": [],
+   "seen": "2026-12-24T20:15:00Z",
+   "others": []
   }
  ],
- "generated_at": "2026-12-24T18:41:52Z"
+ "generated_at": "2026-12-24T21:09:34Z"
 }

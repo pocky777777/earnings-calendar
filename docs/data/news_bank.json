@@ -1,7 +1,7 @@
 {
  "cursor": {
-  "en": "2026-12-24T18:45:00Z",
-  "ja": "2026-12-24T18:30:00Z"
+  "en": "2026-12-24T21:15:00Z",
+  "ja": "2026-12-24T21:00:00Z"
  },
  "items": [
   {
@@ -584,7 +584,19 @@
    "companies": [],
    "seen": "2026-12-24T17:30:00Z",
    "others": []
+  },
+  {
+   "title": "Mizuho Securities to expand access for US-listed stocks in Japan",
+   "url": "https://asia.nikkei.com/business/finance/mizuho-securities-to-expand-access-for-us-listed-stocks-in-japan",
+   "source": "Nikkei Asia",
+   "lang": "en",
+   "topic": "株価・決算",
+   "companies": [
+    "8411"
+   ],
+   "seen": "2026-12-24T20:15:00Z",
+   "others": []
   }
  ],
- "generated_at": "2026-12-24T18:42:20Z"
+ "generated_at": "2026-12-24T21:10:09Z"
 }
