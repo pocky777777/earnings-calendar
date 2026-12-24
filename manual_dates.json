@@ -5316,6 +5316,11 @@
     {"company": "TJX", "date": "2027-02-24", "source": "https://www.tjx.com/investors/financial-information/reporting-calendar"},
     {"company": "TJX", "date": "2027-05-19", "source": "https://www.tjx.com/investors/financial-information/reporting-calendar"},
     {"company": "TJX", "date": "2027-08-18", "source": "https://www.tjx.com/investors/financial-information/reporting-calendar"},
-    {"company": "AD.AS", "date": "2027-02-17", "source": "https://aholddelhaize.com/investors/"}
+    {"company": "AD.AS", "date": "2027-02-17", "source": "https://aholddelhaize.com/investors/"},
+    {"company": "LYC.AX", "date": "2026-02-26", "time": null, "source": "https://announcements.asx.com.au/asxpdf/20260226/pdf/06wsjycdjsps35.pdf"},
+    {"company": "LYC.AX", "date": "2026-08-26", "time": null, "source": "https://announcements.asx.com.au/asxpdf/20260826/pdf/0737tbnynjls6y.pdf"},
+    {"company": "600111.SS", "date": "2026-04-17", "time": null, "source": "https://finance.eastmoney.com/a/202604173709432761.html"},
+    {"company": "INFQ", "date": "2026-04-08", "time": null, "source": "https://ir.infleqtion.com/news-events/ir-calendar/detail/20260408-full-year-2025-financial-results"},
+    {"company": "ILU.AX", "date": "2026-02-18", "time": null, "source": "https://www.iluka.com/media/hyhbrn4i/2025-full-year-results-transcript.pdf"}
   ]
 }
