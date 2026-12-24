@@ -73,9 +73,9 @@ def test_menu_is_the_same_on_every_page():
             assert names(industry_page(index, ind, 10)) == want
         for sec in ("week.html", "news.html", "c/"):
             assert names(page_shell("題", "説明", SITE + section_url(sec, ind["id"]), "", industry=ind["id"])) == want
-        if "pipeline" in INDUSTRY_NAV[ind["id"]] and ind["id"] != "chip":   # 業種だけのページは、カレンダーの上から行ける
+        if "pipeline" in INDUSTRY_NAV[ind["id"]] and ind["id"] != "chip":   # 業種だけのページは、カレンダーの下から行ける
             h = industry_page(index, ind, 10)
-            assert f'href="{ind["id"]}-pipeline.html"' in h[h.index('class="own-pages"'):h.index('id="soon"')]
+            assert f'href="{ind["id"]}-pipeline.html"' in h[h.index('class="own-pages"'):h.index('id="movers"')]
     for path in ("kessan/today.html", "picks.html", "my.html", "about.html"):
         assert names(page_shell("題", "説明", SITE + path, "", industry="")) == want
 

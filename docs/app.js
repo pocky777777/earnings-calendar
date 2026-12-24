@@ -10,7 +10,6 @@
   const OPEN_KEY = "earnings-calendar-filters-open";   // 絞り込みを開いたままにするか
   const FAV_KEY = "earnings-calendar-favorites";
   const VIEWS = ["week", "month", "map"];
-  const INDUSTRY_NAME = document.querySelector(`[data-industry-link="${INDUSTRY}"]`)?.textContent.trim();
   const FIXED_HOLIDAYS = ["01-01", "02-11", "02-23", "04-29", "05-03", "05-04", "05-05", "08-11", "11-03", "11-23"];
   const CAL_WEEKS = 8;      // 月間に並べる週の数
   const CELL_MAX = 5;       // 月間の1日に出す名前の数（これを超えたら1つ減らして「ほかN社」）
@@ -1196,30 +1195,10 @@
     $("timeline").replaceChildren(head, ...body);
   }
 
-  // ---------- 今日・明日の決算（カレンダーの上。全業種） ----------
-  // 絞り込みには合わせない。この業種の会社があれば先に出し、なければ全業種の主な会社を出す
+  // ---------- 全業種の今日・明日のページへのリンクに、社数を添える ----------
   function renderSoon() {
-    const box = $("soon");
-    box.hidden = !["month", "week"].includes(state.view);
-    if (box.hidden) return;
-    const { events, names } = state.whole;
-    const fame = (e) => { const i = state.famous.indexOf(e.company); return i < 0 ? Infinity : i; };
-    const own = (e) => Boolean(state.companies[e.company]);
-    const card = (word, n, page) => {
-      const d = addDays(todayJST(), n);
-      const evs = events.filter((e) => !e.approx && placeDate(e) === ymd(d))
-        .sort((a, b) => own(b) - own(a) || (fame(a) === fame(b) ? 0 : fame(a) - fame(b)));
-      const guess = evs.filter((e) => e.status === "estimated").length;
-      const mine = evs.filter(own).length;
-      const who = evs.slice(0, 3).map((e) => names[e.company].split("（")[0]).join("、");
-      return el("a", { class: "soon-card", href: `kessan/${page}` },
-        el("span", { class: "soon-day" }, el("b", {}, word), ` ${mdw(d)}`),
-        el("span", { class: "soon-num" }, evs.length ? [el("b", {}, evs.length), "社"] : "発表なし", guess ? el("small", {}, guess === evs.length ? "（予想）" : `（うち予想${guess}）`) : null),
-        evs.length ? el("span", { class: "soon-who" }, who + (evs.length > 3 ? " ほか" : "")) : null,
-        evs.length && INDUSTRY_NAME ? el("span", { class: "soon-own" }, `${INDUSTRY_NAME}は${mine ? `${mine}社` : "なし"}`) : null);
-    };
-    box.replaceChildren(el("h2", {}, "今日・明日の決算", el("span", {}, "全業種")),
-      el("div", { class: "soon-row" }, card("今日", 0, "today.html"), card("明日", 1, "tomorrow.html")));
+    const n = (d) => state.wholeEvents.filter((e) => !e.approx && placeDate(e) === ymd(d)).length;
+    $("soon-n").textContent = `今日${n(todayJST())}・明日${n(addDays(todayJST(), 1))}社`;
   }
 
   // ---------- 詳細 ----------
@@ -1423,7 +1402,7 @@
       return;
     }
     $("loading").remove();
-    state.whole = { events: state.data.events, names: Object.fromEntries(state.data.companies.map((c) => [c.id, c.name])) };
+    state.wholeEvents = state.data.events;   // 業種で絞る前の全社の予定
     pickIndustry();
     state.data.categories ||= [...new Set(state.data.companies.map((c) => c.category))];
     state.companies = Object.fromEntries(state.data.companies.map((c) => [c.id, c]));
