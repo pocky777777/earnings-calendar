@@ -256,6 +256,7 @@ def test_food_news_rules():
     assert pick("日本ハム、新外国人投手を獲得") is None
     assert pick("明治大学が箱根駅伝の予選会を突破") is None
     assert pick("ライオンの赤ちゃん、動物園で公開") is None
+    assert pick("【有馬記念】ダノンデサイルは狙い通りの仕上げ 安田調教師") is None
     assert pick("カルビー、期間限定のポテトチップスを新発売") is None
     assert pick("三菱重工、新型ロケットの打ち上げに成功") is None
 

@@ -2225,6 +2225,29 @@
    "state": "plan"
   },
   {
+   "id": "fd-imperial",
+   "industry": "food",
+   "companies": [
+    "2914",
+    "MO"
+   ],
+   "kind": "deal",
+   "title": "JTとアルトリアが、英インペリアルを正式に買収するか決める期限",
+   "short": "インペリアル買収の期限",
+   "note": "1株40ポンド、合計で約302億ポンドの案です。期限までに正式な提案をするか、手を引くかを決めます。期限は12月24日から延びたもので、もう一度延びることもあります。",
+   "date": "2027-01-15",
+   "tz": "Europe/London",
+   "source_name": "Reuters（Investing.com）",
+   "source": "https://www.investing.com/news/stock-market-news/imperial-provisionally-backs-final-385-billion-altria-japan-tobacco-offer-5103719",
+   "checked": "2026-12-24",
+   "kind_name": "買収・裁判",
+   "day": "2027-01-15",
+   "start": "2027-01-15",
+   "until": "2027-01-15",
+   "end": "2027-01-15",
+   "state": "plan"
+  },
+  {
    "id": "rt-us2701",
    "industry": "retail",
    "companies": [
