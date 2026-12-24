@@ -1,0 +1,37 @@
+name: 日付が変わったらページを作り直す
+
+# 「今日の決算」「明日の決算」「今週の決算」などを、日本時間の0時すぎに新しい日付で作り直す。
+# データは取り直さないので数分で終わる。時刻を見て動かすのは scraper/clock.py。手動でも動かせる。
+on:
+  workflow_dispatch: {}
+
+permissions:
+  contents: write
+
+concurrency:
+  group: pages-rebuild
+
+jobs:
+  pages:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with: { python-version: "3.12" }
+      - run: pip install -r requirements.txt
+      - name: ページを作り直してコミット（GitHub Pages が自動で更新される）
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          # ほかの更新と同時になったら、最新の main の上で作り直してもう一度送る
+          for i in 1 2 3 4 5; do
+            git fetch -q origin main && git reset -q --hard origin/main
+            python -m scraper.pages
+            git add docs
+            git diff --cached --quiet && exit 0
+            git commit -q -m "ページを新しい日付で作り直す $(TZ=Asia/Tokyo date +%Y-%m-%d)"
+            git push origin HEAD:main && exit 0
+            sleep 5
+          done
+          exit 1

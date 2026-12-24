@@ -22,6 +22,25 @@ def test_week_pages_answer_first_and_use_japan_time(tmp_path):
     assert "次は2027年2月25日（木）のエヌビディアです" in (k / "index.html").read_text(encoding="utf-8")
 
 
+def test_today_and_tomorrow_never_show_another_day_as_today(tmp_path):
+    k = make(tmp_path, date(2027, 2, 24))
+    now, spare = (k / "today.html").read_text(encoding="utf-8").split('<template data-on="2027-02-25"')
+    assert "今日の決算発表（2月24日・水）" in now and "次の決算発表は2月25日（木）のエヌビディアの1社です。" in now
+    assert "今日（2月25日・木）に決算発表があるのは、エヌビディアの1社です。" in spare   # 日付が変わったら入れ替わる分
+    assert 'data-on="2027-02-26"' in spare and "更新が遅れている" in spare
+    t = (k / "tomorrow.html").read_text(encoding="utf-8").split("<template")[0]
+    assert "<title>明日の決算発表（2月25日・木）" in t and "明日（2月25日・木）に決算発表があるのは、エヌビディアの1社です。" in t
+    assert "/kessan/today.html</loc>" in (tmp_path / "sitemap.xml").read_text(encoding="utf-8")
+
+
+def test_estimated_dates_are_not_stated_as_certain():
+    evs = [{"company": c, "date": "2027-01-28", "status": s} for c, s in (("a", "confirmed"), ("b", "estimated"))]
+    comps = [{"id": c, "name": c.upper(), "market": "JP", "category": "x"} for c in "ab"]
+    lead = lambda es: kessan.day_lead(kessan.Book({"companies": comps, "events": es}, {}, date(2027, 1, 28), "", []), date(2027, 1, 28), "今日")
+    assert lead(evs) == "今日（1月28日・木）に決算発表があるのは、Aの1社です。ほかに、日付が予想の会社が1社あります。"
+    assert "確定している会社はありません。この日ごろと予想しているのは、Bの1社です。" in lead(evs[1:])
+
+
 def test_month_pages_change_from_plan_to_result(tmp_path, monkeypatch):
     monkeypatch.setattr(kessan, "MIN_EVENTS", 1)
     k = make(tmp_path, date(2026, 11, 24), results={"6857|2026-10-28": {

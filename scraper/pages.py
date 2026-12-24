@@ -349,7 +349,7 @@ def page_shell(title: str, description: str, canonical: str, body: str, depth: s
       <p>日付は各社のIRページから毎日自動で取得しています。会社が日付を出しているか確かめられないときは、Yahoo Finance の決算予定日などをもとに「予想」として出します。会社の都合で変わることがあるので、最終確認は出典でお願いします。投資の助言ではありません。</p>
       <p><a href="{YOUTUBE}" target="_blank" rel="noopener">YouTube「ひとくち決算」</a>で、決算から見る値動きを短い動画で解説しています。</p>
       <p>決算の中身と日本株への影響は<a href="{depth}{section_url("analysis.html", industry)}">決算の解説ページ</a>にまとめています。</p>
-      <p>全業種の決算予定：<a href="{depth}kessan/">今週の決算</a> ・ <a href="{depth}kessan/next-week.html">来週の決算</a> ・ <a href="{depth}kessan/{datetime.now(JST):%Y-%m}.html">今月の決算</a></p>
+      <p>全業種の決算予定：<a href="{depth}kessan/today.html">今日の決算</a> ・ <a href="{depth}kessan/tomorrow.html">明日の決算</a> ・ <a href="{depth}kessan/">今週の決算</a> ・ <a href="{depth}kessan/next-week.html">来週の決算</a> ・ <a href="{depth}kessan/{datetime.now(JST):%Y-%m}.html">今月の決算</a></p>
       <p class="footer-links"><a href="{depth}about.html">運営者情報・お問い合わせ</a> ・ <a href="{depth}privacy.html">プライバシーポリシー・免責事項</a></p>
     </div>
   </footer>
@@ -1552,7 +1552,7 @@ def build(data: dict, today: date, out: Path = OUT, docs: Path = DOCS, results: 
         if old.stem not in ids + ["index"] + [i["id"] for i in data.get("industries") or []]:
             old.unlink()
     for old in (out / "og").glob("*.png"):
-        if old.stem not in ids and not old.stem.endswith(("week", "home", "month")):
+        if old.stem not in ids and not old.stem.endswith(("week", "home", "month", "today", "tomorrow")):
             old.unlink()
     # トップ直下のページは半導体・AI。ほかの業種は名前の前に car- などを付けたページに分ける
     my_files(data, by_company, today, docs, results or {}, list(plans))
