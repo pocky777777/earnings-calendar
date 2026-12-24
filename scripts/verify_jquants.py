@@ -8,15 +8,21 @@
 使い方（PowerShell）:
     $env:JQUANTS_API_KEY = "ダッシュボードで発行したAPIキー"
     python scripts/verify_jquants.py
+
+定期点検での食い違い探し（このファイルだけで動く。結果をファイルに残さない）:
+    python verify_jquants.py --codes --env-file .env [--days 21]
+- 公開サイトの決算日を読み、J-Quants と違う会社のコードと種類だけを出す。J-Quants の日付は出さない。
+- サイトに載せる日付は、必ず会社の発表で確かめたものにする。確かめられなければ、サイトの日付は変えない。
 """
 from __future__ import annotations
 
+import argparse
 import json
 import os
 import sys
 import time
 from collections import defaultdict
-from datetime import date, datetime
+from datetime import date, datetime, timedelta
 from pathlib import Path
 from zoneinfo import ZoneInfo
 
@@ -105,7 +111,72 @@ def jq_code(cid: str) -> str:
     return cid + "0" if len(cid) == 4 else cid
 
 
+SITE = "https://hitokuchi-kessan.com/data/earnings.json"
+
+
+def key_from(path: str | None) -> str:
+    """環境変数か .env から APIキーを読む。値は画面に出さない。"""
+    if os.environ.get("JQUANTS_API_KEY", "").strip():
+        return os.environ["JQUANTS_API_KEY"].strip()
+    if path and Path(path).exists():
+        for line in Path(path).read_text(encoding="utf-8-sig").splitlines():
+            name, _, value = line.partition("=")
+            if name.strip() == "JQUANTS_API_KEY":
+                return value.strip().strip("\"'")
+    return ""
+
+
+def differs(event: dict, schedule: dict[tuple[str, str], dict]) -> str | None:
+    """これからの予定が J-Quants と違うとき、その種類。J-Quants の日付は返さない。"""
+    here = date.fromisoformat(event["date"])
+    days = [date.fromisoformat(r["SchDate"]) for r in schedule.values() if r.get("SchDate")]
+    near = [d for d in days if abs((d - here).days) <= NEAR_DAYS]
+    if not near or here in near:
+        return None   # 該当なしか、同じ日
+    if event.get("approx"):
+        return "時期だけの表示だが、日付が決まっている見込み"
+    return "確定の日付が違う" if event["status"] == "confirmed" else "予想の日付が違う"
+
+
+def print_codes(api_key: str, days: int) -> int:
+    today = datetime.now(ZoneInfo("Asia/Tokyo")).date()
+    data = requests.get(SITE, timeout=60).json()
+    limit = (today + timedelta(days=days)).isoformat()
+    japan = {c["id"]: c["name"] for c in data["companies"] if c["market"] == "JP"}
+    nexts: dict[str, dict] = {}
+    for e in sorted(data["events"], key=lambda e: e["date"]):
+        if e["status"] != "done" and e["company"] in japan and e["date"] <= limit:
+            nexts.setdefault(e["company"], e)
+    checked, failed = 0, 0
+    for cid, e in nexts.items():
+        try:
+            kind = differs(e, latest_schedule(fetch_earnings_dates(jq_code(cid), api_key)))
+            checked += 1
+            if kind:
+                print(f"{cid} {japan[cid]}: {kind}")
+        except Exception as err:  # noqa: BLE001  1社の失敗で全体を止めない
+            failed += 1
+            if failed == 1:
+                print(f"取得エラー: {str(err)[:40]}", file=sys.stderr)
+            if failed >= 5 and not checked:   # 契約の対象外やキーの間違い
+                break
+        time.sleep(1)
+    print(f"確かめた会社 {checked}、取得エラー {failed}、対象 {len(nexts)}")
+    return 0 if checked else 2
+
+
 def main() -> int:
+    ap = argparse.ArgumentParser()
+    ap.add_argument("--codes", action="store_true", help="食い違う会社のコードと種類だけを出す")
+    ap.add_argument("--days", type=int, default=21)
+    ap.add_argument("--env-file")
+    args = ap.parse_args()
+    if args.codes:
+        key = key_from(args.env_file)
+        if not key:
+            print("JQUANTS_API_KEY が見つかりません", file=sys.stderr)
+            return 2
+        return print_codes(key, args.days)
     api_key = os.environ.get("JQUANTS_API_KEY", "").strip()
     if not api_key:
         print("環境変数 JQUANTS_API_KEY を設定してください（スクリプトの先頭のコメント参照）", file=sys.stderr)

@@ -34,3 +34,13 @@ def test_compare_reports_dates_missing_from_calendar_and_undecided():
     res = compare([], latest_schedule(rows), TODAY)
     assert any(r["result"].startswith("⚠ カレンダーに無い予定日 2027-01-28") for r in res)
     assert any("未定" in r["result"] for r in res)
+
+
+def test_codes_mode_never_shows_the_jquants_date():
+    from scripts.verify_jquants import differs
+    sch = {("2027-02-28", "3Q"): {"SchDate": "2026-12-25"}}
+    ev = {"date": "2027-01-05", "status": "estimated"}
+    assert differs(ev, sch) == "予想の日付が違う"
+    assert "25" not in differs({**ev, "status": "confirmed"}, sch)
+    assert differs({**ev, "date": "2026-12-25"}, sch) is None
+    assert differs({**ev, "date": "2027-04-09"}, sch) is None
