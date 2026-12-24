@@ -146,3 +146,15 @@ def test_famous_companies_are_written_for_the_calendar(tmp_path):
     from scraper.kessan import FAMOUS
     build(DATA, TODAY, out=tmp_path / "c", docs=tmp_path)
     assert json.loads((tmp_path / "data" / "famous.json").read_text(encoding="utf-8")) == FAMOUS
+
+
+def test_adsense_code_is_on_every_page_but_my():
+    """AdSense のコードが全ページに1つずつ入り、ads.txt のIDと同じこと。my.html には入れない（会社のコードを外に送らない）。"""
+    from pathlib import Path
+    from scraper.pages import ADSENSE, SITE, page_shell
+    docs = Path(__file__).parent.parent / "docs"
+    assert page_shell("題", "説明", SITE + "c/NVDA.html", "").count(ADSENSE) == 1
+    assert "adsbygoogle" not in page_shell("題", "説明", SITE + "my.html", "", depth="")
+    assert (docs / "index.html").read_text(encoding="utf-8").count(ADSENSE) == 1
+    publisher = (docs / "ads.txt").read_text(encoding="utf-8").split(",")[1].strip()
+    assert f"client=ca-{publisher}\"" in ADSENSE
