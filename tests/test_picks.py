@@ -73,7 +73,7 @@ def test_every_menu_has_the_page():
 
 def test_cards_need_a_picture_and_short_words():
     bad = copy.deepcopy(PICKS)
-    bad["days"][0]["stocks"][0]["art"] = "nope"
+    bad["days"][0]["industries"][0]["art"] = "nope"
     bad["days"][0]["industries"][0]["point"] = "長" * 46
     del bad["half"]["stocks"][0]["worry"]
     out = "\n".join(pk.problems(bad, IDS, INDS, DAY))
@@ -87,3 +87,4 @@ def test_pictures_exist_and_long_text_is_folded():
     x = PICKS["days"][0]["stocks"][0]
     assert h.index(x["point"]) < h.index("<details") < h.index(x["body"])
     assert all((pk.ART / f"{a}.svg").exists() for a in [*pk.INDUSTRY_ART.values(), "chart"])
+    assert INDS <= set(pk.INDUSTRY_ART) and all((pk.ICON / f"{i}.svg").exists() for i in INDS)

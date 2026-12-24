@@ -22,6 +22,7 @@ from scraper import pages as p
 PICKS = p.DOCS / "data" / "picks.json"
 MOVERS = p.DOCS / "data" / "movers.json"
 ART = p.DOCS / "img" / "art"     # 絵。原稿の art に、拡張子を除いた名前を書く
+ICON = p.DOCS / "img" / "icon"   # 業種の印。名前は業種の id
 INDUSTRY_ART = {"chip": "chip", "car": "robotaxi", "robot": "robot", "bio": "lab", "ent": "controller", "space": "satellite", "energy": "grid", "cyber": "cyber"}
 KEEP_DAYS = 8       # 今日と、「これまでに取り上げた銘柄」に出す7日分
 STALE_CHECK = 14    # 半年・1年の銘柄は、これより長く見直していなければ --check が知らせる
@@ -57,7 +58,7 @@ def problems(data: dict, ids: set[str], industries: set[str], today: date) -> li
 
     def look(where: str, x: dict) -> None:
         """カードの表に出すもの。長い説明は「くわしく」の中に入るので、ここは短くする。"""
-        if not (ART / f"{x.get('art')}.svg").exists():
+        if (x.get("id") or x.get("why")) and not (ART / f"{x.get('art')}.svg").exists():
             out.append(f"{where}: art は docs/img/art にある名前にしてください（{'・'.join(sorted(f.stem for f in ART.glob('*.svg')))}）")
         if not 10 <= len(x.get("point", "")) <= 45:
             out.append(f"{where}: point は10〜45字（いま{len(x.get('point', ''))}字）")
@@ -150,9 +151,9 @@ class Page:
         """掲載をやめた会社は出さない。"""
         return [x for x in xs if x["company"] in self.comp]
 
-    def card(self, x: dict, who: str, stat: str, more: str, cls: str = "", lines: str = "") -> str:
+    def card(self, x: dict, who: str, stat: str, more: str, cls: str = "pk-row", lines: str = "", img: str = "") -> str:
         """絵・見出し・ひとことを表に出し、長い説明は「くわしく」の中に入れる。"""
-        return (f'<li class="pk-card {cls}"><img src="img/art/{p.esc(x.get("art", "chart"))}.svg" alt="" width="640" height="400"{"" if cls == "pk-lead" else " loading=lazy"}>'
+        return (f'<li class="pk-card {cls}"><img src="img/{img or 'art/' + p.esc(x.get('art', 'chart'))}.svg" alt=""{'' if img else ' width=640 height=400 loading=lazy'}>'
                 f'<div class="pk-body"><p class="pk-co">{who}</p><h3>{p.esc(x["title"])}</h3>{stat}<p>{p.esc(x.get("point", ""))}</p>{lines}</div>'
                 f'<details class="pk-more"><summary>くわしく<span class="sr">（{p.esc(x["title"])}）</span></summary><div>{more}{self.foot(x)}</div></details></li>')
 
@@ -202,10 +203,13 @@ class Page:
         for x in self.known(d["stocks"]):
             e = self.earnings(x["company"])
             more = f'<p>{p.esc(x["body"])}</p><p class="pk-see"><b>このあと見るところ</b>{p.esc(x["watch"])}{f"{e}です。" if e else ""}</p>'
-            lis.append(self.card(x, self.who(x["company"]), self.stat(x), more, "" if lis else "pk-lead"))
+            # 絵は、業種がひと目で分かる小さな印
+            i = self.comp[x["company"]].get("industry", "chip")
+            icon = f"icon/{i}" if (ICON / f"{i}.svg").exists() else "art/chart"
+            lis.append(self.card(x, self.who(x["company"]), self.stat(x), more, "pk-now", img=icon))
         return (word, f"""
       <section class="pk-sec" aria-labelledby="today-h"><div class="pk-h"><h2 id="today-h">{word}の注目銘柄</h2><span class="muted small">{md(day)}</span></div>
-        <ul class="pk-cards">{"".join(lis)}</ul></section>""")
+        <ul class="pk-today">{"".join(lis)}</ul></section>""")
 
     def industries_html(self) -> str:
         d = self.picks["days"][0]
