@@ -1,0 +1,40 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//hitokuchi-kessan//earnings-calendar//JA
+CALSCALE:GREGORIAN
+X-WR-CALNAME:マイクロソフトの決算予定
+X-WR-TIMEZONE:Asia/Tokyo
+REFRESH-INTERVAL;VALUE=DURATION:PT12H
+BEGIN:VEVENT
+UID:MSFT-2026-10-28@hitokuchi-kessan
+DTSTAMP:20261223T093215Z
+DTSTART;VALUE=DATE:20261029
+DTEND;VALUE=DATE:20261030
+SUMMARY:マイクロソフト（MSFT）決算 5:00頃［発表済み］
+URL:https://hitokuchi-kessan.com/c/MSFT.html
+END:VEVENT
+BEGIN:VEVENT
+UID:MSFT-2027-01-27@hitokuchi-kessan
+DTSTAMP:20261223T093215Z
+DTSTART;VALUE=DATE:20270128
+DTEND;VALUE=DATE:20270129
+SUMMARY:マイクロソフト（MSFT）決算 6:00頃［予想］
+URL:https://hitokuchi-kessan.com/c/MSFT.html
+END:VEVENT
+BEGIN:VEVENT
+UID:en-fable@hitokuchi-kessan
+DTSTAMP:20261223T093215Z
+DTSTART;VALUE=DATE:20270223
+DTEND;VALUE=DATE:20270224
+SUMMARY:発売・公開：マイクロソフト ゲーム「Fable」
+URL:https://hitokuchi-kessan.com/ent-pipeline.html#en-fable
+END:VEVENT
+BEGIN:VEVENT
+UID:en-minecraft2@hitokuchi-kessan
+DTSTAMP:20261223T093215Z
+DTSTART;VALUE=DATE:20270723
+DTEND;VALUE=DATE:20270724
+SUMMARY:発売・公開：マイクロソフト マインクラフト続編（米）
+URL:https://hitokuchi-kessan.com/ent-pipeline.html#en-minecraft2
+END:VEVENT
+END:VCALENDAR

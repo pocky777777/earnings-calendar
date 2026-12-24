@@ -3,14 +3,14 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>自動運転ニュースまとめ（12月23日更新）｜無人タクシー・運転支援・LiDAR｜ひとくち決算カレンダー</title>
+  <title>自動運転ニュースまとめ（12月24日更新）｜無人タクシー・運転支援・LiDAR｜ひとくち決算カレンダー</title>
   <meta name="description" content="自動運転と無人タクシー、運転支援のニュースの見出しを、国内外の媒体から2時間ごとに自動で集めています。1日2回の「今日のポイント」と英語の見出しの日本語訳つき。規制・安全、株価・決算、センサーなどの話題ごとに絞り込め、関連する会社の決算発表日も確認できます。">
   <link rel="canonical" href="https://hitokuchi-kessan.com/car-news.html">
   <link rel="icon" href="./favicon.svg" type="image/svg+xml">
   <meta name="theme-color" content="#12306e">
   <meta property="og:type" content="article">
   <meta property="og:site_name" content="ひとくち決算カレンダー">
-  <meta property="og:title" content="自動運転ニュースまとめ（12月23日更新）｜無人タクシー・運転支援・LiDAR｜ひとくち決算カレンダー">
+  <meta property="og:title" content="自動運転ニュースまとめ（12月24日更新）｜無人タクシー・運転支援・LiDAR｜ひとくち決算カレンダー">
   <meta property="og:description" content="自動運転と無人タクシー、運転支援のニュースの見出しを、国内外の媒体から2時間ごとに自動で集めています。1日2回の「今日のポイント」と英語の見出しの日本語訳つき。規制・安全、株価・決算、センサーなどの話題ごとに絞り込め、関連する会社の決算発表日も確認できます。">
   <meta property="og:url" content="https://hitokuchi-kessan.com/car-news.html">
   <meta property="og:image" content="https://hitokuchi-kessan.com/og.png?v=2">
@@ -18,39 +18,58 @@
   <meta property="og:image:height" content="630">
   <meta property="og:locale" content="ja_JP">
   <meta name="twitter:card" content="summary_large_image">
-  <link rel="stylesheet" href="./style.css?v=20261223t">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Zen+Kaku+Gothic+New:wght@400;700&amp;display=swap">
+  <link rel="stylesheet" href="./style.css?v=20261224r">
   <script src="./analytics.js" defer></script>
-  <script src="./movers.js?v=20261223t" defer></script>
+  <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-8999542425749563" crossorigin="anonymous"></script>
+  <script src="./site.js?v=20261224r" defer></script>
+  <script src="./movers.js?v=20261224r" defer></script>
 </head>
 <body>
   <header class="site-header">
     <div class="wrap header-row">
-      <a class="brand" href="./car.html">
-        <span class="brand-name">ひとくち決算カレンダー</span>
-        <span class="brand-sub">自動運転関連の決算予定日</span>
-      </a>
-      <nav class="tabs" aria-label="ページの移動">
-        <a href="./car.html#month">月間</a>
-        <a href="./car.html#week">週間</a>
-        <a href="./car.html#map">業界マップ</a>
+      <a class="brand" href="./car.html"><span class="brand-name">ひとくち決算カレンダー</span></a>
+      <div class="head-btns">
+        <button type="button" data-opens="search" aria-expanded="false" aria-controls="search" class="find-btn">探す</button>
+        <button type="button" data-opens="site-menu" aria-expanded="false" aria-controls="site-menu">メニュー</button>
+      </div>
+      <nav class="tabs" id="site-menu" aria-label="メニュー">
+        <a href="./car.html#month">カレンダー</a>
+        <a href="./my.html">マイ銘柄</a>
+        <a href="./picks.html">注目銘柄</a>
         <a href="./car-analysis.html">決算の解説</a>
-        <a href="./car-news.html" aria-current="page">自動運転ニュース</a>
-        <a href="./c/car.html">会社一覧</a>
-        <a href="./car-week.html">今週の決算</a>
-        <a href="./car-ranking.html">株価の反応</a>
-        <a href="https://www.youtube.com/@hitokuchi_kessan" class="yt-link" target="_blank" rel="noopener">YouTube</a>
+        <a href="./car-news.html" aria-current="page">ニュース</a>
+        <button type="button" class="more-btn" data-opens="more-list" aria-expanded="false" aria-controls="more-list">もっと見る</button>
+        <div class="more-list" id="more-list">
+          <a href="./car.html#week">近日の決算予定</a>
+          <a href="./car.html#map">業界マップ</a>
+          <a href="./c/car.html">会社一覧</a>
+          <a href="./car-week.html">今週の決算</a>
+          <a href="./car-ranking.html">株価の反応</a>
+          <a href="https://www.youtube.com/@hitokuchi_kessan" class="yt-link" target="_blank" rel="noopener">YouTube</a>
+        </div>
       </nav>
-      <script>(function (n) { var a = n.querySelector("[aria-current]"); if (a) n.scrollLeft = a.offsetLeft - n.offsetLeft - (n.clientWidth - a.offsetWidth) / 2; })(document.querySelector(".tabs"));</script>
+      <form class="search" id="search" role="search">
+        <input type="search" id="search-input" list="company-names" placeholder="会社名・コードで探す…" aria-label="会社を探す" autocomplete="off">
+        <datalist id="company-names"></datalist>
+        <span class="search-msg" id="search-msg" role="status"></span>
+      </form>
     </div>
     <nav class="industries" aria-label="業種の切り替え">
-      <div class="wrap"><span>業種</span>
-        <a href="./news.html" data-industry-link="chip">半導体・AI</a>
-        <a href="./car-news.html" data-industry-link="car" aria-current="true">自動運転</a>
-        <a href="./robot-news.html" data-industry-link="robot">フィジカルAI</a>
-        <a href="./bio-news.html" data-industry-link="bio">創薬</a>
-        <a href="./ent-news.html" data-industry-link="ent">エンタメ</a>
-        <a href="./space-news.html" data-industry-link="space">宇宙・防衛</a>
-        <a href="./energy-news.html" data-industry-link="energy">電力・エネルギー</a>
+      <div class="wrap">
+        <a href="./news.html" data-industry-link="chip"><img src="./img/icon/chip.svg" alt="" width="20" height="20">半導体・AI</a>
+        <a href="./car-news.html" data-industry-link="car" aria-current="true"><img src="./img/icon/car.svg" alt="" width="20" height="20">自動運転</a>
+        <a href="./robot-news.html" data-industry-link="robot"><img src="./img/icon/robot.svg" alt="" width="20" height="20">フィジカルAI</a>
+        <a href="./bio-news.html" data-industry-link="bio"><img src="./img/icon/bio.svg" alt="" width="20" height="20">創薬</a>
+        <a href="./ent-news.html" data-industry-link="ent"><img src="./img/icon/ent.svg" alt="" width="20" height="20">エンタメ</a>
+        <a href="./space-news.html" data-industry-link="space"><img src="./img/icon/space.svg" alt="" width="20" height="20">宇宙・防衛</a>
+        <a href="./energy-news.html" data-industry-link="energy"><img src="./img/icon/energy.svg" alt="" width="20" height="20">電力・エネルギー</a>
+        <a href="./cyber-news.html" data-industry-link="cyber"><img src="./img/icon/cyber.svg" alt="" width="20" height="20">サイバーセキュリティ</a>
+        <a href="./bank-news.html" data-industry-link="bank"><img src="./img/icon/bank.svg" alt="" width="20" height="20">銀行・保険</a>
+        <a href="./quantum-news.html" data-industry-link="quantum"><img src="./img/icon/quantum.svg" alt="" width="20" height="20">量子・レアアース</a>
+        <a href="./retail-news.html" data-industry-link="retail"><img src="./img/icon/retail.svg" alt="" width="20" height="20">小売・外食</a>
       </div>
       <script>(function (n) { var a = n.querySelector("[aria-current]"); if (a) n.scrollLeft = a.offsetLeft - n.offsetLeft - (n.clientWidth - a.offsetWidth) / 2; })(document.querySelector(".industries .wrap"));</script>
     </nav>
@@ -58,15 +77,15 @@
   <main class="wrap main company-page">
     <nav class="crumbs small"><a href="./car.html">カレンダー</a> › 自動運転ニュース</nav>
     <h1>自動運転ニュース</h1>
-    <p class="lead">国内外の媒体から、自動運転と無人タクシー、運転支援に関する見出しを2時間ごとに集めています。最終更新は2026年12月23日 17:44（日本時間）、このページには新しいものから7日分を載せ、それより前は<a href="car-news/">日ごとのページ</a>に残します。会社名を押すと決算発表日のページが開きます。</p>
-    <div class="company-main">
+    <p class="lead">国内外の媒体から、自動運転と無人タクシー、運転支援に関する見出しを2時間ごとに集めています。最終更新は2026年12月24日 12:33（日本時間）、このページには新しいものから7日分を載せ、それより前は<a href="car-news/">日ごとのページ</a>に残します。会社名を押すと決算発表日のページが開きます。</p>
+    <div class="company-main flat">
       <section class="panel" aria-labelledby="digest-h">
-        <div class="panel-head"><h2 id="digest-h">今日のポイント</h2><span class="muted small">12月23日 12:20 時点</span></div>
-        <ol class="digest"><li><h3>ウーバーとウィーライド、ロンドンで自動運転の準備を開始</h3><p>ウーバーは22日、中国のウィーライドがロンドンで地図づくりと試験走行を始めると発表しました。車は数週間のうちに持ち込む予定です。英国政府が進める自動運転の試験運行の一部で、ロンドンにはまだ有料の無人タクシーはありません。両社はアブダビとドバイですでに一緒に運行しています。</p><div class="news-meta"><span>元の記事：<a href="https://techcrunch.com/2026/12/22/uber-and-weride-expand-self-driving-vehicle-partnership-to-london/" target="_blank" rel="noopener">TechCrunch</a></span><a class="news-co" href="c/UBER.html">ウーバー</a><a class="news-co" href="c/WRD.html">ウィーライド</a></div></li><li><h3>台湾、運転支援の使い過ぎに注意　追突の6割弱が搭載車</h3><p>台湾の交通部は、運転支援の機能に頼りすぎないよう呼びかけました。高速道路の作業車への追突は2021年から2026年9月までに737件あり、うち425件が運転支援の付いた車でした。メーカーには販売員の教育を、販売店には使い方の案内を求めています。テスラについては近年同じ事故が見つかっていないとしています。</p><div class="news-meta"><span>元の記事：<a href="https://www.taipeitimes.com/News/taiwan/archives/2026/12/23/2003869961" target="_blank" rel="noopener">Taipei Times</a></span><a class="news-co" href="c/TSLA.html">テスラ</a></div></li><li><h3>現代自動車、CESで無人タクシーの乗車体験を用意</h3><p>現代自動車グループが、年明けのCES 2027に向けた予告動画を公開しました。人型ロボットのアトラスが、無人タクシーに乗る人のシートベルトを確かめる内容です。グループのモーショナルは12月2日から、ラスベガスでウーバーを通じた無人タクシーの営業を始めており、会場に来た人が乗れるようにする計画です。</p><div class="news-meta"><span>元の記事：<a href="https://www.koreaherald.com/article/10978315" target="_blank" rel="noopener">The Korea Herald</a></span><a class="news-co" href="c/005380.KS.html">現代自動車</a><a class="news-co" href="c/UBER.html">ウーバー</a></div></li></ol>
+        <div class="panel-head"><h2 id="digest-h">今日のポイント</h2><span class="muted small">12月24日 6:44 時点</span></div>
+        <ol class="digest"><li><h3>テスラ、ハンドルのない「サイバーキャブ」を個人に初めて納車</h3><div data-fold="続きを読む"><p>テスラが、ハンドルもペダルもない自動運転車を、米テキサス州オースティンの個人に初めて引き渡しました。価格は2万9,990ドルと月299ドルの利用料で、使えるのは同社の無人タクシーが走る地域に限られます。米当局は、安全基準を満たすと判断した根拠の説明を求めています。</p><div class="news-meta"><span>元の記事：<a href="https://finance.yahoo.com/markets/article/tesla-delivers-first-cybercab-to-private-individual-180521479.html" target="_blank" rel="noopener">Yahoo Finance</a></span><a class="news-co" href="c/TSLA.html">テスラ</a></div></div></li></ol>
       </section>
       <section class="panel" aria-labelledby="sum-h">
-        <div class="panel-head"><h2 id="sum-h">この24時間のまとめ</h2><span class="muted small">4本</span></div>
-        <div class="next-body"><p>規制・安全 1本、無人タクシー・バス 3本</p><p class="news-cos"><span class="muted small">よく出た会社</span><a class="news-co" href="c/UBER.html">ウーバー 1本</a><a class="news-co" href="c/WRD.html">ウィーライド 1本</a></p></div>
+        <div class="panel-head"><h2 id="sum-h">この24時間のまとめ</h2><span class="muted small">3本</span></div>
+        <div class="next-body"><p>無人タクシー・バス 3本</p><p class="news-cos"><span class="muted small">よく出た会社</span><a class="news-co" href="c/TSLA.html">テスラ 1本</a><a class="news-co" href="c/LCID.html">ルーシッド 1本</a></p></div>
       </section>
       <div class="filters panel" id="news-filters" hidden>
         <div class="filter-group" role="group" aria-label="重要度"><span class="filter-label">重要度</span><button type="button" data-imp="0" aria-pressed="true">すべて</button><button type="button" data-imp="3" aria-pressed="false">大だけ</button><button type="button" data-imp="2" aria-pressed="false">中以上</button></div>
@@ -74,9 +93,13 @@
         <div class="filter-group" role="group" aria-label="言語"><span class="filter-label">言語</span><button type="button" data-lang="" aria-pressed="true">すべて</button><button type="button" data-lang="ja" aria-pressed="false">日本語</button><button type="button" data-lang="en" aria-pressed="false">英語</button></div>
       </div>
       <p class="panel next-body muted" id="news-empty" hidden>この条件のニュースはありません。</p>
+      <section class="panel news-day" aria-labelledby="d-2026-12-24">
+        <div class="panel-head"><h2 id="d-2026-12-24">2026年12月24日（木）</h2><span class="muted small"><span class="news-count">2</span>本</span></div>
+        <ul class="news-list"><li data-topic="無人タクシー・バス" data-lang="en" data-imp="3"><a class="news-img" href="https://techcrunch.com/2026/12/23/tesla-delivers-its-first-cybercab-to-a-private-customer/" target="_blank" rel="noopener" tabindex="-1" aria-hidden="true"><img src="img/news/car_ev.webp" width="96" height="64" alt="" loading="lazy" decoding="async"></a><div class="news-text"><a class="news-title" href="https://techcrunch.com/2026/12/23/tesla-delivers-its-first-cybercab-to-a-private-customer/" target="_blank" rel="noopener">テスラ、個人の客に初めて「サイバーキャブ」を納車</a><div class="news-orig" lang="en">Tesla delivers its first Cybercab to a private customer</div><div class="news-meta"><span class="badge imp-3">重要度 大</span><time datetime="2026-12-23T21:15:00Z">6:15</time><span>TechCrunch</span><span class="badge b-est">英語</span><span class="badge b-done">無人タクシー・バス</span><a class="news-co" href="c/TSLA.html">テスラ</a></div></div></li><li data-topic="無人タクシー・バス" data-lang="en" data-imp="2"><a class="news-img" href="https://techcrunch.com/2026/12/23/inside-lucids-race-to-mass-produce-robotaxis-for-uber/" target="_blank" rel="noopener" tabindex="-1" aria-hidden="true"><img src="img/news/car_robotaxi.webp" width="96" height="64" alt="" loading="lazy" decoding="async"></a><div class="news-text"><a class="news-title" href="https://techcrunch.com/2026/12/23/inside-lucids-race-to-mass-produce-robotaxis-for-uber/" target="_blank" rel="noopener">ルーシッドの工場の内側 高級EVとロボタクシーが並んで生まれる</a><div class="news-orig" lang="en">Inside Lucid&#x27;s factory, where luxury EVs and robotaxis are born side by side</div><div class="news-meta"><span class="badge imp-2">重要度 中</span><time datetime="2026-12-23T16:45:00Z">1:45</time><span>TechCrunch</span><span class="badge b-est">英語</span><span class="badge b-done">無人タクシー・バス</span><a class="news-co" href="c/LCID.html">ルーシッド</a></div></div></li></ul>
+      </section>
       <section class="panel news-day" aria-labelledby="d-2026-12-23">
-        <div class="panel-head"><h2 id="d-2026-12-23">2026年12月23日（水）</h2><span class="muted small"><span class="news-count">4</span>本</span></div>
-        <ul class="news-list"><li data-topic="無人タクシー・バス" data-lang="en" data-imp="1"><a class="news-img" href="https://www.koreaherald.com/article/10978315" target="_blank" rel="noopener" tabindex="-1" aria-hidden="true"><img src="img/news/car_taxi1.webp" width="96" height="64" alt="" loading="lazy" decoding="async"></a><div class="news-text"><a class="news-title" href="https://www.koreaherald.com/article/10978315" target="_blank" rel="noopener">ロボットだから分かるロボタクシー、現代自動車グループがCESの予告動画</a><div class="news-orig" lang="en">It takes a robot to know a robotaxi</div><div class="news-meta"><span class="badge imp-1">重要度 小</span><time datetime="2026-12-23T02:45:00Z">11:45</time><span>The Korea Herald</span><span class="badge b-est">英語</span><span class="badge b-done">無人タクシー・バス</span></div></div></li><li data-topic="無人タクシー・バス" data-lang="ja" data-imp="1"><a class="news-img" href="https://www.asahi.com/articles/ASVDQ3F8DVDQUJHB003M.html" target="_blank" rel="noopener" tabindex="-1" aria-hidden="true"><img src="img/news/car_lidar1.webp" width="96" height="64" alt="" loading="lazy" decoding="async"></a><div class="news-text"><a class="news-title" href="https://www.asahi.com/articles/ASVDQ3F8DVDQUJHB003M.html" target="_blank" rel="noopener">どんなバスでも自動運転車に 開発したつくば市の企業を茨城県が表彰 [茨城県]</a><div class="news-meta"><span class="badge imp-1">重要度 小</span><time datetime="2026-12-22T22:00:00Z">7:00</time><span>朝日新聞</span><span class="badge b-done">無人タクシー・バス</span></div></div></li><li data-topic="規制・安全" data-lang="en" data-imp="2"><a class="news-img" href="https://www.taipeitimes.com/News/taiwan/archives/2026/12/23/2003869961" target="_blank" rel="noopener" tabindex="-1" aria-hidden="true"><img src="img/news/car_road.webp" width="96" height="64" alt="" loading="lazy" decoding="async"></a><div class="news-text"><a class="news-title" href="https://www.taipeitimes.com/News/taiwan/archives/2026/12/23/2003869961" target="_blank" rel="noopener">運転支援の不適切な使い方が事故につながる、台湾の交通部が注意</a><div class="news-orig" lang="en">Improper ADAS use while driving linked to crashes</div><div class="news-meta"><span class="badge imp-2">重要度 中</span><time datetime="2026-12-22T20:30:00Z">5:30</time><span>Taipei Times</span><span class="badge b-est">英語</span><span class="badge b-done">規制・安全</span></div></div></li><li data-topic="無人タクシー・バス" data-lang="en" data-imp="3"><a class="news-img" href="https://techcrunch.com/2026/12/22/uber-and-weride-expand-self-driving-vehicle-partnership-to-london/" target="_blank" rel="noopener" tabindex="-1" aria-hidden="true"><img src="img/news/car_robotaxi.webp" width="96" height="64" alt="" loading="lazy" decoding="async"></a><div class="news-text"><a class="news-title" href="https://techcrunch.com/2026/12/22/uber-and-weride-expand-self-driving-vehicle-partnership-to-london/" target="_blank" rel="noopener">ウーバーとウィーライド、自動運転の提携をロンドンに拡大</a><div class="news-orig" lang="en">Uber and WeRide expand self-driving vehicle partnership to London</div><div class="news-meta"><span class="badge imp-3">重要度 大</span><time datetime="2026-12-22T17:45:00Z">2:45</time><span>TechCrunch</span><span class="badge b-est">英語</span><span class="badge b-done">無人タクシー・バス</span><a class="news-co" href="c/UBER.html">ウーバー</a><a class="news-co" href="c/WRD.html">ウィーライド</a></div></div></li></ul>
+        <div class="panel-head"><h2 id="d-2026-12-23">2026年12月23日（水）</h2><span class="muted small"><span class="news-count">5</span>本・<a href="car-news/2026-12-23.html">この日のページ</a></span></div>
+        <ul class="news-list"><li data-topic="無人タクシー・バス" data-lang="en" data-imp="1"><a class="news-img" href="https://www.wired.com/story/expired-tired-wired-uber-robotaxi/" target="_blank" rel="noopener" tabindex="-1" aria-hidden="true"><img src="img/news/car_lidar2.webp" width="96" height="64" alt="" loading="lazy" decoding="async"></a><div class="news-text"><a class="news-title" href="https://www.wired.com/story/expired-tired-wired-uber-robotaxi/" target="_blank" rel="noopener">ウェイモをめぐる争いは始まったばかり</a><div class="news-orig" lang="en">The Waymo Wars Are Just Beginning</div><div class="news-meta"><span class="badge imp-1">重要度 小</span><time datetime="2026-12-23T13:45:00Z">22:45</time><span>WIRED</span><span class="badge b-est">英語</span><span class="badge b-done">無人タクシー・バス</span></div></div></li><li data-topic="無人タクシー・バス" data-lang="en" data-imp="1"><a class="news-img" href="https://www.koreaherald.com/article/10978315" target="_blank" rel="noopener" tabindex="-1" aria-hidden="true"><img src="img/news/car_taxi1.webp" width="96" height="64" alt="" loading="lazy" decoding="async"></a><div class="news-text"><a class="news-title" href="https://www.koreaherald.com/article/10978315" target="_blank" rel="noopener">ロボットだから分かるロボタクシー、現代自動車グループがCESの予告動画</a><div class="news-orig" lang="en">It takes a robot to know a robotaxi</div><div class="news-meta"><span class="badge imp-1">重要度 小</span><time datetime="2026-12-23T02:45:00Z">11:45</time><span>The Korea Herald</span><span class="badge b-est">英語</span><span class="badge b-done">無人タクシー・バス</span></div></div></li><li data-topic="無人タクシー・バス" data-lang="ja" data-imp="1"><a class="news-img" href="https://www.asahi.com/articles/ASVDQ3F8DVDQUJHB003M.html" target="_blank" rel="noopener" tabindex="-1" aria-hidden="true"><img src="img/news/car_lidar1.webp" width="96" height="64" alt="" loading="lazy" decoding="async"></a><div class="news-text"><a class="news-title" href="https://www.asahi.com/articles/ASVDQ3F8DVDQUJHB003M.html" target="_blank" rel="noopener">どんなバスでも自動運転車に 開発したつくば市の企業を茨城県が表彰 [茨城県]</a><div class="news-meta"><span class="badge imp-1">重要度 小</span><time datetime="2026-12-22T22:00:00Z">7:00</time><span>朝日新聞</span><span class="badge b-done">無人タクシー・バス</span></div></div></li><li data-topic="規制・安全" data-lang="en" data-imp="2"><a class="news-img" href="https://www.taipeitimes.com/News/taiwan/archives/2026/12/23/2003869961" target="_blank" rel="noopener" tabindex="-1" aria-hidden="true"><img src="img/news/car_road.webp" width="96" height="64" alt="" loading="lazy" decoding="async"></a><div class="news-text"><a class="news-title" href="https://www.taipeitimes.com/News/taiwan/archives/2026/12/23/2003869961" target="_blank" rel="noopener">運転支援の不適切な使い方が事故につながる、台湾の交通部が注意</a><div class="news-orig" lang="en">Improper ADAS use while driving linked to crashes</div><div class="news-meta"><span class="badge imp-2">重要度 中</span><time datetime="2026-12-22T20:30:00Z">5:30</time><span>Taipei Times</span><span class="badge b-est">英語</span><span class="badge b-done">規制・安全</span></div></div></li><li data-topic="無人タクシー・バス" data-lang="en" data-imp="3"><a class="news-img" href="https://techcrunch.com/2026/12/22/uber-and-weride-expand-self-driving-vehicle-partnership-to-london/" target="_blank" rel="noopener" tabindex="-1" aria-hidden="true"><img src="img/news/car_robotaxi.webp" width="96" height="64" alt="" loading="lazy" decoding="async"></a><div class="news-text"><a class="news-title" href="https://techcrunch.com/2026/12/22/uber-and-weride-expand-self-driving-vehicle-partnership-to-london/" target="_blank" rel="noopener">ウーバーとウィーライド、自動運転の提携をロンドンに拡大</a><div class="news-orig" lang="en">Uber and WeRide expand self-driving vehicle partnership to London</div><div class="news-meta"><span class="badge imp-3">重要度 大</span><time datetime="2026-12-22T17:45:00Z">2:45</time><span>TechCrunch</span><span class="badge b-est">英語</span><span class="badge b-done">無人タクシー・バス</span><a class="news-co" href="c/UBER.html">ウーバー</a><a class="news-co" href="c/WRD.html">ウィーライド</a></div></div></li></ul>
       </section>
       <section class="panel news-day" aria-labelledby="d-2026-12-22">
         <div class="panel-head"><h2 id="d-2026-12-22">2026年12月22日（火）</h2><span class="muted small"><span class="news-count">2</span>本・<a href="car-news/2026-12-22.html">この日のページ</a></span></div>
@@ -88,16 +111,16 @@
       </section>
       <section class="panel" aria-labelledby="arc-h">
         <div class="panel-head"><h2 id="arc-h">過去のニュース</h2><a class="small" href="car-news/">日付の一覧</a></div>
-        <p class="next-body news-cos"><a class="news-co" href="car-news/2026-12-22.html">12月22日</a><a class="news-co" href="car-news/2026-12-21.html">12月21日</a></p>
+        <p class="next-body news-cos"><a class="news-co" href="car-news/2026-12-23.html">12月23日</a><a class="news-co" href="car-news/2026-12-22.html">12月22日</a><a class="news-co" href="car-news/2026-12-21.html">12月21日</a></p>
       </section>
       <p class="note">見出しを押すと元の記事が開きます（会員限定の記事もあります）。時刻は記事が見つかった日本時間で、公開から少し遅れることがあります。話題と会社名は見出しの言葉から自動で付けているので、まちがうことがあります。英語の見出しの日本語訳と重要度は1日2回まとめて付けます。重要度は「大」が業界全体や多くの銘柄に関わるもの、「中」が個別の会社に関わるもの、「小」が背景や読み物などの目安です。まだ付いていない新しい見出しは「すべて」のときだけ表示します。ニュースのデータは <a href="https://www.gdeltproject.org/" target="_blank" rel="noopener">The GDELT Project</a> を利用しています。</p>
       <details class="note news-credits"><summary>見出しの横の写真について</summary><p>内容に合わせて自動で選んだイメージ画像で、記事の写真ではありません。写っている製品・建物・場所が、その記事のものとは限りません。すべて Wikimedia Commons の、自由に使える写真（CC0・パブリックドメイン）を小さく切り抜いて使っています。</p><ul><li><a href="https://commons.wikimedia.org/wiki/File:Manhattan_skyline_from_Ellis_Island_(24298999516).jpg" target="_blank" rel="noopener">Manhattan skyline from Ellis Island (24298999516)</a>（www.Pixel.la Free Stock Photos、CC0）</li><li><a href="https://commons.wikimedia.org/wiki/File:Stock_market_charts_illustration.jpg" target="_blank" rel="noopener">Stock market charts illustration</a>（不明、CC0）</li><li><a href="https://commons.wikimedia.org/wiki/File:Blur-chart-data-69760.jpg" target="_blank" rel="noopener">Blur-chart-data-69760</a>（Negative Space、CC0）</li><li><a href="https://commons.wikimedia.org/wiki/File:Money-2180330_1920.jpg" target="_blank" rel="noopener">Money-2180330 1920</a>（kschneider2991、CC0）</li><li><a href="https://commons.wikimedia.org/wiki/File:Freescale_MPC8245_integrated_processor_die_shot.jpg" target="_blank" rel="noopener">Freescale MPC8245 integrated processor die shot</a>（Martijn Boer、Public domain）</li><li><a href="https://commons.wikimedia.org/wiki/File:United_States_Capitol_west_front_edit2.jpg" target="_blank" rel="noopener">United States Capitol west front edit2</a>（Architect of the Capitol / O.J.、Public domain）</li><li><a href="https://commons.wikimedia.org/wiki/File:992Francisco_Casanova_Felicidad_Aguirre_Ancestral_House_49.jpg" target="_blank" rel="noopener">992Francisco Casanova Felicidad Aguirre Ancestral House 49</a>（Judgefloro、CC0）</li><li><a href="https://commons.wikimedia.org/wiki/File:SZ_%E6%B7%B1%E5%9C%B3_Shenzhen_%E5%8D%97%E5%B1%B1_Nanshan_%E5%89%8D%E6%B5%B7%E5%A4%A7%E9%81%93_Qianhai_Blvd_May_2024_R12S_27.jpg" target="_blank" rel="noopener">SZ 深圳 Shenzhen 南山 Nanshan 前海大道 Qianhai Blvd May 2024 R12S 27</a>（LAUDM Hausdb RIWAMo、CC0）</li><li><a href="https://commons.wikimedia.org/wiki/File:Moscow,_Yandex_self-driving_Hyundai_Sonata,_Aug_2025_roof_unit_03.jpg" target="_blank" rel="noopener">Moscow, Yandex self-driving Hyundai Sonata, Aug 2025 roof unit 03</a>（Retired electrician、CC0）</li><li><a href="https://commons.wikimedia.org/wiki/File:Moscow,_Yandex_self-driving_Hyundai_Sonata,_Aug_2025_roof_unit_01.jpg" target="_blank" rel="noopener">Moscow, Yandex self-driving Hyundai Sonata, Aug 2025 roof unit 01</a>（Retired electrician、CC0）</li><li><a href="https://commons.wikimedia.org/wiki/File:Tesla_Model_Y_Performance_002.jpg" target="_blank" rel="noopener">Tesla Model Y Performance 002</a>（JustAnotherCarDesigner、CC0）</li><li><a href="https://commons.wikimedia.org/wiki/File:Tesla_Model_Y_facelift_003.jpg" target="_blank" rel="noopener">Tesla Model Y facelift 003</a>（JustAnotherCarDesigner、CC0）</li><li><a href="https://commons.wikimedia.org/wiki/File:Japan-Taxis_Tokyo-Marunouchi.jpg" target="_blank" rel="noopener">Japan-Taxis Tokyo-Marunouchi</a>（MaedaAkihiko、CC0）</li><li><a href="https://commons.wikimedia.org/wiki/File:Tokyo_taxi_with_special_equipment_on_its_roof.jpg" target="_blank" rel="noopener">Tokyo taxi with special equipment on its roof</a>（Syced、CC0）</li><li><a href="https://commons.wikimedia.org/wiki/File:Tokyo_taxi_with_special_equipment_on_its_roof_(25352).jpg" target="_blank" rel="noopener">Tokyo taxi with special equipment on its roof (25352)</a>（Syced、CC0）</li><li><a href="https://commons.wikimedia.org/wiki/File:JECS_GA16DE_ECU.jpg" target="_blank" rel="noopener">JECS GA16DE ECU</a>（RB30DE at English Wikipedia、Public domain）</li><li><a href="https://commons.wikimedia.org/wiki/File:JECS_RB30E_ECU.jpg" target="_blank" rel="noopener">JECS RB30E ECU</a>（RB30DE at English Wikipedia、Public domain）</li><li><a href="https://commons.wikimedia.org/wiki/File:Car_dashboard_on_highway_(Unsplash).jpg" target="_blank" rel="noopener">Car dashboard on highway (Unsplash)</a>（Arkady Lifshits overdriv3、CC0）</li><li><a href="https://commons.wikimedia.org/wiki/File:Honda_electric_car_charging_on_private_parking_lot_in_Tokyo.jpg" target="_blank" rel="noopener">Honda electric car charging on private parking lot in Tokyo</a>（Syced、CC0）</li></ul></details>
     </div>
-    <script src="news.js?v=2" defer></script>
+    <script src="news.js?v=3" defer></script>
   </main>
   <footer class="site-footer">
     <div class="wrap">
-      <p>日付は各社のIRページから毎日自動で取得しています。会社のページから読めないときは、Yahoo Finance で確定となっている決算日を使います。会社の都合で変わることがあるので、最終確認は出典でお願いします。投資の助言ではありません。</p>
+      <p>日付は各社のIRページから毎日自動で取得しています。会社が日付を出しているか確かめられないときは、Yahoo Finance の決算予定日などをもとに「予想」として出します。会社の都合で変わることがあるので、最終確認は出典でお願いします。投資の助言ではありません。</p>
       <p><a href="https://www.youtube.com/@hitokuchi_kessan" target="_blank" rel="noopener">YouTube「ひとくち決算」</a>で、決算から見る値動きを短い動画で解説しています。</p>
       <p>決算の中身と日本株への影響は<a href="./car-analysis.html">決算の解説ページ</a>にまとめています。</p>
       <p>全業種の決算予定：<a href="./kessan/">今週の決算</a> ・ <a href="./kessan/next-week.html">来週の決算</a> ・ <a href="./kessan/2026-12.html">今月の決算</a></p>

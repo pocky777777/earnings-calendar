@@ -1,0 +1,40 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//hitokuchi-kessan//earnings-calendar//JA
+CALSCALE:GREGORIAN
+X-WR-CALNAME:ブリストル・マイヤーズ スクイブの決算予定
+X-WR-TIMEZONE:Asia/Tokyo
+REFRESH-INTERVAL;VALUE=DURATION:PT12H
+BEGIN:VEVENT
+UID:BMY-2026-10-29@hitokuchi-kessan
+DTSTAMP:20261223T093215Z
+DTSTART;VALUE=DATE:20261029
+DTEND;VALUE=DATE:20261030
+SUMMARY:ブリストル・マイヤーズ スクイブ（BMY）決算 19:59頃［発表済み］
+URL:https://hitokuchi-kessan.com/c/BMY.html
+END:VEVENT
+BEGIN:VEVENT
+UID:BMY-2027-02-02@hitokuchi-kessan
+DTSTAMP:20261223T093215Z
+DTSTART;VALUE=DATE:20270202
+DTEND;VALUE=DATE:20270203
+SUMMARY:ブリストル・マイヤーズ スクイブ（BMY）決算 20:59頃
+URL:https://hitokuchi-kessan.com/c/BMY.html
+END:VEVENT
+BEGIN:VEVENT
+UID:fda-reblozyl@hitokuchi-kessan
+DTSTAMP:20261223T093215Z
+DTSTART;VALUE=DATE:20270312
+DTEND;VALUE=DATE:20270313
+SUMMARY:審査の期限：ブリストル・マイヤーズ スクイブ レブロジル
+URL:https://hitokuchi-kessan.com/bio-pipeline.html#fda-reblozyl
+END:VEVENT
+BEGIN:VEVENT
+UID:fda-mezigdomide@hitokuchi-kessan
+DTSTAMP:20261223T093215Z
+DTSTART;VALUE=DATE:20270514
+DTEND;VALUE=DATE:20270515
+SUMMARY:審査の期限：ブリストル・マイヤーズ スクイブ メジグドミド
+URL:https://hitokuchi-kessan.com/bio-pipeline.html#fda-mezigdomide
+END:VEVENT
+END:VCALENDAR

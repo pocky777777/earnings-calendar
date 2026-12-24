@@ -18,39 +18,59 @@
   <meta property="og:image:height" content="630">
   <meta property="og:locale" content="ja_JP">
   <meta name="twitter:card" content="summary_large_image">
-  <link rel="stylesheet" href="../style.css?v=20261223t">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Zen+Kaku+Gothic+New:wght@400;700&amp;display=swap">
+  <link rel="stylesheet" href="../style.css?v=20261224r">
   <script src="../analytics.js" defer></script>
-  <script src="../movers.js?v=20261223t" defer></script>
+  <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-8999542425749563" crossorigin="anonymous"></script>
+  <script src="../site.js?v=20261224r" defer></script>
+  <script src="../movers.js?v=20261224r" defer></script>
 </head>
 <body>
   <header class="site-header">
     <div class="wrap header-row">
-      <a class="brand" href="../ent.html">
-        <span class="brand-name">ひとくち決算カレンダー</span>
-        <span class="brand-sub">ゲーム・アニメ・映画・音楽関連の決算予定日</span>
-      </a>
-      <nav class="tabs" aria-label="ページの移動">
-        <a href="../ent.html#month">月間</a>
-        <a href="../ent.html#week">週間</a>
-        <a href="../ent.html#map">業界マップ</a>
+      <a class="brand" href="../ent.html"><span class="brand-name">ひとくち決算カレンダー</span></a>
+      <div class="head-btns">
+        <button type="button" data-opens="search" aria-expanded="false" aria-controls="search" class="find-btn">探す</button>
+        <button type="button" data-opens="site-menu" aria-expanded="false" aria-controls="site-menu">メニュー</button>
+      </div>
+      <nav class="tabs" id="site-menu" aria-label="メニュー">
+        <a href="../ent.html#month">カレンダー</a>
+        <a href="../my.html">マイ銘柄</a>
+        <a href="../picks.html">注目銘柄</a>
         <a href="../ent-analysis.html">決算の解説</a>
-        <a href="../ent-news.html" aria-current="true">エンタメニュース</a>
-        <a href="../c/ent.html">会社一覧</a>
-        <a href="../ent-week.html">今週の決算</a>
-        <a href="../ent-ranking.html">株価の反応</a>
-        <a href="https://www.youtube.com/@hitokuchi_kessan" class="yt-link" target="_blank" rel="noopener">YouTube</a>
+        <a href="../ent-news.html" aria-current="true">ニュース</a>
+        <button type="button" class="more-btn" data-opens="more-list" aria-expanded="false" aria-controls="more-list">もっと見る</button>
+        <div class="more-list" id="more-list">
+          <a href="../ent-pipeline.html">発売・公開の予定</a>
+          <a href="../ent.html#week">近日の決算予定</a>
+          <a href="../ent.html#map">業界マップ</a>
+          <a href="../c/ent.html">会社一覧</a>
+          <a href="../ent-week.html">今週の決算</a>
+          <a href="../ent-ranking.html">株価の反応</a>
+          <a href="https://www.youtube.com/@hitokuchi_kessan" class="yt-link" target="_blank" rel="noopener">YouTube</a>
+        </div>
       </nav>
-      <script>(function (n) { var a = n.querySelector("[aria-current]"); if (a) n.scrollLeft = a.offsetLeft - n.offsetLeft - (n.clientWidth - a.offsetWidth) / 2; })(document.querySelector(".tabs"));</script>
+      <form class="search" id="search" role="search">
+        <input type="search" id="search-input" list="company-names" placeholder="会社名・コードで探す…" aria-label="会社を探す" autocomplete="off">
+        <datalist id="company-names"></datalist>
+        <span class="search-msg" id="search-msg" role="status"></span>
+      </form>
     </div>
     <nav class="industries" aria-label="業種の切り替え">
-      <div class="wrap"><span>業種</span>
-        <a href="../news.html" data-industry-link="chip">半導体・AI</a>
-        <a href="../car-news.html" data-industry-link="car">自動運転</a>
-        <a href="../robot-news.html" data-industry-link="robot">フィジカルAI</a>
-        <a href="../bio-news.html" data-industry-link="bio">創薬</a>
-        <a href="../ent-news.html" data-industry-link="ent" aria-current="true">エンタメ</a>
-        <a href="../space-news.html" data-industry-link="space">宇宙・防衛</a>
-        <a href="../energy-news.html" data-industry-link="energy">電力・エネルギー</a>
+      <div class="wrap">
+        <a href="../news.html" data-industry-link="chip"><img src="../img/icon/chip.svg" alt="" width="20" height="20">半導体・AI</a>
+        <a href="../car-news.html" data-industry-link="car"><img src="../img/icon/car.svg" alt="" width="20" height="20">自動運転</a>
+        <a href="../robot-news.html" data-industry-link="robot"><img src="../img/icon/robot.svg" alt="" width="20" height="20">フィジカルAI</a>
+        <a href="../bio-news.html" data-industry-link="bio"><img src="../img/icon/bio.svg" alt="" width="20" height="20">創薬</a>
+        <a href="../ent-news.html" data-industry-link="ent" aria-current="true"><img src="../img/icon/ent.svg" alt="" width="20" height="20">エンタメ</a>
+        <a href="../space-news.html" data-industry-link="space"><img src="../img/icon/space.svg" alt="" width="20" height="20">宇宙・防衛</a>
+        <a href="../energy-news.html" data-industry-link="energy"><img src="../img/icon/energy.svg" alt="" width="20" height="20">電力・エネルギー</a>
+        <a href="../cyber-news.html" data-industry-link="cyber"><img src="../img/icon/cyber.svg" alt="" width="20" height="20">サイバーセキュリティ</a>
+        <a href="../bank-news.html" data-industry-link="bank"><img src="../img/icon/bank.svg" alt="" width="20" height="20">銀行・保険</a>
+        <a href="../quantum-news.html" data-industry-link="quantum"><img src="../img/icon/quantum.svg" alt="" width="20" height="20">量子・レアアース</a>
+        <a href="../retail-news.html" data-industry-link="retail"><img src="../img/icon/retail.svg" alt="" width="20" height="20">小売・外食</a>
       </div>
       <script>(function (n) { var a = n.querySelector("[aria-current]"); if (a) n.scrollLeft = a.offsetLeft - n.offsetLeft - (n.clientWidth - a.offsetWidth) / 2; })(document.querySelector(".industries .wrap"));</script>
     </nav>
@@ -59,16 +79,16 @@
     <nav class="crumbs small"><a href="../ent.html">カレンダー</a> › <a href="../ent-news.html">エンタメニュース</a> › 日付の一覧</nav>
     <h1>エンタメニュースの過去の記録</h1>
     <p class="lead">ゲーム、アニメ、映画、音楽の会社の業績や買収のニュースを、日ごとに残しています。その日が終わると1ページ増えます。</p>
-    <div class="company-main">
+    <div class="company-main flat">
       <section class="panel" aria-labelledby="m-0">
         <div class="panel-head"><h2 id="m-0">2026年12月</h2></div>
-        <ul class="news-index"><li><a href="2026-12-22.html">2026年12月22日（火）</a><span class="muted small">6本</span><p>米連邦取引委員会、ロブロックスと同社CEOを提訴 子どもの安全をめぐる「空約束」で／ソニー、タムロンへの買収提案を取り下げ カメラレンズの戦略に不透明感</p></li><li><a href="2026-12-21.html">2026年12月21日（月）</a><span class="muted small">4本</span><p>無効になったトランプ関税、PS5の購入者への返金はなし 連邦地裁の判事がソニー側の主張を認める／半年で126億円超の利益！「にじさんじ」運営のANYCOLOR決算書には、推しを支えたいファンの心理がはっきり表れていた</p></li></ul>
+        <ul class="news-index"><li><a href="2026-12-23.html">2026年12月23日（水）</a><span class="muted small">9本</span><p>実写映画「ゼルダの伝説」、日本は2027年4月29日に公開／東宝、2027年からの41作品を発表</p></li><li><a href="2026-12-22.html">2026年12月22日（火）</a><span class="muted small">6本</span><p>米連邦取引委員会、ロブロックスと同社CEOを提訴 子どもの安全をめぐる「空約束」で／ソニー、タムロンへの買収提案を取り下げ カメラレンズの戦略に不透明感</p></li><li><a href="2026-12-21.html">2026年12月21日（月）</a><span class="muted small">4本</span><p>無効になったトランプ関税、PS5の購入者への返金はなし 連邦地裁の判事がソニー側の主張を認める／半年で126億円超の利益！「にじさんじ」運営のANYCOLOR決算書には、推しを支えたいファンの心理がはっきり表れていた</p></li></ul>
       </section>
     </div>
   </main>
   <footer class="site-footer">
     <div class="wrap">
-      <p>日付は各社のIRページから毎日自動で取得しています。会社のページから読めないときは、Yahoo Finance で確定となっている決算日を使います。会社の都合で変わることがあるので、最終確認は出典でお願いします。投資の助言ではありません。</p>
+      <p>日付は各社のIRページから毎日自動で取得しています。会社が日付を出しているか確かめられないときは、Yahoo Finance の決算予定日などをもとに「予想」として出します。会社の都合で変わることがあるので、最終確認は出典でお願いします。投資の助言ではありません。</p>
       <p><a href="https://www.youtube.com/@hitokuchi_kessan" target="_blank" rel="noopener">YouTube「ひとくち決算」</a>で、決算から見る値動きを短い動画で解説しています。</p>
       <p>決算の中身と日本株への影響は<a href="../ent-analysis.html">決算の解説ページ</a>にまとめています。</p>
       <p>全業種の決算予定：<a href="../kessan/">今週の決算</a> ・ <a href="../kessan/next-week.html">来週の決算</a> ・ <a href="../kessan/2026-12.html">今月の決算</a></p>

@@ -51,7 +51,7 @@ def test_every_section_can_switch_industry():
             sw = h[h.index('<nav class="industries"'):h.index("</header>")]
             root = depth or "./"
             assert re.findall(r'href="([^"]+)"', sw) == [root + p for p in paths.values()]
-            assert re.search(r'aria-current="true">([^<]+)<', sw)[1] == INDUSTRY_NAV[ind]["name"]
+            assert re.search(r'aria-current="true"><img[^>]+>([^<]+)<', sw)[1] == INDUSTRY_NAV[ind]["name"]
     h = page_shell("題", "説明", SITE + "c/TSLA.html", "", industry="car")
     assert 'href="../car.html#month"' in h and 'href="../car-week.html"' in h
     assert 'href="../c/" aria-current' not in h and 'aria-current="true">会社一覧' in h
@@ -129,6 +129,33 @@ def test_energy_news_rules():
     assert pick("トヨタ自動車、新型SUVを来春に発売すると発表") is None
 
 
+def test_cyber_news_rules():
+    from scraper.news import Rules, load_config
+    r = Rules(load_config(), "cyber")
+    pick = lambda t, lang="ja": r.pick(lang, "nikkei.com" if lang == "ja" else "reuters.com", "https://example.com/a", t)
+    got = pick("サイバートラスト、耐量子暗号の証明書を金融機関に提供")
+    assert got and got["topic"] == "AI・量子" and "4498" in got["companies"]
+    assert pick("病院にランサムウェア攻撃、電子カルテが停止")["topic"] == "攻撃・被害"
+    assert pick("CrowdStrike to buy Zscaler in $43.9 billion deal", "en")["topic"] == "買収・提携"
+    assert pick("サイバーエージェント、新しいゲームを発表") is None
+    assert pick("Best Cyber Monday deals on laptops", "en") is None
+    assert pick("トヨタ自動車、新型SUVを来春に発売すると発表") is None
+
+
+def test_quantum_news_rules():
+    from scraper.news import Rules, load_config
+    r = Rules(load_config(), "quantum")
+    pick = lambda t, lang="ja": r.pick(lang, "nikkei.com" if lang == "ja" else "reuters.com", "https://example.com/a", t)
+    got = pick("東洋エンジニアリング、南鳥島のレアアース泥の採鉱装置を受注")
+    assert got and got["topic"] == "レアアース・鉱物" and "6330" in got["companies"]
+    assert pick("中国、レアアースの輸出規制を延長")["topic"] == "輸出規制・政策"
+    assert pick("理研、新しい量子コンピュータを公開")["topic"] == "量子コンピュータ"
+    assert pick("Infleqtion to acquire Rydberg Technologies in quantum sensing deal", "en")["topic"] == "買収・提携・上場"
+    assert pick("映画『クオンタム・オブ・ソレス』を放送") is None
+    assert pick("A quantum leap for school lunches", "en") is None
+    assert pick("トヨタ自動車、新型SUVを来春に発売すると発表") is None
+
+
 def test_every_industry_has_the_same_depth():
     """どの業種にも、解説・ニュースの決まりがそろっていて、解説に出てくる会社はサイトにある。"""
     from datetime import date
@@ -159,3 +186,34 @@ def test_analysis_from_other_industry_links_to_its_page():
             "verdict": {"grade": "good", "label": "b", "text": "c"}, "reaction": {"grade": "good", "label": "b", "text": "c"}, "result": "d"}
     html = company_analysis({"id": "7203"}, all_analysis({"items": []}, {"car": {"items": [item]}}))
     assert "../car-analysis.html#x1" in html
+
+
+def test_bank_news_rules():
+    from scraper.news import Rules, load_config
+    r = Rules(load_config(), "bank")
+    pick = lambda t, lang="ja": r.pick(lang, "nikkei.com" if lang == "ja" else "reuters.com", "https://example.com/a", t)
+    got = pick("三菱UFJ、中小企業向けの預金サービスを強化")
+    assert got and "8306" in got["companies"]
+    assert pick("日銀、政策金利を1.5%に引き上げ")["topic"] == "金利・中央銀行"
+    assert pick("JPMorgan to buy stake in UK payments firm", "en")["topic"] == "買収・統合"
+    assert pick("東京海上、米保険会社に出資へ最終調整")["topic"] == "買収・統合"
+    assert pick("オリックス・バファローズ、新外国人投手を獲得") is None
+    assert pick("オリックス太田椋が増額で更改 来季は100打点目指す（スポニチ）") is None
+    assert pick("オリックス、4〜9月期の純利益が3倍")["companies"] == ["8591"]
+    assert pick("Volunteers pack holiday meals at the city food bank", "en") is None
+    assert pick("トヨタ自動車、新型SUVを来春に発売すると発表") is None
+
+
+def test_retail_news_rules():
+    from scraper.news import Rules, load_config
+    r = Rules(load_config(), "retail")
+    pick = lambda t, lang="ja": r.pick(lang, "nikkei.com" if lang == "ja" else "reuters.com", "https://example.com/a", t)
+    got = pick("ニトリ、都心の小型店を2倍に")
+    assert got and "9843" in got["companies"]
+    assert pick("食品の消費税1%、レジの改修急ぐスーパー")
+    assert pick("Walmart raises outlook as holiday sales grow", "en")["companies"] == ["WMT"]
+    assert not (pick("ニトリル手袋の値上がりが続く") or {"companies": []})["companies"]   # 「ニトリ」に当たらない
+    assert not (pick("消費減税で注目、タイオンのインナーダウン") or {"companies": []})["companies"]   # 「イオン」に当たらない
+    assert pick("【実食レポ】くら寿司「年末年始」フェア8品を食べ比べ") is None
+    assert pick("三菱重工、新型ロケットの打ち上げに成功") is None
+    assert pick("Boeing wins new order from Gulf airline", "en") is None

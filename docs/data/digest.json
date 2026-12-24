@@ -1,66 +1,67 @@
 {
- "updated_at": "2026-12-23T08:44:20Z",
+ "updated_at": "2026-12-23T21:44:15Z",
  "points": [
   {
-   "title": "日経平均は816円安と続落、アドバンテストが6%下落",
-   "body": "23日の日経平均は6万196円で終えました。米国の半導体輸出規制法案で前日の米ハイテク株が下げた流れを受け、アドバンテストと東京エレクトロンの2社で指数を約478円押し下げました。レーザーテックやディスコも下げましたが、キオクシアは小幅に上がりました。",
+   "title": "米中、貿易の休戦を来年7月10日まで6か月延長",
+   "body": "米国のベッセント財務長官とグリア通商代表が23日、1月10日に切れる予定だった中国との貿易の休戦を延ばすと発表しました。中国によるレアアースの輸出規制の停止も続きます。半導体の輸出規制法案への報復が心配されていたなかでの発表で、レアアース関連株は上げ幅を縮めました。",
    "companies": [
-    "6857",
-    "8035",
-    "6920",
-    "6146",
-    "285A"
+    "NVDA"
    ],
    "links": [
     {
-     "source": "財経新聞",
-     "url": "https://www.zaikei.co.jp/article/20261223/883999.html"
+     "source": "MLQ.ai",
+     "url": "https://mlq.ai/news/us-and-china-extend-their-trade-truce-by-six-months-to-july-10/"
     },
     {
-     "source": "LIMO",
-     "url": "https://limo.media/articles/-/155111"
+     "source": "StockTitan",
+     "url": "https://www.stocktitan.net/articles/stock-market-today-live-december-23-2026"
     }
    ]
   },
   {
-   "title": "トランプ大統領、半導体の輸出規制法案への署名を明言せず",
-   "body": "米議会が全会一致で可決した法案について、トランプ大統領は「様子を見よう」と述べ、署名するかどうかを決めていません。半導体株が大きく下がるおそれも気にしています。成立すると、エヌビディアの「Blackwell」などの高性能品は、中国国内の企業への輸出許可が出せなくなります。",
+   "title": "米国株は反発、エヌビディアが4.4%上昇",
+   "body": "23日の米国株は、前日に売られた半導体株を中心に買い戻されました。S&P500に連動するETFは0.8%、ナスダック100のETFは1.2%の上昇です。エヌビディアは4.4%上がり、前日の下げをほぼ取り戻しました。半導体株のETFは1.8%高で、前日の4.7%安に比べると戻りは一部です。",
    "companies": [
     "NVDA"
    ],
    "links": [
     {
-     "source": "ABC News（GMA）",
-     "url": "https://www.goodmorningamerica.com/news/story/trump-noncommittal-signing-chip-export-control-bill-congress-139132170"
+     "source": "StockTitan",
+     "url": "https://www.stocktitan.net/articles/stock-market-today-live-december-23-2026"
     }
    ]
   },
   {
-   "title": "エヌビディア、行き先が心配な半導体は「売らずに貸す」方針",
-   "body": "フアンCEOが、輸出の抜け穴を防ぐための見直しを説明しました。流通の途中に疑問がある場合は、機器を売らずに自社で持ったまま貸し出し、廃棄まで追跡します。法令順守の責任者を経営陣に加え、取締役会にも直接報告させる計画です。",
+   "title": "トランプ大統領、半導体の輸出規制法案は「貿易戦争を招く」と警告",
+   "body": "トランプ大統領は米紙の取材に、議会が可決した法案が大規模な貿易戦争につながるおそれがあると話し、拒否権を使う可能性が出てきました。判断の期限は年末ごろです。法案は両院とも全会一致で通っており、拒否権を覆せる票数がありますが、今の議会の会期は残りわずかです。",
    "companies": [
-    "NVDA"
-   ],
-   "links": [
-    {
-     "source": "WTBX（ロイター）",
-     "url": "https://wtbx.com/2026/12/22/nvidia-ceo-huang-details-compliance-overhaul-to-rebuild-trust-curb-export-leaks/"
-    }
-   ]
-  },
-  {
-   "title": "イビデン、AI向け基板の生産能力が2035年までほぼ予約済み",
-   "body": "イビデンの社長がブルームバーグの取材に、計画中の分も含めたAI向け基板の生産能力が2035年までほぼ埋まっていると話しました。主な客はエヌビディア、インテル、AMDなどです。2030年までに能力を2倍にする目標ですが、数字は会社の見通しで、22日の株価は5%ほど下げました。",
-   "companies": [
-    "4062",
     "NVDA",
-    "INTC",
-    "AMD"
+    "AMD",
+    "ASML"
+   ],
+   "links": [
+    {
+     "source": "Axios",
+     "url": "https://www.axios.com/2026/12/23/trump-china-chips-veto"
+    },
+    {
+     "source": "Quartz",
+     "url": "https://qz.com/trump-warns-ai-chip-export-bill-trade-war-122326"
+    }
+   ]
+  },
+  {
+   "title": "赤沢経産相、米国の半導体規制に懸念 日本の装置各社にも影響",
+   "body": "赤沢経済産業相が、米国の法案は他国が輸出管理を自分で決める権利を損なうおそれがあると述べました。成立すると、日本などの同盟国は150日以内に規制をそろえるよう求められます。東京エレクトロンとSCREEN、KOKUSAI ELECTRICは、売上の3分の1以上を中国が占めています。",
+   "companies": [
+    "8035",
+    "7735",
+    "6525"
    ],
    "links": [
     {
      "source": "The Inference",
-     "url": "https://theinference.org/article/nvidia-supplier-ibiden-says-ai-substrate-capacity-is-nearly-booked-through-2035"
+     "url": "https://theinference.org/article/japan-pushes-back-on-us-chip-curbs-as-the-match-act-s-150-day-clock-starts"
     }
    ]
   }

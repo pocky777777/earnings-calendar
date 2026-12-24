@@ -1,0 +1,56 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//hitokuchi-kessan//earnings-calendar//JA
+CALSCALE:GREGORIAN
+X-WR-CALNAME:スカイダンスの決算予定
+X-WR-TIMEZONE:Asia/Tokyo
+REFRESH-INTERVAL;VALUE=DURATION:PT12H
+BEGIN:VEVENT
+UID:SKYD-2026-11-09@hitokuchi-kessan
+DTSTAMP:20261223T093215Z
+DTSTART;VALUE=DATE:20261110
+DTEND;VALUE=DATE:20261111
+SUMMARY:スカイダンス（SKYD）決算 6:05頃［発表済み］
+URL:https://hitokuchi-kessan.com/c/SKYD.html
+END:VEVENT
+BEGIN:VEVENT
+UID:SKYD-2027-02-24@hitokuchi-kessan
+DTSTAMP:20261223T093215Z
+DTSTART;VALUE=DATE:20270225
+DTEND;VALUE=DATE:20270226
+SUMMARY:スカイダンス（SKYD）決算 6:05頃［予想］
+URL:https://hitokuchi-kessan.com/c/SKYD.html
+END:VEVENT
+BEGIN:VEVENT
+UID:en-sonic4@hitokuchi-kessan
+DTSTAMP:20261223T093215Z
+DTSTART;VALUE=DATE:20270319
+DTEND;VALUE=DATE:20270320
+SUMMARY:発売・公開：スカイダンス 映画「ソニック4」（米）
+URL:https://hitokuchi-kessan.com/ent-pipeline.html#en-sonic4
+END:VEVENT
+BEGIN:VEVENT
+UID:en-godzilla@hitokuchi-kessan
+DTSTAMP:20261223T093215Z
+DTSTART;VALUE=DATE:20270326
+DTEND;VALUE=DATE:20270327
+SUMMARY:発売・公開：スカイダンス ゴジラxコング
+URL:https://hitokuchi-kessan.com/ent-pipeline.html#en-godzilla
+END:VEVENT
+BEGIN:VEVENT
+UID:en-superman@hitokuchi-kessan
+DTSTAMP:20261223T093215Z
+DTSTART;VALUE=DATE:20270709
+DTEND;VALUE=DATE:20270710
+SUMMARY:発売・公開：スカイダンス スーパーマン続編（米）
+URL:https://hitokuchi-kessan.com/ent-pipeline.html#en-superman
+END:VEVENT
+BEGIN:VEVENT
+UID:en-minecraft2@hitokuchi-kessan
+DTSTAMP:20261223T093215Z
+DTSTART;VALUE=DATE:20270723
+DTEND;VALUE=DATE:20270724
+SUMMARY:発売・公開：スカイダンス マインクラフト続編（米）
+URL:https://hitokuchi-kessan.com/ent-pipeline.html#en-minecraft2
+END:VEVENT
+END:VCALENDAR

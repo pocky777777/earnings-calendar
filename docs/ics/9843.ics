@@ -1,0 +1,56 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//hitokuchi-kessan//earnings-calendar//JA
+CALSCALE:GREGORIAN
+X-WR-CALNAME:ニトリホールディングスの決算予定
+X-WR-TIMEZONE:Asia/Tokyo
+REFRESH-INTERVAL;VALUE=DURATION:PT12H
+BEGIN:VEVENT
+UID:9843-2026-11-13@hitokuchi-kessan
+DTSTAMP:20261224T033201Z
+DTSTART;VALUE=DATE:20261113
+DTEND;VALUE=DATE:20261114
+SUMMARY:ニトリホールディングス（9843）決算 15:30［発表済み］
+URL:https://hitokuchi-kessan.com/c/9843.html
+END:VEVENT
+BEGIN:VEVENT
+UID:9843-2027-02-12@hitokuchi-kessan
+DTSTAMP:20261224T033201Z
+DTSTART;VALUE=DATE:20270212
+DTEND;VALUE=DATE:20270213
+SUMMARY:ニトリホールディングス（9843）決算［予想］
+URL:https://hitokuchi-kessan.com/c/9843.html
+END:VEVENT
+BEGIN:VEVENT
+UID:rt-ka2701@hitokuchi-kessan
+DTSTAMP:20261224T033201Z
+DTSTART;VALUE=DATE:20270108
+DTEND;VALUE=DATE:20270109
+SUMMARY:経済の統計：ニトリホールディングス 家計調査（11月分）
+URL:https://hitokuchi-kessan.com/retail-pipeline.html#rt-ka2701
+END:VEVENT
+BEGIN:VEVENT
+UID:rt-ka2702@hitokuchi-kessan
+DTSTAMP:20261224T033201Z
+DTSTART;VALUE=DATE:20270205
+DTEND;VALUE=DATE:20270206
+SUMMARY:経済の統計：ニトリホールディングス 家計調査（12月分）
+URL:https://hitokuchi-kessan.com/retail-pipeline.html#rt-ka2702
+END:VEVENT
+BEGIN:VEVENT
+UID:rt-ka2703@hitokuchi-kessan
+DTSTAMP:20261224T033201Z
+DTSTART;VALUE=DATE:20270309
+DTEND;VALUE=DATE:20270310
+SUMMARY:経済の統計：ニトリホールディングス 家計調査（1月分）
+URL:https://hitokuchi-kessan.com/retail-pipeline.html#rt-ka2703
+END:VEVENT
+BEGIN:VEVENT
+UID:rt-ka2704@hitokuchi-kessan
+DTSTAMP:20261224T033201Z
+DTSTART;VALUE=DATE:20270406
+DTEND;VALUE=DATE:20270407
+SUMMARY:経済の統計：ニトリホールディングス 家計調査（2月分）
+URL:https://hitokuchi-kessan.com/retail-pipeline.html#rt-ka2704
+END:VEVENT
+END:VCALENDAR

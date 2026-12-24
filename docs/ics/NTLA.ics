@@ -1,0 +1,32 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//hitokuchi-kessan//earnings-calendar//JA
+CALSCALE:GREGORIAN
+X-WR-CALNAME:インテリア・セラピューティクスの決算予定
+X-WR-TIMEZONE:Asia/Tokyo
+REFRESH-INTERVAL;VALUE=DURATION:PT12H
+BEGIN:VEVENT
+UID:NTLA-2026-11-05@hitokuchi-kessan
+DTSTAMP:20261223T093215Z
+DTSTART;VALUE=DATE:20261105
+DTEND;VALUE=DATE:20261106
+SUMMARY:インテリア・セラピューティクス（NTLA）決算 21:30頃［発表済み］
+URL:https://hitokuchi-kessan.com/c/NTLA.html
+END:VEVENT
+BEGIN:VEVENT
+UID:NTLA-2027-02-25@hitokuchi-kessan
+DTSTAMP:20261223T093215Z
+DTSTART;VALUE=DATE:20270225
+DTEND;VALUE=DATE:20270226
+SUMMARY:インテリア・セラピューティクス（NTLA）決算 21:30頃［予想］
+URL:https://hitokuchi-kessan.com/c/NTLA.html
+END:VEVENT
+BEGIN:VEVENT
+UID:fda-lonvo-z@hitokuchi-kessan
+DTSTAMP:20261223T093215Z
+DTSTART;VALUE=DATE:20270311
+DTEND;VALUE=DATE:20270312
+SUMMARY:審査の期限：インテリア・セラピューティクス ゲノム編集の薬
+URL:https://hitokuchi-kessan.com/bio-pipeline.html#fda-lonvo-z
+END:VEVENT
+END:VCALENDAR

@@ -2,6 +2,65 @@
  "date": "2026-12-23",
  "items": [
   {
+   "title": "Oil price falls after Trump says no immediate plans for strikes on Iran",
+   "url": "https://www.theguardian.com/business/2026/dec/23/oil-price-falls-trump-no-plans-strikes-on-iran",
+   "source": "The Guardian",
+   "lang": "en",
+   "topic": "石油・ガス",
+   "companies": [],
+   "seen": "2026-12-23T14:45:00Z",
+   "others": [],
+   "ja": "原油価格が下落 トランプ氏がイラン攻撃の当面の計画はないと発言",
+   "imp": 2
+  },
+  {
+   "title": "中部電力に「追加検査」実施決める 浜岡原発巡るデータ不正を受け原子力規制委 再稼働審査は当面見合わせ",
+   "url": "https://www.tokyo-np.co.jp:443/article/536869",
+   "source": "東京新聞",
+   "lang": "ja",
+   "topic": "原子力・核融合",
+   "companies": [
+    "9502"
+   ],
+   "seen": "2026-12-23T12:00:00Z",
+   "others": [],
+   "imp": 2
+  },
+  {
+   "title": "高所で送電線の除氷を行うロボット、電力供給を確保 雲南省--人民網日本語版--人民日報",
+   "url": "http://j.people.com.cn/n3/2026/1223/c95952-20532253.html",
+   "source": "people.com.cn",
+   "lang": "ja",
+   "topic": "送電網・設備",
+   "companies": [],
+   "seen": "2026-12-23T11:00:00Z",
+   "others": [],
+   "imp": 1
+  },
+  {
+   "title": "「非常に残念」「再稼働必要か」 浜岡原発の地元住民ら―静岡：時事ドットコム",
+   "url": "https://www.jiji.com/jc/article?k=2026122301118&g=soc",
+   "source": "時事通信",
+   "lang": "ja",
+   "topic": "原子力・核融合",
+   "companies": [],
+   "seen": "2026-12-23T10:30:00Z",
+   "others": [],
+   "imp": 1
+  },
+  {
+   "title": "Green Hill Solar Farm approval to be quashed by government",
+   "url": "https://www.bbc.co.uk/news/articles/cmgeey2y7458o",
+   "source": "BBC",
+   "lang": "en",
+   "topic": "再エネ・蓄電池",
+   "companies": [],
+   "seen": "2026-12-23T10:00:00Z",
+   "others": [],
+   "ja": "グリーンヒル太陽光発電所の認可、英政府が取り消しへ",
+   "imp": 1
+  },
+  {
    "title": "Tech fears overshadow Santa Rally; oil price falls as Trump says 'no immediate plan' to attack Iran – business live",
    "url": "https://www.theguardian.com/business/live/2026/dec/23/santa-rally-stock-markets-oil-price-trump-iran-latest-news-updates",
    "source": "The Guardian",
@@ -32,7 +91,9 @@
    "topic": "原子力・核融合",
    "companies": [],
    "seen": "2026-12-23T07:45:00Z",
-   "others": [],
+   "others": [
+    "agara.co.jp"
+   ],
    "imp": 1
   },
   {

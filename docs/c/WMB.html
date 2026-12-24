@@ -18,42 +18,61 @@
   <meta property="og:image:height" content="630">
   <meta property="og:locale" content="ja_JP">
   <meta name="twitter:card" content="summary_large_image">
-  <link rel="stylesheet" href="../style.css?v=20261223w">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Zen+Kaku+Gothic+New:wght@400;700&amp;display=swap">
+  <link rel="stylesheet" href="../style.css?v=20261224z1">
   <script src="../analytics.js" defer></script>
-  <script src="../movers.js?v=20261223w" defer></script>
+  <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-8999542425749563" crossorigin="anonymous"></script>
+  <script src="../site.js?v=20261224z1" defer></script>
+  <script src="../movers.js?v=20261224z1" defer></script>
   <script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "カレンダー", "item": "https://hitokuchi-kessan.com/"}, {"@type": "ListItem", "position": 2, "name": "会社一覧", "item": "https://hitokuchi-kessan.com/c/"}, {"@type": "ListItem", "position": 3, "name": "ウィリアムズの決算発表日", "item": "https://hitokuchi-kessan.com/c/WMB.html"}]}</script>
-  <script type="application/ld+json">{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "ウィリアムズの次の決算発表日はいつですか？", "acceptedAnswer": {"@type": "Answer", "text": "2027年2月10日（水）の予定です（予想）。会社がまだ日程を出していないため、前年同期から推定した目安です。"}}, {"@type": "Question", "name": "ウィリアムズの決算発表は何時ですか？", "acceptedAnswer": {"@type": "Answer", "text": "日本時間の6:15頃（例年の時刻）です。米国の取引時間の後の発表なので、日本では朝になります。"}}, {"@type": "Question", "name": "ウィリアムズの株価は決算のあとどう動きますか？", "acceptedAnswer": {"@type": "Answer", "text": "ウィリアムズの株価は、直近8回の決算発表のあと5回上がり、3回下がりました。上げ下げの大きさは平均2.6%で、いちばん大きく動いたのは2025年2月13日の+4.8%です。1株利益は8回のうち3回で市場予想を上回りました。"}}]}</script>
+  <script type="application/ld+json">{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "ウィリアムズの次の決算発表日はいつですか？", "acceptedAnswer": {"@type": "Answer", "text": "2027年2月10日（水）の予定です（予想）。会社の発表をまだ確かめられていないため、前年同期の発表日をもとにした目安です。"}}, {"@type": "Question", "name": "ウィリアムズの決算発表は何時ですか？", "acceptedAnswer": {"@type": "Answer", "text": "日本時間の6:15頃（例年の時刻）です。米国の取引時間の後の発表なので、日本では朝になります。"}}, {"@type": "Question", "name": "ウィリアムズの株価は決算のあとどう動きますか？", "acceptedAnswer": {"@type": "Answer", "text": "ウィリアムズの株価は、直近8回の決算発表のあと5回上がり、3回下がりました。上げ下げの大きさは平均2.6%で、いちばん大きく動いたのは2025年2月13日の+4.8%です。1株利益は8回のうち3回で市場予想を上回りました。"}}]}</script>
 </head>
 <body>
   <header class="site-header">
     <div class="wrap header-row">
-      <a class="brand" href="../energy.html">
-        <span class="brand-name">ひとくち決算カレンダー</span>
-        <span class="brand-sub">電力・エネルギー関連の決算予定日</span>
-      </a>
-      <nav class="tabs" aria-label="ページの移動">
-        <a href="../energy.html#month">月間</a>
-        <a href="../energy.html#week">週間</a>
-        <a href="../energy.html#map">業界マップ</a>
-        <a href="../energy-pipeline.html">原発・制度の予定</a>
+      <a class="brand" href="../energy.html"><span class="brand-name">ひとくち決算カレンダー</span></a>
+      <div class="head-btns">
+        <button type="button" data-opens="search" aria-expanded="false" aria-controls="search" class="find-btn">探す</button>
+        <button type="button" data-opens="site-menu" aria-expanded="false" aria-controls="site-menu">メニュー</button>
+      </div>
+      <nav class="tabs" id="site-menu" aria-label="メニュー">
+        <a href="../energy.html#month">カレンダー</a>
+        <a href="../my.html">マイ銘柄</a>
+        <a href="../picks.html">注目銘柄</a>
         <a href="../energy-analysis.html">決算の解説</a>
-        <a href="../energy-news.html">電力・エネルギーニュース</a>
-        <a href="../c/energy.html" aria-current="true">会社一覧</a>
-        <a href="../energy-week.html">今週の決算</a>
-        <a href="../energy-ranking.html">株価の反応</a>
-        <a href="https://www.youtube.com/@hitokuchi_kessan" class="yt-link" target="_blank" rel="noopener">YouTube</a>
+        <a href="../energy-news.html">ニュース</a>
+        <button type="button" class="more-btn" data-opens="more-list" aria-expanded="false" aria-controls="more-list">もっと見る</button>
+        <div class="more-list" id="more-list">
+          <a href="../energy-pipeline.html">原発・制度の予定</a>
+          <a href="../energy.html#week">近日の決算予定</a>
+          <a href="../energy.html#map">業界マップ</a>
+          <a href="../c/energy.html" aria-current="true">会社一覧</a>
+          <a href="../energy-week.html">今週の決算</a>
+          <a href="../energy-ranking.html">株価の反応</a>
+          <a href="https://www.youtube.com/@hitokuchi_kessan" class="yt-link" target="_blank" rel="noopener">YouTube</a>
+        </div>
       </nav>
-      <script>(function (n) { var a = n.querySelector("[aria-current]"); if (a) n.scrollLeft = a.offsetLeft - n.offsetLeft - (n.clientWidth - a.offsetWidth) / 2; })(document.querySelector(".tabs"));</script>
+      <form class="search" id="search" role="search">
+        <input type="search" id="search-input" list="company-names" placeholder="会社名・コードで探す…" aria-label="会社を探す" autocomplete="off">
+        <datalist id="company-names"></datalist>
+        <span class="search-msg" id="search-msg" role="status"></span>
+      </form>
     </div>
     <nav class="industries" aria-label="業種の切り替え">
-      <div class="wrap"><span>業種</span>
-        <a href="../c/" data-industry-link="chip">半導体・AI</a>
-        <a href="../c/car.html" data-industry-link="car">自動運転</a>
-        <a href="../c/robot.html" data-industry-link="robot">フィジカルAI</a>
-        <a href="../c/bio.html" data-industry-link="bio">創薬</a>
-        <a href="../c/ent.html" data-industry-link="ent">エンタメ</a>
-        <a href="../c/space.html" data-industry-link="space">宇宙・防衛</a>
-        <a href="../c/energy.html" data-industry-link="energy" aria-current="true">電力・エネルギー</a>
+      <div class="wrap">
+        <a href="../c/" data-industry-link="chip"><img src="../img/icon/chip.svg" alt="" width="20" height="20">半導体・AI</a>
+        <a href="../c/car.html" data-industry-link="car"><img src="../img/icon/car.svg" alt="" width="20" height="20">自動運転</a>
+        <a href="../c/robot.html" data-industry-link="robot"><img src="../img/icon/robot.svg" alt="" width="20" height="20">フィジカルAI</a>
+        <a href="../c/bio.html" data-industry-link="bio"><img src="../img/icon/bio.svg" alt="" width="20" height="20">創薬</a>
+        <a href="../c/ent.html" data-industry-link="ent"><img src="../img/icon/ent.svg" alt="" width="20" height="20">エンタメ</a>
+        <a href="../c/space.html" data-industry-link="space"><img src="../img/icon/space.svg" alt="" width="20" height="20">宇宙・防衛</a>
+        <a href="../c/energy.html" data-industry-link="energy" aria-current="true"><img src="../img/icon/energy.svg" alt="" width="20" height="20">電力・エネルギー</a>
+        <a href="../c/cyber.html" data-industry-link="cyber"><img src="../img/icon/cyber.svg" alt="" width="20" height="20">サイバーセキュリティ</a>
+        <a href="../c/bank.html" data-industry-link="bank"><img src="../img/icon/bank.svg" alt="" width="20" height="20">銀行・保険</a>
+        <a href="../c/quantum.html" data-industry-link="quantum"><img src="../img/icon/quantum.svg" alt="" width="20" height="20">量子・レアアース</a>
+        <a href="../c/retail.html" data-industry-link="retail"><img src="../img/icon/retail.svg" alt="" width="20" height="20">小売・外食</a>
       </div>
       <script>(function (n) { var a = n.querySelector("[aria-current]"); if (a) n.scrollLeft = a.offsetLeft - n.offsetLeft - (n.clientWidth - a.offsetWidth) / 2; })(document.querySelector(".industries .wrap"));</script>
     </nav>
@@ -63,32 +82,33 @@
     <h1>ウィリアムズ（WMB）の決算発表日はいつ？</h1>
     <p class="answer">ウィリアムズの次の決算発表日は、日本時間で2027年2月10日（水） 6:15頃（例年の時刻）の予定です（予想）。過去の決算では株価が平均2.6%動いています。</p>
     <p class="lead">Williams Companies ・ 米国株 ・ 石油・天然ガス・燃料（業界をけん引する会社）</p>
-    <div class="company-grid">
+    <div class="company-grid flat co">
       <div class="company-main">
-      <section class="panel next-box" aria-labelledby="next-h">
-        <div class="panel-head"><h2 id="next-h">次回の決算発表</h2><span class="badge b-est">予想</span></div>
-        <div class="next-body">
-          <p class="next-date">2027年2月10日（水） 6:15頃（例年の時刻）（日本時間）<br><span class="muted small">現地 2月9日</span></p>
-          <p class="muted small"></p>
-          <p>会社がまだ日程を出していないため、過去の発表日から出した目安です。会社が発表すると自動で置き換わります。</p>
-          <p class="muted small">推定の根拠：前年同期（2026-02-10）と同じ時期と推定</p><p class="small">前回の決算：<span class="badge b-flat">予想どおり</span>（1株利益が市場予想どおり）</p>
-          <p><a href="https://investor.williams.com/events-and-presentations" target="_blank" rel="noopener">IRページで確認する</a></p>
-        </div>
+      <section class="panel" aria-labelledby="past-h">
+        <div class="panel-head"><h2 id="past-h">過去の決算と株価の反応</h2></div><p class="sec-lead">ウィリアムズの株価は、直近8回の決算発表のあと5回上がり、3回下がりました。上げ下げの大きさは平均2.6%で、いちばん大きく動いたのは2025年2月13日の+4.8%です。1株利益は8回のうち3回で市場予想を上回りました。</p>
+        <table class="past-table"><thead><tr><th>発表日</th><th>1株利益と市場予想</th><th colspan="2">発表後の株価</th><th><span class="sr-only">出典</span></th></tr></thead>
+        <tbody><tr><td class="pr-day">2026年11月3日（火）</td><td class="pr-eps"><span class="badge b-flat">予想どおり</span><br><span class="muted small">実績 0.54／予想 0.54</span></td><td class="pr-bar"><span class="react-bar" aria-hidden="true"><i class="up" style="width: 9%"></i></span></td><td class="pr-move"><b class="up">+1.8%</b><span class="muted small">11/2→11/3</span></td><td class="pr-src"><a href="https://investor.williams.com/events-and-presentations" target="_blank" rel="noopener">出典</a></td></tr><tr><td class="pr-day">2026年8月4日（火）</td><td class="pr-eps"><span class="badge b-flat">予想どおり</span><br><span class="muted small">実績 0.5／予想 0.5</span></td><td class="pr-bar"><span class="react-bar" aria-hidden="true"><i class="up" style="width: 8%"></i></span></td><td class="pr-move"><b class="up">+1.5%</b><span class="muted small">8/3→8/4</span></td><td class="pr-src"><a href="https://investor.williams.com/events-and-presentations" target="_blank" rel="noopener">出典</a></td></tr><tr><td class="pr-day">2026年5月5日（火）</td><td class="pr-eps"><span class="badge b-up">好決算</span><br><span class="muted small">実績 0.73／予想 0.63</span></td><td class="pr-bar"><span class="react-bar" aria-hidden="true"><i class="up" style="width: 5%"></i></span></td><td class="pr-move"><b class="up">+0.9%</b><span class="muted small">5/4→5/5</span></td><td class="pr-src"><a href="https://investor.williams.com/events-and-presentations" target="_blank" rel="noopener">出典</a></td></tr><tr><td class="pr-day">2026年2月11日（水）</td><td class="pr-eps"><span class="badge b-down">予想未達</span><br><span class="muted small">実績 0.55／予想 0.57</span></td><td class="pr-bar"><span class="react-bar" aria-hidden="true"><i class="up" style="width: 17%"></i></span></td><td class="pr-move"><b class="up">+3.3%</b><span class="muted small">2/10→2/11</span></td><td class="pr-src"><a href="https://investor.williams.com/events-and-presentations" target="_blank" rel="noopener">出典</a></td></tr><tr><td class="pr-day">2025年11月4日（火）</td><td class="pr-eps"><span class="badge b-down">予想未達</span><br><span class="muted small">実績 0.49／予想 0.52</span></td><td class="pr-bar"><span class="react-bar" aria-hidden="true"><i class="down" style="width: 21%"></i></span></td><td class="pr-move"><b class="down">−4.3%</b><span class="muted small">11/3→11/4</span></td><td class="pr-src"><a href="https://investor.williams.com/events-and-presentations" target="_blank" rel="noopener">出典</a></td></tr><tr><td class="pr-day">2025年8月5日（火）</td><td class="pr-eps"><span class="badge b-down">予想未達</span><br><span class="muted small">実績 0.46／予想 0.49</span></td><td class="pr-bar"><span class="react-bar" aria-hidden="true"><i class="down" style="width: 10%"></i></span></td><td class="pr-move"><b class="down">−2.1%</b><span class="muted small">8/4→8/5</span></td><td class="pr-src"><a href="https://investor.williams.com/events-and-presentations" target="_blank" rel="noopener">出典</a></td></tr><tr><td class="pr-day">2025年5月6日（火）</td><td class="pr-eps"><span class="badge b-up">好決算</span><br><span class="muted small">実績 0.6／予想 0.55</span></td><td class="pr-bar"><span class="react-bar" aria-hidden="true"><i class="down" style="width: 12%"></i></span></td><td class="pr-move"><b class="down">−2.4%</b><span class="muted small">5/5→5/6</span></td><td class="pr-src"><a href="https://investor.williams.com/events-and-presentations" target="_blank" rel="noopener">出典</a></td></tr><tr><td class="pr-day">2025年2月13日（木）</td><td class="pr-eps"><span class="badge b-up">好決算</span><br><span class="muted small">実績 0.47／予想 0.45</span></td><td class="pr-bar"><span class="react-bar" aria-hidden="true"><i class="up" style="width: 24%"></i></span></td><td class="pr-move"><b class="up">+4.8%</b><span class="muted small">2/12→2/13</span></td><td class="pr-src"><a href="https://investor.williams.com/events-and-presentations" target="_blank" rel="noopener">出典</a></td></tr></tbody></table>
+        <details class="note"><summary>数字の見方</summary><p>「好決算」は1株利益の実績が市場予想を上回った決算、「予想未達」は下回った決算です。予想のデータがない決算は判定していません。1株利益は現地通貨で、一時的な損益を含むことがあります。発表後の株価は、発表の直前の終値から発表を織り込んだ最初の終値までの値動きです。株価と市場予想は Yahoo Finance のデータによります。</p></details>
       </section>
 
-      <section class="panel" aria-labelledby="past-h">
-        <div class="panel-head"><h2 id="past-h">過去の決算と株価の反応</h2></div><p class="note-body">ウィリアムズの株価は、直近8回の決算発表のあと5回上がり、3回下がりました。上げ下げの大きさは平均2.6%で、いちばん大きく動いたのは2025年2月13日の+4.8%です。1株利益は8回のうち3回で市場予想を上回りました。</p>
-        <div class="scroll-x"><table class="status-table"><thead><tr><th>発表日</th><th>決算</th><th>1株利益と市場予想</th><th>発表後の株価</th><th>出典</th></tr></thead>
-        <tbody><tr><td>2026年11月3日（火）</td><td>—</td><td><span class="badge b-flat">予想どおり</span><br><span class="muted small">実績 0.54／予想 0.54</span></td><td>+1.8%<br><span class="muted small">11/2→11/3の終値</span></td><td><a href="https://investor.williams.com/events-and-presentations" target="_blank" rel="noopener">出典</a></td></tr><tr><td>2026年8月4日（火）</td><td>—</td><td><span class="badge b-flat">予想どおり</span><br><span class="muted small">実績 0.5／予想 0.5</span></td><td>+1.5%<br><span class="muted small">8/3→8/4の終値</span></td><td><a href="https://investor.williams.com/events-and-presentations" target="_blank" rel="noopener">出典</a></td></tr><tr><td>2026年5月5日（火）</td><td>—</td><td><span class="badge b-up">好決算 ▲</span><br><span class="muted small">実績 0.73／予想 0.63</span></td><td>+0.9%<br><span class="muted small">5/4→5/5の終値</span></td><td><a href="https://investor.williams.com/events-and-presentations" target="_blank" rel="noopener">出典</a></td></tr><tr><td>2026年2月11日（水）</td><td>—</td><td><span class="badge b-down">予想未達 ▼</span><br><span class="muted small">実績 0.55／予想 0.57</span></td><td>+3.3%<br><span class="muted small">2/10→2/11の終値</span></td><td><a href="https://investor.williams.com/events-and-presentations" target="_blank" rel="noopener">出典</a></td></tr><tr><td>2025年11月4日（火）</td><td>—</td><td><span class="badge b-down">予想未達 ▼</span><br><span class="muted small">実績 0.49／予想 0.52</span></td><td>-4.3%<br><span class="muted small">11/3→11/4の終値</span></td><td><a href="https://investor.williams.com/events-and-presentations" target="_blank" rel="noopener">出典</a></td></tr><tr><td>2025年8月5日（火）</td><td>—</td><td><span class="badge b-down">予想未達 ▼</span><br><span class="muted small">実績 0.46／予想 0.49</span></td><td>-2.1%<br><span class="muted small">8/4→8/5の終値</span></td><td><a href="https://investor.williams.com/events-and-presentations" target="_blank" rel="noopener">出典</a></td></tr><tr><td>2025年5月6日（火）</td><td>—</td><td><span class="badge b-up">好決算 ▲</span><br><span class="muted small">実績 0.6／予想 0.55</span></td><td>-2.4%<br><span class="muted small">5/5→5/6の終値</span></td><td><a href="https://investor.williams.com/events-and-presentations" target="_blank" rel="noopener">出典</a></td></tr><tr><td>2025年2月13日（木）</td><td>—</td><td><span class="badge b-up">好決算 ▲</span><br><span class="muted small">実績 0.47／予想 0.45</span></td><td>+4.8%<br><span class="muted small">2/12→2/13の終値</span></td><td><a href="https://investor.williams.com/events-and-presentations" target="_blank" rel="noopener">出典</a></td></tr></tbody></table></div>
-        <p class="note">「好決算」は1株利益の実績が市場予想を上回った決算、「予想未達」は下回った決算です。予想のデータがない決算は判定していません。1株利益は現地通貨で、一時的な損益を含むことがあります。発表後の株価は、発表の直前の終値から発表を織り込んだ最初の終値までの値動きです。株価と市場予想は Yahoo Finance のデータによります。</p>
-      </section>
 
       <section class="panel" aria-labelledby="faq-h">
         <div class="panel-head"><h2 id="faq-h">よくある質問</h2></div>
-        <dl class="faq"><dt>ウィリアムズの次の決算発表日はいつですか？</dt><dd>2027年2月10日（水）の予定です（予想）。会社がまだ日程を出していないため、前年同期から推定した目安です。</dd><dt>ウィリアムズの決算発表は何時ですか？</dt><dd>日本時間の6:15頃（例年の時刻）です。米国の取引時間の後の発表なので、日本では朝になります。</dd><dt>ウィリアムズの株価は決算のあとどう動きますか？</dt><dd>ウィリアムズの株価は、直近8回の決算発表のあと5回上がり、3回下がりました。上げ下げの大きさは平均2.6%で、いちばん大きく動いたのは2025年2月13日の+4.8%です。1株利益は8回のうち3回で市場予想を上回りました。</dd></dl>
+        <dl class="faq"><dt>ウィリアムズの次の決算発表日はいつですか？</dt><dd>2027年2月10日（水）の予定です（予想）。会社の発表をまだ確かめられていないため、前年同期の発表日をもとにした目安です。</dd><dt>ウィリアムズの決算発表は何時ですか？</dt><dd>日本時間の6:15頃（例年の時刻）です。米国の取引時間の後の発表なので、日本では朝になります。</dd><dt>ウィリアムズの株価は決算のあとどう動きますか？</dt><dd>ウィリアムズの株価は、直近8回の決算発表のあと5回上がり、3回下がりました。上げ下げの大きさは平均2.6%で、いちばん大きく動いたのは2025年2月13日の+4.8%です。1株利益は8回のうち3回で市場予想を上回りました。</dd></dl>
       </section>
       </div>
       <aside class="company-side">
+        <section class="co-next" aria-labelledby="next-h">
+          <h2 id="next-h">次の決算発表 <span data-days-to="2027-02-10"></span></h2>
+          <p class="next-date">2027年2月10日（水）</p>
+          <p>6:15頃（例年の時刻）（日本時間）<br><span class="muted small">現地 2月9日</span></p>
+          <p><b>予想</b></p>
+          <p class="small">会社の発表をまだ確かめられていないため、過去の発表日や Yahoo Finance の予定日をもとにした目安です。会社の発表を確かめると置き換わります。</p>
+          <p class="small">推定の根拠：前年同期（2026-02-10）と同じ時期と推定</p>
+          <p><a href="https://investor.williams.com/events-and-presentations" target="_blank" rel="noopener">IRページで確認する</a></p>
+        </section>
+        <p class="co-fav" data-fav="WMB" hidden></p>
+        <script src="../fav.js?v=20261224z1"></script>
         <section class="panel" aria-labelledby="about-h">
           <div class="panel-head"><h2 id="about-h">ウィリアムズについて</h2></div>
           <div class="next-body"><p>米国の天然ガスのパイプラインの大手。データセンターの隣に建てるガス発電も手がけます。</p></div>
@@ -104,13 +124,14 @@
           <div class="panel-head"><h2 id="peer-h">同じ分野の会社の次回</h2></div>
           <ul class="peer-list"><li><a href="BKR.html">ベーカー・ヒューズ</a><span class="muted small"> 2027年1月23日（土）</span></li><li><a href="XOM.html">エクソンモービル</a><span class="muted small"> 2027年1月29日（金）</span></li><li><a href="CVX.html">シェブロン</a><span class="muted small"> 2027年1月29日（金）</span></li><li><a href="EQNR.html">エクイノール</a><span class="muted small"> 2027年2月3日（水）</span></li><li><a href="SHEL.html">シェル</a><span class="muted small"> 2027年2月4日（木）</span></li><li><a href="BP.html">BP</a><span class="muted small"> 2027年2月9日（火）</span></li><li><a href="1605.html">INPEX</a><span class="muted small"> 2027年2月10日（水）</span></li><li><a href="1662.html">石油資源開発</a><span class="muted small"> 2027年2月10日（水）</span></li><li><a href="5020.html">ENEOSホールディングス</a><span class="muted small"> 2027年2月10日（水）</span></li><li><a href="5019.html">出光興産</a><span class="muted small"> 2027年2月10日（水）</span></li><li><a href="TTE.html">トタルエナジーズ</a><span class="muted small"> 2027年2月10日（水）</span></li><li><a href="5021.html">コスモエネルギーホールディングス</a><span class="muted small"> 2027年2月12日（金）</span></li><li><a href="8088.html">岩谷産業</a><span class="muted small"> 2027年2月15日（月）</span></li><li><a href="LNG.html">シェニエール・エナジー</a><span class="muted small"> 2027年2月25日（木）</span></li></ul>
         </section>
-        <section class="panel">
+        <section class="panel" aria-labelledby="link-h">
+          <div class="panel-head"><h2 id="link-h">あわせて見る</h2></div>
           <div class="next-body">
             <p class="small"><a href="../energy-week.html">今週の決算発表スケジュール</a></p>
             <p class="small"><a href="../kessan/">全業種の今週の決算</a></p>
             <p class="small"><a href="../energy-ranking.html">決算後の株価の反応ランキング</a></p>
             <p class="small"><a href="https://investor.williams.com/events-and-presentations" target="_blank" rel="noopener">ウィリアムズのIRページ</a></p>
-            <p class="small muted">このページの更新：2026年12月23日 17:46（日本時間）</p>
+            <p class="small muted">このページの更新：2026年12月24日 12:53（日本時間）</p>
           </div>
         </section>
       </aside>
@@ -118,7 +139,7 @@
   </main>
   <footer class="site-footer">
     <div class="wrap">
-      <p>日付は各社のIRページから毎日自動で取得しています。会社のページから読めないときは、Yahoo Finance で確定となっている決算日を使います。会社の都合で変わることがあるので、最終確認は出典でお願いします。投資の助言ではありません。</p>
+      <p>日付は各社のIRページから毎日自動で取得しています。会社が日付を出しているか確かめられないときは、Yahoo Finance の決算予定日などをもとに「予想」として出します。会社の都合で変わることがあるので、最終確認は出典でお願いします。投資の助言ではありません。</p>
       <p><a href="https://www.youtube.com/@hitokuchi_kessan" target="_blank" rel="noopener">YouTube「ひとくち決算」</a>で、決算から見る値動きを短い動画で解説しています。</p>
       <p>決算の中身と日本株への影響は<a href="../energy-analysis.html">決算の解説ページ</a>にまとめています。</p>
       <p>全業種の決算予定：<a href="../kessan/">今週の決算</a> ・ <a href="../kessan/next-week.html">来週の決算</a> ・ <a href="../kessan/2026-12.html">今月の決算</a></p>

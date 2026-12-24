@@ -32,6 +32,8 @@ STALE_DAYS = 10     # 最後の取引がこれより古い会社（売買停止�
 MIN_SHARE = 0.5     # 業種の会社のうち、これより少ない割合しか取れなければその業種は出さない
 TOP = 3
 MIN_TURNOVER = 1.2  # 売買代金がふだんの何倍からを「増えている」とみなすか
+STOCKS = 5          # 1日で大きく動いた会社を、上げ下げそれぞれ何社まで残すか（注目銘柄のページで使う）
+MIN_DAY = 0.03      # 1日の値動きがこれより小さい会社は「大きく動いた」とみなさない
 MIN_DIFF = 0.01     # 市場平均との差がこれより小さい業種は「動いている」とみなさない
 
 # 市場平均として比べる相手。Yahoo の銘柄コードの末尾で見分け、ここにない欧州の取引所は STOXX 600 と比べる
@@ -76,7 +78,8 @@ def measure(symbol: str, bars: Bars, bench: Bars, now: datetime) -> dict | None:
     usual = median(bars[d][1] for d in days[-DAYS - USUAL:-DAYS])
     if market is None or not usual:
         return None
-    return {"ret": ret, "diff": ret - market, "turnover": sum(bars[d][1] for d in days[-DAYS:]) / DAYS / usual, "end": end}
+    return {"ret": ret, "diff": ret - market, "turnover": sum(bars[d][1] for d in days[-DAYS:]) / DAYS / usual, "end": end,
+            "day": change(bars, days[-2], end)}
 
 
 def members(companies: list[dict], industry: str) -> list[dict]:
@@ -102,6 +105,14 @@ def pick(rows: list[dict]) -> list[str]:
     return [r["id"] for r in sorted(hot, key=lambda r: -abs(r["diff"]) * r["turnover"])[:TOP]]
 
 
+def big_moves(measured: dict[str, dict], now: datetime) -> dict[str, list[dict]]:
+    """最後の取引日に大きく動いた会社。休場などで何日も前の値動きになる会社は使わない。"""
+    rows = [{"id": i, "change": round(m["day"], 4), "day": m["end"].isoformat()} for i, m in measured.items()
+            if abs(m["day"]) >= MIN_DAY and now.date() - m["end"] <= timedelta(days=4)]
+    return {"up": sorted((r for r in rows if r["change"] > 0), key=lambda r: -r["change"])[:STOCKS],
+            "down": sorted((r for r in rows if r["change"] < 0), key=lambda r: r["change"])[:STOCKS]}
+
+
 def run(config: dict, bars: dict[str, Bars], now: datetime) -> dict | None:
     """movers.json の中身。半分以上の会社が取れなかったら None。"""
     companies = [c for c in config["companies"] if quote_symbol(c)]
@@ -121,6 +132,7 @@ def run(config: dict, bars: dict[str, Bars], now: datetime) -> dict | None:
         "last_day": {k: d.isoformat() for k, d in last.items() if d},   # どの日の終値まで入っているか
         "top": pick(rows),
         "industries": rows,
+        "stocks": big_moves(measured, now),
     }
 
 

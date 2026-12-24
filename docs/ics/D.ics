@@ -1,0 +1,48 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//hitokuchi-kessan//earnings-calendar//JA
+CALSCALE:GREGORIAN
+X-WR-CALNAME:ドミニオン・エナジーの決算予定
+X-WR-TIMEZONE:Asia/Tokyo
+REFRESH-INTERVAL;VALUE=DURATION:PT12H
+BEGIN:VEVENT
+UID:D-2026-10-30@hitokuchi-kessan
+DTSTAMP:20261223T093215Z
+DTSTART;VALUE=DATE:20261030
+DTEND;VALUE=DATE:20261031
+SUMMARY:ドミニオン・エナジー（D）決算 20:30頃［発表済み］
+URL:https://hitokuchi-kessan.com/c/D.html
+END:VEVENT
+BEGIN:VEVENT
+UID:D-2027-02-22@hitokuchi-kessan
+DTSTAMP:20261223T093215Z
+DTSTART;VALUE=DATE:20270222
+DTEND;VALUE=DATE:20270223
+SUMMARY:ドミニオン・エナジー（D）決算 21:30頃［予想］
+URL:https://hitokuchi-kessan.com/c/D.html
+END:VEVENT
+BEGIN:VEVENT
+UID:en-nee-d-va@hitokuchi-kessan
+DTSTAMP:20261223T093215Z
+DTSTART;VALUE=DATE:20270112
+DTEND;VALUE=DATE:20270113
+SUMMARY:審査・認可：ドミニオン・エナジー 合併の判断（バージニア州）
+URL:https://hitokuchi-kessan.com/energy-pipeline.html#en-nee-d-va
+END:VEVENT
+BEGIN:VEVENT
+UID:en-nee-d-sc@hitokuchi-kessan
+DTSTAMP:20261223T093215Z
+DTSTART;VALUE=DATE:20270130
+DTEND;VALUE=DATE:20270131
+SUMMARY:審査・認可：ドミニオン・エナジー 合併の判断（サウスカロライナ州）
+URL:https://hitokuchi-kessan.com/energy-pipeline.html#en-nee-d-sc
+END:VEVENT
+BEGIN:VEVENT
+UID:en-nee-d-nc@hitokuchi-kessan
+DTSTAMP:20261223T093215Z
+DTSTART;VALUE=DATE:20270224
+DTEND;VALUE=DATE:20270225
+SUMMARY:審査・認可：ドミニオン・エナジー 合併の審理（ノースカロライナ州）
+URL:https://hitokuchi-kessan.com/energy-pipeline.html#en-nee-d-nc
+END:VEVENT
+END:VCALENDAR

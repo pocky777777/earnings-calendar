@@ -1,7 +1,7 @@
 {
  "cursor": {
-  "en": "2026-12-23T08:45:00Z",
-  "ja": "2026-12-23T08:30:00Z"
+  "en": "2026-12-24T03:30:00Z",
+  "ja": "2026-12-24T03:15:00Z"
  },
  "items": [
   {
@@ -588,7 +588,234 @@
    "companies": [],
    "seen": "2026-12-23T06:15:00Z",
    "others": []
+  },
+  {
+   "title": "「系外惑星の直接撮影」へ前進 NASAローマン望遠鏡、主星の光を1000万分の1に減らすことに成功",
+   "url": "https://japan.cnet.com/article/35256874/",
+   "source": "CNET Japan",
+   "lang": "ja",
+   "topic": "衛星・月・宇宙開発",
+   "companies": [],
+   "seen": "2026-12-23T08:45:00Z",
+   "others": []
+  },
+  {
+   "title": "日本の月着陸機「SLIM」が発見、月のマントル由来とみられる\"かけら\"が意味すること",
+   "url": "https://wired.jp/article/japan-slim-lander-finds-possible-fragments-of-lunar-mantle/",
+   "source": "wired.jp",
+   "lang": "ja",
+   "topic": "衛星・月・宇宙開発",
+   "companies": [],
+   "seen": "2026-12-23T10:15:00Z",
+   "others": []
+  },
+  {
+   "title": "スペースＸ、スターシップの全体回収に初成功 ロケット完全再利用へ前進：時事ドットコム",
+   "url": "https://www.jiji.com/jc/article?k=20261223049743a&g=afp",
+   "source": "時事通信",
+   "lang": "ja",
+   "topic": "ロケット・打ち上げ",
+   "companies": [
+    "SPCX"
+   ],
+   "seen": "2026-12-23T10:30:00Z",
+   "others": []
+  },
+  {
+   "title": "SpaceX ticks full recovery off its Starship list",
+   "url": "https://www.theregister.com/offbeat/2026/12/23/spacex-ticks-full-recovery-off-its-starship-list/5318272",
+   "source": "The Register",
+   "lang": "en",
+   "topic": "ロケット・打ち上げ",
+   "companies": [
+    "SPCX"
+   ],
+   "seen": "2026-12-23T16:30:00Z",
+   "others": []
+  },
+  {
+   "title": "Starship's triumph in Texas this week is a victory for NASA, too",
+   "url": "https://arstechnica.com/space/2026/12/starships-triumph-in-texas-this-week-is-a-victory-for-nasa-too/",
+   "source": "Ars Technica",
+   "lang": "en",
+   "topic": "ロケット・打ち上げ",
+   "companies": [],
+   "seen": "2026-12-23T16:45:00Z",
+   "others": []
+  },
+  {
+   "title": "SpaceX Stock: Elon Musk Will Fuel Most Of Nvidia's Growth In 2027",
+   "url": "https://www.investors.com:443/news/technology/spacex-stock-elon-musk-fuel-most-of-nvidia-growth-in-2027/",
+   "source": "Investor's Business Daily",
+   "lang": "en",
+   "topic": "株価・決算",
+   "companies": [
+    "NVDA",
+    "SPCX"
+   ],
+   "seen": "2026-12-23T17:30:00Z",
+   "others": []
+  },
+  {
+   "title": "SpaceX nails first double catch of Starship",
+   "url": "https://www.taipeitimes.com/News/world/archives/2026/12/24/2003870037",
+   "source": "Taipei Times",
+   "lang": "en",
+   "topic": "ロケット・打ち上げ",
+   "companies": [
+    "SPCX"
+   ],
+   "seen": "2026-12-23T18:30:00Z",
+   "others": []
+  },
+  {
+   "title": "SpaceX cites unauthorized Starlink drone use in Ukraine",
+   "url": "https://www.cnbc.com/2026/12/23/spacex-starlink-ukraine-drone-use.html",
+   "source": "CNBC",
+   "lang": "en",
+   "topic": "衛星・月・宇宙開発",
+   "companies": [
+    "SPCX"
+   ],
+   "seen": "2026-12-23T19:15:00Z",
+   "others": []
+  },
+  {
+   "title": "SpaceX just made a historic double catch. Here's what analysts are saying",
+   "url": "https://www.cnbc.com/2026/12/23/spacex-historic-double-catch-analyst-reaction.html",
+   "source": "CNBC",
+   "lang": "en",
+   "topic": "製品・企業",
+   "companies": [
+    "SPCX"
+   ],
+   "seen": "2026-12-23T19:15:00Z",
+   "others": []
+  },
+  {
+   "title": "SpaceX says it slowed Starlink in Ukraine over unauthorized drone use",
+   "url": "https://www.theguardian.com/science/2026/dec/23/spacex-starlink-ukraine-drone-use",
+   "source": "The Guardian",
+   "lang": "en",
+   "topic": "衛星・月・宇宙開発",
+   "companies": [
+    "SPCX"
+   ],
+   "seen": "2026-12-23T20:15:00Z",
+   "others": [
+    "BBC"
+   ]
+  },
+  {
+   "title": "「日本版DOGE」で国の80基金から3.5兆円を国庫へ…消費税減税と防衛費に活用",
+   "url": "https://www.tokyo-np.co.jp:443/article/536835",
+   "source": "東京新聞",
+   "lang": "ja",
+   "topic": "防衛費・政策",
+   "companies": [],
+   "seen": "2026-12-23T21:45:00Z",
+   "others": []
+  },
+  {
+   "title": "スペースX株が一時6.3%高 スターシップの完全回収に市場が高評価",
+   "url": "https://www.nikkei.com/article/DGXZQOFL23CWP0T21C26A2000000/",
+   "source": "日本経済新聞",
+   "lang": "ja",
+   "topic": "ロケット・打ち上げ",
+   "companies": [
+    "SPCX"
+   ],
+   "seen": "2026-12-23T21:45:00Z",
+   "others": []
+  },
+  {
+   "title": "SpaceX, Bracing For Investigations, Admits Throttling Starlink In Ukraine",
+   "url": "https://www.investors.com/news/spacex-bracing-for-investigations-admits-throttling-starlink-in-ukraine/",
+   "source": "Investor's Business Daily",
+   "lang": "en",
+   "topic": "衛星・月・宇宙開発",
+   "companies": [
+    "SPCX"
+   ],
+   "seen": "2026-12-23T22:00:00Z",
+   "others": []
+  },
+  {
+   "title": "Facing congressional inquiries, SpaceX details its restrictions on Starlink in Ukraine",
+   "url": "https://arstechnica.com/space/2026/12/facing-congressional-inquiries-spacex-details-its-restrictions-on-starlink-in-ukraine/",
+   "source": "Ars Technica",
+   "lang": "en",
+   "topic": "衛星・月・宇宙開発",
+   "companies": [
+    "SPCX"
+   ],
+   "seen": "2026-12-23T22:00:00Z",
+   "others": []
+  },
+  {
+   "title": "SpaceX Stock Pops Amid Double-Catch Milestone: Nvidia Report",
+   "url": "https://www.investors.com:443/research/ibd-stock-of-the-day/spacex-stock-up-5-percent-dec-23-nvidia-interdependence-musk-huang/",
+   "source": "Investor's Business Daily",
+   "lang": "en",
+   "topic": "株価・決算",
+   "companies": [
+    "NVDA",
+    "SPCX"
+   ],
+   "seen": "2026-12-23T22:00:00Z",
+   "others": []
+  },
+  {
+   "title": "SpaceX says it deliberately slowed Starlink in Ukraine 'to prevent misuse'",
+   "url": "https://www.theverge.com/news/1062395/spacex-starlink-ukraine-slowdown",
+   "source": "The Verge",
+   "lang": "en",
+   "topic": "衛星・月・宇宙開発",
+   "companies": [
+    "SPCX"
+   ],
+   "seen": "2026-12-24T00:30:00Z",
+   "others": []
+  },
+  {
+   "title": "Dow Jones Futures Rise: Stocks Rally On China Trade Truce; Anthropic, SpaceX, Nvidia Lead",
+   "url": "https://www.investors.com/market-trend/stock-market-today/dow-jones-futures-us-china-trade-truce-anthropic-spacex-nvidia/",
+   "source": "Investor's Business Daily",
+   "lang": "en",
+   "topic": "株価・決算",
+   "companies": [
+    "NVDA",
+    "ANT",
+    "SPCX"
+   ],
+   "seen": "2026-12-24T01:30:00Z",
+   "others": []
+  },
+  {
+   "title": "Palantir, Disney Among 9 On Best Stock Lists",
+   "url": "https://www.investors.com/research/palantir-disney-among-9-on-best-stock-lists/",
+   "source": "Investor's Business Daily",
+   "lang": "en",
+   "topic": "株価・決算",
+   "companies": [
+    "DIS",
+    "PLTR"
+   ],
+   "seen": "2026-12-24T02:45:00Z",
+   "others": []
+  },
+  {
+   "title": "SpaceX「我々ほどウクライナを支援してきた企業は他にない」--スターリンク制限の経緯を説明",
+   "url": "https://japan.cnet.com/article/35256910/",
+   "source": "CNET Japan",
+   "lang": "ja",
+   "topic": "衛星・月・宇宙開発",
+   "companies": [
+    "SPCX"
+   ],
+   "seen": "2026-12-24T03:00:00Z",
+   "others": []
   }
  ],
- "generated_at": "2026-12-23T08:44:53Z"
+ "generated_at": "2026-12-24T03:33:55Z"
 }

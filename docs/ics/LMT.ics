@@ -1,0 +1,40 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//hitokuchi-kessan//earnings-calendar//JA
+CALSCALE:GREGORIAN
+X-WR-CALNAME:ロッキード・マーチンの決算予定
+X-WR-TIMEZONE:Asia/Tokyo
+REFRESH-INTERVAL;VALUE=DURATION:PT12H
+BEGIN:VEVENT
+UID:LMT-2026-10-22@hitokuchi-kessan
+DTSTAMP:20261223T093215Z
+DTSTART;VALUE=DATE:20261022
+DTEND;VALUE=DATE:20261023
+SUMMARY:ロッキード・マーチン（LMT）決算 20:30頃［発表済み］
+URL:https://hitokuchi-kessan.com/c/LMT.html
+END:VEVENT
+BEGIN:VEVENT
+UID:LMT-2027-01-28@hitokuchi-kessan
+DTSTAMP:20261223T093215Z
+DTSTART;VALUE=DATE:20270128
+DTEND;VALUE=DATE:20270129
+SUMMARY:ロッキード・マーチン（LMT）決算 21:30頃［予想］
+URL:https://hitokuchi-kessan.com/c/LMT.html
+END:VEVENT
+BEGIN:VEVENT
+UID:sp-uscongress@hitokuchi-kessan
+DTSTAMP:20261223T093215Z
+DTSTART;VALUE=DATE:20270104
+DTEND;VALUE=DATE:20270105
+SUMMARY:予算・政策：ロッキード・マーチン 米国の新しい議会
+URL:https://hitokuchi-kessan.com/space-pipeline.html#sp-uscongress
+END:VEVENT
+BEGIN:VEVENT
+UID:sp-uscr@hitokuchi-kessan
+DTSTAMP:20261223T093215Z
+DTSTART;VALUE=DATE:20270320
+DTEND;VALUE=DATE:20270321
+SUMMARY:予算・政策：ロッキード・マーチン 米国のつなぎ予算の期限
+URL:https://hitokuchi-kessan.com/space-pipeline.html#sp-uscr
+END:VEVENT
+END:VCALENDAR

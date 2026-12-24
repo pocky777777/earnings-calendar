@@ -1,0 +1,72 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//hitokuchi-kessan//earnings-calendar//JA
+CALSCALE:GREGORIAN
+X-WR-CALNAME:コンステレーション・エナジーの決算予定
+X-WR-TIMEZONE:Asia/Tokyo
+REFRESH-INTERVAL;VALUE=DURATION:PT12H
+BEGIN:VEVENT
+UID:CEG-2026-11-09@hitokuchi-kessan
+DTSTAMP:20261223T093215Z
+DTSTART;VALUE=DATE:20261109
+DTEND;VALUE=DATE:20261110
+SUMMARY:コンステレーション・エナジー（CEG）決算 21:00頃［発表済み］
+URL:https://hitokuchi-kessan.com/c/CEG.html
+END:VEVENT
+BEGIN:VEVENT
+UID:CEG-2027-02-23@hitokuchi-kessan
+DTSTAMP:20261223T093215Z
+DTSTART;VALUE=DATE:20270223
+DTEND;VALUE=DATE:20270224
+SUMMARY:コンステレーション・エナジー（CEG）決算 21:00頃［予想］
+URL:https://hitokuchi-kessan.com/c/CEG.html
+END:VEVENT
+BEGIN:VEVENT
+UID:en-pjm-bra2930@hitokuchi-kessan
+DTSTAMP:20261223T093215Z
+DTSTART;VALUE=DATE:20261223
+DTEND;VALUE=DATE:20261224
+SUMMARY:電力の入札：コンステレーション・エナジー PJMの入札結果［終了］
+URL:https://hitokuchi-kessan.com/energy-pipeline.html#en-pjm-bra2930
+END:VEVENT
+BEGIN:VEVENT
+UID:en-ferc-01@hitokuchi-kessan
+DTSTAMP:20261223T093215Z
+DTSTART;VALUE=DATE:20270122
+DTEND;VALUE=DATE:20270123
+SUMMARY:会合：コンステレーション・エナジー FERCの会合
+URL:https://hitokuchi-kessan.com/energy-pipeline.html#en-ferc-01
+END:VEVENT
+BEGIN:VEVENT
+UID:en-ferc-02@hitokuchi-kessan
+DTSTAMP:20261223T093215Z
+DTSTART;VALUE=DATE:20270219
+DTEND;VALUE=DATE:20270220
+SUMMARY:会合：コンステレーション・エナジー FERCの会合
+URL:https://hitokuchi-kessan.com/energy-pipeline.html#en-ferc-02
+END:VEVENT
+BEGIN:VEVENT
+UID:en-pjm-rbp@hitokuchi-kessan
+DTSTAMP:20261223T093215Z
+DTSTART;VALUE=DATE:20270302
+DTEND;VALUE=DATE:20270303
+SUMMARY:電力の入札：コンステレーション・エナジー PJMの特別な入札
+URL:https://hitokuchi-kessan.com/energy-pipeline.html#en-pjm-rbp
+END:VEVENT
+BEGIN:VEVENT
+UID:en-ferc-03@hitokuchi-kessan
+DTSTAMP:20261223T093215Z
+DTSTART;VALUE=DATE:20270319
+DTEND;VALUE=DATE:20270320
+SUMMARY:会合：コンステレーション・エナジー FERCの会合
+URL:https://hitokuchi-kessan.com/energy-pipeline.html#en-ferc-03
+END:VEVENT
+BEGIN:VEVENT
+UID:en-pjm-rbp-r@hitokuchi-kessan
+DTSTAMP:20261223T093215Z
+DTSTART;VALUE=DATE:20270511
+DTEND;VALUE=DATE:20270512
+SUMMARY:電力の入札：コンステレーション・エナジー PJMの特別な入札の結果
+URL:https://hitokuchi-kessan.com/energy-pipeline.html#en-pjm-rbp-r
+END:VEVENT
+END:VCALENDAR

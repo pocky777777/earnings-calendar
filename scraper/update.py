@@ -12,6 +12,7 @@ import json
 import re
 import sys
 from datetime import date, datetime, timedelta, timezone
+from functools import lru_cache
 from pathlib import Path
 from zoneinfo import ZoneInfo
 
@@ -205,17 +206,55 @@ def merge_next(events: list[dict], company: dict, cands: list[Candidate], today:
 def close_passed(events: list[dict], company: dict, today: date) -> None:
     """日付が過ぎた確定の予定を「発表済み」にする（会社のページもYahooも読めなかった日のため）。"""
     for e in events:
-        if e["company"] == company["id"] and e["status"] == "confirmed" and date.fromisoformat(e["date"]) < today:
+        open_ = e["status"] == "confirmed" or (e["status"] == "estimated" and e.get("via") == "yahoo")
+        if e["company"] == company["id"] and open_ and date.fromisoformat(e["date"]) < today:
             e["status"] = "done"
+            e.pop("basis", None)
 
 
-# 日付が毎年同じ日本の祝日（推定日がここに当たったら前の営業日にずらす）
-JP_FIXED_HOLIDAYS = {(1, 1), (1, 2), (1, 3), (2, 11), (2, 23), (4, 29), (5, 3), (5, 4), (5, 5),
-                     (8, 11), (11, 3), (11, 23), (12, 31)}
+GAP = 60         # 前回の発表からこの日数以内の「次の決算」は、前年の同じころにも発表がなければ読み違いとみなす
 
 
-def business_day_on_or_before(d: date, market: str) -> date:
-    while d.weekday() >= 5 or (market == "JP" and (d.month, d.day) in JP_FIXED_HOLIDAYS):
+def plausible(d: date, done: list[date]) -> bool:
+    """会社のページから読んだこれからの日付が、次の決算の日付としてありえるか。
+    お知らせの掲載日や説明会など、決算ではない日付を「確定」と出さないための最後の確認。"""
+    past = [x for x in done if x < d]
+    if not past or (d - max(past)).days > GAP:
+        return True
+    # 通期の決算が遅く、次の四半期がすぐ来る会社（3月下旬と5月上旬など）は、前年も同じころに発表している
+    return any(abs((x + timedelta(days=364) - d).days) <= 21 for x in past if x != max(past))
+
+
+def drop_misread(events: list[dict], company: dict, cands: list[Candidate], today: date) -> tuple[list[dict], list[Candidate]]:
+    """ありえない日付を、新しく読んだ候補と、前に読んで残っている予定の両方から外す（手で書いた日付とYahooの日付は対象外）。"""
+    cid = company["id"]
+    done = [date.fromisoformat(e["date"]) for e in events if e["company"] == cid and e["status"] == "done"]
+    done += [c.date for c in cands if c.date < today]
+    bad = {c.date for c in cands if c.date >= today and c.scheduled and not plausible(c.date, done)}
+    for d in sorted(bad):
+        print(f"    [確認] {company['name']}: {d} は前回の決算から近すぎるので使いません")
+    keep = [e for e in events if not (e["company"] == cid and e["status"] == "confirmed" and not e.get("via")
+                                      and not plausible(date.fromisoformat(e["date"]), done))]
+    return keep, [c for c in cands if c.date not in bad]
+
+
+# 取引所の休みに当たる推定日は、前の営業日にずらす。旧正月など毎年動く祝日は holidays の暦で調べる
+HOLIDAY_COUNTRY = {"Asia/Tokyo": "JP", "Asia/Seoul": "KR", "Asia/Hong_Kong": "HK", "Asia/Shanghai": "CN", "Asia/Taipei": "TW"}
+JP_EXCHANGE_HOLIDAYS = {(1, 2), (1, 3), (12, 31)}   # 祝日ではないが、東証が休みの日
+
+
+@lru_cache(maxsize=None)
+def _calendar(tz: str):
+    import holidays
+    if tz in HOLIDAY_COUNTRY:
+        return holidays.country_holidays(HOLIDAY_COUNTRY[tz])
+    if tz.startswith("America/"):
+        return holidays.financial_holidays("NYSE")
+    return {}   # 欧州は国ごとに違うので、土日だけを見る
+
+
+def business_day_on_or_before(d: date, tz: str) -> date:
+    while d.weekday() >= 5 or d in _calendar(tz) or (tz == "Asia/Tokyo" and (d.month, d.day) in JP_EXCHANGE_HOLIDAYS):
         d -= timedelta(days=1)
     return d
 
@@ -223,9 +262,11 @@ def business_day_on_or_before(d: date, market: str) -> date:
 def estimate(events: list[dict], company: dict, today: date) -> list[dict]:
     """確定した次回予定が無い会社に、過去の実績から「推定」の日付を1つ付ける。"""
     cid = company["id"]
-    events = [e for e in events if not (e["company"] == cid and e["status"] == "estimated")]
+    events = [e for e in events if not (e["company"] == cid and e["status"] == "estimated" and e.get("via") != "yahoo")]
+    confirmed = [date.fromisoformat(e["date"]) for e in events if e["company"] == cid and e["status"] == "confirmed"]
+    # 会社の日付が分かったら、同じ決算の Yahoo の予想は消す
+    events = [e for e in events if not (e["company"] == cid and e["status"] == "estimated" and any(_days(e, d) <= QUARTER for d in confirmed))]
     mine = [e for e in events if e["company"] == cid]
-    confirmed = [date.fromisoformat(e["date"]) for e in mine if e["status"] == "confirmed"]
     history = sorted(date.fromisoformat(e["date"]) for e in mine if e["status"] == "done")
     if not history or company.get("estimate") is False:   # 上場したばかりなどで、目安を出せない会社は「未定」のままにする
         return events
@@ -242,10 +283,13 @@ def estimate(events: list[dict], company: dict, today: date) -> list[dict]:
         late = [d for d in history if 25 < (d + timedelta(days=364) - target).days <= company.get("late_days", 60)]
         if late:
             target, basis = late[-1] + timedelta(days=364), f"前年同期（{late[-1].isoformat()}）と同じ時期と推定"
+    yahoo_days = [date.fromisoformat(e["date"]) for e in mine if e["status"] == "estimated"]
+    if any(d <= target + timedelta(days=QUARTER) for d in yahoo_days):
+        return events   # Yahoo の予定日のほうが、前年からの推定より近い
     # 確定があれば推定は出さない。ただし、さらに先の四半期だけが発表されているときは、手前の決算を推定で残す
     if confirmed and (min(confirmed) <= target + timedelta(days=QUARTER) or not basis.startswith("前年同期")):
         return events
-    moved = business_day_on_or_before(target, company.get("market", "JP"))
+    moved = business_day_on_or_before(target, company["tz"])
     if moved != target and moved >= today:
         target, basis = moved, basis + "（休日を避けて前の営業日に）"
     ev = {
@@ -306,6 +350,7 @@ def run(dry_run: bool = False, today: date | None = None, offline: bool = False)
             else:
                 try:
                     cands, used, msg = collect(company, today)
+                    events, cands = drop_misread(events, company, cands, today)
                     next_only = all(src.get("next_only") for src in company["sources"])
                     events = (merge_next if next_only else merge)(events, company, cands, today, now)
                     st = {"ok": True, "message": msg, "source": used, "last_success": now}
@@ -319,6 +364,10 @@ def run(dry_run: bool = False, today: date | None = None, offline: bool = False)
             if cid in quotes:
                 events = yahoo.apply(events, company, quotes[cid], today, now)
                 st["yahoo"] = True   # Yahoo の予定も見に行けた
+                other = yahoo.conflict(events, company, quotes[cid], today)
+                if other:   # 会社の日付を優先するが、日程の変更や読み違いかもしれないので todo に出す
+                    st["yahoo_differs"] = other
+                    print(f"    [確認] {company['name']}: Yahoo の確定日 {other} と違います")
                 if company.get("manual"):
                     st["last_success"] = now
             elif company.get("manual") and yahoo.usable(company):

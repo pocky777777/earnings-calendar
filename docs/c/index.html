@@ -3,14 +3,14 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>米国株・日本株・海外株の決算スケジュール 会社別一覧（AI半導体・データセンター76社）｜ひとくち決算カレンダー</title>
+  <title>半導体・AI株の決算発表日はいつ？76社の一覧｜日本株・米国株・海外株の決算スケジュール｜ひとくち決算カレンダー</title>
   <meta name="description" content="エヌビディアやマイクロンなど米国株と、東京エレクトロンやアドバンテストなど日本株、アリババやサムスンなど海外株、AI半導体・データセンター関連76社の決算発表日を会社ごとにまとめています。海外の会社も日本時間で表示。">
   <link rel="canonical" href="https://hitokuchi-kessan.com/c/">
   <link rel="icon" href="../favicon.svg" type="image/svg+xml">
   <meta name="theme-color" content="#12306e">
   <meta property="og:type" content="article">
   <meta property="og:site_name" content="ひとくち決算カレンダー">
-  <meta property="og:title" content="米国株・日本株・海外株の決算スケジュール 会社別一覧（AI半導体・データセンター76社）｜ひとくち決算カレンダー">
+  <meta property="og:title" content="半導体・AI株の決算発表日はいつ？76社の一覧｜日本株・米国株・海外株の決算スケジュール｜ひとくち決算カレンダー">
   <meta property="og:description" content="エヌビディアやマイクロンなど米国株と、東京エレクトロンやアドバンテストなど日本株、アリババやサムスンなど海外株、AI半導体・データセンター関連76社の決算発表日を会社ごとにまとめています。海外の会社も日本時間で表示。">
   <meta property="og:url" content="https://hitokuchi-kessan.com/c/">
   <meta property="og:image" content="https://hitokuchi-kessan.com/og.png?v=2">
@@ -18,51 +18,70 @@
   <meta property="og:image:height" content="630">
   <meta property="og:locale" content="ja_JP">
   <meta name="twitter:card" content="summary_large_image">
-  <link rel="stylesheet" href="../style.css?v=20261223w">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Zen+Kaku+Gothic+New:wght@400;700&amp;display=swap">
+  <link rel="stylesheet" href="../style.css?v=20261224z1">
   <script src="../analytics.js" defer></script>
-  <script src="../movers.js?v=20261223w" defer></script>
+  <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-8999542425749563" crossorigin="anonymous"></script>
+  <script src="../site.js?v=20261224z1" defer></script>
+  <script src="../movers.js?v=20261224z1" defer></script>
 </head>
 <body>
   <header class="site-header">
     <div class="wrap header-row">
-      <a class="brand" href="../">
-        <span class="brand-name">ひとくち決算カレンダー</span>
-        <span class="brand-sub">AI半導体・データセンター関連の決算予定日</span>
-      </a>
-      <nav class="tabs" aria-label="ページの移動">
-        <a href="../#month">月間</a>
-        <a href="../#week">週間</a>
-        <a href="../#map">業界マップ</a>
+      <a class="brand" href="../"><span class="brand-name">ひとくち決算カレンダー</span></a>
+      <div class="head-btns">
+        <button type="button" data-opens="search" aria-expanded="false" aria-controls="search" class="find-btn">探す</button>
+        <button type="button" data-opens="site-menu" aria-expanded="false" aria-controls="site-menu">メニュー</button>
+      </div>
+      <nav class="tabs" id="site-menu" aria-label="メニュー">
+        <a href="../#month">カレンダー</a>
+        <a href="../my.html">マイ銘柄</a>
+        <a href="../picks.html">注目銘柄</a>
         <a href="../analysis.html">決算の解説</a>
-        <a href="../news.html">AI半導体ニュース</a>
-        <a href="../c/" aria-current="page">会社一覧</a>
-        <a href="../week.html">今週の決算</a>
-        <a href="../ranking.html">株価の反応</a>
-        <a href="https://www.youtube.com/@hitokuchi_kessan" class="yt-link" target="_blank" rel="noopener">YouTube</a>
+        <a href="../news.html">ニュース</a>
+        <button type="button" class="more-btn" data-opens="more-list" aria-expanded="false" aria-controls="more-list">もっと見る</button>
+        <div class="more-list" id="more-list">
+          <a href="../#week">近日の決算予定</a>
+          <a href="../#map">業界マップ</a>
+          <a href="../c/" aria-current="page">会社一覧</a>
+          <a href="../week.html">今週の決算</a>
+          <a href="../ranking.html">株価の反応</a>
+          <a href="https://www.youtube.com/@hitokuchi_kessan" class="yt-link" target="_blank" rel="noopener">YouTube</a>
+        </div>
       </nav>
-      <script>(function (n) { var a = n.querySelector("[aria-current]"); if (a) n.scrollLeft = a.offsetLeft - n.offsetLeft - (n.clientWidth - a.offsetWidth) / 2; })(document.querySelector(".tabs"));</script>
+      <form class="search" id="search" role="search">
+        <input type="search" id="search-input" list="company-names" placeholder="会社名・コードで探す…" aria-label="会社を探す" autocomplete="off">
+        <datalist id="company-names"></datalist>
+        <span class="search-msg" id="search-msg" role="status"></span>
+      </form>
     </div>
     <nav class="industries" aria-label="業種の切り替え">
-      <div class="wrap"><span>業種</span>
-        <a href="../c/" data-industry-link="chip" aria-current="true">半導体・AI</a>
-        <a href="../c/car.html" data-industry-link="car">自動運転</a>
-        <a href="../c/robot.html" data-industry-link="robot">フィジカルAI</a>
-        <a href="../c/bio.html" data-industry-link="bio">創薬</a>
-        <a href="../c/ent.html" data-industry-link="ent">エンタメ</a>
-        <a href="../c/space.html" data-industry-link="space">宇宙・防衛</a>
-        <a href="../c/energy.html" data-industry-link="energy">電力・エネルギー</a>
+      <div class="wrap">
+        <a href="../c/" data-industry-link="chip" aria-current="true"><img src="../img/icon/chip.svg" alt="" width="20" height="20">半導体・AI</a>
+        <a href="../c/car.html" data-industry-link="car"><img src="../img/icon/car.svg" alt="" width="20" height="20">自動運転</a>
+        <a href="../c/robot.html" data-industry-link="robot"><img src="../img/icon/robot.svg" alt="" width="20" height="20">フィジカルAI</a>
+        <a href="../c/bio.html" data-industry-link="bio"><img src="../img/icon/bio.svg" alt="" width="20" height="20">創薬</a>
+        <a href="../c/ent.html" data-industry-link="ent"><img src="../img/icon/ent.svg" alt="" width="20" height="20">エンタメ</a>
+        <a href="../c/space.html" data-industry-link="space"><img src="../img/icon/space.svg" alt="" width="20" height="20">宇宙・防衛</a>
+        <a href="../c/energy.html" data-industry-link="energy"><img src="../img/icon/energy.svg" alt="" width="20" height="20">電力・エネルギー</a>
+        <a href="../c/cyber.html" data-industry-link="cyber"><img src="../img/icon/cyber.svg" alt="" width="20" height="20">サイバーセキュリティ</a>
+        <a href="../c/bank.html" data-industry-link="bank"><img src="../img/icon/bank.svg" alt="" width="20" height="20">銀行・保険</a>
+        <a href="../c/quantum.html" data-industry-link="quantum"><img src="../img/icon/quantum.svg" alt="" width="20" height="20">量子・レアアース</a>
+        <a href="../c/retail.html" data-industry-link="retail"><img src="../img/icon/retail.svg" alt="" width="20" height="20">小売・外食</a>
       </div>
       <script>(function (n) { var a = n.querySelector("[aria-current]"); if (a) n.scrollLeft = a.offsetLeft - n.offsetLeft - (n.clientWidth - a.offsetWidth) / 2; })(document.querySelector(".industries .wrap"));</script>
     </nav>
   </header>
   <main class="wrap main company-page">
     <nav class="crumbs small"><a href="../">カレンダー</a> › 会社一覧</nav>
-    <h1>会社ごとの決算発表日</h1>
-    <p class="lead">AI半導体・データセンター関連の日米と海外76社の、次回の決算発表日の一覧です（2026年12月23日 17:46 時点）。</p>
+    <h1>半導体・AI株の決算発表日の一覧</h1>
+    <p class="lead">AI半導体・データセンター関連の日米と海外76社の、次回の決算発表日の一覧です（2026年12月24日 12:53 時点）。</p>
     <div class="index-grid">
       <section class="panel" aria-labelledby="g-AI半導体">
         <div class="panel-head"><h2 id="g-AI半導体">AI半導体</h2><span class="muted small">11社</span></div>
-        <ul class="peer-list"><li><a href="NVDA.html">エヌビディア<span class="muted small">（NVDA）</span></a><span class="small">2027年2月25日（木） <span class="badge b-est">予想</span></span></li><li><a href="AMD.html">AMD<span class="muted small">（AMD）</span></a><span class="small">2027年2月3日（水） <span class="badge b-est">予想</span></span></li><li><a href="AVGO.html">ブロードコム<span class="muted small">（AVGO）</span></a><span class="small">2027年3月4日（木） <span class="badge b-conf">確定</span></span></li><li><a href="TSM.html">TSMC<span class="muted small">（TSM）</span></a><span class="small">2027年1月14日（木） <span class="badge b-est">予想</span></span></li><li><a href="0981.HK.html">SMIC<span class="muted small">（0981.HK）</span></a><span class="small">2027年2月9日（火） <span class="badge b-est">予想</span></span></li><li><a href="2454.TW.html">メディアテック<span class="muted small">（2454.TW）</span></a><span class="small">2027年2月3日（水） <span class="badge b-est">予想</span></span></li><li><a href="ARM.html">アーム<span class="muted small">（ARM）</span></a><span class="small">2027年2月4日（木） <span class="badge b-conf">確定</span></span></li><li><a href="9984.html">ソフトバンクG<span class="muted small">（9984）</span></a><span class="small">2027年2月10日（水） <span class="badge b-est">予想</span></span></li><li><a href="6526.html">ソシオネクスト<span class="muted small">（6526）</span></a><span class="small">2027年1月28日（木） <span class="badge b-conf">確定</span></span></li><li><a href="6723.html">ルネサス<span class="muted small">（6723）</span></a><span class="small">2027年2月4日（木） <span class="badge b-est">予想</span></span></li><li><a href="INTC.html">インテル<span class="muted small">（INTC）</span></a><span class="small">2027年1月22日（金） <span class="badge b-est">予想</span></span></li></ul>
+        <ul class="peer-list"><li><a href="NVDA.html">エヌビディア<span class="muted small">（NVDA）</span></a><span class="small">2027年2月25日（木） <span class="badge b-est">予想</span></span></li><li><a href="AMD.html">AMD<span class="muted small">（AMD）</span></a><span class="small">2027年2月3日（水） <span class="badge b-est">予想</span></span></li><li><a href="AVGO.html">ブロードコム<span class="muted small">（AVGO）</span></a><span class="small">2027年3月4日（木） <span class="badge b-est">予想</span></span></li><li><a href="TSM.html">TSMC<span class="muted small">（TSM）</span></a><span class="small">2027年1月14日（木） <span class="badge b-est">予想</span></span></li><li><a href="0981.HK.html">SMIC<span class="muted small">（0981.HK）</span></a><span class="small">2027年2月5日（金） <span class="badge b-est">予想</span></span></li><li><a href="2454.TW.html">メディアテック<span class="muted small">（2454.TW）</span></a><span class="small">2027年2月3日（水） <span class="badge b-est">予想</span></span></li><li><a href="ARM.html">アーム<span class="muted small">（ARM）</span></a><span class="small">2027年2月4日（木） <span class="badge b-est">予想</span></span></li><li><a href="9984.html">ソフトバンクG<span class="muted small">（9984）</span></a><span class="small">2027年2月10日（水） <span class="badge b-est">予想</span></span></li><li><a href="6526.html">ソシオネクスト<span class="muted small">（6526）</span></a><span class="small">2027年1月28日（木） <span class="badge b-conf">確定</span></span></li><li><a href="6723.html">ルネサス<span class="muted small">（6723）</span></a><span class="small">2027年2月4日（木） <span class="badge b-est">予想</span></span></li><li><a href="INTC.html">インテル<span class="muted small">（INTC）</span></a><span class="small">2027年1月22日（金） <span class="badge b-est">予想</span></span></li></ul>
       </section>
       <section class="panel" aria-labelledby="g-製造装置">
         <div class="panel-head"><h2 id="g-製造装置">製造装置</h2><span class="muted small">18社</span></div>
@@ -70,15 +89,15 @@
       </section>
       <section class="panel" aria-labelledby="g-メモリ・素材">
         <div class="panel-head"><h2 id="g-メモリ・素材">メモリ・素材</h2><span class="muted small">11社</span></div>
-        <ul class="peer-list"><li><a href="MU.html">マイクロン<span class="muted small">（MU）</span></a><span class="small">2027年3月18日（木） <span class="badge b-est">予想</span></span></li><li><a href="SKHY.html">SKハイニックス<span class="muted small">（SKHY）</span></a><span class="small">2027年1月28日（木） <span class="badge b-est">予想</span></span></li><li><a href="SNDK.html">サンディスク<span class="muted small">（SNDK）</span></a><span class="small">2027年1月29日（金） <span class="badge b-est">予想</span></span></li><li><a href="005930.KS.html">サムスン電子<span class="muted small">（005930.KS）</span></a><span class="small">2027年1月28日（木） <span class="badge b-est">予想</span></span></li><li><a href="285A.html">キオクシア<span class="muted small">（285A）</span></a><span class="small">2027年2月10日（水） <span class="badge b-est">予想</span></span></li><li><a href="4063.html">信越化学<span class="muted small">（4063）</span></a><span class="small">2027年1月27日（水） <span class="badge b-conf">確定</span></span></li><li><a href="3436.html">SUMCO<span class="muted small">（3436）</span></a><span class="small">2027年2月10日（水） <span class="badge b-conf">確定</span></span></li><li><a href="4004.html">レゾナック<span class="muted small">（4004）</span></a><span class="small">2027年2月15日（月） <span class="badge b-conf">確定</span></span></li><li><a href="4186.html">東京応化工業<span class="muted small">（4186）</span></a><span class="small">2027年2月8日（月） <span class="badge b-conf">確定</span></span></li><li><a href="5016.html">JX金属<span class="muted small">（5016）</span></a><span class="small">2月中旬 <span class="badge b-approx">時期のみ</span></span></li><li><a href="7741.html">HOYA<span class="muted small">（7741）</span></a><span class="small">2027年2月1日（月） <span class="badge b-conf">確定</span></span></li></ul>
+        <ul class="peer-list"><li><a href="MU.html">マイクロン<span class="muted small">（MU）</span></a><span class="small">2027年3月18日（木） <span class="badge b-est">予想</span></span></li><li><a href="SKHY.html">SKハイニックス<span class="muted small">（SKHY）</span></a><span class="small">2027年1月28日（木） <span class="badge b-est">予想</span></span></li><li><a href="SNDK.html">サンディスク<span class="muted small">（SNDK）</span></a><span class="small">2027年1月29日（金） <span class="badge b-est">予想</span></span></li><li><a href="005930.KS.html">サムスン電子<span class="muted small">（005930.KS）</span></a><span class="small">2027年1月28日（木） <span class="badge b-est">予想</span></span></li><li><a href="285A.html">キオクシア<span class="muted small">（285A）</span></a><span class="small">2027年2月10日（水） <span class="badge b-est">予想</span></span></li><li><a href="4063.html">信越化学<span class="muted small">（4063）</span></a><span class="small">2027年1月27日（水） <span class="badge b-conf">確定</span></span></li><li><a href="3436.html">SUMCO<span class="muted small">（3436）</span></a><span class="small">2027年2月10日（水） <span class="badge b-conf">確定</span></span></li><li><a href="4004.html">レゾナック<span class="muted small">（4004）</span></a><span class="small">2027年2月15日（月） <span class="badge b-est">予想</span></span></li><li><a href="4186.html">東京応化工業<span class="muted small">（4186）</span></a><span class="small">2027年2月8日（月） <span class="badge b-conf">確定</span></span></li><li><a href="5016.html">JX金属<span class="muted small">（5016）</span></a><span class="small">2月中旬 <span class="badge b-approx">時期のみ</span></span></li><li><a href="7741.html">HOYA<span class="muted small">（7741）</span></a><span class="small">2027年2月1日（月） <span class="badge b-est">予想</span></span></li></ul>
       </section>
       <section class="panel" aria-labelledby="g-基板・電子部品">
         <div class="panel-head"><h2 id="g-基板・電子部品">基板・電子部品</h2><span class="muted small">6社</span></div>
-        <ul class="peer-list"><li><a href="4062.html">イビデン<span class="muted small">（4062）</span></a><span class="small">2027年2月2日（火） <span class="badge b-est">予想</span></span></li><li><a href="2802.html">味の素<span class="muted small">（2802）</span></a><span class="small">2027年2月4日（木） <span class="badge b-est">予想</span></span></li><li><a href="6981.html">村田製作所<span class="muted small">（6981）</span></a><span class="small">2027年2月2日（火） <span class="badge b-conf">確定</span></span></li><li><a href="3110.html">日東紡<span class="muted small">（3110）</span></a><span class="small">2027年2月4日（木） <span class="badge b-conf">確定</span></span></li><li><a href="6762.html">TDK<span class="muted small">（6762）</span></a><span class="small">2027年2月1日（月） <span class="badge b-est">予想</span></span></li><li><a href="5706.html">三井金属<span class="muted small">（5706）</span></a><span class="small">2027年2月10日（水） <span class="badge b-conf">確定</span></span></li></ul>
+        <ul class="peer-list"><li><a href="4062.html">イビデン<span class="muted small">（4062）</span></a><span class="small">2027年2月2日（火） <span class="badge b-est">予想</span></span></li><li><a href="2802.html">味の素<span class="muted small">（2802）</span></a><span class="small">2027年2月4日（木） <span class="badge b-est">予想</span></span></li><li><a href="6981.html">村田製作所<span class="muted small">（6981）</span></a><span class="small">2027年2月2日（火） <span class="badge b-conf">確定</span></span></li><li><a href="3110.html">日東紡<span class="muted small">（3110）</span></a><span class="small">2027年2月4日（木） <span class="badge b-conf">確定</span></span></li><li><a href="6762.html">TDK<span class="muted small">（6762）</span></a><span class="small">2027年2月1日（月） <span class="badge b-est">予想</span></span></li><li><a href="5706.html">三井金属<span class="muted small">（5706）</span></a><span class="small">2027年2月10日（水） <span class="badge b-est">予想</span></span></li></ul>
       </section>
       <section class="panel" aria-labelledby="g-光・電線">
         <div class="panel-head"><h2 id="g-光・電線">光・電線</h2><span class="muted small">5社</span></div>
-        <ul class="peer-list"><li><a href="COHR.html">コヒレント<span class="muted small">（COHR）</span></a><span class="small">2027年2月4日（木） <span class="badge b-est">予想</span></span></li><li><a href="5803.html">フジクラ<span class="muted small">（5803）</span></a><span class="small">2027年2月8日（月） <span class="badge b-est">予想</span></span></li><li><a href="5801.html">古河電工<span class="muted small">（5801）</span></a><span class="small">2027年2月8日（月） <span class="badge b-conf">確定</span></span></li><li><a href="5802.html">住友電工<span class="muted small">（5802）</span></a><span class="small">2027年2月2日（火） <span class="badge b-conf">確定</span></span></li><li><a href="5805.html">SWCC<span class="muted small">（5805）</span></a><span class="small">2月上旬 <span class="badge b-approx">時期のみ</span></span></li></ul>
+        <ul class="peer-list"><li><a href="COHR.html">コヒレント<span class="muted small">（COHR）</span></a><span class="small">2027年2月4日（木） <span class="badge b-est">予想</span></span></li><li><a href="5803.html">フジクラ<span class="muted small">（5803）</span></a><span class="small">2027年2月8日（月） <span class="badge b-est">予想</span></span></li><li><a href="5801.html">古河電工<span class="muted small">（5801）</span></a><span class="small">2027年2月8日（月） <span class="badge b-conf">確定</span></span></li><li><a href="5802.html">住友電工<span class="muted small">（5802）</span></a><span class="small">2027年2月2日（火） <span class="badge b-est">予想</span></span></li><li><a href="5805.html">SWCC<span class="muted small">（5805）</span></a><span class="small">2月上旬 <span class="badge b-approx">時期のみ</span></span></li></ul>
       </section>
       <section class="panel" aria-labelledby="g-AIサーバー・ネットワーク">
         <div class="panel-head"><h2 id="g-AIサーバー・ネットワーク">AIサーバー・ネットワーク</h2><span class="muted small">7社</span></div>
@@ -96,7 +115,7 @@
   </main>
   <footer class="site-footer">
     <div class="wrap">
-      <p>日付は各社のIRページから毎日自動で取得しています。会社のページから読めないときは、Yahoo Finance で確定となっている決算日を使います。会社の都合で変わることがあるので、最終確認は出典でお願いします。投資の助言ではありません。</p>
+      <p>日付は各社のIRページから毎日自動で取得しています。会社が日付を出しているか確かめられないときは、Yahoo Finance の決算予定日などをもとに「予想」として出します。会社の都合で変わることがあるので、最終確認は出典でお願いします。投資の助言ではありません。</p>
       <p><a href="https://www.youtube.com/@hitokuchi_kessan" target="_blank" rel="noopener">YouTube「ひとくち決算」</a>で、決算から見る値動きを短い動画で解説しています。</p>
       <p>決算の中身と日本株への影響は<a href="../analysis.html">決算の解説ページ</a>にまとめています。</p>
       <p>全業種の決算予定：<a href="../kessan/">今週の決算</a> ・ <a href="../kessan/next-week.html">来週の決算</a> ・ <a href="../kessan/2026-12.html">今月の決算</a></p>

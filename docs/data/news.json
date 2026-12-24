@@ -1,7 +1,7 @@
 {
  "cursor": {
-  "en": "2026-12-23T08:45:00Z",
-  "ja": "2026-12-23T08:30:00Z"
+  "en": "2026-12-24T03:30:00Z",
+  "ja": "2026-12-24T03:15:00Z"
  },
  "items": [
   {
@@ -2583,7 +2583,9 @@
    "topic": "規制・政策",
    "companies": [],
    "seen": "2026-12-23T02:15:00Z",
-   "others": []
+   "others": [
+    "CNA"
+   ]
   },
   {
    "title": "トランプ氏、半導体規制法案への署名明言せず 株安など懸念表明",
@@ -2831,7 +2833,661 @@
    "companies": [],
    "seen": "2026-12-23T08:30:00Z",
    "others": []
+  },
+  {
+   "title": "NVIDIA App Bug Seemingly Re-Indexes Thousands Of Screenshots At Startup, Causing High CPU Usage And Increased SSD Writes For 40 Minutes",
+   "url": "https://wccftech.com/nvidia-overlay-screenshot-bug-triggers-full-gallery-reindex/",
+   "source": "Wccftech",
+   "lang": "en",
+   "topic": "製品・企業",
+   "companies": [
+    "NVDA"
+   ],
+   "seen": "2026-12-23T09:15:00Z",
+   "others": []
+  },
+  {
+   "title": "KOSPI shrugs off Wall Street slump as Korean chip stocks stabilize",
+   "url": "https://www.koreatimes.co.kr/economy/20261223/kospi-shrugs-off-wall-street-slump-as-korean-chip-stocks-stabilize",
+   "source": "The Korea Times",
+   "lang": "en",
+   "topic": "株価・決算",
+   "companies": [],
+   "seen": "2026-12-23T09:45:00Z",
+   "others": []
+  },
+  {
+   "title": "Korea's per capita GDP poised to hit $50,000 in 2027 amid chip boom",
+   "url": "https://www.koreatimes.co.kr/economy/20261223/koreas-per-capita-gdp-poised-to-hit-50000-in-2027-amid-chip-boom",
+   "source": "The Korea Times",
+   "lang": "en",
+   "topic": "製品・企業",
+   "companies": [],
+   "seen": "2026-12-23T09:45:00Z",
+   "others": []
+  },
+  {
+   "title": "中国、レアアース規制強化検討 米半導体規制に報復",
+   "url": "https://www.newsweekjapan.jp/articles/-/344296",
+   "source": "ニューズウィーク日本版",
+   "lang": "ja",
+   "topic": "規制・政策",
+   "companies": [],
+   "seen": "2026-12-23T09:45:00Z",
+   "others": []
+  },
+  {
+   "title": "「記憶にございません」300連発……ハニトラ騒動のエヌビディアCEOが15時間の尋問で語ったこと【パックンの風刺画解説】",
+   "url": "https://www.newsweekjapan.jp/articles/-/344113",
+   "source": "ニューズウィーク日本版",
+   "lang": "ja",
+   "topic": "製品・企業",
+   "companies": [
+    "NVDA"
+   ],
+   "seen": "2026-12-23T09:45:00Z",
+   "others": []
+  },
+  {
+   "title": "台湾株、米半導体規制への懸念で大幅安 ＴＳＭＣ3.7％安",
+   "url": "https://www.newsweekjapan.jp/articles/-/344299",
+   "source": "ニューズウィーク日本版",
+   "lang": "ja",
+   "topic": "規制・政策",
+   "companies": [],
+   "seen": "2026-12-23T09:45:00Z",
+   "others": []
+  },
+  {
+   "title": "US chip curbs undercut trade truce, daring China to hit back",
+   "url": "https://www.businesstimes.com.sg/international/us-chip-curbs-undercut-trade-truce-daring-china-hit-back",
+   "source": "The Business Times",
+   "lang": "en",
+   "topic": "規制・政策",
+   "companies": [],
+   "seen": "2026-12-23T10:30:00Z",
+   "others": []
+  },
+  {
+   "title": "China reportedly considering rare earth export ban after US curbs on AI chips",
+   "url": "https://www.theguardian.com/world/2026/dec/23/china-rare-earth-exports-us-curbs-ai-chips",
+   "source": "The Guardian",
+   "lang": "en",
+   "topic": "規制・政策",
+   "companies": [],
+   "seen": "2026-12-23T10:45:00Z",
+   "others": []
+  },
+  {
+   "title": "Why new US chip controls will be all but impossible to enforce",
+   "url": "https://www.bbc.co.uk/news/articles/cm200p74pq3eo",
+   "source": "BBC",
+   "lang": "en",
+   "topic": "製品・企業",
+   "companies": [],
+   "seen": "2026-12-23T11:00:00Z",
+   "others": []
+  },
+  {
+   "title": "US Department of Defense widens trusted chip network as six firms vie for US$500 million contract",
+   "url": "https://www.digitimes.com/news/a20261223PD225/production-chips-intel-skywater-military.html",
+   "source": "DIGITIMES",
+   "lang": "en",
+   "topic": "製品・企業",
+   "companies": [],
+   "seen": "2026-12-23T11:30:00Z",
+   "others": []
+  },
+  {
+   "title": "Taiwan chip tester KYEC cuts 2027 capex by over 20%, but spares its HPC expansion",
+   "url": "https://www.digitimes.com/news/a20261223PD237/king-yuan-testing-capex-hpc-taiwan-2027.html",
+   "source": "DIGITIMES",
+   "lang": "en",
+   "topic": "製品・企業",
+   "companies": [],
+   "seen": "2026-12-23T11:30:00Z",
+   "others": []
+  },
+  {
+   "title": "Samsung targets HBM lead, foundry profit in 2027",
+   "url": "https://www.digitimes.com/news/a20261223VL216/samsung-hbm-2027-shipments-production.html",
+   "source": "DIGITIMES",
+   "lang": "en",
+   "topic": "株価・決算",
+   "companies": [
+    "005930.KS"
+   ],
+   "seen": "2026-12-23T11:30:00Z",
+   "others": []
+  },
+  {
+   "title": "Korean chip toolmakers face US curbs as Chinese rivals gain ground",
+   "url": "https://www.digitimes.com/news/a20261223VL222/south-korea-equipment-exports-revenue-2026.html",
+   "source": "DIGITIMES",
+   "lang": "en",
+   "topic": "規制・政策",
+   "companies": [],
+   "seen": "2026-12-23T11:30:00Z",
+   "others": []
+  },
+  {
+   "title": "Taiex drops nearly 1,400 points after Nvidia credit downgrade",
+   "url": "https://focustaiwan.tw/business/202612230016",
+   "source": "Focus Taiwan",
+   "lang": "en",
+   "topic": "製品・企業",
+   "companies": [
+    "NVDA"
+   ],
+   "seen": "2026-12-23T11:45:00Z",
+   "others": []
+  },
+  {
+   "title": "Trump weighs chip export bill as report of China retaliation lifts rare earth stocks",
+   "url": "https://www.cnbc.com/2026/12/23/briefing-room-nvidia-credit-trump-chip-bill.html",
+   "source": "CNBC",
+   "lang": "en",
+   "topic": "規制・政策",
+   "companies": [],
+   "seen": "2026-12-23T12:00:00Z",
+   "others": []
+  },
+  {
+   "title": "Dow Jones Stocks: Nvidia, Salesforce Lead Top Picks For 2027",
+   "url": "https://www.investors.com:443/news/dow-jones-stocks-nvidia-salesforce-lead-2027-picks/",
+   "source": "Investor's Business Daily",
+   "lang": "en",
+   "topic": "株価・決算",
+   "companies": [
+    "NVDA"
+   ],
+   "seen": "2026-12-23T12:30:00Z",
+   "others": []
+  },
+  {
+   "title": "大分県、半導体関連で「地域産業クラスター計画」策定 36年までに官民1750億円の設備投資見込む",
+   "url": "https://www.oita-press.co.jp/1010000000/2026/12/23/JDC2026122302748",
+   "source": "大分合同新聞",
+   "lang": "ja",
+   "topic": "製品・企業",
+   "companies": [],
+   "seen": "2026-12-23T12:30:00Z",
+   "others": []
+  },
+  {
+   "title": "Trump reportedly warns AI chip export curbs risk major trade war",
+   "url": "https://www.cnbc.com/2026/12/23/trump-ai-chip-exports-china-trade-war.html",
+   "source": "CNBC",
+   "lang": "en",
+   "topic": "規制・政策",
+   "companies": [],
+   "seen": "2026-12-23T12:45:00Z",
+   "others": []
+  },
+  {
+   "title": "TSMC to issue NT$6.9 billion in green bonds",
+   "url": "https://focustaiwan.tw/business/202612230022",
+   "source": "Focus Taiwan",
+   "lang": "en",
+   "topic": "製造・装置",
+   "companies": [
+    "TSM"
+   ],
+   "seen": "2026-12-23T13:00:00Z",
+   "others": []
+  },
+  {
+   "title": "China mulls tightening rare-earth exports as US adds new chip curbs: sources",
+   "url": "https://www.businesstimes.com.sg/international/china-mulls-tightening-rare-earth-exports-us-adds-new-chip-curbs-sources",
+   "source": "The Business Times",
+   "lang": "en",
+   "topic": "規制・政策",
+   "companies": [],
+   "seen": "2026-12-23T14:15:00Z",
+   "others": []
+  },
+  {
+   "title": "Japan chip firms hit by US export controls bill",
+   "url": "https://www.straitstimes.com/asia/east-asia/why-japans-chip-industry-heavyweights-are-reeling-from-proposed-us-curbs",
+   "source": "The Straits Times",
+   "lang": "en",
+   "topic": "規制・政策",
+   "companies": [],
+   "seen": "2026-12-23T15:00:00Z",
+   "others": []
+  },
+  {
+   "title": "US chip blacklist widens to second-tier firms",
+   "url": "https://www.straitstimes.com/asia/us-chip-blacklist-widens-to-second-tier-firms-testing-asias-data-centre-hubs",
+   "source": "The Straits Times",
+   "lang": "en",
+   "topic": "規制・政策",
+   "companies": [],
+   "seen": "2026-12-23T15:00:00Z",
+   "others": []
+  },
+  {
+   "title": "Stocks making the biggest moves Wednesday: Rare earth miners, AI chipmakers, Anthropic & more",
+   "url": "https://www.cnbc.com/2026/12/23/stocks-making-the-biggest-moves-wednesday-rare-earth-miners-ai-chipmakers-anthropic-more.html",
+   "source": "CNBC",
+   "lang": "en",
+   "topic": "株価・決算",
+   "companies": [
+    "ANT"
+   ],
+   "seen": "2026-12-23T15:00:00Z",
+   "others": []
+  },
+  {
+   "title": "Cancelled Nvidia orders spark glut in secondhand AI chip market",
+   "url": "https://www.theguardian.com/technology/2026/dec/23/cancelled-nvidia-orders-spark-glut-in-secondhand-ai-chip-market",
+   "source": "The Guardian",
+   "lang": "en",
+   "topic": "製品・企業",
+   "companies": [
+    "NVDA"
+   ],
+   "seen": "2026-12-23T15:00:00Z",
+   "others": []
+  },
+  {
+   "title": "Trump warns AI chip export curbs could spark 'large-scale trade war and worse'",
+   "url": "https://www.channelnewsasia.com/watch/trump-warns-ai-chip-export-curbs-could-spark-large-scale-trade-war-and-worse-6734496",
+   "source": "CNA",
+   "lang": "en",
+   "topic": "規制・政策",
+   "companies": [],
+   "seen": "2026-12-23T16:00:00Z",
+   "others": []
+  },
+  {
+   "title": "Chip Stocks: Trump Signals Opposition To AI Chips Bill",
+   "url": "https://www.investors.com/news/technology/chip-stocks-trump-opposition-ai-chips-export-bill/",
+   "source": "Investor's Business Daily",
+   "lang": "en",
+   "topic": "規制・政策",
+   "companies": [],
+   "seen": "2026-12-23T16:15:00Z",
+   "others": []
+  },
+  {
+   "title": "Community-made NoExcuse mod brings 6x ML multi-frame generation and RX 9000 upscaling to AMD RX 6000 and 7000 GPUs — works on RX 9000 cards too",
+   "url": "https://www.tomshardware.com/pc-components/gpu-drivers/community-made-noexcuse-mod-brings-6x-ml-multi-frame-generation-and-rx-9000-upscaling-to-amd-rx-6000-and-7000-gpus-works-on-rx-9000-cards-too",
+   "source": "Tom's Hardware",
+   "lang": "en",
+   "topic": "製品・企業",
+   "companies": [
+    "AMD"
+   ],
+   "seen": "2026-12-23T16:45:00Z",
+   "others": []
+  },
+  {
+   "title": "Kioxia is teaching off-the-shelf SSDs to self-heal at up to 150°C in orbit — Japan-backed project targets orbiting data centers and cosmic ray resilience",
+   "url": "https://www.tomshardware.com/pc-components/ssds/kioxia-is-teaching-off-the-shelf-ssds-to-self-heal-at-up-to-150-c-in-orbit-japan-backed-project-targets-orbiting-data-centers-and-cosmic-ray-resilience",
+   "source": "Tom's Hardware",
+   "lang": "en",
+   "topic": "メモリ",
+   "companies": [
+    "285A"
+   ],
+   "seen": "2026-12-23T16:45:00Z",
+   "others": []
+  },
+  {
+   "title": "Power grid bottlenecks are already slowing China's massive 34-gigawatt AI data center buildout in Inner Mongolia — substation lags threaten goals despite 300 gigawatts of power capacity",
+   "url": "https://www.tomshardware.com/tech-industry/artificial-intelligence/power-grid-bottlenecks-are-already-slowing-chinas-massive-34-gigawatt-ai-data-center-buildout-in-inner-mongolia-substation-lags-threaten-goals-despite-300-gigawatts-of-power-capacity",
+   "source": "Tom's Hardware",
+   "lang": "en",
+   "topic": "データセンター・電力",
+   "companies": [],
+   "seen": "2026-12-23T16:45:00Z",
+   "others": []
+  },
+  {
+   "title": "Custom AI chips projected to outsell GPUs in 2027 — how AI agents threaten Nvidia's CUDA moat, why hyperscalers are building their own silicon, and the risk of going custom",
+   "url": "https://www.tomshardware.com/tech-industry/artificial-intelligence/custom-ai-chips-projected-to-outsell-gpus-in-2027-how-ai-agents-threaten-nvidias-cuda-moat-why-hyperscalers-are-building-their-own-silicon-and-the-risk-of-going-custom",
+   "source": "Tom's Hardware",
+   "lang": "en",
+   "topic": "製品・企業",
+   "companies": [
+    "NVDA"
+   ],
+   "seen": "2026-12-23T16:45:00Z",
+   "others": []
+  },
+  {
+   "title": "Samsung's semiconductor employees get a 100% bonus on base salary for H2 2026 alongside $340,000 payouts — previous bonus payouts reduced productivity in other Samsung Electronics divisions",
+   "url": "https://www.tomshardware.com/tech-industry/semiconductors/samsungs-semiconductor-employees-get-a-100-percent-bonus-on-base-salary-for-h2-2026-alongside-usd340-000-payouts-previous-bonus-payouts-reduced-productivity-in-other-samsung-electronics-divisions",
+   "source": "Tom's Hardware",
+   "lang": "en",
+   "topic": "製品・企業",
+   "companies": [
+    "005930.KS"
+   ],
+   "seen": "2026-12-23T16:45:00Z",
+   "others": []
+  },
+  {
+   "title": "Latest SteamOS preview makes Nvidia GPUs workable at last — near-stable support comes with the caveat of an awkward installation process",
+   "url": "https://www.tomshardware.com/software/linux/latest-steamos-preview-makes-nvidia-gpus-workable-at-last-near-stable-support-comes-with-the-caveat-of-an-awkward-installation-process",
+   "source": "Tom's Hardware",
+   "lang": "en",
+   "topic": "製品・企業",
+   "companies": [
+    "NVDA"
+   ],
+   "seen": "2026-12-23T16:45:00Z",
+   "others": []
+  },
+  {
+   "title": "SpaceX Stock: Elon Musk Will Fuel Most Of Nvidia's Growth In 2027",
+   "url": "https://www.investors.com:443/news/technology/spacex-stock-elon-musk-fuel-most-of-nvidia-growth-in-2027/",
+   "source": "Investor's Business Daily",
+   "lang": "en",
+   "topic": "株価・決算",
+   "companies": [
+    "NVDA",
+    "SPCX"
+   ],
+   "seen": "2026-12-23T17:30:00Z",
+   "others": []
+  },
+  {
+   "title": "Chinese firms signed deals for over $512 million of restricted Nvidia chips from 2023 to 2026 — public stock exchange filings reveal continued demand for AI chips despite export controls",
+   "url": "https://www.tomshardware.com/tech-industry/policy/chinese-firms-signed-deals-for-over-usd512-million-of-restricted-nvidia-chips-from-2023-to-2026-public-stock-exchange-filings-reveal-continued-demand-for-ai-chips-despite-export-controls",
+   "source": "Tom's Hardware",
+   "lang": "en",
+   "topic": "規制・政策",
+   "companies": [
+    "NVDA"
+   ],
+   "seen": "2026-12-23T17:30:00Z",
+   "others": []
+  },
+  {
+   "title": "Nvidia App reportedly rewrites one 5.3MB file about 30,000 times after a single screenshot — Windows logged nearly 7 terabytes of overlay writes in seven weeks",
+   "url": "https://www.tomshardware.com/pc-components/gpu-drivers/nvidia-app-reportedly-rewrites-one-5-3mb-file-about-30-000-times-after-a-single-screenshot-windows-logged-nearly-7-terabytes-of-overlay-writes-in-seven-weeks",
+   "source": "Tom's Hardware",
+   "lang": "en",
+   "topic": "製品・企業",
+   "companies": [
+    "NVDA"
+   ],
+   "seen": "2026-12-23T17:30:00Z",
+   "others": []
+  },
+  {
+   "title": "US chip curbs' impact on Taiwan limited: Stan Shih",
+   "url": "https://www.taipeitimes.com/News/biz/archives/2026/12/24/2003869988",
+   "source": "Taipei Times",
+   "lang": "en",
+   "topic": "規制・政策",
+   "companies": [],
+   "seen": "2026-12-23T18:30:00Z",
+   "others": []
+  },
+  {
+   "title": "Chip crunch expected to worsen in 2027 as Trump warns of \"large-scale trade war\"",
+   "url": "https://arstechnica.com/tech-policy/2026/12/chip-crunch-expected-to-worsen-in-2027-as-trump-warns-of-large-scale-trade-war/",
+   "source": "Ars Technica",
+   "lang": "en",
+   "topic": "規制・政策",
+   "companies": [],
+   "seen": "2026-12-23T18:30:00Z",
+   "others": []
+  },
+  {
+   "title": "Carnegie Mellon's FlashCUA Turns Qwen4-35B Into A Real-Time Computer-Use Agent On A Single NVIDIA B300, Up To 2x Faster Than OpenAI's Skydive",
+   "url": "https://wccftech.com/cmu-flashcua-qwen4-35b-real-time-computer-use-agent-openai-skydive/",
+   "source": "Wccftech",
+   "lang": "en",
+   "topic": "製品・企業",
+   "companies": [
+    "NVDA"
+   ],
+   "seen": "2026-12-23T19:00:00Z",
+   "others": []
+  },
+  {
+   "title": "Nvidia and CoreWeave 'too cheap to ignore' says Altimeter's Gerstner",
+   "url": "https://www.cnbc.com/2026/12/23/nvidia-and-coreweave-too-cheap-to-ignore-says-altimeters-gerstner.html",
+   "source": "CNBC",
+   "lang": "en",
+   "topic": "製品・企業",
+   "companies": [
+    "NVDA",
+    "CRWV"
+   ],
+   "seen": "2026-12-23T19:15:00Z",
+   "others": []
+  },
+  {
+   "title": "China weighs broader rare earth export curbs in showdown over US chip bill, sources say",
+   "url": "https://www.taipeitimes.com/News/biz/archives/2026/12/24/2003869994",
+   "source": "Taipei Times",
+   "lang": "en",
+   "topic": "規制・政策",
+   "companies": [],
+   "seen": "2026-12-23T19:30:00Z",
+   "others": []
+  },
+  {
+   "title": "S&P downgrades Nvidia rating over Huang scandal",
+   "url": "https://www.taipeitimes.com/News/biz/archives/2026/12/24/2003869991",
+   "source": "Taipei Times",
+   "lang": "en",
+   "topic": "製品・企業",
+   "companies": [
+    "NVDA"
+   ],
+   "seen": "2026-12-23T19:30:00Z",
+   "others": []
+  },
+  {
+   "title": "Why the S&P 500 and Nvidia could be headed for new lows",
+   "url": "https://www.cnbc.com/2026/12/23/why-the-sp-500-and-nvidia-could-be-headed-for-new-lows.html",
+   "source": "CNBC",
+   "lang": "en",
+   "topic": "製品・企業",
+   "companies": [
+    "NVDA"
+   ],
+   "seen": "2026-12-23T19:45:00Z",
+   "others": []
+  },
+  {
+   "title": "Nvidia appoints interim crisis team for the next time something goes Huang",
+   "url": "https://www.theregister.com/systems/2026/12/23/nvidia-appoints-interim-crisis-team-for-the-next-time-something-goes-huang/5318310",
+   "source": "The Register",
+   "lang": "en",
+   "topic": "製品・企業",
+   "companies": [
+    "NVDA"
+   ],
+   "seen": "2026-12-23T20:45:00Z",
+   "others": []
+  },
+  {
+   "title": "[Editorial] Korea's chip dilemma - The Korea Herald",
+   "url": "https://www.koreaherald.com/article/10978910",
+   "source": "The Korea Herald",
+   "lang": "en",
+   "topic": "製品・企業",
+   "companies": [],
+   "seen": "2026-12-23T21:00:00Z",
+   "others": []
+  },
+  {
+   "title": "SpaceX Stock Pops Amid Double-Catch Milestone: Nvidia Report",
+   "url": "https://www.investors.com:443/research/ibd-stock-of-the-day/spacex-stock-up-5-percent-dec-23-nvidia-interdependence-musk-huang/",
+   "source": "Investor's Business Daily",
+   "lang": "en",
+   "topic": "株価・決算",
+   "companies": [
+    "NVDA",
+    "SPCX"
+   ],
+   "seen": "2026-12-23T22:00:00Z",
+   "others": []
+  },
+  {
+   "title": "US: Wall Street ends higher on Nvidia but trade choppy as inflation data spurs caution",
+   "url": "https://www.businesstimes.com.sg/companies-markets/us-wall-street-ends-higher-nvidia-trade-choppy-inflation-data-spurs-caution",
+   "source": "The Business Times",
+   "lang": "en",
+   "topic": "株価・決算",
+   "companies": [
+    "NVDA"
+   ],
+   "seen": "2026-12-23T22:30:00Z",
+   "others": []
+  },
+  {
+   "title": "米国株式市場＝反発、エヌビディアがけん引 インフレへの警戒で不安定な値動き",
+   "url": "https://www.newsweekjapan.jp/articles/-/344336",
+   "source": "ニューズウィーク日本版",
+   "lang": "ja",
+   "topic": "株価・決算",
+   "companies": [
+    "NVDA"
+   ],
+   "seen": "2026-12-23T23:15:00Z",
+   "others": []
+  },
+  {
+   "title": "Used GTX 1650 Found To Be Using Double-Sided Tape As Thermal Pads For VRAM During Repaste, Highlighting The Risks Of Buying Second-Hand GPUs",
+   "url": "https://wccftech.com/double-sided-tape-used-as-thermal-pads-msi-gtx-1650/",
+   "source": "Wccftech",
+   "lang": "en",
+   "topic": "製品・企業",
+   "companies": [],
+   "seen": "2026-12-23T23:45:00Z",
+   "others": []
+  },
+  {
+   "title": "【データセンターカフェ】Granite、デンマークのコペンハーゲンにコンテナ型データセンターを設置",
+   "url": "https://cloud.watch.impress.co.jp/docs/dccafe/2167464.html",
+   "source": "Impress Watch",
+   "lang": "ja",
+   "topic": "データセンター・電力",
+   "companies": [],
+   "seen": "2026-12-24T00:30:00Z",
+   "others": []
+  },
+  {
+   "title": "中国が米半導体規制法案に反発 政府がレアアースの新規制検討か 業界団体が報復求める",
+   "url": "https://www.sankei.com/article/20261224-J3SU4KSN65IDLFJXILTYGYOJVU/",
+   "source": "産経新聞",
+   "lang": "ja",
+   "topic": "規制・政策",
+   "companies": [],
+   "seen": "2026-12-24T00:45:00Z",
+   "others": []
+  },
+  {
+   "title": "SK hynix to invest $10 bln in AI, semiconductor fund",
+   "url": "https://www.koreaherald.com/article/10979275",
+   "source": "The Korea Herald",
+   "lang": "en",
+   "topic": "メモリ",
+   "companies": [
+    "SKHY"
+   ],
+   "seen": "2026-12-24T01:00:00Z",
+   "others": []
+  },
+  {
+   "title": "SK hynix to commit $10b to AI, chip investment fund",
+   "url": "https://www.koreaherald.com/article/10979378",
+   "source": "The Korea Herald",
+   "lang": "en",
+   "topic": "メモリ",
+   "companies": [
+    "SKHY"
+   ],
+   "seen": "2026-12-24T01:30:00Z",
+   "others": []
+  },
+  {
+   "title": "Dow Jones Futures Rise: Stocks Rally On China Trade Truce; Anthropic, SpaceX, Nvidia Lead",
+   "url": "https://www.investors.com/market-trend/stock-market-today/dow-jones-futures-us-china-trade-truce-anthropic-spacex-nvidia/",
+   "source": "Investor's Business Daily",
+   "lang": "en",
+   "topic": "株価・決算",
+   "companies": [
+    "NVDA",
+    "ANT",
+    "SPCX"
+   ],
+   "seen": "2026-12-24T01:30:00Z",
+   "others": []
+  },
+  {
+   "title": "ブロードバンドタワー、物理セキュリティや入退館などを統合したデータセンター管理SaaS「Reacher」を開発",
+   "url": "https://cloud.watch.impress.co.jp/docs/news/2167409.html",
+   "source": "Impress Watch",
+   "lang": "ja",
+   "topic": "データセンター・電力",
+   "companies": [],
+   "seen": "2026-12-24T01:30:00Z",
+   "others": []
+  },
+  {
+   "title": "東証10時 日経平均は上げ縮小 米半導体輸出規制の警戒根強く",
+   "url": "https://www.nikkei.com/article/DGXZQOFL23D7W0T21C26A2000000/",
+   "source": "日本経済新聞",
+   "lang": "ja",
+   "topic": "規制・政策",
+   "companies": [],
+   "seen": "2026-12-24T02:30:00Z",
+   "others": []
+  },
+  {
+   "title": "Stock Market Extends Year-End Gains As Nasdaq Retakes 50-Day Line; Anthropic, Nvidia Lead Tech Rally",
+   "url": "https://www.investors.com:443/market-trend/the-big-picture/stock-market-extends-gains-nasdaq-50-day-line-anthropic-dow/",
+   "source": "Investor's Business Daily",
+   "lang": "en",
+   "topic": "株価・決算",
+   "companies": [
+    "NVDA",
+    "ANT"
+   ],
+   "seen": "2026-12-24T02:45:00Z",
+   "others": []
+  },
+  {
+   "title": "SNU plans chip degree with guaranteed jobs",
+   "url": "https://www.koreaherald.com/article/10979502",
+   "source": "The Korea Herald",
+   "lang": "en",
+   "topic": "製品・企業",
+   "companies": [],
+   "seen": "2026-12-24T03:00:00Z",
+   "others": []
+  },
+  {
+   "title": "SK Hynix says it will invest $10 billion in AI, semiconductors",
+   "url": "https://www.cnbc.com/2026/12/24/sk-hynix-says-it-will-invest-10-billion-in-ai-semiconductors.html",
+   "source": "CNBC",
+   "lang": "en",
+   "topic": "メモリ",
+   "companies": [
+    "SKHY"
+   ],
+   "seen": "2026-12-24T03:00:00Z",
+   "others": []
+  },
+  {
+   "title": "米中の「貿易休戦」、半年間延長で合意 先端半導体巡り火種も",
+   "url": "https://mainichi.jp/articles/20261224/k00/00m/020/068000c",
+   "source": "毎日新聞",
+   "lang": "ja",
+   "topic": "製品・企業",
+   "companies": [],
+   "seen": "2026-12-24T03:00:00Z",
+   "others": []
   }
  ],
- "generated_at": "2026-12-23T08:44:39Z"
+ "generated_at": "2026-12-24T03:33:53Z"
 }

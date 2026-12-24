@@ -57,3 +57,8 @@ def test_saved_data_matches_the_industries():
     d = json.loads((DOCS / "data" / "movers.json").read_text(encoding="utf-8"))
     ids = {r["id"] for r in d["industries"]}
     assert ids <= set(INDUSTRY_NAV) and set(d["top"]) <= ids and len(d["top"]) <= mv.TOP
+
+
+def test_flat_mark_uses_the_same_line_as_the_picks():
+    js = (DOCS / "movers.js").read_text(encoding="utf-8")
+    assert f"const FLAT = {mv.MIN_DIFF};" in js

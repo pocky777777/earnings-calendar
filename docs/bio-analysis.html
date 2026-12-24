@@ -18,41 +18,60 @@
   <meta property="og:image:height" content="630">
   <meta property="og:locale" content="ja_JP">
   <meta name="twitter:card" content="summary_large_image">
-  <link rel="stylesheet" href="./style.css?v=20261223w">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Zen+Kaku+Gothic+New:wght@400;700&amp;display=swap">
+  <link rel="stylesheet" href="./style.css?v=20261224z1">
   <script src="./analytics.js" defer></script>
-  <script src="./movers.js?v=20261223w" defer></script>
+  <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-8999542425749563" crossorigin="anonymous"></script>
+  <script src="./site.js?v=20261224z1" defer></script>
+  <script src="./movers.js?v=20261224z1" defer></script>
 </head>
 <body>
   <header class="site-header">
     <div class="wrap header-row">
-      <a class="brand" href="./bio.html">
-        <span class="brand-name">ひとくち決算カレンダー</span>
-        <span class="brand-sub">創薬関連の決算予定日</span>
-      </a>
-      <nav class="tabs" aria-label="ページの移動">
-        <a href="./bio.html#month">月間</a>
-        <a href="./bio.html#week">週間</a>
-        <a href="./bio.html#map">業界マップ</a>
-        <a href="./bio-pipeline.html">申請・承認の予定</a>
-        <a href="./bio-guide.html">薬の解説</a>
+      <a class="brand" href="./bio.html"><span class="brand-name">ひとくち決算カレンダー</span></a>
+      <div class="head-btns">
+        <button type="button" data-opens="search" aria-expanded="false" aria-controls="search" class="find-btn">探す</button>
+        <button type="button" data-opens="site-menu" aria-expanded="false" aria-controls="site-menu">メニュー</button>
+      </div>
+      <nav class="tabs" id="site-menu" aria-label="メニュー">
+        <a href="./bio.html#month">カレンダー</a>
+        <a href="./my.html">マイ銘柄</a>
+        <a href="./picks.html">注目銘柄</a>
         <a href="./bio-analysis.html" aria-current="page">決算の解説</a>
-        <a href="./bio-news.html">創薬ニュース</a>
-        <a href="./c/bio.html">会社一覧</a>
-        <a href="./bio-week.html">今週の決算</a>
-        <a href="./bio-ranking.html">株価の反応</a>
-        <a href="https://www.youtube.com/@hitokuchi_kessan" class="yt-link" target="_blank" rel="noopener">YouTube</a>
+        <a href="./bio-news.html">ニュース</a>
+        <button type="button" class="more-btn" data-opens="more-list" aria-expanded="false" aria-controls="more-list">もっと見る</button>
+        <div class="more-list" id="more-list">
+          <a href="./bio-pipeline.html">申請・承認の予定</a>
+          <a href="./bio-guide.html">薬の解説</a>
+          <a href="./bio.html#week">近日の決算予定</a>
+          <a href="./bio.html#map">業界マップ</a>
+          <a href="./c/bio.html">会社一覧</a>
+          <a href="./bio-week.html">今週の決算</a>
+          <a href="./bio-ranking.html">株価の反応</a>
+          <a href="https://www.youtube.com/@hitokuchi_kessan" class="yt-link" target="_blank" rel="noopener">YouTube</a>
+        </div>
       </nav>
-      <script>(function (n) { var a = n.querySelector("[aria-current]"); if (a) n.scrollLeft = a.offsetLeft - n.offsetLeft - (n.clientWidth - a.offsetWidth) / 2; })(document.querySelector(".tabs"));</script>
+      <form class="search" id="search" role="search">
+        <input type="search" id="search-input" list="company-names" placeholder="会社名・コードで探す…" aria-label="会社を探す" autocomplete="off">
+        <datalist id="company-names"></datalist>
+        <span class="search-msg" id="search-msg" role="status"></span>
+      </form>
     </div>
     <nav class="industries" aria-label="業種の切り替え">
-      <div class="wrap"><span>業種</span>
-        <a href="./analysis.html" data-industry-link="chip">半導体・AI</a>
-        <a href="./car-analysis.html" data-industry-link="car">自動運転</a>
-        <a href="./robot-analysis.html" data-industry-link="robot">フィジカルAI</a>
-        <a href="./bio-analysis.html" data-industry-link="bio" aria-current="true">創薬</a>
-        <a href="./ent-analysis.html" data-industry-link="ent">エンタメ</a>
-        <a href="./space-analysis.html" data-industry-link="space">宇宙・防衛</a>
-        <a href="./energy-analysis.html" data-industry-link="energy">電力・エネルギー</a>
+      <div class="wrap">
+        <a href="./analysis.html" data-industry-link="chip"><img src="./img/icon/chip.svg" alt="" width="20" height="20">半導体・AI</a>
+        <a href="./car-analysis.html" data-industry-link="car"><img src="./img/icon/car.svg" alt="" width="20" height="20">自動運転</a>
+        <a href="./robot-analysis.html" data-industry-link="robot"><img src="./img/icon/robot.svg" alt="" width="20" height="20">フィジカルAI</a>
+        <a href="./bio-analysis.html" data-industry-link="bio" aria-current="true"><img src="./img/icon/bio.svg" alt="" width="20" height="20">創薬</a>
+        <a href="./ent-analysis.html" data-industry-link="ent"><img src="./img/icon/ent.svg" alt="" width="20" height="20">エンタメ</a>
+        <a href="./space-analysis.html" data-industry-link="space"><img src="./img/icon/space.svg" alt="" width="20" height="20">宇宙・防衛</a>
+        <a href="./energy-analysis.html" data-industry-link="energy"><img src="./img/icon/energy.svg" alt="" width="20" height="20">電力・エネルギー</a>
+        <a href="./cyber-analysis.html" data-industry-link="cyber"><img src="./img/icon/cyber.svg" alt="" width="20" height="20">サイバーセキュリティ</a>
+        <a href="./bank-analysis.html" data-industry-link="bank"><img src="./img/icon/bank.svg" alt="" width="20" height="20">銀行・保険</a>
+        <a href="./quantum-analysis.html" data-industry-link="quantum"><img src="./img/icon/quantum.svg" alt="" width="20" height="20">量子・レアアース</a>
+        <a href="./retail-analysis.html" data-industry-link="retail"><img src="./img/icon/retail.svg" alt="" width="20" height="20">小売・外食</a>
       </div>
       <script>(function (n) { var a = n.querySelector("[aria-current]"); if (a) n.scrollLeft = a.offsetLeft - n.offsetLeft - (n.clientWidth - a.offsetWidth) / 2; })(document.querySelector(".industries .wrap"));</script>
     </nav>
@@ -61,83 +80,83 @@
     <nav class="crumbs small"><a href="./bio.html">カレンダー</a> › 決算の解説</nav>
     <h1>創薬の決算の解説</h1>
     <p class="lead">創薬関連の会社の決算の中身と、株価の反応、影響しやすい日本株をまとめています。2026年12月23日時点の情報で、大きな決算があるたびに更新します。このページの日付は、日本株が反応する日です（米国の引け後や、アジア・欧州の午後の発表は日本の翌営業日になるため、カレンダーと1日ほどずれることがあります）。</p>
-    <div class="company-grid">
+    <div class="company-grid flat an-page">
       <div class="company-main">
         <h2 id="done">終わった決算</h2>
       <section class="panel an-card" id="nvo3">
         <div class="panel-head"><h3>ノボ ノルディスク（7〜9月期）</h3><span class="muted small">2026年11月5日（木）</span></div>
-        <div class="next-body"><p class="muted small">欧州 11/4（水）朝（日本の夕方）→ 日本は11/5に反応</p><div class="analysis"><div class="an-boxes"><div class="an-box good"><span class="an-cap">決算の中身</span><b>予想を上回った</b><p>売上も1株利益も予想を上回り、通期の見通しを引き上げた</p></div><div class="an-box good"><span class="an-cap">株価の反応</span><b>上昇</b><p>米国の市場で +5.0%</p></div></div><h4>結果のくわしい数字</h4><p>売上は119億ドル（予想113.9億ドル）、調整後の1株利益は0.87ドル（予想0.81ドル）。2026年の売上の見通しは、前の年より−2〜+2%に引き上げた。</p><h4>見られていた点</h4><ul><li>肥満症の薬ウゴービの売れ行き</li><li>値下げの影響</li><li>リリーとの競争</li></ul><h4>主に影響しやすい日本株</h4><dl class="an-impact"><dt><a href="c/4519.html">中外製薬</a></dt><dd>競合するリリーの飲み薬の技術を持つ</dd></dl></div></div>
+        <div class="next-body"><p class="muted small">欧州 11/4（水）朝（日本の夕方）→ 日本は11/5に反応</p><div class="analysis"><div class="an-boxes"><div class="an-box good"><span class="an-cap">決算の中身</span><b>予想を上回った</b><p>売上も1株利益も予想を上回り、通期の見通しを引き上げた</p></div><div class="an-box good"><span class="an-cap">株価の反応</span><b>上昇</b><p>米国の市場で +5.0%</p></div></div><div data-fold="くわしい数字と、影響しやすい日本株"><h4>結果のくわしい数字</h4><p>売上は119億ドル（予想113.9億ドル）、調整後の1株利益は0.87ドル（予想0.81ドル）。2026年の売上の見通しは、前の年より−2〜+2%に引き上げた。</p><h4>見られていた点</h4><ul><li>肥満症の薬ウゴービの売れ行き</li><li>値下げの影響</li><li>リリーとの競争</li></ul><h4>主に影響しやすい日本株</h4><dl class="an-impact"><dt><a href="c/4519.html">中外製薬</a></dt><dd>競合するリリーの飲み薬の技術を持つ</dd></dl></div></div></div>
       </section>
       <section class="panel an-card" id="astellas2q">
         <div class="panel-head"><h3>アステラス製薬（4〜9月期）</h3><span class="muted small">2026年11月5日（木）</span></div>
-        <div class="next-body"><p class="muted small">11/4（水）午後3時半に発表</p><div class="analysis"><div class="an-boxes"><div class="an-box good"><span class="an-cap">決算の中身</span><b>上方修正</b><p>本業のもうけが5割増え、通期の見通しを800億円引き上げた</p></div><div class="an-box good"><span class="an-cap">株価の反応</span><b>上昇</b><p>発表の翌営業日の終値で +6.9%</p></div></div><h4>結果のくわしい数字</h4><p>売上は1兆2,709億円（前の年より+23.4%）、コア営業利益は4,249億円（+50.3%）。通期の見通しは売上2兆3,300億円、コア営業利益7,000億円（800億円の引き上げ）。イクスタンジの米国の特許は2027年8月に切れる。</p><h4>見られていた点</h4><ul><li>前立腺がんの薬イクスタンジの売れ行き</li><li>新しい薬の伸び</li><li>2027年の特許切れへの備え</li></ul><h4>主に影響しやすい日本株</h4><dl class="an-impact"><dt><a href="c/4502.html">武田薬品工業</a>・<a href="c/4519.html">中外製薬</a></dt><dd>国内の製薬大手</dd><dt><a href="c/4506.html">住友ファーマ</a></dt><dd>前立腺がんの薬で競合する</dd></dl></div></div>
+        <div class="next-body"><p class="muted small">11/4（水）午後3時半に発表</p><div class="analysis"><div class="an-boxes"><div class="an-box good"><span class="an-cap">決算の中身</span><b>上方修正</b><p>本業のもうけが5割増え、通期の見通しを800億円引き上げた</p></div><div class="an-box good"><span class="an-cap">株価の反応</span><b>上昇</b><p>発表の翌営業日の終値で +6.9%</p></div></div><div data-fold="くわしい数字と、影響しやすい日本株"><h4>結果のくわしい数字</h4><p>売上は1兆2,709億円（前の年より+23.4%）、コア営業利益は4,249億円（+50.3%）。通期の見通しは売上2兆3,300億円、コア営業利益7,000億円（800億円の引き上げ）。イクスタンジの米国の特許は2027年8月に切れる。</p><h4>見られていた点</h4><ul><li>前立腺がんの薬イクスタンジの売れ行き</li><li>新しい薬の伸び</li><li>2027年の特許切れへの備え</li></ul><h4>主に影響しやすい日本株</h4><dl class="an-impact"><dt><a href="c/4502.html">武田薬品工業</a>・<a href="c/4519.html">中外製薬</a></dt><dd>国内の製薬大手</dd><dt><a href="c/4506.html">住友ファーマ</a></dt><dd>前立腺がんの薬で競合する</dd></dl></div></div></div>
       </section>
       <section class="panel an-card" id="daiichi2q">
         <div class="panel-head"><h3>第一三共（4〜9月期）</h3><span class="muted small">2026年11月2日（月）</span></div>
-        <div class="next-body"><p class="muted small">10/30（金）午後1時に発表</p><div class="analysis"><div class="an-boxes"><div class="an-box good"><span class="an-cap">決算の中身</span><b>好調</b><p>売上も本業のもうけも大きく伸びた。通期の見通しは据え置き</p></div><div class="an-box good"><span class="an-cap">株価の反応</span><b>上昇</b><p>発表の前日から翌営業日の終値までで +10.5%</p></div></div><h4>結果のくわしい数字</h4><p>売上は1兆1,672億円（前の年より+19.7%）、コア営業利益は2,213億円（+46.9%）。通期の見通しは売上2兆3,400億円、コア営業利益3,600億円のまま。肺がんなどの薬I-DXdは、米国での申請を9月に取り下げている。</p><h4>見られていた点</h4><ul><li>がんの薬エンハーツの売れ行き</li><li>次のがんの薬の申請</li><li>通期の見通し</li></ul><h4>主に影響しやすい日本株</h4><dl class="an-impact"><dt><a href="c/4528.html">小野薬品工業</a>・<a href="c/4523.html">エーザイ</a></dt><dd>がんの薬を持つ国内の会社</dd></dl></div></div>
+        <div class="next-body"><p class="muted small">10/30（金）午後1時に発表</p><div class="analysis"><div class="an-boxes"><div class="an-box good"><span class="an-cap">決算の中身</span><b>好調</b><p>売上も本業のもうけも大きく伸びた。通期の見通しは据え置き</p></div><div class="an-box good"><span class="an-cap">株価の反応</span><b>上昇</b><p>発表の前日から翌営業日の終値までで +10.5%</p></div></div><div data-fold="くわしい数字と、影響しやすい日本株"><h4>結果のくわしい数字</h4><p>売上は1兆1,672億円（前の年より+19.7%）、コア営業利益は2,213億円（+46.9%）。通期の見通しは売上2兆3,400億円、コア営業利益3,600億円のまま。肺がんなどの薬I-DXdは、米国での申請を9月に取り下げている。</p><h4>見られていた点</h4><ul><li>がんの薬エンハーツの売れ行き</li><li>次のがんの薬の申請</li><li>通期の見通し</li></ul><h4>主に影響しやすい日本株</h4><dl class="an-impact"><dt><a href="c/4528.html">小野薬品工業</a>・<a href="c/4523.html">エーザイ</a></dt><dd>がんの薬を持つ国内の会社</dd></dl></div></div></div>
       </section>
       <section class="panel an-card" id="lly3">
         <div class="panel-head"><h3>イーライリリー（7〜9月期）</h3><span class="muted small">2026年10月30日（金）</span></div>
-        <div class="next-body"><p class="muted small">米国 10/29（木）朝 → 日本は10/30に反応</p><div class="analysis"><div class="an-boxes"><div class="an-box good"><span class="an-cap">決算の中身</span><b>予想を大きく超えた</b><p>売上も1株利益も予想を上回り、2026年の売上の見通しを引き上げた</p></div><div class="an-box good"><span class="an-cap">株価の反応</span><b>上昇</b><p>米国で +6.63%</p></div></div><h4>結果のくわしい数字</h4><p>売上は244億ドル（前の年より+39%）、調整後の1株利益は7.48ドルで予想を1.88ドル上回った。2026年の売上の見通しは910〜920億ドルに上げた一方、1株利益の見通しは35〜36ドルに下げた。</p><h4>見られていた点</h4><ul><li>肥満症と糖尿病の薬の売れ行き</li><li>通期の売上の見通し</li><li>次の薬レタトルチドの申請の時期</li></ul><h4>主に影響しやすい日本株</h4><dl class="an-impact"><dt><a href="c/4519.html">中外製薬</a></dt><dd>リリーの飲み薬フォンデイオは中外製薬が生んだ薬。売れるほど中外の収入が増える</dd><dt><a href="c/5201.html">AGC</a>・<a href="c/4901.html">富士フイルムホールディングス</a></dt><dd>薬の製造受託。大手の生産の拡大とつながる</dd></dl></div></div>
+        <div class="next-body"><p class="muted small">米国 10/29（木）朝 → 日本は10/30に反応</p><div class="analysis"><div class="an-boxes"><div class="an-box good"><span class="an-cap">決算の中身</span><b>予想を大きく超えた</b><p>売上も1株利益も予想を上回り、2026年の売上の見通しを引き上げた</p></div><div class="an-box good"><span class="an-cap">株価の反応</span><b>上昇</b><p>米国で +6.63%</p></div></div><div data-fold="くわしい数字と、影響しやすい日本株"><h4>結果のくわしい数字</h4><p>売上は244億ドル（前の年より+39%）、調整後の1株利益は7.48ドルで予想を1.88ドル上回った。2026年の売上の見通しは910〜920億ドルに上げた一方、1株利益の見通しは35〜36ドルに下げた。</p><h4>見られていた点</h4><ul><li>肥満症と糖尿病の薬の売れ行き</li><li>通期の売上の見通し</li><li>次の薬レタトルチドの申請の時期</li></ul><h4>主に影響しやすい日本株</h4><dl class="an-impact"><dt><a href="c/4519.html">中外製薬</a></dt><dd>リリーの飲み薬フォンデイオは中外製薬が生んだ薬。売れるほど中外の収入が増える</dd><dt><a href="c/5201.html">AGC</a>・<a href="c/4901.html">富士フイルムホールディングス</a></dt><dd>薬の製造受託。大手の生産の拡大とつながる</dd></dl></div></div></div>
       </section>
       <section class="panel an-card" id="mrk3">
         <div class="panel-head"><h3>メルク（7〜9月期）</h3><span class="muted small">2026年10月30日（金）</span></div>
-        <div class="next-body"><p class="muted small">米国 10/29（木）朝 → 日本は10/30に反応</p><div class="analysis"><div class="an-boxes"><div class="an-box good"><span class="an-cap">決算の中身</span><b>予想を上回った</b><p>売上と1株利益の両方が予想を上回った</p></div><div class="an-box good"><span class="an-cap">株価の反応</span><b>上昇</b><p>米国で +3.8%</p></div></div><h4>結果のくわしい数字</h4><p>売上は180.9億ドル（予想172.3億ドル）、調整後の1株利益は2.49ドル（予想2.12ドル）。2026年の1株利益の見通しは2.77〜2.82ドルとした。</p><h4>見られていた点</h4><ul><li>がん免疫薬キイトルーダの売上</li><li>2028年ごろの特許切れに備えた新薬</li><li>第一三共と開発する薬の進み具合</li></ul><h4>主に影響しやすい日本株</h4><dl class="an-impact"><dt><a href="c/4568.html">第一三共</a></dt><dd>ADCというがんの薬を共同で開発している</dd><dt><a href="c/4528.html">小野薬品工業</a></dt><dd>がん免疫薬で競合するオプジーボの会社</dd></dl></div></div>
+        <div class="next-body"><p class="muted small">米国 10/29（木）朝 → 日本は10/30に反応</p><div class="analysis"><div class="an-boxes"><div class="an-box good"><span class="an-cap">決算の中身</span><b>予想を上回った</b><p>売上と1株利益の両方が予想を上回った</p></div><div class="an-box good"><span class="an-cap">株価の反応</span><b>上昇</b><p>米国で +3.8%</p></div></div><div data-fold="くわしい数字と、影響しやすい日本株"><h4>結果のくわしい数字</h4><p>売上は180.9億ドル（予想172.3億ドル）、調整後の1株利益は2.49ドル（予想2.12ドル）。2026年の1株利益の見通しは2.77〜2.82ドルとした。</p><h4>見られていた点</h4><ul><li>がん免疫薬キイトルーダの売上</li><li>2028年ごろの特許切れに備えた新薬</li><li>第一三共と開発する薬の進み具合</li></ul><h4>主に影響しやすい日本株</h4><dl class="an-impact"><dt><a href="c/4568.html">第一三共</a></dt><dd>ADCというがんの薬を共同で開発している</dd><dt><a href="c/4528.html">小野薬品工業</a></dt><dd>がん免疫薬で競合するオプジーボの会社</dd></dl></div></div></div>
       </section>
       <section class="panel an-card" id="takeda2q">
         <div class="panel-head"><h3>武田薬品（4〜9月期）</h3><span class="muted small">2026年10月30日（金）</span></div>
-        <div class="next-body"><p class="muted small">10/29（木）午後3時半に発表</p><div class="analysis"><div class="an-boxes"><div class="an-box good"><span class="an-cap">決算の中身</span><b>好調</b><p>もうけが大きく増え、通期の見通しも引き上げた</p></div><div class="an-box good"><span class="an-cap">株価の反応</span><b>上昇</b><p>発表の翌営業日の終値で +2.8%</p></div></div><h4>結果のくわしい数字</h4><p>売上は2兆4,070億円（前の年より+8.4%）、営業利益は4,067億円（+60.4%）、純利益は3,056億円で約2.7倍。通期の見通しは、売上4兆7,000億円、営業利益4,530億円（前は4,200億円）、純利益2,090億円とした。</p><h4>見られていた点</h4><ul><li>主力の腸の薬エンタイビオの売れ行き</li><li>円安の効き目</li><li>新薬の承認の進み具合</li></ul><h4>主に影響しやすい日本株</h4><dl class="an-impact"><dt><a href="c/4503.html">アステラス製薬</a>・<a href="c/4568.html">第一三共</a>・<a href="c/4578.html">大塚ホールディングス</a></dt><dd>国内の製薬大手。同じ時期に決算が続く</dd></dl></div></div>
+        <div class="next-body"><p class="muted small">10/29（木）午後3時半に発表</p><div class="analysis"><div class="an-boxes"><div class="an-box good"><span class="an-cap">決算の中身</span><b>好調</b><p>もうけが大きく増え、通期の見通しも引き上げた</p></div><div class="an-box good"><span class="an-cap">株価の反応</span><b>上昇</b><p>発表の翌営業日の終値で +2.8%</p></div></div><div data-fold="くわしい数字と、影響しやすい日本株"><h4>結果のくわしい数字</h4><p>売上は2兆4,070億円（前の年より+8.4%）、営業利益は4,067億円（+60.4%）、純利益は3,056億円で約2.7倍。通期の見通しは、売上4兆7,000億円、営業利益4,530億円（前は4,200億円）、純利益2,090億円とした。</p><h4>見られていた点</h4><ul><li>主力の腸の薬エンタイビオの売れ行き</li><li>円安の効き目</li><li>新薬の承認の進み具合</li></ul><h4>主に影響しやすい日本株</h4><dl class="an-impact"><dt><a href="c/4503.html">アステラス製薬</a>・<a href="c/4568.html">第一三共</a>・<a href="c/4578.html">大塚ホールディングス</a></dt><dd>国内の製薬大手。同じ時期に決算が続く</dd></dl></div></div></div>
       </section>
       <section class="panel an-card" id="shionogi2q">
         <div class="panel-head"><h3>塩野義製薬（4〜9月期）</h3><span class="muted small">2026年10月30日（金）</span></div>
-        <div class="next-body"><p class="muted small">10/29（木）午後1時に発表</p><div class="analysis"><div class="an-boxes"><div class="an-box good"><span class="an-cap">決算の中身</span><b>上方修正</b><p>売上が6割増え、通期の営業利益の見通しを引き上げた</p></div><div class="an-box mixed"><span class="an-cap">株価の反応</span><b>ほぼ横ばい</b><p>発表の前日から翌営業日の終値までで +0.7%</p></div></div><h4>結果のくわしい数字</h4><p>売上は前の年より+64%。通期の営業利益の見通しは2,300億円に引き上げた。</p><h4>見られていた点</h4><ul><li>HIVの薬から入る収入</li><li>感染症の薬の売れ行き</li><li>買収した事業の効き目</li></ul><h4>主に影響しやすい日本株</h4><dl class="an-impact"><dt><a href="c/4578.html">大塚ホールディングス</a>・<a href="c/4151.html">協和キリン</a></dt><dd>国内の製薬会社</dd></dl></div></div>
+        <div class="next-body"><p class="muted small">10/29（木）午後1時に発表</p><div class="analysis"><div class="an-boxes"><div class="an-box good"><span class="an-cap">決算の中身</span><b>上方修正</b><p>売上が6割増え、通期の営業利益の見通しを引き上げた</p></div><div class="an-box mixed"><span class="an-cap">株価の反応</span><b>ほぼ横ばい</b><p>発表の前日から翌営業日の終値までで +0.7%</p></div></div><div data-fold="くわしい数字と、影響しやすい日本株"><h4>結果のくわしい数字</h4><p>売上は前の年より+64%。通期の営業利益の見通しは2,300億円に引き上げた。</p><h4>見られていた点</h4><ul><li>HIVの薬から入る収入</li><li>感染症の薬の売れ行き</li><li>買収した事業の効き目</li></ul><h4>主に影響しやすい日本株</h4><dl class="an-impact"><dt><a href="c/4578.html">大塚ホールディングス</a>・<a href="c/4151.html">協和キリン</a></dt><dd>国内の製薬会社</dd></dl></div></div></div>
       </section>
       <section class="panel an-card" id="chugai3">
         <div class="panel-head"><h3>中外製薬（1〜9月期）</h3><span class="muted small">2026年10月28日（水）</span></div>
-        <div class="next-body"><p class="muted small">10/27（火）取引終了後 → 10/28に反応</p><div class="analysis"><div class="an-boxes"><div class="an-box good"><span class="an-cap">決算の中身</span><b>好調</b><p>売上も利益も2けたの伸びで、会社は通期の見通しを超えそうだとした</p></div><div class="an-box bad"><span class="an-cap">株価の反応</span><b>小幅に下落</b><p>発表の翌日の終値で −1.1%。好調でも株価は上がらなかった</p></div></div><h4>結果のくわしい数字</h4><p>売上は9,068億円（前の年より+14.1%）、本業のもうけを示すコア営業利益は5,361億円（+856億円）。会社は通期の見通しを上回る見込みとした。</p><h4>見られていた点</h4><ul><li>血友病の薬ヘムライブラの売れ行き</li><li>ロシュ向けの輸出</li><li>通期の見通しを上げるか</li></ul><h4>主に影響しやすい日本株</h4><dl class="an-impact"><dt><a href="c/4568.html">第一三共</a>・<a href="c/4502.html">武田薬品工業</a>・<a href="c/4503.html">アステラス製薬</a></dt><dd>国内の製薬大手。同じ時期に決算が続き、比べられやすい</dd></dl></div></div>
+        <div class="next-body"><p class="muted small">10/27（火）取引終了後 → 10/28に反応</p><div class="analysis"><div class="an-boxes"><div class="an-box good"><span class="an-cap">決算の中身</span><b>好調</b><p>売上も利益も2けたの伸びで、会社は通期の見通しを超えそうだとした</p></div><div class="an-box bad"><span class="an-cap">株価の反応</span><b>小幅に下落</b><p>発表の翌日の終値で −1.1%。好調でも株価は上がらなかった</p></div></div><div data-fold="くわしい数字と、影響しやすい日本株"><h4>結果のくわしい数字</h4><p>売上は9,068億円（前の年より+14.1%）、本業のもうけを示すコア営業利益は5,361億円（+856億円）。会社は通期の見通しを上回る見込みとした。</p><h4>見られていた点</h4><ul><li>血友病の薬ヘムライブラの売れ行き</li><li>ロシュ向けの輸出</li><li>通期の見通しを上げるか</li></ul><h4>主に影響しやすい日本株</h4><dl class="an-impact"><dt><a href="c/4568.html">第一三共</a>・<a href="c/4502.html">武田薬品工業</a>・<a href="c/4503.html">アステラス製薬</a></dt><dd>国内の製薬大手。同じ時期に決算が続き、比べられやすい</dd></dl></div></div></div>
       </section>
         <h2 id="ahead">これからの決算の見どころ</h2>
       <section class="panel an-card" id="jnj4">
         <div class="panel-head"><h3>ジョンソン・エンド・ジョンソン（10〜12月期）</h3><span class="muted small">2027年1月27日（水）</span></div>
-        <div class="next-body"><p class="muted small">米国 1/26（火）朝 → 日本は1/27に反応</p><div class="analysis"><h4>注目する点</h4><ul><li>大手の製薬会社で最初の決算</li><li>2027年の売上と利益の見通し</li><li>がんの薬の伸び</li></ul><h4>主に影響しやすい日本株</h4><dl class="an-impact"><dt><a href="c/4502.html">武田薬品工業</a>・<a href="c/4568.html">第一三共</a>・<a href="c/4503.html">アステラス製薬</a></dt><dd>海外の製薬大手の見通しが、業界全体の見方につながる</dd></dl></div></div>
+        <div class="next-body"><p class="muted small">米国 1/26（火）朝 → 日本は1/27に反応</p><div class="analysis"><h4>注目する点</h4><ul><li>大手の製薬会社で最初の決算</li><li>2027年の売上と利益の見通し</li><li>がんの薬の伸び</li></ul><div data-fold="影響しやすい日本株"><h4>主に影響しやすい日本株</h4><dl class="an-impact"><dt><a href="c/4502.html">武田薬品工業</a>・<a href="c/4568.html">第一三共</a>・<a href="c/4503.html">アステラス製薬</a></dt><dd>海外の製薬大手の見通しが、業界全体の見方につながる</dd></dl></div></div></div>
       </section>
       <section class="panel an-card" id="bio0128">
         <div class="panel-head"><h3>ロシュ・サノフィ（10〜12月期）</h3><span class="muted small">2027年1月28日（木）</span></div>
-        <div class="next-body"><p class="muted small">欧州 1/28（木）朝（日本の午後）→ 同じ日に反応</p><div class="analysis"><h4>注目する点</h4><ul><li>ロシュの新薬の売れ行きと2027年の見通し</li><li>薬の価格をめぐる米国の政策の影響</li></ul><h4>主に影響しやすい日本株</h4><dl class="an-impact"><dt><a href="c/4519.html">中外製薬</a></dt><dd>ロシュが親会社。薬の売れ行きが中外製薬の輸出につながる</dd></dl></div></div>
+        <div class="next-body"><p class="muted small">欧州 1/28（木）朝（日本の午後）→ 同じ日に反応</p><div class="analysis"><h4>注目する点</h4><ul><li>ロシュの新薬の売れ行きと2027年の見通し</li><li>薬の価格をめぐる米国の政策の影響</li></ul><div data-fold="影響しやすい日本株"><h4>主に影響しやすい日本株</h4><dl class="an-impact"><dt><a href="c/4519.html">中外製薬</a></dt><dd>ロシュが親会社。薬の売れ行きが中外製薬の輸出につながる</dd></dl></div></div></div>
       </section>
       <section class="panel an-card" id="takeda3q">
         <div class="panel-head"><h3>武田薬品・中外製薬（10〜12月期）</h3><span class="muted small">2027年1月29日（金）</span></div>
-        <div class="next-body"><p class="muted small">1/28（木）の取引終了後が例年 → 1/29に反応</p><div class="analysis"><h4>注目する点</h4><ul><li>武田：乾癬の飲み薬ザソシチニブの審査の進み具合</li><li>中外：2027年の業績の見通し</li><li>円相場の影響</li></ul><h4>主に影響しやすい日本株</h4><dl class="an-impact"><dt><a href="c/4503.html">アステラス製薬</a>・<a href="c/4578.html">大塚ホールディングス</a>・<a href="c/4568.html">第一三共</a></dt><dd>国内の製薬大手。同じ時期に決算が続く</dd></dl></div></div>
+        <div class="next-body"><p class="muted small">1/28（木）の取引終了後が例年 → 1/29に反応</p><div class="analysis"><h4>注目する点</h4><ul><li>武田：乾癬の飲み薬ザソシチニブの審査の進み具合</li><li>中外：2027年の業績の見通し</li><li>円相場の影響</li></ul><div data-fold="影響しやすい日本株"><h4>主に影響しやすい日本株</h4><dl class="an-impact"><dt><a href="c/4503.html">アステラス製薬</a>・<a href="c/4578.html">大塚ホールディングス</a>・<a href="c/4568.html">第一三共</a></dt><dd>国内の製薬大手。同じ時期に決算が続く</dd></dl></div></div></div>
       </section>
       <section class="panel an-card" id="daiichi3q">
         <div class="panel-head"><h3>第一三共（10〜12月期）</h3><span class="muted small">2027年1月29日（金）</span></div>
-        <div class="next-body"><p class="muted small">1/29（金）午後1時ごろが例年 → 同じ日に反応</p><div class="analysis"><h4>注目する点</h4><ul><li>がんの薬エンハーツの売れ行き</li><li>ダトロウェイなど次の薬の進み具合</li><li>通期の見通し</li></ul><h4>主に影響しやすい日本株</h4><dl class="an-impact"><dt><a href="c/4528.html">小野薬品工業</a>・<a href="c/4523.html">エーザイ</a></dt><dd>がんの薬を持つ国内の会社</dd></dl></div></div>
+        <div class="next-body"><p class="muted small">1/29（金）午後1時ごろが例年 → 同じ日に反応</p><div class="analysis"><h4>注目する点</h4><ul><li>がんの薬エンハーツの売れ行き</li><li>ダトロウェイなど次の薬の進み具合</li><li>通期の見通し</li></ul><div data-fold="影響しやすい日本株"><h4>主に影響しやすい日本株</h4><dl class="an-impact"><dt><a href="c/4528.html">小野薬品工業</a>・<a href="c/4523.html">エーザイ</a></dt><dd>がんの薬を持つ国内の会社</dd></dl></div></div></div>
       </section>
       <section class="panel an-card" id="mrkpfe4">
         <div class="panel-head"><h3>メルク・ファイザー・BMS（10〜12月期）</h3><span class="muted small">2027年2月3日（水）</span></div>
-        <div class="next-body"><p class="muted small">米国 2/2（火）朝 → 日本は2/3に反応</p><div class="analysis"><h4>注目する点</h4><ul><li>2027年の売上の見通し</li><li>特許切れに備えた買収の話</li><li>米国の薬の価格の政策</li></ul><h4>主に影響しやすい日本株</h4><dl class="an-impact"><dt><a href="c/4568.html">第一三共</a></dt><dd>メルクとがんの薬を共同で開発</dd><dt><a href="c/4528.html">小野薬品工業</a></dt><dd>BMSとオプジーボを世界で売る提携先</dd></dl></div></div>
+        <div class="next-body"><p class="muted small">米国 2/2（火）朝 → 日本は2/3に反応</p><div class="analysis"><h4>注目する点</h4><ul><li>2027年の売上の見通し</li><li>特許切れに備えた買収の話</li><li>米国の薬の価格の政策</li></ul><div data-fold="影響しやすい日本株"><h4>主に影響しやすい日本株</h4><dl class="an-impact"><dt><a href="c/4568.html">第一三共</a></dt><dd>メルクとがんの薬を共同で開発</dd><dt><a href="c/4528.html">小野薬品工業</a></dt><dd>BMSとオプジーボを世界で売る提携先</dd></dl></div></div></div>
       </section>
       <section class="panel an-card" id="eu0203">
         <div class="panel-head"><h3>ノバルティス・GSK（10〜12月期）</h3><span class="muted small">2027年2月4日（木）</span></div>
-        <div class="next-body"><p class="muted small">欧州 2/3（水）朝（日本の午後）→ 2/3〜2/4に反応</p><div class="analysis"><h4>注目する点</h4><ul><li>2027年の見通し</li><li>GSK：HIVの薬の伸び</li></ul><h4>主に影響しやすい日本株</h4><dl class="an-impact"><dt><a href="c/4507.html">塩野義製薬</a></dt><dd>GSKとHIVの薬の合弁会社を持ち、配当を受け取る</dd></dl></div></div>
+        <div class="next-body"><p class="muted small">欧州 2/3（水）朝（日本の午後）→ 2/3〜2/4に反応</p><div class="analysis"><h4>注目する点</h4><ul><li>2027年の見通し</li><li>GSK：HIVの薬の伸び</li></ul><div data-fold="影響しやすい日本株"><h4>主に影響しやすい日本株</h4><dl class="an-impact"><dt><a href="c/4507.html">塩野義製薬</a></dt><dd>GSKとHIVの薬の合弁会社を持ち、配当を受け取る</dd></dl></div></div></div>
       </section>
       <section class="panel an-card" id="biib4">
         <div class="panel-head"><h3>バイオジェン（10〜12月期）</h3><span class="muted small">2027年2月5日（金）</span></div>
-        <div class="next-body"><p class="muted small">米国 2/4（木）朝 → 日本は2/5に反応</p><div class="analysis"><h4>注目する点</h4><ul><li>アルツハイマー病の薬レケンビの売上</li><li>注射型の広がり</li></ul><h4>主に影響しやすい日本株</h4><dl class="an-impact"><dt><a href="c/4523.html">エーザイ</a></dt><dd>レケンビを一緒に売る会社。売上の数字が直接つながる</dd></dl></div></div>
+        <div class="next-body"><p class="muted small">米国 2/4（木）朝 → 日本は2/5に反応</p><div class="analysis"><h4>注目する点</h4><ul><li>アルツハイマー病の薬レケンビの売上</li><li>注射型の広がり</li></ul><div data-fold="影響しやすい日本株"><h4>主に影響しやすい日本株</h4><dl class="an-impact"><dt><a href="c/4523.html">エーザイ</a></dt><dd>レケンビを一緒に売る会社。売上の数字が直接つながる</dd></dl></div></div></div>
       </section>
         <section class="panel"><p class="note">日本株への影響は、取引のつながりや同じ需要を見ているかから「動きやすい」銘柄を挙げたもので、必ずそう動くという意味ではありません。その日は相場全体も動くので、決算だけが値動きの理由とは限りません。投資の助言ではありません。</p>
         <details class="note"><summary>出典（8件）</summary><p><a href="https://s.kabutan.jp/news/k202610290099/" target="_blank" rel="noopener">武田薬品の決算（株探）</a>・<a href="https://jp.investing.com/news/transcripts/article-93CH-1727340" target="_blank" rel="noopener">中外製薬の決算（Investing.com）</a>・<a href="https://investor.lilly.com/" target="_blank" rel="noopener">イーライリリー</a>・<a href="https://www.takeda.com/jp/investors/ir-calendar/" target="_blank" rel="noopener">武田薬品 IRカレンダー</a>・<a href="https://www.roche.com/investors" target="_blank" rel="noopener">ロシュ</a>・<a href="https://www.daiichisankyo.co.jp/investors/" target="_blank" rel="noopener">第一三共</a>・<a href="https://www.stocktitan.net/news/MRK/" target="_blank" rel="noopener">メルクの決算（StockTitan）</a>・<a href="https://investors.biogen.com/node/31271" target="_blank" rel="noopener">バイオジェン</a></p></details></section>
       </div>
       <aside class="company-side">
-        <section class="panel"><div class="panel-head"><h2>終わった決算</h2></div><ul class="peer-list an-toc"><li><a href="#nvo3">ノボ ノルディスク（7〜9月期）</a><span class="muted small">2026年11月5日（木）</span></li><li><a href="#astellas2q">アステラス製薬（4〜9月期）</a><span class="muted small">2026年11月5日（木）</span></li><li><a href="#daiichi2q">第一三共（4〜9月期）</a><span class="muted small">2026年11月2日（月）</span></li><li><a href="#lly3">イーライリリー（7〜9月期）</a><span class="muted small">2026年10月30日（金）</span></li><li><a href="#mrk3">メルク（7〜9月期）</a><span class="muted small">2026年10月30日（金）</span></li><li><a href="#takeda2q">武田薬品（4〜9月期）</a><span class="muted small">2026年10月30日（金）</span></li><li><a href="#shionogi2q">塩野義製薬（4〜9月期）</a><span class="muted small">2026年10月30日（金）</span></li><li><a href="#chugai3">中外製薬（1〜9月期）</a><span class="muted small">2026年10月28日（水）</span></li></ul></section>
-        <section class="panel"><div class="panel-head"><h2>これからの決算</h2></div><ul class="peer-list an-toc"><li><a href="#jnj4">ジョンソン・エンド・ジョンソン（10〜12月期）</a><span class="muted small">2027年1月27日（水）</span></li><li><a href="#bio0128">ロシュ・サノフィ（10〜12月期）</a><span class="muted small">2027年1月28日（木）</span></li><li><a href="#takeda3q">武田薬品・中外製薬（10〜12月期）</a><span class="muted small">2027年1月29日（金）</span></li><li><a href="#daiichi3q">第一三共（10〜12月期）</a><span class="muted small">2027年1月29日（金）</span></li><li><a href="#mrkpfe4">メルク・ファイザー・BMS（10〜12月期）</a><span class="muted small">2027年2月3日（水）</span></li><li><a href="#eu0203">ノバルティス・GSK（10〜12月期）</a><span class="muted small">2027年2月4日（木）</span></li><li><a href="#biib4">バイオジェン（10〜12月期）</a><span class="muted small">2027年2月5日（金）</span></li></ul></section>
-        <section class="panel"><div class="panel-head"><h2>次の決算発表</h2><span class="muted small">日付は日本時間</span></div><ul class="peer-list"><li><a href="c/190A.html">コーディア・セラピューティクス</a><span class="small">2027年1月14日（木） <span class="badge b-conf">確定</span></span></li><li><a href="c/207940.KS.html">サムスンバイオロジクス</a><span class="small">2027年1月20日（水） <span class="badge b-est">予想</span></span></li><li><a href="c/JNJ.html">ジョンソン・エンド・ジョンソン</a><span class="small">2027年1月26日（火） <span class="badge b-conf">確定</span></span></li><li><a href="c/4552.html">JCRファーマ</a><span class="small">2027年1月27日（水） <span class="badge b-est">予想</span></span></li><li><a href="c/LONN.SW.html">ロンザ</a><span class="small">2027年1月27日（水） <span class="badge b-est">予想</span></span></li><li><a href="c/DHR.html">ダナハー</a><span class="small">2027年1月27日（水） <span class="badge b-est">予想</span></span></li><li><a href="c/4502.html">武田薬品工業</a><span class="small">2027年1月28日（木） <span class="badge b-conf">確定</span></span></li><li><a href="c/4519.html">中外製薬</a><span class="small">2027年1月28日（木） <span class="badge b-conf">確定</span></span></li><li><a href="c/ROG.SW.html">ロシュ</a><span class="small">2027年1月28日（木） <span class="badge b-conf">確定</span></span></li><li><a href="c/SNY.html">サノフィ</a><span class="small">2027年1月28日（木） <span class="badge b-conf">確定</span></span></li><li><a href="c/TMO.html">サーモフィッシャー</a><span class="small">2027年1月28日（木） <span class="badge b-est">予想</span></span></li><li><a href="c/4568.html">第一三共</a><span class="small">2027年1月29日（金） <span class="badge b-conf">確定</span></span></li></ul></section>
+        <section class="panel an-own"><div class="panel-head"><h2>終わった決算</h2></div><ul class="peer-list an-toc"><li><a href="#nvo3">ノボ ノルディスク（7〜9月期）</a><span class="muted small">2026年11月5日（木）</span></li><li><a href="#astellas2q">アステラス製薬（4〜9月期）</a><span class="muted small">2026年11月5日（木）</span></li><li><a href="#daiichi2q">第一三共（4〜9月期）</a><span class="muted small">2026年11月2日（月）</span></li><li><a href="#lly3">イーライリリー（7〜9月期）</a><span class="muted small">2026年10月30日（金）</span></li><li><a href="#mrk3">メルク（7〜9月期）</a><span class="muted small">2026年10月30日（金）</span></li><li><a href="#takeda2q">武田薬品（4〜9月期）</a><span class="muted small">2026年10月30日（金）</span></li><li><a href="#shionogi2q">塩野義製薬（4〜9月期）</a><span class="muted small">2026年10月30日（金）</span></li><li><a href="#chugai3">中外製薬（1〜9月期）</a><span class="muted small">2026年10月28日（水）</span></li></ul></section>
+        <section class="panel an-own"><div class="panel-head"><h2>これからの決算</h2></div><ul class="peer-list an-toc"><li><a href="#jnj4">ジョンソン・エンド・ジョンソン（10〜12月期）</a><span class="muted small">2027年1月27日（水）</span></li><li><a href="#bio0128">ロシュ・サノフィ（10〜12月期）</a><span class="muted small">2027年1月28日（木）</span></li><li><a href="#takeda3q">武田薬品・中外製薬（10〜12月期）</a><span class="muted small">2027年1月29日（金）</span></li><li><a href="#daiichi3q">第一三共（10〜12月期）</a><span class="muted small">2027年1月29日（金）</span></li><li><a href="#mrkpfe4">メルク・ファイザー・BMS（10〜12月期）</a><span class="muted small">2027年2月3日（水）</span></li><li><a href="#eu0203">ノバルティス・GSK（10〜12月期）</a><span class="muted small">2027年2月4日（木）</span></li><li><a href="#biib4">バイオジェン（10〜12月期）</a><span class="muted small">2027年2月5日（金）</span></li></ul></section>
+        <section class="panel"><div class="panel-head"><h2>次の決算発表</h2><span class="muted small">日付は日本時間</span></div><ul class="peer-list"><li><a href="c/190A.html">コーディア・セラピューティクス</a><span class="small">2027年1月14日（木） <span class="badge b-conf">確定</span></span></li><li><a href="c/207940.KS.html">サムスンバイオロジクス</a><span class="small">2027年1月20日（水） <span class="badge b-est">予想</span></span></li><li><a href="c/JNJ.html">ジョンソン・エンド・ジョンソン</a><span class="small">2027年1月26日（火） <span class="badge b-conf">確定</span></span></li><li><a href="c/4552.html">JCRファーマ</a><span class="small">2027年1月27日（水） <span class="badge b-est">予想</span></span></li><li><a href="c/LONN.SW.html">ロンザ</a><span class="small">2027年1月27日（水） <span class="badge b-conf">確定</span></span></li><li><a href="c/DHR.html">ダナハー</a><span class="small">2027年1月27日（水） <span class="badge b-est">予想</span></span></li><li><a href="c/4502.html">武田薬品工業</a><span class="small">2027年1月28日（木） <span class="badge b-conf">確定</span></span></li><li><a href="c/4519.html">中外製薬</a><span class="small">2027年1月28日（木） <span class="badge b-conf">確定</span></span></li><li><a href="c/ROG.SW.html">ロシュ</a><span class="small">2027年1月28日（木） <span class="badge b-conf">確定</span></span></li><li><a href="c/SNY.html">サノフィ</a><span class="small">2027年1月28日（木） <span class="badge b-conf">確定</span></span></li><li><a href="c/TMO.html">サーモフィッシャー</a><span class="small">2027年1月28日（木） <span class="badge b-est">予想</span></span></li><li><a href="c/4568.html">第一三共</a><span class="small">2027年1月29日（金） <span class="badge b-conf">確定</span></span></li></ul></section>
       </aside>
     </div>
   </main>
   <footer class="site-footer">
     <div class="wrap">
-      <p>日付は各社のIRページから毎日自動で取得しています。会社のページから読めないときは、Yahoo Finance で確定となっている決算日を使います。会社の都合で変わることがあるので、最終確認は出典でお願いします。投資の助言ではありません。</p>
+      <p>日付は各社のIRページから毎日自動で取得しています。会社が日付を出しているか確かめられないときは、Yahoo Finance の決算予定日などをもとに「予想」として出します。会社の都合で変わることがあるので、最終確認は出典でお願いします。投資の助言ではありません。</p>
       <p><a href="https://www.youtube.com/@hitokuchi_kessan" target="_blank" rel="noopener">YouTube「ひとくち決算」</a>で、決算から見る値動きを短い動画で解説しています。</p>
       <p>決算の中身と日本株への影響は<a href="./bio-analysis.html">決算の解説ページ</a>にまとめています。</p>
       <p>全業種の決算予定：<a href="./kessan/">今週の決算</a> ・ <a href="./kessan/next-week.html">来週の決算</a> ・ <a href="./kessan/2026-12.html">今月の決算</a></p>

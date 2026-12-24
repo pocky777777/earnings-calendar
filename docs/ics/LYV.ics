@@ -1,0 +1,40 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//hitokuchi-kessan//earnings-calendar//JA
+CALSCALE:GREGORIAN
+X-WR-CALNAME:ライブ・ネーションの決算予定
+X-WR-TIMEZONE:Asia/Tokyo
+REFRESH-INTERVAL;VALUE=DURATION:PT12H
+BEGIN:VEVENT
+UID:LYV-2026-11-05@hitokuchi-kessan
+DTSTAMP:20261223T093215Z
+DTSTART;VALUE=DATE:20261106
+DTEND;VALUE=DATE:20261107
+SUMMARY:ライブ・ネーション（LYV）決算 6:05頃［発表済み］
+URL:https://hitokuchi-kessan.com/c/LYV.html
+END:VEVENT
+BEGIN:VEVENT
+UID:LYV-2027-02-18@hitokuchi-kessan
+DTSTAMP:20261223T093215Z
+DTSTART;VALUE=DATE:20270219
+DTEND;VALUE=DATE:20270220
+SUMMARY:ライブ・ネーション（LYV）決算 6:05頃［予想］
+URL:https://hitokuchi-kessan.com/c/LYV.html
+END:VEVENT
+BEGIN:VEVENT
+UID:en-bts@hitokuchi-kessan
+DTSTAMP:20261223T093215Z
+DTSTART;VALUE=DATE:20270428
+DTEND;VALUE=DATE:20270429
+SUMMARY:催し・見本市：ライブ・ネーション BTSツアー最終日
+URL:https://hitokuchi-kessan.com/ent-pipeline.html#en-bts
+END:VEVENT
+BEGIN:VEVENT
+UID:en-lyv-class@hitokuchi-kessan
+DTSTAMP:20261223T093215Z
+DTSTART;VALUE=DATE:20270706
+DTEND;VALUE=DATE:20270707
+SUMMARY:買収・裁判：ライブ・ネーション ライブ・ネーション集団訴訟
+URL:https://hitokuchi-kessan.com/ent-pipeline.html#en-lyv-class
+END:VEVENT
+END:VCALENDAR

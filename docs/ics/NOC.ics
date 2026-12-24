@@ -1,0 +1,40 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//hitokuchi-kessan//earnings-calendar//JA
+CALSCALE:GREGORIAN
+X-WR-CALNAME:ノースロップ・グラマンの決算予定
+X-WR-TIMEZONE:Asia/Tokyo
+REFRESH-INTERVAL;VALUE=DURATION:PT12H
+BEGIN:VEVENT
+UID:NOC-2026-10-20@hitokuchi-kessan
+DTSTAMP:20261223T093215Z
+DTSTART;VALUE=DATE:20261020
+DTEND;VALUE=DATE:20261021
+SUMMARY:ノースロップ・グラマン（NOC）決算 19:30頃［発表済み］
+URL:https://hitokuchi-kessan.com/c/NOC.html
+END:VEVENT
+BEGIN:VEVENT
+UID:NOC-2027-01-26@hitokuchi-kessan
+DTSTAMP:20261223T093215Z
+DTSTART;VALUE=DATE:20270126
+DTEND;VALUE=DATE:20270127
+SUMMARY:ノースロップ・グラマン（NOC）決算 20:30頃
+URL:https://hitokuchi-kessan.com/c/NOC.html
+END:VEVENT
+BEGIN:VEVENT
+UID:sp-uscongress@hitokuchi-kessan
+DTSTAMP:20261223T093215Z
+DTSTART;VALUE=DATE:20270104
+DTEND;VALUE=DATE:20270105
+SUMMARY:予算・政策：ノースロップ・グラマン 米国の新しい議会
+URL:https://hitokuchi-kessan.com/space-pipeline.html#sp-uscongress
+END:VEVENT
+BEGIN:VEVENT
+UID:sp-uscr@hitokuchi-kessan
+DTSTAMP:20261223T093215Z
+DTSTART;VALUE=DATE:20270320
+DTEND;VALUE=DATE:20270321
+SUMMARY:予算・政策：ノースロップ・グラマン 米国のつなぎ予算の期限
+URL:https://hitokuchi-kessan.com/space-pipeline.html#sp-uscr
+END:VEVENT
+END:VCALENDAR

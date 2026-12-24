@@ -1,0 +1,44 @@
+name: 業種の動きの集計
+
+# 業種の並びの印（▲▼と横線）のもとになる docs/data/movers.json だけを作り直す。
+# 全社の決算日を取り直す update.yml は20分以上かかり、足したばかりの業種に長いあいだ印が付かないので、
+# 会社や業種を足したとき（companies.json が変わったとき）にすぐ動かす。手動でも動かせる。
+on:
+  workflow_dispatch: {}
+  push:
+    branches: [main]
+    paths: ["companies.json"]
+
+permissions:
+  contents: write
+
+concurrency:
+  group: movers-update
+
+jobs:
+  movers:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with: { python-version: "3.12" }
+      - run: pip install -r requirements.txt
+      - name: いま動いている業種を選ぶ
+        run: python -m scraper.movers
+      - name: コミット（GitHub Pages が自動で更新される）
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          cp docs/data/movers.json "$RUNNER_TEMP/"
+          # ほかの更新と同時になったら、最新の main の上に置き直してもう一度送る
+          for i in 1 2 3 4 5; do
+            git fetch -q origin main && git reset -q --hard origin/main
+            cp "$RUNNER_TEMP/movers.json" docs/data/movers.json
+            git add docs/data/movers.json
+            git diff --cached --quiet && exit 0
+            git commit -q -m "業種の動きを更新 $(date -u +'%Y-%m-%d %H:%M') UTC"
+            git push origin HEAD:main && exit 0
+            sleep 5
+          done
+          exit 1

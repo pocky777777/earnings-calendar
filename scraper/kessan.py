@@ -19,7 +19,8 @@ MIN_EVENTS = 10      # 予定がこれより少ない先の月は、まだ作ら
 # 「主な会社」に先に出す、よく検索される会社。並びは出す優先順
 FAMOUS = """NVDA MSFT GOOGL AMZN META TSLA AVGO TSM 7203 7974 6758 9984 8035 6857 285A MU AMD ASML 7011 6501 6503 4063
 NFLX DIS LLY PFE JNJ NVO 4502 4519 4568 5803 5801 6920 6146 6861 6954 6506 6902 7267 7201 6981 6594 6723 7013 7012 9501 9503
-7832 9766 9697 9684 4661 LMT RTX BA GE GEV 005930.KS BABA 0700.HK ORCL INTC QCOM ARM XOM CVX 1605 5020 4503 4523 4578 9468 9602 9601""".split()
+7832 9766 9697 9684 4661 LMT RTX BA GE GEV 005930.KS BABA 0700.HK ORCL INTC QCOM ARM XOM CVX 1605 5020 4503 4523 4578 9468 9602 9601
+8306 8316 8411 8766 8604 JPM BAC GS V MA BRK-B""".split()
 
 
 def months(today: date, events: list[dict]) -> list[tuple[int, int]]:
@@ -68,7 +69,7 @@ class Book:
         else:
             prev = next((x for x in reversed(self.by_c.get(c["id"], [])) if x["date"] < e["date"]), None)
             a = self.avg(c["id"])
-            bits = [f"前回は{p.VERDICT[prev['eps']][0].split()[0]}" if prev and prev.get("eps") else "", f"平均±{a * 100:.1f}%" if a else ""]
+            bits = [f"前回は{p.VERDICT[prev['eps']][0]}" if prev and prev.get("eps") else "", f"平均±{a * 100:.1f}%" if a else ""]
             extra = p.badge(e) + (f' <span class="muted small">{p.esc("・".join(b for b in bits if b))}</span>' if any(bits) else "")
         when = p.esc(e["approx"]) if e.get("approx") and e["status"] != "done" else t
         return (f'<li><a href="../c/{p.esc(c["id"])}.html">{p.esc(c["name"])}</a>'
@@ -149,7 +150,7 @@ def week(b: Book, start: date, word: str, file: str, image: str | None) -> str:
     <div class="company-main">
       <section class="panel" aria-labelledby="wk-h"><div class="panel-head"><h2 id="wk-h">日ごとの決算一覧</h2><span class="muted small">{len(evs)}社</span></div>
         <div class="wk-body">{body}</div>
-        <p class="note">「前回」は前回の1株利益が市場予想を上回ったかどうか、「平均」は過去の決算での値動きの大きさ、「株価」は発表後の値動きです。「予想」の日付は、会社がまだ日程を出していないため前年の同じ時期から出した目安です。</p>
+        <p class="note">「前回」は前回の1株利益が市場予想を上回ったかどうか、「平均」は過去の決算での値動きの大きさ、「株価」は発表後の値動きです。「予想」の日付は、会社の発表をまだ確かめられていないため、前年の同じ時期や Yahoo Finance の予定日から出した目安です。</p>
       </section>{more}
       {by_industry("week.html", "業種ごとに見る")}
     </div>"""
@@ -221,7 +222,7 @@ def month(b: Book, ym: tuple[int, int], image: str | None) -> str:
     sections.append(f"""
       <section class="panel" aria-labelledby="day-h"><div class="panel-head"><h2 id="day-h">日ごとの決算一覧</h2><span class="muted small">{len(evs)}社</span></div>
         <div class="wk-body">{by_day(b, evs)}</div>
-        <p class="note">「好決算」は1株利益が市場予想を上回った決算です。「予想」の日付は、会社がまだ日程を出していないため前年の同じ時期から出した目安で、会社が発表すると置き換わります。株価と市場予想は Yahoo Finance のデータによります。投資の助言ではありません。</p></section>""")
+        <p class="note">「好決算」は1株利益が市場予想を上回った決算です。「予想」の日付は、会社の発表をまだ確かめられていないため、前年の同じ時期や Yahoo Finance の予定日から出した目安で、会社が発表すると置き換わります。株価と市場予想は Yahoo Finance のデータによります。投資の助言ではありません。</p></section>""")
     if loose:
         sections.append(f"""
       <section class="panel" aria-labelledby="lo-h"><div class="panel-head"><h2 id="lo-h">時期だけ発表している会社</h2></div>

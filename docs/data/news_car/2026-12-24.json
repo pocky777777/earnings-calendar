@@ -1,0 +1,51 @@
+{
+ "date": "2026-12-24",
+ "items": [
+  {
+   "title": "Tesla delivers its first Cybercab to a private customer",
+   "url": "https://techcrunch.com/2026/12/23/tesla-delivers-its-first-cybercab-to-a-private-customer/",
+   "source": "TechCrunch",
+   "lang": "en",
+   "topic": "無人タクシー・バス",
+   "companies": [
+    "TSLA"
+   ],
+   "seen": "2026-12-23T21:15:00Z",
+   "others": [],
+   "ja": "テスラ、個人の客に初めて「サイバーキャブ」を納車",
+   "imp": 3
+  },
+  {
+   "title": "Inside Lucid's factory, where luxury EVs and robotaxis are born side by side",
+   "url": "https://techcrunch.com/2026/12/23/inside-lucids-race-to-mass-produce-robotaxis-for-uber/",
+   "source": "TechCrunch",
+   "lang": "en",
+   "topic": "無人タクシー・バス",
+   "companies": [
+    "LCID"
+   ],
+   "seen": "2026-12-23T16:45:00Z",
+   "others": [],
+   "ja": "ルーシッドの工場の内側 高級EVとロボタクシーが並んで生まれる",
+   "imp": 2
+  }
+ ],
+ "digest": {
+  "updated_at": "2026-12-23T21:44:15Z",
+  "points": [
+   {
+    "title": "テスラ、ハンドルのない「サイバーキャブ」を個人に初めて納車",
+    "body": "テスラが、ハンドルもペダルもない自動運転車を、米テキサス州オースティンの個人に初めて引き渡しました。価格は2万9,990ドルと月299ドルの利用料で、使えるのは同社の無人タクシーが走る地域に限られます。米当局は、安全基準を満たすと判断した根拠の説明を求めています。",
+    "companies": [
+     "TSLA"
+    ],
+    "links": [
+     {
+      "source": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/markets/article/tesla-delivers-first-cybercab-to-private-individual-180521479.html"
+     }
+    ]
+   }
+  ]
+ }
+}

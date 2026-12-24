@@ -18,39 +18,58 @@
   <meta property="og:image:height" content="630">
   <meta property="og:locale" content="ja_JP">
   <meta name="twitter:card" content="summary_large_image">
-  <link rel="stylesheet" href="../style.css?v=20261223t">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Zen+Kaku+Gothic+New:wght@400;700&amp;display=swap">
+  <link rel="stylesheet" href="../style.css?v=20261224r">
   <script src="../analytics.js" defer></script>
-  <script src="../movers.js?v=20261223t" defer></script>
+  <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-8999542425749563" crossorigin="anonymous"></script>
+  <script src="../site.js?v=20261224r" defer></script>
+  <script src="../movers.js?v=20261224r" defer></script>
 </head>
 <body>
   <header class="site-header">
     <div class="wrap header-row">
-      <a class="brand" href="../robot.html">
-        <span class="brand-name">ひとくち決算カレンダー</span>
-        <span class="brand-sub">フィジカルAI関連の決算予定日</span>
-      </a>
-      <nav class="tabs" aria-label="ページの移動">
-        <a href="../robot.html#month">月間</a>
-        <a href="../robot.html#week">週間</a>
-        <a href="../robot.html#map">業界マップ</a>
+      <a class="brand" href="../robot.html"><span class="brand-name">ひとくち決算カレンダー</span></a>
+      <div class="head-btns">
+        <button type="button" data-opens="search" aria-expanded="false" aria-controls="search" class="find-btn">探す</button>
+        <button type="button" data-opens="site-menu" aria-expanded="false" aria-controls="site-menu">メニュー</button>
+      </div>
+      <nav class="tabs" id="site-menu" aria-label="メニュー">
+        <a href="../robot.html#month">カレンダー</a>
+        <a href="../my.html">マイ銘柄</a>
+        <a href="../picks.html">注目銘柄</a>
         <a href="../robot-analysis.html">決算の解説</a>
-        <a href="../robot-news.html" aria-current="true">フィジカルAIニュース</a>
-        <a href="../c/robot.html">会社一覧</a>
-        <a href="../robot-week.html">今週の決算</a>
-        <a href="../robot-ranking.html">株価の反応</a>
-        <a href="https://www.youtube.com/@hitokuchi_kessan" class="yt-link" target="_blank" rel="noopener">YouTube</a>
+        <a href="../robot-news.html" aria-current="true">ニュース</a>
+        <button type="button" class="more-btn" data-opens="more-list" aria-expanded="false" aria-controls="more-list">もっと見る</button>
+        <div class="more-list" id="more-list">
+          <a href="../robot.html#week">近日の決算予定</a>
+          <a href="../robot.html#map">業界マップ</a>
+          <a href="../c/robot.html">会社一覧</a>
+          <a href="../robot-week.html">今週の決算</a>
+          <a href="../robot-ranking.html">株価の反応</a>
+          <a href="https://www.youtube.com/@hitokuchi_kessan" class="yt-link" target="_blank" rel="noopener">YouTube</a>
+        </div>
       </nav>
-      <script>(function (n) { var a = n.querySelector("[aria-current]"); if (a) n.scrollLeft = a.offsetLeft - n.offsetLeft - (n.clientWidth - a.offsetWidth) / 2; })(document.querySelector(".tabs"));</script>
+      <form class="search" id="search" role="search">
+        <input type="search" id="search-input" list="company-names" placeholder="会社名・コードで探す…" aria-label="会社を探す" autocomplete="off">
+        <datalist id="company-names"></datalist>
+        <span class="search-msg" id="search-msg" role="status"></span>
+      </form>
     </div>
     <nav class="industries" aria-label="業種の切り替え">
-      <div class="wrap"><span>業種</span>
-        <a href="../news.html" data-industry-link="chip">半導体・AI</a>
-        <a href="../car-news.html" data-industry-link="car">自動運転</a>
-        <a href="../robot-news.html" data-industry-link="robot" aria-current="true">フィジカルAI</a>
-        <a href="../bio-news.html" data-industry-link="bio">創薬</a>
-        <a href="../ent-news.html" data-industry-link="ent">エンタメ</a>
-        <a href="../space-news.html" data-industry-link="space">宇宙・防衛</a>
-        <a href="../energy-news.html" data-industry-link="energy">電力・エネルギー</a>
+      <div class="wrap">
+        <a href="../news.html" data-industry-link="chip"><img src="../img/icon/chip.svg" alt="" width="20" height="20">半導体・AI</a>
+        <a href="../car-news.html" data-industry-link="car"><img src="../img/icon/car.svg" alt="" width="20" height="20">自動運転</a>
+        <a href="../robot-news.html" data-industry-link="robot" aria-current="true"><img src="../img/icon/robot.svg" alt="" width="20" height="20">フィジカルAI</a>
+        <a href="../bio-news.html" data-industry-link="bio"><img src="../img/icon/bio.svg" alt="" width="20" height="20">創薬</a>
+        <a href="../ent-news.html" data-industry-link="ent"><img src="../img/icon/ent.svg" alt="" width="20" height="20">エンタメ</a>
+        <a href="../space-news.html" data-industry-link="space"><img src="../img/icon/space.svg" alt="" width="20" height="20">宇宙・防衛</a>
+        <a href="../energy-news.html" data-industry-link="energy"><img src="../img/icon/energy.svg" alt="" width="20" height="20">電力・エネルギー</a>
+        <a href="../cyber-news.html" data-industry-link="cyber"><img src="../img/icon/cyber.svg" alt="" width="20" height="20">サイバーセキュリティ</a>
+        <a href="../bank-news.html" data-industry-link="bank"><img src="../img/icon/bank.svg" alt="" width="20" height="20">銀行・保険</a>
+        <a href="../quantum-news.html" data-industry-link="quantum"><img src="../img/icon/quantum.svg" alt="" width="20" height="20">量子・レアアース</a>
+        <a href="../retail-news.html" data-industry-link="retail"><img src="../img/icon/retail.svg" alt="" width="20" height="20">小売・外食</a>
       </div>
       <script>(function (n) { var a = n.querySelector("[aria-current]"); if (a) n.scrollLeft = a.offsetLeft - n.offsetLeft - (n.clientWidth - a.offsetWidth) / 2; })(document.querySelector(".industries .wrap"));</script>
     </nav>
@@ -59,7 +78,7 @@
     <nav class="crumbs small"><a href="../robot.html">カレンダー</a> › <a href="../robot-news.html">フィジカルAIニュース</a> › 12月21日</nav>
     <h1>2026年12月21日（月）のフィジカルAIニュース</h1>
     <p class="lead">この日に国内外の媒体が伝えた、フィジカルAIと人型ロボット、工場や物流の自動化に関する見出し6本です。会社名を押すと決算発表日のページが開きます。最新のニュースは<a href="../robot-news.html">フィジカルAIニュース</a>で見られます。</p>
-    <div class="company-main"><nav class="news-pager" aria-label="前後の日"><span></span><a href="./">日付の一覧</a><a href="2026-12-22.html">12月22日 →</a></nav>
+    <div class="company-main flat"><nav class="news-pager" aria-label="前後の日"><span></span><a href="./">日付の一覧</a><a href="2026-12-22.html">12月22日 →</a></nav>
       <section class="panel" aria-labelledby="sum-h">
         <div class="panel-head"><h2 id="sum-h">この日のまとめ</h2><span class="muted small">6本</span></div>
         <div class="next-body"><p>人型ロボット 3本、製品・企業 3本</p><p class="news-cos"><span class="muted small">よく出た会社</span><a class="news-co" href="../c/005930.KS.html">サムスン電子 1本</a></p></div>
@@ -78,11 +97,11 @@
       <p class="note">見出しを押すと元の記事が開きます（会員限定の記事もあります）。時刻は記事が見つかった日本時間で、公開から少し遅れることがあります。話題と会社名は見出しの言葉から自動で付けているので、まちがうことがあります。英語の見出しの日本語訳と重要度は1日2回まとめて付けます。重要度は「大」が業界全体や多くの銘柄に関わるもの、「中」が個別の会社に関わるもの、「小」が背景や読み物などの目安です。まだ付いていない新しい見出しは「すべて」のときだけ表示します。ニュースのデータは <a href="https://www.gdeltproject.org/" target="_blank" rel="noopener">The GDELT Project</a> を利用しています。</p>
       <details class="note news-credits"><summary>見出しの横の写真について</summary><p>内容に合わせて自動で選んだイメージ画像で、記事の写真ではありません。写っている製品・建物・場所が、その記事のものとは限りません。すべて Wikimedia Commons の、自由に使える写真（CC0・パブリックドメイン）を小さく切り抜いて使っています。</p><ul><li><a href="https://commons.wikimedia.org/wiki/File:Manhattan_skyline_from_Ellis_Island_(24298999516).jpg" target="_blank" rel="noopener">Manhattan skyline from Ellis Island (24298999516)</a>（www.Pixel.la Free Stock Photos、CC0）</li><li><a href="https://commons.wikimedia.org/wiki/File:Stock_market_charts_illustration.jpg" target="_blank" rel="noopener">Stock market charts illustration</a>（不明、CC0）</li><li><a href="https://commons.wikimedia.org/wiki/File:Blur-chart-data-69760.jpg" target="_blank" rel="noopener">Blur-chart-data-69760</a>（Negative Space、CC0）</li><li><a href="https://commons.wikimedia.org/wiki/File:Money-2180330_1920.jpg" target="_blank" rel="noopener">Money-2180330 1920</a>（kschneider2991、CC0）</li><li><a href="https://commons.wikimedia.org/wiki/File:Aerial_photograph_of_the_Port_of_Miami_Container_Port.jpg" target="_blank" rel="noopener">Aerial photograph of the Port of Miami Container Port</a>（James R. Tourtellotte、Public domain）</li><li><a href="https://commons.wikimedia.org/wiki/File:Freescale_MPC8245_integrated_processor_die_shot.jpg" target="_blank" rel="noopener">Freescale MPC8245 integrated processor die shot</a>（Martijn Boer、Public domain）</li><li><a href="https://commons.wikimedia.org/wiki/File:Computer_Motherboard_Closeup.jpg" target="_blank" rel="noopener">Computer Motherboard Closeup</a>（Lenharth Systems、CC0）</li><li><a href="https://commons.wikimedia.org/wiki/File:United_States_Capitol_west_front_edit2.jpg" target="_blank" rel="noopener">United States Capitol west front edit2</a>（Architect of the Capitol / O.J.、Public domain）</li><li><a href="https://commons.wikimedia.org/wiki/File:992Francisco_Casanova_Felicidad_Aguirre_Ancestral_House_49.jpg" target="_blank" rel="noopener">992Francisco Casanova Felicidad Aguirre Ancestral House 49</a>（Judgefloro、CC0）</li><li><a href="https://commons.wikimedia.org/wiki/File:Chemical_Genomics_Robot.jpg" target="_blank" rel="noopener">Chemical Genomics Robot</a>（Maggie Bartlett, National Human Genome Research Institute、Public domain）</li><li><a href="https://commons.wikimedia.org/wiki/File:KUKA_Robotoer_P4400657-HDR.jpg" target="_blank" rel="noopener">KUKA Robotoer P4400657-HDR</a>（Fernost、Public domain）</li><li><a href="https://commons.wikimedia.org/wiki/File:20151111_Industriemuseum_Chemnitz_047.jpg" target="_blank" rel="noopener">20151111 Industriemuseum Chemnitz 047</a>（Stefan Kühn、CC0）</li><li><a href="https://commons.wikimedia.org/wiki/File:Factory_Automation_Robotics_Palettizing_Bread.jpg" target="_blank" rel="noopener">Factory Automation Robotics Palettizing Bread</a>（KUKA Roboter GmbH, Bachmann、Public domain）</li><li><a href="https://commons.wikimedia.org/wiki/File:Big_Dog_robot_-_D60_Symposium_-_Defense_Advanced_Research_Projects_Agency_-_DSC05557.jpg" target="_blank" rel="noopener">Big Dog robot - D60 Symposium - Defense Advanced Research Projects Agency - DSC05557</a>（Daderot、CC0）</li><li><a href="https://commons.wikimedia.org/wiki/File:Spot_robot_Royal_Air_Force.jpg" target="_blank" rel="noopener">Spot robot Royal Air Force</a>（Senior Airman John Ennis、Public domain）</li><li><a href="https://commons.wikimedia.org/wiki/File:FEL_CVUT_Technicka_2_Praha_6_Interier_R.jpg" target="_blank" rel="noopener">FEL CVUT Technicka 2 Praha 6 Interier R</a>（Mojmir Churavy、CC0）</li><li><a href="https://commons.wikimedia.org/wiki/File:Cerberus_QUGV_at_Ramstein.jpg" target="_blank" rel="noopener">Cerberus QUGV at Ramstein</a>（Senior Airman Thomas Karol、Public domain）</li><li><a href="https://commons.wikimedia.org/wiki/File:Surgeon_performing_robot-assisted_surgery.jpg" target="_blank" rel="noopener">Surgeon performing robot-assisted surgery</a>（Navy Medicine、Public domain）</li><li><a href="https://commons.wikimedia.org/wiki/File:Two_hobby_servo_motors.jpg" target="_blank" rel="noopener">Two hobby servo motors</a>（Kborer、Public domain）</li><li><a href="https://commons.wikimedia.org/wiki/File:DISASSEMBLED_BALL_BEARING_-_NARA_-_17420885.jpg" target="_blank" rel="noopener">DISASSEMBLED BALL BEARING - NARA - 17420885</a>（Unknown authorUnknown author or not provided、Public domain）</li><li><a href="https://commons.wikimedia.org/wiki/File:Team_ViGIR_Robot_Florian_DARPA_Robotics_Challenge_2015.jpg" target="_blank" rel="noopener">Team ViGIR Robot Florian DARPA Robotics Challenge 2015</a>（Sun L. Vega、Public domain）</li><li><a href="https://commons.wikimedia.org/wiki/File:Team_ViGIR_Robot_Florian_DARPA_Robotics_Challenge_2015_2.jpg" target="_blank" rel="noopener">Team ViGIR Robot Florian DARPA Robotics Challenge 2015 2</a>（Defense Advanced Research Projects Agency、Public domain）</li><li><a href="https://commons.wikimedia.org/wiki/File:Robot_Dream_Exhibition_Hong_Kong_-_gril.JPG" target="_blank" rel="noopener">Robot Dream Exhibition Hong Kong - gril</a>（The original uploader was Options at Chinese Wikipedia.、Public domain）</li><li><a href="https://commons.wikimedia.org/wiki/File:VDL_337,_Port_of_Rotterdam.JPG" target="_blank" rel="noopener">VDL 337, Port of Rotterdam</a>（Alf van Beem、Public domain）</li><li><a href="https://commons.wikimedia.org/wiki/File:Agv.unitload2.jpg" target="_blank" rel="noopener">Agv.unitload2</a>（AutoGuidedVehicles、Public domain）</li><li><a href="https://commons.wikimedia.org/wiki/File:IntelliCart1.jpg" target="_blank" rel="noopener">IntelliCart1</a>（Mukeshhrs、Public domain）</li><li><a href="https://commons.wikimedia.org/wiki/File:Agv.tugger2.jpg" target="_blank" rel="noopener">Agv.tugger2</a>（AutoGuidedVehicles、Public domain）</li></ul></details>
     </div>
-    <script src="../news.js?v=2" defer></script>
+    <script src="../news.js?v=3" defer></script>
   </main>
   <footer class="site-footer">
     <div class="wrap">
-      <p>日付は各社のIRページから毎日自動で取得しています。会社のページから読めないときは、Yahoo Finance で確定となっている決算日を使います。会社の都合で変わることがあるので、最終確認は出典でお願いします。投資の助言ではありません。</p>
+      <p>日付は各社のIRページから毎日自動で取得しています。会社が日付を出しているか確かめられないときは、Yahoo Finance の決算予定日などをもとに「予想」として出します。会社の都合で変わることがあるので、最終確認は出典でお願いします。投資の助言ではありません。</p>
       <p><a href="https://www.youtube.com/@hitokuchi_kessan" target="_blank" rel="noopener">YouTube「ひとくち決算」</a>で、決算から見る値動きを短い動画で解説しています。</p>
       <p>決算の中身と日本株への影響は<a href="../robot-analysis.html">決算の解説ページ</a>にまとめています。</p>
       <p>全業種の決算予定：<a href="../kessan/">今週の決算</a> ・ <a href="../kessan/next-week.html">来週の決算</a> ・ <a href="../kessan/2026-12.html">今月の決算</a></p>

@@ -21,8 +21,12 @@
   <meta property="og:image:height" content="630">
   <meta property="og:locale" content="ja_JP">
   <meta name="twitter:card" content="summary_large_image">
-  <link rel="stylesheet" href="style.css?v=20261223w">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Zen+Kaku+Gothic+New:wght@400;700&amp;display=swap">
+  <link rel="stylesheet" href="style.css?v=20261224z1">
   <script src="analytics.js" defer></script>
+  <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-8999542425749563" crossorigin="anonymous"></script>
   <script type="application/ld+json">
   {"@context": "https://schema.org", "@type": "WebSite", "name": "ひとくち決算カレンダー",
    "url": "https://hitokuchi-kessan.com/",
@@ -32,100 +36,145 @@
 <body data-industry="ent" data-milestones>
   <header class="site-header">
     <div class="wrap header-row">
-      <a class="brand" href="#month">
-        <h1 class="brand-name">ひとくち決算カレンダー</h1>
-        <span class="brand-sub" id="brand-sub">ゲーム・アニメ・映画・音楽関連</span>
-      </a>
-      <nav class="tabs" aria-label="表示の切り替え">
-        <a href="#month" data-view="month">月間</a>
-        <a href="#week" data-view="week">週間</a>
-        <a href="#map" data-view="map">業界マップ</a>
-        <a href="#list" data-view="list">銘柄一覧</a>
-        <a href="ent-pipeline.html">発売・公開の予定</a>
+      <a class="brand" href="#month"><span class="brand-name">ひとくち決算カレンダー</span></a>
+      <div class="head-btns">
+        <button type="button" data-opens="search" aria-expanded="false" aria-controls="search" class="find-btn">探す</button>
+        <button type="button" data-opens="site-menu" aria-expanded="false" aria-controls="site-menu">メニュー</button>
+      </div>
+      <nav class="tabs" id="site-menu" aria-label="メニュー">
+        <a href="#month" data-view="month week">カレンダー</a>
+        <a href="my.html">マイ銘柄</a>
+        <a href="picks.html">注目銘柄</a>
         <a href="ent-analysis.html">決算の解説</a>
-        <a href="ent-news.html">エンタメニュース</a>
-        <a href="c/ent.html">会社別</a>
-        <a href="ent-week.html">今週の決算</a>
-        <a href="ent-ranking.html">株価の反応</a>
-        <a href="https://www.youtube.com/@hitokuchi_kessan" class="yt-link" target="_blank" rel="noopener">YouTube</a>
+        <a href="ent-news.html">ニュース</a>
+        <button type="button" class="more-btn" data-opens="more-list" aria-expanded="false" aria-controls="more-list">もっと見る</button>
+        <div class="more-list" id="more-list">
+          <a href="ent-pipeline.html">発売・公開の予定</a>
+          <a href="#map" data-view="map">業界マップ</a>
+          <a href="#list" data-view="list">銘柄一覧</a>
+          <a href="c/ent.html">会社別</a>
+          <a href="ent-week.html">今週の決算</a>
+          <a href="ent-ranking.html">株価の反応</a>
+          <a href="https://www.youtube.com/@hitokuchi_kessan" class="yt-link" target="_blank" rel="noopener">YouTube</a>
+        </div>
       </nav>
+      <form class="search" id="search" role="search">
+        <input type="search" id="search-input" list="company-names" placeholder="会社名・コードで探す…" aria-label="会社を探す" autocomplete="off">
+        <datalist id="company-names"></datalist>
+        <span class="search-msg" id="search-msg" role="status"></span>
+      </form>
     </div>
     <nav class="industries" aria-label="業種の切り替え">
-      <div class="wrap"><span>業種</span>
-        <a href="./" data-industry-link="chip">半導体・AI</a>
-        <a href="car.html" data-industry-link="car">自動運転</a>
-        <a href="robot.html" data-industry-link="robot">フィジカルAI</a>
-        <a href="bio.html" data-industry-link="bio">創薬</a>
-        <a href="ent.html" data-industry-link="ent" aria-current="page">エンタメ</a>
-        <a href="space.html" data-industry-link="space">宇宙・防衛</a>
-        <a href="energy.html" data-industry-link="energy">電力・エネルギー</a>
+      <div class="wrap">
+        <a href="./" data-industry-link="chip"><img src="img/icon/chip.svg" alt="" width="20" height="20">半導体・AI</a>
+        <a href="car.html" data-industry-link="car"><img src="img/icon/car.svg" alt="" width="20" height="20">自動運転</a>
+        <a href="robot.html" data-industry-link="robot"><img src="img/icon/robot.svg" alt="" width="20" height="20">フィジカルAI</a>
+        <a href="bio.html" data-industry-link="bio"><img src="img/icon/bio.svg" alt="" width="20" height="20">創薬</a>
+        <a href="ent.html" data-industry-link="ent" aria-current="page"><img src="img/icon/ent.svg" alt="" width="20" height="20">エンタメ</a>
+        <a href="space.html" data-industry-link="space"><img src="img/icon/space.svg" alt="" width="20" height="20">宇宙・防衛</a>
+        <a href="energy.html" data-industry-link="energy"><img src="img/icon/energy.svg" alt="" width="20" height="20">電力・エネルギー</a>
+        <a href="cyber.html" data-industry-link="cyber"><img src="img/icon/cyber.svg" alt="" width="20" height="20">サイバーセキュリティ</a>
+        <a href="bank.html" data-industry-link="bank"><img src="img/icon/bank.svg" alt="" width="20" height="20">銀行・保険</a>
+        <a href="quantum.html" data-industry-link="quantum"><img src="img/icon/quantum.svg" alt="" width="20" height="20">量子・レアアース</a>
+        <a href="retail.html" data-industry-link="retail"><img src="img/icon/retail.svg" alt="" width="20" height="20">小売・外食</a>
       </div>
     </nav>
   </header>
 
   <main class="wrap main">
+    <h1 class="topic">エンタメ株の決算発表日カレンダー</h1>
     <p class="loading" id="loading">読み込み中…</p>
 
-    <!-- いま動いている業種（movers.js が入れる） -->
-    <section class="movers panel" id="movers" aria-labelledby="movers-title"></section>
-
-    <div class="search panel" id="search"></div>
-
-    <!-- 週間 -->
-    <section id="view-week" class="view" hidden aria-label="週間">
-      <section class="panel" aria-labelledby="next-title">
-        <div class="panel-head">
-          <h2 id="next-title">直近の確定決算</h2>
-          <span class="muted small">時刻は日本時間</span>
+    <!-- 月間（これから8週間） -->
+    <section id="view-month" class="view" hidden aria-label="月間">
+      <div class="toolbar">
+        <nav class="switch" aria-label="表示の切り替え"><a href="#month" aria-current="page">月間</a><a href="#week">週間</a></nav>
+        <h2 id="month-title"></h2>
+        <button type="button" class="btn" data-filter-toggle aria-expanded="false">絞り込み</button>
+        <div class="go">
+          <button type="button" class="btn" data-go="-1" aria-label="前の4週間">←</button>
+          <button type="button" class="btn" data-go="0">今日</button>
+          <button type="button" class="btn" data-go="1" aria-label="次の4週間">→</button>
         </div>
-        <ol class="next-list" id="next"></ol>
-      </section>
-      <div class="period-tabs" id="week-tabs" role="group" aria-label="週を選ぶ"></div>
-      <div class="filters panel" data-filters></div>
-      <section class="panel" aria-labelledby="week-title">
-        <div class="panel-head">
-          <h2 id="week-title"></h2>
-          <div class="nav-buttons">
-            <button type="button" class="btn" id="week-prev">← 前の週</button>
-            <button type="button" class="btn" id="week-today">今週</button>
-            <button type="button" class="btn" id="week-next">次の週 →</button>
-          </div>
+      </div>
+      <div class="filters" data-filters hidden></div>
+      <div class="cal-layout">
+        <div class="cal-main">
+          <div class="calendar" id="calendar"></div>
+          <p class="cal-key">
+            <span class="key-pc"><i class="firm"></i>会社が発表した日</span>
+            <span class="key-pc"><i></i>例年などからの予想</span>
+            <span class="key-pc"><i class="done"></i>発表済み</span>
+            <span class="key-sp">数字は決算の社数。</span>
+            <span id="key-ms" hidden><i class="ms"></i>決算以外の予定</span>
+            <span>日付はすべて日本時間</span>
+          </p>
+        <div class="pager">
+          <button type="button" class="btn" data-go="-1">← 前の4週間</button>
+          <button type="button" class="btn" data-go="0">今日</button>
+          <button type="button" class="btn" data-go="1">次の4週間 →</button>
         </div>
-        <div class="scroll-x"><div class="week-board" id="week-board"></div></div>
-        <div class="legend" data-legend></div>
-      </section>
+          <div class="legend" data-legend></div>
+          <p class="scope"><span id="brand-sub">ゲーム・アニメ・映画・音楽関連</span>の決算予定です。米国株の引け後の決算は、日本では翌朝になります。</p>
+        </div>
+        <aside class="cal-side">
+          <div id="next" hidden></div>
+          <section class="results" data-results hidden>
+            <h2></h2>
+            <p class="results-note"></p>
+            <ul></ul>
+            <p class="results-links"><a href="ent-analysis.html">決算の解説を読む</a><a href="ent-ranking.html">株価の反応をすべて見る</a></p>
+          </section>
+        </aside>
+      </div>
     </section>
 
-    <!-- 月間 -->
-    <section id="view-month" class="view" hidden aria-label="月間">
-      <div class="period-tabs" id="month-tabs" role="group" aria-label="月を選ぶ"></div>
-      <div class="filters panel" data-filters></div>
-      <div class="month-layout">
-        <section class="panel month-main" aria-labelledby="month-title">
-          <div class="panel-head">
-            <h2 id="month-title"></h2>
-            <div class="nav-buttons">
-              <button type="button" class="btn" id="month-prev" aria-label="前の月">←</button>
-              <button type="button" class="btn" id="month-today">今月</button>
-              <button type="button" class="btn" id="month-next" aria-label="次の月">→</button>
-            </div>
-          </div>
-          <div class="scroll-x"><div class="month-grid" id="month-grid" role="grid"></div></div>
+    <!-- 週間（近日の決算予定） -->
+    <section id="view-week" class="view" hidden aria-label="週間">
+      <div class="toolbar">
+        <nav class="switch" aria-label="表示の切り替え"><a href="#month">月間</a><a href="#week" aria-current="page">週間</a></nav>
+        <h2 id="week-title"></h2>
+        <button type="button" class="btn" data-filter-toggle aria-expanded="false">絞り込み</button>
+        <div class="go">
+          <button type="button" class="btn" data-go="-1" aria-label="前の週">←</button>
+          <button type="button" class="btn" data-go="0">今日</button>
+          <button type="button" class="btn" data-go="1" aria-label="次の週">→</button>
+        </div>
+      </div>
+      <div class="filters" data-filters hidden></div>
+      <div>
+        <p class="chart-title" id="chart-title"></p>
+        <div id="chart-box">
+          <p class="chart-note">営業日ごとの決算の社数。棒を押すと、その日まで進みます。</p>
+          <div class="chart" id="chart" role="img"></div>
+          <div class="chart-ticks" id="chart-ticks" aria-hidden="true"></div>
+        </div>
+      </div>
+      <div class="cal-layout">
+        <div class="cal-main">
+          <div class="day-rows" id="day-rows"></div>
+        <div class="pager">
+          <button type="button" class="btn" data-go="-1">← 前の週</button>
+          <button type="button" class="btn" data-go="0">今日</button>
+          <button type="button" class="btn" data-go="1">次の週 →</button>
+        </div>
           <div class="legend" data-legend></div>
-        </section>
-        <aside class="panel day-panel" aria-labelledby="day-title">
-          <div class="panel-head column">
-            <span class="muted small">選択した日</span>
-            <h2 id="day-title"></h2>
-          </div>
-          <ul class="row-list" id="day-list"></ul>
-          <p class="note">日付と時刻はすべて日本時間です。米国株の引け後の決算は、日本では翌朝になります。会社が時刻を出していないものは、例年の発表時刻から日本時間の日付に置いています。</p>
+        </div>
+        <aside class="cal-side">
+          <section class="results" data-results hidden>
+            <h2></h2>
+            <p class="results-note"></p>
+            <ul></ul>
+            <p class="results-links"><a href="ent-analysis.html">決算の解説を読む</a><a href="ent-ranking.html">株価の反応をすべて見る</a></p>
+          </section>
         </aside>
       </div>
     </section>
 
     <!-- 業界マップ -->
     <section id="view-map" class="view" hidden aria-label="業界マップ">
+      <div class="toolbar"><h2>業界マップ</h2><button type="button" class="btn" data-filter-toggle aria-expanded="false">絞り込み</button></div>
+      <div class="filters" data-filters data-market-only hidden></div>
       <section class="panel" aria-labelledby="flow-title">
         <div class="panel-head">
           <h2 id="flow-title">作品の広がりと、決算の順番</h2>
@@ -133,7 +182,6 @@
         </div>
         <div class="flow" id="flow"></div>
       </section>
-      <div class="filters panel" data-filters data-market-only></div>
       <section class="panel" aria-labelledby="cat-title">
         <div class="panel-head">
           <div>
@@ -154,7 +202,8 @@
 
     <!-- 銘柄一覧 -->
     <section id="view-list" class="view" hidden aria-label="銘柄一覧">
-      <div class="filters panel" data-filters></div>
+      <div class="toolbar"><h2>銘柄一覧</h2><button type="button" class="btn" data-filter-toggle aria-expanded="false">絞り込み</button></div>
+      <div class="filters" data-filters hidden></div>
       <section class="panel" aria-labelledby="list-title">
         <div class="panel-head">
           <h2 id="list-title">掲載銘柄と取得状況</h2>
@@ -163,6 +212,9 @@
         <div class="scroll-x"><table class="status-table" id="status"></table></div>
       </section>
     </section>
+
+    <!-- いま動いている業種（movers.js が入れる。大きい動きは上の業種の並びにも数字が付く） -->
+    <section class="movers" id="movers" aria-labelledby="movers-title"></section>
 
     <!-- 案内はカレンダーの下に置く（開いてすぐカレンダーが見えるように） -->
     <aside class="yt-banner" aria-label="YouTube">
@@ -185,19 +237,20 @@
       <h2>ひとくち決算カレンダーについて</h2>
       <ul>
         <li>任天堂、ソニーグループ、サンリオ、オリエンタルランドなどの日本株、ネットフリックス、ディズニーなどの米国株と、スポティファイやHYBEなど韓国・中国・欧州の会社を合わせた、ゲーム・アニメ・映画・音楽のエンタメ関連105社の決算スケジュールです。海外の会社の決算発表日も日本時間で表示しています。新作ゲームの発売日、映画の公開日、見本市などの予定も、出典つきで同じカレンダーに載せています。</li>
-        <li>日付は各社のIRページから毎日自動で取得しています。会社のページから読めないときは、Yahoo Finance で確定となっている決算日を使います（出典リンクで分かります）。会社の都合で日程が変わることがあるので、最終確認は出典でお願いします。</li>
-        <li>「予想」は、会社がまだ日程を出していない場合に、前年同期の発表日などから出した目安です。会社が日付を出すと自動で置き換わります。「1月下旬」のように時期だけ発表されている場合はその時期を表示します。</li>
+        <li>日付は各社のIRページから毎日自動で取得しています。会社が日付を出しているか確かめられないときは、Yahoo Finance の決算予定日などをもとに「予想」として出します。会社の都合で日程が変わることがあるので、最終確認は出典でお願いします。</li>
+        <li>「予想」は、会社の発表をまだ確かめられていない場合に、前年同期の発表日や Yahoo Finance の予定日から出した目安です。会社の発表を確かめると置き換わります。「1月下旬」のように時期だけ発表されている場合はその時期を表示します。</li>
         <li>投資の助言ではありません。</li>
       </ul>
       <p>YouTube「<a href="https://www.youtube.com/@hitokuchi_kessan" target="_blank" rel="noopener">ひとくち決算</a>」で、決算書から読み解く値動きを短い動画で解説しています。</p>
-      <p>カレンダーアプリで購読：<a href="ent.ics">全社の決算予定（.ics）</a>（GoogleカレンダーやiPhoneの「照会するカレンダー」にこのURLを追加すると、毎晩の更新が自動で反映されます）。気になる会社だけ入れたいときは、銘柄の詳細や一覧の☆を押して「★の予定をカレンダーアプリへ」を使ってください。</p>
+      <p>カレンダーアプリで購読：<a href="ent.ics">全社の決算予定（.ics）</a>（GoogleカレンダーやiPhoneの「照会するカレンダー」にこのURLを追加すると、毎晩の更新が自動で反映されます）。気になる会社だけ入れたいときは、銘柄の詳細や一覧の☆を押して、<a href="my.html">★マイ銘柄</a>のページから入れてください。</p>
       <p>全業種の決算予定：<a href="kessan/">今週の決算</a> ・ <a href="kessan/next-week.html">来週の決算</a> ・ <a href="kessan/#months">月ごとの決算予定</a></p>
       <p><a href="c/ent.html">会社ごとの決算発表日</a> ・ <a href="ent-analysis.html">決算の解説</a> ・ <a href="ent-week.html">今週の決算発表スケジュール</a> ・ <a href="ent-ranking.html">決算後の株価の反応ランキング</a> ・ <a href="ent-news.html">エンタメニュースまとめ</a> ・ <a href="https://github.com/pocky777777/earnings-calendar">ソースコード（GitHub）</a></p>
       <p class="footer-links"><a href="about.html">運営者情報・お問い合わせ</a> ・ <a href="privacy.html">プライバシーポリシー・免責事項</a></p>
     </div>
   </footer>
 
-  <script src="app.js?v=20261223w"></script>
-  <script src="movers.js?v=20261223w"></script>
+  <script src="site.js?v=20261224z1"></script>
+  <script src="app.js?v=20261224z1"></script>
+  <script src="movers.js?v=20261224z1"></script>
 </body>
 </html>

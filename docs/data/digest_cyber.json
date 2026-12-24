@@ -1,0 +1,60 @@
+{
+ "updated_at": "2026-12-24T02:06:00Z",
+ "points": [
+  {
+   "title": "能動的サイバー防御、国内の通信も対象にする議論が始まる",
+   "body": "政府は、サイバー攻撃の兆しをつかむために国内どうしの通信も分析できるようにする検討を始め、有識者会議の初会合を開きました。いまの法律で分析できるのは、海外が関わる通信です。通信会社や、国のサイバー防衛の仕事を受ける会社に関わる話です。",
+   "companies": [
+    "9432",
+    "3692",
+    "6701"
+   ],
+   "links": [
+    {
+     "source": "日本経済新聞",
+     "url": "https://www.nikkei.com/article/DGXZQOUA214FU0R21C26A2000000/"
+    },
+    {
+     "source": "秋田魁新報（共同通信）",
+     "url": "https://www.sakigake.jp/news/article/20261222CO0030/"
+    }
+   ]
+  },
+  {
+   "title": "AIを使った攻撃が増え、パロアルトは検査の新興企業を買収へ",
+   "body": "クラウドフレアは23日、攻撃を受けた会社からの緊急の相談が12月1日から3,000%増えたと明らかにしました。同じ日にパロアルトネットワークスは、AIに模擬の攻撃をさせて弱点を探す米テラ・セキュリティを買うと発表しました。金額は公表していません。",
+   "companies": [
+    "NET",
+    "PANW"
+   ],
+   "links": [
+    {
+     "source": "TechCrunch",
+     "url": "https://techcrunch.com/2026/12/23/cloudflare-reports-3000-jump-in-cyberattack-response-calls-in-december-as-ai-hacking-takes-off/"
+    },
+    {
+     "source": "TechCrunch",
+     "url": "https://techcrunch.com/2026/12/23/palo-alto-networks-to-acquire-terra-security-to-tackle-ai-security-threats/"
+    }
+   ]
+  },
+  {
+   "title": "新しい暗号への切り替え、日本の関連株が急騰",
+   "body": "米国の政府機関とアマゾン、グーグル、マイクロソフトなど8社が2日、量子コンピュータでも破られにくい「耐量子暗号」への切り替えを急ぐよう呼びかけました。日本では電子証明書のサイバートラストが買われ、22日に3,070円の上場来高値をつけました。",
+   "companies": [
+    "4498",
+    "3788"
+   ],
+   "links": [
+    {
+     "source": "MarketScreener",
+     "url": "https://www.marketscreener.com/news/post-quantum-cryptography-eight-tech-giants-call-for-faster-migration-ce7851dddd8bf624"
+    },
+    {
+     "source": "jkn.co.kr（日本語版）",
+     "url": "https://news.jkn.co.kr/editions/japanese/post/1186430"
+    }
+   ]
+  }
+ ]
+}

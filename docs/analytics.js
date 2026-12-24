@@ -17,6 +17,10 @@
   var h = location.hostname;
   if (!h || h === "localhost" || h === "127.0.0.1") return;
 
+  // マイ銘柄のリンク（my.html#c=7203,NVDA）には会社のコードが入るので、そのURLは計測に送らない
+  window.stopAnalytics = function () { window["ga-disable-" + GA_ID] = true; };
+  if (location.hash.indexOf("#c=") === 0) return;
+
   function load(src, attrs) {
     var s = document.createElement("script");
     s.async = true;

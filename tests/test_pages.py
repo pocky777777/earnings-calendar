@@ -37,7 +37,7 @@ def test_build_writes_company_pages_index_and_sitemap(tmp_path):
     assert "2026年10月28日（水）" in adv            # 過去の決算
     assert 'href="7735.html"' in adv and "1月下旬" in adv   # 同じ分野の会社へのリンク
     nv = (out / "NVDA.html").read_text(encoding="utf-8")
-    assert "2027年2月25日（木） 7:00（日本時間）" in nv
+    assert '<p class="next-date">2027年2月25日（木）</p>' in nv and "7:00（日本時間）" in nv
     assert "現地 2月24日 14:00" in nv
     assert "（確定・日本時間）" in nv and "米国株 決算スケジュール" in nv and "NVIDIA・NVDA" in nv
     sc = (out / "7735.html").read_text(encoding="utf-8")
@@ -76,7 +76,7 @@ def test_menu_marks_the_current_page():
     """カレンダー以外のページでも、メニューに今いるページの印が1つだけ付くこと。"""
     import re
     from scraper.pages import SITE, page_shell
-    for path, name in {"analysis.html": "決算の解説", "news.html": "AI半導体ニュース", "week.html": "今週の決算",
+    for path, name in {"analysis.html": "決算の解説", "news.html": "ニュース", "week.html": "今週の決算",
                        "ranking.html": "株価の反応", "c/": "会社一覧", "c/NVDA.html": "会社一覧"}.items():
         h = page_shell("題", "説明", SITE + path, "", depth="../" if path.startswith("c/") else "")
         tabs = h[h.index('<nav class="tabs"'):h.index("</nav>")]
@@ -118,3 +118,43 @@ def test_site_address_is_the_same_everywhere():
     assert f'<link rel="canonical" href="{SITE}">' in (DOCS / "index.html").read_text(encoding="utf-8")
     assert f"Sitemap: {SITE}sitemap.xml" in (DOCS / "robots.txt").read_text(encoding="utf-8")
     assert (DOCS / "CNAME").read_text(encoding="utf-8").strip() == SITE.split("/")[2]
+
+
+def test_index_has_the_parts_app_js_uses():
+    """app.js が名前で探す部品が index.html にあり、読み込むファイルの版が pages.py とそろっていること。"""
+    import re
+
+    from scraper.pages import ASSET_V, DOCS
+    index, app = ((DOCS / f).read_text(encoding="utf-8") for f in ("index.html", "app.js"))
+    made = {"month-milestones", "stage-guide", "ms-title", "detail-title", "cal-open"}   # app.js が自分で作るもの
+    for name in set(re.findall(r'\$\("([a-z-]+)"\)', app)) - made:
+        assert f'id="{name}"' in index, name
+    assert set(re.findall(r"\.(?:js|css)\?v=(\w+)\"", index)) == {ASSET_V}
+
+
+def test_arrows_are_only_for_price_moves():
+    """▲▼は値動きだけに使う。決算の良し悪しは文字で書く。"""
+    from scraper.pages import DOCS, VERDICT
+    assert not any(m in label for label, _ in VERDICT.values() for m in "▲▼")
+    for f in ("app.js", "my.js"):
+        assert not set("▲▼") & set((DOCS / f).read_text(encoding="utf-8")), f
+
+
+def test_famous_companies_are_written_for_the_calendar(tmp_path):
+    import json
+
+    from scraper.kessan import FAMOUS
+    build(DATA, TODAY, out=tmp_path / "c", docs=tmp_path)
+    assert json.loads((tmp_path / "data" / "famous.json").read_text(encoding="utf-8")) == FAMOUS
+
+
+def test_adsense_code_is_on_every_page_but_my():
+    """AdSense のコードが全ページに1つずつ入り、ads.txt のIDと同じこと。my.html には入れない（会社のコードを外に送らない）。"""
+    from pathlib import Path
+    from scraper.pages import ADSENSE, SITE, page_shell
+    docs = Path(__file__).parent.parent / "docs"
+    assert page_shell("題", "説明", SITE + "c/NVDA.html", "").count(ADSENSE) == 1
+    assert "adsbygoogle" not in page_shell("題", "説明", SITE + "my.html", "", depth="")
+    assert (docs / "index.html").read_text(encoding="utf-8").count(ADSENSE) == 1
+    publisher = (docs / "ads.txt").read_text(encoding="utf-8").split(",")[1].strip()
+    assert f"client=ca-{publisher}\"" in ADSENSE

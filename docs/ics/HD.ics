@@ -1,0 +1,72 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//hitokuchi-kessan//earnings-calendar//JA
+CALSCALE:GREGORIAN
+X-WR-CALNAME:ホーム・デポの決算予定
+X-WR-TIMEZONE:Asia/Tokyo
+REFRESH-INTERVAL;VALUE=DURATION:PT12H
+BEGIN:VEVENT
+UID:HD-2026-11-17@hitokuchi-kessan
+DTSTAMP:20261224T043910Z
+DTSTART;VALUE=DATE:20261117
+DTEND;VALUE=DATE:20261118
+SUMMARY:ホーム・デポ（HD）決算 20:00頃［発表済み］
+URL:https://hitokuchi-kessan.com/c/HD.html
+END:VEVENT
+BEGIN:VEVENT
+UID:HD-2027-02-23@hitokuchi-kessan
+DTSTAMP:20261224T043910Z
+DTSTART;VALUE=DATE:20270223
+DTEND;VALUE=DATE:20270224
+SUMMARY:ホーム・デポ（HD）決算 20:00頃［予想］
+URL:https://hitokuchi-kessan.com/c/HD.html
+END:VEVENT
+BEGIN:VEVENT
+UID:rt-us2701@hitokuchi-kessan
+DTSTAMP:20261224T043910Z
+DTSTART;VALUE=DATE:20270115
+DTEND;VALUE=DATE:20270116
+SUMMARY:経済の統計：ホーム・デポ 米国の小売売上高（12月分）
+URL:https://hitokuchi-kessan.com/retail-pipeline.html#rt-us2701
+END:VEVENT
+BEGIN:VEVENT
+UID:rt-us2702@hitokuchi-kessan
+DTSTAMP:20261224T043910Z
+DTSTART;VALUE=DATE:20270217
+DTEND;VALUE=DATE:20270218
+SUMMARY:経済の統計：ホーム・デポ 米国の小売売上高（1月分）
+URL:https://hitokuchi-kessan.com/retail-pipeline.html#rt-us2702
+END:VEVENT
+BEGIN:VEVENT
+UID:rt-us2703@hitokuchi-kessan
+DTSTAMP:20261224T043910Z
+DTSTART;VALUE=DATE:20270316
+DTEND;VALUE=DATE:20270317
+SUMMARY:経済の統計：ホーム・デポ 米国の小売売上高（2月分）
+URL:https://hitokuchi-kessan.com/retail-pipeline.html#rt-us2703
+END:VEVENT
+BEGIN:VEVENT
+UID:rt-us2704@hitokuchi-kessan
+DTSTAMP:20261224T043910Z
+DTSTART;VALUE=DATE:20270416
+DTEND;VALUE=DATE:20270417
+SUMMARY:経済の統計：ホーム・デポ 米国の小売売上高（3月分）
+URL:https://hitokuchi-kessan.com/retail-pipeline.html#rt-us2704
+END:VEVENT
+BEGIN:VEVENT
+UID:rt-us2705@hitokuchi-kessan
+DTSTAMP:20261224T043910Z
+DTSTART;VALUE=DATE:20270514
+DTEND;VALUE=DATE:20270515
+SUMMARY:経済の統計：ホーム・デポ 米国の小売売上高（4月分）
+URL:https://hitokuchi-kessan.com/retail-pipeline.html#rt-us2705
+END:VEVENT
+BEGIN:VEVENT
+UID:rt-us2706@hitokuchi-kessan
+DTSTAMP:20261224T043910Z
+DTSTART;VALUE=DATE:20270616
+DTEND;VALUE=DATE:20270617
+SUMMARY:経済の統計：ホーム・デポ 米国の小売売上高（5月分）
+URL:https://hitokuchi-kessan.com/retail-pipeline.html#rt-us2706
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,32 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//hitokuchi-kessan//earnings-calendar//JA
+CALSCALE:GREGORIAN
+X-WR-CALNAME:キューデンホールディングス（九州電力）の決算予定
+X-WR-TIMEZONE:Asia/Tokyo
+REFRESH-INTERVAL;VALUE=DURATION:PT12H
+BEGIN:VEVENT
+UID:642A-2026-10-30@hitokuchi-kessan
+DTSTAMP:20261223T093215Z
+DTSTART;VALUE=DATE:20261030
+DTEND;VALUE=DATE:20261031
+SUMMARY:キューデンホールディングス（九州電力）（642A）決算 15:30頃［発表済み］
+URL:https://hitokuchi-kessan.com/c/642A.html
+END:VEVENT
+BEGIN:VEVENT
+UID:642A-2027-01-29@hitokuchi-kessan
+DTSTAMP:20261223T093215Z
+DTSTART;VALUE=DATE:20270129
+DTEND;VALUE=DATE:20270130
+SUMMARY:キューデンホールディングス（九州電力）（642A）決算 15:30頃［予想］
+URL:https://hitokuchi-kessan.com/c/642A.html
+END:VEVENT
+BEGIN:VEVENT
+UID:en-longauction@hitokuchi-kessan
+DTSTAMP:20261223T093215Z
+DTSTART;VALUE=DATE:20270119
+DTEND;VALUE=DATE:20270120
+SUMMARY:電力の入札：キューデンホールディングス（九州電力） 脱炭素電源の入札開始
+URL:https://hitokuchi-kessan.com/energy-pipeline.html#en-longauction
+END:VEVENT
+END:VCALENDAR

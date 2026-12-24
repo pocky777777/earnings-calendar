@@ -18,39 +18,58 @@
   <meta property="og:image:height" content="630">
   <meta property="og:locale" content="ja_JP">
   <meta name="twitter:card" content="summary_large_image">
-  <link rel="stylesheet" href="./style.css?v=20261223w">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Zen+Kaku+Gothic+New:wght@400;700&amp;display=swap">
+  <link rel="stylesheet" href="./style.css?v=20261224z1">
   <script src="./analytics.js" defer></script>
-  <script src="./movers.js?v=20261223w" defer></script>
+  <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-8999542425749563" crossorigin="anonymous"></script>
+  <script src="./site.js?v=20261224z1" defer></script>
+  <script src="./movers.js?v=20261224z1" defer></script>
 </head>
 <body>
   <header class="site-header">
     <div class="wrap header-row">
-      <a class="brand" href="./">
-        <span class="brand-name">ひとくち決算カレンダー</span>
-        <span class="brand-sub">AI半導体・データセンター関連の決算予定日</span>
-      </a>
-      <nav class="tabs" aria-label="ページの移動">
-        <a href="./#month">月間</a>
-        <a href="./#week">週間</a>
-        <a href="./#map">業界マップ</a>
+      <a class="brand" href="./"><span class="brand-name">ひとくち決算カレンダー</span></a>
+      <div class="head-btns">
+        <button type="button" data-opens="search" aria-expanded="false" aria-controls="search" class="find-btn">探す</button>
+        <button type="button" data-opens="site-menu" aria-expanded="false" aria-controls="site-menu">メニュー</button>
+      </div>
+      <nav class="tabs" id="site-menu" aria-label="メニュー">
+        <a href="./#month">カレンダー</a>
+        <a href="./my.html">マイ銘柄</a>
+        <a href="./picks.html">注目銘柄</a>
         <a href="./analysis.html">決算の解説</a>
-        <a href="./news.html">AI半導体ニュース</a>
-        <a href="./c/">会社一覧</a>
-        <a href="./week.html">今週の決算</a>
-        <a href="./ranking.html">株価の反応</a>
-        <a href="https://www.youtube.com/@hitokuchi_kessan" class="yt-link" target="_blank" rel="noopener">YouTube</a>
+        <a href="./news.html">ニュース</a>
+        <button type="button" class="more-btn" data-opens="more-list" aria-expanded="false" aria-controls="more-list">もっと見る</button>
+        <div class="more-list" id="more-list">
+          <a href="./#week">近日の決算予定</a>
+          <a href="./#map">業界マップ</a>
+          <a href="./c/">会社一覧</a>
+          <a href="./week.html">今週の決算</a>
+          <a href="./ranking.html">株価の反応</a>
+          <a href="https://www.youtube.com/@hitokuchi_kessan" class="yt-link" target="_blank" rel="noopener">YouTube</a>
+        </div>
       </nav>
-      <script>(function (n) { var a = n.querySelector("[aria-current]"); if (a) n.scrollLeft = a.offsetLeft - n.offsetLeft - (n.clientWidth - a.offsetWidth) / 2; })(document.querySelector(".tabs"));</script>
+      <form class="search" id="search" role="search">
+        <input type="search" id="search-input" list="company-names" placeholder="会社名・コードで探す…" aria-label="会社を探す" autocomplete="off">
+        <datalist id="company-names"></datalist>
+        <span class="search-msg" id="search-msg" role="status"></span>
+      </form>
     </div>
     <nav class="industries" aria-label="業種の切り替え">
-      <div class="wrap"><span>業種</span>
-        <a href="./" data-industry-link="chip" aria-current="true">半導体・AI</a>
-        <a href="./car.html" data-industry-link="car">自動運転</a>
-        <a href="./robot.html" data-industry-link="robot">フィジカルAI</a>
-        <a href="./bio.html" data-industry-link="bio">創薬</a>
-        <a href="./ent.html" data-industry-link="ent">エンタメ</a>
-        <a href="./space.html" data-industry-link="space">宇宙・防衛</a>
-        <a href="./energy.html" data-industry-link="energy">電力・エネルギー</a>
+      <div class="wrap">
+        <a href="./" data-industry-link="chip" aria-current="true"><img src="./img/icon/chip.svg" alt="" width="20" height="20">半導体・AI</a>
+        <a href="./car.html" data-industry-link="car"><img src="./img/icon/car.svg" alt="" width="20" height="20">自動運転</a>
+        <a href="./robot.html" data-industry-link="robot"><img src="./img/icon/robot.svg" alt="" width="20" height="20">フィジカルAI</a>
+        <a href="./bio.html" data-industry-link="bio"><img src="./img/icon/bio.svg" alt="" width="20" height="20">創薬</a>
+        <a href="./ent.html" data-industry-link="ent"><img src="./img/icon/ent.svg" alt="" width="20" height="20">エンタメ</a>
+        <a href="./space.html" data-industry-link="space"><img src="./img/icon/space.svg" alt="" width="20" height="20">宇宙・防衛</a>
+        <a href="./energy.html" data-industry-link="energy"><img src="./img/icon/energy.svg" alt="" width="20" height="20">電力・エネルギー</a>
+        <a href="./cyber.html" data-industry-link="cyber"><img src="./img/icon/cyber.svg" alt="" width="20" height="20">サイバーセキュリティ</a>
+        <a href="./bank.html" data-industry-link="bank"><img src="./img/icon/bank.svg" alt="" width="20" height="20">銀行・保険</a>
+        <a href="./quantum.html" data-industry-link="quantum"><img src="./img/icon/quantum.svg" alt="" width="20" height="20">量子・レアアース</a>
+        <a href="./retail.html" data-industry-link="retail"><img src="./img/icon/retail.svg" alt="" width="20" height="20">小売・外食</a>
       </div>
       <script>(function (n) { var a = n.querySelector("[aria-current]"); if (a) n.scrollLeft = a.offsetLeft - n.offsetLeft - (n.clientWidth - a.offsetWidth) / 2; })(document.querySelector(".industries .wrap"));</script>
     </nav>
@@ -65,13 +84,13 @@
         <tr><th style="white-space:nowrap">URL</th><td><a href="https://hitokuchi-kessan.com/">https://hitokuchi-kessan.com/</a></td></tr>
         <tr><th style="white-space:nowrap">運営</th><td>ひとくち決算（<a href="https://www.youtube.com/@hitokuchi_kessan" target="_blank" rel="noopener">YouTubeチャンネル</a>）</td></tr>
         <tr><th style="white-space:nowrap">連絡先</th><td><a href="mailto:hitokuchi.kessan@gmail.com">hitokuchi.kessan@gmail.com</a></td></tr>
-        <tr><th style="white-space:nowrap">内容</th><td>AI・半導体、自動運転、フィジカルAI（ロボット）、創薬、エンタメ（ゲーム・アニメ・映画・音楽）、宇宙・防衛の関連企業について、決算発表日と発表後の株価の動きを日本時間でまとめた無料のカレンダーです。</td></tr>
+        <tr><th style="white-space:nowrap">内容</th><td>AI・半導体、自動運転、フィジカルAI（ロボット）、創薬、エンタメ（ゲーム・アニメ・映画・音楽）、宇宙・防衛、電力・エネルギー、サイバーセキュリティ、銀行・保険、量子・レアアース、小売・外食の関連企業について、決算発表日と発表後の株価の動きを日本時間でまとめた無料のカレンダーです。</td></tr>
         <tr><th style="white-space:nowrap">更新</th><td>毎晩、各社のIRページなどから日程を取り直して自動で更新しています。</td></tr>
       </table>
       <h2>作った理由</h2>
       <p>証券会社などの決算カレンダーは、業種ごとに絞り込みにくく、海外の会社の発表が日本時間で何日の何時なのかも分かりにくいと感じていました。気になる分野の決算だけを、日本時間でまとめて見られるようにしたのがこのサイトです。</p>
       <h2>データの出どころ</h2>
-      <p>決算発表日は各社のIR（投資家向け）ページを第一の出典にしています。会社のページから読み取れないときは、Yahoo Finance などで確定している日付を使い、どちらを使ったかを各ページの出典欄に書いています。会社がまだ日付を出していないものは、前年の同じ時期の発表日から出した「予想」です。</p>
+      <p>決算発表日は各社のIR（投資家向け）ページを第一の出典にしています。「確定」は会社の発表で確かめた日付です。確かめられていないものは、Yahoo Finance の決算予定日や前年の同じ時期の発表日から出した「予想」で、何をもとにしたかを各ページに書いています。</p>
       <h2>お問い合わせ</h2>
       <p>日付の誤り、載せてほしい会社、そのほかのご連絡は、メール（<a href="mailto:hitokuchi.kessan@gmail.com">hitokuchi.kessan@gmail.com</a>）でお願いします。<a href="https://github.com/pocky777777/earnings-calendar/issues" target="_blank" rel="noopener">GitHubのお問い合わせ欄（Issues）</a>や<a href="https://www.youtube.com/@hitokuchi_kessan" target="_blank" rel="noopener">YouTubeチャンネル</a>のコメントでも受け付けています。</p>
       <p class="small muted"><a href="privacy.html">プライバシーポリシー・免責事項</a></p>
@@ -79,7 +98,7 @@
   </main>
   <footer class="site-footer">
     <div class="wrap">
-      <p>日付は各社のIRページから毎日自動で取得しています。会社のページから読めないときは、Yahoo Finance で確定となっている決算日を使います。会社の都合で変わることがあるので、最終確認は出典でお願いします。投資の助言ではありません。</p>
+      <p>日付は各社のIRページから毎日自動で取得しています。会社が日付を出しているか確かめられないときは、Yahoo Finance の決算予定日などをもとに「予想」として出します。会社の都合で変わることがあるので、最終確認は出典でお願いします。投資の助言ではありません。</p>
       <p><a href="https://www.youtube.com/@hitokuchi_kessan" target="_blank" rel="noopener">YouTube「ひとくち決算」</a>で、決算から見る値動きを短い動画で解説しています。</p>
       <p>決算の中身と日本株への影響は<a href="./analysis.html">決算の解説ページ</a>にまとめています。</p>
       <p>全業種の決算予定：<a href="./kessan/">今週の決算</a> ・ <a href="./kessan/next-week.html">来週の決算</a> ・ <a href="./kessan/2026-12.html">今月の決算</a></p>

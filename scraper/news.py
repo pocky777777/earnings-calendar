@@ -172,9 +172,83 @@ ENERGY_TOPICS = [
     ("政策・料金", re.compile(r"料金|規制|政府|経産省|補助|法案|法律|regulat|government|\bbills?\b|senat|congress|Trump|tariff|\bFERC\b|policy", re.I)),
 ]
 
+# サイバーセキュリティのニュース。攻撃の被害・国の対策・会社の話を選び、製品の宣伝と個人の詐欺の事件は載せない
+CYBER_JA = re.compile(r"サイバー(?:攻撃|セキュリティ|防御|防衛|対処|安全保障|犯罪|被害|空間|部隊|人材)|ランサム|不正アクセス|マルウェア|コンピュータ・?ウイルス|ハッカー|ハッキング|脆弱性|ゼロデイ|ゼロトラスト|フィッシング|情報漏[えい]|個人情報(?:が|の)?(?:流出|漏)|情報セキュリティ|セキュリティ(?:ー)?(?:企業|会社|株|大手|対策|評価|事業|ソフト)|"
+                      r"(?:耐量子|ポスト量子|量子耐性)|電子証明書|SCS評価|"
+                      r"サイバートラスト|FFRI|ＦＦＲＩ|トレンドマイクロ|HENNGE|グローバルサイン|デジタルアーツ|ソリトンシステムズ|クラウドストライク|パロアルト|フォーティネット|ゼットスケーラー|クラウドフレア", re.I)
+CYBER_EN = re.compile(r"\bcyber ?-?(?:security|attacks?|criminals?|crime|defen[cs]e|espionage|threats?|incident|intrusion|insurance)\b|\bransomware\b|\bmalware\b|\bhack(?:ers?|ed|ing)\b|\bdata breach|\bzero[- ]day\b|\bzero[- ]trust\b|\bphishing\b|\bvulnerabilit(?:y|ies)\b|\bpost[- ]quantum\b|"
+                      r"\bCrowdStrike\b|\bPalo Alto Networks\b|\bFortinet\b|\bZscaler\b|\bCloudflare\b|\bSentinelOne\b|\bOkta\b|\bRubrik\b|\bNetskope\b|\bSailPoint\b|\bCheck Point Software\b|\bTrend Micro\b", re.I)
+CYBER_NOISE = re.compile(r"サイバーエージェント|サイバーマンデー|サイバーパンク|サイバーステーション|サイバーローン|ライフハック|募集|求人|セミナー|ウェビナー|無料(?:公開|配布|相談|診断)|映画|アニメ|ゲーム(?!会社)|チート|詐欺電話|闇バイト|小説|無料版|[0-9０-９]歳"
+                         r"\bCyber Monday\b|\bCybertruck\b|\bCyberpunk\b|\blife ?hacks?\b|\bhacks? (?:to|for)\b|\bhackathon|\bgrowth hack|\bmovie\b|\bbest (?:VPN|antivirus)|\bVPN deals?\b|\bcoupon|\bcheat(?:s|ers)?\b|class action|law firm|shareholder alert|market size", re.I)
+CYBER_TOPICS = [
+    ("買収・提携", re.compile(r"買収|TOB|ＴＯＢ|合併|出資|提携|上場|\bacqui|\bmerger|takeover|\bbuyout|\bto buy\b|\bIPO\b|partner", re.I)),
+    ("株価・決算", TOPICS[1][1]),
+    ("国の対策・政策", re.compile(r"能動的サイバー防御|政府|警察庁|防衛省|自衛隊|経産省|総務省|デジタル庁|国家サイバー|法案|法律|規制|制裁|義務|予算|\bNSA\b|\bCISA\b|\bFBI\b|government|sanction|regulat|senat|congress|Pentagon|Trump|policy|\blaws?\b|\bEU\b", re.I)),
+    ("AI・量子", re.compile(r"(?<![A-Za-z])AI(?![A-Za-z])|人工知能|量子|\bAI\b|quantum|Anthropic|OpenAI", re.I)),
+    ("攻撃・被害", re.compile(r"攻撃|被害|流出|漏[えい]|ランサム|不正アクセス|障害|停止|ウイルス|マルウェア|ハッカー|attack|breach|hack|ransom|stolen|leak|malware|outage|intrusion", re.I)),
+    ("弱点・対策", re.compile(r"脆弱性|ゼロデイ|対策|修正|更新|vulnerab|zero[- ]day|patch|flaw|\bbugs?\b", re.I)),
+]
+
+# 量子・レアアースのニュース。量子コンピュータと暗号の話と、レアアース・磁石・重要な鉱物の話を選ぶ
+QUANTUM_JA = re.compile(r"量子(?:コンピュータ|計算機|計算|ビット|技術|通信|暗号|センサ|関連|分野|産業|超越|ゲート|アニーリング|企業|銘柄|チップ|誤り)|耐量子|ポスト量子|光量子|"
+                        r"レアアース|希土類|レアメタル|重要鉱物|南鳥島|ネオジム|ジスプロシウム|テルビウム|ガリウム(?!ひ素)|ゲルマニウム|アンチモン|永久磁石|都市鉱山|深海(?:採掘|資源|鉱物)|海底(?:資源|鉱物)|"
+                        r"フィックスターズ|東洋エンジ|第一稀元素|アサカ理研", re.I)
+QUANTUM_EN = re.compile(r"\bquantum (?:comput|processor|chip|technolog|network|comm|sensor|sensing|stock|error|advantage|startup|firm|compan|industry|encrypt|hardware|software)|\bqubits?\b|\bpost[- ]quantum\b|"
+                        r"\bIonQ\b|\bRigetti\b|\bD-Wave\b|\bQuantinuum\b|\bInfleqtion\b|\bPasqal\b|\bPsiQuantum\b|"
+                        r"\brare[- ]earths?\b|\bcritical minerals?\b|\bneodymium\b|\bdysprosium\b|\bterbium\b|\bgallium\b|\bgermanium\b|\bpermanent magnets?\b|\bdeep[- ]sea mining\b|\bseabed mining\b|"
+                        r"\bMP Materials\b|\bLynas\b|\bEnergy Fuels\b", re.I)
+QUANTUM_NOISE = re.compile(r"量子力学(?:で|的)|量子ドット(?:テレビ|液晶)|量子もつれ婚|量子医科学|スピリチュアル|占い|アニメ|ゲーム(?!理論)|映画|小説|募集|求人|セミナー|ウェビナー|クオンタム・オブ・|"
+                           r"\bquantum (?:leap|healing|of solace|break)\b|\bQuantumania\b|\bmovie\b|class action|law firm|shareholder alert|market size|magnet (?:school|fishing)", re.I)
+QUANTUM_TOPICS = [
+    ("買収・提携・上場", re.compile(r"買収|TOB|ＴＯＢ|合併|出資|提携|上場|\bacqui|\bmerger|takeover|\bbuyout|\bto buy\b|\bIPO\b|partner|\bstake\b", re.I)),
+    ("株価・決算", TOPICS[1][1]),
+    ("輸出規制・政策", re.compile(r"輸出|規制|禁輸|制裁|関税|政府|首相|大臣|経産省|内閣府|法案|予算|補助|会談|安全保障|備蓄|export|curbs?|\bban\b|tariff|sanction|government|Pentagon|Trump|congress|senat|policy|stockpil|Beijing|\bG7\b", re.I)),
+    ("レアアース・鉱物", re.compile(r"レアアース|希土類|レアメタル|鉱物|鉱山|南鳥島|磁石|ネオジム|ガリウム|ゲルマニウム|海底|深海|rare[- ]earth|mineral|\bmin(?:e|es|ing|er)\b|magnet|gallium|germanium|seabed", re.I)),
+    ("耐量子暗号", re.compile(r"暗号|encrypt|cryptograph|post[- ]quantum", re.I)),
+    ("量子コンピュータ", re.compile(r"量子|quantum|qubit", re.I)),
+]
+
+# 小売・外食のニュース。会社の決算と値上げ、消費税、買収、消費の統計を選び、新商品・セール・閉店の街ネタは載せない
+RETAIL_JA = re.compile(r"小売(?:業|株|大手|各社|売上|販売)|(?:外食|飲食)(?:産業|業界|株|大手|各社|チェーン|企業|支援|店の倒産)|百貨店|コンビニ(?:大手|各社|業界|の売上|既存店|3社|３社|売上高)|スーパー(?:大手|各社|業界|の売上|既存店|売上高|マーケット)|ドラッグストア|ネット通販|既存店(?:売上|客数)|免税(?:売上|販売|制度)|個人消費|消費支出|"
+                       r"(?:食料品|食品|飲食料品)の?消費税|消費(?:税)?減税|"
+                       r"イオン(?:が|は|、|の|HD|株|グループ)|セブン(?:＆|&|-|‐|－|ー|・)?(?:アイ|イレブン)|ローソン|ファミリーマート|ファミマ|ファーストリテイリング|ファストリ|ユニクロ|ニトリ|良品計画|無印良品|しまむら|ドン・?キホーテ|PPIH|パンパシ|トライアル(?:HD|ホールディングス)|三越伊勢丹|高島屋|大丸松坂屋|Jフロント|Ｊフロント|ヤマダHD|ビックカメラ|ツルハ|マツキヨ|ウエルシア|スギ薬局|コスモス薬品|"
+                       r"メルカリ|ZOZO|楽天(?:グループ|市場)|すかいらーく|ガスト|ゼンショー|すき家|吉野家|松屋フーズ|スシロー|くら寿司|サイゼリヤ|丸亀製麺|トリドール|マクドナルド|壱番屋|ココイチ|ワタミ|スターバックス|スタバ|ウォルマート|コストコ|ナイキ", re.I)
+RETAIL_EN = re.compile(r"\bretail(?:ers?| sales| stocks?| giant| chain| industry)\b|\bconsumer (?:spending|confidence)\b|\bholiday (?:sales|spending|shopping)\b|\bsame[- ]store sales\b|\brestaurant (?:chains?|stocks?|industry|sales)\b|\bfast[- ]food\b|\bdepartment stores?\b|\bsupermarkets?\b|\bgrocer(?:s|y chain|y stores?|y sales)\b|\be-?commerce\b|"
+                       r"\bWalmart\b|\bCostco\b|\bTarget Corp|\bHome Depot\b|\bLowe['’]s\b|\bKroger\b|\bTJX\b|\bNike\b|\bLululemon\b|\bStarbucks\b|\bMcDonald['’]s\b|\bChipotle\b|\bYum (?:Brands|China)\b|\bDoorDash\b|\beBay\b|\bUniqlo\b|\bFast Retailing\b|\b(?:7|Seven)[- ]Eleven\b|\bSeven (?:&|and) i\b|\bInditex\b|\bZara\b|\bH&M\b|\bLVMH\b|\bJD\.com\b|\bPinduoduo\b|\bPDD Holdings\b|\bCoupang\b|\bTesco\b|\bCarrefour\b|\bSushiro\b", re.I)
+RETAIL_NOISE = re.compile(r"【(?:本日から|きょうから|新発売|実食|吉野家|ガスト|すき家|スシロー)|実食|食べ比べ|新登場|再登場|グッズ|リュック|クッション|限定Tシャツ|トークショー|InBody|gift cards|LeBron|Durant|デュラント|新(?:商品|メニュー|作)|期間限定|数量限定|キャンペーン|クーポン|福袋|セール(?!ス)|コラボ|食べ放題|おすすめ|オススメ|ランキング|食べてみた|買ってみた|レビュー|開店|オープン(?!AI)|閉店|求人|募集|万引|強盗|窃盗|逮捕|事故|火災|クマ|レシピ|グルメ|プレゼント|お得|半額|イオンモール|イオンシネマ|イオン(?:注入|電池|交換|液体|チャネル)|リチウムイオン|マイナスイオン|献血|イベント|[0-9０-９]+歳|"
+                          r"\bdeals?\b(?= (?:on|of the|at|from|you|under)|$)|\bbest (?:deals?|gifts?|sneakers?|items?|products?)|\bcoupons?\b|\bpromo codes?\b|\brecalls?\b|\bmenu items?\b|\bnew menu\b|\brecipes?\b|\bsneakers? (?:release|drop)|\bshooting\b|\bshoplift|\barrest|\bstore hours\b|\bopen on Christmas\b|\bwhat to buy\b|\bmarket size\b|class action|law firm|shareholder alert|\bplayers?\b|\bbasketball\b|\bfootball\b", re.I)
+RETAIL_TOPICS = [
+    ("買収・再編", re.compile(r"買収|TOB|ＴＯＢ|MBO|ＭＢＯ|統合|合併|出資|提携|上場|売却|\bacqui|\bmerger|takeover|\bbuyout|\bto buy\b|\bIPO\b|bankrupt|layoffs?|job cuts", re.I)),
+    ("消費税・政策", re.compile(r"消費(?:税|減税)|軽減税率|減税|免税|関税|最低賃金|規制|政府|補助|経産省|公取委|公正取引|薬価|tariff|\btax|regulat|minimum wage|Trump|senat|congress|antitrust", re.I)),
+    ("株価・決算", TOPICS[1][1]),
+    ("売上・消費の統計", re.compile(r"既存店|売上高|販売額|個人消費|消費支出|訪日|インバウンド|月次|retail sales|consumer (?:spending|confidence)|holiday|same[- ]store|spending", re.I)),
+    ("外食", re.compile(r"外食|飲食|すかいらーく|ゼンショー|すき家|吉野家|松屋|スシロー|くら寿司|サイゼリヤ|丸亀|トリドール|マクドナルド|スタバ|スターバックス|居酒屋|restaurant|fast[- ]food|Starbucks|McDonald|Chipotle|Yum |DoorDash", re.I)),
+    ("ネット通販", re.compile(r"ネット通販|EC|ＥＣ|メルカリ|ZOZO|楽天|アマゾン|e-?commerce|online|Amazon|eBay|Coupang|JD\.com|PDD|Pinduoduo", re.I)),
+    ("値上げ・店", re.compile(r"値上げ|値下げ|価格|出店|店舗|PB|無人|セルフレジ|prices?\b|pricing|stores?\b", re.I)),
+]
+
 # 半導体・AI 以外の業種のニュースのページ。ファイルは、見出しが news_業種.json、今日のポイントが digest_業種.json、
 # 日ごとの記録が data/news_業種/ と 業種-news/ にある（業種の名前は companies.json の industries の id）
 # noise（任意）に当たる見出しは載せない
+# 銀行・保険のニュース。金利・銀行・保険・証券・決済の会社の話を選び、詐欺や強盗の事件、キャンペーンの宣伝は載せない
+BANK_JA = re.compile(r"日銀|日本銀行|利上げ|利下げ|政策金利|長期金利|国債(?:利回り|の利回り)|(?<![A-Za-z])FRB(?![A-Za-z])|ＦＲＢ|FOMC|ＦＯＭＣ|雇用統計|消費者物価|住宅ローン|金融庁|金融政策|"
+                     r"メガバンク|地銀|地方銀行|銀行株|銀行(?:の|が|は|に|と|、|大手|グループ|業界|持ち株)|ネット銀行|信託銀行|損保|生保|生命保険|損害保険|保険(?:会社|大手|株|業界|料率)|証券(?:会社|大手|株|業界)|ネット証券|"
+                     r"三菱(?:UFJ|ＵＦＪ)|三井住友(?:FG|ＦＧ|フィナンシャル|銀行|海上|カード)|みずほ|りそな|ゆうちょ|かんぽ生命|東京海上|第一生命|第一ライフ|日本生命|野村(?:HD|ＨＤ|ホールディングス|証券)|大和証券|SBI(?:HD|ホールディングス|新生|証券)|ＳＢＩ|楽天銀行|楽天証券|オリックス|クレディセゾン|PayPay|"
+                     r"JPモルガン|ゴールドマン|モルガン・スタンレー|バンク・オブ・アメリカ|シティグループ|ウェルズ・ファーゴ|ブラックロック|バークシャー|ドイツ銀行|HSBC|UBS|米?ビザ(?:、|と|が|は)(?=.*(?:決済|カード))|マスターカード|ステーブルコイン|キャッシュレス")
+BANK_EN = re.compile(r"\b(?:Federal Reserve|FOMC|Bank of Japan|BOJ|interest rates?|rate (?:hike|cut)s?|Treasury yields?|jobs report|consumer price index|CPI)\b|\bbank (?:stocks?|shares|earnings|merger|regulat\w+|capital)\b|\b(?:big|regional|megabank|investment|Wall Street) banks?\b|\bbanking (?:sector|industry|giant)\b|\binsurers?\b|\binsurance (?:stocks?|giant|industry|premiums?)\b|"
+                     r"\bJP ?Morgan\b|\bBank of America\b|\bBofA\b|\bWells Fargo\b|\bCitigroup\b|\bGoldman Sachs\b|\bMorgan Stanley\b|\bBlackRock\b|\bBlackstone\b|\bBerkshire Hathaway\b|\bCharles Schwab\b|\bRobinhood\b|\bCoinbase\b|\bVisa Inc\b|\bMastercard\b|\bAmerican Express\b|\bPayPal\b|\bSoFi\b|\bCapital One\b|"
+                     r"\bHSBC\b|\bUBS\b|\bBarclays\b|\bDeutsche Bank\b|\bBNP Paribas\b|\bMUFG\b|\bMizuho\b|\bNomura\b|\bstablecoins?\b", re.I)
+BANK_NOISE = re.compile(r"バファローズ|プロ野球|スポニチ|日刊スポーツ|スポーツ報知|投手|打点|本塁打|契約更改|(?:GG|ゴールデングラブ|ゴールデン・グラブ)賞|球団|プレゼント|円還元|都道府県ランキング|交通安全|役員人事について|ドラフト|FA宣言|強盗|特殊詐欺|詐欺(?:容疑|の疑い)|闇バイト|ひったくり|着服|血液銀行|人材バンク|キャンペーン|ポイント(?:還元|アップ|付与)|クーポン|お得|募集|求人|セミナー|占い|宝くじ|目標株価|投資判断|レーティング|"
+                        r"\bprice targets?\b|\b(?:upgrades?|downgrades?|initiates?|raises|cuts|lowers|reiterates)\b.*\b(?:rating|target|to (?:buy|sell|hold|neutral|overweight|underweight|outperform))\b|\bbank robber|\bfood banks?\b|\bblood banks?\b|\bWest Bank\b|\bbest (?:credit cards?|savings|CD rates|mortgage)|\bmortgage rates today\b|\bCD rates\b|\bscholarship|\bstadium\b|\bmarathon\b|\bdowngrades?\b|\bupgrades\b|Credit Card Review|class action|law firm|shareholder alert|market size", re.I)
+BANK_TOPICS = [
+    ("金利・中央銀行", re.compile(r"日銀|日本銀行|利上げ|利下げ|金利|利回り|FRB|ＦＲＢ|FOMC|ＦＯＭＣ|雇用統計|消費者物価|\bFed\b|Federal Reserve|FOMC|Bank of Japan|\bBOJ\b|interest rates?|rate (?:hike|cut)|yields?|jobs report|\bCPI\b", re.I)),
+    ("買収・統合", re.compile(r"買収|TOB|ＴＯＢ|統合|合併|出資|提携|上場|\bacqui|\bmerger|takeover|\bbuyout|\bto buy\b|\bIPO\b|\bstake\b", re.I)),
+    ("規制・政策", re.compile(r"金融庁|規制|法案|改正|制裁|処分|行政|資本|課徴金|訴訟|regulat|capital (?:rule|requirement|surcharge)|senat|congress|lawsuit|\bfined?\b|settle|Trump|\bSEC\b|\bCFPB\b", re.I)),
+    ("株価・決算", TOPICS[1][1]),
+    ("カード・決済", re.compile(r"決済|カード|キャッシュレス|ステーブルコイン|PayPay|暗号資産|ビットコイン|payments?|credit cards?|\bVisa\b|Mastercard|PayPal|stablecoin|crypto|bitcoin", re.I)),
+    ("保険", re.compile(r"保険|損保|生保|東京海上|生命|insur", re.I)),
+]
+
 INDUSTRY_NEWS = {
     "car": {
         "ja": CAR_JA, "en": CAR_EN, "topics": CAR_TOPICS, "about": "自動運転と無人タクシー、運転支援",
@@ -196,9 +270,25 @@ INDUSTRY_NEWS = {
         "ja": SPACE_JA, "en": SPACE_EN, "noise": SPACE_NOISE, "topics": SPACE_TOPICS, "about": "ロケットや衛星、月の探査と、防衛費や防衛の会社",
         "title": "ロケット・衛星・防衛費・防衛株", "examples": "ロケット・打ち上げ、防衛費・政策、株価・決算",
     },
+    "cyber": {
+        "ja": CYBER_JA, "en": CYBER_EN, "noise": CYBER_NOISE, "topics": CYBER_TOPICS, "about": "サイバー攻撃の被害、国の対策、セキュリティ会社の決算と買収",
+        "title": "サイバー攻撃・国の対策・セキュリティ株", "examples": "攻撃・被害、国の対策・政策、株価・決算",
+    },
+    "quantum": {
+        "ja": QUANTUM_JA, "en": QUANTUM_EN, "noise": QUANTUM_NOISE, "topics": QUANTUM_TOPICS, "about": "量子コンピュータの開発と会社、レアアースの輸出規制、南鳥島の開発、磁石と重要な鉱物",
+        "title": "量子コンピュータ・レアアース・輸出規制", "examples": "量子コンピュータ、輸出規制・政策、レアアース・鉱物",
+    },
     "energy": {
         "ja": ENERGY_JA, "en": ENERGY_EN, "noise": ENERGY_NOISE, "topics": ENERGY_TOPICS, "about": "原発の再稼働、データセンターの電力需要、送電網、再エネ、原油とガス",
         "title": "原発・電力需要・再エネ・原油", "examples": "原子力・核融合、データセンターと電力、石油・ガス",
+    },
+    "bank": {
+        "ja": BANK_JA, "en": BANK_EN, "noise": BANK_NOISE, "topics": BANK_TOPICS, "about": "日銀やFRBの金利の判断、銀行の統合、保険・証券・決済の会社の決算と買収",
+        "title": "金利・銀行の統合・保険と証券の株", "examples": "金利・中央銀行、買収・統合、株価・決算",
+    },
+    "retail": {
+        "ja": RETAIL_JA, "en": RETAIL_EN, "noise": RETAIL_NOISE, "topics": RETAIL_TOPICS, "about": "小売と外食の会社の決算と値上げ、食品の消費税、買収、毎月の消費の統計",
+        "title": "小売株・外食株・消費税・買収", "examples": "消費税・政策、株価・決算、売上・消費の統計",
     },
 }
 
@@ -229,8 +319,10 @@ def _alias_regex(alias: str) -> re.Pattern:
     if re.fullmatch(r"[\x20-\x7e]+", alias):
         flags = 0 if len(alias) <= 5 else re.I   # 短い名前（Meta, Intel, Dell など）は大文字小文字も合わせる
         return re.compile(rf"(?<![A-Za-z0-9]){a}(?![A-Za-z0-9])", flags)
-    if alias in ("メタ", "ロシュ"):   # 「メタバース」「ゼロシュガー」などに当たらないように
+    if alias in ("メタ", "ロシュ", "シスコ", "ガスト", "カスミ", "ツルハ", "テスコ", "ナイキ", "ニトリ", "ノジマ", "コメリ", "コメダ", "ジンズ", "パルコ", "スタバ"):   # 「メタバース」「ゼロシュガー」「サンフランシスコ」「ニトリル」などに当たらないように
         return re.compile(rf"(?<![ァ-ヶー]){a}(?![ァ-ヶー])")
+    if alias.startswith("イオン"):   # 「タイオン」（ダウンの会社）などに当たらないように
+        return re.compile(rf"(?<![ァ-ヶー]){a}")
     return re.compile(a)
 
 
@@ -429,8 +521,8 @@ def digest_panel(digest: dict, comp: dict[str, str], heading: str, root: str = "
         chips = "".join(f'<a class="news-co" href="{root}c/{esc(c)}.html">{esc(comp[c])}</a>' for c in p.get("companies", []) if c in comp)
         links = "、".join(f'<a href="{esc(x["url"])}" target="_blank" rel="noopener">{esc(x["source"])}</a>'
                          for x in p["links"] if re.match(r"https?://", x["url"]))
-        lis += (f'<li><h3>{esc(p["title"])}</h3><p>{esc(p["body"])}</p>'
-                f'<div class="news-meta"><span>元の記事：{links}</span>{chips}</div></li>')
+        lis += (f'<li><h3>{esc(p["title"])}</h3><div data-fold="続きを読む"><p>{esc(p["body"])}</p>'
+                f'<div class="news-meta"><span>元の記事：{links}</span>{chips}</div></div></li>')
     return f"""
       <section class="panel" aria-labelledby="digest-h">
         <div class="panel-head"><h2 id="digest-h">{esc(heading)}</h2><span class="muted small">{t.month}月{t.day}日 {_hm(t)} 時点</span></div>
@@ -538,10 +630,10 @@ def news_page(store: dict, companies: list[dict], digest: dict | None = None, tr
     body = f"""    <nav class="crumbs small"><a href="./{nav["home"]}">カレンダー</a> › {name}</nav>
     <h1>{name}</h1>
     <p class="lead">国内外の媒体から、{lead}に関する見出しを2時間ごとに集めています。最終更新は{when}（日本時間）、このページには新しいものから7日分を載せ、それより前は<a href="{pre}news/">日ごとのページ</a>に残します。会社名を押すと決算発表日のページが開きます。</p>
-    <div class="company-main">{digest_html(digest or {}, comp, _t(store["generated_at"]))}{summary}{filters_html(order)}{day_html}{archive_html}
+    <div class="company-main flat">{digest_html(digest or {}, comp, _t(store["generated_at"]))}{summary}{filters_html(order)}{day_html}{archive_html}
 {notes_html(industry)}
     </div>
-    <script src="news.js?v=2" defer></script>"""
+    <script src="news.js?v=3" defer></script>"""
     return page_shell(title, desc, f"{SITE}{pre}news.html", body, depth="", industry=industry)
 
 

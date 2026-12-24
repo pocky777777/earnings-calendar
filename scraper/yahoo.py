@@ -1,15 +1,15 @@
-"""会社のサイトから決算日を読めないときに、Yahoo Finance の決算予定日で補う。
+"""会社のサイトから決算日を読めないときに、Yahoo Finance の決算予定日で「予想」を補う。
 
-Yahoo の予定には「会社が発表した日付か、Yahoo の見込みか」の印（isEarningsDateEstimate）が付いている。
-見込みではない日付だけを「確定」として使う。2026-12-23 に、会社の発表で確定していた47社と比べて全部同じ日だった
-（見込みの日付は1日〜数週間ずれるものが多かったので使わない）。
+Yahoo の予定には「決まった日付か、Yahoo の見込みか」の印（isEarningsDateEstimate）が付いている。見込みでない日付だけを使う。
+ただし、それも「予想」として出し、「確定」とは書かない。2026-12-23 の総点検で、会社がまだ日付を出していないもの（アーム、
+東京ガス）や、会社の発表と1日違うもの（エクイノール、レオナルド）が見つかったため。
+会社の発表で確かめたら manual_dates.json に書き、そこで初めて「確定」になる。
 
-- 会社のページや manual_dates.json で同じ決算の確定日が分かっていれば、そちらを使う。
-- 会社が「2月上旬」のように時期だけ出しているときは、その時期に入る日付だけを使う。
+- 会社のページや manual_dates.json で同じ決算の日付や時期が分かっていれば、そちらを使う。
 - Yahoo が日付を取り消したり変えたりしたら、次の更新で直る。取りに行けなかった日は前回のまま残す。
 - 発表が終わった直後の日付は、「発表済み」の記録として足す（次の予想の計算に使う）。
 - companies.json が "backfill": false の会社（Yahoo の日付が発表日と違う）と、"yahoo": false の会社
-  （会社が「目安」としている日付を Yahoo が確定と出す）には使わない。
+  （会社の案内と食い違う）には使わない。
 """
 from __future__ import annotations
 
@@ -20,6 +20,7 @@ from zoneinfo import ZoneInfo
 
 SAME = 45          # この日数以内の予定は同じ決算とみなす
 AHEAD = 100        # これより先の日付は使わない
+BASIS = "Yahoo Finance の決算予定日。会社の発表はまだ確かめていません"
 PAST = 30          # 発表済みとして足すのは、この日数以内のもの
 FIELDS = ("earningsTimestampStart", "earningsTimestamp", "isEarningsDateEstimate")
 
@@ -62,28 +63,48 @@ def _fits(approx: str, d: date) -> bool:
     return approx == f"{d.month}月{part}"
 
 
+def _confirmed(company: dict, quote: dict) -> date | None:
+    """Yahoo が確定としている日付（見込みなら None）。"""
+    ts = quote.get("earningsTimestampStart") or quote.get("earningsTimestamp")
+    if not ts or quote.get("isEarningsDateEstimate") is not False:
+        return None
+    return datetime.fromtimestamp(ts, timezone.utc).astimezone(ZoneInfo(company["tz"])).date()
+
+
+def conflict(events: list[dict], company: dict, quote: dict, today: date) -> str | None:
+    """サイトの確定日と、同じ決算についての Yahoo の確定日が違うとき、Yahoo の日付を返す。"""
+    d = _confirmed(company, quote)
+    if not d or d < today:
+        return None
+    near = [e for e in events if e["company"] == company["id"] and e["status"] == "confirmed"
+            and abs((date.fromisoformat(e["date"]) - d).days) <= SAME]
+    if not near or any(e["date"] == d.isoformat() or (e.get("approx") and _fits(e["approx"], d)) for e in near):
+        return None
+    return d.isoformat()
+
+
 def apply(events: list[dict], company: dict, quote: dict, today: date, now: str) -> list[dict]:
     cid = company["id"]
     mine = [e for e in events if e["company"] == cid]
     # 前回 Yahoo から入れた予定はいったん外して、今日の答えで入れ直す
-    events = [e for e in events if not (e["company"] == cid and e.get("via") == "yahoo" and e["status"] == "confirmed")]
-    ts = quote.get("earningsTimestampStart") or quote.get("earningsTimestamp")
-    if not ts or quote.get("isEarningsDateEstimate") is not False:
+    events = [e for e in events if not (e["company"] == cid and e.get("via") == "yahoo" and e["status"] != "done")]
+    d = _confirmed(company, quote)
+    if d is None:
         return events
-    d = datetime.fromtimestamp(ts, timezone.utc).astimezone(ZoneInfo(company["tz"])).date()
     if not today - timedelta(days=PAST) <= d <= today + timedelta(days=AHEAD):
         return events
     near = [e for e in events if e["company"] == cid and e["status"] != "estimated"
             and abs((date.fromisoformat(e["date"]) - d).days) <= SAME]
-    if any(not (e["status"] == "confirmed" and e.get("approx") and _fits(e["approx"], d)) for e in near):
+    if near:
         return events   # 会社の発表で分かっている（または発表済みの）決算
-    label = next((e.get("label") for e in near if e.get("label")), None)
     old = next((e for e in mine if e.get("via") == "yahoo" and e["date"] == d.isoformat()), None)
     from .update import set_jst
-    ev = {"company": cid, "date": d.isoformat(), "time": None, "tz": company["tz"], "label": label,
-          "status": "confirmed" if d >= today else "done", "approx": None, "source": page(quote["symbol"]),
+    ev = {"company": cid, "date": d.isoformat(), "time": None, "tz": company["tz"], "label": None,
+          "status": "estimated" if d >= today else "done", "approx": None, "source": page(quote["symbol"]),
           "checked_at": now, "via": "yahoo"}
+    if d >= today:
+        ev["basis"] = BASIS
     if old and old.get("label"):
         ev["label"] = old["label"]
     set_jst(ev, company)
-    return [e for e in events if e not in near] + [ev]
+    return events + [ev]

@@ -1,0 +1,48 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//hitokuchi-kessan//earnings-calendar//JA
+CALSCALE:GREGORIAN
+X-WR-CALNAME:ソニーグループの決算予定
+X-WR-TIMEZONE:Asia/Tokyo
+REFRESH-INTERVAL;VALUE=DURATION:PT12H
+BEGIN:VEVENT
+UID:6758-2026-11-05@hitokuchi-kessan
+DTSTAMP:20261223T093215Z
+DTSTART;VALUE=DATE:20261105
+DTEND;VALUE=DATE:20261106
+SUMMARY:ソニーグループ（6758）決算 12:00頃［発表済み］
+URL:https://hitokuchi-kessan.com/c/6758.html
+END:VEVENT
+BEGIN:VEVENT
+UID:6758-2027-02-04@hitokuchi-kessan
+DTSTAMP:20261223T093215Z
+DTSTART;VALUE=DATE:20270204
+DTEND;VALUE=DATE:20270205
+SUMMARY:ソニーグループ（6758）決算 12:00頃
+URL:https://hitokuchi-kessan.com/c/6758.html
+END:VEVENT
+BEGIN:VEVENT
+UID:en-zelda@hitokuchi-kessan
+DTSTAMP:20261223T093215Z
+DTSTART;VALUE=DATE:20270429
+DTEND;VALUE=DATE:20270430
+SUMMARY:発売・公開：ソニーグループ 映画「ゼルダの伝説」
+URL:https://hitokuchi-kessan.com/ent-pipeline.html#en-zelda
+END:VEVENT
+BEGIN:VEVENT
+UID:en-gow@hitokuchi-kessan
+DTSTAMP:20261223T093215Z
+DTSTART;VALUE=DATE:20270520
+DTEND;VALUE=DATE:20270521
+SUMMARY:発売・公開：ソニーグループ ゴッド・オブ・ウォー 新作
+URL:https://hitokuchi-kessan.com/ent-pipeline.html#en-gow
+END:VEVENT
+BEGIN:VEVENT
+UID:en-spiderverse@hitokuchi-kessan
+DTSTAMP:20261223T093215Z
+DTSTART;VALUE=DATE:20270618
+DTEND;VALUE=DATE:20270619
+SUMMARY:発売・公開：ソニーグループ スパイダーバース完結編
+URL:https://hitokuchi-kessan.com/ent-pipeline.html#en-spiderverse
+END:VEVENT
+END:VCALENDAR
