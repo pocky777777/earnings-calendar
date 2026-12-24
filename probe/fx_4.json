@@ -1,0 +1,29 @@
+{
+"CELH https://ir.celsiusholdingsinc.com/news-events/ir-calendar False": "HTTP 404: https://ir.celsiusholdingsinc.com/news-events/ir-calendar",
+"CELH https://ir.celsiusholdingsinc.com/news-events/ir-calendar True": "HTTP 404: https://ir.celsiusholdingsinc.com/news-events/ir-calendar",
+"HEIA.AS https://www.theheinekencompany.com/investors/financial-calendar False": "HTTP 403: https://www.theheinekencompany.com/investors/financial-calendar",
+"GIS https://investors.generalmills.com/events-and-presentations/default.aspx False": [
+[],
+[],
+[]
+],
+"GIS https://investors.generalmills.com/events-and-presentations/default.aspx True": [
+[],
+[],
+[
+"General Mills Second-quarter Fiscal 2027 Earnings",
+"Webcast General Mills Second-quarter Fiscal 2027 Earnings, December 17, 2026, (opens in new window)",
+"General Mills First-quarter Fiscal 2027 Earnings",
+"Webcast General Mills First-quarter Fiscal 2027 Earnings, September 23, 2026, (opens in new window)",
+"March 18, 2026",
+"Webcast General Mills Third-quarter Fiscal 2026 Earnings, March 18, 2026, (opens in new window)",
+"Press Release Open Event Link, PDF file, March 18, 2026, (opens in new window)",
+"Presentation Open Event Link, PDF file, March 18, 2026, (opens in new window)"
+]
+],
+"HSY https://investors.thehersheycompany.com/events-and-presentations False": "HTTP 404: https://investors.thehersheycompany.com/events-and-presentations",
+"HSY https://investors.thehersheycompany.com/events-and-presentations True": "HTTP 404: https://investors.thehersheycompany.com/events-and-presentations",
+"BG https://investors.bunge.com/investors/events-and-presentations False": "HTTP 403: https://investors.bunge.com/investors/events-and-presentations",
+"EL https://www.elcompanies.com/en/investors/events-and-presentations False": "HTTP 403: https://www.elcompanies.com/en/investors/events-and-presentations",
+"HLN.L https://www.haleon.com/investors/financial-calendar False": "HTTP 403: https://www.haleon.com/investors/financial-calendar"
+}

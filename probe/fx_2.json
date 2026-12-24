@@ -1,0 +1,48 @@
+{
+"KDP https://investors.keurigdrpepper.com/events-and-presentations False": [
+[],
+[],
+[]
+],
+"KDP https://investors.keurigdrpepper.com/events-and-presentations True": [
+[],
+[],
+[
+"February 2026",
+"Tuesday, February 24, 2026"
+]
+],
+"MO https://investor.altria.com/events-and-presentations/default.aspx False": "HTTP 404: https://investor.altria.com/events-and-presentations/default.aspx",
+"MO https://investor.altria.com/events-and-presentations/default.aspx True": "HTTP 404: https://investor.altria.com/events-and-presentations/default.aspx",
+"BATS.L https://www.bat.com/investors-and-reporting/financial-calendar False": "HTTP 403: https://www.bat.com/investors-and-reporting/financial-calendar",
+"BN.PA https://www.danone.com/investor-relations/calendar.html False": "HTTP 404: https://www.danone.com/investor-relations/calendar.html",
+"BN.PA https://www.danone.com/investor-relations/calendar.html True": "HTTP 404: https://www.danone.com/investor-relations/calendar.html",
+"JBS https://ir.jbsglobal.com/en/investor-services/events-calendar/ False": "HTTP 404: https://ir.jbsglobal.com/en/investor-services/events-calendar/",
+"JBS https://ir.jbsglobal.com/en/investor-services/events-calendar/ True": "HTTP 404: https://ir.jbsglobal.com/en/investor-services/events-calendar/",
+"CHD https://investor.churchdwight.com/investors/events-and-presentations False": [
+[],
+[],
+[]
+],
+"CHD https://investor.churchdwight.com/investors/events-and-presentations True": [
+[],
+[],
+[
+"February 18, 2026",
+"February 18, 2026",
+"Video Open Event Link, Online link, February 18, 2026, (opens in new window)",
+"January 30, 2026",
+"Webcast 2026 Church & Dwight Analyst Day, January 30, 2026, (opens in new window)",
+"Press Release Open Event Link, PDF file, January 30, 2026, (opens in new window)",
+"Presentation Open Event Link, PDF file, January 30, 2026, (opens in new window)",
+"February 20, 2025"
+]
+],
+"ULVR.L https://www.unilever.com/investors/investor-events/ False": "HTTP 403: https://www.unilever.com/investors/investor-events/",
+"9633.HK https://en.nongfuspring.com/investor.html False": [
+[],
+[],
+[]
+],
+"9633.HK https://en.nongfuspring.com/investor.html True": "表示できませんでした: Page.goto: Timeout 25000ms exceeded.\nCall log:\n  - navigating to \"https://en.nongfuspring.com/inve"
+}

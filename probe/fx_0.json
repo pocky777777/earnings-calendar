@@ -1,0 +1,21 @@
+{
+"KO https://investors.coca-colacompany.com/news-events/events False": [
+[],
+[],
+[]
+],
+"KO https://investors.coca-colacompany.com/news-events/events True": [
+[],
+[],
+[]
+],
+"BF-B https://investors.brown-forman.com/events-and-presentations/default.aspx False": "HTTP 404: https://investors.brown-forman.com/events-and-presentations/default.aspx",
+"BF-B https://investors.brown-forman.com/events-and-presentations/default.aspx True": "HTTP 404: https://investors.brown-forman.com/events-and-presentations/default.aspx",
+"DGE.L https://www.diageo.com/en/investors/financial-calendar False": "HTTP 403: https://www.diageo.com/en/investors/financial-calendar",
+"MKC https://ir.mccormick.com/news-and-events/events-and-presentations False": "HTTP 403: https://ir.mccormick.com/news-and-events/events-and-presentations",
+"BARN.SW https://www.barry-callebaut.com/en/about-us/investors/financial-calendar False": "HTTP 403: https://www.barry-callebaut.com/en/about-us/investors/financial-calendar",
+"CL https://investor.colgatepalmolive.com/events-and-presentations False": "HTTP 403: https://investor.colgatepalmolive.com/events-and-presentations",
+"ELF https://investor.elfbeauty.com/stock-and-financial/events-and-presentations False": "HTTP 403: https://investor.elfbeauty.com/stock-and-financial/events-and-presentations",
+"HEN3.DE https://www.henkel.com/investors-and-analysts/financial-calendar False": "HTTP 400: https://www.henkel.com/investors-and-analysts/financial-calendar",
+"HEN3.DE https://www.henkel.com/investors-and-analysts/financial-calendar True": "HTTP 400: https://www.henkel.com/investors-and-analysts/financial-calendar"
+}

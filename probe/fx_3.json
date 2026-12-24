@@ -1,0 +1,58 @@
+{
+"MNST https://investors.monsterbevcorp.com/events-and-presentations False": "HTTP 403: https://investors.monsterbevcorp.com/events-and-presentations",
+"ABI.BR https://www.ab-inbev.com/investors/financial-calendar False": "HTTP 404: https://www.ab-inbev.com/investors/financial-calendar",
+"ABI.BR https://www.ab-inbev.com/investors/financial-calendar True": "HTTP 404: https://www.ab-inbev.com/investors/financial-calendar",
+"KHC https://ir.kraftheinzcompany.com/events-and-presentations False": [
+[],
+[],
+[]
+],
+"KHC https://ir.kraftheinzcompany.com/events-and-presentations True": [
+[],
+[],
+[]
+],
+"MDLZ https://ir.mondelezinternational.com/events-and-presentations False": "HTTP 403: https://ir.mondelezinternational.com/events-and-presentations",
+"ADM https://investors.adm.com/events-and-presentations/default.aspx False": [
+[],
+[],
+[]
+],
+"ADM https://investors.adm.com/events-and-presentations/default.aspx True": [
+[],
+[],
+[]
+],
+"CLX https://investors.thecloroxcompany.com/investors/news-and-events/events-and-presentations False": [
+[],
+[],
+[]
+],
+"CLX https://investors.thecloroxcompany.com/investors/news-and-events/events-and-presentations True": [
+[],
+[],
+[
+"FY 2027 First Quarter Earnings",
+"Webcast FY 2027 First Quarter Earnings, 11/02/2026, (opens in new window)",
+"FY 2027 First Quarter Earnings"
+]
+],
+"RKT.L https://www.reckitt.com/investors/financial-calendar/ False": [
+[],
+[],
+[]
+],
+"RKT.L https://www.reckitt.com/investors/financial-calendar/ True": [
+[],
+[
+"2027-02-25",
+"2027-04-27"
+],
+[
+"January - December 2027",
+"25 Feb 2027 FY26 Results Reports & Presentations",
+"27 Apr 2027 2027 Q1 Trading Update Reports & Presentations",
+"28 Jul 2027 2027 Half Year Results Reports & Presentations"
+]
+]
+}

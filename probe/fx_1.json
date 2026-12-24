@@ -1,0 +1,47 @@
+{
+"PEP https://www.pepsico.com/investors/events-and-presentations False": [
+[],
+[],
+[]
+],
+"PEP https://www.pepsico.com/investors/events-and-presentations True": [
+[],
+[],
+[]
+],
+"PM https://www.pmi.com/investor-relations/press-releases-and-events False": [
+[],
+[],
+[]
+],
+"PM https://www.pmi.com/investor-relations/press-releases-and-events True": "表示できませんでした: Page.goto: Timeout 25000ms exceeded.\nCall log:\n  - navigating to \"https://www.pmi.com/investor-rel",
+"RI.PA https://www.pernod-ricard.com/en/investors/financial-calendar False": "HTTP 404: https://www.pernod-ricard.com/en/investors/financial-calendar",
+"RI.PA https://www.pernod-ricard.com/en/investors/financial-calendar True": "HTTP 404: https://www.pernod-ricard.com/en/investors/financial-calendar",
+"NESN.SW https://www.nestle.com/investors/events False": "HTTP 403: https://www.nestle.com/investors/events",
+"TSN https://ir.tyson.com/news-events/events-and-presentations False": "HTTP 404: https://ir.tyson.com/news-events/events-and-presentations",
+"TSN https://ir.tyson.com/news-events/events-and-presentations True": "HTTP 404: https://ir.tyson.com/news-events/events-and-presentations",
+"KMB https://investor.kimberly-clark.com/news-and-events/events-and-presentations False": "HTTP 403: https://investor.kimberly-clark.com/news-and-events/events-and-presentations",
+"OR.PA https://www.loreal-finance.com/eng/events False": "HTTP 404: https://www.loreal-finance.com/eng/events",
+"OR.PA https://www.loreal-finance.com/eng/events True": "HTTP 404: https://www.loreal-finance.com/eng/events",
+"ESSITY-B.ST https://www.essity.com/investors/calendar/ False": [
+[],
+[],
+[]
+],
+"ESSITY-B.ST https://www.essity.com/investors/calendar/ True": [
+[],
+[
+"2027-03-01"
+],
+[
+"2027",
+"Silent period January 1 – 20, 2027",
+"Essity publishes its report for quarter 4 and full year 2026 on January 21 at approximately 07:00",
+"Essity’s Annual Report 2026 is intended to be published during the week starting March 1, 2027",
+"Silent period April 1 – 21, 2027",
+"Annual General Meeting 2027",
+"Essity’s Annual General Meeting will be held in Stockholm on April 7, 2027",
+"Essity publishes the interim report quarter 1, 2027"
+]
+]
+}

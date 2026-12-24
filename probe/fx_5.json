@@ -1,0 +1,36 @@
+{
+"STZ https://ir.cbrands.com/news-events/events-presentations False": "HTTP 404: https://ir.cbrands.com/news-events/events-presentations",
+"STZ https://ir.cbrands.com/news-events/events-presentations True": "HTTP 404: https://ir.cbrands.com/news-events/events-presentations",
+"CARL-B.CO https://www.carlsberggroup.com/investor-relations/financial-calendar/ False": "HTTP 404: https://www.carlsberggroup.com/investor-relations/financial-calendar/",
+"CARL-B.CO https://www.carlsberggroup.com/investor-relations/financial-calendar/ True": "HTTP 404: https://www.carlsberggroup.com/investor-relations/financial-calendar/",
+"CAG https://www.conagrabrands.com/investor-relations/events-and-presentations False": "HTTP 403: https://www.conagrabrands.com/investor-relations/events-and-presentations",
+"LISN.SW https://www.lindt-spruengli.com/investors/financial-calendar False": "HTTP 404: https://www.lindt-spruengli.com/investors/financial-calendar",
+"LISN.SW https://www.lindt-spruengli.com/investors/financial-calendar True": "HTTP 404: https://www.lindt-spruengli.com/investors/financial-calendar",
+"PG https://www.pginvestor.com/events-and-presentations/default.aspx False": [
+[],
+[],
+[]
+],
+"PG https://www.pginvestor.com/events-and-presentations/default.aspx True": [
+[
+"2027-01-22"
+],
+[
+"2027-01-22"
+],
+[
+"January 22, 2027",
+"Q2 2027 The Procter & Gamble Earnings Conference Call",
+"Webcast Q2 2027 The Procter & Gamble Earnings Conference Call , January 22, 2027, (opens in new window)",
+"Q1 2027 The Procter & Gamble Earnings Conference Call",
+"Webcast Q1 2027 The Procter & Gamble Earnings Conference Call, October 22, 2026, (opens in new window)",
+"Q1 2027 Earnings Release Open Event Link, PDF file, October 22, 2026, (opens in new window)",
+"Q1 2027 Reg G Open Event Link, PDF file, October 22, 2026, (opens in new window)",
+"Q1 2027 Presentation Open Event Link, PDF file, October 22, 2026, (opens in new window)"
+]
+],
+"COTY https://investors.coty.com/events-and-presentations False": "HTTP 404: https://investors.coty.com/events-and-presentations",
+"COTY https://investors.coty.com/events-and-presentations True": "HTTP 404: https://investors.coty.com/events-and-presentations",
+"BEI.DE https://www.beiersdorf.com/investor-relations/financial-calendar False": "HTTP 404: https://www.beiersdorf.com/investor-relations/financial-calendar",
+"BEI.DE https://www.beiersdorf.com/investor-relations/financial-calendar True": "HTTP 404: https://www.beiersdorf.com/investor-relations/financial-calendar"
+}
