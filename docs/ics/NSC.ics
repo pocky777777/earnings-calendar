@@ -1,0 +1,40 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//hitokuchi-kessan//earnings-calendar//JA
+CALSCALE:GREGORIAN
+X-WR-CALNAME:ノーフォーク・サザンの決算予定
+X-WR-TIMEZONE:Asia/Tokyo
+REFRESH-INTERVAL;VALUE=DURATION:PT12H
+BEGIN:VEVENT
+UID:NSC-2026-10-22@hitokuchi-kessan
+DTSTAMP:20261224T082508Z
+DTSTART;VALUE=DATE:20261022
+DTEND;VALUE=DATE:20261023
+SUMMARY:ノーフォーク・サザン（NSC）決算 21:00頃［発表済み］
+URL:https://hitokuchi-kessan.com/c/NSC.html
+END:VEVENT
+BEGIN:VEVENT
+UID:NSC-2027-01-28@hitokuchi-kessan
+DTSTAMP:20261224T082508Z
+DTSTART;VALUE=DATE:20270128
+DTEND;VALUE=DATE:20270129
+SUMMARY:ノーフォーク・サザン（NSC）決算 22:00頃［予想］
+URL:https://hitokuchi-kessan.com/c/NSC.html
+END:VEVENT
+BEGIN:VEVENT
+UID:ra-stb1@hitokuchi-kessan
+DTSTAMP:20261224T082508Z
+DTSTART;VALUE=DATE:20270217
+DTEND;VALUE=DATE:20270218
+SUMMARY:審査・認可：ノーフォーク・サザン 鉄道の合併審査：返答の期限
+URL:https://hitokuchi-kessan.com/rail-pipeline.html#ra-stb1
+END:VEVENT
+BEGIN:VEVENT
+UID:ra-stb2@hitokuchi-kessan
+DTSTAMP:20261224T082508Z
+DTSTART;VALUE=DATE:20270529
+DTEND;VALUE=DATE:20270530
+SUMMARY:審査・認可：ノーフォーク・サザン 鉄道の合併審査：最後の書面
+URL:https://hitokuchi-kessan.com/rail-pipeline.html#ra-stb2
+END:VEVENT
+END:VCALENDAR

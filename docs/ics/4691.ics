@@ -1,0 +1,32 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//hitokuchi-kessan//earnings-calendar//JA
+CALSCALE:GREGORIAN
+X-WR-CALNAME:ワシントンホテルの決算予定
+X-WR-TIMEZONE:Asia/Tokyo
+REFRESH-INTERVAL;VALUE=DURATION:PT12H
+BEGIN:VEVENT
+UID:4691-2026-11-13@hitokuchi-kessan
+DTSTAMP:20261224T082508Z
+DTSTART;VALUE=DATE:20261113
+DTEND;VALUE=DATE:20261114
+SUMMARY:ワシントンホテル（4691）決算 15:30［発表済み］
+URL:https://hitokuchi-kessan.com/c/4691.html
+END:VEVENT
+BEGIN:VEVENT
+UID:ra-stay1@hitokuchi-kessan
+DTSTAMP:20261224T082508Z
+DTSTART;VALUE=DATE:20270129
+DTEND;VALUE=DATE:20270130
+SUMMARY:経済の統計：ワシントンホテル 宿泊の統計
+URL:https://hitokuchi-kessan.com/rail-pipeline.html#ra-stay1
+END:VEVENT
+BEGIN:VEVENT
+UID:ra-stay2@hitokuchi-kessan
+DTSTAMP:20261224T082508Z
+DTSTART;VALUE=DATE:20270226
+DTEND;VALUE=DATE:20270227
+SUMMARY:経済の統計：ワシントンホテル 宿泊の統計（1年の合計）
+URL:https://hitokuchi-kessan.com/rail-pipeline.html#ra-stay2
+END:VEVENT
+END:VCALENDAR

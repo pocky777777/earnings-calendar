@@ -193,6 +193,20 @@
         "設備工事・プラント",
         "建材・住宅設備・建機"
       ]
+    },
+    {
+      "id": "rail",
+      "name": "鉄道・航空",
+      "page": "rail.html",
+      "label": "鉄道・航空・旅行関連",
+      "categories": [
+        "JR・地下鉄",
+        "私鉄・バス",
+        "航空・空港",
+        "旅行・ホテル",
+        "車両・機体・設備",
+        "海外の鉄道"
+      ]
     }
   ],
   "companies": [
@@ -1337,7 +1351,8 @@
       "also": {
         "robot": "工場・物流の自動化",
         "energy": "発電・送電の設備",
-        "quantum": "量子コンピュータをつくる"
+        "quantum": "量子コンピュータをつくる",
+        "rail": "車両・機体・設備"
       }
     },
     {
@@ -1542,7 +1557,8 @@
         "car": "センサー・部品",
         "robot": "ロボットをつくる",
         "space": "衛星・宇宙データ",
-        "energy": "発電・送電の設備"
+        "energy": "発電・送電の設備",
+        "rail": "車両・機体・設備"
       }
     },
     {
@@ -2571,7 +2587,10 @@
       ],
       "manual": true,
       "manual_reason": "会社のサイトが自動取得を断っているか、予定のページから決算日を機械で読めないため、Yahoo Finance の確定日と、週2回の確認（manual_dates.json）で補う（2026-12-23 確認）",
-      "about": "信号機の大手。信号の情報を車に伝えるなど、道路の側から自動運転を支えます。"
+      "about": "信号機の大手。信号の情報を車に伝えるなど、道路の側から自動運転を支えます。",
+      "also": {
+        "rail": "車両・機体・設備"
+      }
     },
     {
       "id": "GM",
@@ -3300,7 +3319,8 @@
       "about": "航空機やバイク、発電設備まで手がける重工大手。産業用ロボットの老舗で、人型ロボット「Kaleido」や手術支援ロボットも開発しています。",
       "also": {
         "space": "防衛の大手",
-        "energy": "発電・送電の設備"
+        "energy": "発電・送電の設備",
+        "rail": "車両・機体・設備"
       }
     },
     {
@@ -3555,7 +3575,10 @@
         }
       ],
       "backfill": false,
-      "about": "産業用ロボットの大きな関節に使う精密減速機の世界大手。鉄道のブレーキや自動ドアも手がけます。"
+      "about": "産業用ロボットの大きな関節に使う精密減速機の世界大手。鉄道のブレーキや自動ドアも手がけます。",
+      "also": {
+        "rail": "車両・機体・設備"
+      }
     },
     {
       "id": "6302",
@@ -8815,7 +8838,10 @@
           "next_only": true
         }
       ],
-      "about": "旅客機の2強の一つで、戦闘機や宇宙船も作ります。旅客機を何機作れるかと、宇宙船「スターライナー」の立て直しが見どころです。"
+      "about": "旅客機の2強の一つで、戦闘機や宇宙船も作ります。旅客機を何機作れるかと、宇宙船「スターライナー」の立て直しが見どころです。",
+      "also": {
+        "rail": "車両・機体・設備"
+      }
     },
     {
       "id": "HII",
@@ -9010,7 +9036,10 @@
           "next_only": true
         }
       ],
-      "about": "旅客機の世界最大手。戦闘機や輸送機、衛星も作り、欧州の宇宙事業の中心です。"
+      "about": "旅客機の世界最大手。戦闘機や輸送機、衛星も作り、欧州の宇宙事業の中心です。",
+      "also": {
+        "rail": "車両・機体・設備"
+      }
     },
     {
       "id": "AM.PA",
@@ -24762,7 +24791,10 @@
       ],
       "manual": true,
       "manual_reason": "会社のサイトが自動取得を断っているか、予定のページから決算日を機械で読めないため、Yahoo Finance の確定日と、週2回の確認（manual_dates.json）で補う（2026-12-24 確認）",
-      "about": "鉄道の電気の工事の最大手。JR東日本の仕事が柱です。"
+      "about": "鉄道の電気の工事の最大手。JR東日本の仕事が柱です。",
+      "also": {
+        "rail": "車両・機体・設備"
+      }
     },
     {
       "id": "1946",
@@ -28854,6 +28886,2134 @@
       "manual": true,
       "manual_reason": "会社のサイトが自動取得を断っているか、予定のページから決算日を機械で読めないため、Yahoo Finance の確定日と、週2回の確認（manual_dates.json）で補う（2026-12-24 確認）",
       "about": "米国の石炭の最大手。オーストラリアで製鉄用の石炭も掘ります。"
+    },
+    {
+      "id": "9020",
+      "name": "JR東日本",
+      "name_en": "East Japan Railway",
+      "market": "JP",
+      "role": "leader",
+      "industry": "rail",
+      "category": "JR・地下鉄",
+      "lang": "ja",
+      "tz": "Asia/Tokyo",
+      "ir_url": "https://www.jreast.co.jp/investor/",
+      "sources": [
+        {
+          "url": "https://www.jreast.co.jp/investor/"
+        }
+      ],
+      "manual": true,
+      "manual_reason": "会社のサイトが自動取得を断っているか、予定のページから決算日を機械で読めないため、Yahoo Finance の予定日と、定期の確認（manual_dates.json）で補う（2026-12-24 確認）",
+      "about": "首都圏と東北・上越新幹線の鉄道会社。Suicaや駅の再開発など、鉄道以外の稼ぎも増やしています。"
+    },
+    {
+      "id": "9022",
+      "name": "JR東海",
+      "name_en": "Central Japan Railway",
+      "market": "JP",
+      "role": "leader",
+      "industry": "rail",
+      "category": "JR・地下鉄",
+      "lang": "ja",
+      "tz": "Asia/Tokyo",
+      "ir_url": "https://company.jr-central.co.jp/ir/",
+      "sources": [
+        {
+          "url": "https://company.jr-central.co.jp/ir/calendar/",
+          "render": true,
+          "next_only": true
+        }
+      ],
+      "about": "東海道新幹線の会社。利益の多くを新幹線で稼ぎ、リニア中央新幹線を建設しています。"
+    },
+    {
+      "id": "9021",
+      "name": "JR西日本",
+      "name_en": "West Japan Railway",
+      "market": "JP",
+      "role": "leader",
+      "industry": "rail",
+      "category": "JR・地下鉄",
+      "lang": "ja",
+      "tz": "Asia/Tokyo",
+      "ir_url": "https://www.westjr.co.jp/company/ir/",
+      "sources": [
+        {
+          "url": "https://www.westjr.co.jp/company/ir/library/calendar/",
+          "next_only": true
+        }
+      ],
+      "about": "関西の在来線と山陽・北陸新幹線の会社。駅ビルやホテルも持ち、訪日客の動きにも左右されます。"
+    },
+    {
+      "id": "9142",
+      "name": "JR九州",
+      "name_en": "Kyushu Railway",
+      "market": "JP",
+      "role": "leader",
+      "industry": "rail",
+      "category": "JR・地下鉄",
+      "lang": "ja",
+      "tz": "Asia/Tokyo",
+      "ir_url": "https://www.jrkyushu.co.jp/company/ir/",
+      "sources": [
+        {
+          "url": "https://www.jrkyushu.co.jp/company/ir/library/calendar/",
+          "next_only": true
+        }
+      ],
+      "about": "九州新幹線と九州の在来線の会社。駅ビルやマンションなど、不動産の利益が大きいのが特徴です。"
+    },
+    {
+      "id": "9023",
+      "name": "東京メトロ",
+      "name_en": "Tokyo Metro",
+      "market": "JP",
+      "role": "leader",
+      "industry": "rail",
+      "category": "JR・地下鉄",
+      "lang": "ja",
+      "tz": "Asia/Tokyo",
+      "ir_url": "https://www.tokyometro.jp/corporate/ir/index.html",
+      "sources": [
+        {
+          "url": "https://www.tokyometro.jp/corporate/ir/index.html"
+        }
+      ],
+      "manual": true,
+      "manual_reason": "会社のサイトが自動取得を断っているか、予定のページから決算日を機械で読めないため、Yahoo Finance の予定日と、定期の確認（manual_dates.json）で補う（2026-12-24 確認）",
+      "about": "東京の地下鉄9路線の会社。2024年に上場し、有楽町線と南北線の延伸を進めています。"
+    },
+    {
+      "id": "9005",
+      "name": "東急",
+      "name_en": "Tokyu",
+      "market": "JP",
+      "role": "leader",
+      "industry": "rail",
+      "category": "私鉄・バス",
+      "lang": "ja",
+      "tz": "Asia/Tokyo",
+      "ir_url": "https://www.tokyu.co.jp/ir/",
+      "sources": [
+        {
+          "url": "https://www.tokyu.co.jp/ir/"
+        }
+      ],
+      "manual": true,
+      "manual_reason": "会社のサイトが自動取得を断っているか、予定のページから決算日を機械で読めないため、Yahoo Finance の予定日と、定期の確認（manual_dates.json）で補う（2026-12-24 確認）",
+      "about": "東横線や田園都市線の会社。渋谷の再開発やホテルなど、沿線のまちづくりでも稼ぎます。"
+    },
+    {
+      "id": "9042",
+      "name": "阪急阪神ホールディングス",
+      "name_en": "Hankyu Hanshin Holdings",
+      "market": "JP",
+      "role": "leader",
+      "industry": "rail",
+      "category": "私鉄・バス",
+      "lang": "ja",
+      "tz": "Asia/Tokyo",
+      "ir_url": "https://www.hankyu-hanshin.co.jp/ir/",
+      "sources": [
+        {
+          "url": "https://www.hankyu-hanshin.co.jp/ir/"
+        }
+      ],
+      "manual": true,
+      "manual_reason": "会社のサイトが自動取得を断っているか、予定のページから決算日を機械で読めないため、Yahoo Finance の予定日と、定期の確認（manual_dates.json）で補う（2026-12-24 確認）",
+      "about": "阪急電鉄と阪神電気鉄道の親会社。梅田の不動産、阪神タイガース、宝塚歌劇も持ちます。"
+    },
+    {
+      "id": "9041",
+      "name": "近鉄グループホールディングス",
+      "name_en": "Kintetsu Group Holdings",
+      "market": "JP",
+      "role": "leader",
+      "industry": "rail",
+      "category": "私鉄・バス",
+      "lang": "ja",
+      "tz": "Asia/Tokyo",
+      "ir_url": "https://www.kintetsu-g-hd.co.jp/ir/",
+      "sources": [
+        {
+          "url": "https://www.kintetsu-g-hd.co.jp/ir/calendar/",
+          "next_only": true
+        }
+      ],
+      "about": "私鉄で最も長い路線を持つ近鉄の親会社。国際物流の近鉄エクスプレスが売上の大きな柱です。"
+    },
+    {
+      "id": "9001",
+      "name": "東武鉄道",
+      "name_en": "Tobu Railway",
+      "market": "JP",
+      "role": "leader",
+      "industry": "rail",
+      "category": "私鉄・バス",
+      "lang": "ja",
+      "tz": "Asia/Tokyo",
+      "ir_url": "https://www.tobu.co.jp/ir/",
+      "sources": [
+        {
+          "url": "https://www.tobu.co.jp/ir/calendar/",
+          "next_only": true
+        }
+      ],
+      "about": "東武東上線やスカイツリーラインの会社。東京スカイツリーと日光の観光も持ちます。"
+    },
+    {
+      "id": "9007",
+      "name": "小田急電鉄",
+      "name_en": "Odakyu Electric Railway",
+      "market": "JP",
+      "role": "leader",
+      "industry": "rail",
+      "category": "私鉄・バス",
+      "lang": "ja",
+      "tz": "Asia/Tokyo",
+      "ir_url": "https://www.odakyu.jp/ir/",
+      "sources": [
+        {
+          "url": "https://www.odakyu.jp/ir/"
+        }
+      ],
+      "manual": true,
+      "manual_reason": "会社のサイトが自動取得を断っているか、予定のページから決算日を機械で読めないため、Yahoo Finance の予定日と、定期の確認（manual_dates.json）で補う（2026-12-24 確認）",
+      "about": "新宿と箱根・江の島を結ぶ私鉄。新宿駅西口の再開発を進めています。"
+    },
+    {
+      "id": "9008",
+      "name": "京王電鉄",
+      "name_en": "Keio",
+      "market": "JP",
+      "role": "leader",
+      "industry": "rail",
+      "category": "私鉄・バス",
+      "lang": "ja",
+      "tz": "Asia/Tokyo",
+      "ir_url": "https://www.keio.co.jp/company/stockholder/index.html",
+      "sources": [
+        {
+          "url": "https://www.keio.co.jp/company/stockholder/index.html"
+        }
+      ],
+      "manual": true,
+      "manual_reason": "会社のサイトが自動取得を断っているか、予定のページから決算日を機械で読めないため、Yahoo Finance の予定日と、定期の確認（manual_dates.json）で補う（2026-12-24 確認）",
+      "about": "新宿と八王子・高尾山を結ぶ私鉄。京王プラザホテルなど、ホテルの利益も大きい会社です。"
+    },
+    {
+      "id": "9009",
+      "name": "京成電鉄",
+      "name_en": "Keisei Electric Railway",
+      "market": "JP",
+      "role": "leader",
+      "industry": "rail",
+      "category": "私鉄・バス",
+      "lang": "ja",
+      "tz": "Asia/Tokyo",
+      "ir_url": "https://www.keisei.co.jp/keisei/ir/index.html",
+      "sources": [
+        {
+          "url": "https://www.keisei.co.jp/keisei/ir/index.html"
+        }
+      ],
+      "manual": true,
+      "manual_reason": "会社のサイトが自動取得を断っているか、予定のページから決算日を機械で読めないため、Yahoo Finance の予定日と、定期の確認（manual_dates.json）で補う（2026-12-24 確認）",
+      "about": "成田空港へのスカイライナーを走らせる私鉄。東京ディズニーリゾートの会社の大株主でもあります。"
+    },
+    {
+      "id": "9006",
+      "name": "京浜急行電鉄",
+      "name_en": "Keikyu",
+      "market": "JP",
+      "role": "leader",
+      "industry": "rail",
+      "category": "私鉄・バス",
+      "lang": "ja",
+      "tz": "Asia/Tokyo",
+      "ir_url": "https://www.keikyu.co.jp/ir/",
+      "sources": [
+        {
+          "url": "https://www.keikyu.co.jp/ir/calendar.html",
+          "next_only": true
+        }
+      ],
+      "about": "品川と羽田空港・横浜・三浦を結ぶ私鉄。品川駅の周りの再開発を進めています。"
+    },
+    {
+      "id": "9003",
+      "name": "相鉄ホールディングス",
+      "name_en": "Sotetsu Holdings",
+      "market": "JP",
+      "role": "leader",
+      "industry": "rail",
+      "category": "私鉄・バス",
+      "lang": "ja",
+      "tz": "Asia/Tokyo",
+      "usual_time": "14:00",
+      "ir_url": "https://www.sotetsu.co.jp/ir/",
+      "sources": [
+        {
+          "url": "https://www.sotetsu.co.jp/ir/"
+        }
+      ],
+      "manual": true,
+      "manual_reason": "会社のサイトが自動取得を断っているか、予定のページから決算日を機械で読めないため、Yahoo Finance の予定日と、定期の確認（manual_dates.json）で補う（2026-12-24 確認）",
+      "about": "横浜を中心とする相鉄線の親会社。ホテルと不動産も大きな柱です。"
+    },
+    {
+      "id": "9024",
+      "name": "西武ホールディングス",
+      "name_en": "Seibu Holdings",
+      "market": "JP",
+      "role": "leader",
+      "industry": "rail",
+      "category": "私鉄・バス",
+      "lang": "ja",
+      "tz": "Asia/Tokyo",
+      "usual_time": "14:00",
+      "ir_url": "https://www.seibuholdings.co.jp/ir/",
+      "sources": [
+        {
+          "url": "https://www.seibuholdings.co.jp/ir/",
+          "render": true,
+          "next_only": true
+        }
+      ],
+      "about": "西武鉄道とプリンスホテルの親会社。持っている不動産を売って、次の開発に回しています。"
+    },
+    {
+      "id": "9045",
+      "name": "京阪ホールディングス",
+      "name_en": "Keihan Holdings",
+      "market": "JP",
+      "role": "leader",
+      "industry": "rail",
+      "category": "私鉄・バス",
+      "lang": "ja",
+      "tz": "Asia/Tokyo",
+      "usual_time": "14:00",
+      "ir_url": "https://www.keihan-holdings.co.jp/ir/",
+      "sources": [
+        {
+          "url": "https://www.keihan-holdings.co.jp/ir/"
+        }
+      ],
+      "manual": true,
+      "manual_reason": "会社のサイトが自動取得を断っているか、予定のページから決算日を機械で読めないため、Yahoo Finance の予定日と、定期の確認（manual_dates.json）で補う（2026-12-24 確認）",
+      "about": "大阪と京都を結ぶ京阪電車の親会社。不動産の利益が鉄道より大きい会社です。"
+    },
+    {
+      "id": "9044",
+      "name": "NANKAI（旧・南海電気鉄道）",
+      "name_en": "NANKAI",
+      "market": "JP",
+      "role": "leader",
+      "industry": "rail",
+      "category": "私鉄・バス",
+      "lang": "ja",
+      "tz": "Asia/Tokyo",
+      "usual_time": "14:00",
+      "ir_url": "https://www.nankai.co.jp/ir/",
+      "sources": [
+        {
+          "url": "https://www.nankai.co.jp/ir/",
+          "next_only": true
+        }
+      ],
+      "about": "難波と関西空港・和歌山を結ぶ南海電車のグループ。2026年に社名を南海電気鉄道から変えました。訪日客の増減が業績に出やすい会社です。"
+    },
+    {
+      "id": "9048",
+      "name": "名古屋鉄道",
+      "name_en": "Nagoya Railroad",
+      "market": "JP",
+      "role": "leader",
+      "industry": "rail",
+      "category": "私鉄・バス",
+      "lang": "ja",
+      "tz": "Asia/Tokyo",
+      "usual_time": "15:00",
+      "ir_url": "https://www.meitetsu.co.jp/ir/index.html",
+      "sources": [
+        {
+          "url": "https://www.meitetsu.co.jp/ir/index.html"
+        }
+      ],
+      "manual": true,
+      "manual_reason": "会社のサイトが自動取得を断っているか、予定のページから決算日を機械で読めないため、Yahoo Finance の予定日と、定期の確認（manual_dates.json）で補う（2026-12-24 確認）",
+      "about": "名古屋を中心とする私鉄。中部空港への電車や物流も手がけ、名古屋駅の再開発の計画を見直しています。"
+    },
+    {
+      "id": "9031",
+      "name": "西日本鉄道",
+      "name_en": "Nishi-Nippon Railroad",
+      "market": "JP",
+      "role": "leader",
+      "industry": "rail",
+      "category": "私鉄・バス",
+      "lang": "ja",
+      "tz": "Asia/Tokyo",
+      "ir_url": "https://www.nishitetsu.co.jp/ja/ir.html",
+      "sources": [
+        {
+          "url": "https://www.nishitetsu.co.jp/ja/ir/calendar.html",
+          "next_only": true
+        }
+      ],
+      "about": "福岡の電車とバスの会社。国際物流と天神の不動産も持ちます。"
+    },
+    {
+      "id": "9010",
+      "name": "富士急行",
+      "name_en": "Fuji Kyuko",
+      "market": "JP",
+      "role": "leader",
+      "industry": "rail",
+      "category": "私鉄・バス",
+      "lang": "ja",
+      "tz": "Asia/Tokyo",
+      "ir_url": "https://www.fujikyu.co.jp/soumu/investors/index.html",
+      "sources": [
+        {
+          "url": "https://www.fujikyu.co.jp/soumu/investors/index.html"
+        }
+      ],
+      "manual": true,
+      "manual_reason": "会社のサイトが自動取得を断っているか、予定のページから決算日を機械で読めないため、Yahoo Finance の予定日と、定期の確認（manual_dates.json）で補う（2026-12-24 確認）",
+      "about": "富士山のふもとの鉄道とバス、遊園地「富士急ハイランド」の会社。訪日客に人気の地域です。"
+    },
+    {
+      "id": "9052",
+      "name": "山陽電気鉄道",
+      "name_en": "Sanyo Electric Railway",
+      "market": "JP",
+      "role": "leader",
+      "industry": "rail",
+      "category": "私鉄・バス",
+      "lang": "ja",
+      "tz": "Asia/Tokyo",
+      "ir_url": "https://www.sanyo-railway.co.jp/ir/",
+      "sources": [
+        {
+          "url": "https://www.sanyo-railway.co.jp/ir/"
+        }
+      ],
+      "manual": true,
+      "manual_reason": "会社のサイトが自動取得を断っているか、予定のページから決算日を機械で読めないため、Yahoo Finance の予定日と、定期の確認（manual_dates.json）で補う（2026-12-24 確認）",
+      "about": "神戸と姫路を結ぶ私鉄。阪神電車と直通運転をしています。"
+    },
+    {
+      "id": "9046",
+      "name": "神戸電鉄",
+      "name_en": "Kobe Electric Railway",
+      "market": "JP",
+      "role": "leader",
+      "industry": "rail",
+      "category": "私鉄・バス",
+      "lang": "ja",
+      "tz": "Asia/Tokyo",
+      "ir_url": "https://www.shintetsu.co.jp/company/kessan/",
+      "sources": [
+        {
+          "url": "https://www.shintetsu.co.jp/company/kessan/"
+        }
+      ],
+      "manual": true,
+      "manual_reason": "会社のサイトが自動取得を断っているか、予定のページから決算日を機械で読めないため、Yahoo Finance の予定日と、定期の確認（manual_dates.json）で補う（2026-12-24 確認）",
+      "about": "神戸と有馬温泉・三田を結ぶ私鉄。阪急阪神のグループです。"
+    },
+    {
+      "id": "9081",
+      "name": "神奈川中央交通",
+      "name_en": "Kanagawa Chuo Kotsu",
+      "market": "JP",
+      "role": "leader",
+      "industry": "rail",
+      "category": "私鉄・バス",
+      "lang": "ja",
+      "tz": "Asia/Tokyo",
+      "ir_url": "https://www.kanachu.co.jp/",
+      "sources": [
+        {
+          "url": "https://www.kanachu.co.jp/"
+        }
+      ],
+      "manual": true,
+      "manual_reason": "会社のサイトが自動取得を断っているか、予定のページから決算日を機械で読めないため、Yahoo Finance の予定日と、定期の確認（manual_dates.json）で補う（2026-12-24 確認）",
+      "about": "神奈川県と東京の多摩地域を走る、国内でも大きなバス会社。小田急のグループです。"
+    },
+    {
+      "id": "9083",
+      "name": "神姫バス",
+      "name_en": "Shinki Bus",
+      "market": "JP",
+      "role": "leader",
+      "industry": "rail",
+      "category": "私鉄・バス",
+      "lang": "ja",
+      "tz": "Asia/Tokyo",
+      "ir_url": "https://www.shinkibus.co.jp/ir/",
+      "sources": [
+        {
+          "url": "https://www.shinkibus.co.jp/ir/"
+        }
+      ],
+      "manual": true,
+      "manual_reason": "会社のサイトが自動取得を断っているか、予定のページから決算日を機械で読めないため、Yahoo Finance の予定日と、定期の確認（manual_dates.json）で補う（2026-12-24 確認）",
+      "about": "姫路を中心とする兵庫県のバス会社。車の販売や不動産も手がけます。"
+    },
+    {
+      "id": "9035",
+      "name": "第一交通産業",
+      "name_en": "Daiichi Koutsu Sangyo",
+      "market": "JP",
+      "role": "leader",
+      "industry": "rail",
+      "category": "私鉄・バス",
+      "lang": "ja",
+      "tz": "Asia/Tokyo",
+      "ir_url": "https://www.0152.jp/",
+      "sources": [
+        {
+          "url": "https://www.0152.jp/"
+        }
+      ],
+      "manual": true,
+      "manual_reason": "会社のサイトが自動取得を断っているか、予定のページから決算日を機械で読めないため、Yahoo Finance の予定日と、定期の確認（manual_dates.json）で補う（2026-12-24 確認）",
+      "quote": "9035.F",
+      "about": "全国でタクシーを走らせる、台数で国内最大級の会社。福岡の証券取引所に上場しています。"
+    },
+    {
+      "id": "9201",
+      "name": "日本航空（JAL）",
+      "name_en": "Japan Airlines",
+      "market": "JP",
+      "role": "leader",
+      "industry": "rail",
+      "category": "航空・空港",
+      "lang": "ja",
+      "tz": "Asia/Tokyo",
+      "usual_time": "12:00",
+      "ir_url": "https://www.jal.com/ja/investor/",
+      "sources": [
+        {
+          "url": "https://www.jal.com/ja/investor/"
+        }
+      ],
+      "manual": true,
+      "manual_reason": "会社のサイトが自動取得を断っているか、予定のページから決算日を機械で読めないため、Yahoo Finance の予定日と、定期の確認（manual_dates.json）で補う（2026-12-24 確認）",
+      "about": "国内2強の航空会社の1つ。国際線のほか、マイルや格安航空のZIPAIRも伸ばしています。"
+    },
+    {
+      "id": "9202",
+      "name": "ANAホールディングス",
+      "name_en": "ANA Holdings",
+      "market": "JP",
+      "role": "leader",
+      "industry": "rail",
+      "category": "航空・空港",
+      "lang": "ja",
+      "tz": "Asia/Tokyo",
+      "ir_url": "https://www.ana.co.jp/group/investors/",
+      "sources": [
+        {
+          "url": "https://www.ana.co.jp/group/investors/"
+        }
+      ],
+      "manual": true,
+      "manual_reason": "会社のサイトが自動取得を断っているか、予定のページから決算日を機械で読めないため、Yahoo Finance の予定日と、定期の確認（manual_dates.json）で補う（2026-12-24 確認）",
+      "about": "国内最大の航空会社グループ。貨物の日本貨物航空と、格安航空のピーチも持ちます。"
+    },
+    {
+      "id": "9204",
+      "name": "スカイマーク",
+      "name_en": "Skymark Airlines",
+      "market": "JP",
+      "role": "leader",
+      "industry": "rail",
+      "category": "航空・空港",
+      "lang": "ja",
+      "tz": "Asia/Tokyo",
+      "ir_url": "https://www.skymark.co.jp/ja/ir/",
+      "sources": [
+        {
+          "url": "https://www.skymark.co.jp/ja/ir/"
+        }
+      ],
+      "manual": true,
+      "manual_reason": "会社のサイトが自動取得を断っているか、予定のページから決算日を機械で読めないため、Yahoo Finance の予定日と、定期の確認（manual_dates.json）で補う（2026-12-24 確認）",
+      "about": "羽田と神戸を中心に国内線を飛ばす航空会社。大手より安い運賃が特徴です。"
+    },
+    {
+      "id": "9206",
+      "name": "スターフライヤー",
+      "name_en": "Star Flyer",
+      "market": "JP",
+      "role": "leader",
+      "industry": "rail",
+      "category": "航空・空港",
+      "lang": "ja",
+      "tz": "Asia/Tokyo",
+      "ir_url": "https://www.starflyer.jp/starflyer/ir/",
+      "sources": [
+        {
+          "url": "https://www.starflyer.jp/starflyer/ir/"
+        }
+      ],
+      "manual": true,
+      "manual_reason": "会社のサイトが自動取得を断っているか、予定のページから決算日を機械で読めないため、Yahoo Finance の予定日と、定期の確認（manual_dates.json）で補う（2026-12-24 確認）",
+      "about": "北九州空港を拠点にする航空会社。黒い機体で知られ、ANAと協力しています。"
+    },
+    {
+      "id": "9706",
+      "name": "日本空港ビルデング",
+      "name_en": "Japan Airport Terminal",
+      "market": "JP",
+      "role": "leader",
+      "industry": "rail",
+      "category": "航空・空港",
+      "lang": "ja",
+      "tz": "Asia/Tokyo",
+      "ir_url": "https://www.tokyo-airport-bldg.co.jp/company/ir/",
+      "sources": [
+        {
+          "url": "https://www.tokyo-airport-bldg.co.jp/company/ir/"
+        }
+      ],
+      "manual": true,
+      "manual_reason": "会社のサイトが自動取得を断っているか、予定のページから決算日を機械で読めないため、Yahoo Finance の予定日と、定期の確認（manual_dates.json）で補う（2026-12-24 確認）",
+      "about": "羽田空港のターミナルビルの会社。免税店の売上が大きく、訪日客の動きに敏感です。"
+    },
+    {
+      "id": "8864",
+      "name": "空港施設",
+      "name_en": "Airport Facilities",
+      "market": "JP",
+      "role": "leader",
+      "industry": "rail",
+      "category": "航空・空港",
+      "lang": "ja",
+      "tz": "Asia/Tokyo",
+      "usual_time": "15:00",
+      "ir_url": "https://www.afc.jp/ir/",
+      "sources": [
+        {
+          "url": "https://www.afc.jp/ir/calendar.html",
+          "next_only": true
+        }
+      ],
+      "about": "羽田空港などで、格納庫や事務所を航空会社に貸す会社です。"
+    },
+    {
+      "id": "9603",
+      "name": "エイチ・アイ・エス（HIS）",
+      "name_en": "H.I.S.",
+      "market": "JP",
+      "role": "leader",
+      "industry": "rail",
+      "category": "旅行・ホテル",
+      "lang": "ja",
+      "tz": "Asia/Tokyo",
+      "ir_url": "https://www.his.co.jp/ir/",
+      "sources": [
+        {
+          "url": "https://www.his.co.jp/ir/"
+        }
+      ],
+      "manual": true,
+      "manual_reason": "会社のサイトが自動取得を断っているか、予定のページから決算日を機械で読めないため、Yahoo Finance の予定日と、定期の確認（manual_dates.json）で補う（2026-12-24 確認）",
+      "about": "海外旅行に強い旅行会社。円安と海外旅行の戻りが業績のカギです。"
+    },
+    {
+      "id": "9726",
+      "name": "KNT-CTホールディングス",
+      "name_en": "KNT-CT Holdings",
+      "market": "JP",
+      "role": "leader",
+      "industry": "rail",
+      "category": "旅行・ホテル",
+      "lang": "ja",
+      "tz": "Asia/Tokyo",
+      "ir_url": "https://www.kntcthd.co.jp/ir/",
+      "sources": [
+        {
+          "url": "https://www.kntcthd.co.jp/ir/"
+        }
+      ],
+      "manual": true,
+      "manual_reason": "会社のサイトが自動取得を断っているか、予定のページから決算日を機械で読めないため、Yahoo Finance の予定日と、定期の確認（manual_dates.json）で補う（2026-12-24 確認）",
+      "about": "近畿日本ツーリストとクラブツーリズムの親会社。近鉄のグループです。"
+    },
+    {
+      "id": "6191",
+      "name": "エアトリ",
+      "name_en": "AirTrip",
+      "market": "JP",
+      "role": "leader",
+      "industry": "rail",
+      "category": "旅行・ホテル",
+      "lang": "ja",
+      "tz": "Asia/Tokyo",
+      "ir_url": "https://www.airtrip.co.jp/ir/",
+      "sources": [
+        {
+          "url": "https://www.airtrip.co.jp/ir/"
+        }
+      ],
+      "manual": true,
+      "manual_reason": "会社のサイトが自動取得を断っているか、予定のページから決算日を機械で読めないため、Yahoo Finance の予定日と、定期の確認（manual_dates.json）で補う（2026-12-24 確認）",
+      "about": "航空券などのネット予約サイト「エアトリ」の会社。新しい会社への投資も手がけます。"
+    },
+    {
+      "id": "6030",
+      "name": "アドベンチャー",
+      "name_en": "Adventure",
+      "market": "JP",
+      "role": "leader",
+      "industry": "rail",
+      "category": "旅行・ホテル",
+      "lang": "ja",
+      "tz": "Asia/Tokyo",
+      "ir_url": "https://jp.adventurekk.com/ir/",
+      "sources": [
+        {
+          "url": "https://jp.adventurekk.com/ir/"
+        }
+      ],
+      "manual": true,
+      "manual_reason": "会社のサイトが自動取得を断っているか、予定のページから決算日を機械で読めないため、Yahoo Finance の予定日と、定期の確認（manual_dates.json）で補う（2026-12-24 確認）",
+      "about": "航空券の予約サイト「スカイチケット」の会社です。"
+    },
+    {
+      "id": "9616",
+      "name": "共立メンテナンス",
+      "name_en": "Kyoritsu Maintenance",
+      "market": "JP",
+      "role": "leader",
+      "industry": "rail",
+      "category": "旅行・ホテル",
+      "lang": "ja",
+      "tz": "Asia/Tokyo",
+      "ir_url": "https://www.kyoritsugroup.co.jp/ir/",
+      "sources": [
+        {
+          "url": "https://www.kyoritsugroup.co.jp/ir/"
+        }
+      ],
+      "manual": true,
+      "manual_reason": "会社のサイトが自動取得を断っているか、予定のページから決算日を機械で読めないため、Yahoo Finance の予定日と、定期の確認（manual_dates.json）で補う（2026-12-24 確認）",
+      "about": "ホテル「ドーミーイン」とリゾートホテル、学生寮の会社。宿泊の値段の動きが利益に響きます。"
+    },
+    {
+      "id": "9722",
+      "name": "藤田観光",
+      "name_en": "Fujita Kanko",
+      "market": "JP",
+      "role": "leader",
+      "industry": "rail",
+      "category": "旅行・ホテル",
+      "lang": "ja",
+      "tz": "Asia/Tokyo",
+      "ir_url": "https://www.fujita-kanko.co.jp/ir/",
+      "sources": [
+        {
+          "url": "https://www.fujita-kanko.co.jp/ir/calendar.html",
+          "next_only": true
+        }
+      ],
+      "about": "「ワシントンホテル」「ホテルグレイスリー」と箱根小涌園の会社。訪日客の宿泊が多いのが特徴です。"
+    },
+    {
+      "id": "9708",
+      "name": "帝国ホテル",
+      "name_en": "Imperial Hotel",
+      "market": "JP",
+      "role": "leader",
+      "industry": "rail",
+      "category": "旅行・ホテル",
+      "lang": "ja",
+      "tz": "Asia/Tokyo",
+      "usual_time": "14:00",
+      "ir_url": "https://www.imperialhotel.co.jp/company",
+      "sources": [
+        {
+          "url": "https://www.imperialhotel.co.jp/company"
+        }
+      ],
+      "manual": true,
+      "manual_reason": "会社のサイトが自動取得を断っているか、予定のページから決算日を機械で読めないため、Yahoo Finance の予定日と、定期の確認（manual_dates.json）で補う（2026-12-24 確認）",
+      "about": "東京・日比谷の帝国ホテルの会社。東京の本館の建て替えを進めています。"
+    },
+    {
+      "id": "9713",
+      "name": "ロイヤルホテル",
+      "name_en": "The Royal Hotel",
+      "market": "JP",
+      "role": "leader",
+      "industry": "rail",
+      "category": "旅行・ホテル",
+      "lang": "ja",
+      "tz": "Asia/Tokyo",
+      "ir_url": "https://corp.rihga.co.jp/ir/",
+      "sources": [
+        {
+          "url": "https://corp.rihga.co.jp/ir/"
+        }
+      ],
+      "manual": true,
+      "manual_reason": "会社のサイトが自動取得を断っているか、予定のページから決算日を機械で読めないため、Yahoo Finance の予定日と、定期の確認（manual_dates.json）で補う（2026-12-24 確認）",
+      "about": "大阪などの「リーガロイヤルホテル」を運営する会社です。"
+    },
+    {
+      "id": "6547",
+      "name": "グリーンズ",
+      "name_en": "Greens",
+      "market": "JP",
+      "role": "leader",
+      "industry": "rail",
+      "category": "旅行・ホテル",
+      "lang": "ja",
+      "tz": "Asia/Tokyo",
+      "usual_time": "14:00",
+      "ir_url": "https://www.kk-greens.jp/ir/",
+      "sources": [
+        {
+          "url": "https://www.kk-greens.jp/ir/"
+        }
+      ],
+      "manual": true,
+      "manual_reason": "会社のサイトが自動取得を断っているか、予定のページから決算日を機械で読めないため、Yahoo Finance の予定日と、定期の確認（manual_dates.json）で補う（2026-12-24 確認）",
+      "about": "「コンフォートホテル」を全国で運営する会社。本社は三重県にあります。"
+    },
+    {
+      "id": "4691",
+      "name": "ワシントンホテル",
+      "name_en": "Washington Hotel",
+      "market": "JP",
+      "role": "leader",
+      "industry": "rail",
+      "category": "旅行・ホテル",
+      "lang": "ja",
+      "tz": "Asia/Tokyo",
+      "ir_url": "https://www.washingtonhotel.co.jp/ir/",
+      "sources": [
+        {
+          "url": "https://www.washingtonhotel.co.jp/corporation/ir/calendar/",
+          "next_only": true
+        }
+      ],
+      "about": "「ワシントンホテルプラザ」「R&Bホテル」の会社。藤田観光とは別の会社です。"
+    },
+    {
+      "id": "7102",
+      "name": "日本車輌製造",
+      "name_en": "Nippon Sharyo",
+      "market": "JP",
+      "role": "leader",
+      "industry": "rail",
+      "category": "車両・機体・設備",
+      "lang": "ja",
+      "tz": "Asia/Tokyo",
+      "ir_url": "https://www.n-sharyo.co.jp/finance/index.html",
+      "sources": [
+        {
+          "url": "https://www.n-sharyo.co.jp/finance/index.html"
+        }
+      ],
+      "manual": true,
+      "manual_reason": "会社のサイトが自動取得を断っているか、予定のページから決算日を機械で読めないため、Yahoo Finance の予定日と、定期の確認（manual_dates.json）で補う（2026-12-24 確認）",
+      "about": "新幹線などの車両をつくる会社。JR東海のグループで、橋や建設機械も手がけます。"
+    },
+    {
+      "id": "7122",
+      "name": "近畿車輛",
+      "name_en": "Kinki Sharyo",
+      "market": "JP",
+      "role": "leader",
+      "industry": "rail",
+      "category": "車両・機体・設備",
+      "lang": "ja",
+      "tz": "Asia/Tokyo",
+      "ir_url": "https://www.kinkisharyo.co.jp/ir/",
+      "sources": [
+        {
+          "url": "https://www.kinkisharyo.co.jp/ir/"
+        }
+      ],
+      "manual": true,
+      "manual_reason": "会社のサイトが自動取得を断っているか、予定のページから決算日を機械で読めないため、Yahoo Finance の予定日と、定期の確認（manual_dates.json）で補う（2026-12-24 確認）",
+      "about": "近鉄グループの電車のメーカー。国内の私鉄やJRのほか、海外にも車両を売っています。"
+    },
+    {
+      "id": "6742",
+      "name": "京三製作所",
+      "name_en": "Kyosan Electric Manufacturing",
+      "market": "JP",
+      "role": "leader",
+      "industry": "rail",
+      "category": "車両・機体・設備",
+      "lang": "ja",
+      "tz": "Asia/Tokyo",
+      "ir_url": "https://www.kyosan.co.jp/ir/",
+      "sources": [
+        {
+          "url": "https://www.kyosan.co.jp/ir/calendar.html",
+          "next_only": true
+        }
+      ],
+      "about": "鉄道の信号と道路の信号の大手。半導体の装置に使う電源もつくっています。"
+    },
+    {
+      "id": "6743",
+      "name": "大同信号",
+      "name_en": "Daido Signal",
+      "market": "JP",
+      "role": "leader",
+      "industry": "rail",
+      "category": "車両・機体・設備",
+      "lang": "ja",
+      "tz": "Asia/Tokyo",
+      "ir_url": "https://www.daido-signal.co.jp/financial/",
+      "sources": [
+        {
+          "url": "https://www.daido-signal.co.jp/financial/"
+        }
+      ],
+      "manual": true,
+      "manual_reason": "会社のサイトが自動取得を断っているか、予定のページから決算日を機械で読めないため、Yahoo Finance の予定日と、定期の確認（manual_dates.json）で補う（2026-12-24 確認）",
+      "about": "鉄道の信号の専門メーカー。JR東日本が大きなお客さんです。"
+    },
+    {
+      "id": "6505",
+      "name": "東洋電機製造",
+      "name_en": "Toyo Electric Mfg.",
+      "market": "JP",
+      "role": "leader",
+      "industry": "rail",
+      "category": "車両・機体・設備",
+      "lang": "ja",
+      "tz": "Asia/Tokyo",
+      "ir_url": "https://www.toyodenki.co.jp/ir/",
+      "sources": [
+        {
+          "url": "https://www.toyodenki.co.jp/ir/schedule.html",
+          "next_only": true
+        }
+      ],
+      "about": "電車のモーターやパンタグラフなど、車両の電気の部品をつくる会社です。"
+    },
+    {
+      "id": "DAL",
+      "name": "デルタ航空",
+      "name_en": "Delta Air Lines",
+      "market": "US",
+      "role": "leader",
+      "industry": "rail",
+      "category": "航空・空港",
+      "lang": "en",
+      "tz": "America/New_York",
+      "usual_time": "06:30",
+      "ir_url": "https://ir.delta.com/",
+      "sources": [
+        {
+          "url": "https://ir.delta.com/",
+          "render": true,
+          "style": "calendar",
+          "next_only": true
+        }
+      ],
+      "about": "米国の航空大手。決算の発表が米国企業の中でも早く、旅行の需要を知る最初の目安になります。"
+    },
+    {
+      "id": "UAL",
+      "name": "ユナイテッド航空",
+      "name_en": "United Airlines",
+      "market": "US",
+      "role": "leader",
+      "industry": "rail",
+      "category": "航空・空港",
+      "lang": "en",
+      "tz": "America/New_York",
+      "usual_time": "16:15",
+      "ir_url": "https://ir.united.com/",
+      "sources": [
+        {
+          "url": "https://ir.united.com/"
+        }
+      ],
+      "manual": true,
+      "manual_reason": "会社のサイトが自動取得を断っているか、予定のページから決算日を機械で読めないため、Yahoo Finance の予定日と、定期の確認（manual_dates.json）で補う（2026-12-24 確認）",
+      "about": "国際線に強い米国の航空大手。ANAと提携し、日本への便も多い会社です。"
+    },
+    {
+      "id": "AAL",
+      "name": "アメリカン航空",
+      "name_en": "American Airlines",
+      "market": "US",
+      "role": "leader",
+      "industry": "rail",
+      "category": "航空・空港",
+      "lang": "en",
+      "tz": "America/New_York",
+      "usual_time": "07:00",
+      "ir_url": "https://americanairlines.gcs-web.com/",
+      "sources": [
+        {
+          "url": "https://americanairlines.gcs-web.com/"
+        }
+      ],
+      "manual": true,
+      "manual_reason": "会社のサイトが自動取得を断っているか、予定のページから決算日を機械で読めないため、Yahoo Finance の予定日と、定期の確認（manual_dates.json）で補う（2026-12-24 確認）",
+      "about": "米国の航空大手。JALと提携しています。借金が多く、燃料費と景気に敏感です。"
+    },
+    {
+      "id": "LUV",
+      "name": "サウスウエスト航空",
+      "name_en": "Southwest Airlines",
+      "market": "US",
+      "role": "leader",
+      "industry": "rail",
+      "category": "航空・空港",
+      "lang": "en",
+      "tz": "America/New_York",
+      "usual_time": "16:15",
+      "ir_url": "https://www.southwestairlinesinvestorrelations.com/",
+      "sources": [
+        {
+          "url": "https://www.southwestairlinesinvestorrelations.com/"
+        }
+      ],
+      "manual": true,
+      "manual_reason": "会社のサイトが自動取得を断っているか、予定のページから決算日を機械で読めないため、Yahoo Finance の予定日と、定期の確認（manual_dates.json）で補う（2026-12-24 確認）",
+      "about": "米国の国内線に強い、格安航空の草分け。荷物や座席を有料にして利益を増やそうとしています。"
+    },
+    {
+      "id": "RYAAY",
+      "name": "ライアンエアー",
+      "name_en": "Ryanair",
+      "market": "INTL",
+      "role": "leader",
+      "industry": "rail",
+      "category": "航空・空港",
+      "lang": "en",
+      "tz": "Europe/Dublin",
+      "usual_time": "07:00",
+      "ir_url": "https://investor.ryanair.com/",
+      "sources": [
+        {
+          "url": "https://investor.ryanair.com/",
+          "style": "calendar",
+          "next_only": true
+        }
+      ],
+      "about": "欧州最大の格安航空会社。燃料費と運賃の見通しが、欧州の航空株全体に響きます。"
+    },
+    {
+      "id": "LHA.DE",
+      "name": "ルフトハンザ",
+      "name_en": "Lufthansa",
+      "market": "INTL",
+      "role": "leader",
+      "industry": "rail",
+      "category": "航空・空港",
+      "lang": "en",
+      "tz": "Europe/Berlin",
+      "usual_time": "07:00",
+      "ir_url": "https://investor-relations.lufthansagroup.com/en/",
+      "sources": [
+        {
+          "url": "https://investor-relations.lufthansagroup.com/en/events/financial-calendar.html",
+          "style": "calendar",
+          "next_only": true
+        }
+      ],
+      "about": "ドイツの航空最大手。スイスやオーストリアの航空会社、貨物、機体の整備も持ちます。"
+    },
+    {
+      "id": "C6L.SI",
+      "name": "シンガポール航空",
+      "name_en": "Singapore Airlines",
+      "market": "INTL",
+      "role": "leader",
+      "industry": "rail",
+      "category": "航空・空港",
+      "lang": "en",
+      "tz": "Asia/Singapore",
+      "usual_time": "17:30",
+      "ir_url": "https://www.singaporeair.com/",
+      "sources": [
+        {
+          "url": "https://www.singaporeair.com/"
+        }
+      ],
+      "manual": true,
+      "manual_reason": "会社のサイトが自動取得を断っているか、予定のページから決算日を機械で読めないため、Yahoo Finance の予定日と、定期の確認（manual_dates.json）で補う（2026-12-24 確認）",
+      "about": "アジアを代表する航空会社。格安航空のスクートと、エア・インディアの株も持ちます。"
+    },
+    {
+      "id": "0293.HK",
+      "name": "キャセイパシフィック航空",
+      "name_en": "Cathay Pacific Airways",
+      "market": "INTL",
+      "role": "leader",
+      "industry": "rail",
+      "category": "航空・空港",
+      "lang": "en",
+      "tz": "Asia/Hong_Kong",
+      "usual_time": "12:00",
+      "ir_url": "https://www.cathaypacific.com/cx/en_HK/about-us/investor-relations.html",
+      "sources": [
+        {
+          "url": "https://www.cathaypacific.com/cx/en_HK/about-us/investor-relations.html"
+        }
+      ],
+      "manual": true,
+      "manual_reason": "会社のサイトが自動取得を断っているか、予定のページから決算日を機械で読めないため、Yahoo Finance の予定日と、定期の確認（manual_dates.json）で補う（2026-12-24 確認）",
+      "about": "香港の航空会社。旅客のほか、航空貨物でも世界の大手です。"
+    },
+    {
+      "id": "BKNG",
+      "name": "ブッキング・ホールディングス",
+      "name_en": "Booking Holdings",
+      "market": "US",
+      "role": "leader",
+      "industry": "rail",
+      "category": "旅行・ホテル",
+      "lang": "en",
+      "tz": "America/New_York",
+      "usual_time": "16:00",
+      "ir_url": "https://ir.bookingholdings.com/",
+      "sources": [
+        {
+          "url": "https://ir.bookingholdings.com/"
+        }
+      ],
+      "manual": true,
+      "manual_reason": "会社のサイトが自動取得を断っているか、予定のページから決算日を機械で読めないため、Yahoo Finance の予定日と、定期の確認（manual_dates.json）で補う（2026-12-24 確認）",
+      "about": "宿泊予約サイト「Booking.com」「アゴダ」の会社。旅行のネット予約で世界最大級です。"
+    },
+    {
+      "id": "ABNB",
+      "name": "エアビーアンドビー",
+      "name_en": "Airbnb",
+      "market": "US",
+      "role": "leader",
+      "industry": "rail",
+      "category": "旅行・ホテル",
+      "lang": "en",
+      "tz": "America/Los_Angeles",
+      "usual_time": "13:05",
+      "ir_url": "https://investors.airbnb.com/",
+      "sources": [
+        {
+          "url": "https://investors.airbnb.com/"
+        }
+      ],
+      "manual": true,
+      "manual_reason": "会社のサイトが自動取得を断っているか、予定のページから決算日を機械で読めないため、Yahoo Finance の予定日と、定期の確認（manual_dates.json）で補う（2026-12-24 確認）",
+      "about": "民泊の予約サイトの世界最大手。日本でも訪日客に広く使われています。"
+    },
+    {
+      "id": "EXPE",
+      "name": "エクスペディア・グループ",
+      "name_en": "Expedia Group",
+      "market": "US",
+      "role": "leader",
+      "industry": "rail",
+      "category": "旅行・ホテル",
+      "lang": "en",
+      "tz": "America/New_York",
+      "usual_time": "16:00",
+      "ir_url": "https://ir.expediagroup.com/",
+      "sources": [
+        {
+          "url": "https://ir.expediagroup.com/"
+        }
+      ],
+      "manual": true,
+      "manual_reason": "会社のサイトが自動取得を断っているか、予定のページから決算日を機械で読めないため、Yahoo Finance の予定日と、定期の確認（manual_dates.json）で補う（2026-12-24 確認）",
+      "about": "旅行の予約サイト「エクスペディア」「Hotels.com」の会社です。"
+    },
+    {
+      "id": "MAR",
+      "name": "マリオット・インターナショナル",
+      "name_en": "Marriott International",
+      "market": "US",
+      "role": "leader",
+      "industry": "rail",
+      "category": "旅行・ホテル",
+      "lang": "en",
+      "tz": "America/New_York",
+      "usual_time": "07:00",
+      "ir_url": "https://marriott.gcs-web.com/",
+      "sources": [
+        {
+          "url": "https://marriott.gcs-web.com/"
+        }
+      ],
+      "manual": true,
+      "manual_reason": "会社のサイトが自動取得を断っているか、予定のページから決算日を機械で読めないため、Yahoo Finance の予定日と、定期の確認（manual_dates.json）で補う（2026-12-24 確認）",
+      "about": "世界最大のホテル会社。「リッツ・カールトン」「シェラトン」など多くのブランドを持ちます。"
+    },
+    {
+      "id": "HLT",
+      "name": "ヒルトン・ワールドワイド",
+      "name_en": "Hilton Worldwide",
+      "market": "US",
+      "role": "leader",
+      "industry": "rail",
+      "category": "旅行・ホテル",
+      "lang": "en",
+      "tz": "America/New_York",
+      "usual_time": "06:00",
+      "ir_url": "https://ir.hilton.com/",
+      "sources": [
+        {
+          "url": "https://ir.hilton.com/"
+        }
+      ],
+      "manual": true,
+      "manual_reason": "会社のサイトが自動取得を断っているか、予定のページから決算日を機械で読めないため、Yahoo Finance の予定日と、定期の確認（manual_dates.json）で補う（2026-12-24 確認）",
+      "about": "世界的なホテル会社。建物は持たず、ブランドと運営の手数料で稼ぎます。"
+    },
+    {
+      "id": "RCL",
+      "name": "ロイヤル・カリビアン",
+      "name_en": "Royal Caribbean",
+      "market": "US",
+      "role": "leader",
+      "industry": "rail",
+      "category": "旅行・ホテル",
+      "lang": "en",
+      "tz": "America/New_York",
+      "usual_time": "07:00",
+      "ir_url": "https://www.rclinvestor.com/",
+      "sources": [
+        {
+          "url": "https://www.rclinvestor.com/"
+        }
+      ],
+      "manual": true,
+      "manual_reason": "会社のサイトが自動取得を断っているか、予定のページから決算日を機械で読めないため、Yahoo Finance の予定日と、定期の確認（manual_dates.json）で補う（2026-12-24 確認）",
+      "about": "大型クルーズ船の旅行会社。豪華な新しい船と、自社の島のリゾートで伸びています。"
+    },
+    {
+      "id": "CCL",
+      "name": "カーニバル",
+      "name_en": "Carnival",
+      "market": "US",
+      "role": "leader",
+      "industry": "rail",
+      "category": "旅行・ホテル",
+      "lang": "en",
+      "tz": "America/New_York",
+      "usual_time": "09:15",
+      "ir_url": "https://www.carnivalcorp.com/investor-relations/",
+      "sources": [
+        {
+          "url": "https://www.carnivalcorp.com/investor-relations/"
+        }
+      ],
+      "manual": true,
+      "manual_reason": "会社のサイトが自動取得を断っているか、予定のページから決算日を機械で読めないため、Yahoo Finance の予定日と、定期の確認（manual_dates.json）で補う（2026-12-24 確認）",
+      "about": "世界最大のクルーズ船の会社。日本発着の「ダイヤモンド・プリンセス」も運航しています。"
+    },
+    {
+      "id": "TCOM",
+      "name": "トリップドットコム・グループ",
+      "name_en": "Trip.com Group",
+      "market": "INTL",
+      "role": "leader",
+      "industry": "rail",
+      "category": "旅行・ホテル",
+      "lang": "en",
+      "tz": "America/New_York",
+      "usual_time": "18:00",
+      "ir_url": "https://investors.trip.com/",
+      "sources": [
+        {
+          "url": "https://investors.trip.com/"
+        }
+      ],
+      "manual": true,
+      "manual_reason": "会社のサイトが自動取得を断っているか、予定のページから決算日を機械で読めないため、Yahoo Finance の予定日と、定期の確認（manual_dates.json）で補う（2026-12-24 確認）",
+      "about": "中国最大の旅行予約サイトの会社。中国からの海外旅行の動きが分かります。"
+    },
+    {
+      "id": "WAB",
+      "name": "ワブテック",
+      "name_en": "Wabtec",
+      "market": "US",
+      "role": "leader",
+      "industry": "rail",
+      "category": "車両・機体・設備",
+      "lang": "en",
+      "tz": "America/New_York",
+      "usual_time": "06:50",
+      "ir_url": "https://ir.wabteccorp.com/",
+      "sources": [
+        {
+          "url": "https://ir.wabteccorp.com/"
+        }
+      ],
+      "manual": true,
+      "manual_reason": "会社のサイトが自動取得を断っているか、予定のページから決算日を機械で読めないため、Yahoo Finance の予定日と、定期の確認（manual_dates.json）で補う（2026-12-24 確認）",
+      "about": "米国の貨物列車の機関車と、鉄道のブレーキなどの部品の大手です。"
+    },
+    {
+      "id": "ALO.PA",
+      "name": "アルストム",
+      "name_en": "Alstom",
+      "market": "INTL",
+      "role": "leader",
+      "industry": "rail",
+      "category": "車両・機体・設備",
+      "lang": "en",
+      "tz": "Europe/Paris",
+      "usual_time": "07:30",
+      "ir_url": "https://www.alstom.com/finance",
+      "sources": [
+        {
+          "url": "https://www.alstom.com/finance/financial-calendar",
+          "next_only": true
+        }
+      ],
+      "about": "フランスの鉄道車両の世界大手。高速鉄道「TGV」の車両をつくっています。"
+    },
+    {
+      "id": "UNP",
+      "name": "ユニオン・パシフィック",
+      "name_en": "Union Pacific",
+      "market": "US",
+      "role": "leader",
+      "industry": "rail",
+      "category": "海外の鉄道",
+      "lang": "en",
+      "tz": "America/New_York",
+      "usual_time": "07:45",
+      "ir_url": "https://investor.unionpacific.com/",
+      "sources": [
+        {
+          "url": "https://investor.unionpacific.com/"
+        }
+      ],
+      "manual": true,
+      "manual_reason": "会社のサイトが自動取得を断っているか、予定のページから決算日を機械で読めないため、Yahoo Finance の予定日と、定期の確認（manual_dates.json）で補う（2026-12-24 確認）",
+      "about": "米国西部の貨物鉄道の最大手。東部のノーフォーク・サザンとの合併を、国の機関が審査しています。"
+    },
+    {
+      "id": "CSX",
+      "name": "CSX",
+      "name_en": "CSX",
+      "market": "US",
+      "role": "leader",
+      "industry": "rail",
+      "category": "海外の鉄道",
+      "lang": "en",
+      "tz": "America/New_York",
+      "usual_time": "16:00",
+      "ir_url": "https://investors.csx.com/",
+      "sources": [
+        {
+          "url": "https://investors.csx.com/"
+        }
+      ],
+      "manual": true,
+      "manual_reason": "会社のサイトが自動取得を断っているか、予定のページから決算日を機械で読めないため、Yahoo Finance の予定日と、定期の確認（manual_dates.json）で補う（2026-12-24 確認）",
+      "about": "米国東部の貨物鉄道の大手。石炭や自動車、コンテナを運びます。"
+    },
+    {
+      "id": "NSC",
+      "name": "ノーフォーク・サザン",
+      "name_en": "Norfolk Southern",
+      "market": "US",
+      "role": "leader",
+      "industry": "rail",
+      "category": "海外の鉄道",
+      "lang": "en",
+      "tz": "America/New_York",
+      "usual_time": "08:00",
+      "ir_url": "https://norfolksouthern.investorroom.com/",
+      "sources": [
+        {
+          "url": "https://norfolksouthern.investorroom.com/"
+        }
+      ],
+      "manual": true,
+      "manual_reason": "会社のサイトが自動取得を断っているか、予定のページから決算日を機械で読めないため、Yahoo Finance の予定日と、定期の確認（manual_dates.json）で補う（2026-12-24 確認）",
+      "about": "米国東部の貨物鉄道の大手。ユニオン・パシフィックとの合併の審査が続いています。"
+    },
+    {
+      "id": "CNI",
+      "name": "カナディアン・ナショナル鉄道",
+      "name_en": "Canadian National Railway",
+      "market": "INTL",
+      "role": "leader",
+      "industry": "rail",
+      "category": "海外の鉄道",
+      "lang": "en",
+      "tz": "America/New_York",
+      "usual_time": "16:01",
+      "ir_url": "https://www.cn.ca/en/investors/",
+      "sources": [
+        {
+          "url": "https://www.cn.ca/en/investors/"
+        }
+      ],
+      "manual": true,
+      "manual_reason": "会社のサイトが自動取得を断っているか、予定のページから決算日を機械で読めないため、Yahoo Finance の予定日と、定期の確認（manual_dates.json）で補う（2026-12-24 確認）",
+      "about": "カナダと米国を南北に結ぶ貨物鉄道。穀物や木材、石油の製品を運びます。"
+    },
+    {
+      "id": "CP",
+      "name": "カナディアン・パシフィック・カンザスシティ",
+      "name_en": "Canadian Pacific Kansas City",
+      "market": "INTL",
+      "role": "leader",
+      "industry": "rail",
+      "category": "海外の鉄道",
+      "lang": "en",
+      "tz": "America/New_York",
+      "usual_time": "16:00",
+      "ir_url": "https://investor.cpkcr.com/",
+      "sources": [
+        {
+          "url": "https://investor.cpkcr.com/"
+        }
+      ],
+      "manual": true,
+      "manual_reason": "会社のサイトが自動取得を断っているか、予定のページから決算日を機械で読めないため、Yahoo Finance の予定日と、定期の確認（manual_dates.json）で補う（2026-12-24 確認）",
+      "about": "カナダ・米国・メキシコを1本でつなぐ、ただ1つの貨物鉄道です。"
+    },
+    {
+      "id": "0066.HK",
+      "name": "香港鉄路（MTR）",
+      "name_en": "MTR Corporation",
+      "market": "INTL",
+      "role": "leader",
+      "industry": "rail",
+      "category": "海外の鉄道",
+      "lang": "en",
+      "tz": "Asia/Hong_Kong",
+      "usual_time": "16:30",
+      "ir_url": "https://www.mtr.com.hk/en/corporate/investor/index.html",
+      "sources": [
+        {
+          "url": "https://www.mtr.com.hk/en/corporate/investor/index.html"
+        }
+      ],
+      "manual": true,
+      "manual_reason": "会社のサイトが自動取得を断っているか、予定のページから決算日を機械で読めないため、Yahoo Finance の予定日と、定期の確認（manual_dates.json）で補う（2026-12-24 確認）",
+      "about": "香港の地下鉄の会社。駅の上のマンション開発で稼ぐ形は、日本の私鉄と似ています。"
+    },
+    {
+      "id": "9017",
+      "name": "新潟交通",
+      "name_en": "Niigata Kotsu",
+      "market": "JP",
+      "role": "leader",
+      "industry": "rail",
+      "category": "私鉄・バス",
+      "lang": "ja",
+      "tz": "Asia/Tokyo",
+      "ir_url": "https://www.niigata-kotsu.co.jp/ir/",
+      "sources": [
+        {
+          "url": "https://www.niigata-kotsu.co.jp/ir/"
+        }
+      ],
+      "manual": true,
+      "manual_reason": "会社のサイトが自動取得を断っているか、予定のページから決算日を機械で読めないため、Yahoo Finance の予定日と、定期の確認（manual_dates.json）で補う（2026-12-24 確認）",
+      "about": "新潟市を中心にバスを走らせる会社。万代シテイの商業施設も持ちます。"
+    },
+    {
+      "id": "9012",
+      "name": "秩父鉄道",
+      "name_en": "Chichibu Railway",
+      "market": "JP",
+      "role": "leader",
+      "industry": "rail",
+      "category": "私鉄・バス",
+      "lang": "ja",
+      "tz": "Asia/Tokyo",
+      "ir_url": "https://www.chichibu-railway.co.jp/corporate/ir.html",
+      "sources": [
+        {
+          "url": "https://www.chichibu-railway.co.jp/corporate/ir.html"
+        }
+      ],
+      "manual": true,
+      "manual_reason": "会社のサイトが自動取得を断っているか、予定のページから決算日を機械で読めないため、Yahoo Finance の予定日と、定期の確認（manual_dates.json）で補う（2026-12-24 確認）",
+      "about": "埼玉県の私鉄。SLや長瀞の観光で知られ、セメントの原料の石灰石も運びます。"
+    },
+    {
+      "id": "9049",
+      "name": "京福電気鉄道",
+      "name_en": "Keifuku Electric Railroad",
+      "market": "JP",
+      "role": "leader",
+      "industry": "rail",
+      "category": "私鉄・バス",
+      "lang": "ja",
+      "tz": "Asia/Tokyo",
+      "ir_url": "https://www.keifuku.co.jp/irnews.php",
+      "sources": [
+        {
+          "url": "https://www.keifuku.co.jp/irnews.php"
+        }
+      ],
+      "manual": true,
+      "manual_reason": "会社のサイトが自動取得を断っているか、予定のページから決算日を機械で読めないため、Yahoo Finance の予定日と、定期の確認（manual_dates.json）で補う（2026-12-24 確認）",
+      "about": "京都の嵐電（嵐山本線）と叡山ケーブルの会社。京都を訪れる観光客が業績を左右します。"
+    },
+    {
+      "id": "9082",
+      "name": "大和自動車交通",
+      "name_en": "Daiwa Motor Transportation",
+      "market": "JP",
+      "role": "leader",
+      "industry": "rail",
+      "category": "私鉄・バス",
+      "lang": "ja",
+      "tz": "Asia/Tokyo",
+      "ir_url": "https://www.daiwaj.com/ir/",
+      "sources": [
+        {
+          "url": "https://www.daiwaj.com/ir/"
+        }
+      ],
+      "manual": true,
+      "manual_reason": "会社のサイトが自動取得を断っているか、予定のページから決算日を機械で読めないため、Yahoo Finance の予定日と、定期の確認（manual_dates.json）で補う（2026-12-24 確認）",
+      "about": "東京のタクシー大手4社の1つ。運賃と運転手の人数が売上を決めます。"
+    },
+    {
+      "id": "7048",
+      "name": "ベルトラ",
+      "name_en": "Veltra",
+      "market": "JP",
+      "role": "leader",
+      "industry": "rail",
+      "category": "旅行・ホテル",
+      "lang": "ja",
+      "tz": "Asia/Tokyo",
+      "ir_url": "https://corp.veltra.com/ir/",
+      "sources": [
+        {
+          "url": "https://corp.veltra.com/ir/"
+        }
+      ],
+      "manual": true,
+      "manual_reason": "会社のサイトが自動取得を断っているか、予定のページから決算日を機械で読めないため、Yahoo Finance の予定日と、定期の確認（manual_dates.json）で補う（2026-12-24 確認）",
+      "about": "旅先の観光ツアーや体験を予約するサイト「ベルトラ」の会社。ハワイなどの海外に強みがあります。"
+    },
+    {
+      "id": "9723",
+      "name": "京都ホテル",
+      "name_en": "Kyoto Hotel",
+      "market": "JP",
+      "role": "leader",
+      "industry": "rail",
+      "category": "旅行・ホテル",
+      "lang": "ja",
+      "tz": "Asia/Tokyo",
+      "ir_url": "https://www.kyotohotel.co.jp/",
+      "sources": [
+        {
+          "url": "https://www.kyotohotel.co.jp/"
+        }
+      ],
+      "manual": true,
+      "manual_reason": "会社のサイトが自動取得を断っているか、予定のページから決算日を機械で読めないため、Yahoo Finance の予定日と、定期の確認（manual_dates.json）で補う（2026-12-24 確認）",
+      "about": "「ホテルオークラ京都」を運営する会社。京都の宿泊の値段が業績に響きます。"
+    },
+    {
+      "id": "5261",
+      "name": "リソルホールディングス",
+      "name_en": "Resol Holdings",
+      "market": "JP",
+      "role": "leader",
+      "industry": "rail",
+      "category": "旅行・ホテル",
+      "lang": "ja",
+      "tz": "Asia/Tokyo",
+      "ir_url": "https://www.resol.jp/ir/",
+      "sources": [
+        {
+          "url": "https://www.resol.jp/ir/"
+        }
+      ],
+      "manual": true,
+      "manual_reason": "会社のサイトが自動取得を断っているか、予定のページから決算日を機械で読めないため、Yahoo Finance の予定日と、定期の確認（manual_dates.json）で補う（2026-12-24 確認）",
+      "about": "ホテルとゴルフ場、千葉のリゾート「リソルの森」を運営する会社です。"
+    },
+    {
+      "id": "9416",
+      "name": "ビジョン",
+      "name_en": "Vision",
+      "market": "JP",
+      "role": "leader",
+      "industry": "rail",
+      "category": "旅行・ホテル",
+      "lang": "ja",
+      "tz": "Asia/Tokyo",
+      "ir_url": "https://www.vision-net.co.jp/ir/",
+      "sources": [
+        {
+          "url": "https://www.vision-net.co.jp/ir/guide/calendar.html",
+          "next_only": true
+        }
+      ],
+      "about": "海外旅行用のWi-Fiを貸す「グローバルWiFi」の会社。旅行者の数と一緒に動きます。"
+    },
+    {
+      "id": "5136",
+      "name": "tripla",
+      "name_en": "tripla",
+      "market": "JP",
+      "role": "leader",
+      "industry": "rail",
+      "category": "旅行・ホテル",
+      "lang": "ja",
+      "tz": "Asia/Tokyo",
+      "ir_url": "https://tripla.io/ir/",
+      "sources": [
+        {
+          "url": "https://tripla.io/ir/"
+        }
+      ],
+      "manual": true,
+      "manual_reason": "会社のサイトが自動取得を断っているか、予定のページから決算日を機械で読めないため、Yahoo Finance の予定日と、定期の確認（manual_dates.json）で補う（2026-12-24 確認）",
+      "about": "ホテルが自社サイトで予約を受ける仕組みを売る会社。宿泊の予約が増えるほど売上が伸びます。"
+    },
+    {
+      "id": "ALK",
+      "name": "アラスカ航空グループ",
+      "name_en": "Alaska Air Group",
+      "market": "US",
+      "role": "leader",
+      "industry": "rail",
+      "category": "航空・空港",
+      "lang": "en",
+      "tz": "America/New_York",
+      "usual_time": "16:10",
+      "ir_url": "https://investor.alaskaair.com/",
+      "sources": [
+        {
+          "url": "https://investor.alaskaair.com/"
+        }
+      ],
+      "manual": true,
+      "manual_reason": "会社のサイトが自動取得を断っているか、予定のページから決算日を機械で読めないため、Yahoo Finance の予定日と、定期の確認（manual_dates.json）で補う（2026-12-24 確認）",
+      "about": "アラスカ航空とハワイアン航空の親会社。シアトルと成田を結ぶ便も飛ばしています。"
+    },
+    {
+      "id": "JBLU",
+      "name": "ジェットブルー航空",
+      "name_en": "JetBlue Airways",
+      "market": "US",
+      "role": "leader",
+      "industry": "rail",
+      "category": "航空・空港",
+      "lang": "en",
+      "tz": "America/New_York",
+      "usual_time": "07:00",
+      "ir_url": "https://ir.jetblue.com/",
+      "sources": [
+        {
+          "url": "https://ir.jetblue.com/"
+        }
+      ],
+      "manual": true,
+      "manual_reason": "会社のサイトが自動取得を断っているか、予定のページから決算日を機械で読めないため、Yahoo Finance の予定日と、定期の確認（manual_dates.json）で補う（2026-12-24 確認）",
+      "about": "ニューヨークを拠点にする格安航空会社。赤字からの立て直しを進めています。"
+    },
+    {
+      "id": "AER",
+      "name": "エアキャップ",
+      "name_en": "AerCap",
+      "market": "INTL",
+      "role": "leader",
+      "industry": "rail",
+      "category": "航空・空港",
+      "lang": "en",
+      "tz": "America/New_York",
+      "usual_time": "06:00",
+      "ir_url": "https://www.aercap.com/investors",
+      "sources": [
+        {
+          "url": "https://www.aercap.com/investors"
+        }
+      ],
+      "manual": true,
+      "manual_reason": "会社のサイトが自動取得を断っているか、予定のページから決算日を機械で読めないため、Yahoo Finance の予定日と、定期の確認（manual_dates.json）で補う（2026-12-24 確認）",
+      "about": "飛行機を航空会社に貸す会社の世界最大手。機体の不足が利益の追い風になります。"
+    },
+    {
+      "id": "AC.TO",
+      "name": "エア・カナダ",
+      "name_en": "Air Canada",
+      "market": "INTL",
+      "role": "leader",
+      "industry": "rail",
+      "category": "航空・空港",
+      "lang": "en",
+      "tz": "America/Toronto",
+      "usual_time": "17:00",
+      "ir_url": "https://www.aircanada.com/ca/en/aco/home/about/investor-relations.html",
+      "sources": [
+        {
+          "url": "https://www.aircanada.com/ca/en/aco/home/about/investor-relations.html"
+        }
+      ],
+      "manual": true,
+      "manual_reason": "会社のサイトが自動取得を断っているか、予定のページから決算日を機械で読めないため、Yahoo Finance の予定日と、定期の確認（manual_dates.json）で補う（2026-12-24 確認）",
+      "about": "カナダ最大の航空会社です。"
+    },
+    {
+      "id": "IAG.L",
+      "name": "IAG（ブリティッシュ・エアウェイズ）",
+      "name_en": "International Airlines Group",
+      "market": "INTL",
+      "role": "leader",
+      "industry": "rail",
+      "category": "航空・空港",
+      "lang": "en",
+      "tz": "Europe/London",
+      "usual_time": "07:00",
+      "ir_url": "https://www.iairgroup.com/investors-and-shareholders/",
+      "sources": [
+        {
+          "url": "https://www.iairgroup.com/investors-and-shareholders/",
+          "style": "calendar",
+          "next_only": true
+        }
+      ],
+      "about": "英国航空とスペインのイベリア航空の親会社。欧州と北米を結ぶ路線で稼ぎます。"
+    },
+    {
+      "id": "AF.PA",
+      "name": "エールフランスKLM",
+      "name_en": "Air France-KLM",
+      "market": "INTL",
+      "role": "leader",
+      "industry": "rail",
+      "category": "航空・空港",
+      "lang": "en",
+      "tz": "Europe/Paris",
+      "usual_time": "07:30",
+      "ir_url": "https://www.airfranceklm.com/en/finance",
+      "sources": [
+        {
+          "url": "https://www.airfranceklm.com/en/finance"
+        }
+      ],
+      "manual": true,
+      "manual_reason": "会社のサイトが自動取得を断っているか、予定のページから決算日を機械で読めないため、Yahoo Finance の予定日と、定期の確認（manual_dates.json）で補う（2026-12-24 確認）",
+      "about": "フランスとオランダを代表する航空会社のグループです。"
+    },
+    {
+      "id": "QAN.AX",
+      "name": "カンタス航空",
+      "name_en": "Qantas Airways",
+      "market": "INTL",
+      "role": "leader",
+      "industry": "rail",
+      "category": "航空・空港",
+      "lang": "en",
+      "tz": "Australia/Sydney",
+      "usual_time": "08:30",
+      "ir_url": "https://investor.qantas.com/",
+      "sources": [
+        {
+          "url": "https://investor.qantas.com/"
+        }
+      ],
+      "manual": true,
+      "manual_reason": "会社のサイトが自動取得を断っているか、予定のページから決算日を機械で読めないため、Yahoo Finance の予定日と、定期の確認（manual_dates.json）で補う（2026-12-24 確認）",
+      "about": "オーストラリア最大の航空会社。格安航空のジェットスターも持ちます。決算は年2回です。"
+    },
+    {
+      "id": "003490.KS",
+      "name": "大韓航空",
+      "name_en": "Korean Air",
+      "market": "INTL",
+      "role": "leader",
+      "industry": "rail",
+      "category": "航空・空港",
+      "lang": "en",
+      "tz": "Asia/Seoul",
+      "usual_time": "15:30",
+      "ir_url": "https://www.koreanair.com/contents/footer/about-us/investor-relations",
+      "sources": [
+        {
+          "url": "https://www.koreanair.com/contents/footer/about-us/investor-relations"
+        }
+      ],
+      "manual": true,
+      "manual_reason": "会社のサイトが自動取得を断っているか、予定のページから決算日を機械で読めないため、Yahoo Finance の予定日と、定期の確認（manual_dates.json）で補う（2026-12-24 確認）",
+      "backfill": false,
+      "about": "韓国最大の航空会社。アシアナ航空を子会社にし、1つにまとめる作業を進めています。"
+    },
+    {
+      "id": "0670.HK",
+      "name": "中国東方航空",
+      "name_en": "China Eastern Airlines",
+      "market": "INTL",
+      "role": "leader",
+      "industry": "rail",
+      "category": "航空・空港",
+      "lang": "en",
+      "tz": "Asia/Hong_Kong",
+      "usual_time": "18:00",
+      "ir_url": "https://www.ceair.com/",
+      "sources": [
+        {
+          "url": "https://www.ceair.com/"
+        }
+      ],
+      "manual": true,
+      "manual_reason": "会社のサイトが自動取得を断っているか、予定のページから決算日を機械で読めないため、Yahoo Finance の予定日と、定期の確認（manual_dates.json）で補う（2026-12-24 確認）",
+      "about": "上海を拠点にする中国の航空大手。日本への便が多い会社です。"
+    },
+    {
+      "id": "2618.TW",
+      "name": "エバー航空",
+      "name_en": "EVA Airways",
+      "market": "INTL",
+      "role": "leader",
+      "industry": "rail",
+      "category": "航空・空港",
+      "lang": "en",
+      "tz": "Asia/Taipei",
+      "usual_time": "15:00",
+      "ir_url": "https://www.evaair.com/",
+      "sources": [
+        {
+          "url": "https://www.evaair.com/"
+        }
+      ],
+      "manual": true,
+      "manual_reason": "会社のサイトが自動取得を断っているか、予定のページから決算日を機械で読めないため、Yahoo Finance の予定日と、定期の確認（manual_dates.json）で補う（2026-12-24 確認）",
+      "about": "台湾の航空大手。日本の多くの都市に飛び、貨物も伸ばしています。"
+    },
+    {
+      "id": "2610.TW",
+      "name": "チャイナ エアライン（中華航空）",
+      "name_en": "China Airlines",
+      "market": "INTL",
+      "role": "leader",
+      "industry": "rail",
+      "category": "航空・空港",
+      "lang": "en",
+      "tz": "Asia/Taipei",
+      "usual_time": "15:00",
+      "ir_url": "https://www.china-airlines.com/",
+      "sources": [
+        {
+          "url": "https://www.china-airlines.com/"
+        }
+      ],
+      "manual": true,
+      "manual_reason": "会社のサイトが自動取得を断っているか、予定のページから決算日を機械で読めないため、Yahoo Finance の予定日と、定期の確認（manual_dates.json）で補う（2026-12-24 確認）",
+      "about": "台湾を代表する航空会社。AIサーバーなどを運ぶ貨物の比重が大きいのが特徴です。"
+    },
+    {
+      "id": "AENA.MC",
+      "name": "アエナ",
+      "name_en": "Aena",
+      "market": "INTL",
+      "role": "leader",
+      "industry": "rail",
+      "category": "航空・空港",
+      "lang": "en",
+      "tz": "Europe/Madrid",
+      "usual_time": "08:00",
+      "ir_url": "https://www.aena.es/en/shareholders-and-investors.html",
+      "sources": [
+        {
+          "url": "https://www.aena.es/en/shareholders-and-investors.html"
+        }
+      ],
+      "manual": true,
+      "manual_reason": "会社のサイトが自動取得を断っているか、予定のページから決算日を機械で読めないため、Yahoo Finance の予定日と、定期の確認（manual_dates.json）で補う（2026-12-24 確認）",
+      "about": "スペインの空港をまとめて運営する、世界最大級の空港会社です。"
+    },
+    {
+      "id": "H",
+      "name": "ハイアット・ホテルズ",
+      "name_en": "Hyatt Hotels",
+      "market": "US",
+      "role": "leader",
+      "industry": "rail",
+      "category": "旅行・ホテル",
+      "lang": "en",
+      "tz": "America/New_York",
+      "usual_time": "07:00",
+      "ir_url": "https://investors.hyatt.com/",
+      "sources": [
+        {
+          "url": "https://investors.hyatt.com/"
+        }
+      ],
+      "manual": true,
+      "manual_reason": "会社のサイトが自動取得を断っているか、予定のページから決算日を機械で読めないため、Yahoo Finance の予定日と、定期の確認（manual_dates.json）で補う（2026-12-24 確認）",
+      "about": "「パークハイアット」「グランドハイアット」などの高級ホテルの会社です。"
+    },
+    {
+      "id": "WH",
+      "name": "ウィンダム・ホテルズ",
+      "name_en": "Wyndham Hotels & Resorts",
+      "market": "US",
+      "role": "leader",
+      "industry": "rail",
+      "category": "旅行・ホテル",
+      "lang": "en",
+      "tz": "America/New_York",
+      "usual_time": "16:30",
+      "ir_url": "https://investor.wyndhamhotels.com/",
+      "sources": [
+        {
+          "url": "https://investor.wyndhamhotels.com/"
+        }
+      ],
+      "manual": true,
+      "manual_reason": "会社のサイトが自動取得を断っているか、予定のページから決算日を機械で読めないため、Yahoo Finance の予定日と、定期の確認（manual_dates.json）で補う（2026-12-24 確認）",
+      "about": "「デイズイン」「ラマダ」など、手ごろなホテルのブランドを世界で貸し出す会社です。"
+    },
+    {
+      "id": "IHG.L",
+      "name": "IHG（インターコンチネンタル）",
+      "name_en": "InterContinental Hotels Group",
+      "market": "INTL",
+      "role": "leader",
+      "industry": "rail",
+      "category": "旅行・ホテル",
+      "lang": "en",
+      "tz": "Europe/London",
+      "usual_time": "07:00",
+      "ir_url": "https://www.ihgplc.com/en/investors",
+      "sources": [
+        {
+          "url": "https://www.ihgplc.com/en/investors"
+        }
+      ],
+      "manual": true,
+      "manual_reason": "会社のサイトが自動取得を断っているか、予定のページから決算日を機械で読めないため、Yahoo Finance の予定日と、定期の確認（manual_dates.json）で補う（2026-12-24 確認）",
+      "about": "「インターコンチネンタル」「ホリデイ・イン」を持つ英国のホテル会社。日本ではANAと組んでいます。"
+    },
+    {
+      "id": "AC.PA",
+      "name": "アコー",
+      "name_en": "Accor",
+      "market": "INTL",
+      "role": "leader",
+      "industry": "rail",
+      "category": "旅行・ホテル",
+      "lang": "en",
+      "tz": "Europe/Paris",
+      "usual_time": "18:00",
+      "ir_url": "https://group.accor.com/en/finance",
+      "sources": [
+        {
+          "url": "https://group.accor.com/en/finance"
+        }
+      ],
+      "manual": true,
+      "manual_reason": "会社のサイトが自動取得を断っているか、予定のページから決算日を機械で読めないため、Yahoo Finance の予定日と、定期の確認（manual_dates.json）で補う（2026-12-24 確認）",
+      "about": "「ノボテル」「メルキュール」などを持つ、欧州最大のホテル会社です。"
+    },
+    {
+      "id": "HTHT",
+      "name": "華住集団",
+      "name_en": "H World Group",
+      "market": "INTL",
+      "role": "leader",
+      "industry": "rail",
+      "category": "旅行・ホテル",
+      "lang": "en",
+      "tz": "America/New_York",
+      "usual_time": "05:00",
+      "ir_url": "https://ir.hworld.com/",
+      "sources": [
+        {
+          "url": "https://ir.hworld.com/"
+        }
+      ],
+      "manual": true,
+      "manual_reason": "会社のサイトが自動取得を断っているか、予定のページから決算日を機械で読めないため、Yahoo Finance の予定日と、定期の確認（manual_dates.json）で補う（2026-12-24 確認）",
+      "about": "中国の大手ホテルチェーン。中国の国内旅行の強さが分かります。"
+    },
+    {
+      "id": "NCLH",
+      "name": "ノルウェージャン・クルーズライン",
+      "name_en": "Norwegian Cruise Line",
+      "market": "US",
+      "role": "leader",
+      "industry": "rail",
+      "category": "旅行・ホテル",
+      "lang": "en",
+      "tz": "America/New_York",
+      "usual_time": "06:30",
+      "ir_url": "https://www.nclhltd.com/investors",
+      "sources": [
+        {
+          "url": "https://www.nclhltd.com/investors"
+        }
+      ],
+      "manual": true,
+      "manual_reason": "会社のサイトが自動取得を断っているか、予定のページから決算日を機械で読めないため、Yahoo Finance の予定日と、定期の確認（manual_dates.json）で補う（2026-12-24 確認）",
+      "about": "米国のクルーズ船の大手3社の1つ。借金が多く、燃料費と金利に敏感です。"
+    },
+    {
+      "id": "VIK",
+      "name": "バイキング",
+      "name_en": "Viking Holdings",
+      "market": "US",
+      "role": "leader",
+      "industry": "rail",
+      "category": "旅行・ホテル",
+      "lang": "en",
+      "tz": "America/New_York",
+      "usual_time": "06:30",
+      "ir_url": "https://ir.viking.com/",
+      "sources": [
+        {
+          "url": "https://ir.viking.com/"
+        }
+      ],
+      "manual": true,
+      "manual_reason": "会社のサイトが自動取得を断っているか、予定のページから決算日を機械で読めないため、Yahoo Finance の予定日と、定期の確認（manual_dates.json）で補う（2026-12-24 確認）",
+      "about": "川を巡るクルーズの世界最大手。余裕のある大人の客にしぼっています。"
+    },
+    {
+      "id": "TRIP",
+      "name": "トリップアドバイザー",
+      "name_en": "Tripadvisor",
+      "market": "US",
+      "role": "leader",
+      "industry": "rail",
+      "category": "旅行・ホテル",
+      "lang": "en",
+      "tz": "America/New_York",
+      "usual_time": "16:00",
+      "ir_url": "https://ir.tripadvisor.com/",
+      "sources": [
+        {
+          "url": "https://ir.tripadvisor.com/"
+        }
+      ],
+      "manual": true,
+      "manual_reason": "会社のサイトが自動取得を断っているか、予定のページから決算日を機械で読めないため、Yahoo Finance の予定日と、定期の確認（manual_dates.json）で補う（2026-12-24 確認）",
+      "about": "旅行の口コミサイトの会社。体験ツアーの予約サイト「Viator」が伸びています。"
+    },
+    {
+      "id": "TUI1.DE",
+      "name": "TUI",
+      "name_en": "TUI",
+      "market": "INTL",
+      "role": "leader",
+      "industry": "rail",
+      "category": "旅行・ホテル",
+      "lang": "en",
+      "tz": "Europe/Berlin",
+      "usual_time": "07:00",
+      "ir_url": "https://www.tuigroup.com/en/investors",
+      "sources": [
+        {
+          "url": "https://www.tuigroup.com/en/investors"
+        }
+      ],
+      "manual": true,
+      "manual_reason": "会社のサイトが自動取得を断っているか、予定のページから決算日を機械で読めないため、Yahoo Finance の予定日と、定期の確認（manual_dates.json）で補う（2026-12-24 確認）",
+      "about": "欧州最大の旅行会社。飛行機、ホテル、クルーズ船を自前で持ちます。"
+    },
+    {
+      "id": "SRAIL.SW",
+      "name": "シュタッドラー・レール",
+      "name_en": "Stadler Rail",
+      "market": "INTL",
+      "role": "leader",
+      "industry": "rail",
+      "category": "車両・機体・設備",
+      "lang": "en",
+      "tz": "Europe/Zurich",
+      "usual_time": "06:30",
+      "ir_url": "https://www.stadlerrail.com/en/investor-relations/",
+      "sources": [
+        {
+          "url": "https://www.stadlerrail.com/en/investor-relations/",
+          "render": true,
+          "style": "calendar",
+          "next_only": true
+        }
+      ],
+      "about": "スイスの鉄道車両のメーカー。山岳鉄道や路面電車に強みがあります。"
+    },
+    {
+      "id": "1766.HK",
+      "name": "中国中車（CRRC）",
+      "name_en": "CRRC",
+      "market": "INTL",
+      "role": "leader",
+      "industry": "rail",
+      "category": "車両・機体・設備",
+      "lang": "en",
+      "tz": "Asia/Hong_Kong",
+      "usual_time": "18:00",
+      "ir_url": "https://www.crrcgc.cc/en",
+      "sources": [
+        {
+          "url": "https://www.crrcgc.cc/en"
+        }
+      ],
+      "manual": true,
+      "manual_reason": "会社のサイトが自動取得を断っているか、予定のページから決算日を機械で読めないため、Yahoo Finance の予定日と、定期の確認（manual_dates.json）で補う（2026-12-24 確認）",
+      "about": "売上で世界最大の鉄道車両のメーカー。中国の高速鉄道の車両をつくっています。"
+    },
+    {
+      "id": "GBX",
+      "name": "グリーンブライヤー",
+      "name_en": "Greenbrier",
+      "market": "US",
+      "role": "leader",
+      "industry": "rail",
+      "category": "車両・機体・設備",
+      "lang": "en",
+      "tz": "America/New_York",
+      "usual_time": "16:15",
+      "ir_url": "https://investors.gbrx.com/",
+      "sources": [
+        {
+          "url": "https://investors.gbrx.com/"
+        }
+      ],
+      "manual": true,
+      "manual_reason": "会社のサイトが自動取得を断っているか、予定のページから決算日を機械で読めないため、Yahoo Finance の予定日と、定期の確認（manual_dates.json）で補う（2026-12-24 確認）",
+      "about": "米国の貨物列車の貨車をつくる大手。貸し出しの仕事も増やしています。"
+    },
+    {
+      "id": "601816.SS",
+      "name": "京滬高速鉄道",
+      "name_en": "Beijing-Shanghai High Speed Railway",
+      "market": "INTL",
+      "role": "leader",
+      "industry": "rail",
+      "category": "海外の鉄道",
+      "lang": "en",
+      "tz": "Asia/Shanghai",
+      "usual_time": "18:00",
+      "ir_url": "https://www.cr-jh.cn/",
+      "sources": [
+        {
+          "url": "https://www.cr-jh.cn/"
+        }
+      ],
+      "manual": true,
+      "manual_reason": "会社のサイトが自動取得を断っているか、予定のページから決算日を機械で読めないため、Yahoo Finance の予定日と、定期の確認（manual_dates.json）で補う（2026-12-24 確認）",
+      "about": "北京と上海を結ぶ高速鉄道の会社。中国でいちばん稼ぐ高速鉄道といわれます。"
     }
   ]
 }

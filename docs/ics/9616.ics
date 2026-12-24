@@ -1,0 +1,64 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//hitokuchi-kessan//earnings-calendar//JA
+CALSCALE:GREGORIAN
+X-WR-CALNAME:共立メンテナンスの決算予定
+X-WR-TIMEZONE:Asia/Tokyo
+REFRESH-INTERVAL;VALUE=DURATION:PT12H
+BEGIN:VEVENT
+UID:9616-2026-11-09@hitokuchi-kessan
+DTSTAMP:20261224T082508Z
+DTSTART;VALUE=DATE:20261109
+DTEND;VALUE=DATE:20261110
+SUMMARY:共立メンテナンス（9616）決算 15:30［発表済み］
+URL:https://hitokuchi-kessan.com/c/9616.html
+END:VEVENT
+BEGIN:VEVENT
+UID:9616-2027-02-08@hitokuchi-kessan
+DTSTAMP:20261224T082508Z
+DTSTART;VALUE=DATE:20270208
+DTEND;VALUE=DATE:20270209
+SUMMARY:共立メンテナンス（9616）決算［予想］
+URL:https://hitokuchi-kessan.com/c/9616.html
+END:VEVENT
+BEGIN:VEVENT
+UID:ra-spend1@hitokuchi-kessan
+DTSTAMP:20261224T082508Z
+DTSTART;VALUE=DATE:20270120
+DTEND;VALUE=DATE:20270121
+SUMMARY:経済の統計：共立メンテナンス 訪日客の消費額
+URL:https://hitokuchi-kessan.com/rail-pipeline.html#ra-spend1
+END:VEVENT
+BEGIN:VEVENT
+UID:ra-stay1@hitokuchi-kessan
+DTSTAMP:20261224T082508Z
+DTSTART;VALUE=DATE:20270129
+DTEND;VALUE=DATE:20270130
+SUMMARY:経済の統計：共立メンテナンス 宿泊の統計
+URL:https://hitokuchi-kessan.com/rail-pipeline.html#ra-stay1
+END:VEVENT
+BEGIN:VEVENT
+UID:ra-trip1@hitokuchi-kessan
+DTSTAMP:20261224T082508Z
+DTSTART;VALUE=DATE:20270217
+DTEND;VALUE=DATE:20270218
+SUMMARY:経済の統計：共立メンテナンス 国内旅行の消費額
+URL:https://hitokuchi-kessan.com/rail-pipeline.html#ra-trip1
+END:VEVENT
+BEGIN:VEVENT
+UID:ra-stay2@hitokuchi-kessan
+DTSTAMP:20261224T082508Z
+DTSTART;VALUE=DATE:20270226
+DTEND;VALUE=DATE:20270227
+SUMMARY:経済の統計：共立メンテナンス 宿泊の統計（1年の合計）
+URL:https://hitokuchi-kessan.com/rail-pipeline.html#ra-stay2
+END:VEVENT
+BEGIN:VEVENT
+UID:ra-spend2@hitokuchi-kessan
+DTSTAMP:20261224T082508Z
+DTSTART;VALUE=DATE:20270331
+DTEND;VALUE=DATE:20270401
+SUMMARY:経済の統計：共立メンテナンス 訪日客の消費額（確報）
+URL:https://hitokuchi-kessan.com/rail-pipeline.html#ra-spend2
+END:VEVENT
+END:VCALENDAR

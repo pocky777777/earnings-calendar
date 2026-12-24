@@ -922,6 +922,29 @@
    "state": "plan"
   },
   {
+   "id": "ra-fuel1",
+   "industry": "rail",
+   "companies": [
+    "9201",
+    "9202"
+   ],
+   "kind": "fare",
+   "title": "JALとANAの国際線の燃油サーチャージが上がる（1〜2月の発券分）",
+   "short": "燃油サーチャージの値上げ",
+   "note": "日本から欧州・北米へは片道6万5,000円になります。航空会社の燃料の負担は軽くなりますが、海外旅行には逆風です。",
+   "date": "2027-01-01",
+   "tz": "Asia/Tokyo",
+   "source_name": "トラベル Watch",
+   "source": "https://travel.watch.impress.co.jp/docs/news/2164673.html",
+   "checked": "2026-12-24",
+   "kind_name": "運賃・料金",
+   "day": "2027-01-01",
+   "start": "2027-01-01",
+   "until": "2027-01-01",
+   "end": "2027-01-01",
+   "state": "plan"
+  },
+  {
    "id": "sp-tax27",
    "industry": "space",
    "companies": [],
@@ -2205,6 +2228,32 @@
    "state": "plan"
   },
   {
+   "id": "ra-spend1",
+   "industry": "rail",
+   "companies": [
+    "9706",
+    "9616",
+    "9722",
+    "9024",
+    "9022"
+   ],
+   "kind": "stats",
+   "title": "訪日客の消費額（2026年10〜12月と1年の合計）",
+   "short": "訪日客の消費額",
+   "note": "観光庁の速報です。11月は中国からの客が39.5%減り、韓国や台湾の客が増えました。ホテルと空港の売店の株が見られます。",
+   "date": "2027-01-20",
+   "tz": "Asia/Tokyo",
+   "source_name": "観光庁",
+   "source": "https://www.mlit.go.jp/kankocho/tokei_hakusyo/kohyoyoteibi.html",
+   "checked": "2026-12-24",
+   "kind_name": "経済の統計",
+   "day": "2027-01-20",
+   "start": "2027-01-20",
+   "until": "2027-01-20",
+   "end": "2027-01-20",
+   "state": "plan"
+  },
+  {
    "id": "re-us2701",
    "industry": "realestate",
    "companies": [
@@ -2563,6 +2612,32 @@
    "state": "plan"
   },
   {
+   "id": "ra-stay1",
+   "industry": "rail",
+   "companies": [
+    "9616",
+    "9722",
+    "9708",
+    "6547",
+    "4691"
+   ],
+   "kind": "stats",
+   "title": "宿泊旅行統計（11月の2次と12月の1次）",
+   "short": "宿泊の統計",
+   "note": "ホテルに泊まった人の数と、部屋の埋まり具合が分かります。",
+   "date": "2027-01-29",
+   "tz": "Asia/Tokyo",
+   "source_name": "観光庁",
+   "source": "https://www.mlit.go.jp/kankocho/tokei_hakusyo/kohyoyoteibi.html",
+   "checked": "2026-12-24",
+   "kind_name": "経済の統計",
+   "day": "2027-01-29",
+   "start": "2027-01-29",
+   "until": "2027-01-29",
+   "end": "2027-01-29",
+   "state": "plan"
+  },
+  {
    "id": "re-jp2701",
    "industry": "realestate",
    "companies": [
@@ -2723,6 +2798,28 @@
    "source": "https://biospace.com/press-releases/regeneron-reports-third-quarter-2026-financial-and-operating-results",
    "checked": "2026-12-23",
    "kind_name": "審査の期限",
+   "start": "2027-02-01",
+   "end": "2027-02-28",
+   "state": "plan"
+  },
+  {
+   "id": "ra-fuel2",
+   "industry": "rail",
+   "companies": [
+    "9201",
+    "9202"
+   ],
+   "kind": "fare",
+   "title": "3月からの燃油サーチャージの案内",
+   "short": "次の燃油サーチャージの案内",
+   "note": "JALは、3月以降の発券分を2027年2月に案内する予定です。",
+   "approx": "2027年2月",
+   "from": "2027-02-01",
+   "to": "2027-02-28",
+   "source_name": "JAL",
+   "source": "https://press.jal.co.jp/ja/release/202612/009868.html",
+   "checked": "2026-12-24",
+   "kind_name": "運賃・料金",
    "start": "2027-02-01",
    "end": "2027-02-28",
    "state": "plan"
@@ -3103,6 +3200,57 @@
    "state": "plan"
   },
   {
+   "id": "ra-stb1",
+   "industry": "rail",
+   "companies": [
+    "UNP",
+    "NSC",
+    "CSX",
+    "CP",
+    "CNI"
+   ],
+   "kind": "ruling",
+   "title": "米国の鉄道の大型合併の審査：反対の意見などへの返答の期限",
+   "short": "鉄道の合併審査：返答の期限",
+   "note": "ユニオン・パシフィックとノーフォーク・サザンの合併で、認められると米国を東西に横切る鉄道が初めてできます。",
+   "date": "2027-02-16",
+   "tz": "America/New_York",
+   "source_name": "米国陸上運輸委員会（STB）",
+   "source": "https://www.stb.gov/wp-content/uploads/PR-26-21.pdf",
+   "checked": "2026-12-24",
+   "kind_name": "審査・認可",
+   "day": "2027-02-17",
+   "start": "2027-02-17",
+   "until": "2027-02-17",
+   "end": "2027-02-17",
+   "state": "plan"
+  },
+  {
+   "id": "ra-trip1",
+   "industry": "rail",
+   "companies": [
+    "9603",
+    "9726",
+    "9616",
+    "9020"
+   ],
+   "kind": "stats",
+   "title": "日本人の旅行の消費額（2026年10〜12月と1年の合計の速報）",
+   "short": "国内旅行の消費額",
+   "note": "国内旅行と海外旅行にいくら使ったかの統計です。",
+   "date": "2027-02-17",
+   "tz": "Asia/Tokyo",
+   "source_name": "観光庁",
+   "source": "https://www.mlit.go.jp/kankocho/tokei_hakusyo/kohyoyoteibi.html",
+   "checked": "2026-12-24",
+   "kind_name": "経済の統計",
+   "day": "2027-02-17",
+   "start": "2027-02-17",
+   "until": "2027-02-17",
+   "end": "2027-02-17",
+   "state": "plan"
+  },
+  {
    "id": "rt-us2702",
    "industry": "retail",
    "companies": [
@@ -3339,6 +3487,32 @@
    "start": "2027-02-24",
    "until": "2027-02-24",
    "end": "2027-02-24",
+   "state": "plan"
+  },
+  {
+   "id": "ra-stay2",
+   "industry": "rail",
+   "companies": [
+    "9616",
+    "9722",
+    "9708",
+    "6547",
+    "4691"
+   ],
+   "kind": "stats",
+   "title": "宿泊旅行統計（12月の2次と2026年の合計の速報）",
+   "short": "宿泊の統計（1年の合計）",
+   "note": "2026年の宿泊者の合計が出ます。",
+   "date": "2027-02-26",
+   "tz": "Asia/Tokyo",
+   "source_name": "観光庁",
+   "source": "https://www.mlit.go.jp/kankocho/tokei_hakusyo/kohyoyoteibi.html",
+   "checked": "2026-12-24",
+   "kind_name": "経済の統計",
+   "day": "2027-02-26",
+   "start": "2027-02-26",
+   "until": "2027-02-26",
+   "end": "2027-02-26",
    "state": "plan"
   },
   {
@@ -4036,6 +4210,34 @@
    "state": "plan"
   },
   {
+   "id": "ra-dia",
+   "industry": "rail",
+   "companies": [
+    "9020",
+    "9022",
+    "9021",
+    "9142",
+    "9001",
+    "9007",
+    "9023"
+   ],
+   "kind": "event",
+   "title": "JR各社と私鉄のダイヤ改正",
+   "short": "JR各社のダイヤ改正",
+   "note": "JR各社のほか、東武、小田急、東京メトロなども同じ日に時刻と本数を見直します。",
+   "date": "2027-03-13",
+   "tz": "Asia/Tokyo",
+   "source_name": "鉄道ニュース（japan-transportation）",
+   "source": "https://japan-transportation.com/archives/40366",
+   "checked": "2026-12-24",
+   "kind_name": "催し・見本市",
+   "day": "2027-03-13",
+   "start": "2027-03-13",
+   "until": "2027-03-13",
+   "end": "2027-03-13",
+   "state": "plan"
+  },
+  {
    "id": "en-oscar",
    "industry": "ent",
    "companies": [
@@ -4473,6 +4675,31 @@
    "state": "plan"
   },
   {
+   "id": "ra-spend2",
+   "industry": "rail",
+   "companies": [
+    "9706",
+    "9616",
+    "9722",
+    "9024"
+   ],
+   "kind": "stats",
+   "title": "訪日客の消費額（2026年の確報）",
+   "short": "訪日客の消費額（確報）",
+   "note": "国ごとの使い方など、くわしい数字が出ます。",
+   "date": "2027-03-31",
+   "tz": "Asia/Tokyo",
+   "source_name": "観光庁",
+   "source": "https://www.mlit.go.jp/kankocho/tokei_hakusyo/kohyoyoteibi.html",
+   "checked": "2026-12-24",
+   "kind_name": "経済の統計",
+   "day": "2027-03-31",
+   "start": "2027-03-31",
+   "until": "2027-03-31",
+   "end": "2027-03-31",
+   "state": "plan"
+  },
+  {
    "id": "re-jp2703",
    "industry": "realestate",
    "companies": [
@@ -4669,6 +4896,29 @@
    "start": "2027-04-01",
    "until": "2027-04-01",
    "end": "2027-04-01",
+   "state": "plan"
+  },
+  {
+   "id": "ra-dom",
+   "industry": "rail",
+   "companies": [
+    "9201",
+    "9202",
+    "9204"
+   ],
+   "kind": "fare",
+   "title": "JALが国内線の燃油サーチャージの導入を目指す時期",
+   "short": "国内線の燃油サーチャージ",
+   "note": "2026年3月に検討を発表しました。始まれば、燃料が上がったときの利益の減り方がゆるやかになります。正式な決定はまだ確かめられていません。",
+   "approx": "2027年4月ごろ",
+   "from": "2027-04-01",
+   "to": "2027-04-30",
+   "source_name": "Aviation Wire",
+   "source": "https://www.aviationwire.jp/archives/339079",
+   "checked": "2026-12-24",
+   "kind_name": "運賃・料金",
+   "start": "2027-04-01",
+   "end": "2027-04-30",
    "state": "plan"
   },
   {
@@ -5639,6 +5889,32 @@
    "state": "plan"
   },
   {
+   "id": "ra-stb2",
+   "industry": "rail",
+   "companies": [
+    "UNP",
+    "NSC",
+    "CSX",
+    "CP",
+    "CNI"
+   ],
+   "kind": "ruling",
+   "title": "米国の鉄道の大型合併の審査：最後の書面の期限",
+   "short": "鉄道の合併審査：最後の書面",
+   "note": "このあと記録が締め切られ、90日以内に結論が出る決まりです。",
+   "date": "2027-05-28",
+   "tz": "America/New_York",
+   "source_name": "FreightWaves",
+   "source": "https://www.freightwaves.com/news/regulators-set-schedule-for-review-of-up-ns-merger",
+   "checked": "2026-12-24",
+   "kind_name": "審査・認可",
+   "day": "2027-05-29",
+   "start": "2027-05-29",
+   "until": "2027-05-29",
+   "end": "2027-05-29",
+   "state": "plan"
+  },
+  {
    "id": "qr-q2b",
    "industry": "quantum",
    "companies": [],
@@ -6128,6 +6404,31 @@
    "source": "https://automaton-media.com/articles/newsjp/20260815-460317/",
    "checked": "2026-12-23",
    "kind_name": "発売・公開",
+   "start": "2027-07-01",
+   "end": "2027-12-31",
+   "state": "plan"
+  },
+  {
+   "id": "ra-stb3",
+   "industry": "rail",
+   "companies": [
+    "UNP",
+    "NSC",
+    "CSX",
+    "CP",
+    "CNI"
+   ],
+   "kind": "ruling",
+   "title": "ユニオン・パシフィックとノーフォーク・サザンの合併の結論",
+   "short": "米国の鉄道の合併の結論",
+   "note": "環境の審査が終わっていることが条件で、延びることもあります。",
+   "approx": "2027年後半の見込み",
+   "from": "2027-07-01",
+   "to": "2027-12-31",
+   "source_name": "FreightWaves",
+   "source": "https://www.freightwaves.com/news/regulators-set-schedule-for-review-of-up-ns-merger",
+   "checked": "2026-12-24",
+   "kind_name": "審査・認可",
    "start": "2027-07-01",
    "end": "2027-12-31",
    "state": "plan"
@@ -6720,6 +7021,27 @@
    "state": "plan"
   },
   {
+   "id": "ra-jrw",
+   "industry": "rail",
+   "companies": [
+    "9021"
+   ],
+   "kind": "fare",
+   "title": "JR西日本が運賃と料金を平均10.4%上げる予定",
+   "short": "JR西日本の運賃の値上げ",
+   "note": "2026年12月23日に国に申請しました。普通運賃は平均11.4%の値上げで、初乗りは150円から180円、新幹線の特急料金も平均8.5%上がります。認可されると、2027年度の終わりから利益に効き始めます。",
+   "approx": "2028年3月",
+   "from": "2028-03-01",
+   "to": "2028-03-31",
+   "source_name": "鉄道コム",
+   "source": "https://www.tetsudo.com/news/4351/",
+   "checked": "2026-12-24",
+   "kind_name": "運賃・料金",
+   "start": "2028-03-01",
+   "end": "2028-03-31",
+   "state": "plan"
+  },
+  {
    "id": "fd-tob28",
    "industry": "food",
    "companies": [
@@ -6762,6 +7084,27 @@
    "kind_name": "治験の結果",
    "start": "2029-01-01",
    "end": "2029-06-30",
+   "state": "plan"
+  },
+  {
+   "id": "ra-metro",
+   "industry": "rail",
+   "companies": [
+    "9023"
+   ],
+   "kind": "fare",
+   "title": "東京メトロが運賃の改定を目指す時期",
+   "short": "東京メトロの運賃の改定",
+   "note": "2026年10月の決算説明会で示した方針です。上げ幅はまだ決まっていません。",
+   "approx": "2029年3月",
+   "from": "2029-03-01",
+   "to": "2029-03-31",
+   "source_name": "タビリス",
+   "source": "https://tabiris.com/archives/tokyometro-neage/",
+   "checked": "2026-12-24",
+   "kind_name": "運賃・料金",
+   "start": "2029-03-01",
+   "end": "2029-03-31",
    "state": "plan"
   },
   {

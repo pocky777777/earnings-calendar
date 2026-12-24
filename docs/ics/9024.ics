@@ -1,0 +1,40 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//hitokuchi-kessan//earnings-calendar//JA
+CALSCALE:GREGORIAN
+X-WR-CALNAME:西武ホールディングスの決算予定
+X-WR-TIMEZONE:Asia/Tokyo
+REFRESH-INTERVAL;VALUE=DURATION:PT12H
+BEGIN:VEVENT
+UID:9024-2026-11-12@hitokuchi-kessan
+DTSTAMP:20261224T082508Z
+DTSTART;VALUE=DATE:20261112
+DTEND;VALUE=DATE:20261113
+SUMMARY:西武ホールディングス（9024）決算 14:00［発表済み］
+URL:https://hitokuchi-kessan.com/c/9024.html
+END:VEVENT
+BEGIN:VEVENT
+UID:9024-2027-02-10@hitokuchi-kessan
+DTSTAMP:20261224T082508Z
+DTSTART;VALUE=DATE:20270210
+DTEND;VALUE=DATE:20270211
+SUMMARY:西武ホールディングス（9024）決算 14:00
+URL:https://hitokuchi-kessan.com/c/9024.html
+END:VEVENT
+BEGIN:VEVENT
+UID:ra-spend1@hitokuchi-kessan
+DTSTAMP:20261224T082508Z
+DTSTART;VALUE=DATE:20270120
+DTEND;VALUE=DATE:20270121
+SUMMARY:経済の統計：西武ホールディングス 訪日客の消費額
+URL:https://hitokuchi-kessan.com/rail-pipeline.html#ra-spend1
+END:VEVENT
+BEGIN:VEVENT
+UID:ra-spend2@hitokuchi-kessan
+DTSTAMP:20261224T082508Z
+DTSTART;VALUE=DATE:20270331
+DTEND;VALUE=DATE:20270401
+SUMMARY:経済の統計：西武ホールディングス 訪日客の消費額（確報）
+URL:https://hitokuchi-kessan.com/rail-pipeline.html#ra-spend2
+END:VEVENT
+END:VCALENDAR

@@ -271,3 +271,18 @@ def test_realestate_news_rules():
     assert pick("鹿島アントラーズ、来季の新監督を発表") is None
     assert pick("ソニー、新型ゲーム機を来春に発売すると発表") is None
     assert pick("Boeing wins new order from Gulf airline", "en") is None
+
+
+def test_rail_news_rules():
+    from scraper.news import Rules, load_config
+    r = Rules(load_config(), "rail")
+    pick = lambda t, lang="ja": r.pick(lang, "nikkei.com" if lang == "ja" else "reuters.com", "https://example.com/a", t)
+    got = pick("JR西日本、運賃を平均10%値上げへ 28年3月に")
+    assert got and got["topic"] == "運賃・燃料" and "9021" in got["companies"]
+    assert pick("JAL、4〜9月期の純利益42%減 燃料高が響く")["companies"] == ["9201"]
+    assert pick("Union Pacific and Norfolk Southern defend merger plan", "en")["topic"] == "買収・再編"
+    assert pick("訪日客、11月は362万人で過去最多")["topic"] == "訪日客・旅行"
+    assert pick("JR東日本の山手線、人身事故で運転見合わせ") is None
+    assert pick("ホテルのクリスマスディナーおすすめ10選を紹介") is None
+    assert pick("三菱重工、新型ロケットの打ち上げに成功") is None
+    assert pick("Walmart raises outlook as holiday sales grow", "en") is None

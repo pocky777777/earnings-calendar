@@ -91,7 +91,13 @@
     { step: "③ 船で運ぶ", cats: ["海運", "造船・船のエンジン"], grow: 2 },
     { step: "④ 陸で運ぶ・預ける", cats: ["物流・倉庫"], grow: 1 },
   ];
-  const STAGES = { trade: TRADE_STAGES, realestate: REALESTATE_STAGES, food: FOOD_STAGES, car: CAR_STAGES, robot: ROBOT_STAGES, bio: BIO_STAGES, ent: ENT_STAGES, space: SPACE_STAGES, energy: ENERGY_STAGES, cyber: CYBER_STAGES, quantum: QUANTUM_STAGES, bank: BANK_STAGES, retail: RETAIL_STAGES }[INDUSTRY] || [
+  const RAIL_STAGES = [
+    { step: "① つくる・整える", cats: ["車両・機体・設備"], grow: 1 },
+    { step: "② 毎日の足", cats: ["JR・地下鉄", "私鉄・バス"], grow: 2 },
+    { step: "③ 遠くへ運ぶ", cats: ["航空・空港", "海外の鉄道"], grow: 2 },
+    { step: "④ 泊まる・予約する", cats: ["旅行・ホテル"], grow: 1 },
+  ];
+  const STAGES = { trade: TRADE_STAGES, realestate: REALESTATE_STAGES, food: FOOD_STAGES, car: CAR_STAGES, robot: ROBOT_STAGES, bio: BIO_STAGES, ent: ENT_STAGES, space: SPACE_STAGES, energy: ENERGY_STAGES, cyber: CYBER_STAGES, quantum: QUANTUM_STAGES, bank: BANK_STAGES, retail: RETAIL_STAGES, rail: RAIL_STAGES }[INDUSTRY] || [
     { step: "① 買う", cats: ["AIの買い手"], grow: 1 },
     { step: "② つなぐ・動かす", cats: ["AIサーバー・ネットワーク", "光・電線", "電力・冷却"], grow: 3 },
     { step: "③ 頭脳と記憶", cats: ["AI半導体", "メモリ・素材"], grow: 2 },
@@ -675,6 +681,7 @@
   const MARKETS = [["all", "すべて"], ["JP", "日本株"], ["US", "米国株"], ["INTL", "海外株"]];
   // 決算以外の予定の呼び方（業種ごと。scraper/milestones.py の WORDS と合わせる）
   const MS_WORDS = {
+    rail: { only: "運賃・訪日客だけ", badge: "運賃・訪日客", legend: "運賃の改定、訪日客の統計、ダイヤ改正、鉄道の合併の審査など、決算以外の予定", group: "運賃・訪日客・ダイヤ改正など", month: "運賃・訪日客などの予定", count: "運賃・訪日客など" },
     trade: { only: "運河・関税だけ", badge: "運河・関税", legend: "スエズ運河の再開、米国の関税、船の環境の国際会議、買収など、決算以外の予定", group: "運河・関税・国際会議など", month: "運河・関税などの予定", count: "運河・関税など" },
     realestate: { only: "税制・統計だけ", badge: "税制・統計", legend: "不動産の税制、住宅着工や公示地価の統計、買収など、決算以外の予定", group: "税制・住宅の統計・買収など", month: "税制・統計などの予定", count: "税制・統計など" },
     food: { only: "税金・値上げだけ", badge: "税金・値上げ", legend: "たばこ税と消費税の変更、小麦の値段の見直し、物価の統計、見本市など、決算以外の予定", group: "税金・小麦の値段・統計など", month: "税金・値上げなどの予定", count: "税金・値上げなど" },

@@ -1,0 +1,40 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//hitokuchi-kessan//earnings-calendar//JA
+CALSCALE:GREGORIAN
+X-WR-CALNAME:カナディアン・ナショナル鉄道の決算予定
+X-WR-TIMEZONE:Asia/Tokyo
+REFRESH-INTERVAL;VALUE=DURATION:PT12H
+BEGIN:VEVENT
+UID:CNI-2026-10-30@hitokuchi-kessan
+DTSTAMP:20261224T082508Z
+DTSTART;VALUE=DATE:20261031
+DTEND;VALUE=DATE:20261101
+SUMMARY:カナディアン・ナショナル鉄道（CNI）決算 5:01頃［発表済み］
+URL:https://hitokuchi-kessan.com/c/CNI.html
+END:VEVENT
+BEGIN:VEVENT
+UID:CNI-2027-01-29@hitokuchi-kessan
+DTSTAMP:20261224T082508Z
+DTSTART;VALUE=DATE:20270130
+DTEND;VALUE=DATE:20270131
+SUMMARY:カナディアン・ナショナル鉄道（CNI）決算 6:01頃［予想］
+URL:https://hitokuchi-kessan.com/c/CNI.html
+END:VEVENT
+BEGIN:VEVENT
+UID:ra-stb1@hitokuchi-kessan
+DTSTAMP:20261224T082508Z
+DTSTART;VALUE=DATE:20270217
+DTEND;VALUE=DATE:20270218
+SUMMARY:審査・認可：カナディアン・ナショナル鉄道 鉄道の合併審査：返答の期限
+URL:https://hitokuchi-kessan.com/rail-pipeline.html#ra-stb1
+END:VEVENT
+BEGIN:VEVENT
+UID:ra-stb2@hitokuchi-kessan
+DTSTAMP:20261224T082508Z
+DTSTART;VALUE=DATE:20270529
+DTEND;VALUE=DATE:20270530
+SUMMARY:審査・認可：カナディアン・ナショナル鉄道 鉄道の合併審査：最後の書面
+URL:https://hitokuchi-kessan.com/rail-pipeline.html#ra-stb2
+END:VEVENT
+END:VCALENDAR

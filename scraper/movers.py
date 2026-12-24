@@ -41,6 +41,7 @@ EUROPE = "^STOXX"
 BENCHMARKS = {
     "": "SPY",         # S&P500 に連動するETF
     ".T": "1306.T",    # TOPIX に連動するETF（指数そのものは Yahoo にない）
+    ".F": "1306.T",    # 福岡証券取引所
     ".HK": "^HSI",
     ".TW": "^TWII",
     ".KS": "^KS11",
