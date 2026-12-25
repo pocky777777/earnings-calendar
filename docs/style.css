@@ -492,6 +492,14 @@ dialog dd { margin: 0; }
 .pr-bar .react-bar { display: block; }
 .pr-move { white-space: nowrap; }
 .pr-move b { font-size: 17px; }
+.panel h3:has(+ .sec-lead) { margin: 18px 0 0; font-size: 16px; }
+.habit { margin-bottom: 8px; }
+.past-table.habit th { width: 40%; color: var(--ink); }
+.past-table.habit td:last-child { width: 84px; padding-right: 0; text-align: right; }
+.habit .pr-bar { width: auto; }
+.size-bar { display: block; height: 12px; }
+.size-bar i { display: block; height: 100%; background: var(--navy); }
+.size-bar.other i { background: #8b95aa; }
 .past-table .pr-src { padding-right: 0; text-align: right; white-space: nowrap; }
 
 /* スマホでだけたたむ部分（site.js と news.js が付ける） */
@@ -1014,4 +1022,7 @@ a.btn-analysis, a.btn-analysis:hover { color: #fff; }
   .pr-bar { width: auto; grid-column: 2; grid-row: 1 / span 2; }
   .pr-move { grid-column: 3; grid-row: 1 / span 2; text-align: right; }
   .past-table .pr-src { display: none; }
+  .past-table.habit tr { grid-template-columns: 124px minmax(0, 1fr) 64px; min-height: 44px; }
+  .past-table.habit :is(th, td, td:last-child) { width: auto; padding: 0; border: 0; }
+  .habit :is(.pr-bar, .pr-move) { grid-column: auto; grid-row: auto; }
 }

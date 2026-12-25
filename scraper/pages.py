@@ -17,7 +17,7 @@ from pathlib import Path
 from urllib.parse import quote
 from zoneinfo import ZoneInfo
 
-from scraper import guide_art
+from scraper import guide_art, habit
 from scraper import milestones as ms   # 決算以外の予定（承認申請・審査の期限・治験の結果・学会）
 
 ROOT = Path(__file__).resolve().parent.parent
@@ -30,7 +30,7 @@ BRAND = "ひとくち決算カレンダー"
 YOUTUBE = "https://www.youtube.com/@hitokuchi_kessan"
 ANALYSIS = DOCS / "data" / "analysis.json"   # 決算の解説（毎週月曜に更新。scraper/analysis.py が作る）
 MORE = DOCS / "data" / "analysis_more.json"   # 半導体以外の業種の決算の解説 {業種: {updated, items, sources}}。形は analysis.json と同じ
-ASSET_V = "20261224mp"   # style.css を変えたら上げる（ブラウザの古いキャッシュを使わせないため。docs/index.html も同じ値に）
+ASSET_V = "20261225a"   # style.css を変えたら上げる（ブラウザの古いキャッシュを使わせないため。docs/index.html も同じ値に）
 # AdSense のコード。全ページの head に入れる（docs/index.html は手書きで同じもの、docs/ads.txt も同じIDに）。
 # my.html だけは入れない。共有リンク（my.html#c=7203,NVDA）に会社のコードが入り、外部に送らないと決めているため
 ADSENSE = '<script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-8999542425749563" crossorigin="anonymous"></script>'
@@ -407,9 +407,20 @@ def report_link(c: dict, nxt: dict | None) -> str:
             '<p class="small">メールが開かないときは<a href="../about.html">お問い合わせ先</a>へ。</p>')
 
 
+def past_events(events: list[dict], today: date) -> list[dict]:
+    """発表が終わった決算（新しい順）。"""
+    return sorted([e for e in events if e["status"] == "done" or place(e) < today], key=place, reverse=True)
+
+
+def recent_results(code: str, events: list[dict], results: dict, today: date) -> list[dict]:
+    """その会社の直近8回までの結果（新しい順）。"""
+    keys = [f"{code}|{e['date']}" for e in past_events(events, today)]
+    return [results[k] for k in keys if k in results][:8]
+
+
 def company_page(c: dict, events: list[dict], peers: list[tuple[dict, dict | None]], today: date, generated: str,
                  results: dict | None = None, analysis: dict | None = None, image: str | None = None,
-                 flash: dict | None = None, plans: list[dict] = (), guide: dict | None = None, stage: dict | None = None, matome_html: str = "") -> str:
+                 flash: dict | None = None, plans: list[dict] = (), guide: dict | None = None, stage: dict | None = None, matome_html: str = "", peer_results: list[list[dict]] = ()) -> str:
     results = results or {}
     industry = c.get("industry", "chip")   # その会社が主に載っている業種
     home = "../" + INDUSTRY_NAV[industry]["home"]
@@ -417,10 +428,10 @@ def company_page(c: dict, events: list[dict], peers: list[tuple[dict, dict | Non
     code = c["id"]
     name = c["name"]
     nxt = next_event(events, today)
-    past = sorted([e for e in events if e["status"] == "done" or place(e) < today], key=place, reverse=True)
+    past = past_events(events, today)
     market = MARKET_NAME.get(c["market"], "日本株")
     res = {e["date"]: results[f"{code}|{e['date']}"] for e in past if f"{code}|{e['date']}" in results}
-    recent = [res[e["date"]] for e in past if e["date"] in res][:8]
+    recent = recent_results(code, events, results, today)
     moved = [r for r in recent if "change" in r]
     summary = reaction_summary(name, recent)
     move = f"過去の決算では株価が平均{sum(abs(r['change']) for r in moved) / len(moved) * 100:.1f}%動いています。" if len(moved) >= 2 else ""
@@ -566,7 +577,7 @@ def company_page(c: dict, events: list[dict], peers: list[tuple[dict, dict | Non
     <p class="answer">{esc(answer)}</p>
     <p class="lead">{esc(c["name_en"])} ・ {market} ・ {esc(c["category"])}{"（業界をけん引する会社）" if c.get("role") == "leader" else ""}</p>
     <div class="company-grid flat co">
-      <div class="company-main">{matome_html}{past_html}{company_plans(c, plans, industry, guide, stage)}
+      <div class="company-main">{matome_html}{past_html}{habit.section(name, c["category"], recent, peer_results)}{company_plans(c, plans, industry, guide, stage)}
 {company_analysis(c, analysis, flash)}
 {faq_block}
       </div>
@@ -1639,12 +1650,14 @@ def build(data: dict, today: date, out: Path = OUT, docs: Path = DOCS, results: 
     members = {i: only(data, i) for i in INDUSTRY_NAV}   # 業種ごとの会社（両方に載る会社は両方に入る）
     everything = all_analysis(analysis, more)
     guide_of = {g["id"]: g for g in guides}
+    recents = {c["id"]: recent_results(c["id"], by_company.get(c["id"], []), results or {}, today) for c in data["companies"]}
     for c in data["companies"]:
         peers = [(p, nexts[p["id"]]) for p in members[c.get("industry", "chip")]["companies"] if p["category"] == c["category"] and p["id"] != c["id"]]
         peers.sort(key=lambda pe: place(pe[1]) if pe[1] else date.max)
         path = out / f"{c['id']}.html"
         path.write_text(company_page(c, by_company.get(c["id"], []), peers, today, generated, results, everything,
-                                     share_image(out, c["id"], company_card(c, nexts[c["id"]])), latest_flash.get(c["id"]), plans, guide_of.get(c["id"]), (stages or {}).get(c["id"]), matome.section(c, summaries)), encoding="utf-8")
+                                     share_image(out, c["id"], company_card(c, nexts[c["id"]])), latest_flash.get(c["id"]), plans, guide_of.get(c["id"]), (stages or {}).get(c["id"]), matome.section(c, summaries),
+                                     [recents[p["id"]] for p, _ in peers]), encoding="utf-8")
         written.append(path)
         ids.append(c["id"])
     (out / "index.html").write_text(index_page(members["chip"], nexts, generated), encoding="utf-8")
