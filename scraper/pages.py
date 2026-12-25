@@ -30,13 +30,13 @@ BRAND = "ひとくち決算カレンダー"
 YOUTUBE = "https://www.youtube.com/@hitokuchi_kessan"
 ANALYSIS = DOCS / "data" / "analysis.json"   # 決算の解説（毎週月曜に更新。scraper/analysis.py が作る）
 MORE = DOCS / "data" / "analysis_more.json"   # 半導体以外の業種の決算の解説 {業種: {updated, items, sources}}。形は analysis.json と同じ
-ASSET_V = "20261225a"   # style.css を変えたら上げる（ブラウザの古いキャッシュを使わせないため。docs/index.html も同じ値に）
+ASSET_V = "20261225b"   # style.css を変えたら上げる（ブラウザの古いキャッシュを使わせないため。docs/index.html も同じ値に）
 # AdSense のコード。全ページの head に入れる（docs/index.html は手書きで同じもの、docs/ads.txt も同じIDに）。
 # my.html だけは入れない。共有リンク（my.html#c=7203,NVDA）に会社のコードが入り、外部に送らないと決めているため
 ADSENSE = '<script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-8999542425749563" crossorigin="anonymous"></script>'
 JST = ZoneInfo("Asia/Tokyo")
 DOW = "月火水木金土日"
-OG_DEFAULT = f"{SITE}og.png?v=2"   # 共有したときの画像。会社と今週の決算のページは scraper/og.py が専用の画像を作る
+OG_DEFAULT = f"{SITE}og.png?v=3"   # 共有したときの画像。会社と今週の決算のページは scraper/og.py が専用の画像を作る
 
 # 業界マップと同じ分野の説明（docs/app.js の CAT_INFO と合わせる）
 CAT_DESC = {
@@ -336,7 +336,8 @@ def page_shell(title: str, description: str, canonical: str, body: str, depth: s
   <title>{esc(title)}</title>
   <meta name="description" content="{esc(description)}">
   <link rel="canonical" href="{esc(canonical)}">
-  <link rel="icon" href="{depth}favicon.svg" type="image/svg+xml">
+  <link rel="icon" href="{depth}favicon.png" type="image/png">
+  <link rel="apple-touch-icon" href="{depth}favicon.png">
   <meta name="theme-color" content="#12306e">
   <meta property="og:type" content="article">
   <meta property="og:site_name" content="{BRAND}">
