@@ -28,9 +28,10 @@ OUT = DOCS / "c"
 SITE = "https://hitokuchi-kessan.com/"
 BRAND = "ひとくち決算カレンダー"
 YOUTUBE = "https://www.youtube.com/@hitokuchi_kessan"
+X_URL = "https://x.com/hitokuchikessan"
 ANALYSIS = DOCS / "data" / "analysis.json"   # 決算の解説（毎週月曜に更新。scraper/analysis.py が作る）
 MORE = DOCS / "data" / "analysis_more.json"   # 半導体以外の業種の決算の解説 {業種: {updated, items, sources}}。形は analysis.json と同じ
-ASSET_V = "20261225b"   # style.css を変えたら上げる（ブラウザの古いキャッシュを使わせないため。docs/index.html も同じ値に）
+ASSET_V = "20261225c"   # style.css を変えたら上げる（ブラウザの古いキャッシュを使わせないため。docs/index.html も同じ値に）
 # AdSense のコード。全ページの head に入れる（docs/index.html は手書きで同じもの、docs/ads.txt も同じIDに）。
 # my.html だけは入れない。共有リンク（my.html#c=7203,NVDA）に会社のコードが入り、外部に送らないと決めているため
 ADSENSE = '<script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-8999542425749563" crossorigin="anonymous"></script>'
@@ -306,6 +307,7 @@ def menu(path: str, industry: str, depth: str) -> str:
         <button type="button" class="more-btn" data-opens="more-list" aria-expanded="false" aria-controls="more-list">もっと見る</button>
         <div class="more-list" id="more-list">{more}
           <a href="{YOUTUBE}" class="yt-link" target="_blank" rel="noopener">YouTube</a>
+          <a href="{X_URL}" target="_blank" rel="noopener">X（旧Twitter）</a>
         </div>
       </nav>"""
 
@@ -378,7 +380,7 @@ def page_shell(title: str, description: str, canonical: str, body: str, depth: s
   <footer class="site-footer">
     <div class="wrap">
       <p>日付は各社のIRページから毎日自動で取得しています。会社が日付を出しているか確かめられないときは、Yahoo Finance の決算予定日などをもとに「予想」として出します。会社の都合で変わることがあるので、最終確認は出典でお願いします。投資の助言ではありません。</p>
-      <p><a href="{YOUTUBE}" target="_blank" rel="noopener">YouTube「ひとくち決算」</a>で、決算から見る値動きを短い動画で解説しています。</p>
+      <p><a href="{YOUTUBE}" target="_blank" rel="noopener">YouTube「ひとくち決算」</a>で、決算から見る値動きを短い動画で解説しています。<a href="{X_URL}" target="_blank" rel="noopener">X</a>でも発信しています。</p>
       <p>決算の中身と日本株への影響は<a href="{depth}{section_url("analysis.html", industry)}">決算の解説ページ</a>にまとめています。</p>
 {f"      <p>{nav['name']}のページ：{own}</p>" + chr(10) if own else ""}      <p>全業種の決算予定：<a href="{depth}kessan/today.html">今日の決算</a> ・ <a href="{depth}kessan/tomorrow.html">明日の決算</a> ・ <a href="{depth}kessan/">今週の決算</a> ・ <a href="{depth}kessan/next-week.html">来週の決算</a> ・ <a href="{depth}kessan/{datetime.now(JST):%Y-%m}.html">今月の決算</a></p>
       <p class="footer-links"><a href="{depth}about.html">運営者情報・お問い合わせ</a> ・ <a href="{depth}privacy.html">プライバシーポリシー・免責事項</a></p>
@@ -1435,7 +1437,7 @@ def about_page() -> str:
       <table class="rank-table">
         <tr><th style="white-space:nowrap">サイト名</th><td>{BRAND}</td></tr>
         <tr><th style="white-space:nowrap">URL</th><td><a href="{SITE}">{SITE}</a></td></tr>
-        <tr><th style="white-space:nowrap">運営</th><td>ひとくち決算（<a href="{YOUTUBE}" target="_blank" rel="noopener">YouTubeチャンネル</a>）</td></tr>
+        <tr><th style="white-space:nowrap">運営</th><td>ひとくち決算（<a href="{YOUTUBE}" target="_blank" rel="noopener">YouTubeチャンネル</a>・<a href="{X_URL}" target="_blank" rel="noopener">X</a>）</td></tr>
         <tr><th style="white-space:nowrap">連絡先</th><td><a href="mailto:{CONTACT_MAIL}">{CONTACT_MAIL}</a></td></tr>
         <tr><th style="white-space:nowrap">内容</th><td>AI・半導体、自動運転、フィジカルAI（ロボット）、創薬、エンタメ（ゲーム・アニメ・映画・音楽）、宇宙・防衛、電力・エネルギー、サイバーセキュリティ、銀行・保険、量子・レアアース、小売・外食、商社・海運、食品・日用品、不動産・建設、鉄道・航空・旅行の関連企業について、決算発表日と発表後の株価の動きを日本時間でまとめた無料のカレンダーです。</td></tr>
         <tr><th style="white-space:nowrap">更新</th><td>毎晩、各社のIRページなどから日程を取り直して自動で更新しています。</td></tr>
