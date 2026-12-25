@@ -2,6 +2,48 @@
  "date": "2026-12-25",
  "items": [
   {
+   "title": "東証午前終値、６万０３１６円 米半導体株安が波及",
+   "url": "https://www.chunichi.co.jp:443/article/1358139",
+   "source": "中日新聞",
+   "lang": "ja",
+   "topic": "株価・決算",
+   "companies": [],
+   "seen": "2026-12-25T04:45:00Z",
+   "others": []
+  },
+  {
+   "title": "TSMC widens foundry lead as AI boom lifts rivals",
+   "url": "https://www.digitimes.com/news/a20261224VL227/revenue-tsmc-taiwan-market-2026.html",
+   "source": "DIGITIMES",
+   "lang": "en",
+   "topic": "製造・装置",
+   "companies": [
+    "TSM"
+   ],
+   "seen": "2026-12-25T03:45:00Z",
+   "others": []
+  },
+  {
+   "title": "ニューヨーク州、データセンター規制強化へ 全米で最も厳しく 知事が法案署名",
+   "url": "https://japan.cnet.com/article/35256997/",
+   "source": "CNET Japan",
+   "lang": "ja",
+   "topic": "規制・政策",
+   "companies": [],
+   "seen": "2026-12-25T03:45:00Z",
+   "others": []
+  },
+  {
+   "title": "東証前引け 日経平均は反落 AI・半導体関連に売り 一時上昇する場面も",
+   "url": "https://www.nikkei.com/article/DGXZQOFL251NK0V21C26A2000000/",
+   "source": "日本経済新聞",
+   "lang": "ja",
+   "topic": "株価・決算",
+   "companies": [],
+   "seen": "2026-12-25T03:15:00Z",
+   "others": []
+  },
+  {
    "title": "ルネサス、半導体工場に「アトムの人型ロボット」試験導入へ 部材搬送や設備点検に",
    "url": "https://japan.cnet.com/article/35256979/",
    "source": "CNET Japan",
@@ -115,7 +157,9 @@
    "topic": "規制・政策",
    "companies": [],
    "seen": "2026-12-25T00:00:00Z",
-   "others": []
+   "others": [
+    "The Korea Times"
+   ]
   },
   {
    "title": "2026 review: US and China tighten controls in escalating chip rivalry",

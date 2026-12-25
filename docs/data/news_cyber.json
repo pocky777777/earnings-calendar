@@ -1,7 +1,7 @@
 {
  "cursor": {
-  "en": "2026-12-25T03:15:00Z",
-  "ja": "2026-12-25T03:00:00Z"
+  "en": "2026-12-25T05:15:00Z",
+  "ja": "2026-12-25T05:00:00Z"
  },
  "items": [
   {
@@ -1363,7 +1363,9 @@
    "topic": "攻撃・被害",
    "companies": [],
    "seen": "2026-12-25T02:15:00Z",
-   "others": []
+   "others": [
+    "CNET Japan"
+   ]
   },
   {
    "title": "GMO、不正アクセス受けた「お名前.com デスクトップクラウド」サービス終了",
@@ -1394,7 +1396,61 @@
    "companies": [],
    "seen": "2026-12-25T03:00:00Z",
    "others": []
+  },
+  {
+   "title": "株式会社ハートビーツ、フラグアウト主催カンファレンス「セキュリティ対策の実践 ～AI時代の実例とノウハウから、来期の打ち手を考える～」に登壇",
+   "url": "https://ascii.jp/elem/000/004/464/4464317/",
+   "source": "ASCII.jp",
+   "lang": "ja",
+   "topic": "株価・決算",
+   "companies": [],
+   "seen": "2026-12-25T03:30:00Z",
+   "others": []
+  },
+  {
+   "title": "セカンドストリートで5万4059件の情報漏えい カード番号全桁やセキュリティコードがログに残存",
+   "url": "https://ascii.jp/elem/000/004/464/4464342/",
+   "source": "ASCII.jp",
+   "lang": "ja",
+   "topic": "攻撃・被害",
+   "companies": [
+    "2681"
+   ],
+   "seen": "2026-12-25T03:30:00Z",
+   "others": []
+  },
+  {
+   "title": "URL入力だけの弱点診断を無料で TWOSTONE&Sonsがセキュリティ対策支援",
+   "url": "https://ascii.jp/elem/000/004/464/4464344/",
+   "source": "ASCII.jp",
+   "lang": "ja",
+   "topic": "弱点・対策",
+   "companies": [],
+   "seen": "2026-12-25T04:45:00Z",
+   "others": []
+  },
+  {
+   "title": "SB OAI JapanとSB C＆S、脆弱性対策サービス「PaaS」の再販を推進 第1弾としてSB C＆Sの販売網で「侵入可否診断」を展開へ",
+   "url": "https://cloud.watch.impress.co.jp/docs/news/2167723.html",
+   "source": "Impress Watch",
+   "lang": "ja",
+   "topic": "弱点・対策",
+   "companies": [],
+   "seen": "2026-12-25T05:00:00Z",
+   "others": []
+  },
+  {
+   "title": "Formula 1, Comcast, Dish, Spectrum, and other services are experiencing issues after a payment processor was hacked.",
+   "url": "https://www.theverge.com/tech/1062711/formula-1-comcast-dish-spectrum-and-other-services-are-experiencing-issues-after-a-payment-processor-was-hacked",
+   "source": "The Verge",
+   "lang": "en",
+   "topic": "攻撃・被害",
+   "companies": [
+    "CMCSA"
+   ],
+   "seen": "2026-12-25T05:15:00Z",
+   "others": []
   }
  ],
- "generated_at": "2026-12-25T03:12:25Z"
+ "generated_at": "2026-12-25T05:13:08Z"
 }
