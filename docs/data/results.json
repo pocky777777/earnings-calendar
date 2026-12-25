@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-24T22:42:47Z",
+ "generated_at": "2026-12-25T09:42:21Z",
  "results": {
   "0016.HK|2026-09-10": {
    "company": "0016.HK",
@@ -39768,7 +39768,10 @@
    "symbol": "8227.T",
    "eps": "miss",
    "eps_actual": 62.39,
-   "eps_estimate": 64.32
+   "eps_estimate": 64.32,
+   "base_date": "2026-12-24",
+   "react_date": "2026-12-25",
+   "change": 0.007
   },
   "8233|2025-04-14": {
    "company": "8233",
@@ -40359,6 +40362,15 @@
    "base_date": "2026-09-30",
    "react_date": "2026-10-02",
    "change": -0.0073,
+   "eps": null
+  },
+  "8276|2026-12-24": {
+   "company": "8276",
+   "date": "2026-12-24",
+   "symbol": "8276.T",
+   "base_date": "2026-12-23",
+   "react_date": "2026-12-25",
+   "change": -0.0028,
    "eps": null
   },
   "8278|2025-01-09": {
