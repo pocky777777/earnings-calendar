@@ -2,6 +2,20 @@
  "date": "2026-12-25",
  "items": [
   {
+   "title": "Samsung aims to reclaim HBM crown, eyes foundry rebound in 2027",
+   "url": "https://www.koreatimes.co.kr/business/companies/20261225/samsung-aims-to-reclaim-hbm-crown-eyes-foundry-rebound-in-2027",
+   "source": "The Korea Times",
+   "lang": "en",
+   "topic": "メモリ",
+   "companies": [
+    "005930.KS"
+   ],
+   "seen": "2026-12-25T08:45:00Z",
+   "others": [],
+   "ja": "サムスン、HBMの首位奪還をめざす 受託生産は2027年の回復を見込む",
+   "imp": 2
+  },
+  {
    "title": "東証大引け 日経平均は反落 AI・半導体に売り 売買代金は今年最低",
    "url": "https://www.nikkei.com/article/DGXZQOFL2553G0V21C26A2000000/",
    "source": "日本経済新聞",
@@ -9,7 +23,8 @@
    "topic": "株価・決算",
    "companies": [],
    "seen": "2026-12-25T07:30:00Z",
-   "others": []
+   "others": [],
+   "imp": 2
   },
   {
    "title": "China stocks head for worst week in two months as tighter US chip curbs hit sentiment",
@@ -19,7 +34,9 @@
    "topic": "規制・政策",
    "companies": [],
    "seen": "2026-12-25T07:30:00Z",
-   "others": []
+   "others": [],
+   "ja": "中国株、週間で2カ月ぶりの大幅安へ 米国の半導体規制の強化が投資家心理を冷やす",
+   "imp": 2
   },
   {
    "title": "Why Korea is preparing to pull plug on leveraged chip ETFs",
@@ -29,7 +46,9 @@
    "topic": "株価・決算",
    "companies": [],
    "seen": "2026-12-25T07:15:00Z",
-   "others": []
+   "others": [],
+   "ja": "韓国が半導体のレバレッジ型ETFの打ち切りを準備する理由",
+   "imp": 2
   },
   {
    "title": "Trump to sign AI chip curbs on China; Beijing threatens retaliation",
@@ -39,7 +58,9 @@
    "topic": "規制・政策",
    "companies": [],
    "seen": "2026-12-25T06:00:00Z",
-   "others": []
+   "others": [],
+   "ja": "トランプ氏、中国向けAI半導体の規制法案に署名へ 中国政府は報復を示唆",
+   "imp": 2
   },
   {
    "title": "東証午前終値、６万０３１６円 米半導体株安が波及",
@@ -49,7 +70,8 @@
    "topic": "株価・決算",
    "companies": [],
    "seen": "2026-12-25T04:45:00Z",
-   "others": []
+   "others": [],
+   "imp": 2
   },
   {
    "title": "TSMC widens foundry lead as AI boom lifts rivals",
@@ -61,7 +83,9 @@
     "TSM"
    ],
    "seen": "2026-12-25T03:45:00Z",
-   "others": []
+   "others": [],
+   "ja": "TSMC、半導体受託生産の首位でリードを拡大 AIブームは競合にも追い風",
+   "imp": 2
   },
   {
    "title": "ニューヨーク州、データセンター規制強化へ 全米で最も厳しく 知事が法案署名",
@@ -71,7 +95,8 @@
    "topic": "規制・政策",
    "companies": [],
    "seen": "2026-12-25T03:45:00Z",
-   "others": []
+   "others": [],
+   "imp": 3
   },
   {
    "title": "東証前引け 日経平均は反落 AI・半導体関連に売り 一時上昇する場面も",
@@ -81,7 +106,8 @@
    "topic": "株価・決算",
    "companies": [],
    "seen": "2026-12-25T03:15:00Z",
-   "others": []
+   "others": [],
+   "imp": 2
   },
   {
    "title": "ルネサス、半導体工場に「アトムの人型ロボット」試験導入へ 部材搬送や設備点検に",
@@ -93,7 +119,8 @@
     "6723"
    ],
    "seen": "2026-12-25T02:45:00Z",
-   "others": []
+   "others": [],
+   "imp": 2
   },
   {
    "title": "US AI data centers are lining up 130 new gas power plants — enough to match Canada's entire 2024 greenhouse gas emissions",
@@ -103,7 +130,9 @@
    "topic": "データセンター・電力",
    "companies": [],
    "seen": "2026-12-25T02:30:00Z",
-   "others": []
+   "others": [],
+   "ja": "米国のAIデータセンター向けに130のガス火力発電所を新設する計画 カナダの2024年の温室効果ガス総排出量に匹敵",
+   "imp": 2
   },
   {
    "title": "Trump says he will sign a bill curbing China's access to advanced US computing chips",
@@ -113,7 +142,9 @@
    "topic": "規制・政策",
    "companies": [],
    "seen": "2026-12-25T02:30:00Z",
-   "others": []
+   "others": [],
+   "ja": "トランプ氏、中国による米国の先端計算用半導体の入手を抑える法案に署名すると表明",
+   "imp": 3
   },
   {
    "title": "US chip controls test the limits of cooperation across the Causeway",
@@ -123,7 +154,8 @@
    "topic": "製品・企業",
    "companies": [],
    "seen": "2026-12-25T01:30:00Z",
-   "others": []
+   "others": [],
+   "imp": 1
   },
   {
    "title": "宇宙データセンター「市場が形成される」 AMDの宇宙半導体担当、課題も",
@@ -135,7 +167,8 @@
     "AMD"
    ],
    "seen": "2026-12-25T00:45:00Z",
-   "others": []
+   "others": [],
+   "imp": 2
   },
   {
    "title": "TSMC is doubling down.",
@@ -147,7 +180,8 @@
     "TSM"
    ],
    "seen": "2026-12-25T00:15:00Z",
-   "others": []
+   "others": [],
+   "imp": 1
   },
   {
    "title": "New York's data center moratorium has been extended through 2027.",
@@ -157,7 +191,9 @@
    "topic": "データセンター・電力",
    "companies": [],
    "seen": "2026-12-25T00:15:00Z",
-   "others": []
+   "others": [],
+   "ja": "ニューヨーク州のデータセンター建設の一時停止、2027年末まで延長",
+   "imp": 2
   },
   {
    "title": "Trump to sign bill restricting China's AI chip access",
@@ -167,7 +203,9 @@
    "topic": "規制・政策",
    "companies": [],
    "seen": "2026-12-25T00:15:00Z",
-   "others": []
+   "others": [],
+   "ja": "トランプ氏、中国のAI半導体の入手を制限する法案に署名へ",
+   "imp": 2
   },
   {
    "title": "佐賀大が半導体の実習設備を新設 試作や評価、一連の工程を体験 2027年度に大学院で実践科目開講",
@@ -177,7 +215,8 @@
    "topic": "製品・企業",
    "companies": [],
    "seen": "2026-12-25T00:15:00Z",
-   "others": []
+   "others": [],
+   "imp": 1
   },
   {
    "title": "半導体法案に近く署名か トランプ氏、対中規制強化",
@@ -187,7 +226,8 @@
    "topic": "規制・政策",
    "companies": [],
    "seen": "2026-12-25T00:15:00Z",
-   "others": []
+   "others": [],
+   "imp": 3
   },
   {
    "title": "Trump to sign Bill restricting China's access to AI chips; Beijing warns of countermeasures",
@@ -199,7 +239,9 @@
    "seen": "2026-12-25T00:00:00Z",
    "others": [
     "The Korea Times"
-   ]
+   ],
+   "ja": "トランプ氏、中国のAI半導体の入手を制限する法案に署名へ 中国政府は対抗措置を警告",
+   "imp": 3
   },
   {
    "title": "2026 review: US and China tighten controls in escalating chip rivalry",
@@ -209,7 +251,8 @@
    "topic": "製品・企業",
    "companies": [],
    "seen": "2026-12-24T23:30:00Z",
-   "others": []
+   "others": [],
+   "imp": 1
   },
   {
    "title": "トランプ氏が対中半導体規制法案に署名の意向 「休戦」延長したばかり…米中対立激化も",
@@ -219,7 +262,8 @@
    "topic": "規制・政策",
    "companies": [],
    "seen": "2026-12-24T23:15:00Z",
-   "others": []
+   "others": [],
+   "imp": 2
   },
   {
    "title": "Nvidia AI chips hit glut in the wake of fresh US government restrictions — used market shocked with fewer customers to buy servers",
@@ -231,7 +275,9 @@
     "NVDA"
    ],
    "seen": "2026-12-24T22:45:00Z",
-   "others": []
+   "others": [],
+   "ja": "NVIDIAのAI半導体がだぶつく 米政府の新たな規制を受け、サーバーの買い手が減り中古市場に衝撃",
+   "imp": 3
   },
   {
    "title": "China's supercomputer champion looks to break US AI hegemony with first 288GB GPU",
@@ -241,7 +287,9 @@
    "topic": "製品・企業",
    "companies": [],
    "seen": "2026-12-24T22:30:00Z",
-   "others": []
+   "others": [],
+   "ja": "中国のスーパーコンピューター大手、初の288GB GPUで米国のAI覇権の打破をねらう",
+   "imp": 2
   },
   {
    "title": "米中、首脳外交に限界も 半導体密輸など火種くすぶる：時事ドットコム",
@@ -251,7 +299,8 @@
    "topic": "規制・政策",
    "companies": [],
    "seen": "2026-12-24T22:30:00Z",
-   "others": []
+   "others": [],
+   "imp": 1
   },
   {
    "title": "Trump says he will approve crackdown on Chinese access to advanced AI chips",
@@ -261,7 +310,9 @@
    "topic": "規制・政策",
    "companies": [],
    "seen": "2026-12-24T22:15:00Z",
-   "others": []
+   "others": [],
+   "ja": "トランプ氏、中国による先端AI半導体の入手を取り締まる法案を承認すると表明",
+   "imp": 2
   },
   {
    "title": "AI tech companies now seek up to 7-year long-term memory supply agreements, report says — customers from mobile, automotive industries also locking down multi-year contracts to secure memory chips",
@@ -464,48 +515,51 @@
   }
  ],
  "digest": {
-  "updated_at": "2026-12-24T21:53:41Z",
+  "updated_at": "2026-12-25T08:54:46Z",
   "points": [
    {
-    "title": "メモリーの供給契約、AI企業が最長7年を求めると報道",
-    "body": "AI関連の企業が、メモリーを確保するため最長7年の供給契約を求めていると報じられました。SKハイニックスは14社と契約し、2027年と2028年の生産の半分以上が埋まっています。サムスン電子は大口の10社と契約を済ませ、さらに10社と交渉中です。マイクロンも29件の契約を公表しています。",
-    "companies": [
-     "SKHY",
-     "005930.KS",
-     "MU"
-    ],
-    "links": [
-     {
-      "source": "Tom's Hardware",
-      "url": "https://www.tomshardware.com/tech-industry/semiconductors/ai-tech-companies-now-seek-up-to-7-year-long-term-memory-supply-agreements-report-says-customers-from-mobile-automotive-industries-also-locking-down-multi-year-contracts-to-secure-memory-chips"
-     }
-    ]
-   },
-   {
-    "title": "米国の半導体輸出規制法案、トランプ大統領の判断は1月1日が期限",
-    "body": "中国向けの規制を強める法案は21日に大統領へ届き、署名か拒否権かを決める期限は1月1日です。AI半導体の追跡を企業に義務づけ、製造装置の対中輸出を抑えるよう同盟国にも求める内容です。何もしなければ成立します。拒否権が使われても、議会は3分の2以上の賛成で覆せます。",
+    "title": "トランプ大統領、中国向けのAI半導体規制法案に「署名する」",
+    "body": "トランプ大統領は24日、中国がAI半導体を手に入れにくくする法案に署名すると話しました。一般的な水準の半導体は、販売を認める考えも示しています。中国の外務省は「断固とした対抗措置」をとるとしました。25日の東京市場では、規制への警戒もあって、午前にアドバンテストや東京エレクトロンなどが下げました。",
     "companies": [
      "NVDA",
      "AMD",
+     "6857",
      "8035"
     ],
     "links": [
      {
-      "source": "ニューズウィーク日本版",
-      "url": "https://www.newsweekjapan.jp/articles/-/344428"
+      "source": "The Korea Herald",
+      "url": "https://www.koreaherald.com/article/10980280"
+     },
+     {
+      "source": "財経新聞",
+      "url": "https://www.zaikei.co.jp/article/20261225/884422.html"
      }
     ]
    },
    {
-    "title": "ルネサス、人型ロボット向けの半導体を新興企業アトムと開発へ",
-    "body": "ルネサスエレクトロニクスは24日、国産の人型ロボットを作る新興企業アトムと、ロボット向け半導体の開発で合意しました。ルネサスの半導体工場でロボットを使うことにも取り組みます。アトムは2025年11月の設立で、2027年度に年200台、2030年度に1万台の生産・販売を目標にしています。",
+    "title": "ニューヨーク州、大型データセンターの新設停止を2027年末まで延長",
+    "body": "ニューヨーク州の知事は24日、大型データセンターの建設を一時的に止める措置を、2027年末まで延ばす法律に署名しました。対象は電力50メガワット以上から36メガワット以上に広がります。20メガワット以上の施設は、2040年までに電力の7割以上を再生可能エネルギーでまかなう必要があります。",
+    "companies": [],
+    "links": [
+     {
+      "source": "新華社",
+      "url": "https://english.news.cn/20261225/bf65752d117f466aa32ba6f9cc3c6646/c.html"
+     }
+    ]
+   },
+   {
+    "title": "サムスン電子、2027年にHBMの首位と受託生産の黒字化をめざす",
+    "body": "サムスン電子の半導体部門が、AI向けメモリー「HBM」の首位奪還と、受託生産の黒字化を2027年の目標にしたと報じられました。調査会社カウンターポイントは、2027年の出荷の割合をサムスン40%、SKハイニックス37%、マイクロン23%と予想しています。2026年末の時点ではSKハイニックスが46%で首位の見込みです。",
     "companies": [
-     "6723"
+     "005930.KS",
+     "SKHY",
+     "MU"
     ],
     "links": [
      {
-      "source": "ニューズウィーク日本版",
-      "url": "https://www.newsweekjapan.jp/articles/-/344431"
+      "source": "The Korea Times",
+      "url": "https://www.koreatimes.co.kr/business/companies/20261225/samsung-aims-to-reclaim-hbm-crown-eyes-foundry-rebound-in-2027"
      }
     ]
    }

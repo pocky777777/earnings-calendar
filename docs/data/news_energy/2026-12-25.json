@@ -2,6 +2,28 @@
  "date": "2026-12-25",
  "items": [
   {
+   "title": "The 5 most exciting energy innovations I've seen in 2026 — from record-breaking solar panels to sodium-ion batteries for EVs",
+   "url": "https://www.techradar.com/science/the-5-most-exciting-energy-innovations-ive-seen-in-2026-from-record-breaking-solar-panels-to-sodium-ion-batteries-for-evs",
+   "source": "TechRadar",
+   "lang": "en",
+   "topic": "再エネ・蓄電池",
+   "companies": [],
+   "seen": "2026-12-25T09:00:00Z",
+   "others": [],
+   "imp": 1
+  },
+  {
+   "title": "中国主導で策定された世界初の再エネ系統連系ロードマップの国際標準が発行--人民網日本語版--人民日報",
+   "url": "http://j.people.com.cn/n3/2026/1225/c95952-20533109.html",
+   "source": "people.com.cn",
+   "lang": "ja",
+   "topic": "再エネ・蓄電池",
+   "companies": [],
+   "seen": "2026-12-25T08:30:00Z",
+   "others": [],
+   "imp": 1
+  },
+  {
    "title": "原油100ドル超も 2027年ホルムズ危機「三つのシナリオ」",
    "url": "https://mainichi.jp/premier/business/articles/20261212/biz/00m/020/016000c",
    "source": "毎日新聞",
@@ -9,7 +31,8 @@
    "topic": "石油・ガス",
    "companies": [],
    "seen": "2026-12-25T06:45:00Z",
-   "others": []
+   "others": [],
+   "imp": 2
   },
   {
    "title": "Battery makers ramp up US ESS push as AI power demand surges",
@@ -19,7 +42,9 @@
    "topic": "データセンターと電力",
    "companies": [],
    "seen": "2026-12-25T03:45:00Z",
-   "others": []
+   "others": [],
+   "ja": "電池メーカー、米国で蓄電システム（ESS）事業を加速 AIによる電力需要の急増で",
+   "imp": 2
   },
   {
    "title": "US AI data centers are lining up 130 new gas power plants — enough to match Canada's entire 2024 greenhouse gas emissions",
@@ -29,7 +54,9 @@
    "topic": "データセンターと電力",
    "companies": [],
    "seen": "2026-12-25T02:30:00Z",
-   "others": []
+   "others": [],
+   "ja": "米国のAIデータセンター向けに130のガス火力発電所を新設する計画 カナダの2024年の温室効果ガス総排出量に匹敵",
+   "imp": 2
   },
   {
    "title": "水力発電５年超遅延か 八尾の県営２カ所、仁歩と大長谷第二 水車部品の品質に疑義",
@@ -39,7 +66,8 @@
    "topic": "製品・企業",
    "companies": [],
    "seen": "2026-12-24T23:00:00Z",
-   "others": []
+   "others": [],
+   "imp": 2
   },
   {
    "title": "ラプラス・システムの太陽光発電モニタリングシステムが累計導入10万件を突破",
@@ -79,20 +107,19 @@
   }
  ],
  "digest": {
-  "updated_at": "2026-12-24T21:53:41Z",
+  "updated_at": "2026-12-25T08:54:46Z",
   "points": [
    {
-    "title": "米国、中国製などの変圧器の輸入を禁じる規則案",
-    "body": "米エネルギー省は23日、外国製の変圧器など、送電網の重要な部品の一部の輸入を禁じる規則案を発表しました。中国やロシアなどに関わる機器が対象で、8月の大統領令を実行に移すものです。電機メーカーなどの業界団体は、危険の大きさに応じた慎重な対応を求めています。",
+    "title": "韓国の電池大手、米国の蓄電システム向けの受注を伸ばす",
+    "body": "AIによる電力需要の増加を受け、韓国の電池メーカーが米国で蓄電システム向けの事業を広げています。サムスンSDIの今年の受注は120GWhを超え、目標を上回りました。LGエナジーソリューションは、北米の生産能力を2027年末までに70GWh超へ増やす計画です。",
     "companies": [
-     "GEV",
-     "ETN",
-     "HUBB"
+     "006400.KS",
+     "373220.KS"
     ],
     "links": [
      {
-      "source": "Taipei Times",
-      "url": "https://www.taipeitimes.com/News/biz/archives/2026/12/25/2003870046"
+      "source": "The Korea Times",
+      "url": "https://www.koreatimes.co.kr/business/tech-science/20261225/battery-makers-ramp-up-us-ess-push-as-ai-power-demand-surges"
      }
     ]
    }

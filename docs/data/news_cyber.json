@@ -1,7 +1,7 @@
 {
  "cursor": {
-  "en": "2026-12-25T08:15:00Z",
-  "ja": "2026-12-25T08:00:00Z"
+  "en": "2026-12-25T09:00:00Z",
+  "ja": "2026-12-25T08:45:00Z"
  },
  "items": [
   {
@@ -1522,7 +1522,49 @@
    "companies": [],
    "seen": "2026-12-25T08:15:00Z",
    "others": []
+  },
+  {
+   "title": "シャープ、顧客情報1万7000件流出か 佐川急便の不正アクセス受け",
+   "url": "https://www.nikkei.com/article/DGXZQOUF256AK0V21C26A2000000/",
+   "source": "日本経済新聞",
+   "lang": "ja",
+   "topic": "攻撃・被害",
+   "companies": [
+    "9143"
+   ],
+   "seen": "2026-12-25T08:15:00Z",
+   "others": []
+  },
+  {
+   "title": "マクロン氏、イラン大統領に「敵対的行為」の停止要求 冷蔵庫への大規模サイバー攻撃めぐり：時事ドットコム",
+   "url": "https://www.jiji.com/jc/article?k=20261225049753a&g=afp",
+   "source": "時事通信",
+   "lang": "ja",
+   "topic": "攻撃・被害",
+   "companies": [],
+   "seen": "2026-12-25T08:15:00Z",
+   "others": []
+  },
+  {
+   "title": "マイナポータル、３０万人分の情報流出か 不正アクセス、マイナンバー９０００人分：時事ドットコム",
+   "url": "https://www.jiji.com/jc/article?k=2026122500572&g=eco",
+   "source": "時事通信",
+   "lang": "ja",
+   "topic": "攻撃・被害",
+   "companies": [],
+   "seen": "2026-12-25T08:15:00Z",
+   "others": []
+  },
+  {
+   "title": "Ukrainian money laundering suspect in ransomware case extradited to Korea",
+   "url": "https://www.koreatimes.co.kr/southkorea/law-crime/20261225/ukrainian-money-laundering-suspect-in-ransomware-case-extradited-to-korea",
+   "source": "The Korea Times",
+   "lang": "en",
+   "topic": "攻撃・被害",
+   "companies": [],
+   "seen": "2026-12-25T08:45:00Z",
+   "others": []
   }
  ],
- "generated_at": "2026-12-25T08:14:13Z"
+ "generated_at": "2026-12-25T08:55:26Z"
 }

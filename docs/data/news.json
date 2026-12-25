@@ -1,7 +1,7 @@
 {
  "cursor": {
-  "en": "2026-12-25T08:15:00Z",
-  "ja": "2026-12-25T08:00:00Z"
+  "en": "2026-12-25T09:00:00Z",
+  "ja": "2026-12-25T08:45:00Z"
  },
  "items": [
   {
@@ -4320,7 +4320,19 @@
    "companies": [],
    "seen": "2026-12-25T07:30:00Z",
    "others": []
+  },
+  {
+   "title": "Samsung aims to reclaim HBM crown, eyes foundry rebound in 2027",
+   "url": "https://www.koreatimes.co.kr/business/companies/20261225/samsung-aims-to-reclaim-hbm-crown-eyes-foundry-rebound-in-2027",
+   "source": "The Korea Times",
+   "lang": "en",
+   "topic": "メモリ",
+   "companies": [
+    "005930.KS"
+   ],
+   "seen": "2026-12-25T08:45:00Z",
+   "others": []
   }
  ],
- "generated_at": "2026-12-25T08:13:42Z"
+ "generated_at": "2026-12-25T08:55:15Z"
 }

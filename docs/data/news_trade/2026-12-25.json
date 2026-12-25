@@ -2,6 +2,19 @@
  "date": "2026-12-25",
  "items": [
   {
+   "title": "シャープ、顧客情報1万7000件流出か 佐川急便の不正アクセス受け",
+   "url": "https://www.nikkei.com/article/DGXZQOUF256AK0V21C26A2000000/",
+   "source": "日本経済新聞",
+   "lang": "ja",
+   "topic": "物流",
+   "companies": [
+    "9143"
+   ],
+   "seen": "2026-12-25T08:15:00Z",
+   "others": [],
+   "imp": 2
+  },
+  {
    "title": "原油100ドル超も 2027年ホルムズ危機「三つのシナリオ」",
    "url": "https://mainichi.jp/premier/business/articles/20261212/biz/00m/020/016000c",
    "source": "毎日新聞",
@@ -9,7 +22,8 @@
    "topic": "海の通り道・中東",
    "companies": [],
    "seen": "2026-12-25T06:45:00Z",
-   "others": []
+   "others": [],
+   "imp": 2
   },
   {
    "title": "兼松とIntuition Robotics、日本で「ElliQベータ版のモニター」募集を開始：紀伊民報AGARA",
@@ -21,7 +35,8 @@
     "8020"
    ],
    "seen": "2026-12-25T06:30:00Z",
-   "others": []
+   "others": [],
+   "imp": 1
   },
   {
    "title": "South Korea oil spill after tanker collision",
@@ -31,7 +46,8 @@
    "topic": "運賃・海運",
    "companies": [],
    "seen": "2026-12-25T05:15:00Z",
-   "others": []
+   "others": [],
+   "imp": 1
   },
   {
    "title": "Two tankers collide off South Korea's southwestern coast, causing oil spill",
@@ -43,7 +59,9 @@
    "seen": "2026-12-25T03:15:00Z",
    "others": [
     "The Korea Times"
-   ]
+   ],
+   "ja": "韓国の南西沖でタンカー2隻が衝突、油が流出",
+   "imp": 2
   },
   {
    "title": "Oil steadies as Trump eases Iran fears amid tanker attacks",
@@ -57,5 +75,23 @@
    "ja": "原油は落ち着いた値動き タンカー攻撃のなか、トランプ氏がイランへの懸念をやわらげる",
    "imp": 2
   }
- ]
+ ],
+ "digest": {
+  "updated_at": "2026-12-25T08:54:46Z",
+  "points": [
+   {
+    "title": "三菱重工、山口県下関市に造船の新工場。2027年に着工",
+    "body": "三菱重工業と子会社の三菱造船は24日、新工場の建設について山口県、下関市と協定を結びました。人工島の「長州出島」に船体のブロックを造る工場を建て、2027年に着工、2030年以降に順に動かします。今ある2つの工場と役割を分け直し、船を造る能力を増やすねらいです。",
+    "companies": [
+     "7011"
+    ],
+    "links": [
+     {
+      "source": "JCN Newswire（三菱重工の発表）",
+      "url": "https://www.jcnnewswire.com/pressrelease/112529/3"
+     }
+    ]
+   }
+  ]
+ }
 }

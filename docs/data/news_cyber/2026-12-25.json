@@ -2,6 +2,30 @@
  "date": "2026-12-25",
  "items": [
   {
+   "title": "Ukrainian money laundering suspect in ransomware case extradited to Korea",
+   "url": "https://www.koreatimes.co.kr/southkorea/law-crime/20261225/ukrainian-money-laundering-suspect-in-ransomware-case-extradited-to-korea",
+   "source": "The Korea Times",
+   "lang": "en",
+   "topic": "攻撃・被害",
+   "companies": [],
+   "seen": "2026-12-25T08:45:00Z",
+   "others": [],
+   "imp": 1
+  },
+  {
+   "title": "シャープ、顧客情報1万7000件流出か 佐川急便の不正アクセス受け",
+   "url": "https://www.nikkei.com/article/DGXZQOUF256AK0V21C26A2000000/",
+   "source": "日本経済新聞",
+   "lang": "ja",
+   "topic": "攻撃・被害",
+   "companies": [
+    "9143"
+   ],
+   "seen": "2026-12-25T08:15:00Z",
+   "others": [],
+   "imp": 2
+  },
+  {
    "title": "Ukrainian suspect extradited to South Korea over ransomware attacks on universities, companies",
    "url": "https://www.koreaherald.com/article/10980382",
    "source": "The Korea Herald",
@@ -9,7 +33,30 @@
    "topic": "攻撃・被害",
    "companies": [],
    "seen": "2026-12-25T08:15:00Z",
-   "others": []
+   "others": [],
+   "imp": 1
+  },
+  {
+   "title": "マクロン氏、イラン大統領に「敵対的行為」の停止要求 冷蔵庫への大規模サイバー攻撃めぐり：時事ドットコム",
+   "url": "https://www.jiji.com/jc/article?k=20261225049753a&g=afp",
+   "source": "時事通信",
+   "lang": "ja",
+   "topic": "攻撃・被害",
+   "companies": [],
+   "seen": "2026-12-25T08:15:00Z",
+   "others": [],
+   "imp": 2
+  },
+  {
+   "title": "マイナポータル、３０万人分の情報流出か 不正アクセス、マイナンバー９０００人分：時事ドットコム",
+   "url": "https://www.jiji.com/jc/article?k=2026122500572&g=eco",
+   "source": "時事通信",
+   "lang": "ja",
+   "topic": "攻撃・被害",
+   "companies": [],
+   "seen": "2026-12-25T08:15:00Z",
+   "others": [],
+   "imp": 2
   },
   {
    "title": "ディスカウントスーパー「オーケー」に不正アクセス 公式サイト停止",
@@ -19,7 +66,8 @@
    "topic": "攻撃・被害",
    "companies": [],
    "seen": "2026-12-25T08:00:00Z",
-   "others": []
+   "others": [],
+   "imp": 2
   },
   {
    "title": "マイナポータルに不正アクセス、約30万人の個人情報流出か マイナンバーや口座番号も",
@@ -29,7 +77,8 @@
    "topic": "攻撃・被害",
    "companies": [],
    "seen": "2026-12-25T07:15:00Z",
-   "others": []
+   "others": [],
+   "imp": 3
   },
   {
    "title": "30万人分漏洩か、マイナンバーも 「マイナポータル」不正アクセス [情報漏洩・個人情報流出の最新ニュース]",
@@ -39,7 +88,8 @@
    "topic": "攻撃・被害",
    "companies": [],
    "seen": "2026-12-25T06:45:00Z",
-   "others": []
+   "others": [],
+   "imp": 2
   },
   {
    "title": "Korea Customs Service says cyberattack may have exposed 860,000 users' data",
@@ -49,7 +99,9 @@
    "topic": "攻撃・被害",
    "companies": [],
    "seen": "2026-12-25T06:30:00Z",
-   "others": []
+   "others": [],
+   "ja": "韓国関税庁、サイバー攻撃で86万人分の利用者データが流出した可能性",
+   "imp": 2
   },
   {
    "title": "マイナンバー含む30万人分情報漏洩か マイナポータル不正アクセス",
@@ -59,7 +111,8 @@
    "topic": "攻撃・被害",
    "companies": [],
    "seen": "2026-12-25T05:30:00Z",
-   "others": []
+   "others": [],
+   "imp": 2
   },
   {
    "title": "富士通、耐量子暗号への移行ロードマップを発表",
@@ -71,7 +124,8 @@
     "6702"
    ],
    "seen": "2026-12-25T05:30:00Z",
-   "others": []
+   "others": [],
+   "imp": 2
   },
   {
    "title": "Formula 1, Comcast, Dish, Spectrum, and other services are experiencing issues after a payment processor was hacked.",
@@ -83,7 +137,9 @@
     "CMCSA"
    ],
    "seen": "2026-12-25T05:15:00Z",
-   "others": []
+   "others": [],
+   "ja": "F1、コムキャスト、ディッシュ、スペクトラムなどのサービスで障害 決済処理会社へのハッキングを受け",
+   "imp": 2
   },
   {
    "title": "SB OAI JapanとSB C＆S、脆弱性対策サービス「PaaS」の再販を推進 第1弾としてSB C＆Sの販売網で「侵入可否診断」を展開へ",
@@ -93,7 +149,8 @@
    "topic": "弱点・対策",
    "companies": [],
    "seen": "2026-12-25T05:00:00Z",
-   "others": []
+   "others": [],
+   "imp": 2
   },
   {
    "title": "URL入力だけの弱点診断を無料で TWOSTONE&Sonsがセキュリティ対策支援",
@@ -103,7 +160,8 @@
    "topic": "弱点・対策",
    "companies": [],
    "seen": "2026-12-25T04:45:00Z",
-   "others": []
+   "others": [],
+   "imp": 1
   },
   {
    "title": "セカンドストリートで5万4059件の情報漏えい カード番号全桁やセキュリティコードがログに残存",
@@ -115,7 +173,8 @@
     "2681"
    ],
    "seen": "2026-12-25T03:30:00Z",
-   "others": []
+   "others": [],
+   "imp": 2
   },
   {
    "title": "株式会社ハートビーツ、フラグアウト主催カンファレンス「セキュリティ対策の実践 ～AI時代の実例とノウハウから、来期の打ち手を考える～」に登壇",
@@ -125,7 +184,8 @@
    "topic": "株価・決算",
    "companies": [],
    "seen": "2026-12-25T03:30:00Z",
-   "others": []
+   "others": [],
+   "imp": 1
   },
   {
    "title": "サイバー攻撃対処に241億円、「能動的防御」の機材整備 警察庁予算案",
@@ -135,7 +195,8 @@
    "topic": "国の対策・政策",
    "companies": [],
    "seen": "2026-12-25T03:00:00Z",
-   "others": []
+   "others": [],
+   "imp": 2
   },
   {
    "title": "消防庁、不正アクセスで停止の「安否情報システム」を再開 個人情報の漏えいなしと確認",
@@ -145,7 +206,8 @@
    "topic": "攻撃・被害",
    "companies": [],
    "seen": "2026-12-25T02:45:00Z",
-   "others": []
+   "others": [],
+   "imp": 1
   },
   {
    "title": "GMO、不正アクセス受けた「お名前.com デスクトップクラウド」サービス終了",
@@ -155,7 +217,8 @@
    "topic": "攻撃・被害",
    "companies": [],
    "seen": "2026-12-25T02:45:00Z",
-   "others": []
+   "others": [],
+   "imp": 2
   },
   {
    "title": "日本ゴルフ協会、選手1万2400人の個人情報流出 賞金の振込先口座情報も…「深くお詫び」（スポニチ）",
@@ -167,7 +230,8 @@
    "seen": "2026-12-25T02:15:00Z",
    "others": [
     "CNET Japan"
-   ]
+   ],
+   "imp": 1
   },
   {
    "title": "カシオ、135万867件の個人情報漏えいのおそれ 委託先に不正アクセス",
@@ -177,7 +241,8 @@
    "topic": "攻撃・被害",
    "companies": [],
    "seen": "2026-12-25T01:45:00Z",
-   "others": []
+   "others": [],
+   "imp": 2
   },
   {
    "title": "GMO、不正アクセス受けたクラウドサービス終了 利用者の保存データは原則返却できず",
@@ -187,7 +252,8 @@
    "topic": "攻撃・被害",
    "companies": [],
    "seen": "2026-12-25T01:45:00Z",
-   "others": []
+   "others": [],
+   "imp": 2
   },
   {
    "title": "フジ「めざましテレビ」お花プレゼントを当面休止 「フラワーネット」に第三者による不正アクセス確認 - スポニチ Sponichi Annex 芸能",
@@ -197,7 +263,8 @@
    "topic": "攻撃・被害",
    "companies": [],
    "seen": "2026-12-25T01:30:00Z",
-   "others": []
+   "others": [],
+   "imp": 1
   },
   {
    "title": "Supré apologises to 32,000 online shoppers after hackers stole credit card details over six weeks",
@@ -207,7 +274,8 @@
    "topic": "攻撃・被害",
    "companies": [],
    "seen": "2026-12-24T23:00:00Z",
-   "others": []
+   "others": [],
+   "imp": 1
   },
   {
    "title": "Canadian banks seek to ease cash shortage concerns after cyber-attack warning",
@@ -282,16 +350,27 @@
   }
  ],
  "digest": {
-  "updated_at": "2026-12-24T21:53:41Z",
+  "updated_at": "2026-12-25T08:54:46Z",
   "points": [
    {
-    "title": "日本KFC、最大約1,745万人分の顧客情報が流出した可能性",
-    "body": "日本KFCは23日、外部の事業者のデータ分析サービスが不正アクセスを受けたと発表しました。アプリ会員の氏名や電話番号、プリペイド式のKFCカードの番号と暗証番号などが流出した可能性があります。クレジットカードの番号は含まれないとしています。流出の有無と範囲は調査中です。",
+    "title": "マイナポータルに不正アクセス、約30万人分の情報が流出した可能性",
+    "body": "デジタル庁は25日、マイナポータルの申請システムなどが不正アクセスを受け、約30万人分の個人情報が流出した可能性があると発表しました。マイナンバーは9,000人分、口座番号は1万1,000人分が含まれます。サービスは19日から止まっていて、来年1月の早い時期の再開をめざしています。",
+    "companies": [],
+    "links": [
+     {
+      "source": "nippon.com（時事通信）",
+      "url": "https://www.nippon.com/ja/articles/-/59547"
+     }
+    ]
+   },
+   {
+    "title": "スーパーのオーケー、不正アクセスを受けて公式サイトを停止",
+    "body": "ディスカウントスーパーのオーケーは25日、公式サイトが不正アクセスを受けたため、サイトを閉じたと発表しました。店舗は予定どおり営業しています。会員の個人情報はこのサイトに置いていないと説明していて、原因や影響は調べている段階です。",
     "companies": [],
     "links": [
      {
       "source": "ASCII.jp",
-      "url": "https://ascii.jp/elem/000/004/464/4464124/"
+      "url": "https://ascii.jp/elem/000/004/464/4464505/"
      }
     ]
    }
