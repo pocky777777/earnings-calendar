@@ -1,7 +1,7 @@
 {
  "cursor": {
-  "en": "2026-12-25T22:30:00Z",
-  "ja": "2026-12-25T22:15:00Z"
+  "en": "2026-12-26T00:00:00Z",
+  "ja": "2026-12-25T23:45:00Z"
  },
  "items": [
   {
@@ -4463,7 +4463,19 @@
    "companies": [],
    "seen": "2026-12-25T22:00:00Z",
    "others": []
+  },
+  {
+   "title": "China's First 8-Inch Silicon Photonics Fab Trails TSMC and GlobalFoundries' 12-Inch Lines, But Its 90nm Process Needs No EUV Scanners to Scale AI",
+   "url": "https://wccftech.com/china-first-8-inch-silicon-photonics-fab-90nm-no-euv-scanners/",
+   "source": "Wccftech",
+   "lang": "en",
+   "topic": "製造・装置",
+   "companies": [
+    "TSM"
+   ],
+   "seen": "2026-12-25T22:45:00Z",
+   "others": []
   }
  ],
- "generated_at": "2026-12-25T22:19:06Z"
+ "generated_at": "2026-12-25T23:56:44Z"
 }
