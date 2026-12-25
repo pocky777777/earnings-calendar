@@ -1,7 +1,7 @@
 {
  "cursor": {
-  "en": "2026-12-25T05:15:00Z",
-  "ja": "2026-12-25T05:00:00Z"
+  "en": "2026-12-25T06:00:00Z",
+  "ja": "2026-12-25T05:45:00Z"
  },
  "items": [
   {
@@ -1450,7 +1450,29 @@
    ],
    "seen": "2026-12-25T05:15:00Z",
    "others": []
+  },
+  {
+   "title": "マイナンバー含む30万人分情報漏洩か マイナポータル不正アクセス",
+   "url": "https://www.nikkei.com/article/DGXZQOUA253Z60V21C26A2000000/",
+   "source": "日本経済新聞",
+   "lang": "ja",
+   "topic": "攻撃・被害",
+   "companies": [],
+   "seen": "2026-12-25T05:30:00Z",
+   "others": []
+  },
+  {
+   "title": "富士通、耐量子暗号への移行ロードマップを発表",
+   "url": "https://japan.zdnet.com/article/35257012/",
+   "source": "zdnet.com",
+   "lang": "ja",
+   "topic": "AI・量子",
+   "companies": [
+    "6702"
+   ],
+   "seen": "2026-12-25T05:30:00Z",
+   "others": []
   }
  ],
- "generated_at": "2026-12-25T05:13:08Z"
+ "generated_at": "2026-12-25T05:52:30Z"
 }

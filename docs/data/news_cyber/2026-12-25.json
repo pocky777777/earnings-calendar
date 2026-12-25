@@ -2,6 +2,28 @@
  "date": "2026-12-25",
  "items": [
   {
+   "title": "マイナンバー含む30万人分情報漏洩か マイナポータル不正アクセス",
+   "url": "https://www.nikkei.com/article/DGXZQOUA253Z60V21C26A2000000/",
+   "source": "日本経済新聞",
+   "lang": "ja",
+   "topic": "攻撃・被害",
+   "companies": [],
+   "seen": "2026-12-25T05:30:00Z",
+   "others": []
+  },
+  {
+   "title": "富士通、耐量子暗号への移行ロードマップを発表",
+   "url": "https://japan.zdnet.com/article/35257012/",
+   "source": "zdnet.com",
+   "lang": "ja",
+   "topic": "AI・量子",
+   "companies": [
+    "6702"
+   ],
+   "seen": "2026-12-25T05:30:00Z",
+   "others": []
+  },
+  {
    "title": "Formula 1, Comcast, Dish, Spectrum, and other services are experiencing issues after a payment processor was hacked.",
    "url": "https://www.theverge.com/tech/1062711/formula-1-comcast-dish-spectrum-and-other-services-are-experiencing-issues-after-a-payment-processor-was-hacked",
    "source": "The Verge",
