@@ -1,7 +1,7 @@
 {
  "cursor": {
-  "en": "2026-12-25T16:15:00Z",
-  "ja": "2026-12-25T16:00:00Z"
+  "en": "2026-12-25T18:15:00Z",
+  "ja": "2026-12-25T18:00:00Z"
  },
  "items": [
   {
@@ -1697,7 +1697,17 @@
    "companies": [],
    "seen": "2026-12-25T15:00:00Z",
    "others": []
+  },
+  {
+   "title": "サイバーセキュリティ戦略本部",
+   "url": "https://www.kantei.go.jp/jp/105/actions/202612/25security.html",
+   "source": "kantei.go.jp",
+   "lang": "ja",
+   "topic": "製品・企業",
+   "companies": [],
+   "seen": "2026-12-25T18:00:00Z",
+   "others": []
   }
  ],
- "generated_at": "2026-12-25T16:17:13Z"
+ "generated_at": "2026-12-25T18:17:47Z"
 }
