@@ -31,7 +31,7 @@ YOUTUBE = "https://www.youtube.com/@hitokuchi_kessan"
 X_URL = "https://x.com/hitokuchikessan"
 ANALYSIS = DOCS / "data" / "analysis.json"   # 決算の解説（毎週月曜に更新。scraper/analysis.py が作る）
 MORE = DOCS / "data" / "analysis_more.json"   # 半導体以外の業種の決算の解説 {業種: {updated, items, sources}}。形は analysis.json と同じ
-ASSET_V = "20261225g"   # style.css を変えたら上げる（ブラウザの古いキャッシュを使わせないため。docs/index.html も同じ値に）
+ASSET_V = "20261225h"   # style.css を変えたら上げる（ブラウザの古いキャッシュを使わせないため。docs/index.html も同じ値に）
 # AdSense のコード。全ページの head に入れる（docs/index.html は手書きで同じもの、docs/ads.txt も同じIDに）。
 # my.html だけは入れない。共有リンク（my.html#c=7203,NVDA）に会社のコードが入り、外部に送らないと決めているため
 ADSENSE = '<script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-8999542425749563" crossorigin="anonymous"></script>'
@@ -494,7 +494,7 @@ def company_page(c: dict, events: list[dict], peers: list[tuple[dict, dict | Non
         day_html, _, rest = when_text(nxt, c).partition("）")
         big = f"{day_html}）" if rest or day_html.endswith(tuple(DOW)) else day_html
         next_html = f"""
-        <section class="co-next" aria-labelledby="next-h">
+        <section class="co-next" data-pic="{c.get('industry', 'chip')}" aria-labelledby="next-h">
           <h2 id="next-h">次の決算発表{left}</h2>
           <p class="next-date">{big}</p>
           {f"<p>{rest.strip()}</p>" if rest.strip() else ""}
@@ -506,7 +506,7 @@ def company_page(c: dict, events: list[dict], peers: list[tuple[dict, dict | Non
         </section>"""
     else:
         next_html = f"""
-        <section class="co-next"><h2>次の決算発表</h2><p>日付はまだ分かっていません。</p>
+        <section class="co-next" data-pic="{c.get('industry', 'chip')}"><h2>次の決算発表</h2><p>日付はまだ分かっていません。</p>
           {report_link(c, nxt)}
         </section>"""
 

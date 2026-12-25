@@ -152,3 +152,10 @@ def test_every_map_category_has_a_picture():
     icons = re.findall(r'icon: "(\w+)"', (DOCS / "app.js").read_text(encoding="utf-8"))
     cats = {c for block in re.findall(r"cats: \[([^\]]+)\]", (DOCS / "app.js").read_text(encoding="utf-8")) for c in re.findall(r'"([^"]+)"', block)}
     assert len(icons) == len(cats) and all((DOCS / "img" / "map" / f"{i}.webp").exists() for i in icons)
+
+
+def test_every_industry_has_its_own_next_card_picture():
+    css = (DOCS / "style.css").read_text(encoding="utf-8")
+    for i in INDUSTRY_NAV:
+        assert f'[data-pic="{i}"]::before {{ background-image: url(img/3d/ind/{i}.webp); }}' in css
+        assert (DOCS / "img" / "3d" / "ind" / f"{i}.webp").exists()

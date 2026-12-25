@@ -883,7 +883,7 @@
     if (!next) return;
     const [ev] = pickMain(next.evs, 1);
     const t = shortTime(ev);
-    box.replaceChildren(el("button", { type: "button", class: "next-card", onclick: () => openDetail(ev) },
+    box.replaceChildren(el("button", { type: "button", class: "next-card", "data-pic": INDUSTRY, onclick: () => openDetail(ev) },
       el("span", {}, next.left === 0 ? "次の決算は今日" : `次の決算まで あと${next.left}日`),
       el("b", {}, state.companies[ev.company].name),
       el("span", {}, `${mdw(parse(next.key))}${t ? t : ""}・${badgeOf(ev)[0]}`),
