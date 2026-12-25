@@ -31,7 +31,7 @@ YOUTUBE = "https://www.youtube.com/@hitokuchi_kessan"
 X_URL = "https://x.com/hitokuchikessan"
 ANALYSIS = DOCS / "data" / "analysis.json"   # 決算の解説（毎週月曜に更新。scraper/analysis.py が作る）
 MORE = DOCS / "data" / "analysis_more.json"   # 半導体以外の業種の決算の解説 {業種: {updated, items, sources}}。形は analysis.json と同じ
-ASSET_V = "20261225f"   # style.css を変えたら上げる（ブラウザの古いキャッシュを使わせないため。docs/index.html も同じ値に）
+ASSET_V = "20261225g"   # style.css を変えたら上げる（ブラウザの古いキャッシュを使わせないため。docs/index.html も同じ値に）
 # AdSense のコード。全ページの head に入れる（docs/index.html は手書きで同じもの、docs/ads.txt も同じIDに）。
 # my.html だけは入れない。共有リンク（my.html#c=7203,NVDA）に会社のコードが入り、外部に送らないと決めているため
 ADSENSE = '<script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-8999542425749563" crossorigin="anonymous"></script>'
@@ -213,7 +213,7 @@ def next_event(events: list[dict], today: date) -> dict | None:
 
 
 # 業種ごとのページの置き場所。どの業種にも同じ種類のページがあり、名前の前に pre を付けて分ける。
-# 業種を足すときは companies.json の industries と INDUSTRY_PAGE、index.html の切り替え、印の絵（docs/img/icon/<id>.svg）も足す
+# 業種を足すときは companies.json の industries と INDUSTRY_PAGE、index.html の切り替え、印の絵（docs/img/icon/<id>.webp）も足す
 INDUSTRY_NAV = {
     "chip": {"name": "半導体・AI", "home": "", "pre": "", "list": "c/", "news": "AI半導体ニュース", "brand": "AI半導体・データセンター関連", "short": "AI半導体関連"},
     "car": {"name": "自動運転", "home": "car.html", "pre": "car-", "list": "c/car.html", "news": "自動運転ニュース", "brand": "自動運転関連", "short": "自動運転関連"},
@@ -270,7 +270,7 @@ def section_url(section: str, industry: str) -> str:
 def industry_switch(path: str, industry: str, depth: str) -> str:
     """見出しの下の業種の切り替え。同じ種類のページの、ほかの業種に移る。「全業種」の一覧と固定は docs/industries.js。"""
     sec = section_of(path, industry) if industry else ""   # 全業種のページからは、その業種のカレンダーへ
-    links = "".join(f'\n          <a href="{depth}{section_url(sec, i)}" data-industry-link="{i}"{" aria-current=" + chr(34) + "true" + chr(34) if i == industry else ""}><img src="{depth}img/icon/{i}.svg" alt="" width="20" height="20">{n["name"]}</a>'
+    links = "".join(f'\n          <a href="{depth}{section_url(sec, i)}" data-industry-link="{i}"{" aria-current=" + chr(34) + "true" + chr(34) if i == industry else ""}><img src="{depth}img/icon/{i}.webp" alt="" width="20" height="20">{n["name"]}</a>'
                     for i, n in INDUSTRY_NAV.items())
     return f"""
     <nav class="industries" aria-label="業種の切り替え">

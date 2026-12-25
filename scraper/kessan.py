@@ -234,7 +234,7 @@ def day_groups(b: Book, evs: list[dict]) -> str:
         rest = len(xs) - len(best)
         more = f'<button type="button" class="day-more" data-day-more>ほか{rest}社を見る</button>' if rest else ""
         out.append(f"""
-      <section class="panel" data-day-ind="{i}"><div class="panel-head"><h2 class="day-ind"><img src="../img/icon/{i}.svg" alt="" width="24" height="24">{nav["name"]}</h2><span class="muted small">{len(xs)}社</span></div>
+      <section class="panel" data-day-ind="{i}"><div class="panel-head"><h2 class="day-ind"><img src="../img/icon/{i}.webp" alt="" width="24" height="24">{nav["name"]}</h2><span class="muted small">{len(xs)}社</span></div>
         <ul class="day-list{" folded" if rest else ""}">{rows}</ul>{more}</section>""")
     return (f'<div class="day-filter"><label for="day-ind">業種</label><select id="day-ind" data-day-filter><option value="">すべての業種（{len(evs)}社）</option>{"".join(opts)}</select>'
             f'<p data-day-none role="status" hidden></p></div>{"".join(out)}')

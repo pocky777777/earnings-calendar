@@ -137,11 +137,11 @@ def html(b: k.Book, title: str, start: date, end: date, total: int, picks: list[
     days: dict[date, list[str]] = {}
     for e, point in picks:
         c, a, name = b.comp[e["company"]], b.avg(e["company"], 4), short(b, e)
-        icon = base64.b64encode((p.DOCS / "img" / "icon" / f"{c.get('industry', 'chip')}.svg").read_bytes()).decode()
+        icon = base64.b64encode((p.DOCS / "img" / "icon" / f"{c.get('industry', 'chip')}.webp").read_bytes()).decode()
         size = 36 if len(name) <= 11 else 30 if len(name) <= 14 else 25
         move = f'<div class="move"><small>決算後の動き</small>±{a * 100:.1f}%</div>' if a else '<div class="move"></div>'
         days.setdefault(p.place(e), []).append(
-            f'<div class="co"><img src="data:image/svg+xml;base64,{icon}"><div class="what"><div class="name" style="font-size:{size}px">{p.esc(name)}'
+            f'<div class="co"><img src="data:image/webp;base64,{icon}"><div class="what"><div class="name" style="font-size:{size}px">{p.esc(name)}'
             f'<span class="tag{"" if mark(e) == "確定" else " est"}">{mark(e)}</span></div><div class="point">{p.esc(point)}</div></div>{move}</div>')
     row = 760 / len(picks)
     body = "".join(f'<section class="day" style="flex:{len(v)};--top:{max(14, min(row, 190) / 2 - 42):.0f}px"><div class="date">{d.month}/{d.day}<small>{p.DOW[d.weekday()]}曜日</small></div>'

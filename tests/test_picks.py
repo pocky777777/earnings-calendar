@@ -135,8 +135,8 @@ def test_pictures_exist_and_long_text_is_folded():
     assert all((DOCS / s).exists() for s in re.findall(r'<img src="([^"]+)"', h))
     x = PICKS["days"][0]["stocks"][0]
     assert h.index(x["point"]) < h.index("<details") < h.index(x["body"])
-    assert all((pk.ART / f"{a}.svg").exists() for a in [*pk.INDUSTRY_ART.values(), "chart"])
-    assert INDS <= set(pk.INDUSTRY_ART) and all((pk.ICON / f"{i}.svg").exists() for i in INDS)
+    assert all((pk.ART / f"{a}.webp").exists() for a in [*pk.INDUSTRY_ART.values(), "chart"])
+    assert INDS <= set(pk.INDUSTRY_ART) and all((pk.ICON / f"{i}.webp").exists() for i in INDS)
 
 
 def test_page_switch_points_to_real_sections_and_icons_are_in_every_header():
@@ -145,4 +145,10 @@ def test_page_switch_points_to_real_sections_and_icons_are_in_every_header():
     assert re.findall(r'href="#(\w+)"', nav) == ["day", "week", "half", "long"]
     assert all(f'id="{i}"' in h for i in ("day", "week", "half", "long"))
     index = (DOCS / "index.html").read_text(encoding="utf-8")
-    assert all(f'src="./img/icon/{i}.svg"' in h and f'src="img/icon/{i}.svg"' in index for i in INDUSTRY_NAV)
+    assert all(f'src="./img/icon/{i}.webp"' in h and f'src="img/icon/{i}.webp"' in index for i in INDUSTRY_NAV)
+
+
+def test_every_map_category_has_a_picture():
+    icons = re.findall(r'icon: "(\w+)"', (DOCS / "app.js").read_text(encoding="utf-8"))
+    cats = {c for block in re.findall(r"cats: \[([^\]]+)\]", (DOCS / "app.js").read_text(encoding="utf-8")) for c in re.findall(r'"([^"]+)"', block)}
+    assert len(icons) == len(cats) and all((DOCS / "img" / "map" / f"{i}.webp").exists() for i in icons)

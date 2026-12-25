@@ -371,6 +371,7 @@ button.cal-date:hover .cal-num { text-decoration: underline; }
 .cat-card { display: flex; flex-direction: column; align-items: center; gap: 4px; width: 100%; min-height: 132px; padding: 12px 8px; border-radius: 8px; text-align: center; background: var(--surface); border: 1px solid var(--line); }
 .cat-card:hover { border-color: #9fb3d9; }
 .cat-card[aria-pressed="true"] { background: var(--orange-soft); border: 2px solid var(--orange); padding: 11px 7px; }
+.cat-card img { display: block; width: 64px; height: 64px; border-radius: 14px; }
 .cat-card b { font-weight: 700; }
 .cat-card span { font-size: 13px; color: var(--muted); }
 .cat-card .next { font-size: 13px; color: var(--ink-2); }
