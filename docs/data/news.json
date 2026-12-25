@@ -1,7 +1,7 @@
 {
  "cursor": {
-  "en": "2026-12-25T09:00:00Z",
-  "ja": "2026-12-25T08:45:00Z"
+  "en": "2026-12-25T11:15:00Z",
+  "ja": "2026-12-25T11:00:00Z"
  },
  "items": [
   {
@@ -4332,7 +4332,41 @@
    ],
    "seen": "2026-12-25T08:45:00Z",
    "others": []
+  },
+  {
+   "title": "【独自】中国軍、エヌビディア製半導体を「作戦立案」用に入手か...数百万件の入札記録から浮かぶ軍事利用の実態",
+   "url": "https://www.newsweekjapan.jp/articles/-/344516",
+   "source": "ニューズウィーク日本版",
+   "lang": "ja",
+   "topic": "製品・企業",
+   "companies": [
+    "NVDA"
+   ],
+   "seen": "2026-12-25T09:15:00Z",
+   "others": []
+  },
+  {
+   "title": "キオクシア2.5倍、イオン半値 2026年日本株の明暗を振り返る",
+   "url": "https://www.nikkei.com/article/DGXZQOCD17AZ50X11C26A2000000/",
+   "source": "日本経済新聞",
+   "lang": "ja",
+   "topic": "株価・決算",
+   "companies": [
+    "285A"
+   ],
+   "seen": "2026-12-25T09:45:00Z",
+   "others": []
+  },
+  {
+   "title": "中国、米の対中半導体規制法案施行なら「断固対抗」 報復措置示唆 トランプ氏が署名意向",
+   "url": "https://www.sankei.com/article/20261225-TRNQJADYENOTZNB7E6CBPKISXA/",
+   "source": "産経新聞",
+   "lang": "ja",
+   "topic": "規制・政策",
+   "companies": [],
+   "seen": "2026-12-25T10:30:00Z",
+   "others": []
   }
  ],
- "generated_at": "2026-12-25T08:55:15Z"
+ "generated_at": "2026-12-25T11:14:42Z"
 }

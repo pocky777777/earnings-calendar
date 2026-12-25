@@ -1,7 +1,7 @@
 {
  "cursor": {
-  "en": "2026-12-25T09:00:00Z",
-  "ja": "2026-12-25T08:45:00Z"
+  "en": "2026-12-25T11:15:00Z",
+  "ja": "2026-12-25T11:00:00Z"
  },
  "items": [
   {
@@ -310,7 +310,42 @@
    ],
    "seen": "2026-12-25T08:15:00Z",
    "others": []
+  },
+  {
+   "title": "鹿島が不動テトラにＴＯＢ、連結子会社化へ 買付価格は前日終値の2倍",
+   "url": "https://www.newsweekjapan.jp/articles/-/344515",
+   "source": "ニューズウィーク日本版",
+   "lang": "ja",
+   "topic": "買収・再編",
+   "companies": [
+    "1812"
+   ],
+   "seen": "2026-12-25T09:15:00Z",
+   "others": []
+  },
+  {
+   "title": "東急不動産、愛知・尾張一宮PA周辺開発に参画 東京建物、フジタと",
+   "url": "https://www.nikkei.com/article/DGXZQOFD2549F0V21C26A2000000/",
+   "source": "日本経済新聞",
+   "lang": "ja",
+   "topic": "製品・企業",
+   "companies": [
+    "3289",
+    "8804"
+   ],
+   "seen": "2026-12-25T09:45:00Z",
+   "others": []
+  },
+  {
+   "title": "北海道新幹線の建設費、過去最大の3910億円 政府27年度予算案",
+   "url": "https://www.nikkei.com/article/DGXZQOFC255VA0V21C26A2000000/",
+   "source": "日本経済新聞",
+   "lang": "ja",
+   "topic": "税制・規制",
+   "companies": [],
+   "seen": "2026-12-25T10:45:00Z",
+   "others": []
   }
  ],
- "generated_at": "2026-12-25T08:55:33Z"
+ "generated_at": "2026-12-25T11:15:18Z"
 }
