@@ -1064,10 +1064,12 @@ a.btn-analysis, a.btn-analysis:hover { color: #fff; }
 /* 絵入りの案内（YouTube=紺の地に赤いボタン、解説=薄い紺の地に白いボタン） */
 .yt-banner { margin: 14px 0 0; padding: 14px 22px 14px 150px; min-height: 104px; border: 0; border-radius: 12px; background: url(img/3d/pair.png) 26px 50% / 100px auto no-repeat, #d9e1f2; }
 .yt-banner[aria-label="YouTube"] { margin-top: 28px; background: url(img/3d/set.png) 14px 50% / 122px auto no-repeat, var(--navy); }
+.yt-banner[aria-label="X"] { background: url(img/3d/bars.png) 24px 58% / 56px auto no-repeat, url(img/3d/pie.png) 84px 40% / 52px auto no-repeat, var(--navy); }
 .yt-banner p { flex: 1 1 300px; font-size: 16px; font-weight: 700; color: var(--navy); }
-.yt-banner[aria-label="YouTube"] p { color: #fff; }
-.yt-banner a, .yt-banner a.btn-yt { min-height: 44px; padding: 6px 20px; border: 0; border-radius: 22px; background: #fff; color: var(--navy); font-weight: 700; text-decoration: none; }
+.yt-banner:is([aria-label="YouTube"], [aria-label="X"]) p { color: #fff; }
+.yt-banner a, .yt-banner a.btn-yt { display: inline-flex; align-items: center; white-space: nowrap; min-height: 44px; padding: 6px 20px; border: 0; border-radius: 22px; background: #fff; color: var(--navy); font-weight: 700; text-decoration: none; }
 .yt-banner a:hover { background: #f3f5f9; color: var(--navy); }
+.yt-banner a.btn-x::before { content: ""; width: 16px; height: 16px; margin-right: 8px; background: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24'%3E%3Cpath d='M18.24 2.25h3.31l-7.23 8.26 8.5 11.24h-6.66l-5.21-6.82-5.97 6.82H1.67l7.73-8.84L1.25 2.25h6.83l4.71 6.23zm-1.16 17.52h1.83L7.08 4.13H5.12z'/%3E%3C/svg%3E") center / contain no-repeat; }
 .yt-banner a.btn-yt { background: #c4302b; color: #fff; }
 .yt-banner a.btn-yt:hover { background: #a52722; color: #fff; }
 
@@ -1084,6 +1086,7 @@ a.btn-analysis, a.btn-analysis:hover { color: #fff; }
   .yt-banner:last-of-type { margin-bottom: 28px; }
   .yt-banner p { flex: 1 1 100%; font-size: 14px; }
   .yt-banner[aria-label="YouTube"] { background-size: 92px auto, auto; background-position: 12px 50%, 0 0; }
-  .yt-banner:not([aria-label="YouTube"]) { background-size: 78px auto, auto; background-position: 18px 50%, 0 0; }
+  .yt-banner[aria-label="X"] { background-size: 44px auto, 42px auto, auto; background-position: 12px 56%, 60px 42%, 0 0; }
+  .yt-banner[aria-label="決算の解説"] { background-size: 78px auto, auto; background-position: 18px 50%, 0 0; }
 }
 @media (max-width: 379px) { .head-btns button { font-size: 14px; } .brand-name::before { width: 24px; height: 24px; } }
