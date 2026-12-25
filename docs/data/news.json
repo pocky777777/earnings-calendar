@@ -1,7 +1,7 @@
 {
  "cursor": {
-  "en": "2026-12-24T23:30:00Z",
-  "ja": "2026-12-24T23:15:00Z"
+  "en": "2026-12-25T01:15:00Z",
+  "ja": "2026-12-25T01:00:00Z"
  },
  "items": [
   {
@@ -4120,7 +4120,81 @@
    "companies": [],
    "seen": "2026-12-24T23:30:00Z",
    "others": []
+  },
+  {
+   "title": "Trump to sign Bill restricting China's access to AI chips; Beijing warns of countermeasures",
+   "url": "https://www.channelnewsasia.com/world/trump-sign-bill-restricting-chinas-access-ai-chips-beijing-warns-countermeasures-6736406",
+   "source": "CNA",
+   "lang": "en",
+   "topic": "規制・政策",
+   "companies": [],
+   "seen": "2026-12-25T00:00:00Z",
+   "others": []
+  },
+  {
+   "title": "New York's data center moratorium has been extended through 2027.",
+   "url": "https://www.theverge.com/ai-artificial-intelligence/1062715/new-yorks-data-center-moratorium-has-been-extended-through-2027",
+   "source": "The Verge",
+   "lang": "en",
+   "topic": "データセンター・電力",
+   "companies": [],
+   "seen": "2026-12-25T00:15:00Z",
+   "others": []
+  },
+  {
+   "title": "TSMC is doubling down.",
+   "url": "https://www.theverge.com/tech/1060361/tsmc-expands-in-us-arizona-texas",
+   "source": "The Verge",
+   "lang": "en",
+   "topic": "製造・装置",
+   "companies": [
+    "TSM"
+   ],
+   "seen": "2026-12-25T00:15:00Z",
+   "others": []
+  },
+  {
+   "title": "Trump to sign bill restricting China's AI chip access",
+   "url": "https://www.straitstimes.com/world/united-states/trump-says-will-not-veto-us-chip-export-control-bill-reports-nbc-news",
+   "source": "The Straits Times",
+   "lang": "en",
+   "topic": "規制・政策",
+   "companies": [],
+   "seen": "2026-12-25T00:15:00Z",
+   "others": []
+  },
+  {
+   "title": "佐賀大が半導体の実習設備を新設 試作や評価、一連の工程を体験 2027年度に大学院で実践科目開講",
+   "url": "https://www.saga-s.co.jp/articles/-/1857606",
+   "source": "saga-s.co.jp",
+   "lang": "ja",
+   "topic": "製品・企業",
+   "companies": [],
+   "seen": "2026-12-25T00:15:00Z",
+   "others": []
+  },
+  {
+   "title": "半導体法案に近く署名か トランプ氏、対中規制強化",
+   "url": "https://www.chunichi.co.jp:443/article/1358014",
+   "source": "中日新聞",
+   "lang": "ja",
+   "topic": "規制・政策",
+   "companies": [],
+   "seen": "2026-12-25T00:15:00Z",
+   "others": []
+  },
+  {
+   "title": "宇宙データセンター「市場が形成される」 AMDの宇宙半導体担当、課題も",
+   "url": "https://xtech.nikkei.com/atcl/nxt/column/18/03838/121000001/",
+   "source": "日本経済新聞",
+   "lang": "ja",
+   "topic": "データセンター・電力",
+   "companies": [
+    "AMD"
+   ],
+   "seen": "2026-12-25T00:45:00Z",
+   "others": []
   }
  ],
- "generated_at": "2026-12-24T23:26:58Z"
+ "generated_at": "2026-12-25T01:11:05Z"
 }
