@@ -1,40 +1,40 @@
 {
- "generated_at": "2026-12-25T09:43:46Z",
+ "generated_at": "2026-12-25T19:35:43Z",
  "last_day": {
-  "jp": "2026-12-25",
+  "jp": "2026-12-24",
   "us": "2026-12-24"
  },
  "top": [
+  "space",
   "cyber",
-  "quantum",
-  "space"
+  "chip"
  ],
  "industries": [
   {
    "id": "chip",
    "name": "半導体・AI",
    "companies": 75,
-   "ret": -0.0237,
-   "diff": -0.0408,
-   "turnover": 0.796,
+   "ret": -0.0138,
+   "diff": -0.0396,
+   "turnover": 0.8603,
    "money": false
   },
   {
    "id": "car",
    "name": "自動運転",
    "companies": 83,
-   "ret": 0.043,
-   "diff": 0.0138,
-   "turnover": 0.9271,
+   "ret": 0.0439,
+   "diff": 0.0129,
+   "turnover": 0.9401,
    "money": false
   },
   {
    "id": "robot",
    "name": "フィジカルAI",
    "companies": 94,
-   "ret": 0.0433,
-   "diff": 0.014,
-   "turnover": 1.0239,
+   "ret": 0.0458,
+   "diff": 0.0138,
+   "turnover": 1.1466,
    "money": false
   },
   {
@@ -42,17 +42,17 @@
    "name": "創薬",
    "companies": 73,
    "ret": 0.0149,
-   "diff": -0.0136,
-   "turnover": 0.9105,
+   "diff": -0.0169,
+   "turnover": 0.9138,
    "money": false
   },
   {
    "id": "ent",
    "name": "エンタメ",
    "companies": 105,
-   "ret": 0.0301,
+   "ret": 0.0377,
    "diff": 0.0132,
-   "turnover": 0.9115,
+   "turnover": 0.9566,
    "money": false
   },
   {
@@ -61,88 +61,88 @@
    "companies": 101,
    "ret": 0.0658,
    "diff": 0.0332,
-   "turnover": 1.16,
+   "turnover": 1.1885,
    "money": false
   },
   {
    "id": "energy",
    "name": "電力・エネルギー",
    "companies": 131,
-   "ret": 0.0318,
-   "diff": 0.0086,
-   "turnover": 0.8984,
+   "ret": 0.0338,
+   "diff": 0.0041,
+   "turnover": 0.9722,
    "money": false
   },
   {
    "id": "cyber",
    "name": "サイバーセキュリティ",
    "companies": 90,
-   "ret": 0.0682,
-   "diff": 0.0376,
-   "turnover": 1.201,
+   "ret": 0.0636,
+   "diff": 0.0309,
+   "turnover": 1.2165,
    "money": true
   },
   {
    "id": "bank",
    "name": "銀行・保険",
    "companies": 120,
-   "ret": 0.031,
-   "diff": 0.004,
-   "turnover": 0.8158,
+   "ret": 0.036,
+   "diff": 0.0037,
+   "turnover": 0.9013,
    "money": false
   },
   {
    "id": "quantum",
    "name": "量子・レアアース",
    "companies": 66,
-   "ret": 0.0514,
-   "diff": 0.0301,
-   "turnover": 1.3006,
+   "ret": 0.0452,
+   "diff": 0.0139,
+   "turnover": 1.2768,
    "money": true
   },
   {
    "id": "retail",
    "name": "小売・外食",
    "companies": 121,
-   "ret": 0.0097,
-   "diff": -0.0098,
-   "turnover": 0.8124,
+   "ret": 0.0132,
+   "diff": -0.0176,
+   "turnover": 0.9027,
    "money": false
   },
   {
    "id": "trade",
    "name": "商社・海運",
    "companies": 166,
-   "ret": 0.0271,
-   "diff": 0.0051,
-   "turnover": 0.8258,
+   "ret": 0.0294,
+   "diff": -0.0017,
+   "turnover": 0.8983,
    "money": false
   },
   {
    "id": "food",
    "name": "食品・日用品",
    "companies": 150,
-   "ret": 0.0088,
-   "diff": -0.0134,
-   "turnover": 0.8356,
+   "ret": 0.0083,
+   "diff": -0.0226,
+   "turnover": 0.9236,
    "money": false
   },
   {
    "id": "realestate",
    "name": "不動産・建設",
    "companies": 144,
-   "ret": 0.0283,
-   "diff": 0.008,
-   "turnover": 0.8841,
+   "ret": 0.0313,
+   "diff": 0.0,
+   "turnover": 1.0014,
    "money": false
   },
   {
    "id": "rail",
    "name": "鉄道・航空",
    "companies": 112,
-   "ret": 0.0221,
-   "diff": -0.0019,
-   "turnover": 0.8928,
+   "ret": 0.0222,
+   "diff": -0.0093,
+   "turnover": 0.936,
    "money": false
   }
  ],
@@ -150,8 +150,8 @@
   "up": [
    {
     "id": "9366",
-    "change": 0.7069,
-    "day": "2026-12-25"
+    "change": 0.2589,
+    "day": "2026-12-24"
    },
    {
     "id": "AGLT",
@@ -159,46 +159,46 @@
     "day": "2026-12-24"
    },
    {
-    "id": "5724",
-    "change": 0.2011,
-    "day": "2026-12-25"
-   },
-   {
-    "id": "4498",
-    "change": 0.1724,
-    "day": "2026-12-25"
-   },
-   {
     "id": "EOSE",
     "change": 0.1701,
+    "day": "2026-12-24"
+   },
+   {
+    "id": "RPD",
+    "change": 0.1376,
+    "day": "2026-12-24"
+   },
+   {
+    "id": "688017.SS",
+    "change": 0.1353,
     "day": "2026-12-24"
    }
   ],
   "down": [
    {
-    "id": "4588",
-    "change": -0.1764,
-    "day": "2026-12-25"
+    "id": "338A",
+    "change": -0.1512,
+    "day": "2026-12-24"
    },
    {
-    "id": "2681",
-    "change": -0.1134,
-    "day": "2026-12-25"
+    "id": "4588",
+    "change": -0.1499,
+    "day": "2026-12-24"
+   },
+   {
+    "id": "4593",
+    "change": -0.1145,
+    "day": "2026-12-24"
+   },
+   {
+    "id": "4582",
+    "change": -0.1028,
+    "day": "2026-12-24"
    },
    {
     "id": "INVZ",
     "change": -0.0924,
     "day": "2026-12-24"
-   },
-   {
-    "id": "GFUZ",
-    "change": -0.0796,
-    "day": "2026-12-24"
-   },
-   {
-    "id": "7552",
-    "change": -0.0715,
-    "day": "2026-12-25"
    }
   ]
  }

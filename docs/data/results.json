@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-25T09:42:21Z",
+ "generated_at": "2026-12-25T19:33:45Z",
  "results": {
   "0016.HK|2026-09-10": {
    "company": "0016.HK",
@@ -13909,6 +13909,14 @@
    "eps": "beat",
    "eps_actual": 31.43,
    "eps_estimate": 23.64
+  },
+  "3086|2026-12-25": {
+   "company": "3086",
+   "date": "2026-12-25",
+   "symbol": "3086.T",
+   "eps": "miss",
+   "eps_actual": 32.97,
+   "eps_estimate": 37.89
   },
   "3087|2025-01-14": {
    "company": "3087",
