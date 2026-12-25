@@ -1,7 +1,7 @@
 {
  "cursor": {
-  "en": "2026-12-25T01:15:00Z",
-  "ja": "2026-12-25T01:00:00Z"
+  "en": "2026-12-25T03:15:00Z",
+  "ja": "2026-12-25T03:00:00Z"
  },
  "items": [
   {
@@ -1001,8 +1001,34 @@
    "topic": "防衛費・政策",
    "companies": [],
    "seen": "2026-12-25T01:00:00Z",
+   "others": [
+    "秋田魁新報",
+    "shikoku-np.co.jp",
+    "toonippo.co.jp",
+    "福島民友新聞",
+    "山形新聞"
+   ]
+  },
+  {
+   "title": "茂木外相が1月訪米へ 安保3文書の改定受け、ルビオ国務長官と議論 [高市政権の安保見直し][安全保障関連3文書][高市早苗首相 自民党総裁]",
+   "url": "https://www.asahi.com/articles/ASVDS35P2VDSUTFK00PM.html",
+   "source": "朝日新聞",
+   "lang": "ja",
+   "topic": "防衛費・政策",
+   "companies": [],
+   "seen": "2026-12-25T01:45:00Z",
+   "others": []
+  },
+  {
+   "title": "NASA、月面を跳んで移動するドローンの設計完了 1機当たり約5kmの移動目指す",
+   "url": "https://japan.cnet.com/article/35256982/",
+   "source": "CNET Japan",
+   "lang": "ja",
+   "topic": "衛星・月・宇宙開発",
+   "companies": [],
+   "seen": "2026-12-25T02:45:00Z",
    "others": []
   }
  ],
- "generated_at": "2026-12-25T01:11:15Z"
+ "generated_at": "2026-12-25T03:12:22Z"
 }
