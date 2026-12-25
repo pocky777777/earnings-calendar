@@ -1,7 +1,7 @@
 {
  "cursor": {
-  "en": "2026-12-25T11:15:00Z",
-  "ja": "2026-12-25T11:00:00Z"
+  "en": "2026-12-25T13:15:00Z",
+  "ja": "2026-12-25T13:00:00Z"
  },
  "items": [
   {
@@ -4366,7 +4366,32 @@
    "companies": [],
    "seen": "2026-12-25T10:30:00Z",
    "others": []
+  },
+  {
+   "title": "巨大データセンター差し止め提訴 東京・昭島の住民ら",
+   "url": "https://www.toonippo.co.jp/articles/-/2432595",
+   "source": "toonippo.co.jp",
+   "lang": "ja",
+   "topic": "データセンター・電力",
+   "companies": [],
+   "seen": "2026-12-25T11:30:00Z",
+   "others": [
+    "福島民友新聞",
+    "shikoku-np.co.jp"
+   ]
+  },
+  {
+   "title": "ゲットワークス、最新GPU「NVIDIA HGX B300」ノードを閉域網「GWX」（PQC対応版）経由で台数限定提供開始。NASサービスとハウジングも拡充",
+   "url": "https://ascii.jp/elem/000/004/464/4464608/",
+   "source": "ASCII.jp",
+   "lang": "ja",
+   "topic": "製品・企業",
+   "companies": [
+    "NVDA"
+   ],
+   "seen": "2026-12-25T11:45:00Z",
+   "others": []
   }
  ],
- "generated_at": "2026-12-25T11:14:42Z"
+ "generated_at": "2026-12-25T13:15:38Z"
 }
