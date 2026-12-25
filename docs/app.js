@@ -504,6 +504,7 @@
     selDay: null,             // 月間で開いている日（YYYY-MM-DD）
     mapCat: "製造装置",        // null ならすべてのカテゴリ
     favs: new Set(),          // お気に入り（★）の会社
+    closed: [],               // 東京市場が休みの平日（docs/data/closed.json）
     famous: [],               // 混む日に先に出す会社の順（docs/data/famous.json）
     favOnly: false,           // お気に入りだけ表示
     stages: null,             // 中心の薬の今の段階（docs/data/drug_stages.json。創薬だけ）
@@ -1228,7 +1229,12 @@
   // ---------- 全業種の今日・明日のページへのリンクに、社数を添える ----------
   function renderSoon() {
     const n = (d) => state.wholeEvents.filter((e) => !e.approx && placeDate(e) === ymd(d)).length;
-    $("soon-n").textContent = `今日${n(todayJST())}・明日${n(addDays(todayJST(), 1))}社`;
+    // 明日が土日や祝日で発表もなければ、東京市場が次に開く日を「翌営業日」として出す（決まりは scraper/kessan.py の upcoming と同じ）
+    const weekend = (d) => d.getDay() % 6 === 0;
+    const tomorrow = addDays(todayJST(), 1);
+    let next = tomorrow;
+    if (!n(tomorrow)) while (weekend(next) || state.closed.includes(ymd(next))) next = addDays(next, 1);
+    $("soon-n").textContent = `今日${n(todayJST())}・${ymd(next) === ymd(tomorrow) ? "明日" : "翌営業日"}${n(next)}社`;
   }
 
   // ---------- 詳細 ----------
@@ -1397,6 +1403,13 @@
     } catch { return []; }
   }
 
+  async function loadClosed() {
+    try {
+      const res = await fetch("data/closed.json", { cache: "no-cache" });
+      return res.ok ? await res.json() : [];
+    } catch { return []; }
+  }
+
   async function loadStages() {
     if (INDUSTRY !== "bio") return null;
     try {
@@ -1426,7 +1439,7 @@
 
   async function main() {
     try {
-      [state.data, state.results, state.analysis, state.flash, state.milestones, state.stages, state.famous] = await Promise.all([load(), loadResults(), loadAnalysis(), loadFlash(), loadMilestones(), loadStages(), loadFamous()]);
+      [state.data, state.results, state.analysis, state.flash, state.milestones, state.stages, state.famous, state.closed] = await Promise.all([load(), loadResults(), loadAnalysis(), loadFlash(), loadMilestones(), loadStages(), loadFamous(), loadClosed()]);
     } catch (e) {
       $("loading").textContent = e.message;
       return;

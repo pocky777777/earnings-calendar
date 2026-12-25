@@ -33,10 +33,30 @@ def test_today_and_tomorrow_never_show_another_day_as_today(tmp_path):
     assert "/kessan/today.html</loc>" in (tmp_path / "sitemap.xml").read_text(encoding="utf-8")
 
 
+def test_tomorrow_becomes_the_next_business_day_only_when_a_holiday_is_empty():
+    comps = [{"id": c, "name": c.upper(), "market": "US", "category": "x"} for c in "abc"]
+    def book(today, *days):
+        return kessan.Book({"companies": comps, "events": [{"company": c, "date": d, "status": "confirmed"} for c, d in zip("abc", days)]}, {}, today, "", [])
+    fri = date(2026, 12, 25)
+    assert kessan.upcoming(book(fri, "2026-12-26", "2026-12-28"), fri) == ("明日", date(2026, 12, 26))   # 土曜でも発表があれば明日
+    b = book(fri, "2026-12-27", "2026-12-28")
+    assert kessan.upcoming(b, fri) == ("翌営業日", date(2026, 12, 28))
+    html = kessan.day_body(b, fri, "tomorrow.html")
+    assert "翌営業日（12月28日・月）に決算発表があるのは、Bの1社です。その前の休みの日にも、Aの1社の発表があります。" in html
+    assert "休みの日に発表する会社" in html and "1社・休みの日に1社" in html   # 日曜の発表を隠さない
+    assert kessan.upcoming(b, date(2026, 12, 26)) == ("明日", date(2026, 12, 27))
+    assert kessan.upcoming(b, date(2026, 12, 27)) == ("明日", date(2026, 12, 28))
+    assert kessan.upcoming(b, date(2026, 12, 30)) == ("翌営業日", date(2027, 1, 4))   # 年末年始
+    # 2/11 は祝日、1/11 は成人の日。海外の発表があれば「明日」のまま、なければ次の営業日
+    assert kessan.upcoming(book(fri, "2027-02-11"), date(2027, 2, 10)) == ("明日", date(2027, 2, 11))
+    assert kessan.upcoming(b, date(2027, 2, 10)) == ("翌営業日", date(2027, 2, 12))
+    assert kessan.upcoming(b, date(2027, 1, 8)) == ("翌営業日", date(2027, 1, 12))
+
+
 def test_estimated_dates_are_not_stated_as_certain():
     evs = [{"company": c, "date": "2027-01-28", "status": s} for c, s in (("a", "confirmed"), ("b", "estimated"))]
     comps = [{"id": c, "name": c.upper(), "market": "JP", "category": "x"} for c in "ab"]
-    lead = lambda es: kessan.day_lead(kessan.Book({"companies": comps, "events": es}, {}, date(2027, 1, 28), "", []), date(2027, 1, 28), "今日")
+    lead = lambda es: kessan.day_lead(kessan.Book({"companies": comps, "events": es}, {}, date(2027, 1, 28), "", []), date(2027, 1, 28), date(2027, 1, 28), "今日")
     assert lead(evs) == "今日（1月28日・木）に決算発表があるのは、Aの1社です。ほかに、日付が予想の会社が1社あります。"
     assert "確定している会社はありません。この日ごろと予想しているのは、Bの1社です。" in lead(evs[1:])
 
@@ -47,7 +67,7 @@ def test_busy_days_are_grouped_by_industry():
     comps = [{"id": f"x{i}", "name": f"X{i}", "market": "JP", "category": "x", "industry": "bio" if i < 8 else "car",
               **({"also": {"chip": "x"}} if i == 0 else {})} for i in range(12)]
     evs = [{"company": c["id"], "date": "2027-02-12", "status": "confirmed"} for c in comps]
-    page = lambda n: kessan.day_body(kessan.Book({"companies": comps, "events": evs[:n]}, {}, date(2027, 2, 12), "", []), date(2027, 2, 12), "今日")
+    page = lambda n: kessan.day_body(kessan.Book({"companies": comps, "events": evs[:n]}, {}, date(2027, 2, 12), "", []), date(2027, 2, 12), "today.html")
     assert "<select" not in page(kessan.GROUP_FROM - 1)
     html = page(12)
     assert "すべての業種（12社）" in html and "ほか5社を見る" in html

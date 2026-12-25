@@ -31,7 +31,7 @@ YOUTUBE = "https://www.youtube.com/@hitokuchi_kessan"
 X_URL = "https://x.com/hitokuchikessan"
 ANALYSIS = DOCS / "data" / "analysis.json"   # 決算の解説（毎週月曜に更新。scraper/analysis.py が作る）
 MORE = DOCS / "data" / "analysis_more.json"   # 半導体以外の業種の決算の解説 {業種: {updated, items, sources}}。形は analysis.json と同じ
-ASSET_V = "20261225h"   # style.css を変えたら上げる（ブラウザの古いキャッシュを使わせないため。docs/index.html も同じ値に）
+ASSET_V = "20261225i"   # style.css を変えたら上げる（ブラウザの古いキャッシュを使わせないため。docs/index.html も同じ値に）
 # AdSense のコード。全ページの head に入れる（docs/index.html は手書きで同じもの、docs/ads.txt も同じIDに）。
 # my.html だけは入れない。共有リンク（my.html#c=7203,NVDA）に会社のコードが入り、外部に送らないと決めているため
 ADSENSE = '<script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-8999542425749563" crossorigin="anonymous"></script>'
@@ -1290,6 +1290,10 @@ def my_files(data: dict, by_company: dict[str, list[dict]], today: date, docs: P
     (docs / "data").mkdir(exist_ok=True)
     from scraper.kessan import FAMOUS   # kessan もこのファイルを使うので、ここで読み込む
     (docs / "data" / "famous.json").write_text(json.dumps(FAMOUS) + "\n", encoding="utf-8")   # カレンダーの混む日に先に出す会社
+    from scraper.update import business_day_on_or_before
+    soon = [today + timedelta(days=i) for i in range(1, 61)]
+    shut = [d.isoformat() for d in soon if d.weekday() < 5 and business_day_on_or_before(d, "Asia/Tokyo") != d]
+    (docs / "data" / "closed.json").write_text(json.dumps(shut) + "\n", encoding="utf-8")   # 東京市場が休みの平日。「翌営業日」の社数に使う
     (docs / "data" / "my.json").write_text(json.dumps({"companies": companies}, ensure_ascii=False, separators=(",", ":")) + "\n", encoding="utf-8")
 
 

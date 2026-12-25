@@ -106,7 +106,7 @@ def by_day(b: Book, evs: list[dict]) -> str:
 
 def links(b: Book, here: str) -> str:
     """今週・来週・月ごとのページの行き来。"""
-    rows = [("today.html", "今日"), ("tomorrow.html", "明日"), ("./", "今週"), ("next-week.html", "来週")] + [(file_of(m), f"{m[0]}年{m[1]}月") for m in b.months]
+    rows = [("today.html", "今日"), ("tomorrow.html", "明日・翌営業日"), ("./", "今週"), ("next-week.html", "来週")] + [(file_of(m), f"{m[0]}年{m[1]}月") for m in b.months]
     return '<nav class="ks-links" id="months" aria-label="ほかの期間">' + "".join(
         f'<a class="btn" href="{h}"{" aria-current=" + chr(34) + "page" + chr(34) if h == here else ""}>{n}</a>' for h, n in rows) + "</nav>"
 
@@ -181,14 +181,37 @@ def week(b: Book, start: date, word: str, file: str, image: str | None, pick: di
                         url, page, jsonld=ld, image=image, industry="")
 
 
-def day_switch(b: Book, d: date, word: str) -> str:
+def events_on(b: Book, d: date) -> list[dict]:
+    return [e for e in b.events if p.place(e) == d and not undated(e)]
+
+
+def upcoming(b: Book, today: date) -> tuple[str, date]:
+    """「明日」のページに出す日と、その呼び方。明日が土日や祝日でも、発表があれば「明日」のまま出す。
+    ないときだけ、東京市場が次に開く日を「翌営業日」として出す（2026-12-25 yuhoの決定）。docs/app.js の renderSoon も同じ決まり。"""
+    from scraper.picks import next_trading_day   # picks もこのファイルを使うので、ここで読み込む
+    tomorrow, opens = today + timedelta(days=1), next_trading_day(today)
+    if tomorrow == opens or events_on(b, tomorrow):
+        return "明日", tomorrow
+    return "翌営業日", opens
+
+
+def slot(b: Book, today: date, file: str) -> tuple[str, date]:
+    return ("今日", today) if file == "today.html" else upcoming(b, today)
+
+
+def off_days(b: Book, today: date, d: date) -> list[dict]:
+    """明日は発表がなくても、翌営業日までの休みの日にある発表（連休の2日目など）。"""
+    return [e for e in b.events if today < p.place(e) < d and not undated(e)]
+
+
+def day_switch(b: Book, today: date, word: str) -> str:
     """「今日」「明日」のページの上の切り替え。日付と社数を書き、開く前に多い少ないが分かるようにする。"""
-    today = d - timedelta(days=1 if word == "明日" else 0)
     out = []
-    for w, file, day_ in (("今日", "today.html", today), ("明日", "tomorrow.html", today + timedelta(days=1))):
-        n = sum(p.place(e) == day_ and not undated(e) for e in b.events)
+    for file in ("today.html", "tomorrow.html"):
+        w, day_ = slot(b, today, file)
+        n = len(events_on(b, day_))
         cur = ' aria-current="page"' if w == word else ""
-        out.append(f'<a href="{file}"{cur}><b>{w}</b><span>{p.md(day_)}（{p.DOW[day_.weekday()]}）</span><span>{f"{n}社" if n else "発表なし"}</span></a>')
+        out.append(f'<a href="{file}"{cur}><b>{w}</b><span>{p.md(day_)}（{p.DOW[day_.weekday()]}）</span><span>{f"{n}社" if n else "発表なし"}{f"・休みの日に{k}社" if (k := len(off_days(b, today, day_))) else ""}</span></a>')
     return f'<nav class="day-switch" aria-label="今日と明日の切り替え">{"".join(out)}</nav>'
 
 
@@ -240,13 +263,15 @@ def day_groups(b: Book, evs: list[dict]) -> str:
             f'<p data-day-none role="status" hidden></p></div>{"".join(out)}')
 
 
-def day_title(d: date, word: str) -> str:
+def day_title(today: date, d: date, word: str) -> str:
+    if word == "翌営業日":
+        return f"翌営業日の決算発表（{d.month}月{d.day}日・{p.DOW[d.weekday()]}）｜明日{p.md(today + timedelta(days=1))}は東京市場が休み｜{p.BRAND}"
     return f"{word}の決算発表（{d.month}月{d.day}日・{p.DOW[d.weekday()]}）｜日本株・米国株の一覧と時刻｜{p.BRAND}"
 
 
-def day_lead(b: Book, d: date, word: str) -> str:
+def day_lead(b: Book, today: date, d: date, word: str) -> str:
     """見出しの下の答え。日付が「予想」の会社は、発表があると言い切らずに分けて書く。"""
-    evs = [e for e in b.events if p.place(e) == d and not undated(e)]
+    evs = events_on(b, d)
     sure, guess = [e for e in evs if e["status"] != "estimated"], [e for e in evs if e["status"] == "estimated"]
 
     def who(xs: list[dict]) -> str:
@@ -255,21 +280,26 @@ def day_lead(b: Book, d: date, word: str) -> str:
         return f"{'、'.join(names)}{'など' if len(xs) > len(names) else 'の'}{len(xs)}社"
 
     on = f"{word}（{p.md(d)}・{p.DOW[d.weekday()]}）"
+    if off := off_days(b, today, d):
+        tail = f"その前の休みの日にも、{who(off)}の発表が{'予想されています' if all(e['status'] == 'estimated' for e in off) else 'あります'}。"
+    else:
+        tail = ""
     if sure:
-        return f"{on}に決算発表があるのは、{who(sure)}です。" + (f"ほかに、日付が予想の会社が{len(guess)}社あります。" if guess else "")
+        return f"{on}に決算発表があるのは、{who(sure)}です。" + (f"ほかに、日付が予想の会社が{len(guess)}社あります。" if guess else "") + tail
     if guess:
-        return f"{on}に決算発表の日付が確定している会社はありません。この日ごろと予想しているのは、{who(guess)}です。"
+        return f"{on}に決算発表の日付が確定している会社はありません。この日ごろと予想しているのは、{who(guess)}です。" + tail
     lead = f"{on}に決算を発表する会社は、掲載している{len(b.comp)}社の中にはありません。"
     after = [e for e in b.events if p.place(e) > d and not undated(e)]
     if after:
         nxt = p.place(after[0])
         lead += f"次の決算発表は{p.md(nxt)}（{p.DOW[nxt.weekday()]}）の{who([e for e in after if p.place(e) == nxt])}です。"
-    return lead
+    return lead + tail
 
 
-def day_body(b: Book, d: date, word: str) -> str:
+def day_body(b: Book, today: date, file: str) -> str:
     """1日分の見出しと一覧。決算がない日は、次に決算がある日の一覧を見せる。"""
-    evs = [e for e in b.events if p.place(e) == d and not undated(e)]
+    word, d = slot(b, today, file)
+    evs, off = events_on(b, d), off_days(b, today, d)
     ahead: dict[date, list[dict]] = {}
     for e in b.events:
         if p.place(e) > d and not undated(e) and (p.place(e) in ahead or len(ahead) < 5):
@@ -290,9 +320,15 @@ def day_body(b: Book, d: date, word: str) -> str:
       <section class="panel"><div class="panel-head"><h2>{head}</h2><span class="muted small">{len(items)}社</span></div>
         <ul class="day-list">{"".join(day_row(b, e) for e in items)}</ul>
         {note}</section>""")
-    if this := [x for x in b.plans if x.get("day") == d.isoformat()]:
+    if off:
+        days = "".join(f'<h3 class="wk-day">{p.md(x)}（{p.DOW[x.weekday()]}）</h3><ul class="day-list">{"".join(day_row(b, e) for e in off if p.place(e) == x)}</ul>'
+                       for x in sorted({p.place(e) for e in off}))
         out.append(f"""
-      <section class="panel"><div class="panel-head"><h2>{word}の、決算以外の予定</h2></div>
+      <section class="panel"><div class="panel-head"><h2>その前の、休みの日に発表する会社</h2><span class="muted small">{len(off)}社</span></div>{days}</section>""")
+    first = d if d == today else today + timedelta(days=1)   # 翌営業日のページには、休みのあいだの予定も入れる
+    if this := [x for x in b.plans if x.get("day") and first.isoformat() <= x["day"] <= d.isoformat()]:
+        out.append(f"""
+      <section class="panel"><div class="panel-head"><h2>{word}{"まで" if first < d else ""}の、決算以外の予定</h2></div>
         <div class="wk-body">{p.plan_rows(this, {k: c["name"] for k, c in b.comp.items()}, "../")}</div></section>""")
     rows = []
     for x, xs in ahead.items():
@@ -304,9 +340,9 @@ def day_body(b: Book, d: date, word: str) -> str:
     if rows:
         out.append(f"""
       <section class="panel"><div class="panel-head"><h2>そのあとの決算発表</h2></div><ul class="peer-list wk-list">{"".join(rows)}</ul></section>""")
-    return f"""{day_switch(b, d, word)}
+    return f"""{day_switch(b, today, word)}
     <h1>{word}の決算発表（{p.md(d)}・{p.DOW[d.weekday()]}）</h1>
-    <p class="lead">{p.esc(day_lead(b, d, word))}日付と時刻は日本時間です（{p.esc(b.generated)} 時点）。</p>
+    <p class="lead">{p.esc(day_lead(b, today, d, word))}日付と時刻は日本時間です（{p.esc(b.generated)} 時点）。</p>
     <div class="company-main">{"".join(out)}
     </div>"""
 
@@ -369,25 +405,25 @@ DAY_SCRIPT = """<script>
 </script>"""
 
 
-def day(b: Book, word: str, file: str, image: str | None) -> str:
-    """「今日の決算」「明日の決算」のページ。作った日の分のほかに翌日からの分も <template> で持ち、
+def day(b: Book, file: str, image: str | None) -> str:
+    """「今日の決算」「明日（翌営業日）の決算」のページ。作った日の分のほかに翌日からの分も <template> で持ち、
     日付が変わった直後や更新が遅れた日にも、違う日の一覧を「今日」と見せない。"""
-    off = 1 if word == "明日" else 0
-    d = b.today + timedelta(days=off)
-    spare = "".join(f'\n    <template data-on="{(on := b.today + timedelta(days=i)).isoformat()}" data-title="{p.esc(day_title(on + timedelta(days=off), word))}">'
-                    f'{day_body(b, on + timedelta(days=off), word)}</template>' for i in range(1, SPARE_DAYS + 1))
+    word, d = slot(b, b.today, file)
+    name = "今日" if file == "today.html" else "明日・翌営業日"   # 日付が変わっても入れ替わらない所に書く呼び方
+    spare = "".join(f'\n    <template data-on="{(on := b.today + timedelta(days=i)).isoformat()}" data-title="{p.esc(day_title(on, *slot(b, on, file)[::-1]))}">'
+                    f'{day_body(b, on, file)}</template>' for i in range(1, SPARE_DAYS + 1))
     url = f"{p.SITE}kessan/{file}"
-    crumb, ld = crumbs(f"{word}の決算", url)
+    crumb, ld = crumbs(f"{name}の決算", url)
     page = f"""    {crumb}
-    <div id="day-box" data-on="{b.today.isoformat()}">{day_body(b, d, word)}</div>{spare}
-    <template data-on="late" data-title="{word}の決算発表｜{p.BRAND}"><h1>{word}の決算発表</h1>
-    <p class="lead">ページの更新が遅れているため、{word}の一覧を出せません。<a href="../">カレンダー</a>か、下の月ごとのページで日付を確かめてください。</p></template>
+    <div id="day-box" data-on="{b.today.isoformat()}">{day_body(b, b.today, file)}</div>{spare}
+    <template data-on="late" data-title="{name}の決算発表｜{p.BRAND}"><h1>{name}の決算発表</h1>
+    <p class="lead">ページの更新が遅れているため、{name}の一覧を出せません。<a href="../">カレンダー</a>か、下の月ごとのページで日付を確かめてください。</p></template>
     {DAY_SCRIPT}
     {links(b, file)}
     <div class="company-main">
       {by_industry("week.html", "業種ごとに今週の決算を見る")}
     </div>"""
-    return p.page_shell(day_title(d, word), day_lead(b, d, word) + "日本株・米国株・海外株の決算発表を日本時間でまとめ、前回の結果と過去の値動きも載せています。毎日更新。",
+    return p.page_shell(day_title(b.today, d, word), day_lead(b, b.today, d, word) + "日本株・米国株・海外株の決算発表を日本時間でまとめ、前回の結果と過去の値動きも載せています。毎日更新。",
                         url, page, jsonld=ld, image=image, industry="")
 
 
@@ -487,9 +523,10 @@ def build(data: dict, results: dict, today: date, generated: str, out: Path, doc
         return p.share_image(out, name, {"top": "日本株・米国株・海外株", "title": title, "label": label, "badge": "", "lines": lines, "brand": p.BRAND})
 
     made, pick = {}, pickup(b, docs)
-    for word, file, d in (("今日", "today.html", today), ("明日", "tomorrow.html", today + timedelta(days=1))):
-        evs = [e for e in b.events if p.place(e) == d and not undated(e)]
-        made[file] = day(b, word, file, card(f"all-{file[:-5]}", f"{word}の決算発表", f"{p.md(d)}（{p.DOW[d.weekday()]}）", evs))
+    for file in ("today.html", "tomorrow.html"):
+        word, d = slot(b, today, file)
+        evs = events_on(b, d)
+        made[file] = day(b, file, card(f"all-{file[:-5]}", f"{word}の決算発表", f"{p.md(d)}（{p.DOW[d.weekday()]}）", evs))
     for word, file, start in (("今週", "index.html", ws), ("来週", "next-week.html", ws + timedelta(days=7))):
         end = start + timedelta(days=6)
         evs = [e for e in b.events if start <= p.place(e) <= end and not undated(e)]
