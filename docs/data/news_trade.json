@@ -1,7 +1,7 @@
 {
  "cursor": {
-  "en": "2026-12-25T06:00:00Z",
-  "ja": "2026-12-25T05:45:00Z"
+  "en": "2026-12-25T08:15:00Z",
+  "ja": "2026-12-25T08:00:00Z"
  },
  "items": [
   {
@@ -140,7 +140,29 @@
    "companies": [],
    "seen": "2026-12-25T05:15:00Z",
    "others": []
+  },
+  {
+   "title": "兼松とIntuition Robotics、日本で「ElliQベータ版のモニター」募集を開始：紀伊民報AGARA",
+   "url": "https://www.agara.co.jp/article/731845",
+   "source": "agara.co.jp",
+   "lang": "ja",
+   "topic": "商社の投資",
+   "companies": [
+    "8020"
+   ],
+   "seen": "2026-12-25T06:30:00Z",
+   "others": []
+  },
+  {
+   "title": "原油100ドル超も 2027年ホルムズ危機「三つのシナリオ」",
+   "url": "https://mainichi.jp/premier/business/articles/20261212/biz/00m/020/016000c",
+   "source": "毎日新聞",
+   "lang": "ja",
+   "topic": "海の通り道・中東",
+   "companies": [],
+   "seen": "2026-12-25T06:45:00Z",
+   "others": []
   }
  ],
- "generated_at": "2026-12-25T05:52:23Z"
+ "generated_at": "2026-12-25T08:13:47Z"
 }
