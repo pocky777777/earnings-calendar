@@ -308,7 +308,7 @@ def day_body(b: Book, today: date, file: str) -> str:
     items = evs or ahead.get(shown, [])
     out = []
     if items:
-        head = f"{word}決算を発表する会社" if evs else f"次の決算発表（{p.md(shown)}・{p.DOW[shown.weekday()]}）"
+        head = f"{word}{'に' if word == '翌営業日' else ''}決算を発表する会社" if evs else f"次の決算発表（{p.md(shown)}・{p.DOW[shown.weekday()]}）"
         note = """<p class="note">「未確認」は、発表の時刻を確かめられていない会社です。「例年」の時刻は、いつもの発表時刻から出した目安です。「前回」は前回の1株利益が市場予想を上回ったかどうか、「平均」は過去の決算での値動きの大きさです。「予想」の日付は、前年の同じ時期や Yahoo Finance の予定日から出した目安です。</p>"""
         if len(items) >= GROUP_FROM:
             out.append(f"""
