@@ -1,0 +1,48 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//hitokuchi-kessan//earnings-calendar//JA
+CALSCALE:GREGORIAN
+X-WR-CALNAME:JFEホールディングスの決算予定
+X-WR-TIMEZONE:Asia/Tokyo
+REFRESH-INTERVAL;VALUE=DURATION:PT12H
+BEGIN:VEVENT
+UID:st-gi-ad@hitokuchi-kessan
+DTSTAMP:20261226T114410Z
+DTSTART;VALUE=DATE:20261203
+DTEND;VALUE=DATE:20261204
+SUMMARY:審査・認可：JFEホールディングス めっき鋼板の関税［終了］
+URL:https://hitokuchi-kessan.com/steel-pipeline.html#st-gi-ad
+END:VEVENT
+BEGIN:VEVENT
+UID:st-ws-nov@hitokuchi-kessan
+DTSTAMP:20261226T114410Z
+DTSTART;VALUE=DATE:20261222
+DTEND;VALUE=DATE:20261223
+SUMMARY:経済の統計：JFEホールディングス 世界の粗鋼生産［終了］
+URL:https://hitokuchi-kessan.com/steel-pipeline.html#st-ws-nov
+END:VEVENT
+BEGIN:VEVENT
+UID:st-eu-quota@hitokuchi-kessan
+DTSTAMP:20261226T114410Z
+DTSTART;VALUE=DATE:20270101
+DTEND;VALUE=DATE:20270102
+SUMMARY:予算・政策：JFEホールディングス EUの無税枠が拡大
+URL:https://hitokuchi-kessan.com/steel-pipeline.html#st-eu-quota
+END:VEVENT
+BEGIN:VEVENT
+UID:st-cbam-sale@hitokuchi-kessan
+DTSTAMP:20261226T114410Z
+DTSTART;VALUE=DATE:20270201
+DTEND;VALUE=DATE:20270202
+SUMMARY:予算・政策：JFEホールディングス CBAMの証書の販売
+URL:https://hitokuchi-kessan.com/steel-pipeline.html#st-cbam-sale
+END:VEVENT
+BEGIN:VEVENT
+UID:st-cbam-due@hitokuchi-kessan
+DTSTAMP:20261226T114410Z
+DTSTART;VALUE=DATE:20270930
+DTEND;VALUE=DATE:20271001
+SUMMARY:予算・政策：JFEホールディングス CBAMの最初の期限
+URL:https://hitokuchi-kessan.com/steel-pipeline.html#st-cbam-due
+END:VEVENT
+END:VCALENDAR
