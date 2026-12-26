@@ -38207,16 +38207,15 @@
     {
       "company": "DAR",
       "date": "2025-02-06",
-      "time": null,
+      "time": "07:00",
       "tz": "America/New_York",
       "label": null,
       "status": "done",
       "approx": null,
       "source": "https://ir.darlingii.com",
       "checked_at": "2026-12-26T12:41:28Z",
-      "jst": "2025-02-07T06:15",
-      "backfill": "yahoo",
-      "jst_guess": true
+      "jst": "2025-02-06T21:00",
+      "backfill": "yahoo"
     },
     {
       "company": "DHT",
@@ -39695,16 +39694,15 @@
     {
       "company": "GPRE",
       "date": "2025-02-07",
-      "time": null,
+      "time": "07:00",
       "tz": "America/New_York",
       "label": null,
       "status": "done",
       "approx": null,
       "source": "https://investor.gpreinc.com",
       "checked_at": "2026-12-26T12:41:29Z",
-      "jst": "2025-02-08T06:15",
-      "backfill": "yahoo",
-      "jst_guess": true
+      "jst": "2025-02-07T21:00",
+      "backfill": "yahoo"
     },
     {
       "company": "KOG.OL",
@@ -48657,30 +48655,28 @@
     {
       "company": "MNTK",
       "date": "2025-03-13",
-      "time": null,
+      "time": "07:00",
       "tz": "America/New_York",
       "label": null,
       "status": "done",
       "approx": null,
       "source": "https://ir.montaukrenewables.com",
       "checked_at": "2026-12-26T12:41:38Z",
-      "jst": "2025-03-14T05:15",
-      "backfill": "yahoo",
-      "jst_guess": true
+      "jst": "2025-03-13T20:00",
+      "backfill": "yahoo"
     },
     {
       "company": "OPAL",
       "date": "2025-03-13",
-      "time": null,
+      "time": "16:15",
       "tz": "America/New_York",
       "label": null,
       "status": "done",
       "approx": null,
       "source": "https://investors.opalfuels.com",
       "checked_at": "2026-12-26T12:41:39Z",
-      "jst": "2025-03-13T20:30",
-      "backfill": "yahoo",
-      "jst_guess": true
+      "jst": "2025-03-14T05:15",
+      "backfill": "yahoo"
     },
     {
       "company": "QBTS",
@@ -52554,16 +52550,15 @@
     {
       "company": "DAR",
       "date": "2025-04-24",
-      "time": null,
+      "time": "07:00",
       "tz": "America/New_York",
       "label": null,
       "status": "done",
       "approx": null,
       "source": "https://ir.darlingii.com",
       "checked_at": "2026-12-26T12:41:28Z",
-      "jst": "2025-04-25T05:15",
-      "backfill": "yahoo",
-      "jst_guess": true
+      "jst": "2025-04-24T20:00",
+      "backfill": "yahoo"
     },
     {
       "company": "DOW",
@@ -60709,16 +60704,15 @@
     {
       "company": "GPRE",
       "date": "2025-05-08",
-      "time": null,
+      "time": "07:00",
       "tz": "America/New_York",
       "label": null,
       "status": "done",
       "approx": null,
       "source": "https://investor.gpreinc.com",
       "checked_at": "2026-12-26T12:41:29Z",
-      "jst": "2025-05-09T05:15",
-      "backfill": "yahoo",
-      "jst_guess": true
+      "jst": "2025-05-08T20:00",
+      "backfill": "yahoo"
     },
     {
       "company": "HUBS",
@@ -61101,16 +61095,15 @@
     {
       "company": "OPAL",
       "date": "2025-05-08",
-      "time": null,
+      "time": "16:15",
       "tz": "America/New_York",
       "label": null,
       "status": "done",
       "approx": null,
       "source": "https://investors.opalfuels.com",
       "checked_at": "2026-12-26T12:41:39Z",
-      "jst": "2025-05-08T20:30",
-      "backfill": "yahoo",
-      "jst_guess": true
+      "jst": "2025-05-09T05:15",
+      "backfill": "yahoo"
     },
     {
       "company": "OUST",
@@ -72060,16 +72053,15 @@
     {
       "company": "DAR",
       "date": "2025-07-24",
-      "time": null,
+      "time": "07:00",
       "tz": "America/New_York",
       "label": null,
       "status": "done",
       "approx": null,
       "source": "https://ir.darlingii.com",
       "checked_at": "2026-12-26T12:41:28Z",
-      "jst": "2025-07-25T05:15",
-      "backfill": "yahoo",
-      "jst_guess": true
+      "jst": "2025-07-24T20:00",
+      "backfill": "yahoo"
     },
     {
       "company": "DOW",
@@ -83179,16 +83171,15 @@
     {
       "company": "OPAL",
       "date": "2025-08-07",
-      "time": null,
+      "time": "16:15",
       "tz": "America/New_York",
       "label": null,
       "status": "done",
       "approx": null,
       "source": "https://investors.opalfuels.com",
       "checked_at": "2026-12-26T12:41:39Z",
-      "jst": "2025-08-07T20:30",
-      "backfill": "yahoo",
-      "jst_guess": true
+      "jst": "2025-08-08T05:15",
+      "backfill": "yahoo"
     },
     {
       "company": "OTEX",
@@ -84983,16 +84974,15 @@
     {
       "company": "GPRE",
       "date": "2025-08-11",
-      "time": null,
+      "time": "07:00",
       "tz": "America/New_York",
       "label": null,
       "status": "done",
       "approx": null,
       "source": "https://investor.gpreinc.com",
       "checked_at": "2026-12-26T12:41:29Z",
-      "jst": "2025-08-12T05:15",
-      "backfill": "yahoo",
-      "jst_guess": true
+      "jst": "2025-08-11T20:00",
+      "backfill": "yahoo"
     },
     {
       "company": "LIF",
@@ -91328,16 +91318,15 @@
     {
       "company": "DAR",
       "date": "2025-10-23",
-      "time": null,
+      "time": "07:00",
       "tz": "America/New_York",
       "label": null,
       "status": "done",
       "approx": null,
       "source": "https://ir.darlingii.com",
       "checked_at": "2026-12-26T12:41:28Z",
-      "jst": "2025-10-24T05:15",
-      "backfill": "yahoo",
-      "jst_guess": true
+      "jst": "2025-10-23T20:00",
+      "backfill": "yahoo"
     },
     {
       "company": "DOW",
@@ -99659,16 +99648,15 @@
     {
       "company": "GPRE",
       "date": "2025-11-05",
-      "time": null,
+      "time": "07:00",
       "tz": "America/New_York",
       "label": null,
       "status": "done",
       "approx": null,
       "source": "https://investor.gpreinc.com",
       "checked_at": "2026-12-26T12:41:29Z",
-      "jst": "2025-11-06T06:15",
-      "backfill": "yahoo",
-      "jst_guess": true
+      "jst": "2025-11-05T21:00",
+      "backfill": "yahoo"
     },
     {
       "company": "HCC",
@@ -101435,16 +101423,15 @@
     {
       "company": "OPAL",
       "date": "2025-11-06",
-      "time": null,
+      "time": "16:15",
       "tz": "America/New_York",
       "label": null,
       "status": "done",
       "approx": null,
       "source": "https://investors.opalfuels.com",
       "checked_at": "2026-12-26T12:41:39Z",
-      "jst": "2025-11-06T21:30",
-      "backfill": "yahoo",
-      "jst_guess": true
+      "jst": "2025-11-07T06:15",
+      "backfill": "yahoo"
     },
     {
       "company": "OSCR",
@@ -118970,16 +118957,15 @@
     {
       "company": "GPRE",
       "date": "2026-02-05",
-      "time": null,
+      "time": "07:00",
       "tz": "America/New_York",
       "label": null,
       "status": "done",
       "approx": null,
       "source": "https://investor.gpreinc.com",
       "checked_at": "2026-12-26T12:41:29Z",
-      "jst": "2026-02-06T06:15",
-      "backfill": "yahoo",
-      "jst_guess": true
+      "jst": "2026-02-05T21:00",
+      "backfill": "yahoo"
     },
     {
       "company": "HII",
@@ -142238,16 +142224,15 @@
     {
       "company": "DAR",
       "date": "2026-04-30",
-      "time": null,
+      "time": "07:00",
       "tz": "America/New_York",
       "label": null,
       "status": "done",
       "approx": null,
       "source": "https://ir.darlingii.com",
       "checked_at": "2026-12-26T12:41:28Z",
-      "jst": "2026-05-01T05:15",
-      "backfill": "yahoo",
-      "jst_guess": true
+      "jst": "2026-04-30T20:00",
+      "backfill": "yahoo"
     },
     {
       "company": "DHL.DE",
@@ -146761,16 +146746,15 @@
     {
       "company": "GPRE",
       "date": "2026-05-07",
-      "time": null,
+      "time": "07:00",
       "tz": "America/New_York",
       "label": null,
       "status": "done",
       "approx": null,
       "source": "https://investor.gpreinc.com",
       "checked_at": "2026-12-26T12:41:29Z",
-      "jst": "2026-05-08T05:15",
-      "backfill": "yahoo",
-      "jst_guess": true
+      "jst": "2026-05-07T20:00",
+      "backfill": "yahoo"
     },
     {
       "company": "HUBS",
@@ -166902,16 +166886,15 @@
     {
       "company": "DAR",
       "date": "2026-07-30",
-      "time": null,
+      "time": "07:00",
       "tz": "America/New_York",
       "label": null,
       "status": "done",
       "approx": null,
       "source": "https://ir.darlingii.com",
       "checked_at": "2026-12-26T12:41:28Z",
-      "jst": "2026-07-31T05:15",
-      "backfill": "yahoo",
-      "jst_guess": true
+      "jst": "2026-07-30T20:00",
+      "backfill": "yahoo"
     },
     {
       "company": "DXC",
@@ -176350,16 +176333,15 @@
     {
       "company": "GPRE",
       "date": "2026-08-06",
-      "time": null,
+      "time": "07:00",
       "tz": "America/New_York",
       "label": null,
       "status": "done",
       "approx": null,
       "source": "https://investor.gpreinc.com",
       "checked_at": "2026-12-26T12:41:29Z",
-      "jst": "2026-08-07T05:15",
-      "backfill": "yahoo",
-      "jst_guess": true
+      "jst": "2026-08-06T20:00",
+      "backfill": "yahoo"
     },
     {
       "company": "HEN3.DE",
@@ -210333,16 +210315,15 @@
     {
       "company": "MNTK",
       "date": "2026-11-16",
-      "time": null,
+      "time": "07:00",
       "tz": "America/New_York",
       "label": null,
       "status": "done",
       "approx": null,
       "source": "https://ir.montaukrenewables.com",
       "checked_at": "2026-12-26T12:41:38Z",
-      "jst": "2026-11-17T06:15",
-      "backfill": "yahoo",
-      "jst_guess": true
+      "jst": "2026-11-16T21:00",
+      "backfill": "yahoo"
     },
     {
       "company": "POWL",
