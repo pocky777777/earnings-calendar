@@ -1,0 +1,818 @@
+{
+ "5408": {
+  "pages": [],
+  "fatal": "接続できませんでした: HTTPSConnectionPool(host='www.nakayama-steel.co.jp', port=443): Max retries exceeded with url: / (Caused by ConnectTimeoutError(<HTTPSConnection(host='www.nakayama-steel.co.jp', port=443) "
+ },
+ "5464": {
+  "pages": [
+   {
+    "url": "https://www.mory.co.jp/investor/",
+    "render": false,
+    "a": [],
+    "b": [],
+    "lines": [
+     "決算短信",
+     "決算説明資料"
+    ]
+   },
+   {
+    "url": "https://www.mory.co.jp/investor/",
+    "render": true,
+    "a": [],
+    "b": [],
+    "lines": [
+     "決算短信",
+     "決算説明資料"
+    ]
+   },
+   {
+    "url": "https://www.mory.co.jp/investor/management_policy.html",
+    "render": false,
+    "a": [],
+    "b": [],
+    "lines": []
+   },
+   {
+    "url": "https://www.mory.co.jp/investor/management_policy.html",
+    "render": true,
+    "a": [],
+    "b": [],
+    "lines": []
+   }
+  ],
+  "ir": [
+   "https://www.mory.co.jp/investor/",
+   "https://www.mory.co.jp/investor/management_policy.html"
+  ]
+ },
+ "5612": {
+  "pages": [
+   {
+    "url": "https://www.nichu.co.jp/ir/calendar",
+    "render": false,
+    "a": [],
+    "b": [],
+    "lines": []
+   },
+   {
+    "url": "https://www.nichu.co.jp/ir/calendar",
+    "render": true,
+    "a": [],
+    "b": [],
+    "lines": []
+   },
+   {
+    "url": "https://www.nichu.co.jp/ir",
+    "render": false,
+    "a": [],
+    "b": [],
+    "lines": [
+     "2027年３月期第２四半期（中間期）決算短信〔日本基準〕(連結)",
+     "2027年３月期第２四半期（中間期）決算短信〔日本基準〕(連結)",
+     "決算短信"
+    ]
+   },
+   {
+    "url": "https://www.nichu.co.jp/ir",
+    "render": true,
+    "a": [],
+    "b": [],
+    "lines": [
+     "2027年３月期第２四半期（中間期）決算短信〔日本基準〕(連結)",
+     "2027年３月期第２四半期（中間期）決算短信〔日本基準〕(連結)",
+     "決算短信"
+    ]
+   },
+   {
+    "url": "https://www.nichu.co.jp/ir/management",
+    "render": false,
+    "a": [],
+    "b": [],
+    "lines": []
+   },
+   {
+    "url": "https://www.nichu.co.jp/ir/management",
+    "render": true,
+    "a": [],
+    "b": [],
+    "lines": []
+   }
+  ],
+  "ir": [
+   "https://www.nichu.co.jp/ir",
+   "https://www.nichu.co.jp/ir/management"
+  ]
+ },
+ "5699": {
+  "pages": [
+   {
+    "url": "https://www.ibokin.co.jp/ir/calendar/",
+    "render": false,
+    "a": [],
+    "b": [],
+    "lines": [
+     "第1四半期 1月 2月 決算発表 3月 定時株主総会",
+     "第2四半期 4月 5月 第１四半期決算発表 6月",
+     "第3四半期 7月 8月 第２四半期決算発表 9月",
+     "第4四半期 10月 11月 第３四半期決算発表 12月",
+     "IRライブラリー library_books arrow_forward 決算短信 arrow_forward 決算説明資料 arrow_forward 有価証券報告書 arrow_forward その他IR資料 arrow_forward"
+    ]
+   },
+   {
+    "url": "https://www.ibokin.co.jp/ir/calendar/",
+    "render": true,
+    "a": [
+     "2026-02-13",
+     "2026-05-15",
+     "2026-08-10",
+     "2026-11-13",
+     "2027-02-12"
+    ],
+    "b": [
+     "2026-02-13",
+     "2026-05-15",
+     "2026-08-10",
+     "2026-11-13",
+     "2027-02-12"
+    ],
+    "lines": [
+     "第1四半期 1月 2月 決算発表 3月 定時株主総会",
+     "第2四半期 4月 5月 第１四半期決算発表 6月",
+     "第3四半期 7月 8月 第２四半期決算発表 9月",
+     "第4四半期 10月 11月 第３四半期決算発表 12月",
+     "2027年",
+     "2027/02/12 2026年12月期 決算発表 SPACE SPACE",
+     "2026/11/13 2026年12月期 第3四半期決算発表 SPACE SPACE",
+     "2026/08/10 2026年12月期 第2四半期決算発表 SPACE SPACE",
+     "2026/05/15 2026年12月期 第1四半期決算発表 SPACE SPACE",
+     "2026/02/13 2025年12月期 決算発表 SPACE SPACE",
+     "2025/11/14 2025年12月期 第3四半期決算発表 SPACE SPACE",
+     "2025/08/08 2025年12月期 第2四半期決算発表 SPACE SPACE",
+     "2025/05/15 2025年12月期 第1四半期決算発表 SPACE SPACE",
+     "2025/02/14 2024年12月期 決算発表 SPACE SPACE"
+    ]
+   },
+   {
+    "url": "https://www.ibokin.co.jp/recruit/work/homeevent/",
+    "render": false,
+    "a": [],
+    "b": [],
+    "lines": []
+   },
+   {
+    "url": "https://www.ibokin.co.jp/recruit/work/homeevent/",
+    "render": true,
+    "a": [],
+    "b": [],
+    "lines": []
+   },
+   {
+    "url": "https://www.ibokin.co.jp/ir/",
+    "render": false,
+    "a": [],
+    "b": [],
+    "lines": [
+     "IRライブラリー library_books arrow_forward 決算短信 arrow_forward 決算説明資料 arrow_forward 有価証券報告書 arrow_forward その他IR資料 arrow_forward"
+    ]
+   },
+   {
+    "url": "https://www.ibokin.co.jp/ir/",
+    "render": true,
+    "a": [
+     "2026-08-10",
+     "2026-11-13"
+    ],
+    "b": [
+     "2026-08-10",
+     "2026-11-13"
+    ],
+    "lines": [
+     "2026/11/13 IR資料 2026年12月期 第3四半期決算説明資料 PDF （2,350KB） PDF （2,350KB）",
+     "2026/11/13 決算 2026年12月期 第3四半期決算短信〔日本基準〕（連結） PDF （237KB） PDF （237KB）",
+     "2026/08/10 IR資料 2026年12月期 第2四半期（中間期）決算説明資料 PDF （2,477KB） PDF （2,477KB）",
+     "2026/08/10 決算 2026年12月期 第2四半期（中間期）決算短信〔日本基準〕（連結） PDF （249KB） PDF （249KB）",
+     "IRライブラリー library_books arrow_forward 決算短信 arrow_forward 決算説明資料 arrow_forward 有価証券報告書 arrow_forward その他IR資料 arrow_forward"
+    ]
+   },
+   {
+    "url": "https://www.ibokin.co.jp/ir/governance/",
+    "render": false,
+    "a": [],
+    "b": [],
+    "lines": [
+     "IRライブラリー library_books arrow_forward 決算短信 arrow_forward 決算説明資料 arrow_forward 有価証券報告書 arrow_forward その他IR資料 arrow_forward"
+    ]
+   },
+   {
+    "url": "https://www.ibokin.co.jp/ir/governance/",
+    "render": true,
+    "a": [],
+    "b": [],
+    "lines": [
+     "IRライブラリー library_books arrow_forward 決算短信 arrow_forward 決算説明資料 arrow_forward 有価証券報告書 arrow_forward その他IR資料 arrow_forward"
+    ]
+   }
+  ],
+  "ir": [
+   "https://www.ibokin.co.jp/ir/",
+   "https://www.ibokin.co.jp/ir/governance/"
+  ]
+ },
+ "5969": {
+  "pages": [
+   {
+    "url": "https://www.lobtex.co.jp/support/tabid/240/Default.aspx",
+    "render": false,
+    "a": [],
+    "b": [],
+    "lines": [
+     "IR情報 IRニュース 電子公告 財務データ 財務データ 決算短信 報告書（株主通信） 招集通知 株式等の状況 免責事項"
+    ]
+   },
+   {
+    "url": "https://www.lobtex.co.jp/support/tabid/240/Default.aspx",
+    "render": true,
+    "a": [],
+    "b": [],
+    "lines": [
+     "IR情報 IRニュース 電子公告 財務データ 財務データ 決算短信 報告書（株主通信） 招集通知 株式等の状況 免責事項"
+    ]
+   },
+   {
+    "url": "https://www.lobtex.co.jp/support/event/tabid/116/Default.aspx",
+    "render": false,
+    "a": [],
+    "b": [],
+    "lines": [
+     "IR情報 IRニュース 電子公告 財務データ 財務データ 決算短信 報告書（株主通信） 招集通知 株式等の状況 免責事項"
+    ]
+   },
+   {
+    "url": "https://www.lobtex.co.jp/support/event/tabid/116/Default.aspx",
+    "render": true,
+    "a": [],
+    "b": [],
+    "lines": [
+     "IR情報 IRニュース 電子公告 財務データ 財務データ 決算短信 報告書（株主通信） 招集通知 株式等の状況 免責事項"
+    ]
+   },
+   {
+    "url": "https://www.lobtex.co.jp/support/event/tabid/392/Default.aspx",
+    "render": false,
+    "a": [],
+    "b": [],
+    "lines": [
+     "IR情報 IRニュース 電子公告 財務データ 財務データ 決算短信 報告書（株主通信） 招集通知 株式等の状況 免責事項"
+    ]
+   },
+   {
+    "url": "https://www.lobtex.co.jp/support/event/tabid/392/Default.aspx",
+    "render": true,
+    "a": [],
+    "b": [],
+    "lines": [
+     "IR情報 IRニュース 電子公告 財務データ 財務データ 決算短信 報告書（株主通信） 招集通知 株式等の状況 免責事項"
+    ]
+   },
+   {
+    "url": "https://www.lobtex.co.jp/support/event/tabid/383/Default.aspx",
+    "render": false,
+    "a": [],
+    "b": [],
+    "lines": [
+     "IR情報 IRニュース 電子公告 財務データ 財務データ 決算短信 報告書（株主通信） 招集通知 株式等の状況 免責事項"
+    ]
+   },
+   {
+    "url": "https://www.lobtex.co.jp/support/event/tabid/383/Default.aspx",
+    "render": true,
+    "a": [],
+    "b": [],
+    "lines": [
+     "IR情報 IRニュース 電子公告 財務データ 財務データ 決算短信 報告書（株主通信） 招集通知 株式等の状況 免責事項"
+    ]
+   }
+  ],
+  "ir": [
+   "https://www.lobtex.co.jp/ir/tabid/60/Default.aspx",
+   "https://www.lobtex.co.jp/ir/news/tabid/86/Default.aspx"
+  ]
+ },
+ "5990": {
+  "pages": [],
+  "ir": []
+ },
+ "5933": {
+  "pages": [
+   {
+    "url": "https://www.alinco.co.jp/ir/calendar/",
+    "render": false,
+    "a": [],
+    "b": [],
+    "lines": []
+   },
+   {
+    "url": "https://www.alinco.co.jp/ir/calendar/",
+    "render": true,
+    "a": [],
+    "b": [],
+    "lines": [
+     "2026年度（2026年03月21日～2027年03月20日）",
+     "2026年度（2026年03月21日～2027年03月20日）",
+     "5月 2026年3月期 決算発表 5月1日",
+     "2026年3月期 決算説明会 【動画】 【書き起こし（PDF 8.6MB）】 5月19日",
+     "7月 2027年3月期 第1四半期 決算発表 7月17日",
+     "10月 2027年3月期 第2四半期 決算発表 10月20日",
+     "2027年3月期 第2四半期決算説明会 【動画】 【書き起こし(PDF 6.2MB)】 10月29日",
+     "11月 2027年3月期 第57期 中間報告書（発送） 11月20日",
+     "2月 2027年3月期 第3四半期 決算発表 2月1日",
+     "5月 2025年3月期 決算発表 5月2日",
+     "2025年3月期 決算説明会 【動画】 【書き起こし(PDF 15.8MB)】 5月28日",
+     "7月 2026年3月期 第1四半期 決算発表 7月18日",
+     "2026年3月期 第2四半期 決算発表 10月20日",
+     "機関投資家・アナリスト向け2026年3月期 第2四半期決算説明会 【動画】 【書き起こし(PDF 6.9MB)】 10月30日"
+    ]
+   },
+   {
+    "url": "https://www.alinco.co.jp/ir/",
+    "render": false,
+    "a": [],
+    "b": [],
+    "lines": [
+     "決算資料ダウンロード",
+     "最新の決算資料はこちらからダウンロードできます",
+     "2027年3月期第2四半期 決算資料"
+    ]
+   },
+   {
+    "url": "https://www.alinco.co.jp/ir/",
+    "render": true,
+    "a": [
+     "2026-10-20"
+    ],
+    "b": [
+     "2026-10-20"
+    ],
+    "lines": [
+     "2026年 10 月20日 2027年3月期 第2四半期 決算発表",
+     "10月29日 2027年3月期 第2四半期 決算説明会",
+     "2026年 10 月20日 2027年3月期 第2四半期 決算発表",
+     "10月29日 2027年3月期 第2四半期 決算説明会",
+     "決算資料ダウンロード",
+     "最新の決算資料はこちらからダウンロードできます",
+     "2027年3月期第2四半期 決算資料"
+    ]
+   },
+   {
+    "url": "https://www.alinco.co.jp/ir/archive/",
+    "render": false,
+    "a": [],
+    "b": [],
+    "lines": []
+   },
+   {
+    "url": "https://www.alinco.co.jp/ir/archive/",
+    "render": true,
+    "a": [],
+    "b": [],
+    "lines": [
+     "2027年3月期",
+     "2027年3月期",
+     "決算短信 第1四半期 第2四半期 - -",
+     "決算説明会 決算補足説明資料 決算補足説明資料 決算説明会資料 書き起こし記事 説明会動画 - -",
+     "決算短信 第1四半期 第2四半期 第3四半期 通期",
+     "決算説明会 決算補足説明資料 決算補足説明資料 決算説明会資料 説明会動画 書き起こし記事 決算補足説明資料 決算補足説明資料 決算説明会資料 説明会動画 書き起こし記事",
+     "決算短信 第1四半期 第2四半期 第3四半期 通期",
+     "決算説明会 決算補足説明資料 決算補足説明資料 決算説明会資料 説明会動画 決算補足説明資料 決算補足説明資料 決算説明会資料 説明会動画 書き起こし記事",
+     "決算短信 第1四半期 第2四半期 第3四半期 通期",
+     "決算説明会 決算補足説明資料 決算補足説明資料 決算説明会資料 決算補足説明資料 決算補足説明資料 決算および中期経営計画説明会資料 説明会動画",
+     "決算短信 第1四半期 第2四半期 第3四半期 通期",
+     "決算説明会 - 決算説明会資料 - 決算補足説明資料 決算説明会資料"
+    ]
+   }
+  ],
+  "ir": [
+   "https://www.alinco.co.jp/ir/",
+   "https://www.alinco.co.jp/ir/archive/"
+  ]
+ },
+ "5973": {
+  "pages": [
+   {
+    "url": "https://www.toami.co.jp/ir/",
+    "render": false,
+    "a": [
+     "2026-11-10"
+    ],
+    "b": [
+     "2026-11-10"
+    ],
+    "lines": [
+     "2026.11.10 2027年３月期 第2四半期決算短信",
+     "決算短信",
+     "決算短信をご覧いただけます。"
+    ]
+   },
+   {
+    "url": "https://www.toami.co.jp/ir/",
+    "render": true,
+    "a": [
+     "2026-11-10"
+    ],
+    "b": [
+     "2026-11-10"
+    ],
+    "lines": [
+     "2026.11.10 2027年３月期 第2四半期決算短信",
+     "決算短信",
+     "決算短信をご覧いただけます。"
+    ]
+   }
+  ],
+  "ir": [
+   "https://www.toami.co.jp/ir/"
+  ]
+ },
+ "5753": {
+  "pages": [
+   {
+    "url": "https://www.nippon-shindo.co.jp/ir",
+    "render": false,
+    "a": [],
+    "b": [],
+    "lines": [
+     "決算短信"
+    ]
+   },
+   {
+    "url": "https://www.nippon-shindo.co.jp/ir",
+    "render": true,
+    "a": [],
+    "b": [],
+    "lines": [
+     "決算短信"
+    ]
+   }
+  ],
+  "ir": [
+   "https://www.nippon-shindo.co.jp/ir"
+  ]
+ },
+ "7414": {
+  "pages": [],
+  "ir": []
+ },
+ "5851": {
+  "pages": [
+   {
+    "url": "https://www.ryobi-group.co.jp/ir/library/integrated.html",
+    "render": false,
+    "a": [],
+    "b": [],
+    "lines": []
+   },
+   {
+    "url": "https://www.ryobi-group.co.jp/ir/library/integrated.html",
+    "render": true,
+    "a": [],
+    "b": [],
+    "lines": []
+   },
+   {
+    "url": "https://www.ryobi-group.co.jp/ir/",
+    "render": false,
+    "a": [
+     "2026-11-05",
+     "2026-11-06"
+    ],
+    "b": [
+     "2026-11-05",
+     "2026-11-06"
+    ],
+    "lines": [
+     "2026年12月期 第3四半期 決算情報",
+     "決算短信 <PDF 328.0KB>",
+     "決算概要資料 <PDF 786.2KB>",
+     "2026年12月21日 ニュースリリース IR（投資家情報） 自己株式の消却に関するお知らせ＜PDF 91.0 KB＞ 2026年11月16日 IR（投資家情報） 自己株券買付状況報告書＜PDF 96.7KB＞ 2026年11月6日 IR（"
+    ]
+   },
+   {
+    "url": "https://www.ryobi-group.co.jp/ir/",
+    "render": true,
+    "a": [
+     "2026-11-05",
+     "2026-11-06"
+    ],
+    "b": [
+     "2026-11-05",
+     "2026-11-06"
+    ],
+    "lines": [
+     "2026年12月期 第3四半期 決算情報",
+     "決算短信 <PDF 328.0KB>",
+     "決算概要資料 <PDF 786.2KB>",
+     "2026年12月21日 ニュースリリース IR（投資家情報） 自己株式の消却に関するお知らせ＜PDF 91.0 KB＞ 2026年11月16日 IR（投資家情報） 自己株券買付状況報告書＜PDF 96.7KB＞ 2026年11月6日 IR（"
+    ]
+   }
+  ],
+  "ir": [
+   "https://www.ryobi-group.co.jp/ir/library/integrated.html",
+   "https://www.ryobi-group.co.jp/ir/"
+  ]
+ },
+ "9885": {
+  "pages": [
+   {
+    "url": "https://www.charle.co.jp/ir/",
+    "render": false,
+    "a": [],
+    "b": [],
+    "lines": []
+   },
+   {
+    "url": "https://www.charle.co.jp/ir/",
+    "render": true,
+    "a": [
+     "2026-05-14",
+     "2026-08-07",
+     "2026-11-12"
+    ],
+    "b": [
+     "2026-05-14",
+     "2026-08-07",
+     "2026-10-29",
+     "2026-11-12",
+     "2026-12-24"
+    ],
+    "lines": [
+     "2026.11.13 IRニュース 2027年3⽉期半期報告書",
+     "2026.11.12 IRニュース 2027年３月期 第２四半期（中間期）決算短信〔日本基準〕（連結）",
+     "2026.08.07 IRニュース 2027年3月期 第1四半期決算短信",
+     "2026.05.14 IRニュース 2026年3月期 連結決算短信"
+    ]
+   },
+   {
+    "url": "https://www.charle.co.jp/ir/message/",
+    "render": false,
+    "a": [],
+    "b": [],
+    "lines": []
+   },
+   {
+    "url": "https://www.charle.co.jp/ir/message/",
+    "render": true,
+    "a": [],
+    "b": [],
+    "lines": []
+   }
+  ],
+  "ir": [
+   "https://www.charle.co.jp/ir/",
+   "https://www.charle.co.jp/ir/message/"
+  ]
+ },
+ "5955": {
+  "pages": [],
+  "ir": []
+ },
+ "STLD": {
+  "pages": [
+   {
+    "url": "https://ir.steeldynamics.com/events-presentations/",
+    "render": false,
+    "a": [],
+    "b": [],
+    "lines": []
+   },
+   {
+    "url": "https://ir.steeldynamics.com/events-presentations/",
+    "render": true,
+    "a": [],
+    "b": [],
+    "lines": []
+   },
+   {
+    "url": "https://ir.steeldynamics.com/",
+    "render": false,
+    "a": [],
+    "b": [],
+    "lines": []
+   },
+   {
+    "url": "https://ir.steeldynamics.com/",
+    "render": true,
+    "a": [
+     "2026-10-06"
+    ],
+    "b": [],
+    "lines": [
+     "0.53 as of 01/08/2027"
+    ]
+   }
+  ],
+  "ir": [
+   "https://ir.steeldynamics.com/"
+  ]
+ },
+ "KALU": {
+  "pages": [],
+  "fatal": "HTTP 404: http://investors.kaiseraluminum.com/stockquote.cfm"
+ },
+ "HCC": {
+  "pages": [
+   {
+    "url": "https://investors.warriormetcoal.com/events-and-presentations",
+    "render": false,
+    "e": "HTTP 403: https://investors.warriormetcoal.com/events-and-presentations"
+   },
+   {
+    "url": "http://investors.warriormetcoal.com/",
+    "render": false,
+    "e": "HTTP 403: http://investors.warriormetcoal.com/"
+   }
+  ],
+  "ir": [
+   "http://investors.warriormetcoal.com/"
+  ],
+  "err": [
+   "HTTP 403: http://investors.warriormetcoal.com/"
+  ]
+ },
+ "VMI": {
+  "pages": [
+   {
+    "url": "https://investors.valmont.com",
+    "render": false,
+    "e": "HTTP 403: https://investors.valmont.com"
+   },
+   {
+    "url": "https://investors.valmont.com/",
+    "render": false,
+    "e": "HTTP 403: https://investors.valmont.com/"
+   }
+  ],
+  "ir": [
+   "https://investors.valmont.com",
+   "https://investors.valmont.com/"
+  ],
+  "err": [
+   "HTTP 403: https://investors.valmont.com",
+   "HTTP 403: https://investors.valmont.com/"
+  ]
+ },
+ "APAM.AS": {
+  "pages": [
+   {
+    "url": "https://www.aperam.com/investors/corporate-governance/financial-calendar/",
+    "render": false,
+    "a": [],
+    "b": [],
+    "lines": [
+     "05/02/2027",
+     "Earnings for 4th quarter 2027 and 12 months 2027",
+     "05/05/2027",
+     "Earnings for 1st quarter 2027",
+     "12/05/2027",
+     "29/07/2027",
+     "Earnings for 2nd quarter 2027 and 6 months 2027",
+     "05/11/2027",
+     "Earnings for 3rd quarter 2027 and 9 months 2027"
+    ]
+   },
+   {
+    "url": "https://www.aperam.com/investors/corporate-governance/financial-calendar/",
+    "render": true,
+    "e": "表示できませんでした: Page.goto: Timeout 25000ms exceeded.\nCall log:\n  - navigating to \"https://www.aperam.com/investors/corporate"
+   },
+   {
+    "url": "https://www.aperam.com/investors/corporate-governance/corporate-policies/",
+    "render": false,
+    "a": [],
+    "b": [],
+    "lines": []
+   },
+   {
+    "url": "https://www.aperam.com/investors/corporate-governance/corporate-policies/",
+    "render": true,
+    "e": "表示できませんでした: Page.goto: Timeout 25000ms exceeded.\nCall log:\n  - navigating to \"https://www.aperam.com/investors/corporate"
+   },
+   {
+    "url": "https://www.aperam.com/investors/corporate-governance/",
+    "render": false,
+    "a": [],
+    "b": [],
+    "lines": [
+     "05/02/2027",
+     "Earnings for 4th quarter 2027 and 12 months 2027",
+     "05/05/2027",
+     "Earnings for 1st quarter 2027",
+     "12/05/2027",
+     "29/07/2027",
+     "Earnings for 2nd quarter 2027 and 6 months 2027",
+     "05/11/2027",
+     "Earnings for 3rd quarter 2027 and 9 months 2027"
+    ]
+   },
+   {
+    "url": "https://www.aperam.com/investors/corporate-governance/",
+    "render": true,
+    "e": "表示できませんでした: Page.goto: Timeout 25000ms exceeded.\nCall log:\n  - navigating to \"https://www.aperam.com/investors/corporate"
+   }
+  ],
+  "ir": [
+   "https://www.aperam.com/investors/corporate-governance/corporate-policies/",
+   "https://www.aperam.com/investors/corporate-governance/"
+  ]
+ },
+ "SGM.AX": {
+  "pages": [
+   {
+    "url": "https://www.simsltd.com/events/",
+    "render": false,
+    "a": [],
+    "b": [
+     "2026-03-04"
+    ],
+    "lines": [
+     "2027 Annual General Meeting",
+     "Friday, 19 November 2027 (AEDT)",
+     "2027 Full Year Results",
+     "Tuesday, 24 August 2027 (AEST)",
+     "2027 Half Year Results",
+     "Tuesday, 23 February 2027 (AEDT)"
+    ]
+   },
+   {
+    "url": "https://www.simsltd.com/events/",
+    "render": true,
+    "a": [],
+    "b": [
+     "2026-03-04"
+    ],
+    "lines": [
+     "2027 Annual General Meeting",
+     "Friday, 19 November 2027 (AEDT)",
+     "2027 Full Year Results",
+     "Tuesday, 24 August 2027 (AEST)",
+     "2027 Half Year Results",
+     "Tuesday, 23 February 2027 (AEDT)"
+    ]
+   },
+   {
+    "url": "https://www.simsltd.com/about/",
+    "render": false,
+    "a": [],
+    "b": [],
+    "lines": []
+   },
+   {
+    "url": "https://www.simsltd.com/about/",
+    "render": true,
+    "a": [],
+    "b": [],
+    "lines": []
+   }
+  ],
+  "ir": [
+   "https://www.simsltd.com/about/"
+  ]
+ },
+ "1378.HK": {
+  "pages": [],
+  "fatal": "接続できませんでした: HTTPSConnectionPool(host='www.hongqiaochina.com', port=443): Max retries exceeded with url: / (Caused by NewConnectionError(\"HTTPSConnection(host='www.hongqiaochina.com', port=443): Failed"
+ },
+ "BOL.ST": {
+  "pages": [
+   {
+    "url": "https://investors.boliden.com/en/reports-and-presentations/capital-markets-days-and-other-events",
+    "render": false,
+    "e": "HTTP 403: https://investors.boliden.com/en/reports-and-presentations/capital-markets-days-and-other-events"
+   },
+   {
+    "url": "https://www.boliden.com/english/newsroom/news/news-archive/2026-03-20-regarding-seismic-events-at-boliden-garpenberg",
+    "render": false,
+    "a": [],
+    "b": [],
+    "lines": []
+   },
+   {
+    "url": "https://www.boliden.com/english/newsroom/news/news-archive/2026-03-20-regarding-seismic-events-at-boliden-garpenberg",
+    "render": true,
+    "a": [],
+    "b": [],
+    "lines": []
+   },
+   {
+    "url": "https://investors.boliden.com/en",
+    "render": false,
+    "e": "HTTP 403: https://investors.boliden.com/en"
+   }
+  ],
+  "ir": [
+   "https://investors.boliden.com/en"
+  ],
+  "err": [
+   "HTTP 403: https://investors.boliden.com/en"
+  ]
+ }
+}
