@@ -295,7 +295,7 @@ STEEL_JA = re.compile(r"鉄鋼|日本製鉄|日鉄|(?<![A-Za-z])JFE|ＪＦＥ|�
 STEEL_EN = re.compile(r"\bsteel(?:maker|making|works|makers)\b|\bsteel (?:prices?|tariffs?|stocks?|imports?|exports?|output|production|demand|mills?|industry|sector|plant|giant|producers?|quota|safeguards?|scrap|capacity)\b|\bcrude steel\b|\bgreen steel\b|\bstainless steel (?:prices?|imports?|maker|producer)|\bblast furnaces?\b|\belectric arc furnaces?\b|\bscrap (?:steel|metal prices)\b|"
                       r"\bU\.?S\.? Steel\b|\bNippon Steel\b|\bJFE\b|\bKobe Steel\b|\bNucor\b|\bSteel Dynamics\b|\bCleveland[- ]Cliffs\b|\bArcelorMittal\b|\bThyssenkrupp Steel\b|\bPOSCO\b|\bHyundai Steel\b|\bBaosteel\b|\bBaowu\b|\bTata Steel\b|\bJSW Steel\b|\bJindal Steel\b|\bBlueScope\b|\bGerdau\b|\bSalzgitter\b|\bvoestalpine\b|\bSSAB\b|\bOutokumpu\b|\bTernium\b|\bTenaris\b|"
                       r"\balumini?um (?:prices?|tariffs?|smelters?|producers?|stocks?|imports?|output|supply|premiums?|giant|maker)\b|\bAlcoa\b|\bCentury Aluminum\b|\bNorsk Hydro\b|\bNovelis\b|\bHindalco\b|\bConstellium\b|\bAurubis\b|\bKorea Zinc\b|\bcopper (?:tariffs?|smelt\w*)\b|\bmet(?:allurgical)? coal\b|\bcoking coal\b", re.I)
-STEEL_NOISE = re.compile(r"ラグビー|野球|サッカー|バレー|バスケ|陸上部|駅伝|鹿島アントラーズ|スティーラーズ|ブレイブルーパス|選手|監督|試合|逮捕|容疑|書類送検|死亡|けが|重傷|労災|火災|爆発|求人|募集|採用|転職|年収|就活|インターン|人事異動|年金|老後|見学|体験|イベント|世界遺産|遺構|観光|イルミネーション|夜景|"
+STEEL_NOISE = re.compile(r"日鉄ソリューションズ|social contribution|ラグビー|野球|サッカー|バレー|バスケ|陸上部|駅伝|鹿島アントラーズ|スティーラーズ|ブレイブルーパス|選手|監督|試合|逮捕|容疑|書類送検|死亡|けが|重傷|労災|火災|爆発|求人|募集|採用|転職|年収|就活|インターン|人事異動|年金|老後|見学|体験|イベント|世界遺産|遺構|観光|イルミネーション|夜景|"
                          r"フライパン|水筒|タンブラー|鍋|包丁|キッチン|ボトル|腕時計|時計|アクセサリー|セール(?!ス)|おすすめ|オススメ|ランキング|レビュー|プレゼント|"
                          r"\bSteelers?\b|\bPittsburgh\b.*\b(?:game|coach|quarterback)|\bMan of Steel\b|\bsteel drum|\bdamascus\b|\bstainless steel (?:watch|cookware|bottle|appliance|sink|tumbler|pan)|\bcookware\b|\bknife\b|\bknives\b|\bnerves of steel\b|\bsteelhead|\bReal Steel\b|\bfootball\b|\bkilled\b|\bdies\b|\bexplosion\b|\bfire at\b|class action|law firm|shareholder alert|market size|\bbest \d", re.I)
 STEEL_TOPICS = [
@@ -409,6 +409,7 @@ INDUSTRY_NEWS = {
     "steel": {
         "ja": STEEL_JA, "en": STEEL_EN, "noise": STEEL_NOISE, "topics": STEEL_TOPICS, "about": "鉄鋼・アルミ・銅の会社の決算と投資、鋼材の値上げ、関税と安い輸入品への対策、買収と再編",
         "title": "鉄鋼株・鋼材の値段・関税", "examples": "関税・政策、鋼材の値段、買収・再編",
+        "en_sources": {"mining.com": "MINING.COM", "argusmedia.com": "Argus"},   # この業種だけで読む英語の専門媒体
     },
 }
 
@@ -473,11 +474,12 @@ class Rules:
     def pick(self, lang: str, domain: str, url: str, title: str) -> dict | None:
         if not re.match(r"https?://", url) or PR_URL.search(urlparse(url).path):
             return None
-        name = self.source(lang, domain)
+        own = INDUSTRY_NEWS.get(self.industry)
+        extra = (own or {}).get("en_sources", {}) if lang == "en" else {}
+        name = self.source(lang, domain) or next((v for k, v in extra.items() if domain == k or domain.endswith("." + k)), None)
         if not name:
             return None
         title = clean_title(title)
-        own = INDUSTRY_NEWS.get(self.industry)
         # どの業種でも外す言葉には「ゲーム」もあるので、エンタメでは PR と調査会社の宣伝だけを外す
         if len(title) < 10 or (ENT_PR if self.industry == "ent" else NOISE).search(title):
             return None
