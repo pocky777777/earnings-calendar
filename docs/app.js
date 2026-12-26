@@ -1503,11 +1503,11 @@
         a.result ? [el("h4", {}, "結果のくわしい数字"), el("p", {}, a.result)] : null,
         el("h4", {}, a.done ? "見られていた点" : "注目する点"),
         el("ul", {}, a.watch.map((w) => el("li", {}, w))),
-        el("h4", {}, "主に影響しやすい日本株"),
+        el("h4", {}, "関係の深い会社"),
         el("dl", { class: "an-impact" }, a.impact.flatMap((x) => [
           el("dt", {}, x.names.flatMap((n, i) => [i ? "・" : null, n.id ? el("a", { href: `c/${encodeURIComponent(n.id)}.html` }, n.name) : n.name])),
           el("dd", {}, x.reason)])),
-        el("p", { class: "muted small" }, `${y}年${m}月${d}日時点の解説です。影響しやすい日本株は、取引のつながりなどから挙げたもので、必ずそう動くという意味ではありません。投資の助言ではありません。`)),
+        el("p", { class: "muted small" }, `${y}年${m}月${d}日時点の解説です。関係の深い会社は、取引のつながりなどから挙げたもので、必ずそう動くという意味ではありません。投資の助言ではありません。`)),
       el("div", { class: "an-actions" },
         el("button", { type: "button", class: "btn", onclick: () => openDetail(ev) }, "← 発表日・1株利益"),
         el("a", { class: "btn", href: `${a.page}#${a.id}` }, "ほかの解説と出典"),

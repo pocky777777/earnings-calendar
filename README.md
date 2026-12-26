@@ -103,7 +103,7 @@ GitHub Actions（毎晩 21:17 JST）
 
 ### 決算の解説（docs/analysis.html）
 
-日本株に影響が大きい決算の中身・株価の反応・影響しやすい日本株を、カレンダーの「決算解説を見る」（ダイアログ）、会社ページ、`docs/analysis.html` に載せます。データは `docs/data/analysis.json` の1つだけです。原稿（週次更新のHTML）を保存して `python -m scraper.analysis 保存したHTML`、続けて `python -m scraper.pages` で反映します。
+日本株に影響が大きい決算の中身・株価の反応・関係の深い会社を、カレンダーの「決算解説を見る」（ダイアログ）、会社ページ、`docs/analysis.html` に載せます。データは `docs/data/analysis.json` の1つだけです。原稿（週次更新のHTML）を保存して `python -m scraper.analysis 保存したHTML`、続けて `python -m scraper.pages` で反映します。
 
 ### 業種の切り替え（docs/car.html など）
 

@@ -31,7 +31,7 @@ YOUTUBE = "https://www.youtube.com/@hitokuchi_kessan"
 X_URL = "https://x.com/hitokuchikessan"
 ANALYSIS = DOCS / "data" / "analysis.json"   # 決算の解説（毎週月曜に更新。scraper/analysis.py が作る）
 MORE = DOCS / "data" / "analysis_more.json"   # 半導体以外の業種の決算の解説 {業種: {updated, items, sources}}。形は analysis.json と同じ
-ASSET_V = "20261226wt"   # style.css を変えたら上げる（ブラウザの古いキャッシュを使わせないため。docs/index.html も同じ値に）
+ASSET_V = "20261226rc"   # style.css を変えたら上げる（ブラウザの古いキャッシュを使わせないため。docs/index.html も同じ値に）
 # AdSense のコード。全ページの head に入れる（docs/index.html は手書きで同じもの、docs/ads.txt も同じIDに）。
 # my.html だけは入れない。共有リンク（my.html#c=7203,NVDA）に会社のコードが入り、外部に送らないと決めているため
 ADSENSE = '<script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-8999542425749563" crossorigin="anonymous"></script>'
@@ -1080,8 +1080,8 @@ def analysis_body(item: dict, depth: str) -> str:
     watch = "".join(f"<li>{esc(w)}</li>" for w in item["watch"])
     impact = "".join(f'<dt>{"・".join(name(n) for n in x["names"])}</dt><dd>{esc(x["reason"])}</dd>' for x in item["impact"])
     points = f'<h4>{"見られていた点" if item["done"] else "注目する点"}</h4><ul>{watch}</ul>'
-    return (f'<div class="analysis">{boxes}{"" if boxes else points}<div data-fold="{"くわしい数字と、影響しやすい日本株" if boxes else "影響しやすい日本株"}">{result}{points if boxes else ""}'
-            f'<h4>主に影響しやすい日本株</h4><dl class="an-impact">{impact}</dl></div></div>')
+    return (f'<div class="analysis">{boxes}{"" if boxes else points}<div data-fold="{"くわしい数字と、関係の深い会社" if boxes else "関係の深い会社"}">{result}{points if boxes else ""}'
+            f'<h4>関係の深い会社</h4><dl class="an-impact">{impact}</dl></div></div>')
 
 
 def company_analysis(c: dict, analysis: dict | None, flash: dict | None = None) -> str:
@@ -1121,11 +1121,11 @@ def all_analysis(analysis: dict | None, more: dict | None) -> dict:
 ANALYSIS_TEXT = {
     "chip": {
         "lead": "日本株に影響が大きい決算の中身と株価の反応をまとめています。{updated}時点の情報で、毎週月曜に更新します。このページの日付は、日本株が反応する日です（米国の引け後や、アジア・欧州の午後の発表は日本の翌営業日になるため、カレンダーと1日ほどずれることがあります）。",
-        "desc": "{names}など、AI半導体・データセンター関連の決算の中身と株価の反応、影響しやすい日本株を1件ずつ解説。毎週月曜更新（{updated}時点）。",
+        "desc": "{names}など、AI半導体・データセンター関連の決算の中身と株価の反応、関係の深い会社を1件ずつ解説。毎週月曜更新（{updated}時点）。",
     },
     "other": {
-        "lead": "{brand}の会社の決算の中身と、株価の反応、影響しやすい日本株をまとめています。{updated}時点の情報で、大きな決算があるたびに更新します。このページの日付は、日本株が反応する日です（米国の引け後や、アジア・欧州の午後の発表は日本の翌営業日になるため、カレンダーと1日ほどずれることがあります）。",
-        "desc": "{names}など、{brand}の決算の中身と株価の反応、影響しやすい日本株を1件ずつ解説（{updated}時点）。これからの決算の見どころもまとめています。",
+        "lead": "{brand}の会社の決算の中身と、株価の反応、関係の深い会社をまとめています。{updated}時点の情報で、大きな決算があるたびに更新します。このページの日付は、日本株が反応する日です（米国の引け後や、アジア・欧州の午後の発表は日本の翌営業日になるため、カレンダーと1日ほどずれることがあります）。",
+        "desc": "{names}など、{brand}の決算の中身と株価の反応、関係の深い会社を1件ずつ解説（{updated}時点）。これからの決算の見どころもまとめています。",
     },
 }
 
