@@ -1,14 +1,15 @@
-import json,pathlib
+import json
 import yfinance as yf
-IDS=[l for l in open('scripts/ids.txt').read().split()]
-pathlib.Path('out').mkdir(exist_ok=True)
-o={}
-for i in IDS+['1306']:
-    try:
-        h=yf.Ticker(i+'.T').history(period='max',auto_adjust=False,actions=True)
-        dv=h['Dividends'];sp=h['Stock Splits']
-        o[i]={'div':{str(k.date()):round(float(v),4) for k,v in dv.items() if v>0},'split':{str(k.date()):float(v) for k,v in sp.items() if v>0},
-              'px':[[str(k.date()),round(float(v),2)] for k,v in h['Close'].dropna().items() if str(k.date())>='2021-06-01']}
-    except Exception as e: o[i]={'err':str(e)[:100]}
-json.dump(o,open('out/px.json','w'))
-print(len(o),[k for k,v in o.items() if 'err' in v])
+IDS=[c for c in json.load(open('companies.json'))['companies'] if c['market']=='JP']
+S={c['id']:c.get('quote') or c['id']+'.T' for c in IDS}
+import time;t=time.time();o={}
+L=list(S.values())
+for k in range(0,len(L),100):
+    d=yf.download(L[k:k+100],period='max',auto_adjust=False,actions=True,group_by='ticker',threads=True,progress=False)
+    for s in L[k:k+100]:
+        try:
+            h=d[s];cl=h['Close'].dropna()
+            o[s]={'div':{str(a.date()):round(float(v),4) for a,v in h['Dividends'].dropna().items() if v>0},'split':{str(a.date()):float(v) for a,v in h['Stock Splits'].dropna().items() if v>0},'px':[[str(a.date()),round(float(v),2)] for a,v in cl.items() if str(a.date())>='2021-01-01']}
+        except Exception as e: o[s]={'err':str(e)[:80]}
+json.dump({'sec':round(time.time()-t),'d':{i:o[s] for i,s in S.items()}},open('out/px.json','w'))
+print(time.time()-t,len(o))
