@@ -374,3 +374,13 @@ def test_chem_news_rules():
     assert pick("ミシュランガイド東京、三つ星は12軒") is None
     assert pick("スタッドレスタイヤの選び方と交換の時期") is None
     assert pick("Best paint colors for your living room", "en") is None
+
+
+def test_energy_news_picks_biofuel():
+    from scraper.news import Rules, load_config
+    r = Rules(load_config(), "energy")
+    pick = lambda t, lang="ja": r.pick(lang, "nikkei.com" if lang == "ja" else "reuters.com", "https://example.com/a", t)
+    assert pick("バイオエタノール混合ガソリン、沖縄で先行導入へ")["topic"] == "バイオ燃料"
+    got = pick("Valero profit beats as renewable diesel margins improve", "en")
+    assert got["topic"] == "バイオ燃料" and got["companies"] == ["VLO"]
+    assert pick("新型SAFARIカメラを発売") is None

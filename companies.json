@@ -98,7 +98,8 @@
         "原子力・核融合",
         "発電・送電の設備",
         "再エネ・蓄電池",
-        "石油・天然ガス・燃料"
+        "石油・天然ガス・燃料",
+        "バイオ燃料"
       ]
     },
     {
@@ -21332,7 +21333,10 @@
           "next_only": true
         }
       ],
-      "about": "ミドリムシの健康食品と化粧品、バイオ燃料の会社です。"
+      "about": "ミドリムシの健康食品と化粧品、バイオ燃料の会社です。",
+      "also": {
+        "energy": "バイオ燃料"
+      }
     },
     {
       "id": "KHC",
@@ -22445,7 +22449,10 @@
       ],
       "manual": true,
       "manual_reason": "会社のサイトが自動取得を断っているか、予定のページから決算日を機械で読めないため、Yahoo Finance の予定日と、会社の発表の確認（manual_dates.json）で補う（2026-12-24 確認）",
-      "about": "穀物の世界大手。とうもろこし、大豆、バイオ燃料の値段で利益が動きます。"
+      "about": "穀物の世界大手。とうもろこし、大豆、バイオ燃料の値段で利益が動きます。",
+      "also": {
+        "energy": "バイオ燃料"
+      }
     },
     {
       "id": "BG",
@@ -22466,7 +22473,10 @@
       ],
       "manual": true,
       "manual_reason": "会社のサイトが自動取得を断っているか、予定のページから決算日を機械で読めないため、Yahoo Finance の予定日と、会社の発表の確認（manual_dates.json）で補う（2026-12-24 確認）",
-      "about": "大豆など穀物の世界大手。2025年に同業のバイテラと一緒になりました。"
+      "about": "大豆など穀物の世界大手。2025年に同業のバイテラと一緒になりました。",
+      "also": {
+        "energy": "バイオ燃料"
+      }
     },
     {
       "id": "4452",
@@ -25109,7 +25119,10 @@
           "next_only": true
         }
       ],
-      "about": "液化天然ガスの工場などを建てる、プラントの国内最大手。海外の大きな工事の損益で業績が振れます。"
+      "about": "液化天然ガスの工場などを建てる、プラントの国内最大手。海外の大きな工事の損益で業績が振れます。",
+      "also": {
+        "energy": "バイオ燃料"
+      }
     },
     {
       "id": "6366",
@@ -45836,6 +45849,405 @@
       "manual_reason": "会社のサイトが自動取得を断っているか、予定のページから決算日を機械で読めないため、Yahoo Finance の予定日と、会社の発表の確認（manual_dates.json）で補う（2026-12-26 確認）",
       "backfill": false,
       "about": "韓国最大のタイヤ会社。電気自動車向けのタイヤに力を入れています。"
+    },
+    {
+      "id": "VLO",
+      "name": "バレロ・エナジー",
+      "name_en": "Valero Energy",
+      "market": "US",
+      "role": "leader",
+      "industry": "energy",
+      "category": "バイオ燃料",
+      "lang": "en",
+      "tz": "America/New_York",
+      "usual_time": "06:30",
+      "ir_url": "https://investorvalero.com",
+      "sources": [
+        {
+          "url": "https://investorvalero.com"
+        }
+      ],
+      "manual": true,
+      "manual_reason": "会社のサイトが自動取得を断っているか、予定のページから決算日を機械で読めないため、Yahoo Finance の予定日と、会社の発表の確認（manual_dates.json）で補う（2026-12-26 確認）",
+      "about": "米国の製油の大手。トウモロコシのエタノールと、ダーリンとの共同会社で廃油などからつくるディーゼルでも世界有数です。"
+    },
+    {
+      "id": "DAR",
+      "name": "ダーリン・イングリディエンツ",
+      "name_en": "Darling Ingredients",
+      "market": "US",
+      "role": "leader",
+      "industry": "energy",
+      "category": "バイオ燃料",
+      "lang": "en",
+      "tz": "America/New_York",
+      "usual_time": "16:15",
+      "ir_url": "https://ir.darlingii.com",
+      "sources": [
+        {
+          "url": "https://ir.darlingii.com"
+        }
+      ],
+      "manual": true,
+      "manual_reason": "会社のサイトが自動取得を断っているか、予定のページから決算日を機械で読めないため、Yahoo Finance の予定日と、会社の発表の確認（manual_dates.json）で補う（2026-12-26 確認）",
+      "about": "食肉の残りや使用済みの油を集めて油脂や飼料にする会社。バレロとの共同会社で、廃油などを燃料に変えています。"
+    },
+    {
+      "id": "GPRE",
+      "name": "グリーン・プレインズ",
+      "name_en": "Green Plains",
+      "market": "US",
+      "role": "leader",
+      "industry": "energy",
+      "category": "バイオ燃料",
+      "lang": "en",
+      "tz": "America/New_York",
+      "usual_time": "16:15",
+      "ir_url": "https://investor.gpreinc.com",
+      "sources": [
+        {
+          "url": "https://investor.gpreinc.com"
+        }
+      ],
+      "manual": true,
+      "manual_reason": "会社のサイトが自動取得を断っているか、予定のページから決算日を機械で読めないため、Yahoo Finance の予定日と、会社の発表の確認（manual_dates.json）で補う（2026-12-26 確認）",
+      "about": "米国中西部のエタノール会社。工場から出るCO2を地下にため、燃料の税額控除を収入にしています。"
+    },
+    {
+      "id": "REX",
+      "name": "REXアメリカン・リソーシズ",
+      "name_en": "REX American Resources",
+      "market": "US",
+      "role": "leader",
+      "industry": "energy",
+      "category": "バイオ燃料",
+      "lang": "en",
+      "tz": "America/New_York",
+      "usual_time": "07:00",
+      "ir_url": "https://investors.rexamerican.com",
+      "sources": [
+        {
+          "url": "https://investors.rexamerican.com"
+        }
+      ],
+      "manual": true,
+      "manual_reason": "会社のサイトが自動取得を断っているか、予定のページから決算日を機械で読めないため、Yahoo Finance の予定日と、会社の発表の確認（manual_dates.json）で補う（2026-12-26 確認）",
+      "about": "トウモロコシからエタノールをつくる米国の会社。イリノイ州の工場でCO2を地下にためる計画があります。"
+    },
+    {
+      "id": "GEVO",
+      "name": "ジーボ",
+      "name_en": "Gevo",
+      "market": "US",
+      "role": "leader",
+      "industry": "energy",
+      "category": "バイオ燃料",
+      "lang": "en",
+      "tz": "America/New_York",
+      "usual_time": "16:05",
+      "ir_url": "https://investors.gevo.com",
+      "sources": [
+        {
+          "url": "https://investors.gevo.com"
+        }
+      ],
+      "manual": true,
+      "manual_reason": "会社のサイトが自動取得を断っているか、予定のページから決算日を機械で読めないため、Yahoo Finance の予定日と、会社の発表の確認（manual_dates.json）で補う（2026-12-26 確認）",
+      "about": "エタノールから航空燃料（SAF）をつくる計画の米国の会社。ノースダコタ州でエタノール工場とCO2の貯留を手がけます。"
+    },
+    {
+      "id": "ALTO",
+      "name": "アルト・イングリディエンツ",
+      "name_en": "Alto Ingredients",
+      "market": "US",
+      "role": "leader",
+      "industry": "energy",
+      "category": "バイオ燃料",
+      "lang": "en",
+      "tz": "America/New_York",
+      "usual_time": "16:05",
+      "ir_url": "https://ir.altoingredients.com",
+      "sources": [
+        {
+          "url": "https://ir.altoingredients.com"
+        }
+      ],
+      "manual": true,
+      "manual_reason": "会社のサイトが自動取得を断っているか、予定のページから決算日を機械で読めないため、Yahoo Finance の予定日と、会社の発表の確認（manual_dates.json）で補う（2026-12-26 確認）",
+      "about": "燃料用のほか、飲料や医薬品向けの特別なアルコールもつくる米国のエタノール会社です。"
+    },
+    {
+      "id": "AMTX",
+      "name": "エイメティス",
+      "name_en": "Aemetis",
+      "market": "US",
+      "role": "leader",
+      "industry": "energy",
+      "category": "バイオ燃料",
+      "lang": "en",
+      "tz": "America/New_York",
+      "usual_time": "08:00",
+      "ir_url": "https://www.aemetis.com/investors/",
+      "sources": [
+        {
+          "url": "https://www.aemetis.com/investors/"
+        }
+      ],
+      "manual": true,
+      "manual_reason": "会社のサイトが自動取得を断っているか、予定のページから決算日を機械で読めないため、Yahoo Finance の予定日と、会社の発表の確認（manual_dates.json）で補う（2026-12-26 確認）",
+      "about": "カリフォルニア州のエタノール工場と、牛のふんから出るガスの燃料、インドのバイオディーゼルを手がける米国の会社です。"
+    },
+    {
+      "id": "ANDE",
+      "name": "アンダーソンズ",
+      "name_en": "The Andersons",
+      "market": "US",
+      "role": "leader",
+      "industry": "energy",
+      "category": "バイオ燃料",
+      "lang": "en",
+      "tz": "America/New_York",
+      "usual_time": "16:05",
+      "ir_url": "https://investors.andersonsinc.com",
+      "sources": [
+        {
+          "url": "https://investors.andersonsinc.com"
+        }
+      ],
+      "manual": true,
+      "manual_reason": "会社のサイトが自動取得を断っているか、予定のページから決算日を機械で読めないため、Yahoo Finance の予定日と、会社の発表の確認（manual_dates.json）で補う（2026-12-26 確認）",
+      "about": "米国の穀物の取引会社。トウモロコシの集荷とエタノールの工場が利益の柱です。"
+    },
+    {
+      "id": "FF",
+      "name": "フューチャーフュエル",
+      "name_en": "FutureFuel",
+      "market": "US",
+      "role": "leader",
+      "industry": "energy",
+      "category": "バイオ燃料",
+      "lang": "en",
+      "tz": "America/New_York",
+      "usual_time": "16:15",
+      "ir_url": "https://ir.futurefuelcorporation.com",
+      "sources": [
+        {
+          "url": "https://ir.futurefuelcorporation.com"
+        }
+      ],
+      "manual": true,
+      "manual_reason": "会社のサイトが自動取得を断っているか、予定のページから決算日を機械で読めないため、Yahoo Finance の予定日と、会社の発表の確認（manual_dates.json）で補う（2026-12-26 確認）",
+      "about": "アーカンソー州で、植物油などからつくるバイオディーゼルと化学品を手がける米国の会社です。"
+    },
+    {
+      "id": "CLMT",
+      "name": "カルメット",
+      "name_en": "Calumet",
+      "market": "US",
+      "role": "leader",
+      "industry": "energy",
+      "category": "バイオ燃料",
+      "lang": "en",
+      "tz": "America/New_York",
+      "usual_time": "07:00",
+      "ir_url": "https://calumet.investorroom.com",
+      "sources": [
+        {
+          "url": "https://calumet.investorroom.com"
+        }
+      ],
+      "manual": true,
+      "manual_reason": "会社のサイトが自動取得を断っているか、予定のページから決算日を機械で読めないため、Yahoo Finance の予定日と、会社の発表の確認（manual_dates.json）で補う（2026-12-26 確認）",
+      "about": "潤滑油など特別な石油製品の会社。モンタナ州の工場で、植物油などから航空燃料（SAF）とディーゼルをつくります。"
+    },
+    {
+      "id": "PSX",
+      "name": "フィリップス66",
+      "name_en": "Phillips 66",
+      "market": "US",
+      "role": "leader",
+      "industry": "energy",
+      "category": "バイオ燃料",
+      "lang": "en",
+      "tz": "America/New_York",
+      "usual_time": "07:00",
+      "ir_url": "https://investor.phillips66.com",
+      "sources": [
+        {
+          "url": "https://investor.phillips66.com"
+        }
+      ],
+      "manual": true,
+      "manual_reason": "会社のサイトが自動取得を断っているか、予定のページから決算日を機械で読めないため、Yahoo Finance の予定日と、会社の発表の確認（manual_dates.json）で補う（2026-12-26 確認）",
+      "about": "米国の製油の大手。カリフォルニア州ロデオの製油所を、廃油や植物油から燃料をつくる工場に変えました。"
+    },
+    {
+      "id": "MPC",
+      "name": "マラソン・ペトロリアム",
+      "name_en": "Marathon Petroleum",
+      "market": "US",
+      "role": "leader",
+      "industry": "energy",
+      "category": "バイオ燃料",
+      "lang": "en",
+      "tz": "America/New_York",
+      "usual_time": "06:45",
+      "ir_url": "https://ir.marathonpetroleum.com",
+      "sources": [
+        {
+          "url": "https://ir.marathonpetroleum.com"
+        }
+      ],
+      "manual": true,
+      "manual_reason": "会社のサイトが自動取得を断っているか、予定のページから決算日を機械で読めないため、Yahoo Finance の予定日と、会社の発表の確認（manual_dates.json）で補う（2026-12-26 確認）",
+      "about": "米国最大級の製油会社。フィンランドのネステと組み、カリフォルニア州でバイオ燃料をつくっています。"
+    },
+    {
+      "id": "DINO",
+      "name": "HFシンクレア",
+      "name_en": "HF Sinclair",
+      "market": "US",
+      "role": "leader",
+      "industry": "energy",
+      "category": "バイオ燃料",
+      "lang": "en",
+      "tz": "America/New_York",
+      "usual_time": "06:30",
+      "ir_url": "https://www.hfsinclair.com/investor-relations/",
+      "sources": [
+        {
+          "url": "https://www.hfsinclair.com/investor-relations/"
+        }
+      ],
+      "manual": true,
+      "manual_reason": "会社のサイトが自動取得を断っているか、予定のページから決算日を機械で読めないため、Yahoo Finance の予定日と、会社の発表の確認（manual_dates.json）で補う（2026-12-26 確認）",
+      "about": "米国の製油会社。大豆油などからつくるディーゼルの工場を、ワイオミング州とニューメキシコ州に持ちます。"
+    },
+    {
+      "id": "CLNE",
+      "name": "クリーン・エナジー・フューエルズ",
+      "name_en": "Clean Energy Fuels",
+      "market": "US",
+      "role": "leader",
+      "industry": "energy",
+      "category": "バイオ燃料",
+      "lang": "en",
+      "tz": "America/New_York",
+      "usual_time": "16:05",
+      "ir_url": "https://investors.cleanenergyfuels.com",
+      "sources": [
+        {
+          "url": "https://investors.cleanenergyfuels.com"
+        }
+      ],
+      "manual": true,
+      "manual_reason": "会社のサイトが自動取得を断っているか、予定のページから決算日を機械で読めないため、Yahoo Finance の予定日と、会社の発表の確認（manual_dates.json）で補う（2026-12-26 確認）",
+      "about": "牛のふんなどから出るガスを、トラックやバスの燃料として届ける米国の会社。給ガス所を全米に持ちます。"
+    },
+    {
+      "id": "MNTK",
+      "name": "モントーク・リニューアブルズ",
+      "name_en": "Montauk Renewables",
+      "market": "US",
+      "role": "leader",
+      "industry": "energy",
+      "category": "バイオ燃料",
+      "lang": "en",
+      "tz": "America/New_York",
+      "usual_time": "16:15",
+      "ir_url": "https://ir.montaukrenewables.com",
+      "sources": [
+        {
+          "url": "https://ir.montaukrenewables.com"
+        }
+      ],
+      "manual": true,
+      "manual_reason": "会社のサイトが自動取得を断っているか、予定のページから決算日を機械で読めないため、Yahoo Finance の予定日と、会社の発表の確認（manual_dates.json）で補う（2026-12-26 確認）",
+      "about": "ごみの埋め立て地から出るガスを集め、燃料用のガスと電気にする米国の会社です。"
+    },
+    {
+      "id": "OPAL",
+      "name": "オパール・フューエルズ",
+      "name_en": "OPAL Fuels",
+      "market": "US",
+      "role": "leader",
+      "industry": "energy",
+      "category": "バイオ燃料",
+      "lang": "en",
+      "tz": "America/New_York",
+      "usual_time": "07:30",
+      "ir_url": "https://investors.opalfuels.com",
+      "sources": [
+        {
+          "url": "https://investors.opalfuels.com"
+        }
+      ],
+      "manual": true,
+      "manual_reason": "会社のサイトが自動取得を断っているか、予定のページから決算日を機械で読めないため、Yahoo Finance の予定日と、会社の発表の確認（manual_dates.json）で補う（2026-12-26 確認）",
+      "about": "ごみの埋め立て地や牧場のガスから、トラック向けの燃料をつくって売る米国の会社です。"
+    },
+    {
+      "id": "NESTE.HE",
+      "name": "ネステ",
+      "name_en": "Neste",
+      "market": "INTL",
+      "role": "leader",
+      "industry": "energy",
+      "category": "バイオ燃料",
+      "lang": "en",
+      "tz": "Europe/Helsinki",
+      "usual_time": "09:00",
+      "ir_url": "https://www.neste.com/investors",
+      "sources": [
+        {
+          "url": "https://www.neste.com/investors"
+        }
+      ],
+      "manual": true,
+      "manual_reason": "会社のサイトが自動取得を断っているか、予定のページから決算日を機械で読めないため、Yahoo Finance の予定日と、会社の発表の確認（manual_dates.json）で補う（2026-12-26 確認）",
+      "about": "フィンランドの会社。廃油などからつくるディーゼルと航空燃料（SAF）で世界最大級です。"
+    },
+    {
+      "id": "VBK.DE",
+      "name": "ヴェルビオ",
+      "name_en": "Verbio",
+      "market": "INTL",
+      "role": "leader",
+      "industry": "energy",
+      "category": "バイオ燃料",
+      "lang": "en",
+      "tz": "Europe/Berlin",
+      "usual_time": "07:00",
+      "ir_url": "https://www.verbio.de/en/investor-relations/",
+      "sources": [
+        {
+          "url": "https://www.verbio.de/en/investor-relations/"
+        }
+      ],
+      "manual": true,
+      "manual_reason": "会社のサイトが自動取得を断っているか、予定のページから決算日を機械で読めないため、Yahoo Finance の予定日と、会社の発表の確認（manual_dates.json）で補う（2026-12-26 確認）",
+      "about": "ドイツのバイオ燃料会社。菜種油のディーゼル、穀物のエタノール、わらからつくるガスを手がけます。"
+    },
+    {
+      "id": "NSIS-B.CO",
+      "name": "ノボネシス",
+      "name_en": "Novonesis",
+      "market": "INTL",
+      "role": "leader",
+      "industry": "energy",
+      "category": "バイオ燃料",
+      "lang": "en",
+      "tz": "Europe/Copenhagen",
+      "usual_time": "08:00",
+      "ir_url": "https://www.novonesis.com/en/investors",
+      "sources": [
+        {
+          "url": "https://www.novonesis.com/en/investors"
+        }
+      ],
+      "manual": true,
+      "manual_reason": "会社のサイトが自動取得を断っているか、予定のページから決算日を機械で読めないため、Yahoo Finance の予定日と、会社の発表の確認（manual_dates.json）で補う（2026-12-26 確認）",
+      "about": "デンマークの酵素の世界最大手。トウモロコシなどをエタノールに変える酵素のほか、洗剤や食品向けも手がけます。"
     }
   ]
 }

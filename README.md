@@ -349,7 +349,7 @@ XやLINEにリンクを貼ったときに出る画像は `scraper/og.py` が作�
 
 宇宙・防衛（`space.html`、`space-pipeline.html`）には、ロケットの打ち上げ・月面着陸と、国会・予算・政策（日本と米国）、展示会の予定を出す。一覧ページでは、policy と meeting を「国会・予算・展示会の予定」に分ける。召集日など、日付が決まったら `approx` を `date` に直す。日付の発表がなく、これまでの流れから書いた時期には「例年」と付ける。打ち上げはよく延びるので、延びたら `date` と `checked` を直す。
 
-電力・エネルギー（`energy.html`、`energy-pipeline.html`）には、原発の再稼働と審査・電力の入札・米国の規制委員会・産油国の会合を出す。`kind` は restart（発電所の稼働）・ruling（審査・認可・合併の判断）・council（会合）・auction（電力の入札）・policy（法律・政策）。原発は遅れやすいので、`checked` を見て見直す。
+電力・エネルギー（`energy.html`、`energy-pipeline.html`）には、原発の再稼働と審査・電力の入札・米国の規制委員会・産油国の会合を出す。`kind` は restart（発電所の稼働）・ruling（審査・認可・合併の判断）・council（会合）・auction（電力の入札）・policy（法律・政策）。原発は遅れやすいので、`checked` を見て見直す。分類の「バイオ燃料」は、エタノール・ディーゼル・航空燃料（SAF）・ごみや牧場のガスの会社。主な業種が別の会社（ユーグレナ、ADM など）は `also` で載せ、石油の分類の会社（ENEOS など）は1業種に1分類なのでそのまま。
 
 サイバーセキュリティ（`cyber.html`、`cyber-pipeline.html`）には、サイバー防衛の法律と制度・新しい暗号の決まり・大きな展示会・買収の完了時期を出す。`kind` は policy・event・deal。施行の日が政令で決まったら `approx` を `date` に直す。
 

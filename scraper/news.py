@@ -158,15 +158,16 @@ SPACE_TOPICS = [
 # 電力・エネルギーのニュース。ガソリンの店頭の値段や、停電・電気代の節約の話は載せない
 ENERGY_JA = re.compile(r"原発|原子力|核融合|フュージョンエネルギー|小型モジュール炉|小型原子炉|(?<![A-Za-z])SMR(?![A-Za-z])|ウラン|再稼働|"
                        r"電力(?:会社|需要|株|不足|供給|大手|網|市場|インフラ|設備|HD|ＨＤ|各社|10社)|送電|変圧器|変電|蓄電|発電|再エネ|再生可能エネルギー|洋上風力|ペロブスカイト|(?<![A-Za-z])LNG(?![A-Za-z])|ＬＮＧ|液化天然ガス|原油|ホルムズ|"
-                       r"東京電力|東電|関西電力|関電(?!工業)|中部電力|九州電力|東北電力|北海道電力|中国電力|四国電力|北陸電力|沖縄電力|電源開発|東京ガス|大阪ガス|INPEX|ENEOS|三菱重工|GEベルノバ|シーメンス・エナジー|オクロ(?=[、の株が])", re.I)
+                       r"東京電力|東電|関西電力|関電(?!工業)|中部電力|九州電力|東北電力|北海道電力|中国電力|四国電力|北陸電力|沖縄電力|電源開発|東京ガス|大阪ガス|バイオ燃料|バイオエタノール|バイオディーゼル|持続可能な航空燃料|再生航空燃料|(?<![A-Za-z])SAF(?![A-Za-z])|INPEX|ENEOS|三菱重工|GEベルノバ|シーメンス・エナジー|オクロ(?=[、の株が])", re.I)
 ENERGY_EN = re.compile(r"\bnuclear (?:power|plant|reactor|energy|fuel|fusion|startup|stocks?)|\bfusion (?:energy|power|startup|company|reactor|plant)|\bsmall modular reactor|\bSMRs?\b|\buranium\b|\bpower (?:grid|plant|demand|companies|producers?|prices?|deal|purchase|generation|crunch|supply)|"
                        r"\bpowerlines?\b|\belectric(?:ity)? (?:grid|demand|prices?|bills?|utility|supply)|\butilit(?:y|ies)\b|\bPJM\b|\bgas turbines?\b|\btransformers? (?:shortage|maker)|\benergy storage\b|\bgrid batter|\boffshore wind\b|\bwind (?:farm|power)|\bsolar (?:power|farm|panel|stocks?|maker)|"
-                       r"\bgeothermal\b|\bLNG\b|\boil (?:prices?|futures|giant|major|supply|rises|falls|output)|\bcrude\b|\bBrent\b|\bOPEC|\bGE Vernova\b|\bSiemens Energy\b|\bConstellation Energy\b|\bVistra\b|\bOklo\b|\bNuScale\b|\bX-energy\b|\bCameco\b|\bBloom Energy\b|\bNextEra\b|\bFirst Solar\b|\bExxon\b|\bChevron\b", re.I)
+                       r"\bbiofuels?\b|\bethanol\b|\bbiodiesel\b|\brenewable (?:diesel|fuels?|natural gas)\b|\bsustainable aviation fuel|\bgeothermal\b|\bLNG\b|\boil (?:prices?|futures|giant|major|supply|rises|falls|output)|\bcrude\b|\bBrent\b|\bOPEC|\bGE Vernova\b|\bSiemens Energy\b|\bConstellation Energy\b|\bVistra\b|\bOklo\b|\bNuScale\b|\bX-energy\b|\bCameco\b|\bBloom Energy\b|\bNextEra\b|\bFirst Solar\b|\bExxon\b|\bChevron\b", re.I)
 ENERGY_NOISE = re.compile(r"核兵器|核実験|核弾頭|核合意|核ミサイル|原爆|節電術|節約|ポイント還元|キャンプ|ポータブル電源|モバイルバッテリー|充電器|オリーブ原油|募集|映画|アニメ|"
                           r"\bnuclear (?:weapon|warhead|missile|test|deal|talks|arsenal)|\bwarheads?\b|\bnuclear famil|\bportable power|\bpower bank|\bcooking oil\b|\bmovie\b|class action|law firm|shareholder alert|market size", re.I)
 ENERGY_TOPICS = [
     ("原子力・核融合", re.compile(r"原発|原子力|核融合|フュージョン|小型モジュール炉|小型原子炉|ウラン|再稼働|柏崎刈羽|\bnuclear\b|\bfusion\b|reactor|\bSMRs?\b|uranium|Oklo|NuScale|X-energy|Cameco", re.I)),
     ("データセンターと電力", re.compile(r"データセンター|生成AI|AI向け|電力需要|電力不足|data cent(?:er|re)|\bAI\b|power demand|hyperscaler|\bPJM\b", re.I)),
+    ("バイオ燃料", re.compile(r"バイオ燃料|バイオエタノール|バイオディーゼル|航空燃料|(?<![A-Za-z])SAF(?![A-Za-z])|biofuel|ethanol|biodiesel|renewable (?:diesel|fuel|natural gas)|sustainable aviation fuel", re.I)),
     ("石油・ガス", re.compile(r"原油|石油|LNG|ＬＮＧ|天然ガス|ホルムズ|\boil\b|\bcrude\b|\bBrent\b|\bOPEC|\bLNG\b|natural gas|Exxon|Chevron|Hormuz", re.I)),
     ("再エネ・蓄電池", re.compile(r"再エネ|再生可能|太陽光|風力|地熱|蓄電|ペロブスカイト|水素|solar|\bwind\b|geothermal|batter|storage|renewable|hydrogen", re.I)),
     ("株価・決算", TOPICS[1][1]),
