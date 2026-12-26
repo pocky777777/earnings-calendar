@@ -1077,6 +1077,7 @@ a.btn-analysis, a.btn-analysis:hover { color: #fff; }
 [data-pic="robot"]::before { background-image: url(img/3d/ind/robot.webp); }
 [data-pic="software"]::before { background-image: url(img/3d/ind/software.webp); }
 [data-pic="space"]::before { background-image: url(img/3d/ind/space.webp); }
+[data-pic="water"]::before { background-image: url(img/3d/ind/water.webp); }
 [data-pic="steel"]::before { background-image: url(img/3d/ind/steel.webp); }
 [data-pic="trade"]::before { background-image: url(img/3d/ind/trade.webp); }
 [data-pic="medical"]::before { background-image: url(img/3d/ind/medical.webp); }

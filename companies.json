@@ -264,6 +264,20 @@
         "病院・介護",
         "薬局・卸・医療保険"
       ]
+    },
+    {
+      "id": "water",
+      "name": "水インフラ",
+      "page": "water.html",
+      "label": "上下水道・水処理・超純水関連",
+      "categories": [
+        "水処理・超純水",
+        "水道管・継手・バルブ",
+        "ポンプ・水の機械",
+        "計測・水の薬品",
+        "設計・工事・点検",
+        "上下水道の運営"
+      ]
     }
   ],
   "companies": [
@@ -1425,7 +1439,8 @@
         "energy": "発電・送電の設備",
         "quantum": "量子コンピュータをつくる",
         "rail": "車両・機体・設備",
-        "software": "システム開発・コンサル"
+        "software": "システム開発・コンサル",
+        "water": "水処理・超純水"
       }
     },
     {
@@ -1505,7 +1520,10 @@
       ],
       "manual": true,
       "manual_reason": "会社のサイトが自動取得を断っているか、予定のページから決算日を機械で読めないため、Yahoo Finance の確定日と、週2回の確認（manual_dates.json）で補う（2026-12-23 確認）",
-      "about": "ポンプの大手で、ウエハーを平らに磨くCMP装置も作っています。"
+      "about": "ポンプの大手で、ウエハーを平らに磨くCMP装置も作っています。",
+      "also": {
+        "water": "ポンプ・水の機械"
+      }
     },
     {
       "id": "6315",
@@ -1640,7 +1658,8 @@
         "robot": "ロボットをつくる",
         "space": "衛星・宇宙データ",
         "energy": "発電・送電の設備",
-        "rail": "車両・機体・設備"
+        "rail": "車両・機体・設備",
+        "water": "水処理・超純水"
       }
     },
     {
@@ -10096,7 +10115,8 @@
       "manual_reason": "会社のサイトが自動取得を断っているか、予定のページから決算日を機械で読めないため、Yahoo Finance の確定日と、週2回の確認（manual_dates.json）で補う（2026-12-23 確認）",
       "about": "炭素繊維の世界最大手。ボーイングの旅客機や、ロケットの材料に使われています。",
       "also": {
-        "chem": "繊維・紙・包装"
+        "chem": "繊維・紙・包装",
+        "water": "水処理・超純水"
       }
     },
     {
@@ -11332,7 +11352,10 @@
       ],
       "manual": true,
       "manual_reason": "会社のサイトが自動取得を断っているか、予定のページから決算日を機械で読めないため、Yahoo Finance の確定日と、週2回の確認（manual_dates.json）で補う（2026-12-23 確認）",
-      "about": "変電設備や発電機の重電メーカー。電力会社や鉄道、データセンター向けの設備を作っています。"
+      "about": "変電設備や発電機の重電メーカー。電力会社や鉄道、データセンター向けの設備を作っています。",
+      "also": {
+        "water": "水処理・超純水"
+      }
     },
     {
       "id": "6617",
@@ -11877,7 +11900,8 @@
       "about": "住宅と樹脂の大手。薄くて曲がる次世代の太陽電池「ペロブスカイト」の量産を進めています。",
       "also": {
         "realestate": "建材・住宅設備・建機",
-        "chem": "総合化学・石油化学"
+        "chem": "総合化学・石油化学",
+        "water": "水道管・継手・バルブ"
       }
     },
     {
@@ -17571,7 +17595,10 @@
       ],
       "manual": true,
       "manual_reason": "会社のサイトが自動取得を断っているか、予定のページから決算日を機械で読めないため、Yahoo Finance の確定日と、週2回の確認（manual_dates.json）で補う（2026-12-24 確認）",
-      "about": "環境の調査とコンサルの会社。海の調査に強く、海底の資源の開発で調査の仕事が増えるとみられています。"
+      "about": "環境の調査とコンサルの会社。海の調査に強く、海底の資源の開発で調査の仕事が増えるとみられています。",
+      "also": {
+        "water": "設計・工事・点検"
+      }
     },
     {
       "id": "5541",
@@ -20497,7 +20524,10 @@
           "next_only": true
         }
       ],
-      "about": "天然水の宅配（ウォーターサーバー）の国内最大手です。"
+      "about": "天然水の宅配（ウォーターサーバー）の国内最大手です。",
+      "also": {
+        "water": "水処理・超純水"
+      }
     },
     {
       "id": "2585",
@@ -24584,7 +24614,10 @@
           "next_only": true
         }
       ],
-      "about": "JR東日本とつながりの深いゼネコン。線路のまわりの工事が得意です。"
+      "about": "JR東日本とつながりの深いゼネコン。線路のまわりの工事が得意です。",
+      "also": {
+        "water": "設計・工事・点検"
+      }
     },
     {
       "id": "1879",
@@ -24797,7 +24830,10 @@
           "next_only": true
         }
       ],
-      "about": "川や道路、防災の計画と設計をする会社。仕事の多くは国や自治体からです。12月決算です。"
+      "about": "川や道路、防災の計画と設計をする会社。仕事の多くは国や自治体からです。12月決算です。",
+      "also": {
+        "water": "設計・工事・点検"
+      }
     },
     {
       "id": "DG.PA",
@@ -24860,7 +24896,10 @@
       ],
       "manual": true,
       "manual_reason": "会社のサイトが自動取得を断っているか、予定のページから決算日を機械で読めないため、Yahoo Finance の確定日と、週2回の確認（manual_dates.json）で補う（2026-12-24 確認）",
-      "about": "水道や交通、データセンターなどを設計する米国の会社。9月決算です。"
+      "about": "水道や交通、データセンターなどを設計する米国の会社。9月決算です。",
+      "also": {
+        "water": "設計・工事・点検"
+      }
     },
     {
       "id": "ACM",
@@ -24881,7 +24920,10 @@
       ],
       "manual": true,
       "manual_reason": "会社のサイトが自動取得を断っているか、予定のページから決算日を機械で読めないため、Yahoo Finance の確定日と、週2回の確認（manual_dates.json）で補う（2026-12-24 確認）",
-      "about": "道路や水道、環境の設計と工事の管理をする米国の大手。9月決算です。"
+      "about": "道路や水道、環境の設計と工事の管理をする米国の大手。9月決算です。",
+      "also": {
+        "water": "設計・工事・点検"
+      }
     },
     {
       "id": "1969",
@@ -24960,7 +25002,10 @@
           "next_only": true
         }
       ],
-      "about": "通信の工事の大手の一つ。道路の舗装や地図を測る会社も買い、街づくりに広げています。"
+      "about": "通信の工事の大手の一つ。道路の舗装や地図を測る会社も買い、街づくりに広げています。",
+      "also": {
+        "water": "設計・工事・点検"
+      }
     },
     {
       "id": "1961",
@@ -24979,7 +25024,10 @@
           "next_only": true
         }
       ],
-      "about": "空調と水処理の設備の会社。工場とデータセンターの仕事が増えています。"
+      "about": "空調と水処理の設備の会社。工場とデータセンターの仕事が増えています。",
+      "also": {
+        "water": "水処理・超純水"
+      }
     },
     {
       "id": "1980",
@@ -24999,7 +25047,10 @@
         }
       ],
       "about": "電気・空調・水道の設備をまとめて手がける会社。工場と病院に強みがあります。",
-      "usual_time": "13:00"
+      "usual_time": "13:00",
+      "also": {
+        "water": "設計・工事・点検"
+      }
     },
     {
       "id": "1979",
@@ -25265,7 +25316,10 @@
           "render": true
         }
       ],
-      "about": "トイレ「ウォシュレット」の会社。半導体の製造装置に使うセラミックも、利益の柱に育っています。"
+      "about": "トイレ「ウォシュレット」の会社。半導体の製造装置に使うセラミックも、利益の柱に育っています。",
+      "also": {
+        "water": "水道管・継手・バルブ"
+      }
     },
     {
       "id": "5938",
@@ -25473,7 +25527,10 @@
       ],
       "manual": true,
       "manual_reason": "会社のサイトが自動取得を断っているか、予定のページから決算日を機械で読めないため、Yahoo Finance の確定日と、週2回の確認（manual_dates.json）で補う（2026-12-24 確認）",
-      "about": "農業の機械と、小型の建設機械の世界大手。北米の住宅の工事で使われます。12月決算です。"
+      "about": "農業の機械と、小型の建設機械の世界大手。北米の住宅の工事で使われます。12月決算です。",
+      "also": {
+        "water": "水道管・継手・バルブ"
+      }
     },
     {
       "id": "6395",
@@ -25907,7 +25964,10 @@
       ],
       "manual": true,
       "manual_reason": "会社のサイトが自動取得を断っているか、予定のページから決算日を機械で読めないため、Yahoo Finance の確定日と、週2回の確認（manual_dates.json）で補う（2026-12-24 確認）",
-      "about": "水道の管や空調の部品を工事の会社に売る、米国の大手です。"
+      "about": "水道の管や空調の部品を工事の会社に売る、米国の大手です。",
+      "also": {
+        "water": "水道管・継手・バルブ"
+      }
     },
     {
       "id": "HEI.DE",
@@ -27802,7 +27862,10 @@
           "next_only": true
         }
       ],
-      "about": "発電所などのバルブを動かす装置や、船と産業用の歯車の会社です。"
+      "about": "発電所などのバルブを動かす装置や、船と産業用の歯車の会社です。",
+      "also": {
+        "water": "ポンプ・水の機械"
+      }
     },
     {
       "id": "329180.KS",
@@ -31778,7 +31841,10 @@
       ],
       "manual": true,
       "manual_reason": "会社のサイトが自動取得を断っているか、予定のページから決算日を機械で読めないため、Yahoo Finance の予定日と、週2回の確認（manual_dates.json）で補う（2026-12-26 確認）",
-      "about": "水道に使う鋳鉄の管とバルブの大手。産業機械や樹脂の部品もつくります。"
+      "about": "水道に使う鋳鉄の管とバルブの大手。産業機械や樹脂の部品もつくります。",
+      "also": {
+        "water": "水道管・継手・バルブ"
+      }
     },
     {
       "id": "5603",
@@ -31838,7 +31904,10 @@
       ],
       "manual": true,
       "manual_reason": "会社のサイトが自動取得を断っているか、予定のページから決算日を機械で読めないため、Yahoo Finance の予定日と、週2回の確認（manual_dates.json）で補う（2026-12-26 確認）",
-      "about": "水道に使う鋳鉄の管の会社。古い水道管の取り替えが需要になります。"
+      "about": "水道に使う鋳鉄の管の会社。古い水道管の取り替えが需要になります。",
+      "also": {
+        "water": "水道管・継手・バルブ"
+      }
     },
     {
       "id": "5658",
@@ -32334,7 +32403,10 @@
           "render": true
         }
       ],
-      "about": "紙をすくための網の大手。電子部品の細かい加工や水処理も手がけます。"
+      "about": "紙をすくための網の大手。電子部品の細かい加工や水処理も手がけます。",
+      "also": {
+        "water": "水処理・超純水"
+      }
     },
     {
       "id": "5970",
@@ -33577,7 +33649,10 @@
       ],
       "manual": true,
       "manual_reason": "会社のサイトが自動取得を断っているか、予定のページから決算日を機械で読めないため、Yahoo Finance の予定日と、週2回の確認（manual_dates.json）で補う（2026-12-26 確認）",
-      "about": "北米の水道に使う、大きな鋼管の最大手です。"
+      "about": "北米の水道に使う、大きな鋼管の最大手です。",
+      "also": {
+        "water": "水道管・継手・バルブ"
+      }
     },
     {
       "id": "IIIN",
@@ -33620,7 +33695,10 @@
       ],
       "manual": true,
       "manual_reason": "会社のサイトが自動取得を断っているか、予定のページから決算日を機械で読めないため、Yahoo Finance の予定日と、週2回の確認（manual_dates.json）で補う（2026-12-26 確認）",
-      "about": "送電線の鉄塔や照明の柱と、農業の散水機の会社。電力網への投資が追い風です。"
+      "about": "送電線の鉄塔や照明の柱と、農業の散水機の会社。電力網への投資が追い風です。",
+      "also": {
+        "water": "ポンプ・水の機械"
+      }
     },
     {
       "id": "AA",
@@ -34379,7 +34457,10 @@
       ],
       "manual": true,
       "manual_reason": "会社のサイトが自動取得を断っているか、予定のページから決算日を機械で読めないため、Yahoo Finance の予定日と、定期の確認（manual_dates.json）で補う（2026-12-26 確認）",
-      "about": "透析の装置と、液化ガス用のポンプ、飛行機の部品を作る会社です。"
+      "about": "透析の装置と、液化ガス用のポンプ、飛行機の部品を作る会社です。",
+      "also": {
+        "water": "ポンプ・水の機械"
+      }
     },
     {
       "id": "7749",
@@ -42359,7 +42440,10 @@
       ],
       "manual": true,
       "manual_reason": "会社のサイトが自動取得を断っているか、予定のページから決算日を機械で読めないため、Yahoo Finance の予定日と、会社の発表の確認（manual_dates.json）で補う（2026-12-26 確認）",
-      "about": "国内の化学メーカーで最大級。樹脂やアクリル原料から、半導体や自動車向けの素材まで手がけます。"
+      "about": "国内の化学メーカーで最大級。樹脂やアクリル原料から、半導体や自動車向けの素材まで手がけます。",
+      "also": {
+        "water": "水処理・超純水"
+      }
     },
     {
       "id": "4005",
@@ -42403,7 +42487,8 @@
       ],
       "about": "素材、住宅（ヘーベルハウス）、医療の3つが柱の総合化学。電池の材料のセパレーターも手がけます。",
       "also": {
-        "medical": "国内の医療機器"
+        "medical": "国内の医療機器",
+        "water": "水処理・超純水"
       }
     },
     {
@@ -43072,7 +43157,10 @@
       ],
       "manual": true,
       "manual_reason": "会社のサイトが自動取得を断っているか、予定のページから決算日を機械で読めないため、Yahoo Finance の予定日と、会社の発表の確認（manual_dates.json）で補う（2026-12-26 確認）",
-      "about": "スマートフォンやディスプレー向けの光学フィルムと粘着テープの大手。電子回路の基板や核酸医薬の受託製造も手がけます。"
+      "about": "スマートフォンやディスプレー向けの光学フィルムと粘着テープの大手。電子回路の基板や核酸医薬の受託製造も手がけます。",
+      "also": {
+        "water": "水処理・超純水"
+      }
     },
     {
       "id": "4021",
@@ -43543,7 +43631,10 @@
       ],
       "manual": true,
       "manual_reason": "会社のサイトが自動取得を断っているか、予定のページから決算日を機械で読めないため、Yahoo Finance の予定日と、会社の発表の確認（manual_dates.json）で補う（2026-12-26 確認）",
-      "about": "半導体の工場などで使う樹脂のバルブと、鋳物やブレーキに使う樹脂をつくる会社です。"
+      "about": "半導体の工場などで使う樹脂のバルブと、鋳物やブレーキに使う樹脂をつくる会社です。",
+      "also": {
+        "water": "水道管・継手・バルブ"
+      }
     },
     {
       "id": "4972",
@@ -43645,7 +43736,10 @@
       ],
       "manual": true,
       "manual_reason": "会社のサイトが自動取得を断っているか、予定のページから決算日を機械で読めないため、Yahoo Finance の予定日と、会社の発表の確認（manual_dates.json）で補う（2026-12-26 確認）",
-      "about": "防護服の「タイベック」や水処理の膜などをつくる米国の素材大手。電子材料の事業は2025年に分けました。"
+      "about": "防護服の「タイベック」や水処理の膜などをつくる米国の素材大手。電子材料の事業は2025年に分けました。",
+      "also": {
+        "water": "水処理・超純水"
+      }
     },
     {
       "id": "Q",
@@ -44214,7 +44308,10 @@
       ],
       "manual": true,
       "manual_reason": "会社のサイトが自動取得を断っているか、予定のページから決算日を機械で読めないため、Yahoo Finance の予定日と、会社の発表の確認（manual_dates.json）で補う（2026-12-26 確認）",
-      "about": "レストランや工場の洗浄と水処理の世界最大手。データセンターの冷却用の水も手がけます。"
+      "about": "レストランや工場の洗浄と水処理の世界最大手。データセンターの冷却用の水も手がけます。",
+      "also": {
+        "water": "計測・水の薬品"
+      }
     },
     {
       "id": "IFF",
@@ -44481,7 +44578,10 @@
       ],
       "manual": true,
       "manual_reason": "会社のサイトが自動取得を断っているか、予定のページから決算日を機械で読めないため、Yahoo Finance の予定日と、会社の発表の確認（manual_dates.json）で補う（2026-12-26 確認）",
-      "about": "肥料と、水をきれいにする薬品の会社。魚の養殖などの研究でも知られます。"
+      "about": "肥料と、水をきれいにする薬品の会社。魚の養殖などの研究でも知られます。",
+      "also": {
+        "water": "計測・水の薬品"
+      }
     },
     {
       "id": "4031",
@@ -45420,7 +45520,10 @@
           "next_only": true
         }
       ],
-      "about": "排ガスをきれいにするセラミックの大手。半導体の製造装置の部品が伸びています。"
+      "about": "排ガスをきれいにするセラミックの大手。半導体の製造装置の部品が伸びています。",
+      "also": {
+        "water": "水処理・超純水"
+      }
     },
     {
       "id": "5334",
@@ -46248,6 +46351,2450 @@
       "manual": true,
       "manual_reason": "会社のサイトが自動取得を断っているか、予定のページから決算日を機械で読めないため、Yahoo Finance の予定日と、会社の発表の確認（manual_dates.json）で補う（2026-12-26 確認）",
       "about": "デンマークの酵素の世界最大手。トウモロコシなどをエタノールに変える酵素のほか、洗剤や食品向けも手がけます。"
+    },
+    {
+      "id": "6370",
+      "name": "栗田工業",
+      "name_en": "Kurita Water Industries",
+      "market": "JP",
+      "role": "leader",
+      "industry": "water",
+      "category": "水処理・超純水",
+      "lang": "ja",
+      "tz": "Asia/Tokyo",
+      "ir_url": "https://www.kurita-water.com/ir/manage-policy/plan.html",
+      "sources": [
+        {
+          "url": "https://www.kurita-water.com/ir/manage-policy/plan.html"
+        }
+      ],
+      "manual": true,
+      "manual_reason": "会社のサイトが自動取得を断っているか、予定のページから決算日を機械で読めないため、Yahoo Finance の予定日と、定期の確認（manual_dates.json）で補う（2026-12-26 確認）",
+      "about": "水処理の国内最大手。工場の水をきれいにする薬品と装置、半導体の工場に超純水を届けるサービスが柱です。"
+    },
+    {
+      "id": "6368",
+      "name": "オルガノ",
+      "name_en": "Organo",
+      "market": "JP",
+      "role": "leader",
+      "industry": "water",
+      "category": "水処理・超純水",
+      "lang": "ja",
+      "tz": "Asia/Tokyo",
+      "ir_url": "https://www.organo.co.jp/ir/calendar/",
+      "sources": [
+        {
+          "url": "https://www.organo.co.jp/ir/calendar/"
+        }
+      ],
+      "manual": true,
+      "manual_reason": "会社のサイトが自動取得を断っているか、予定のページから決算日を機械で読めないため、Yahoo Finance の予定日と、定期の確認（manual_dates.json）で補う（2026-12-26 確認）",
+      "about": "超純水の装置の大手。台湾や日本の半導体工場の投資が増えると、受注が伸びます。"
+    },
+    {
+      "id": "6254",
+      "name": "野村マイクロ・サイエンス",
+      "name_en": "Nomura Micro Science",
+      "market": "JP",
+      "role": "leader",
+      "industry": "water",
+      "category": "水処理・超純水",
+      "lang": "ja",
+      "tz": "Asia/Tokyo",
+      "ir_url": "https://www.nomura-nms.co.jp/ir/calendar/",
+      "sources": [
+        {
+          "url": "https://www.nomura-nms.co.jp/ir/calendar/"
+        }
+      ],
+      "manual": true,
+      "manual_reason": "会社のサイトが自動取得を断っているか、予定のページから決算日を機械で読めないため、Yahoo Finance の予定日と、定期の確認（manual_dates.json）で補う（2026-12-26 確認）",
+      "about": "超純水の装置の専業。半導体の工場向けが中心で、大きな案件が動く時期によって業績が大きく変わります。"
+    },
+    {
+      "id": "9551",
+      "name": "メタウォーター",
+      "name_en": "Metawater",
+      "market": "JP",
+      "role": "leader",
+      "industry": "water",
+      "category": "水処理・超純水",
+      "lang": "ja",
+      "tz": "Asia/Tokyo",
+      "ir_url": "https://www.metawater.co.jp",
+      "sources": [
+        {
+          "url": "https://www.metawater.co.jp"
+        }
+      ],
+      "manual": true,
+      "manual_reason": "会社のサイトが自動取得を断っているか、予定のページから決算日を機械で読めないため、Yahoo Finance の予定日と、定期の確認（manual_dates.json）で補う（2026-12-26 確認）",
+      "about": "浄水場や下水処理場の設備をつくり、運転まで任される、上下水道の大手です。"
+    },
+    {
+      "id": "6332",
+      "name": "月島ホールディングス",
+      "name_en": "Tsukishima Holdings",
+      "market": "JP",
+      "role": "leader",
+      "industry": "water",
+      "category": "水処理・超純水",
+      "lang": "ja",
+      "tz": "Asia/Tokyo",
+      "ir_url": "https://www.tsk-g.co.jp/ir/calender",
+      "sources": [
+        {
+          "url": "https://www.tsk-g.co.jp/ir/calender"
+        }
+      ],
+      "manual": true,
+      "manual_reason": "会社のサイトが自動取得を断っているか、予定のページから決算日を機械で読めないため、Yahoo Finance の予定日と、定期の確認（manual_dates.json）で補う（2026-12-26 確認）",
+      "about": "下水の汚泥の処理など、上下水道の設備と運営の大手。化学や食品の工場の機械もつくります。"
+    },
+    {
+      "id": "6331",
+      "name": "三菱化工機",
+      "name_en": "Mitsubishi Kakoki Kaisha",
+      "market": "JP",
+      "role": "leader",
+      "industry": "water",
+      "category": "水処理・超純水",
+      "lang": "ja",
+      "tz": "Asia/Tokyo",
+      "ir_url": "https://www.kakoki.co.jp/ir/calendar/index.html",
+      "sources": [
+        {
+          "url": "https://www.kakoki.co.jp/ir/calendar/index.html",
+          "next_only": true
+        }
+      ],
+      "about": "下水処理の設備や、船と工場で使う油の清浄機の会社。下水から水素をつくる技術も持っています。"
+    },
+    {
+      "id": "575A",
+      "name": "前澤ホールディングス",
+      "name_en": "Maezawa Holdings",
+      "market": "JP",
+      "role": "leader",
+      "industry": "water",
+      "category": "水処理・超純水",
+      "lang": "ja",
+      "tz": "Asia/Tokyo",
+      "ir_url": "https://maezawa-hd.co.jp/en/news/",
+      "sources": [
+        {
+          "url": "https://maezawa-hd.co.jp/en/news/"
+        }
+      ],
+      "manual": true,
+      "manual_reason": "会社のサイトが自動取得を断っているか、予定のページから決算日を機械で読めないため、Yahoo Finance の予定日と、定期の確認（manual_dates.json）で補う（2026-12-26 確認）",
+      "about": "前澤工業と前澤化成工業が2026年6月に統合してできた会社。水道のバルブ、下水のます、水処理の設備をつくります。"
+    },
+    {
+      "id": "6239",
+      "name": "ナガオカ",
+      "name_en": "Nagaoka",
+      "market": "JP",
+      "role": "leader",
+      "industry": "water",
+      "category": "水処理・超純水",
+      "lang": "ja",
+      "tz": "Asia/Tokyo",
+      "ir_url": "https://www.nagaokajapan.co.jp/ir/calendar/",
+      "sources": [
+        {
+          "url": "https://www.nagaokajapan.co.jp/ir/calendar/"
+        }
+      ],
+      "manual": true,
+      "manual_reason": "会社のサイトが自動取得を断っているか、予定のページから決算日を機械で読めないため、Yahoo Finance の予定日と、定期の確認（manual_dates.json）で補う（2026-12-26 確認）",
+      "about": "地下水や海水をくみ上げるときに砂を防ぐスクリーンと、薬品を使わない水処理の装置の会社です。"
+    },
+    {
+      "id": "6013",
+      "name": "タクマ",
+      "name_en": "Takuma",
+      "market": "JP",
+      "role": "leader",
+      "industry": "water",
+      "category": "水処理・超純水",
+      "lang": "ja",
+      "tz": "Asia/Tokyo",
+      "ir_url": "https://www.takuma.co.jp/investor/ircalender.html",
+      "sources": [
+        {
+          "url": "https://www.takuma.co.jp/investor/ircalender.html"
+        }
+      ],
+      "manual": true,
+      "manual_reason": "会社のサイトが自動取得を断っているか、予定のページから決算日を機械で読めないため、Yahoo Finance の予定日と、定期の確認（manual_dates.json）で補う（2026-12-26 確認）",
+      "about": "ごみ発電の大手。下水の処理と、汚泥を燃やして発電する設備も手がけます。"
+    },
+    {
+      "id": "7004",
+      "name": "カナデビア",
+      "name_en": "Kanadevia",
+      "market": "JP",
+      "role": "leader",
+      "industry": "water",
+      "category": "水処理・超純水",
+      "lang": "ja",
+      "tz": "Asia/Tokyo",
+      "ir_url": "https://kanadevia.com",
+      "sources": [
+        {
+          "url": "https://kanadevia.com"
+        }
+      ],
+      "manual": true,
+      "manual_reason": "会社のサイトが自動取得を断っているか、予定のページから決算日を機械で読めないため、Yahoo Finance の予定日と、定期の確認（manual_dates.json）で補う（2026-12-26 確認）",
+      "about": "前の名前は日立造船。ごみ発電が柱で、海水を真水にする設備や水処理も手がけます。"
+    },
+    {
+      "id": "6005",
+      "name": "三浦工業",
+      "name_en": "Miura",
+      "market": "JP",
+      "role": "leader",
+      "industry": "water",
+      "category": "水処理・超純水",
+      "lang": "ja",
+      "tz": "Asia/Tokyo",
+      "ir_url": "https://www.miuraz.co.jp/ir/stockratings/ir_calender.html",
+      "sources": [
+        {
+          "url": "https://www.miuraz.co.jp/ir/stockratings/ir_calender.html",
+          "next_only": true
+        }
+      ],
+      "about": "小型ボイラーの国内最大手。ボイラーに使う水の処理や、船のバラスト水の装置も手がけます。"
+    },
+    {
+      "id": "9788",
+      "name": "ナック",
+      "name_en": "Nac",
+      "market": "JP",
+      "role": "leader",
+      "industry": "water",
+      "category": "水処理・超純水",
+      "lang": "ja",
+      "tz": "Asia/Tokyo",
+      "ir_url": "https://www.nacoo.com",
+      "sources": [
+        {
+          "url": "https://www.nacoo.com"
+        }
+      ],
+      "manual": true,
+      "manual_reason": "会社のサイトが自動取得を断っているか、予定のページから決算日を機械で読めないため、Yahoo Finance の予定日と、定期の確認（manual_dates.json）で補う（2026-12-26 確認）",
+      "about": "宅配水「クリクラ」と、ダスキンの加盟店、住宅の事業を持つ会社です。"
+    },
+    {
+      "id": "5262",
+      "name": "日本ヒューム",
+      "name_en": "Nippon Hume",
+      "market": "JP",
+      "role": "leader",
+      "industry": "water",
+      "category": "水道管・継手・バルブ",
+      "lang": "ja",
+      "tz": "Asia/Tokyo",
+      "ir_url": "https://www.nipponhume.co.jp/ir/",
+      "sources": [
+        {
+          "url": "https://www.nipponhume.co.jp/ir/",
+          "next_only": true
+        }
+      ],
+      "about": "下水道に使うコンクリートの管（ヒューム管）の大手。古い下水管の直しと耐震化も手がけます。"
+    },
+    {
+      "id": "5290",
+      "name": "ベルテクスコーポレーション",
+      "name_en": "Vertex",
+      "market": "JP",
+      "role": "leader",
+      "industry": "water",
+      "category": "水道管・継手・バルブ",
+      "lang": "ja",
+      "tz": "Asia/Tokyo",
+      "ir_url": "https://www.vertex-grp.co.jp/ja/ir/calendar.html",
+      "sources": [
+        {
+          "url": "https://www.vertex-grp.co.jp/ja/ir/calendar.html"
+        }
+      ],
+      "manual": true,
+      "manual_reason": "会社のサイトが自動取得を断っているか、予定のページから決算日を機械で読めないため、Yahoo Finance の予定日と、定期の確認（manual_dates.json）で補う（2026-12-26 確認）",
+      "about": "大雨の水をためる施設や下水のマンホールなど、コンクリートの製品の会社。落石を防ぐ製品も強みです。"
+    },
+    {
+      "id": "5287",
+      "name": "イトーヨーギョー",
+      "name_en": "Ito Yogyo",
+      "market": "JP",
+      "role": "leader",
+      "industry": "water",
+      "category": "水道管・継手・バルブ",
+      "lang": "ja",
+      "tz": "Asia/Tokyo",
+      "ir_url": "https://www.itoyogyo.co.jp/ir/",
+      "sources": [
+        {
+          "url": "https://www.itoyogyo.co.jp/ir/"
+        }
+      ],
+      "manual": true,
+      "manual_reason": "会社のサイトが自動取得を断っているか、予定のページから決算日を機械で読めないため、Yahoo Finance の予定日と、定期の確認（manual_dates.json）で補う（2026-12-26 確認）",
+      "about": "道路の排水とマンホールのコンクリート製品の会社。電線の地中化の製品も伸ばしています。"
+    },
+    {
+      "id": "5279",
+      "name": "日本興業",
+      "name_en": "Nihon Kogyo",
+      "market": "JP",
+      "role": "leader",
+      "industry": "water",
+      "category": "水道管・継手・バルブ",
+      "lang": "ja",
+      "tz": "Asia/Tokyo",
+      "ir_url": "https://www.nihon-kogyo.co.jp/ir/index.html",
+      "sources": [
+        {
+          "url": "https://www.nihon-kogyo.co.jp/ir/index.html"
+        }
+      ],
+      "manual": true,
+      "manual_reason": "会社のサイトが自動取得を断っているか、予定のページから決算日を機械で読めないため、Yahoo Finance の予定日と、定期の確認（manual_dates.json）で補う（2026-12-26 確認）",
+      "about": "香川県の、コンクリート製品の会社。下水や雨水の管、公園や歩道のブロックをつくります。"
+    },
+    {
+      "id": "6485",
+      "name": "前澤給装工業",
+      "name_en": "Maezawa Kyuso Industries",
+      "market": "JP",
+      "role": "leader",
+      "industry": "water",
+      "category": "水道管・継手・バルブ",
+      "lang": "ja",
+      "tz": "Asia/Tokyo",
+      "ir_url": "https://www.qso.co.jp/ir/calendar.html",
+      "sources": [
+        {
+          "url": "https://www.qso.co.jp/ir/calendar.html"
+        }
+      ],
+      "manual": true,
+      "manual_reason": "会社のサイトが自動取得を断っているか、予定のページから決算日を機械で読めないため、Yahoo Finance の予定日と、定期の確認（manual_dates.json）で補う（2026-12-26 確認）",
+      "about": "水道の本管から家まで水を引く部品（給水装置）の大手。床暖房などの住宅の設備も扱います。"
+    },
+    {
+      "id": "6498",
+      "name": "キッツ",
+      "name_en": "KITZ",
+      "market": "JP",
+      "role": "leader",
+      "industry": "water",
+      "category": "水道管・継手・バルブ",
+      "lang": "ja",
+      "tz": "Asia/Tokyo",
+      "ir_url": "https://www.kitz.co.jp",
+      "sources": [
+        {
+          "url": "https://www.kitz.co.jp"
+        }
+      ],
+      "manual": true,
+      "manual_reason": "会社のサイトが自動取得を断っているか、予定のページから決算日を機械で読めないため、Yahoo Finance の予定日と、定期の確認（manual_dates.json）で補う（2026-12-26 確認）",
+      "about": "バルブの国内最大手。建物、工場、水道のほか、半導体の装置向けの部品もつくります。"
+    },
+    {
+      "id": "6488",
+      "name": "ヨシタケ",
+      "name_en": "Yoshitake",
+      "market": "JP",
+      "role": "leader",
+      "industry": "water",
+      "category": "水道管・継手・バルブ",
+      "lang": "ja",
+      "tz": "Asia/Tokyo",
+      "ir_url": "https://www.yoshitake.jp",
+      "sources": [
+        {
+          "url": "https://www.yoshitake.jp"
+        }
+      ],
+      "manual": true,
+      "manual_reason": "会社のサイトが自動取得を断っているか、予定のページから決算日を機械で読めないため、Yahoo Finance の予定日と、定期の確認（manual_dates.json）で補う（2026-12-26 確認）",
+      "about": "蒸気や水の圧力を調整するバルブの会社。ビルや工場の配管に使われます。"
+    },
+    {
+      "id": "6490",
+      "name": "PILLAR",
+      "name_en": "PILLAR",
+      "market": "JP",
+      "role": "leader",
+      "industry": "water",
+      "category": "水道管・継手・バルブ",
+      "lang": "ja",
+      "tz": "Asia/Tokyo",
+      "ir_url": "https://www.pillar.co.jp",
+      "sources": [
+        {
+          "url": "https://www.pillar.co.jp"
+        }
+      ],
+      "manual": true,
+      "manual_reason": "会社のサイトが自動取得を断っているか、予定のページから決算日を機械で読めないため、Yahoo Finance の予定日と、定期の確認（manual_dates.json）で補う（2026-12-26 確認）",
+      "about": "前の名前は日本ピラー工業。半導体の洗浄装置に使うフッ素樹脂の継手で世界の大手です。超純水や薬液を流します。"
+    },
+    {
+      "id": "6230",
+      "name": "SANEI",
+      "name_en": "SANEI",
+      "market": "JP",
+      "role": "leader",
+      "industry": "water",
+      "category": "水道管・継手・バルブ",
+      "lang": "ja",
+      "tz": "Asia/Tokyo",
+      "ir_url": "https://www.sanei.ltd/ir/calendar/",
+      "sources": [
+        {
+          "url": "https://www.sanei.ltd/ir/calendar/"
+        }
+      ],
+      "manual": true,
+      "manual_reason": "会社のサイトが自動取得を断っているか、予定のページから決算日を機械で読めないため、Yahoo Finance の予定日と、定期の確認（manual_dates.json）で補う（2026-12-26 確認）",
+      "about": "蛇口やシャワーなど、水まわりの製品の大手です。"
+    },
+    {
+      "id": "3024",
+      "name": "クリエイト",
+      "name_en": "Create",
+      "market": "JP",
+      "role": "leader",
+      "industry": "water",
+      "category": "水道管・継手・バルブ",
+      "lang": "ja",
+      "tz": "Asia/Tokyo",
+      "ir_url": "https://www.cr-net.co.jp",
+      "sources": [
+        {
+          "url": "https://www.cr-net.co.jp"
+        }
+      ],
+      "manual": true,
+      "manual_reason": "会社のサイトが自動取得を断っているか、予定のページから決算日を機械で読めないため、Yahoo Finance の予定日と、定期の確認（manual_dates.json）で補う（2026-12-26 確認）",
+      "about": "水道や排水の管と継手を中心に扱う、管材の商社です。"
+    },
+    {
+      "id": "3449",
+      "name": "テクノフレックス",
+      "name_en": "Technoflex",
+      "market": "JP",
+      "role": "leader",
+      "industry": "water",
+      "category": "水道管・継手・バルブ",
+      "lang": "ja",
+      "tz": "Asia/Tokyo",
+      "ir_url": "https://www.technoflex.co.jp/ir/schedule",
+      "sources": [
+        {
+          "url": "https://www.technoflex.co.jp/ir/schedule",
+          "next_only": true,
+          "render": true
+        }
+      ],
+      "about": "曲げられる金属の管（フレキ管）と継手の会社。水道、消火設備、半導体の装置に使われます。"
+    },
+    {
+      "id": "6495",
+      "name": "宮入バルブ製作所",
+      "name_en": "Miyairi Valve",
+      "market": "JP",
+      "role": "leader",
+      "industry": "water",
+      "category": "水道管・継手・バルブ",
+      "lang": "ja",
+      "tz": "Asia/Tokyo",
+      "ir_url": "https://www.miyairi-valve.co.jp/ir/",
+      "sources": [
+        {
+          "url": "https://www.miyairi-valve.co.jp/ir/"
+        }
+      ],
+      "manual": true,
+      "manual_reason": "会社のサイトが自動取得を断っているか、予定のページから決算日を機械で読めないため、Yahoo Finance の予定日と、定期の確認（manual_dates.json）で補う（2026-12-26 確認）",
+      "about": "LPガスの容器とタンクに使うバルブの会社です。"
+    },
+    {
+      "id": "6363",
+      "name": "酉島製作所",
+      "name_en": "Torishima Pump",
+      "market": "JP",
+      "role": "leader",
+      "industry": "water",
+      "category": "ポンプ・水の機械",
+      "lang": "ja",
+      "tz": "Asia/Tokyo",
+      "ir_url": "https://www.torishima.co.jp/ir/management/tyuki/",
+      "sources": [
+        {
+          "url": "https://www.torishima.co.jp/ir/management/tyuki/"
+        }
+      ],
+      "manual": true,
+      "manual_reason": "会社のサイトが自動取得を断っているか、予定のページから決算日を機械で読めないため、Yahoo Finance の予定日と、定期の確認（manual_dates.json）で補う（2026-12-26 確認）",
+      "about": "大型ポンプの大手。海水を真水にする施設、発電所、雨水の排水に使われ、海外の売上が多い会社です。"
+    },
+    {
+      "id": "6351",
+      "name": "鶴見製作所",
+      "name_en": "Tsurumi Manufacturing",
+      "market": "JP",
+      "role": "leader",
+      "industry": "water",
+      "category": "ポンプ・水の機械",
+      "lang": "ja",
+      "tz": "Asia/Tokyo",
+      "ir_url": "https://www.tsurumipump.co.jp/ir/calendar/",
+      "sources": [
+        {
+          "url": "https://www.tsurumipump.co.jp/ir/calendar/"
+        }
+      ],
+      "manual": true,
+      "manual_reason": "会社のサイトが自動取得を断っているか、予定のページから決算日を機械で読めないため、Yahoo Finance の予定日と、定期の確認（manual_dates.json）で補う（2026-12-26 確認）",
+      "about": "水中ポンプの国内最大手。工事の現場、下水、大雨の排水に使われます。"
+    },
+    {
+      "id": "6365",
+      "name": "電業社機械製作所",
+      "name_en": "DMW",
+      "market": "JP",
+      "role": "leader",
+      "industry": "water",
+      "category": "ポンプ・水の機械",
+      "lang": "ja",
+      "tz": "Asia/Tokyo",
+      "ir_url": "https://www.dmw.co.jp/ir/calendar.html",
+      "sources": [
+        {
+          "url": "https://www.dmw.co.jp/ir/calendar.html"
+        }
+      ],
+      "manual": true,
+      "manual_reason": "会社のサイトが自動取得を断っているか、予定のページから決算日を機械で読めないため、Yahoo Finance の予定日と、定期の確認（manual_dates.json）で補う（2026-12-26 確認）",
+      "about": "大型のポンプと送風機の会社。大雨の水を川に出す排水機場や、海水を真水にする施設に納めます。"
+    },
+    {
+      "id": "6328",
+      "name": "荏原実業",
+      "name_en": "Ebara Jitsugyo",
+      "market": "JP",
+      "role": "leader",
+      "industry": "water",
+      "category": "ポンプ・水の機械",
+      "lang": "ja",
+      "tz": "Asia/Tokyo",
+      "ir_url": "https://www.ejk.co.jp/ir/calendar/",
+      "sources": [
+        {
+          "url": "https://www.ejk.co.jp/ir/calendar/"
+        }
+      ],
+      "manual": true,
+      "manual_reason": "会社のサイトが自動取得を断っているか、予定のページから決算日を機械で読めないため、Yahoo Finance の予定日と、定期の確認（manual_dates.json）で補う（2026-12-26 確認）",
+      "about": "荏原のポンプなどを売る商社で、上下水道の設備の工事と、自社でつくる環境の機器も持っています。"
+    },
+    {
+      "id": "6333",
+      "name": "帝国電機製作所",
+      "name_en": "Teikoku Electric",
+      "market": "JP",
+      "role": "leader",
+      "industry": "water",
+      "category": "ポンプ・水の機械",
+      "lang": "ja",
+      "tz": "Asia/Tokyo",
+      "ir_url": "https://www.teikokucp.co.jp/ir/calendar/",
+      "sources": [
+        {
+          "url": "https://www.teikokucp.co.jp/ir/calendar/"
+        }
+      ],
+      "manual": true,
+      "manual_reason": "会社のサイトが自動取得を断っているか、予定のページから決算日を機械で読めないため、Yahoo Finance の予定日と、定期の確認（manual_dates.json）で補う（2026-12-26 確認）",
+      "about": "液が漏れない構造のポンプで世界の大手。化学の工場などで使われます。"
+    },
+    {
+      "id": "6248",
+      "name": "横田製作所",
+      "name_en": "Yokota Manufacturing",
+      "market": "JP",
+      "role": "leader",
+      "industry": "water",
+      "category": "ポンプ・水の機械",
+      "lang": "ja",
+      "tz": "Asia/Tokyo",
+      "ir_url": "https://aquadevice.com/ir/",
+      "sources": [
+        {
+          "url": "https://aquadevice.com/ir/"
+        }
+      ],
+      "manual": true,
+      "manual_reason": "会社のサイトが自動取得を断っているか、予定のページから決算日を機械で読めないため、Yahoo Finance の予定日と、定期の確認（manual_dates.json）で補う（2026-12-26 確認）",
+      "about": "広島の、特別なポンプとバルブの会社。水道や発電所で使われます。"
+    },
+    {
+      "id": "7723",
+      "name": "愛知時計電機",
+      "name_en": "Aichi Tokei Denki",
+      "market": "JP",
+      "role": "leader",
+      "industry": "water",
+      "category": "計測・水の薬品",
+      "lang": "ja",
+      "tz": "Asia/Tokyo",
+      "usual_time": "14:20",
+      "ir_url": "https://www.aichitokei.net/ir/news/",
+      "sources": [
+        {
+          "url": "https://www.aichitokei.net/ir/news/"
+        }
+      ],
+      "manual": true,
+      "manual_reason": "会社のサイトが自動取得を断っているか、予定のページから決算日を機械で読めないため、Yahoo Finance の予定日と、定期の確認（manual_dates.json）で補う（2026-12-26 確認）",
+      "about": "水道とガスのメーターの大手。通信で自動に検針するスマートメーターを伸ばしています。"
+    },
+    {
+      "id": "6845",
+      "name": "アズビル",
+      "name_en": "Azbil",
+      "market": "JP",
+      "role": "leader",
+      "industry": "water",
+      "category": "計測・水の薬品",
+      "lang": "ja",
+      "tz": "Asia/Tokyo",
+      "ir_url": "https://www.azbil.com/ir/calendar/index.html",
+      "sources": [
+        {
+          "url": "https://www.azbil.com/ir/calendar/index.html",
+          "next_only": true,
+          "style": "calendar"
+        }
+      ],
+      "about": "ビルと工場の自動制御の大手。子会社のアズビル金門が水道とガスのメーターをつくります。"
+    },
+    {
+      "id": "6848",
+      "name": "東亜ディーケーケー",
+      "name_en": "DKK-TOA",
+      "market": "JP",
+      "role": "leader",
+      "industry": "water",
+      "category": "計測・水の薬品",
+      "lang": "ja",
+      "tz": "Asia/Tokyo",
+      "ir_url": "https://www.toadkk.co.jp/ir/schedule.html",
+      "sources": [
+        {
+          "url": "https://www.toadkk.co.jp/ir/schedule.html",
+          "next_only": true
+        }
+      ],
+      "about": "水質を測る装置の大手。浄水場、下水処理場、川の監視に使われます。"
+    },
+    {
+      "id": "7727",
+      "name": "オーバル",
+      "name_en": "Oval",
+      "market": "JP",
+      "role": "leader",
+      "industry": "water",
+      "category": "計測・水の薬品",
+      "lang": "ja",
+      "tz": "Asia/Tokyo",
+      "ir_url": "https://www.oval.co.jp/ir/",
+      "sources": [
+        {
+          "url": "https://www.oval.co.jp/ir/",
+          "next_only": true
+        }
+      ],
+      "about": "液体やガスの流れる量を測る流量計の専門の会社です。"
+    },
+    {
+      "id": "7715",
+      "name": "長野計器",
+      "name_en": "Nagano Keiki",
+      "market": "JP",
+      "role": "leader",
+      "industry": "water",
+      "category": "計測・水の薬品",
+      "lang": "ja",
+      "tz": "Asia/Tokyo",
+      "ir_url": "https://www.naganokeiki.co.jp/ir/calendar.html",
+      "sources": [
+        {
+          "url": "https://www.naganokeiki.co.jp/ir/calendar.html",
+          "next_only": true,
+          "render": true,
+          "style": "calendar"
+        }
+      ],
+      "about": "圧力計とセンサーの世界的な大手。水道や水素、半導体の装置でも使われます。"
+    },
+    {
+      "id": "4041",
+      "name": "日本曹達",
+      "name_en": "Nippon Soda",
+      "market": "JP",
+      "role": "leader",
+      "industry": "water",
+      "category": "計測・水の薬品",
+      "lang": "ja",
+      "tz": "Asia/Tokyo",
+      "ir_url": "https://www.nippon-soda.co.jp/ir_fact/library/calendar.html",
+      "sources": [
+        {
+          "url": "https://www.nippon-soda.co.jp/ir_fact/library/calendar.html"
+        }
+      ],
+      "manual": true,
+      "manual_reason": "会社のサイトが自動取得を断っているか、予定のページから決算日を機械で読めないため、Yahoo Finance の予定日と、定期の確認（manual_dates.json）で補う（2026-12-26 確認）",
+      "about": "農薬と化学の会社。水道やプールの消毒に使う薬もつくっています。"
+    },
+    {
+      "id": "2325",
+      "name": "NJS",
+      "name_en": "NJS",
+      "market": "JP",
+      "role": "leader",
+      "industry": "water",
+      "category": "設計・工事・点検",
+      "lang": "ja",
+      "tz": "Asia/Tokyo",
+      "ir_url": "https://www.njs.co.jp/ja/investors/event/calendar.html",
+      "sources": [
+        {
+          "url": "https://www.njs.co.jp/ja/investors/event/calendar.html"
+        }
+      ],
+      "manual": true,
+      "manual_reason": "会社のサイトが自動取得を断っているか、予定のページから決算日を機械で読めないため、Yahoo Finance の予定日と、定期の確認（manual_dates.json）で補う（2026-12-26 確認）",
+      "about": "上下水道の設計とコンサルティングの大手。下水管をドローンで点検する技術も持っています。"
+    },
+    {
+      "id": "261A",
+      "name": "日水コン",
+      "name_en": "Nihon Suido Consultants",
+      "market": "JP",
+      "role": "leader",
+      "industry": "water",
+      "category": "設計・工事・点検",
+      "lang": "ja",
+      "tz": "Asia/Tokyo",
+      "ir_url": "https://www.nissuicon.co.jp/ir/calendar/",
+      "sources": [
+        {
+          "url": "https://www.nissuicon.co.jp/ir/calendar/",
+          "next_only": true,
+          "render": true
+        }
+      ],
+      "about": "上下水道の設計とコンサルティングの大手。2024年に上場しました。"
+    },
+    {
+      "id": "4642",
+      "name": "オリジナル設計",
+      "name_en": "Original Engineering Consultants",
+      "market": "JP",
+      "role": "leader",
+      "industry": "water",
+      "category": "設計・工事・点検",
+      "lang": "ja",
+      "tz": "Asia/Tokyo",
+      "ir_url": "https://www.oec-solution.co.jp/ir/calendar/",
+      "sources": [
+        {
+          "url": "https://www.oec-solution.co.jp/ir/calendar/"
+        }
+      ],
+      "manual": true,
+      "manual_reason": "会社のサイトが自動取得を断っているか、予定のページから決算日を機械で読めないため、Yahoo Finance の予定日と、定期の確認（manual_dates.json）で補う（2026-12-26 確認）",
+      "about": "上下水道が専門の設計会社。古い施設の診断や、更新の計画づくりを手がけます。"
+    },
+    {
+      "id": "1844",
+      "name": "大盛工業",
+      "name_en": "Ohmori",
+      "market": "JP",
+      "role": "leader",
+      "industry": "water",
+      "category": "設計・工事・点検",
+      "lang": "ja",
+      "tz": "Asia/Tokyo",
+      "ir_url": "https://www.ohmori.co.jp/ir/",
+      "sources": [
+        {
+          "url": "https://www.ohmori.co.jp/ir/"
+        }
+      ],
+      "manual": true,
+      "manual_reason": "会社のサイトが自動取得を断っているか、予定のページから決算日を機械で読めないため、Yahoo Finance の予定日と、定期の確認（manual_dates.json）で補う（2026-12-26 確認）",
+      "about": "東京都の下水道と水道の工事が中心の建設会社。古い管の中に新しい管を通す工事ができます。"
+    },
+    {
+      "id": "1981",
+      "name": "協和日成",
+      "name_en": "Kyowa Nissei",
+      "market": "JP",
+      "role": "leader",
+      "industry": "water",
+      "category": "設計・工事・点検",
+      "lang": "ja",
+      "tz": "Asia/Tokyo",
+      "ir_url": "https://www.kyowa-nissei.co.jp/ir/calendar.html",
+      "sources": [
+        {
+          "url": "https://www.kyowa-nissei.co.jp/ir/calendar.html"
+        }
+      ],
+      "manual": true,
+      "manual_reason": "会社のサイトが自動取得を断っているか、予定のページから決算日を機械で読めないため、Yahoo Finance の予定日と、定期の確認（manual_dates.json）で補う（2026-12-26 確認）",
+      "about": "東京ガスのガス管の工事が柱の会社。東京都の水道管の工事も手がけます。"
+    },
+    {
+      "id": "1967",
+      "name": "ヤマト",
+      "name_en": "Yamato",
+      "market": "JP",
+      "role": "leader",
+      "industry": "water",
+      "category": "設計・工事・点検",
+      "lang": "ja",
+      "tz": "Asia/Tokyo",
+      "usual_time": "15:00",
+      "ir_url": "https://www.yamato-se.co.jp",
+      "sources": [
+        {
+          "url": "https://www.yamato-se.co.jp"
+        }
+      ],
+      "manual": true,
+      "manual_reason": "会社のサイトが自動取得を断っているか、予定のページから決算日を機械で読めないため、Yahoo Finance の予定日と、定期の確認（manual_dates.json）で補う（2026-12-26 確認）",
+      "about": "群馬県の設備工事の会社。空調のほか、上下水道の施設の工事と運営も手がけます。"
+    },
+    {
+      "id": "1997",
+      "name": "暁飯島工業",
+      "name_en": "Akatsuki Iijima",
+      "market": "JP",
+      "role": "leader",
+      "industry": "water",
+      "category": "設計・工事・点検",
+      "lang": "ja",
+      "tz": "Asia/Tokyo",
+      "ir_url": "https://www.eazima.co.jp/ir/",
+      "sources": [
+        {
+          "url": "https://www.eazima.co.jp/ir/"
+        }
+      ],
+      "manual": true,
+      "manual_reason": "会社のサイトが自動取得を断っているか、予定のページから決算日を機械で読めないため、Yahoo Finance の予定日と、定期の確認（manual_dates.json）で補う（2026-12-26 確認）",
+      "about": "茨城県水戸市の設備工事の会社。給排水、空調と、上下水道の工事をします。"
+    },
+    {
+      "id": "9755",
+      "name": "応用地質",
+      "name_en": "Oyo",
+      "market": "JP",
+      "role": "leader",
+      "industry": "water",
+      "category": "設計・工事・点検",
+      "lang": "ja",
+      "tz": "Asia/Tokyo",
+      "ir_url": "https://www.oyo.co.jp/investor-relations/ir-calendar/",
+      "sources": [
+        {
+          "url": "https://www.oyo.co.jp/investor-relations/ir-calendar/"
+        }
+      ],
+      "manual": true,
+      "manual_reason": "会社のサイトが自動取得を断っているか、予定のページから決算日を機械で読めないため、Yahoo Finance の予定日と、定期の確認（manual_dates.json）で補う（2026-12-26 確認）",
+      "about": "地質調査の最大手。道路の下の空洞を探す調査も手がけます。"
+    },
+    {
+      "id": "2498",
+      "name": "オリエンタルコンサルタンツホールディングス",
+      "name_en": "Oriental Consultants Holdings",
+      "market": "JP",
+      "role": "leader",
+      "industry": "water",
+      "category": "設計・工事・点検",
+      "lang": "ja",
+      "tz": "Asia/Tokyo",
+      "ir_url": "https://www.oriconhd.jp/ir/",
+      "sources": [
+        {
+          "url": "https://www.oriconhd.jp/ir/",
+          "next_only": true
+        }
+      ],
+      "about": "道路、鉄道、水道などの設計とコンサルティングの会社。海外の国づくりの仕事も多くあります。"
+    },
+    {
+      "id": "9248",
+      "name": "人・夢・技術グループ",
+      "name_en": "People, Dreams & Technologies Group",
+      "market": "JP",
+      "role": "leader",
+      "industry": "water",
+      "category": "設計・工事・点検",
+      "lang": "ja",
+      "tz": "Asia/Tokyo",
+      "ir_url": "https://www.pdt-g.co.jp/ir/calendar.html",
+      "sources": [
+        {
+          "url": "https://www.pdt-g.co.jp/ir/calendar.html"
+        }
+      ],
+      "manual": true,
+      "manual_reason": "会社のサイトが自動取得を断っているか、予定のページから決算日を機械で読めないため、Yahoo Finance の予定日と、定期の確認（manual_dates.json）で補う（2026-12-26 確認）",
+      "about": "橋の設計で知られる長大の親会社。道路や水のインフラの設計とコンサルティングをします。"
+    },
+    {
+      "id": "9647",
+      "name": "協和コンサルタンツ",
+      "name_en": "Kyowa Engineering Consultants",
+      "market": "JP",
+      "role": "leader",
+      "industry": "water",
+      "category": "設計・工事・点検",
+      "lang": "ja",
+      "tz": "Asia/Tokyo",
+      "ir_url": "https://www.kyowa-c.co.jp",
+      "sources": [
+        {
+          "url": "https://www.kyowa-c.co.jp"
+        }
+      ],
+      "manual": true,
+      "manual_reason": "会社のサイトが自動取得を断っているか、予定のページから決算日を機械で読めないため、Yahoo Finance の予定日と、定期の確認（manual_dates.json）で補う（2026-12-26 確認）",
+      "about": "道路や河川、上下水道の設計をする建設コンサルタントです。"
+    },
+    {
+      "id": "6091",
+      "name": "ウエスコホールディングス",
+      "name_en": "Wesco Holdings",
+      "market": "JP",
+      "role": "leader",
+      "industry": "water",
+      "category": "設計・工事・点検",
+      "lang": "ja",
+      "tz": "Asia/Tokyo",
+      "ir_url": "https://www.wescohd.co.jp/ir",
+      "sources": [
+        {
+          "url": "https://www.wescohd.co.jp/ir"
+        }
+      ],
+      "manual": true,
+      "manual_reason": "会社のサイトが自動取得を断っているか、予定のページから決算日を機械で読めないため、Yahoo Finance の予定日と、定期の確認（manual_dates.json）で補う（2026-12-26 確認）",
+      "about": "岡山県の建設コンサルタント。川や道路、上下水道の設計のほか、水族館の運営もします。"
+    },
+    {
+      "id": "1787",
+      "name": "ナカボーテック",
+      "name_en": "Nakabohtec Corrosion Protecting",
+      "market": "JP",
+      "role": "leader",
+      "industry": "water",
+      "category": "設計・工事・点検",
+      "lang": "ja",
+      "tz": "Asia/Tokyo",
+      "ir_url": "https://www.nakabohtec.co.jp",
+      "sources": [
+        {
+          "url": "https://www.nakabohtec.co.jp"
+        }
+      ],
+      "manual": true,
+      "manual_reason": "会社のサイトが自動取得を断っているか、予定のページから決算日を機械で読めないため、Yahoo Finance の予定日と、定期の確認（manual_dates.json）で補う（2026-12-26 確認）",
+      "about": "金属のさびを電気で防ぐ工事の専門の会社。港、水道の施設、地下の管を守ります。"
+    },
+    {
+      "id": "1822",
+      "name": "大豊建設",
+      "name_en": "Daiho",
+      "market": "JP",
+      "role": "leader",
+      "industry": "water",
+      "category": "設計・工事・点検",
+      "lang": "ja",
+      "tz": "Asia/Tokyo",
+      "ir_url": "https://www.daiho.co.jp/ir/",
+      "sources": [
+        {
+          "url": "https://www.daiho.co.jp/ir/"
+        }
+      ],
+      "manual": true,
+      "manual_reason": "会社のサイトが自動取得を断っているか、予定のページから決算日を機械で読めないため、Yahoo Finance の予定日と、定期の確認（manual_dates.json）で補う（2026-12-26 確認）",
+      "about": "下水道のトンネルなど、地下の工事が得意な建設会社です。"
+    },
+    {
+      "id": "218A",
+      "name": "Liberaware",
+      "name_en": "Liberaware",
+      "market": "JP",
+      "role": "leader",
+      "industry": "water",
+      "category": "設計・工事・点検",
+      "lang": "ja",
+      "tz": "Asia/Tokyo",
+      "ir_url": "https://liberaware.co.jp/ir/calendar/",
+      "sources": [
+        {
+          "url": "https://liberaware.co.jp/ir/calendar/",
+          "next_only": true,
+          "render": true
+        }
+      ],
+      "about": "狭い場所を飛ぶ小さなドローンの会社。下水管や工場の配管の中を点検します。"
+    },
+    {
+      "id": "2311",
+      "name": "エプコ",
+      "name_en": "EPCO",
+      "market": "JP",
+      "role": "leader",
+      "industry": "water",
+      "category": "設計・工事・点検",
+      "lang": "ja",
+      "tz": "Asia/Tokyo",
+      "ir_url": "https://www.epco.co.jp/ir/schedule/",
+      "sources": [
+        {
+          "url": "https://www.epco.co.jp/ir/schedule/"
+        }
+      ],
+      "manual": true,
+      "manual_reason": "会社のサイトが自動取得を断っているか、予定のページから決算日を機械で読めないため、Yahoo Finance の予定日と、定期の確認（manual_dates.json）で補う（2026-12-26 確認）",
+      "about": "住宅の給排水の設計の大手。設備の受付サービスと、太陽光の工事も手がけます。"
+    },
+    {
+      "id": "1716",
+      "name": "第一カッター興業",
+      "name_en": "Daiichi Cutter Kogyo",
+      "market": "JP",
+      "role": "leader",
+      "industry": "water",
+      "category": "設計・工事・点検",
+      "lang": "ja",
+      "tz": "Asia/Tokyo",
+      "ir_url": "https://www.daiichi-cutter.co.jp/ir/",
+      "sources": [
+        {
+          "url": "https://www.daiichi-cutter.co.jp/ir/"
+        }
+      ],
+      "manual": true,
+      "manual_reason": "会社のサイトが自動取得を断っているか、予定のページから決算日を機械で読めないため、Yahoo Finance の予定日と、定期の確認（manual_dates.json）で補う（2026-12-26 確認）",
+      "about": "コンクリートを切ったり削ったりする工事の専門の会社。管の洗浄や、貯水槽の清掃も手がけます。"
+    },
+    {
+      "id": "AWK",
+      "name": "アメリカン・ウォーター・ワークス",
+      "name_en": "American Water Works",
+      "market": "US",
+      "role": "leader",
+      "industry": "water",
+      "category": "上下水道の運営",
+      "lang": "en",
+      "tz": "America/New_York",
+      "usual_time": "16:15",
+      "ir_url": "https://ir.amwater.com/phoenix.zhtml?c=215126&p=irol-irhome",
+      "sources": [
+        {
+          "url": "https://ir.amwater.com/phoenix.zhtml?c=215126&p=irol-irhome"
+        }
+      ],
+      "manual": true,
+      "manual_reason": "会社のサイトが自動取得を断っているか、予定のページから決算日を機械で読めないため、Yahoo Finance の予定日と、定期の確認（manual_dates.json）で補う（2026-12-26 確認）",
+      "about": "米国で最大の水道会社。14の州で水道と下水道を運営し、エッセンシャル・ユーティリティーズとの合併を進めています。"
+    },
+    {
+      "id": "WTRG",
+      "name": "エッセンシャル・ユーティリティーズ",
+      "name_en": "Essential Utilities",
+      "market": "US",
+      "role": "leader",
+      "industry": "water",
+      "category": "上下水道の運営",
+      "lang": "en",
+      "tz": "America/New_York",
+      "usual_time": "16:15",
+      "ir_url": "https://ir.aquaamerica.com/",
+      "sources": [
+        {
+          "url": "https://ir.aquaamerica.com/"
+        }
+      ],
+      "manual": true,
+      "manual_reason": "会社のサイトが自動取得を断っているか、予定のページから決算日を機械で読めないため、Yahoo Finance の予定日と、定期の確認（manual_dates.json）で補う（2026-12-26 確認）",
+      "about": "ペンシルベニア州などの水道と、天然ガスの会社。アメリカン・ウォーターとの合併を進めています。"
+    },
+    {
+      "id": "CWT",
+      "name": "ウォーターマーク・ユーティリティーズ",
+      "name_en": "Watermark Utilities",
+      "market": "US",
+      "role": "leader",
+      "industry": "water",
+      "category": "上下水道の運営",
+      "lang": "en",
+      "tz": "America/New_York",
+      "usual_time": "06:00",
+      "ir_url": "https://ir.calwatergroup.com/default.aspx",
+      "sources": [
+        {
+          "url": "https://ir.calwatergroup.com/default.aspx"
+        }
+      ],
+      "manual": true,
+      "manual_reason": "会社のサイトが自動取得を断っているか、予定のページから決算日を機械で読めないため、Yahoo Finance の予定日と、定期の確認（manual_dates.json）で補う（2026-12-26 確認）",
+      "about": "前の名前はカリフォルニア・ウォーター・サービス。カリフォルニア州が中心の水道会社で、米国西部のほかの州にも広げています。"
+    },
+    {
+      "id": "AWR",
+      "name": "アメリカン・ステーツ・ウォーター",
+      "name_en": "American States Water",
+      "market": "US",
+      "role": "leader",
+      "industry": "water",
+      "category": "上下水道の運営",
+      "lang": "en",
+      "tz": "America/New_York",
+      "usual_time": "16:15",
+      "ir_url": "https://phx.corporate-ir.net/phoenix.zhtml?c=87080&p=irol-irhome",
+      "sources": [
+        {
+          "url": "https://phx.corporate-ir.net/phoenix.zhtml?c=87080&p=irol-irhome"
+        }
+      ],
+      "manual": true,
+      "manual_reason": "会社のサイトが自動取得を断っているか、予定のページから決算日を機械で読めないため、Yahoo Finance の予定日と、定期の確認（manual_dates.json）で補う（2026-12-26 確認）",
+      "about": "カリフォルニア州の水道会社。軍の基地の水道の運営も、50年の契約で受けています。"
+    },
+    {
+      "id": "HTO",
+      "name": "H2Oアメリカ",
+      "name_en": "H2O America",
+      "market": "US",
+      "role": "leader",
+      "industry": "water",
+      "category": "上下水道の運営",
+      "lang": "en",
+      "tz": "America/New_York",
+      "usual_time": "16:15",
+      "ir_url": "https://www.h2o-america.com",
+      "sources": [
+        {
+          "url": "https://www.h2o-america.com"
+        }
+      ],
+      "manual": true,
+      "manual_reason": "会社のサイトが自動取得を断っているか、予定のページから決算日を機械で読めないため、Yahoo Finance の予定日と、定期の確認（manual_dates.json）で補う（2026-12-26 確認）",
+      "about": "前の名前はSJWグループ。シリコンバレーのサンノゼなど、4つの州で水道を運営します。"
+    },
+    {
+      "id": "MSEX",
+      "name": "ミドルセックス・ウォーター",
+      "name_en": "Middlesex Water",
+      "market": "US",
+      "role": "leader",
+      "industry": "water",
+      "category": "上下水道の運営",
+      "lang": "en",
+      "tz": "America/New_York",
+      "usual_time": "16:15",
+      "ir_url": "https://investors.middlesexwater.com/",
+      "sources": [
+        {
+          "url": "https://investors.middlesexwater.com/"
+        }
+      ],
+      "manual": true,
+      "manual_reason": "会社のサイトが自動取得を断っているか、予定のページから決算日を機械で読めないため、Yahoo Finance の予定日と、定期の確認（manual_dates.json）で補う（2026-12-26 確認）",
+      "about": "ニュージャージー州とデラウェア州の水道会社です。"
+    },
+    {
+      "id": "YORW",
+      "name": "ヨーク・ウォーター",
+      "name_en": "York Water",
+      "market": "US",
+      "role": "leader",
+      "industry": "water",
+      "category": "上下水道の運営",
+      "lang": "en",
+      "tz": "America/New_York",
+      "usual_time": "08:00",
+      "ir_url": "https://www.yorkwater.com/investor-relations/",
+      "sources": [
+        {
+          "url": "https://www.yorkwater.com/investor-relations/"
+        }
+      ],
+      "manual": true,
+      "manual_reason": "会社のサイトが自動取得を断っているか、予定のページから決算日を機械で読めないため、Yahoo Finance の予定日と、定期の確認（manual_dates.json）で補う（2026-12-26 確認）",
+      "about": "1816年からペンシルベニア州で続く水道会社。200年以上、配当を出しています。"
+    },
+    {
+      "id": "ARTNA",
+      "name": "アーテジアン・リソーシズ",
+      "name_en": "Artesian Resources",
+      "market": "US",
+      "role": "leader",
+      "industry": "water",
+      "category": "上下水道の運営",
+      "lang": "en",
+      "tz": "America/New_York",
+      "usual_time": "08:00",
+      "ir_url": "https://www.artesianwater.com/investor-relations",
+      "sources": [
+        {
+          "url": "https://www.artesianwater.com/investor-relations"
+        }
+      ],
+      "manual": true,
+      "manual_reason": "会社のサイトが自動取得を断っているか、予定のページから決算日を機械で読めないため、Yahoo Finance の予定日と、定期の確認（manual_dates.json）で補う（2026-12-26 確認）",
+      "about": "デラウェア州の水道と下水の会社です。"
+    },
+    {
+      "id": "GWRS",
+      "name": "グローバル・ウォーター・リソーシズ",
+      "name_en": "Global Water Resources",
+      "market": "US",
+      "role": "leader",
+      "industry": "water",
+      "category": "上下水道の運営",
+      "lang": "en",
+      "tz": "America/New_York",
+      "usual_time": "16:15",
+      "ir_url": "https://www.gwresources.com/contact-investor-relations",
+      "sources": [
+        {
+          "url": "https://www.gwresources.com/contact-investor-relations"
+        }
+      ],
+      "manual": true,
+      "manual_reason": "会社のサイトが自動取得を断っているか、予定のページから決算日を機械で読めないため、Yahoo Finance の予定日と、定期の確認（manual_dates.json）で補う（2026-12-26 確認）",
+      "about": "アリゾナ州フェニックスの近くで、水道と、使った水の再利用を手がける会社です。"
+    },
+    {
+      "id": "CWCO",
+      "name": "コンソリデーテッド・ウォーター",
+      "name_en": "Consolidated Water",
+      "market": "US",
+      "role": "leader",
+      "industry": "water",
+      "category": "上下水道の運営",
+      "lang": "en",
+      "tz": "America/New_York",
+      "usual_time": "16:15",
+      "ir_url": "https://cwco.com",
+      "sources": [
+        {
+          "url": "https://cwco.com"
+        }
+      ],
+      "manual": true,
+      "manual_reason": "会社のサイトが自動取得を断っているか、予定のページから決算日を機械で読めないため、Yahoo Finance の予定日と、定期の確認（manual_dates.json）で補う（2026-12-26 確認）",
+      "about": "海水を真水にして届ける会社。カリブ海のケイマン諸島が中心で、米国でも水処理の施設をつくります。"
+    },
+    {
+      "id": "PCYO",
+      "name": "ピュア・サイクル",
+      "name_en": "Pure Cycle",
+      "market": "US",
+      "role": "leader",
+      "industry": "water",
+      "category": "上下水道の運営",
+      "lang": "en",
+      "tz": "America/New_York",
+      "usual_time": "16:15",
+      "ir_url": "https://www.purecyclewater.com/investors",
+      "sources": [
+        {
+          "url": "https://www.purecyclewater.com/investors"
+        }
+      ],
+      "manual": true,
+      "manual_reason": "会社のサイトが自動取得を断っているか、予定のページから決算日を機械で読めないため、Yahoo Finance の予定日と、定期の確認（manual_dates.json）で補う（2026-12-26 確認）",
+      "about": "コロラド州デンバーの近くで、水道と住宅地の開発を手がける会社です。"
+    },
+    {
+      "id": "CDZI",
+      "name": "カディス",
+      "name_en": "Cadiz",
+      "market": "US",
+      "role": "leader",
+      "industry": "water",
+      "category": "上下水道の運営",
+      "lang": "en",
+      "tz": "America/New_York",
+      "usual_time": "16:15",
+      "ir_url": "https://cadizinc.com/investor-relations/",
+      "sources": [
+        {
+          "url": "https://cadizinc.com/investor-relations/"
+        }
+      ],
+      "manual": true,
+      "manual_reason": "会社のサイトが自動取得を断っているか、予定のページから決算日を機械で読めないため、Yahoo Finance の予定日と、定期の確認（manual_dates.json）で補う（2026-12-26 確認）",
+      "about": "カリフォルニア州の砂漠の地下水を、都市に送る計画を進める会社です。"
+    },
+    {
+      "id": "SBS",
+      "name": "サベスピ",
+      "name_en": "Sabesp",
+      "market": "INTL",
+      "role": "leader",
+      "industry": "water",
+      "category": "上下水道の運営",
+      "lang": "en",
+      "tz": "America/Sao_Paulo",
+      "usual_time": "18:00",
+      "ir_url": "https://www.sabesp.com.br",
+      "sources": [
+        {
+          "url": "https://www.sabesp.com.br"
+        }
+      ],
+      "manual": true,
+      "manual_reason": "会社のサイトが自動取得を断っているか、予定のページから決算日を機械で読めないため、Yahoo Finance の予定日と、定期の確認（manual_dates.json）で補う（2026-12-26 確認）",
+      "about": "ブラジルのサンパウロ州の水道会社で、世界でも最大級。2024年に民営化しました。"
+    },
+    {
+      "id": "SVT.L",
+      "name": "セバーン・トレント",
+      "name_en": "Severn Trent",
+      "market": "INTL",
+      "role": "leader",
+      "industry": "water",
+      "category": "上下水道の運営",
+      "lang": "en",
+      "tz": "Europe/London",
+      "usual_time": "07:00",
+      "ir_url": "https://www.severntrent.com/investors/",
+      "sources": [
+        {
+          "url": "https://www.severntrent.com/investors/"
+        }
+      ],
+      "manual": true,
+      "manual_reason": "会社のサイトが自動取得を断っているか、予定のページから決算日を機械で読めないため、Yahoo Finance の予定日と、定期の確認（manual_dates.json）で補う（2026-12-26 確認）",
+      "about": "英国の中部の水道会社。上下水道の設備に、決まった料金の中から大きな投資をしています。"
+    },
+    {
+      "id": "UU.L",
+      "name": "ユナイテッド・ユーティリティーズ",
+      "name_en": "United Utilities",
+      "market": "INTL",
+      "role": "leader",
+      "industry": "water",
+      "category": "上下水道の運営",
+      "lang": "en",
+      "tz": "Europe/London",
+      "usual_time": "07:00",
+      "ir_url": "https://corporate.unitedutilities.com/investors.aspx",
+      "sources": [
+        {
+          "url": "https://corporate.unitedutilities.com/investors.aspx"
+        }
+      ],
+      "manual": true,
+      "manual_reason": "会社のサイトが自動取得を断っているか、予定のページから決算日を機械で読めないため、Yahoo Finance の予定日と、定期の確認（manual_dates.json）で補う（2026-12-26 確認）",
+      "about": "英国の北西部、マンチェスターなどの水道会社です。"
+    },
+    {
+      "id": "PNN.L",
+      "name": "ペノン・グループ",
+      "name_en": "Pennon Group",
+      "market": "INTL",
+      "role": "leader",
+      "industry": "water",
+      "category": "上下水道の運営",
+      "lang": "en",
+      "tz": "Europe/London",
+      "usual_time": "07:00",
+      "ir_url": "https://www.pennon-group.co.uk",
+      "sources": [
+        {
+          "url": "https://www.pennon-group.co.uk"
+        }
+      ],
+      "manual": true,
+      "manual_reason": "会社のサイトが自動取得を断っているか、予定のページから決算日を機械で読めないため、Yahoo Finance の予定日と、定期の確認（manual_dates.json）で補う（2026-12-26 確認）",
+      "about": "英国の南西部の水道会社。サウス・ウェスト・ウォーターなどを持っています。"
+    },
+    {
+      "id": "VIE.PA",
+      "name": "ヴェオリア",
+      "name_en": "Veolia Environnement",
+      "market": "INTL",
+      "role": "leader",
+      "industry": "water",
+      "category": "上下水道の運営",
+      "lang": "en",
+      "tz": "Europe/Paris",
+      "usual_time": "07:30",
+      "ir_url": "https://www.veolia.com",
+      "sources": [
+        {
+          "url": "https://www.veolia.com"
+        }
+      ],
+      "manual": true,
+      "manual_reason": "会社のサイトが自動取得を断っているか、予定のページから決算日を機械で読めないため、Yahoo Finance の予定日と、定期の確認（manual_dates.json）で補う（2026-12-26 確認）",
+      "about": "水とごみとエネルギーのサービスで世界最大手。2022年にスエズの多くの事業を買収しました。"
+    },
+    {
+      "id": "ACE.MI",
+      "name": "アチェア",
+      "name_en": "ACEA",
+      "market": "INTL",
+      "role": "leader",
+      "industry": "water",
+      "category": "上下水道の運営",
+      "lang": "en",
+      "tz": "Europe/Rome",
+      "usual_time": "12:00",
+      "ir_url": "https://www.acea.it/contatti-investor-relations",
+      "sources": [
+        {
+          "url": "https://www.acea.it/contatti-investor-relations"
+        }
+      ],
+      "manual": true,
+      "manual_reason": "会社のサイトが自動取得を断っているか、予定のページから決算日を機械で読めないため、Yahoo Finance の予定日と、定期の確認（manual_dates.json）で補う（2026-12-26 確認）",
+      "about": "ローマの会社。イタリアで最大の水道と、電力の事業を持っています。"
+    },
+    {
+      "id": "HER.MI",
+      "name": "ヘラ",
+      "name_en": "Hera",
+      "market": "INTL",
+      "role": "leader",
+      "industry": "water",
+      "category": "上下水道の運営",
+      "lang": "en",
+      "tz": "Europe/Rome",
+      "usual_time": "12:00",
+      "ir_url": "https://www.gruppohera.it",
+      "sources": [
+        {
+          "url": "https://www.gruppohera.it"
+        }
+      ],
+      "manual": true,
+      "manual_reason": "会社のサイトが自動取得を断っているか、予定のページから決算日を機械で読めないため、Yahoo Finance の予定日と、定期の確認（manual_dates.json）で補う（2026-12-26 確認）",
+      "about": "イタリア北部の、ガス、電気、水道、ごみ処理の会社です。"
+    },
+    {
+      "id": "IRE.MI",
+      "name": "イレン",
+      "name_en": "Iren",
+      "market": "INTL",
+      "role": "leader",
+      "industry": "water",
+      "category": "上下水道の運営",
+      "lang": "en",
+      "tz": "Europe/Rome",
+      "usual_time": "12:00",
+      "ir_url": "https://www.gruppoiren.it/it/search.html?q=investor",
+      "sources": [
+        {
+          "url": "https://www.gruppoiren.it/it/search.html?q=investor"
+        }
+      ],
+      "manual": true,
+      "manual_reason": "会社のサイトが自動取得を断っているか、予定のページから決算日を機械で読めないため、Yahoo Finance の予定日と、定期の確認（manual_dates.json）で補う（2026-12-26 確認）",
+      "about": "イタリア北西部の、電気、ガス、水道、ごみ処理の会社です。"
+    },
+    {
+      "id": "0270.HK",
+      "name": "粤海投資",
+      "name_en": "Guangdong Investment",
+      "market": "INTL",
+      "role": "leader",
+      "industry": "water",
+      "category": "上下水道の運営",
+      "lang": "en",
+      "tz": "Asia/Hong_Kong",
+      "usual_time": "16:30",
+      "ir_url": "https://www.gdi.com.hk/en_US/investor-relations/financial-highlights",
+      "sources": [
+        {
+          "url": "https://www.gdi.com.hk/en_US/investor-relations/financial-highlights"
+        }
+      ],
+      "manual": true,
+      "manual_reason": "会社のサイトが自動取得を断っているか、予定のページから決算日を機械で読めないため、Yahoo Finance の予定日と、定期の確認（manual_dates.json）で補う（2026-12-26 確認）",
+      "about": "中国の広東省から香港に水を送る会社。水道と、不動産や商業施設の事業も持っています。"
+    },
+    {
+      "id": "0371.HK",
+      "name": "北控水務集団",
+      "name_en": "Beijing Enterprises Water Group",
+      "market": "INTL",
+      "role": "leader",
+      "industry": "water",
+      "category": "上下水道の運営",
+      "lang": "en",
+      "tz": "Asia/Hong_Kong",
+      "usual_time": "16:30",
+      "ir_url": "https://www.bewg.net",
+      "sources": [
+        {
+          "url": "https://www.bewg.net"
+        }
+      ],
+      "manual": true,
+      "manual_reason": "会社のサイトが自動取得を断っているか、予定のページから決算日を機械で読めないため、Yahoo Finance の予定日と、定期の確認（manual_dates.json）で補う（2026-12-26 確認）",
+      "about": "中国の下水処理と水道の最大手のひとつです。"
+    },
+    {
+      "id": "0855.HK",
+      "name": "中国水務集団",
+      "name_en": "China Water Affairs Group",
+      "market": "INTL",
+      "role": "leader",
+      "industry": "water",
+      "category": "上下水道の運営",
+      "lang": "en",
+      "tz": "Asia/Hong_Kong",
+      "usual_time": "16:30",
+      "ir_url": "https://www.chinawatergroup.com/ziliao_eng.html",
+      "sources": [
+        {
+          "url": "https://www.chinawatergroup.com/ziliao_eng.html"
+        }
+      ],
+      "manual": true,
+      "manual_reason": "会社のサイトが自動取得を断っているか、予定のページから決算日を機械で読めないため、Yahoo Finance の予定日と、定期の確認（manual_dates.json）で補う（2026-12-26 確認）",
+      "about": "中国の各地で水道を運営する会社。そのまま飲める水を届ける事業も広げています。"
+    },
+    {
+      "id": "0257.HK",
+      "name": "中国光大環境",
+      "name_en": "China Everbright Environment",
+      "market": "INTL",
+      "role": "leader",
+      "industry": "water",
+      "category": "上下水道の運営",
+      "lang": "en",
+      "tz": "Asia/Hong_Kong",
+      "usual_time": "16:30",
+      "ir_url": "https://www.cebenvironment.com",
+      "sources": [
+        {
+          "url": "https://www.cebenvironment.com"
+        }
+      ],
+      "manual": true,
+      "manual_reason": "会社のサイトが自動取得を断っているか、予定のページから決算日を機械で読めないため、Yahoo Finance の予定日と、定期の確認（manual_dates.json）で補う（2026-12-26 確認）",
+      "about": "中国のごみ発電の最大手。子会社で下水の処理も手がけます。"
+    },
+    {
+      "id": "XYL",
+      "name": "ザイレム",
+      "name_en": "Xylem",
+      "market": "US",
+      "role": "leader",
+      "industry": "water",
+      "category": "ポンプ・水の機械",
+      "lang": "en",
+      "tz": "America/New_York",
+      "usual_time": "06:55",
+      "ir_url": "https://www.xylem.com",
+      "sources": [
+        {
+          "url": "https://www.xylem.com"
+        }
+      ],
+      "manual": true,
+      "manual_reason": "会社のサイトが自動取得を断っているか、予定のページから決算日を機械で読めないため、Yahoo Finance の予定日と、定期の確認（manual_dates.json）で補う（2026-12-26 確認）",
+      "about": "水のポンプ、処理の装置、メーターまでそろう、水の技術の世界最大手です。"
+    },
+    {
+      "id": "PNR",
+      "name": "ペンテア",
+      "name_en": "Pentair",
+      "market": "US",
+      "role": "leader",
+      "industry": "water",
+      "category": "ポンプ・水の機械",
+      "lang": "en",
+      "tz": "America/New_York",
+      "usual_time": "06:55",
+      "ir_url": "https://investors.pentair.com/",
+      "sources": [
+        {
+          "url": "https://investors.pentair.com/"
+        }
+      ],
+      "manual": true,
+      "manual_reason": "会社のサイトが自動取得を断っているか、予定のページから決算日を機械で読めないため、Yahoo Finance の予定日と、定期の確認（manual_dates.json）で補う（2026-12-26 確認）",
+      "about": "プールの設備、家庭の浄水器、ポンプの大手です。"
+    },
+    {
+      "id": "FELE",
+      "name": "フランクリン・エレクトリック",
+      "name_en": "Franklin Electric",
+      "market": "US",
+      "role": "leader",
+      "industry": "water",
+      "category": "ポンプ・水の機械",
+      "lang": "en",
+      "tz": "America/New_York",
+      "usual_time": "07:00",
+      "ir_url": "https://www.franklin-electric.com/investors/",
+      "sources": [
+        {
+          "url": "https://www.franklin-electric.com/investors/"
+        }
+      ],
+      "manual": true,
+      "manual_reason": "会社のサイトが自動取得を断っているか、予定のページから決算日を機械で読めないため、Yahoo Finance の予定日と、定期の確認（manual_dates.json）で補う（2026-12-26 確認）",
+      "about": "井戸の水をくみ上げるポンプとモーターで世界の大手です。"
+    },
+    {
+      "id": "FLS",
+      "name": "フローサーブ",
+      "name_en": "Flowserve",
+      "market": "US",
+      "role": "leader",
+      "industry": "water",
+      "category": "ポンプ・水の機械",
+      "lang": "en",
+      "tz": "America/New_York",
+      "usual_time": "16:15",
+      "ir_url": "https://phx.corporate-ir.net/phoenix.zhtml?c=79032&p=irol-IRHome",
+      "sources": [
+        {
+          "url": "https://phx.corporate-ir.net/phoenix.zhtml?c=79032&p=irol-IRHome"
+        }
+      ],
+      "manual": true,
+      "manual_reason": "会社のサイトが自動取得を断っているか、予定のページから決算日を機械で読めないため、Yahoo Finance の予定日と、定期の確認（manual_dates.json）で補う（2026-12-26 確認）",
+      "about": "工場や発電所で使うポンプとバルブの世界的な大手。海水を真水にする施設にも納めます。"
+    },
+    {
+      "id": "IEX",
+      "name": "アイデックス",
+      "name_en": "IDEX",
+      "market": "US",
+      "role": "leader",
+      "industry": "water",
+      "category": "ポンプ・水の機械",
+      "lang": "en",
+      "tz": "America/New_York",
+      "usual_time": "16:15",
+      "ir_url": "https://phx.corporate-ir.net/phoenix.zhtml?c=83305&p=irol-irhome",
+      "sources": [
+        {
+          "url": "https://phx.corporate-ir.net/phoenix.zhtml?c=83305&p=irol-irhome"
+        }
+      ],
+      "manual": true,
+      "manual_reason": "会社のサイトが自動取得を断っているか、予定のページから決算日を機械で読めないため、Yahoo Finance の予定日と、定期の確認（manual_dates.json）で補う（2026-12-26 確認）",
+      "about": "流れる量を正確にそろえるポンプや計測の部品、消防の道具などをつくる会社です。"
+    },
+    {
+      "id": "GRC",
+      "name": "ゴーマン・ラップ",
+      "name_en": "Gorman-Rupp",
+      "market": "US",
+      "role": "leader",
+      "industry": "water",
+      "category": "ポンプ・水の機械",
+      "lang": "en",
+      "tz": "America/New_York",
+      "usual_time": "07:30",
+      "ir_url": "https://www.gormanrupp.com/en/investor_information?hsLang=en",
+      "sources": [
+        {
+          "url": "https://www.gormanrupp.com/en/investor_information?hsLang=en",
+          "next_only": true,
+          "style": "calendar"
+        }
+      ],
+      "about": "下水、消火、工事の現場で使うポンプの会社です。"
+    },
+    {
+      "id": "ERII",
+      "name": "エナジー・リカバリー",
+      "name_en": "Energy Recovery",
+      "market": "US",
+      "role": "leader",
+      "industry": "water",
+      "category": "ポンプ・水の機械",
+      "lang": "en",
+      "tz": "America/New_York",
+      "usual_time": "16:05",
+      "ir_url": "https://ir.energyrecovery.com/phoenix.zhtml?c=221013&p=irol-IRHome",
+      "sources": [
+        {
+          "url": "https://ir.energyrecovery.com/phoenix.zhtml?c=221013&p=irol-IRHome"
+        }
+      ],
+      "manual": true,
+      "manual_reason": "会社のサイトが自動取得を断っているか、予定のページから決算日を機械で読めないため、Yahoo Finance の予定日と、定期の確認（manual_dates.json）で補う（2026-12-26 確認）",
+      "about": "海水を真水にする施設で、使ったエネルギーを回収する装置の最大手です。"
+    },
+    {
+      "id": "LNN",
+      "name": "リンゼイ",
+      "name_en": "Lindsay",
+      "market": "US",
+      "role": "leader",
+      "industry": "water",
+      "category": "ポンプ・水の機械",
+      "lang": "en",
+      "tz": "America/New_York",
+      "usual_time": "06:45",
+      "ir_url": "https://www.lindsay.com/#",
+      "sources": [
+        {
+          "url": "https://www.lindsay.com/#"
+        }
+      ],
+      "manual": true,
+      "manual_reason": "会社のサイトが自動取得を断っているか、予定のページから決算日を機械で読めないため、Yahoo Finance の予定日と、定期の確認（manual_dates.json）で補う（2026-12-26 確認）",
+      "about": "広い畑に水をまく機械の大手。水の使いすぎを防ぐ仕組みも売っています。"
+    },
+    {
+      "id": "AOS",
+      "name": "A.O.スミス",
+      "name_en": "A. O. Smith",
+      "market": "US",
+      "role": "leader",
+      "industry": "water",
+      "category": "ポンプ・水の機械",
+      "lang": "en",
+      "tz": "America/New_York",
+      "usual_time": "06:00",
+      "ir_url": "https://investor.shareholder.com/aosmith/",
+      "sources": [
+        {
+          "url": "https://investor.shareholder.com/aosmith/"
+        }
+      ],
+      "manual": true,
+      "manual_reason": "会社のサイトが自動取得を断っているか、予定のページから決算日を機械で読めないため、Yahoo Finance の予定日と、定期の確認（manual_dates.json）で補う（2026-12-26 確認）",
+      "about": "給湯器の大手。家庭用の浄水器も売っています。"
+    },
+    {
+      "id": "SUN.SW",
+      "name": "スルザー",
+      "name_en": "Sulzer",
+      "market": "INTL",
+      "role": "leader",
+      "industry": "water",
+      "category": "ポンプ・水の機械",
+      "lang": "en",
+      "tz": "Europe/Zurich",
+      "usual_time": "07:00",
+      "ir_url": "https://www.sulzer.com/en/shared/search/events",
+      "sources": [
+        {
+          "url": "https://www.sulzer.com/en/shared/search/events"
+        }
+      ],
+      "manual": true,
+      "manual_reason": "会社のサイトが自動取得を断っているか、予定のページから決算日を機械で読めないため、Yahoo Finance の予定日と、定期の確認（manual_dates.json）で補う（2026-12-26 確認）",
+      "about": "ポンプと、液体を混ぜたり分けたりする設備の会社。下水のポンプでも大手です。"
+    },
+    {
+      "id": "KSB.DE",
+      "name": "KSB",
+      "name_en": "KSB",
+      "market": "INTL",
+      "role": "leader",
+      "industry": "water",
+      "category": "ポンプ・水の機械",
+      "lang": "en",
+      "tz": "Europe/Berlin",
+      "usual_time": "07:00",
+      "ir_url": "https://www.ksb.com/en-global/investor-relations/financial-calendar",
+      "sources": [
+        {
+          "url": "https://www.ksb.com/en-global/investor-relations/financial-calendar",
+          "next_only": true,
+          "style": "calendar"
+        }
+      ],
+      "about": "ドイツのポンプとバルブの大手。水道、下水、発電所、工場に使われます。"
+    },
+    {
+      "id": "ALFA.ST",
+      "name": "アルファ・ラバル",
+      "name_en": "Alfa Laval",
+      "market": "INTL",
+      "role": "leader",
+      "industry": "water",
+      "category": "ポンプ・水の機械",
+      "lang": "en",
+      "tz": "Europe/Stockholm",
+      "usual_time": "07:30",
+      "ir_url": "https://www.alfalaval.com/media/news/investors/2026/alfa-laval-initiates-full-integration-of-desmet-to-strengthen-oils-fats-and-biofuel-segments/",
+      "sources": [
+        {
+          "url": "https://www.alfalaval.com/media/news/investors/2026/alfa-laval-initiates-full-integration-of-desmet-to-strengthen-oils-fats-and-biofuel-segments/"
+        }
+      ],
+      "manual": true,
+      "manual_reason": "会社のサイトが自動取得を断っているか、予定のページから決算日を機械で読めないため、Yahoo Finance の予定日と、定期の確認（manual_dates.json）で補う（2026-12-26 確認）",
+      "about": "熱を移す装置と、液体を分ける遠心分離機の世界最大手。下水の汚泥の処理や、船でも使われます。"
+    },
+    {
+      "id": "ANDR.VI",
+      "name": "アンドリッツ",
+      "name_en": "Andritz",
+      "market": "INTL",
+      "role": "leader",
+      "industry": "water",
+      "category": "ポンプ・水の機械",
+      "lang": "en",
+      "tz": "Europe/Vienna",
+      "usual_time": "07:30",
+      "ir_url": "https://www.andritz.com/group-en/investors/investors-downloads/company-presentation",
+      "sources": [
+        {
+          "url": "https://www.andritz.com/group-en/investors/investors-downloads/company-presentation"
+        }
+      ],
+      "manual": true,
+      "manual_reason": "会社のサイトが自動取得を断っているか、予定のページから決算日を機械で読めないため、Yahoo Finance の予定日と、定期の確認（manual_dates.json）で補う（2026-12-26 確認）",
+      "about": "水力発電の設備、紙と鉄の機械、下水の汚泥を分ける装置をつくる、オーストリアの会社です。"
+    },
+    {
+      "id": "VLTO",
+      "name": "ベラルト",
+      "name_en": "Veralto",
+      "market": "US",
+      "role": "leader",
+      "industry": "water",
+      "category": "計測・水の薬品",
+      "lang": "en",
+      "tz": "America/New_York",
+      "usual_time": "16:15",
+      "ir_url": "https://investors.veralto.com",
+      "sources": [
+        {
+          "url": "https://investors.veralto.com"
+        }
+      ],
+      "manual": true,
+      "manual_reason": "会社のサイトが自動取得を断っているか、予定のページから決算日を機械で読めないため、Yahoo Finance の予定日と、定期の確認（manual_dates.json）で補う（2026-12-26 確認）",
+      "about": "水質を測るハックや、紫外線で水を消毒するトロージャンを持つ会社。2023年にダナハーから分かれました。"
+    },
+    {
+      "id": "BMI",
+      "name": "バジャー・メーター",
+      "name_en": "Badger Meter",
+      "market": "US",
+      "role": "leader",
+      "industry": "water",
+      "category": "計測・水の薬品",
+      "lang": "en",
+      "tz": "America/New_York",
+      "usual_time": "08:00",
+      "ir_url": "https://phx.corporate-ir.net/phoenix.zhtml?c=98069&p=irol-stockquote",
+      "sources": [
+        {
+          "url": "https://phx.corporate-ir.net/phoenix.zhtml?c=98069&p=irol-stockquote"
+        }
+      ],
+      "manual": true,
+      "manual_reason": "会社のサイトが自動取得を断っているか、予定のページから決算日を機械で読めないため、Yahoo Finance の予定日と、定期の確認（manual_dates.json）で補う（2026-12-26 確認）",
+      "about": "水道のスマートメーターの大手。下水や水質の監視の仕組みも広げています。"
+    },
+    {
+      "id": "ITRI",
+      "name": "アイトロン",
+      "name_en": "Itron",
+      "market": "US",
+      "role": "leader",
+      "industry": "water",
+      "category": "計測・水の薬品",
+      "lang": "en",
+      "tz": "America/New_York",
+      "usual_time": "08:30",
+      "ir_url": "https://investors.itron.com/",
+      "sources": [
+        {
+          "url": "https://investors.itron.com/"
+        }
+      ],
+      "manual": true,
+      "manual_reason": "会社のサイトが自動取得を断っているか、予定のページから決算日を機械で読めないため、Yahoo Finance の予定日と、定期の確認（manual_dates.json）で補う（2026-12-26 確認）",
+      "about": "電気、ガス、水道のスマートメーターの世界的な大手です。"
+    },
+    {
+      "id": "HWKN",
+      "name": "ホーキンス",
+      "name_en": "Hawkins",
+      "market": "US",
+      "role": "leader",
+      "industry": "water",
+      "category": "計測・水の薬品",
+      "lang": "en",
+      "tz": "America/New_York",
+      "usual_time": "16:10",
+      "ir_url": "https://www.hawkinsinc.com/investors",
+      "sources": [
+        {
+          "url": "https://www.hawkinsinc.com/investors"
+        }
+      ],
+      "manual": true,
+      "manual_reason": "会社のサイトが自動取得を断っているか、予定のページから決算日を機械で読めないため、Yahoo Finance の予定日と、定期の確認（manual_dates.json）で補う（2026-12-26 確認）",
+      "about": "浄水場や下水処理場で使う薬品を、米国で広く届ける会社です。"
+    },
+    {
+      "id": "KEMIRA.HE",
+      "name": "ケミラ",
+      "name_en": "Kemira",
+      "market": "INTL",
+      "role": "leader",
+      "industry": "water",
+      "category": "計測・水の薬品",
+      "lang": "en",
+      "tz": "Europe/Helsinki",
+      "usual_time": "08:30",
+      "ir_url": "https://www.kemira.com/investors/investor-calendar/",
+      "sources": [
+        {
+          "url": "https://www.kemira.com/investors/investor-calendar/",
+          "next_only": true,
+          "style": "calendar"
+        }
+      ],
+      "about": "フィンランドの化学会社。浄水場や製紙の工場で、水をきれいにする薬品をつくります。"
+    },
+    {
+      "id": "WTS",
+      "name": "ワッツ・ウォーター・テクノロジーズ",
+      "name_en": "Watts Water Technologies",
+      "market": "US",
+      "role": "leader",
+      "industry": "water",
+      "category": "水道管・継手・バルブ",
+      "lang": "en",
+      "tz": "America/New_York",
+      "usual_time": "16:15",
+      "ir_url": "https://www.wattswater.com/_investors/overview.asp",
+      "sources": [
+        {
+          "url": "https://www.wattswater.com/_investors/overview.asp"
+        }
+      ],
+      "manual": true,
+      "manual_reason": "会社のサイトが自動取得を断っているか、予定のページから決算日を機械で読めないため、Yahoo Finance の予定日と、定期の確認（manual_dates.json）で補う（2026-12-26 確認）",
+      "about": "建物の中の水の逆流や、水圧を抑えるバルブの大手です。"
+    },
+    {
+      "id": "MWA",
+      "name": "ミューラー・ウォーター・プロダクツ",
+      "name_en": "Mueller Water Products",
+      "market": "US",
+      "role": "leader",
+      "industry": "water",
+      "category": "水道管・継手・バルブ",
+      "lang": "en",
+      "tz": "America/New_York",
+      "usual_time": "16:15",
+      "ir_url": "https://ir.muellerwaterproducts.com/",
+      "sources": [
+        {
+          "url": "https://ir.muellerwaterproducts.com/"
+        }
+      ],
+      "manual": true,
+      "manual_reason": "会社のサイトが自動取得を断っているか、予定のページから決算日を機械で読めないため、Yahoo Finance の予定日と、定期の確認（manual_dates.json）で補う（2026-12-26 確認）",
+      "about": "水道のバルブと消火栓の米国の大手。漏れを見つける仕組みも売っています。"
+    },
+    {
+      "id": "ZWS",
+      "name": "ザーン・エルケイ・ウォーター",
+      "name_en": "Zurn Elkay Water Solutions",
+      "market": "US",
+      "role": "leader",
+      "industry": "water",
+      "category": "水道管・継手・バルブ",
+      "lang": "en",
+      "tz": "America/New_York",
+      "usual_time": "16:15",
+      "ir_url": "https://investors.zurnelkay.com",
+      "sources": [
+        {
+          "url": "https://investors.zurnelkay.com"
+        }
+      ],
+      "manual": true,
+      "manual_reason": "会社のサイトが自動取得を断っているか、予定のページから決算日を機械で読めないため、Yahoo Finance の予定日と、定期の確認（manual_dates.json）で補う（2026-12-26 確認）",
+      "about": "学校や病院で使う、排水の設備と水飲み場の浄水器の会社です。"
+    },
+    {
+      "id": "WMS",
+      "name": "アドバンスド・ドレナージ・システムズ",
+      "name_en": "Advanced Drainage Systems",
+      "market": "US",
+      "role": "leader",
+      "industry": "water",
+      "category": "水道管・継手・バルブ",
+      "lang": "en",
+      "tz": "America/New_York",
+      "usual_time": "06:30",
+      "ir_url": "https://investors.ads-pipe.com/home/default.aspx",
+      "sources": [
+        {
+          "url": "https://investors.ads-pipe.com/home/default.aspx"
+        }
+      ],
+      "manual": true,
+      "manual_reason": "会社のサイトが自動取得を断っているか、予定のページから決算日を機械で読めないため、Yahoo Finance の予定日と、定期の確認（manual_dates.json）で補う（2026-12-26 確認）",
+      "about": "雨水を流したりためたりする、樹脂の管の米国の最大手です。"
+    },
+    {
+      "id": "CNM",
+      "name": "コア・アンド・メイン",
+      "name_en": "Core & Main",
+      "market": "US",
+      "role": "leader",
+      "industry": "water",
+      "category": "水道管・継手・バルブ",
+      "lang": "en",
+      "tz": "America/New_York",
+      "usual_time": "07:00",
+      "ir_url": "https://ir.coreandmain.com/",
+      "sources": [
+        {
+          "url": "https://ir.coreandmain.com/"
+        }
+      ],
+      "manual": true,
+      "manual_reason": "会社のサイトが自動取得を断っているか、予定のページから決算日を機械で読めないため、Yahoo Finance の予定日と、定期の確認（manual_dates.json）で補う（2026-12-26 確認）",
+      "about": "水道の管、バルブ、メーターを、米国の自治体や工事会社に届ける商社の大手です。"
+    },
+    {
+      "id": "GF.SW",
+      "name": "ジョージ・フィッシャー",
+      "name_en": "Georg Fischer",
+      "market": "INTL",
+      "role": "leader",
+      "industry": "water",
+      "category": "水道管・継手・バルブ",
+      "lang": "en",
+      "tz": "Europe/Zurich",
+      "usual_time": "07:00",
+      "ir_url": "https://www.georgfischer.com/en/investors/financial-calendar.html",
+      "sources": [
+        {
+          "url": "https://www.georgfischer.com/en/investors/financial-calendar.html",
+          "next_only": true,
+          "style": "calendar"
+        }
+      ],
+      "about": "水、ガス、半導体の工場の超純水を流す、樹脂の管の世界的な大手です。"
+    },
+    {
+      "id": "GEBN.SW",
+      "name": "ゲベリット",
+      "name_en": "Geberit",
+      "market": "INTL",
+      "role": "leader",
+      "industry": "water",
+      "category": "水道管・継手・バルブ",
+      "lang": "en",
+      "tz": "Europe/Zurich",
+      "usual_time": "07:00",
+      "ir_url": "https://www.geberit.com",
+      "sources": [
+        {
+          "url": "https://www.geberit.com"
+        }
+      ],
+      "manual": true,
+      "manual_reason": "会社のサイトが自動取得を断っているか、予定のページから決算日を機械で読めないため、Yahoo Finance の予定日と、定期の確認（manual_dates.json）で補う（2026-12-26 確認）",
+      "about": "壁の中に入れるトイレの設備と、給排水の管で欧州の最大手です。"
+    },
+    {
+      "id": "AALB.AS",
+      "name": "アールバーツ",
+      "name_en": "Aalberts",
+      "market": "INTL",
+      "role": "leader",
+      "industry": "water",
+      "category": "水道管・継手・バルブ",
+      "lang": "en",
+      "tz": "Europe/Amsterdam",
+      "usual_time": "07:30",
+      "ir_url": "https://aalberts.com/investors",
+      "sources": [
+        {
+          "url": "https://aalberts.com/investors"
+        }
+      ],
+      "manual": true,
+      "manual_reason": "会社のサイトが自動取得を断っているか、予定のページから決算日を機械で読めないため、Yahoo Finance の予定日と、定期の確認（manual_dates.json）で補う（2026-12-26 確認）",
+      "about": "建物の配管の部品と、半導体の装置の部品をつくる、オランダの会社です。"
+    },
+    {
+      "id": "GEN.L",
+      "name": "ジェヌイット・グループ",
+      "name_en": "Genuit Group",
+      "market": "INTL",
+      "role": "leader",
+      "industry": "water",
+      "category": "水道管・継手・バルブ",
+      "lang": "en",
+      "tz": "Europe/London",
+      "usual_time": "07:00",
+      "ir_url": "https://www.genuitgroup.com/investors/",
+      "sources": [
+        {
+          "url": "https://www.genuitgroup.com/investors/"
+        }
+      ],
+      "manual": true,
+      "manual_reason": "会社のサイトが自動取得を断っているか、予定のページから決算日を機械で読めないため、Yahoo Finance の予定日と、定期の確認（manual_dates.json）で補う（2026-12-26 確認）",
+      "about": "英国の樹脂の管の大手。雨水の排水や、床暖房の製品もつくります。"
+    },
+    {
+      "id": "ROR.L",
+      "name": "ロトルク",
+      "name_en": "Rotork",
+      "market": "INTL",
+      "role": "leader",
+      "industry": "water",
+      "category": "水道管・継手・バルブ",
+      "lang": "en",
+      "tz": "Europe/London",
+      "usual_time": "07:00",
+      "ir_url": "https://www.rotork.com/en/investors",
+      "sources": [
+        {
+          "url": "https://www.rotork.com/en/investors"
+        }
+      ],
+      "manual": true,
+      "manual_reason": "会社のサイトが自動取得を断っているか、予定のページから決算日を機械で読めないため、Yahoo Finance の予定日と、定期の確認（manual_dates.json）で補う（2026-12-26 確認）",
+      "about": "バルブを自動で開け閉めする装置の世界の大手。水道、発電、石油の施設に使われます。"
+    },
+    {
+      "id": "WIE.VI",
+      "name": "ウィーナーベルガー",
+      "name_en": "Wienerberger",
+      "market": "INTL",
+      "role": "leader",
+      "industry": "water",
+      "category": "水道管・継手・バルブ",
+      "lang": "en",
+      "tz": "Europe/Vienna",
+      "usual_time": "07:30",
+      "ir_url": "https://www.wienerberger.com/en/investors/financial-calendar.html",
+      "sources": [
+        {
+          "url": "https://www.wienerberger.com/en/investors/financial-calendar.html"
+        }
+      ],
+      "manual": true,
+      "manual_reason": "会社のサイトが自動取得を断っているか、予定のページから決算日を機械で読めないため、Yahoo Finance の予定日と、定期の確認（manual_dates.json）で補う（2026-12-26 確認）",
+      "about": "れんがの世界最大手。水道と排水の管も、欧州で広く売っています。"
+    },
+    {
+      "id": "REH.AX",
+      "name": "リース",
+      "name_en": "Reece",
+      "market": "INTL",
+      "role": "leader",
+      "industry": "water",
+      "category": "水道管・継手・バルブ",
+      "lang": "en",
+      "tz": "Australia/Sydney",
+      "usual_time": "08:30",
+      "ir_url": "https://www.reece.com.au",
+      "sources": [
+        {
+          "url": "https://www.reece.com.au"
+        }
+      ],
+      "manual": true,
+      "manual_reason": "会社のサイトが自動取得を断っているか、予定のページから決算日を機械で読めないため、Yahoo Finance の予定日と、定期の確認（manual_dates.json）で補う（2026-12-26 確認）",
+      "about": "オーストラリアの水まわりと配管の資材の最大手。米国でも店を広げています。"
+    },
+    {
+      "id": "021240.KS",
+      "name": "コーウェイ",
+      "name_en": "Coway",
+      "market": "INTL",
+      "role": "leader",
+      "industry": "water",
+      "category": "水処理・超純水",
+      "lang": "en",
+      "tz": "Asia/Seoul",
+      "usual_time": "15:30",
+      "ir_url": "https://www.cowayir.co.kr/coway/eng/main.asp",
+      "sources": [
+        {
+          "url": "https://www.cowayir.co.kr/coway/eng/main.asp"
+        }
+      ],
+      "manual": true,
+      "manual_reason": "会社のサイトが自動取得を断っているか、予定のページから決算日を機械で読めないため、Yahoo Finance の予定日と、定期の確認（manual_dates.json）で補う（2026-12-26 確認）",
+      "backfill": false,
+      "about": "韓国の浄水器のレンタルの最大手。空気清浄機やマットレスも貸し出し、マレーシアでも伸びています。"
+    },
+    {
+      "id": "WABAG.NS",
+      "name": "VAテック・ワバグ",
+      "name_en": "VA Tech Wabag",
+      "market": "INTL",
+      "role": "leader",
+      "industry": "water",
+      "category": "水処理・超純水",
+      "lang": "en",
+      "tz": "Asia/Kolkata",
+      "usual_time": "17:30",
+      "ir_url": "https://www.wabag.com",
+      "sources": [
+        {
+          "url": "https://www.wabag.com"
+        }
+      ],
+      "manual": true,
+      "manual_reason": "会社のサイトが自動取得を断っているか、予定のページから決算日を機械で読めないため、Yahoo Finance の予定日と、定期の確認（manual_dates.json）で補う（2026-12-26 確認）",
+      "about": "インドの水処理の大手。海水を真水にする施設や下水処理場を、中東やアフリカでもつくります。"
+    },
+    {
+      "id": "IONEXCHANG.NS",
+      "name": "イオン・エクスチェンジ",
+      "name_en": "Ion Exchange (India)",
+      "market": "INTL",
+      "role": "leader",
+      "industry": "water",
+      "category": "水処理・超純水",
+      "lang": "en",
+      "tz": "Asia/Kolkata",
+      "usual_time": "17:30",
+      "ir_url": "https://www.ionexchangeglobal.com",
+      "sources": [
+        {
+          "url": "https://www.ionexchangeglobal.com"
+        }
+      ],
+      "manual": true,
+      "manual_reason": "会社のサイトが自動取得を断っているか、予定のページから決算日を機械で読めないため、Yahoo Finance の予定日と、定期の確認（manual_dates.json）で補う（2026-12-26 確認）",
+      "about": "インドの水処理の会社。水をきれいにする樹脂と薬品、工場向けの設備をつくります。"
+    },
+    {
+      "id": "WTTR",
+      "name": "セレクト・ウォーター・ソリューションズ",
+      "name_en": "Select Water Solutions",
+      "market": "US",
+      "role": "leader",
+      "industry": "water",
+      "category": "水処理・超純水",
+      "lang": "en",
+      "tz": "America/New_York",
+      "usual_time": "16:15",
+      "ir_url": "https://investors.selectwater.com",
+      "sources": [
+        {
+          "url": "https://investors.selectwater.com"
+        }
+      ],
+      "manual": true,
+      "manual_reason": "会社のサイトが自動取得を断っているか、予定のページから決算日を機械で読めないため、Yahoo Finance の予定日と、定期の確認（manual_dates.json）で補う（2026-12-26 確認）",
+      "about": "シェール油田で使う水を届け、出てきた水を再利用する会社です。"
+    },
+    {
+      "id": "WBI",
+      "name": "ウォーターブリッジ",
+      "name_en": "WaterBridge Infrastructure",
+      "market": "US",
+      "role": "leader",
+      "industry": "water",
+      "category": "水処理・超純水",
+      "lang": "en",
+      "tz": "America/New_York",
+      "usual_time": "16:15",
+      "ir_url": "https://wbinfra.com/investor-relations/investor-news/default.aspx",
+      "sources": [
+        {
+          "url": "https://wbinfra.com/investor-relations/investor-news/default.aspx"
+        }
+      ],
+      "manual": true,
+      "manual_reason": "会社のサイトが自動取得を断っているか、予定のページから決算日を機械で読めないため、Yahoo Finance の予定日と、定期の確認（manual_dates.json）で補う（2026-12-26 確認）",
+      "about": "シェール油田から出る水を管で集めて処理する会社。2025年に上場しました。"
+    },
+    {
+      "id": "ARQ",
+      "name": "アーク",
+      "name_en": "Arq",
+      "market": "US",
+      "role": "leader",
+      "industry": "water",
+      "category": "水処理・超純水",
+      "lang": "en",
+      "tz": "America/New_York",
+      "usual_time": "16:15",
+      "ir_url": "https://ir.arq.com",
+      "sources": [
+        {
+          "url": "https://ir.arq.com"
+        }
+      ],
+      "manual": true,
+      "manual_reason": "会社のサイトが自動取得を断っているか、予定のページから決算日を機械で読めないため、Yahoo Finance の予定日と、定期の確認（manual_dates.json）で補う（2026-12-26 確認）",
+      "about": "水や空気をきれいにする活性炭の会社。水道のPFAS（有機フッ素化合物）対策の製品も持っています。"
+    },
+    {
+      "id": "CECO",
+      "name": "シーコ・エンバイロメンタル",
+      "name_en": "CECO Environmental",
+      "market": "US",
+      "role": "leader",
+      "industry": "water",
+      "category": "水処理・超純水",
+      "lang": "en",
+      "tz": "America/New_York",
+      "usual_time": "08:00",
+      "ir_url": "https://www.cecoenviro.com/Investors.aspx",
+      "sources": [
+        {
+          "url": "https://www.cecoenviro.com/Investors.aspx"
+        }
+      ],
+      "manual": true,
+      "manual_reason": "会社のサイトが自動取得を断っているか、予定のページから決算日を機械で読めないため、Yahoo Finance の予定日と、定期の確認（manual_dates.json）で補う（2026-12-26 確認）",
+      "about": "工場の空気と水をきれいにする設備の会社です。"
+    },
+    {
+      "id": "TTEK",
+      "name": "テトラ・テック",
+      "name_en": "Tetra Tech",
+      "market": "US",
+      "role": "leader",
+      "industry": "water",
+      "category": "設計・工事・点検",
+      "lang": "en",
+      "tz": "America/New_York",
+      "usual_time": "16:15",
+      "ir_url": "https://investor.tetratech.com/",
+      "sources": [
+        {
+          "url": "https://investor.tetratech.com/"
+        }
+      ],
+      "manual": true,
+      "manual_reason": "会社のサイトが自動取得を断っているか、予定のページから決算日を機械で読めないため、Yahoo Finance の予定日と、定期の確認（manual_dates.json）で補う（2026-12-26 確認）",
+      "about": "水と環境の分野に強い、米国の大手の設計・コンサルティング会社です。"
+    },
+    {
+      "id": "STN",
+      "name": "スタンテック",
+      "name_en": "Stantec",
+      "market": "INTL",
+      "role": "leader",
+      "industry": "water",
+      "category": "設計・工事・点検",
+      "lang": "en",
+      "tz": "America/Edmonton",
+      "usual_time": "17:00",
+      "ir_url": "https://www.stantec.com/investorrelations.html",
+      "sources": [
+        {
+          "url": "https://www.stantec.com/investorrelations.html"
+        }
+      ],
+      "manual": true,
+      "manual_reason": "会社のサイトが自動取得を断っているか、予定のページから決算日を機械で読めないため、Yahoo Finance の予定日と、定期の確認（manual_dates.json）で補う（2026-12-26 確認）",
+      "about": "カナダの設計会社。上下水道や水害対策の設計で世界の大手です。"
+    },
+    {
+      "id": "WSP.TO",
+      "name": "WSPグローバル",
+      "name_en": "WSP Global",
+      "market": "INTL",
+      "role": "leader",
+      "industry": "water",
+      "category": "設計・工事・点検",
+      "lang": "en",
+      "tz": "America/Toronto",
+      "usual_time": "17:00",
+      "ir_url": "https://www.wsp.com",
+      "sources": [
+        {
+          "url": "https://www.wsp.com"
+        }
+      ],
+      "manual": true,
+      "manual_reason": "会社のサイトが自動取得を断っているか、予定のページから決算日を機械で読めないため、Yahoo Finance の予定日と、定期の確認（manual_dates.json）で補う（2026-12-26 確認）",
+      "about": "カナダの世界最大級の設計会社。交通、建物、水のインフラの設計をします。"
+    },
+    {
+      "id": "ARCAD.AS",
+      "name": "アルカディス",
+      "name_en": "Arcadis",
+      "market": "INTL",
+      "role": "leader",
+      "industry": "water",
+      "category": "設計・工事・点検",
+      "lang": "en",
+      "tz": "Europe/Amsterdam",
+      "usual_time": "07:00",
+      "ir_url": "https://ir.arcadis.com/",
+      "sources": [
+        {
+          "url": "https://ir.arcadis.com/"
+        }
+      ],
+      "manual": true,
+      "manual_reason": "会社のサイトが自動取得を断っているか、予定のページから決算日を機械で読めないため、Yahoo Finance の予定日と、定期の確認（manual_dates.json）で補う（2026-12-26 確認）",
+      "about": "オランダの設計会社。水害対策や上下水道の設計で世界に知られます。"
+    },
+    {
+      "id": "ONT",
+      "name": "オンテリス",
+      "name_en": "Onterris",
+      "market": "US",
+      "role": "leader",
+      "industry": "water",
+      "category": "設計・工事・点検",
+      "lang": "en",
+      "tz": "America/New_York",
+      "usual_time": "16:15",
+      "ir_url": "https://ir.onterris.com",
+      "sources": [
+        {
+          "url": "https://ir.onterris.com"
+        }
+      ],
+      "manual": true,
+      "manual_reason": "会社のサイトが自動取得を断っているか、予定のページから決算日を機械で読めないため、Yahoo Finance の予定日と、定期の確認（manual_dates.json）で補う（2026-12-26 確認）",
+      "about": "前の名前はモントローズ・エンバイロメンタル。水や土、空気の汚れを調べて取り除く会社で、PFAS（有機フッ素化合物）の処理も手がけます。"
     }
   ]
 }

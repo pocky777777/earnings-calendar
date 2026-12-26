@@ -6423,6 +6423,169 @@
    "source_name": "ニュースイッチ（日刊工業新聞）",
    "source": "https://newswitch.jp/p/48206",
    "checked": "2026-12-26"
+  },
+  {
+   "id": "wt-gesui-law",
+   "industry": "water",
+   "companies": [
+    "6370",
+    "9551",
+    "6332",
+    "575A",
+    "2325",
+    "261A",
+    "4642",
+    "5262",
+    "5602",
+    "1844",
+    "218A"
+   ],
+   "kind": "policy",
+   "title": "改正下水道法が施行",
+   "short": "改正下水道法の施行",
+   "note": "太い下水管を定期的に点検し、結果を公表する決まりができます。都道府県が市町村に代わって下水道を管理できるようにもなります。点検と工事の会社に関わる法律です。",
+   "date": "2027-01-12",
+   "tz": "Asia/Tokyo",
+   "source_name": "日本工業経済新聞",
+   "source": "https://www.nikoukei.co.jp/news/detail/566401",
+   "checked": "2026-12-26"
+  },
+  {
+   "id": "wt-nj-ok",
+   "industry": "water",
+   "companies": [
+    "AWK",
+    "WTRG"
+   ],
+   "kind": "merger",
+   "title": "アメリカン・ウォーターとエッセンシャルの合併、ニュージャージー州が承認",
+   "short": "合併をNJ州が承認",
+   "note": "州ごとの審査で5つ目の承認です。残るのはペンシルベニア、ノースカロライナ、テキサスの3州です。",
+   "date": "2026-12-16",
+   "tz": "America/New_York",
+   "result": "承認された。ペンシルベニア州では、12月14日に行政法判事が承認を勧告した",
+   "source_name": "Trend and Ticker",
+   "source": "https://trendandticker.com/news/markets/utilities/2026-12-16/american-water-awk-essential-merger-new-jersey-bill-credits",
+   "checked": "2026-12-26"
+  },
+  {
+   "id": "wt-awk-close",
+   "industry": "water",
+   "companies": [
+    "AWK",
+    "WTRG"
+   ],
+   "kind": "merger",
+   "title": "アメリカン・ウォーターとエッセンシャルの合併が完了する見込み",
+   "short": "米水道大手の合併",
+   "note": "米国の上場水道会社の1位と2位の合併です。ペンシルベニア州の委員会などの承認が残っています。契約の期限は4月26日で、延長もできます。",
+   "approx": "2027年3月末まで（会社の見込み）",
+   "from": "2027-01-04",
+   "to": "2027-03-31",
+   "source_name": "Smart Water Magazine",
+   "source": "https://smartwatermagazine.com/news/smart-water-magazine/judges-at-pennsylvanias-utility-regulator-back-american-water-essential-merger-with-an-82-million-customer-fund",
+   "checked": "2026-12-26"
+  },
+  {
+   "id": "wt-wwf",
+   "industry": "water",
+   "companies": [
+    "VIE.PA",
+    "XYL",
+    "6370"
+   ],
+   "kind": "event",
+   "title": "第11回 世界水フォーラム（サウジアラビア・リヤド）",
+   "short": "世界水フォーラム",
+   "note": "3年に1度の、水の分野で世界最大の国際会議です。海水を真水にする施設の計画が多い中東で開かれます。",
+   "date": "2027-03-21",
+   "date_end": "2027-03-25",
+   "tz": "Asia/Riyadh",
+   "source_name": "世界水フォーラム",
+   "source": "https://worldwaterforum.org/",
+   "checked": "2026-12-26"
+  },
+  {
+   "id": "wt-wppp",
+   "industry": "water",
+   "companies": [
+    "9551",
+    "6332",
+    "6370",
+    "575A",
+    "2325",
+    "261A",
+    "4642"
+   ],
+   "kind": "policy",
+   "title": "下水管を直す国の補助に、「ウォーターPPP」の導入決定が条件に",
+   "short": "ウォーターPPPが条件に",
+   "note": "2027年度から、古い下水管を取り替える補助を受けるには、上下水道の管理を民間にまとめて任せる方式の導入を決めていることが必要になります。運営を任される会社には追い風です。",
+   "date": "2027-04-01",
+   "tz": "Asia/Tokyo",
+   "source_name": "国土交通省",
+   "source": "https://www.mlit.go.jp/mizukokudo/sewerage/content/002021640.pdf",
+   "checked": "2026-12-26"
+  },
+  {
+   "id": "wt-ace27",
+   "industry": "water",
+   "companies": [
+    "XYL",
+    "BMI",
+    "MWA",
+    "CNM",
+    "VLTO"
+   ],
+   "kind": "event",
+   "title": "米国水道協会の年次大会「ACE27」（サンディエゴ）",
+   "short": "ACE27",
+   "note": "米国の水道会社と、管やメーターの会社が集まる展示会です。",
+   "date": "2027-06-13",
+   "date_end": "2027-06-16",
+   "tz": "America/Los_Angeles",
+   "source_name": "米国水道協会",
+   "source": "https://ace.awwa.org/future-ace-dates/",
+   "checked": "2026-12-26"
+  },
+  {
+   "id": "wt-uk-bill",
+   "industry": "water",
+   "companies": [
+    "SVT.L",
+    "UU.L",
+    "PNN.L"
+   ],
+   "kind": "policy",
+   "title": "英国の水道の法案、議会に提出へ",
+   "short": "英国の水道改革",
+   "note": "いまの監督機関オフワットをなくし、イングランドの水道の監督を1つにまとめる法案です。料金と投資の決め方が変わる可能性があります。",
+   "approx": "2027年中",
+   "from": "2027-01-05",
+   "to": "2027-12-31",
+   "source_name": "Smart Water Magazine",
+   "source": "https://smartwatermagazine.com/news/smart-water-magazine/england-and-wales-will-get-a-stronger-water-watchdog-ahead-of-a-2027-bill-abolishing-ofwat",
+   "checked": "2026-12-26"
+  },
+  {
+   "id": "wt-pfas31",
+   "industry": "water",
+   "companies": [
+    "AWK",
+    "XYL",
+    "VLTO",
+    "ARQ",
+    "ECL"
+   ],
+   "kind": "policy",
+   "title": "米国の水道水のPFAS規制、守る期限（延長の案）",
+   "short": "米PFAS規制の期限",
+   "note": "PFOAとPFOSという2つの物質を、水1リットルに4ナノグラム以下にする決まりです。いまの期限は2029年で、申請した水道は2031年まで延ばせる案が出ています。案は12月1日の時点で決まっていません。",
+   "date": "2031-04-26",
+   "tz": "America/New_York",
+   "source_name": "米議会調査局",
+   "source": "https://www.everycrsreport.com/files/2026-06-23_R49007_1cb70f69691fce50917aea54370b14a169211ab3.html",
+   "checked": "2026-12-26"
   }
  ]
 }

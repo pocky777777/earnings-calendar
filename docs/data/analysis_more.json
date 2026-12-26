@@ -27568,5 +27568,800 @@
     "url": "https://www.morningstar.com/news/pr-newswire/20261104ph88312/albemarle-reports-third-quarter-2026-results"
    }
   ]
+ },
+ "water": {
+  "updated": "2026-12-26",
+  "items": [
+   {
+    "id": "wt_xyl3",
+    "date": "2026-10-27",
+    "name": "ザイレム（7〜9月期）",
+    "when": "米国10/27（火）の朝に発表 → 同じ日に反応",
+    "kind": "earnings",
+    "companies": [
+     "XYL"
+    ],
+    "done": true,
+    "watch": [
+     "水道会社の投資",
+     "通期の見通し"
+    ],
+    "impact": [
+     {
+      "names": [
+       {
+        "name": "ペンテア",
+        "id": "PNR"
+       },
+       {
+        "name": "ベラルト",
+        "id": "VLTO"
+       },
+       {
+        "name": "バジャー・メーター",
+        "id": "BMI"
+       }
+      ],
+      "reason": "水の機械と計測の会社"
+     },
+     {
+      "names": [
+       {
+        "name": "酉島製作所",
+        "id": "6363"
+       },
+       {
+        "name": "鶴見製作所",
+        "id": "6351"
+       }
+      ],
+      "reason": "日本のポンプの会社"
+     }
+    ],
+    "verdict": {
+     "grade": "bad",
+     "label": "市場予想に届かず、通期も引き下げ",
+     "text": "調整後の1株利益1.44ドルで、市場予想は1.45ドル。売上は3%減の22億ドル"
+    },
+    "reaction": {
+     "grade": "bad",
+     "label": "大きく下げた",
+     "text": "その日は−14.2%"
+    },
+    "result": "通期の調整後の1株利益の見通しを、5.55〜5.70ドルから5.40〜5.45ドルに下げた。受注は、為替などの影響を除くと10%増えた。2つの事業を売る方針も発表した。"
+   },
+   {
+    "id": "wt_awk3",
+    "date": "2026-10-28",
+    "name": "アメリカン・ウォーター・ワークス（7〜9月期）",
+    "when": "米国10/28（水）の引け後に発表 → 10/29に反応",
+    "kind": "earnings",
+    "companies": [
+     "AWK"
+    ],
+    "done": true,
+    "watch": [
+     "料金の改定",
+     "エッセンシャルとの合併"
+    ],
+    "impact": [
+     {
+      "names": [
+       {
+        "name": "エッセンシャル・ユーティリティーズ",
+        "id": "WTRG"
+       },
+       {
+        "name": "アメリカン・ステーツ・ウォーター",
+        "id": "AWR"
+       },
+       {
+        "name": "ウォーターマーク・ユーティリティーズ",
+        "id": "CWT"
+       }
+      ],
+      "reason": "米国の水道会社"
+     }
+    ],
+    "verdict": {
+     "grade": "mixed",
+     "label": "1株利益は横ばい、見通しは上の方に",
+     "text": "1株利益は1.94ドルで前の年と同じ。調整後は2.00ドルで、前の年の1.89ドルを上回った"
+    },
+    "reaction": {
+     "grade": "good",
+     "label": "小幅高",
+     "text": "翌日は+1.7%"
+    },
+    "result": "2026年の調整後の1株利益の見通しを、6.07〜6.12ドルに絞った。2027年は6.53〜6.63ドルで、約8%の成長を見込む。"
+   },
+   {
+    "id": "wt_mw2",
+    "date": "2026-10-29",
+    "name": "メタウォーター（4〜9月期）",
+    "when": "10/29（木）に発表 → 10/30に反応",
+    "kind": "earnings",
+    "companies": [
+     "9551"
+    ],
+    "done": true,
+    "watch": [
+     "受注残の消化",
+     "通期の予想"
+    ],
+    "impact": [
+     {
+      "names": [
+       {
+        "name": "月島ホールディングス",
+        "id": "6332"
+       },
+       {
+        "name": "前澤ホールディングス",
+        "id": "575A"
+       },
+       {
+        "name": "栗田工業",
+        "id": "6370"
+       }
+      ],
+      "reason": "上下水道の設備の会社"
+     },
+     {
+      "names": [
+       {
+        "name": "NJS",
+        "id": "2325"
+       },
+       {
+        "name": "日水コン",
+        "id": "261A"
+       },
+       {
+        "name": "オリジナル設計",
+        "id": "4642"
+       }
+      ],
+      "reason": "上下水道の設計の会社"
+     }
+    ],
+    "verdict": {
+     "grade": "good",
+     "label": "通期の予想を引き上げ、最高益へ",
+     "text": "通期の経常利益の予想を19%引き上げ、配当も10円増やす"
+    },
+    "reaction": {
+     "grade": "good",
+     "label": "ストップ高",
+     "text": "翌日は+23.3%"
+    },
+    "result": "もともと最高益の予想だったが、さらに上乗せした。発表の翌日は、買い注文が集まってストップ高（1日に上がれる上限）になった。"
+   },
+   {
+    "id": "wt_vlto3",
+    "date": "2026-10-29",
+    "name": "ベラルト（7〜9月期）",
+    "when": "米国10/29（木）の引け後に発表 → 10/30に反応",
+    "kind": "earnings",
+    "companies": [
+     "VLTO"
+    ],
+    "done": true,
+    "watch": [
+     "水質を測る装置の需要",
+     "通期の見通し"
+    ],
+    "impact": [
+     {
+      "names": [
+       {
+        "name": "ザイレム",
+        "id": "XYL"
+       },
+       {
+        "name": "バジャー・メーター",
+        "id": "BMI"
+       },
+       {
+        "name": "エコラボ",
+        "id": "ECL"
+       }
+      ],
+      "reason": "水の計測と処理の会社"
+     },
+     {
+      "names": [
+       {
+        "name": "東亜ディーケーケー",
+        "id": "6848"
+       }
+      ],
+      "reason": "日本の水質計の会社"
+     }
+    ],
+    "verdict": {
+     "grade": "good",
+     "label": "市場予想を上回り、通期も引き上げ",
+     "text": "調整後の1株利益1.18ドルで、前の年より19%増。売上は7.5%増の15億1,000万ドル"
+    },
+    "reaction": {
+     "grade": "good",
+     "label": "上げた",
+     "text": "翌日は+6.8%"
+    },
+    "result": "2026年の調整後の1株利益の見通しを4.49〜4.52ドルに引き上げた。"
+   },
+   {
+    "id": "wt_org2",
+    "date": "2026-11-04",
+    "name": "オルガノ（4〜9月期）",
+    "when": "11/4（水）15:30に発表 → 11/5に反応",
+    "kind": "earnings",
+    "companies": [
+     "6368"
+    ],
+    "done": true,
+    "watch": [
+     "半導体の工場向けの超純水",
+     "利益率"
+    ],
+    "impact": [
+     {
+      "names": [
+       {
+        "name": "栗田工業",
+        "id": "6370"
+       },
+       {
+        "name": "野村マイクロ・サイエンス",
+        "id": "6254"
+       }
+      ],
+      "reason": "超純水の装置の会社"
+     }
+    ],
+    "verdict": {
+     "grade": "bad",
+     "label": "増収だが、利益は会社の予想に届かず",
+     "text": "売上946億円で14.3%増。経常利益は155億円で10.3%減り、会社の予想を11%下回った"
+    },
+    "reaction": {
+     "grade": "bad",
+     "label": "急落",
+     "text": "翌日は−19.6%"
+    },
+    "result": "通期の経常利益400億円の予想は変えなかった。10月〜翌年3月に利益を大きく伸ばす必要がある。"
+   },
+   {
+    "id": "wt_kur2",
+    "date": "2026-11-05",
+    "name": "栗田工業（4〜9月期）",
+    "when": "11/5（木）に発表",
+    "kind": "earnings",
+    "companies": [
+     "6370"
+    ],
+    "done": true,
+    "watch": [
+     "米国の案件の損失",
+     "半導体向けの受注"
+    ],
+    "impact": [
+     {
+      "names": [
+       {
+        "name": "オルガノ",
+        "id": "6368"
+       },
+       {
+        "name": "野村マイクロ・サイエンス",
+        "id": "6254"
+       }
+      ],
+      "reason": "超純水の装置の会社"
+     },
+     {
+      "names": [
+       {
+        "name": "エコラボ",
+        "id": "ECL"
+       }
+      ],
+      "reason": "海外の水処理の会社"
+     }
+    ],
+    "verdict": {
+     "grade": "bad",
+     "label": "米国の案件の損失で大幅な減益",
+     "text": "事業利益は63億円。売上は9.3%増の2,069億円、受注は81.8%増の3,596億円"
+    },
+    "reaction": {
+     "grade": "mixed",
+     "label": "翌日に下げた",
+     "text": "その日は+0.2%、翌日は−4.3%"
+    },
+    "result": "米国の電子産業向けの大型の装置で、設計の見直しなどの費用が膨らんだ。10月29日に、通期の純利益の予想を507億円から287億円に下げ、株価は翌日から2営業日で約35%下げていた。"
+   },
+   {
+    "id": "wt_vie3",
+    "date": "2026-11-05",
+    "name": "ヴェオリア（1〜9月期）",
+    "when": "現地11/5（木）の朝 → 日本は同じ日の午後",
+    "kind": "earnings",
+    "companies": [
+     "VIE.PA"
+    ],
+    "done": true,
+    "watch": [
+     "水の技術の事業",
+     "通期の目標"
+    ],
+    "impact": [
+     {
+      "names": [
+       {
+        "name": "セバーン・トレント",
+        "id": "SVT.L"
+       },
+       {
+        "name": "ユナイテッド・ユーティリティーズ",
+        "id": "UU.L"
+       }
+      ],
+      "reason": "欧州の水道会社"
+     }
+    ],
+    "verdict": {
+     "grade": "good",
+     "label": "利益が伸び、目標を確認",
+     "text": "EBITDA（利払いや税、償却を引く前の利益）は54億400万ユーロ。為替などを除いて5.1%増"
+    },
+    "reaction": {
+     "grade": "mixed",
+     "label": "ほぼ横ばい",
+     "text": "その日は−0.1%"
+    },
+    "result": "2026年の目標は変えなかった。次の決算は2027年2月17日に発表する。"
+   },
+   {
+    "id": "wt_nsc3",
+    "date": "2026-11-13",
+    "name": "日水コン（1〜9月期）",
+    "when": "11/13（金）に発表 → 11/16に反応",
+    "kind": "earnings",
+    "companies": [
+     "261A"
+    ],
+    "done": true,
+    "watch": [
+     "下水道の設計の受注",
+     "国の点検の強化"
+    ],
+    "impact": [
+     {
+      "names": [
+       {
+        "name": "NJS",
+        "id": "2325"
+       },
+       {
+        "name": "オリジナル設計",
+        "id": "4642"
+       }
+      ],
+      "reason": "上下水道の設計の会社"
+     }
+    ],
+    "verdict": {
+     "grade": "mixed",
+     "label": "少し減益、受注の予想は引き上げ",
+     "text": "営業利益17億7,400万円で6.1%減。売上は1.3%減の177億9,500万円"
+    },
+    "reaction": {
+     "grade": "mixed",
+     "label": "小幅安",
+     "text": "翌営業日は−0.4%"
+    },
+    "result": "通期の受注の予想を231億5,000万円から240億円に上げた。純利益の予想は、税金の会計処理のため16億6,000万円から15億円に下げた。"
+   },
+   {
+    "id": "wt_nms2",
+    "date": "2026-11-13",
+    "name": "野村マイクロ・サイエンス（4〜9月期）",
+    "when": "11/13（金）に発表 → 11/16に反応",
+    "kind": "earnings",
+    "companies": [
+     "6254"
+    ],
+    "done": true,
+    "watch": [
+     "大型の案件が動く時期",
+     "通期の予想に届くか"
+    ],
+    "impact": [
+     {
+      "names": [
+       {
+        "name": "オルガノ",
+        "id": "6368"
+       },
+       {
+        "name": "栗田工業",
+        "id": "6370"
+       }
+      ],
+      "reason": "超純水の装置の会社"
+     }
+    ],
+    "verdict": {
+     "grade": "bad",
+     "label": "売上が半分以下に、純損失",
+     "text": "売上241億円で前の年より57.1%減。営業利益は11億円で83.4%減った"
+    },
+    "reaction": {
+     "grade": "bad",
+     "label": "下げた",
+     "text": "翌営業日は−6.2%"
+    },
+    "result": "純損失は約2億円。通期は売上970億円、営業利益160億円を見込んでいて、後半に大きく偏る。"
+   },
+   {
+    "id": "wt_svt2",
+    "date": "2026-11-18",
+    "name": "セバーン・トレント（4〜9月期）",
+    "when": "現地11/18（水）の朝 → 日本は同じ日の午後",
+    "kind": "earnings",
+    "companies": [
+     "SVT.L"
+    ],
+    "done": true,
+    "watch": [
+     "設備への投資",
+     "借金の費用"
+    ],
+    "impact": [
+     {
+      "names": [
+       {
+        "name": "ユナイテッド・ユーティリティーズ",
+        "id": "UU.L"
+       },
+       {
+        "name": "ペノン・グループ",
+        "id": "PNN.L"
+       }
+      ],
+      "reason": "英国の水道会社"
+     }
+    ],
+    "verdict": {
+     "grade": "good",
+     "label": "2ケタの増益",
+     "text": "利払いと税を引く前の利益は13.3%増の5億2,800万ポンド。調整後の1株利益は17.6%増の118.8ペンス"
+    },
+    "reaction": {
+     "grade": "mixed",
+     "label": "小幅安",
+     "text": "その日は−0.7%"
+    },
+    "result": "設備への投資は36.9%増えて10億5,300万ポンド。1年の投資の見通しの下限も23億ポンドに引き上げた。"
+   },
+   {
+    "id": "wt_lnn1",
+    "date": "2027-01-07",
+    "name": "リンゼイ（9〜11月期）",
+    "when": "米国1/7（木）の朝の見込み",
+    "kind": "earnings",
+    "companies": [
+     "LNN"
+    ],
+    "done": false,
+    "watch": [
+     "畑の水まき機の需要",
+     "海外の大型の案件"
+    ],
+    "impact": [
+     {
+      "names": [
+       {
+        "name": "バルモント・インダストリーズ",
+        "id": "VMI"
+       }
+      ],
+      "reason": "水まき機の会社"
+     },
+     {
+      "names": [
+       {
+        "name": "フランクリン・エレクトリック",
+        "id": "FELE"
+       }
+      ],
+      "reason": "井戸のポンプの会社"
+     }
+    ]
+   },
+   {
+    "id": "wt_mw3",
+    "date": "2027-01-28",
+    "name": "メタウォーター（4〜12月期）",
+    "when": "1月下旬の見込み",
+    "kind": "earnings",
+    "companies": [
+     "9551"
+    ],
+    "done": false,
+    "watch": [
+     "受注残の消化",
+     "引き上げた予想の進み具合"
+    ],
+    "impact": [
+     {
+      "names": [
+       {
+        "name": "月島ホールディングス",
+        "id": "6332"
+       },
+       {
+        "name": "前澤ホールディングス",
+        "id": "575A"
+       }
+      ],
+      "reason": "上下水道の設備の会社"
+     },
+     {
+      "names": [
+       {
+        "name": "NJS",
+        "id": "2325"
+       },
+       {
+        "name": "日水コン",
+        "id": "261A"
+       }
+      ],
+      "reason": "上下水道の設計の会社"
+     }
+    ]
+   },
+   {
+    "id": "wt_org3",
+    "date": "2027-02-04",
+    "name": "オルガノ（4〜12月期）",
+    "when": "2月上旬の見込み",
+    "kind": "earnings",
+    "companies": [
+     "6368"
+    ],
+    "done": false,
+    "watch": [
+     "利益率が戻るか",
+     "台湾と日本の半導体の工場向け"
+    ],
+    "impact": [
+     {
+      "names": [
+       {
+        "name": "栗田工業",
+        "id": "6370"
+       },
+       {
+        "name": "野村マイクロ・サイエンス",
+        "id": "6254"
+       }
+      ],
+      "reason": "超純水の装置の会社"
+     }
+    ]
+   },
+   {
+    "id": "wt_xyl4",
+    "date": "2027-02-09",
+    "name": "ザイレム（10〜12月期）",
+    "when": "2月上旬〜中旬の見込み（米国の朝）",
+    "kind": "earnings",
+    "companies": [
+     "XYL"
+    ],
+    "done": false,
+    "watch": [
+     "2027年の見通し",
+     "2つの事業の売却"
+    ],
+    "impact": [
+     {
+      "names": [
+       {
+        "name": "ペンテア",
+        "id": "PNR"
+       },
+       {
+        "name": "ベラルト",
+        "id": "VLTO"
+       },
+       {
+        "name": "バジャー・メーター",
+        "id": "BMI"
+       }
+      ],
+      "reason": "水の機械と計測の会社"
+     }
+    ]
+   },
+   {
+    "id": "wt_kur3",
+    "date": "2027-02-12",
+    "name": "栗田工業（4〜12月期）",
+    "when": "2月上旬〜中旬の見込み",
+    "kind": "earnings",
+    "companies": [
+     "6370"
+    ],
+    "done": false,
+    "watch": [
+     "米国の案件の損失が増えないか",
+     "半導体向けの受注"
+    ],
+    "impact": [
+     {
+      "names": [
+       {
+        "name": "オルガノ",
+        "id": "6368"
+       },
+       {
+        "name": "野村マイクロ・サイエンス",
+        "id": "6254"
+       }
+      ],
+      "reason": "超純水の装置の会社"
+     }
+    ]
+   },
+   {
+    "id": "wt_nms3",
+    "date": "2027-02-12",
+    "name": "野村マイクロ・サイエンス（4〜12月期）",
+    "when": "2月中旬の見込み",
+    "kind": "earnings",
+    "companies": [
+     "6254"
+    ],
+    "done": false,
+    "watch": [
+     "後半に売上が集中する計画の進み具合",
+     "大型の案件の時期"
+    ],
+    "impact": [
+     {
+      "names": [
+       {
+        "name": "オルガノ",
+        "id": "6368"
+       },
+       {
+        "name": "栗田工業",
+        "id": "6370"
+       }
+      ],
+      "reason": "超純水の装置の会社"
+     }
+    ]
+   },
+   {
+    "id": "wt_vie4",
+    "date": "2027-02-17",
+    "name": "ヴェオリア（1〜12月期）",
+    "when": "現地2/17（水）の朝 → 日本は同じ日の午後",
+    "kind": "earnings",
+    "companies": [
+     "VIE.PA"
+    ],
+    "done": false,
+    "watch": [
+     "2027年の目標",
+     "水の技術の事業の回復"
+    ],
+    "impact": [
+     {
+      "names": [
+       {
+        "name": "セバーン・トレント",
+        "id": "SVT.L"
+       },
+       {
+        "name": "ユナイテッド・ユーティリティーズ",
+        "id": "UU.L"
+       }
+      ],
+      "reason": "欧州の水道会社"
+     }
+    ]
+   },
+   {
+    "id": "wt_awk4",
+    "date": "2027-02-17",
+    "name": "アメリカン・ウォーター・ワークス（10〜12月期）",
+    "when": "2月中旬の見込み（米国の引け後）",
+    "kind": "earnings",
+    "companies": [
+     "AWK"
+    ],
+    "done": false,
+    "watch": [
+     "合併の審査",
+     "2027年の見通し"
+    ],
+    "impact": [
+     {
+      "names": [
+       {
+        "name": "エッセンシャル・ユーティリティーズ",
+        "id": "WTRG"
+       },
+       {
+        "name": "アメリカン・ステーツ・ウォーター",
+        "id": "AWR"
+       },
+       {
+        "name": "ウォーターマーク・ユーティリティーズ",
+        "id": "CWT"
+       }
+      ],
+      "reason": "米国の水道会社"
+     }
+    ]
+   }
+  ],
+  "sources": [
+   {
+    "name": "栗田工業の予想の引き下げ（業界ダイジェスト）",
+    "url": "https://www.gyokaidigest.com/disclosures/6370-tdnet-20261029-140120261029559224"
+   },
+   {
+    "name": "栗田工業の上期の受注（日本IR）",
+    "url": "https://japanir.jp/company/company-6370/ir/6370-20261105-02_wp_financial_summary/"
+   },
+   {
+    "name": "オルガノの4〜9月期（株探）",
+    "url": "https://s.kabutan.jp/news/k202611040073/"
+   },
+   {
+    "name": "野村マイクロの4〜9月期（EDINET DB）",
+    "url": "https://edinetdb.jp/company/E01735/earnings/FY2027-Q2"
+   },
+   {
+    "name": "メタウォーターの予想の引き上げ（株探）",
+    "url": "https://kabutan.jp/news/marketnews/?b=k202610290088"
+   },
+   {
+    "name": "日水コンの7〜9月期（ログミーファイナンス）",
+    "url": "https://finance.logmi.jp/articles/386088"
+   },
+   {
+    "name": "ザイレムの7〜9月期（会社の発表）",
+    "url": "https://www.xylem.com/en-us/about-xylem/newsroom/press-releases/xylem-reports-third-quarter-2026-results-and-announces-strategic-actions-to-accelerate-growth/"
+   },
+   {
+    "name": "アメリカン・ウォーターの7〜9月期（会社の発表）",
+    "url": "https://newsroom.amwater.com/2026-10-28-AMERICAN-WATER-REPORTS-SOLID-THIRD-QUARTER-2026-RESULTS-NARROWS-2026-EPS-GUIDANCE-TO-TOP-HALF-OF-RANGE-AFFIRMS-LONG-TERM-TARGETS-INITIATES-STANDALONE-2027-EPS-GUIDANCE,-REFLECTING-GROWTH-OF-8"
+   },
+   {
+    "name": "ベラルトの7〜9月期（Investing.com）",
+    "url": "https://ca.investing.com/news/stock-market-news/earnings-call-transcript-veralto-tops-q3-2026-eps-forecasts-lifts-outlook-93CH-4920255"
+   },
+   {
+    "name": "ヴェオリアの1〜9月期（会社の発表）",
+    "url": "https://www.veolia.com/sites/g/files/dvc4206/files/document/2026/11/pr-q3-results-veolia-110526.pdf"
+   },
+   {
+    "name": "セバーン・トレントの4〜9月期（Investing.com）",
+    "url": "https://ca.investing.com/news/stock-market-news/severn-trent-h1-fy27-slides-eps-surges-18-capex-tops-1bn-93CH-4965902"
+   },
+   {
+    "name": "株価の動き（Yahoo Finance）",
+    "url": "https://finance.yahoo.com/"
+   }
+  ]
  }
 }

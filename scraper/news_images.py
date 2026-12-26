@@ -326,6 +326,22 @@ INDUSTRY_TABLES = {
         (r"ソフト|SaaS|システム|AI|ＡＩ|software", "soft_code soft_desk laptop"),
         (r"アップル|グーグル|マイクロソフト|Apple|Google|Microsoft|Salesforce|Adobe", "siliconvalley laptop soft_desk"),
     ]], {}, "soft_office soft_code soft_desk laptop siliconvalley network dc1 soft_phone2".split()),
+    "water": ([(re.compile(p, re.I), v.split()) for p, v in [
+        (r"超純水|半導体|ultrapure|semiconductor|\bchips?\b", "chem_wafer chem_clean fab1"),
+        (r"PFAS|ＰＦＡＳ|水質|EPA|contamin|forever chemical|drinking water", "bio_tube1 bio_lab3 water_cover water_plant"),
+        (r"下水|sewer|sewage|wastewater", "water_manhole water_plant water_manhole water_cover"),
+        (r"水道管|管路|漏水|老朽|耐震|\bpipes?\b|\bmains?\b", "water_dig water_cover water_valve water_cover"),
+        (r"淡水化|desalination", "water_plant water_valve water_plant"),
+        (r"ポンプ|排水|酉島|鶴見|荏原|pump|stormwater|drainage", "water_valve water_plant water_valve water_cover"),
+        (r"料金|値上げ|\bbills?\b|\brates?\b", "water_cover water_plant energy_meter water_cover"),
+        (r"メーター|検針|meter", "energy_meter water_cover"),
+        (r"ダム|貯水|渇水|drought|reservoir|scarcity", "water_dam"),
+        (r"予算|国会|法改正|国交省", "diet water_manhole water_cover"),
+        (r"Ofwat|Thames|Severn Trent|United Utilities|英国|\bUK\b", "bank_boe water_cover water_plant"),
+        (r"工事|受注|施工|contract|construction", "re_dig water_dig water_cover re_road1"),
+        (r"株(?!式会社)|決算|投資家|stocks?\b|shares|investors|earnings|profit", "chart1 chart2 newyork water_plant water_valve"),
+        (r"浄水|水処理|water", "water_plant water_valve water_cover water_plant water_valve water_cover"),
+    ]], {}, "water_plant water_valve water_dig water_cover water_cover water_plant water_valve water_plant water_valve water_cover water_dam".split()),
 }
 
 

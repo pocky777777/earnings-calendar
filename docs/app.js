@@ -121,7 +121,13 @@
     { step: "② 働きを加える", cats: ["電子材料・機能材料", "塗料・香料・添加剤"], grow: 2 },
     { step: "③ 身近な形にする", cats: ["繊維・紙・包装", "ガラス・セメント・タイヤ"], grow: 2 },
   ];
-  const STAGES = { chem: CHEM_STAGES, software: SOFTWARE_STAGES, medical: MEDICAL_STAGES, steel: STEEL_STAGES, trade: TRADE_STAGES, realestate: REALESTATE_STAGES, food: FOOD_STAGES, car: CAR_STAGES, robot: ROBOT_STAGES, bio: BIO_STAGES, ent: ENT_STAGES, space: SPACE_STAGES, energy: ENERGY_STAGES, cyber: CYBER_STAGES, quantum: QUANTUM_STAGES, bank: BANK_STAGES, retail: RETAIL_STAGES, rail: RAIL_STAGES }[INDUSTRY] || [
+  const WATER_STAGES = [
+    { step: "① 設計して工事する", cats: ["設計・工事・点検"], grow: 1 },
+    { step: "② 管とポンプをつくる", cats: ["水道管・継手・バルブ", "ポンプ・水の機械"], grow: 2 },
+    { step: "③ きれいにして測る", cats: ["水処理・超純水", "計測・水の薬品"], grow: 2 },
+    { step: "④ 届ける", cats: ["上下水道の運営"], grow: 1 },
+  ];
+  const STAGES = { water: WATER_STAGES, chem: CHEM_STAGES, software: SOFTWARE_STAGES, medical: MEDICAL_STAGES, steel: STEEL_STAGES, trade: TRADE_STAGES, realestate: REALESTATE_STAGES, food: FOOD_STAGES, car: CAR_STAGES, robot: ROBOT_STAGES, bio: BIO_STAGES, ent: ENT_STAGES, space: SPACE_STAGES, energy: ENERGY_STAGES, cyber: CYBER_STAGES, quantum: QUANTUM_STAGES, bank: BANK_STAGES, retail: RETAIL_STAGES, rail: RAIL_STAGES }[INDUSTRY] || [
     { step: "① 買う", cats: ["AIの買い手"], grow: 1 },
     { step: "② つなぐ・動かす", cats: ["AIサーバー・ネットワーク", "光・電線", "電力・冷却"], grow: 3 },
     { step: "③ 頭脳と記憶", cats: ["AI半導体", "メモリ・素材"], grow: 2 },
@@ -129,6 +135,36 @@
   ];
   // icon は docs/img/map/ の絵の名前（拡張子なし）
   const CAT_INFO = {
+    "水処理・超純水": {
+      short: "水処理・超純水", sub: "浄水場・下水・半導体の水",
+      desc: "水をきれいにする設備と薬品の会社。浄水場や下水処理場のほか、半導体の工場で使う、不純物をほとんど含まない超純水の装置もつくります。",
+      icon: "wplant",
+    },
+    "水道管・継手・バルブ": {
+      short: "水道管・バルブ", sub: "水を運ぶ管と部品",
+      desc: "水を運ぶ管と、つなぐ継手、流れを止めるバルブの会社。古い水道管と下水管の取り替えが需要になります。",
+      icon: "wpipe",
+    },
+    "ポンプ・水の機械": {
+      short: "ポンプ・水の機械", sub: "くみ上げ・排水・淡水化",
+      desc: "水をくみ上げて送るポンプや、熱や圧力を扱う機械の会社。雨水の排水、下水、海水を真水にする施設で使われます。",
+      icon: "wpump",
+    },
+    "計測・水の薬品": {
+      short: "計測・水の薬品", sub: "メーター・水質・消毒",
+      desc: "水道メーターや水質を測る装置と、消毒などに使う薬品の会社。自動で検針するスマートメーターが広がっています。",
+      icon: "wmeter",
+    },
+    "設計・工事・点検": {
+      short: "設計・工事・点検", sub: "上下水道をつくる・直す",
+      desc: "上下水道の設計と工事、古い管の点検をする会社。国や自治体の予算と、点検の決まりの変更で仕事の量が変わります。",
+      icon: "crane",
+    },
+    "上下水道の運営": {
+      short: "上下水道の運営", sub: "水を届ける会社",
+      desc: "水道と下水道を動かし、料金を受け取る会社。海外では株式を上場した会社が多く、料金の改定と設備への投資が見どころです。",
+      icon: "faucet",
+    },
     "総合化学・石油化学": {
       short: "総合化学・石油化学", sub: "プラスチックやゴムのもと",
       desc: "石油からできるナフサなどを原料に、プラスチックやゴムのもとをつくる会社。原料の値段と、製品との値段の差で利益が大きく動きます。",
@@ -861,6 +897,7 @@
   const MARKETS = [["all", "すべて"], ["JP", "日本株"], ["US", "米国株"], ["INTL", "海外株"]];
   // 決算以外の予定の呼び方（業種ごと。scraper/milestones.py の WORDS と合わせる）
   const MS_WORDS = {
+    water: { only: "法律・合併だけ", badge: "法律・合併", legend: "上下水道の法律と国の補助、水道会社の合併、水質の規制、国際会議など、決算以外の予定", group: "法律・合併・会議など", month: "法律・合併などの予定", count: "法律・合併など" },
     chem: { only: "再編・統計だけ", badge: "再編・統計", legend: "エチレン設備の停止、大きな買収と合併、貿易統計、素材の展示会など、決算以外の予定", group: "設備の集約・買収・統計など", month: "再編・統計などの予定", count: "再編・統計など" },
     software: { only: "発表会・買収だけ", badge: "発表会・買収", legend: "CESやWWDCなどの発表会、IT企業の買収、裁判、AIの規制など、決算以外の予定", group: "発表会・買収・規制など", month: "発表会・買収などの予定", count: "発表会・買収など" },
     medical: { only: "介護報酬・買収だけ", badge: "介護報酬・買収", legend: "介護報酬の改定、米国の公的な医療保険の発表、大きな買収など、決算以外の予定", group: "介護報酬・米国の医療保険・買収など", month: "介護報酬・買収などの予定", count: "介護報酬・買収など" },
