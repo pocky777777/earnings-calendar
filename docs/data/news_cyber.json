@@ -1,7 +1,7 @@
 {
  "cursor": {
-  "en": "2026-12-26T20:30:00Z",
-  "ja": "2026-12-26T20:15:00Z"
+  "en": "2026-12-26T21:45:00Z",
+  "ja": "2026-12-26T21:30:00Z"
  },
  "items": [
   {
@@ -1791,7 +1791,31 @@
    "companies": [],
    "seen": "2026-12-26T15:30:00Z",
    "others": []
+  },
+  {
+   "title": "Xerox just soared 42% in a single day after the WSJ reported that companies are printing critical records to survive cyberattacks",
+   "url": "https://www.techradar.com/pro/after-20-years-of-decline-xerox-stock-ripped-42-in-one-session-because-old-school-paper-is-suddenly-a-defense-against-hackers",
+   "source": "TechRadar",
+   "lang": "en",
+   "topic": "攻撃・被害",
+   "companies": [
+    "XRX"
+   ],
+   "seen": "2026-12-26T21:45:00Z",
+   "others": []
+  },
+  {
+   "title": "'As AI advances, are we breaking more things than we're building?' Microsoft CEO Satya Nadella calls for cybersecurity experts to get cheaper AI access to help fight back",
+   "url": "https://www.techradar.com/pro/security/as-ai-advances-are-we-breaking-more-things-than-were-building-microsoft-ceo-satya-nadella-calls-for-cybersecurity-experts-to-get-cheaper-ai-access-to-help-fight-back",
+   "source": "TechRadar",
+   "lang": "en",
+   "topic": "AI・量子",
+   "companies": [
+    "MSFT"
+   ],
+   "seen": "2026-12-26T21:45:00Z",
+   "others": []
   }
  ],
- "generated_at": "2026-12-26T20:28:09Z"
+ "generated_at": "2026-12-26T21:44:14Z"
 }
