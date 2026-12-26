@@ -1,7 +1,7 @@
 {
  "cursor": {
-  "en": "2026-12-26T02:30:00Z",
-  "ja": "2026-12-26T02:15:00Z"
+  "en": "2026-12-26T04:30:00Z",
+  "ja": "2026-12-26T04:15:00Z"
  },
  "items": [
   {
@@ -4475,7 +4475,29 @@
    ],
    "seen": "2026-12-25T22:45:00Z",
    "others": []
+  },
+  {
+   "title": "Trump says he will sign chip export control legislation",
+   "url": "https://www.businesstimes.com.sg/international/trump-says-he-will-sign-chip-export-control-legislation",
+   "source": "The Business Times",
+   "lang": "en",
+   "topic": "規制・政策",
+   "companies": [],
+   "seen": "2026-12-26T03:15:00Z",
+   "others": []
+  },
+  {
+   "title": "【フィジカルAI】【次世代ロボット】医療画像・産業検査・ロボットの「リアルタイムAI処理」を実現！ホストからセンサー入力まで一貫して支える製品群、「NVIDIA Holoscanエコシステム」",
+   "url": "https://ascii.jp/elem/000/004/464/4464648/",
+   "source": "ASCII.jp",
+   "lang": "ja",
+   "topic": "製品・企業",
+   "companies": [
+    "NVDA"
+   ],
+   "seen": "2026-12-26T04:00:00Z",
+   "others": []
   }
  ],
- "generated_at": "2026-12-26T02:20:38Z"
+ "generated_at": "2026-12-26T04:21:16Z"
 }
