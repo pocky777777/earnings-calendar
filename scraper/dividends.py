@@ -11,6 +11,7 @@
     python -m scraper.dividends            過去の配当と株価を取り直して計算する（1日1回、更新の中で動く）
     python -m scraper.dividends --check    手で書いた分の形を点検する
     python -m scraper.dividends --todo     額を確かめ直す会社を並べる
+    python -m scraper.dividends --drops    株価の下げで利回りが高く見える会社を並べる
 """
 from __future__ import annotations
 
@@ -26,6 +27,9 @@ from scraper.update import business_day_on_or_before
 ROOT = Path(__file__).resolve().parent.parent
 SRC = ROOT / "docs" / "data" / "dividends.json"
 STATS = ROOT / "docs" / "data" / "dividend_stats.json"
+AUTO = ROOT / "docs" / "data" / "dividends_auto.json"   # 短信から機械で読んだ分（scraper/dividends_auto.py）
+YUTAI = ROOT / "docs" / "data" / "yutai.json"           # 株主優待。会社の発表を見て手で書く
+WARN = ROOT / "docs" / "data" / "dividend_warn.json"    # 株価が下がった理由を確かめた会社。手で書く
 TZ = "Asia/Tokyo"
 
 SIDE = 5            # 「前後の値動き」で見る、権利落ち日の前と後の営業日の数
@@ -35,7 +39,11 @@ FILL_LIMIT = 60     # 元の株価に戻るまでを追う営業日の数
 CALM = 0.05         # 前後の揺れ幅の真ん中の値がこれ以下なら「値動きが小さめ」
 FAST_DAYS = 10      # 戻るまでの日数の真ん中の値がこれ以下なら「戻りが早め」
 RAISE_YEARS = 3     # 何年続けて増配していれば「連続増配」に入れるか
-HIGH_YIELD = 0.04
+AUTO_DAYS = 200     # 短信から読んだ額を使う日数
+SPECIAL = 2.5       # 前の年度の何倍までなら、機械で読んだ額をそのまま使うか（超えたら特別配当や読み違いを疑う）
+DROP_YIELD = 0.035  # 利回りがこれ以上で、
+DROP_HIGH = -0.25   # 株価がこの1年の高値からこれ以上下がり、
+DROP_YEAR = -0.10   # 1年前と比べてもこれ以上下がっていれば「株価の下げに注意」と出す
 
 
 # ---- 日付 ----
@@ -124,11 +132,55 @@ def around(px: list[tuple[str, float]], div: dict[str, float]) -> list[dict]:
     return out
 
 
+def fix_split(div: dict[str, float], split: dict[str, float]) -> dict[str, float]:
+    """分割と同じ日の配当が、分割前の額のまま入っていることがある。前の回と比べて分割の倍率に近いほど大きければ直す。"""
+    out = dict(div)
+    for d, n in split.items():
+        old = [v for k, v in div.items() if k < d][-3:]
+        if n >= 3 and d in out and old and out[d] > max(old) * n * 0.6:
+            out[d] = round(out[d] / n, 4)
+    return out
+
+
+def latest_year(div: dict[str, float]) -> dict[str, float]:
+    """最後の権利落ち日までの約1年の配当（日にちが前後しても、同じ月の分を2回数えない）。"""
+    last = date.fromisoformat(max(div)) if div else None
+    return {k: div[k] for k in sorted(div) if (last - date.fromisoformat(k)).days <= 340}
+
+
+def guess_when(div: dict[str, float]) -> list[str]:
+    """最後の権利落ち日までの約1年の、基準日の月（月末でなければ日も）。"""
+    out = []
+    for k in latest_year(div):
+        ex = date.fromisoformat(k)
+        settle = ex + timedelta(days=1)
+        while not trading_day(settle):
+            settle += timedelta(days=1)
+        if settle.month != ex.month or settle == business_day_on_or_before(date(ex.year, ex.month, monthrange(ex.year, ex.month)[1]), TZ):
+            out.append(str(ex.month))
+        else:
+            out.append(f"{ex.month}-{next((d for d in (10, 15, 20, 25) if d >= settle.day), 25)}")
+    return sorted(set(out), key=lambda w: int(w.partition("-")[0]))
+
+
+def guess_end(when: list[str]) -> int:
+    """決算の月が書かれていない会社の見当。3月と9月なら3月、6月と12月なら12月。"""
+    ms = [int(w.partition("-")[0]) for w in when]
+    return next((m for m in (3, 12, 2, 1) if m in ms), max(ms))
+
+
 def stats(px: list[tuple[str, float]], div: dict[str, float], end_month: int, today: date, since: int = 0) -> dict:
     ys = yearly(div, end_month, today, since)
     up, keep = streak(ys)
     evs = around(px, div)
-    s = {"price": px[-1][1], "price_day": px[-1][0], "years": ys[-6:], "up": up, "keep": keep, "top": max(len(ys) - 1, 0), "times": len(evs), "events": evs}
+    now = px[-1][1]
+    year_ago = [v for d, v in px if d >= (today - timedelta(days=365)).isoformat()]
+    s = {"price": now, "price_day": px[-1][0], "years": ys[-6:], "up": up, "keep": keep, "top": max(len(ys) - 1, 0), "times": len(evs),
+         "events": [[e["ex"], e["day"], e["swing"], e["fill"]] for e in evs],
+         "end": end_month, "when": guess_when(div),
+         "year": round(sum(latest_year(div).values()), 3),   # この1年に出た配当
+         "paid": round(sum(v for k, v in div.items() if ys and k > f"{ys[-1][0]}-{end_month:02d}-31"), 3),   # 終わっていない年度の、もう権利が落ちた分
+         "chg": round(now / year_ago[0] - 1, 4), "high": round(now / max(year_ago) - 1, 4)}
     if evs:
         s["day"] = round(median(e["day"] for e in evs), 4)
         s["swing"] = round(median(e["swing"] for e in evs), 4)
@@ -140,22 +192,63 @@ def stats(px: list[tuple[str, float]], div: dict[str, float], end_month: int, to
     return s
 
 
-def tags(s: dict | None, y: float | None, earnings_first: bool, cut: bool = False) -> list[str]:
-    """絞り込みの目印。"""
+def tags(s: dict | None, earnings_first: bool, cut: bool = False) -> list[str]:
+    """絞り込みの目印（利回りの線引きは、選んだ表示に合わせて docs/dividend.js が決める）。"""
     s = s or {}
     enough = s.get("times", 0) >= MIN_TIMES
     return [k for k, ok in (
         ("raise", s.get("up", 0) >= RAISE_YEARS and not cut),   # 今期に減らす予想の会社は入れない
         ("calm", enough and s["swing"] <= CALM),
         ("fast", s.get("fill_n", 0) >= MIN_TIMES and s["fill"] is not None and s["fill"] <= FAST_DAYS),
-        ("first", earnings_first),
-        ("high", (y or 0) >= HIGH_YIELD)) if ok]
+        ("first", earnings_first)) if ok]
+
+
+def dropped(s: dict, rate: float | None) -> bool:
+    """配当が増えたからではなく、株価が下がったために利回りが高く見えているか。"""
+    return bool(rate and rate >= DROP_YIELD and s.get("high", 0) <= DROP_HIGH and s.get("chg", 0) <= DROP_YEAR)
 
 
 # ---- 手で書いたデータ ----
 
 def load(path: Path = SRC) -> dict:
     return json.loads(path.read_text(encoding="utf-8"))["companies"] if path.exists() else {}
+
+
+def close(a: float, b: float) -> bool:
+    return abs(a - b) <= max(0.02, b * 0.01)
+
+
+def usable(a: dict, s: dict) -> bool:
+    before = dict((y, v) for y, v in s.get("years", [])).get(a["fy"] - 1, 0)
+    return (a["total"] > 0 and (date.fromisoformat(s["price_day"]) - date.fromisoformat(a["day"])).days <= AUTO_DAYS
+            and (close(before, a["before"]) or bool(a["mid"]) and close(s.get("paid", 0), a["mid"]))
+            and a["total"] <= max(before, 1) * SPECIAL)
+
+
+def merge(hand: dict, auto: dict, stats: dict, hold: list[str] | tuple = ()) -> dict:
+    """会社ごとの配当。手で書いた分と短信から読んだ分の新しいほうを使い、どちらもない会社は過去の配当だけを出す。
+
+    短信の分は、書いてある前の年度の配当か、もう権利が落ちた中間配当が、Yahoo Finance の額と合ったときだけ使う
+    （前の年度の額は、株式分割があると合わないことがある）。古い短信と、特別配当などで前の年度から大きく増えた分は使わない。
+    hold は、直近1年の実績だと利回りが高く出すぎる会社（中間配当を始めた年など）。会社の予想を確かめるまで「確認中」と出す。"""
+    out = {}
+    for cid, s in stats.items():
+        x, a = hand.get(cid), auto.get(cid)
+        if a and not usable(a, s):
+            a = None
+        if a and (not x or a["day"] > x["checked"]):
+            y, m = a["fy"], a["end"]
+            half = [w for w in s["when"] if w != str(m)]
+            pay = {f"{y}-{m:02d}": a["last"]}
+            if len(half) == 1 and a["mid"]:
+                h = int(half[0].partition("-")[0])
+                pay[f"{y - (h > m)}-{h:02d}"] = a["mid"]
+            x = {**(x or {}), "when": (x or {}).get("when") or s["when"], "end": str(m), "fy": y, "pay": pay, "year": a["total"], "source": a["source"], "checked": a["day"]}
+        if not x and s.get("year") and s["when"]:
+            x = {"when": s["when"], "end": str(s["end"]), "pay": {}, "year": None, **({"hold": True} if cid in hold else {})}
+        if x and x["when"]:
+            out[cid] = x
+    return out
 
 
 def check(items: dict, companies: dict) -> list[str]:
@@ -180,49 +273,107 @@ def check(items: dict, companies: dict) -> list[str]:
     return bad
 
 
+def check_yutai(items: dict, companies: dict) -> list[str]:
+    bad = []
+    for cid, x in items.items():
+        if cid not in companies:
+            bad.append(f"優待 {cid}: companies.json にありません")
+        for k in ("text", "shares", "source", "checked"):
+            if not x.get(k):
+                bad.append(f"優待 {cid}: {k} がありません")
+        if len(x.get("text", "")) > 60:
+            bad.append(f"優待 {cid}: text は60字までにします")
+    return bad
+
+
 def stale(x: dict, events: list[dict]) -> bool:
     """額を確かめたあとに、決算の発表があったか。"""
-    return any(e["status"] == "done" and e["date"] > x["checked"] for e in events)
+    return bool(x.get("checked")) and any(e["status"] == "done" and e["date"] > x["checked"] for e in events)
 
 
-def fetch(items: dict, today: date) -> dict:
+def fetch(companies: dict, today: date) -> dict:
+    """日本の会社の株価と過去の配当を、まとめて取って計算する。"""
     import yfinance as yf
-    old = json.loads(STATS.read_text(encoding="utf-8")).get("companies", {}) if STATS.exists() else {}
+    hand, auto = load(), load_plain(AUTO)
+    old = load_plain(STATS).get("companies", {})
+    jp = {i: c.get("quote") or f"{i}.T" for i, c in companies.items() if c["market"] == "JP"}
     out, failed = {}, []
     since = (today - timedelta(days=365 * 6)).isoformat()
-    for cid, x in items.items():
+    ids = list(jp)
+    for k in range(0, len(ids), 100):
+        part = ids[k:k + 100]
         try:
-            h = yf.Ticker(f"{cid}.T").history(period="max", auto_adjust=False, actions=True)
-            px = [(str(k.date()), round(float(v), 2)) for k, v in h["Close"].dropna().items() if str(k.date()) >= since]
-            div = {str(k.date()): round(float(v), 4) for k, v in h["Dividends"].items() if v > 0}
-            if len(px) < 30 or (today - date.fromisoformat(px[-1][0])).days > 12:
-                raise ValueError("株価が古いか、足りません")
-            out[cid] = stats(px, div, int(x["end"]), today, x.get("since", 0))
-        except Exception as e:   # 1社の失敗で全体を止めない。前回の結果を残す
-            failed.append(f"{cid}（{str(e)[:40]}）")
-            if cid in old:
-                out[cid] = old[cid]
-    print(f"配当と株価の記録: {len(items) - len(failed)}社を計算、{len(failed)}社は取れず {' '.join(failed[:10])}")
-    if len(failed) > len(items) / 2 and old:
+            d = yf.download([jp[i] for i in part], period="max", auto_adjust=False, actions=True, group_by="ticker", threads=True, progress=False)
+        except Exception as e:
+            print(f"取れませんでした: {str(e)[:80]}")
+            d = {}
+        for cid in part:
+            try:
+                h = d[jp[cid]]
+                px = [(str(a.date()), round(float(v), 2)) for a, v in h["Close"].dropna().items() if str(a.date()) >= since]
+                div = {str(a.date()): round(float(v), 4) for a, v in h["Dividends"].dropna().items() if v > 0}
+                div = fix_split(div, {str(a.date()): float(v) for a, v in h["Stock Splits"].dropna().items() if v > 0})
+                if len(px) < 30 or (today - date.fromisoformat(px[-1][0])).days > 12:
+                    raise ValueError("株価が古いか、足りません")
+                out[cid] = company_stats(cid, px, div, hand, auto, today)
+            except Exception:   # 1社の失敗で全体を止めない。前回の結果を残す
+                failed.append(cid)
+                if cid in old:
+                    out[cid] = old[cid]
+    print(f"配当と株価の記録: {len(jp) - len(failed)}社を計算、{len(failed)}社は取れず {' '.join(failed[:10])}")
+    if len(failed) > len(jp) / 2:
         raise SystemExit("半分以上の会社が取れなかったので、前回の結果を残します")
-    return out
+    return {k: v for k, v in out.items() if v}
+
+
+def company_stats(cid: str, px: list, div: dict, hand: dict, auto: dict, today: date) -> dict | None:
+    """配当を出していない会社は None。"""
+    recent = {k: v for k, v in div.items() if k > (today - timedelta(days=400)).isoformat()}
+    if not recent and cid not in hand:
+        return None
+    x = hand.get(cid, {})
+    end = int(x.get("end") or auto.get(cid, {}).get("end") or guess_end(guess_when(div)))
+    return stats(px, div, end, today, x.get("since", 0))
+
+
+def load_hold(path: Path = SRC) -> list[str]:
+    return load_plain(path).get("hold", [])
+
+
+def load_plain(path: Path) -> dict:
+    return json.loads(path.read_text(encoding="utf-8")) if path.exists() else {}
 
 
 def main(argv: list[str]) -> int:
     items = load()
     conf = {c["id"]: c for c in json.loads((ROOT / "companies.json").read_text(encoding="utf-8"))["companies"]}
     if "--check" in argv:
-        bad = check(items, conf)
-        print("\n".join(bad) or f"問題ありません（{len(items)}社）")
+        yutai = load(YUTAI)
+        bad = check(items, conf) + check_yutai(yutai, conf)
+        print("\n".join(bad) or f"問題ありません（配当{len(items)}社、優待{len(yutai)}社）")
         return bool(bad)
     if "--todo" in argv:
         events = json.loads((ROOT / "docs" / "data" / "earnings.json").read_text(encoding="utf-8"))["events"]
-        for cid, x in items.items():
+        auto = load_plain(AUTO)
+        for cid, x in items.items():   # 新しい短信から自動で読めた会社は、手で直さなくてよい
+            x = {**x, "checked": max(x["checked"], auto.get(cid, {}).get("day", ""))}
             if stale(x, [e for e in events if e["company"] == cid]):
                 print(f"{cid} {conf[cid]['name']}  確かめた日 {x['checked']}  {x['source']}")
+        stats = load_plain(STATS).get("companies", {})
+        for cid, x in merge(items, auto, stats, load_hold()).items():
+            if x.get("hold"):
+                print(f"{cid} {conf[cid]['name']}  会社の予想が未確認（確かめたら companies に書き、hold から外す）")
+        return 0
+    if "--drops" in argv:   # 株価の下げで利回りが高く見えている会社。理由を確かめて dividend_warn.json に書く
+        stats, warn = load_plain(STATS)["companies"], load(WARN)
+        for cid, x in merge(items, load_plain(AUTO), stats, load_hold()).items():
+            s = stats.get(cid)
+            rate = s and not x.get("hold") and (x.get("year") or s["year"]) / s["price"]
+            if s and dropped(s, rate):
+                print(f"{cid} {conf[cid]['name']}  利回り{rate:.1%}  高値から{s['high']:.0%}  1年で{s['chg']:.0%}  {'書いてある' if cid in warn else ''}")
         return 0
     today = datetime.now(timezone(timedelta(hours=9))).date()
-    out = fetch(items, today)
+    out = fetch(conf, today)
     STATS.write_text(json.dumps({"generated_at": f"{datetime.now(timezone.utc):%Y-%m-%dT%H:%M:%SZ}", "companies": out}, ensure_ascii=False, separators=(",", ":")) + "\n", encoding="utf-8")
     return 0
 

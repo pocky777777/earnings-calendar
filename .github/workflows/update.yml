@@ -46,7 +46,10 @@ jobs:
       - name: いま動いている業種を選ぶ（失敗しても前回の結果で続ける）
         run: python -m scraper.movers
         continue-on-error: true
-      - name: 過去の配当と権利落ち日前後の値動きを計算する（失敗しても前回の結果で続ける）
+      - name: 発表されたばかりの短信から配当の予想を読む（失敗しても前回の結果で続ける）
+        run: which pdftotext || sudo apt-get install -yq poppler-utils; python -m scraper.dividends_auto
+        continue-on-error: true
+      - name: 終値で利回りを、過去の配当で権利落ち日前後の値動きを計算する（失敗しても前回の結果で続ける）
         run: python -m scraper.dividends
         continue-on-error: true
       - name: ページを作り直し、変わっていたらコミット（GitHub Pages が自動で更新される）

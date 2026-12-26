@@ -1,4 +1,5 @@
-{"companies": {
+{"hold": ["2296", "2767", "3276", "3659", "5482", "5695", "6305", "642A", "6507", "6890", "9171", "9202", "9324", "9605", "9880"],
+"companies": {
  "1605": {"when": ["6", "12"], "end": "12", "fy": 2026, "pay": {"2026-12": 56.0}, "year": 112.0, "source": "https://www.inpex.com/ir/library/upload/result20261112.pdf", "checked": "2026-12-26"},
  "1721": {"when": ["3", "9"], "end": "3", "fy": 2027, "pay": {"2027-03": 70.0}, "year": 135.0, "source": "https://www.comsys-hd.co.jp/ir/kabushiki/return.html", "checked": "2026-12-26"},
  "1801": {"when": ["3", "9"], "end": "3", "fy": 2027, "pay": {"2027-03": null}, "year": 420.0, "source": "https://www.taisei.co.jp/ir/stock/dividend/", "checked": "2026-12-26", "note": "年間の額は会社が示す下限です"},
@@ -73,5 +74,6 @@
  "9502": {"when": ["3", "9"], "end": "3", "fy": 2027, "pay": {"2027-03": 35.0}, "year": 70.0, "source": "https://www.chuden.co.jp/resource/ir/2026tanshin_2qua.pdf", "checked": "2026-12-26"},
  "9503": {"when": ["3", "9"], "end": "3", "fy": 2027, "pay": {"2027-03": 40}, "year": 80, "source": "https://www.kepco.co.jp/corporate/pr/2026/pdf/20261029_3j.pdf", "checked": "2026-12-26"},
  "9513": {"when": ["3", "9"], "end": "3", "fy": 2027, "pay": {"2027-03": 55.0}, "year": 105.0, "source": "https://www.jpower.co.jp/news/pdf/kessan2027-2/all.pdf", "checked": "2026-12-26"},
- "9531": {"when": ["3", "9"], "end": "3", "fy": 2027, "pay": {"2027-03": 60.0}, "year": 120.0, "source": "https://www.tokyo-gas.co.jp/news/press/20261029-01.pdf", "checked": "2026-12-26"}
+ "9531": {"when": ["3", "9"], "end": "3", "fy": 2027, "pay": {"2027-03": 60.0}, "year": 120.0, "source": "https://www.tokyo-gas.co.jp/news/press/20261029-01.pdf", "checked": "2026-12-26"},
+ "5410": {"when": ["3", "9"], "end": "3", "fy": 2027, "pay": {"2027-03": 60.0}, "year": 100.0, "source": "https://www.gyokaidigest.com/companies/godo-steel/report/2027-Q2", "checked": "2026-12-26", "note": "会社の中間決算を伝える記事で確認"}
 }}

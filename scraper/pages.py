@@ -31,7 +31,7 @@ YOUTUBE = "https://www.youtube.com/@hitokuchi_kessan"
 X_URL = "https://x.com/hitokuchikessan"
 ANALYSIS = DOCS / "data" / "analysis.json"   # 決算の解説（毎週月曜に更新。scraper/analysis.py が作る）
 MORE = DOCS / "data" / "analysis_more.json"   # 半導体以外の業種の決算の解説 {業種: {updated, items, sources}}。形は analysis.json と同じ
-ASSET_V = "20261226medicals"   # style.css を変えたら上げる（ブラウザの古いキャッシュを使わせないため。docs/index.html も同じ値に）
+ASSET_V = "20261226dv3"   # style.css を変えたら上げる（ブラウザの古いキャッシュを使わせないため。docs/index.html も同じ値に）
 # AdSense のコード。全ページの head に入れる（docs/index.html は手書きで同じもの、docs/ads.txt も同じIDに）。
 # my.html だけは入れない。共有リンク（my.html#c=7203,NVDA）に会社のコードが入り、外部に送らないと決めているため
 ADSENSE = '<script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-8999542425749563" crossorigin="anonymous"></script>'
@@ -1752,7 +1752,7 @@ def build(data: dict, today: date, out: Path = OUT, docs: Path = DOCS, results: 
     latest_flash = {f["company"]: f for f in reversed(flashes)}
     written = [docs / "flash" / f"{flash.key(f)}.html" for f in flashes]
     from scraper import dividend_page   # 同じ理由で、ここで読む
-    rights, div_stats = dividend_page.load_rows(data, today, docs)
+    rights, price_day = dividend_page.load_rows(data, today, docs)
     right_of = {r.c["id"]: dividend_page.panel(r) for r in rights}
     ids = []
     members = {i: only(data, i) for i in INDUSTRY_NAV}   # 業種ごとの会社（両方に載る会社は両方に入る）
@@ -1841,7 +1841,7 @@ def build(data: dict, today: date, out: Path = OUT, docs: Path = DOCS, results: 
     if picks.build(data, today, out, docs, list(plans)):
         pages.append("picks.html")
         written.append(docs / "picks.html")
-    if dividend_page.build(rights, div_stats, today, docs):   # 権利落ち日カレンダー
+    if dividend_page.build(rights, price_day, docs):   # 権利落ち日カレンダー
         pages.append(dividend_page.FILE)
         written.append(docs / dividend_page.FILE)
     if guides:

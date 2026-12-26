@@ -51,15 +51,56 @@ def test_around():
 
 def test_data_is_valid():
     conf = {c["id"]: c for c in json.loads((ROOT / "companies.json").read_text(encoding="utf-8"))["companies"]}
-    assert dv.check(dv.load(), conf) == []
+    assert dv.check(dv.load(), conf) + dv.check_yutai(dv.load(dv.YUTAI), conf) == []
 
 
 def test_stale_amount_is_marked():
     c = {"id": "9999", "name": "テスト", "market": "JP", "industry": "bank"}
     x = {"when": ["3", "9"], "end": "3", "pay": {"2027-03": 50}, "year": 100, "fy": 2027, "source": "https://example.com", "checked": "2026-12-26"}
     done = {"company": "9999", "date": "2027-02-01", "status": "done", "jst": None}
-    assert "確認中" not in page.Row(c, x, None, [], date(2027, 2, 2)).html()
-    assert "決算後の額は確認中" in page.Row(c, x, None, [done], date(2027, 2, 2)).html()
+    assert "決算後の額は確認中" not in page.Row(c, x, None, [], date(2027, 2, 2)).html(False)
+    assert "決算後の額は確認中" in page.Row(c, x, None, [done], date(2027, 2, 2)).html(False)
+
+
+TANSHIN = """2027年3月期 第2四半期決算短信 2026年11月5日
+2.配当の状況
+        第1四半期末 第2四半期末 第3四半期末 期末 合計
+ 2026年3月期  - 35.00 - 45.00 80.00
+ 2027年3月期  - 42.00
+ 2027年3月期(予想) {plan}
+3.2027年3月期の連結業績予想
+"""
+
+
+def test_reads_dividend_from_tanshin():
+    from scraper.dividends_auto import parse
+    got = parse(TANSHIN.format(plan="- 46.00 88.00"))
+    assert got == {"day": "2026-11-05", "end": 3, "fy": 2027, "mid": 42.0, "last": 46.0, "total": 88.0, "before": 80.0}
+    assert parse(TANSHIN.format(plan="- 15.00 -")) is None                 # 分割で合計が書かれていない
+    assert parse(TANSHIN.format(plan="- 40.00~46.00 82.00~88.00")) is None   # 幅のある予想
+
+
+def test_auto_amount_is_used_only_when_past_matches():
+    s = {"years": [(2025, 70.0), (2026, 80.0)], "when": ["3", "9"], "end": 3, "year": 87.0, "price_day": "2026-12-25", "paid": 42.0}
+    a = {"day": "2026-11-05", "end": 3, "fy": 2027, "mid": 42.0, "last": 46.0, "total": 88.0, "before": 80.0, "source": "https://example.com"}
+    assert dv.merge({}, {"9999": a}, {"9999": s})["9999"]["pay"] == {"2027-03": 46.0, "2026-09": 42.0}
+    assert dv.merge({}, {"9999": {**a, "before": 160.0}}, {"9999": s})["9999"]["year"] == 88.0   # 分割があっても、中間配当が合えば使う
+    assert dv.merge({}, {"9999": {**a, "before": 160.0, "mid": 21.0}}, {"9999": s})["9999"]["year"] is None
+    assert dv.merge({}, {"9999": {**a, "day": "2025-11-05"}}, {"9999": s})["9999"]["year"] is None   # 古い短信
+    assert dv.merge({}, {}, {"9999": s}, ["9999"])["9999"]["hold"]
+    hand = {"9999": {"when": ["3", "9"], "end": "3", "fy": 2027, "pay": {}, "year": 90, "source": "https://example.com", "checked": "2026-12-01"}}
+    assert dv.merge(hand, {"9999": a}, {"9999": s})["9999"]["year"] == 90   # 新しいほう
+
+
+def test_fix_split_and_latest_year():
+    assert dv.fix_split({"2025-11-27": 20.0, "2026-11-27": 110.0}, {"2026-11-27": 5.0})["2026-11-27"] == 22.0
+    assert dv.fix_split({"2025-09-29": 20.0, "2026-09-29": 24.0}, {"2026-09-29": 5.0})["2026-09-29"] == 24.0
+    assert sum(dv.latest_year({"2025-06-27": 40, "2025-12-29": 40, "2026-06-29": 41}).values()) == 81
+
+
+def test_guess_when():
+    assert dv.guess_when({"2025-09-29": 1, "2026-03-30": 1, "2026-09-29": 1}) == ["3", "9"]
+    assert dv.guess_when({"2026-02-18": 1, "2026-08-19": 1}) == ["2-20", "8-20"]
 
 
 def test_page_has_no_advice_words():
