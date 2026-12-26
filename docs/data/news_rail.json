@@ -1,7 +1,7 @@
 {
  "cursor": {
-  "en": "2026-12-26T14:00:00Z",
-  "ja": "2026-12-26T13:45:00Z"
+  "en": "2026-12-26T16:30:00Z",
+  "ja": "2026-12-26T16:15:00Z"
  },
  "items": [
   {
@@ -677,7 +677,29 @@
    "companies": [],
    "seen": "2026-12-26T10:00:00Z",
    "others": []
+  },
+  {
+   "title": "Snow disrupts Japan air travel, over 200 flights scrapped",
+   "url": "https://www.channelnewsasia.com/east-asia/japan-snow-airlines-flights-cancelled-6737491",
+   "source": "CNA",
+   "lang": "en",
+   "topic": "訪日客・旅行",
+   "companies": [],
+   "seen": "2026-12-26T15:00:00Z",
+   "others": []
+  },
+  {
+   "title": "京急横浜駅と川崎大師駅に映画「劇場版 薬屋のひとりごと 亡妃の秘宝」デザインの駅名看板",
+   "url": "https://railf.jp/news/2026/12/26/231000.html",
+   "source": "railf.jp",
+   "lang": "ja",
+   "topic": "鉄道・再開発",
+   "companies": [
+    "9006"
+   ],
+   "seen": "2026-12-26T15:15:00Z",
+   "others": []
   }
  ],
- "generated_at": "2026-12-26T14:04:50Z"
+ "generated_at": "2026-12-26T16:26:26Z"
 }

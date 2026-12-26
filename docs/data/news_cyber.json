@@ -1,7 +1,7 @@
 {
  "cursor": {
-  "en": "2026-12-26T14:00:00Z",
-  "ja": "2026-12-26T13:45:00Z"
+  "en": "2026-12-26T16:30:00Z",
+  "ja": "2026-12-26T16:15:00Z"
  },
  "items": [
   {
@@ -1761,7 +1761,37 @@
    "companies": [],
    "seen": "2026-12-26T12:15:00Z",
    "others": []
+  },
+  {
+   "title": "CNA Explains: After a spate of data breaches, what could be next?",
+   "url": "https://www.channelnewsasia.com/watch/st9-cna-explains-ai-doomsday-2-6737646",
+   "source": "CNA",
+   "lang": "en",
+   "topic": "攻撃・被害",
+   "companies": [],
+   "seen": "2026-12-26T15:00:00Z",
+   "others": []
+  },
+  {
+   "title": "Cybersecurity teams clocking longer hours amid wave of data breaches",
+   "url": "https://www.channelnewsasia.com/watch/cybersecurity-teams-clocking-longer-hours-amid-wave-data-breaches-6737651",
+   "source": "CNA",
+   "lang": "en",
+   "topic": "攻撃・被害",
+   "companies": [],
+   "seen": "2026-12-26T15:00:00Z",
+   "others": []
+  },
+  {
+   "title": "ベネッセに不正アクセス、進研ゼミなど停止続く 学校向けの一部は1月5日ごろまで",
+   "url": "https://japan.cnet.com/article/35257058/",
+   "source": "CNET Japan",
+   "lang": "ja",
+   "topic": "攻撃・被害",
+   "companies": [],
+   "seen": "2026-12-26T15:30:00Z",
+   "others": []
   }
  ],
- "generated_at": "2026-12-26T14:04:41Z"
+ "generated_at": "2026-12-26T16:26:08Z"
 }
