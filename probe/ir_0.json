@@ -1,0 +1,1145 @@
+{
+ "4543": {
+  "pages": [],
+  "fatal": "HTTP 403: https://www.terumo.com"
+ },
+ "6823": {
+  "pages": [
+   {
+    "url": "https://www.rion.co.jp/ir/calendar.html",
+    "render": false,
+    "a": [
+     "2025-11-25",
+     "2026-01-30",
+     "2026-04-28",
+     "2026-07-30",
+     "2026-10-29",
+     "2027-01-28",
+     "2027-01-29",
+     "2027-04-28"
+    ],
+    "b": [],
+    "lines": [
+     "決算ハイライト",
+     "2027年",
+     "01月28日 2027年3月期第3四半期決算発表",
+     "11月17日 2027年3月期第2四半期決算説明会 10月29日 2027年3月期第2四半期決算発表 07月30日 2027年3月期第1四半期決算発表 06月25日 第105期定時株主総会 05月18日 2026年3月期決算説明会 04月2",
+     "11月25日 2026年3月期第2四半期決算説明会 10月30日 2026年3月期第2四半期決算発表 07月30日 2026年3月期第1四半期決算発表 06月25日 第104期定時株主総会 05月26日 2025年3月期決算説明会 04月2",
+     "11月25日 2025年3月期第2四半期決算説明会 10月30日 2025年3月期第2四半期決算発表 07月30日 2025年3月期第1四半期決算発表 06月25日 第103期定時株主総会 05月17日 2024年3月期決算説明会 04月2",
+     "11月16日 2024年3月期第2四半期決算説明会 10月30日 2024年3月期第2四半期決算発表 07月28日 2024年3月期第1四半期決算発表 06月23日 第102期定時株主総会 05月19日 2023年3月期決算説明会 04月2",
+     "11月16日 2023年3月期第2四半期決算説明会 10月28日 2023年3月期第2四半期決算発表 07月29日 2023年3月期第1四半期決算発表 06月24日 第101期定時株主総会 05月20日 2022年3月期決算説明会 04月2"
+    ]
+   },
+   {
+    "url": "https://svmeas.rion.co.jp/event/all",
+    "render": false,
+    "a": [],
+    "b": [],
+    "lines": []
+   },
+   {
+    "url": "https://svmeas.rion.co.jp/event/all",
+    "render": true,
+    "a": [],
+    "b": [],
+    "lines": []
+   },
+   {
+    "url": "https://particle.rion.co.jp/news/event/",
+    "render": false,
+    "a": [],
+    "b": [],
+    "lines": []
+   },
+   {
+    "url": "https://particle.rion.co.jp/news/event/",
+    "render": true,
+    "a": [],
+    "b": [],
+    "lines": []
+   },
+   {
+    "url": "https://www.rion.co.jp/ir/",
+    "render": false,
+    "a": [],
+    "b": [],
+    "lines": [
+     "決算・適時開示",
+     "決算ハイライト 連結決算について過去5年間の推移を掲載しています。 連結経営成績 連結財務状態 連結キャッシュ・フローの状況",
+     "IRライブラリ 決算情報や株主総会などに関する各種IR資料を掲載しています。 決算短信 有価証券報告書（四半期報告書） 事業報告書「リオンの風」 株主総会関連資料 決算説明会資料 子会社公告",
+     "IRカレンダー 決算発表や株主総会などの年間スケジュールをご紹介します。"
+    ]
+   },
+   {
+    "url": "https://www.rion.co.jp/ir/",
+    "render": true,
+    "a": [
+     "2026-07-30",
+     "2026-10-29"
+    ],
+    "b": [
+     "2026-07-30",
+     "2026-10-29",
+     "2026-11-25"
+    ],
+    "lines": [
+     "決算・適時開示",
+     "2026/10/29 2027年3月期 第2四半期決算短信 ［日本基準］（連結） 2026/08/14 譲渡制限付株式報酬としての新株発行の払込完了に関するお知らせ 2026/07/30 2027年3月期 第1四半期決算短信 ［日本基準］（",
+     "2026/12/17 2026年「心に残った音」トップ10が決定 2026/11/25 2027年3月期 第2四半期決算説明会動画 掲載のお知らせ 2026/11/17 2027年3月期 第2四半期決算説明会資料 掲載のお知らせ",
+     "決算ハイライト 連結決算について過去5年間の推移を掲載しています。 連結経営成績 連結財務状態 連結キャッシュ・フローの状況",
+     "IRライブラリ 決算情報や株主総会などに関する各種IR資料を掲載しています。 決算短信 有価証券報告書（四半期報告書） 事業報告書「リオンの風」 株主総会関連資料 決算説明会資料 子会社公告",
+     "IRカレンダー 決算発表や株主総会などの年間スケジュールをご紹介します。"
+    ]
+   }
+  ],
+  "ir": [
+   "https://www.rion.co.jp/ir/",
+   "https://www.rion.co.jp/ir/message.html"
+  ]
+ },
+ "7749": {
+  "pages": [
+   {
+    "url": "https://medikit.co.jp/ir",
+    "render": false,
+    "a": [],
+    "b": [],
+    "lines": []
+   },
+   {
+    "url": "https://medikit.co.jp/ir",
+    "render": true,
+    "a": [
+     "2026-02-12",
+     "2026-05-15",
+     "2026-08-07",
+     "2026-11-12"
+    ],
+    "b": [
+     "2026-02-12",
+     "2026-05-15",
+     "2026-05-22",
+     "2026-08-07",
+     "2026-11-12",
+     "2026-11-20"
+    ],
+    "lines": [
+     "決算・適時開示",
+     "2026/11/20 IR資料 第44期（2027年3月期）第2四半期決算説明会 PDF （867KB） PDF （867KB）",
+     "2026/11/13 有報 2027年3月期 半期報告書 PDF （98KB） PDF （98KB）",
+     "2026/11/12 短信 2027年3月期 第2四半期（中間期）決算短信〔日本基準〕（連結） PDF （2,596KB） PDF （2,596KB）",
+     "2026/08/07 短信 2027年3月期 第1四半期決算短信〔日本基準〕（連結） PDF （234KB） PDF （234KB）",
+     "2026/05/22 IR資料 第43期（2026年3月期）決算説明会 PDF （867KB） PDF （867KB）",
+     "2026/05/15 短信 2026年3月期 決算短信〔日本基準〕（連結） PDF （386KB） PDF （386KB）",
+     "2026/02/12 短信 2026年3月期 第3四半期決算短信〔日本基準〕（連結） PDF （1,796KB） PDF （1,796KB）"
+    ]
+   },
+   {
+    "url": "https://medikit.co.jp/ir/",
+    "render": false,
+    "a": [],
+    "b": [],
+    "lines": []
+   },
+   {
+    "url": "https://medikit.co.jp/ir/",
+    "render": true,
+    "a": [
+     "2026-02-12",
+     "2026-05-15",
+     "2026-08-07",
+     "2026-11-12"
+    ],
+    "b": [
+     "2026-02-12",
+     "2026-05-15",
+     "2026-05-22",
+     "2026-08-07",
+     "2026-11-12",
+     "2026-11-20"
+    ],
+    "lines": [
+     "決算・適時開示",
+     "2026/11/20 IR資料 第44期（2027年3月期）第2四半期決算説明会 PDF （867KB） PDF （867KB）",
+     "2026/11/13 有報 2027年3月期 半期報告書 PDF （98KB） PDF （98KB）",
+     "2026/11/12 短信 2027年3月期 第2四半期（中間期）決算短信〔日本基準〕（連結） PDF （2,596KB） PDF （2,596KB）",
+     "2026/08/07 短信 2027年3月期 第1四半期決算短信〔日本基準〕（連結） PDF （234KB） PDF （234KB）",
+     "2026/05/22 IR資料 第43期（2026年3月期）決算説明会 PDF （867KB） PDF （867KB）",
+     "2026/05/15 短信 2026年3月期 決算短信〔日本基準〕（連結） PDF （386KB） PDF （386KB）",
+     "2026/02/12 短信 2026年3月期 第3四半期決算短信〔日本基準〕（連結） PDF （1,796KB） PDF （1,796KB）"
+    ]
+   }
+  ],
+  "ir": [
+   "https://medikit.co.jp/ir",
+   "https://medikit.co.jp/ir/"
+  ]
+ },
+ "6951": {
+  "pages": [
+   {
+    "url": "https://www.jeol.co.jp/ir/schedule.html",
+    "render": false,
+    "a": [
+     "2025-11-26",
+     "2026-02-13",
+     "2026-05-15",
+     "2026-08-14",
+     "2026-11-13"
+    ],
+    "b": [
+     "2025-11-26",
+     "2026-02-13",
+     "2026-05-15",
+     "2026-05-29",
+     "2026-08-14",
+     "2026-11-13",
+     "2026-11-19"
+    ],
+    "lines": [
+     "2026/11/19 2027年3月期 中間決算説明会 ※（後日動画配信）",
+     "2026/11/13 2027年3月期 中間決算発表",
+     "2026/8/14 2027年3月期 第1四半期決算発表",
+     "2026/5/29 2026年3月期 決算説明会 ※（後日動画配信）",
+     "2026/5/15 2026年3月期 決算発表",
+     "2026/2/13 2026年3月期 第3四半期決算発表",
+     "2025/11/26 2026年3月期 中間決算説明会 ※（後日動画配信）",
+     "2025/11/14 2026年3月期 中間決算発表",
+     "2025/8/13 2026年3月期 第1四半期決算発表",
+     "2025/5/30 2025年3月期 決算説明会 ※（後日動画配信）",
+     "2025/5/15 2025年3月期 決算発表",
+     "2025/2/12 2025年3月期 第3四半期決算発表",
+     "2024/11/29 2025年3月期 中間決算説明会 ※ (後日動画配信）",
+     "2024/11/8 2025年3月期 中間決算発表"
+    ]
+   },
+   {
+    "url": "https://www.jeol.co.jp/ir/schedule.html",
+    "render": true,
+    "a": [
+     "2025-11-26",
+     "2026-02-13",
+     "2026-05-15",
+     "2026-08-14",
+     "2026-11-13"
+    ],
+    "b": [
+     "2025-11-26",
+     "2026-02-13",
+     "2026-05-15",
+     "2026-05-29",
+     "2026-08-14",
+     "2026-11-13",
+     "2026-11-19"
+    ],
+    "lines": [
+     "2026/11/19 2027年3月期 中間決算説明会 ※（後日動画配信）",
+     "2026/11/13 2027年3月期 中間決算発表",
+     "2026/8/14 2027年3月期 第1四半期決算発表",
+     "2026/5/29 2026年3月期 決算説明会 ※（後日動画配信）",
+     "2026/5/15 2026年3月期 決算発表",
+     "2026/2/13 2026年3月期 第3四半期決算発表",
+     "2025/11/26 2026年3月期 中間決算説明会 ※（後日動画配信）",
+     "2025/11/14 2026年3月期 中間決算発表",
+     "2025/8/13 2026年3月期 第1四半期決算発表",
+     "2025/5/30 2025年3月期 決算説明会 ※（後日動画配信）",
+     "2025/5/15 2025年3月期 決算発表",
+     "2025/2/12 2025年3月期 第3四半期決算発表",
+     "2024/11/29 2025年3月期 中間決算説明会 ※ (後日動画配信）",
+     "2024/11/8 2025年3月期 中間決算発表"
+    ]
+   },
+   {
+    "url": "https://www.jeol.co.jp/events_seminars/events/",
+    "render": false,
+    "a": [],
+    "b": [],
+    "lines": [
+     "2027年2月",
+     "2027年3月",
+     "2027年開催"
+    ]
+   },
+   {
+    "url": "https://www.jeol.co.jp/events_seminars/events/",
+    "render": true,
+    "a": [],
+    "b": [],
+    "lines": [
+     "2027年2月",
+     "2027年3月",
+     "2027年開催"
+    ]
+   },
+   {
+    "url": "https://www.jeol.co.jp/events_seminars/events/20270217.13638.html",
+    "render": false,
+    "a": [],
+    "b": [],
+    "lines": [
+     "日程 2027年2月17日(水) ～ 19日(金)"
+    ]
+   },
+   {
+    "url": "https://www.jeol.co.jp/events_seminars/events/20270217.13638.html",
+    "render": true,
+    "a": [],
+    "b": [],
+    "lines": [
+     "日程 2027年2月17日(水) ～ 19日(金)"
+    ]
+   },
+   {
+    "url": "https://www.jeol.co.jp/events_seminars/events/20270324.13642.html",
+    "render": false,
+    "a": [],
+    "b": [],
+    "lines": [
+     "日程 2027年3月24日(水) ～ 26日(金)"
+    ]
+   },
+   {
+    "url": "https://www.jeol.co.jp/events_seminars/events/20270324.13642.html",
+    "render": true,
+    "a": [],
+    "b": [],
+    "lines": [
+     "日程 2027年3月24日(水) ～ 26日(金)"
+    ]
+   }
+  ],
+  "ir": [
+   "https://www.jeol.co.jp/ir/",
+   "https://www.jeol.co.jp/ir/integrated_reports/"
+  ]
+ },
+ "4694": {
+  "pages": [
+   {
+    "url": "https://www.bml.co.jp/ir/calender.html",
+    "render": false,
+    "a": [],
+    "b": [],
+    "lines": [
+     "5月 決算発表",
+     "5月 アナリスト向け決算説明会",
+     "8月 第1四半期決算発表",
+     "11月 第2四半期決算発表",
+     "11月 アナリスト向け決算説明会",
+     "2月 第3四半期決算発表"
+    ]
+   },
+   {
+    "url": "https://www.bml.co.jp/ir/calender.html",
+    "render": true,
+    "a": [],
+    "b": [],
+    "lines": [
+     "5月 決算発表",
+     "5月 アナリスト向け決算説明会",
+     "8月 第1四半期決算発表",
+     "11月 第2四半期決算発表",
+     "11月 アナリスト向け決算説明会",
+     "2月 第3四半期決算発表"
+    ]
+   },
+   {
+    "url": "https://www.bml.co.jp/service/event/",
+    "render": false,
+    "a": [],
+    "b": [],
+    "lines": []
+   },
+   {
+    "url": "https://www.bml.co.jp/service/event/",
+    "render": true,
+    "a": [],
+    "b": [],
+    "lines": []
+   },
+   {
+    "url": "https://www.bml.co.jp/ir/",
+    "render": false,
+    "a": [],
+    "b": [],
+    "lines": [
+     "決算短信",
+     "決算説明会"
+    ]
+   },
+   {
+    "url": "https://www.bml.co.jp/ir/",
+    "render": true,
+    "a": [],
+    "b": [
+     "2026-11-11",
+     "2026-11-13",
+     "2026-12-01"
+    ],
+    "lines": [
+     "決算・適時開示",
+     "決算・適時開示",
+     "半期報告書－第72期(2026/04/01－2027/03/31)",
+     "決算・適時開示",
+     "2027年３月期第２四半期（中間期）決算説明会資料",
+     "決算短信",
+     "決算説明会"
+    ]
+   },
+   {
+    "url": "https://www.bml.co.jp/ir/release/",
+    "render": false,
+    "a": [],
+    "b": [],
+    "lines": []
+   },
+   {
+    "url": "https://www.bml.co.jp/ir/release/",
+    "render": true,
+    "a": [],
+    "b": [
+     "2026-05-13",
+     "2026-06-23",
+     "2026-07-24",
+     "2026-08-07",
+     "2026-08-21",
+     "2026-11-11",
+     "2026-11-13",
+     "2026-12-01"
+    ],
+    "lines": [
+     "決算・適時開示",
+     "決算・適時開示",
+     "決算・適時開示",
+     "半期報告書－第72期(2026/04/01－2027/03/31)",
+     "決算・適時開示",
+     "2027年３月期第２四半期（中間期）決算説明会資料",
+     "決算・適時開示",
+     "2027年３月期第２四半期（中間期）決算短信〔日本基準〕(連結)",
+     "決算・適時開示",
+     "決算・適時開示",
+     "決算・適時開示",
+     "2027年３月期第１四半期決算短信〔日本基準〕(連結)",
+     "決算・適時開示",
+     "決算・適時開示"
+    ]
+   }
+  ],
+  "ir": [
+   "https://www.bml.co.jp/ir/",
+   "https://www.bml.co.jp/ir/release/"
+  ]
+ },
+ "6190": {
+  "pages": [
+   {
+    "url": "https://phoenixbio.co.jp/ir/calendar.html",
+    "render": false,
+    "a": [],
+    "b": [],
+    "lines": []
+   },
+   {
+    "url": "https://phoenixbio.co.jp/ir/calendar.html",
+    "render": true,
+    "a": [
+     "2026-08-14",
+     "2026-11-14",
+     "2026-11-15",
+     "2027-02-13",
+     "2027-02-15",
+     "2027-05-15"
+    ],
+    "b": [],
+    "lines": [
+     "2027年３月期",
+     "６月下旬 定時株主総会 ５月中旬 通期決算発表 ２月中旬 第３四半期決算発表 11月中旬 第２四半期決算発表 8月14日 第１四半期決算発表",
+     "6月26日 定時株主総会 5月15日 通期決算発表 ２月13日 第３四半期決算発表 11月14日 第２四半期決算発表 8月14日 第１四半期決算発表"
+    ]
+   },
+   {
+    "url": "https://phoenixbio.co.jp/ir/",
+    "render": false,
+    "a": [],
+    "b": [],
+    "lines": [
+     "最新の決算短信、有価証券報告書等のIR関係資料をご覧いただけます。",
+     "> 決算短信",
+     "> 決算説明会資料",
+     "決算発表や各種IR資料発表日、株主総会開催日などのスケジュールを掲載しています。"
+    ]
+   },
+   {
+    "url": "https://phoenixbio.co.jp/ir/",
+    "render": true,
+    "a": [],
+    "b": [],
+    "lines": [
+     "最新の決算短信、有価証券報告書等のIR関係資料をご覧いただけます。",
+     "> 決算短信",
+     "> 決算説明会資料",
+     "決算発表や各種IR資料発表日、株主総会開催日などのスケジュールを掲載しています。"
+    ]
+   }
+  ],
+  "ir": [
+   "https://phoenixbio.co.jp/ir/"
+  ]
+ },
+ "3628": {
+  "pages": [
+   {
+    "url": "https://www.dhorizon.co.jp/ir/calendar.html",
+    "render": false,
+    "a": [],
+    "b": [],
+    "lines": []
+   },
+   {
+    "url": "https://www.dhorizon.co.jp/ir/calendar.html",
+    "render": true,
+    "a": [
+     "2026-02-05",
+     "2026-05-12",
+     "2026-05-14",
+     "2026-08-05",
+     "2026-11-10"
+    ],
+    "b": [
+     "2026-02-05",
+     "2026-05-12",
+     "2026-05-14",
+     "2026-08-05",
+     "2026-11-10"
+    ],
+    "lines": [
+     "2026/11/10 2027年3月期 第2四半期決算発表",
+     "2026/08/05 2027年3月期 第1四半期決算発表",
+     "2026/05/14 2026年3月期 決算発表説明会（アナリスト向け）",
+     "2026/05/12 2026年3月期 決算発表",
+     "2026/02/05 2026年3月期 第3四半期決算発表",
+     "2025/11/11 2026年3月期 第2四半期決算発表説明会（アナリスト向け）",
+     "2025/11/10 2026年3月期 第2四半期決算発表",
+     "2025/08/07 2026年3月期 第1四半期決算発表",
+     "2025/05/12 2025年3月期 決算発表説明会（アナリスト向け）",
+     "2025/05/09 2025年3月期 決算発表",
+     "2025/02/07 2025年6月期 第2四半期決算発表",
+     "2024/11/06 2025年６月期 第１四半期 決算発表",
+     "2024/08/22 2024年６月期 決算発表説明会（アナリスト向け）",
+     "2024/08/08 2024年６月期 決算発表"
+    ]
+   },
+   {
+    "url": "https://www.dhorizon.co.jp/ir/index.html",
+    "render": false,
+    "a": [],
+    "b": [],
+    "lines": []
+   },
+   {
+    "url": "https://www.dhorizon.co.jp/ir/index.html",
+    "render": true,
+    "a": [
+     "2026-02-05",
+     "2026-05-12",
+     "2026-05-14",
+     "2026-08-05",
+     "2026-11-10"
+    ],
+    "b": [
+     "2026-02-05",
+     "2026-05-12",
+     "2026-05-14",
+     "2026-08-05",
+     "2026-11-10",
+     "2026-11-30"
+    ],
+    "lines": [
+     "2026/11/10 2027年3月期 第2四半期決算発表",
+     "2026/08/05 2027年3月期 第1四半期決算発表",
+     "2026/05/14 2026年3月期 決算発表説明会（アナリスト向け）",
+     "2026/05/12 2026年3月期 決算発表",
+     "2027年３月期 第２四半期（中間期）決算短信補足説明資料",
+     "2027年３月期 第１四半期決算短信補足説明資料",
+     "2026年3月期 決算説明会資料（事業計画及び成長可能性に関する事項）",
+     "2026年３月期 第３四半期決算短信補足説明資料",
+     "2026/11/10 2027年3月期 第2四半期決算発表",
+     "2026/08/05 2027年3月期 第1四半期決算発表",
+     "2026/05/14 2026年3月期 決算発表説明会（アナリスト向け）",
+     "2026/05/12 2026年3月期 決算発表",
+     "2026/02/05 2026年3月期 第3四半期決算発表",
+     "2025/11/11 2026年3月期 第2四半期決算発表説明会（アナリスト向け）"
+    ]
+   }
+  ],
+  "ir": [
+   "https://www.dhorizon.co.jp/ir/index.html"
+  ]
+ },
+ "6029": {
+  "pages": [],
+  "fatal": "HTTP 403: https://www.artra-group.co.jp"
+ },
+ "9265": {
+  "pages": [
+   {
+    "url": "https://www.yhchd.co.jp/ir/calendar.php",
+    "render": false,
+    "a": [
+     "2026-01-14",
+     "2026-07-13"
+    ],
+    "b": [
+     "2026-01-14",
+     "2026-07-13"
+    ],
+    "lines": [
+     "2026年07月 2026年7月13日 2026年5月期 決算発表（報道機関向け）",
+     "2026年01月 2026年1月14日 2026年5月期 （中間期）決算発表（報道機関向け）",
+     "2025年07月 2025年7月29日 2025年5月期 決算説明会（機関投資家向け）",
+     "2025年7月11日 2025年5月期 決算発表（報道機関向け）",
+     "2024年07月 機関投資家向け2024年5月期決算説明会を実施いたしました。",
+     "2024年7月12日 2024年5月期 決算発表会（報道機関向け）",
+     "2024年01月 2024年1月12日 2024年5月期 第2四半期決算発表会（報道機関向け）",
+     "2023年07月 2023年7月21日 2023年5月期 決算説明会（機関投資家向け）",
+     "2023年7月14日 2023年5月期 決算発表（報道機関向け）",
+     "決算短信",
+     "決算説明資料"
+    ]
+   },
+   {
+    "url": "https://www.yhchd.co.jp/ir/calendar.php",
+    "render": true,
+    "a": [
+     "2026-01-14",
+     "2026-07-13"
+    ],
+    "b": [
+     "2026-01-14",
+     "2026-07-13"
+    ],
+    "lines": [
+     "2026年07月 2026年7月13日 2026年5月期 決算発表（報道機関向け）",
+     "2026年01月 2026年1月14日 2026年5月期 （中間期）決算発表（報道機関向け）",
+     "2025年07月 2025年7月29日 2025年5月期 決算説明会（機関投資家向け）",
+     "2025年7月11日 2025年5月期 決算発表（報道機関向け）",
+     "2024年07月 機関投資家向け2024年5月期決算説明会を実施いたしました。",
+     "2024年7月12日 2024年5月期 決算発表会（報道機関向け）",
+     "2024年01月 2024年1月12日 2024年5月期 第2四半期決算発表会（報道機関向け）",
+     "2023年07月 2023年7月21日 2023年5月期 決算説明会（機関投資家向け）",
+     "2023年7月14日 2023年5月期 決算発表（報道機関向け）",
+     "決算短信",
+     "決算説明資料"
+    ]
+   },
+   {
+    "url": "https://www.yhchd.co.jp/ir/",
+    "render": false,
+    "a": [
+     "2026-09-30"
+    ],
+    "b": [
+     "2026-09-30"
+    ],
+    "lines": [
+     "2027年5月期",
+     "2027年5月期",
+     "2026.09.30 「2027年５月期 第１四半期決算短信」を公開いたしました。",
+     "決算短信",
+     "決算説明資料"
+    ]
+   },
+   {
+    "url": "https://www.yhchd.co.jp/ir/",
+    "render": true,
+    "a": [
+     "2026-09-30"
+    ],
+    "b": [
+     "2026-09-30"
+    ],
+    "lines": [
+     "2027年5月期",
+     "2027年5月期",
+     "2026.09.30 「2027年５月期 第１四半期決算短信」を公開いたしました。",
+     "決算短信",
+     "決算説明資料"
+    ]
+   },
+   {
+    "url": "https://www.yhchd.co.jp/ir/result.php",
+    "render": false,
+    "a": [],
+    "b": [],
+    "lines": [
+     "決算短信 | IR情報 | ヤマシタヘルスケアホールディングス株式会社",
+     "決算短信",
+     "2027年5月期",
+     "2027年５月期 第１四半期決算短信",
+     "2026年５月期 決算短信",
+     "2026年５月期 第３四半期決算短信",
+     "2026年５月期 第２四半期決算短信",
+     "2026年５月期 第１四半期決算短信",
+     "2025年５月期 決算短信",
+     "2025年５月期 第３四半期決算短信",
+     "2025年５月期 第２四半期決算短信",
+     "2025年５月期 第１四半期決算短信",
+     "2024年５月期 決算短信",
+     "2024年５月期 第３四半期決算短信"
+    ]
+   },
+   {
+    "url": "https://www.yhchd.co.jp/ir/result.php",
+    "render": true,
+    "a": [],
+    "b": [],
+    "lines": [
+     "決算短信 | IR情報 | ヤマシタヘルスケアホールディングス株式会社",
+     "決算短信",
+     "2027年5月期",
+     "2027年５月期 第１四半期決算短信",
+     "2026年５月期 決算短信",
+     "2026年５月期 第３四半期決算短信",
+     "2026年５月期 第２四半期決算短信",
+     "2026年５月期 第１四半期決算短信",
+     "2025年５月期 決算短信",
+     "2025年５月期 第３四半期決算短信",
+     "2025年５月期 第２四半期決算短信",
+     "2025年５月期 第１四半期決算短信",
+     "2024年５月期 決算短信",
+     "2024年５月期 第３四半期決算短信"
+    ]
+   }
+  ],
+  "ir": [
+   "https://www.yhchd.co.jp/ir/",
+   "https://www.yhchd.co.jp/ir/result.php"
+  ]
+ },
+ "9229": {
+  "pages": [
+   {
+    "url": "https://sunwels.jp/ir/ir-calendar/",
+    "render": false,
+    "a": [],
+    "b": [],
+    "lines": [
+     "IRライブラリー 決算短信 有価証券報告書 決算説明資料 動画・書き起こし"
+    ]
+   },
+   {
+    "url": "https://sunwels.jp/ir/ir-calendar/",
+    "render": true,
+    "a": [
+     "2026-08-15",
+     "2026-11-15",
+     "2027-02-15",
+     "2027-05-15"
+    ],
+    "b": [],
+    "lines": [
+     "5月中旬 本決算発表 SPACE SPACE",
+     "8月中旬 1Q決算発表 SPACE SPACE",
+     "11月中旬 2Q決算発表 SPACE SPACE",
+     "2月中旬 3Q決算発表 SPACE SPACE",
+     "IRライブラリー 決算短信 有価証券報告書 決算説明資料 動画・書き起こし"
+    ]
+   },
+   {
+    "url": "https://sunwels.jp/ir/",
+    "render": false,
+    "a": [],
+    "b": [],
+    "lines": [
+     "最新の決算資料",
+     "決算短信",
+     "決算説明資料"
+    ]
+   },
+   {
+    "url": "https://sunwels.jp/ir/",
+    "render": true,
+    "a": [
+     "2026-11-16"
+    ],
+    "b": [
+     "2026-11-16"
+    ],
+    "lines": [
+     "2026.11.16 IR資料 2027年3月期 第2四半期 決算説明資料 PDF （2,188KB） PDF （2,188KB）",
+     "2026.11.16 決算短信 2027年3月期 第2四半期（中間期）決算短信〔日本基準〕（非連結） PDF （271KB） PDF （271KB）",
+     "2026.11.16 有報 2027年3月期 半期報告書 PDF （101KB） PDF （101KB）",
+     "最新の決算資料",
+     "2026.11.16 2027年3月期 第2四半期 決算説明資料 PDF （2,188KB） PDF （2,188KB）",
+     "2026.11.16 2027年3月期 第2四半期（中間期）決算短信〔日本基準〕（非連結） PDF （271KB） PDF （271KB）",
+     "2026.11.16 2027年3月期 半期報告書 PDF （101KB） PDF （101KB）",
+     "決算短信",
+     "決算説明資料"
+    ]
+   },
+   {
+    "url": "https://sunwels.jp/ir/ir-news/",
+    "render": false,
+    "a": [],
+    "b": [],
+    "lines": [
+     "IRライブラリー 決算短信 有価証券報告書 決算説明資料 動画・書き起こし"
+    ]
+   },
+   {
+    "url": "https://sunwels.jp/ir/ir-news/",
+    "render": true,
+    "a": [
+     "2026-02-13",
+     "2026-05-12",
+     "2026-08-12",
+     "2026-11-16"
+    ],
+    "b": [
+     "2026-02-13",
+     "2026-04-27",
+     "2026-05-12",
+     "2026-05-22",
+     "2026-08-12",
+     "2026-11-09",
+     "2026-11-16"
+    ],
+    "lines": [
+     "決算・適時開示",
+     "2026.11.16 IR資料 2027年3月期 第2四半期 決算説明資料 PDF （2,188KB） PDF （2,188KB）",
+     "2026.11.16 決算短信 2027年3月期 第2四半期（中間期）決算短信〔日本基準〕（非連結） PDF （271KB） PDF （271KB）",
+     "2026.11.16 有報 2027年3月期 半期報告書 PDF （101KB） PDF （101KB）",
+     "2026.11.09 お知らせ 2027年3月期第2四半期決算説明会の開催見送りに関するお知らせ PDF （61KB） PDF （61KB）",
+     "2026.08.12 IR資料 2027年3月期 第1四半期 決算説明資料 PDF （2,950KB） PDF （2,950KB）",
+     "2026.08.12 決算短信 2027年3月期 第1四半期決算短信〔日本基準〕（非連結） PDF （280KB） PDF （280KB）",
+     "2026.05.22 IR資料 2026年3月期決算説明会動画 URL URL",
+     "2026.05.22 IR資料 2026年3月期決算説明会書き起こし PDF （3,984KB） PDF （3,984KB）",
+     "2026.05.12 IR資料 2026年3月期 決算説明資料 PDF （4,107KB） PDF （4,107KB）",
+     "2026.05.12 決算短信 2026年3月期 決算短信〔日本基準〕（非連結） PDF （310KB） PDF （310KB）",
+     "2026.04.27 お知らせ 2026年3月期決算説明会オンライン開催のご案内 PDF （91KB） PDF （91KB）",
+     "2026.02.13 IR資料 2026年3月期 第3四半期 決算説明資料 PDF （3,916KB） PDF （3,916KB）",
+     "2026.02.13 決算短信 2026年3月期 第3四半期決算短信〔日本基準〕（非連結） PDF （292KB） PDF （292KB）"
+    ]
+   }
+  ],
+  "ir": [
+   "https://sunwels.jp/ir/",
+   "https://sunwels.jp/ir/ir-news/"
+  ]
+ },
+ "MDT": {
+  "pages": [],
+  "fatal": "HTTP 403: https://www.medtronic.com"
+ },
+ "GEHC": {
+  "pages": [],
+  "fatal": "HTTP 403: https://www.gehealthcare.com"
+ },
+ "ALC": {
+  "pages": [
+   {
+    "url": "https://investor.alcon.com/news-and-events/press-releases/default.aspx",
+    "render": false,
+    "a": [],
+    "b": [],
+    "lines": []
+   },
+   {
+    "url": "https://investor.alcon.com/news-and-events/press-releases/default.aspx",
+    "render": true,
+    "a": [],
+    "b": [],
+    "lines": []
+   },
+   {
+    "url": "https://investor.alcon.com/news-and-events/events-and-presentations/default.aspx",
+    "render": false,
+    "a": [],
+    "b": [],
+    "lines": []
+   },
+   {
+    "url": "https://investor.alcon.com/news-and-events/events-and-presentations/default.aspx",
+    "render": true,
+    "a": [
+     "2026-02-25",
+     "2026-05-06",
+     "2026-08-11",
+     "2026-11-11",
+     "2027-02-24",
+     "2027-05-12"
+    ],
+    "b": [],
+    "lines": [
+     "11/17/2027",
+     "Alcon's Third-Quarter 2027 Earnings Call",
+     "08/11/2027",
+     "Alcon's Second-Quarter 2027 Earnings Call",
+     "05/12/2027",
+     "Alcon's First-Quarter 2027 Earnings Call",
+     "05/05/2027",
+     "2027 Annual General Meeting",
+     "02/24/2027"
+    ]
+   },
+   {
+    "url": "https://investor.alcon.com/news-and-events/spin-off/default.aspx",
+    "render": false,
+    "a": [],
+    "b": [],
+    "lines": []
+   },
+   {
+    "url": "https://investor.alcon.com/news-and-events/spin-off/default.aspx",
+    "render": true,
+    "a": [],
+    "b": [],
+    "lines": []
+   },
+   {
+    "url": "https://investor.alcon.com/home/default.aspx",
+    "render": false,
+    "a": [],
+    "b": [],
+    "lines": []
+   },
+   {
+    "url": "https://investor.alcon.com/home/default.aspx",
+    "render": true,
+    "a": [
+     "2027-02-24"
+    ],
+    "b": [],
+    "lines": [
+     "02/24/2027",
+     "05/05/2027",
+     "2027 Annual General Meeting"
+    ]
+   }
+  ],
+  "ir": [
+   "https://investor.alcon.com/home/default.aspx"
+  ]
+ },
+ "COO": {
+  "pages": [],
+  "fatal": "HTTP 403: http://investor.coopercos.com/"
+ },
+ "STE": {
+  "pages": [
+   {
+    "url": "https://sterisplc.gcs-web.com/news-and-events/news-releases",
+    "render": false,
+    "e": "HTTP 403: https://sterisplc.gcs-web.com/news-and-events/news-releases"
+   },
+   {
+    "url": "https://sterisplc.gcs-web.com/investor-relations",
+    "render": false,
+    "e": "HTTP 403: https://sterisplc.gcs-web.com/investor-relations"
+   },
+   {
+    "url": "https://sterisplc.gcs-web.com/",
+    "render": false,
+    "e": "HTTP 403: https://sterisplc.gcs-web.com/"
+   }
+  ],
+  "ir": [
+   "https://sterisplc.gcs-web.com/investor-relations",
+   "https://sterisplc.gcs-web.com/"
+  ],
+  "err": [
+   "HTTP 403: https://sterisplc.gcs-web.com/investor-relations",
+   "HTTP 403: https://sterisplc.gcs-web.com/"
+  ]
+ },
+ "BLCO": {
+  "pages": [],
+  "fatal": "HTTP 403: https://www.bausch.com"
+ },
+ "300760.SZ": {
+  "pages": [
+   {
+    "url": "https://www.mindray.com/na/news-and-events/news/mindray-north-america-advances-respiratory-care-with-the-launch-of-the-sv70-non-invasive-ventilator",
+    "render": false,
+    "a": [],
+    "b": [],
+    "lines": []
+   },
+   {
+    "url": "https://www.mindray.com/na/news-and-events/news/mindray-north-america-advances-respiratory-care-with-the-launch-of-the-sv70-non-invasive-ventilator",
+    "render": true,
+    "a": [],
+    "b": [],
+    "lines": []
+   },
+   {
+    "url": "https://www.mindray.com/na/news-and-events/news/mindray-north-america-revolutionizes-respiratory-care-with-landmark-entry-into-the-ventilator-market",
+    "render": false,
+    "a": [],
+    "b": [],
+    "lines": []
+   },
+   {
+    "url": "https://www.mindray.com/na/news-and-events/news/mindray-north-america-revolutionizes-respiratory-care-with-landmark-entry-into-the-ventilator-market",
+    "render": true,
+    "a": [],
+    "b": [],
+    "lines": []
+   },
+   {
+    "url": "https://www.mindray.com/na/service-and-support/training-and-education/service-training/",
+    "render": false,
+    "a": [],
+    "b": [],
+    "lines": []
+   },
+   {
+    "url": "https://www.mindray.com/na/service-and-support/training-and-education/service-training/",
+    "render": true,
+    "a": [],
+    "b": [],
+    "lines": []
+   },
+   {
+    "url": "https://www.mindray.com/na/news-and-events/events/",
+    "render": false,
+    "a": [],
+    "b": [],
+    "lines": []
+   },
+   {
+    "url": "https://www.mindray.com/na/news-and-events/events/",
+    "render": true,
+    "a": [],
+    "b": [],
+    "lines": []
+   }
+  ],
+  "ir": []
+ },
+ "NTRA": {
+  "pages": [],
+  "fatal": "HTTP 403: https://www.natera.com"
+ },
+ "TECH": {
+  "pages": [],
+  "fatal": "接続できませんでした: HTTPSConnectionPool(host='www.bio-techne.com', port=443): Read timed out. (read timeout=25)"
+ },
+ "BIM.PA": {
+  "pages": [
+   {
+    "url": "https://www.biomerieux.com/us/en/investors.html",
+    "render": false,
+    "a": [],
+    "b": [],
+    "lines": []
+   },
+   {
+    "url": "https://www.biomerieux.com/us/en/investors.html",
+    "render": true,
+    "a": [],
+    "b": [],
+    "lines": []
+   }
+  ],
+  "ir": [
+   "https://www.biomerieux.com/us/en/investors.html"
+  ]
+ },
+ "THC": {
+  "pages": [],
+  "fatal": "HTTP 404: http://www.tenethealth.com/investors/pages/default.aspx"
+ },
+ "CHE": {
+  "pages": [],
+  "fatal": "HTTP 403: https://www.chemed.com"
+ },
+ "CNC": {
+  "pages": [],
+  "fatal": "robots.txt で禁止されているため取得しません: http://www.centene.com/investors/"
+ },
+ "DOCS": {
+  "pages": [
+   {
+    "url": "https://investors.doximity.com/news/events/default.aspx",
+    "render": false,
+    "a": [],
+    "b": [],
+    "lines": []
+   },
+   {
+    "url": "https://investors.doximity.com/news/events/default.aspx",
+    "render": true,
+    "a": [
+     "2026-02-05",
+     "2026-05-13",
+     "2026-08-06",
+     "2026-11-05"
+    ],
+    "b": [],
+    "lines": []
+   },
+   {
+    "url": "https://investors.doximity.com",
+    "render": false,
+    "a": [],
+    "b": [],
+    "lines": []
+   },
+   {
+    "url": "https://investors.doximity.com",
+    "render": true,
+    "a": [],
+    "b": [],
+    "lines": []
+   }
+  ],
+  "ir": [
+   "https://investors.doximity.com"
+  ]
+ },
+ "BTSG": {
+  "pages": [
+   {
+    "url": "https://ir.brightspringhealth.com",
+    "render": false,
+    "e": "HTTP 403: https://ir.brightspringhealth.com"
+   },
+   {
+    "url": "https://ir.brightspringhealth.com/",
+    "render": false,
+    "e": "HTTP 403: https://ir.brightspringhealth.com/"
+   }
+  ],
+  "ir": [
+   "https://ir.brightspringhealth.com",
+   "https://ir.brightspringhealth.com/"
+  ],
+  "err": [
+   "HTTP 403: https://ir.brightspringhealth.com",
+   "HTTP 403: https://ir.brightspringhealth.com/"
+  ]
+ },
+ "PRVA": {
+  "pages": [
+   {
+    "url": "https://ir.priviahealth.com",
+    "render": false,
+    "e": "HTTP 403: https://ir.priviahealth.com"
+   },
+   {
+    "url": "https://ir.priviahealth.com/",
+    "render": false,
+    "e": "HTTP 403: https://ir.priviahealth.com/"
+   }
+  ],
+  "ir": [
+   "https://ir.priviahealth.com",
+   "https://ir.priviahealth.com/"
+  ],
+  "err": [
+   "HTTP 403: https://ir.priviahealth.com",
+   "HTTP 403: https://ir.priviahealth.com/"
+  ]
+ }
+}
