@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-26T12:13:46Z",
+ "generated_at": "2026-12-26T12:25:46Z",
  "last_day": {
   "jp": "2026-12-25",
   "us": "2026-12-24"
@@ -155,6 +155,15 @@
    "money": false
   },
   {
+   "id": "chem",
+   "name": "素材・化学",
+   "companies": 207,
+   "ret": 0.0166,
+   "diff": -0.0073,
+   "turnover": 0.8101,
+   "money": false
+  },
+  {
    "id": "steel",
    "name": "鉄鋼・金属",
    "companies": 157,
@@ -166,10 +175,10 @@
   {
    "id": "medical",
    "name": "医療機器・医療サービス",
-   "companies": 180,
+   "companies": 181,
    "ret": 0.022,
    "diff": -0.007,
-   "turnover": 0.9251,
+   "turnover": 0.9249,
    "money": false
   }
  ],
