@@ -190,3 +190,16 @@ def test_yahoo_estimate_survives_handwritten_past_dates():
     told = Candidate(date=date(2027, 1, 29), context="s")
     ev = [e for e in merge(out, CO, [past, told], TODAY, NOW) if e["date"] == "2027-01-29"]
     assert ev[0]["status"] == "confirmed" and "basis" not in ev[0] and "via" not in ev[0]
+
+
+def test_near_lists_undecided_companies_close_to_the_date():
+    from scraper.todo import near
+    today = date(2026, 12, 26)
+    cos = [{"id": i} for i in "ABCDEFG"]
+    rows = [("A", "2027-01-05", "estimated", None), ("B", "2027-01-05", "confirmed", None),
+            ("C", "2027-01-06", "estimated", None), ("D", "2027-01-15", "confirmed", "1月"),
+            ("E", "2027-01-15", "confirmed", "1月中旬"), ("F", "2026-12-25", "done", None), ("F", "2027-01-04", "estimated", None),
+            ("G", "2027-01-04", "confirmed", None), ("G", "2027-01-05", "estimated", None)]
+    data = {"events": [{"company": c, "date": d, "status": s, "approx": a} for c, d, s, a in rows]}
+    assert [c["id"] for c, _ in near(cos, data, today)] == ["F", "A", "D"]
+    assert "E" in [c["id"] for c, _ in near(cos, data, today, 15)]
