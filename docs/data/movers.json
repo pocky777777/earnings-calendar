@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-26T12:02:14Z",
+ "generated_at": "2026-12-26T12:06:51Z",
  "last_day": {
   "jp": "2026-12-25",
   "us": "2026-12-24"
@@ -152,6 +152,15 @@
    "ret": 0.0325,
    "diff": 0.0113,
    "turnover": 1.0168,
+   "money": false
+  },
+  {
+   "id": "medical",
+   "name": "医療機器・医療サービス",
+   "companies": 180,
+   "ret": 0.022,
+   "diff": -0.007,
+   "turnover": 0.9251,
    "money": false
   }
  ],
