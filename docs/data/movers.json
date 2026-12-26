@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-26T12:06:51Z",
+ "generated_at": "2026-12-26T12:13:46Z",
  "last_day": {
   "jp": "2026-12-25",
   "us": "2026-12-24"
@@ -143,6 +143,15 @@
    "ret": 0.0221,
    "diff": -0.0019,
    "turnover": 0.8928,
+   "money": false
+  },
+  {
+   "id": "software",
+   "name": "IT・ソフトウェア",
+   "companies": 274,
+   "ret": 0.0316,
+   "diff": 0.0094,
+   "turnover": 0.9334,
    "money": false
   },
   {
