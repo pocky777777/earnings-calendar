@@ -1,0 +1,45 @@
+{
+"3024": {
+"hit": [],
+"err": [
+"接続できませんでした: HTTPSConnectionPool(host='www.cr-net.co.jp', port=443): Max retries ",
+"接続できませんでした: HTTPSConnectionPool(host='www.cr-net.co.jp', port=443): Max retries "
+]
+},
+"1997": {
+"hit": [
+[
+"2026-06-29",
+"2026年8月期第3四半期決算短信",
+"https://www.eazima.co.jp/category/news_top/"
+],
+[
+"2026-07-03",
+"2026年8月期第3四半期決算短信",
+"https://www.eazima.co.jp/category/news_top/"
+],
+[
+"2026-07-14",
+"2026年8月期第3四半期決算短信",
+"https://www.eazima.co.jp/category/news_top/"
+],
+[
+"2026-09-25",
+"2026年8月期決算短信",
+"https://www.eazima.co.jp/category/news_top/"
+],
+[
+"2026-10-09",
+"2026年8月期決算短信",
+"https://www.eazima.co.jp/category/news_top/"
+]
+]
+},
+"6498": {
+"hit": [],
+"err": [
+"HTTP 403: https://www.kitz.com/ir/calendar/",
+"HTTP 403: https://www.kitz.com/ir/"
+]
+}
+}

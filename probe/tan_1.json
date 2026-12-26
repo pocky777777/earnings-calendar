@@ -1,0 +1,124 @@
+{
+"6485": {
+"hit": [
+[
+"2025-11-11",
+"2026年3月期 第2四半期決算短信",
+"https://www.qso.co.jp/news.html"
+],
+[
+"2025-11-11",
+"2026年3月期 第2四半期決算短信",
+"https://www.qso.co.jp/news.html?tab=tab3"
+],
+[
+"2026-02-10",
+"2026年3月期 決算短信",
+"https://www.qso.co.jp/news.html"
+],
+[
+"2026-02-10",
+"2026年3月期 決算短信",
+"https://www.qso.co.jp/news.html?tab=tab3"
+],
+[
+"2026-02-10",
+"2026年3月期 第3四半期決算短信",
+"https://www.qso.co.jp/news.html"
+],
+[
+"2026-02-10",
+"2026年3月期 第3四半期決算短信",
+"https://www.qso.co.jp/news.html?tab=tab3"
+],
+[
+"2026-05-11",
+"2026年3月期 決算短信",
+"https://www.qso.co.jp/news.html"
+],
+[
+"2026-05-11",
+"2026年3月期 決算短信",
+"https://www.qso.co.jp/news.html?tab=tab3"
+],
+[
+"2026-05-13",
+"2026年3月期 決算短信",
+"https://www.qso.co.jp/news.html"
+],
+[
+"2026-05-13",
+"2026年3月期 決算短信",
+"https://www.qso.co.jp/news.html?tab=tab3"
+],
+[
+"2026-07-24",
+"2027年3月期 第1四半期決算短信",
+"https://www.qso.co.jp/news.html"
+],
+[
+"2026-07-24",
+"2027年3月期 第1四半期決算短信",
+"https://www.qso.co.jp/news.html?tab=tab3"
+],
+[
+"2026-07-30",
+"2027年3月期 第1四半期決算短信",
+"https://www.qso.co.jp/news.html"
+],
+[
+"2026-07-30",
+"2027年3月期 第1四半期決算短信",
+"https://www.qso.co.jp/news.html?tab=tab3"
+],
+[
+"2026-08-06",
+"2027年3月期 第1四半期決算短信",
+"https://www.qso.co.jp/news.html"
+],
+[
+"2026-08-06",
+"2027年3月期 第1四半期決算短信",
+"https://www.qso.co.jp/news.html?tab=tab3"
+],
+[
+"2026-11-11",
+"2027年3月期 第2四半期決算短信",
+"https://www.qso.co.jp/ir.html"
+],
+[
+"2026-11-11",
+"2027年3月期 第2四半期決算短信",
+"https://www.qso.co.jp/news.html"
+],
+[
+"2026-11-11",
+"2027年3月期 第2四半期決算短信",
+"https://www.qso.co.jp/news.html?tab=tab3"
+]
+],
+"err": [
+"HTTP 404: https://www.qso.co.jp/ir/news.html"
+]
+},
+"7723": {
+"hit": [],
+"err": [
+"表示できませんでした: Page.goto: Timeout 25000ms exceeded.\nCall log:\n  - navigating to \"ht"
+]
+},
+"1787": {
+"hit": [],
+"err": [
+"接続できませんでした: HTTPSConnectionPool(host='www.nakabohtec.co.jp', port=443): Max retr",
+"接続できませんでした: HTTPSConnectionPool(host='www.nakabohtec.co.jp', port=443): Max retr"
+]
+},
+"9788": {
+"hit": [],
+"err": [
+"接続できませんでした: HTTPSConnectionPool(host='www.nacoo.com', port=443): Max retries exc",
+"接続できませんでした: HTTPSConnectionPool(host='www.nacoo.com', port=443): Max retries exc"
+]
+}
+}
