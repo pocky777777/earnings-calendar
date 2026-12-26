@@ -1,16 +1,20 @@
 {
- "updated_at": "2026-12-23T21:44:15Z",
+ "updated_at": "2026-12-26T08:54:24Z",
  "points": [
   {
-   "title": "テスラ、ハンドルのない「サイバーキャブ」を個人に初めて納車",
-   "body": "テスラが、ハンドルもペダルもない自動運転車を、米テキサス州オースティンの個人に初めて引き渡しました。価格は2万9,990ドルと月299ドルの利用料で、使えるのは同社の無人タクシーが走る地域に限られます。米当局は、安全基準を満たすと判断した根拠の説明を求めています。",
+   "title": "ハンドルのない自動運転車、型式ごとの認証が可能に。27日から",
+   "body": "国土交通省は25日、自動運転車の安全基準の改正を公布しました。運転席がなく、手動では時速6kmまでしか出せない車は、ハンドルやペダル、ミラーなどを省けます。これまでは1台ずつ特別な許可が必要でしたが、27日からは車種ごとに認証を受けられます。テスラの「サイバーキャブ」が日本で認められたわけではありません。",
    "companies": [
     "TSLA"
    ],
    "links": [
     {
-     "source": "Yahoo Finance",
-     "url": "https://finance.yahoo.com/markets/article/tesla-delivers-first-cybercab-to-private-individual-180521479.html"
+     "source": "国土交通省の改正案の資料（e-Gov）",
+     "url": "https://public-comment.e-gov.go.jp/pcm/download?seqNo=0000324338"
+    },
+    {
+     "source": "東方財富網",
+     "url": "https://finance.eastmoney.com/a/202612263965108939.html"
     }
    ]
   }

@@ -1,49 +1,50 @@
 {
- "updated_at": "2026-12-25T08:54:46Z",
+ "updated_at": "2026-12-26T08:54:24Z",
  "points": [
   {
-   "title": "トランプ大統領、中国向けのAI半導体規制法案に「署名する」",
-   "body": "トランプ大統領は24日、中国がAI半導体を手に入れにくくする法案に署名すると話しました。一般的な水準の半導体は、販売を認める考えも示しています。中国の外務省は「断固とした対抗措置」をとるとしました。25日の東京市場では、規制への警戒もあって、午前にアドバンテストや東京エレクトロンなどが下げました。",
+   "title": "米国の対中半導体規制、製造装置の会社にも影響か。ASMLは最大10%減収の見方",
+   "body": "トランプ大統領が署名する考えを示した対中規制の法案は、AI半導体だけでなく製造装置も対象です。米国が同盟国に同じ規制を求め、足りなければ米国の規制を広げるしくみで、装置の保守も許可制になる可能性があります。オランダのASMLは売上が最大10%減るおそれがあると報じられ、東京エレクトロンも影響を受ける会社に挙げられています。",
    "companies": [
-    "NVDA",
-    "AMD",
-    "6857",
-    "8035"
+    "ASML",
+    "8035",
+    "NVDA"
    ],
    "links": [
     {
-     "source": "The Korea Herald",
-     "url": "https://www.koreaherald.com/article/10980280"
+     "source": "NL Times",
+     "url": "https://nltimes.nl/2026/12/25/us-president-trump-sign-chip-export-law-cut-asml-revenue-10"
     },
     {
-     "source": "財経新聞",
-     "url": "https://www.zaikei.co.jp/article/20261225/884422.html"
+     "source": "Chip Dispatch",
+     "url": "https://chipdispatch.com/articles/u-s-331-0-chip-export-bill-puts-tokyo-electron-asml-in-reach"
     }
    ]
   },
   {
-   "title": "ニューヨーク州、大型データセンターの新設停止を2027年末まで延長",
-   "body": "ニューヨーク州の知事は24日、大型データセンターの建設を一時的に止める措置を、2027年末まで延ばす法律に署名しました。対象は電力50メガワット以上から36メガワット以上に広がります。20メガワット以上の施設は、2040年までに電力の7割以上を再生可能エネルギーでまかなう必要があります。",
+   "title": "政府の2027年度予算案、成長投資の特別枠に13.1兆円",
+   "body": "政府が25日に閣議決定した2027年度の予算案に、成長分野への投資枠として13.1兆円が入りました。政府は成長戦略の17分野に、官民合わせて5年間で約160兆円を投資する計画です。予算案は、国会の審議を経て成立します。",
    "companies": [],
    "links": [
     {
-     "source": "新華社",
-     "url": "https://english.news.cn/20261225/bf65752d117f466aa32ba6f9cc3c6646/c.html"
+     "source": "nippon.com（時事通信）",
+     "url": "https://www.nippon.com/en/articles/-/59528"
+    },
+    {
+     "source": "東京報道新聞",
+     "url": "https://tokyonewsmedia.com/archives/32169"
     }
    ]
   },
   {
-   "title": "サムスン電子、2027年にHBMの首位と受託生産の黒字化をめざす",
-   "body": "サムスン電子の半導体部門が、AI向けメモリー「HBM」の首位奪還と、受託生産の黒字化を2027年の目標にしたと報じられました。調査会社カウンターポイントは、2027年の出荷の割合をサムスン40%、SKハイニックス37%、マイクロン23%と予想しています。2026年末の時点ではSKハイニックスが46%で首位の見込みです。",
+   "title": "中国軍の入札記録に、輸出規制の対象を含むエヌビディア製品。米誌が報道",
+   "body": "ニューズウィークは25日、中国軍の調達サイトの入札記録を調べ、エヌビディアの半導体が作戦の立案や監視などの用途で求められていたと報じました。輸出規制の対象になる製品も含まれるとしています。同誌は、エヌビディアが直接売ったとは主張していないと説明しています。",
    "companies": [
-    "005930.KS",
-    "SKHY",
-    "MU"
+    "NVDA"
    ],
    "links": [
     {
-     "source": "The Korea Times",
-     "url": "https://www.koreatimes.co.kr/business/companies/20261225/samsung-aims-to-reclaim-hbm-crown-eyes-foundry-rebound-in-2027"
+     "source": "ニューズウィーク日本版",
+     "url": "https://www.newsweekjapan.jp/articles/-/344516"
     }
    ]
   }
