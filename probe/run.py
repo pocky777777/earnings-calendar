@@ -19,9 +19,9 @@ for s in open('probe/cands.txt').read().split():
         except Exception as e: r['derr']=str(e)
     except Exception as e: r['err']=str(e)
     out[s]=r; time.sleep(.4)
-json.dump(out,open('probe/out.json','w'),ensure_ascii=False,indent=1)
-with open('probe/sites.txt','w') as f:
+json.dump(out,open('probe/out2.json','w'),ensure_ascii=False,indent=1)
+with open('probe/sites2.txt','w') as f:
     for s,r in out.items():
         if s.endswith('.T') and r.get('website'): f.write(f"{s[:-2]} {r['website']} ja\n")
 # 2
-# sw1
+# sw2
