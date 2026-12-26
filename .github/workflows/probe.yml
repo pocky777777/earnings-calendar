@@ -5,20 +5,16 @@ jobs:
   p:
     runs-on: ubuntu-latest
     timeout-minutes: 45
-    strategy: { fail-fast: false, matrix: { n: [0,1,2,3,4,5,6,7,8,9,10,11] } }
+    strategy: { fail-fast: false, matrix: { n: [0] } }
     steps:
       - uses: actions/checkout@v4
         with: { ref: probe-dividend }
       - uses: actions/setup-python@v5
         with: { python-version: "3.12" }
-      - run: pip install -q -r requirements.txt && sudo apt-get install -yq poppler-utils && python -m playwright install --with-deps chromium
+      - run: pip install -q -r requirements.txt
       - run: mkdir -p out
       - if: matrix.n == 0
-        run: python -m scripts.probe_px
-      - run: |
-          timeout 1500 python -m scraper.dividends_auto --all --shard ${{ matrix.n }}/12 --out out/auto_${{ matrix.n }}.json &
-          timeout 1500 python -m scripts.probe_yutai ${{ matrix.n }}/12 || true
-          wait
+        run: python -m scripts.probe_fwd
       - run: |
           git config user.name bot; git config user.email bot@users.noreply.github.com
           git add out; git commit -qm "out ${{ matrix.n }}" || exit 0
