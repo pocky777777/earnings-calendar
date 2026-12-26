@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-26T13:25:07Z",
+ "generated_at": "2026-12-26T19:05:17Z",
  "last_day": {
   "jp": "2026-12-25",
   "us": "2026-12-24"
@@ -67,10 +67,10 @@
   {
    "id": "energy",
    "name": "電力・エネルギー",
-   "companies": 131,
-   "ret": 0.0318,
-   "diff": 0.0086,
-   "turnover": 0.8984,
+   "companies": 154,
+   "ret": 0.0316,
+   "diff": 0.0068,
+   "turnover": 0.9348,
    "money": false
   },
   {
@@ -148,10 +148,19 @@
   {
    "id": "software",
    "name": "IT・ソフトウェア",
-   "companies": 272,
-   "ret": 0.0309,
-   "diff": 0.0091,
-   "turnover": 0.9316,
+   "companies": 274,
+   "ret": 0.0316,
+   "diff": 0.0094,
+   "turnover": 0.9334,
+   "money": false
+  },
+  {
+   "id": "chem",
+   "name": "素材・化学",
+   "companies": 207,
+   "ret": 0.0166,
+   "diff": -0.0073,
+   "turnover": 0.8101,
    "money": false
   },
   {
@@ -166,10 +175,19 @@
   {
    "id": "medical",
    "name": "医療機器・医療サービス",
-   "companies": 180,
+   "companies": 181,
    "ret": 0.022,
    "diff": -0.007,
-   "turnover": 0.9251,
+   "turnover": 0.9249,
+   "money": false
+  },
+  {
+   "id": "water",
+   "name": "水インフラ",
+   "companies": 151,
+   "ret": 0.0183,
+   "diff": -0.0085,
+   "turnover": 0.9972,
    "money": false
   }
  ],
