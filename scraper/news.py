@@ -288,6 +288,27 @@ RAIL_TOPICS = [
     ("鉄道・再開発", re.compile(r"鉄道|新幹線|リニア|私鉄|地下鉄|メトロ|JR|ＪＲ|駅|再開発|ダイヤ|電鉄|東急|小田急|京王|西武|\brail|train|Union Pacific|Norfolk|CSX|Alstom", re.I)),
 ]
 
+# 医療機器・医療サービスのニュース。会社の決算、製品の承認、介護報酬・診療報酬、米国の医療保険、買収を選び、薬の話（創薬の業種）、事件・事故、健康の豆知識は載せない
+MEDICAL_JA = re.compile(r"医療機器|医療用?ロボット|手術(?:支援)?ロボット|内視鏡(?!検査を)|人工関節|ペースメーカー|カテーテル|補聴器|コンタクトレンズ|血糖(?:測定|値測定|センサー|値センサー)|人工呼吸器|画像診断|(?:検査薬|検査キット|臨床検査|遺伝子検査)(?:大手|会社|の|が|を)|電子カルテ|オンライン診療|遠隔(?:医療|診療)|医療(?:DX|ＤＸ|IT|AI|ＡＩ|データ|法人|費(?:率|抑制|の伸び|の増加)|保険(?:大手|会社|株))|"
+                        r"診療報酬|介護(?:報酬|事業者?|大手|会社|業界|保険|施設|ロボット|株|職員?|人材|サービス)|障害福祉(?:サービス|報酬)|老人ホーム|訪問(?:看護|介護)|病院(?:経営|グループ|の?赤字|の?倒産|大手|チェーン|再編)|調剤(?:薬局|大手|報酬)|薬局(?:大手|各社|再編|チェーン)|"
+                        r"テルモ|オリンパス|シスメックス|ニプロ|日本光電|朝日インテック|メニコン|フクダ電子|日本ライフライン|島津製作所|HOYA|ＨＯＹＡ|エムスリー|(?<![A-Za-z])JMDC|メドレー(?=[がはの、（])|H\.?U\.?グループ|栄研化学|アンビス|サンウェルズ|シーユーシー|シップヘルスケア|クオール|アインHD|アインホールディングス|日本調剤|"
+                        r"メドトロニック|アボット|ストライカー(?=.*(?:医療|人工|買収|決算))|ボストン・サイエンティフィック|インテュイティブ・サージカル|ダビンチ|デクスコム|GEヘルスケア|ＧＥヘルスケア|シーメンス・?ヘルシニアーズ|フィリップス(?!曲線)|エシロール|イルミナ(?=[がはの、])|ユナイテッドヘルス|エレバンス|シグナ(?=[がはの、（])|ヒューマナ|センティーン|メディケア|メディケイド|マッケソン|テンパスAI", re.I)
+MEDICAL_EN = re.compile(r"\bmedical devices?\b|\bmedtech\b|\bdevice ?makers?\b(?=.*\b(?:medical|heart|surgical|FDA)\b)|\bsurgical robots?\b|\brobotic surgery\b|\bpacemakers?\b|\bheart valves?\b|\bglucose monitors?\b|\bCGMs?\b|\binsulin pumps?\b|\bhearing aids?\b|\bdiagnostics (?:maker|company|firm|giant)s?\b|\btelehealth\b|\bdigital health\b|\bhospital (?:operator|chain|stocks?|system|giant)s?\b|\bhealth ?care stocks?\b|"
+                        r"\bhealth insurers?\b|\bhealth insurance (?:stocks?|giant|premiums?|subsid\w+)\b|\bmanaged[- ]care\b|\bMedicare\b|\bMedicaid\b|\bObamacare\b|\bAffordable Care Act\b|\bdrug (?:distributor|wholesaler)s?\b|\bnursing homes?\b(?=.*\b(?:operator|rule|stock|deal)\b)|"
+                        r"\bUnitedHealth\w*\b|\bElevance\b|\bCigna\b|\bHumana\b|\bCentene\b|\bMolina Healthcare\b|\bOscar Health\b|\bHCA Healthcare\b|\bTenet Healthcare\b|\bDaVita\b|\bMcKesson(?! & )\b|\bCencora\b|\bCardinal Health\b|\bMedtronic\b|\bAbbott (?:Lab\w*|shares|stock|to|raises|cuts|profit|wins|says|beats)\b|\bStryker\b|\bBoston Scientific\b|\bEdwards Lifesciences\b|\bIntuitive Surgical\b|\bBecton Dickinson\b|\bGE Health ?Care\b|\bSiemens Healthineers\b|\bPhilips(?:'s?|’s?)? (?:shares|stock|profit|CEO|recall\w*|raises|cuts|sees|forecasts?|earnings|sales|orders|respiron\w+|health\w*|medical|to (?:buy|sell|cut|invest))\b|\bEssilorLuxottica\b|\bDexcom\b|\bInsulet\b|\bHologic\b|\bIllumina\b|\bGuardant\b|\bNatera\b|\bTempus AI\b|\bLabcorp\b|\bQuest Diagnostics\b|\bHims & Hers\b|\bTeladoc\b|\bDoximity\b|\bVeeva\b|\bOlympus Corp|\bTerumo\b|\bSysmex\b", re.I)
+MEDICAL_NOISE = re.compile(r"絶縁|泣き崩|[0-9０-９]+歳(?!以上)|ちゃんねる|知恵袋|発言小町|友達|逮捕|容疑|書類送検|起訴|虐待|殺人|死亡|事故死|医療事故|医療ミス|横領|着服|クラスター|食中毒|火災|転倒|行方不明|看護師の[^。]*(?:告白|悩み|本音)|体験談|闘病|芸能|タレント|俳優|女優|訃報|クリニック(?:院長|が開院|開院)|開院|内覧会|募集|求人|採用情報|セミナー|講座|シンポジウム|見学|寄贈|表彰|コンクール|(?:防ぐ|予防する)(?:方法|コツ|食)|おすすめ|オススメ|ランキング|レビュー|キャンペーン|プレゼント|クーポン|福袋|医療費控除|確定申告|カラコン|カラーコンタクト|(?<!高)介護(?:体験|日記|離職を防ぐ方法)|親の介護|老後の?(?:お金|資金)|オリンパス(?:の)?(?:カメラ|ペン|OM)|競馬|スポニチ|日刊スポーツ|目標株価|投資判断|レーティング|"
+                           r"\bOLED\b|\bTVs?\b|\bespresso\b|\bBoxing Day\b|\bshavers?\b|\btoothbrush|\bprice targets?\b|\b(?:upgrades?|downgrades?|initiates?|reiterates)\b|\barrest|\bmurder|\bkilled\b|\bshot\b|\bshooting\b|\bdies\b|\bobituar|\bMangione\b|\bhow to (?:sign up|enroll|choose|pick)\b|\bopen enrollment (?:tips|guide|deadline)|\bbest (?:Medicare|hearing aids?|health insurance|telehealth)\b|\bMedicare (?:Part B )?premiums? (?:will|in) (?:cost|20\d\d)[^.]*\bretire|\bretirees?\b|\bSocial Security\b|\bscam|\bscholarship|\bstadium\b|\bsponsor|\bmarathon\b|\bLee Jin-man\b|class action|law firm|shareholder alert|investor alert|market size|market report|\bMack Trucks?\b|\bPhilips Hue\b|\bBryce\b", re.I)
+MEDICAL_TOPICS = [
+    ("買収・再編", re.compile(r"買収|TOB|ＴＯＢ|MBO|ＭＢＯ|統合|合併|出資|提携|上場(?!企業)|売却|子会社化|分社|\bacqui|\bmerger|takeover|\bbuyout|\bto buy\b|\bIPO\b|\bstake\b|spin[- ]?off", re.I)),
+    ("介護・診療報酬", re.compile(r"介護|診療報酬|障害福祉|老人ホーム|訪問看護|調剤報酬|nursing home|home health", re.I)),
+    ("米国の医療保険", re.compile(r"ユナイテッドヘルス|エレバンス|シグナ|ヒューマナ|センティーン|メディケア|メディケイド|医療保険|UnitedHealth|Elevance|Cigna|Humana|Centene|Molina|Oscar Health|Medicare|Medicaid|Obamacare|Affordable Care|insurers?|insurance|managed care", re.I)),
+    ("株価・決算", TOPICS[1][1]),
+    ("承認・規制・品質", re.compile(r"承認|認可|規制|回収|リコール|警告書|薬事|厚労省|FDA|関税|訴訟|\bapprov|\bclear(?:s|ed|ance)\b|\brecalls?\b|warning letter|regulat|tariff|lawsuit|\bCMS\b", re.I)),
+    ("検査・医療IT", re.compile(r"検査|診断|遺伝子|電子カルテ|オンライン診療|遠隔|医療(?:DX|ＤＸ|IT|AI|ＡＩ|データ)|エムスリー|JMDC|メドレー|シスメックス|diagnos|genom|telehealth|digital health|Labcorp|Quest|Illumina|Tempus|Veeva|Doximity|Hims|Teladoc", re.I)),
+    ("病院・薬局", re.compile(r"病院|薬局|調剤|クリニック|hospital|pharmac|HCA|Tenet|DaVita|McKesson|Cencora|Cardinal", re.I)),
+    ("医療機器", re.compile(r"医療機器|内視鏡|カテーテル|手術|ロボット|人工|補聴器|レンズ|血糖|テルモ|オリンパス|メドトロニック|アボット|device|medtech|surgical|surgery|glucose|insulin|valve|hearing|Medtronic|Abbott|Stryker|Boston Scientific|Edwards|Intuitive|Philips|Dexcom", re.I)),
+]
+
 # 半導体・AI 以外の業種のニュースのページ。ファイルは、見出しが news_業種.json、今日のポイントが digest_業種.json、
 # 日ごとの記録が data/news_業種/ と 業種-news/ にある（業種の名前は companies.json の industries の id）
 # noise（任意）に当たる見出しは載せない
@@ -330,6 +351,10 @@ FOOD_TOPICS = [
 ]
 
 INDUSTRY_NEWS = {
+    "medical": {
+        "ja": MEDICAL_JA, "en": MEDICAL_EN, "noise": MEDICAL_NOISE, "topics": MEDICAL_TOPICS, "about": "医療機器と検査の会社の決算と承認、介護報酬と診療報酬、米国の医療保険の会社、病院と薬局の再編、買収",
+        "title": "医療機器株・介護株・米国の医療保険", "examples": "買収・再編、介護・診療報酬、米国の医療保険",
+    },
     "trade": {
         "ja": TRADE_JA, "en": TRADE_EN, "noise": TRADE_NOISE, "topics": TRADE_TOPICS, "about": "商社の投資と自社株買い、船の運賃とスエズ・ホルムズの状況、造船、物流の買収、銅や鉄鉱石の値段",
         "title": "商社株・海運株・運賃・資源", "examples": "海の通り道・中東、運賃・海運、買収・再編",

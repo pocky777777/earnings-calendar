@@ -1,0 +1,24 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//hitokuchi-kessan//earnings-calendar//JA
+CALSCALE:GREGORIAN
+X-WR-CALNAME:アボット・ラボラトリーズの決算予定
+X-WR-TIMEZONE:Asia/Tokyo
+REFRESH-INTERVAL;VALUE=DURATION:PT12H
+BEGIN:VEVENT
+UID:me-jpm@hitokuchi-kessan
+DTSTAMP:20261226T115600Z
+DTSTART;VALUE=DATE:20270112
+DTEND;VALUE=DATE:20270116
+SUMMARY:催し・見本市：アボット・ラボラトリーズ JPモルガン医療会議
+URL:https://hitokuchi-kessan.com/medical-pipeline.html#me-jpm
+END:VEVENT
+BEGIN:VEVENT
+UID:me-cgm@hitokuchi-kessan
+DTSTAMP:20261226T115600Z
+DTSTART;VALUE=DATE:20270117
+DTEND;VALUE=DATE:20270118
+SUMMARY:予算・政策：アボット・ラボラトリーズ 血糖の測定器の案
+URL:https://hitokuchi-kessan.com/medical-pipeline.html#me-cgm
+END:VEVENT
+END:VCALENDAR

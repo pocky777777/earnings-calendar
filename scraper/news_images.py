@@ -68,6 +68,20 @@ KEEP_APART = 6   # 直近のこの本数で使った画像は、ほかに候補�
 
 # 半導体・AI 以外の業種の表 {業種: (言葉の表, 話題ごとの画像, どれにも当たらないときの画像)}
 INDUSTRY_TABLES = {
+    "medical": ([(re.compile(p, re.I), v.split()) for p, v in [
+        (r"介護報酬|診療報酬|厚労省|国会|政府|法案", "diet med_corridor1 med_corridor2"),
+        (r"メディケア|メディケイド|Medicare|Medicaid|congress|senat|Obamacare", "capitol med_corridor2 whitehouse"),
+        (r"FDA|訴訟|警告書|lawsuit|court|recall|回収", "gavel med_tools1 med_tools2"),
+        (r"血糖|インスリン|glucose|insulin|CGM|Dexcom|デクスコム", "med_glucose"),
+        (r"手術|ロボット|surg|robot|Intuitive|Stryker", "robot_surgery med_tools1 med_tools2"),
+        (r"内視鏡|カテーテル|人工関節|テルモ|オリンパス|ニプロ|Medtronic|メドトロニック|Boston Scientific|Abbott|アボット|Edwards", "med_tools1 med_tools2 robot_surgery"),
+        (r"画像|CT|MRI|フィリップス|ヘルシニアーズ|Philips|Healthineers|GE Health|imaging", "med_ct"),
+        (r"検査|診断|遺伝子|研究|シスメックス|島津|diagnos|genom|Illumina|Labcorp|Quest", "bio_tube1 med_lab bio_tube2"),
+        (r"介護|老人ホーム|訪問|障害福祉|nursing|home health", "med_corridor1 med_corridor2 med_ambulance"),
+        (r"保険|insur|UnitedHealth|Humana|Cigna|Elevance|Centene|ユナイテッドヘルス", "newyork dollar med_corridor1"),
+        (r"病院|hospital|HCA|Tenet", "med_corridor2 med_ambulance med_corridor1"),
+        (r"株(?!式会社)|決算|ETF|投資家|stocks?\b|shares|investors|earnings", "chart1 chart2 newyork tokyo1"),
+    ]], {}, "med_corridor1 med_lab med_tools2 med_ct med_ambulance med_corridor2 bio_tube1 med_glucose".split()),
     "realestate": ([(re.compile(p, re.I), v.split()) for p, v in [
         (r"税制|減税|規制|法案|国交省|政府|\btax\b|congress|senat", "diet capitol tokyo1"),
         (r"住宅ローン|金利|日銀|利上げ|国債|mortgage|yields?|\bFed\b", "coins bank_yen bank_nihonbashi dollar"),

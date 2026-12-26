@@ -1,0 +1,16 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//hitokuchi-kessan//earnings-calendar//JA
+CALSCALE:GREGORIAN
+X-WR-CALNAME:サンウェルズの決算予定
+X-WR-TIMEZONE:Asia/Tokyo
+REFRESH-INTERVAL;VALUE=DURATION:PT12H
+BEGIN:VEVENT
+UID:me-careshow@hitokuchi-kessan
+DTSTAMP:20261226T115600Z
+DTSTART;VALUE=DATE:20270317
+DTEND;VALUE=DATE:20270320
+SUMMARY:催し・見本市：サンウェルズ ケアショー・ジャパン
+URL:https://hitokuchi-kessan.com/medical-pipeline.html#me-careshow
+END:VEVENT
+END:VCALENDAR
