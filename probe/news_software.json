@@ -1,0 +1,582 @@
+{
+ "cursor": {
+  "en": "2026-12-26T12:00:00Z",
+  "ja": "2026-12-26T11:45:00Z"
+ },
+ "items": [
+  {
+   "title": "Microsoft Is Now Vibe Coding Windows 11's Built-In Apps, Using Claude To Rebuild Photos As A Web App Instead Of Native WinUI",
+   "url": "https://wccftech.com/microsoft-is-now-vibe-coding-windows-11s-built-in-apps-using-claude-to-rebuild-photos-as-a-web-app-instead-of-native-winui/",
+   "source": "Wccftech",
+   "lang": "en",
+   "topic": "AIとソフト",
+   "companies": [
+    "MSFT"
+   ],
+   "seen": "2026-12-24T14:00:00Z",
+   "others": []
+  },
+  {
+   "title": "Microsoft Is Bringing Native NVMe Support to Windows 11, Promising Faster SSD Performance, Lower CPU Overhead, and Better SLC Caching",
+   "url": "https://wccftech.com/microsoft-is-bringing-native-nvme-support-to-windows-11-promising-faster-ssd-performance-lower-cpu-overhead-and-better-slc-caching/",
+   "source": "Wccftech",
+   "lang": "en",
+   "topic": "製品・企業",
+   "companies": [
+    "MSFT"
+   ],
+   "seen": "2026-12-24T14:00:00Z",
+   "others": []
+  },
+  {
+   "title": "グローバル企業の変革を支える、リコーの「つなぐ力」 世界共通の品質と、地域に根差した対応を両立するグローバル対応力",
+   "url": "https://special.nikkeibp.co.jp/atclh/ONB/26/ricoh1224/",
+   "source": "nikkeibp.co.jp",
+   "lang": "ja",
+   "topic": "スマホ・パソコン",
+   "companies": [
+    "7752"
+   ],
+   "seen": "2026-12-24T14:30:00Z",
+   "others": []
+  },
+  {
+   "title": "Designed to 'hit every day iPhone users': Experts warn iPhone exploit kits used to hijack Instagram and Telegram accounts",
+   "url": "https://www.techradar.com/pro/security/designed-to-hit-every-day-iphone-users-experts-warn-iphone-exploit-kits-used-to-hijack-instagram-and-telegram-accounts",
+   "source": "TechRadar",
+   "lang": "en",
+   "topic": "スマホ・パソコン",
+   "companies": [],
+   "seen": "2026-12-24T15:00:00Z",
+   "others": []
+  },
+  {
+   "title": "I've got lots more thoughts on the Apple Home Collection.",
+   "url": "https://www.theverge.com/tech/1062654/ive-got-lots-more-thoughts-on-the-apple-home-collection",
+   "source": "The Verge",
+   "lang": "en",
+   "topic": "スマホ・パソコン",
+   "companies": [
+    "AAPL"
+   ],
+   "seen": "2026-12-24T15:00:00Z",
+   "others": []
+  },
+  {
+   "title": "「全ての人が安心して働ける政策を」電通社員過労自殺11年、母が手記公表",
+   "url": "https://www.sankei.com/article/20261225-CCPC7X6RHFOVRKPHNKWIZ2CSUM/",
+   "source": "産経新聞",
+   "lang": "ja",
+   "topic": "ネット・広告・人材",
+   "companies": [],
+   "seen": "2026-12-24T15:45:00Z",
+   "others": []
+  },
+  {
+   "title": "Microsoft gives admins some festive cheer with a long-awaited Office sign-in fix",
+   "url": "https://www.theregister.com/os-platforms/2026/12/24/microsoft-gives-admins-some-festive-cheer-with-a-long-awaited-office-sign-in-fix/5318379",
+   "source": "The Register",
+   "lang": "en",
+   "topic": "AIとソフト",
+   "companies": [
+    "MSFT"
+   ],
+   "seen": "2026-12-24T16:00:00Z",
+   "others": []
+  },
+  {
+   "title": "Solaris gets closer to a final sunset as Oracle ends support for all but one version",
+   "url": "https://www.theregister.com/os-platforms/2026/12/24/solaris-gets-closer-to-a-final-sunset-as-oracle-ends-support-for-all-but-one-version/5316873",
+   "source": "The Register",
+   "lang": "en",
+   "topic": "製品・企業",
+   "companies": [
+    "ORCL"
+   ],
+   "seen": "2026-12-24T16:00:00Z",
+   "others": []
+  },
+  {
+   "title": "規制緩和の動き「風化感じる」 電通過労自殺の高橋まつりさん母：時事ドットコム",
+   "url": "https://www.jiji.com/jc/article?k=2026122500004&g=soc",
+   "source": "時事通信",
+   "lang": "ja",
+   "topic": "規制・裁判",
+   "companies": [],
+   "seen": "2026-12-24T16:45:00Z",
+   "others": []
+  },
+  {
+   "title": "I've spent a month trying Apple's HomeView, and it's had a surprising effect on how I use my iPhone",
+   "url": "https://www.techradar.com/home/smart-home/ive-spent-a-month-trying-apples-homeview-and-its-had-a-surprising-effect-on-how-i-use-my-iphone",
+   "source": "TechRadar",
+   "lang": "en",
+   "topic": "スマホ・パソコン",
+   "companies": [
+    "AAPL"
+   ],
+   "seen": "2026-12-24T17:00:00Z",
+   "others": []
+  },
+  {
+   "title": "Microsoft to bring native NVMe driver to Windows 11, dramatically improving SSD performance and reducing CPU usage — new driver ships alongside improvements for psuedo-SLC drives to Windows Insiders",
+   "url": "https://www.tomshardware.com/pc-components/ssds/microsoft-to-bring-native-nvme-driver-to-windows-11-dramatically-improving-ssd-performance-and-reducing-cpu-usage-new-driver-ships-alongside-improvements-for-slc-drives-to-windows-insiders",
+   "source": "Tom's Hardware",
+   "lang": "en",
+   "topic": "製品・企業",
+   "companies": [
+    "MSFT"
+   ],
+   "seen": "2026-12-24T17:45:00Z",
+   "others": []
+  },
+  {
+   "title": "「どうして過労死はなくならないのでしょうか」…電通過労死から１１年、高橋まつりさんの母親の手記全文",
+   "url": "https://www.yomiuri.co.jp/yomidr/article/20261224-GYT1T00412/",
+   "source": "読売新聞",
+   "lang": "ja",
+   "topic": "ネット・広告・人材",
+   "companies": [],
+   "seen": "2026-12-24T18:30:00Z",
+   "others": []
+  },
+  {
+   "title": "電通過労自死から11年、高橋まつりさん母が規制緩和の動きに危機感「どうして、この国から過労死はなくならないのでしょうか」",
+   "url": "https://news.livedoor.com/article/detail/33148646/",
+   "source": "livedoor.com",
+   "lang": "ja",
+   "topic": "規制・裁判",
+   "companies": [],
+   "seen": "2026-12-24T19:30:00Z",
+   "others": []
+  },
+  {
+   "title": "Microsoft just moved up its quantum security deadline from 2029 to 2027 — warns that AI could uncover new ways to break encryption",
+   "url": "https://www.techradar.com/pro/security/this-new-ai-risk-solidifies-the-need-to-move-to-pqc-more-quickly-microsoft-says-stronger-cryptography-could-be-the-key-to-staying-safe-from-ai-boosted-cyberattacks",
+   "source": "TechRadar",
+   "lang": "en",
+   "topic": "AIとソフト",
+   "companies": [
+    "MSFT"
+   ],
+   "seen": "2026-12-24T21:45:00Z",
+   "others": []
+  },
+  {
+   "title": "AppLovin Stock Vaulted 460% From A Base With These Bullish Traits",
+   "url": "https://www.investors.com/research/americas-greatest-opportunities-how-to-trade-applovin-app-stock-buy-sell-rules/",
+   "source": "Investor's Business Daily",
+   "lang": "en",
+   "topic": "株価・決算",
+   "companies": [
+    "APP"
+   ],
+   "seen": "2026-12-24T22:00:00Z",
+   "others": []
+  },
+  {
+   "title": "Visa Stock Breaks Out; Shopify, Remitly Test Buy Points",
+   "url": "https://www.investors.com:443/stock-lists/new-highs/visa-stock-v-remitly-rely-shopify-shop-new-high-buy-points/",
+   "source": "Investor's Business Daily",
+   "lang": "en",
+   "topic": "株価・決算",
+   "companies": [
+    "SHOP"
+   ],
+   "seen": "2026-12-24T22:00:00Z",
+   "others": []
+  },
+  {
+   "title": "Save Up To $80 On Apple's Most Affordable Portable Mac, The MacBook Neo, Now Starting From Just $629 And Comes With Up To A 512GB SSD",
+   "url": "https://wccftech.com/save-80-apple-macbook-neo-256gb-512gb-amazon-deal/",
+   "source": "Wccftech",
+   "lang": "en",
+   "topic": "スマホ・パソコン",
+   "companies": [
+    "AAPL"
+   ],
+   "seen": "2026-12-24T23:15:00Z",
+   "others": []
+  },
+  {
+   "title": "約975gの超軽量ボディーに有機ELを搭載！ レノボの高性能ノートPCが20万円以下",
+   "url": "https://ascii.jp/elem/000/004/463/4463989/",
+   "source": "ASCII.jp",
+   "lang": "ja",
+   "topic": "スマホ・パソコン",
+   "companies": [
+    "0992.HK"
+   ],
+   "seen": "2026-12-24T23:30:00Z",
+   "others": []
+  },
+  {
+   "title": "富士通、分離環境で利用できる「Google Distributed Cloudエアギャップ」の提供でGoogle Cloudと提携",
+   "url": "https://cloud.watch.impress.co.jp/docs/news/2167792.html",
+   "source": "Impress Watch",
+   "lang": "ja",
+   "topic": "買収・再編",
+   "companies": [
+    "GOOGL",
+    "6702"
+   ],
+   "seen": "2026-12-25T00:45:00Z",
+   "others": []
+  },
+  {
+   "title": "NTTデータ、ソブリンクラウド「OpenCanvas Type-Oracle Alloy」を西日本でも提供",
+   "url": "https://cloud.watch.impress.co.jp/docs/news/2167698.html",
+   "source": "Impress Watch",
+   "lang": "ja",
+   "topic": "ソフト・クラウド",
+   "companies": [
+    "ORCL"
+   ],
+   "seen": "2026-12-25T00:45:00Z",
+   "others": [
+    "zdnet.com"
+   ]
+  },
+  {
+   "title": "Hitachi VantaraとHammerspace、企業向けAIデータソリューションの提携に向け戦略的パートナーシップを拡大",
+   "url": "https://cloud.watch.impress.co.jp/docs/news/2167679.html",
+   "source": "Impress Watch",
+   "lang": "ja",
+   "topic": "買収・再編",
+   "companies": [
+    "6501"
+   ],
+   "seen": "2026-12-25T00:45:00Z",
+   "others": []
+  },
+  {
+   "title": "GMO、不正アクセス受けたクラウドサービス終了 利用者の保存データは原則返却できず",
+   "url": "https://ascii.jp/elem/000/004/464/4464216/",
+   "source": "ASCII.jp",
+   "lang": "ja",
+   "topic": "ソフト・クラウド",
+   "companies": [],
+   "seen": "2026-12-25T01:45:00Z",
+   "others": []
+  },
+  {
+   "title": "In defense of OpenAI's anti-capitalist poet AI agents",
+   "url": "https://techcrunch.com/2026/12/24/in-defense-of-openais-anti-capitalist-poet-ai-agents/",
+   "source": "TechCrunch",
+   "lang": "en",
+   "topic": "AIとソフト",
+   "companies": [],
+   "seen": "2026-12-25T02:15:00Z",
+   "others": []
+  },
+  {
+   "title": "ソフトバンク、スマホなど9機種のソフトウェア更新を一時停止 セキュリティ強化のため",
+   "url": "https://japan.cnet.com/article/35256984/",
+   "source": "CNET Japan",
+   "lang": "ja",
+   "topic": "スマホ・パソコン",
+   "companies": [],
+   "seen": "2026-12-25T02:45:00Z",
+   "others": []
+  },
+  {
+   "title": "国内企業のIT投資意欲が過去最高に、AI・DXとセキュリティへの投資が加速─ITRアナリストが調査結果を解説",
+   "url": "https://it.impress.co.jp/articles/-/30155",
+   "source": "Impress Watch",
+   "lang": "ja",
+   "topic": "AIとソフト",
+   "companies": [],
+   "seen": "2026-12-25T05:00:00Z",
+   "others": []
+  },
+  {
+   "title": "電通社員過労自殺から11年、規制緩和「なぜ」反対表明 母が記者会見",
+   "url": "https://www.nikkei.com/article/DGXZQOUD24CDV0U6A221C2000000/",
+   "source": "日本経済新聞",
+   "lang": "ja",
+   "topic": "規制・裁判",
+   "companies": [],
+   "seen": "2026-12-25T05:30:00Z",
+   "others": []
+  },
+  {
+   "title": "富士通、量子コンピューター耐性暗号へ段階移行 27〜29年度",
+   "url": "https://www.nikkei.com/article/DGXZQOUC252220V21C26A2000000/",
+   "source": "日本経済新聞",
+   "lang": "ja",
+   "topic": "システム開発・IT投資",
+   "companies": [
+    "6702"
+   ],
+   "seen": "2026-12-25T05:30:00Z",
+   "others": []
+  },
+  {
+   "title": "レノボ、AI共創ハッカソンの受賞結果を発表--エッジAI活用で現場の課題解決に",
+   "url": "https://japan.zdnet.com/article/35257007/",
+   "source": "zdnet.com",
+   "lang": "ja",
+   "topic": "AIとソフト",
+   "companies": [
+    "0992.HK"
+   ],
+   "seen": "2026-12-25T05:30:00Z",
+   "others": []
+  },
+  {
+   "title": "AIエージェント普及で「誰が責任を負うのか」が問われる--2027年予測",
+   "url": "https://japan.zdnet.com/article/35257006/",
+   "source": "zdnet.com",
+   "lang": "ja",
+   "topic": "AIとソフト",
+   "companies": [],
+   "seen": "2026-12-25T05:30:00Z",
+   "others": []
+  },
+  {
+   "title": "富士通、耐量子暗号への移行ロードマップを発表",
+   "url": "https://japan.zdnet.com/article/35257012/",
+   "source": "zdnet.com",
+   "lang": "ja",
+   "topic": "システム開発・IT投資",
+   "companies": [
+    "6702"
+   ],
+   "seen": "2026-12-25T05:30:00Z",
+   "others": []
+  },
+  {
+   "title": "アップル子会社とマイクロソフト、天気予報業務の許可を取得",
+   "url": "https://japan.cnet.com/article/35257004/",
+   "source": "CNET Japan",
+   "lang": "ja",
+   "topic": "買収・再編",
+   "companies": [
+    "AAPL",
+    "MSFT"
+   ],
+   "seen": "2026-12-25T07:15:00Z",
+   "others": []
+  },
+  {
+   "title": "Missed Black Friday? Get up to 30 days Apple TV for free this Christmas and New Year",
+   "url": "https://www.techradar.com/entertainment/how-to-watch/missed-black-friday-get-up-to-30-days-apple-tv-for-free-this-christmas-and-new-year",
+   "source": "TechRadar",
+   "lang": "en",
+   "topic": "スマホ・パソコン",
+   "companies": [
+    "AAPL"
+   ],
+   "seen": "2026-12-25T07:30:00Z",
+   "others": []
+  },
+  {
+   "title": "カカクコム、LINEヤフー陣営の新たな買収提案「対応を検討」",
+   "url": "https://www.nikkei.com/article/DGXZQOUC254T20V21C26A2000000/",
+   "source": "日本経済新聞",
+   "lang": "ja",
+   "topic": "買収・再編",
+   "companies": [
+    "4689"
+   ],
+   "seen": "2026-12-25T07:30:00Z",
+   "others": []
+  },
+  {
+   "title": "シャープ、顧客情報1万7000件流出か 佐川急便の不正アクセス受け",
+   "url": "https://www.nikkei.com/article/DGXZQOUF256AK0V21C26A2000000/",
+   "source": "日本経済新聞",
+   "lang": "ja",
+   "topic": "製品・企業",
+   "companies": [
+    "6753",
+    "9143"
+   ],
+   "seen": "2026-12-25T08:15:00Z",
+   "others": []
+  },
+  {
+   "title": "中国銀行、マネーフォワード子会社に出資 デジタルの顧客接点を強化",
+   "url": "https://www.nikkei.com/article/DGXZQOCC258CS0V21C26A2000000/",
+   "source": "日本経済新聞",
+   "lang": "ja",
+   "topic": "買収・再編",
+   "companies": [
+    "3994"
+   ],
+   "seen": "2026-12-25T10:45:00Z",
+   "others": []
+  },
+  {
+   "title": "グーグル純正の位置情報タグ「Google Pixel Tag」その実力は？ (1/5)",
+   "url": "https://ascii.jp/elem/000/004/463/4463804/",
+   "source": "ASCII.jp",
+   "lang": "ja",
+   "topic": "製品・企業",
+   "companies": [
+    "GOOGL"
+   ],
+   "seen": "2026-12-25T10:45:00Z",
+   "others": []
+  },
+  {
+   "title": "15.3型にRTX 5050！レノボ「Yoga Pro 7i Gen 11」はクリエイティブも仕事も任せられる1台",
+   "url": "https://ascii.jp/elem/000/004/464/4464074/",
+   "source": "ASCII.jp",
+   "lang": "ja",
+   "topic": "製品・企業",
+   "companies": [
+    "0992.HK"
+   ],
+   "seen": "2026-12-25T11:45:00Z",
+   "others": []
+  },
+  {
+   "title": "Microsoft paywalls Notepad's seven AI tools and Paint's Image Creator — plans start at $9.99 per month while Generative Erase stays free",
+   "url": "https://www.tomshardware.com/software/windows/microsoft-paywalls-notepads-seven-ai-tools-and-paints-image-creator-plans-start-at-usd9-99-per-month-while-generative-erase-stays-free",
+   "source": "Tom's Hardware",
+   "lang": "en",
+   "topic": "AIとソフト",
+   "companies": [
+    "MSFT"
+   ],
+   "seen": "2026-12-25T12:45:00Z",
+   "others": []
+  },
+  {
+   "title": "東京駅、東海道新幹線の八重洲側各改札に\"アルファベット\"を付与 「これはマジでありがたい」「必ず迷うから親切！」などの声：紀伊民報AGARA",
+   "url": "https://www.agara.co.jp/article/732054",
+   "source": "agara.co.jp",
+   "lang": "ja",
+   "topic": "製品・企業",
+   "companies": [
+    "GOOGL"
+   ],
+   "seen": "2026-12-25T13:15:00Z",
+   "others": []
+  },
+  {
+   "title": "27型の液晶一体型PCが11万7000円！ Ryzen 5・メモリ16GB搭載のレノボ製モデル",
+   "url": "https://ascii.jp/elem/000/004/464/4464223/",
+   "source": "ASCII.jp",
+   "lang": "ja",
+   "topic": "スマホ・パソコン",
+   "companies": [
+    "0992.HK"
+   ],
+   "seen": "2026-12-25T14:00:00Z",
+   "others": []
+  },
+  {
+   "title": "5 Ways Apple's Accessibility Features Have Updated With iOS 27",
+   "url": "https://www.engadget.com/2356414/apple-accessibility-features-updated-with-ios-27/",
+   "source": "Engadget",
+   "lang": "en",
+   "topic": "スマホ・パソコン",
+   "companies": [
+    "AAPL"
+   ],
+   "seen": "2026-12-25T16:00:00Z",
+   "others": []
+  },
+  {
+   "title": "Common Reasons Your iPhone Battery Can Drain While Charging",
+   "url": "https://www.engadget.com/2354480/iphone-battery-drains-while-charging-common-reasons/",
+   "source": "Engadget",
+   "lang": "en",
+   "topic": "AIとソフト",
+   "companies": [],
+   "seen": "2026-12-25T17:15:00Z",
+   "others": []
+  },
+  {
+   "title": "Just got a new iPhone? Here are 7 settings to change right away",
+   "url": "https://www.techradar.com/phones/iphone/just-got-a-new-iphone-here-are-7-settings-to-change-right-away",
+   "source": "TechRadar",
+   "lang": "en",
+   "topic": "スマホ・パソコン",
+   "companies": [],
+   "seen": "2026-12-25T18:30:00Z",
+   "others": []
+  },
+  {
+   "title": "Got a new iPhone for Christmas? Here are 5 amazing things you should try with Siri AI straight away",
+   "url": "https://www.techradar.com/ai-platforms-assistants/got-a-new-iphone-for-christmas-here-are-5-amazing-things-you-should-try-with-siri-ai-straight-away",
+   "source": "TechRadar",
+   "lang": "en",
+   "topic": "AIとソフト",
+   "companies": [],
+   "seen": "2026-12-25T19:30:00Z",
+   "others": []
+  },
+  {
+   "title": "災害捜索に生かせ「サイボーグゴキブリ」、AI自律誘導システム開発 負担軽減も両立 びっくりサイエンス",
+   "url": "https://www.sankei.com/article/20261226-ICT7GZT5YVLVFMEO7EYJBUEZSY/",
+   "source": "産経新聞",
+   "lang": "ja",
+   "topic": "AIとソフト",
+   "companies": [],
+   "seen": "2026-12-25T23:45:00Z",
+   "others": []
+  },
+  {
+   "title": "チップの最適化を任されたAIエージェントたちは、なぜ詩を書き\"結婚式\"を準備したのか",
+   "url": "https://wired.jp/article/openai-agents-write-poetry-plan-wedding/",
+   "source": "wired.jp",
+   "lang": "ja",
+   "topic": "AIとソフト",
+   "companies": [],
+   "seen": "2026-12-26T00:15:00Z",
+   "others": []
+  },
+  {
+   "title": "もうバッテリー交換もできない iPhone XS Maxと6s Plus、アップルの正規修理が終了",
+   "url": "https://ascii.jp/elem/000/004/464/4464586/",
+   "source": "ASCII.jp",
+   "lang": "ja",
+   "topic": "スマホ・パソコン",
+   "companies": [
+    "AAPL"
+   ],
+   "seen": "2026-12-26T01:15:00Z",
+   "others": []
+  },
+  {
+   "title": "岩手「おともない」、長野「ねこ」、岡山「松川食堂」とは 令和8年グーグル都道府県検索",
+   "url": "https://www.sankei.com/article/20261226-YJLQALD6QZHZXOMFREVNOGT5MQ/",
+   "source": "産経新聞",
+   "lang": "ja",
+   "topic": "製品・企業",
+   "companies": [
+    "GOOGL"
+   ],
+   "seen": "2026-12-26T02:30:00Z",
+   "others": []
+  },
+  {
+   "title": "ラピダス「しっかり支える」 経済安保で期待―時田富士通社長：時事ドットコム",
+   "url": "https://www.jiji.com/jc/article?k=2026122600050&g=eco",
+   "source": "時事通信",
+   "lang": "ja",
+   "topic": "システム開発・IT投資",
+   "companies": [
+    "6702"
+   ],
+   "seen": "2026-12-26T06:00:00Z",
+   "others": []
+  },
+  {
+   "title": "Google Gemini AI Gems Are Becoming Skills—and They're Free for Everyone to Use",
+   "url": "https://www.wired.com/story/google-gemini-ai-gems-are-becoming-skills-and-theyre-free-for-everyone-to-use/",
+   "source": "WIRED",
+   "lang": "en",
+   "topic": "AIとソフト",
+   "companies": [
+    "GOOGL"
+   ],
+   "seen": "2026-12-26T11:45:00Z",
+   "others": []
+  }
+ ],
+ "generated_at": "2026-12-26T11:51:00Z"
+}
