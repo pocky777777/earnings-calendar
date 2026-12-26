@@ -81,7 +81,7 @@ def test_reads_dividend_from_tanshin():
 
 
 def test_auto_amount_is_used_only_when_past_matches():
-    s = {"years": [(2025, 70.0), (2026, 80.0)], "when": ["3", "9"], "end": 3, "year": 87.0, "price_day": "2026-12-25", "paid": 42.0}
+    s = {"years": [(2025, 70.0), (2026, 80.0)], "when": ["3", "9"], "end": 3, "year": 87.0, "price": 3000, "price_day": "2026-12-25", "paid": 42.0}
     a = {"day": "2026-11-05", "end": 3, "fy": 2027, "mid": 42.0, "last": 46.0, "total": 88.0, "before": 80.0, "source": "https://example.com"}
     assert dv.merge({}, {"9999": a}, {"9999": s})["9999"]["pay"] == {"2027-03": 46.0, "2026-09": 42.0}
     assert dv.merge({}, {"9999": {**a, "before": 160.0}}, {"9999": s})["9999"]["year"] == 88.0   # 分割があっても、中間配当が合えば使う
@@ -115,3 +115,11 @@ def test_due_lists():
     old = {"1": {"checked": "2026-06-01"}, "2": {"checked": "2026-06-01"}}
     assert [c for _, c in dv.gifts_due(old, items, d)] == ["1"]
     assert not dv.gifts_due({"1": {"checked": "2026-12-26"}}, items, d)
+
+
+def test_high_yield_needs_company_forecast():
+    s = {"years": [(2024, 28.0), (2025, 28.0), (2026, 50.0)], "when": ["3", "9"], "end": 3, "year": 53.0, "price": 690.0, "price_day": "2026-12-25"}
+    assert dv.merge({}, {}, {"9999": s})["9999"]["hold"]
+    assert "hold" not in dv.merge({}, {}, {"9999": s}, (), ["9999"])["9999"]
+    assert "hold" not in dv.merge({}, {}, {"9999": {**s, "price": 2000.0}})["9999"]
+    assert dv.reason(s, 53.0) == "年間の配当が3年前の1.9倍に増えています"

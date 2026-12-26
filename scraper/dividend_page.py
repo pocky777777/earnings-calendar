@@ -41,7 +41,7 @@ def when_name(r: date) -> str:
 class Row:
     """1社の、次の権利の日と配当と過去の記録。"""
 
-    def __init__(self, c: dict, x: dict, s: dict | None, events: list[dict], today: date, gift: dict | None = None, warn: dict | None = None):
+    def __init__(self, c: dict, x: dict, s: dict | None, events: list[dict], today: date, gift: dict | None = None, warn: dict | None = None, why: dict | None = None):
         self.c, self.x, self.s, self.today, self.gift = c, x, s or {}, today, gift
         self.record, self.last, self.ex = dv.next_right(x["when"], today)
         self.stale = dv.stale(x, events)
@@ -63,7 +63,9 @@ class Row:
         nxt = p.next_event(events, today)
         self.earnings = nxt if nxt and not nxt.get("approx") and p.place(nxt) <= self.last else None
         self.drop = dv.dropped(self.s, self.rate)
-        self.warn = warn if self.drop else None   # 株価が戻るか利回りが下がれば、赤も自動で消える
+        self.high = bool(self.rate and self.rate >= dv.HIGH)
+        self.why = why
+        self.warn = warn if self.drop or self.high else None   # 株価が戻るか利回りが下がれば、赤も自動で消える
         self.tags = dv.tags(s, bool(self.earnings), self.plan == "cut")
         if gift:
             self.tags.append("gift")
@@ -104,6 +106,9 @@ class Row:
                     f'<a href="{p.esc(self.warn["source"])}" target="_blank" rel="noopener">出典</a></p>')
         if self.drop:
             return f'<p class="dv-alert"><b>株価の下げ</b>この1年の高値から{abs(s["high"]) * 100:.0f}%安。利回りが高く見えています</p>'
+        if self.high:
+            src = f'<a href="{p.esc(self.why["source"])}" target="_blank" rel="noopener">出典</a>' if self.why else ""
+            return f'<p class="dv-alert why"><b>高い理由</b>{p.esc(self.why["text"] if self.why else dv.reason(s, self.annual))}{src}</p>'
         return ""
 
     def html(self, late: bool) -> str:
@@ -134,13 +139,13 @@ class Row:
                 f'<button type="button" class="dv-more" aria-expanded="false">過去の記録</button>{self.alerts()}{gift}<div class="dv-past" hidden></div></li>')
 
 
-def rows(data: dict, today: date, items: dict, stats: dict, gifts: dict | None = None, warns: dict | None = None) -> list[Row]:
+def rows(data: dict, today: date, items: dict, stats: dict, gifts: dict | None = None, warns: dict | None = None, whys: dict | None = None) -> list[Row]:
     comp = {c["id"]: c for c in data["companies"]}
     ev: dict[str, list[dict]] = {}
     for e in data["events"]:
         if e["company"] in items:
             ev.setdefault(e["company"], []).append(e)
-    out = [Row(comp[i], x, stats.get(i), ev.get(i, []), today, (gifts or {}).get(i), (warns or {}).get(i)) for i, x in items.items() if i in comp]
+    out = [Row(comp[i], x, stats.get(i), ev.get(i, []), today, (gifts or {}).get(i), (warns or {}).get(i), (whys or {}).get(i)) for i, x in items.items() if i in comp]
     return sorted((r for r in out if r.rate or r.x.get("hold")), key=lambda r: (r.key, -(r.rate or 0), r.c["id"]))
 
 
@@ -201,7 +206,8 @@ def page(rs: list[Row], price_day: str) -> str:
     <div class="company-main flat">
       <section class="panel" aria-labelledby="how-h"><div class="panel-head"><h2 id="how-h">数字と絞り込みの見方</h2></div>
         <dl class="faq"><dt>利回りの表示</dt><dd>「配当だけ」は、年間の配当を株価で割った数字です。「配当＋優待」は、優待をもらえるいちばん少ない株数を持ったときに、優待の金額も足した数字です。金額にできない優待は足していません。「税引き後」は、配当から{TAX * 100:.3f}%の税金を引いた数字です（優待は含みません）。</dd>
-        <dt>年間の配当</dt><dd>「会社の予想」は今期の予想、「この1年の実績」は、会社の予想を確かめられていない会社の、直近1年に出た配当です。</dd>
+        <dt>年間の配当</dt><dd>「会社の予想」は今期の予想、「この1年の実績」は、会社の予想を確かめられていない会社の、直近1年に出た配当です（予想を出していない会社もあります）。</dd>
+        <dt>高い理由</dt><dd>利回りが{dv.HIGH * 100:.0f}%以上の会社に付けています。出典がないものは、配当と株価の動きから自動で書いています。利回りが{dv.PROOF * 100:.0f}%以上なのに会社の予想を確かめられていない会社は、利回りを出さず「確認中」としています。</dd>
         <dt>注意マーク</dt><dd>赤の「注意」は、株価が下がった理由を記事や会社の発表で確かめた会社です。橙の「株価の下げ」は、利回りが{dv.DROP_YIELD * 100:.1f}%以上で、株価がこの1年の高値から{abs(dv.DROP_HIGH) * 100:.0f}%以上、1年前からも{abs(dv.DROP_YEAR) * 100:.0f}%以上下がっている会社に、自動で付けています。マークがなくても、配当が減ることはあります。</dd>
         {explain}
         <dt>前後の揺れ</dt><dd>権利落ち日の{dv.SIDE + 1}営業日前から{dv.SIDE}営業日後までの終値で、いちばん高い日と安い日の差です。直近{dv.TIMES}回までの中央値を出しています。</dd>
@@ -235,8 +241,8 @@ def load_rows(data: dict, today: date, docs: Path) -> tuple[list[Row], str]:
     """(会社の並び, 株価の日付)"""
     f = docs / "data"
     stats = dv.load_plain(f / dv.STATS.name).get("companies", {})
-    items = dv.merge(dv.load(f / dv.SRC.name), dv.load_plain(f / dv.AUTO.name), stats, dv.load_hold(f / dv.SRC.name))
-    rs = rows(data, today, items, stats, dv.load(f / dv.YUTAI.name), dv.load(f / dv.WARN.name))
+    items = dv.merge(dv.load(f / dv.SRC.name), dv.load_plain(f / dv.AUTO.name), stats, *dv.load_hold(f / dv.SRC.name))
+    rs = rows(data, today, items, stats, dv.load(f / dv.YUTAI.name), dv.load(f / dv.WARN.name), dv.load_plain(f / dv.WARN.name).get("why", {}))
     return rs, max((s["price_day"] for s in stats.values()), default="")
 
 

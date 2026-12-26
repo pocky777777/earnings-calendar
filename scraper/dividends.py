@@ -11,7 +11,7 @@
     python -m scraper.dividends            過去の配当と株価を取り直して計算する（1日1回、更新の中で動く）
     python -m scraper.dividends --check    手で書いた分の形を点検する
     python -m scraper.dividends --todo     額を確かめ直す会社を並べる
-    python -m scraper.dividends --drops    株価の下げで利回りが高く見える会社を並べる（--new を付けると、理由を調べる番の会社だけ）
+    python -m scraper.dividends --drops    利回りが5%以上の会社と、株価の下げで利回りが高く見える会社を並べる（--new を付けると、理由を調べる番の会社だけ）
     python -m scraper.dividends --gifts    次の権利の日が近く、優待を確かめ直す番の会社を並べる
 """
 from __future__ import annotations
@@ -42,6 +42,8 @@ FAST_DAYS = 10      # 戻るまでの日数の真ん中の値がこれ以下な�
 RAISE_YEARS = 3     # 何年続けて増配していれば「連続増配」に入れるか
 AUTO_DAYS = 200     # 短信から読んだ額を使う日数
 SPECIAL = 2.5       # 前の年度の何倍までなら、機械で読んだ額をそのまま使うか（超えたら特別配当や読み違いを疑う）
+PROOF = 0.04        # 利回りがこれ以上なのに会社の予想を確かめていない会社は、額を「確認中」にする（特別配当や減配の予想を見落とさないため）
+HIGH = 0.05         # 利回りがこれ以上の会社には、高い理由を出す
 DROP_YIELD = 0.035  # 利回りがこれ以上で、
 DROP_HIGH = -0.25   # 株価がこの1年の高値からこれ以上下がり、
 GIFT_DAYS = 100     # 優待は、次の権利付き最終日までの、この日数のあいだに1回確かめ直す
@@ -206,6 +208,16 @@ def tags(s: dict | None, earnings_first: bool, cut: bool = False) -> list[str]:
         ("first", earnings_first)) if ok]
 
 
+def reason(s: dict, annual: float) -> str:
+    """利回りが高い理由を、配当と株価の動きから自動で書く。"""
+    past = [v for _, v in s.get("years", []) if v][-3:]
+    if past and annual >= past[0] * 1.5:
+        return f"年間の配当が{len(past)}年前の{annual / past[0]:.1f}倍に増えています"
+    if s.get("chg", 0) <= -0.05:
+        return f"株価が1年前より{abs(s['chg']) * 100:.0f}%下がっています"
+    return "配当も株価も大きくは動いておらず、もともと利回りが高めの会社です"
+
+
 def dropped(s: dict, rate: float | None) -> bool:
     """配当が増えたからではなく、株価が下がったために利回りが高く見えているか。"""
     return bool(rate and rate >= DROP_YIELD and s.get("high", 0) <= DROP_HIGH and s.get("chg", 0) <= DROP_YEAR)
@@ -228,12 +240,13 @@ def usable(a: dict, s: dict) -> bool:
             and a["total"] <= max(before, 1) * SPECIAL)
 
 
-def merge(hand: dict, auto: dict, stats: dict, hold: list[str] | tuple = ()) -> dict:
+def merge(hand: dict, auto: dict, stats: dict, hold: list[str] | tuple = (), noplan: list[str] | tuple = ()) -> dict:
     """会社ごとの配当。手で書いた分と短信から読んだ分の新しいほうを使い、どちらもない会社は過去の配当だけを出す。
 
     短信の分は、書いてある前の年度の配当か、もう権利が落ちた中間配当が、Yahoo Finance の額と合ったときだけ使う
     （前の年度の額は、株式分割があると合わないことがある）。古い短信と、特別配当などで前の年度から大きく増えた分は使わない。
-    hold は、直近1年の実績だと利回りが高く出すぎる会社（中間配当を始めた年など）。会社の予想を確かめるまで「確認中」と出す。"""
+    hold は、直近1年の実績だと利回りが高く出すぎる会社（中間配当を始めた年など）。会社の予想を確かめるまで「確認中」と出す。
+    書いていなくても、実績の利回りが PROOF 以上なら同じ扱いにする。noplan は、会社が配当の予想を出していないと確かめた会社。"""
     out = {}
     for cid, s in stats.items():
         x, a = hand.get(cid), auto.get(cid)
@@ -248,7 +261,7 @@ def merge(hand: dict, auto: dict, stats: dict, hold: list[str] | tuple = ()) -> 
                 pay[f"{y - (h > m)}-{h:02d}"] = a["mid"]
             x = {**(x or {}), "when": (x or {}).get("when") or s["when"], "end": str(m), "fy": y, "pay": pay, "year": a["total"], "source": a["source"], "checked": a["day"]}
         if not x and s.get("year") and s["when"]:
-            x = {"when": s["when"], "end": str(s["end"]), "pay": {}, "year": None, **({"hold": True} if cid in hold else {})}
+            x = {"when": s["when"], "end": str(s["end"]), "pay": {}, "year": None, **({"hold": True} if cid in hold or cid not in noplan and s["year"] >= s["price"] * PROOF else {})}
         if x and x["when"]:
             out[cid] = x
     return out
@@ -340,7 +353,7 @@ def company_stats(cid: str, px: list, div: dict, hand: dict, auto: dict, today: 
 
 
 def warn_due(cid: str, warn: dict, seen: dict, today: date) -> bool:
-    """株価が下がった理由を調べる番か。seen は、調べたが悪い理由が見つからなかった会社と、調べた日。"""
+    """利回りが高い理由を調べる番か。seen は、調べたが理由が見つからなかった会社と、調べた日。"""
     day = warn[cid]["checked"] if cid in warn else seen.get(cid)
     return not day or (today - date.fromisoformat(day)).days > WARN_DAYS
 
@@ -356,8 +369,9 @@ def gifts_due(yutai: dict, items: dict, today: date) -> list[tuple[date, str]]:
     return sorted(out)
 
 
-def load_hold(path: Path = SRC) -> list[str]:
-    return load_plain(path).get("hold", [])
+def load_hold(path: Path = SRC) -> tuple[list[str], list[str]]:
+    d = load_plain(path)
+    return d.get("hold", []), d.get("noplan", [])
 
 
 def load_plain(path: Path) -> dict:
@@ -380,9 +394,9 @@ def main(argv: list[str]) -> int:
             if stale(x, [e for e in events if e["company"] == cid]):
                 print(f"{cid} {conf[cid]['name']}  確かめた日 {x['checked']}  {x['source']}")
         stats = load_plain(STATS).get("companies", {})
-        for cid, x in merge(items, auto, stats, load_hold()).items():
+        for cid, x in merge(items, auto, stats, *load_hold()).items():
             if x.get("hold"):
-                print(f"{cid} {conf[cid]['name']}  会社の予想が未確認（確かめたら companies に書き、hold から外す）")
+                print(f"{cid} {conf[cid]['name']}  会社の予想が未確認（確かめたら companies に書き、hold にあれば外す。予想を出していない会社は noplan に書く）")
         return 0
     today = datetime.now(timezone(timedelta(hours=9))).date()
     if "--gifts" in argv:
@@ -392,11 +406,14 @@ def main(argv: list[str]) -> int:
         return 0
     if "--drops" in argv:   # 株価の下げで利回りが高く見えている会社。理由を確かめて dividend_warn.json に書く
         stats, warn, seen = load_plain(STATS)["companies"], load(WARN), load_plain(WARN).get("seen", {})
-        for cid, x in merge(items, load_plain(AUTO), stats, load_hold()).items():
+        warn = {**load_plain(WARN).get("why", {}), **warn}
+        out = []
+        for cid, x in merge(items, load_plain(AUTO), stats, *load_hold()).items():
             s = stats.get(cid)
             rate = s and not x.get("hold") and (x.get("year") or s["year"]) / s["price"]
-            if s and dropped(s, rate) and ("--new" not in argv or warn_due(cid, warn, seen, today)):
-                print(f"{cid} {conf[cid]['name']}  利回り{rate:.1%}  高値から{s['high']:.0%}  1年で{s['chg']:.0%}  {'書いてある' if cid in warn else ''}")
+            if s and rate and (dropped(s, rate) or rate >= HIGH) and ("--new" not in argv or warn_due(cid, warn, seen, today)):
+                out.append((-rate, f"{cid} {conf[cid]['name']}  利回り{rate:.1%}  高値から{s['high']:.0%}  1年で{s['chg']:.0%}  {'下げ' if dropped(s, rate) else ''} {'書いてある' if cid in warn else ''}"))
+        print("\n".join(t for _, t in sorted(out)))
         return 0
     out = fetch(conf, today)
     STATS.write_text(json.dumps({"generated_at": f"{datetime.now(timezone.utc):%Y-%m-%dT%H:%M:%SZ}", "companies": out}, ensure_ascii=False, separators=(",", ":")) + "\n", encoding="utf-8")

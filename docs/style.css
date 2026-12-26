@@ -1162,6 +1162,7 @@ a.btn-analysis, a.btn-analysis:hover { color: #fff; }
 .dv-gift b, .dv-alert b { margin-right: 8px; padding: 1px 7px; border-radius: 4px; font-size: 13px; background: var(--soft); color: var(--navy); }
 .dv-list .dv-gift small { display: inline; margin-left: 8px; }
 .dv-alert b { background: var(--amber-bg); color: var(--amber-ink); }
+.dv-alert.why b { background: var(--soft); color: var(--navy); }
 .dv-alert.red b { background: var(--red); color: #fff; }
 .dv-alert a { margin-left: 8px; }
 .dv-past { grid-column: 1 / -1; padding: 8px 0 12px; overflow-x: auto; }
