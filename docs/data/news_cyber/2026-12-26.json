@@ -11,7 +11,8 @@
     "7532"
    ],
    "seen": "2026-12-26T06:45:00Z",
-   "others": []
+   "others": [],
+   "imp": 2
   },
   {
    "title": "ゆうちょ銀行で個人情報流出 国際送金サービスに不正アクセス、再開未定",
@@ -23,7 +24,8 @@
     "7182"
    ],
    "seen": "2026-12-25T23:00:00Z",
-   "others": []
+   "others": [],
+   "imp": 2
   },
   {
    "title": "マイナ30万人情報漏えいか 番号9千人、口座1万人 システムに不正アクセス - スポニチ Sponichi Annex 社会",
@@ -33,7 +35,8 @@
    "topic": "攻撃・被害",
    "companies": [],
    "seen": "2026-12-25T22:00:00Z",
-   "others": []
+   "others": [],
+   "imp": 1
   },
   {
    "title": "サイバーセキュリティ戦略本部",
@@ -43,7 +46,8 @@
    "topic": "製品・企業",
    "companies": [],
    "seen": "2026-12-25T18:00:00Z",
-   "others": []
+   "others": [],
+   "imp": 1
   },
   {
    "title": "From world-first teen social media ban to AI-fuelled cyber-attacks, Australia faces 2027 in tech turmoil",
@@ -53,7 +57,61 @@
    "topic": "AI・量子",
    "companies": [],
    "seen": "2026-12-25T15:00:00Z",
-   "others": []
+   "others": [],
+   "imp": 1
   }
- ]
+ ],
+ "digest": {
+  "updated_at": "2026-12-26T08:54:24Z",
+  "points": [
+   {
+    "title": "首相、サイバー防御の法改正を検討するよう指示。通常国会への提出を視野",
+    "body": "高市首相は25日のサイバーセキュリティ戦略本部で、攻撃の情報を集める力を強めるため、サイバー対処能力強化法の改正を検討するよう指示しました。次の通常国会への法案提出を視野に入れます。各大臣には、いま使っているシステムの点検をすぐに行うことも求めました。",
+    "companies": [],
+    "links": [
+     {
+      "source": "ビジネス+IT",
+      "url": "https://www.sbbit.jp/article/cont1/189719"
+     },
+     {
+      "source": "ビジネス+IT",
+      "url": "https://www.sbbit.jp/article/cont1/189711"
+     }
+    ]
+   },
+   {
+    "title": "ゆうちょ銀行の国際送金に不正アクセス、739人の情報が漏えい",
+    "body": "ゆうちょ銀行は25日、国際送金サービスのシステムが20日から21日に不正アクセスを受け、送金した人379人と受取人360人の情報が漏れたと発表しました。氏名や住所、口座番号などが含まれます。ウェブでの国際送金は止まっていて、再開の時期は決まっていません。",
+    "companies": [
+     "7182",
+     "6178"
+    ],
+    "links": [
+     {
+      "source": "ゆうちょ銀行",
+      "url": "https://www.jp-bank.japanpost.jp/news/2026/news_id002656.html"
+     },
+     {
+      "source": "セキュリティ対策Lab",
+      "url": "https://rocket-boys.co.jp/security-measures-lab/japan-post-bank-international-remittance-data-breach-20261225/"
+     }
+    ]
+   },
+   {
+    "title": "製薬8社、サイバー攻撃の情報を共有する組織を2027年2月に設立へ",
+    "body": "中外製薬や第一三共、塩野義製薬など製薬8社は25日、「製薬ISAC」を2027年2月に設立すると発表しました。攻撃の手口や見つかった弱点を会員の間で共有し、被害が起きたときの連絡網も整えます。委託先や取引先の管理についても指針を検討します。",
+    "companies": [
+     "4519",
+     "4568",
+     "4507"
+    ],
+    "links": [
+     {
+      "source": "中外製薬",
+      "url": "https://www.chugai-pharm.co.jp/news/detail/20261225153000_1655.html"
+     }
+    ]
+   }
+  ]
+ }
 }

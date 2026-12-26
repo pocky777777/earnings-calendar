@@ -12,7 +12,8 @@
     "285A"
    ],
    "seen": "2026-12-26T08:15:00Z",
-   "others": []
+   "others": [],
+   "imp": 1
   },
   {
    "title": "Analysis: Power, not chips, may be America's next AI bottleneck",
@@ -22,7 +23,8 @@
    "topic": "製品・企業",
    "companies": [],
    "seen": "2026-12-26T07:30:00Z",
-   "others": []
+   "others": [],
+   "imp": 1
   },
   {
    "title": "Samsung, SK Hynix eye Southeast Asia to free up capacity for high-end memory",
@@ -35,7 +37,9 @@
     "005930.KS"
    ],
    "seen": "2026-12-26T07:30:00Z",
-   "others": []
+   "others": [],
+   "ja": "サムスンとSKハイニックス、東南アジアに注目 高性能メモリーの生産能力を空けるため",
+   "imp": 2
   },
   {
    "title": "2026 review: Samsung narrows gap with SK Hynix as HBM4E race heats up",
@@ -48,7 +52,9 @@
     "005930.KS"
    ],
    "seen": "2026-12-26T07:30:00Z",
-   "others": []
+   "others": [],
+   "ja": "2026年の振り返り：HBM4Eの競争が激しくなるなか、サムスンがSKハイニックスとの差を縮める",
+   "imp": 2
   },
   {
    "title": "ラピダス「しっかり支える」 経済安保で期待―時田富士通社長：時事ドットコム",
@@ -60,7 +66,8 @@
     "6702"
    ],
    "seen": "2026-12-26T06:00:00Z",
-   "others": []
+   "others": [],
+   "imp": 2
   },
   {
    "title": "【フィジカルAI】【次世代ロボット】医療画像・産業検査・ロボットの「リアルタイムAI処理」を実現！ホストからセンサー入力まで一貫して支える製品群、「NVIDIA Holoscanエコシステム」",
@@ -72,7 +79,8 @@
     "NVDA"
    ],
    "seen": "2026-12-26T04:00:00Z",
-   "others": []
+   "others": [],
+   "imp": 1
   },
   {
    "title": "Trump says he will sign chip export control legislation",
@@ -82,7 +90,9 @@
    "topic": "規制・政策",
    "companies": [],
    "seen": "2026-12-26T03:15:00Z",
-   "others": []
+   "others": [],
+   "ja": "トランプ氏、半導体の輸出規制法案に署名すると発言",
+   "imp": 3
   },
   {
    "title": "China's First 8-Inch Silicon Photonics Fab Trails TSMC and GlobalFoundries' 12-Inch Lines, But Its 90nm Process Needs No EUV Scanners to Scale AI",
@@ -94,7 +104,9 @@
     "TSM"
    ],
    "seen": "2026-12-25T22:45:00Z",
-   "others": []
+   "others": [],
+   "ja": "中国初の8インチのシリコンフォトニクス工場、TSMCやグローバルファウンドリーズの12インチラインには及ばず ただし90nmプロセスはEUV露光装置なしでAI向けに拡大可能",
+   "imp": 2
   },
   {
    "title": "高市首相の肝いり「強く豊かな日本」投資枠に13兆円 AI、半導体、防衛産業…その分野で米中と戦える？",
@@ -104,7 +116,8 @@
    "topic": "製品・企業",
    "companies": [],
    "seen": "2026-12-25T22:00:00Z",
-   "others": []
+   "others": [],
+   "imp": 1
   },
   {
    "title": "TSMCの「勝利の方程式」 1.6ナノメートルプロセスでも業界一番乗り",
@@ -116,7 +129,8 @@
     "TSM"
    ],
    "seen": "2026-12-25T21:15:00Z",
-   "others": []
+   "others": [],
+   "imp": 2
   },
   {
    "title": "China vows to counter US chip curbs",
@@ -126,7 +140,9 @@
    "topic": "規制・政策",
    "companies": [],
    "seen": "2026-12-25T17:30:00Z",
-   "others": []
+   "others": [],
+   "ja": "中国、米国の半導体規制に対抗すると表明",
+   "imp": 2
   },
   {
    "title": "Trump to sign sweeping AI chip and tool export bill despite economic warnings — calls it unnecessary as China threatens 'resolute countermeasures'",
@@ -136,7 +152,9 @@
    "topic": "規制・政策",
    "companies": [],
    "seen": "2026-12-25T16:45:00Z",
-   "others": []
+   "others": [],
+   "ja": "トランプ氏、AI半導体と製造装置の幅広い輸出規制法案に署名へ 経済への悪影響の警告もあるなか法案は「不要」とも発言、中国は「断固たる対抗措置」を警告",
+   "imp": 3
   },
   {
    "title": "AI、半導体や重要鉱物…成長投資枠は13.1兆円 民間投資の呼び水に 9年度予算案",
@@ -146,7 +164,60 @@
    "topic": "製品・企業",
    "companies": [],
    "seen": "2026-12-25T16:00:00Z",
-   "others": []
+   "others": [],
+   "imp": 3
   }
- ]
+ ],
+ "digest": {
+  "updated_at": "2026-12-26T08:54:24Z",
+  "points": [
+   {
+    "title": "米国の対中半導体規制、製造装置の会社にも影響か。ASMLは最大10%減収の見方",
+    "body": "トランプ大統領が署名する考えを示した対中規制の法案は、AI半導体だけでなく製造装置も対象です。米国が同盟国に同じ規制を求め、足りなければ米国の規制を広げるしくみで、装置の保守も許可制になる可能性があります。オランダのASMLは売上が最大10%減るおそれがあると報じられ、東京エレクトロンも影響を受ける会社に挙げられています。",
+    "companies": [
+     "ASML",
+     "8035",
+     "NVDA"
+    ],
+    "links": [
+     {
+      "source": "NL Times",
+      "url": "https://nltimes.nl/2026/12/25/us-president-trump-sign-chip-export-law-cut-asml-revenue-10"
+     },
+     {
+      "source": "Chip Dispatch",
+      "url": "https://chipdispatch.com/articles/u-s-331-0-chip-export-bill-puts-tokyo-electron-asml-in-reach"
+     }
+    ]
+   },
+   {
+    "title": "政府の2027年度予算案、成長投資の特別枠に13.1兆円",
+    "body": "政府が25日に閣議決定した2027年度の予算案に、成長分野への投資枠として13.1兆円が入りました。政府は成長戦略の17分野に、官民合わせて5年間で約160兆円を投資する計画です。予算案は、国会の審議を経て成立します。",
+    "companies": [],
+    "links": [
+     {
+      "source": "nippon.com（時事通信）",
+      "url": "https://www.nippon.com/en/articles/-/59528"
+     },
+     {
+      "source": "東京報道新聞",
+      "url": "https://tokyonewsmedia.com/archives/32169"
+     }
+    ]
+   },
+   {
+    "title": "中国軍の入札記録に、輸出規制の対象を含むエヌビディア製品。米誌が報道",
+    "body": "ニューズウィークは25日、中国軍の調達サイトの入札記録を調べ、エヌビディアの半導体が作戦の立案や監視などの用途で求められていたと報じました。輸出規制の対象になる製品も含まれるとしています。同誌は、エヌビディアが直接売ったとは主張していないと説明しています。",
+    "companies": [
+     "NVDA"
+    ],
+    "links": [
+     {
+      "source": "ニューズウィーク日本版",
+      "url": "https://www.newsweekjapan.jp/articles/-/344516"
+     }
+    ]
+   }
+  ]
+ }
 }
