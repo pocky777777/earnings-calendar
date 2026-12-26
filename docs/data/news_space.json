@@ -1,7 +1,7 @@
 {
  "cursor": {
-  "en": "2026-12-26T18:00:00Z",
-  "ja": "2026-12-26T17:45:00Z"
+  "en": "2026-12-26T20:30:00Z",
+  "ja": "2026-12-26T20:15:00Z"
  },
  "items": [
   {
@@ -1219,7 +1219,29 @@
    ],
    "seen": "2026-12-26T17:15:00Z",
    "others": []
+  },
+  {
+   "title": "Why Doesn't SpaceX's Starship Rocket Have Landing Legs?",
+   "url": "https://www.engadget.com/2352646/why-spacex-starship-no-landing-legs/",
+   "source": "Engadget",
+   "lang": "en",
+   "topic": "ロケット・打ち上げ",
+   "companies": [
+    "SPCX"
+   ],
+   "seen": "2026-12-26T20:00:00Z",
+   "others": []
+  },
+  {
+   "title": "You Can Turn Your Smartphone Into A Satellite Phone — Here's How",
+   "url": "https://www.engadget.com/2352641/how-to-turn-smartphone-into-satellite-phone/",
+   "source": "Engadget",
+   "lang": "en",
+   "topic": "衛星・月・宇宙開発",
+   "companies": [],
+   "seen": "2026-12-26T20:00:00Z",
+   "others": []
   }
  ],
- "generated_at": "2026-12-26T18:02:36Z"
+ "generated_at": "2026-12-26T20:28:07Z"
 }
