@@ -1,0 +1,24 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//hitokuchi-kessan//earnings-calendar//JA
+CALSCALE:GREGORIAN
+X-WR-CALNAME:日本ホスピスホールディングスの決算予定
+X-WR-TIMEZONE:Asia/Tokyo
+REFRESH-INTERVAL;VALUE=DURATION:PT12H
+BEGIN:VEVENT
+UID:7061-2026-11-13@hitokuchi-kessan
+DTSTAMP:20261226T115701Z
+DTSTART;VALUE=DATE:20261113
+DTEND;VALUE=DATE:20261114
+SUMMARY:日本ホスピスホールディングス（7061）決算［発表済み］
+URL:https://hitokuchi-kessan.com/c/7061.html
+END:VEVENT
+BEGIN:VEVENT
+UID:me-careshow@hitokuchi-kessan
+DTSTAMP:20261226T115701Z
+DTSTART;VALUE=DATE:20270317
+DTEND;VALUE=DATE:20270320
+SUMMARY:催し・見本市：日本ホスピスホールディングス ケアショー・ジャパン
+URL:https://hitokuchi-kessan.com/medical-pipeline.html#me-careshow
+END:VEVENT
+END:VCALENDAR

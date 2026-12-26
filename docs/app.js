@@ -103,7 +103,13 @@
     { step: "③ 仕上げる", cats: ["特殊鋼・ステンレス", "鋼管・線材・鋳物"], grow: 2 },
     { step: "④ 製品にする", cats: ["ばね・ボルト・金属製品"], grow: 1 },
   ];
-  const STAGES = { steel: STEEL_STAGES, trade: TRADE_STAGES, realestate: REALESTATE_STAGES, food: FOOD_STAGES, car: CAR_STAGES, robot: ROBOT_STAGES, bio: BIO_STAGES, ent: ENT_STAGES, space: SPACE_STAGES, energy: ENERGY_STAGES, cyber: CYBER_STAGES, quantum: QUANTUM_STAGES, bank: BANK_STAGES, retail: RETAIL_STAGES, rail: RAIL_STAGES }[INDUSTRY] || [
+  const MEDICAL_STAGES = [
+    { step: "① 調べる", cats: ["検査・診断・研究"], grow: 1 },
+    { step: "② 治す機械をつくる", cats: ["国内の医療機器", "海外の医療機器"], grow: 2 },
+    { step: "③ 治す・支える", cats: ["病院・介護", "医療IT・人材"], grow: 2 },
+    { step: "④ 薬を届ける・支払う", cats: ["薬局・卸・医療保険"], grow: 1 },
+  ];
+  const STAGES = { medical: MEDICAL_STAGES, steel: STEEL_STAGES, trade: TRADE_STAGES, realestate: REALESTATE_STAGES, food: FOOD_STAGES, car: CAR_STAGES, robot: ROBOT_STAGES, bio: BIO_STAGES, ent: ENT_STAGES, space: SPACE_STAGES, energy: ENERGY_STAGES, cyber: CYBER_STAGES, quantum: QUANTUM_STAGES, bank: BANK_STAGES, retail: RETAIL_STAGES, rail: RAIL_STAGES }[INDUSTRY] || [
     { step: "① 買う", cats: ["AIの買い手"], grow: 1 },
     { step: "② つなぐ・動かす", cats: ["AIサーバー・ネットワーク", "光・電線", "電力・冷却"], grow: 3 },
     { step: "③ 頭脳と記憶", cats: ["AI半導体", "メモリ・素材"], grow: 2 },
@@ -111,6 +117,36 @@
   ];
   // icon は docs/img/map/ の絵の名前（拡張子なし）
   const CAT_INFO = {
+    "国内の医療機器": {
+      short: "国内の医療機器", sub: "内視鏡・カテーテルなど",
+      desc: "内視鏡のオリンパス、カテーテルのテルモなど、世界で売れる医療機器をつくる日本の会社。海外の売上が多く、円相場と品質の問題が材料になります。",
+      icon: "syringe",
+    },
+    "海外の医療機器": {
+      short: "海外の医療機器", sub: "心臓・関節・画像の機器",
+      desc: "心臓の機器、人工関節、手術ロボット、画像の機器の大手。新しい製品の承認と、手術の件数が見どころです。",
+      icon: "scanner",
+    },
+    "検査・診断・研究": {
+      short: "検査・診断・研究", sub: "血液・遺伝子の検査",
+      desc: "血液や遺伝子を調べる会社と、研究所の機器の会社。感染症の流行と、がんの検査の広がりで利益が動きます。",
+      icon: "microscope",
+    },
+    "医療IT・人材": {
+      short: "医療IT・人材", sub: "医師向けサイト・電子カルテ",
+      desc: "医師向けの情報サイト、電子カルテ、遠隔の診療、看護師の紹介などの会社。国の医療のデジタル化が追い風です。",
+      icon: "medpc",
+    },
+    "病院・介護": {
+      short: "病院・介護", sub: "老人ホーム・透析の施設も",
+      desc: "病院や老人ホーム、透析の施設などを運営する会社。国が決める診療報酬・介護報酬と、人手の確保が利益を左右します。",
+      icon: "hospital",
+    },
+    "薬局・卸・医療保険": {
+      short: "薬局・卸・医療保険", sub: "米国の保険の大手も",
+      desc: "薬と医療用品を届ける会社、調剤薬局、米国の医療保険の大手。薬の値段の見直しと、米国の公的な保険の支払いが材料です。",
+      icon: "med",
+    },
     "高炉・電炉": {
       short: "高炉・電炉", sub: "鉄をつくる会社",
       desc: "鉄鉱石と石炭から鉄をつくる高炉の会社と、鉄スクラップを電気で溶かす電炉の会社。鋼材の値段と原料の値段の差が利益になります。",
@@ -748,6 +784,7 @@
   const MARKETS = [["all", "すべて"], ["JP", "日本株"], ["US", "米国株"], ["INTL", "海外株"]];
   // 決算以外の予定の呼び方（業種ごと。scraper/milestones.py の WORDS と合わせる）
   const MS_WORDS = {
+    medical: { only: "介護報酬・買収だけ", badge: "介護報酬・買収", legend: "介護報酬の改定、米国の公的な医療保険の発表、大きな買収など、決算以外の予定", group: "介護報酬・米国の医療保険・買収など", month: "介護報酬・買収などの予定", count: "介護報酬・買収など" },
     steel: { only: "関税・値上げだけ", badge: "関税・値上げ", legend: "鉄鋼の関税と輸入の枠、鋼材の値上げ、生産量の統計、会社の統合など、決算以外の予定", group: "関税・値上げ・生産量など", month: "関税・値上げなどの予定", count: "関税・値上げなど" },
     rail: { only: "運賃・訪日客だけ", badge: "運賃・訪日客", legend: "運賃の改定、訪日客の統計、ダイヤ改正、鉄道の合併の審査など、決算以外の予定", group: "運賃・訪日客・ダイヤ改正など", month: "運賃・訪日客などの予定", count: "運賃・訪日客など" },
     trade: { only: "運河・関税だけ", badge: "運河・関税", legend: "スエズ運河の再開、米国の関税、船の環境の国際会議、買収など、決算以外の予定", group: "運河・関税・国際会議など", month: "運河・関税などの予定", count: "運河・関税など" },

@@ -1,0 +1,32 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//hitokuchi-kessan//earnings-calendar//JA
+CALSCALE:GREGORIAN
+X-WR-CALNAME:ボストン・サイエンティフィックの決算予定
+X-WR-TIMEZONE:Asia/Tokyo
+REFRESH-INTERVAL;VALUE=DURATION:PT12H
+BEGIN:VEVENT
+UID:BSX-2026-10-28@hitokuchi-kessan
+DTSTAMP:20261226T120009Z
+DTSTART;VALUE=DATE:20261028
+DTEND;VALUE=DATE:20261029
+SUMMARY:ボストン・サイエンティフィック（BSX）決算 19:30頃［発表済み］
+URL:https://hitokuchi-kessan.com/c/BSX.html
+END:VEVENT
+BEGIN:VEVENT
+UID:BSX-2027-02-03@hitokuchi-kessan
+DTSTAMP:20261226T120009Z
+DTSTART;VALUE=DATE:20270203
+DTEND;VALUE=DATE:20270204
+SUMMARY:ボストン・サイエンティフィック（BSX）決算 20:30頃［予想］
+URL:https://hitokuchi-kessan.com/c/BSX.html
+END:VEVENT
+BEGIN:VEVENT
+UID:me-jpm@hitokuchi-kessan
+DTSTAMP:20261226T120009Z
+DTSTART;VALUE=DATE:20270112
+DTEND;VALUE=DATE:20270116
+SUMMARY:催し・見本市：ボストン・サイエンティフィック JPモルガン医療会議
+URL:https://hitokuchi-kessan.com/medical-pipeline.html#me-jpm
+END:VEVENT
+END:VCALENDAR

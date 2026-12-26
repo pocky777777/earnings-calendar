@@ -253,6 +253,20 @@ def test_trade_news_rules():
     assert pick("ニトリ、都心の小型店を2倍に") is None
 
 
+def test_medical_news_rules():
+    from scraper.news import Rules, load_config
+    r = Rules(load_config(), "medical")
+    pick = lambda t, lang="ja": r.pick(lang, "nikkei.com" if lang == "ja" else "reuters.com", "https://example.com/a", t)
+    got = pick("テルモ、通期の純利益予想を下方修正")
+    assert got and "4543" in got["companies"]
+    assert pick("介護報酬、2027年度に3.71%引き上げ")["topic"] == "介護・診療報酬"
+    assert pick("Boston Scientific wins EU approval to buy Penumbra", "en")["topic"] == "買収・再編"
+    assert "UNH" in pick("UnitedHealth raises profit outlook as medical costs ease", "en")["companies"]
+    assert pick("介護施設で入所者を虐待した疑い、元職員を逮捕") is None
+    assert pick("How to choose the best Medicare plan for retirees", "en") is None
+    assert pick("ニトリ、都心の小型店を2倍に") is None
+
+
 def test_retail_news_rules():
     from scraper.news import Rules, load_config
     r = Rules(load_config(), "retail")

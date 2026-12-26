@@ -23879,5 +23879,873 @@
     "url": "https://finance.yahoo.com/"
    }
   ]
+ },
+ "medical": {
+  "updated": "2026-12-26",
+  "items": [
+   {
+    "id": "me_unh3",
+    "date": "2026-10-13",
+    "name": "ユナイテッドヘルス・グループ（7〜9月期）",
+    "when": "米国10/13（火）の朝に発表 → 同じ日に反応",
+    "kind": "earnings",
+    "companies": [
+     "UNH"
+    ],
+    "done": true,
+    "watch": [
+     "医療費の伸び",
+     "通期の予想"
+    ],
+    "impact": [
+     {
+      "names": [
+       {
+        "name": "ヒューマナ",
+        "id": "HUM"
+       },
+       {
+        "name": "エレバンス・ヘルス",
+        "id": "ELV"
+       },
+       {
+        "name": "センティーン",
+        "id": "CNC"
+       },
+       {
+        "name": "シグナ",
+        "id": "CI"
+       }
+      ],
+      "reason": "米国の医療保険の大手"
+     }
+    ],
+    "verdict": {
+     "grade": "good",
+     "label": "予想を上回り、見通しも上げた",
+     "text": "調整後の1株利益は4.69ドル。市場予想は4.14ドルだった"
+    },
+    "reaction": {
+     "grade": "mixed",
+     "label": "その日は動かず、翌日に上げた",
+     "text": "その日は−0.2%、翌日は+4.7%"
+    },
+    "result": "売上は1,127億ドル。医療費が思ったより少なく済み、通期の調整後の1株利益の見通しを20.50ドル以上に上げた。"
+   },
+   {
+    "id": "me_abt3",
+    "date": "2026-10-21",
+    "name": "アボット・ラボラトリーズ（7〜9月期）",
+    "when": "米国10/21（水）の朝に発表 → 同じ日に反応",
+    "kind": "earnings",
+    "companies": [
+     "ABT"
+    ],
+    "done": true,
+    "watch": [
+     "血糖の測定器「リブレ」",
+     "心臓の機器"
+    ],
+    "impact": [
+     {
+      "names": [
+       {
+        "name": "デクスコム",
+        "id": "DXCM"
+       }
+      ],
+      "reason": "血糖の測定器で競う会社"
+     },
+     {
+      "names": [
+       {
+        "name": "ボストン・サイエンティフィック",
+        "id": "BSX"
+       },
+       {
+        "name": "メドトロニック",
+        "id": "MDT"
+       }
+      ],
+      "reason": "心臓の機器で競う会社"
+     }
+    ],
+    "verdict": {
+     "grade": "mixed",
+     "label": "利益は予想どおり、売上の見通しは下げた",
+     "text": "調整後の1株利益は1.42ドルで、市場予想と同じ"
+    },
+    "reaction": {
+     "grade": "bad",
+     "label": "小幅安",
+     "text": "その日は−1.9%"
+    },
+    "result": "売上は130億ドル。不整脈の治療の機器と、血糖の測定器の伸びが思ったより弱く、通期の売上の伸びの見通しを6%に下げた。"
+   },
+   {
+    "id": "me_hca3",
+    "date": "2026-10-27",
+    "name": "HCAヘルスケア（7〜9月期）",
+    "when": "米国10/27（火）の朝に発表 → 同じ日に反応",
+    "kind": "earnings",
+    "companies": [
+     "HCA"
+    ],
+    "done": true,
+    "watch": [
+     "患者の数",
+     "保険のない患者の増え方"
+    ],
+    "impact": [
+     {
+      "names": [
+       {
+        "name": "テネット・ヘルスケア",
+        "id": "THC"
+       },
+       {
+        "name": "ユニバーサル・ヘルス・サービシズ",
+        "id": "UHS"
+       },
+       {
+        "name": "コミュニティ・ヘルス・システムズ",
+        "id": "CYH"
+       }
+      ],
+      "reason": "米国の病院の会社"
+     }
+    ],
+    "verdict": {
+     "grade": "good",
+     "label": "予想を上回り、見通しも上げた",
+     "text": "調整後の1株利益は7.22ドル。市場予想は6.6ドル台だった"
+    },
+    "reaction": {
+     "grade": "bad",
+     "label": "下落",
+     "text": "その日は−3.3%"
+    },
+    "result": "売上は198億ドルで3.6%増。ただ、保険を失った患者が増えて、税引き前の利益が約4億ドル減ったと説明し、株は売られた。"
+   },
+   {
+    "id": "me_bsx3",
+    "date": "2026-10-28",
+    "name": "ボストン・サイエンティフィック（7〜9月期）",
+    "when": "米国10/28（水）の朝に発表 → 同じ日に反応",
+    "kind": "earnings",
+    "companies": [
+     "BSX"
+    ],
+    "done": true,
+    "watch": [
+     "サイバー攻撃の影響",
+     "不整脈の治療の機器"
+    ],
+    "impact": [
+     {
+      "names": [
+       {
+        "name": "アボット・ラボラトリーズ",
+        "id": "ABT"
+       },
+       {
+        "name": "メドトロニック",
+        "id": "MDT"
+       }
+      ],
+      "reason": "不整脈の治療の機器で競う会社"
+     },
+     {
+      "names": [
+       {
+        "name": "ペナンブラ",
+        "id": "PEN"
+       },
+       {
+        "name": "メリット・メディカル",
+        "id": "MMSI"
+       }
+      ],
+      "reason": "買収と事業の売却の相手"
+     }
+    ],
+    "verdict": {
+     "grade": "bad",
+     "label": "伸びが止まり、来年も厳しい見方",
+     "text": "売上は51億ドルで1.5%増。会社の見通しの3〜5%に届かなかった"
+    },
+    "reaction": {
+     "grade": "bad",
+     "label": "下落",
+     "text": "その日は−5.8%"
+    },
+    "result": "サイバー攻撃で売上の伸びが約3ポイント下がった。心臓の栓「ウォッチマン」は6%減。2027年も1株利益はほとんど伸びないとの見方を示した。"
+   },
+   {
+    "id": "me_dxcm3",
+    "date": "2026-10-30",
+    "name": "デクスコム（7〜9月期）",
+    "when": "米国10/29（木）の引け後に発表 → 10/30に反応",
+    "kind": "earnings",
+    "companies": [
+     "DXCM"
+    ],
+    "done": true,
+    "watch": [
+     "使う人の増え方",
+     "米国の保険の対象"
+    ],
+    "impact": [
+     {
+      "names": [
+       {
+        "name": "アボット・ラボラトリーズ",
+        "id": "ABT"
+       }
+      ],
+      "reason": "血糖の測定器で競う会社"
+     },
+     {
+      "names": [
+       {
+        "name": "インスレット",
+        "id": "PODD"
+       },
+       {
+        "name": "タンデム・ダイアベティス・ケア",
+        "id": "TNDM"
+       }
+      ],
+      "reason": "インスリンのポンプの会社"
+     }
+    ],
+    "verdict": {
+     "grade": "good",
+     "label": "予想を上回る",
+     "text": "1株利益は0.73ドル。市場予想は0.67ドルだった"
+    },
+    "reaction": {
+     "grade": "good",
+     "label": "上げた",
+     "text": "翌日は+3.0%"
+    },
+    "result": "決算は良かったが、12月3日に米国の公的な保険の対象を広げる案が思ったより狭いと分かり、株はその日に15.9%下がった。"
+   },
+   {
+    "id": "me_m3q2",
+    "date": "2026-11-05",
+    "name": "エムスリー（4〜9月期）",
+    "when": "11/4（水）に発表 → 11/5に反応",
+    "kind": "earnings",
+    "companies": [
+     "2413"
+    ],
+    "done": true,
+    "watch": [
+     "製薬会社からの広告",
+     "ソニーグループの持ち株"
+    ],
+    "impact": [
+     {
+      "names": [
+       {
+        "name": "JMDC",
+        "id": "4483"
+       },
+       {
+        "name": "シーユーシー",
+        "id": "9158"
+       },
+       {
+        "name": "エラン",
+        "id": "6099"
+       }
+      ],
+      "reason": "医療のデータの会社と、エムスリーの子会社"
+     }
+    ],
+    "verdict": {
+     "grade": "bad",
+     "label": "一転して減益",
+     "text": "純利益は前の年より12%減った"
+    },
+    "reaction": {
+     "grade": "good",
+     "label": "上げた",
+     "text": "翌日は+6.3%"
+    },
+    "result": "11月20日に、ソニーグループなどから約500億円の自社株を買うと発表した。12月21日には、海外の子会社への不正アクセスで個人情報が漏れたとの発表で7.7%下げた。"
+   },
+   {
+    "id": "me_oly2",
+    "date": "2026-11-11",
+    "name": "オリンパス（4〜9月期）",
+    "when": "11/10（火）に発表 → 11/11に反応",
+    "kind": "earnings",
+    "companies": [
+     "7733"
+    ],
+    "done": true,
+    "watch": [
+     "米国当局の警告への対応",
+     "内視鏡の新製品"
+    ],
+    "impact": [
+     {
+      "names": [
+       {
+        "name": "富士フイルムホールディングス",
+        "id": "4901"
+       },
+       {
+        "name": "HOYA",
+        "id": "7741"
+       }
+      ],
+      "reason": "内視鏡を作る会社"
+     }
+    ],
+    "verdict": {
+     "grade": "good",
+     "label": "大きく増益、見通しの下限も上げた",
+     "text": "営業利益は850億円で84.2%増。うち約171億円は米国の関税の払い戻し"
+    },
+    "reaction": {
+     "grade": "mixed",
+     "label": "小幅安",
+     "text": "翌日は−1.2%"
+    },
+    "result": "10月に、米国の当局（FDA）から6つの拠点について警告書を受けた。一部の製品は米国に輸入できない状態で、4〜9月の売上は約210億円減った。"
+   },
+   {
+    "id": "me_sys2",
+    "date": "2026-11-11",
+    "name": "シスメックス（4〜9月期）",
+    "when": "11/10（火）15:30に発表 → 11/11に反応",
+    "kind": "earnings",
+    "companies": [
+     "6869"
+    ],
+    "done": true,
+    "watch": [
+     "北米と新興国の検査機器",
+     "事業の見直し"
+    ],
+    "impact": [
+     {
+      "names": [
+       {
+        "name": "H.U.グループホールディングス",
+        "id": "4544"
+       },
+       {
+        "name": "ビー・エム・エル",
+        "id": "4694"
+       }
+      ],
+      "reason": "血液検査の会社"
+     }
+    ],
+    "verdict": {
+     "grade": "good",
+     "label": "通期の予想を引き上げ",
+     "text": "純利益の予想を370億円から400億円に上げ、13%の増益に"
+    },
+    "reaction": {
+     "grade": "bad",
+     "label": "下落",
+     "text": "翌日は−2.6%"
+    },
+    "result": "4〜9月の売上は17%増の2,728億円、純利益は6%減の179億円。血球を数える機械が米州でよく売れた。遺伝子の検査などの事業は見直す。"
+   },
+   {
+    "id": "me_ter2",
+    "date": "2026-11-13",
+    "name": "テルモ（4〜9月期）",
+    "when": "11/12（木）15:30に発表 → 11/13に反応",
+    "kind": "earnings",
+    "companies": [
+     "4543"
+    ],
+    "done": true,
+    "watch": [
+     "人工血管の自主回収",
+     "資産の価値の見直し"
+    ],
+    "impact": [
+     {
+      "names": [
+       {
+        "name": "朝日インテック",
+        "id": "7747"
+       },
+       {
+        "name": "日本ライフライン",
+        "id": "7575"
+       }
+      ],
+      "reason": "血管の治療の機器の会社"
+     }
+    ],
+    "verdict": {
+     "grade": "bad",
+     "label": "通期の予想を大きく下げた",
+     "text": "純利益の予想を1,200億円から875億円に27.1%下げた"
+    },
+    "reaction": {
+     "grade": "bad",
+     "label": "大きく下げた",
+     "text": "翌日は−6.2%"
+    },
+    "result": "人工血管の事業で、製品の自主回収と出荷の停止があり、約380億円の損を見込んだ。脳の血管の治療の機器も、一時的に作る量が足りない。"
+   },
+   {
+    "id": "me_mdt2",
+    "date": "2026-11-24",
+    "name": "メドトロニック（8〜10月期）",
+    "when": "米国11/24（火）の朝に発表 → 同じ日に反応",
+    "kind": "earnings",
+    "companies": [
+     "MDT"
+    ],
+    "done": true,
+    "watch": [
+     "不整脈の治療の機器",
+     "糖尿病の事業の切り離し"
+    ],
+    "impact": [
+     {
+      "names": [
+       {
+        "name": "アボット・ラボラトリーズ",
+        "id": "ABT"
+       },
+       {
+        "name": "ボストン・サイエンティフィック",
+        "id": "BSX"
+       }
+      ],
+      "reason": "心臓の機器で競う会社"
+     },
+     {
+      "names": [
+       {
+        "name": "インテュイティブ・サージカル",
+        "id": "ISRG"
+       }
+      ],
+      "reason": "手術ロボットで競う会社"
+     }
+    ],
+    "verdict": {
+     "grade": "mixed",
+     "label": "利益は予想を少し上回り、売上は届かず",
+     "text": "調整後の1株利益は1.34ドル。市場予想は1.33ドルだった"
+    },
+    "reaction": {
+     "grade": "bad",
+     "label": "下落",
+     "text": "その日は−4.6%"
+    },
+    "result": "売上は約94億ドル。糖尿病の事業を切り離したため、通期の売上の見通しを371億〜373億ドルに下げた。後半の伸びへの心配から売られた。"
+   },
+   {
+    "id": "me_unh4",
+    "date": "2027-01-15",
+    "name": "ユナイテッドヘルス・グループ（10〜12月期）",
+    "when": "1/15（金）の夜（会社が発表済み。米国の朝）",
+    "kind": "earnings",
+    "companies": [
+     "UNH"
+    ],
+    "done": false,
+    "watch": [
+     "2027年の利益の見通し",
+     "医療費の伸び"
+    ],
+    "impact": [
+     {
+      "names": [
+       {
+        "name": "ヒューマナ",
+        "id": "HUM"
+       },
+       {
+        "name": "エレバンス・ヘルス",
+        "id": "ELV"
+       },
+       {
+        "name": "センティーン",
+        "id": "CNC"
+       },
+       {
+        "name": "シグナ",
+        "id": "CI"
+       }
+      ],
+      "reason": "米国の医療保険の大手"
+     }
+    ]
+   },
+   {
+    "id": "me_abt4",
+    "date": "2027-01-21",
+    "name": "アボット・ラボラトリーズ（10〜12月期）",
+    "when": "1月下旬の見込み（米国の朝）",
+    "kind": "earnings",
+    "companies": [
+     "ABT"
+    ],
+    "done": false,
+    "watch": [
+     "血糖の測定器の売上",
+     "2027年の見通し"
+    ],
+    "impact": [
+     {
+      "names": [
+       {
+        "name": "デクスコム",
+        "id": "DXCM"
+       }
+      ],
+      "reason": "血糖の測定器で競う会社"
+     },
+     {
+      "names": [
+       {
+        "name": "ボストン・サイエンティフィック",
+        "id": "BSX"
+       },
+       {
+        "name": "メドトロニック",
+        "id": "MDT"
+       }
+      ],
+      "reason": "心臓の機器で競う会社"
+     }
+    ]
+   },
+   {
+    "id": "me_hca4",
+    "date": "2027-01-26",
+    "name": "HCAヘルスケア（10〜12月期）",
+    "when": "1/26（火）の夜の見込み（米国の朝）",
+    "kind": "earnings",
+    "companies": [
+     "HCA"
+    ],
+    "done": false,
+    "watch": [
+     "保険のない患者の増え方",
+     "2027年の見通し"
+    ],
+    "impact": [
+     {
+      "names": [
+       {
+        "name": "テネット・ヘルスケア",
+        "id": "THC"
+       },
+       {
+        "name": "ユニバーサル・ヘルス・サービシズ",
+        "id": "UHS"
+       },
+       {
+        "name": "コミュニティ・ヘルス・システムズ",
+        "id": "CYH"
+       }
+      ],
+      "reason": "米国の病院の会社"
+     }
+    ]
+   },
+   {
+    "id": "me_bsx4",
+    "date": "2027-02-03",
+    "name": "ボストン・サイエンティフィック（10〜12月期）",
+    "when": "2月上旬の見込み（米国の朝）",
+    "kind": "earnings",
+    "companies": [
+     "BSX"
+    ],
+    "done": false,
+    "watch": [
+     "ペナンブラの買収の完了",
+     "2027年の見通し"
+    ],
+    "impact": [
+     {
+      "names": [
+       {
+        "name": "ペナンブラ",
+        "id": "PEN"
+       },
+       {
+        "name": "メリット・メディカル",
+        "id": "MMSI"
+       }
+      ],
+      "reason": "買収と事業の売却の相手"
+     }
+    ]
+   },
+   {
+    "id": "me_m3q3",
+    "date": "2027-02-04",
+    "name": "エムスリー（4〜12月期）",
+    "when": "2/4（木）16:00（会社が発表済み。反応は2/5）",
+    "kind": "earnings",
+    "companies": [
+     "2413"
+    ],
+    "done": false,
+    "watch": [
+     "不正アクセスの影響",
+     "製薬会社からの広告"
+    ],
+    "impact": [
+     {
+      "names": [
+       {
+        "name": "JMDC",
+        "id": "4483"
+       },
+       {
+        "name": "シーユーシー",
+        "id": "9158"
+       },
+       {
+        "name": "エラン",
+        "id": "6099"
+       }
+      ],
+      "reason": "医療のデータの会社と、エムスリーの子会社"
+     }
+    ]
+   },
+   {
+    "id": "me_shl1",
+    "date": "2027-02-04",
+    "name": "シーメンス・ヘルシニアーズ（10〜12月期）",
+    "when": "2/4（木）の午後（会社が発表済み。現地の朝）",
+    "kind": "earnings",
+    "companies": [
+     "SHL.DE"
+    ],
+    "done": false,
+    "watch": [
+     "画像の機器の注文",
+     "関税の負担"
+    ],
+    "impact": [
+     {
+      "names": [
+       {
+        "name": "GEヘルスケア",
+        "id": "GEHC"
+       },
+       {
+        "name": "フィリップス",
+        "id": "PHG"
+       }
+      ],
+      "reason": "画像の機器の大手"
+     }
+    ]
+   },
+   {
+    "id": "me_sys3",
+    "date": "2027-02-10",
+    "name": "シスメックス（4〜12月期）",
+    "when": "2月中旬の見込み（例年15:30）",
+    "kind": "earnings",
+    "companies": [
+     "6869"
+    ],
+    "done": false,
+    "watch": [
+     "11月に上げた予想の進み具合",
+     "事業の見直しの中身"
+    ],
+    "impact": [
+     {
+      "names": [
+       {
+        "name": "H.U.グループホールディングス",
+        "id": "4544"
+       },
+       {
+        "name": "ビー・エム・エル",
+        "id": "4694"
+       }
+      ],
+      "reason": "血液検査の会社"
+     }
+    ]
+   },
+   {
+    "id": "me_ter3",
+    "date": "2027-02-12",
+    "name": "テルモ（4〜12月期）",
+    "when": "2月中旬の見込み",
+    "kind": "earnings",
+    "companies": [
+     "4543"
+    ],
+    "done": false,
+    "watch": [
+     "人工血管の自主回収の損の額",
+     "出荷の再開"
+    ],
+    "impact": [
+     {
+      "names": [
+       {
+        "name": "朝日インテック",
+        "id": "7747"
+       },
+       {
+        "name": "日本ライフライン",
+        "id": "7575"
+       }
+      ],
+      "reason": "血管の治療の機器の会社"
+     }
+    ]
+   },
+   {
+    "id": "me_asa2",
+    "date": "2027-02-12",
+    "name": "朝日インテック（7〜12月期）",
+    "when": "2/12（金）（会社が発表済み）",
+    "kind": "earnings",
+    "companies": [
+     "7747"
+    ],
+    "done": false,
+    "watch": [
+     "ガイドワイヤーの海外の売上",
+     "円相場"
+    ],
+    "impact": [
+     {
+      "names": [
+       {
+        "name": "テルモ",
+        "id": "4543"
+       }
+      ],
+      "reason": "血管の治療の機器の会社"
+     }
+    ]
+   },
+   {
+    "id": "me_oly3",
+    "date": "2027-02-12",
+    "name": "オリンパス（4〜12月期）",
+    "when": "2月中旬の見込み",
+    "kind": "earnings",
+    "companies": [
+     "7733"
+    ],
+    "done": false,
+    "watch": [
+     "米国への輸入の再開",
+     "警告書への対応の費用"
+    ],
+    "impact": [
+     {
+      "names": [
+       {
+        "name": "富士フイルムホールディングス",
+        "id": "4901"
+       },
+       {
+        "name": "HOYA",
+        "id": "7741"
+       }
+      ],
+      "reason": "内視鏡を作る会社"
+     }
+    ]
+   },
+   {
+    "id": "me_mdt3",
+    "date": "2027-02-16",
+    "name": "メドトロニック（11〜1月期）",
+    "when": "2月中旬から下旬の見込み（米国の朝）",
+    "kind": "earnings",
+    "companies": [
+     "MDT"
+    ],
+    "done": false,
+    "watch": [
+     "不整脈の治療の機器の伸び",
+     "通期の見通し"
+    ],
+    "impact": [
+     {
+      "names": [
+       {
+        "name": "アボット・ラボラトリーズ",
+        "id": "ABT"
+       },
+       {
+        "name": "ボストン・サイエンティフィック",
+        "id": "BSX"
+       }
+      ],
+      "reason": "心臓の機器で競う会社"
+     }
+    ]
+   }
+  ],
+  "sources": [
+   {
+    "name": "ユナイテッドヘルスの7〜9月期（会社の発表）",
+    "url": "https://www.unitedhealthgroup.com/newsroom/2026/2026-10-13-uhg-reports-third-quarter-2026-results.html"
+   },
+   {
+    "name": "アボットの7〜9月期（Investing.com）",
+    "url": "https://ca.investing.com/news/stock-market-news/earnings-call-transcript-abbott-q3-2026-results-show-growth-but-shares-fall-93CH-4894079"
+   },
+   {
+    "name": "HCAの7〜9月期（Benzinga）",
+    "url": "https://www.benzinga.com/markets/earnings/26/10/62629796/hca-healthcare-beats-wall-street-estimates-but-400-million-coverage-gap-trips-the-stock"
+   },
+   {
+    "name": "ボストン・サイエンティフィックの7〜9月期（Yahoo Finance）",
+    "url": "https://finance.yahoo.com/healthcare/articles/boston-scientific-corp-bsx-q3-130331954.html"
+   },
+   {
+    "name": "エムスリーの4〜9月期（株探）",
+    "url": "https://kabutan.jp/news/marketnews/?b=k202611040063"
+   },
+   {
+    "name": "エムスリーの不正アクセス（財経新聞）",
+    "url": "https://www.zaikei.co.jp/article/20261221/883442.html"
+   },
+   {
+    "name": "オリンパスの4〜9月期（Tokyo Brief）",
+    "url": "https://tokyobrief.com/articles/olympus-fda-warning-letter-tariff-refund-guidance"
+   },
+   {
+    "name": "シスメックスの予想の引き上げ（神戸経済ニュース）",
+    "url": "https://news.kobekeizai.jp/blog-entry-23886.html"
+   },
+   {
+    "name": "テルモの予想の引き下げ（業界ダイジェスト）",
+    "url": "https://www.gyokaidigest.com/disclosures/4543-tdnet-20261112-140120261112576031"
+   },
+   {
+    "name": "メドトロニックの8〜10月期（Investing.com）",
+    "url": "https://www.investing.com/news/company-news/medtronic-q2-fy27-slides-65-organic-growth-stock-falls-4-93CH-5048369"
+   },
+   {
+    "name": "株価の動き（Yahoo Finance）",
+    "url": "https://finance.yahoo.com/"
+   }
+  ]
  }
 }

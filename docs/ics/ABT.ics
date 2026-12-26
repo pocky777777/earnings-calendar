@@ -1,0 +1,40 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//hitokuchi-kessan//earnings-calendar//JA
+CALSCALE:GREGORIAN
+X-WR-CALNAME:アボット・ラボラトリーズの決算予定
+X-WR-TIMEZONE:Asia/Tokyo
+REFRESH-INTERVAL;VALUE=DURATION:PT12H
+BEGIN:VEVENT
+UID:ABT-2026-10-21@hitokuchi-kessan
+DTSTAMP:20261226T120009Z
+DTSTART;VALUE=DATE:20261021
+DTEND;VALUE=DATE:20261022
+SUMMARY:アボット・ラボラトリーズ（ABT）決算 20:30頃［発表済み］
+URL:https://hitokuchi-kessan.com/c/ABT.html
+END:VEVENT
+BEGIN:VEVENT
+UID:ABT-2027-01-21@hitokuchi-kessan
+DTSTAMP:20261226T120009Z
+DTSTART;VALUE=DATE:20270121
+DTEND;VALUE=DATE:20270122
+SUMMARY:アボット・ラボラトリーズ（ABT）決算 21:30頃［予想］
+URL:https://hitokuchi-kessan.com/c/ABT.html
+END:VEVENT
+BEGIN:VEVENT
+UID:me-jpm@hitokuchi-kessan
+DTSTAMP:20261226T120009Z
+DTSTART;VALUE=DATE:20270112
+DTEND;VALUE=DATE:20270116
+SUMMARY:催し・見本市：アボット・ラボラトリーズ JPモルガン医療会議
+URL:https://hitokuchi-kessan.com/medical-pipeline.html#me-jpm
+END:VEVENT
+BEGIN:VEVENT
+UID:me-cgm@hitokuchi-kessan
+DTSTAMP:20261226T120009Z
+DTSTART;VALUE=DATE:20270117
+DTEND;VALUE=DATE:20270118
+SUMMARY:予算・政策：アボット・ラボラトリーズ 血糖の測定器の案
+URL:https://hitokuchi-kessan.com/medical-pipeline.html#me-cgm
+END:VEVENT
+END:VCALENDAR

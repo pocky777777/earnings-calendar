@@ -5785,6 +5785,209 @@
    "source_name": "セルウェル",
    "source": "https://sellwell.jp/column/steel-industry-maker-ranking-2026/",
    "checked": "2026-12-26"
+  },
+  {
+   "id": "me-jpm",
+   "industry": "medical",
+   "companies": [
+    "ABT",
+    "MDT",
+    "BSX",
+    "EW",
+    "ISRG"
+   ],
+   "kind": "event",
+   "title": "JPモルガンのヘルスケア会議（サンフランシスコ）",
+   "short": "JPモルガン医療会議",
+   "note": "世界の医療の会社が集まる、年に一度の投資家向けの会議です。今年の売上の見通しや買収の発表が出やすい場です。",
+   "date": "2027-01-11",
+   "date_end": "2027-01-14",
+   "tz": "America/Los_Angeles",
+   "source_name": "MedTech Dive",
+   "source": "https://www.medtechdive.com/news/top-medtech-conferences-in-2027/831800/",
+   "checked": "2026-12-26"
+  },
+  {
+   "id": "me-m3tob",
+   "industry": "medical",
+   "companies": [
+    "2413"
+   ],
+   "kind": "deal",
+   "title": "エムスリーが、ソニーグループなどから自社株を買い取るお金を払い始める日",
+   "short": "エムスリーの自社株買い",
+   "note": "11月24日〜12月21日に、1株1,619円で約500億円を上限に買い付けました。売り手の中心は、筆頭株主のソニーグループです。",
+   "date": "2027-01-15",
+   "tz": "Asia/Tokyo",
+   "source_name": "株式投資の解説サイト（公開買付けの日程）",
+   "source": "https://kabukiso.com/apply/tob/2026/m3.html",
+   "checked": "2026-12-26"
+  },
+  {
+   "id": "me-cgm",
+   "industry": "medical",
+   "companies": [
+    "DXCM",
+    "ABT"
+   ],
+   "kind": "policy",
+   "title": "血糖の測定器の保険の対象を広げる案、意見の締め切り（米国）",
+   "short": "血糖の測定器の案",
+   "note": "インスリンを使わない2型糖尿病の人の一部も、米国の公的な保険で使えるようにする案です。対象が思ったより狭く、発表の日にデクスコムの株は15.9%下がりました。",
+   "date": "2027-01-16",
+   "tz": "America/New_York",
+   "source_name": "MedTech Dive",
+   "source": "https://www.medtechdive.com/news/abbott-dexcom-face-narrower-than-expected-medicare-coverage-expansion/876360/",
+   "checked": "2026-12-26"
+  },
+  {
+   "id": "me-kaigo-council",
+   "industry": "medical",
+   "companies": [
+    "6099",
+    "7071",
+    "9229",
+    "7061",
+    "2425",
+    "7840",
+    "3360"
+   ],
+   "kind": "council",
+   "title": "介護報酬の改定の、くわしい中身が決まる見込み",
+   "short": "介護報酬の中身",
+   "note": "国の審議会が、サービスごとの新しい値段を答申します。前回の改定では1月22日でした。",
+   "approx": "2027年1月ごろ",
+   "from": "2027-01-01",
+   "to": "2027-02-15",
+   "source_name": "介護実務ノート",
+   "source": "https://kaigo-jitsumu-note.com/kaitei-2027-schedule/",
+   "checked": "2026-12-26"
+  },
+  {
+   "id": "me-ma-advance",
+   "industry": "medical",
+   "companies": [
+    "UNH",
+    "HUM",
+    "CVS",
+    "ELV",
+    "CNC"
+   ],
+   "kind": "policy",
+   "title": "米国の高齢者向け医療保険、2028年の支払いの案（例年1月下旬〜2月上旬）",
+   "short": "米国の医療保険の案",
+   "note": "国が民間の保険会社に払う単価の案です。昨年は1月26日に発表されました。小さな引き上げにとどまると、保険株が大きく下げることがあります。",
+   "approx": "2027年1月下旬〜2月上旬（例年）",
+   "from": "2027-01-20",
+   "to": "2027-02-10",
+   "source_name": "米国の公的保険の当局（CMS、前回の発表）",
+   "source": "https://cms.gov/newsroom/fact-sheets/2027-medicare-advantage-part-d-advance-notice",
+   "checked": "2026-12-26"
+  },
+  {
+   "id": "me-bsxpen",
+   "industry": "medical",
+   "companies": [
+    "BSX",
+    "PEN",
+    "MMSI"
+   ],
+   "kind": "deal",
+   "title": "ボストン・サイエンティフィックがペナンブラの買収を終える見込み",
+   "short": "ペナンブラの買収完了",
+   "note": "欧州は条件つきで認め、米国の当局の承認を待っています。条件として、血管をふさぐコイルの事業をメリット・メディカルに7億5,000万ドルで売ります。",
+   "approx": "2027年1〜3月",
+   "from": "2027-01-01",
+   "to": "2027-03-31",
+   "source_name": "Yahoo Finance",
+   "source": "https://finance.yahoo.com/healthcare/articles/boston-scientific-wins-conditional-eu-103417713.html",
+   "checked": "2026-12-26"
+  },
+  {
+   "id": "me-careshow",
+   "industry": "medical",
+   "companies": [
+    "6099",
+    "7071",
+    "9229",
+    "7061",
+    "2425",
+    "7840",
+    "3360"
+   ],
+   "kind": "event",
+   "title": "ケアショー・ジャパン（介護と医療の展示会、東京ビッグサイト）",
+   "short": "ケアショー・ジャパン",
+   "note": "介護のロボットや、病院と介護施設のデジタル化の製品が集まります。",
+   "date": "2027-03-17",
+   "date_end": "2027-03-19",
+   "tz": "Asia/Tokyo",
+   "source_name": "ケアショー・ジャパン",
+   "source": "https://www.care-show.com/en/healthit/",
+   "checked": "2026-12-26"
+  },
+  {
+   "id": "me-ma-final",
+   "industry": "medical",
+   "companies": [
+    "UNH",
+    "HUM",
+    "CVS",
+    "ELV",
+    "CNC"
+   ],
+   "kind": "policy",
+   "title": "米国の高齢者向け医療保険、2028年の支払いの決定（例年4月上旬）",
+   "short": "米国の医療保険の決定",
+   "note": "1〜2月の案から単価が動くことがあります。昨年は、案よりも引き上げの幅が広がり、2.48%で決まりました。",
+   "approx": "2027年4月上旬（例年）",
+   "from": "2027-04-01",
+   "to": "2027-04-10",
+   "source_name": "Becker's（前回の発表）",
+   "source": "https://www.beckerspayer.com/payer/medicare-advantage/cms-hikes-medicare-advantage-rate-2-48-for-2027-6-notes/",
+   "checked": "2026-12-26"
+  },
+  {
+   "id": "me-medtec",
+   "industry": "medical",
+   "companies": [
+    "4543",
+    "7747",
+    "7730"
+   ],
+   "kind": "event",
+   "title": "メドテック・ジャパン（医療機器の部品と製造の展示会、東京ビッグサイト）",
+   "short": "メドテック・ジャパン",
+   "note": "医療機器をつくるための部品や加工の技術が集まる展示会です。",
+   "date": "2027-04-21",
+   "date_end": "2027-04-23",
+   "tz": "Asia/Tokyo",
+   "source_name": "Medtec Japan",
+   "source": "https://medtecjapan.com/en/for-exhibition/",
+   "checked": "2026-12-26"
+  },
+  {
+   "id": "me-kaigo",
+   "industry": "medical",
+   "companies": [
+    "6099",
+    "7071",
+    "9229",
+    "7061",
+    "2425",
+    "7840",
+    "3360"
+   ],
+   "kind": "policy",
+   "title": "介護報酬の改定が始まる（プラス3.71％）",
+   "short": "介護報酬の改定",
+   "note": "2027年度と2028年度の平均で3.71%の引き上げです。12月23日に、厚生労働相と財務相が合意しました。サービスごとの値段は、これから決まります。",
+   "approx": "2027年6月から",
+   "from": "2027-06-01",
+   "to": "2027-06-30",
+   "source_name": "福祉の制度の解説サイト（厚労省の発表をもとに）",
+   "source": "https://fukushi-edu-lab.com/care-disability-fee-revision-2027-wage-price/",
+   "checked": "2026-12-26"
   }
  ]
 }

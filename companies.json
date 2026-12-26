@@ -221,6 +221,20 @@
         "ばね・ボルト・金属製品",
         "原料・耐火物・鉄の流通"
       ]
+    },
+    {
+      "id": "medical",
+      "name": "医療機器・医療サービス",
+      "page": "medical.html",
+      "label": "医療機器・医療サービス関連",
+      "categories": [
+        "国内の医療機器",
+        "海外の医療機器",
+        "検査・診断・研究",
+        "医療IT・人材",
+        "病院・介護",
+        "薬局・卸・医療保険"
+      ]
     }
   ],
   "companies": [
@@ -1728,7 +1742,10 @@
           "url": "https://www.hoya.com/investor/calendar/",
           "next_only": true
         }
-      ]
+      ],
+      "also": {
+        "medical": "国内の医療機器"
+      }
     },
     {
       "id": "5706",
@@ -3436,7 +3453,10 @@
           "render": true
         }
       ],
-      "about": "体に着けて動きを助ける装着型サイボーグ「HAL」の会社。医療や介護の現場で使われています。"
+      "about": "体に着けて動きを助ける装着型サイボーグ「HAL」の会社。医療や介護の現場で使われています。",
+      "also": {
+        "medical": "国内の医療機器"
+      }
     },
     {
       "id": "6645",
@@ -3456,7 +3476,10 @@
       ],
       "manual": true,
       "manual_reason": "会社のサイトが自動取得を断っているか、予定のページから決算日を機械で読めないため、Yahoo Finance の確定日と、週2回の確認（manual_dates.json）で補う（2026-12-23 確認）",
-      "about": "工場を動かす制御機器とセンサーの大手。協働ロボットや、荷物を運ぶ自動搬送ロボットも扱います。"
+      "about": "工場を動かす制御機器とセンサーの大手。協働ロボットや、荷物を運ぶ自動搬送ロボットも扱います。",
+      "also": {
+        "medical": "国内の医療機器"
+      }
     },
     {
       "id": "6273",
@@ -3896,7 +3919,10 @@
       ],
       "manual": true,
       "manual_reason": "会社のサイトが自動取得を断っているか、予定のページから決算日を機械で読めないため、Yahoo Finance の確定日と、週2回の確認（manual_dates.json）で補う（2026-12-23 確認）",
-      "about": "手術支援ロボット「ダビンチ」の会社。世界の病院で使われ、手術のたびに売れる器具が収益を支えます。"
+      "about": "手術支援ロボット「ダビンチ」の会社。世界の病院で使われ、手術のたびに売れる器具が収益を支えます。",
+      "also": {
+        "medical": "海外の医療機器"
+      }
     },
     {
       "id": "SERV",
@@ -4905,7 +4931,10 @@
           "next_only": true
         }
       ],
-      "about": "がんや免疫の薬と医療機器の大手。大手の中で決算がいちばん早く、業界の様子を先に知る手がかりになります。"
+      "about": "がんや免疫の薬と医療機器の大手。大手の中で決算がいちばん早く、業界の様子を先に知る手がかりになります。",
+      "also": {
+        "medical": "海外の医療機器"
+      }
     },
     {
       "id": "MRK",
@@ -5871,7 +5900,10 @@
           "url": "https://ir.fujifilm.com/ja/investors/ir-calendar.html"
         }
       ],
-      "about": "カメラと医療機器の会社ですが、バイオ医薬品の製造受託でも世界の大手。半導体の材料も作ります。"
+      "about": "カメラと医療機器の会社ですが、バイオ医薬品の製造受託でも世界の大手。半導体の材料も作ります。",
+      "also": {
+        "medical": "国内の医療機器"
+      }
     },
     {
       "id": "5201",
@@ -5999,7 +6031,10 @@
           "next_only": true
         }
       ],
-      "about": "研究用の装置と試薬で世界最大。薬の製造受託も手がけ、製薬業界の投資の勢いが見えます。"
+      "about": "研究用の装置と試薬で世界最大。薬の製造受託も手がけ、製薬業界の投資の勢いが見えます。",
+      "also": {
+        "medical": "検査・診断・研究"
+      }
     },
     {
       "id": "DHR",
@@ -6020,7 +6055,10 @@
       ],
       "manual": true,
       "manual_reason": "会社のサイトが自動取得を断っているか、予定のページから決算日を機械で読めないため、Yahoo Finance の確定日と、週2回の確認（manual_dates.json）で補う（2026-12-23 確認）",
-      "about": "バイオ医薬品を作る装置や材料（サイティバ）と検査機器の会社です。"
+      "about": "バイオ医薬品を作る装置や材料（サイティバ）と検査機器の会社です。",
+      "also": {
+        "medical": "検査・診断・研究"
+      }
     },
     {
       "id": "WST",
@@ -18382,7 +18420,10 @@
       ],
       "manual": true,
       "manual_reason": "会社のサイトが自動取得を断っているか、予定のページから決算日を機械で読めないため、Yahoo Finance の確定日と、週2回の確認（manual_dates.json）で補う（2026-12-24 確認）",
-      "about": "調剤薬局の国内最大手。化粧品の店「アインズ＆トルペ」と、雑貨の「フランフラン」も持ちます。"
+      "about": "調剤薬局の国内最大手。化粧品の店「アインズ＆トルペ」と、雑貨の「フランフラン」も持ちます。",
+      "also": {
+        "medical": "薬局・卸・医療保険"
+      }
     },
     {
       "id": "CVS",
@@ -18403,7 +18444,10 @@
       ],
       "manual": true,
       "manual_reason": "会社のサイトが自動取得を断っているか、予定のページから決算日を機械で読めないため、Yahoo Finance の確定日と、週2回の確認（manual_dates.json）で補う（2026-12-24 確認）",
-      "about": "米国最大のドラッグストア。医療保険と、薬の価格を交渉する事業の利益が大きい会社です。"
+      "about": "米国最大のドラッグストア。医療保険と、薬の価格を交渉する事業の利益が大きい会社です。",
+      "also": {
+        "medical": "薬局・卸・医療保険"
+      }
     },
     {
       "id": "9983",
@@ -25937,7 +25981,10 @@
       ],
       "manual": true,
       "manual_reason": "会社のサイトが自動取得を断っているか、予定のページから決算日を機械で読めないため、Yahoo Finance の確定日と、週2回の確認（manual_dates.json）で補う（2026-12-24 確認）",
-      "about": "医薬品の卸の大手。化粧品・日用品の卸のPALTACも子会社です。"
+      "about": "医薬品の卸の大手。化粧品・日用品の卸のPALTACも子会社です。",
+      "also": {
+        "medical": "薬局・卸・医療保険"
+      }
     },
     {
       "id": "9987",
@@ -25957,7 +26004,10 @@
       ],
       "manual": true,
       "manual_reason": "会社のサイトが自動取得を断っているか、予定のページから決算日を機械で読めないため、Yahoo Finance の確定日と、週2回の確認（manual_dates.json）で補う（2026-12-24 確認）",
-      "about": "医薬品の卸の大手。薬の製造や、希少な病気の薬の物流も手がけます。"
+      "about": "医薬品の卸の大手。薬の製造や、希少な病気の薬の物流も手がけます。",
+      "also": {
+        "medical": "薬局・卸・医療保険"
+      }
     },
     {
       "id": "2784",
@@ -25977,7 +26027,10 @@
       ],
       "manual": true,
       "manual_reason": "会社のサイトが自動取得を断っているか、予定のページから決算日を機械で読めないため、Yahoo Finance の確定日と、週2回の確認（manual_dates.json）で補う（2026-12-24 確認）",
-      "about": "医薬品の卸の大手。薬の値段の見直しと、病院との価格交渉が利益を左右します。"
+      "about": "医薬品の卸の大手。薬の値段の見直しと、病院との価格交渉が利益を左右します。",
+      "also": {
+        "medical": "薬局・卸・医療保険"
+      }
     },
     {
       "id": "8129",
@@ -25997,7 +26050,10 @@
       ],
       "manual": true,
       "manual_reason": "会社のサイトが自動取得を断っているか、予定のページから決算日を機械で読めないため、Yahoo Finance の確定日と、週2回の確認（manual_dates.json）で補う（2026-12-24 確認）",
-      "about": "医薬品の卸の大手。調剤薬局と、病院や薬局向けのシステムも持ちます。"
+      "about": "医薬品の卸の大手。調剤薬局と、病院や薬局向けのシステムも持ちます。",
+      "also": {
+        "medical": "薬局・卸・医療保険"
+      }
     },
     {
       "id": "7433",
@@ -26456,7 +26512,10 @@
       ],
       "manual": true,
       "manual_reason": "会社のサイトが自動取得を断っているか、予定のページから決算日を機械で読めないため、Yahoo Finance の確定日と、週2回の確認（manual_dates.json）で補う（2026-12-24 確認）",
-      "about": "東北と関西が地盤の医薬品の卸です。"
+      "about": "東北と関西が地盤の医薬品の卸です。",
+      "also": {
+        "medical": "薬局・卸・医療保険"
+      }
     },
     {
       "id": "7476",
@@ -26476,7 +26535,10 @@
       ],
       "manual": true,
       "manual_reason": "会社のサイトが自動取得を断っているか、予定のページから決算日を機械で読めないため、Yahoo Finance の確定日と、週2回の確認（manual_dates.json）で補う（2026-12-24 確認）",
-      "about": "研究所と病院で使う機器や消耗品をカタログとネットで売る会社です。"
+      "about": "研究所と病院で使う機器や消耗品をカタログとネットで売る会社です。",
+      "also": {
+        "medical": "薬局・卸・医療保険"
+      }
     },
     {
       "id": "9960",
@@ -33811,6 +33873,3380 @@
       "manual": true,
       "manual_reason": "会社のサイトが自動取得を断っているか、予定のページから決算日を機械で読めないため、Yahoo Finance の予定日と、週2回の確認（manual_dates.json）で補う（2026-12-26 確認）",
       "about": "オーストラリアの金属のリサイクルの世界大手。米国での鉄スクラップが大きな柱です。"
+    },
+    {
+      "id": "4543",
+      "name": "テルモ",
+      "name_en": "Terumo",
+      "market": "JP",
+      "role": "leader",
+      "industry": "medical",
+      "category": "国内の医療機器",
+      "lang": "ja",
+      "tz": "Asia/Tokyo",
+      "ir_url": "https://www.terumo.com",
+      "sources": [
+        {
+          "url": "https://www.terumo.com"
+        }
+      ],
+      "manual": true,
+      "manual_reason": "会社のサイトが自動取得を断っているか、予定のページから決算日を機械で読めないため、Yahoo Finance の予定日と、定期の確認（manual_dates.json）で補う（2026-12-26 確認）",
+      "about": "注射器から心臓や脳の血管を治す細い管まで手がける、国内の医療機器の最大手のひとつ。血液を扱う装置も世界で売っています。"
+    },
+    {
+      "id": "7733",
+      "name": "オリンパス",
+      "name_en": "Olympus",
+      "market": "JP",
+      "role": "leader",
+      "industry": "medical",
+      "category": "国内の医療機器",
+      "lang": "ja",
+      "tz": "Asia/Tokyo",
+      "ir_url": "https://www.olympus.co.jp/ir/calendar.html?page=ir",
+      "sources": [
+        {
+          "url": "https://www.olympus.co.jp/ir/calendar.html?page=ir"
+        }
+      ],
+      "manual": true,
+      "manual_reason": "会社のサイトが自動取得を断っているか、予定のページから決算日を機械で読めないため、Yahoo Finance の予定日と、定期の確認（manual_dates.json）で補う（2026-12-26 確認）",
+      "about": "胃や腸を調べる内視鏡で世界の約7割を占める会社。手術に使う器具にも力を入れています。"
+    },
+    {
+      "id": "8086",
+      "name": "ニプロ",
+      "name_en": "Nipro",
+      "market": "JP",
+      "role": "leader",
+      "industry": "medical",
+      "category": "国内の医療機器",
+      "lang": "ja",
+      "tz": "Asia/Tokyo",
+      "ir_url": "https://www.nipro.co.jp/ir/calendar/",
+      "sources": [
+        {
+          "url": "https://www.nipro.co.jp/ir/calendar/"
+        }
+      ],
+      "manual": true,
+      "manual_reason": "会社のサイトが自動取得を断っているか、予定のページから決算日を機械で読めないため、Yahoo Finance の予定日と、定期の確認（manual_dates.json）で補う（2026-12-26 確認）",
+      "about": "透析に使うダイアライザー（人工腎臓）と注射器が柱。後発薬と薬のガラス容器も作っています。"
+    },
+    {
+      "id": "6849",
+      "name": "日本光電工業",
+      "name_en": "Nihon Kohden",
+      "market": "JP",
+      "role": "leader",
+      "industry": "medical",
+      "category": "国内の医療機器",
+      "lang": "ja",
+      "tz": "Asia/Tokyo",
+      "ir_url": "https://www.nihonkohden.com/en/ir/calendar.html",
+      "sources": [
+        {
+          "url": "https://www.nihonkohden.com/en/ir/calendar.html",
+          "next_only": true,
+          "style": "calendar"
+        }
+      ],
+      "about": "病院の患者モニターや脳波計、AED（電気ショックの機械）を作る会社です。"
+    },
+    {
+      "id": "7747",
+      "name": "朝日インテック",
+      "name_en": "Asahi Intecc",
+      "market": "JP",
+      "role": "leader",
+      "industry": "medical",
+      "category": "国内の医療機器",
+      "lang": "ja",
+      "tz": "Asia/Tokyo",
+      "ir_url": "https://ir.asahi-intecc.co.jp/ja/ir/ircalendar.html",
+      "sources": [
+        {
+          "url": "https://ir.asahi-intecc.co.jp/ja/ir/ircalendar.html",
+          "next_only": true
+        }
+      ],
+      "about": "心臓の血管の治療で使う細い針金（ガイドワイヤー）で世界の大手です。"
+    },
+    {
+      "id": "7780",
+      "name": "メニコン",
+      "name_en": "Menicon",
+      "market": "JP",
+      "role": "leader",
+      "industry": "medical",
+      "category": "国内の医療機器",
+      "lang": "ja",
+      "tz": "Asia/Tokyo",
+      "ir_url": "https://www.menicon.com/corporate/investor-relations/ir-calendar?hsLang=en",
+      "sources": [
+        {
+          "url": "https://www.menicon.com/corporate/investor-relations/ir-calendar?hsLang=en"
+        }
+      ],
+      "manual": true,
+      "manual_reason": "会社のサイトが自動取得を断っているか、予定のページから決算日を機械で読めないため、Yahoo Finance の予定日と、定期の確認（manual_dates.json）で補う（2026-12-26 確認）",
+      "about": "コンタクトレンズの大手。月ぎめの定額サービス「メルスプラン」が利益を支えます。"
+    },
+    {
+      "id": "7716",
+      "name": "ナカニシ",
+      "name_en": "Nakanishi",
+      "market": "JP",
+      "role": "leader",
+      "industry": "medical",
+      "category": "国内の医療機器",
+      "lang": "ja",
+      "tz": "Asia/Tokyo",
+      "ir_url": "https://www.nakanishi-inc.jp/ir/calendar/",
+      "sources": [
+        {
+          "url": "https://www.nakanishi-inc.jp/ir/calendar/",
+          "next_only": true,
+          "render": true
+        }
+      ],
+      "about": "歯を削る器具で世界の大手。手術用のドリルも作り、売上の多くが海外です。"
+    },
+    {
+      "id": "7730",
+      "name": "マニー",
+      "name_en": "Mani",
+      "market": "JP",
+      "role": "leader",
+      "industry": "medical",
+      "category": "国内の医療機器",
+      "lang": "ja",
+      "tz": "Asia/Tokyo",
+      "ir_url": "https://www.mani.co.jp/ir/calendar/",
+      "sources": [
+        {
+          "url": "https://www.mani.co.jp/ir/calendar/"
+        }
+      ],
+      "manual": true,
+      "manual_reason": "会社のサイトが自動取得を断っているか、予定のページから決算日を機械で読めないため、Yahoo Finance の予定日と、定期の確認（manual_dates.json）で補う（2026-12-26 確認）",
+      "about": "手術用の針や歯の治療の器具など、とても小さな刃物が得意な栃木の会社です。"
+    },
+    {
+      "id": "6823",
+      "name": "リオン",
+      "name_en": "Rion",
+      "market": "JP",
+      "role": "leader",
+      "industry": "medical",
+      "category": "国内の医療機器",
+      "lang": "ja",
+      "tz": "Asia/Tokyo",
+      "ir_url": "https://www.rion.co.jp/ir/calendar.html",
+      "sources": [
+        {
+          "url": "https://www.rion.co.jp/ir/calendar.html"
+        }
+      ],
+      "manual": true,
+      "manual_reason": "会社のサイトが自動取得を断っているか、予定のページから決算日を機械で読めないため、Yahoo Finance の予定日と、定期の確認（manual_dates.json）で補う（2026-12-26 確認）",
+      "about": "補聴器の国内最大手。騒音計や、水や空気の中の微粒子を測る機械も作っています。"
+    },
+    {
+      "id": "6960",
+      "name": "フクダ電子",
+      "name_en": "Fukuda Denshi",
+      "market": "JP",
+      "role": "leader",
+      "industry": "medical",
+      "category": "国内の医療機器",
+      "lang": "ja",
+      "tz": "Asia/Tokyo",
+      "ir_url": "https://fukuda.com/ir/ir-calendar/",
+      "sources": [
+        {
+          "url": "https://fukuda.com/ir/ir-calendar/"
+        }
+      ],
+      "manual": true,
+      "manual_reason": "会社のサイトが自動取得を断っているか、予定のページから決算日を機械で読めないため、Yahoo Finance の予定日と、定期の確認（manual_dates.json）で補う（2026-12-26 確認）",
+      "about": "心電計の国内大手。自宅で使う酸素の装置の貸し出しも柱です。"
+    },
+    {
+      "id": "7979",
+      "name": "松風",
+      "name_en": "Shofu",
+      "market": "JP",
+      "role": "leader",
+      "industry": "medical",
+      "category": "国内の医療機器",
+      "lang": "ja",
+      "tz": "Asia/Tokyo",
+      "ir_url": "https://www.shofu.co.jp/ir/calendar/",
+      "sources": [
+        {
+          "url": "https://www.shofu.co.jp/ir/calendar/"
+        }
+      ],
+      "manual": true,
+      "manual_reason": "会社のサイトが自動取得を断っているか、予定のページから決算日を機械で読めないため、Yahoo Finance の予定日と、定期の確認（manual_dates.json）で補う（2026-12-26 確認）",
+      "about": "歯の詰め物や人工の歯など、歯科の材料の老舗。海外の売上が伸びています。"
+    },
+    {
+      "id": "7600",
+      "name": "日本エム・ディ・エム",
+      "name_en": "Japan Medical Dynamic Marketing",
+      "market": "JP",
+      "role": "leader",
+      "industry": "medical",
+      "category": "国内の医療機器",
+      "lang": "ja",
+      "tz": "Asia/Tokyo",
+      "ir_url": "https://www.jmdm.co.jp/ir/schedule/",
+      "sources": [
+        {
+          "url": "https://www.jmdm.co.jp/ir/schedule/",
+          "next_only": true
+        }
+      ],
+      "about": "人工の股関節やひざ関節を日本と米国で売る会社です。"
+    },
+    {
+      "id": "7575",
+      "name": "日本ライフライン",
+      "name_en": "Japan Lifeline",
+      "market": "JP",
+      "role": "leader",
+      "industry": "medical",
+      "category": "国内の医療機器",
+      "lang": "ja",
+      "tz": "Asia/Tokyo",
+      "ir_url": "https://www.japanlifeline.com/investors/event/ir_calendar.html",
+      "sources": [
+        {
+          "url": "https://www.japanlifeline.com/investors/event/ir_calendar.html",
+          "next_only": true,
+          "render": true,
+          "style": "calendar"
+        }
+      ],
+      "about": "不整脈の治療で使う管や人工血管など、心臓まわりの機器を作り、輸入もします。"
+    },
+    {
+      "id": "7743",
+      "name": "シード",
+      "name_en": "SEED",
+      "market": "JP",
+      "role": "leader",
+      "industry": "medical",
+      "category": "国内の医療機器",
+      "lang": "ja",
+      "tz": "Asia/Tokyo",
+      "ir_url": "https://www.seed.co.jp/company/ir/events.html",
+      "sources": [
+        {
+          "url": "https://www.seed.co.jp/company/ir/events.html"
+        }
+      ],
+      "manual": true,
+      "manual_reason": "会社のサイトが自動取得を断っているか、予定のページから決算日を機械で読めないため、Yahoo Finance の予定日と、定期の確認（manual_dates.json）で補う（2026-12-26 確認）",
+      "about": "国産の使い捨てコンタクトレンズを作る会社です。"
+    },
+    {
+      "id": "6376",
+      "name": "日機装",
+      "name_en": "Nikkiso",
+      "market": "JP",
+      "role": "leader",
+      "industry": "medical",
+      "category": "国内の医療機器",
+      "lang": "ja",
+      "tz": "Asia/Tokyo",
+      "ir_url": "https://www.nikkiso.co.jp",
+      "sources": [
+        {
+          "url": "https://www.nikkiso.co.jp"
+        }
+      ],
+      "manual": true,
+      "manual_reason": "会社のサイトが自動取得を断っているか、予定のページから決算日を機械で読めないため、Yahoo Finance の予定日と、定期の確認（manual_dates.json）で補う（2026-12-26 確認）",
+      "about": "透析の装置と、液化ガス用のポンプ、飛行機の部品を作る会社です。"
+    },
+    {
+      "id": "7749",
+      "name": "メディキット",
+      "name_en": "Medikit",
+      "market": "JP",
+      "role": "leader",
+      "industry": "medical",
+      "category": "国内の医療機器",
+      "lang": "ja",
+      "tz": "Asia/Tokyo",
+      "ir_url": "https://medikit.co.jp/ir",
+      "sources": [
+        {
+          "url": "https://medikit.co.jp/ir"
+        }
+      ],
+      "manual": true,
+      "manual_reason": "会社のサイトが自動取得を断っているか、予定のページから決算日を機械で読めないため、Yahoo Finance の予定日と、定期の確認（manual_dates.json）で補う（2026-12-26 確認）",
+      "about": "血管に入れる針（留置針）など、透析や輸液の針に強い会社です。"
+    },
+    {
+      "id": "7840",
+      "name": "フランスベッドホールディングス",
+      "name_en": "France Bed Holdings",
+      "market": "JP",
+      "role": "leader",
+      "industry": "medical",
+      "category": "病院・介護",
+      "lang": "ja",
+      "tz": "Asia/Tokyo",
+      "ir_url": "https://francebed-hd.co.jp/ir/schedule/",
+      "sources": [
+        {
+          "url": "https://francebed-hd.co.jp/ir/schedule/",
+          "next_only": true
+        }
+      ],
+      "about": "介護用ベッドなどの貸し出しと、家庭用のベッドの会社です。"
+    },
+    {
+      "id": "7745",
+      "name": "A&Dホロンホールディングス",
+      "name_en": "A&D HOLON Holdings",
+      "market": "JP",
+      "role": "leader",
+      "industry": "medical",
+      "category": "国内の医療機器",
+      "lang": "ja",
+      "tz": "Asia/Tokyo",
+      "ir_url": "https://andholon.com/ir/event/",
+      "sources": [
+        {
+          "url": "https://andholon.com/ir/event/"
+        }
+      ],
+      "manual": true,
+      "manual_reason": "会社のサイトが自動取得を断っているか、予定のページから決算日を機械で読めないため、Yahoo Finance の予定日と、定期の確認（manual_dates.json）で補う（2026-12-26 確認）",
+      "about": "家庭用の血圧計と、はかりの会社。半導体の検査の装置も利益の柱です。"
+    },
+    {
+      "id": "4902",
+      "name": "コニカミノルタ",
+      "name_en": "Konica Minolta",
+      "market": "JP",
+      "role": "leader",
+      "industry": "medical",
+      "category": "国内の医療機器",
+      "lang": "ja",
+      "tz": "Asia/Tokyo",
+      "ir_url": "https://www.konicaminolta.com/global-en/investors/event/calendar/index.html",
+      "sources": [
+        {
+          "url": "https://www.konicaminolta.com/global-en/investors/event/calendar/index.html"
+        }
+      ],
+      "manual": true,
+      "manual_reason": "会社のサイトが自動取得を断っているか、予定のページから決算日を機械で読めないため、Yahoo Finance の予定日と、定期の確認（manual_dates.json）で補う（2026-12-26 確認）",
+      "about": "複合機が主力で、レントゲンや超音波などの医療の画像機器も手がけます。"
+    },
+    {
+      "id": "7701",
+      "name": "島津製作所",
+      "name_en": "Shimadzu",
+      "market": "JP",
+      "role": "leader",
+      "industry": "medical",
+      "category": "検査・診断・研究",
+      "lang": "ja",
+      "tz": "Asia/Tokyo",
+      "ir_url": "https://www.shimadzu.com/ir/index.html",
+      "sources": [
+        {
+          "url": "https://www.shimadzu.com/ir/index.html",
+          "next_only": true,
+          "style": "calendar"
+        }
+      ],
+      "about": "成分を調べる分析の機器で国内首位。レントゲンなどの医療機器も作ります。"
+    },
+    {
+      "id": "7774",
+      "name": "ジャパン・ティッシュエンジニアリング",
+      "name_en": "Japan Tissue Engineering",
+      "market": "JP",
+      "role": "leader",
+      "industry": "medical",
+      "category": "国内の医療機器",
+      "lang": "ja",
+      "tz": "Asia/Tokyo",
+      "usual_time": "14:00",
+      "ir_url": "https://www.jpte.co.jp/investors/ir-calendar/index.html",
+      "sources": [
+        {
+          "url": "https://www.jpte.co.jp/investors/ir-calendar/index.html"
+        }
+      ],
+      "manual": true,
+      "manual_reason": "会社のサイトが自動取得を断っているか、予定のページから決算日を機械で読めないため、Yahoo Finance の予定日と、定期の確認（manual_dates.json）で補う（2026-12-26 確認）",
+      "about": "やけどやひざの治療に使う、本人の細胞から育てた皮膚や軟骨を作る会社です。"
+    },
+    {
+      "id": "6869",
+      "name": "シスメックス",
+      "name_en": "Sysmex",
+      "market": "JP",
+      "role": "leader",
+      "industry": "medical",
+      "category": "検査・診断・研究",
+      "lang": "ja",
+      "tz": "Asia/Tokyo",
+      "ir_url": "https://www.sysmex.co.jp/ir/calendar.html",
+      "sources": [
+        {
+          "url": "https://www.sysmex.co.jp/ir/calendar.html"
+        }
+      ],
+      "manual": true,
+      "manual_reason": "会社のサイトが自動取得を断っているか、予定のページから決算日を機械で読めないため、Yahoo Finance の予定日と、定期の確認（manual_dates.json）で補う（2026-12-26 確認）",
+      "about": "血液検査の機械と試薬で世界首位級。手術支援ロボットの会社にも出資しています。"
+    },
+    {
+      "id": "4544",
+      "name": "H.U.グループホールディングス",
+      "name_en": "H.U. Group Holdings",
+      "market": "JP",
+      "role": "leader",
+      "industry": "medical",
+      "category": "検査・診断・研究",
+      "lang": "ja",
+      "tz": "Asia/Tokyo",
+      "ir_url": "https://www.hugp.com/ir/calendar/",
+      "sources": [
+        {
+          "url": "https://www.hugp.com/ir/calendar/"
+        }
+      ],
+      "manual": true,
+      "manual_reason": "会社のサイトが自動取得を断っているか、予定のページから決算日を機械で読めないため、Yahoo Finance の予定日と、定期の確認（manual_dates.json）で補う（2026-12-26 確認）",
+      "about": "病院から血液などを預かって調べる検査の大手。検査薬の富士レビオも持ちます。"
+    },
+    {
+      "id": "4549",
+      "name": "栄研化学",
+      "name_en": "Eiken Chemical",
+      "market": "JP",
+      "role": "leader",
+      "industry": "medical",
+      "category": "検査・診断・研究",
+      "lang": "ja",
+      "tz": "Asia/Tokyo",
+      "ir_url": "https://www.eiken.co.jp/ir/calendar.html",
+      "sources": [
+        {
+          "url": "https://www.eiken.co.jp/ir/calendar.html"
+        }
+      ],
+      "manual": true,
+      "manual_reason": "会社のサイトが自動取得を断っているか、予定のページから決算日を機械で読めないため、Yahoo Finance の予定日と、定期の確認（manual_dates.json）で補う（2026-12-26 確認）",
+      "about": "大腸がん検診の便の検査薬で世界の大手。遺伝子を増やす技術も持ちます。"
+    },
+    {
+      "id": "4694",
+      "name": "ビー・エム・エル",
+      "name_en": "BML",
+      "market": "JP",
+      "role": "leader",
+      "industry": "medical",
+      "category": "検査・診断・研究",
+      "lang": "ja",
+      "tz": "Asia/Tokyo",
+      "ir_url": "https://www.bml.co.jp/ir/calender.html",
+      "sources": [
+        {
+          "url": "https://www.bml.co.jp/ir/calender.html"
+        }
+      ],
+      "manual": true,
+      "manual_reason": "会社のサイトが自動取得を断っているか、予定のページから決算日を機械で読めないため、Yahoo Finance の予定日と、定期の確認（manual_dates.json）で補う（2026-12-26 確認）",
+      "about": "開業医からの検査に強い、血液検査の受託の大手です。"
+    },
+    {
+      "id": "6678",
+      "name": "テクノメディカ",
+      "name_en": "Techno Medica",
+      "market": "JP",
+      "role": "leader",
+      "industry": "medical",
+      "category": "検査・診断・研究",
+      "lang": "ja",
+      "tz": "Asia/Tokyo",
+      "ir_url": "https://www.technomedica.co.jp/ir/calendar/",
+      "sources": [
+        {
+          "url": "https://www.technomedica.co.jp/ir/calendar/"
+        }
+      ],
+      "manual": true,
+      "manual_reason": "会社のサイトが自動取得を断っているか、予定のページから決算日を機械で読めないため、Yahoo Finance の予定日と、定期の確認（manual_dates.json）で補う（2026-12-26 確認）",
+      "about": "採血管に名前の札を自動で貼る装置で国内首位の会社です。"
+    },
+    {
+      "id": "4595",
+      "name": "ミズホメディー",
+      "name_en": "Mizuho Medy",
+      "market": "JP",
+      "role": "leader",
+      "industry": "medical",
+      "category": "検査・診断・研究",
+      "lang": "ja",
+      "tz": "Asia/Tokyo",
+      "ir_url": "https://www.mizuho-m.co.jp/ir/calendar.html",
+      "sources": [
+        {
+          "url": "https://www.mizuho-m.co.jp/ir/calendar.html"
+        }
+      ],
+      "manual": true,
+      "manual_reason": "会社のサイトが自動取得を断っているか、予定のページから決算日を機械で読めないため、Yahoo Finance の予定日と、定期の確認（manual_dates.json）で補う（2026-12-26 確認）",
+      "about": "インフルエンザや新型コロナなどの検査キットを作る会社。流行で業績が動きます。"
+    },
+    {
+      "id": "7707",
+      "name": "プレシジョン・システム・サイエンス",
+      "name_en": "Precision System Science",
+      "market": "JP",
+      "role": "leader",
+      "industry": "medical",
+      "category": "検査・診断・研究",
+      "lang": "ja",
+      "tz": "Asia/Tokyo",
+      "ir_url": "https://www.pss.co.jp/ir/calendar.html",
+      "sources": [
+        {
+          "url": "https://www.pss.co.jp/ir/calendar.html"
+        }
+      ],
+      "manual": true,
+      "manual_reason": "会社のサイトが自動取得を断っているか、予定のページから決算日を機械で読めないため、Yahoo Finance の予定日と、定期の確認（manual_dates.json）で補う（2026-12-26 確認）",
+      "about": "DNAなどを自動で取り出す装置を作る会社です。"
+    },
+    {
+      "id": "4880",
+      "name": "セルソース",
+      "name_en": "CellSource",
+      "market": "JP",
+      "role": "leader",
+      "industry": "medical",
+      "category": "検査・診断・研究",
+      "lang": "ja",
+      "tz": "Asia/Tokyo",
+      "ir_url": "https://www.cellsource.co.jp/ir/calendar/",
+      "sources": [
+        {
+          "url": "https://www.cellsource.co.jp/ir/calendar/"
+        }
+      ],
+      "manual": true,
+      "manual_reason": "会社のサイトが自動取得を断っているか、予定のページから決算日を機械で読めないため、Yahoo Finance の予定日と、定期の確認（manual_dates.json）で補う（2026-12-26 確認）",
+      "about": "ひざの治療などで使う、血液や脂肪の細胞の加工を受託する会社です。"
+    },
+    {
+      "id": "2413",
+      "name": "エムスリー",
+      "name_en": "M3",
+      "market": "JP",
+      "role": "leader",
+      "industry": "medical",
+      "category": "医療IT・人材",
+      "lang": "ja",
+      "tz": "Asia/Tokyo",
+      "ir_url": "https://corporate.m3.com/news",
+      "sources": [
+        {
+          "url": "https://corporate.m3.com/news"
+        }
+      ],
+      "manual": true,
+      "manual_reason": "会社のサイトが自動取得を断っているか、予定のページから決算日を機械で読めないため、Yahoo Finance の予定日と、定期の確認（manual_dates.json）で補う（2026-12-26 確認）",
+      "about": "医師の大半が使う情報サイトを運営。製薬会社の宣伝の支援や、治験、病院の支援に広げています。"
+    },
+    {
+      "id": "4483",
+      "name": "JMDC",
+      "name_en": "JMDC",
+      "market": "JP",
+      "role": "leader",
+      "industry": "medical",
+      "category": "医療IT・人材",
+      "lang": "ja",
+      "tz": "Asia/Tokyo",
+      "ir_url": "https://www.jmdc.co.jp/ir/schedule/",
+      "sources": [
+        {
+          "url": "https://www.jmdc.co.jp/ir/schedule/"
+        }
+      ],
+      "manual": true,
+      "manual_reason": "会社のサイトが自動取得を断っているか、予定のページから決算日を機械で読めないため、Yahoo Finance の予定日と、定期の確認（manual_dates.json）で補う（2026-12-26 確認）",
+      "about": "健康保険組合の健診や診療の記録を分析する会社。オムロンの子会社です。"
+    },
+    {
+      "id": "4480",
+      "name": "メドレー",
+      "name_en": "Medley",
+      "market": "JP",
+      "role": "leader",
+      "industry": "medical",
+      "category": "医療IT・人材",
+      "lang": "ja",
+      "tz": "Asia/Tokyo",
+      "ir_url": "https://www.medley.jp/ir/calendar/",
+      "sources": [
+        {
+          "url": "https://www.medley.jp/ir/calendar/",
+          "next_only": true,
+          "render": true
+        }
+      ],
+      "about": "医療と介護の求人サイト「ジョブメドレー」と、診療の予約のシステムの会社です。"
+    },
+    {
+      "id": "3628",
+      "name": "データホライゾン",
+      "name_en": "Data Horizon",
+      "market": "JP",
+      "role": "leader",
+      "industry": "medical",
+      "category": "医療IT・人材",
+      "lang": "ja",
+      "tz": "Asia/Tokyo",
+      "ir_url": "https://www.dhorizon.co.jp/ir/calendar.html",
+      "sources": [
+        {
+          "url": "https://www.dhorizon.co.jp/ir/calendar.html"
+        }
+      ],
+      "manual": true,
+      "manual_reason": "会社のサイトが自動取得を断っているか、予定のページから決算日を機械で読めないため、Yahoo Finance の予定日と、定期の確認（manual_dates.json）で補う（2026-12-26 確認）",
+      "about": "自治体の健康診断や薬の記録を分析し、病気の予防の計画づくりを助けます。"
+    },
+    {
+      "id": "4820",
+      "name": "EMシステムズ",
+      "name_en": "EM Systems",
+      "market": "JP",
+      "role": "leader",
+      "industry": "medical",
+      "category": "医療IT・人材",
+      "lang": "ja",
+      "tz": "Asia/Tokyo",
+      "ir_url": "https://www.emsystems.co.jp/ir/calendar.html",
+      "sources": [
+        {
+          "url": "https://www.emsystems.co.jp/ir/calendar.html"
+        }
+      ],
+      "manual": true,
+      "manual_reason": "会社のサイトが自動取得を断っているか、予定のページから決算日を機械で読めないため、Yahoo Finance の予定日と、定期の確認（manual_dates.json）で補う（2026-12-26 確認）",
+      "about": "調剤薬局のシステムで国内首位。診療所と介護にも広げています。"
+    },
+    {
+      "id": "2175",
+      "name": "エス・エム・エス",
+      "name_en": "SMS",
+      "market": "JP",
+      "role": "leader",
+      "industry": "medical",
+      "category": "医療IT・人材",
+      "lang": "ja",
+      "tz": "Asia/Tokyo",
+      "ir_url": "https://www.bm-sms.co.jp",
+      "sources": [
+        {
+          "url": "https://www.bm-sms.co.jp"
+        }
+      ],
+      "manual": true,
+      "manual_reason": "会社のサイトが自動取得を断っているか、予定のページから決算日を機械で読めないため、Yahoo Finance の予定日と、定期の確認（manual_dates.json）で補う（2026-12-26 確認）",
+      "about": "看護師と介護職の人材紹介、介護の事業者向けシステム「カイポケ」の会社です。"
+    },
+    {
+      "id": "3649",
+      "name": "ファインデックス",
+      "name_en": "FINDEX",
+      "market": "JP",
+      "role": "leader",
+      "industry": "medical",
+      "category": "医療IT・人材",
+      "lang": "ja",
+      "tz": "Asia/Tokyo",
+      "ir_url": "https://findex.co.jp/ir/calendar/",
+      "sources": [
+        {
+          "url": "https://findex.co.jp/ir/calendar/",
+          "next_only": true
+        }
+      ],
+      "about": "大きな病院で、検査の画像や書類をまとめるシステムの会社です。"
+    },
+    {
+      "id": "3671",
+      "name": "ソフトマックス",
+      "name_en": "Softmax",
+      "market": "JP",
+      "role": "leader",
+      "industry": "medical",
+      "category": "医療IT・人材",
+      "lang": "ja",
+      "tz": "Asia/Tokyo",
+      "ir_url": "https://ir.s-max.co.jp/ja/ir/calendar.html",
+      "sources": [
+        {
+          "url": "https://ir.s-max.co.jp/ja/ir/calendar.html"
+        }
+      ],
+      "manual": true,
+      "manual_reason": "会社のサイトが自動取得を断っているか、予定のページから決算日を機械で読めないため、Yahoo Finance の予定日と、定期の確認（manual_dates.json）で補う（2026-12-26 確認）",
+      "about": "病院の電子カルテをクラウドで出す会社です。"
+    },
+    {
+      "id": "9218",
+      "name": "メンタルヘルステクノロジーズ",
+      "name_en": "Mental Health Technologies",
+      "market": "JP",
+      "role": "leader",
+      "industry": "medical",
+      "category": "医療IT・人材",
+      "lang": "ja",
+      "tz": "Asia/Tokyo",
+      "ir_url": "https://mh-tec.co.jp/ir/calendar",
+      "sources": [
+        {
+          "url": "https://mh-tec.co.jp/ir/calendar"
+        }
+      ],
+      "manual": true,
+      "manual_reason": "会社のサイトが自動取得を断っているか、予定のページから決算日を機械で読めないため、Yahoo Finance の予定日と、定期の確認（manual_dates.json）で補う（2026-12-26 確認）",
+      "about": "産業医の紹介と、働く人の心の健康を守るサービスの会社です。"
+    },
+    {
+      "id": "8769",
+      "name": "アドバンテッジリスクマネジメント",
+      "name_en": "Advantage Risk Management",
+      "market": "JP",
+      "role": "leader",
+      "industry": "medical",
+      "category": "医療IT・人材",
+      "lang": "ja",
+      "tz": "Asia/Tokyo",
+      "ir_url": "https://www.armg.jp/ir/calendar/",
+      "sources": [
+        {
+          "url": "https://www.armg.jp/ir/calendar/"
+        }
+      ],
+      "manual": true,
+      "manual_reason": "会社のサイトが自動取得を断っているか、予定のページから決算日を機械で読めないため、Yahoo Finance の予定日と、定期の確認（manual_dates.json）で補う（2026-12-26 確認）",
+      "about": "働く人のストレスの検査と、休職中の収入を補う保険を扱う会社です。"
+    },
+    {
+      "id": "9158",
+      "name": "シーユーシー",
+      "name_en": "CUC",
+      "market": "JP",
+      "role": "leader",
+      "industry": "medical",
+      "category": "病院・介護",
+      "lang": "ja",
+      "tz": "Asia/Tokyo",
+      "ir_url": "https://www.cuc-jpn.com/ir/calendar/",
+      "sources": [
+        {
+          "url": "https://www.cuc-jpn.com/ir/calendar/",
+          "next_only": true,
+          "render": true
+        }
+      ],
+      "about": "病院や診療所の経営を支え、訪問看護と終末期の施設も運営します。エムスリーの子会社です。"
+    },
+    {
+      "id": "3360",
+      "name": "シップヘルスケアホールディングス",
+      "name_en": "Ship Healthcare Holdings",
+      "market": "JP",
+      "role": "leader",
+      "industry": "medical",
+      "category": "薬局・卸・医療保険",
+      "lang": "ja",
+      "tz": "Asia/Tokyo",
+      "ir_url": "https://www.shiphd.co.jp/ir/event/calendar/",
+      "sources": [
+        {
+          "url": "https://www.shiphd.co.jp/ir/event/calendar/"
+        }
+      ],
+      "manual": true,
+      "manual_reason": "会社のサイトが自動取得を断っているか、予定のページから決算日を機械で読めないため、Yahoo Finance の予定日と、定期の確認（manual_dates.json）で補う（2026-12-26 確認）",
+      "about": "病院の建て替えをまるごと支え、医療用品の卸と介護、薬局も持つ会社です。"
+    },
+    {
+      "id": "6099",
+      "name": "エラン",
+      "name_en": "Elan",
+      "market": "JP",
+      "role": "leader",
+      "industry": "medical",
+      "category": "薬局・卸・医療保険",
+      "lang": "ja",
+      "tz": "Asia/Tokyo",
+      "ir_url": "https://www.kkelan.com/ir/schedule/",
+      "sources": [
+        {
+          "url": "https://www.kkelan.com/ir/schedule/",
+          "next_only": true,
+          "render": true
+        }
+      ],
+      "about": "入院の服やタオルを1日いくらで貸す「CSセット」の会社。エムスリーの子会社です。"
+    },
+    {
+      "id": "9729",
+      "name": "トーカイ",
+      "name_en": "Tokai",
+      "market": "JP",
+      "role": "leader",
+      "industry": "medical",
+      "category": "薬局・卸・医療保険",
+      "lang": "ja",
+      "tz": "Asia/Tokyo",
+      "ir_url": "https://www.tokai-corp.com/finance/calendar/",
+      "sources": [
+        {
+          "url": "https://www.tokai-corp.com/finance/calendar/"
+        }
+      ],
+      "manual": true,
+      "manual_reason": "会社のサイトが自動取得を断っているか、予定のページから決算日を機械で読めないため、Yahoo Finance の予定日と、定期の確認（manual_dates.json）で補う（2026-12-26 確認）",
+      "about": "病院の寝具と介護用品の貸し出し、薬局を手がける岐阜の会社です。"
+    },
+    {
+      "id": "3154",
+      "name": "メディアスホールディングス",
+      "name_en": "Medius Holdings",
+      "market": "JP",
+      "role": "leader",
+      "industry": "medical",
+      "category": "薬局・卸・医療保険",
+      "lang": "ja",
+      "tz": "Asia/Tokyo",
+      "ir_url": "https://www.medius.co.jp/ir/calendar/",
+      "sources": [
+        {
+          "url": "https://www.medius.co.jp/ir/calendar/"
+        }
+      ],
+      "manual": true,
+      "manual_reason": "会社のサイトが自動取得を断っているか、予定のページから決算日を機械で読めないため、Yahoo Finance の予定日と、定期の確認（manual_dates.json）で補う（2026-12-26 確認）",
+      "about": "医療機器を病院に売る商社で最大級です。"
+    },
+    {
+      "id": "9265",
+      "name": "ヤマシタヘルスケアホールディングス",
+      "name_en": "Yamashita Health Care Holdings",
+      "market": "JP",
+      "role": "leader",
+      "industry": "medical",
+      "category": "薬局・卸・医療保険",
+      "lang": "ja",
+      "tz": "Asia/Tokyo",
+      "ir_url": "https://www.yhchd.co.jp/ir/calendar.php",
+      "sources": [
+        {
+          "url": "https://www.yhchd.co.jp/ir/calendar.php"
+        }
+      ],
+      "manual": true,
+      "manual_reason": "会社のサイトが自動取得を断っているか、予定のページから決算日を機械で読めないため、Yahoo Finance の予定日と、定期の確認（manual_dates.json）で補う（2026-12-26 確認）",
+      "about": "九州で医療機器を病院に売る会社です。"
+    },
+    {
+      "id": "7071",
+      "name": "アンビスホールディングス",
+      "name_en": "Amvis Holdings",
+      "market": "JP",
+      "role": "leader",
+      "industry": "medical",
+      "category": "病院・介護",
+      "lang": "ja",
+      "tz": "Asia/Tokyo",
+      "ir_url": "https://ir.amvis.com/ja/ir/calendar.html",
+      "sources": [
+        {
+          "url": "https://ir.amvis.com/ja/ir/calendar.html"
+        }
+      ],
+      "manual": true,
+      "manual_reason": "会社のサイトが自動取得を断っているか、予定のページから決算日を機械で読めないため、Yahoo Finance の予定日と、定期の確認（manual_dates.json）で補う（2026-12-26 確認）",
+      "about": "がんの終末期などの人が暮らす施設「医心館」を運営する会社です。"
+    },
+    {
+      "id": "2425",
+      "name": "ケアサービス",
+      "name_en": "Care Service",
+      "market": "JP",
+      "role": "leader",
+      "industry": "medical",
+      "category": "病院・介護",
+      "lang": "ja",
+      "tz": "Asia/Tokyo",
+      "ir_url": "https://www.care.co.jp/ir/schedule",
+      "sources": [
+        {
+          "url": "https://www.care.co.jp/ir/schedule"
+        }
+      ],
+      "manual": true,
+      "manual_reason": "会社のサイトが自動取得を断っているか、予定のページから決算日を機械で読めないため、Yahoo Finance の予定日と、定期の確認（manual_dates.json）で補う（2026-12-26 確認）",
+      "about": "東京でデイサービスと、亡くなった人を整える「エンゼルケア」を手がけます。"
+    },
+    {
+      "id": "7061",
+      "name": "日本ホスピスホールディングス",
+      "name_en": "Japan Hospice Holdings",
+      "market": "JP",
+      "role": "leader",
+      "industry": "medical",
+      "category": "病院・介護",
+      "lang": "ja",
+      "tz": "Asia/Tokyo",
+      "ir_url": "https://www.jhospice.co.jp/ja/ir/calendar.html",
+      "sources": [
+        {
+          "url": "https://www.jhospice.co.jp/ja/ir/calendar.html"
+        }
+      ],
+      "manual": true,
+      "manual_reason": "会社のサイトが自動取得を断っているか、予定のページから決算日を機械で読めないため、Yahoo Finance の予定日と、定期の確認（manual_dates.json）で補う（2026-12-26 確認）",
+      "about": "がんや難病の人が最期まで暮らせるホスピス住宅を運営します。"
+    },
+    {
+      "id": "9229",
+      "name": "サンウェルズ",
+      "name_en": "Sunwels",
+      "market": "JP",
+      "role": "leader",
+      "industry": "medical",
+      "category": "病院・介護",
+      "lang": "ja",
+      "tz": "Asia/Tokyo",
+      "ir_url": "https://sunwels.jp/ir/ir-calendar/",
+      "sources": [
+        {
+          "url": "https://sunwels.jp/ir/ir-calendar/"
+        }
+      ],
+      "manual": true,
+      "manual_reason": "会社のサイトが自動取得を断っているか、予定のページから決算日を機械で読めないため、Yahoo Finance の予定日と、定期の確認（manual_dates.json）で補う（2026-12-26 確認）",
+      "about": "パーキンソン病の人の専門の施設「PDハウス」を運営します。"
+    },
+    {
+      "id": "4350",
+      "name": "メディカルシステムネットワーク",
+      "name_en": "Medical System Network",
+      "market": "JP",
+      "role": "leader",
+      "industry": "medical",
+      "category": "薬局・卸・医療保険",
+      "lang": "ja",
+      "tz": "Asia/Tokyo",
+      "ir_url": "https://www.msnw.co.jp/ir/information/calendar/",
+      "sources": [
+        {
+          "url": "https://www.msnw.co.jp/ir/information/calendar/"
+        }
+      ],
+      "manual": true,
+      "manual_reason": "会社のサイトが自動取得を断っているか、予定のページから決算日を機械で読めないため、Yahoo Finance の予定日と、定期の確認（manual_dates.json）で補う（2026-12-26 確認）",
+      "about": "調剤薬局「なの花薬局」と、薬局向けの薬の仕入れの支援の会社です。"
+    },
+    {
+      "id": "3034",
+      "name": "クオールホールディングス",
+      "name_en": "Qol Holdings",
+      "market": "JP",
+      "role": "leader",
+      "industry": "medical",
+      "category": "薬局・卸・医療保険",
+      "lang": "ja",
+      "tz": "Asia/Tokyo",
+      "ir_url": "https://www.qolhd.co.jp/ir/ircarendar.html",
+      "sources": [
+        {
+          "url": "https://www.qolhd.co.jp/ir/ircarendar.html",
+          "next_only": true,
+          "render": true
+        }
+      ],
+      "about": "調剤薬局の大手。薬の製造と、医療の人材の紹介も手がけます。"
+    },
+    {
+      "id": "MDT",
+      "name": "メドトロニック",
+      "name_en": "Medtronic",
+      "market": "US",
+      "role": "leader",
+      "industry": "medical",
+      "category": "海外の医療機器",
+      "lang": "en",
+      "tz": "America/New_York",
+      "usual_time": "06:45",
+      "ir_url": "https://www.medtronic.com",
+      "sources": [
+        {
+          "url": "https://www.medtronic.com"
+        }
+      ],
+      "manual": true,
+      "manual_reason": "会社のサイトが自動取得を断っているか、予定のページから決算日を機械で読めないため、Yahoo Finance の予定日と、定期の確認（manual_dates.json）で補う（2026-12-26 確認）",
+      "about": "世界最大級の医療機器メーカー。ペースメーカー、心臓の弁、手術ロボットを作ります。4月が決算期の会社です。"
+    },
+    {
+      "id": "ABT",
+      "name": "アボット・ラボラトリーズ",
+      "name_en": "Abbott Laboratories",
+      "market": "US",
+      "role": "leader",
+      "industry": "medical",
+      "category": "海外の医療機器",
+      "lang": "en",
+      "tz": "America/New_York",
+      "usual_time": "07:30",
+      "ir_url": "https://www.abbottinvestor.com/phoenix.zhtml?c=94004&p=irol-irhome",
+      "sources": [
+        {
+          "url": "https://www.abbottinvestor.com/phoenix.zhtml?c=94004&p=irol-irhome"
+        }
+      ],
+      "manual": true,
+      "manual_reason": "会社のサイトが自動取得を断っているか、予定のページから決算日を機械で読めないため、Yahoo Finance の予定日と、定期の確認（manual_dates.json）で補う（2026-12-26 確認）",
+      "about": "腕に貼って血糖を測る「リブレ」、検査薬、心臓の機器、栄養食品の大手です。"
+    },
+    {
+      "id": "SYK",
+      "name": "ストライカー",
+      "name_en": "Stryker",
+      "market": "US",
+      "role": "leader",
+      "industry": "medical",
+      "category": "海外の医療機器",
+      "lang": "en",
+      "tz": "America/New_York",
+      "usual_time": "16:05",
+      "ir_url": "https://phx.corporate-ir.net/phoenix.zhtml?c=118965&p=irol-irhome",
+      "sources": [
+        {
+          "url": "https://phx.corporate-ir.net/phoenix.zhtml?c=118965&p=irol-irhome"
+        }
+      ],
+      "manual": true,
+      "manual_reason": "会社のサイトが自動取得を断っているか、予定のページから決算日を機械で読めないため、Yahoo Finance の予定日と、定期の確認（manual_dates.json）で補う（2026-12-26 確認）",
+      "about": "人工関節の手術を助けるロボット「メイコー」と、病院の機器の大手です。"
+    },
+    {
+      "id": "BSX",
+      "name": "ボストン・サイエンティフィック",
+      "name_en": "Boston Scientific",
+      "market": "US",
+      "role": "leader",
+      "industry": "medical",
+      "category": "海外の医療機器",
+      "lang": "en",
+      "tz": "America/New_York",
+      "usual_time": "06:30",
+      "ir_url": "https://phx.corporate-ir.net/phoenix.zhtml?c=62272&p=irol-irhome",
+      "sources": [
+        {
+          "url": "https://phx.corporate-ir.net/phoenix.zhtml?c=62272&p=irol-irhome"
+        }
+      ],
+      "manual": true,
+      "manual_reason": "会社のサイトが自動取得を断っているか、予定のページから決算日を機械で読めないため、Yahoo Finance の予定日と、定期の確認（manual_dates.json）で補う（2026-12-26 確認）",
+      "about": "不整脈を電気で治す管と、脳梗塞を防ぐ心臓の栓「ウォッチマン」が伸びの柱です。"
+    },
+    {
+      "id": "EW",
+      "name": "エドワーズライフサイエンス",
+      "name_en": "Edwards Lifesciences",
+      "market": "US",
+      "role": "leader",
+      "industry": "medical",
+      "category": "海外の医療機器",
+      "lang": "en",
+      "tz": "America/New_York",
+      "usual_time": "16:05",
+      "ir_url": "https://ir.edwards.com/",
+      "sources": [
+        {
+          "url": "https://ir.edwards.com/"
+        }
+      ],
+      "manual": true,
+      "manual_reason": "会社のサイトが自動取得を断っているか、予定のページから決算日を機械で読めないため、Yahoo Finance の予定日と、定期の確認（manual_dates.json）で補う（2026-12-26 確認）",
+      "about": "胸を開かずに入れる人工の心臓の弁（TAVI）で世界の大手です。"
+    },
+    {
+      "id": "BDX",
+      "name": "ベクトン・ディッキンソン",
+      "name_en": "Becton Dickinson",
+      "market": "US",
+      "role": "leader",
+      "industry": "medical",
+      "category": "海外の医療機器",
+      "lang": "en",
+      "tz": "America/New_York",
+      "usual_time": "06:30",
+      "ir_url": "https://www.bd.com/investors/",
+      "sources": [
+        {
+          "url": "https://www.bd.com/investors/"
+        }
+      ],
+      "manual": true,
+      "manual_reason": "会社のサイトが自動取得を断っているか、予定のページから決算日を機械で読めないため、Yahoo Finance の予定日と、定期の確認（manual_dates.json）で補う（2026-12-26 確認）",
+      "about": "注射器と採血の器具で世界首位。9月が決算期の会社です。"
+    },
+    {
+      "id": "ZBH",
+      "name": "ジンマー・バイオメット",
+      "name_en": "Zimmer Biomet",
+      "market": "US",
+      "role": "leader",
+      "industry": "medical",
+      "category": "海外の医療機器",
+      "lang": "en",
+      "tz": "America/New_York",
+      "usual_time": "06:30",
+      "ir_url": "https://investor.zimmer.com/",
+      "sources": [
+        {
+          "url": "https://investor.zimmer.com/"
+        }
+      ],
+      "manual": true,
+      "manual_reason": "会社のサイトが自動取得を断っているか、予定のページから決算日を機械で読めないため、Yahoo Finance の予定日と、定期の確認（manual_dates.json）で補う（2026-12-26 確認）",
+      "about": "人工のひざ関節と股関節で世界の大手です。"
+    },
+    {
+      "id": "BAX",
+      "name": "バクスター",
+      "name_en": "Baxter",
+      "market": "US",
+      "role": "leader",
+      "industry": "medical",
+      "category": "海外の医療機器",
+      "lang": "en",
+      "tz": "America/New_York",
+      "usual_time": "06:30",
+      "ir_url": "https://investor.baxter.com/phoenix.zhtml?c=86121&p=irol-stockQuoteChart",
+      "sources": [
+        {
+          "url": "https://investor.baxter.com/phoenix.zhtml?c=86121&p=irol-stockQuoteChart"
+        }
+      ],
+      "manual": true,
+      "manual_reason": "会社のサイトが自動取得を断っているか、予定のページから決算日を機械で読めないため、Yahoo Finance の予定日と、定期の確認（manual_dates.json）で補う（2026-12-26 確認）",
+      "about": "点滴の液とポンプ、病院のベッドの大手です。"
+    },
+    {
+      "id": "GEHC",
+      "name": "GEヘルスケア",
+      "name_en": "GE HealthCare",
+      "market": "US",
+      "role": "leader",
+      "industry": "medical",
+      "category": "海外の医療機器",
+      "lang": "en",
+      "tz": "America/New_York",
+      "usual_time": "06:30",
+      "ir_url": "https://www.gehealthcare.com",
+      "sources": [
+        {
+          "url": "https://www.gehealthcare.com"
+        }
+      ],
+      "manual": true,
+      "manual_reason": "会社のサイトが自動取得を断っているか、予定のページから決算日を機械で読めないため、Yahoo Finance の予定日と、定期の確認（manual_dates.json）で補う（2026-12-26 確認）",
+      "about": "MRIやCT、超音波の画像の機器で世界の大手。GEから分かれた会社です。"
+    },
+    {
+      "id": "PHG",
+      "name": "フィリップス",
+      "name_en": "Philips",
+      "market": "INTL",
+      "role": "leader",
+      "industry": "medical",
+      "category": "海外の医療機器",
+      "lang": "en",
+      "tz": "Europe/Amsterdam",
+      "usual_time": "07:00",
+      "ir_url": "https://www.philips.com",
+      "sources": [
+        {
+          "url": "https://www.philips.com"
+        }
+      ],
+      "manual": true,
+      "manual_reason": "会社のサイトが自動取得を断っているか、予定のページから決算日を機械で読めないため、Yahoo Finance の予定日と、定期の確認（manual_dates.json）で補う（2026-12-26 確認）",
+      "about": "オランダの医療機器の大手。画像の機器と患者のモニター、電動歯ブラシを作ります。"
+    },
+    {
+      "id": "SHL.DE",
+      "name": "シーメンス・ヘルシニアーズ",
+      "name_en": "Siemens Healthineers",
+      "market": "INTL",
+      "role": "leader",
+      "industry": "medical",
+      "category": "海外の医療機器",
+      "lang": "en",
+      "tz": "Europe/Berlin",
+      "usual_time": "07:00",
+      "ir_url": "https://www.siemens-healthineers.com/investor-relations/financial-calendar",
+      "sources": [
+        {
+          "url": "https://www.siemens-healthineers.com/investor-relations/financial-calendar",
+          "next_only": true,
+          "style": "calendar"
+        }
+      ],
+      "about": "MRIやCTなど画像の機器で世界首位。ドイツのシーメンスが親会社です。"
+    },
+    {
+      "id": "SN.L",
+      "name": "スミス・アンド・ネフュー",
+      "name_en": "Smith+Nephew",
+      "market": "INTL",
+      "role": "leader",
+      "industry": "medical",
+      "category": "海外の医療機器",
+      "lang": "en",
+      "tz": "Europe/London",
+      "usual_time": "07:00",
+      "ir_url": "https://global.smith-nephew.com/master/investor_centre_2738.htm",
+      "sources": [
+        {
+          "url": "https://global.smith-nephew.com/master/investor_centre_2738.htm"
+        }
+      ],
+      "manual": true,
+      "manual_reason": "会社のサイトが自動取得を断っているか、予定のページから決算日を機械で読めないため、Yahoo Finance の予定日と、定期の確認（manual_dates.json）で補う（2026-12-26 確認）",
+      "about": "人工関節とスポーツのけがの治療、傷の手当ての材料を作る英国の会社です。"
+    },
+    {
+      "id": "COLO-B.CO",
+      "name": "コロプラスト",
+      "name_en": "Coloplast",
+      "market": "INTL",
+      "role": "leader",
+      "industry": "medical",
+      "category": "海外の医療機器",
+      "lang": "en",
+      "tz": "Europe/Copenhagen",
+      "usual_time": "07:00",
+      "ir_url": "https://www.coloplast.com/about/investorrelations/shareinformation/",
+      "sources": [
+        {
+          "url": "https://www.coloplast.com/about/investorrelations/shareinformation/"
+        }
+      ],
+      "manual": true,
+      "manual_reason": "会社のサイトが自動取得を断っているか、予定のページから決算日を機械で読めないため、Yahoo Finance の予定日と、定期の確認（manual_dates.json）で補う（2026-12-26 確認）",
+      "about": "人工肛門の袋と、尿の管などのケア用品で世界の大手。デンマークの会社です。"
+    },
+    {
+      "id": "DEMANT.CO",
+      "name": "デマント",
+      "name_en": "Demant",
+      "market": "INTL",
+      "role": "leader",
+      "industry": "medical",
+      "category": "海外の医療機器",
+      "lang": "en",
+      "tz": "Europe/Copenhagen",
+      "ir_url": "https://www.demant.com/investor.cfm",
+      "sources": [
+        {
+          "url": "https://www.demant.com/investor.cfm"
+        }
+      ],
+      "manual": true,
+      "manual_reason": "会社のサイトが自動取得を断っているか、予定のページから決算日を機械で読めないため、Yahoo Finance の予定日と、定期の確認（manual_dates.json）で補う（2026-12-26 確認）",
+      "about": "補聴器の世界の大手。デンマークの会社です。"
+    },
+    {
+      "id": "SOON.SW",
+      "name": "ソノヴァ",
+      "name_en": "Sonova",
+      "market": "INTL",
+      "role": "leader",
+      "industry": "medical",
+      "category": "海外の医療機器",
+      "lang": "en",
+      "tz": "Europe/Zurich",
+      "ir_url": "https://www.sonova.com",
+      "sources": [
+        {
+          "url": "https://www.sonova.com"
+        }
+      ],
+      "manual": true,
+      "manual_reason": "会社のサイトが自動取得を断っているか、予定のページから決算日を機械で読めないため、Yahoo Finance の予定日と、定期の確認（manual_dates.json）で補う（2026-12-26 確認）",
+      "about": "補聴器で世界首位。スイスの会社です。"
+    },
+    {
+      "id": "STMN.SW",
+      "name": "ストローマン",
+      "name_en": "Straumann",
+      "market": "INTL",
+      "role": "leader",
+      "industry": "medical",
+      "category": "海外の医療機器",
+      "lang": "en",
+      "tz": "Europe/Zurich",
+      "ir_url": "https://www.straumann.com",
+      "sources": [
+        {
+          "url": "https://www.straumann.com"
+        }
+      ],
+      "manual": true,
+      "manual_reason": "会社のサイトが自動取得を断っているか、予定のページから決算日を機械で読めないため、Yahoo Finance の予定日と、定期の確認（manual_dates.json）で補う（2026-12-26 確認）",
+      "about": "歯のインプラントで世界首位。スイスの会社です。"
+    },
+    {
+      "id": "ALC",
+      "name": "アルコン",
+      "name_en": "Alcon",
+      "market": "INTL",
+      "role": "leader",
+      "industry": "medical",
+      "category": "海外の医療機器",
+      "lang": "en",
+      "tz": "America/New_York",
+      "usual_time": "16:00",
+      "ir_url": "https://www.alcon.com",
+      "sources": [
+        {
+          "url": "https://www.alcon.com"
+        }
+      ],
+      "manual": true,
+      "manual_reason": "会社のサイトが自動取得を断っているか、予定のページから決算日を機械で読めないため、Yahoo Finance の予定日と、定期の確認（manual_dates.json）で補う（2026-12-26 確認）",
+      "about": "白内障の手術の機器とコンタクトレンズで世界首位級です。"
+    },
+    {
+      "id": "EL.PA",
+      "name": "エシロールルックスオティカ",
+      "name_en": "EssilorLuxottica",
+      "market": "INTL",
+      "role": "leader",
+      "industry": "medical",
+      "category": "海外の医療機器",
+      "lang": "en",
+      "tz": "Europe/Paris",
+      "ir_url": "https://www.essilorluxottica.com",
+      "sources": [
+        {
+          "url": "https://www.essilorluxottica.com"
+        }
+      ],
+      "manual": true,
+      "manual_reason": "会社のサイトが自動取得を断っているか、予定のページから決算日を機械で読めないため、Yahoo Finance の予定日と、定期の確認（manual_dates.json）で補う（2026-12-26 確認）",
+      "about": "めがねのレンズと「レイバン」で世界首位。メタとAIめがねを作っています。"
+    },
+    {
+      "id": "RMD",
+      "name": "レスメド",
+      "name_en": "ResMed",
+      "market": "US",
+      "role": "leader",
+      "industry": "medical",
+      "category": "海外の医療機器",
+      "lang": "en",
+      "tz": "America/New_York",
+      "usual_time": "16:05",
+      "ir_url": "https://www.resmed.com/in/investors/investors.html?nc=investors",
+      "sources": [
+        {
+          "url": "https://www.resmed.com/in/investors/investors.html?nc=investors"
+        }
+      ],
+      "manual": true,
+      "manual_reason": "会社のサイトが自動取得を断っているか、予定のページから決算日を機械で読めないため、Yahoo Finance の予定日と、定期の確認（manual_dates.json）で補う（2026-12-26 確認）",
+      "about": "眠っている間に息が止まる病気（睡眠時無呼吸）の治療の機械で世界首位です。"
+    },
+    {
+      "id": "COH.AX",
+      "name": "コクレア",
+      "name_en": "Cochlear",
+      "market": "INTL",
+      "role": "leader",
+      "industry": "medical",
+      "category": "海外の医療機器",
+      "lang": "en",
+      "tz": "Australia/Sydney",
+      "ir_url": "https://www.cochlear.com",
+      "sources": [
+        {
+          "url": "https://www.cochlear.com"
+        }
+      ],
+      "manual": true,
+      "manual_reason": "会社のサイトが自動取得を断っているか、予定のページから決算日を機械で読めないため、Yahoo Finance の予定日と、定期の確認（manual_dates.json）で補う（2026-12-26 確認）",
+      "about": "耳の奥に埋め込む人工内耳で世界首位。オーストラリアの会社です。"
+    },
+    {
+      "id": "FPH.AX",
+      "name": "フィッシャー&パイケル・ヘルスケア",
+      "name_en": "Fisher & Paykel Healthcare",
+      "market": "INTL",
+      "role": "leader",
+      "industry": "medical",
+      "category": "海外の医療機器",
+      "lang": "en",
+      "tz": "Australia/Sydney",
+      "ir_url": "https://www.fphcare.com",
+      "sources": [
+        {
+          "url": "https://www.fphcare.com"
+        }
+      ],
+      "manual": true,
+      "manual_reason": "会社のサイトが自動取得を断っているか、予定のページから決算日を機械で読めないため、Yahoo Finance の予定日と、定期の確認（manual_dates.json）で補う（2026-12-26 確認）",
+      "late_days": 100,
+      "about": "病院で使う加湿つきの呼吸の装置で世界の大手。ニュージーランドの会社です。"
+    },
+    {
+      "id": "DXCM",
+      "name": "デクスコム",
+      "name_en": "Dexcom",
+      "market": "US",
+      "role": "leader",
+      "industry": "medical",
+      "category": "海外の医療機器",
+      "lang": "en",
+      "tz": "America/New_York",
+      "usual_time": "16:05",
+      "ir_url": "https://www.dexcom.com/about-dexcom/investor-relations",
+      "sources": [
+        {
+          "url": "https://www.dexcom.com/about-dexcom/investor-relations"
+        }
+      ],
+      "manual": true,
+      "manual_reason": "会社のサイトが自動取得を断っているか、予定のページから決算日を機械で読めないため、Yahoo Finance の予定日と、定期の確認（manual_dates.json）で補う（2026-12-26 確認）",
+      "about": "体に貼って血糖を測り続ける機械の大手。米国の公的な保険の対象の広さが材料です。"
+    },
+    {
+      "id": "PODD",
+      "name": "インスレット",
+      "name_en": "Insulet",
+      "market": "US",
+      "role": "leader",
+      "industry": "medical",
+      "category": "海外の医療機器",
+      "lang": "en",
+      "tz": "America/New_York",
+      "usual_time": "16:05",
+      "ir_url": "https://investor.insulet.com/index.cfm",
+      "sources": [
+        {
+          "url": "https://investor.insulet.com/index.cfm"
+        }
+      ],
+      "manual": true,
+      "manual_reason": "会社のサイトが自動取得を断っているか、予定のページから決算日を機械で読めないため、Yahoo Finance の予定日と、定期の確認（manual_dates.json）で補う（2026-12-26 確認）",
+      "about": "体に貼るインスリンのポンプ「オムニポッド」の会社です。"
+    },
+    {
+      "id": "ALGN",
+      "name": "アライン・テクノロジー",
+      "name_en": "Align Technology",
+      "market": "US",
+      "role": "leader",
+      "industry": "medical",
+      "category": "海外の医療機器",
+      "lang": "en",
+      "tz": "America/New_York",
+      "usual_time": "16:00",
+      "ir_url": "https://investor.aligntech.com/",
+      "sources": [
+        {
+          "url": "https://investor.aligntech.com/"
+        }
+      ],
+      "manual": true,
+      "manual_reason": "会社のサイトが自動取得を断っているか、予定のページから決算日を機械で読めないため、Yahoo Finance の予定日と、定期の確認（manual_dates.json）で補う（2026-12-26 確認）",
+      "about": "透明なマウスピース型の歯の矯正「インビザライン」の会社です。"
+    },
+    {
+      "id": "COO",
+      "name": "クーパー・カンパニーズ",
+      "name_en": "Cooper Companies",
+      "market": "US",
+      "role": "leader",
+      "industry": "medical",
+      "category": "海外の医療機器",
+      "lang": "en",
+      "tz": "America/New_York",
+      "usual_time": "16:15",
+      "ir_url": "https://investor.coopercos.com/",
+      "sources": [
+        {
+          "url": "https://investor.coopercos.com/"
+        }
+      ],
+      "manual": true,
+      "manual_reason": "会社のサイトが自動取得を断っているか、予定のページから決算日を機械で読めないため、Yahoo Finance の予定日と、定期の確認（manual_dates.json）で補う（2026-12-26 確認）",
+      "about": "コンタクトレンズの大手。不妊治療の用品も手がけます。10月が決算期です。"
+    },
+    {
+      "id": "XRAY",
+      "name": "デンツプライシロナ",
+      "name_en": "Dentsply Sirona",
+      "market": "US",
+      "role": "leader",
+      "industry": "medical",
+      "category": "海外の医療機器",
+      "lang": "en",
+      "tz": "America/New_York",
+      "usual_time": "06:30",
+      "ir_url": "https://investor.dentsply.com/phoenix.zhtml?c=76841&p=irol-irhome",
+      "sources": [
+        {
+          "url": "https://investor.dentsply.com/phoenix.zhtml?c=76841&p=irol-irhome"
+        }
+      ],
+      "manual": true,
+      "manual_reason": "会社のサイトが自動取得を断っているか、予定のページから決算日を機械で読めないため、Yahoo Finance の予定日と、定期の確認（manual_dates.json）で補う（2026-12-26 確認）",
+      "about": "歯科の材料と機械の世界の大手です。"
+    },
+    {
+      "id": "TFX",
+      "name": "テレフレックス",
+      "name_en": "Teleflex",
+      "market": "US",
+      "role": "leader",
+      "industry": "medical",
+      "category": "海外の医療機器",
+      "lang": "en",
+      "tz": "America/New_York",
+      "usual_time": "06:30",
+      "ir_url": "https://www.teleflex.com/en/investor/corporateProfile/index.html",
+      "sources": [
+        {
+          "url": "https://www.teleflex.com/en/investor/corporateProfile/index.html"
+        }
+      ],
+      "manual": true,
+      "manual_reason": "会社のサイトが自動取得を断っているか、予定のページから決算日を機械で読めないため、Yahoo Finance の予定日と、定期の確認（manual_dates.json）で補う（2026-12-26 確認）",
+      "about": "血管に入れる管など、病院で使う器具の会社です。"
+    },
+    {
+      "id": "GMED",
+      "name": "グローバス・メディカル",
+      "name_en": "Globus Medical",
+      "market": "US",
+      "role": "leader",
+      "industry": "medical",
+      "category": "海外の医療機器",
+      "lang": "en",
+      "tz": "America/New_York",
+      "usual_time": "16:15",
+      "ir_url": "https://www.globusmedical.com",
+      "sources": [
+        {
+          "url": "https://www.globusmedical.com"
+        }
+      ],
+      "manual": true,
+      "manual_reason": "会社のサイトが自動取得を断っているか、予定のページから決算日を機械で読めないため、Yahoo Finance の予定日と、定期の確認（manual_dates.json）で補う（2026-12-26 確認）",
+      "about": "背骨の手術のねじと、手術を助けるロボットの会社です。"
+    },
+    {
+      "id": "PEN",
+      "name": "ペナンブラ",
+      "name_en": "Penumbra",
+      "market": "US",
+      "role": "leader",
+      "industry": "medical",
+      "category": "海外の医療機器",
+      "lang": "en",
+      "tz": "America/New_York",
+      "usual_time": "16:05",
+      "ir_url": "https://www.penumbrainc.com",
+      "sources": [
+        {
+          "url": "https://www.penumbrainc.com"
+        }
+      ],
+      "manual": true,
+      "manual_reason": "会社のサイトが自動取得を断っているか、予定のページから決算日を機械で読めないため、Yahoo Finance の予定日と、定期の確認（manual_dates.json）で補う（2026-12-26 確認）",
+      "about": "血管に詰まった血のかたまりを吸い取る機器の会社。ボストン・サイエンティフィックが買収を進めています。"
+    },
+    {
+      "id": "TNDM",
+      "name": "タンデム・ダイアベティス・ケア",
+      "name_en": "Tandem Diabetes Care",
+      "market": "US",
+      "role": "leader",
+      "industry": "medical",
+      "category": "海外の医療機器",
+      "lang": "en",
+      "tz": "America/New_York",
+      "usual_time": "16:05",
+      "ir_url": "https://www.tandemdiabetes.com",
+      "sources": [
+        {
+          "url": "https://www.tandemdiabetes.com"
+        }
+      ],
+      "manual": true,
+      "manual_reason": "会社のサイトが自動取得を断っているか、予定のページから決算日を機械で読めないため、Yahoo Finance の予定日と、定期の確認（manual_dates.json）で補う（2026-12-26 確認）",
+      "about": "血糖に合わせて自動で量を変えるインスリンのポンプの会社です。"
+    },
+    {
+      "id": "IRTC",
+      "name": "アイリズム・ホールディングス",
+      "name_en": "iRhythm",
+      "market": "US",
+      "role": "leader",
+      "industry": "medical",
+      "category": "海外の医療機器",
+      "lang": "en",
+      "tz": "America/New_York",
+      "usual_time": "16:05",
+      "ir_url": "https://www.irhythmtech.com",
+      "sources": [
+        {
+          "url": "https://www.irhythmtech.com"
+        }
+      ],
+      "manual": true,
+      "manual_reason": "会社のサイトが自動取得を断っているか、予定のページから決算日を機械で読めないため、Yahoo Finance の予定日と、定期の確認（manual_dates.json）で補う（2026-12-26 確認）",
+      "about": "胸に貼って不整脈を見つける心電計「Zio」の会社です。"
+    },
+    {
+      "id": "GKOS",
+      "name": "グラウコス",
+      "name_en": "Glaukos",
+      "market": "US",
+      "role": "leader",
+      "industry": "medical",
+      "category": "海外の医療機器",
+      "lang": "en",
+      "tz": "America/New_York",
+      "usual_time": "16:05",
+      "ir_url": "https://www.glaukos.com",
+      "sources": [
+        {
+          "url": "https://www.glaukos.com"
+        }
+      ],
+      "manual": true,
+      "manual_reason": "会社のサイトが自動取得を断っているか、予定のページから決算日を機械で読めないため、Yahoo Finance の予定日と、定期の確認（manual_dates.json）で補う（2026-12-26 確認）",
+      "about": "緑内障の目に入れる、とても小さな管や薬の会社です。"
+    },
+    {
+      "id": "STE",
+      "name": "ステリス",
+      "name_en": "STERIS",
+      "market": "US",
+      "role": "leader",
+      "industry": "medical",
+      "category": "海外の医療機器",
+      "lang": "en",
+      "tz": "America/New_York",
+      "usual_time": "16:15",
+      "ir_url": "https://www.steris.com",
+      "sources": [
+        {
+          "url": "https://www.steris.com"
+        }
+      ],
+      "manual": true,
+      "manual_reason": "会社のサイトが自動取得を断っているか、予定のページから決算日を機械で読めないため、Yahoo Finance の予定日と、定期の確認（manual_dates.json）で補う（2026-12-26 確認）",
+      "about": "手術の器具や医療機器の滅菌で世界の大手。3月が決算期です。"
+    },
+    {
+      "id": "HSIC",
+      "name": "ヘンリーシャイン",
+      "name_en": "Henry Schein",
+      "market": "US",
+      "role": "leader",
+      "industry": "medical",
+      "category": "薬局・卸・医療保険",
+      "lang": "en",
+      "tz": "America/New_York",
+      "usual_time": "06:30",
+      "ir_url": "https://phx.corporate-ir.net/phoenix.zhtml?c=74322&p=irol-irhome",
+      "sources": [
+        {
+          "url": "https://phx.corporate-ir.net/phoenix.zhtml?c=74322&p=irol-irhome"
+        }
+      ],
+      "manual": true,
+      "manual_reason": "会社のサイトが自動取得を断っているか、予定のページから決算日を機械で読めないため、Yahoo Finance の予定日と、定期の確認（manual_dates.json）で補う（2026-12-26 確認）",
+      "about": "歯科医院と診療所に器具や材料を届ける、世界最大級の卸です。"
+    },
+    {
+      "id": "INSP",
+      "name": "インスパイア・メディカル・システムズ",
+      "name_en": "Inspire Medical Systems",
+      "market": "US",
+      "role": "leader",
+      "industry": "medical",
+      "category": "海外の医療機器",
+      "lang": "en",
+      "tz": "America/New_York",
+      "usual_time": "16:05",
+      "ir_url": "https://www.inspiresleep.com",
+      "sources": [
+        {
+          "url": "https://www.inspiresleep.com"
+        }
+      ],
+      "manual": true,
+      "manual_reason": "会社のサイトが自動取得を断っているか、予定のページから決算日を機械で読めないため、Yahoo Finance の予定日と、定期の確認（manual_dates.json）で補う（2026-12-26 確認）",
+      "about": "舌の神経を刺激して、眠っている間の無呼吸を防ぐ機械の会社です。"
+    },
+    {
+      "id": "MMSI",
+      "name": "メリット・メディカル",
+      "name_en": "Merit Medical",
+      "market": "US",
+      "role": "leader",
+      "industry": "medical",
+      "category": "海外の医療機器",
+      "lang": "en",
+      "tz": "America/New_York",
+      "usual_time": "16:05",
+      "ir_url": "https://investor.merit.com/phoenix.zhtml?c=65799&p=irol-irhome",
+      "sources": [
+        {
+          "url": "https://investor.merit.com/phoenix.zhtml?c=65799&p=irol-irhome"
+        }
+      ],
+      "manual": true,
+      "manual_reason": "会社のサイトが自動取得を断っているか、予定のページから決算日を機械で読めないため、Yahoo Finance の予定日と、定期の確認（manual_dates.json）で補う（2026-12-26 確認）",
+      "about": "血管の治療の使い捨ての器具の会社。ボストン・サイエンティフィックから塞栓コイルを買う予定です。"
+    },
+    {
+      "id": "LIVN",
+      "name": "リヴァノヴァ",
+      "name_en": "LivaNova",
+      "market": "US",
+      "role": "leader",
+      "industry": "medical",
+      "category": "海外の医療機器",
+      "lang": "en",
+      "tz": "America/New_York",
+      "usual_time": "06:00",
+      "ir_url": "https://www.livanova.com",
+      "sources": [
+        {
+          "url": "https://www.livanova.com"
+        }
+      ],
+      "manual": true,
+      "manual_reason": "会社のサイトが自動取得を断っているか、予定のページから決算日を機械で読めないため、Yahoo Finance の予定日と、定期の確認（manual_dates.json）で補う（2026-12-26 確認）",
+      "about": "心臓の手術で使う人工心肺と、てんかんの治療の機械の会社です。"
+    },
+    {
+      "id": "SOLV",
+      "name": "ソルベンタム",
+      "name_en": "Solventum",
+      "market": "US",
+      "role": "leader",
+      "industry": "medical",
+      "category": "海外の医療機器",
+      "lang": "en",
+      "tz": "America/New_York",
+      "usual_time": "16:05",
+      "ir_url": "https://www.solventum.com",
+      "sources": [
+        {
+          "url": "https://www.solventum.com"
+        }
+      ],
+      "manual": true,
+      "manual_reason": "会社のサイトが自動取得を断っているか、予定のページから決算日を機械で読めないため、Yahoo Finance の予定日と、定期の確認（manual_dates.json）で補う（2026-12-26 確認）",
+      "about": "3Mから分かれた医療の会社。傷の手当ての材料と、病院のソフトが柱です。"
+    },
+    {
+      "id": "HTFL",
+      "name": "ハートフロー",
+      "name_en": "HeartFlow",
+      "market": "US",
+      "role": "leader",
+      "industry": "medical",
+      "category": "医療IT・人材",
+      "lang": "en",
+      "tz": "America/New_York",
+      "usual_time": "16:05",
+      "ir_url": "https://www.heartflow.com",
+      "sources": [
+        {
+          "url": "https://www.heartflow.com"
+        }
+      ],
+      "manual": true,
+      "manual_reason": "会社のサイトが自動取得を断っているか、予定のページから決算日を機械で読めないため、Yahoo Finance の予定日と、定期の確認（manual_dates.json）で補う（2026-12-26 確認）",
+      "about": "CTの画像をAIで調べ、心臓の血管の詰まりを見つける会社です。"
+    },
+    {
+      "id": "MDLN",
+      "name": "メドライン",
+      "name_en": "Medline",
+      "market": "US",
+      "role": "leader",
+      "industry": "medical",
+      "category": "海外の医療機器",
+      "lang": "en",
+      "tz": "America/New_York",
+      "usual_time": "06:30",
+      "ir_url": "https://www.medline.com",
+      "sources": [
+        {
+          "url": "https://www.medline.com"
+        }
+      ],
+      "manual": true,
+      "manual_reason": "会社のサイトが自動取得を断っているか、予定のページから決算日を機械で読めないため、Yahoo Finance の予定日と、定期の確認（manual_dates.json）で補う（2026-12-26 確認）",
+      "about": "手袋やガウンなど、病院の消耗品の最大手。作って届けるところまで手がけます。"
+    },
+    {
+      "id": "BLCO",
+      "name": "ボシュロム",
+      "name_en": "Bausch + Lomb",
+      "market": "US",
+      "role": "leader",
+      "industry": "medical",
+      "category": "海外の医療機器",
+      "lang": "en",
+      "tz": "America/New_York",
+      "usual_time": "06:55",
+      "ir_url": "https://www.bausch.com",
+      "sources": [
+        {
+          "url": "https://www.bausch.com"
+        }
+      ],
+      "manual": true,
+      "manual_reason": "会社のサイトが自動取得を断っているか、予定のページから決算日を機械で読めないため、Yahoo Finance の予定日と、定期の確認（manual_dates.json）で補う（2026-12-26 確認）",
+      "about": "コンタクトレンズと目薬、目の手術の機器の会社です。"
+    },
+    {
+      "id": "ICUI",
+      "name": "ICUメディカル",
+      "name_en": "ICU Medical",
+      "market": "US",
+      "role": "leader",
+      "industry": "medical",
+      "category": "海外の医療機器",
+      "lang": "en",
+      "tz": "America/New_York",
+      "usual_time": "16:05",
+      "ir_url": "https://ir.icumed.com/",
+      "sources": [
+        {
+          "url": "https://ir.icumed.com/"
+        }
+      ],
+      "manual": true,
+      "manual_reason": "会社のサイトが自動取得を断っているか、予定のページから決算日を機械で読めないため、Yahoo Finance の予定日と、定期の確認（manual_dates.json）で補う（2026-12-26 確認）",
+      "about": "点滴のポンプと管の大手です。"
+    },
+    {
+      "id": "ATEC",
+      "name": "アルファテック",
+      "name_en": "Alphatec",
+      "market": "US",
+      "role": "leader",
+      "industry": "medical",
+      "category": "海外の医療機器",
+      "lang": "en",
+      "tz": "America/New_York",
+      "usual_time": "16:05",
+      "ir_url": "https://investors.alphatecspine.com/",
+      "sources": [
+        {
+          "url": "https://investors.alphatecspine.com/"
+        }
+      ],
+      "manual": true,
+      "manual_reason": "会社のサイトが自動取得を断っているか、予定のページから決算日を機械で読めないため、Yahoo Finance の予定日と、定期の確認（manual_dates.json）で補う（2026-12-26 確認）",
+      "about": "背骨の手術の器具の会社です。"
+    },
+    {
+      "id": "GETI-B.ST",
+      "name": "ゲティンゲ",
+      "name_en": "Getinge",
+      "market": "INTL",
+      "role": "leader",
+      "industry": "medical",
+      "category": "海外の医療機器",
+      "lang": "en",
+      "tz": "Europe/Stockholm",
+      "usual_time": "08:00",
+      "ir_url": "https://www.getinge.com",
+      "sources": [
+        {
+          "url": "https://www.getinge.com"
+        }
+      ],
+      "manual": true,
+      "manual_reason": "会社のサイトが自動取得を断っているか、予定のページから決算日を機械で読めないため、Yahoo Finance の予定日と、定期の確認（manual_dates.json）で補う（2026-12-26 確認）",
+      "about": "人工心肺や人工呼吸器、手術室の設備を作るスウェーデンの会社です。"
+    },
+    {
+      "id": "EKTA-B.ST",
+      "name": "エレクタ",
+      "name_en": "Elekta",
+      "market": "INTL",
+      "role": "leader",
+      "industry": "medical",
+      "category": "海外の医療機器",
+      "lang": "en",
+      "tz": "Europe/Stockholm",
+      "usual_time": "07:00",
+      "ir_url": "https://ir.elekta.com/investors/ir-calendar/",
+      "sources": [
+        {
+          "url": "https://ir.elekta.com/investors/ir-calendar/",
+          "next_only": true,
+          "style": "calendar"
+        }
+      ],
+      "about": "がんの放射線治療の機械の大手。スウェーデンの会社です。"
+    },
+    {
+      "id": "AFX.DE",
+      "name": "カール・ツァイス・メディテック",
+      "name_en": "Carl Zeiss Meditec",
+      "market": "INTL",
+      "role": "leader",
+      "industry": "medical",
+      "category": "海外の医療機器",
+      "lang": "en",
+      "tz": "Europe/Berlin",
+      "ir_url": "https://www.zeiss.com/meditec-ag/de/investor-relations.html?vaURL=www.zeiss.de/meditec-ag/ir",
+      "sources": [
+        {
+          "url": "https://www.zeiss.com/meditec-ag/de/investor-relations.html?vaURL=www.zeiss.de/meditec-ag/ir"
+        }
+      ],
+      "manual": true,
+      "manual_reason": "会社のサイトが自動取得を断っているか、予定のページから決算日を機械で読めないため、Yahoo Finance の予定日と、定期の確認（manual_dates.json）で補う（2026-12-26 確認）",
+      "about": "目の検査と手術の機器の大手。光学のツァイスのグループです。"
+    },
+    {
+      "id": "AMBU-B.CO",
+      "name": "アンブ",
+      "name_en": "Ambu",
+      "market": "INTL",
+      "role": "leader",
+      "industry": "medical",
+      "category": "海外の医療機器",
+      "lang": "en",
+      "tz": "Europe/Copenhagen",
+      "usual_time": "07:00",
+      "ir_url": "https://www.ambu.com/corp/investor_relations.aspx",
+      "sources": [
+        {
+          "url": "https://www.ambu.com/corp/investor_relations.aspx"
+        }
+      ],
+      "manual": true,
+      "manual_reason": "会社のサイトが自動取得を断っているか、予定のページから決算日を機械で読めないため、Yahoo Finance の予定日と、定期の確認（manual_dates.json）で補う（2026-12-26 確認）",
+      "about": "使い捨ての内視鏡で世界首位。デンマークの会社です。"
+    },
+    {
+      "id": "300760.SZ",
+      "name": "邁瑞医療（マインドレイ）",
+      "name_en": "Mindray",
+      "market": "INTL",
+      "role": "leader",
+      "industry": "medical",
+      "category": "海外の医療機器",
+      "lang": "en",
+      "tz": "Asia/Shanghai",
+      "ir_url": "https://www.mindray.com",
+      "sources": [
+        {
+          "url": "https://www.mindray.com"
+        }
+      ],
+      "manual": true,
+      "manual_reason": "会社のサイトが自動取得を断っているか、予定のページから決算日を機械で読めないため、Yahoo Finance の予定日と、定期の確認（manual_dates.json）で補う（2026-12-26 確認）",
+      "about": "患者モニターや検査の機械で中国最大の医療機器メーカーです。"
+    },
+    {
+      "id": "1066.HK",
+      "name": "山東威高（ウェイガオ）",
+      "name_en": "Shandong Weigao",
+      "market": "INTL",
+      "role": "leader",
+      "industry": "medical",
+      "category": "海外の医療機器",
+      "lang": "en",
+      "tz": "Asia/Hong_Kong",
+      "ir_url": "https://en.weigaogroup.com/h/gg/",
+      "sources": [
+        {
+          "url": "https://en.weigaogroup.com/h/gg/"
+        }
+      ],
+      "manual": true,
+      "manual_reason": "会社のサイトが自動取得を断っているか、予定のページから決算日を機械で読めないため、Yahoo Finance の予定日と、定期の確認（manual_dates.json）で補う（2026-12-26 確認）",
+      "about": "注射器や点滴、整形の材料を作る中国の大手です。"
+    },
+    {
+      "id": "CNMD",
+      "name": "コンメッド",
+      "name_en": "CONMED",
+      "market": "US",
+      "role": "leader",
+      "industry": "medical",
+      "category": "海外の医療機器",
+      "lang": "en",
+      "tz": "America/New_York",
+      "usual_time": "16:05",
+      "ir_url": "https://www.conmed.com",
+      "sources": [
+        {
+          "url": "https://www.conmed.com"
+        }
+      ],
+      "manual": true,
+      "manual_reason": "会社のサイトが自動取得を断っているか、予定のページから決算日を機械で読めないため、Yahoo Finance の予定日と、定期の確認（manual_dates.json）で補う（2026-12-26 確認）",
+      "about": "けがの治療と内視鏡の手術の器具の会社です。"
+    },
+    {
+      "id": "NVST",
+      "name": "エンビスタ",
+      "name_en": "Envista",
+      "market": "US",
+      "role": "leader",
+      "industry": "medical",
+      "category": "海外の医療機器",
+      "lang": "en",
+      "tz": "America/New_York",
+      "usual_time": "16:05",
+      "ir_url": "https://envistaco.com",
+      "sources": [
+        {
+          "url": "https://envistaco.com"
+        }
+      ],
+      "manual": true,
+      "manual_reason": "会社のサイトが自動取得を断っているか、予定のページから決算日を機械で読めないため、Yahoo Finance の予定日と、定期の確認（manual_dates.json）で補う（2026-12-26 確認）",
+      "about": "歯のインプラントと矯正、歯科の機械の会社です。"
+    },
+    {
+      "id": "TMDX",
+      "name": "トランスメディックス",
+      "name_en": "TransMedics",
+      "market": "US",
+      "role": "leader",
+      "industry": "medical",
+      "category": "海外の医療機器",
+      "lang": "en",
+      "tz": "America/New_York",
+      "usual_time": "16:05",
+      "ir_url": "https://www.transmedics.com",
+      "sources": [
+        {
+          "url": "https://www.transmedics.com"
+        }
+      ],
+      "manual": true,
+      "manual_reason": "会社のサイトが自動取得を断っているか、予定のページから決算日を機械で読めないため、Yahoo Finance の予定日と、定期の確認（manual_dates.json）で補う（2026-12-26 確認）",
+      "about": "移植する臓器を生きたまま運ぶ機械と、運ぶサービスの会社です。"
+    },
+    {
+      "id": "PRCT",
+      "name": "プロセプト・バイオロボティクス",
+      "name_en": "PROCEPT BioRobotics",
+      "market": "US",
+      "role": "leader",
+      "industry": "medical",
+      "category": "海外の医療機器",
+      "lang": "en",
+      "tz": "America/New_York",
+      "usual_time": "16:05",
+      "ir_url": "https://www.procept-biorobotics.com",
+      "sources": [
+        {
+          "url": "https://www.procept-biorobotics.com"
+        }
+      ],
+      "manual": true,
+      "manual_reason": "会社のサイトが自動取得を断っているか、予定のページから決算日を機械で読めないため、Yahoo Finance の予定日と、定期の確認（manual_dates.json）で補う（2026-12-26 確認）",
+      "about": "前立腺の病気を水の勢いで治す手術ロボットの会社です。"
+    },
+    {
+      "id": "GH",
+      "name": "ガーダント・ヘルス",
+      "name_en": "Guardant Health",
+      "market": "US",
+      "role": "leader",
+      "industry": "medical",
+      "category": "検査・診断・研究",
+      "lang": "en",
+      "tz": "America/New_York",
+      "usual_time": "16:05",
+      "ir_url": "https://guardanthealth.com",
+      "sources": [
+        {
+          "url": "https://guardanthealth.com"
+        }
+      ],
+      "manual": true,
+      "manual_reason": "会社のサイトが自動取得を断っているか、予定のページから決算日を機械で読めないため、Yahoo Finance の予定日と、定期の確認（manual_dates.json）で補う（2026-12-26 確認）",
+      "about": "血液からがんを見つける検査の会社です。"
+    },
+    {
+      "id": "NTRA",
+      "name": "ナテラ",
+      "name_en": "Natera",
+      "market": "US",
+      "role": "leader",
+      "industry": "medical",
+      "category": "検査・診断・研究",
+      "lang": "en",
+      "tz": "America/New_York",
+      "usual_time": "16:05",
+      "ir_url": "https://www.natera.com",
+      "sources": [
+        {
+          "url": "https://www.natera.com"
+        }
+      ],
+      "manual": true,
+      "manual_reason": "会社のサイトが自動取得を断っているか、予定のページから決算日を機械で読めないため、Yahoo Finance の予定日と、定期の確認（manual_dates.json）で補う（2026-12-26 確認）",
+      "about": "血液のDNAで、がんの再発や赤ちゃんの病気を調べる会社です。"
+    },
+    {
+      "id": "ILMN",
+      "name": "イルミナ",
+      "name_en": "Illumina",
+      "market": "US",
+      "role": "leader",
+      "industry": "medical",
+      "category": "検査・診断・研究",
+      "lang": "en",
+      "tz": "America/New_York",
+      "usual_time": "16:05",
+      "ir_url": "https://investor.illumina.com/phoenix.zhtml?c=121127&p=IROL-irhome",
+      "sources": [
+        {
+          "url": "https://investor.illumina.com/phoenix.zhtml?c=121127&p=IROL-irhome"
+        }
+      ],
+      "manual": true,
+      "manual_reason": "会社のサイトが自動取得を断っているか、予定のページから決算日を機械で読めないため、Yahoo Finance の予定日と、定期の確認（manual_dates.json）で補う（2026-12-26 確認）",
+      "about": "遺伝子を読む機械で世界首位の会社です。"
+    },
+    {
+      "id": "A",
+      "name": "アジレント・テクノロジー",
+      "name_en": "Agilent Technologies",
+      "market": "US",
+      "role": "leader",
+      "industry": "medical",
+      "category": "検査・診断・研究",
+      "lang": "en",
+      "tz": "America/New_York",
+      "usual_time": "16:05",
+      "ir_url": "https://www.investor.agilent.com/phoenix.zhtml?c=103274&p=irol-irhome",
+      "sources": [
+        {
+          "url": "https://www.investor.agilent.com/phoenix.zhtml?c=103274&p=irol-irhome"
+        }
+      ],
+      "manual": true,
+      "manual_reason": "会社のサイトが自動取得を断っているか、予定のページから決算日を機械で読めないため、Yahoo Finance の予定日と、定期の確認（manual_dates.json）で補う（2026-12-26 確認）",
+      "about": "薬や食品の成分を調べる分析の機器の大手。10月が決算期です。"
+    },
+    {
+      "id": "WAT",
+      "name": "ウォーターズ",
+      "name_en": "Waters",
+      "market": "US",
+      "role": "leader",
+      "industry": "medical",
+      "category": "検査・診断・研究",
+      "lang": "en",
+      "tz": "America/New_York",
+      "usual_time": "07:00",
+      "ir_url": "https://www.waters.com/waters/en_US/Investors/nav.htm?locale=en_US&cid=134614445",
+      "sources": [
+        {
+          "url": "https://www.waters.com/waters/en_US/Investors/nav.htm?locale=en_US&cid=134614445"
+        }
+      ],
+      "manual": true,
+      "manual_reason": "会社のサイトが自動取得を断っているか、予定のページから決算日を機械で読めないため、Yahoo Finance の予定日と、定期の確認（manual_dates.json）で補う（2026-12-26 確認）",
+      "about": "液体の成分を分けて調べる機器の大手です。"
+    },
+    {
+      "id": "MTD",
+      "name": "メトラー・トレド",
+      "name_en": "Mettler-Toledo",
+      "market": "US",
+      "role": "leader",
+      "industry": "medical",
+      "category": "検査・診断・研究",
+      "lang": "en",
+      "tz": "America/New_York",
+      "usual_time": "16:10",
+      "ir_url": "https://investor.mt.com/phoenix.zhtml?c=116541&p=irol-irhome",
+      "sources": [
+        {
+          "url": "https://investor.mt.com/phoenix.zhtml?c=116541&p=irol-irhome"
+        }
+      ],
+      "manual": true,
+      "manual_reason": "会社のサイトが自動取得を断っているか、予定のページから決算日を機械で読めないため、Yahoo Finance の予定日と、定期の確認（manual_dates.json）で補う（2026-12-26 確認）",
+      "about": "研究所や工場で使う精密なはかりで世界首位です。"
+    },
+    {
+      "id": "BRKR",
+      "name": "ブルカー",
+      "name_en": "Bruker",
+      "market": "US",
+      "role": "leader",
+      "industry": "medical",
+      "category": "検査・診断・研究",
+      "lang": "en",
+      "tz": "America/New_York",
+      "usual_time": "07:00",
+      "ir_url": "https://ir.bruker.com/phoenix.zhtml?c=121496&p=irol-IRHome",
+      "sources": [
+        {
+          "url": "https://ir.bruker.com/phoenix.zhtml?c=121496&p=irol-IRHome"
+        }
+      ],
+      "manual": true,
+      "manual_reason": "会社のサイトが自動取得を断っているか、予定のページから決算日を機械で読めないため、Yahoo Finance の予定日と、定期の確認（manual_dates.json）で補う（2026-12-26 確認）",
+      "about": "分子の形を調べる研究用の装置の会社です。"
+    },
+    {
+      "id": "BIO",
+      "name": "バイオ・ラッド",
+      "name_en": "Bio-Rad",
+      "market": "US",
+      "role": "leader",
+      "industry": "medical",
+      "category": "検査・診断・研究",
+      "lang": "en",
+      "tz": "America/New_York",
+      "usual_time": "16:10",
+      "ir_url": "https://www.bio-rad.com",
+      "sources": [
+        {
+          "url": "https://www.bio-rad.com"
+        }
+      ],
+      "manual": true,
+      "manual_reason": "会社のサイトが自動取得を断っているか、予定のページから決算日を機械で読めないため、Yahoo Finance の予定日と、定期の確認（manual_dates.json）で補う（2026-12-26 確認）",
+      "about": "研究と血液検査の試薬や機器の会社です。"
+    },
+    {
+      "id": "QGEN",
+      "name": "キアゲン",
+      "name_en": "QIAGEN",
+      "market": "INTL",
+      "role": "leader",
+      "industry": "medical",
+      "category": "検査・診断・研究",
+      "lang": "en",
+      "tz": "America/New_York",
+      "usual_time": "16:05",
+      "ir_url": "https://www.qiagen.com",
+      "sources": [
+        {
+          "url": "https://www.qiagen.com"
+        }
+      ],
+      "manual": true,
+      "manual_reason": "会社のサイトが自動取得を断っているか、予定のページから決算日を機械で読めないため、Yahoo Finance の予定日と、定期の確認（manual_dates.json）で補う（2026-12-26 確認）",
+      "about": "DNAを取り出す試薬と感染症の検査の会社です。"
+    },
+    {
+      "id": "TEM",
+      "name": "テンパスAI",
+      "name_en": "Tempus AI",
+      "market": "US",
+      "role": "leader",
+      "industry": "medical",
+      "category": "検査・診断・研究",
+      "lang": "en",
+      "tz": "America/New_York",
+      "usual_time": "16:05",
+      "ir_url": "https://www.tempus.com",
+      "sources": [
+        {
+          "url": "https://www.tempus.com"
+        }
+      ],
+      "manual": true,
+      "manual_reason": "会社のサイトが自動取得を断っているか、予定のページから決算日を機械で読めないため、Yahoo Finance の予定日と、定期の確認（manual_dates.json）で補う（2026-12-26 確認）",
+      "about": "がんの遺伝子の検査と診療の記録を、AIで治療に役立てる会社です。"
+    },
+    {
+      "id": "LH",
+      "name": "ラボコープ",
+      "name_en": "Labcorp",
+      "market": "US",
+      "role": "leader",
+      "industry": "medical",
+      "category": "検査・診断・研究",
+      "lang": "en",
+      "tz": "America/New_York",
+      "usual_time": "06:00",
+      "ir_url": "https://www.labcorp.com",
+      "sources": [
+        {
+          "url": "https://www.labcorp.com"
+        }
+      ],
+      "manual": true,
+      "manual_reason": "会社のサイトが自動取得を断っているか、予定のページから決算日を機械で読めないため、Yahoo Finance の予定日と、定期の確認（manual_dates.json）で補う（2026-12-26 確認）",
+      "about": "血液検査の受託で米国の最大手のひとつです。"
+    },
+    {
+      "id": "DGX",
+      "name": "クエスト・ダイアグノスティクス",
+      "name_en": "Quest Diagnostics",
+      "market": "US",
+      "role": "leader",
+      "industry": "medical",
+      "category": "検査・診断・研究",
+      "lang": "en",
+      "tz": "America/New_York",
+      "usual_time": "06:45",
+      "ir_url": "https://ir.questdiagnostics.com/phoenix.zhtml?c=82068&p=irol-stockquote",
+      "sources": [
+        {
+          "url": "https://ir.questdiagnostics.com/phoenix.zhtml?c=82068&p=irol-stockquote"
+        }
+      ],
+      "manual": true,
+      "manual_reason": "会社のサイトが自動取得を断っているか、予定のページから決算日を機械で読めないため、Yahoo Finance の予定日と、定期の確認（manual_dates.json）で補う（2026-12-26 確認）",
+      "about": "血液検査の受託で米国の最大手のひとつです。"
+    },
+    {
+      "id": "RVTY",
+      "name": "レビティ",
+      "name_en": "Revvity",
+      "market": "US",
+      "role": "leader",
+      "industry": "medical",
+      "category": "検査・診断・研究",
+      "lang": "en",
+      "tz": "America/New_York",
+      "usual_time": "06:00",
+      "ir_url": "https://www.perkinelmer.com/OurCompany/Investors/default.xhtml",
+      "sources": [
+        {
+          "url": "https://www.perkinelmer.com/OurCompany/Investors/default.xhtml"
+        }
+      ],
+      "manual": true,
+      "manual_reason": "会社のサイトが自動取得を断っているか、予定のページから決算日を機械で読めないため、Yahoo Finance の予定日と、定期の確認（manual_dates.json）で補う（2026-12-26 確認）",
+      "about": "新生児の病気の検査と、研究用の試薬の会社です。"
+    },
+    {
+      "id": "TWST",
+      "name": "ツイスト・バイオサイエンス",
+      "name_en": "Twist Bioscience",
+      "market": "US",
+      "role": "leader",
+      "industry": "medical",
+      "category": "検査・診断・研究",
+      "lang": "en",
+      "tz": "America/New_York",
+      "usual_time": "08:00",
+      "ir_url": "https://www.twistbioscience.com",
+      "sources": [
+        {
+          "url": "https://www.twistbioscience.com"
+        }
+      ],
+      "manual": true,
+      "manual_reason": "会社のサイトが自動取得を断っているか、予定のページから決算日を機械で読めないため、Yahoo Finance の予定日と、定期の確認（manual_dates.json）で補う（2026-12-26 確認）",
+      "about": "半導体の技術でDNAを合成する会社です。"
+    },
+    {
+      "id": "TXG",
+      "name": "10xゲノミクス",
+      "name_en": "10x Genomics",
+      "market": "US",
+      "role": "leader",
+      "industry": "medical",
+      "category": "検査・診断・研究",
+      "lang": "en",
+      "tz": "America/New_York",
+      "usual_time": "16:05",
+      "ir_url": "https://www.10xgenomics.com",
+      "sources": [
+        {
+          "url": "https://www.10xgenomics.com"
+        }
+      ],
+      "manual": true,
+      "manual_reason": "会社のサイトが自動取得を断っているか、予定のページから決算日を機械で読めないため、Yahoo Finance の予定日と、定期の確認（manual_dates.json）で補う（2026-12-26 確認）",
+      "about": "細胞を1つずつ調べる装置の会社です。"
+    },
+    {
+      "id": "CAI",
+      "name": "カリス・ライフサイエンス",
+      "name_en": "Caris Life Sciences",
+      "market": "US",
+      "role": "leader",
+      "industry": "medical",
+      "category": "検査・診断・研究",
+      "lang": "en",
+      "tz": "America/New_York",
+      "usual_time": "16:05",
+      "ir_url": "https://www.carislifesciences.com",
+      "sources": [
+        {
+          "url": "https://www.carislifesciences.com"
+        }
+      ],
+      "manual": true,
+      "manual_reason": "会社のサイトが自動取得を断っているか、予定のページから決算日を機械で読めないため、Yahoo Finance の予定日と、定期の確認（manual_dates.json）で補う（2026-12-26 確認）",
+      "about": "がんの遺伝子をくわしく調べ、AIで分析する会社です。"
+    },
+    {
+      "id": "BIM.PA",
+      "name": "ビオメリュー",
+      "name_en": "bioMérieux",
+      "market": "INTL",
+      "role": "leader",
+      "industry": "medical",
+      "category": "検査・診断・研究",
+      "lang": "en",
+      "tz": "Europe/Paris",
+      "ir_url": "https://www.biomerieux.com",
+      "sources": [
+        {
+          "url": "https://www.biomerieux.com"
+        }
+      ],
+      "manual": true,
+      "manual_reason": "会社のサイトが自動取得を断っているか、予定のページから決算日を機械で読めないため、Yahoo Finance の予定日と、定期の確認（manual_dates.json）で補う（2026-12-26 確認）",
+      "about": "感染症の検査で世界の大手。フランスの会社です。"
+    },
+    {
+      "id": "ERF.PA",
+      "name": "ユーロフィン・サイエンティフィック",
+      "name_en": "Eurofins Scientific",
+      "market": "INTL",
+      "role": "leader",
+      "industry": "medical",
+      "category": "検査・診断・研究",
+      "lang": "en",
+      "tz": "Europe/Paris",
+      "ir_url": "https://www.eurofins.com/en/investors/calendar/",
+      "sources": [
+        {
+          "url": "https://www.eurofins.com/en/investors/calendar/",
+          "next_only": true,
+          "style": "calendar"
+        }
+      ],
+      "about": "食品や薬、環境の検査を受託する世界の大手です。"
+    },
+    {
+      "id": "DIM.PA",
+      "name": "ザルトリウス・ステディム・バイオテック",
+      "name_en": "Sartorius Stedim Biotech",
+      "market": "INTL",
+      "role": "leader",
+      "industry": "medical",
+      "category": "検査・診断・研究",
+      "lang": "en",
+      "tz": "Europe/Paris",
+      "ir_url": "https://www.sartorius.com",
+      "sources": [
+        {
+          "url": "https://www.sartorius.com"
+        }
+      ],
+      "manual": true,
+      "manual_reason": "会社のサイトが自動取得を断っているか、予定のページから決算日を機械で読めないため、Yahoo Finance の予定日と、定期の確認（manual_dates.json）で補う（2026-12-26 確認）",
+      "about": "バイオの薬を作るときに使う袋やフィルターの大手です。"
+    },
+    {
+      "id": "SHL.AX",
+      "name": "ソニック・ヘルスケア",
+      "name_en": "Sonic Healthcare",
+      "market": "INTL",
+      "role": "leader",
+      "industry": "medical",
+      "category": "検査・診断・研究",
+      "lang": "en",
+      "tz": "Australia/Sydney",
+      "ir_url": "https://www.sonichealthcare.com",
+      "sources": [
+        {
+          "url": "https://www.sonichealthcare.com"
+        }
+      ],
+      "manual": true,
+      "manual_reason": "会社のサイトが自動取得を断っているか、予定のページから決算日を機械で読めないため、Yahoo Finance の予定日と、定期の確認（manual_dates.json）で補う（2026-12-26 確認）",
+      "about": "オーストラリアやドイツなどで血液検査を受託する大手です。"
+    },
+    {
+      "id": "HCA",
+      "name": "HCAヘルスケア",
+      "name_en": "HCA Healthcare",
+      "market": "US",
+      "role": "leader",
+      "industry": "medical",
+      "category": "病院・介護",
+      "lang": "en",
+      "tz": "America/New_York",
+      "usual_time": "08:25",
+      "ir_url": "https://phx.corporate-ir.net/phoenix.zhtml?c=63489&p=irol-homeprofile",
+      "sources": [
+        {
+          "url": "https://phx.corporate-ir.net/phoenix.zhtml?c=63489&p=irol-homeprofile"
+        }
+      ],
+      "manual": true,
+      "manual_reason": "会社のサイトが自動取得を断っているか、予定のページから決算日を機械で読めないため、Yahoo Finance の予定日と、定期の確認（manual_dates.json）で補う（2026-12-26 確認）",
+      "about": "米国最大の病院のチェーンです。"
+    },
+    {
+      "id": "THC",
+      "name": "テネット・ヘルスケア",
+      "name_en": "Tenet Healthcare",
+      "market": "US",
+      "role": "leader",
+      "industry": "medical",
+      "category": "病院・介護",
+      "lang": "en",
+      "tz": "America/New_York",
+      "usual_time": "06:30",
+      "ir_url": "https://www.tenethealth.com/investors/pages/default.aspx",
+      "sources": [
+        {
+          "url": "https://www.tenethealth.com/investors/pages/default.aspx"
+        }
+      ],
+      "manual": true,
+      "manual_reason": "会社のサイトが自動取得を断っているか、予定のページから決算日を機械で読めないため、Yahoo Finance の予定日と、定期の確認（manual_dates.json）で補う（2026-12-26 確認）",
+      "about": "病院と、日帰り手術の施設を運営する米国の大手です。"
+    },
+    {
+      "id": "UHS",
+      "name": "ユニバーサル・ヘルス・サービシズ",
+      "name_en": "Universal Health Services",
+      "market": "US",
+      "role": "leader",
+      "industry": "medical",
+      "category": "病院・介護",
+      "lang": "en",
+      "tz": "America/New_York",
+      "usual_time": "16:30",
+      "ir_url": "https://ir.uhsinc.com/phoenix.zhtml?c=105817&p=irol-IRHome",
+      "sources": [
+        {
+          "url": "https://ir.uhsinc.com/phoenix.zhtml?c=105817&p=irol-IRHome"
+        }
+      ],
+      "manual": true,
+      "manual_reason": "会社のサイトが自動取得を断っているか、予定のページから決算日を機械で読めないため、Yahoo Finance の予定日と、定期の確認（manual_dates.json）で補う（2026-12-26 確認）",
+      "about": "総合病院と精神科の病院を運営する会社です。"
+    },
+    {
+      "id": "CYH",
+      "name": "コミュニティ・ヘルス・システムズ",
+      "name_en": "Community Health Systems",
+      "market": "US",
+      "role": "leader",
+      "industry": "medical",
+      "category": "病院・介護",
+      "lang": "en",
+      "tz": "America/New_York",
+      "usual_time": "16:15",
+      "ir_url": "https://www.chs.net/investor/index.html",
+      "sources": [
+        {
+          "url": "https://www.chs.net/investor/index.html"
+        }
+      ],
+      "manual": true,
+      "manual_reason": "会社のサイトが自動取得を断っているか、予定のページから決算日を機械で読めないため、Yahoo Finance の予定日と、定期の確認（manual_dates.json）で補う（2026-12-26 確認）",
+      "about": "米国の地方の病院を運営する会社です。"
+    },
+    {
+      "id": "DVA",
+      "name": "ダヴィータ",
+      "name_en": "DaVita",
+      "market": "US",
+      "role": "leader",
+      "industry": "medical",
+      "category": "病院・介護",
+      "lang": "en",
+      "tz": "America/New_York",
+      "usual_time": "16:05",
+      "ir_url": "https://phx.corporate-ir.net/phoenix.zhtml?c=76556&p=irol-irhome",
+      "sources": [
+        {
+          "url": "https://phx.corporate-ir.net/phoenix.zhtml?c=76556&p=irol-irhome"
+        }
+      ],
+      "manual": true,
+      "manual_reason": "会社のサイトが自動取得を断っているか、予定のページから決算日を機械で読めないため、Yahoo Finance の予定日と、定期の確認（manual_dates.json）で補う（2026-12-26 確認）",
+      "about": "透析の施設で米国の大手。バフェット氏の会社が大株主です。"
+    },
+    {
+      "id": "EHC",
+      "name": "エンコンパス・ヘルス",
+      "name_en": "Encompass Health",
+      "market": "US",
+      "role": "leader",
+      "industry": "medical",
+      "category": "病院・介護",
+      "lang": "en",
+      "tz": "America/New_York",
+      "usual_time": "16:15",
+      "ir_url": "https://www.encompasshealth.com",
+      "sources": [
+        {
+          "url": "https://www.encompasshealth.com"
+        }
+      ],
+      "manual": true,
+      "manual_reason": "会社のサイトが自動取得を断っているか、予定のページから決算日を機械で読めないため、Yahoo Finance の予定日と、定期の確認（manual_dates.json）で補う（2026-12-26 確認）",
+      "about": "リハビリ専門の病院で米国最大です。"
+    },
+    {
+      "id": "ENSG",
+      "name": "エンサイン・グループ",
+      "name_en": "Ensign Group",
+      "market": "US",
+      "role": "leader",
+      "industry": "medical",
+      "category": "病院・介護",
+      "lang": "en",
+      "tz": "America/New_York",
+      "usual_time": "16:05",
+      "ir_url": "https://ensigngroup.net",
+      "sources": [
+        {
+          "url": "https://ensigngroup.net"
+        }
+      ],
+      "manual": true,
+      "manual_reason": "会社のサイトが自動取得を断っているか、予定のページから決算日を機械で読めないため、Yahoo Finance の予定日と、定期の確認（manual_dates.json）で補う（2026-12-26 確認）",
+      "about": "退院後の看護とリハビリの施設を運営します。"
+    },
+    {
+      "id": "SGRY",
+      "name": "サージェリー・パートナーズ",
+      "name_en": "Surgery Partners",
+      "market": "US",
+      "role": "leader",
+      "industry": "medical",
+      "category": "病院・介護",
+      "lang": "en",
+      "tz": "America/New_York",
+      "usual_time": "06:30",
+      "ir_url": "https://surgerypartners.com",
+      "sources": [
+        {
+          "url": "https://surgerypartners.com"
+        }
+      ],
+      "manual": true,
+      "manual_reason": "会社のサイトが自動取得を断っているか、予定のページから決算日を機械で読めないため、Yahoo Finance の予定日と、定期の確認（manual_dates.json）で補う（2026-12-26 確認）",
+      "about": "日帰り手術の施設を運営する会社です。"
+    },
+    {
+      "id": "ACHC",
+      "name": "アカディア・ヘルスケア",
+      "name_en": "Acadia Healthcare",
+      "market": "US",
+      "role": "leader",
+      "industry": "medical",
+      "category": "病院・介護",
+      "lang": "en",
+      "tz": "America/New_York",
+      "usual_time": "16:05",
+      "ir_url": "https://phx.corporate-ir.net/phoenix.zhtml?c=71354&p=irol-irhome",
+      "sources": [
+        {
+          "url": "https://phx.corporate-ir.net/phoenix.zhtml?c=71354&p=irol-irhome"
+        }
+      ],
+      "manual": true,
+      "manual_reason": "会社のサイトが自動取得を断っているか、予定のページから決算日を機械で読めないため、Yahoo Finance の予定日と、定期の確認（manual_dates.json）で補う（2026-12-26 確認）",
+      "about": "心の病気と依存症の治療の施設を運営します。"
+    },
+    {
+      "id": "CHE",
+      "name": "ケメド",
+      "name_en": "Chemed",
+      "market": "US",
+      "role": "leader",
+      "industry": "medical",
+      "category": "病院・介護",
+      "lang": "en",
+      "tz": "America/New_York",
+      "usual_time": "16:15",
+      "ir_url": "https://www.chemed.com",
+      "sources": [
+        {
+          "url": "https://www.chemed.com"
+        }
+      ],
+      "manual": true,
+      "manual_reason": "会社のサイトが自動取得を断っているか、予定のページから決算日を機械で読めないため、Yahoo Finance の予定日と、定期の確認（manual_dates.json）で補う（2026-12-26 確認）",
+      "about": "終末期のケアと、配管の修理という2つの事業を持つ会社です。"
+    },
+    {
+      "id": "FMS",
+      "name": "フレゼニウス・メディカルケア",
+      "name_en": "Fresenius Medical Care",
+      "market": "INTL",
+      "role": "leader",
+      "industry": "medical",
+      "category": "病院・介護",
+      "lang": "en",
+      "tz": "Europe/Berlin",
+      "ir_url": "https://www.freseniusmedicalcare.com",
+      "sources": [
+        {
+          "url": "https://www.freseniusmedicalcare.com"
+        }
+      ],
+      "manual": true,
+      "manual_reason": "会社のサイトが自動取得を断っているか、予定のページから決算日を機械で読めないため、Yahoo Finance の予定日と、定期の確認（manual_dates.json）で補う（2026-12-26 確認）",
+      "about": "透析の施設と装置で世界首位。ドイツの会社です。"
+    },
+    {
+      "id": "FRE.DE",
+      "name": "フレゼニウス",
+      "name_en": "Fresenius",
+      "market": "INTL",
+      "role": "leader",
+      "industry": "medical",
+      "category": "病院・介護",
+      "lang": "en",
+      "tz": "Europe/Berlin",
+      "ir_url": "https://www.fresenius.com",
+      "sources": [
+        {
+          "url": "https://www.fresenius.com"
+        }
+      ],
+      "manual": true,
+      "manual_reason": "会社のサイトが自動取得を断っているか、予定のページから決算日を機械で読めないため、Yahoo Finance の予定日と、定期の確認（manual_dates.json）で補う（2026-12-26 確認）",
+      "about": "病院と、点滴の薬の会社カビを持つドイツの大手です。"
+    },
+    {
+      "id": "UNH",
+      "name": "ユナイテッドヘルス・グループ",
+      "name_en": "UnitedHealth Group",
+      "market": "US",
+      "role": "leader",
+      "industry": "medical",
+      "category": "薬局・卸・医療保険",
+      "lang": "en",
+      "tz": "America/New_York",
+      "usual_time": "05:55",
+      "ir_url": "https://www.unitedhealthgroup.com",
+      "sources": [
+        {
+          "url": "https://www.unitedhealthgroup.com",
+          "next_only": true,
+          "style": "calendar"
+        }
+      ],
+      "about": "米国最大の医療保険の会社。診療所や薬の管理の会社も持ち、ダウ平均の銘柄です。"
+    },
+    {
+      "id": "ELV",
+      "name": "エレバンス・ヘルス",
+      "name_en": "Elevance Health",
+      "market": "US",
+      "role": "leader",
+      "industry": "medical",
+      "category": "薬局・卸・医療保険",
+      "lang": "en",
+      "tz": "America/New_York",
+      "usual_time": "06:00",
+      "ir_url": "https://ir.wellpoint.com/phoenix.zhtml?c=130104&p=irol-irHome",
+      "sources": [
+        {
+          "url": "https://ir.wellpoint.com/phoenix.zhtml?c=130104&p=irol-irHome"
+        }
+      ],
+      "manual": true,
+      "manual_reason": "会社のサイトが自動取得を断っているか、予定のページから決算日を機械で読めないため、Yahoo Finance の予定日と、定期の確認（manual_dates.json）で補う（2026-12-26 確認）",
+      "about": "「ブルークロス」の名前で知られる米国の医療保険の大手です。"
+    },
+    {
+      "id": "CI",
+      "name": "シグナ",
+      "name_en": "Cigna",
+      "market": "US",
+      "role": "leader",
+      "industry": "medical",
+      "category": "薬局・卸・医療保険",
+      "lang": "en",
+      "tz": "America/New_York",
+      "usual_time": "06:00",
+      "ir_url": "https://investors.thecignagroup.com/events-and-presentations/default.aspx",
+      "sources": [
+        {
+          "url": "https://investors.thecignagroup.com/events-and-presentations/default.aspx",
+          "next_only": true,
+          "render": true,
+          "style": "calendar"
+        }
+      ],
+      "about": "会社向けの医療保険と、薬の代金の管理の大手です。"
+    },
+    {
+      "id": "HUM",
+      "name": "ヒューマナ",
+      "name_en": "Humana",
+      "market": "US",
+      "role": "leader",
+      "industry": "medical",
+      "category": "薬局・卸・医療保険",
+      "lang": "en",
+      "tz": "America/New_York",
+      "usual_time": "06:30",
+      "ir_url": "https://phx.corporate-ir.net/phoenix.zhtml?c=92913&p=irol-irhome",
+      "sources": [
+        {
+          "url": "https://phx.corporate-ir.net/phoenix.zhtml?c=92913&p=irol-irhome"
+        }
+      ],
+      "manual": true,
+      "manual_reason": "会社のサイトが自動取得を断っているか、予定のページから決算日を機械で読めないため、Yahoo Finance の予定日と、定期の確認（manual_dates.json）で補う（2026-12-26 確認）",
+      "about": "高齢者向けの民間の医療保険（メディケア・アドバンテージ）が主力です。"
+    },
+    {
+      "id": "CNC",
+      "name": "センティーン",
+      "name_en": "Centene",
+      "market": "US",
+      "role": "leader",
+      "industry": "medical",
+      "category": "薬局・卸・医療保険",
+      "lang": "en",
+      "tz": "America/New_York",
+      "usual_time": "06:00",
+      "ir_url": "https://www.centene.com/investors/",
+      "sources": [
+        {
+          "url": "https://www.centene.com/investors/"
+        }
+      ],
+      "manual": true,
+      "manual_reason": "会社のサイトが自動取得を断っているか、予定のページから決算日を機械で読めないため、Yahoo Finance の予定日と、定期の確認（manual_dates.json）で補う（2026-12-26 確認）",
+      "about": "所得の低い人向けの公的な医療保険を請け負う大手です。"
+    },
+    {
+      "id": "MOH",
+      "name": "モリーナ・ヘルスケア",
+      "name_en": "Molina Healthcare",
+      "market": "US",
+      "role": "leader",
+      "industry": "medical",
+      "category": "薬局・卸・医療保険",
+      "lang": "en",
+      "tz": "America/New_York",
+      "usual_time": "16:15",
+      "ir_url": "https://phx.corporate-ir.net/phoenix.zhtml?c=137837&p=irol-irhome",
+      "sources": [
+        {
+          "url": "https://phx.corporate-ir.net/phoenix.zhtml?c=137837&p=irol-irhome"
+        }
+      ],
+      "manual": true,
+      "manual_reason": "会社のサイトが自動取得を断っているか、予定のページから決算日を機械で読めないため、Yahoo Finance の予定日と、定期の確認（manual_dates.json）で補う（2026-12-26 確認）",
+      "about": "所得の低い人向けの医療保険を請け負う会社です。"
+    },
+    {
+      "id": "OSCR",
+      "name": "オスカー・ヘルス",
+      "name_en": "Oscar Health",
+      "market": "US",
+      "role": "leader",
+      "industry": "medical",
+      "category": "薬局・卸・医療保険",
+      "lang": "en",
+      "tz": "America/New_York",
+      "usual_time": "06:00",
+      "ir_url": "https://www.hioscar.com",
+      "sources": [
+        {
+          "url": "https://www.hioscar.com"
+        }
+      ],
+      "manual": true,
+      "manual_reason": "会社のサイトが自動取得を断っているか、予定のページから決算日を機械で読めないため、Yahoo Finance の予定日と、定期の確認（manual_dates.json）で補う（2026-12-26 確認）",
+      "about": "アプリが使いやすい、個人向けの医療保険の会社です。"
+    },
+    {
+      "id": "ALHC",
+      "name": "アラインメント・ヘルスケア",
+      "name_en": "Alignment Healthcare",
+      "market": "US",
+      "role": "leader",
+      "industry": "medical",
+      "category": "薬局・卸・医療保険",
+      "lang": "en",
+      "tz": "America/New_York",
+      "usual_time": "16:05",
+      "ir_url": "https://www.alignmenthealth.com",
+      "sources": [
+        {
+          "url": "https://www.alignmenthealth.com"
+        }
+      ],
+      "manual": true,
+      "manual_reason": "会社のサイトが自動取得を断っているか、予定のページから決算日を機械で読めないため、Yahoo Finance の予定日と、定期の確認（manual_dates.json）で補う（2026-12-26 確認）",
+      "about": "高齢者向けの医療保険の会社です。"
+    },
+    {
+      "id": "CLOV",
+      "name": "クローバー・ヘルス",
+      "name_en": "Clover Health",
+      "market": "US",
+      "role": "leader",
+      "industry": "medical",
+      "category": "薬局・卸・医療保険",
+      "lang": "en",
+      "tz": "America/New_York",
+      "usual_time": "16:05",
+      "ir_url": "https://www.cloverhealth.com",
+      "sources": [
+        {
+          "url": "https://www.cloverhealth.com"
+        }
+      ],
+      "manual": true,
+      "manual_reason": "会社のサイトが自動取得を断っているか、予定のページから決算日を機械で読めないため、Yahoo Finance の予定日と、定期の確認（manual_dates.json）で補う（2026-12-26 確認）",
+      "about": "AIで医師を助ける仕組みを持つ、高齢者向けの医療保険の会社です。"
+    },
+    {
+      "id": "MCK",
+      "name": "マッケソン",
+      "name_en": "McKesson",
+      "market": "US",
+      "role": "leader",
+      "industry": "medical",
+      "category": "薬局・卸・医療保険",
+      "lang": "en",
+      "tz": "America/New_York",
+      "usual_time": "16:05",
+      "ir_url": "https://www.mckesson.com/investors/stock-information/stock-information/",
+      "sources": [
+        {
+          "url": "https://www.mckesson.com/investors/stock-information/stock-information/"
+        }
+      ],
+      "manual": true,
+      "manual_reason": "会社のサイトが自動取得を断っているか、予定のページから決算日を機械で読めないため、Yahoo Finance の予定日と、定期の確認（manual_dates.json）で補う（2026-12-26 確認）",
+      "about": "薬の卸で米国首位。3月が決算期です。"
+    },
+    {
+      "id": "COR",
+      "name": "センコラ",
+      "name_en": "Cencora",
+      "market": "US",
+      "role": "leader",
+      "industry": "medical",
+      "category": "薬局・卸・医療保険",
+      "lang": "en",
+      "tz": "America/New_York",
+      "usual_time": "06:30",
+      "ir_url": "https://www.amerisourcebergen.com/investor/phoenix.zhtml?c=61181&p=irol-irhome",
+      "sources": [
+        {
+          "url": "https://www.amerisourcebergen.com/investor/phoenix.zhtml?c=61181&p=irol-irhome"
+        }
+      ],
+      "manual": true,
+      "manual_reason": "会社のサイトが自動取得を断っているか、予定のページから決算日を機械で読めないため、Yahoo Finance の予定日と、定期の確認（manual_dates.json）で補う（2026-12-26 確認）",
+      "about": "薬の卸の米国大手。もとのアメリソース・バーゲンです。"
+    },
+    {
+      "id": "CAH",
+      "name": "カーディナルヘルス",
+      "name_en": "Cardinal Health",
+      "market": "US",
+      "role": "leader",
+      "industry": "medical",
+      "category": "薬局・卸・医療保険",
+      "lang": "en",
+      "tz": "America/New_York",
+      "usual_time": "06:45",
+      "ir_url": "https://ir.cardinalhealth.com/",
+      "sources": [
+        {
+          "url": "https://ir.cardinalhealth.com/"
+        }
+      ],
+      "manual": true,
+      "manual_reason": "会社のサイトが自動取得を断っているか、予定のページから決算日を機械で読めないため、Yahoo Finance の予定日と、定期の確認（manual_dates.json）で補う（2026-12-26 確認）",
+      "about": "薬と医療用品の卸の米国大手。6月が決算期です。"
+    },
+    {
+      "id": "OPCH",
+      "name": "オプション・ケア・ヘルス",
+      "name_en": "Option Care Health",
+      "market": "US",
+      "role": "leader",
+      "industry": "medical",
+      "category": "病院・介護",
+      "lang": "en",
+      "tz": "America/New_York",
+      "usual_time": "07:00",
+      "ir_url": "https://www.mimhp.com/mimpages/irpage.html",
+      "sources": [
+        {
+          "url": "https://www.mimhp.com/mimpages/irpage.html"
+        }
+      ],
+      "manual": true,
+      "manual_reason": "会社のサイトが自動取得を断っているか、予定のページから決算日を機械で読めないため、Yahoo Finance の予定日と、定期の確認（manual_dates.json）で補う（2026-12-26 確認）",
+      "about": "自宅で点滴の治療を受ける人を支える会社です。"
+    },
+    {
+      "id": "BTSG",
+      "name": "ブライトスプリング・ヘルス",
+      "name_en": "BrightSpring Health",
+      "market": "US",
+      "role": "leader",
+      "industry": "medical",
+      "category": "病院・介護",
+      "lang": "en",
+      "tz": "America/New_York",
+      "usual_time": "06:30",
+      "ir_url": "https://www.brightspringhealth.com",
+      "sources": [
+        {
+          "url": "https://www.brightspringhealth.com"
+        }
+      ],
+      "manual": true,
+      "manual_reason": "会社のサイトが自動取得を断っているか、予定のページから決算日を機械で読めないため、Yahoo Finance の予定日と、定期の確認（manual_dates.json）で補う（2026-12-26 確認）",
+      "about": "自宅や施設で暮らす人に、薬と介護を届ける会社です。"
+    },
+    {
+      "id": "VEEV",
+      "name": "ヴィーバ・システムズ",
+      "name_en": "Veeva Systems",
+      "market": "US",
+      "role": "leader",
+      "industry": "medical",
+      "category": "医療IT・人材",
+      "lang": "en",
+      "tz": "America/New_York",
+      "usual_time": "16:05",
+      "ir_url": "https://www.veeva.com",
+      "sources": [
+        {
+          "url": "https://www.veeva.com"
+        }
+      ],
+      "manual": true,
+      "manual_reason": "会社のサイトが自動取得を断っているか、予定のページから決算日を機械で読めないため、Yahoo Finance の予定日と、定期の確認（manual_dates.json）で補う（2026-12-26 確認）",
+      "about": "製薬会社の営業や治験のクラウドのソフトで首位。1月が決算期です。"
+    },
+    {
+      "id": "DOCS",
+      "name": "ドキシミティ",
+      "name_en": "Doximity",
+      "market": "US",
+      "role": "leader",
+      "industry": "medical",
+      "category": "医療IT・人材",
+      "lang": "en",
+      "tz": "America/New_York",
+      "usual_time": "16:05",
+      "ir_url": "https://www.doximity.com",
+      "sources": [
+        {
+          "url": "https://www.doximity.com"
+        }
+      ],
+      "manual": true,
+      "manual_reason": "会社のサイトが自動取得を断っているか、予定のページから決算日を機械で読めないため、Yahoo Finance の予定日と、定期の確認（manual_dates.json）で補う（2026-12-26 確認）",
+      "about": "米国の医師の8割以上が登録する、医師専用の交流サイトの会社です。"
+    },
+    {
+      "id": "HIMS",
+      "name": "ヒムズ・アンド・ハーズ・ヘルス",
+      "name_en": "Hims & Hers Health",
+      "market": "US",
+      "role": "leader",
+      "industry": "medical",
+      "category": "医療IT・人材",
+      "lang": "en",
+      "tz": "America/New_York",
+      "usual_time": "16:05",
+      "ir_url": "https://www.hims.com",
+      "sources": [
+        {
+          "url": "https://www.hims.com"
+        }
+      ],
+      "manual": true,
+      "manual_reason": "会社のサイトが自動取得を断っているか、予定のページから決算日を機械で読めないため、Yahoo Finance の予定日と、定期の確認（manual_dates.json）で補う（2026-12-26 確認）",
+      "about": "スマホで診察を受け、やせ薬や髪の薬が家に届くサービスの会社です。"
+    },
+    {
+      "id": "TDOC",
+      "name": "テラドック・ヘルス",
+      "name_en": "Teladoc Health",
+      "market": "US",
+      "role": "leader",
+      "industry": "medical",
+      "category": "医療IT・人材",
+      "lang": "en",
+      "tz": "America/New_York",
+      "usual_time": "16:05",
+      "ir_url": "https://www.teladochealth.com",
+      "sources": [
+        {
+          "url": "https://www.teladochealth.com"
+        }
+      ],
+      "manual": true,
+      "manual_reason": "会社のサイトが自動取得を断っているか、予定のページから決算日を機械で読めないため、Yahoo Finance の予定日と、定期の確認（manual_dates.json）で補う（2026-12-26 確認）",
+      "about": "電話やビデオで医師にかかれる遠隔の診療の大手です。"
+    },
+    {
+      "id": "WAY",
+      "name": "ウェイスター",
+      "name_en": "Waystar",
+      "market": "US",
+      "role": "leader",
+      "industry": "medical",
+      "category": "医療IT・人材",
+      "lang": "en",
+      "tz": "America/New_York",
+      "usual_time": "16:05",
+      "ir_url": "https://www.waystar.com",
+      "sources": [
+        {
+          "url": "https://www.waystar.com"
+        }
+      ],
+      "manual": true,
+      "manual_reason": "会社のサイトが自動取得を断っているか、予定のページから決算日を機械で読めないため、Yahoo Finance の予定日と、定期の確認（manual_dates.json）で補う（2026-12-26 確認）",
+      "about": "病院の医療費の請求をクラウドで楽にするソフトの会社です。"
+    },
+    {
+      "id": "GDRX",
+      "name": "グッドアールエックス",
+      "name_en": "GoodRx",
+      "market": "US",
+      "role": "leader",
+      "industry": "medical",
+      "category": "医療IT・人材",
+      "lang": "en",
+      "tz": "America/New_York",
+      "usual_time": "16:00",
+      "ir_url": "https://www.goodrx.com",
+      "sources": [
+        {
+          "url": "https://www.goodrx.com"
+        }
+      ],
+      "manual": true,
+      "manual_reason": "会社のサイトが自動取得を断っているか、予定のページから決算日を機械で読めないため、Yahoo Finance の予定日と、定期の確認（manual_dates.json）で補う（2026-12-26 確認）",
+      "about": "薬局ごとの薬の値段を比べ、割引券を配るアプリの会社です。"
+    },
+    {
+      "id": "HQY",
+      "name": "ヘルスエクイティ",
+      "name_en": "HealthEquity",
+      "market": "US",
+      "role": "leader",
+      "industry": "medical",
+      "category": "医療IT・人材",
+      "lang": "en",
+      "tz": "America/New_York",
+      "usual_time": "16:05",
+      "ir_url": "https://www.healthequity.com",
+      "sources": [
+        {
+          "url": "https://www.healthequity.com"
+        }
+      ],
+      "manual": true,
+      "manual_reason": "会社のサイトが自動取得を断っているか、予定のページから決算日を機械で読めないため、Yahoo Finance の予定日と、定期の確認（manual_dates.json）で補う（2026-12-26 確認）",
+      "about": "米国の医療費のための積立口座の大手。1月が決算期です。"
+    },
+    {
+      "id": "HNGE",
+      "name": "ヒンジ・ヘルス",
+      "name_en": "Hinge Health",
+      "market": "US",
+      "role": "leader",
+      "industry": "medical",
+      "category": "医療IT・人材",
+      "lang": "en",
+      "tz": "America/New_York",
+      "usual_time": "16:05",
+      "ir_url": "https://www.hingehealth.com",
+      "sources": [
+        {
+          "url": "https://www.hingehealth.com"
+        }
+      ],
+      "manual": true,
+      "manual_reason": "会社のサイトが自動取得を断っているか、予定のページから決算日を機械で読めないため、Yahoo Finance の予定日と、定期の確認（manual_dates.json）で補う（2026-12-26 確認）",
+      "about": "スマホとセンサーで、腰やひざの痛みの体操を教える会社です。"
+    },
+    {
+      "id": "PME.AX",
+      "name": "プロ・メディカス",
+      "name_en": "Pro Medicus",
+      "market": "INTL",
+      "role": "leader",
+      "industry": "medical",
+      "category": "医療IT・人材",
+      "lang": "en",
+      "tz": "Australia/Sydney",
+      "ir_url": "https://www.promed.com.au",
+      "sources": [
+        {
+          "url": "https://www.promed.com.au"
+        }
+      ],
+      "manual": true,
+      "manual_reason": "会社のサイトが自動取得を断っているか、予定のページから決算日を機械で読めないため、Yahoo Finance の予定日と、定期の確認（manual_dates.json）で補う（2026-12-26 確認）",
+      "about": "病院の画像を素早く見せるソフトの会社。オーストラリアの上場で、米国の大病院が主な客です。"
+    },
+    {
+      "id": "RHC.AX",
+      "name": "ラムゼイ・ヘルスケア",
+      "name_en": "Ramsay Health Care",
+      "market": "INTL",
+      "role": "leader",
+      "industry": "medical",
+      "category": "病院・介護",
+      "lang": "en",
+      "tz": "Australia/Sydney",
+      "ir_url": "https://www.ramsayhealth.com",
+      "sources": [
+        {
+          "url": "https://www.ramsayhealth.com"
+        }
+      ],
+      "manual": true,
+      "manual_reason": "会社のサイトが自動取得を断っているか、予定のページから決算日を機械で読めないため、Yahoo Finance の予定日と、定期の確認（manual_dates.json）で補う（2026-12-26 確認）",
+      "about": "オーストラリア最大の民間の病院の会社です。"
+    },
+    {
+      "id": "5225.KL",
+      "name": "IHHヘルスケア",
+      "name_en": "IHH Healthcare",
+      "market": "INTL",
+      "role": "leader",
+      "industry": "medical",
+      "category": "病院・介護",
+      "lang": "en",
+      "tz": "Asia/Kuala_Lumpur",
+      "usual_time": "17:00",
+      "ir_url": "https://www.ihhhealthcare.com",
+      "sources": [
+        {
+          "url": "https://www.ihhhealthcare.com"
+        }
+      ],
+      "manual": true,
+      "manual_reason": "会社のサイトが自動取得を断っているか、予定のページから決算日を機械で読めないため、Yahoo Finance の予定日と、定期の確認（manual_dates.json）で補う（2026-12-26 確認）",
+      "about": "三井物産が筆頭の株主の、アジア最大級の病院の会社。マレーシアの上場です。"
+    },
+    {
+      "id": "BDMS.BK",
+      "name": "バンコク・ドゥシット・メディカル・サービシズ",
+      "name_en": "Bangkok Dusit Medical Services",
+      "market": "INTL",
+      "role": "leader",
+      "industry": "medical",
+      "category": "病院・介護",
+      "lang": "en",
+      "tz": "Asia/Bangkok",
+      "ir_url": "https://www.bdms.co.th",
+      "sources": [
+        {
+          "url": "https://www.bdms.co.th"
+        }
+      ],
+      "manual": true,
+      "manual_reason": "会社のサイトが自動取得を断っているか、予定のページから決算日を機械で読めないため、Yahoo Finance の予定日と、定期の確認（manual_dates.json）で補う（2026-12-26 確認）",
+      "about": "タイ最大の民間の病院の会社。外国からの患者も多く来ます。"
+    },
+    {
+      "id": "APOLLOHOSP.NS",
+      "name": "アポロ・ホスピタルズ",
+      "name_en": "Apollo Hospitals",
+      "market": "INTL",
+      "role": "leader",
+      "industry": "medical",
+      "category": "病院・介護",
+      "lang": "en",
+      "tz": "Asia/Kolkata",
+      "usual_time": "17:30",
+      "ir_url": "https://www.apollohospitals.com",
+      "sources": [
+        {
+          "url": "https://www.apollohospitals.com"
+        }
+      ],
+      "manual": true,
+      "manual_reason": "会社のサイトが自動取得を断っているか、予定のページから決算日を機械で読めないため、Yahoo Finance の予定日と、定期の確認（manual_dates.json）で補う（2026-12-26 確認）",
+      "about": "インド最大級の民間の病院と薬局の会社です。"
+    },
+    {
+      "id": "6618.HK",
+      "name": "JDヘルス（京東健康）",
+      "name_en": "JD Health",
+      "market": "INTL",
+      "role": "leader",
+      "industry": "medical",
+      "category": "薬局・卸・医療保険",
+      "lang": "en",
+      "tz": "Asia/Hong_Kong",
+      "ir_url": "https://ir.jdhealth.com",
+      "sources": [
+        {
+          "url": "https://ir.jdhealth.com"
+        }
+      ],
+      "manual": true,
+      "manual_reason": "会社のサイトが自動取得を断っているか、予定のページから決算日を機械で読めないため、Yahoo Finance の予定日と、定期の確認（manual_dates.json）で補う（2026-12-26 確認）",
+      "about": "京東（JD）のグループで、中国最大級のネットの薬局です。"
     }
   ]
 }
