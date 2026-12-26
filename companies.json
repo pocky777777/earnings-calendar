@@ -207,6 +207,20 @@
         "車両・機体・設備",
         "海外の鉄道"
       ]
+    },
+    {
+      "id": "steel",
+      "name": "鉄鋼・金属",
+      "page": "steel.html",
+      "label": "鉄鋼・アルミ・金属製品関連",
+      "categories": [
+        "高炉・電炉",
+        "特殊鋼・ステンレス",
+        "鋼管・線材・鋳物",
+        "アルミ・銅・チタン",
+        "ばね・ボルト・金属製品",
+        "原料・耐火物・鉄の流通"
+      ]
     }
   ],
   "companies": [
@@ -1735,7 +1749,8 @@
       ],
       "also": {
         "quantum": "磁石・調達・リサイクル",
-        "trade": "資源・鉱山"
+        "trade": "資源・鉱山",
+        "steel": "アルミ・銅・チタン"
       }
     },
     {
@@ -9588,7 +9603,10 @@
       ],
       "manual": true,
       "manual_reason": "会社のサイトが自動取得を断っているか、予定のページから決算日を機械で読めないため、Yahoo Finance の確定日と、週2回の確認（manual_dates.json）で補う（2026-12-23 確認）",
-      "about": "ジェットエンジンの羽根の世界大手。発電用ガスタービンの部品も伸びています。"
+      "about": "ジェットエンジンの羽根の世界大手。発電用ガスタービンの部品も伸びています。",
+      "also": {
+        "steel": "アルミ・銅・チタン"
+      }
     },
     {
       "id": "HONA",
@@ -9779,7 +9797,10 @@
           "next_only": true
         }
       ],
-      "about": "ジェットエンジンや機体に使うチタンと特殊合金の大手です。"
+      "about": "ジェットエンジンや機体に使うチタンと特殊合金の大手です。",
+      "also": {
+        "steel": "特殊鋼・ステンレス"
+      }
     },
     {
       "id": "CRS",
@@ -9800,7 +9821,10 @@
           "next_only": true
         }
       ],
-      "about": "エンジンに使う、熱に強い特殊合金の会社。作れる量が限られ、値上げが続いてきました。"
+      "about": "エンジンに使う、熱に強い特殊合金の会社。作れる量が限られ、値上げが続いてきました。",
+      "also": {
+        "steel": "特殊鋼・ステンレス"
+      }
     },
     {
       "id": "MRCY",
@@ -9910,7 +9934,8 @@
       ],
       "about": "戦車や護衛艦の大砲を作る会社。電磁力で弾を飛ばすレールガンの研究や、発電用の大型部品も手がけます。",
       "also": {
-        "energy": "原子力・核融合"
+        "energy": "原子力・核融合",
+        "steel": "鋼管・線材・鋳物"
       }
     },
     {
@@ -10071,7 +10096,10 @@
       ],
       "manual": true,
       "manual_reason": "会社のサイトが自動取得を断っているか、予定のページから決算日を機械で読めないため、Yahoo Finance の確定日と、週2回の確認（manual_dates.json）で補う（2026-12-23 確認）",
-      "about": "航空機に使うチタンの材料「スポンジチタン」の世界大手。旅客機の作る数に業績が連動します。"
+      "about": "航空機に使うチタンの材料「スポンジチタン」の世界大手。旅客機の作る数に業績が連動します。",
+      "also": {
+        "steel": "アルミ・銅・チタン"
+      }
     },
     {
       "id": "6965",
@@ -17396,7 +17424,10 @@
       ],
       "manual": true,
       "manual_reason": "会社のサイトが自動取得を断っているか、予定のページから決算日を機械で読めないため、Yahoo Finance の確定日と、週2回の確認（manual_dates.json）で補う（2026-12-24 確認）",
-      "about": "青森県八戸市でニッケルを精錬してきた会社。ザ・メタルズ・カンパニーと組み、海底の石から金属を取り出す試験をしています。"
+      "about": "青森県八戸市でニッケルを精錬してきた会社。ザ・メタルズ・カンパニーと組み、海底の石から金属を取り出す試験をしています。",
+      "also": {
+        "steel": "原料・耐火物・鉄の流通"
+      }
     },
     {
       "id": "NEO.TO",
@@ -17613,7 +17644,10 @@
           "next_only": true
         }
       ],
-      "about": "特殊鋼の世界大手。手に入りにくい重レアアースを使わない磁石を、車のモーター向けに作っています。"
+      "about": "特殊鋼の世界大手。手に入りにくい重レアアースを使わない磁石を、車のモーター向けに作っています。",
+      "also": {
+        "steel": "特殊鋼・ステンレス"
+      }
     },
     {
       "id": "5482",
@@ -17634,7 +17668,10 @@
       ],
       "manual": true,
       "manual_reason": "会社のサイトが自動取得を断っているか、予定のページから決算日を機械で読めないため、Yahoo Finance の確定日と、週2回の確認（manual_dates.json）で補う（2026-12-24 確認）",
-      "about": "トヨタグループの鉄鋼会社。重レアアースのジスプロシウムを使わない磁石「マグファイン」を作っています。"
+      "about": "トヨタグループの鉄鋼会社。重レアアースのジスプロシウムを使わない磁石「マグファイン」を作っています。",
+      "also": {
+        "steel": "特殊鋼・ステンレス"
+      }
     },
     {
       "id": "8267",
@@ -25135,7 +25172,10 @@
       ],
       "manual": true,
       "manual_reason": "会社のサイトが自動取得を断っているか、予定のページから決算日を機械で読めないため、Yahoo Finance の確定日と、週2回の確認（manual_dates.json）で補う（2026-12-24 確認）",
-      "about": "橋を造る会社の最大手。物流の倉庫などに使う建物「システム建築」も伸ばしています。"
+      "about": "橋を造る会社の最大手。物流の倉庫などに使う建物「システム建築」も伸ばしています。",
+      "also": {
+        "steel": "ばね・ボルト・金属製品"
+      }
     },
     {
       "id": "6367",
@@ -25256,7 +25296,10 @@
         }
       ],
       "about": "ビルの骨組みに使うH形鋼の会社。利益の多くは、米国などの合弁会社から入ります。",
-      "usual_time": "13:00"
+      "usual_time": "13:00",
+      "also": {
+        "steel": "高炉・電炉"
+      }
     },
     {
       "id": "5930",
@@ -25456,7 +25499,10 @@
           "render": true
         }
       ],
-      "about": "建物に使う鋼のパイプの国内最大手。半導体の工場向けのステンレス管も作ります。"
+      "about": "建物に使う鋼のパイプの国内最大手。半導体の工場向けのステンレス管も作ります。",
+      "also": {
+        "steel": "鋼管・線材・鋳物"
+      }
     },
     {
       "id": "SHW",
@@ -25811,7 +25857,10 @@
           "style": "calendar"
         }
       ],
-      "about": "鉄鋼が主力の独立系の商社。ステンレスなどの金属や食品、エネルギーも扱います。"
+      "about": "鉄鋼が主力の独立系の商社。ステンレスなどの金属や食品、エネルギーも扱います。",
+      "also": {
+        "steel": "原料・耐火物・鉄の流通"
+      }
     },
     {
       "id": "8012",
@@ -26384,7 +26433,10 @@
       ],
       "manual": true,
       "manual_reason": "会社のサイトが自動取得を断っているか、予定のページから決算日を機械で読めないため、Yahoo Finance の確定日と、週2回の確認（manual_dates.json）で補う（2026-12-24 確認）",
-      "about": "鉄鋼と非鉄の金属、電子の材料などを扱う商社です。"
+      "about": "鉄鋼と非鉄の金属、電子の材料などを扱う商社です。",
+      "also": {
+        "steel": "原料・耐火物・鉄の流通"
+      }
     },
     {
       "id": "3151",
@@ -28416,7 +28468,10 @@
           "next_only": true
         }
       ],
-      "about": "国内でただ一つの大きな金山、菱刈鉱山を持つ会社。銅とニッケル、電池の材料も手がけます。"
+      "about": "国内でただ一つの大きな金山、菱刈鉱山を持つ会社。銅とニッケル、電池の材料も手がけます。",
+      "also": {
+        "steel": "アルミ・銅・チタン"
+      }
     },
     {
       "id": "5711",
@@ -28435,7 +28490,10 @@
           "next_only": true
         }
       ],
-      "about": "銅の製錬と、銅の製品、超硬工具の会社。製錬の採算の悪化への対応が課題です。"
+      "about": "銅の製錬と、銅の製品、超硬工具の会社。製錬の採算の悪化への対応が課題です。",
+      "also": {
+        "steel": "アルミ・銅・チタン"
+      }
     },
     {
       "id": "5714",
@@ -28454,7 +28512,10 @@
           "next_only": true
         }
       ],
-      "about": "亜鉛や銀の製錬と、使い終わった電子機器からの金属の回収、廃棄物の処理が柱です。"
+      "about": "亜鉛や銀の製錬と、使い終わった電子機器からの金属の回収、廃棄物の処理が柱です。",
+      "also": {
+        "steel": "アルミ・銅・チタン"
+      }
     },
     {
       "id": "1515",
@@ -28473,7 +28534,10 @@
           "next_only": true
         }
       ],
-      "about": "国内の石灰石の最大手。チリの銅山も持ち、新しい鉱山を立ち上げています。"
+      "about": "国内の石灰石の最大手。チリの銅山も持ち、新しい鉱山を立ち上げています。",
+      "also": {
+        "steel": "原料・耐火物・鉄の流通"
+      }
     },
     {
       "id": "5857",
@@ -28553,7 +28617,10 @@
       ],
       "manual": true,
       "manual_reason": "会社のサイトが自動取得を断っているか、予定のページから決算日を機械で読めないため、Yahoo Finance の確定日と、週2回の確認（manual_dates.json）で補う（2026-12-24 確認）",
-      "about": "オーストラリアの世界最大の鉱山会社。鉄鉱石と銅が柱で、三井物産や三菱商事と一緒に鉱山を持ちます。"
+      "about": "オーストラリアの世界最大の鉱山会社。鉄鉱石と銅が柱で、三井物産や三菱商事と一緒に鉱山を持ちます。",
+      "also": {
+        "steel": "原料・耐火物・鉄の流通"
+      }
     },
     {
       "id": "RIO",
@@ -28574,7 +28641,10 @@
       ],
       "manual": true,
       "manual_reason": "会社のサイトが自動取得を断っているか、予定のページから決算日を機械で読めないため、Yahoo Finance の確定日と、週2回の確認（manual_dates.json）で補う（2026-12-24 確認）",
-      "about": "鉄鉱石の世界大手。銅とアルミ、リチウムにも広げ、日本の商社とも鉱山を持ちます。"
+      "about": "鉄鉱石の世界大手。銅とアルミ、リチウムにも広げ、日本の商社とも鉱山を持ちます。",
+      "also": {
+        "steel": "原料・耐火物・鉄の流通"
+      }
     },
     {
       "id": "VALE",
@@ -28595,7 +28665,10 @@
       ],
       "manual": true,
       "manual_reason": "会社のサイトが自動取得を断っているか、予定のページから決算日を機械で読めないため、Yahoo Finance の確定日と、週2回の確認（manual_dates.json）で補う（2026-12-24 確認）",
-      "about": "ブラジルの鉄鉱石の世界大手。三井物産が株主です。"
+      "about": "ブラジルの鉄鉱石の世界大手。三井物産が株主です。",
+      "also": {
+        "steel": "原料・耐火物・鉄の流通"
+      }
     },
     {
       "id": "FMG.AX",
@@ -28616,7 +28689,10 @@
       ],
       "manual": true,
       "manual_reason": "会社のサイトが自動取得を断っているか、予定のページから決算日を機械で読めないため、Yahoo Finance の確定日と、週2回の確認（manual_dates.json）で補う（2026-12-24 確認）",
-      "about": "オーストラリアの鉄鉱石の大手。中国向けがほとんどで、丸紅などとも関わりがあります。"
+      "about": "オーストラリアの鉄鉱石の大手。中国向けがほとんどで、丸紅などとも関わりがあります。",
+      "also": {
+        "steel": "原料・耐火物・鉄の流通"
+      }
     },
     {
       "id": "S32.AX",
@@ -28890,7 +28966,10 @@
       ],
       "manual": true,
       "manual_reason": "会社のサイトが自動取得を断っているか、予定のページから決算日を機械で読めないため、Yahoo Finance の確定日と、週2回の確認（manual_dates.json）で補う（2026-12-24 確認）",
-      "about": "米国の石炭の最大手。オーストラリアで製鉄用の石炭も掘ります。"
+      "about": "米国の石炭の最大手。オーストラリアで製鉄用の石炭も掘ります。",
+      "also": {
+        "steel": "原料・耐火物・鉄の流通"
+      }
     },
     {
       "id": "9020",
@@ -31019,6 +31098,2719 @@
       "manual": true,
       "manual_reason": "会社のサイトが自動取得を断っているか、予定のページから決算日を機械で読めないため、Yahoo Finance の予定日と、定期の確認（manual_dates.json）で補う（2026-12-24 確認）",
       "about": "北京と上海を結ぶ高速鉄道の会社。中国でいちばん稼ぐ高速鉄道といわれます。"
+    },
+    {
+      "id": "5401",
+      "name": "日本製鉄",
+      "name_en": "Nippon Steel",
+      "market": "JP",
+      "role": "leader",
+      "industry": "steel",
+      "category": "高炉・電炉",
+      "lang": "ja",
+      "tz": "Asia/Tokyo",
+      "ir_url": "https://www.nipponsteel.com/ir/calendar/",
+      "sources": [
+        {
+          "url": "https://www.nipponsteel.com/ir/calendar/",
+          "next_only": true
+        }
+      ],
+      "about": "国内最大の鉄鋼会社。2025年に米国のUSスチールを子会社にし、米国の鋼材の値段でも利益が動きます。"
+    },
+    {
+      "id": "5411",
+      "name": "JFEホールディングス",
+      "name_en": "JFE Holdings",
+      "market": "JP",
+      "role": "leader",
+      "industry": "steel",
+      "category": "高炉・電炉",
+      "lang": "ja",
+      "tz": "Asia/Tokyo",
+      "ir_url": "https://www.jfe-holdings.co.jp/investor/library/",
+      "sources": [
+        {
+          "url": "https://www.jfe-holdings.co.jp/investor/library/"
+        }
+      ],
+      "manual": true,
+      "manual_reason": "会社のサイトが自動取得を断っているか、予定のページから決算日を機械で読めないため、Yahoo Finance の予定日と、週2回の確認（manual_dates.json）で補う（2026-12-26 確認）",
+      "about": "国内2位の鉄鋼会社JFEスチールの親会社。工場の建設や、鉄鋼の商社も手がけます。"
+    },
+    {
+      "id": "5406",
+      "name": "神戸製鋼所",
+      "name_en": "Kobe Steel",
+      "market": "JP",
+      "role": "leader",
+      "industry": "steel",
+      "category": "高炉・電炉",
+      "lang": "ja",
+      "tz": "Asia/Tokyo",
+      "ir_url": "https://www.kobelco.co.jp/ir/calendar.html",
+      "sources": [
+        {
+          "url": "https://www.kobelco.co.jp/ir/calendar.html"
+        }
+      ],
+      "manual": true,
+      "manual_reason": "会社のサイトが自動取得を断っているか、予定のページから決算日を機械で読めないため、Yahoo Finance の予定日と、週2回の確認（manual_dates.json）で補う（2026-12-26 確認）",
+      "about": "鉄鋼のほか、アルミ、機械、建設機械のコベルコ、電力まで手がける会社です。"
+    },
+    {
+      "id": "5423",
+      "name": "東京製鐵",
+      "name_en": "Tokyo Steel",
+      "market": "JP",
+      "role": "leader",
+      "industry": "steel",
+      "category": "高炉・電炉",
+      "lang": "ja",
+      "tz": "Asia/Tokyo",
+      "ir_url": "https://www.tokyosteel.co.jp/ir/",
+      "sources": [
+        {
+          "url": "https://www.tokyosteel.co.jp/ir/"
+        }
+      ],
+      "manual": true,
+      "manual_reason": "会社のサイトが自動取得を断っているか、予定のページから決算日を機械で読めないため、Yahoo Finance の予定日と、週2回の確認（manual_dates.json）で補う（2026-12-26 確認）",
+      "about": "鉄スクラップを電気で溶かして鋼材をつくる、電炉の最大手。毎月発表する販売価格は、鋼材の相場の目安です。"
+    },
+    {
+      "id": "5440",
+      "name": "共英製鋼",
+      "name_en": "Kyoei Steel",
+      "market": "JP",
+      "role": "leader",
+      "industry": "steel",
+      "category": "高炉・電炉",
+      "lang": "ja",
+      "tz": "Asia/Tokyo",
+      "ir_url": "https://www.kyoeisteel.co.jp/ja/ir/calendar.html",
+      "sources": [
+        {
+          "url": "https://www.kyoeisteel.co.jp/ja/ir/calendar.html",
+          "next_only": true
+        }
+      ],
+      "about": "建物に使う鉄筋の国内大手。ベトナムや北米でも電炉を動かし、医療廃棄物の処理もします。"
+    },
+    {
+      "id": "5449",
+      "name": "大阪製鐵",
+      "name_en": "Osaka Steel",
+      "market": "JP",
+      "role": "leader",
+      "industry": "steel",
+      "category": "高炉・電炉",
+      "lang": "ja",
+      "tz": "Asia/Tokyo",
+      "ir_url": "https://www.osaka-seitetu.co.jp/ir/calendar",
+      "sources": [
+        {
+          "url": "https://www.osaka-seitetu.co.jp/ir/calendar"
+        }
+      ],
+      "manual": true,
+      "manual_reason": "会社のサイトが自動取得を断っているか、予定のページから決算日を機械で読めないため、Yahoo Finance の予定日と、週2回の確認（manual_dates.json）で補う（2026-12-26 確認）",
+      "about": "日本製鉄グループの電炉の会社。建物や機械に使う山形鋼などの形鋼と鉄筋をつくります。"
+    },
+    {
+      "id": "5408",
+      "name": "中山製鋼所",
+      "name_en": "Nakayama Steel Works",
+      "market": "JP",
+      "role": "leader",
+      "industry": "steel",
+      "category": "高炉・電炉",
+      "lang": "ja",
+      "tz": "Asia/Tokyo",
+      "ir_url": "https://www.nakayama-steel.co.jp",
+      "sources": [
+        {
+          "url": "https://www.nakayama-steel.co.jp"
+        }
+      ],
+      "manual": true,
+      "manual_reason": "会社のサイトが自動取得を断っているか、予定のページから決算日を機械で読めないため、Yahoo Finance の予定日と、週2回の確認（manual_dates.json）で補う（2026-12-26 確認）",
+      "about": "大阪の電炉の会社。鋼板や棒鋼をつくり、加工した製品までグループで手がけます。"
+    },
+    {
+      "id": "5410",
+      "name": "合同製鐵",
+      "name_en": "Godo Steel",
+      "market": "JP",
+      "role": "leader",
+      "industry": "steel",
+      "category": "高炉・電炉",
+      "lang": "ja",
+      "tz": "Asia/Tokyo",
+      "ir_url": "https://www.godo-steel.co.jp/ir/ircal/",
+      "sources": [
+        {
+          "url": "https://www.godo-steel.co.jp/ir/ircal/",
+          "next_only": true,
+          "render": true
+        }
+      ],
+      "about": "電炉の大手。線材、形鋼、鉄筋など、多くの種類の鋼材をつくります。"
+    },
+    {
+      "id": "5445",
+      "name": "東京鐵鋼",
+      "name_en": "Tokyo Tekko",
+      "market": "JP",
+      "role": "leader",
+      "industry": "steel",
+      "category": "高炉・電炉",
+      "lang": "ja",
+      "tz": "Asia/Tokyo",
+      "ir_url": "https://www.tokyotekko.co.jp/ja/ir/calendar.html",
+      "sources": [
+        {
+          "url": "https://www.tokyotekko.co.jp/ja/ir/calendar.html",
+          "next_only": true
+        }
+      ],
+      "about": "ねじのように回してつなげる鉄筋「ネジテツコン」が主力の電炉の会社。高い建物に多く使われます。"
+    },
+    {
+      "id": "5446",
+      "name": "北越メタル",
+      "name_en": "Hokuetsu Metal",
+      "market": "JP",
+      "role": "leader",
+      "industry": "steel",
+      "category": "高炉・電炉",
+      "lang": "ja",
+      "tz": "Asia/Tokyo",
+      "ir_url": "https://www.hokume.co.jp/ir/",
+      "sources": [
+        {
+          "url": "https://www.hokume.co.jp/ir/"
+        }
+      ],
+      "manual": true,
+      "manual_reason": "会社のサイトが自動取得を断っているか、予定のページから決算日を機械で読めないため、Yahoo Finance の予定日と、週2回の確認（manual_dates.json）で補う（2026-12-26 確認）",
+      "about": "新潟県長岡市の電炉の会社。鉄筋や形鋼をつくります。"
+    },
+    {
+      "id": "5461",
+      "name": "中部鋼鈑",
+      "name_en": "Chubu Steel Plate",
+      "market": "JP",
+      "role": "leader",
+      "industry": "steel",
+      "category": "高炉・電炉",
+      "lang": "ja",
+      "tz": "Asia/Tokyo",
+      "ir_url": "https://www.chubukohan.co.jp/ir/calendar/",
+      "sources": [
+        {
+          "url": "https://www.chubukohan.co.jp/ir/calendar/",
+          "next_only": true
+        }
+      ],
+      "about": "名古屋の電炉の会社。建物や産業機械に使う厚い鋼板を専門につくります。"
+    },
+    {
+      "id": "5451",
+      "name": "淀川製鋼所",
+      "name_en": "Yodogawa Steel Works",
+      "market": "JP",
+      "role": "leader",
+      "industry": "steel",
+      "category": "高炉・電炉",
+      "lang": "ja",
+      "tz": "Asia/Tokyo",
+      "ir_url": "https://www.yodoko.co.jp/ir/",
+      "sources": [
+        {
+          "url": "https://www.yodoko.co.jp/ir/"
+        }
+      ],
+      "manual": true,
+      "manual_reason": "会社のサイトが自動取得を断っているか、予定のページから決算日を機械で読めないため、Yahoo Finance の予定日と、週2回の確認（manual_dates.json）で補う（2026-12-26 確認）",
+      "about": "屋根や壁に使う、めっきや塗装をした鋼板の会社。物置「ヨドコウ」でも知られます。"
+    },
+    {
+      "id": "5480",
+      "name": "日本冶金工業",
+      "name_en": "Nippon Yakin Kogyo",
+      "market": "JP",
+      "role": "leader",
+      "industry": "steel",
+      "category": "特殊鋼・ステンレス",
+      "lang": "ja",
+      "tz": "Asia/Tokyo",
+      "ir_url": "https://www.nyk.co.jp",
+      "sources": [
+        {
+          "url": "https://www.nyk.co.jp"
+        }
+      ],
+      "manual": true,
+      "manual_reason": "会社のサイトが自動取得を断っているか、予定のページから決算日を機械で読めないため、Yahoo Finance の予定日と、週2回の確認（manual_dates.json）で補う（2026-12-26 確認）",
+      "about": "ステンレスの専業大手。ニッケルを多く含む、さびや熱に強い高機能材に力を入れています。"
+    },
+    {
+      "id": "5491",
+      "name": "日本金属",
+      "name_en": "Nippon Kinzoku",
+      "market": "JP",
+      "role": "leader",
+      "industry": "steel",
+      "category": "特殊鋼・ステンレス",
+      "lang": "ja",
+      "tz": "Asia/Tokyo",
+      "ir_url": "https://www.nipponkinzoku.co.jp/investor-relations/calendar",
+      "sources": [
+        {
+          "url": "https://www.nipponkinzoku.co.jp/investor-relations/calendar",
+          "next_only": true
+        }
+      ],
+      "about": "ステンレスの薄い帯や、マグネシウム合金の圧延が得意な会社です。"
+    },
+    {
+      "id": "5632",
+      "name": "三菱製鋼",
+      "name_en": "Mitsubishi Steel Mfg.",
+      "market": "JP",
+      "role": "leader",
+      "industry": "steel",
+      "category": "特殊鋼・ステンレス",
+      "lang": "ja",
+      "tz": "Asia/Tokyo",
+      "ir_url": "https://www.mitsubishisteel.co.jp/ir/news/",
+      "sources": [
+        {
+          "url": "https://www.mitsubishisteel.co.jp/ir/news/"
+        }
+      ],
+      "manual": true,
+      "manual_reason": "会社のサイトが自動取得を断っているか、予定のページから決算日を機械で読めないため、Yahoo Finance の予定日と、週2回の確認（manual_dates.json）で補う（2026-12-26 確認）",
+      "about": "建設機械や自動車向けの特殊鋼とばねの会社です。"
+    },
+    {
+      "id": "5458",
+      "name": "高砂鐵工",
+      "name_en": "Takasago Tekko",
+      "market": "JP",
+      "role": "leader",
+      "industry": "steel",
+      "category": "特殊鋼・ステンレス",
+      "lang": "ja",
+      "tz": "Asia/Tokyo",
+      "ir_url": "https://www.takasago-t.co.jp/ir.php",
+      "sources": [
+        {
+          "url": "https://www.takasago-t.co.jp/ir.php"
+        }
+      ],
+      "manual": true,
+      "manual_reason": "会社のサイトが自動取得を断っているか、予定のページから決算日を機械で読めないため、Yahoo Finance の予定日と、週2回の確認（manual_dates.json）で補う（2026-12-26 確認）",
+      "about": "薄く仕上げた、みがき帯鋼とステンレスの帯の会社です。"
+    },
+    {
+      "id": "5659",
+      "name": "日本精線",
+      "name_en": "Nippon Seisen",
+      "market": "JP",
+      "role": "leader",
+      "industry": "steel",
+      "category": "特殊鋼・ステンレス",
+      "lang": "ja",
+      "tz": "Asia/Tokyo",
+      "ir_url": "https://www.n-seisen.co.jp/ir/calendar/",
+      "sources": [
+        {
+          "url": "https://www.n-seisen.co.jp/ir/calendar/",
+          "next_only": true
+        }
+      ],
+      "about": "ステンレスの細い線の最大手。半導体の工場でガスのごみを取るフィルターも伸ばしています。"
+    },
+    {
+      "id": "5644",
+      "name": "メタルアート",
+      "name_en": "Metalart",
+      "market": "JP",
+      "role": "leader",
+      "industry": "steel",
+      "category": "鋼管・線材・鋳物",
+      "lang": "ja",
+      "tz": "Asia/Tokyo",
+      "ir_url": "https://www.metalart.co.jp/ir/calendar/",
+      "sources": [
+        {
+          "url": "https://www.metalart.co.jp/ir/calendar/"
+        }
+      ],
+      "manual": true,
+      "manual_reason": "会社のサイトが自動取得を断っているか、予定のページから決算日を機械で読めないため、Yahoo Finance の予定日と、週2回の確認（manual_dates.json）で補う（2026-12-26 確認）",
+      "about": "金属をたたいて形をつくる鍛造の会社。自動車の部品が主力で、ダイハツとの取引が多くあります。"
+    },
+    {
+      "id": "5464",
+      "name": "モリ工業",
+      "name_en": "Mory Industries",
+      "market": "JP",
+      "role": "leader",
+      "industry": "steel",
+      "category": "鋼管・線材・鋳物",
+      "lang": "ja",
+      "tz": "Asia/Tokyo",
+      "ir_url": "https://www.mory.co.jp/investor/",
+      "sources": [
+        {
+          "url": "https://www.mory.co.jp/investor/"
+        }
+      ],
+      "manual": true,
+      "manual_reason": "会社のサイトが自動取得を断っているか、予定のページから決算日を機械で読めないため、Yahoo Finance の予定日と、週2回の確認（manual_dates.json）で補う（2026-12-26 確認）",
+      "about": "ステンレスのパイプの大手。自動車の排気の部品や、建物の手すりなどに使われます。"
+    },
+    {
+      "id": "7305",
+      "name": "新家工業",
+      "name_en": "Araya Industrial",
+      "market": "JP",
+      "role": "leader",
+      "industry": "steel",
+      "category": "鋼管・線材・鋳物",
+      "lang": "ja",
+      "tz": "Asia/Tokyo",
+      "ir_url": "https://www.araya-kk.co.jp/investor/",
+      "sources": [
+        {
+          "url": "https://www.araya-kk.co.jp/investor/"
+        }
+      ],
+      "manual": true,
+      "manual_reason": "会社のサイトが自動取得を断っているか、予定のページから決算日を機械で読めないため、Yahoo Finance の予定日と、週2回の確認（manual_dates.json）で補う（2026-12-26 確認）",
+      "about": "鋼管とステンレス管の会社。自転車のブランド「アラヤ」でも知られます。"
+    },
+    {
+      "id": "5602",
+      "name": "栗本鐵工所",
+      "name_en": "Kurimoto",
+      "market": "JP",
+      "role": "leader",
+      "industry": "steel",
+      "category": "鋼管・線材・鋳物",
+      "lang": "ja",
+      "tz": "Asia/Tokyo",
+      "ir_url": "https://www.kurimoto.co.jp",
+      "sources": [
+        {
+          "url": "https://www.kurimoto.co.jp"
+        }
+      ],
+      "manual": true,
+      "manual_reason": "会社のサイトが自動取得を断っているか、予定のページから決算日を機械で読めないため、Yahoo Finance の予定日と、週2回の確認（manual_dates.json）で補う（2026-12-26 確認）",
+      "about": "水道に使う鋳鉄の管とバルブの大手。産業機械や樹脂の部品もつくります。"
+    },
+    {
+      "id": "5603",
+      "name": "虹技",
+      "name_en": "Kogi",
+      "market": "JP",
+      "role": "leader",
+      "industry": "steel",
+      "category": "鋼管・線材・鋳物",
+      "lang": "ja",
+      "tz": "Asia/Tokyo",
+      "ir_url": "https://www.kogi.co.jp/kabu/calender/",
+      "sources": [
+        {
+          "url": "https://www.kogi.co.jp/kabu/calender/"
+        }
+      ],
+      "manual": true,
+      "manual_reason": "会社のサイトが自動取得を断っているか、予定のページから決算日を機械で読めないため、Yahoo Finance の予定日と、週2回の確認（manual_dates.json）で補う（2026-12-26 確認）",
+      "about": "自動車の金型に使う大きな鋳物や、鉄の圧延に使うロールをつくる会社です。"
+    },
+    {
+      "id": "5609",
+      "name": "日本鋳造",
+      "name_en": "Nippon Chuzo",
+      "market": "JP",
+      "role": "leader",
+      "industry": "steel",
+      "category": "鋼管・線材・鋳物",
+      "lang": "ja",
+      "tz": "Asia/Tokyo",
+      "ir_url": "https://www.nipponchuzo.co.jp/invester/calender/",
+      "sources": [
+        {
+          "url": "https://www.nipponchuzo.co.jp/invester/calender/"
+        }
+      ],
+      "manual": true,
+      "manual_reason": "会社のサイトが自動取得を断っているか、予定のページから決算日を機械で読めないため、Yahoo Finance の予定日と、週2回の確認（manual_dates.json）で補う（2026-12-26 確認）",
+      "about": "JFEグループの鋳物の会社。熱で伸び縮みしにくい合金や、橋の部品をつくります。"
+    },
+    {
+      "id": "5612",
+      "name": "日本鋳鉄管",
+      "name_en": "Nippon Chutetsukan",
+      "market": "JP",
+      "role": "leader",
+      "industry": "steel",
+      "category": "鋼管・線材・鋳物",
+      "lang": "ja",
+      "tz": "Asia/Tokyo",
+      "ir_url": "https://www.nichu.co.jp/ir/calendar",
+      "sources": [
+        {
+          "url": "https://www.nichu.co.jp/ir/calendar"
+        }
+      ],
+      "manual": true,
+      "manual_reason": "会社のサイトが自動取得を断っているか、予定のページから決算日を機械で読めないため、Yahoo Finance の予定日と、週2回の確認（manual_dates.json）で補う（2026-12-26 確認）",
+      "about": "水道に使う鋳鉄の管の会社。古い水道管の取り替えが需要になります。"
+    },
+    {
+      "id": "5658",
+      "name": "日亜鋼業",
+      "name_en": "Nichia Steel Works",
+      "market": "JP",
+      "role": "leader",
+      "industry": "steel",
+      "category": "鋼管・線材・鋳物",
+      "lang": "ja",
+      "tz": "Asia/Tokyo",
+      "ir_url": "https://www.nichiasteel.co.jp/ir/",
+      "sources": [
+        {
+          "url": "https://www.nichiasteel.co.jp/ir/"
+        }
+      ],
+      "manual": true,
+      "manual_reason": "会社のサイトが自動取得を断っているか、予定のページから決算日を機械で読めないため、Yahoo Finance の予定日と、週2回の確認（manual_dates.json）で補う（2026-12-26 確認）",
+      "about": "めっきした鉄の線とボルトの会社。フェンスや土砂崩れを防ぐ網に使われます。"
+    },
+    {
+      "id": "5981",
+      "name": "東京製綱",
+      "name_en": "Tokyo Rope",
+      "market": "JP",
+      "role": "leader",
+      "industry": "steel",
+      "category": "鋼管・線材・鋳物",
+      "lang": "ja",
+      "tz": "Asia/Tokyo",
+      "ir_url": "https://www.tokyorope.co.jp/ir/calendar.html",
+      "sources": [
+        {
+          "url": "https://www.tokyorope.co.jp/ir/calendar.html"
+        }
+      ],
+      "manual": true,
+      "manual_reason": "会社のサイトが自動取得を断っているか、予定のページから決算日を機械で読めないため、Yahoo Finance の予定日と、週2回の確認（manual_dates.json）で補う（2026-12-26 確認）",
+      "about": "ワイヤロープの国内最大手。エレベーターや橋に使い、道路を守る落石防止の柵も手がけます。"
+    },
+    {
+      "id": "5697",
+      "name": "サンユウ",
+      "name_en": "Sanyu",
+      "market": "JP",
+      "role": "leader",
+      "industry": "steel",
+      "category": "鋼管・線材・鋳物",
+      "lang": "ja",
+      "tz": "Asia/Tokyo",
+      "ir_url": "https://www.sanyu-cfs.co.jp/ir/",
+      "sources": [
+        {
+          "url": "https://www.sanyu-cfs.co.jp/ir/"
+        }
+      ],
+      "manual": true,
+      "manual_reason": "会社のサイトが自動取得を断っているか、予定のページから決算日を機械で読めないため、Yahoo Finance の予定日と、週2回の確認（manual_dates.json）で補う（2026-12-26 確認）",
+      "about": "棒鋼を細く正確に仕上げた、みがき棒鋼の会社。自動車や機械の部品になります。"
+    },
+    {
+      "id": "5852",
+      "name": "アーレスティ",
+      "name_en": "Ahresty",
+      "market": "JP",
+      "role": "leader",
+      "industry": "steel",
+      "category": "鋼管・線材・鋳物",
+      "lang": "ja",
+      "tz": "Asia/Tokyo",
+      "ir_url": "https://www.ahresty.co.jp/ir/library/ircalendar/",
+      "sources": [
+        {
+          "url": "https://www.ahresty.co.jp/ir/library/ircalendar/"
+        }
+      ],
+      "manual": true,
+      "manual_reason": "会社のサイトが自動取得を断っているか、予定のページから決算日を機械で読めないため、Yahoo Finance の予定日と、週2回の確認（manual_dates.json）で補う（2026-12-26 確認）",
+      "about": "溶かしたアルミを型に流して部品をつくるダイカストの大手。自動車のエンジンやEVの部品が主力です。"
+    },
+    {
+      "id": "5851",
+      "name": "リョービ",
+      "name_en": "Ryobi",
+      "market": "JP",
+      "role": "leader",
+      "industry": "steel",
+      "category": "鋼管・線材・鋳物",
+      "lang": "ja",
+      "tz": "Asia/Tokyo",
+      "ir_url": "https://www.ryobi-group.co.jp/ir/library/integrated.html",
+      "sources": [
+        {
+          "url": "https://www.ryobi-group.co.jp/ir/library/integrated.html"
+        }
+      ],
+      "manual": true,
+      "manual_reason": "会社のサイトが自動取得を断っているか、予定のページから決算日を機械で読めないため、Yahoo Finance の予定日と、週2回の確認（manual_dates.json）で補う（2026-12-26 確認）",
+      "about": "ダイカストの国内大手。自動車の部品が中心で、EV向けの大きな一体の部品にも取り組みます。"
+    },
+    {
+      "id": "5702",
+      "name": "大紀アルミニウム工業所",
+      "name_en": "Daiki Aluminium Industry",
+      "market": "JP",
+      "role": "leader",
+      "industry": "steel",
+      "category": "アルミ・銅・チタン",
+      "lang": "ja",
+      "tz": "Asia/Tokyo",
+      "ir_url": "https://www.dik-net.com/ir/calendar/",
+      "sources": [
+        {
+          "url": "https://www.dik-net.com/ir/calendar/",
+          "next_only": true
+        }
+      ],
+      "about": "アルミのスクラップから合金をつくる、再生アルミの最大手。自動車の部品の材料になります。"
+    },
+    {
+      "id": "5703",
+      "name": "日本軽金属ホールディングス",
+      "name_en": "Nippon Light Metal Holdings",
+      "market": "JP",
+      "role": "leader",
+      "industry": "steel",
+      "category": "アルミ・銅・チタン",
+      "lang": "ja",
+      "tz": "Asia/Tokyo",
+      "ir_url": "https://www.nikkeikinholdings.co.jp/ir/calendar.html",
+      "sources": [
+        {
+          "url": "https://www.nikkeikinholdings.co.jp/ir/calendar.html"
+        }
+      ],
+      "manual": true,
+      "manual_reason": "会社のサイトが自動取得を断っているか、予定のページから決算日を機械で読めないため、Yahoo Finance の予定日と、週2回の確認（manual_dates.json）で補う（2026-12-26 確認）",
+      "about": "アルミの原料から板、加工品までを手がける大手。トラックの荷台や冷凍倉庫の壁もつくります。"
+    },
+    {
+      "id": "5741",
+      "name": "UACJ",
+      "name_en": "UACJ",
+      "market": "JP",
+      "role": "leader",
+      "industry": "steel",
+      "category": "アルミ・銅・チタン",
+      "lang": "ja",
+      "tz": "Asia/Tokyo",
+      "ir_url": "https://www.uacj.co.jp/ir/",
+      "sources": [
+        {
+          "url": "https://www.uacj.co.jp/ir/",
+          "next_only": true
+        }
+      ],
+      "about": "アルミの板で国内最大手。飲み物の缶の材料が柱で、米国とタイにも大きな工場があります。"
+    },
+    {
+      "id": "5742",
+      "name": "エヌアイシ・オートテック",
+      "name_en": "NIC Autotec",
+      "market": "JP",
+      "role": "leader",
+      "industry": "steel",
+      "category": "アルミ・銅・チタン",
+      "lang": "ja",
+      "tz": "Asia/Tokyo",
+      "ir_url": "https://www.nic-inc.co.jp/ir/calendar/",
+      "sources": [
+        {
+          "url": "https://www.nic-inc.co.jp/ir/calendar/"
+        }
+      ],
+      "manual": true,
+      "manual_reason": "会社のサイトが自動取得を断っているか、予定のページから決算日を機械で読めないため、Yahoo Finance の予定日と、週2回の確認（manual_dates.json）で補う（2026-12-26 確認）",
+      "about": "アルミの骨組み材「アルファフレーム」の会社。工場の自動化の装置もつくります。"
+    },
+    {
+      "id": "5753",
+      "name": "日本伸銅",
+      "name_en": "Nippon Shindo",
+      "market": "JP",
+      "role": "leader",
+      "industry": "steel",
+      "category": "アルミ・銅・チタン",
+      "lang": "ja",
+      "tz": "Asia/Tokyo",
+      "ir_url": "https://www.nippon-shindo.co.jp/ir",
+      "sources": [
+        {
+          "url": "https://www.nippon-shindo.co.jp/ir"
+        }
+      ],
+      "manual": true,
+      "manual_reason": "会社のサイトが自動取得を断っているか、予定のページから決算日を機械で読めないため、Yahoo Finance の予定日と、週2回の確認（manual_dates.json）で補う（2026-12-26 確認）",
+      "about": "黄銅の棒の会社。水道の部品やバルブの材料になります。CKサンエツのグループです。"
+    },
+    {
+      "id": "5757",
+      "name": "CKサンエツ",
+      "name_en": "CK San-Etsu",
+      "market": "JP",
+      "role": "leader",
+      "industry": "steel",
+      "category": "アルミ・銅・チタン",
+      "lang": "ja",
+      "tz": "Asia/Tokyo",
+      "ir_url": "https://www.cksanetu.co.jp/ir",
+      "sources": [
+        {
+          "url": "https://www.cksanetu.co.jp/ir"
+        }
+      ],
+      "manual": true,
+      "manual_reason": "会社のサイトが自動取得を断っているか、予定のページから決算日を機械で読めないため、Yahoo Finance の予定日と、週2回の確認（manual_dates.json）で補う（2026-12-26 確認）",
+      "about": "黄銅の棒の国内最大手。水道の部品や精密な部品もつくり、銅の値段で利益が動きます。"
+    },
+    {
+      "id": "6998",
+      "name": "日本タングステン",
+      "name_en": "Nippon Tungsten",
+      "market": "JP",
+      "role": "leader",
+      "industry": "steel",
+      "category": "アルミ・銅・チタン",
+      "lang": "ja",
+      "tz": "Asia/Tokyo",
+      "ir_url": "https://www.nittan.co.jp/ir/index.html",
+      "sources": [
+        {
+          "url": "https://www.nittan.co.jp/ir/index.html"
+        }
+      ],
+      "manual": true,
+      "manual_reason": "会社のサイトが自動取得を断っているか、予定のページから決算日を機械で読めないため、Yahoo Finance の予定日と、週2回の確認（manual_dates.json）で補う（2026-12-26 確認）",
+      "about": "とても硬いタングステンの会社。紙おむつを切る刃や、電気の接点、半導体向けの部品をつくります。"
+    },
+    {
+      "id": "7456",
+      "name": "松田産業",
+      "name_en": "Matsuda Sangyo",
+      "market": "JP",
+      "role": "leader",
+      "industry": "steel",
+      "category": "アルミ・銅・チタン",
+      "lang": "ja",
+      "tz": "Asia/Tokyo",
+      "ir_url": "https://www.matsuda-sangyo.co.jp/ja/ir/calendar.html",
+      "sources": [
+        {
+          "url": "https://www.matsuda-sangyo.co.jp/ja/ir/calendar.html"
+        }
+      ],
+      "manual": true,
+      "manual_reason": "会社のサイトが自動取得を断っているか、予定のページから決算日を機械で読めないため、Yahoo Finance の予定日と、週2回の確認（manual_dates.json）で補う（2026-12-26 確認）",
+      "about": "電子部品のくずから金や銀を取り出して売る会社。食品の原料の商社の顔も持ちます。"
+    },
+    {
+      "id": "5695",
+      "name": "パウダーテック",
+      "name_en": "Powdertech",
+      "market": "JP",
+      "role": "leader",
+      "industry": "steel",
+      "category": "アルミ・銅・チタン",
+      "lang": "ja",
+      "tz": "Asia/Tokyo",
+      "ir_url": "https://www.powdertech.co.jp/ir/calendar/",
+      "sources": [
+        {
+          "url": "https://www.powdertech.co.jp/ir/calendar/"
+        }
+      ],
+      "manual": true,
+      "manual_reason": "会社のサイトが自動取得を断っているか、予定のページから決算日を機械で読めないため、Yahoo Finance の予定日と、週2回の確認（manual_dates.json）で補う（2026-12-26 確認）",
+      "about": "コピー機に使う鉄の粉で世界大手。電磁波を防ぐ材料なども開発しています。"
+    },
+    {
+      "id": "5991",
+      "name": "日本発条",
+      "name_en": "NHK Spring",
+      "market": "JP",
+      "role": "leader",
+      "industry": "steel",
+      "category": "ばね・ボルト・金属製品",
+      "lang": "ja",
+      "tz": "Asia/Tokyo",
+      "ir_url": "https://www.nhkspg.co.jp/ir/calendar",
+      "sources": [
+        {
+          "url": "https://www.nhkspg.co.jp/ir/calendar",
+          "next_only": true
+        }
+      ],
+      "about": "自動車のばねの世界大手「ニッパツ」。ハードディスクの部品と、パワー半導体向けの基板も伸ばします。"
+    },
+    {
+      "id": "5992",
+      "name": "中央発條",
+      "name_en": "Chuo Spring",
+      "market": "JP",
+      "role": "leader",
+      "industry": "steel",
+      "category": "ばね・ボルト・金属製品",
+      "lang": "ja",
+      "tz": "Asia/Tokyo",
+      "ir_url": "https://www.chkk.co.jp/ir/calendar/index.html",
+      "sources": [
+        {
+          "url": "https://www.chkk.co.jp/ir/calendar/index.html"
+        }
+      ],
+      "manual": true,
+      "manual_reason": "会社のサイトが自動取得を断っているか、予定のページから決算日を機械で読めないため、Yahoo Finance の予定日と、週2回の確認（manual_dates.json）で補う（2026-12-26 確認）",
+      "about": "トヨタ系のばねの大手。エンジンや足回りのばね、操作用のケーブルをつくります。"
+    },
+    {
+      "id": "5985",
+      "name": "サンコール",
+      "name_en": "Suncall",
+      "market": "JP",
+      "role": "leader",
+      "industry": "steel",
+      "category": "ばね・ボルト・金属製品",
+      "lang": "ja",
+      "tz": "Asia/Tokyo",
+      "ir_url": "https://www.suncall.co.jp/ir/calendar/",
+      "sources": [
+        {
+          "url": "https://www.suncall.co.jp/ir/calendar/"
+        }
+      ],
+      "manual": true,
+      "manual_reason": "会社のサイトが自動取得を断っているか、予定のページから決算日を機械で読めないため、Yahoo Finance の予定日と、週2回の確認（manual_dates.json）で補う（2026-12-26 確認）",
+      "about": "精密なばねの会社。データセンターの通信につかう部品も手がけます。"
+    },
+    {
+      "id": "5998",
+      "name": "アドバネクス",
+      "name_en": "Advanex",
+      "market": "JP",
+      "role": "leader",
+      "industry": "steel",
+      "category": "ばね・ボルト・金属製品",
+      "lang": "ja",
+      "tz": "Asia/Tokyo",
+      "ir_url": "https://www.advanex.co.jp/ir/ir-calendar",
+      "sources": [
+        {
+          "url": "https://www.advanex.co.jp/ir/ir-calendar",
+          "next_only": true,
+          "render": true
+        }
+      ],
+      "about": "細かいばねの会社。自動車や、注射器などの医療の部品に使われます。"
+    },
+    {
+      "id": "5976",
+      "name": "高周波熱錬",
+      "name_en": "Neturen",
+      "market": "JP",
+      "role": "leader",
+      "industry": "steel",
+      "category": "ばね・ボルト・金属製品",
+      "lang": "ja",
+      "tz": "Asia/Tokyo",
+      "ir_url": "https://www.k-neturen.co.jp/ja/ir/calendar.html",
+      "sources": [
+        {
+          "url": "https://www.k-neturen.co.jp/ja/ir/calendar.html"
+        }
+      ],
+      "manual": true,
+      "manual_reason": "会社のサイトが自動取得を断っているか、予定のページから決算日を機械で読めないため、Yahoo Finance の予定日と、週2回の確認（manual_dates.json）で補う（2026-12-26 確認）",
+      "about": "電気で金属の表面を硬くする熱処理の大手「ネツレン」。強い鉄筋やばねの材料もつくります。"
+    },
+    {
+      "id": "5957",
+      "name": "日東精工",
+      "name_en": "Nitto Seiko",
+      "market": "JP",
+      "role": "leader",
+      "industry": "steel",
+      "category": "ばね・ボルト・金属製品",
+      "lang": "ja",
+      "tz": "Asia/Tokyo",
+      "ir_url": "https://www.nittoseiko.co.jp/ir/ir_calendar.html",
+      "sources": [
+        {
+          "url": "https://www.nittoseiko.co.jp/ir/ir_calendar.html",
+          "next_only": true
+        }
+      ],
+      "about": "精密な小さいねじの大手。ねじを自動で締める機械も、いっしょに売っています。"
+    },
+    {
+      "id": "5959",
+      "name": "岡部",
+      "name_en": "Okabe",
+      "market": "JP",
+      "role": "leader",
+      "industry": "steel",
+      "category": "ばね・ボルト・金属製品",
+      "lang": "ja",
+      "tz": "Asia/Tokyo",
+      "ir_url": "https://www.okabe.co.jp/ir/calendar.html",
+      "sources": [
+        {
+          "url": "https://www.okabe.co.jp/ir/calendar.html",
+          "next_only": true,
+          "render": true
+        }
+      ],
+      "about": "建物の柱の根元を固める部材や、建設の仮設の金具の会社。米国で自動車の部品も売ります。"
+    },
+    {
+      "id": "5983",
+      "name": "イワブチ",
+      "name_en": "Iwabuchi",
+      "market": "JP",
+      "role": "leader",
+      "industry": "steel",
+      "category": "ばね・ボルト・金属製品",
+      "lang": "ja",
+      "tz": "Asia/Tokyo",
+      "ir_url": "https://www.iwabuchi.co.jp/ir/",
+      "sources": [
+        {
+          "url": "https://www.iwabuchi.co.jp/ir/"
+        }
+      ],
+      "manual": true,
+      "manual_reason": "会社のサイトが自動取得を断っているか、予定のページから決算日を機械で読めないため、Yahoo Finance の予定日と、週2回の確認（manual_dates.json）で補う（2026-12-26 確認）",
+      "about": "電柱に電線や機器を取り付ける金具の最大手です。"
+    },
+    {
+      "id": "5952",
+      "name": "アマテイ",
+      "name_en": "Amatei",
+      "market": "JP",
+      "role": "leader",
+      "industry": "steel",
+      "category": "ばね・ボルト・金属製品",
+      "lang": "ja",
+      "tz": "Asia/Tokyo",
+      "ir_url": "https://www.amatei.co.jp/ir/",
+      "sources": [
+        {
+          "url": "https://www.amatei.co.jp/ir/"
+        }
+      ],
+      "manual": true,
+      "manual_reason": "会社のサイトが自動取得を断っているか、予定のページから決算日を機械で読めないため、Yahoo Finance の予定日と、週2回の確認（manual_dates.json）で補う（2026-12-26 確認）",
+      "about": "くぎの大手。住宅向けのくぎと、電気製品向けのねじをつくります。"
+    },
+    {
+      "id": "5973",
+      "name": "トーアミ",
+      "name_en": "Toami",
+      "market": "JP",
+      "role": "leader",
+      "industry": "steel",
+      "category": "ばね・ボルト・金属製品",
+      "lang": "ja",
+      "tz": "Asia/Tokyo",
+      "ir_url": "https://www.toami.co.jp/ir/",
+      "sources": [
+        {
+          "url": "https://www.toami.co.jp/ir/"
+        }
+      ],
+      "manual": true,
+      "manual_reason": "会社のサイトが自動取得を断っているか、予定のページから決算日を機械で読めないため、Yahoo Finance の予定日と、週2回の確認（manual_dates.json）で補う（2026-12-26 確認）",
+      "about": "建物の床などに使う溶接した金網の大手です。"
+    },
+    {
+      "id": "5942",
+      "name": "日本フイルコン",
+      "name_en": "Nippon Filcon",
+      "market": "JP",
+      "role": "leader",
+      "industry": "steel",
+      "category": "ばね・ボルト・金属製品",
+      "lang": "ja",
+      "tz": "Asia/Tokyo",
+      "ir_url": "https://www.filcon.co.jp/IR/calendar/index.html",
+      "sources": [
+        {
+          "url": "https://www.filcon.co.jp/IR/calendar/index.html",
+          "next_only": true,
+          "render": true
+        }
+      ],
+      "about": "紙をすくための網の大手。電子部品の細かい加工や水処理も手がけます。"
+    },
+    {
+      "id": "5970",
+      "name": "ジーテクト",
+      "name_en": "G-Tekt",
+      "market": "JP",
+      "role": "leader",
+      "industry": "steel",
+      "category": "ばね・ボルト・金属製品",
+      "lang": "ja",
+      "tz": "Asia/Tokyo",
+      "ir_url": "https://www.g-tekt.jp/ir/calendar/",
+      "sources": [
+        {
+          "url": "https://www.g-tekt.jp/ir/calendar/"
+        }
+      ],
+      "manual": true,
+      "manual_reason": "会社のサイトが自動取得を断っているか、予定のページから決算日を機械で読めないため、Yahoo Finance の予定日と、週2回の確認（manual_dates.json）で補う（2026-12-26 確認）",
+      "about": "自動車の車体の骨組みをつくる会社。ホンダとの取引が多く、軽くて強い鋼板の加工が得意です。"
+    },
+    {
+      "id": "5975",
+      "name": "東プレ",
+      "name_en": "Topre",
+      "market": "JP",
+      "role": "leader",
+      "industry": "steel",
+      "category": "ばね・ボルト・金属製品",
+      "lang": "ja",
+      "tz": "Asia/Tokyo",
+      "ir_url": "https://www.topre.co.jp/ir/schedule.html",
+      "sources": [
+        {
+          "url": "https://www.topre.co.jp/ir/schedule.html",
+          "next_only": true,
+          "render": true
+        }
+      ],
+      "about": "自動車の車体の部品のプレスの大手。冷凍車の箱や、高級キーボードでも知られます。"
+    },
+    {
+      "id": "5949",
+      "name": "ユニプレス",
+      "name_en": "Unipres",
+      "market": "JP",
+      "role": "leader",
+      "industry": "steel",
+      "category": "ばね・ボルト・金属製品",
+      "lang": "ja",
+      "tz": "Asia/Tokyo",
+      "ir_url": "https://www.unipres.co.jp/ir/calender/",
+      "sources": [
+        {
+          "url": "https://www.unipres.co.jp/ir/calender/"
+        }
+      ],
+      "manual": true,
+      "manual_reason": "会社のサイトが自動取得を断っているか、予定のページから決算日を機械で読めないため、Yahoo Finance の予定日と、週2回の確認（manual_dates.json）で補う（2026-12-26 確認）",
+      "about": "自動車の車体の部品のプレスの大手。日産との取引が多くあります。"
+    },
+    {
+      "id": "5989",
+      "name": "エイチワン",
+      "name_en": "H-One",
+      "market": "JP",
+      "role": "leader",
+      "industry": "steel",
+      "category": "ばね・ボルト・金属製品",
+      "lang": "ja",
+      "tz": "Asia/Tokyo",
+      "ir_url": "https://www.h1-co.jp/ir/event/calendar.html",
+      "sources": [
+        {
+          "url": "https://www.h1-co.jp/ir/event/calendar.html"
+        }
+      ],
+      "manual": true,
+      "manual_reason": "会社のサイトが自動取得を断っているか、予定のページから決算日を機械で読めないため、Yahoo Finance の予定日と、週2回の確認（manual_dates.json）で補う（2026-12-26 確認）",
+      "about": "ホンダ系の、自動車の車体の骨組みの会社です。"
+    },
+    {
+      "id": "5901",
+      "name": "東洋製罐グループホールディングス",
+      "name_en": "Toyo Seikan Group",
+      "market": "JP",
+      "role": "leader",
+      "industry": "steel",
+      "category": "ばね・ボルト・金属製品",
+      "lang": "ja",
+      "tz": "Asia/Tokyo",
+      "ir_url": "https://www.tskg-hd.com/ir/ircalendar/",
+      "sources": [
+        {
+          "url": "https://www.tskg-hd.com/ir/ircalendar/",
+          "next_only": true,
+          "render": true
+        }
+      ],
+      "about": "飲み物の缶などの容器で国内最大手。鋼板やアルミの値段が利益に影響します。"
+    },
+    {
+      "id": "5902",
+      "name": "ホッカンホールディングス",
+      "name_en": "Hokkan Holdings",
+      "market": "JP",
+      "role": "leader",
+      "industry": "steel",
+      "category": "ばね・ボルト・金属製品",
+      "lang": "ja",
+      "tz": "Asia/Tokyo",
+      "ir_url": "https://hokkanholdings.co.jp/ir/calendar/",
+      "sources": [
+        {
+          "url": "https://hokkanholdings.co.jp/ir/calendar/",
+          "next_only": true
+        }
+      ],
+      "about": "飲み物をペットボトルに詰める仕事と、缶や容器の会社。インドネシアにも工場があります。"
+    },
+    {
+      "id": "5905",
+      "name": "日本製罐",
+      "name_en": "Nihon Seikan",
+      "market": "JP",
+      "role": "leader",
+      "industry": "steel",
+      "category": "ばね・ボルト・金属製品",
+      "lang": "ja",
+      "tz": "Asia/Tokyo",
+      "ir_url": "https://www.nihonseikan.co.jp/ir/index.html",
+      "sources": [
+        {
+          "url": "https://www.nihonseikan.co.jp/ir/index.html"
+        }
+      ],
+      "manual": true,
+      "manual_reason": "会社のサイトが自動取得を断っているか、予定のページから決算日を機械で読めないため、Yahoo Finance の予定日と、週2回の確認（manual_dates.json）で補う（2026-12-26 確認）",
+      "about": "塗料などを入れる18リットル缶や、美術缶をつくる会社です。"
+    },
+    {
+      "id": "5966",
+      "name": "京都機械工具",
+      "name_en": "Kyoto Tool",
+      "market": "JP",
+      "role": "leader",
+      "industry": "steel",
+      "category": "ばね・ボルト・金属製品",
+      "lang": "ja",
+      "tz": "Asia/Tokyo",
+      "ir_url": "https://www.ktc.co.jp/ir/schedule/",
+      "sources": [
+        {
+          "url": "https://www.ktc.co.jp/ir/schedule/"
+        }
+      ],
+      "manual": true,
+      "manual_reason": "会社のサイトが自動取得を断っているか、予定のページから決算日を機械で読めないため、Yahoo Finance の予定日と、週2回の確認（manual_dates.json）で補う（2026-12-26 確認）",
+      "about": "自動車の整備に使う工具「KTC」の会社です。"
+    },
+    {
+      "id": "5967",
+      "name": "TONE",
+      "name_en": "TONE",
+      "market": "JP",
+      "role": "leader",
+      "industry": "steel",
+      "category": "ばね・ボルト・金属製品",
+      "lang": "ja",
+      "tz": "Asia/Tokyo",
+      "ir_url": "https://www.tonetool.co.jp/ir/schedules.php",
+      "sources": [
+        {
+          "url": "https://www.tonetool.co.jp/ir/schedules.php",
+          "next_only": true
+        }
+      ],
+      "about": "ボルトを締める工具の会社。鉄骨の工事や自動車の整備に使われます。"
+    },
+    {
+      "id": "5984",
+      "name": "兼房",
+      "name_en": "Kanefusa",
+      "market": "JP",
+      "role": "leader",
+      "industry": "steel",
+      "category": "ばね・ボルト・金属製品",
+      "lang": "ja",
+      "tz": "Asia/Tokyo",
+      "ir_url": "https://www.kanefusa.co.jp/ir/calendar/",
+      "sources": [
+        {
+          "url": "https://www.kanefusa.co.jp/ir/calendar/",
+          "next_only": true
+        }
+      ],
+      "about": "木や金属を切る工業用の刃物の大手です。"
+    },
+    {
+      "id": "6167",
+      "name": "冨士ダイス",
+      "name_en": "Fuji Die",
+      "market": "JP",
+      "role": "leader",
+      "industry": "steel",
+      "category": "ばね・ボルト・金属製品",
+      "lang": "ja",
+      "tz": "Asia/Tokyo",
+      "ir_url": "https://www.fujidie.co.jp/ir",
+      "sources": [
+        {
+          "url": "https://www.fujidie.co.jp/ir"
+        }
+      ],
+      "manual": true,
+      "manual_reason": "会社のサイトが自動取得を断っているか、予定のページから決算日を機械で読めないため、Yahoo Finance の予定日と、週2回の確認（manual_dates.json）で補う（2026-12-26 確認）",
+      "about": "とても硬い合金でつくる金型の国内大手。モーターの部品や、アルミの缶をつくる工程で使われます。"
+    },
+    {
+      "id": "5915",
+      "name": "駒井ハルテック",
+      "name_en": "Komaihaltec",
+      "market": "JP",
+      "role": "leader",
+      "industry": "steel",
+      "category": "ばね・ボルト・金属製品",
+      "lang": "ja",
+      "tz": "Asia/Tokyo",
+      "ir_url": "https://www.komaihaltec.co.jp/ir/calendar.html",
+      "sources": [
+        {
+          "url": "https://www.komaihaltec.co.jp/ir/calendar.html"
+        }
+      ],
+      "manual": true,
+      "manual_reason": "会社のサイトが自動取得を断っているか、予定のページから決算日を機械で読めないため、Yahoo Finance の予定日と、週2回の確認（manual_dates.json）で補う（2026-12-26 確認）",
+      "about": "橋と鉄骨の会社。風力発電機も手がけます。"
+    },
+    {
+      "id": "5923",
+      "name": "高田機工",
+      "name_en": "Takada Kiko",
+      "market": "JP",
+      "role": "leader",
+      "industry": "steel",
+      "category": "ばね・ボルト・金属製品",
+      "lang": "ja",
+      "tz": "Asia/Tokyo",
+      "ir_url": "https://www.takadakiko.com/ir/index.html",
+      "sources": [
+        {
+          "url": "https://www.takadakiko.com/ir/index.html"
+        }
+      ],
+      "manual": true,
+      "manual_reason": "会社のサイトが自動取得を断っているか、予定のページから決算日を機械で読めないため、Yahoo Finance の予定日と、週2回の確認（manual_dates.json）で補う（2026-12-26 確認）",
+      "about": "橋と鉄骨をつくる会社です。"
+    },
+    {
+      "id": "5990",
+      "name": "スーパーツール",
+      "name_en": "Super Tool",
+      "market": "JP",
+      "role": "leader",
+      "industry": "steel",
+      "category": "ばね・ボルト・金属製品",
+      "lang": "ja",
+      "tz": "Asia/Tokyo",
+      "ir_url": "https://www.supertool.co.jp",
+      "sources": [
+        {
+          "url": "https://www.supertool.co.jp"
+        }
+      ],
+      "manual": true,
+      "manual_reason": "会社のサイトが自動取得を断っているか、予定のページから決算日を機械で読めないため、Yahoo Finance の予定日と、週2回の確認（manual_dates.json）で補う（2026-12-26 確認）",
+      "about": "作業工具と、重い物をつり上げる道具の会社です。"
+    },
+    {
+      "id": "5994",
+      "name": "ファインシンター",
+      "name_en": "Fine Sinter",
+      "market": "JP",
+      "role": "leader",
+      "industry": "steel",
+      "category": "ばね・ボルト・金属製品",
+      "lang": "ja",
+      "tz": "Asia/Tokyo",
+      "ir_url": "https://www.fine-sinter.com/ir/calendar/",
+      "sources": [
+        {
+          "url": "https://www.fine-sinter.com/ir/calendar/"
+        }
+      ],
+      "manual": true,
+      "manual_reason": "会社のサイトが自動取得を断っているか、予定のページから決算日を機械で読めないため、Yahoo Finance の予定日と、週2回の確認（manual_dates.json）で補う（2026-12-26 確認）",
+      "about": "金属の粉を型で固めて焼く、粉末冶金の会社。トヨタ系で、自動車と新幹線のブレーキの部品をつくります。"
+    },
+    {
+      "id": "5351",
+      "name": "品川リフラ",
+      "name_en": "Shinagawa Refra",
+      "market": "JP",
+      "role": "leader",
+      "industry": "steel",
+      "category": "原料・耐火物・鉄の流通",
+      "lang": "ja",
+      "tz": "Asia/Tokyo",
+      "ir_url": "https://www.shinagawa.co.jp/finance/calendar.html",
+      "sources": [
+        {
+          "url": "https://www.shinagawa.co.jp/finance/calendar.html",
+          "next_only": true,
+          "render": true
+        }
+      ],
+      "about": "鉄を溶かす炉の内側に張る、熱に強い耐火物の大手。JFEグループとの関係が深い会社です。"
+    },
+    {
+      "id": "5363",
+      "name": "東京窯業",
+      "name_en": "TYK",
+      "market": "JP",
+      "role": "leader",
+      "industry": "steel",
+      "category": "原料・耐火物・鉄の流通",
+      "lang": "ja",
+      "tz": "Asia/Tokyo",
+      "ir_url": "https://www.tyk.co.jp/ir.html",
+      "sources": [
+        {
+          "url": "https://www.tyk.co.jp/ir.html"
+        }
+      ],
+      "manual": true,
+      "manual_reason": "会社のサイトが自動取得を断っているか、予定のページから決算日を機械で読めないため、Yahoo Finance の予定日と、週2回の確認（manual_dates.json）で補う（2026-12-26 確認）",
+      "about": "鉄を溶かす工程で使う耐火物の会社。燃料電池などの新しい材料も開発しています。"
+    },
+    {
+      "id": "5355",
+      "name": "日本ルツボ",
+      "name_en": "Nippon Crucible",
+      "market": "JP",
+      "role": "leader",
+      "industry": "steel",
+      "category": "原料・耐火物・鉄の流通",
+      "lang": "ja",
+      "tz": "Asia/Tokyo",
+      "ir_url": "https://www.rutsubo.com/ir/index.php",
+      "sources": [
+        {
+          "url": "https://www.rutsubo.com/ir/index.php"
+        }
+      ],
+      "manual": true,
+      "manual_reason": "会社のサイトが自動取得を断っているか、予定のページから決算日を機械で読めないため、Yahoo Finance の予定日と、週2回の確認（manual_dates.json）で補う（2026-12-26 確認）",
+      "about": "金属を溶かす容器「るつぼ」の最大手。鋳物の工場で使われます。"
+    },
+    {
+      "id": "5356",
+      "name": "美濃窯業",
+      "name_en": "Mino Ceramic",
+      "market": "JP",
+      "role": "leader",
+      "industry": "steel",
+      "category": "原料・耐火物・鉄の流通",
+      "lang": "ja",
+      "tz": "Asia/Tokyo",
+      "ir_url": "https://www.mino-ceramic.co.jp/ir/calendar/",
+      "sources": [
+        {
+          "url": "https://www.mino-ceramic.co.jp/ir/calendar/",
+          "next_only": true
+        }
+      ],
+      "about": "耐火れんがの会社。セメントの工場向けが多く、工業用の炉もつくります。"
+    },
+    {
+      "id": "5357",
+      "name": "ヨータイ",
+      "name_en": "Yotai Refractories",
+      "market": "JP",
+      "role": "leader",
+      "industry": "steel",
+      "category": "原料・耐火物・鉄の流通",
+      "lang": "ja",
+      "tz": "Asia/Tokyo",
+      "ir_url": "https://www.yotai.co.jp/calendar.html",
+      "sources": [
+        {
+          "url": "https://www.yotai.co.jp/calendar.html",
+          "next_only": true
+        }
+      ],
+      "about": "鉄鋼、セメント、ガラスの工場で使う耐火れんがの会社です。"
+    },
+    {
+      "id": "5563",
+      "name": "新日本電工",
+      "name_en": "Nippon Denko",
+      "market": "JP",
+      "role": "leader",
+      "industry": "steel",
+      "category": "原料・耐火物・鉄の流通",
+      "lang": "ja",
+      "tz": "Asia/Tokyo",
+      "ir_url": "https://www.nippondenko.co.jp/ir/calendar/",
+      "sources": [
+        {
+          "url": "https://www.nippondenko.co.jp/ir/calendar/"
+        }
+      ],
+      "manual": true,
+      "manual_reason": "会社のサイトが自動取得を断っているか、予定のページから決算日を機械で読めないため、Yahoo Finance の予定日と、週2回の確認（manual_dates.json）で補う（2026-12-26 確認）",
+      "about": "鉄に混ぜて強くするマンガン合金の国内大手。電池の材料や、焼却灰の処理も手がけます。"
+    },
+    {
+      "id": "3315",
+      "name": "日本コークス工業",
+      "name_en": "Nippon Coke",
+      "market": "JP",
+      "role": "leader",
+      "industry": "steel",
+      "category": "原料・耐火物・鉄の流通",
+      "lang": "ja",
+      "tz": "Asia/Tokyo",
+      "ir_url": "https://www.n-coke.com/ir/calendar.html",
+      "sources": [
+        {
+          "url": "https://www.n-coke.com/ir/calendar.html",
+          "next_only": true,
+          "render": true
+        }
+      ],
+      "about": "石炭を蒸し焼きにした、製鉄用のコークスの会社。日本製鉄との関係が深い会社です。"
+    },
+    {
+      "id": "5698",
+      "name": "エンビプロ・ホールディングス",
+      "name_en": "EnviPro Holdings",
+      "market": "JP",
+      "role": "leader",
+      "industry": "steel",
+      "category": "原料・耐火物・鉄の流通",
+      "lang": "ja",
+      "tz": "Asia/Tokyo",
+      "ir_url": "https://www.envipro.jp/ir/calendar/",
+      "sources": [
+        {
+          "url": "https://www.envipro.jp/ir/calendar/"
+        }
+      ],
+      "manual": true,
+      "manual_reason": "会社のサイトが自動取得を断っているか、予定のページから決算日を機械で読めないため、Yahoo Finance の予定日と、週2回の確認（manual_dates.json）で補う（2026-12-26 確認）",
+      "about": "鉄スクラップのリサイクルの会社。使い終わった電池からの金属の回収も進めています。"
+    },
+    {
+      "id": "5699",
+      "name": "イボキン",
+      "name_en": "Ibokin",
+      "market": "JP",
+      "role": "leader",
+      "industry": "steel",
+      "category": "原料・耐火物・鉄の流通",
+      "lang": "ja",
+      "tz": "Asia/Tokyo",
+      "ir_url": "https://www.ibokin.co.jp/ir/calendar/",
+      "sources": [
+        {
+          "url": "https://www.ibokin.co.jp/ir/calendar/",
+          "next_only": true,
+          "render": true
+        }
+      ],
+      "about": "建物の解体から、廃棄物の処理、鉄スクラップの販売までを一つにまとめて行う会社です。"
+    },
+    {
+      "id": "9247",
+      "name": "TREホールディングス",
+      "name_en": "TRE Holdings",
+      "market": "JP",
+      "role": "leader",
+      "industry": "steel",
+      "category": "原料・耐火物・鉄の流通",
+      "lang": "ja",
+      "tz": "Asia/Tokyo",
+      "ir_url": "https://tre-hd.co.jp/ir/calendar.html",
+      "sources": [
+        {
+          "url": "https://tre-hd.co.jp/ir/calendar.html"
+        }
+      ],
+      "manual": true,
+      "manual_reason": "会社のサイトが自動取得を断っているか、予定のページから決算日を機械で読めないため、Yahoo Finance の予定日と、週2回の確認（manual_dates.json）で補う（2026-12-26 確認）",
+      "about": "建物の廃材と金属のリサイクルの大手。鉄スクラップの相場が利益に影響します。"
+    },
+    {
+      "id": "8075",
+      "name": "神鋼商事",
+      "name_en": "Shinko Shoji",
+      "market": "JP",
+      "role": "leader",
+      "industry": "steel",
+      "category": "原料・耐火物・鉄の流通",
+      "lang": "ja",
+      "tz": "Asia/Tokyo",
+      "ir_url": "https://www.shinsho.co.jp/ir/calendar.html",
+      "sources": [
+        {
+          "url": "https://www.shinsho.co.jp/ir/calendar.html",
+          "next_only": true
+        }
+      ],
+      "about": "神戸製鋼グループの商社。鉄鋼、アルミ、銅、製鉄の原料を扱います。"
+    },
+    {
+      "id": "8076",
+      "name": "カノークス",
+      "name_en": "Canox",
+      "market": "JP",
+      "role": "leader",
+      "industry": "steel",
+      "category": "原料・耐火物・鉄の流通",
+      "lang": "ja",
+      "tz": "Asia/Tokyo",
+      "ir_url": "https://www.canox.co.jp/ir/calendar/",
+      "sources": [
+        {
+          "url": "https://www.canox.co.jp/ir/calendar/"
+        }
+      ],
+      "manual": true,
+      "manual_reason": "会社のサイトが自動取得を断っているか、予定のページから決算日を機械で読めないため、Yahoo Finance の予定日と、週2回の確認（manual_dates.json）で補う（2026-12-26 確認）",
+      "about": "名古屋の鉄鋼の商社。自動車向けの鋼板が多い会社です。"
+    },
+    {
+      "id": "7414",
+      "name": "小野建",
+      "name_en": "Onoken",
+      "market": "JP",
+      "role": "leader",
+      "industry": "steel",
+      "category": "原料・耐火物・鉄の流通",
+      "lang": "ja",
+      "tz": "Asia/Tokyo",
+      "ir_url": "https://www.onoken.co.jp",
+      "sources": [
+        {
+          "url": "https://www.onoken.co.jp"
+        }
+      ],
+      "manual": true,
+      "manual_reason": "会社のサイトが自動取得を断っているか、予定のページから決算日を機械で読めないため、Yahoo Finance の予定日と、週2回の確認（manual_dates.json）で補う（2026-12-26 確認）",
+      "about": "九州が地盤の、鉄鋼と建材の商社。在庫を多く持ち、すぐに届けるのが強みです。"
+    },
+    {
+      "id": "7438",
+      "name": "コンドーテック",
+      "name_en": "Kondotec",
+      "market": "JP",
+      "role": "leader",
+      "industry": "steel",
+      "category": "原料・耐火物・鉄の流通",
+      "lang": "ja",
+      "tz": "Asia/Tokyo",
+      "ir_url": "https://www.kondotec.co.jp/ir/calendar.html",
+      "sources": [
+        {
+          "url": "https://www.kondotec.co.jp/ir/calendar.html",
+          "next_only": true
+        }
+      ],
+      "about": "建設や物流の現場で使う金具の会社。ボルトやチェーンをつくり、全国の金物店などに売ります。"
+    },
+    {
+      "id": "3023",
+      "name": "ラサ商事",
+      "name_en": "Rasa Corporation",
+      "market": "JP",
+      "role": "leader",
+      "industry": "steel",
+      "category": "原料・耐火物・鉄の流通",
+      "lang": "ja",
+      "tz": "Asia/Tokyo",
+      "ir_url": "https://www.rasaco.co.jp/ir/index.html",
+      "sources": [
+        {
+          "url": "https://www.rasaco.co.jp/ir/index.html",
+          "next_only": true,
+          "render": true
+        }
+      ],
+      "about": "砂や泥を運ぶ強いポンプと、鋳物などに使う鉱物の砂の商社。製鉄所の環境設備も手がけます。"
+    },
+    {
+      "id": "3168",
+      "name": "MERF",
+      "name_en": "MERF",
+      "market": "JP",
+      "role": "leader",
+      "industry": "steel",
+      "category": "原料・耐火物・鉄の流通",
+      "lang": "ja",
+      "tz": "Asia/Tokyo",
+      "ir_url": "https://www.merf.co.jp/ir/calendar.html",
+      "sources": [
+        {
+          "url": "https://www.merf.co.jp/ir/calendar.html",
+          "next_only": true
+        }
+      ],
+      "about": "銅のスクラップを集めて、銅の材料をつくる会社。以前の社名は黒谷です。"
+    },
+    {
+      "id": "NUE",
+      "name": "ニューコア",
+      "name_en": "Nucor",
+      "market": "US",
+      "role": "leader",
+      "industry": "steel",
+      "category": "高炉・電炉",
+      "lang": "en",
+      "tz": "America/New_York",
+      "usual_time": "18:30",
+      "ir_url": "https://www.nucor.com/investor/",
+      "sources": [
+        {
+          "url": "https://www.nucor.com/investor/"
+        }
+      ],
+      "manual": true,
+      "manual_reason": "会社のサイトが自動取得を断っているか、予定のページから決算日を機械で読めないため、Yahoo Finance の予定日と、週2回の確認（manual_dates.json）で補う（2026-12-26 確認）",
+      "about": "米国最大の鉄鋼会社。鉄スクラップを使う電炉が中心で、鋼材の値段と米国の関税で利益が動きます。"
+    },
+    {
+      "id": "STLD",
+      "name": "スチール・ダイナミクス",
+      "name_en": "Steel Dynamics",
+      "market": "US",
+      "role": "leader",
+      "industry": "steel",
+      "category": "高炉・電炉",
+      "lang": "en",
+      "tz": "America/New_York",
+      "usual_time": "18:00",
+      "ir_url": "https://ir.steeldynamics.com/",
+      "sources": [
+        {
+          "url": "https://ir.steeldynamics.com/"
+        }
+      ],
+      "manual": true,
+      "manual_reason": "会社のサイトが自動取得を断っているか、予定のページから決算日を機械で読めないため、Yahoo Finance の予定日と、週2回の確認（manual_dates.json）で補う（2026-12-26 確認）",
+      "about": "米国の電炉の大手。アルミの板の新しい工場も動かし始めました。"
+    },
+    {
+      "id": "CLF",
+      "name": "クリーブランド・クリフス",
+      "name_en": "Cleveland-Cliffs",
+      "market": "US",
+      "role": "leader",
+      "industry": "steel",
+      "category": "高炉・電炉",
+      "lang": "en",
+      "tz": "America/New_York",
+      "usual_time": "07:30",
+      "ir_url": "https://ir.cliffsnaturalresources.com/",
+      "sources": [
+        {
+          "url": "https://ir.cliffsnaturalresources.com/"
+        }
+      ],
+      "manual": true,
+      "manual_reason": "会社のサイトが自動取得を断っているか、予定のページから決算日を機械で読めないため、Yahoo Finance の予定日と、週2回の確認（manual_dates.json）で補う（2026-12-26 確認）",
+      "about": "自動車向けの鋼板で北米最大の高炉の会社。鉄鉱石の鉱山も自分で持ち、韓国のポスコと提携の話を続けています。"
+    },
+    {
+      "id": "CMC",
+      "name": "コマーシャル・メタルズ",
+      "name_en": "Commercial Metals",
+      "market": "US",
+      "role": "leader",
+      "industry": "steel",
+      "category": "高炉・電炉",
+      "lang": "en",
+      "tz": "America/New_York",
+      "usual_time": "06:45",
+      "ir_url": "https://www.b2i.us/profiles/investor/CSummary.asp?BzID=653&Nav=0&LangID=1&s=0&tPName=Profile",
+      "sources": [
+        {
+          "url": "https://www.b2i.us/profiles/investor/CSummary.asp?BzID=653&Nav=0&LangID=1&s=0&tPName=Profile"
+        }
+      ],
+      "manual": true,
+      "manual_reason": "会社のサイトが自動取得を断っているか、予定のページから決算日を機械で読めないため、Yahoo Finance の予定日と、週2回の確認（manual_dates.json）で補う（2026-12-26 確認）",
+      "about": "米国とポーランドで鉄筋をつくる電炉の会社。鉄スクラップのリサイクルも大きく手がけます。"
+    },
+    {
+      "id": "ASTL",
+      "name": "アルゴマ・スチール",
+      "name_en": "Algoma Steel",
+      "market": "INTL",
+      "role": "leader",
+      "industry": "steel",
+      "category": "高炉・電炉",
+      "lang": "en",
+      "tz": "America/New_York",
+      "usual_time": "17:00",
+      "ir_url": "https://ir.algoma.com/",
+      "sources": [
+        {
+          "url": "https://ir.algoma.com/"
+        }
+      ],
+      "manual": true,
+      "manual_reason": "会社のサイトが自動取得を断っているか、予定のページから決算日を機械で読めないため、Yahoo Finance の予定日と、週2回の確認（manual_dates.json）で補う（2026-12-26 確認）",
+      "about": "カナダの鋼板の会社。高炉から電炉への切り替えを進め、米国の関税で苦しい状況が続いています。"
+    },
+    {
+      "id": "MT",
+      "name": "アルセロール・ミタル",
+      "name_en": "ArcelorMittal",
+      "market": "INTL",
+      "role": "leader",
+      "industry": "steel",
+      "category": "高炉・電炉",
+      "lang": "en",
+      "tz": "Europe/Paris",
+      "usual_time": "07:00",
+      "ir_url": "https://corporate.arcelormittal.com",
+      "sources": [
+        {
+          "url": "https://corporate.arcelormittal.com"
+        }
+      ],
+      "manual": true,
+      "manual_reason": "会社のサイトが自動取得を断っているか、予定のページから決算日を機械で読めないため、Yahoo Finance の予定日と、週2回の確認（manual_dates.json）で補う（2026-12-26 確認）",
+      "about": "ルクセンブルクに本社を置く、世界最大級の鉄鋼会社。欧州、米州、インドなどに製鉄所を持ちます。"
+    },
+    {
+      "id": "TKA.DE",
+      "name": "ティッセンクルップ",
+      "name_en": "thyssenkrupp",
+      "market": "INTL",
+      "role": "leader",
+      "industry": "steel",
+      "category": "高炉・電炉",
+      "lang": "en",
+      "tz": "Europe/Berlin",
+      "usual_time": "07:00",
+      "ir_url": "https://www.thyssenkrupp.com/de/investor-relations",
+      "sources": [
+        {
+          "url": "https://www.thyssenkrupp.com/de/investor-relations"
+        }
+      ],
+      "manual": true,
+      "manual_reason": "会社のサイトが自動取得を断っているか、予定のページから決算日を機械で読めないため、Yahoo Finance の予定日と、週2回の確認（manual_dates.json）で補う（2026-12-26 確認）",
+      "about": "ドイツの鉄鋼と機械の大手。鉄鋼の部門の立て直しと、会社の分割を進めています。"
+    },
+    {
+      "id": "SZG.DE",
+      "name": "ザルツギッター",
+      "name_en": "Salzgitter",
+      "market": "INTL",
+      "role": "leader",
+      "industry": "steel",
+      "category": "高炉・電炉",
+      "lang": "en",
+      "tz": "Europe/Berlin",
+      "usual_time": "07:30",
+      "ir_url": "https://www.salzgitter-ag.com/de/investor-relations.html",
+      "sources": [
+        {
+          "url": "https://www.salzgitter-ag.com/de/investor-relations.html"
+        }
+      ],
+      "manual": true,
+      "manual_reason": "会社のサイトが自動取得を断っているか、予定のページから決算日を機械で読めないため、Yahoo Finance の予定日と、週2回の確認（manual_dates.json）で補う（2026-12-26 確認）",
+      "about": "ドイツ2位の鉄鋼会社。銅の製錬のアウルビスの大株主でもあります。"
+    },
+    {
+      "id": "VOE.VI",
+      "name": "フェストアルピーネ",
+      "name_en": "voestalpine",
+      "market": "INTL",
+      "role": "leader",
+      "industry": "steel",
+      "category": "高炉・電炉",
+      "lang": "en",
+      "tz": "Europe/Vienna",
+      "usual_time": "07:30",
+      "ir_url": "https://www.voestalpine.com/group/en/investors/financial-calendar/",
+      "sources": [
+        {
+          "url": "https://www.voestalpine.com/group/en/investors/financial-calendar/",
+          "next_only": true,
+          "style": "calendar"
+        }
+      ],
+      "about": "オーストリアの鉄鋼会社。鉄道のレールや、自動車、航空機向けの高級な鋼に強みがあります。"
+    },
+    {
+      "id": "SSAB-A.ST",
+      "name": "SSAB",
+      "name_en": "SSAB",
+      "market": "INTL",
+      "role": "leader",
+      "industry": "steel",
+      "category": "高炉・電炉",
+      "lang": "en",
+      "tz": "Europe/Stockholm",
+      "usual_time": "07:30",
+      "ir_url": "https://www.ssab.com/en/company/investors/ssab-as-an-investment/investor-calendar",
+      "sources": [
+        {
+          "url": "https://www.ssab.com/en/company/investors/ssab-as-an-investment/investor-calendar",
+          "next_only": true,
+          "style": "calendar"
+        }
+      ],
+      "about": "スウェーデンの鉄鋼会社。とても強くて軽い鋼板で知られ、化石燃料を使わない製鉄をめざしています。"
+    },
+    {
+      "id": "005490.KS",
+      "name": "ポスコホールディングス",
+      "name_en": "POSCO Holdings",
+      "market": "INTL",
+      "role": "leader",
+      "industry": "steel",
+      "category": "高炉・電炉",
+      "lang": "en",
+      "tz": "Asia/Seoul",
+      "ir_url": "https://www.posco-inc.com/ir/overview",
+      "sources": [
+        {
+          "url": "https://www.posco-inc.com/ir/overview"
+        }
+      ],
+      "manual": true,
+      "manual_reason": "会社のサイトが自動取得を断っているか、予定のページから決算日を機械で読めないため、Yahoo Finance の予定日と、週2回の確認（manual_dates.json）で補う（2026-12-26 確認）",
+      "backfill": false,
+      "about": "韓国最大の鉄鋼会社ポスコの親会社。電池の材料のリチウムにも投資しています。"
+    },
+    {
+      "id": "004020.KS",
+      "name": "現代製鉄",
+      "name_en": "Hyundai Steel",
+      "market": "INTL",
+      "role": "leader",
+      "industry": "steel",
+      "category": "高炉・電炉",
+      "lang": "en",
+      "tz": "Asia/Seoul",
+      "ir_url": "https://www.hyundai-steel.com/kr/ir/ir-home",
+      "sources": [
+        {
+          "url": "https://www.hyundai-steel.com/kr/ir/ir-home"
+        }
+      ],
+      "manual": true,
+      "manual_reason": "会社のサイトが自動取得を断っているか、予定のページから決算日を機械で読めないため、Yahoo Finance の予定日と、週2回の確認（manual_dates.json）で補う（2026-12-26 確認）",
+      "backfill": false,
+      "about": "韓国2位の鉄鋼会社。現代自動車のグループで、米国に電炉の製鉄所をつくる計画です。"
+    },
+    {
+      "id": "2002.TW",
+      "name": "中国鋼鉄",
+      "name_en": "China Steel",
+      "market": "INTL",
+      "role": "leader",
+      "industry": "steel",
+      "category": "高炉・電炉",
+      "lang": "en",
+      "tz": "Asia/Taipei",
+      "ir_url": "https://www.csc.com.tw",
+      "sources": [
+        {
+          "url": "https://www.csc.com.tw"
+        }
+      ],
+      "manual": true,
+      "manual_reason": "会社のサイトが自動取得を断っているか、予定のページから決算日を機械で読めないため、Yahoo Finance の予定日と、週2回の確認（manual_dates.json）で補う（2026-12-26 確認）",
+      "about": "台湾最大の鉄鋼会社。毎月の値段の発表が、アジアの鋼材の目安になります。"
+    },
+    {
+      "id": "600019.SS",
+      "name": "宝山鋼鉄",
+      "name_en": "Baoshan Iron & Steel",
+      "market": "INTL",
+      "role": "leader",
+      "industry": "steel",
+      "category": "高炉・電炉",
+      "lang": "en",
+      "tz": "Asia/Shanghai",
+      "ir_url": "https://www.baosteel.com",
+      "sources": [
+        {
+          "url": "https://www.baosteel.com"
+        }
+      ],
+      "manual": true,
+      "manual_reason": "会社のサイトが自動取得を断っているか、予定のページから決算日を機械で読めないため、Yahoo Finance の予定日と、週2回の確認（manual_dates.json）で補う（2026-12-26 確認）",
+      "about": "世界最大の鉄鋼グループ、中国宝武の中心の会社。自動車向けの鋼板が得意です。"
+    },
+    {
+      "id": "TATASTEEL.NS",
+      "name": "タタ・スチール",
+      "name_en": "Tata Steel",
+      "market": "INTL",
+      "role": "leader",
+      "industry": "steel",
+      "category": "高炉・電炉",
+      "lang": "en",
+      "tz": "Asia/Kolkata",
+      "usual_time": "18:00",
+      "ir_url": "https://www.tatasteel.com/investors/",
+      "sources": [
+        {
+          "url": "https://www.tatasteel.com/investors/"
+        }
+      ],
+      "manual": true,
+      "manual_reason": "会社のサイトが自動取得を断っているか、予定のページから決算日を機械で読めないため、Yahoo Finance の予定日と、週2回の確認（manual_dates.json）で補う（2026-12-26 確認）",
+      "about": "インドの鉄鋼大手。英国とオランダにも製鉄所を持ち、英国では電炉に切り替えています。"
+    },
+    {
+      "id": "JSWSTEEL.NS",
+      "name": "JSWスチール",
+      "name_en": "JSW Steel",
+      "market": "INTL",
+      "role": "leader",
+      "industry": "steel",
+      "category": "高炉・電炉",
+      "lang": "en",
+      "tz": "Asia/Kolkata",
+      "usual_time": "16:00",
+      "ir_url": "https://www.jswsteel.in/investors/environmental-clearances",
+      "sources": [
+        {
+          "url": "https://www.jswsteel.in/investors/environmental-clearances"
+        }
+      ],
+      "manual": true,
+      "manual_reason": "会社のサイトが自動取得を断っているか、予定のページから決算日を機械で読めないため、Yahoo Finance の予定日と、週2回の確認（manual_dates.json）で補う（2026-12-26 確認）",
+      "about": "インド最大級の鉄鋼会社。JFEスチールが出資し、インドで高級な鋼板を一緒につくっています。"
+    },
+    {
+      "id": "JINDALSTEL.NS",
+      "name": "ジンダル・スチール",
+      "name_en": "Jindal Steel",
+      "market": "INTL",
+      "role": "leader",
+      "industry": "steel",
+      "category": "高炉・電炉",
+      "lang": "en",
+      "tz": "Asia/Kolkata",
+      "usual_time": "16:00",
+      "ir_url": "https://www.jindalsteel.in",
+      "sources": [
+        {
+          "url": "https://www.jindalsteel.in"
+        }
+      ],
+      "manual": true,
+      "manual_reason": "会社のサイトが自動取得を断っているか、予定のページから決算日を機械で読めないため、Yahoo Finance の予定日と、週2回の確認（manual_dates.json）で補う（2026-12-26 確認）",
+      "about": "インドの鉄鋼大手。レールや厚い鋼板をつくり、生産の能力を増やしています。"
+    },
+    {
+      "id": "SAIL.NS",
+      "name": "スチール・オーソリティ・オブ・インディア",
+      "name_en": "Steel Authority of India",
+      "market": "INTL",
+      "role": "leader",
+      "industry": "steel",
+      "category": "高炉・電炉",
+      "lang": "en",
+      "tz": "Asia/Kolkata",
+      "usual_time": "18:00",
+      "ir_url": "https://www.sail.co.in",
+      "sources": [
+        {
+          "url": "https://www.sail.co.in"
+        }
+      ],
+      "manual": true,
+      "manual_reason": "会社のサイトが自動取得を断っているか、予定のページから決算日を機械で読めないため、Yahoo Finance の予定日と、週2回の確認（manual_dates.json）で補う（2026-12-26 確認）",
+      "about": "インド政府が大株主の鉄鋼会社。5つの大きな製鉄所を持ちます。"
+    },
+    {
+      "id": "BSL.AX",
+      "name": "ブルースコープ・スチール",
+      "name_en": "BlueScope Steel",
+      "market": "INTL",
+      "role": "leader",
+      "industry": "steel",
+      "category": "高炉・電炉",
+      "lang": "en",
+      "tz": "Australia/Sydney",
+      "usual_time": "08:30",
+      "ir_url": "https://www.bluescope.com/investors",
+      "sources": [
+        {
+          "url": "https://www.bluescope.com/investors"
+        }
+      ],
+      "manual": true,
+      "manual_reason": "会社のサイトが自動取得を断っているか、予定のページから決算日を機械で読めないため、Yahoo Finance の予定日と、週2回の確認（manual_dates.json）で補う（2026-12-26 確認）",
+      "about": "オーストラリアの鉄鋼会社。米国にも電炉を持ち、建物の屋根材でも知られます。"
+    },
+    {
+      "id": "GGB",
+      "name": "ゲルダウ",
+      "name_en": "Gerdau",
+      "market": "INTL",
+      "role": "leader",
+      "industry": "steel",
+      "category": "高炉・電炉",
+      "lang": "en",
+      "tz": "America/Sao_Paulo",
+      "usual_time": "18:00",
+      "ir_url": "https://ri.gerdau.com/en/ir-services/events-calendar/",
+      "sources": [
+        {
+          "url": "https://ri.gerdau.com/en/ir-services/events-calendar/",
+          "next_only": true,
+          "render": true,
+          "style": "calendar"
+        }
+      ],
+      "about": "ブラジルの鉄鋼大手。利益の多くを、米国の電炉でかせぎます。"
+    },
+    {
+      "id": "SID",
+      "name": "CSN",
+      "name_en": "Companhia Siderurgica Nacional",
+      "market": "INTL",
+      "role": "leader",
+      "industry": "steel",
+      "category": "高炉・電炉",
+      "lang": "en",
+      "tz": "America/Sao_Paulo",
+      "usual_time": "19:00",
+      "ir_url": "https://www.csn.com.br/english/index.htm",
+      "sources": [
+        {
+          "url": "https://www.csn.com.br/english/index.htm"
+        }
+      ],
+      "manual": true,
+      "manual_reason": "会社のサイトが自動取得を断っているか、予定のページから決算日を機械で読めないため、Yahoo Finance の予定日と、週2回の確認（manual_dates.json）で補う（2026-12-26 確認）",
+      "about": "ブラジルの鉄鋼会社。鉄鉱石の鉱山とセメント、物流も持ちます。"
+    },
+    {
+      "id": "TX",
+      "name": "テルニウム",
+      "name_en": "Ternium",
+      "market": "INTL",
+      "role": "leader",
+      "industry": "steel",
+      "category": "高炉・電炉",
+      "lang": "en",
+      "tz": "America/New_York",
+      "usual_time": "17:00",
+      "ir_url": "https://investors.ternium.com/English/ternium/events/default.aspx",
+      "sources": [
+        {
+          "url": "https://investors.ternium.com/English/ternium/events/default.aspx",
+          "next_only": true,
+          "render": true,
+          "style": "calendar"
+        }
+      ],
+      "about": "メキシコとブラジルを中心とする鉄鋼会社。日本製鉄とブラジルのウジミナスで長く組んできました。"
+    },
+    {
+      "id": "EREGL.IS",
+      "name": "エレーリ",
+      "name_en": "Erdemir",
+      "market": "INTL",
+      "role": "leader",
+      "industry": "steel",
+      "category": "高炉・電炉",
+      "lang": "en",
+      "tz": "Europe/Istanbul",
+      "ir_url": "https://www.erdemir.com.tr",
+      "sources": [
+        {
+          "url": "https://www.erdemir.com.tr"
+        }
+      ],
+      "manual": true,
+      "manual_reason": "会社のサイトが自動取得を断っているか、予定のページから決算日を機械で読めないため、Yahoo Finance の予定日と、週2回の確認（manual_dates.json）で補う（2026-12-26 確認）",
+      "about": "トルコ最大の鉄鋼会社。家電や自動車に使う鋼板をつくります。"
+    },
+    {
+      "id": "MTUS",
+      "name": "メタラス",
+      "name_en": "Metallus",
+      "market": "US",
+      "role": "leader",
+      "industry": "steel",
+      "category": "特殊鋼・ステンレス",
+      "lang": "en",
+      "tz": "America/New_York",
+      "usual_time": "16:15",
+      "ir_url": "https://investors.metallus.com",
+      "sources": [
+        {
+          "url": "https://investors.metallus.com"
+        }
+      ],
+      "manual": true,
+      "manual_reason": "会社のサイトが自動取得を断っているか、予定のページから決算日を機械で読めないため、Yahoo Finance の予定日と、週2回の確認（manual_dates.json）で補う（2026-12-26 確認）",
+      "about": "米国の特殊鋼の会社。ベアリングや、砲弾などの防衛向けの鋼をつくります。"
+    },
+    {
+      "id": "OUT1V.HE",
+      "name": "オウトクンプ",
+      "name_en": "Outokumpu",
+      "market": "INTL",
+      "role": "leader",
+      "industry": "steel",
+      "category": "特殊鋼・ステンレス",
+      "lang": "en",
+      "tz": "Europe/Helsinki",
+      "usual_time": "09:00",
+      "ir_url": "https://www.outokumpu.com/en/investors",
+      "sources": [
+        {
+          "url": "https://www.outokumpu.com/en/investors"
+        }
+      ],
+      "manual": true,
+      "manual_reason": "会社のサイトが自動取得を断っているか、予定のページから決算日を機械で読めないため、Yahoo Finance の予定日と、週2回の確認（manual_dates.json）で補う（2026-12-26 確認）",
+      "about": "フィンランドのステンレスの世界大手。自社でクロムの鉱山も持ちます。"
+    },
+    {
+      "id": "APAM.AS",
+      "name": "アペラム",
+      "name_en": "Aperam",
+      "market": "INTL",
+      "role": "leader",
+      "industry": "steel",
+      "category": "特殊鋼・ステンレス",
+      "lang": "en",
+      "tz": "Europe/Amsterdam",
+      "usual_time": "07:00",
+      "ir_url": "https://www.aperam.com/investors/corporate-governance/corporate-policies/",
+      "sources": [
+        {
+          "url": "https://www.aperam.com/investors/corporate-governance/corporate-policies/"
+        }
+      ],
+      "manual": true,
+      "manual_reason": "会社のサイトが自動取得を断っているか、予定のページから決算日を機械で読めないため、Yahoo Finance の予定日と、週2回の確認（manual_dates.json）で補う（2026-12-26 確認）",
+      "about": "アルセロール・ミタルから分かれた、ステンレスの欧州大手。ブラジルでもつくります。"
+    },
+    {
+      "id": "ACX.MC",
+      "name": "アセリノックス",
+      "name_en": "Acerinox",
+      "market": "INTL",
+      "role": "leader",
+      "industry": "steel",
+      "category": "特殊鋼・ステンレス",
+      "lang": "en",
+      "tz": "Europe/Madrid",
+      "ir_url": "https://www.acerinox.com",
+      "sources": [
+        {
+          "url": "https://www.acerinox.com"
+        }
+      ],
+      "manual": true,
+      "manual_reason": "会社のサイトが自動取得を断っているか、予定のページから決算日を機械で読めないため、Yahoo Finance の予定日と、週2回の確認（manual_dates.json）で補う（2026-12-26 確認）",
+      "about": "スペインのステンレスの大手。米国のノースアメリカン・ステンレスが利益の柱です。"
+    },
+    {
+      "id": "TS",
+      "name": "テナリス",
+      "name_en": "Tenaris",
+      "market": "INTL",
+      "role": "leader",
+      "industry": "steel",
+      "category": "鋼管・線材・鋳物",
+      "lang": "en",
+      "tz": "America/New_York",
+      "usual_time": "16:30",
+      "ir_url": "https://ir.tenaris.com/investor-relations",
+      "sources": [
+        {
+          "url": "https://ir.tenaris.com/investor-relations"
+        }
+      ],
+      "manual": true,
+      "manual_reason": "会社のサイトが自動取得を断っているか、予定のページから決算日を機械で読めないため、Yahoo Finance の予定日と、週2回の確認（manual_dates.json）で補う（2026-12-26 確認）",
+      "about": "石油や天然ガスの井戸に使う鋼管の世界最大手。原油の掘削の数で業績が動きます。"
+    },
+    {
+      "id": "VK.PA",
+      "name": "バルレック",
+      "name_en": "Vallourec",
+      "market": "INTL",
+      "role": "leader",
+      "industry": "steel",
+      "category": "鋼管・線材・鋳物",
+      "lang": "en",
+      "tz": "Europe/Paris",
+      "usual_time": "07:30",
+      "ir_url": "https://www.vallourec.com/investors/",
+      "sources": [
+        {
+          "url": "https://www.vallourec.com/investors/"
+        }
+      ],
+      "manual": true,
+      "manual_reason": "会社のサイトが自動取得を断っているか、予定のページから決算日を機械で読めないため、Yahoo Finance の予定日と、週2回の確認（manual_dates.json）で補う（2026-12-26 確認）",
+      "about": "フランスの鋼管の大手。石油とガスの井戸に使う、つなぎ目のない管が主力です。"
+    },
+    {
+      "id": "NWPX",
+      "name": "NWPXインフラストラクチャー",
+      "name_en": "NWPX Infrastructure",
+      "market": "US",
+      "role": "leader",
+      "industry": "steel",
+      "category": "鋼管・線材・鋳物",
+      "lang": "en",
+      "tz": "America/New_York",
+      "usual_time": "16:15",
+      "ir_url": "https://www.nwpipe.com/Investor_Relations/",
+      "sources": [
+        {
+          "url": "https://www.nwpipe.com/Investor_Relations/"
+        }
+      ],
+      "manual": true,
+      "manual_reason": "会社のサイトが自動取得を断っているか、予定のページから決算日を機械で読めないため、Yahoo Finance の予定日と、週2回の確認（manual_dates.json）で補う（2026-12-26 確認）",
+      "about": "北米の水道に使う、大きな鋼管の最大手です。"
+    },
+    {
+      "id": "IIIN",
+      "name": "インスティール・インダストリーズ",
+      "name_en": "Insteel Industries",
+      "market": "US",
+      "role": "leader",
+      "industry": "steel",
+      "category": "鋼管・線材・鋳物",
+      "lang": "en",
+      "tz": "America/New_York",
+      "usual_time": "06:30",
+      "ir_url": "https://investor.insteel.com/events-and-presentations/default.aspx",
+      "sources": [
+        {
+          "url": "https://investor.insteel.com/events-and-presentations/default.aspx",
+          "next_only": true,
+          "render": true,
+          "style": "calendar"
+        }
+      ],
+      "about": "コンクリートを強くする鋼の線と金網の、米国最大手です。"
+    },
+    {
+      "id": "VMI",
+      "name": "バルモント・インダストリーズ",
+      "name_en": "Valmont Industries",
+      "market": "US",
+      "role": "leader",
+      "industry": "steel",
+      "category": "鋼管・線材・鋳物",
+      "lang": "en",
+      "tz": "America/New_York",
+      "usual_time": "07:00",
+      "ir_url": "https://investors.valmont.com",
+      "sources": [
+        {
+          "url": "https://investors.valmont.com"
+        }
+      ],
+      "manual": true,
+      "manual_reason": "会社のサイトが自動取得を断っているか、予定のページから決算日を機械で読めないため、Yahoo Finance の予定日と、週2回の確認（manual_dates.json）で補う（2026-12-26 確認）",
+      "about": "送電線の鉄塔や照明の柱と、農業の散水機の会社。電力網への投資が追い風です。"
+    },
+    {
+      "id": "AA",
+      "name": "アルコア",
+      "name_en": "Alcoa",
+      "market": "US",
+      "role": "leader",
+      "industry": "steel",
+      "category": "アルミ・銅・チタン",
+      "lang": "en",
+      "tz": "America/New_York",
+      "usual_time": "16:15",
+      "ir_url": "https://investors.alcoa.com/events-and-presentations/default.aspx",
+      "sources": [
+        {
+          "url": "https://investors.alcoa.com/events-and-presentations/default.aspx",
+          "next_only": true,
+          "render": true,
+          "style": "calendar"
+        }
+      ],
+      "about": "米国のアルミの大手。原料のボーキサイトから地金まで手がけ、アルミの値段で利益が大きく動きます。"
+    },
+    {
+      "id": "KALU",
+      "name": "カイザー・アルミナム",
+      "name_en": "Kaiser Aluminum",
+      "market": "US",
+      "role": "leader",
+      "industry": "steel",
+      "category": "アルミ・銅・チタン",
+      "lang": "en",
+      "tz": "America/New_York",
+      "usual_time": "16:15",
+      "ir_url": "https://investors.kaiseraluminum.com/stockquote.cfm",
+      "sources": [
+        {
+          "url": "https://investors.kaiseraluminum.com/stockquote.cfm"
+        }
+      ],
+      "manual": true,
+      "manual_reason": "会社のサイトが自動取得を断っているか、予定のページから決算日を機械で読めないため、Yahoo Finance の予定日と、週2回の確認（manual_dates.json）で補う（2026-12-26 確認）",
+      "about": "航空機や飲み物の缶、自動車に使う、アルミの加工品の米国の会社です。"
+    },
+    {
+      "id": "CENX",
+      "name": "センチュリー・アルミニウム",
+      "name_en": "Century Aluminum",
+      "market": "US",
+      "role": "leader",
+      "industry": "steel",
+      "category": "アルミ・銅・チタン",
+      "lang": "en",
+      "tz": "America/New_York",
+      "usual_time": "16:15",
+      "ir_url": "https://investor.shareholder.com/cenx/",
+      "sources": [
+        {
+          "url": "https://investor.shareholder.com/cenx/"
+        }
+      ],
+      "manual": true,
+      "manual_reason": "会社のサイトが自動取得を断っているか、予定のページから決算日を機械で読めないため、Yahoo Finance の予定日と、週2回の確認（manual_dates.json）で補う（2026-12-26 確認）",
+      "about": "米国とアイスランドでアルミの地金をつくる会社。米国で新しい製錬所をつくる計画があります。"
+    },
+    {
+      "id": "CSTM",
+      "name": "コンステリウム",
+      "name_en": "Constellium",
+      "market": "INTL",
+      "role": "leader",
+      "industry": "steel",
+      "category": "アルミ・銅・チタン",
+      "lang": "en",
+      "tz": "America/New_York",
+      "usual_time": "06:00",
+      "ir_url": "https://www.constellium.com",
+      "sources": [
+        {
+          "url": "https://www.constellium.com"
+        }
+      ],
+      "manual": true,
+      "manual_reason": "会社のサイトが自動取得を断っているか、予定のページから決算日を機械で読めないため、Yahoo Finance の予定日と、週2回の確認（manual_dates.json）で補う（2026-12-26 確認）",
+      "about": "飲み物の缶、自動車、航空機に使うアルミの板の大手。欧州と米国に工場があります。"
+    },
+    {
+      "id": "MLI",
+      "name": "ミューラー・インダストリーズ",
+      "name_en": "Mueller Industries",
+      "market": "US",
+      "role": "leader",
+      "industry": "steel",
+      "category": "アルミ・銅・チタン",
+      "lang": "en",
+      "tz": "America/New_York",
+      "usual_time": "08:00",
+      "ir_url": "https://www.muellerindustries.com/investors",
+      "sources": [
+        {
+          "url": "https://www.muellerindustries.com/investors"
+        }
+      ],
+      "manual": true,
+      "manual_reason": "会社のサイトが自動取得を断っているか、予定のページから決算日を機械で読めないため、Yahoo Finance の予定日と、週2回の確認（manual_dates.json）で補う（2026-12-26 確認）",
+      "about": "水道やエアコンに使う銅の管と継ぎ手の、米国の大手です。"
+    },
+    {
+      "id": "MTRN",
+      "name": "マテリオン",
+      "name_en": "Materion",
+      "market": "US",
+      "role": "leader",
+      "industry": "steel",
+      "category": "アルミ・銅・チタン",
+      "lang": "en",
+      "tz": "America/New_York",
+      "usual_time": "07:00",
+      "ir_url": "https://investor.shareholder.com/materion/index.cfm",
+      "sources": [
+        {
+          "url": "https://investor.shareholder.com/materion/index.cfm"
+        }
+      ],
+      "manual": true,
+      "manual_reason": "会社のサイトが自動取得を断っているか、予定のページから決算日を機械で読めないため、Yahoo Finance の予定日と、週2回の確認（manual_dates.json）で補う（2026-12-26 確認）",
+      "about": "ベリリウムなどの特別な金属の会社。半導体や宇宙、防衛に使われます。"
+    },
+    {
+      "id": "NHY.OL",
+      "name": "ノルスク・ハイドロ",
+      "name_en": "Norsk Hydro",
+      "market": "INTL",
+      "role": "leader",
+      "industry": "steel",
+      "category": "アルミ・銅・チタン",
+      "lang": "en",
+      "tz": "Europe/Oslo",
+      "usual_time": "07:00",
+      "ir_url": "https://www.hydro.com/en/Investor-relations/",
+      "sources": [
+        {
+          "url": "https://www.hydro.com/en/Investor-relations/"
+        }
+      ],
+      "manual": true,
+      "manual_reason": "会社のサイトが自動取得を断っているか、予定のページから決算日を機械で読めないため、Yahoo Finance の予定日と、週2回の確認（manual_dates.json）で補う（2026-12-26 確認）",
+      "about": "ノルウェーのアルミの大手。水力発電の電気でつくる、二酸化炭素の少ないアルミが強みです。"
+    },
+    {
+      "id": "NDA.DE",
+      "name": "アウルビス",
+      "name_en": "Aurubis",
+      "market": "INTL",
+      "role": "leader",
+      "industry": "steel",
+      "category": "アルミ・銅・チタン",
+      "lang": "en",
+      "tz": "Europe/Berlin",
+      "usual_time": "07:00",
+      "ir_url": "https://www.aurubis.com/en/investor-relations/invest-in-aurubis",
+      "sources": [
+        {
+          "url": "https://www.aurubis.com/en/investor-relations/invest-in-aurubis"
+        }
+      ],
+      "manual": true,
+      "manual_reason": "会社のサイトが自動取得を断っているか、予定のページから決算日を機械で読めないため、Yahoo Finance の予定日と、週2回の確認（manual_dates.json）で補う（2026-12-26 確認）",
+      "about": "ドイツの銅の製錬の欧州最大手。米国にも、スクラップから銅を取り出す工場があります。"
+    },
+    {
+      "id": "BOL.ST",
+      "name": "ボリデン",
+      "name_en": "Boliden",
+      "market": "INTL",
+      "role": "leader",
+      "industry": "steel",
+      "category": "アルミ・銅・チタン",
+      "lang": "en",
+      "tz": "Europe/Stockholm",
+      "usual_time": "07:45",
+      "ir_url": "https://investors.boliden.com/en",
+      "sources": [
+        {
+          "url": "https://investors.boliden.com/en"
+        }
+      ],
+      "manual": true,
+      "manual_reason": "会社のサイトが自動取得を断っているか、予定のページから決算日を機械で読めないため、Yahoo Finance の予定日と、週2回の確認（manual_dates.json）で補う（2026-12-26 確認）",
+      "about": "スウェーデンの銅と亜鉛の大手。鉱山と製錬所の両方を持ちます。"
+    },
+    {
+      "id": "KGH.WA",
+      "name": "KGHM",
+      "name_en": "KGHM Polska Miedz",
+      "market": "INTL",
+      "role": "leader",
+      "industry": "steel",
+      "category": "アルミ・銅・チタン",
+      "lang": "en",
+      "tz": "Europe/Warsaw",
+      "ir_url": "https://kghm.com",
+      "sources": [
+        {
+          "url": "https://kghm.com"
+        }
+      ],
+      "manual": true,
+      "manual_reason": "会社のサイトが自動取得を断っているか、予定のページから決算日を機械で読めないため、Yahoo Finance の予定日と、週2回の確認（manual_dates.json）で補う（2026-12-26 確認）",
+      "about": "ポーランドの銅の大手。銀の生産でも世界で指折りです。"
+    },
+    {
+      "id": "ERA.PA",
+      "name": "エラメット",
+      "name_en": "Eramet",
+      "market": "INTL",
+      "role": "leader",
+      "industry": "steel",
+      "category": "アルミ・銅・チタン",
+      "lang": "en",
+      "tz": "Europe/Paris",
+      "ir_url": "https://www.eramet.com/en/investors/calendrier-financier/",
+      "sources": [
+        {
+          "url": "https://www.eramet.com/en/investors/calendrier-financier/",
+          "next_only": true,
+          "style": "calendar"
+        }
+      ],
+      "about": "フランスの鉱山の会社。マンガンとニッケルが柱で、リチウムにも広げています。"
+    },
+    {
+      "id": "2600.HK",
+      "name": "中国アルミ",
+      "name_en": "Aluminum Corp of China (Chalco)",
+      "market": "INTL",
+      "role": "leader",
+      "industry": "steel",
+      "category": "アルミ・銅・チタン",
+      "lang": "en",
+      "tz": "Asia/Hong_Kong",
+      "ir_url": "https://www.chalco.com.cn",
+      "sources": [
+        {
+          "url": "https://www.chalco.com.cn"
+        }
+      ],
+      "manual": true,
+      "manual_reason": "会社のサイトが自動取得を断っているか、予定のページから決算日を機械で読めないため、Yahoo Finance の予定日と、週2回の確認（manual_dates.json）で補う（2026-12-26 確認）",
+      "about": "中国の国有のアルミの大手「チャルコ」。原料のアルミナの生産で世界有数です。"
+    },
+    {
+      "id": "HINDALCO.NS",
+      "name": "ヒンダルコ",
+      "name_en": "Hindalco",
+      "market": "INTL",
+      "role": "leader",
+      "industry": "steel",
+      "category": "アルミ・銅・チタン",
+      "lang": "en",
+      "tz": "Asia/Kolkata",
+      "usual_time": "15:30",
+      "ir_url": "https://www.hindalco.com/investors/investor_center/overview.htm",
+      "sources": [
+        {
+          "url": "https://www.hindalco.com/investors/investor_center/overview.htm"
+        }
+      ],
+      "manual": true,
+      "manual_reason": "会社のサイトが自動取得を断っているか、予定のページから決算日を機械で読めないため、Yahoo Finance の予定日と、週2回の確認（manual_dates.json）で補う（2026-12-26 確認）",
+      "about": "インドのアルミと銅の大手。缶の材料で世界最大手の米ノベリスを子会社に持ちます。"
+    },
+    {
+      "id": "VEDL.NS",
+      "name": "ベダンタ",
+      "name_en": "Vedanta",
+      "market": "INTL",
+      "role": "leader",
+      "industry": "steel",
+      "category": "アルミ・銅・チタン",
+      "lang": "en",
+      "tz": "Asia/Kolkata",
+      "usual_time": "17:00",
+      "ir_url": "https://www.vedantalimited.com",
+      "sources": [
+        {
+          "url": "https://www.vedantalimited.com"
+        }
+      ],
+      "manual": true,
+      "manual_reason": "会社のサイトが自動取得を断っているか、予定のページから決算日を機械で読めないため、Yahoo Finance の予定日と、週2回の確認（manual_dates.json）で補う（2026-12-26 確認）",
+      "about": "インドの資源の大手。アルミ、亜鉛、銀などを手がけ、事業ごとに会社を分けています。"
+    },
+    {
+      "id": "RS",
+      "name": "リライアンス",
+      "name_en": "Reliance, Inc.",
+      "market": "US",
+      "role": "leader",
+      "industry": "steel",
+      "category": "原料・耐火物・鉄の流通",
+      "lang": "en",
+      "tz": "America/New_York",
+      "usual_time": "16:15",
+      "ir_url": "https://investor.reliance.com",
+      "sources": [
+        {
+          "url": "https://investor.reliance.com"
+        }
+      ],
+      "manual": true,
+      "manual_reason": "会社のサイトが自動取得を断っているか、予定のページから決算日を機械で読めないため、Yahoo Finance の予定日と、週2回の確認（manual_dates.json）で補う（2026-12-26 確認）",
+      "about": "金属を切ったり加工したりして届ける、北米最大の金属の流通会社です。"
+    },
+    {
+      "id": "WS",
+      "name": "ワージントン・スチール",
+      "name_en": "Worthington Steel",
+      "market": "US",
+      "role": "leader",
+      "industry": "steel",
+      "category": "原料・耐火物・鉄の流通",
+      "lang": "en",
+      "tz": "America/New_York",
+      "usual_time": "16:15",
+      "ir_url": "https://ir.worthingtonsteel.com",
+      "sources": [
+        {
+          "url": "https://ir.worthingtonsteel.com"
+        }
+      ],
+      "manual": true,
+      "manual_reason": "会社のサイトが自動取得を断っているか、予定のページから決算日を機械で読めないため、Yahoo Finance の予定日と、週2回の確認（manual_dates.json）で補う（2026-12-26 確認）",
+      "about": "自動車向けなどに鋼板を加工する、米国の会社。ドイツのクロックナーの買収を進めてきました。"
+    },
+    {
+      "id": "WOR",
+      "name": "ワージントン・エンタープライゼズ",
+      "name_en": "Worthington Enterprises",
+      "market": "US",
+      "role": "leader",
+      "industry": "steel",
+      "category": "ばね・ボルト・金属製品",
+      "lang": "en",
+      "tz": "America/New_York",
+      "usual_time": "16:15",
+      "ir_url": "https://ir.worthingtonindustries.com/phoenix.zhtml?c=98793&p=irol-IRHome",
+      "sources": [
+        {
+          "url": "https://ir.worthingtonindustries.com/phoenix.zhtml?c=98793&p=irol-IRHome"
+        }
+      ],
+      "manual": true,
+      "manual_reason": "会社のサイトが自動取得を断っているか、予定のページから決算日を機械で読めないため、Yahoo Finance の予定日と、週2回の確認（manual_dates.json）で補う（2026-12-26 確認）",
+      "about": "ガスのボンベや建材の会社。2023年に鉄鋼の加工の事業を分けました。"
+    },
+    {
+      "id": "RYZ",
+      "name": "ライアソン",
+      "name_en": "Ryerson",
+      "market": "US",
+      "role": "leader",
+      "industry": "steel",
+      "category": "原料・耐火物・鉄の流通",
+      "lang": "en",
+      "tz": "America/New_York",
+      "usual_time": "16:15",
+      "ir_url": "https://www.ryerson.com",
+      "sources": [
+        {
+          "url": "https://www.ryerson.com"
+        }
+      ],
+      "manual": true,
+      "manual_reason": "会社のサイトが自動取得を断っているか、予定のページから決算日を機械で読めないため、Yahoo Finance の予定日と、週2回の確認（manual_dates.json）で補う（2026-12-26 確認）",
+      "about": "金属を加工して届ける、米国の流通の大手です。"
+    },
+    {
+      "id": "HCC",
+      "name": "ウォリアー・メット・コール",
+      "name_en": "Warrior Met Coal",
+      "market": "US",
+      "role": "leader",
+      "industry": "steel",
+      "category": "原料・耐火物・鉄の流通",
+      "lang": "en",
+      "tz": "America/New_York",
+      "usual_time": "16:30",
+      "ir_url": "https://investors.warriormetcoal.com/",
+      "sources": [
+        {
+          "url": "https://investors.warriormetcoal.com/"
+        }
+      ],
+      "manual": true,
+      "manual_reason": "会社のサイトが自動取得を断っているか、予定のページから決算日を機械で読めないため、Yahoo Finance の予定日と、週2回の確認（manual_dates.json）で補う（2026-12-26 確認）",
+      "about": "米国アラバマ州で、製鉄に使う石炭を掘る会社。欧州やアジアに輸出します。"
+    },
+    {
+      "id": "AMR",
+      "name": "アルファ・メタラジカル・リソーシズ",
+      "name_en": "Alpha Metallurgical Resources",
+      "market": "US",
+      "role": "leader",
+      "industry": "steel",
+      "category": "原料・耐火物・鉄の流通",
+      "lang": "en",
+      "tz": "America/New_York",
+      "usual_time": "07:30",
+      "ir_url": "https://investors.alphametresources.com/investors/default.aspx",
+      "sources": [
+        {
+          "url": "https://investors.alphametresources.com/investors/default.aspx"
+        }
+      ],
+      "manual": true,
+      "manual_reason": "会社のサイトが自動取得を断っているか、予定のページから決算日を機械で読めないため、Yahoo Finance の予定日と、週2回の確認（manual_dates.json）で補う（2026-12-26 確認）",
+      "about": "製鉄用の石炭で米国最大級の会社です。"
+    },
+    {
+      "id": "SXC",
+      "name": "サンコーク・エナジー",
+      "name_en": "SunCoke Energy",
+      "market": "US",
+      "role": "leader",
+      "industry": "steel",
+      "category": "原料・耐火物・鉄の流通",
+      "lang": "en",
+      "tz": "America/New_York",
+      "usual_time": "07:00",
+      "ir_url": "https://www.suncoke.com",
+      "sources": [
+        {
+          "url": "https://www.suncoke.com"
+        }
+      ],
+      "manual": true,
+      "manual_reason": "会社のサイトが自動取得を断っているか、予定のページから決算日を機械で読めないため、Yahoo Finance の予定日と、週2回の確認（manual_dates.json）で補う（2026-12-26 確認）",
+      "about": "製鉄に使うコークスを、米国の鉄鋼会社に売る会社です。"
+    },
+    {
+      "id": "SGM.AX",
+      "name": "シムズ",
+      "name_en": "Sims",
+      "market": "INTL",
+      "role": "leader",
+      "industry": "steel",
+      "category": "原料・耐火物・鉄の流通",
+      "lang": "en",
+      "tz": "Australia/Sydney",
+      "usual_time": "08:30",
+      "ir_url": "https://www.simsltd.com/about/",
+      "sources": [
+        {
+          "url": "https://www.simsltd.com/about/"
+        }
+      ],
+      "manual": true,
+      "manual_reason": "会社のサイトが自動取得を断っているか、予定のページから決算日を機械で読めないため、Yahoo Finance の予定日と、週2回の確認（manual_dates.json）で補う（2026-12-26 確認）",
+      "about": "オーストラリアの金属のリサイクルの世界大手。米国での鉄スクラップが大きな柱です。"
     }
   ]
 }

@@ -1,0 +1,72 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//hitokuchi-kessan//earnings-calendar//JA
+CALSCALE:GREGORIAN
+X-WR-CALNAME:日本製鉄の決算予定
+X-WR-TIMEZONE:Asia/Tokyo
+REFRESH-INTERVAL;VALUE=DURATION:PT12H
+BEGIN:VEVENT
+UID:5401-2026-11-05@hitokuchi-kessan
+DTSTAMP:20261226T115941Z
+DTSTART;VALUE=DATE:20261105
+DTEND;VALUE=DATE:20261106
+SUMMARY:日本製鉄（5401）決算［発表済み］
+URL:https://hitokuchi-kessan.com/c/5401.html
+END:VEVENT
+BEGIN:VEVENT
+UID:5401-2027-02-09@hitokuchi-kessan
+DTSTAMP:20261226T115941Z
+DTSTART;VALUE=DATE:20270209
+DTEND;VALUE=DATE:20270210
+SUMMARY:日本製鉄（5401）決算
+URL:https://hitokuchi-kessan.com/c/5401.html
+END:VEVENT
+BEGIN:VEVENT
+UID:st-gi-ad@hitokuchi-kessan
+DTSTAMP:20261226T115941Z
+DTSTART;VALUE=DATE:20261203
+DTEND;VALUE=DATE:20261204
+SUMMARY:審査・認可：日本製鉄 めっき鋼板の関税［終了］
+URL:https://hitokuchi-kessan.com/steel-pipeline.html#st-gi-ad
+END:VEVENT
+BEGIN:VEVENT
+UID:st-ws-nov@hitokuchi-kessan
+DTSTAMP:20261226T115941Z
+DTSTART;VALUE=DATE:20261222
+DTEND;VALUE=DATE:20261223
+SUMMARY:経済の統計：日本製鉄 世界の粗鋼生産［終了］
+URL:https://hitokuchi-kessan.com/steel-pipeline.html#st-ws-nov
+END:VEVENT
+BEGIN:VEVENT
+UID:st-eu-quota@hitokuchi-kessan
+DTSTAMP:20261226T115941Z
+DTSTART;VALUE=DATE:20270101
+DTEND;VALUE=DATE:20270102
+SUMMARY:予算・政策：日本製鉄 EUの無税枠が拡大
+URL:https://hitokuchi-kessan.com/steel-pipeline.html#st-eu-quota
+END:VEVENT
+BEGIN:VEVENT
+UID:st-cbam-sale@hitokuchi-kessan
+DTSTAMP:20261226T115941Z
+DTSTART;VALUE=DATE:20270201
+DTEND;VALUE=DATE:20270202
+SUMMARY:予算・政策：日本製鉄 CBAMの証書の販売
+URL:https://hitokuchi-kessan.com/steel-pipeline.html#st-cbam-sale
+END:VEVENT
+BEGIN:VEVENT
+UID:st-cbam-due@hitokuchi-kessan
+DTSTAMP:20261226T115941Z
+DTSTART;VALUE=DATE:20270930
+DTEND;VALUE=DATE:20271001
+SUMMARY:予算・政策：日本製鉄 CBAMの最初の期限
+URL:https://hitokuchi-kessan.com/steel-pipeline.html#st-cbam-due
+END:VEVENT
+BEGIN:VEVENT
+UID:st-us232@hitokuchi-kessan
+DTSTAMP:20261226T115941Z
+DTSTART;VALUE=DATE:20280101
+DTEND;VALUE=DATE:20280102
+SUMMARY:予算・政策：日本製鉄 米関税の軽減の期限
+URL:https://hitokuchi-kessan.com/steel-pipeline.html#st-us232
+END:VEVENT
+END:VCALENDAR

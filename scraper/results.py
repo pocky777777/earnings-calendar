@@ -58,6 +58,9 @@ EXCHANGES = {
     ".BR": ("Europe/Brussels", "09:00", "17:30"),
     ".SI": ("Asia/Singapore", "09:00", "17:00"),
     ".F": ("Asia/Tokyo", "09:00", "15:30"),   # 福岡証券取引所（Yahoo ではフランクフルトも .F。ドイツの会社は .DE を使う）
+    ".VI": ("Europe/Vienna", "09:00", "17:30"),
+    ".NS": ("Asia/Kolkata", "09:15", "15:30"),
+    ".IS": ("Europe/Istanbul", "10:00", "18:00"),
     "": ("America/New_York", "09:30", "16:00"),
 }
 
