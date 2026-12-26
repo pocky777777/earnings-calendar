@@ -370,6 +370,25 @@ FOOD_TOPICS = [
     ("食品", re.compile(r"食品|菓子|パン|乳業|製粉|水産|食肉|food|snack|chocolate|cocoa|meat|dairy|Nestl|Mondelez|Hershey", re.I)),
 ]
 
+# IT・ソフトウェアのニュース。会社の決算と買収、AIとソフトの競争、企業のIT投資を選び、使い方・新機種のレビュー・割引・不具合の話は載せない
+SOFTWARE_JA = re.compile(r"ソフトウ[エェ]ア|SaaS|ＳａａＳ|(?:IT|ＩＴ)(?:大手|企業|株|投資|サービス|業界|予算|人材|コンサル)|システム(?:開発|構築|会社|大手|統合)|SI(?:er|大手)|(?:生成|業務用?|企業向け)(?:AI|ＡＩ)|(?:AI|ＡＩ)(?:エージェント|サービス|の?新興|ソフト)|クラウド(?:サービス|大手|事業|会計|市場)|基幹システム|(?:DX|ＤＸ)(?:支援|投資|需要|人材)|電子契約|ネット広告|広告(?:大手|市場|費)|人材(?:大手|サービス|派遣)|求人サイト|"
+                         r"(?<![ァ-ヶー])アップル(?![ァ-ヶー])|マイクロソフト|グーグル|アルファベット|セールスフォース|アドビ|サービスナウ|インテュイット|ワークデイ|オラクル|パランティア|スノーフレイク|データドッグ|ショッピファイ|オートデスク|シノプシス|ケイデンス|アクセンチュア|インフォシス|アップラビン|レディット|ピンタレスト|スナップチャット|デュオリンゴ|SAP|ＳＡＰ|レノボ|ノキア|エリクソン|シーゲイト|ウエスタン・?デジタル|"
+                         r"富士通|NEC|ＮＥＣ|NTTデータ|ＮＴＴデータ|野村総合研究所|野村総研|オービック|TIS|ＴＩＳ|日鉄ソリューションズ|BIPROGY|SCSK|ＳＣＳＫ|ベイカレント|シンプレクス|三菱総合研究所|SHIFT(?:が|は|、)|大塚商会|Sansan|マネーフォワード|freee|ラクス(?:が|は|、)|サイボウズ|リクルート(?![ァ-ヶー])|エムスリー|電通|博報堂|パーソル|ビズリーチ|タイミー(?:が|は|、)|LINEヤフー|ＬＩＮＥヤフー|カカクコム|スマートニュース|キヤノン|リコー(?![ァ-ヶー])|コニカミノルタ|ブラザー工業|ニコン(?![ァ-ヶー])|シャープ(?:が|は|、)|TOPPAN|大日本印刷|ワコム|電通総研", re.I)
+SOFTWARE_EN = re.compile(r"\bsoftware (?:stocks?|makers?|company|companies|firms?|giants?|sector|industry|shares|spending|deal|group|provider)s?\b|\bSaaS\b|\bSaaSpocalypse\b|\benterprise (?:software|AI|tech)\b|\bAI agents?\b|\bagentic\b|\bcloud (?:software|computing|revenue|services?|unit|business|growth)\b|\bIT (?:services|spending|consulting)\b|\b(?:app store|digital ads?|ad[- ]tech|online advertising)\b|\bPC (?:makers?|shipments|market|demand)\b|\bsmartphone (?:makers?|shipments|market|sales)\b|"
+                         r"\bApple(?:['’]s)?\b|\biPhone\b|\bMicrosoft\b|\bGoogle\b|\bAlphabet\b|\bSalesforce\b|\bAdobe\b|\bServiceNow\b|\bIntuit\b|\bWorkday\b|\bOracle\b|\bPalantir\b|\bSnowflake\b|\bDatadog\b|\bShopify\b|\bAutodesk\b|\bSynopsys\b|\bCadence Design\b|\bAtlassian\b|\bMongoDB\b|\bUiPath\b|\bFigma\b|\bTwilio\b|\bHubSpot\b|\bDocu[Ss]ign\b|\bDropbox\b|\bAccenture\b|\bCognizant\b|\bInfosys\b|\bWipro\b|\bTata Consultancy\b|\bCapgemini\b|\bGartner\b|\bAppLovin\b|\bReddit\b|\bPinterest\b|\bSnap Inc\b|\bDuolingo\b|\bKlarna\b|\bBending Spoons\b|\bCerebras\b|(?-i:\bSAP\b)|\bDassault Syst|\bThomson Reuters Corp|\bHP Inc\b|\bHewlett Packard\b|\bDell\b|\bSeagate\b|\bWestern Digital\b|\bNetApp\b|\bLogitech\b|\bLenovo\b|\bNokia\b|\bEricsson\b|\bMeituan\b|\bKuaishou\b|\bNaver\b|\bKakao\b|\bCanon Inc\b|\bRecruit Holdings\b|\bDentsu\b", re.I)
+SOFTWARE_NOISE = re.compile(r"過労死|過労自|改札|都道府県検索|純正|修理(?:が|を|に|終了)|実力は|超軽量|[0-9０-９.]+(?:型|インチ)|万[0-9０-９]*円(?:以下|台|！|$)|ゴキブリ|.結婚式.|つなぐ力|使い方|活用術|裏ワザ|裏技|小技|便利(?:な|技)|設定(?:方法|する|を)|やり方|方法(?:を|は|と)|レビュー|実機|開封|比較してみた|使ってみた|試してみた|おすすめ|オススメ|ランキング|セール(?!ス)|割引|お得|クーポン|キャンペーン|プレゼント|(?:円|％|%)(?:オフ|OFF)|値引き|中古|ケース(?:が|を)発売|新色|壁紙|噂|うわさ|リーク|発売日(?:は|が)いつ|不具合|障害(?:が|は|で)発生|アップデート(?:方法|できない)|求人|採用情報|転職(?:体験|のコツ)|セミナー|ウェビナー|無料公開|開催(?:します|のお知らせ)|導入事例|アップルパイ|アップルティー|サッカー|ラグビー|野球|投手|選手|監督|駅伝|バスケ|バレーボール|ブラックラムズ|イーグルス|グリーンロケッツ|写真展|撮影会|フォトコン|逮捕|詐欺|偽サイト|フィッシング|[0-9０-９]+歳|"
+                            r"\bhow to\b|\bbuy points?\b|\bBullish\b|\bBlack Friday\b|\bfor Christmas\b|\bthis Christmas\b|\bsave up to\b|\bsettings\b|\bnew iPhone\?|\bbattery\b|things you should|\bways\b.*\b(?:iPhone|Apple|Mac)|I(?:['’]ve| spent)\b|\bpoet\b|\bhands[- ]on\b|\breview\b|\bbest (?:deals?|apps?|laptops?|phones?|iphone|gifts?)|\bdeals\b(?= (?:on|of the|at|from|you|under)|$)|\bdeal (?:on|of the day|you)\b|\bdiscount|\bcoupon|\brumou?rs?\b|\bleak(?:s|ed)?\b|\bwallpapers?\b|\btips\b|\btricks\b|\bApple (?:Watch bands?|TV\+? (?:shows?|series|movies?)|Music playlist|pie|cider|orchard)|\bbeta \d|\boutage\b|\brecipe|\bscam|\barrest|class action|law firm|shareholder alert|\bmarket size\b|\bprice targets?\b|\bNFL\b|\bFormula 1\b|\bNokia Arena\b|\bplayers?\b|\bfootball\b|\bbasketball\b", re.I)
+SOFTWARE_TOPICS = [
+    ("買収・再編", re.compile(r"買収|TOB|ＴＯＢ|MBO|ＭＢＯ|統合|合併|出資|提携|上場(?!企業)|売却|子会社|人員削減|\bacqui|\bmerger|takeover|\bbuyout|take[- ]private|\bto buy\b|\bIPO\b|\bstake\b|layoffs?|job cuts", re.I)),
+    ("規制・裁判", re.compile(r"規制|裁判|訴訟|提訴|判決|独占禁止|独禁|公取委|公正取引|政府|法案|関税|regulat|lawsuit|\bsue[sd]?\b|court|antitrust|\bEU\b|tariff|Trump|senat|congress|\bban\b", re.I)),
+    ("株価・決算", TOPICS[1][1]),
+    ("AIとソフト", re.compile(r"AI|ＡＩ|エージェント|agent|artificial intelligence|Copilot|Gemini|Claude|ChatGPT", re.I)),
+    ("スマホ・パソコン", re.compile(r"アップル|iPhone|アイフォ[ーン]|スマホ|パソコン|PC|プリンター|複合機|カメラ|キヤノン|リコー|Apple|smartphone|\bPCs?\b|laptop|Lenovo|\bHP\b|Dell|Logitech", re.I)),
+    ("システム開発・IT投資", re.compile(r"システム|IT投資|ＩＴ投資|DX|ＤＸ|富士通|NEC|コンサル|アクセンチュア|IT services|IT spending|Accenture|Infosys|consulting", re.I)),
+    ("ネット・広告・人材", re.compile(r"広告|求人|人材|リクルート|電通|博報堂|アプリ|SNS|LINEヤフー|\bads?\b|advertis|app store|Reddit|Pinterest|Snap|AppLovin", re.I)),
+    ("ソフト・クラウド", re.compile(r"ソフト|クラウド|SaaS|software|cloud", re.I)),
+]
+
 INDUSTRY_NEWS = {
     "medical": {
         "ja": MEDICAL_JA, "en": MEDICAL_EN, "noise": MEDICAL_NOISE, "topics": MEDICAL_TOPICS, "about": "医療機器と検査の会社の決算と承認、介護報酬と診療報酬、米国の医療保険の会社、病院と薬局の再編、買収",
@@ -431,6 +450,10 @@ INDUSTRY_NEWS = {
         "ja": RAIL_JA, "en": RAIL_EN, "noise": RAIL_NOISE, "topics": RAIL_TOPICS, "about": "鉄道・航空・ホテルと旅行の会社の決算、運賃の改定、訪日客の数、買収と再編",
         "title": "鉄道株・航空株・運賃・訪日客", "examples": "運賃・燃料、訪日客・旅行、株価・決算",
     },
+    "software": {
+        "ja": SOFTWARE_JA, "en": SOFTWARE_EN, "noise": SOFTWARE_NOISE, "topics": SOFTWARE_TOPICS, "about": "ソフトの会社の決算と買収、AIとの競争、企業のIT投資、スマホとパソコン、ネット広告、規制と裁判",
+        "title": "IT株・ソフトウェア株・AI・クラウド", "examples": "AIとソフト、買収・再編、規制・裁判",
+    },
     "steel": {
         "ja": STEEL_JA, "en": STEEL_EN, "noise": STEEL_NOISE, "topics": STEEL_TOPICS, "about": "鉄鋼・アルミ・銅の会社の決算と投資、鋼材の値上げ、関税と安い輸入品への対策、買収と再編",
         "title": "鉄鋼株・鋼材の値段・関税", "examples": "関税・政策、鋼材の値段、買収・再編",
@@ -465,7 +488,7 @@ def _alias_regex(alias: str) -> re.Pattern:
     if re.fullmatch(r"[\x20-\x7e]+", alias):
         flags = 0 if len(alias) <= 5 else re.I   # 短い名前（Meta, Intel, Dell など）は大文字小文字も合わせる
         return re.compile(rf"(?<![A-Za-z0-9]){a}(?![A-Za-z0-9])", flags)
-    if alias in ("メタ", "ロシュ", "シスコ", "ガスト", "カスミ", "ツルハ", "テスコ", "ナイキ", "ニトリ", "ノジマ", "コメリ", "コメダ", "ジンズ", "パルコ", "スタバ", "クボタ"):   # 「メタバース」「ゼロシュガー」「サンフランシスコ」「ニトリル」などに当たらないように
+    if alias in ("メタ", "アップル", "ラクス", "メドレー", "プレイド", "オプティム", "アステリア", "タイミー", "クラシル", "ビジョナル", "メンバーズ", "クレスコ", "アイネス", "インソース", "コネクティ", "リコー", "ニコン", "シャープ", "グローリー", "ネイバー", "リクルート", "オービック", "キヤノン", "ロシュ", "シスコ", "ガスト", "カスミ", "ツルハ", "テスコ", "ナイキ", "ニトリ", "ノジマ", "コメリ", "コメダ", "ジンズ", "パルコ", "スタバ", "クボタ"):   # 「メタバース」「ゼロシュガー」「サンフランシスコ」「ニトリル」などに当たらないように
         return re.compile(rf"(?<![ァ-ヶー]){a}(?![ァ-ヶー])")
     if alias.startswith("イオン"):   # 「タイオン」（ダウンの会社）などに当たらないように
         return re.compile(rf"(?<![ァ-ヶー]){a}")

@@ -1,0 +1,292 @@
+{
+ "cursor": {
+  "en": "2026-12-26T12:00:00Z",
+  "ja": "2026-12-26T11:45:00Z"
+ },
+ "items": [
+  {
+   "title": "Microsoft Is Now Vibe Coding Windows 11's Built-In Apps, Using Claude To Rebuild Photos As A Web App Instead Of Native WinUI",
+   "url": "https://wccftech.com/microsoft-is-now-vibe-coding-windows-11s-built-in-apps-using-claude-to-rebuild-photos-as-a-web-app-instead-of-native-winui/",
+   "source": "Wccftech",
+   "lang": "en",
+   "topic": "AIとソフト",
+   "companies": [
+    "MSFT"
+   ],
+   "seen": "2026-12-24T14:00:00Z",
+   "others": []
+  },
+  {
+   "title": "Microsoft Is Bringing Native NVMe Support to Windows 11, Promising Faster SSD Performance, Lower CPU Overhead, and Better SLC Caching",
+   "url": "https://wccftech.com/microsoft-is-bringing-native-nvme-support-to-windows-11-promising-faster-ssd-performance-lower-cpu-overhead-and-better-slc-caching/",
+   "source": "Wccftech",
+   "lang": "en",
+   "topic": "製品・企業",
+   "companies": [
+    "MSFT"
+   ],
+   "seen": "2026-12-24T14:00:00Z",
+   "others": []
+  },
+  {
+   "title": "Designed to 'hit every day iPhone users': Experts warn iPhone exploit kits used to hijack Instagram and Telegram accounts",
+   "url": "https://www.techradar.com/pro/security/designed-to-hit-every-day-iphone-users-experts-warn-iphone-exploit-kits-used-to-hijack-instagram-and-telegram-accounts",
+   "source": "TechRadar",
+   "lang": "en",
+   "topic": "スマホ・パソコン",
+   "companies": [],
+   "seen": "2026-12-24T15:00:00Z",
+   "others": []
+  },
+  {
+   "title": "Microsoft gives admins some festive cheer with a long-awaited Office sign-in fix",
+   "url": "https://www.theregister.com/os-platforms/2026/12/24/microsoft-gives-admins-some-festive-cheer-with-a-long-awaited-office-sign-in-fix/5318379",
+   "source": "The Register",
+   "lang": "en",
+   "topic": "AIとソフト",
+   "companies": [
+    "MSFT"
+   ],
+   "seen": "2026-12-24T16:00:00Z",
+   "others": []
+  },
+  {
+   "title": "Solaris gets closer to a final sunset as Oracle ends support for all but one version",
+   "url": "https://www.theregister.com/os-platforms/2026/12/24/solaris-gets-closer-to-a-final-sunset-as-oracle-ends-support-for-all-but-one-version/5316873",
+   "source": "The Register",
+   "lang": "en",
+   "topic": "製品・企業",
+   "companies": [
+    "ORCL"
+   ],
+   "seen": "2026-12-24T16:00:00Z",
+   "others": []
+  },
+  {
+   "title": "Microsoft to bring native NVMe driver to Windows 11, dramatically improving SSD performance and reducing CPU usage — new driver ships alongside improvements for psuedo-SLC drives to Windows Insiders",
+   "url": "https://www.tomshardware.com/pc-components/ssds/microsoft-to-bring-native-nvme-driver-to-windows-11-dramatically-improving-ssd-performance-and-reducing-cpu-usage-new-driver-ships-alongside-improvements-for-slc-drives-to-windows-insiders",
+   "source": "Tom's Hardware",
+   "lang": "en",
+   "topic": "製品・企業",
+   "companies": [
+    "MSFT"
+   ],
+   "seen": "2026-12-24T17:45:00Z",
+   "others": []
+  },
+  {
+   "title": "Microsoft just moved up its quantum security deadline from 2029 to 2027 — warns that AI could uncover new ways to break encryption",
+   "url": "https://www.techradar.com/pro/security/this-new-ai-risk-solidifies-the-need-to-move-to-pqc-more-quickly-microsoft-says-stronger-cryptography-could-be-the-key-to-staying-safe-from-ai-boosted-cyberattacks",
+   "source": "TechRadar",
+   "lang": "en",
+   "topic": "AIとソフト",
+   "companies": [
+    "MSFT"
+   ],
+   "seen": "2026-12-24T21:45:00Z",
+   "others": []
+  },
+  {
+   "title": "富士通、分離環境で利用できる「Google Distributed Cloudエアギャップ」の提供でGoogle Cloudと提携",
+   "url": "https://cloud.watch.impress.co.jp/docs/news/2167792.html",
+   "source": "Impress Watch",
+   "lang": "ja",
+   "topic": "買収・再編",
+   "companies": [
+    "GOOGL",
+    "6702"
+   ],
+   "seen": "2026-12-25T00:45:00Z",
+   "others": []
+  },
+  {
+   "title": "NTTデータ、ソブリンクラウド「OpenCanvas Type-Oracle Alloy」を西日本でも提供",
+   "url": "https://cloud.watch.impress.co.jp/docs/news/2167698.html",
+   "source": "Impress Watch",
+   "lang": "ja",
+   "topic": "ソフト・クラウド",
+   "companies": [
+    "ORCL"
+   ],
+   "seen": "2026-12-25T00:45:00Z",
+   "others": [
+    "zdnet.com"
+   ]
+  },
+  {
+   "title": "Hitachi VantaraとHammerspace、企業向けAIデータソリューションの提携に向け戦略的パートナーシップを拡大",
+   "url": "https://cloud.watch.impress.co.jp/docs/news/2167679.html",
+   "source": "Impress Watch",
+   "lang": "ja",
+   "topic": "買収・再編",
+   "companies": [
+    "6501"
+   ],
+   "seen": "2026-12-25T00:45:00Z",
+   "others": []
+  },
+  {
+   "title": "GMO、不正アクセス受けたクラウドサービス終了 利用者の保存データは原則返却できず",
+   "url": "https://ascii.jp/elem/000/004/464/4464216/",
+   "source": "ASCII.jp",
+   "lang": "ja",
+   "topic": "ソフト・クラウド",
+   "companies": [],
+   "seen": "2026-12-25T01:45:00Z",
+   "others": []
+  },
+  {
+   "title": "ソフトバンク、スマホなど9機種のソフトウェア更新を一時停止 セキュリティ強化のため",
+   "url": "https://japan.cnet.com/article/35256984/",
+   "source": "CNET Japan",
+   "lang": "ja",
+   "topic": "スマホ・パソコン",
+   "companies": [],
+   "seen": "2026-12-25T02:45:00Z",
+   "others": []
+  },
+  {
+   "title": "国内企業のIT投資意欲が過去最高に、AI・DXとセキュリティへの投資が加速─ITRアナリストが調査結果を解説",
+   "url": "https://it.impress.co.jp/articles/-/30155",
+   "source": "Impress Watch",
+   "lang": "ja",
+   "topic": "AIとソフト",
+   "companies": [],
+   "seen": "2026-12-25T05:00:00Z",
+   "others": []
+  },
+  {
+   "title": "富士通、量子コンピューター耐性暗号へ段階移行 27〜29年度",
+   "url": "https://www.nikkei.com/article/DGXZQOUC252220V21C26A2000000/",
+   "source": "日本経済新聞",
+   "lang": "ja",
+   "topic": "システム開発・IT投資",
+   "companies": [
+    "6702"
+   ],
+   "seen": "2026-12-25T05:30:00Z",
+   "others": []
+  },
+  {
+   "title": "レノボ、AI共創ハッカソンの受賞結果を発表--エッジAI活用で現場の課題解決に",
+   "url": "https://japan.zdnet.com/article/35257007/",
+   "source": "zdnet.com",
+   "lang": "ja",
+   "topic": "AIとソフト",
+   "companies": [
+    "0992.HK"
+   ],
+   "seen": "2026-12-25T05:30:00Z",
+   "others": []
+  },
+  {
+   "title": "AIエージェント普及で「誰が責任を負うのか」が問われる--2027年予測",
+   "url": "https://japan.zdnet.com/article/35257006/",
+   "source": "zdnet.com",
+   "lang": "ja",
+   "topic": "AIとソフト",
+   "companies": [],
+   "seen": "2026-12-25T05:30:00Z",
+   "others": []
+  },
+  {
+   "title": "富士通、耐量子暗号への移行ロードマップを発表",
+   "url": "https://japan.zdnet.com/article/35257012/",
+   "source": "zdnet.com",
+   "lang": "ja",
+   "topic": "システム開発・IT投資",
+   "companies": [
+    "6702"
+   ],
+   "seen": "2026-12-25T05:30:00Z",
+   "others": []
+  },
+  {
+   "title": "アップル子会社とマイクロソフト、天気予報業務の許可を取得",
+   "url": "https://japan.cnet.com/article/35257004/",
+   "source": "CNET Japan",
+   "lang": "ja",
+   "topic": "買収・再編",
+   "companies": [
+    "AAPL",
+    "MSFT"
+   ],
+   "seen": "2026-12-25T07:15:00Z",
+   "others": []
+  },
+  {
+   "title": "カカクコム、LINEヤフー陣営の新たな買収提案「対応を検討」",
+   "url": "https://www.nikkei.com/article/DGXZQOUC254T20V21C26A2000000/",
+   "source": "日本経済新聞",
+   "lang": "ja",
+   "topic": "買収・再編",
+   "companies": [
+    "4689"
+   ],
+   "seen": "2026-12-25T07:30:00Z",
+   "others": []
+  },
+  {
+   "title": "シャープ、顧客情報1万7000件流出か 佐川急便の不正アクセス受け",
+   "url": "https://www.nikkei.com/article/DGXZQOUF256AK0V21C26A2000000/",
+   "source": "日本経済新聞",
+   "lang": "ja",
+   "topic": "製品・企業",
+   "companies": [
+    "6753",
+    "9143"
+   ],
+   "seen": "2026-12-25T08:15:00Z",
+   "others": []
+  },
+  {
+   "title": "中国銀行、マネーフォワード子会社に出資 デジタルの顧客接点を強化",
+   "url": "https://www.nikkei.com/article/DGXZQOCC258CS0V21C26A2000000/",
+   "source": "日本経済新聞",
+   "lang": "ja",
+   "topic": "買収・再編",
+   "companies": [
+    "3994"
+   ],
+   "seen": "2026-12-25T10:45:00Z",
+   "others": []
+  },
+  {
+   "title": "Microsoft paywalls Notepad's seven AI tools and Paint's Image Creator — plans start at $9.99 per month while Generative Erase stays free",
+   "url": "https://www.tomshardware.com/software/windows/microsoft-paywalls-notepads-seven-ai-tools-and-paints-image-creator-plans-start-at-usd9-99-per-month-while-generative-erase-stays-free",
+   "source": "Tom's Hardware",
+   "lang": "en",
+   "topic": "AIとソフト",
+   "companies": [
+    "MSFT"
+   ],
+   "seen": "2026-12-25T12:45:00Z",
+   "others": []
+  },
+  {
+   "title": "ラピダス「しっかり支える」 経済安保で期待―時田富士通社長：時事ドットコム",
+   "url": "https://www.jiji.com/jc/article?k=2026122600050&g=eco",
+   "source": "時事通信",
+   "lang": "ja",
+   "topic": "システム開発・IT投資",
+   "companies": [
+    "6702"
+   ],
+   "seen": "2026-12-26T06:00:00Z",
+   "others": []
+  },
+  {
+   "title": "Google Gemini AI Gems Are Becoming Skills—and They're Free for Everyone to Use",
+   "url": "https://www.wired.com/story/google-gemini-ai-gems-are-becoming-skills-and-theyre-free-for-everyone-to-use/",
+   "source": "WIRED",
+   "lang": "en",
+   "topic": "AIとソフト",
+   "companies": [
+    "GOOGL"
+   ],
+   "seen": "2026-12-26T11:45:00Z",
+   "others": []
+  }
+ ],
+ "generated_at": "2026-12-26T11:51:00Z"
+}

@@ -971,6 +971,30 @@
    "state": "plan"
   },
   {
+   "id": "sw-kakaku",
+   "industry": "software",
+   "companies": [
+    "4819",
+    "4689",
+    "9433"
+   ],
+   "kind": "deal",
+   "title": "カカクコムの買収争い、EQTの株の買い付けの締め切り",
+   "short": "カカクコムTOBの締め切り",
+   "note": "欧州の投資会社EQTは1株3,750円。LINEヤフーと米ベインは3,850円を示し、カカクコムは対応を検討中です。締め切りが延びることもあります。",
+   "date": "2026-12-28",
+   "tz": "Asia/Tokyo",
+   "source_name": "coki",
+   "source": "https://coki.jp/article/column/104358/",
+   "checked": "2026-12-26",
+   "kind_name": "買収・裁判",
+   "day": "2026-12-28",
+   "start": "2026-12-28",
+   "until": "2026-12-28",
+   "end": "2026-12-28",
+   "state": "plan"
+  },
+  {
    "id": "cy-cnsa",
    "industry": "cyber",
    "companies": [
@@ -1796,6 +1820,29 @@
    "state": "plan"
   },
   {
+   "id": "sw-mailchimp",
+   "industry": "software",
+   "companies": [
+    "INTU",
+    "BSP"
+   ],
+   "kind": "deal",
+   "title": "インテュイットが、メール配信のメールチンプをベンディング・スプーンズに売る予定",
+   "short": "メールチンプの売却",
+   "note": "約36.8億ドルです。うち33.1億ドルは現金、残りはベンディング・スプーンズの株で受け取ります。当局の承認が必要です。",
+   "approx": "2027年の早い時期",
+   "from": "2027-01-04",
+   "to": "2027-03-31",
+   "tz": "America/New_York",
+   "source_name": "Finviz",
+   "source": "https://finviz.com/news/425640/intuit-beats-on-quickbooks-strength-but-a-credit-karma-driven-guidance-cut-defines-the-quarter",
+   "checked": "2026-12-26",
+   "kind_name": "買収・裁判",
+   "start": "2027-01-04",
+   "end": "2027-03-31",
+   "state": "plan"
+  },
+  {
    "id": "qr-vac",
    "industry": "quantum",
    "companies": [
@@ -1838,6 +1885,30 @@
    "kind_name": "予算・政策",
    "start": "2027-01-04",
    "end": "2027-06-17",
+   "state": "plan"
+  },
+  {
+   "id": "sw-bill",
+   "industry": "software",
+   "companies": [
+    "INTU",
+    "3923",
+    "3994"
+   ],
+   "kind": "deal",
+   "title": "経理のソフトの米BILL、投資会社TPGが買収する予定",
+   "short": "BILLの買収",
+   "note": "1株63.25ドル、全部で約60億ドルです。ソフトの会社の株価が下がり、投資会社による買収が増えています。",
+   "approx": "2027年1〜6月",
+   "from": "2027-01-04",
+   "to": "2027-06-30",
+   "tz": "America/New_York",
+   "source_name": "BILL（会社の発表）",
+   "source": "https://www.bill.com/press-release/bill-to-be-acquired-by-tpg",
+   "checked": "2026-12-26",
+   "kind_name": "買収・裁判",
+   "start": "2027-01-04",
+   "end": "2027-06-30",
    "state": "plan"
   },
   {
@@ -2091,6 +2162,32 @@
    "state": "plan"
   },
   {
+   "id": "sw-ces",
+   "industry": "software",
+   "companies": [
+    "HPQ",
+    "0992.HK",
+    "6758",
+    "6753",
+    "DELL"
+   ],
+   "kind": "event",
+   "title": "世界最大級の家電・ITの見本市「CES 2027」（ラスベガス）",
+   "short": "CES 2027",
+   "note": "1月9日まで。AIパソコンや車、ロボットの新しい製品がまとめて発表されます。前の2日間は報道向けの発表会です。",
+   "date": "2027-01-06",
+   "tz": "America/Los_Angeles",
+   "source_name": "CES（主催者）",
+   "source": "https://www.ces.tech/About-CES/Dates-and-Hours.aspx",
+   "checked": "2026-12-26",
+   "kind_name": "催し・見本市",
+   "day": "2027-01-07",
+   "start": "2027-01-07",
+   "until": "2027-01-07",
+   "end": "2027-01-07",
+   "state": "plan"
+  },
+  {
    "id": "bk-job2701",
    "industry": "bank",
    "companies": [
@@ -2255,6 +2352,28 @@
    "source": "https://www.williamsmullen.com/insights/news/legal-news/dominion-and-nextera-file-joint-petition-virginia-scc-approval-merger",
    "checked": "2026-12-23",
    "kind_name": "審査・認可",
+   "day": "2027-01-12",
+   "start": "2027-01-12",
+   "until": "2027-01-12",
+   "end": "2027-01-12",
+   "state": "plan"
+  },
+  {
+   "id": "sw-epic",
+   "industry": "software",
+   "companies": [
+    "AAPL"
+   ],
+   "kind": "deal",
+   "title": "アップルとエピックゲームズの裁判、最高裁で双方の話を聞く日",
+   "short": "アップルの最高裁の弁論",
+   "note": "アプリの外での支払いをめぐり、アップルが裁判所の命令に背いたと言えるかを争っています。手数料の額そのものは別の裁判所で話し合います。",
+   "date": "2027-01-11",
+   "tz": "America/New_York",
+   "source_name": "9to5Mac",
+   "source": "https://9to5mac.com/2026/11/02/scotus-sets-hearing-date-for-apples-appeal-in-epic-games-case/",
+   "checked": "2026-12-26",
+   "kind_name": "買収・裁判",
    "day": "2027-01-12",
    "start": "2027-01-12",
    "until": "2027-01-12",
@@ -4072,6 +4191,31 @@
    "state": "plan"
   },
   {
+   "id": "sw-mwc",
+   "industry": "software",
+   "companies": [
+    "NOK",
+    "ERIC-B.ST",
+    "0992.HK",
+    "1810.HK"
+   ],
+   "kind": "event",
+   "title": "世界最大級の携帯電話・通信の見本市「MWC バルセロナ」",
+   "short": "MWCバルセロナ",
+   "note": "3月4日まで。スマホの新しい機種と、通信の設備、AIの使い方が発表されます。",
+   "date": "2027-03-01",
+   "tz": "Europe/Madrid",
+   "source_name": "Quectel（出展する会社）",
+   "source": "https://www.quectel.com/events/mwc-barcelona-2027/",
+   "checked": "2026-12-26",
+   "kind_name": "催し・見本市",
+   "day": "2027-03-01",
+   "start": "2027-03-01",
+   "until": "2027-03-01",
+   "end": "2027-03-01",
+   "state": "plan"
+  },
+  {
    "id": "en-gdc",
    "industry": "ent",
    "companies": [
@@ -5437,6 +5581,30 @@
    "state": "plan"
   },
   {
+   "id": "sw-ptc",
+   "industry": "software",
+   "companies": [
+    "SU",
+    "DSY.PA",
+    "ADSK"
+   ],
+   "kind": "deal",
+   "title": "設計ソフトの米PTCを、仏シュナイダーエレクトリックが買収する予定",
+   "short": "シュナイダーのPTC買収",
+   "note": "1株205ドル、全部で約226億ドルです。PTCの株主と、各国の当局の承認が必要です。",
+   "approx": "2027年7〜9月まで",
+   "from": "2027-04-01",
+   "to": "2027-09-30",
+   "tz": "America/New_York",
+   "source_name": "Pulse 2.0",
+   "source": "https://pulse2.com/schneider-electric-to-acquire-ptc-for-22-6-billion/",
+   "checked": "2026-12-26",
+   "kind_name": "買収・裁判",
+   "start": "2027-04-01",
+   "end": "2027-09-30",
+   "state": "plan"
+  },
+  {
    "id": "rt-sei",
    "industry": "retail",
    "companies": [
@@ -5589,6 +5757,32 @@
    "source": "https://japanir.jp/en/company/company-4578/ir/4578-20261207-01_wp_product_announcement/",
    "checked": "2026-12-23",
    "kind_name": "審査の期限",
+   "day": "2027-04-07",
+   "start": "2027-04-07",
+   "until": "2027-04-07",
+   "end": "2027-04-07",
+   "state": "plan"
+  },
+  {
+   "id": "sw-jitw",
+   "industry": "software",
+   "companies": [
+    "4443",
+    "3923",
+    "3994",
+    "4733",
+    "4768"
+   ],
+   "kind": "event",
+   "title": "国内最大級のITの展示会「Japan IT Week 春」（東京ビッグサイト）",
+   "short": "Japan IT Week 春",
+   "note": "4月9日まで。業務ソフトやAI、情報セキュリティの会社が出展します。",
+   "date": "2027-04-07",
+   "tz": "Asia/Tokyo",
+   "source_name": "Japan IT Week（主催者）",
+   "source": "https://www.japan-it.jp/spring/en-gb/visit.html",
+   "checked": "2026-12-26",
+   "kind_name": "催し・見本市",
    "day": "2027-04-07",
    "start": "2027-04-07",
    "until": "2027-04-07",
@@ -6289,6 +6483,28 @@
    "state": "plan"
   },
   {
+   "id": "sw-io",
+   "industry": "software",
+   "companies": [
+    "GOOGL"
+   ],
+   "kind": "event",
+   "title": "グーグルの開発者向けの発表会「Google I/O」",
+   "short": "Google I/O",
+   "note": "例年5月に開かれ、AIの「ジェミニ」とアンドロイドの新しい機能が発表されます。2026年は5月19日からでした。日付は会社の発表待ちです。",
+   "approx": "例年5月中旬〜下旬",
+   "from": "2027-05-11",
+   "to": "2027-05-28",
+   "tz": "America/Los_Angeles",
+   "source_name": "T3（2026年の開催の記事）",
+   "source": "https://www.t3.com/tech/android-phones/google-i-o-2026-confirmed-and-dates-revealed-heres-what-to-expect",
+   "checked": "2026-12-26",
+   "kind_name": "催し・見本市",
+   "start": "2027-05-11",
+   "end": "2027-05-28",
+   "state": "plan"
+  },
+  {
    "id": "fda-mezigdomide",
    "industry": "bio",
    "companies": [
@@ -6615,6 +6831,28 @@
    "state": "plan"
   },
   {
+   "id": "sw-wwdc",
+   "industry": "software",
+   "companies": [
+    "AAPL"
+   ],
+   "kind": "event",
+   "title": "アップルの開発者向けの発表会「WWDC」",
+   "short": "アップルのWWDC",
+   "note": "例年6月の前半に開かれ、iPhoneの次の基本ソフトが発表されます。2026年は6月8日からでした。日付は会社の発表待ちです。",
+   "approx": "例年6月上旬〜中旬",
+   "from": "2027-06-07",
+   "to": "2027-06-18",
+   "tz": "America/Los_Angeles",
+   "source_name": "Engadget（2026年の開催の記事）",
+   "source": "https://engadget.com/apps/apples-wwdc-2026-is-set-for-june-8-12-171359493.html",
+   "checked": "2026-12-26",
+   "kind_name": "催し・見本市",
+   "start": "2027-06-07",
+   "end": "2027-06-18",
+   "state": "plan"
+  },
+  {
    "id": "cy-infosec",
    "industry": "cyber",
    "companies": [],
@@ -6659,6 +6897,28 @@
    "kind_name": "金融政策の会合",
    "day": "2027-06-09",
    "start": "2027-06-09",
+   "until": "2027-06-10",
+   "end": "2027-06-10",
+   "state": "plan"
+  },
+  {
+   "id": "sw-build",
+   "industry": "software",
+   "companies": [
+    "MSFT"
+   ],
+   "kind": "event",
+   "title": "マイクロソフトの開発者向けの発表会「Microsoft Build」",
+   "short": "Microsoft Build",
+   "note": "6月10日まで。AIの「コパイロット」と、クラウドの新しい機能が発表されます。",
+   "date": "2027-06-09",
+   "tz": "America/Los_Angeles",
+   "source_name": "Thurrott",
+   "source": "https://www.thurrott.com/microsoft/344469/microsoft-build-is-going-back-to-san-francisco-on-june-9-10-2027",
+   "checked": "2026-12-26",
+   "kind_name": "催し・見本市",
+   "day": "2027-06-10",
+   "start": "2027-06-10",
    "until": "2027-06-10",
    "end": "2027-06-10",
    "state": "plan"
@@ -7513,6 +7773,30 @@
    "start": "2027-11-24",
    "until": "2027-11-24",
    "end": "2027-11-24",
+   "state": "plan"
+  },
+  {
+   "id": "sw-euai",
+   "industry": "software",
+   "companies": [
+    "SAP.DE",
+    "MSFT",
+    "WDAY"
+   ],
+   "kind": "policy",
+   "title": "EUのAIの法律、「危険の高いAI」の決まりが始まる",
+   "short": "EUのAIの決まり",
+   "note": "採用や融資の審査に使うAIなどが対象です。もとは2026年8月の予定でしたが、1年4か月延びました。",
+   "date": "2027-12-02",
+   "tz": "Europe/Brussels",
+   "source_name": "Orrick（法律事務所）",
+   "source": "https://www.orrick.com/en/Insights/2026/05/EUs-Digital-Omnibus-on-AI-7-Key-Changes-You-Need-to-Know",
+   "checked": "2026-12-26",
+   "kind_name": "予算・政策",
+   "day": "2027-12-02",
+   "start": "2027-12-02",
+   "until": "2027-12-02",
+   "end": "2027-12-02",
    "state": "plan"
   },
   {

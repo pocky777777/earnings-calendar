@@ -1,0 +1,87 @@
+{
+ "date": "2026-12-26",
+ "items": [
+  {
+   "title": "Google Gemini AI Gems Are Becoming Skills—and They're Free for Everyone to Use",
+   "url": "https://www.wired.com/story/google-gemini-ai-gems-are-becoming-skills-and-theyre-free-for-everyone-to-use/",
+   "source": "WIRED",
+   "lang": "en",
+   "topic": "AIとソフト",
+   "companies": [
+    "GOOGL"
+   ],
+   "seen": "2026-12-26T11:45:00Z",
+   "others": []
+  },
+  {
+   "title": "ラピダス「しっかり支える」 経済安保で期待―時田富士通社長：時事ドットコム",
+   "url": "https://www.jiji.com/jc/article?k=2026122600050&g=eco",
+   "source": "時事通信",
+   "lang": "ja",
+   "topic": "システム開発・IT投資",
+   "companies": [
+    "6702"
+   ],
+   "seen": "2026-12-26T06:00:00Z",
+   "others": [],
+   "imp": 2
+  }
+ ],
+ "digest": {
+  "updated_at": "2026-12-26T11:50:00Z",
+  "points": [
+   {
+    "title": "カカクコムの買収争い、12月28日の締め切りを前にLINEヤフー側が3,850円を提案",
+    "body": "「価格.com」と「食べログ」のカカクコムをめぐり、欧州の投資会社EQTが1株3,750円で株を買い集めています。締め切りは12月28日です。LINEヤフーと米ベインは12月23日に1株3,850円の案を示し、カカクコムは25日に対応を検討中だと発表しました。大株主のデジタルガレージとKDDIはEQTと組んでいて、どちらがまとまるかで3社の損得が変わります。",
+    "companies": [
+     "4689",
+     "4819",
+     "9433"
+    ],
+    "links": [
+     {
+      "source": "coki",
+      "url": "https://coki.jp/article/column/104358/"
+     }
+    ]
+   },
+   {
+    "title": "ソフト株、予想を超えても下げる場面が続く。見通しの物足りなさが理由",
+    "body": "米国のソフトの会社は、直前の3か月の数字より、先の見通しで株価が動いています。アドビは12月9日に予想を超える決算を出しましたが、新しい1年の売上と利益の見通しが市場予想に届かず、翌日は2.0%下げました。10月にはサービスナウが、1株利益が予想に0.02ドル届かず、1日で26.9%下げています。次の山は1月下旬で、サービスナウとアップルが続けて発表する見込みです。",
+    "companies": [
+     "ADBE",
+     "NOW",
+     "AAPL"
+    ],
+    "links": [
+     {
+      "source": "Constellation Research（アドビ）",
+      "url": "https://constellationr.com/insights/news/adobe-delivers-strong-q4-ai-worries-persist"
+     },
+     {
+      "source": "Finviz（サービスナウ）",
+      "url": "https://finviz.com/news/410638/servicenow-reports-third-quarter-2026-financial-results"
+     }
+    ]
+   },
+   {
+    "title": "投資会社や大手による、ソフトの会社の買収が相次ぐ",
+    "body": "株価の下がったソフトの会社を買う動きが広がっています。11月には投資会社のTPGが、経理のソフトのBILLを約60億ドルで買うと発表しました。10月にはシュナイダーエレクトリックが、設計ソフトのPTCを約226億ドルで買うと発表しています。日本でも、ペンタブレットのワコムが2月から上場廃止に向けた買い付けに入る予定です。",
+    "companies": [
+     "SU",
+     "INTU"
+    ],
+    "links": [
+     {
+      "source": "BILL",
+      "url": "https://www.bill.com/press-release/bill-to-be-acquired-by-tpg"
+     },
+     {
+      "source": "Pulse 2.0（PTC）",
+      "url": "https://pulse2.com/schneider-electric-to-acquire-ptc-for-22-6-billion/"
+     }
+    ]
+   }
+  ]
+ }
+}

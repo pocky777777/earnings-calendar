@@ -290,6 +290,25 @@ INDUSTRY_TABLES = {
         (r"株(?!式会社)|決算|投資家|stocks?\b|shares|investors|earnings|profit", "chart1 chart2 steel_mill steel_coil newyork"),
         (r"鋼板|鋼材|薄板|厚板|値上げ|\bpric", "steel_coil steel_rail steel_rebar"),
     ]], {}, "steel_mill steel_coil steel_coil steel_rail steel_mill steel_rebar steel_rebar steel_rail steel_coil".split()),
+    "software": ([(re.compile(p, re.I), v.split()) for p, v in [
+        (r"裁判|訴訟|提訴|判決|独占禁止|独禁|関税|lawsuit|court|antitrust|\bsue[sd]?\b|tariff", "gavel capitol"),
+        (r"\bEU\b|欧州|Europe|Brussels", "eu"),
+        (r"トランプ|Trump|White House", "whitehouse capitol"),
+        (r"iPhone|アイフォ|スマホ|アプリ|smartphone|app store|\bapps?\b|Snap|Reddit|Pinterest|LINE", "phone soft_phone1 soft_phone2 soft_phone3"),
+        (r"カメラ|キヤノン|ニコン|Canon|Nikon", "ent_reel soft_office"),
+        (r"複合機|プリンター|印刷|リコー|コニカ|ブラザー|TOPPAN|printer", "soft_office tokyo2"),
+        (r"半導体|シノプシス|ケイデンス|Synopsys|Cadence|Cerebras|chips?\b", "cpu die1 board1"),
+        (r"データセンター|サーバー|クラウド|data center|cloud|Snowflake|Datadog|Oracle", "dc1 dc2 network"),
+        (r"ハードディスク|SSD|ストレージ|Seagate|Western Digital|NetApp|storage", "dc3 ssd"),
+        (r"求人|人材|リクルート|パーソル|コンサル|アクセンチュア|Accenture|consult|layoffs?|job", "soft_office tokyo2"),
+        (r"広告|電通|博報堂|\bads?\b|advertis", "soft_office phone"),
+        (r"インド|Infosys|Wipro|Tata Consultancy", "india"),
+        (r"中国|美団|快手|Lenovo|Meituan|Kuaishou|Chinese", "shanghai china"),
+        (r"韓国|ネイバー|カカオ|Naver|Kakao", "seoul korea"),
+        (r"株(?!式会社)|決算|投資家|stocks?\b|shares|investors|earnings", "chart1 chart2 newyork soft_code"),
+        (r"ソフト|SaaS|システム|AI|ＡＩ|software", "soft_code soft_desk laptop"),
+        (r"アップル|グーグル|マイクロソフト|Apple|Google|Microsoft|Salesforce|Adobe", "siliconvalley laptop soft_desk"),
+    ]], {}, "soft_office soft_code soft_desk laptop siliconvalley network dc1 soft_phone2".split()),
 }
 
 

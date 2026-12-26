@@ -367,6 +367,8 @@ XやLINEにリンクを貼ったときに出る画像は `scraper/og.py` が作�
 
 医療機器・医療サービス（`medical.html`、`medical-pipeline.html`）には、介護報酬・診療報酬の改定、米国の公的な医療保険（メディケア）の発表、大きな買収、展示会の予定を出す。`kind` は policy・deal・event。薬の会社は創薬、薬の卸の主な業種は商社・海運（こちらにも `also` で載せる）。メディケアの支払いの発表は毎年1月下旬〜2月上旬に案、4月の最初の月曜までに決定なので、終わったら `result` に結果を書き、次の年の分を足す。
 
+IT・ソフトウェア（`software.html`、`software-pipeline.html`）には、CES・MWC・Build などの発表会と展示会、IT企業の買収の期限、裁判、AIの規制の始まる日を出す。`kind` は event・deal・policy・ruling。WWDC や Google I/O は、日程が出たら `approx` を `date` に直す。買収が終わったら `result` を書き、上場廃止になった会社は一覧から外す。
+
 創薬のカレンダーには、決算のほかに承認申請・審査の期限（PDUFA）・承認・治験の結果・学会・国の審議会も出す。元のデータは `milestones.json` で、手で書く。
 
 - 載せるのは会社か当局が発表した日付・時期だけ。まとめサイトは古い日付が残っていることがあるので使わない。`source` に発表のURLを書く。
