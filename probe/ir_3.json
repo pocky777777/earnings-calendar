@@ -1,0 +1,766 @@
+{
+ "9551": {
+  "pages": [],
+  "fatal": "接続できませんでした: HTTPSConnectionPool(host='www.metawater.co.jp', port=443): Max retries exceeded with url: / (Caused by SSLError(SSLCertVerificationError(1, '[SSL: CERTIFICATE_VERIFY_FAILED] certificate ve"
+ },
+ "5262": {
+  "pages": [
+   {
+    "url": "https://www.nipponhume.co.jp/ir/",
+    "render": false,
+    "a": [
+     "2026-02-06",
+     "2026-02-25",
+     "2026-05-08",
+     "2026-08-07",
+     "2026-11-11",
+     "2027-02-05"
+    ],
+    "b": [
+     "2025-12-31",
+     "2026-02-06",
+     "2026-02-25",
+     "2026-03-31",
+     "2026-05-08",
+     "2026-05-13",
+     "2026-06-30",
+     "2026-08-07",
+     "2026-09-30",
+     "2026-11-11",
+     "2026-11-19",
+     "2027-02-05"
+    ],
+    "lines": [
+     "2027年2月5日 （金） 決算発表 2027年3月期 第3四半期決算発表",
+     "決算短信",
+     "決算説明会",
+     "決算説明会",
+     "2027年3月期中間期決算説明会資料",
+     "決算短信",
+     "2027年３月期第２四半期（中間期）決算短信〔日本基準〕(連結)",
+     "決算短信",
+     "2027年3月期第1四半期決算短信〔日本基準〕(連結)",
+     "決算説明会",
+     "2026年3月期期末決算説明会資料",
+     "決算短信",
+     "2026年３月期決算短信〔日本基準〕(連結)",
+     "決算短信"
+    ]
+   },
+   {
+    "url": "https://www.nipponhume.co.jp/cat_news/ir/feed/",
+    "render": false,
+    "a": [],
+    "b": [
+     "2026-09-30"
+    ],
+    "lines": [
+     "2027年3月期中間期決算説明会資料",
+     "2027年３月期第２四半期（中間期）決算短信〔日本基準〕(連結)"
+    ]
+   },
+   {
+    "url": "https://www.nipponhume.co.jp/cat_news/ir/feed/",
+    "render": true,
+    "a": [],
+    "b": [
+     "2026-09-30"
+    ],
+    "lines": [
+     "<title>2027年3月期中間期決算説明会資料</title>",
+     "<title>2027年３月期第２四半期（中間期）決算短信〔日本基準〕(連結)</title>"
+    ]
+   }
+  ],
+  "ir": [
+   "https://www.nipponhume.co.jp/ir/",
+   "https://www.nipponhume.co.jp/cat_news/ir/feed/"
+  ]
+ },
+ "6230": {
+  "pages": [
+   {
+    "url": "https://www.sanei.ltd/ir/calendar/",
+    "render": false,
+    "a": [],
+    "b": [],
+    "lines": [
+     "決算短信",
+     "決算説明資料",
+     "IRライブラリ IRライブラリ一覧 決算短信 決算説明資料 有価証券報告書等 株主総会関連資料 その他IR資料 適時開示情報"
+    ]
+   },
+   {
+    "url": "https://www.sanei.ltd/ir/calendar/",
+    "render": true,
+    "a": [],
+    "b": [],
+    "lines": [
+     "決算短信",
+     "決算説明資料",
+     "IRライブラリ IRライブラリ一覧 決算短信 決算説明資料 有価証券報告書等 株主総会関連資料 その他IR資料 適時開示情報"
+    ]
+   },
+   {
+    "url": "https://www.sanei.ltd/ir/",
+    "render": false,
+    "a": [],
+    "b": [],
+    "lines": [
+     "決算短信",
+     "決算説明資料",
+     "決算短信",
+     "決算説明資料",
+     "IRライブラリ IRライブラリ一覧 決算短信 決算説明資料 有価証券報告書等 株主総会関連資料 その他IR資料 適時開示情報"
+    ]
+   },
+   {
+    "url": "https://www.sanei.ltd/ir/",
+    "render": true,
+    "a": [
+     "2026-10-30",
+     "2026-11-06"
+    ],
+    "b": [
+     "2026-10-30",
+     "2026-11-06"
+    ],
+    "lines": [
+     "2026.11.24 お知らせ 2027年３月期 中間株主通信 （3MB）",
+     "2026.11.06 お知らせ 2027年３月期 第２四半期決算説明「ログミーFinance書き起こし」公開 （399KB）",
+     "2026.11.06 法定開示 半期報告書－第67期(2026/04/01－2027/03/31) （112KB）",
+     "2026.10.30 適時開示 2027年３月期 第２四半期決算説明資料 （4MB）",
+     "決算短信",
+     "決算説明資料",
+     "決算短信",
+     "決算説明資料",
+     "IRライブラリ IRライブラリ一覧 決算短信 決算説明資料 有価証券報告書等 株主総会関連資料 その他IR資料 適時開示情報"
+    ]
+   },
+   {
+    "url": "https://www.sanei.ltd/ir/irnews/",
+    "render": false,
+    "a": [],
+    "b": [],
+    "lines": [
+     "決算短信",
+     "決算説明資料",
+     "IRライブラリ IRライブラリ一覧 決算短信 決算説明資料 有価証券報告書等 株主総会関連資料 その他IR資料 適時開示情報"
+    ]
+   },
+   {
+    "url": "https://www.sanei.ltd/ir/irnews/",
+    "render": true,
+    "a": [
+     "2026-08-18",
+     "2026-10-26"
+    ],
+    "b": [
+     "2026-08-18",
+     "2026-10-26",
+     "2026-10-30",
+     "2026-11-06"
+    ],
+    "lines": [
+     "決算短信",
+     "2026.11.24 お知らせ 2027年３月期 中間株主通信 （3MB）",
+     "2026.11.06 お知らせ 2027年３月期 第２四半期決算説明「ログミーFinance書き起こし」公開 （399KB）",
+     "2026.11.06 法定開示 半期報告書－第67期(2026/04/01－2027/03/31) （112KB）",
+     "2026.10.30 適時開示 2027年３月期 第２四半期決算説明資料 （4MB）",
+     "2026.10.26 決算短信 2027年３月期 第２四半期（中間期）決算短信〔日本基準〕(連結) （410KB）",
+     "2026.10.26 適時開示 2027年３月期 第２四半期（中間期）連結業績予想と実績の差異及び通期連結業績予想の修正に関するお知らせ （158KB）",
+     "2026.08.18 お知らせ 2027年３月期 第１四半期決算説明「ログミーFinance書き起こし」公開のお知らせ （495KB）",
+     "決算短信",
+     "決算説明資料",
+     "IRライブラリ IRライブラリ一覧 決算短信 決算説明資料 有価証券報告書等 株主総会関連資料 その他IR資料 適時開示情報"
+    ]
+   }
+  ],
+  "ir": [
+   "https://www.sanei.ltd/ir/",
+   "https://www.sanei.ltd/ir/irnews/"
+  ]
+ },
+ "6333": {
+  "pages": [
+   {
+    "url": "https://www.teikokucp.co.jp/ir/calendar/",
+    "render": false,
+    "a": [
+     "2026-02-09",
+     "2026-05-12",
+     "2026-08-06",
+     "2026-11-09"
+    ],
+    "b": [],
+    "lines": [
+     "当社は、決算情報の漏洩防止や情報開示の公平性確保のため、決算（四半期決算）期末日の翌日から各決算発表日までの期間を沈黙期間とし、業績に関するコメントは差し控えさせて頂いております。 ただし、沈黙期間中であっても、業績予想や配当予想の修正等を",
+     "11月9日 2027年3月期 第2四半期決算発表",
+     "8月6日 2027年3月期 第1四半期決算発表",
+     "5月12日 2026年3月期 決算発表",
+     "2月9日 2026年3月期 第3四半期決算発表",
+     "11月10日 2026年3月期 第2四半期(中間期)決算発表",
+     "8月7日 2026年3月期 第1四半期決算発表",
+     "5月12日 2025年3月期 決算発表",
+     "2月10日 2025年3月期 第3四半期決算発表",
+     "11月11日 2025年3月期 第2四半期(中間期)決算発表",
+     "8月8日 2025年3月期 第1四半期決算発表",
+     "5月10日 2024年3月期 決算発表",
+     "2月9日 2024年3月期 第3四半期決算発表",
+     "11月10日 2024年3月期 第2四半期決算発表"
+    ]
+   },
+   {
+    "url": "https://www.teikokucp.co.jp/ir/calendar/",
+    "render": true,
+    "a": [
+     "2026-02-09",
+     "2026-05-12",
+     "2026-08-06",
+     "2026-11-09"
+    ],
+    "b": [],
+    "lines": [
+     "当社は、決算情報の漏洩防止や情報開示の公平性確保のため、決算（四半期決算）期末日の翌日から各決算発表日までの期間を沈黙期間とし、業績に関するコメントは差し控えさせて頂いております。 ただし、沈黙期間中であっても、業績予想や配当予想の修正等を",
+     "11月9日 2027年3月期 第2四半期決算発表",
+     "8月6日 2027年3月期 第1四半期決算発表",
+     "5月12日 2026年3月期 決算発表",
+     "2月9日 2026年3月期 第3四半期決算発表",
+     "11月10日 2026年3月期 第2四半期(中間期)決算発表",
+     "8月7日 2026年3月期 第1四半期決算発表",
+     "5月12日 2025年3月期 決算発表",
+     "2月10日 2025年3月期 第3四半期決算発表",
+     "11月11日 2025年3月期 第2四半期(中間期)決算発表",
+     "8月8日 2025年3月期 第1四半期決算発表",
+     "5月10日 2024年3月期 決算発表",
+     "2月9日 2024年3月期 第3四半期決算発表",
+     "11月10日 2024年3月期 第2四半期決算発表"
+    ]
+   },
+   {
+    "url": "https://www.teikokucp.co.jp/ir/",
+    "render": false,
+    "a": [],
+    "b": [],
+    "lines": []
+   },
+   {
+    "url": "https://www.teikokucp.co.jp/ir/",
+    "render": true,
+    "a": [
+     "2026-12-10"
+    ],
+    "b": [
+     "2026-11-10",
+     "2026-11-27",
+     "2026-12-10"
+    ],
+    "lines": [
+     "2026.12.10 IR情報 2027年3月期 第2四半期決算・次期中期経営計画骨子説明会動画を公開しました URL URL",
+     "2026.11.27 IR情報 2027年3月期 第2四半期(中間期)決算説明資料 PDF （2,712KB） PDF （2,712KB）",
+     "2026.11.10 決算 2027年3月期 半期報告書 PDF （92KB） PDF （92KB）"
+    ]
+   },
+   {
+    "url": "https://www.teikokucp.co.jp/ir/message/",
+    "render": false,
+    "a": [],
+    "b": [],
+    "lines": []
+   },
+   {
+    "url": "https://www.teikokucp.co.jp/ir/message/",
+    "render": true,
+    "a": [],
+    "b": [],
+    "lines": []
+   }
+  ],
+  "ir": [
+   "https://www.teikokucp.co.jp/ir/",
+   "https://www.teikokucp.co.jp/ir/message/"
+  ]
+ },
+ "2325": {
+  "pages": [
+   {
+    "url": "https://www.njs.co.jp/ja/investors/event/calendar.html",
+    "render": false,
+    "a": [
+     "2026-02-13",
+     "2026-05-14",
+     "2026-08-12",
+     "2026-09-15",
+     "2026-11-10"
+    ],
+    "b": [],
+    "lines": [
+     "Investors IR News 業績情報 経営報告 IRイベント 株主総会 決算説明会 現在位置: IRカレンダー 業績 ディスクロージャーポリシー 電子公告 IRに関するお問い合わせ先 配当情報",
+     "決算説明会",
+     "決算発表 第1四半期 決算発表 第2四半期 決算発表 第3四半期 決算発表",
+     "2月13日 2025年12月期 決算短信",
+     "3月6日 決算説明会（動画配信）",
+     "5月14日 2026年12月期 第1四半期決算短信",
+     "8月12日 2026年12月期 第2四半期決算短信出",
+     "9月中旬 中間決算説明会",
+     "11月10日 2026年12月期 第3四半期決算短信",
+     "2月14日 2024年12月期 決算短信",
+     "2月下旬 決算説明会（動画配信）",
+     "5月14日 2025年12月期 第1四半期決算短信",
+     "8月12日 2025年12月期 第2四半期決算短信出",
+     "9月中旬 中間決算説明会"
+    ]
+   },
+   {
+    "url": "https://www.njs.co.jp/ja/investors/event/calendar.html",
+    "render": true,
+    "a": [
+     "2026-02-13",
+     "2026-05-14",
+     "2026-08-12",
+     "2026-09-15",
+     "2026-11-10"
+    ],
+    "b": [],
+    "lines": [
+     "お知らせ・決算情報一覧",
+     "決算短信",
+     "お知らせ・決算情報一覧",
+     "決算短信",
+     "Investors IR News 業績情報 経営報告 IRイベント 株主総会 決算説明会 現在位置: IRカレンダー 業績 ディスクロージャーポリシー 電子公告 IRに関するお問い合わせ先 配当情報",
+     "決算説明会",
+     "決算発表 第1四半期 決算発表 第2四半期 決算発表 第3四半期 決算発表",
+     "2月13日 2025年12月期 決算短信",
+     "3月6日 決算説明会（動画配信）",
+     "5月14日 2026年12月期 第1四半期決算短信",
+     "8月12日 2026年12月期 第2四半期決算短信出",
+     "9月中旬 中間決算説明会",
+     "11月10日 2026年12月期 第3四半期決算短信",
+     "2月14日 2024年12月期 決算短信"
+    ]
+   },
+   {
+    "url": "https://www.njs.co.jp/ja/investors/event/shareholders-meeting.html",
+    "render": false,
+    "a": [],
+    "b": [],
+    "lines": [
+     "Investors IR News 業績情報 経営報告 IRイベント 現在位置: 株主総会 決算説明会 IRカレンダー 業績 ディスクロージャーポリシー 電子公告 IRに関するお問い合わせ先 配当情報",
+     "決算説明会",
+     "お知らせ・決算情報一覧",
+     "決算短信",
+     "お知らせ・決算情報一覧",
+     "決算短信"
+    ]
+   },
+   {
+    "url": "https://www.njs.co.jp/ja/investors/event/shareholders-meeting.html",
+    "render": true,
+    "a": [],
+    "b": [],
+    "lines": [
+     "お知らせ・決算情報一覧",
+     "決算短信",
+     "お知らせ・決算情報一覧",
+     "決算短信",
+     "Investors IR News 業績情報 経営報告 IRイベント 現在位置: 株主総会 決算説明会 IRカレンダー 業績 ディスクロージャーポリシー 電子公告 IRに関するお問い合わせ先 配当情報",
+     "決算説明会",
+     "経営・財務 すべて 決算短信 業績 適時開示 PR IR ガバナンス 株主総会 有価証券報告書 その他"
+    ]
+   },
+   {
+    "url": "https://www.njs.co.jp/ja/investors/event/statement.html",
+    "render": false,
+    "a": [],
+    "b": [],
+    "lines": [
+     "決算説明会 | IRイベント | 株主・投資家情報 | 株式会社NJS",
+     "決算説明会",
+     "決算説明会",
+     "Investors IR News 業績情報 経営報告 IRイベント 株主総会 現在位置: 決算説明会 IRカレンダー 業績 ディスクロージャーポリシー 電子公告 IRに関するお問い合わせ先 配当情報",
+     "決算説明会",
+     "決算説明会",
+     "中間決算説明動画（配信）",
+     "2026年12月期中間決算説明資料 （4,748KB）",
+     "通期決算説明動画（配信）",
+     "2025年12月期決算概要・オペレーションカンパニー戦略説明資料 （5,330KB）",
+     "2025年12月期中間決算説明資料 （7,129KB）",
+     "2024年12月期決算説明資料 （7,669KB）",
+     "中期決算説明動画（配信）",
+     "2024年12月期中間決算説明資料 （4,473KB）"
+    ]
+   },
+   {
+    "url": "https://www.njs.co.jp/ja/investors/event/statement.html",
+    "render": true,
+    "a": [],
+    "b": [],
+    "lines": [
+     "決算説明会 | IRイベント | 株主・投資家情報 | 株式会社NJS",
+     "お知らせ・決算情報一覧",
+     "決算短信",
+     "お知らせ・決算情報一覧",
+     "決算短信",
+     "決算説明会",
+     "決算説明会",
+     "Investors IR News 業績情報 経営報告 IRイベント 株主総会 現在位置: 決算説明会 IRカレンダー 業績 ディスクロージャーポリシー 電子公告 IRに関するお問い合わせ先 配当情報",
+     "決算説明会",
+     "決算説明会",
+     "中間決算説明動画（配信）",
+     "2026年12月期中間決算説明資料 （4,748KB）",
+     "通期決算説明動画（配信）",
+     "2025年12月期決算概要・オペレーションカンパニー戦略説明資料 （5,330KB）"
+    ]
+   },
+   {
+    "url": "https://www.njs.co.jp/ja/index.html",
+    "render": false,
+    "a": [],
+    "b": [],
+    "lines": [
+     "お知らせ・決算情報一覧",
+     "決算短信",
+     "お知らせ・決算情報一覧",
+     "決算短信"
+    ]
+   },
+   {
+    "url": "https://www.njs.co.jp/ja/index.html",
+    "render": true,
+    "e": "表示できませんでした: Page.goto: Timeout 25000ms exceeded.\nCall log:\n  - navigating to \"https://www.njs.co.jp/ja/index.html\", wait"
+   }
+  ],
+  "ir": [
+   "https://www.njs.co.jp/ja/index.html",
+   "https://www.njs.co.jp/ja/investors.html"
+  ]
+ },
+ "2498": {
+  "pages": [
+   {
+    "url": "https://www.oriconhd.jp/ir/",
+    "render": false,
+    "a": [
+     "2026-08-13",
+     "2026-11-13",
+     "2027-02-12",
+     "2027-05-14"
+    ],
+    "b": [],
+    "lines": [
+     "決算短信",
+     "決算説明会資料",
+     "第1四半期決算発表",
+     "第2四半期決算発表",
+     "第2四半期決算説明会",
+     "第3四半期決算発表",
+     "決算発表",
+     "決算説明会",
+     "11月 13日 決算発表 26日 決算説明会",
+     "2027年1月 ―",
+     "2月 12日 第1四半期決算発表",
+     "5月 14日 第2四半期決算発表 28日 第2四半期決算説明会",
+     "8月 13日 第3四半期決算発表"
+    ]
+   },
+   {
+    "url": "https://www.oriconhd.jp/ir/",
+    "render": false,
+    "a": [
+     "2026-08-13",
+     "2026-11-13",
+     "2027-02-12",
+     "2027-05-14"
+    ],
+    "b": [],
+    "lines": [
+     "決算短信",
+     "決算説明会資料",
+     "第1四半期決算発表",
+     "第2四半期決算発表",
+     "第2四半期決算説明会",
+     "第3四半期決算発表",
+     "決算発表",
+     "決算説明会",
+     "11月 13日 決算発表 26日 決算説明会",
+     "2027年1月 ―",
+     "2月 12日 第1四半期決算発表",
+     "5月 14日 第2四半期決算発表 28日 第2四半期決算説明会",
+     "8月 13日 第3四半期決算発表"
+    ]
+   },
+   {
+    "url": "https://www.oriconhd.jp/ir/news/",
+    "render": false,
+    "a": [
+     "2025-11-27",
+     "2026-02-13",
+     "2026-05-15",
+     "2026-08-14",
+     "2026-11-13"
+    ],
+    "b": [
+     "2026-02-13",
+     "2026-05-15",
+     "2026-08-14",
+     "2026-11-13"
+    ],
+    "lines": [
+     "株式会社オリエンタルコンサルタンツホールディングス 2026年９月期 決算説明会開催のご報告",
+     "決算説明会資料",
+     "2026年9月期 決算説明会資料",
+     "2027年９月期目標値および3ヵ年目標値の策定に関するお知らせ",
+     "決算短信",
+     "2026年９月期 決算短信",
+     "株式会社オリエンタルコンサルタンツホールディングス 2026年９月期 決算説明会開催のご案内",
+     "決算短信",
+     "2026年９月期 第３四半期決算短信",
+     "株式会社オリエンタルコンサルタンツホールディングス 2026年９月期 第２四半期決算説明会開催のご報告",
+     "決算説明会資料",
+     "2026年9月期 第2四半期 決算説明会資料",
+     "決算短信",
+     "2026年９月期 第２四半期（中間期）決算短信"
+    ]
+   },
+   {
+    "url": "https://www.oriconhd.jp/ir/news/",
+    "render": true,
+    "a": [
+     "2025-11-27",
+     "2026-02-13",
+     "2026-05-15",
+     "2026-08-14",
+     "2026-11-13"
+    ],
+    "b": [
+     "2026-02-13",
+     "2026-05-15",
+     "2026-08-14",
+     "2026-11-13"
+    ],
+    "lines": [
+     "株式会社オリエンタルコンサルタンツホールディングス 2026年９月期 決算説明会開催のご報告",
+     "決算説明会資料",
+     "2026年9月期 決算説明会資料",
+     "2027年９月期目標値および3ヵ年目標値の策定に関するお知らせ",
+     "決算短信",
+     "2026年９月期 決算短信",
+     "株式会社オリエンタルコンサルタンツホールディングス 2026年９月期 決算説明会開催のご案内",
+     "決算短信",
+     "2026年９月期 第３四半期決算短信",
+     "株式会社オリエンタルコンサルタンツホールディングス 2026年９月期 第２四半期決算説明会開催のご報告",
+     "決算説明会資料",
+     "2026年9月期 第2四半期 決算説明会資料",
+     "決算短信",
+     "2026年９月期 第２四半期（中間期）決算短信"
+    ]
+   }
+  ],
+  "ir": [
+   "https://www.oriconhd.jp/ir/",
+   "https://www.oriconhd.jp/ir/news/"
+  ]
+ },
+ "1716": {
+  "pages": [
+   {
+    "url": "https://www.daiichi-cutter.co.jp/ir/",
+    "render": false,
+    "a": [],
+    "b": [],
+    "lines": []
+   },
+   {
+    "url": "https://www.daiichi-cutter.co.jp/ir/",
+    "render": true,
+    "a": [
+     "2026-11-13"
+    ],
+    "b": [
+     "2026-11-13"
+    ],
+    "lines": [
+     "2026.11.13 カテゴリー: 決算短信 2027年6月期 第1四半期決算短信〔日本基準〕(連結)（英語版）（564KB）",
+     "2026.11.13 カテゴリー: 決算短信 2027年6月期 第1四半期決算短信〔日本基準〕(連結)（545KB）"
+    ]
+   },
+   {
+    "url": "https://www.daiichi-cutter.co.jp/ir/irnews/",
+    "render": false,
+    "a": [],
+    "b": [],
+    "lines": []
+   },
+   {
+    "url": "https://www.daiichi-cutter.co.jp/ir/irnews/",
+    "render": true,
+    "a": [
+     "2026-11-13"
+    ],
+    "b": [
+     "2026-11-13"
+    ],
+    "lines": [
+     "2026.11.13 決算短信 2027年6月期 第1四半期決算短信〔日本基準〕(連結)（英語版） （564KB）",
+     "2026.11.13 決算短信 2027年6月期 第1四半期決算短信〔日本基準〕(連結) （545KB）"
+    ]
+   }
+  ],
+  "ir": [
+   "https://www.daiichi-cutter.co.jp/ir/",
+   "https://www.daiichi-cutter.co.jp/ir/irnews/"
+  ]
+ },
+ "ARTNA": {
+  "pages": [
+   {
+    "url": "http://www.artesianwater.com/investor-relations",
+    "render": false,
+    "a": [],
+    "b": [],
+    "lines": [
+     "The Office will be closed Thursday, December 24 and Friday, December 25, 2026, in observance of the Christmas Holiday. T"
+    ]
+   },
+   {
+    "url": "http://www.artesianwater.com/investor-relations",
+    "render": true,
+    "a": [],
+    "b": [],
+    "lines": [
+     "The Office will be closed Thursday, December 24 and Friday, December 25, 2026, in observance of the Christmas Holiday. T"
+    ]
+   },
+   {
+    "url": "https://www.artesianwater.com/investors/investor-relations/",
+    "render": false,
+    "a": [],
+    "b": [],
+    "lines": [
+     "The Office will be closed Thursday, December 24 and Friday, December 25, 2026, in observance of the Christmas Holiday. T"
+    ]
+   },
+   {
+    "url": "https://www.artesianwater.com/investors/investor-relations/",
+    "render": true,
+    "a": [],
+    "b": [],
+    "lines": [
+     "The Office will be closed Thursday, December 24 and Friday, December 25, 2026, in observance of the Christmas Holiday. T"
+    ]
+   }
+  ],
+  "ir": [
+   "http://www.artesianwater.com/investor-relations",
+   "https://www.artesianwater.com/investors/investor-relations/"
+  ]
+ },
+ "PNN.L": {
+  "pages": [],
+  "fatal": "HTTP 403: https://www.pennon-group.co.uk"
+ },
+ "0257.HK": {
+  "pages": [],
+  "ir": []
+ },
+ "LNN": {
+  "pages": [
+   {
+    "url": "http://www.lindsay.com/usca/en/about/investor-relations",
+    "render": false,
+    "a": [],
+    "b": [],
+    "lines": []
+   },
+   {
+    "url": "http://www.lindsay.com/usca/en/about/investor-relations",
+    "render": true,
+    "a": [],
+    "b": [],
+    "lines": []
+   },
+   {
+    "url": "http://www.lindsay.com/",
+    "render": false,
+    "a": [],
+    "b": [],
+    "lines": []
+   },
+   {
+    "url": "http://www.lindsay.com/",
+    "render": true,
+    "a": [],
+    "b": [],
+    "lines": []
+   }
+  ],
+  "ir": [
+   "http://www.lindsay.com/usca/en/about/investor-relations",
+   "http://www.lindsay.com/"
+  ]
+ },
+ "ITRI": {
+  "pages": [],
+  "fatal": "HTTP 403: http://investors.itron.com/"
+ },
+ "GF.SW": {
+  "pages": [
+   {
+    "url": "https://www.georgfischer.com/en/investors/financial-calendar.html",
+    "render": false,
+    "a": [],
+    "b": [
+     "2026-02-25",
+     "2026-07-17",
+     "2027-03-03"
+    ],
+    "lines": [
+     "2027",
+     "3 March 2027 Annual Report 2026",
+     "14 April 2027 Annual Shareholders' Meeting 2027",
+     "16 July 2027 Mid-Year 2027 results"
+    ]
+   },
+   {
+    "url": "https://www.georgfischer.com/en/investors.html",
+    "render": false,
+    "a": [],
+    "b": [],
+    "lines": []
+   },
+   {
+    "url": "https://www.georgfischer.com/en/investors.html",
+    "render": true,
+    "a": [],
+    "b": [],
+    "lines": []
+   },
+   {
+    "url": "https://www.georgfischer.com/en/investors/reports-and-presentations/mid-year-report.html",
+    "render": false,
+    "a": [],
+    "b": [],
+    "lines": []
+   },
+   {
+    "url": "https://www.georgfischer.com/en/investors/reports-and-presentations/mid-year-report.html",
+    "render": true,
+    "a": [],
+    "b": [],
+    "lines": []
+   }
+  ],
+  "ir": [
+   "https://www.georgfischer.com/en/investors.html",
+   "https://www.georgfischer.com/en/investors/reports-and-presentations/mid-year-report.html"
+  ]
+ },
+ "021240.KS": {
+  "pages": [],
+  "ir": []
+ },
+ "STN": {
+  "pages": [],
+  "ir": []
+ }
+}

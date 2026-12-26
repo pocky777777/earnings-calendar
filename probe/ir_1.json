@@ -1,0 +1,677 @@
+{
+ "6368": {
+  "pages": [
+   {
+    "url": "https://www.organo.co.jp/ir/calendar/",
+    "render": false,
+    "a": [
+     "2027-05-15"
+    ],
+    "b": [],
+    "lines": [
+     "決算発表",
+     "決算発表",
+     "決算発表",
+     "決算発表",
+     "決算発表",
+     "決算発表",
+     "決算発表",
+     "決算発表"
+    ]
+   },
+   {
+    "url": "https://www.organo.co.jp/ir/",
+    "render": false,
+    "a": [
+     "2026-08-05",
+     "2026-11-05",
+     "2027-02-05",
+     "2027-05-15"
+    ],
+    "b": [],
+    "lines": [
+     "2027年3月期第1四半期",
+     "決算公表日",
+     "決算説明会",
+     "決算発表",
+     "決算発表",
+     "決算発表",
+     "決算発表",
+     "決算発表",
+     "第1四半期 決算発表",
+     "第2四半期 決算発表",
+     "第3四半期 決算発表"
+    ]
+   },
+   {
+    "url": "https://www.organo.co.jp/ir/message/",
+    "render": false,
+    "a": [],
+    "b": [],
+    "lines": []
+   },
+   {
+    "url": "https://www.organo.co.jp/ir/message/",
+    "render": true,
+    "a": [],
+    "b": [],
+    "lines": []
+   }
+  ],
+  "ir": [
+   "https://www.organo.co.jp/ir/",
+   "https://www.organo.co.jp/ir/message/"
+  ]
+ },
+ "7004": {
+  "pages": [],
+  "fatal": "接続できませんでした: HTTPSConnectionPool(host='kanadevia.com', port=443): Max retries exceeded with url: / (Caused by SSLError(SSLCertVerificationError(1, \"[SSL: CERTIFICATE_VERIFY_FAILED] certificate verify f"
+ },
+ "6488": {
+  "pages": [],
+  "fatal": "接続できませんでした: HTTPSConnectionPool(host='www.yoshitake.jp', port=443): Max retries exceeded with url: / (Caused by SSLError(SSLCertVerificationError(1, \"[SSL: CERTIFICATE_VERIFY_FAILED] certificate verif"
+ },
+ "6365": {
+  "pages": [
+   {
+    "url": "https://www.dmw.co.jp/ir/calendar.html",
+    "render": false,
+    "a": [],
+    "b": [],
+    "lines": [
+     "決算情報",
+     "2027年3月期（92期） 決算情報 第1四半期決算発表 第2四半期決算発表 第3四半期決算発表 通期 決算短信 第1四半期決算短信（PDF：226.7KB） 第1四半期決算補足説明資料（PDF：1.3MB） 第2四半期決算短信（PDF：2",
+     "2026年3月期（91期） 決算情報 第1四半期決算発表 第2四半期決算発表 第3四半期決算発表 通期 決算短信 第1四半期決算短信（PDF：226.3KB） 第1四半期決算補足説明資料（PDF：1.7MB） 第2四半期決算短信（PDF：2",
+     "2025年3月期（90期） 決算情報 第1四半期決算発表 第2四半期決算発表 第3四半期決算発表 通期 決算短信 第1四半期決算短信（PDF：273.6KB） 第2四半期決算短信（PDF：242.9KB） 第3四半期決算短信（PDF：270",
+     "2024年3月期（89期） 決算情報 第1四半期決算発表 第2四半期決算発表 第3四半期決算発表 通期 決算短信 第1四半期決算短信（PDF：168.6KB） 第2四半期決算短信（PDF：177.8KB） 第3四半期決算短信（PDF：211",
+     "2023年3月期（88期） 決算情報 第1四半期決算発表 第2四半期決算発表 第3四半期決算発表 通期 決算短信 第1四半期決算短信（PDF：178.4KB） 第2四半期決算短信（PDF：179.5KB） 第3四半期決算短信（PDF：173",
+     "2022年3月期（87期） 決算情報 第1四半期決算発表 第2四半期決算発表 第3四半期決算発表 通期 決算短信 第1四半期決算短信（PDF：185.5KB） 第2四半期決算短信（PDF：199KB） 第3四半期決算短信（PDF：188.8"
+    ]
+   },
+   {
+    "url": "https://www.dmw.co.jp/ir/calendar.html",
+    "render": true,
+    "a": [],
+    "b": [],
+    "lines": [
+     "決算情報",
+     "2027年3月期（92期） 決算情報 第1四半期決算発表 第2四半期決算発表 第3四半期決算発表 通期 決算短信 第1四半期決算短信（PDF：226.7KB） 第1四半期決算補足説明資料（PDF：1.3MB） 第2四半期決算短信（PDF：2",
+     "2026年3月期（91期） 決算情報 第1四半期決算発表 第2四半期決算発表 第3四半期決算発表 通期 決算短信 第1四半期決算短信（PDF：226.3KB） 第1四半期決算補足説明資料（PDF：1.7MB） 第2四半期決算短信（PDF：2",
+     "2025年3月期（90期） 決算情報 第1四半期決算発表 第2四半期決算発表 第3四半期決算発表 通期 決算短信 第1四半期決算短信（PDF：273.6KB） 第2四半期決算短信（PDF：242.9KB） 第3四半期決算短信（PDF：270",
+     "2024年3月期（89期） 決算情報 第1四半期決算発表 第2四半期決算発表 第3四半期決算発表 通期 決算短信 第1四半期決算短信（PDF：168.6KB） 第2四半期決算短信（PDF：177.8KB） 第3四半期決算短信（PDF：211",
+     "2023年3月期（88期） 決算情報 第1四半期決算発表 第2四半期決算発表 第3四半期決算発表 通期 決算短信 第1四半期決算短信（PDF：178.4KB） 第2四半期決算短信（PDF：179.5KB） 第3四半期決算短信（PDF：173",
+     "2022年3月期（87期） 決算情報 第1四半期決算発表 第2四半期決算発表 第3四半期決算発表 通期 決算短信 第1四半期決算短信（PDF：185.5KB） 第2四半期決算短信（PDF：199KB） 第3四半期決算短信（PDF：188.8"
+    ]
+   },
+   {
+    "url": "https://www.dmw.co.jp/ir/",
+    "render": false,
+    "a": [
+     "2026-08-07",
+     "2026-11-13"
+    ],
+    "b": [
+     "2026-08-07",
+     "2026-11-13"
+    ],
+    "lines": [
+     "2026.11.13 IR 「2027年3月期 第2四半期（中間期）決算補足説明資料」を掲載いたしました。 (1 MB)",
+     "2026.11.13 IR 「2027年3月期 第2四半期（中間期）決算短信〔日本基準〕（連結）」を掲載いたしました。 (237 KB)",
+     "2026.08.07 IR 「2027年3月期 第1四半期決算短信〔日本基準〕（連結）」を掲載いたしました。 (227 KB)"
+    ]
+   },
+   {
+    "url": "https://www.dmw.co.jp/ir/",
+    "render": true,
+    "a": [
+     "2026-08-07",
+     "2026-11-13"
+    ],
+    "b": [
+     "2026-08-07",
+     "2026-11-13"
+    ],
+    "lines": [
+     "2026.11.13 IR 「2027年3月期 第2四半期（中間期）決算補足説明資料」を掲載いたしました。 (1 MB)",
+     "2026.11.13 IR 「2027年3月期 第2四半期（中間期）決算短信〔日本基準〕（連結）」を掲載いたしました。 (237 KB)",
+     "2026.08.07 IR 「2027年3月期 第1四半期決算短信〔日本基準〕（連結）」を掲載いたしました。 (227 KB)"
+    ]
+   },
+   {
+    "url": "https://www.dmw.co.jp/ir/calendar.html",
+    "render": false,
+    "a": [],
+    "b": [],
+    "lines": [
+     "決算情報",
+     "2027年3月期（92期） 決算情報 第1四半期決算発表 第2四半期決算発表 第3四半期決算発表 通期 決算短信 第1四半期決算短信（PDF：226.7KB） 第1四半期決算補足説明資料（PDF：1.3MB） 第2四半期決算短信（PDF：2",
+     "2026年3月期（91期） 決算情報 第1四半期決算発表 第2四半期決算発表 第3四半期決算発表 通期 決算短信 第1四半期決算短信（PDF：226.3KB） 第1四半期決算補足説明資料（PDF：1.7MB） 第2四半期決算短信（PDF：2",
+     "2025年3月期（90期） 決算情報 第1四半期決算発表 第2四半期決算発表 第3四半期決算発表 通期 決算短信 第1四半期決算短信（PDF：273.6KB） 第2四半期決算短信（PDF：242.9KB） 第3四半期決算短信（PDF：270",
+     "2024年3月期（89期） 決算情報 第1四半期決算発表 第2四半期決算発表 第3四半期決算発表 通期 決算短信 第1四半期決算短信（PDF：168.6KB） 第2四半期決算短信（PDF：177.8KB） 第3四半期決算短信（PDF：211",
+     "2023年3月期（88期） 決算情報 第1四半期決算発表 第2四半期決算発表 第3四半期決算発表 通期 決算短信 第1四半期決算短信（PDF：178.4KB） 第2四半期決算短信（PDF：179.5KB） 第3四半期決算短信（PDF：173",
+     "2022年3月期（87期） 決算情報 第1四半期決算発表 第2四半期決算発表 第3四半期決算発表 通期 決算短信 第1四半期決算短信（PDF：185.5KB） 第2四半期決算短信（PDF：199KB） 第3四半期決算短信（PDF：188.8"
+    ]
+   },
+   {
+    "url": "https://www.dmw.co.jp/ir/calendar.html",
+    "render": true,
+    "a": [],
+    "b": [],
+    "lines": [
+     "決算情報",
+     "2027年3月期（92期） 決算情報 第1四半期決算発表 第2四半期決算発表 第3四半期決算発表 通期 決算短信 第1四半期決算短信（PDF：226.7KB） 第1四半期決算補足説明資料（PDF：1.3MB） 第2四半期決算短信（PDF：2",
+     "2026年3月期（91期） 決算情報 第1四半期決算発表 第2四半期決算発表 第3四半期決算発表 通期 決算短信 第1四半期決算短信（PDF：226.3KB） 第1四半期決算補足説明資料（PDF：1.7MB） 第2四半期決算短信（PDF：2",
+     "2025年3月期（90期） 決算情報 第1四半期決算発表 第2四半期決算発表 第3四半期決算発表 通期 決算短信 第1四半期決算短信（PDF：273.6KB） 第2四半期決算短信（PDF：242.9KB） 第3四半期決算短信（PDF：270",
+     "2024年3月期（89期） 決算情報 第1四半期決算発表 第2四半期決算発表 第3四半期決算発表 通期 決算短信 第1四半期決算短信（PDF：168.6KB） 第2四半期決算短信（PDF：177.8KB） 第3四半期決算短信（PDF：211",
+     "2023年3月期（88期） 決算情報 第1四半期決算発表 第2四半期決算発表 第3四半期決算発表 通期 決算短信 第1四半期決算短信（PDF：178.4KB） 第2四半期決算短信（PDF：179.5KB） 第3四半期決算短信（PDF：173",
+     "2022年3月期（87期） 決算情報 第1四半期決算発表 第2四半期決算発表 第3四半期決算発表 通期 決算短信 第1四半期決算短信（PDF：185.5KB） 第2四半期決算短信（PDF：199KB） 第3四半期決算短信（PDF：188.8"
+    ]
+   }
+  ],
+  "ir": [
+   "https://www.dmw.co.jp/ir/",
+   "https://www.dmw.co.jp/ir/calendar.html"
+  ]
+ },
+ "7715": {
+  "pages": [
+   {
+    "url": "https://www.naganokeiki.co.jp/ir/calendar.html",
+    "render": false,
+    "a": [],
+    "b": [],
+    "lines": [
+     "決算発表や株主総会などの重要なIR関連開示の年間スケジュールです。",
+     "2027年3月期",
+     "（2026年4月〜2027年3月）"
+    ]
+   },
+   {
+    "url": "https://www.naganokeiki.co.jp/ir/calendar.html",
+    "render": true,
+    "a": [
+     "2025-11-27",
+     "2026-05-27",
+     "2026-11-26"
+    ],
+    "b": [
+     "2025-11-27",
+     "2026-02-10",
+     "2026-05-13",
+     "2026-05-27",
+     "2026-08-12",
+     "2026-11-12",
+     "2026-11-26",
+     "2027-02-12"
+    ],
+    "lines": [
+     "決算発表や株主総会などの重要なIR関連開示の年間スケジュールです。",
+     "2027年3月期",
+     "（2026年4月〜2027年3月）",
+     "2027年3月期 第3四半期決算発表",
+     "2027-02-12 15:30~",
+     "2027年3月期 第3四半期（2026年4月〜2026年12月）の業績を発表予定です。",
+     "機関投資家向け 2027年3月期 第2四半期決算説明会",
+     "機関投資家向け 2027年3月期 第2四半期決算説明会を予定しております。",
+     "2027年3月期 第2四半期決算説明資料",
+     "2027年3月期 第2四半期決算説明資料（書き起こし付き）",
+     "2027年3月期 第2四半期決算発表",
+     "2027年3月期 第2四半期（2026年4月〜2026年9月）の業績を発表いたしました。",
+     "2027年3月期 第２四半期決算短信",
+     "2027年3月期 第1四半期決算発表"
+    ]
+   },
+   {
+    "url": "https://www.naganokeiki.co.jp/ir/index.html",
+    "render": false,
+    "a": [],
+    "b": [],
+    "lines": []
+   },
+   {
+    "url": "https://www.naganokeiki.co.jp/ir/index.html",
+    "render": true,
+    "a": [
+     "2026-11-12"
+    ],
+    "b": [
+     "2026-10-28",
+     "2026-11-12",
+     "2026-11-25"
+    ],
+    "lines": [
+     "2027年3月期 第2四半期決算説明資料",
+     "2027年３月期 第２四半期（中間期）決算短信〔日本基準〕（連結） (pdf形式, 283KByte)",
+     "2027年2月",
+     "2027年3月期 第3四半期決算発表",
+     "機関投資家向け 2027年3月期 第2四半期決算説明会",
+     "2027年3月期 第2四半期決算発表",
+     "2027年3月期 第1四半期決算発表",
+     "機関投資家向け 2026年3月期決算説明会",
+     "2027年3月期 第2四半期決算説明資料（書き起こし付き）",
+     "2027年3月期 第2四半期決算説明資料",
+     "2027年3月期 第2四半期決算短信"
+    ]
+   },
+   {
+    "url": "https://www.naganokeiki.co.jp/ir/top-message.html",
+    "render": false,
+    "a": [],
+    "b": [],
+    "lines": []
+   },
+   {
+    "url": "https://www.naganokeiki.co.jp/ir/top-message.html",
+    "render": true,
+    "a": [],
+    "b": [],
+    "lines": []
+   }
+  ],
+  "ir": [
+   "https://www.naganokeiki.co.jp/ir/index.html",
+   "https://www.naganokeiki.co.jp/ir/top-message.html"
+  ]
+ },
+ "1997": {
+  "pages": [
+   {
+    "url": "https://www.eazima.co.jp/ir/",
+    "render": false,
+    "a": [],
+    "b": [],
+    "lines": [
+     "有価証券報告書等・決算短信・事業報告書等",
+     "電子公告・決算公告",
+     "こちらのページには、当社で電子公告・決算公告を行った情報を掲載しております。"
+    ]
+   },
+   {
+    "url": "https://www.eazima.co.jp/ir/",
+    "render": true,
+    "a": [],
+    "b": [],
+    "lines": [
+     "有価証券報告書等・決算短信・事業報告書等",
+     "電子公告・決算公告",
+     "こちらのページには、当社で電子公告・決算公告を行った情報を掲載しております。"
+    ]
+   },
+   {
+    "url": "https://www.eazima.co.jp/ir/financial/",
+    "render": false,
+    "a": [],
+    "b": [],
+    "lines": [
+     "決算短信",
+     "2026年8月期（第73期） 決算短信〔日本基準〕（非連結）",
+     "2026年8月期（第73期） 第3四半期決算短信〔日本基準〕（非連結）",
+     "2026年8月期（第73期） 第2四半期決算短信〔日本基準〕（非連結）",
+     "2026年8月期（第73期） 第1四半期決算短信〔日本基準〕（非連結）",
+     "2025年8月期（第72期） 決算短信〔日本基準〕（非連結）",
+     "2025年8月期（第72期） 第3四半期決算短信〔日本基準〕（非連結）",
+     "2025年8月期（第72期） 第2四半期決算短信〔日本基準〕（非連結）",
+     "2025年8月期（第72期） 第1四半期決算短信〔日本基準〕（非連結）",
+     "2024年8月期（第71期） 決算短信〔日本基準〕（非連結）",
+     "2024年8月期（第71期） 第3四半期決算短信〔日本基準〕（非連結）",
+     "2024年8月期（第71期） 第2四半期決算短信〔日本基準〕（非連結）",
+     "2024年8月期（第71期） 第1四半期決算短信〔日本基準〕（非連結）",
+     "2023年8月期（第70期） 決算短信〔日本基準〕（非連結）"
+    ]
+   },
+   {
+    "url": "https://www.eazima.co.jp/ir/financial/",
+    "render": true,
+    "a": [],
+    "b": [],
+    "lines": [
+     "決算短信",
+     "2026年8月期（第73期） 決算短信〔日本基準〕（非連結）",
+     "2026年8月期（第73期） 第3四半期決算短信〔日本基準〕（非連結）",
+     "2026年8月期（第73期） 第2四半期決算短信〔日本基準〕（非連結）",
+     "2026年8月期（第73期） 第1四半期決算短信〔日本基準〕（非連結）",
+     "2025年8月期（第72期） 決算短信〔日本基準〕（非連結）",
+     "2025年8月期（第72期） 第3四半期決算短信〔日本基準〕（非連結）",
+     "2025年8月期（第72期） 第2四半期決算短信〔日本基準〕（非連結）",
+     "2025年8月期（第72期） 第1四半期決算短信〔日本基準〕（非連結）",
+     "2024年8月期（第71期） 決算短信〔日本基準〕（非連結）",
+     "2024年8月期（第71期） 第3四半期決算短信〔日本基準〕（非連結）",
+     "2024年8月期（第71期） 第2四半期決算短信〔日本基準〕（非連結）",
+     "2024年8月期（第71期） 第1四半期決算短信〔日本基準〕（非連結）",
+     "2023年8月期（第70期） 決算短信〔日本基準〕（非連結）"
+    ]
+   }
+  ],
+  "ir": [
+   "https://www.eazima.co.jp/ir/",
+   "https://www.eazima.co.jp/ir/financial/"
+  ]
+ },
+ "218A": {
+  "pages": [
+   {
+    "url": "https://liberaware.co.jp/ir/calendar/",
+    "render": false,
+    "a": [],
+    "b": [],
+    "lines": []
+   },
+   {
+    "url": "https://liberaware.co.jp/ir/calendar/",
+    "render": true,
+    "a": [
+     "2026-09-14",
+     "2026-12-11",
+     "2027-03-12",
+     "2027-06-11"
+    ],
+    "b": [],
+    "lines": [
+     "2027年",
+     "9月10日 決算発表 SPACE SPACE",
+     "6月11日 第3四半期決算発表 SPACE SPACE",
+     "3月12日 第2四半期決算発表 SPACE SPACE",
+     "12月11日 第1四半期決算発表 SPACE SPACE",
+     "9月14日 決算発表 SPACE SPACE"
+    ]
+   },
+   {
+    "url": "https://liberaware.co.jp/ir/",
+    "render": false,
+    "a": [],
+    "b": [],
+    "lines": [
+     "決算説明資料",
+     "02 IRライブラリー 決算短信 決算説明資料 有価証券報告書 その他IR資料"
+    ]
+   },
+   {
+    "url": "https://liberaware.co.jp/ir/",
+    "render": true,
+    "a": [
+     "2026-12-14"
+    ],
+    "b": [
+     "2026-12-14"
+    ],
+    "lines": [
+     "決算説明資料",
+     "2026.12.14 適時開示 2027年7月期第1四半期決算説明会質疑応答及び株主・投資家の皆様からのご質問と回答に関するお知らせ PDF （257KB） PDF （257KB）",
+     "2026.12.14 適時開示 2027年7月期 第1四半期決算説明会動画公開のお知らせ PDF （100KB） PDF （100KB）",
+     "02 IRライブラリー 決算短信 決算説明資料 有価証券報告書 その他IR資料"
+    ]
+   }
+  ],
+  "ir": [
+   "https://liberaware.co.jp/ir/"
+  ]
+ },
+ "MSEX": {
+  "pages": [
+   {
+    "url": "http://investors.middlesexwater.com/news-events/news-releases",
+    "render": false,
+    "e": "HTTP 403: http://investors.middlesexwater.com/news-events/news-releases"
+   },
+   {
+    "url": "http://investors.middlesexwater.com/",
+    "render": false,
+    "e": "HTTP 403: http://investors.middlesexwater.com/"
+   }
+  ],
+  "ir": [
+   "http://investors.middlesexwater.com/"
+  ],
+  "err": [
+   "HTTP 403: http://investors.middlesexwater.com/"
+  ]
+ },
+ "SVT.L": {
+  "pages": [
+   {
+    "url": "https://www.severntrent.com/investors/",
+    "render": false,
+    "a": [],
+    "b": [],
+    "lines": []
+   },
+   {
+    "url": "https://www.severntrent.com/investors/",
+    "render": true,
+    "a": [],
+    "b": [],
+    "lines": []
+   }
+  ],
+  "ir": [
+   "https://www.severntrent.com/investors/"
+  ]
+ },
+ "0371.HK": {
+  "pages": [],
+  "ir": []
+ },
+ "GRC": {
+  "pages": [
+   {
+    "url": "https://www.gormanrupp.com/en/investor_information?hsLang=en",
+    "render": false,
+    "a": [
+     "2027-02-05"
+    ],
+    "b": [
+     "2027-02-05"
+    ],
+    "lines": [
+     "• February 5, 2027 - Fourth Quarter 2026 Earnings Release"
+    ]
+   },
+   {
+    "url": "https://www.gormanrupp.com/en/investor_information",
+    "render": false,
+    "a": [
+     "2027-02-05"
+    ],
+    "b": [
+     "2027-02-05"
+    ],
+    "lines": [
+     "• February 5, 2027 - Fourth Quarter 2026 Earnings Release"
+    ]
+   },
+   {
+    "url": "https://www.gormanrupp.com/en/investor_information?hsLang=en",
+    "render": false,
+    "a": [
+     "2027-02-05"
+    ],
+    "b": [
+     "2027-02-05"
+    ],
+    "lines": [
+     "• February 5, 2027 - Fourth Quarter 2026 Earnings Release"
+    ]
+   },
+   {
+    "url": "https://www.gormanrupp.com/en/investor_information",
+    "render": false,
+    "a": [
+     "2027-02-05"
+    ],
+    "b": [
+     "2027-02-05"
+    ],
+    "lines": [
+     "• February 5, 2027 - Fourth Quarter 2026 Earnings Release"
+    ]
+   }
+  ],
+  "ir": [
+   "https://www.gormanrupp.com/en/investor_information?hsLang=en",
+   "https://www.gormanrupp.com/en/investor_information"
+  ]
+ },
+ "VLTO": {
+  "pages": [
+   {
+    "url": "https://investors.veralto.com/2026-10-12-Veralto-Schedules-Third-Quarter-2026-Earnings-Call",
+    "render": false,
+    "a": [],
+    "b": [
+     "2026-10-12",
+     "2026-10-29",
+     "2026-10-30"
+    ],
+    "lines": []
+   },
+   {
+    "url": "https://investors.veralto.com/2026-10-12-Veralto-Schedules-Third-Quarter-2026-Earnings-Call",
+    "render": true,
+    "a": [],
+    "b": [
+     "2026-10-12",
+     "2026-10-29",
+     "2026-10-30"
+    ],
+    "lines": []
+   },
+   {
+    "url": "https://investors.veralto.com/events-and-presentations",
+    "render": false,
+    "a": [],
+    "b": [],
+    "lines": []
+   },
+   {
+    "url": "https://investors.veralto.com/events-and-presentations",
+    "render": true,
+    "a": [],
+    "b": [],
+    "lines": []
+   },
+   {
+    "url": "https://investors.veralto.com/events-and-presentations?item=22",
+    "render": false,
+    "a": [],
+    "b": [],
+    "lines": []
+   },
+   {
+    "url": "https://investors.veralto.com/events-and-presentations?item=22",
+    "render": true,
+    "a": [],
+    "b": [],
+    "lines": []
+   },
+   {
+    "url": "https://investors.veralto.com",
+    "render": false,
+    "a": [
+     "2026-10-12"
+    ],
+    "b": [],
+    "lines": []
+   },
+   {
+    "url": "https://investors.veralto.com",
+    "render": true,
+    "a": [
+     "2026-10-12"
+    ],
+    "b": [],
+    "lines": []
+   }
+  ],
+  "ir": [
+   "https://investors.veralto.com"
+  ]
+ },
+ "WMS": {
+  "pages": [
+   {
+    "url": "https://investors.ads-pipe.com/events-and-presentations/events-calendar/default.aspx",
+    "render": false,
+    "a": [],
+    "b": [],
+    "lines": []
+   },
+   {
+    "url": "https://investors.ads-pipe.com/events-and-presentations/events-calendar/default.aspx",
+    "render": true,
+    "a": [
+     "2026-02-05",
+     "2026-05-21",
+     "2026-08-06",
+     "2026-11-05"
+    ],
+    "b": [],
+    "lines": [
+     "ADS' Second Quarter Fiscal Year 2027 Financial Results",
+     "Webcast ADS' Second Quarter Fiscal Year 2027 Financial Results, 11/05/2026, (opens in new window)",
+     "ADS' First Quarter Fiscal Year 2027 Financial Results",
+     "Webcast ADS' First Quarter Fiscal Year 2027 Financial Results, 08/06/2026, (opens in new window)"
+    ]
+   },
+   {
+    "url": "https://investors.ads-pipe.com/events-and-presentations/investor-presentations/default.aspx",
+    "render": false,
+    "a": [],
+    "b": [],
+    "lines": []
+   },
+   {
+    "url": "https://investors.ads-pipe.com/events-and-presentations/investor-presentations/default.aspx",
+    "render": true,
+    "a": [
+     "2026-11-05"
+    ],
+    "b": [],
+    "lines": [
+     "ADS’ Second Quarter 2027 - Financial Results",
+     "ADS’ Second Quarter 2027 - Financial Results",
+     "ADS’ First Quarter 2027 - Financial Results"
+    ]
+   },
+   {
+    "url": "https://investors.ads-pipe.com/home/default.aspx",
+    "render": false,
+    "a": [],
+    "b": [],
+    "lines": [
+     "2027",
+     "Earnings Release of Q2 2027, PDF file, (opens in new window)",
+     "Presentation of Q2 2027, PDF file, (opens in new window)",
+     "Webcast of Q2 2027, Online link, (opens in new window)",
+     "Form 10-Q of Q2 2027, PDF file, (opens in new window)"
+    ]
+   },
+   {
+    "url": "https://investors.ads-pipe.com/home/default.aspx",
+    "render": true,
+    "a": [
+     "2026-11-05"
+    ],
+    "b": [],
+    "lines": [
+     "2027",
+     "Earnings Release of Q2 2027, PDF file, (opens in new window)",
+     "Presentation of Q2 2027, PDF file, (opens in new window)",
+     "Webcast of Q2 2027, Online link, (opens in new window)",
+     "Form 10-Q of Q2 2027, PDF file, (opens in new window)",
+     "ADS’ Second Quarter 2027 - Financial Results"
+    ]
+   }
+  ],
+  "ir": [
+   "https://investors.ads-pipe.com/home/default.aspx"
+  ]
+ },
+ "RWC.AX": {
+  "pages": [],
+  "ir": []
+ },
+ "CECO": {
+  "pages": [],
+  "fatal": "HTTP 403: http://www.cecoenviro.com/Investors.aspx"
+ }
+}
