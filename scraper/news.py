@@ -354,6 +354,24 @@ CHEM_TOPICS = [
     ("設備・技術", re.compile(r"工場|設備|増産|新素材|開発|量産|plant|factory|capacity|expan", re.I)),
 ]
 
+# 水インフラのニュース。上下水道の会社の決算と投資、古い管の更新、超純水、水の規制を選び、断水の案内や水道の詐欺、水回りの商品の記事は載せない
+WATER_JA = re.compile(r"上下水道|水道(?:管|料金|事業|会社|網|インフラ|施設|メーター|代)|下水(?:道|管|処理|汚泥)|水インフラ|水ビジネス|水処理|超純水|浄水場|海水淡水化|淡水化|管路|漏水|水質(?:基準|規制|検査)|ＰＦＡＳ|PFAS|ウォーターPPP|ウォーターＰＰＰ|水関連株|排水(?:機場|処理|ポンプ)|スマート(?:水道)?メーター|"
+                      r"栗田工業|オルガノ|野村マイクロ|メタウォーター|月島(?:HD|ＨＤ|ホールディングス)|三菱化工機|前澤(?:HD|ＨＤ|ホールディングス|工業|化成|給装)|日水コン|(?<![A-Za-z])NJS(?![A-Za-z])|ＮＪＳ|オリジナル設計|日本ヒューム|日本鋳鉄管|栗本鉄工|栗本鐵工|酉島製作所|鶴見製作所|キッツ(?!カ)|ヴェオリア|ザイレム|アメリカン・ウォーター|テムズ・?ウォーター|セバーン・トレント|サベスプ")
+WATER_EN = re.compile(r"\bwater (?:utilit\w+|compan(?:y|ies)|infrastructure|treatment|stocks?|mains?|pipes?|bills?|rates?|sector|industry|reuse|recycling|supplier|regulator|systems?|technolog\w+|scarcity|shortage)\b|\bwastewater\b|\bsewage\b|\bsewer(?:s|age)?\b|\bultrapure water\b|\bdesalination\b|\bdrinking water\b|\blead pipes?\b|\bstormwater\b|\bPFAS\b|\bOfwat\b|"
+                      r"\bXylem\b|\bVeralto\b|\bPentair\b|\bEcolab\b|\bAmerican Water\b|\bEssential Utilities\b|\bAmerican States Water\b|\bCalifornia Water Service\b|\bBadger Meter\b|\bMueller Water\b|\bCore & Main\b|\bAdvanced Drainage\b|\bWatts Water\b|\bZurn Elkay\b|\bEnergy Recovery\b|\bVeolia\b|\bThames Water\b|\bSevern Trent\b|\bUnited Utilities\b|\bPennon\b|\bSabesp\b|\bKurita\b|\bGeberit\b|\bGeorg Fischer\b|\bTetra Tech\b", re.I)
+WATER_NOISE = re.compile(r"断水のお知らせ|米軍|(?:PFAS|ＰＦＡＳ)(?:の)?汚染|fell into|断水情報|給水車|水道水で|洗い方|掃除|節約(?:術|法)|浄水器おすすめ|おすすめ|オススメ|ランキング|レビュー|セール(?!ス)|詐欺|悪質|逮捕|容疑|書類送検|死亡|けが|重傷|転落|水難|プール(?:で|の事故)|水泳|選手|監督|試合|求人|採用|転職|年収|人事異動|募集|イベント|見学|体験|"
+                         r"化粧|フライパン|消火器|テフロン|イルミネーション|温泉|水族館|銭湯|"
+                         r"\bboil[- ]water\b|\bhot water bottle|\bwater bottle|\bswim|\bdrown|\bpool party|\bkilled\b|\bdies\b|\bdied\b|\barrest|\bfootball\b|\bgame\b|\bcoach\b|\brecipe|\bweight loss\b|class action|law firm|shareholder alert|market size|\bbest \d|\bwater main break (?:closes|floods|shuts)|\bcookware\b|\bmakeup\b|\bcosmetics?\b", re.I)
+WATER_TOPICS = [
+    ("買収・再編", re.compile(r"買収|TOB|ＴＯＢ|MBO|ＭＢＯ|統合|合併|出資|提携|売却|子会社化|民営化|\bacqui|\bmerger|takeover|\bbuyout|\bto buy\b|\bstake\b|joint venture|\bbid\b|privati[sz]", re.I)),
+    ("超純水・半導体", re.compile(r"超純水|半導体|TSMC|データセンター|ultrapure|semiconductor|\bchips?\b|data cent", re.I)),
+    ("水質・PFAS", re.compile(r"PFAS|ＰＦＡＳ|水質|有機フッ素|汚染|\bEPA\b|drinking water|lead pipe|pollution|contamin|forever chemical", re.I)),
+    ("株価・決算", TOPICS[1][1]),
+    ("料金・政策", re.compile(r"料金|値上げ|予算|補助|法改正|下水道法|国交省|国土交通省|政府|自治体|規制|\brates?\b|\bbills?\b|Ofwat|regulator|congress|senat|commission|government|\bfine[ds]?\b", re.I)),
+    ("老朽化・工事", re.compile(r"老朽|更新|耐震|点検|陥没|漏水|工事|受注|ドローン|\bpipes?\b|\bmains?\b|replace|infrastructure|contract|sewer", re.I)),
+    ("淡水化・海外の水", re.compile(r"淡水化|海外|インド|中東|サウジ|desalination|\bIndia\b|Saudi|Middle East|drought|scarcity|shortage", re.I)),
+]
+
 # 半導体・AI 以外の業種のニュースのページ。ファイルは、見出しが news_業種.json、今日のポイントが digest_業種.json、
 # 日ごとの記録が data/news_業種/ と 業種-news/ にある（業種の名前は companies.json の industries の id）
 # noise（任意）に当たる見出しは載せない
@@ -487,6 +505,11 @@ INDUSTRY_NEWS = {
         "ja": STEEL_JA, "en": STEEL_EN, "noise": STEEL_NOISE, "topics": STEEL_TOPICS, "about": "鉄鋼・アルミ・銅の会社の決算と投資、鋼材の値上げ、関税と安い輸入品への対策、買収と再編",
         "title": "鉄鋼株・鋼材の値段・関税", "examples": "関税・政策、鋼材の値段、買収・再編",
         "en_sources": {"mining.com": "MINING.COM", "argusmedia.com": "Argus"},   # この業種だけで読む英語の専門媒体
+    },
+    "water": {
+        "ja": WATER_JA, "en": WATER_EN, "noise": WATER_NOISE, "topics": WATER_TOPICS, "about": "上下水道と水処理の会社の決算と受注、古い水道管の更新、半導体の工場の超純水、水道料金と水質の規制",
+        "title": "水道株・水処理・超純水・下水道", "examples": "老朽化・工事、超純水・半導体、水質・PFAS",
+        "en_sources": {"smartwatermagazine.com": "Smart Water Magazine", "waterworld.com": "WaterWorld", "wwdmag.com": "Wastewater Digest"},   # この業種だけで読む英語の専門媒体
     },
 }
 

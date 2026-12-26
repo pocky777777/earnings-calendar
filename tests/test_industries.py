@@ -384,3 +384,21 @@ def test_energy_news_picks_biofuel():
     got = pick("Valero profit beats as renewable diesel margins improve", "en")
     assert got["topic"] == "バイオ燃料" and got["companies"] == ["VLO"]
     assert pick("新型SAFARIカメラを発売") is None
+
+
+def test_water_news_rules():
+    from scraper.news import Rules, load_config
+    r = Rules(load_config(), "water")
+    pick = lambda t, lang="ja": r.pick(lang, "nikkei.com" if lang == "ja" else "reuters.com", "https://example.com/a", t)
+    got = pick("栗田工業、通期の純利益予想を下方修正 米国の案件で損失")
+    assert got and "6370" in got["companies"]
+    assert pick("下水道管の点検を強化、改正下水道法が施行")
+    assert pick("オルガノ、台湾で超純水の装置を増産")["topic"] == "超純水・半導体"
+    got = pick("American Water and Essential Utilities win approval for merger", "en")
+    assert got["topic"] == "買収・再編" and set(got["companies"]) == {"AWK", "WTRG"}
+    assert pick("Xylem cuts full-year profit outlook", "en")["companies"] == ["XYL"]
+    assert pick("水道の点検を装う詐欺に注意") is None
+    assert pick("沖縄米軍ＰＦＡＳ汚染 飲用の180万人超に影響") is None
+    assert pick("PFASの水質基準、2026年度から義務に 水道事業者の検査")
+    assert pick("City issues boil-water notice after water main break", "en") is None
+    assert pick("ニトリ、都心の小型店を2倍に") is None

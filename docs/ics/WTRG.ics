@@ -1,0 +1,32 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//hitokuchi-kessan//earnings-calendar//JA
+CALSCALE:GREGORIAN
+X-WR-CALNAME:エッセンシャル・ユーティリティーズの決算予定
+X-WR-TIMEZONE:Asia/Tokyo
+REFRESH-INTERVAL;VALUE=DURATION:PT12H
+BEGIN:VEVENT
+UID:WTRG-2026-11-03@hitokuchi-kessan
+DTSTAMP:20261226T140308Z
+DTSTART;VALUE=DATE:20261104
+DTEND;VALUE=DATE:20261105
+SUMMARY:エッセンシャル・ユーティリティーズ（WTRG）決算 6:15頃［発表済み］
+URL:https://hitokuchi-kessan.com/c/WTRG.html
+END:VEVENT
+BEGIN:VEVENT
+UID:WTRG-2027-02-24@hitokuchi-kessan
+DTSTAMP:20261226T140308Z
+DTSTART;VALUE=DATE:20270225
+DTEND;VALUE=DATE:20270226
+SUMMARY:エッセンシャル・ユーティリティーズ（WTRG）決算 6:15頃［予想］
+URL:https://hitokuchi-kessan.com/c/WTRG.html
+END:VEVENT
+BEGIN:VEVENT
+UID:wt-nj-ok@hitokuchi-kessan
+DTSTAMP:20261226T140308Z
+DTSTART;VALUE=DATE:20261217
+DTEND;VALUE=DATE:20261218
+SUMMARY:統合・合併：エッセンシャル・ユーティリティーズ 合併をNJ州が承認［終了］
+URL:https://hitokuchi-kessan.com/water-pipeline.html#wt-nj-ok
+END:VEVENT
+END:VCALENDAR

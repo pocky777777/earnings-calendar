@@ -1,0 +1,40 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//hitokuchi-kessan//earnings-calendar//JA
+CALSCALE:GREGORIAN
+X-WR-CALNAME:アメリカン・ウォーター・ワークスの決算予定
+X-WR-TIMEZONE:Asia/Tokyo
+REFRESH-INTERVAL;VALUE=DURATION:PT12H
+BEGIN:VEVENT
+UID:AWK-2026-10-28@hitokuchi-kessan
+DTSTAMP:20261226T140308Z
+DTSTART;VALUE=DATE:20261029
+DTEND;VALUE=DATE:20261030
+SUMMARY:アメリカン・ウォーター・ワークス（AWK）決算 5:15頃［発表済み］
+URL:https://hitokuchi-kessan.com/c/AWK.html
+END:VEVENT
+BEGIN:VEVENT
+UID:AWK-2027-02-17@hitokuchi-kessan
+DTSTAMP:20261226T140308Z
+DTSTART;VALUE=DATE:20270218
+DTEND;VALUE=DATE:20270219
+SUMMARY:アメリカン・ウォーター・ワークス（AWK）決算 6:15頃［予想］
+URL:https://hitokuchi-kessan.com/c/AWK.html
+END:VEVENT
+BEGIN:VEVENT
+UID:wt-nj-ok@hitokuchi-kessan
+DTSTAMP:20261226T140308Z
+DTSTART;VALUE=DATE:20261217
+DTEND;VALUE=DATE:20261218
+SUMMARY:統合・合併：アメリカン・ウォーター・ワークス 合併をNJ州が承認［終了］
+URL:https://hitokuchi-kessan.com/water-pipeline.html#wt-nj-ok
+END:VEVENT
+BEGIN:VEVENT
+UID:wt-pfas31@hitokuchi-kessan
+DTSTAMP:20261226T140308Z
+DTSTART;VALUE=DATE:20310427
+DTEND;VALUE=DATE:20310428
+SUMMARY:予算・政策：アメリカン・ウォーター・ワークス 米PFAS規制の期限
+URL:https://hitokuchi-kessan.com/water-pipeline.html#wt-pfas31
+END:VEVENT
+END:VCALENDAR
