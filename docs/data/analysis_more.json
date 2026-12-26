@@ -23051,5 +23051,1540 @@
     "url": "https://cruiseindustrynews.com/cruise-news/2026/12/carnival-announces-2026-q4-and-full-year-earnings/"
    }
   ]
+ },
+ "software": {
+  "updated": "2026-12-26",
+  "items": [
+   {
+    "id": "sw_bay2",
+    "date": "2026-10-16",
+    "name": "ベイカレント（3〜8月期）",
+    "when": "10/15（木）に発表 → 10/16に反応",
+    "kind": "earnings",
+    "companies": [
+     "6532"
+    ],
+    "done": true,
+    "watch": [
+     "AIの相談の増え方",
+     "新しい中期計画"
+    ],
+    "impact": [
+     {
+      "names": [
+       {
+        "name": "野村総合研究所",
+        "id": "4307"
+       },
+       {
+        "name": "シンプレクス・ホールディングス",
+        "id": "4373"
+       },
+       {
+        "name": "シグマクシス・ホールディングス",
+        "id": "6088"
+       }
+      ],
+      "reason": "コンサルとシステムの会社"
+     }
+    ],
+    "verdict": {
+     "grade": "good",
+     "label": "純利益29%増、新しい中期計画も",
+     "text": "売上929億円、営業利益299億円。通期の営業利益の予想は648億円"
+    },
+    "reaction": {
+     "grade": "good",
+     "label": "大きく上げた",
+     "text": "翌取引日は+17.3%"
+    },
+    "result": "一緒に出した新しい中期計画も好まれ、株価は翌日に2割近く上げた。"
+   },
+   {
+    "id": "sw_sap3",
+    "date": "2026-10-22",
+    "name": "SAP（7〜9月期）",
+    "when": "10/22（木）の朝（日本時間）に発表",
+    "kind": "earnings",
+    "companies": [
+     "SAP.DE"
+    ],
+    "done": true,
+    "watch": [
+     "クラウドの受注残",
+     "クラウドの伸び"
+    ],
+    "impact": [
+     {
+      "names": [
+       {
+        "name": "セールスフォース",
+        "id": "CRM"
+       },
+       {
+        "name": "ワークデイ",
+        "id": "WDAY"
+       },
+       {
+        "name": "オラクル",
+        "id": "ORCL"
+       }
+      ],
+      "reason": "世界の業務ソフトの大手"
+     }
+    ],
+    "verdict": {
+     "grade": "good",
+     "label": "クラウドの売上26%増",
+     "text": "1年以内に売上になるクラウドの受注残は241億ユーロで28%増。営業利益は18%増"
+    },
+    "reaction": {
+     "grade": "good",
+     "label": "上げた",
+     "text": "翌取引日は+3.4%"
+    },
+    "result": "古いソフトからクラウドへの切り替えが続き、伸びは落ちていない。"
+   },
+   {
+    "id": "sw_obic2",
+    "date": "2026-10-27",
+    "name": "オービック（4〜9月期）",
+    "when": "10/27（火）の取引時間中に発表",
+    "kind": "earnings",
+    "companies": [
+     "4684"
+    ],
+    "done": true,
+    "watch": [
+     "利益率の高さ",
+     "通期の見直し"
+    ],
+    "impact": [
+     {
+      "names": [
+       {
+        "name": "オービックビジネスコンサルタント",
+        "id": "4733"
+       },
+       {
+        "name": "大塚商会",
+        "id": "4768"
+       },
+       {
+        "name": "TIS",
+        "id": "3626"
+       }
+      ],
+      "reason": "企業の基幹システムの会社"
+     }
+    ],
+    "verdict": {
+     "grade": "good",
+     "label": "営業利益17%増、通期を上方修正",
+     "text": "売上750億円、営業利益510億円、純利益443億円で19%増"
+    },
+    "reaction": {
+     "grade": "bad",
+     "label": "下げた",
+     "text": "当日は−1.8%"
+    },
+    "result": "通期の営業利益の予想を1,005億円に引き上げた。配当も増やす。発表の日の株価は下げた。"
+   },
+   {
+    "id": "sw_canon3",
+    "date": "2026-10-28",
+    "name": "キヤノン（1〜9月期）",
+    "when": "10/27（火）15:30ごろ発表 → 10/28に反応",
+    "kind": "earnings",
+    "companies": [
+     "7751"
+    ],
+    "done": true,
+    "watch": [
+     "医療機器の生産",
+     "カメラとプリンターの需要"
+    ],
+    "impact": [
+     {
+      "names": [
+       {
+        "name": "ニコン",
+        "id": "7731"
+       },
+       {
+        "name": "リコー",
+        "id": "7752"
+       },
+       {
+        "name": "ブラザー工業",
+        "id": "6448"
+       }
+      ],
+      "reason": "カメラとプリンターの大手"
+     }
+    ],
+    "verdict": {
+     "grade": "mixed",
+     "label": "1〜9月は増益、通期は下げた",
+     "text": "営業利益3,277億円で8.4%増。純利益2,464億円で12.2%増"
+    },
+    "reaction": {
+     "grade": "bad",
+     "label": "急落",
+     "text": "翌取引日は−6.0%"
+    },
+    "result": "医療機器の生産が元に戻るのが遅れ、通期の予想を下げたことが嫌われた。通期の営業利益は4,560億円の見込み。"
+   },
+   {
+    "id": "sw_now3",
+    "date": "2026-10-29",
+    "name": "サービスナウ（7〜9月期）",
+    "when": "10/28（水）米国の引け後 → 10/29に反応",
+    "kind": "earnings",
+    "companies": [
+     "NOW"
+    ],
+    "done": true,
+    "watch": [
+     "AIの契約の伸び",
+     "利益の予想との差"
+    ],
+    "impact": [
+     {
+      "names": [
+       {
+        "name": "セールスフォース",
+        "id": "CRM"
+       },
+       {
+        "name": "ワークデイ",
+        "id": "WDAY"
+       },
+       {
+        "name": "アトラシアン",
+        "id": "TEAM"
+       }
+      ],
+      "reason": "企業向けソフトの大手"
+     },
+     {
+      "names": [
+       {
+        "name": "スノーフレイク",
+        "id": "SNOW"
+       },
+       {
+        "name": "データドッグ",
+        "id": "DDOG"
+       }
+      ],
+      "reason": "使った分だけ払うソフトの会社"
+     }
+    ],
+    "verdict": {
+     "grade": "mixed",
+     "label": "売上は21%増、1株利益が少し届かず",
+     "text": "利用料の売上は39.9億ドル。1株利益1.00ドルで、市場予想の1.02ドルを下回った"
+    },
+    "reaction": {
+     "grade": "bad",
+     "label": "急落",
+     "text": "翌取引日は−26.9%"
+    },
+    "result": "通期の売上とAIの契約の目標は引き上げたが、株価は1日で4分の1を失った。ソフト株全体への不安が強いことを示した。"
+   },
+   {
+    "id": "sw_otsuka3",
+    "date": "2026-11-02",
+    "name": "大塚商会（1〜9月期）",
+    "when": "10/30（金）に発表 → 11/2に反応",
+    "kind": "earnings",
+    "companies": [
+     "4768"
+    ],
+    "done": true,
+    "watch": [
+     "Windows 10の買い替えのあとの反動",
+     "パソコンの値上がり"
+    ],
+    "impact": [
+     {
+      "names": [
+       {
+        "name": "キヤノンマーケティングジャパン",
+        "id": "8060"
+       },
+       {
+        "name": "リコー",
+        "id": "7752"
+       },
+       {
+        "name": "HP",
+        "id": "HPQ"
+       }
+      ],
+      "reason": "企業にパソコンと機器を売る会社"
+     }
+    ],
+    "verdict": {
+     "grade": "bad",
+     "label": "7〜9月は営業減益に",
+     "text": "8月には通期の予想を引き上げていたが、7〜9月は前の年を下回った"
+    },
+    "reaction": {
+     "grade": "bad",
+     "label": "急落",
+     "text": "翌取引日は−12.0%"
+    },
+    "result": "前の年は、Windows 10のサポートの終わりを前にした買い替えで売上がふくらんでいた。その反動が出た。"
+   },
+   {
+    "id": "sw_aapl4",
+    "date": "2026-11-03",
+    "name": "アップル（7〜9月期）",
+    "when": "11/3（火）の朝（日本時間）に発表",
+    "kind": "earnings",
+    "companies": [
+     "AAPL"
+    ],
+    "done": true,
+    "watch": [
+     "iPhoneの売れ行き",
+     "サービスの伸び"
+    ],
+    "impact": [
+     {
+      "names": [
+       {
+        "name": "村田製作所",
+        "id": "6981"
+       },
+       {
+        "name": "TDK",
+        "id": "6762"
+       },
+       {
+        "name": "ソニーグループ",
+        "id": "6758"
+       }
+      ],
+      "reason": "iPhoneに部品を納める日本の会社"
+     },
+     {
+      "names": [
+       {
+        "name": "鴻海精密工業（フォックスコン）",
+        "id": "2317.TW"
+       }
+      ],
+      "reason": "iPhoneの組み立て"
+     }
+    ],
+    "verdict": {
+     "grade": "good",
+     "label": "売上12%増、7〜9月で過去最高",
+     "text": "売上1,145億ドル。1株利益2.10ドルで、市場予想の1.98ドルを上回った"
+    },
+    "reaction": {
+     "grade": "bad",
+     "label": "下げた",
+     "text": "翌取引日は−1.9%"
+    },
+    "result": "iPhoneの売上は576億ドル、サービスは316億ドル。翌日は下げたが、その次の日に5%上げた。"
+   },
+   {
+    "id": "sw_shop3",
+    "date": "2026-11-03",
+    "name": "ショッピファイ（7〜9月期）",
+    "when": "11/3（火）米国の取引前に発表",
+    "kind": "earnings",
+    "companies": [
+     "SHOP"
+    ],
+    "done": true,
+    "watch": [
+     "店の売上の合計",
+     "AIからの買い物"
+    ],
+    "impact": [
+     {
+      "names": [
+       {
+        "name": "ウィックス",
+        "id": "WIX"
+       },
+       {
+        "name": "ゴーダディ",
+        "id": "GDDY"
+       },
+       {
+        "name": "エッツィ",
+        "id": "ETSY"
+       }
+      ],
+      "reason": "ネットの店を支える会社"
+     }
+    ],
+    "verdict": {
+     "grade": "mixed",
+     "label": "売上32%増で、ほぼ予想どおり",
+     "text": "売上37.4億ドル。1株利益0.49ドルは予想の0.46ドルを上回った"
+    },
+    "reaction": {
+     "grade": "bad",
+     "label": "急落",
+     "text": "当日は−8.7%"
+    },
+    "result": "店の売上の合計が予想に少し届かず、株価は一時15%下げた。翌日は7%戻した。"
+   },
+   {
+    "id": "sw_nssol2",
+    "date": "2026-11-04",
+    "name": "日鉄ソリューションズ（4〜9月期）",
+    "when": "11/2（月）に発表 → 11/4に反応",
+    "kind": "earnings",
+    "companies": [
+     "2327"
+    ],
+    "done": true,
+    "watch": [
+     "企業のIT投資",
+     "利益率"
+    ],
+    "impact": [
+     {
+      "names": [
+       {
+        "name": "TIS",
+        "id": "3626"
+       },
+       {
+        "name": "野村総合研究所",
+        "id": "4307"
+       },
+       {
+        "name": "BIPROGY",
+        "id": "8056"
+       }
+      ],
+      "reason": "システム開発の大手"
+     }
+    ],
+    "verdict": {
+     "grade": "good",
+     "label": "営業利益27%増",
+     "text": "売上1,989億円で11.6%増。営業利益は232億円"
+    },
+    "reaction": {
+     "grade": "bad",
+     "label": "下げた",
+     "text": "翌取引日は−2.2%"
+    },
+    "result": "通期の営業利益の予想を、485億円から490億円に少し上げた。"
+   },
+   {
+    "id": "sw_ddog3",
+    "date": "2026-11-04",
+    "name": "データドッグ（7〜9月期）",
+    "when": "11/4（水）米国の取引前に発表",
+    "kind": "earnings",
+    "companies": [
+     "DDOG"
+    ],
+    "done": true,
+    "watch": [
+     "AIの会社の利用",
+     "次の3か月の見通し"
+    ],
+    "impact": [
+     {
+      "names": [
+       {
+        "name": "ダイナトレース",
+        "id": "DT"
+       },
+       {
+        "name": "スノーフレイク",
+        "id": "SNOW"
+       },
+       {
+        "name": "モンゴDB",
+        "id": "MDB"
+       }
+      ],
+      "reason": "使った分だけ払うソフトの会社"
+     }
+    ],
+    "verdict": {
+     "grade": "mixed",
+     "label": "売上35%増、でも見通しが慎重",
+     "text": "売上12億ドル。1株利益0.81ドルは予想の0.64ドルを大きく上回った"
+    },
+    "reaction": {
+     "grade": "bad",
+     "label": "急落",
+     "text": "当日は−14.4%"
+    },
+    "result": "いちばん大きな客であるAIの会社の利用が減り、慎重な見通しを出したことが嫌われた。"
+   },
+   {
+    "id": "sw_tis2",
+    "date": "2026-11-05",
+    "name": "TIS（4〜9月期）",
+    "when": "11/4（水）に発表 → 11/5に反応",
+    "kind": "earnings",
+    "companies": [
+     "3626"
+    ],
+    "done": true,
+    "watch": [
+     "カード会社の大型の開発",
+     "値上げと人件費"
+    ],
+    "impact": [
+     {
+      "names": [
+       {
+        "name": "野村総合研究所",
+        "id": "4307"
+       },
+       {
+        "name": "日鉄ソリューションズ",
+        "id": "2327"
+       },
+       {
+        "name": "NSD",
+        "id": "9759"
+       }
+      ],
+      "reason": "金融に強いシステム会社"
+     }
+    ],
+    "verdict": {
+     "grade": "good",
+     "label": "営業利益7%増、通期を上方修正",
+     "text": "売上3,072億円で6.5%増。営業利益は382億円"
+    },
+    "reaction": {
+     "grade": "mixed",
+     "label": "ほぼ横ばい",
+     "text": "翌取引日は−0.8%"
+    },
+    "result": "通期の営業利益の予想を20億円上げて830億円にした。株価は動かなかった。"
+   },
+   {
+    "id": "sw_rec2",
+    "date": "2026-11-12",
+    "name": "リクルートホールディングス（4〜9月期）",
+    "when": "11/11（水）15:30に発表 → 11/12に反応",
+    "kind": "earnings",
+    "companies": [
+     "6098"
+    ],
+    "done": true,
+    "watch": [
+     "インディードの単価",
+     "米国の求人の数"
+    ],
+    "impact": [
+     {
+      "names": [
+       {
+        "name": "ビジョナル",
+        "id": "4194"
+       },
+       {
+        "name": "パーソルホールディングス",
+        "id": "2181"
+       },
+       {
+        "name": "エス・エム・エス",
+        "id": "2175"
+       }
+      ],
+      "reason": "人材の会社"
+     }
+    ],
+    "verdict": {
+     "grade": "good",
+     "label": "純利益66%増",
+     "text": "売上2兆1,400億円で19.3%増。純利益は4,116億円"
+    },
+    "reaction": {
+     "grade": "bad",
+     "label": "急落",
+     "text": "翌取引日は−5.6%"
+    },
+    "result": "通期の純利益7,550億円の予想は変えなかった。株価は翌日に下げ、その次の日に戻した。"
+   },
+   {
+    "id": "sw_toppan2",
+    "date": "2026-11-16",
+    "name": "TOPPANホールディングス（4〜9月期）",
+    "when": "11/13（金）に発表 → 11/16に反応",
+    "kind": "earnings",
+    "companies": [
+     "7911"
+    ],
+    "done": true,
+    "watch": [
+     "半導体の部品",
+     "紙の印刷の減り方"
+    ],
+    "impact": [
+     {
+      "names": [
+       {
+        "name": "大日本印刷",
+        "id": "7912"
+       }
+      ],
+      "reason": "印刷の大手"
+     }
+    ],
+    "verdict": {
+     "grade": "good",
+     "label": "営業利益77%増、通期を上方修正",
+     "text": "売上9,438億円で9.3%増。営業利益は438億円"
+    },
+    "reaction": {
+     "grade": "bad",
+     "label": "急落",
+     "text": "翌取引日は−9.6%"
+    },
+    "result": "通期の営業利益の予想を950億円に上げた。ただ、紙の印刷と情報の事業は予想を下げ、株価は大きく下げた。"
+   },
+   {
+    "id": "sw_rakus2",
+    "date": "2026-11-16",
+    "name": "ラクス（4〜9月期）",
+    "when": "11/13（金）に発表 → 11/16に反応",
+    "kind": "earnings",
+    "companies": [
+     "3923"
+    ],
+    "done": true,
+    "watch": [
+     "楽楽精算の伸び",
+     "利益率"
+    ],
+    "impact": [
+     {
+      "names": [
+       {
+        "name": "マネーフォワード",
+        "id": "3994"
+       },
+       {
+        "name": "freee",
+        "id": "4478"
+       },
+       {
+        "name": "Sansan",
+        "id": "4443"
+       }
+      ],
+      "reason": "経理のソフトの会社"
+     }
+    ],
+    "verdict": {
+     "grade": "good",
+     "label": "営業利益33%増、自社株買いも",
+     "text": "営業利益102億円。純利益は、株を売った利益も入って182億円"
+    },
+    "reaction": {
+     "grade": "mixed",
+     "label": "ほぼ横ばい",
+     "text": "翌取引日は−0.1%"
+    },
+    "result": "通期の営業利益の予想を220億円に見直し、30億円までの自社株買いも発表した。"
+   },
+   {
+    "id": "sw_dentsu3",
+    "date": "2026-11-17",
+    "name": "電通グループ（1〜9月期）",
+    "when": "11/16（月）に発表 → 11/17に反応",
+    "kind": "earnings",
+    "companies": [
+     "4324"
+    ],
+    "done": true,
+    "watch": [
+     "海外の立て直し",
+     "ネット広告"
+    ],
+    "impact": [
+     {
+      "names": [
+       {
+        "name": "博報堂DYホールディングス",
+        "id": "2433"
+       }
+      ],
+      "reason": "国内の広告会社"
+     }
+    ],
+    "verdict": {
+     "grade": "mixed",
+     "label": "黒字に戻ったが、7〜9月は伸び悩み",
+     "text": "1〜9月の純利益は530億円の黒字。7〜9月の調整後の営業利益は31%減"
+    },
+    "reaction": {
+     "grade": "bad",
+     "label": "下げた",
+     "text": "翌取引日は−3.1%"
+    },
+    "result": "売上の実力を示す伸び率は、7〜9月に3.7%のマイナス。3,400人の人員削減は予定より早く終えた。"
+   },
+   {
+    "id": "sw_intu1",
+    "date": "2026-11-20",
+    "name": "インテュイット（8〜10月期）",
+    "when": "11/19（木）米国の引け後 → 11/20に反応",
+    "kind": "earnings",
+    "companies": [
+     "INTU"
+    ],
+    "done": true,
+    "watch": [
+     "会計ソフトの伸び",
+     "ローンの紹介のサービス"
+    ],
+    "impact": [
+     {
+      "names": [
+       {
+        "name": "セールスフォース",
+        "id": "CRM"
+       },
+       {
+        "name": "アドビ",
+        "id": "ADBE"
+       }
+      ],
+      "reason": "業務ソフトの大手"
+     },
+     {
+      "names": [
+       {
+        "name": "マネーフォワード",
+        "id": "3994"
+       },
+       {
+        "name": "freee",
+        "id": "4478"
+       }
+      ],
+      "reason": "日本の会計ソフト"
+     }
+    ],
+    "verdict": {
+     "grade": "mixed",
+     "label": "予想は超えたが、通期の見通しを下げた",
+     "text": "売上43.5億ドルで12%増。1株利益2.91ドルは予想の2.46ドルを上回った"
+    },
+    "reaction": {
+     "grade": "bad",
+     "label": "急落",
+     "text": "翌取引日は−12.8%"
+    },
+    "result": "ローンを紹介するクレジット・カルマの伸びを大きく下げた。メール配信のメールチンプは、約36.8億ドルで売る。"
+   },
+   {
+    "id": "sw_wday3",
+    "date": "2026-11-25",
+    "name": "ワークデイ（8〜10月期）",
+    "when": "11/24（火）米国の引け後 → 11/25に反応",
+    "kind": "earnings",
+    "companies": [
+     "WDAY"
+    ],
+    "done": true,
+    "watch": [
+     "契約の更新",
+     "AIの機能の売れ方"
+    ],
+    "impact": [
+     {
+      "names": [
+       {
+        "name": "SAP",
+        "id": "SAP.DE"
+       },
+       {
+        "name": "ADP",
+        "id": "ADP"
+       },
+       {
+        "name": "ペイチェックス",
+        "id": "PAYX"
+       }
+      ],
+      "reason": "人事と給与のソフト"
+     }
+    ],
+    "verdict": {
+     "grade": "good",
+     "label": "1株利益が予想を上回る",
+     "text": "利用料の売上は25.3億ドルで12.8%増。1株利益2.82ドルは予想の2.74ドルを上回った"
+    },
+    "reaction": {
+     "grade": "mixed",
+     "label": "ほぼ横ばい",
+     "text": "翌取引日は+0.7%"
+    },
+    "result": "通期の利用料の売上の見通しを99.6億ドルに引き上げた。"
+   },
+   {
+    "id": "sw_hpq4",
+    "date": "2026-11-25",
+    "name": "HP（8〜10月期）",
+    "when": "11/24（火）米国の引け後 → 11/25に反応",
+    "kind": "earnings",
+    "companies": [
+     "HPQ"
+    ],
+    "done": true,
+    "watch": [
+     "メモリーの値上がり",
+     "AIパソコンの割合"
+    ],
+    "impact": [
+     {
+      "names": [
+       {
+        "name": "デル",
+        "id": "DELL"
+       },
+       {
+        "name": "レノボ・グループ",
+        "id": "0992.HK"
+       }
+      ],
+      "reason": "パソコンの大手"
+     },
+     {
+      "names": [
+       {
+        "name": "セイコーエプソン",
+        "id": "6724"
+       },
+       {
+        "name": "ブラザー工業",
+        "id": "6448"
+       }
+      ],
+      "reason": "プリンターの大手"
+     }
+    ],
+    "verdict": {
+     "grade": "good",
+     "label": "売上9%増、予想超え",
+     "text": "売上160億ドル。1株利益0.83ドルは予想の0.74ドルを上回った"
+    },
+    "reaction": {
+     "grade": "good",
+     "label": "大きく上げた",
+     "text": "翌取引日は+11.5%"
+    },
+    "result": "メモリーの値上がりで利益は前の年より減ったが、心配されたほどではなく、株価は1割を超えて上げた。"
+   },
+   {
+    "id": "sw_crm3",
+    "date": "2026-12-03",
+    "name": "セールスフォース（8〜10月期）",
+    "when": "12/2（水）米国の引け後 → 12/3に反応",
+    "kind": "earnings",
+    "companies": [
+     "CRM"
+    ],
+    "done": true,
+    "watch": [
+     "AIの「エージェントフォース」",
+     "次の3か月の見通し"
+    ],
+    "impact": [
+     {
+      "names": [
+       {
+        "name": "サービスナウ",
+        "id": "NOW"
+       },
+       {
+        "name": "ハブスポット",
+        "id": "HUBS"
+       },
+       {
+        "name": "ワークデイ",
+        "id": "WDAY"
+       }
+      ],
+      "reason": "企業向けソフトの大手"
+     },
+     {
+      "names": [
+       {
+        "name": "テラスカイ",
+        "id": "3915"
+       }
+      ],
+      "reason": "日本で導入を助ける会社"
+     }
+    ],
+    "verdict": {
+     "grade": "mixed",
+     "label": "予想超え、次の見通しは控えめ",
+     "text": "売上116億ドルで13%増。1株利益4.14ドルは予想を0.69ドル上回った"
+    },
+    "reaction": {
+     "grade": "bad",
+     "label": "下げた",
+     "text": "翌取引日は−4.9%"
+    },
+    "result": "ドル高の影響で、11〜1月の売上の伸びは8〜10%の見通し。株価は下げた。"
+   },
+   {
+    "id": "sw_snow3",
+    "date": "2026-12-03",
+    "name": "スノーフレイク（8〜10月期）",
+    "when": "12/2（水）米国の引け後 → 12/3に反応",
+    "kind": "earnings",
+    "companies": [
+     "SNOW"
+    ],
+    "done": true,
+    "watch": [
+     "使われる量の伸び",
+     "AIの新しい製品"
+    ],
+    "impact": [
+     {
+      "names": [
+       {
+        "name": "モンゴDB",
+        "id": "MDB"
+       },
+       {
+        "name": "データドッグ",
+        "id": "DDOG"
+       },
+       {
+        "name": "オラクル",
+        "id": "ORCL"
+       }
+      ],
+      "reason": "データを扱うソフトの会社"
+     }
+    ],
+    "verdict": {
+     "grade": "good",
+     "label": "製品の売上45%増",
+     "text": "売上17.4億ドル。1株利益0.57ドルは予想の0.60ドルに少し届かなかった"
+    },
+    "reaction": {
+     "grade": "bad",
+     "label": "急落",
+     "text": "翌取引日は−5.1%"
+    },
+    "result": "通期の製品の売上の見通しを62.3億ドルに引き上げた。伸びは速まったが、翌日の通常の取引では下げた。"
+   },
+   {
+    "id": "sw_snps4",
+    "date": "2026-12-09",
+    "name": "シノプシス（8〜10月期・通期）",
+    "when": "12/8（火）米国の引け後 → 12/9に反応",
+    "kind": "earnings",
+    "companies": [
+     "SNPS"
+    ],
+    "done": true,
+    "watch": [
+     "AI半導体の設計の需要",
+     "新しい1年の見通し"
+    ],
+    "impact": [
+     {
+      "names": [
+       {
+        "name": "ケイデンス・デザイン・システムズ",
+        "id": "CDNS"
+       }
+      ],
+      "reason": "設計ソフトの競争相手"
+     },
+     {
+      "names": [
+       {
+        "name": "アルゴグラフィックス",
+        "id": "7595"
+       }
+      ],
+      "reason": "日本で設計ソフトを売る会社"
+     }
+    ],
+    "verdict": {
+     "grade": "good",
+     "label": "予想超え、見通しも強い",
+     "text": "売上26.1億ドル。1株利益4.42ドルは予想の4.13ドルを上回った"
+    },
+    "reaction": {
+     "grade": "good",
+     "label": "大きく上げた",
+     "text": "翌取引日は+8.9%"
+    },
+    "result": "新しい1年の売上は111億〜112億ドルの見通し。"
+   },
+   {
+    "id": "sw_adbe4",
+    "date": "2026-12-10",
+    "name": "アドビ（9〜11月期・通期）",
+    "when": "12/9（水）米国の引け後 → 12/10に反応",
+    "kind": "earnings",
+    "companies": [
+     "ADBE"
+    ],
+    "done": true,
+    "watch": [
+     "AIとの競争",
+     "新しい1年の見通し"
+    ],
+    "impact": [
+     {
+      "names": [
+       {
+        "name": "フィグマ",
+        "id": "FIG"
+       }
+      ],
+      "reason": "デザインの道具の競争相手"
+     },
+     {
+      "names": [
+       {
+        "name": "セールスフォース",
+        "id": "CRM"
+       },
+       {
+        "name": "ワークデイ",
+        "id": "WDAY"
+       }
+      ],
+      "reason": "業務ソフトの大手"
+     }
+    ],
+    "verdict": {
+     "grade": "mixed",
+     "label": "予想は超えたが、見通しが物足りない",
+     "text": "売上68.7億ドルで11%増。1株利益6.38ドルは予想の6.33ドルを上回った"
+    },
+    "reaction": {
+     "grade": "bad",
+     "label": "下げた",
+     "text": "翌取引日は−2.0%"
+    },
+    "result": "新しい1年の売上は279億〜281億ドル、1株利益は28.00〜28.20ドルで、どちらも市場予想に届かなかった。"
+   },
+   {
+    "id": "sw_acn1",
+    "date": "2026-12-17",
+    "name": "アクセンチュア（9〜11月期）",
+    "when": "12/17（木）米国の取引前に発表",
+    "kind": "earnings",
+    "companies": [
+     "ACN"
+    ],
+    "done": true,
+    "watch": [
+     "新しい受注の額",
+     "AIの案件"
+    ],
+    "impact": [
+     {
+      "names": [
+       {
+        "name": "コグニザント",
+        "id": "CTSH"
+       },
+       {
+        "name": "インフォシス",
+        "id": "INFY"
+       },
+       {
+        "name": "キャップジェミニ",
+        "id": "CAP.PA"
+       }
+      ],
+      "reason": "世界のIT開発の大手"
+     },
+     {
+      "names": [
+       {
+        "name": "ベイカレント",
+        "id": "6532"
+       },
+       {
+        "name": "野村総合研究所",
+        "id": "4307"
+       }
+      ],
+      "reason": "日本のコンサルとシステム"
+     }
+    ],
+    "verdict": {
+     "grade": "mixed",
+     "label": "予想超え、次の売上の見通しは届かず",
+     "text": "売上194億ドルで4%増。1株利益4.06ドルは予想の3.93ドルを上回った"
+    },
+    "reaction": {
+     "grade": "bad",
+     "label": "下げた",
+     "text": "当日は−3.1%"
+    },
+    "result": "新しい受注は215億ドルで2%増。コンサルの受注は9%伸びたが、株価は下げた。翌日は戻した。"
+   },
+   {
+    "id": "sw_tcs3",
+    "date": "2027-01-12",
+    "name": "タタ・コンサルタンシー・サービシズ（10〜12月期）",
+    "when": "1/12（火）の夜（日本時間）",
+    "kind": "earnings",
+    "companies": [
+     "TCS.NS"
+    ],
+    "done": false,
+    "watch": [
+     "米国の企業のIT投資",
+     "AIによる値下げの圧力"
+    ],
+    "impact": [
+     {
+      "names": [
+       {
+        "name": "インフォシス",
+        "id": "INFY"
+       },
+       {
+        "name": "ウィプロ",
+        "id": "WIT"
+       },
+       {
+        "name": "アクセンチュア",
+        "id": "ACN"
+       }
+      ],
+      "reason": "世界のIT開発の大手"
+     }
+    ]
+   },
+   {
+    "id": "sw_bay3",
+    "date": "2027-01-14",
+    "name": "ベイカレント（3〜11月期）",
+    "when": "1月中旬の見込み",
+    "kind": "earnings",
+    "companies": [
+     "6532"
+    ],
+    "done": false,
+    "watch": [
+     "コンサルタントの数と単価",
+     "通期の見直し"
+    ],
+    "impact": [
+     {
+      "names": [
+       {
+        "name": "野村総合研究所",
+        "id": "4307"
+       },
+       {
+        "name": "シンプレクス・ホールディングス",
+        "id": "4373"
+       },
+       {
+        "name": "シグマクシス・ホールディングス",
+        "id": "6088"
+       }
+      ],
+      "reason": "コンサルとシステムの会社"
+     }
+    ]
+   },
+   {
+    "id": "sw_now4",
+    "date": "2027-01-28",
+    "name": "サービスナウ（10〜12月期）",
+    "when": "1/28（木）の朝の見込み（日本時間）",
+    "kind": "earnings",
+    "companies": [
+     "NOW"
+    ],
+    "done": false,
+    "watch": [
+     "前回の急落のあとの受注",
+     "AIの契約の目標"
+    ],
+    "impact": [
+     {
+      "names": [
+       {
+        "name": "セールスフォース",
+        "id": "CRM"
+       },
+       {
+        "name": "ワークデイ",
+        "id": "WDAY"
+       },
+       {
+        "name": "アトラシアン",
+        "id": "TEAM"
+       }
+      ],
+      "reason": "企業向けソフトの大手"
+     }
+    ]
+   },
+   {
+    "id": "sw_canon4",
+    "date": "2027-01-28",
+    "name": "キヤノン（12月期通期）",
+    "when": "1月下旬の見込み",
+    "kind": "earnings",
+    "companies": [
+     "7751"
+    ],
+    "done": false,
+    "watch": [
+     "新しい1年の見通し",
+     "医療機器の生産"
+    ],
+    "impact": [
+     {
+      "names": [
+       {
+        "name": "ニコン",
+        "id": "7731"
+       },
+       {
+        "name": "リコー",
+        "id": "7752"
+       },
+       {
+        "name": "ブラザー工業",
+        "id": "6448"
+       }
+      ],
+      "reason": "カメラとプリンターの大手"
+     }
+    ]
+   },
+   {
+    "id": "sw_sap4",
+    "date": "2027-01-29",
+    "name": "SAP（10〜12月期・通期）",
+    "when": "1月下旬の見込み",
+    "kind": "earnings",
+    "companies": [
+     "SAP.DE"
+    ],
+    "done": false,
+    "watch": [
+     "新しい1年のクラウドの伸び",
+     "受注残"
+    ],
+    "impact": [
+     {
+      "names": [
+       {
+        "name": "セールスフォース",
+        "id": "CRM"
+       },
+       {
+        "name": "オラクル",
+        "id": "ORCL"
+       },
+       {
+        "name": "ワークデイ",
+        "id": "WDAY"
+       }
+      ],
+      "reason": "世界の業務ソフトの大手"
+     }
+    ]
+   },
+   {
+    "id": "sw_aapl1",
+    "date": "2027-01-29",
+    "name": "アップル（10〜12月期）",
+    "when": "1/29（金）の朝の見込み（日本時間）",
+    "kind": "earnings",
+    "companies": [
+     "AAPL"
+    ],
+    "done": false,
+    "watch": [
+     "年末のiPhoneの売れ行き",
+     "メモリーの値上がりの影響"
+    ],
+    "impact": [
+     {
+      "names": [
+       {
+        "name": "村田製作所",
+        "id": "6981"
+       },
+       {
+        "name": "TDK",
+        "id": "6762"
+       },
+       {
+        "name": "ソニーグループ",
+        "id": "6758"
+       }
+      ],
+      "reason": "iPhoneに部品を納める日本の会社"
+     },
+     {
+      "names": [
+       {
+        "name": "鴻海精密工業（フォックスコン）",
+        "id": "2317.TW"
+       }
+      ],
+      "reason": "iPhoneの組み立て"
+     }
+    ]
+   },
+   {
+    "id": "sw_tis3",
+    "date": "2027-02-03",
+    "name": "TIS（4〜12月期）",
+    "when": "2月上旬の見込み",
+    "kind": "earnings",
+    "companies": [
+     "3626"
+    ],
+    "done": false,
+    "watch": [
+     "受注残",
+     "通期の進み具合"
+    ],
+    "impact": [
+     {
+      "names": [
+       {
+        "name": "野村総合研究所",
+        "id": "4307"
+       },
+       {
+        "name": "日鉄ソリューションズ",
+        "id": "2327"
+       },
+       {
+        "name": "NSD",
+        "id": "9759"
+       }
+      ],
+      "reason": "金融に強いシステム会社"
+     }
+    ]
+   },
+   {
+    "id": "sw_rec3",
+    "date": "2027-02-10",
+    "name": "リクルートホールディングス（4〜12月期）",
+    "when": "2月中旬の見込み",
+    "kind": "earnings",
+    "companies": [
+     "6098"
+    ],
+    "done": false,
+    "watch": [
+     "インディードの伸び",
+     "通期の見直し"
+    ],
+    "impact": [
+     {
+      "names": [
+       {
+        "name": "ビジョナル",
+        "id": "4194"
+       },
+       {
+        "name": "パーソルホールディングス",
+        "id": "2181"
+       },
+       {
+        "name": "エス・エム・エス",
+        "id": "2175"
+       }
+      ],
+      "reason": "人材の会社"
+     }
+    ]
+   },
+   {
+    "id": "sw_crm4",
+    "date": "2027-02-25",
+    "name": "セールスフォース（11〜1月期・通期）",
+    "when": "2月下旬の見込み",
+    "kind": "earnings",
+    "companies": [
+     "CRM"
+    ],
+    "done": false,
+    "watch": [
+     "新しい1年の見通し",
+     "AIの契約の伸び"
+    ],
+    "impact": [
+     {
+      "names": [
+       {
+        "name": "サービスナウ",
+        "id": "NOW"
+       },
+       {
+        "name": "ハブスポット",
+        "id": "HUBS"
+       },
+       {
+        "name": "ワークデイ",
+        "id": "WDAY"
+       }
+      ],
+      "reason": "企業向けソフトの大手"
+     }
+    ]
+   },
+   {
+    "id": "sw_adbe1",
+    "date": "2027-03-12",
+    "name": "アドビ（12〜2月期）",
+    "when": "3月中旬の見込み",
+    "kind": "earnings",
+    "companies": [
+     "ADBE"
+    ],
+    "done": false,
+    "watch": [
+     "新しい利用者の伸び",
+     "AIの機能の売上"
+    ],
+    "impact": [
+     {
+      "names": [
+       {
+        "name": "フィグマ",
+        "id": "FIG"
+       },
+       {
+        "name": "セールスフォース",
+        "id": "CRM"
+       }
+      ],
+      "reason": "デザインと業務のソフト"
+     }
+    ]
+   }
+  ],
+  "sources": [
+   {
+    "name": "アップルの決算（9to5Mac）",
+    "url": "https://9to5mac.com/2026/11/02/apple-reports-q4-2026-earnings/"
+   },
+   {
+    "name": "セールスフォースの決算（Constellation Research）",
+    "url": "https://www.constellationr.com/insights/news/salesforce-delivers-strong-q3-q4-outlook-hit-strong-us-dollar"
+   },
+   {
+    "name": "アドビの決算（Constellation Research）",
+    "url": "https://constellationr.com/insights/news/adobe-delivers-strong-q4-ai-worries-persist"
+   },
+   {
+    "name": "サービスナウの決算（Finviz）",
+    "url": "https://finviz.com/news/410638/servicenow-reports-third-quarter-2026-financial-results"
+   },
+   {
+    "name": "アクセンチュアの決算（Stock Analysis）",
+    "url": "https://stockanalysis.com/news/acn-q1-fy2027-earnings-beat/"
+   },
+   {
+    "name": "インテュイットの決算（Finviz）",
+    "url": "https://finviz.com/news/425640/intuit-beats-on-quickbooks-strength-but-a-credit-karma-driven-guidance-cut-defines-the-quarter"
+   },
+   {
+    "name": "SAPの決算",
+    "url": "https://news.sap.com/2026/10/sap-announces-q3-2026-results/"
+   },
+   {
+    "name": "スノーフレイクの決算（Stock Analysis）",
+    "url": "https://stockanalysis.com/news/snow-q3-fy2027-earnings-forecast-raise/"
+   },
+   {
+    "name": "データドッグの決算（SiliconANGLE）",
+    "url": "https://siliconangle.com/2026/11/04/datadog-falls-14-on-outlook-tied-to-one-customer-as-rapid7-jumps-and-fastly-slides/"
+   },
+   {
+    "name": "ショッピファイの決算（StockStory）",
+    "url": "https://stockstory.org/us/stocks/nasdaq/shop/news/earnings/shopifys-nasdaqshop-q3-2026-earnings-results-revenue-in-line-with-expectations-but-stock-drops-151percent"
+   },
+   {
+    "name": "ワークデイの決算（Finviz）",
+    "url": "https://finviz.com/news/427041/workday-announces-fiscal-2027-third-quarter-financial-results"
+   },
+   {
+    "name": "HPの決算（TechPowerUp）",
+    "url": "https://www.techpowerup.com/355181/hp-inc-reports-fiscal-2026-full-year-and-fourth-quarter-results"
+   },
+   {
+    "name": "シノプシスの決算（CoinCentral）",
+    "url": "https://coincentral.com/synopsys-snps-stock-rises-7-as-first-quarter-outlook-tops-estimates/"
+   },
+   {
+    "name": "リクルートの決算（株探）",
+    "url": "https://s.kabutan.jp/news/k202611110123/"
+   },
+   {
+    "name": "TISの決算（Quartr）",
+    "url": "https://quartr.com/events/tis-inc-3626-q2-2027_F1GVJ9Sl"
+   },
+   {
+    "name": "大塚商会の決算（みんかぶ）",
+    "url": "https://s.minkabu.jp/news/4648213"
+   },
+   {
+    "name": "ベイカレントの決算（みんかぶ）",
+    "url": "https://minkabu.jp/news/4636804"
+   },
+   {
+    "name": "キヤノンの決算（業界ダイジェスト）",
+    "url": "https://www.gyokaidigest.com/companies/canon/report/2026-Q3"
+   },
+   {
+    "name": "オービックの決算（業界ダイジェスト）",
+    "url": "https://www.gyokaidigest.com/companies/obic/report/2027-Q2"
+   },
+   {
+    "name": "日鉄ソリューションズの決算短信",
+    "url": "https://finance-frontend-pc-dist.west.edge.storage-yahoo.jp/disclosure/20261102/20261028558053.pdf"
+   },
+   {
+    "name": "TOPPANの決算（Quartr）",
+    "url": "https://quartr.com/events/toppan-holdings-inc-7911-q2-2027_FYujnhUI"
+   },
+   {
+    "name": "ラクスの決算（業界ダイジェスト）",
+    "url": "https://www.gyokaidigest.com/companies/rakus/report/2027-Q2"
+   },
+   {
+    "name": "電通グループの決算（EDINET DB）",
+    "url": "https://edinetdb.jp/company/E04760/earnings/FY2026-Q3"
+   },
+   {
+    "name": "電通グループの決算（GameBusiness.jp）",
+    "url": "https://www.gamebusiness.jp/article/2026/11/18/28742.html"
+   }
+  ]
  }
 }

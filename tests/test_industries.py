@@ -312,3 +312,19 @@ def test_rail_news_rules():
     assert pick("ホテルのクリスマスディナーおすすめ10選を紹介") is None
     assert pick("三菱重工、新型ロケットの打ち上げに成功") is None
     assert pick("Walmart raises outlook as holiday sales grow", "en") is None
+
+
+def test_software_news_rules():
+    from scraper.news import Rules, load_config
+    r = Rules(load_config(), "software")
+    pick = lambda t, lang="ja": r.pick(lang, "nikkei.com" if lang == "ja" else "reuters.com", "https://example.com/a", t)
+    got = pick("リクルート、27年3月期の純利益予想を引き上げ")
+    assert got and got["companies"] == ["6098"]
+    assert pick("アップル、裁判所の判決を不服として上告")["topic"] == "規制・裁判"
+    assert pick("Salesforce to buy AI startup in $2 billion deal", "en")["topic"] == "買収・再編"
+    assert "AAPL" in pick("Apple tops revenue estimates on iPhone demand", "en")["companies"]
+    assert pick("パイナップルの輸入が増加、スーパーの売り場に変化") is None
+    assert pick("アップルウォッチの便利な使い方10選") is None
+    assert pick("Best deals on laptops this weekend", "en") is None
+    assert pick("リコーブラックラムズ、開幕戦に勝利") is None
+    assert pick("トヨタ自動車、新型SUVを来春に発売すると発表") is None

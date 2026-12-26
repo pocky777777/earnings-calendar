@@ -1,0 +1,16 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//hitokuchi-kessan//earnings-calendar//JA
+CALSCALE:GREGORIAN
+X-WR-CALNAME:アップルの決算予定
+X-WR-TIMEZONE:Asia/Tokyo
+REFRESH-INTERVAL;VALUE=DURATION:PT12H
+BEGIN:VEVENT
+UID:sw-epic@hitokuchi-kessan
+DTSTAMP:20261226T114954Z
+DTSTART;VALUE=DATE:20270112
+DTEND;VALUE=DATE:20270113
+SUMMARY:審査・認可：アップル アップルの最高裁の弁論
+URL:https://hitokuchi-kessan.com/software-pipeline.html#sw-epic
+END:VEVENT
+END:VCALENDAR

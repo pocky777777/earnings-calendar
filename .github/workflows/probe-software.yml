@@ -1,0 +1,28 @@
+name: probe-software3
+on: { push: { branches: [probe-software3], paths: ["probe/*.py"] } }
+permissions: { contents: write }
+jobs:
+  p:
+    runs-on: ubuntu-latest
+    timeout-minutes: 40
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with: { python-version: "3.12" }
+      - run: pip install -q -r requirements.txt && python -m playwright install --with-deps chromium
+      - run: |
+          export PYTHONPATH=.
+          (python -m scraper.news > probe/news.log 2>&1; cp docs/data/news_software.json probe/) &
+          python probe/collect.py > probe/log.txt 2>&1
+          python - <<'P' > probe/res.log 2>&1
+          import json
+          from datetime import datetime,timezone
+          from scraper import results
+          cfg=json.load(open('companies.json')); cs=[c for c in cfg['companies'] if c.get('industry')=='software']
+          r=results.run(json.load(open('probe/data.json')),cs,{},datetime.now(timezone.utc)); json.dump(r,open('probe/results.json','w'),ensure_ascii=False)
+          P
+          wait; tail -5 probe/*.log probe/log.txt
+      - if: always()
+        run: |
+          git config user.name x; git config user.email x@users.noreply.github.com
+          git add probe; git commit -qm out; git push

@@ -353,6 +353,8 @@ XやLINEにリンクを貼ったときに出る画像は `scraper/og.py` が作�
 
 鉄道・航空（`rail.html`、`rail-pipeline.html`）には、運賃の改定・燃油サーチャージ・訪日客と宿泊の統計・ダイヤ改正・米国の鉄道の合併の審査を出す。`kind` は fare（運賃・料金）・stats・event・ruling。統計の日は観光庁の「公表予定」のページで次の日程が出たら足し、終わったら `result` に結果を書く。物流と海運の会社は商社・海運の業種に入れる。
 
+IT・ソフトウェア（`software.html`、`software-pipeline.html`）には、CES・MWC・Build などの発表会と展示会、IT企業の買収の期限、裁判、AIの規制の始まる日を出す。`kind` は event・deal・policy・ruling。WWDC や Google I/O は、日程が出たら `approx` を `date` に直す。買収が終わったら `result` を書き、上場廃止になった会社は一覧から外す。
+
 創薬のカレンダーには、決算のほかに承認申請・審査の期限（PDUFA）・承認・治験の結果・学会・国の審議会も出す。元のデータは `milestones.json` で、手で書く。
 
 - 載せるのは会社か当局が発表した日付・時期だけ。まとめサイトは古い日付が残っていることがあるので使わない。`source` に発表のURLを書く。

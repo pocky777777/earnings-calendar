@@ -97,7 +97,13 @@
     { step: "③ 遠くへ運ぶ", cats: ["航空・空港", "海外の鉄道"], grow: 2 },
     { step: "④ 泊まる・予約する", cats: ["旅行・ホテル"], grow: 1 },
   ];
-  const STAGES = { trade: TRADE_STAGES, realestate: REALESTATE_STAGES, food: FOOD_STAGES, car: CAR_STAGES, robot: ROBOT_STAGES, bio: BIO_STAGES, ent: ENT_STAGES, space: SPACE_STAGES, energy: ENERGY_STAGES, cyber: CYBER_STAGES, quantum: QUANTUM_STAGES, bank: BANK_STAGES, retail: RETAIL_STAGES, rail: RAIL_STAGES }[INDUSTRY] || [
+  const SOFTWARE_STAGES = [
+    { step: "① つくる道具", cats: ["AI・データ・開発の道具"], grow: 1 },
+    { step: "② 仕事のソフトにする", cats: ["業務ソフト・クラウド", "設計・業界向けソフト"], grow: 2 },
+    { step: "③ 会社に入れて動かす", cats: ["システム開発・コンサル"], grow: 1 },
+    { step: "④ 人が使う", cats: ["パソコン・IT機器", "ネットサービス・広告・人材"], grow: 2 },
+  ];
+  const STAGES = { software: SOFTWARE_STAGES, trade: TRADE_STAGES, realestate: REALESTATE_STAGES, food: FOOD_STAGES, car: CAR_STAGES, robot: ROBOT_STAGES, bio: BIO_STAGES, ent: ENT_STAGES, space: SPACE_STAGES, energy: ENERGY_STAGES, cyber: CYBER_STAGES, quantum: QUANTUM_STAGES, bank: BANK_STAGES, retail: RETAIL_STAGES, rail: RAIL_STAGES }[INDUSTRY] || [
     { step: "① 買う", cats: ["AIの買い手"], grow: 1 },
     { step: "② つなぐ・動かす", cats: ["AIサーバー・ネットワーク", "光・電線", "電力・冷却"], grow: 3 },
     { step: "③ 頭脳と記憶", cats: ["AI半導体", "メモリ・素材"], grow: 2 },
@@ -490,6 +496,36 @@
       desc: "メーカーと店の間で、食品や日用品を集めて届ける会社。利益の幅がうすく、値上げと配送の費用が業績を左右します。",
       icon: "truck",
     },
+    "業務ソフト・クラウド": {
+      short: "業務ソフト・クラウド", sub: "会計・営業・人事など",
+      desc: "会計や営業、人事の仕事を、ネット上で使えるようにするソフトの会社。毎月の利用料が積み上がるため、解約の少なさと、AIに仕事を取られないかが見どころです。",
+      icon: "cloud",
+    },
+    "設計・業界向けソフト": {
+      short: "設計・業界向けソフト", sub: "半導体の設計・建設・医療など",
+      desc: "半導体や建物の設計、銀行、病院、役所など、決まった仕事に欠かせないソフトの会社。他社に乗りかえにくく、業績が安定しやすい分野です。",
+      icon: "gear",
+    },
+    "AI・データ・開発の道具": {
+      short: "AI・データ・開発の道具", sub: "データの管理・AIの応対も",
+      desc: "会社のデータを集めて分析したり、アプリを開発したりする道具の会社。AIの利用が増えるほど、使われる量が伸びます。",
+      icon: "chart",
+    },
+    "システム開発・コンサル": {
+      short: "システム開発・コンサル", sub: "SIer・事務の代行も",
+      desc: "会社や役所のシステムをつくり、動かし続ける会社。受注の残りと、技術者の人数と給料が利益を左右します。",
+      icon: "racks",
+    },
+    "ネットサービス・広告・人材": {
+      short: "ネットサービス・広告・人材", sub: "アプリ・求人サイトも",
+      desc: "アプリやSNS、ネット広告、求人サイトの会社。景気と広告費、利用者の数で業績が動きます。",
+      icon: "globe",
+    },
+    "パソコン・IT機器": {
+      short: "パソコン・IT機器", sub: "スマホ・複合機・通信機器も",
+      desc: "iPhoneやパソコン、プリンター、データの保管装置の会社。メモリーの値段と関税、円相場が利益を動かします。",
+      icon: "laptop",
+    },
   };
 
   const state = {
@@ -712,6 +748,7 @@
   const MARKETS = [["all", "すべて"], ["JP", "日本株"], ["US", "米国株"], ["INTL", "海外株"]];
   // 決算以外の予定の呼び方（業種ごと。scraper/milestones.py の WORDS と合わせる）
   const MS_WORDS = {
+    software: { only: "発表会・買収だけ", badge: "発表会・買収", legend: "CESやWWDCなどの発表会、IT企業の買収、裁判、AIの規制など、決算以外の予定", group: "発表会・買収・規制など", month: "発表会・買収などの予定", count: "発表会・買収など" },
     rail: { only: "運賃・訪日客だけ", badge: "運賃・訪日客", legend: "運賃の改定、訪日客の統計、ダイヤ改正、鉄道の合併の審査など、決算以外の予定", group: "運賃・訪日客・ダイヤ改正など", month: "運賃・訪日客などの予定", count: "運賃・訪日客など" },
     trade: { only: "運河・関税だけ", badge: "運河・関税", legend: "スエズ運河の再開、米国の関税、船の環境の国際会議、買収など、決算以外の予定", group: "運河・関税・国際会議など", month: "運河・関税などの予定", count: "運河・関税など" },
     realestate: { only: "税制・統計だけ", badge: "税制・統計", legend: "不動産の税制、住宅着工や公示地価の統計、買収など、決算以外の予定", group: "税制・住宅の統計・買収など", month: "税制・統計などの予定", count: "税制・統計など" },

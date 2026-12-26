@@ -207,6 +207,20 @@
         "車両・機体・設備",
         "海外の鉄道"
       ]
+    },
+    {
+      "id": "software",
+      "name": "IT・ソフトウェア",
+      "page": "software.html",
+      "label": "IT・ソフトウェア関連",
+      "categories": [
+        "業務ソフト・クラウド",
+        "設計・業界向けソフト",
+        "AI・データ・開発の道具",
+        "システム開発・コンサル",
+        "ネットサービス・広告・人材",
+        "パソコン・IT機器"
+      ]
     }
   ],
   "companies": [
@@ -414,7 +428,8 @@
       "about": "クラウド（Azure）でAIの計算基盤を提供する会社。データセンターへの設備投資の額が、半導体や電力関連の需要の目安になります。",
       "also": {
         "ent": "ゲーム会社",
-        "cyber": "大手IT・警備"
+        "cyber": "大手IT・警備",
+        "software": "業務ソフト・クラウド"
       }
     },
     {
@@ -440,7 +455,8 @@
         "car": "自動運転サービス",
         "robot": "ロボットの頭脳と目",
         "ent": "映画・テレビ・配信",
-        "cyber": "大手IT・警備"
+        "cyber": "大手IT・警備",
+        "software": "AI・データ・開発の道具"
       }
     },
     {
@@ -462,7 +478,10 @@
           "next_only": true
         }
       ],
-      "about": "フェイスブックやインスタグラムの会社。AIへの設備投資を大きく増やしていて、その計画がAI関連株を動かします。"
+      "about": "フェイスブックやインスタグラムの会社。AIへの設備投資を大きく増やしていて、その計画がAI関連株を動かします。",
+      "also": {
+        "software": "ネットサービス・広告・人材"
+      }
     },
     {
       "id": "AMZN",
@@ -510,7 +529,10 @@
           "next_only": true
         }
       ],
-      "about": "データベースの会社から、AI向けクラウドの大型契約で急成長。受注残高（RPO）の数字が注目されます。"
+      "about": "データベースの会社から、AI向けクラウドの大型契約で急成長。受注残高（RPO）の数字が注目されます。",
+      "also": {
+        "software": "業務ソフト・クラウド"
+      }
     },
     {
       "id": "ANT",
@@ -548,7 +570,10 @@
           "url": "https://investors.delltechnologies.com/news-events/events"
         }
       ],
-      "about": "パソコンとサーバーの大手。エヌビディアのGPUを積んだAIサーバーの受注と出荷が伸びています。"
+      "about": "パソコンとサーバーの大手。エヌビディアのGPUを積んだAIサーバーの受注と出荷が伸びています。",
+      "also": {
+        "software": "パソコン・IT機器"
+      }
     },
     {
       "id": "ANET",
@@ -758,7 +783,8 @@
       ],
       "about": "中国のSNS（WeChat）とゲームの大手。自社のAIモデルとデータセンターにも投資しています。",
       "also": {
-        "ent": "ゲーム会社"
+        "ent": "ゲーム会社",
+        "software": "ネットサービス・広告・人材"
       }
     },
     {
@@ -782,7 +808,8 @@
       "quote": "9888.HK",
       "about": "中国の検索最大手で、AIモデル「ERNIE」と自動運転に力を入れています。",
       "also": {
-        "car": "自動運転サービス"
+        "car": "自動運転サービス",
+        "software": "ネットサービス・広告・人材"
       }
     },
     {
@@ -1352,7 +1379,8 @@
         "robot": "工場・物流の自動化",
         "energy": "発電・送電の設備",
         "quantum": "量子コンピュータをつくる",
-        "rail": "車両・機体・設備"
+        "rail": "車両・機体・設備",
+        "software": "システム開発・コンサル"
       }
     },
     {
@@ -1596,7 +1624,10 @@
           "url": "https://www.sakura.ad.jp/corporate/ir/calendar"
         }
       ],
-      "about": "国内のクラウド会社。政府の支援を受けて、エヌビディアのGPUを使ったAI向けクラウドを広げています。"
+      "about": "国内のクラウド会社。政府の支援を受けて、エヌビディアのGPUを使ったAI向けクラウドを広げています。",
+      "also": {
+        "software": "システム開発・コンサル"
+      }
     },
     {
       "id": "SMCI",
@@ -1617,7 +1648,10 @@
           "style": "calendar",
           "next_only": true
         }
-      ]
+      ],
+      "also": {
+        "software": "パソコン・IT機器"
+      }
     },
     {
       "id": "INTC",
@@ -2788,7 +2822,8 @@
       "manual_reason": "会社のサイトが自動取得を断っているか、予定のページから決算日を機械で読めないため、Yahoo Finance の確定日と、週2回の確認（manual_dates.json）で補う（2026-12-23 確認）",
       "about": "中国のスマホ・家電の大手。電気自動車にも参入し、運転支援を自社で開発しています。",
       "also": {
-        "robot": "ロボットをつくる"
+        "robot": "ロボットをつくる",
+        "software": "パソコン・IT機器"
       }
     },
     {
@@ -3383,7 +3418,10 @@
       ],
       "manual": true,
       "manual_reason": "会社のサイトが自動取得を断っているか、予定のページから決算日を機械で読めないため、Yahoo Finance の確定日と、週2回の確認（manual_dates.json）で補う（2026-12-23 確認）",
-      "about": "プリンターが主力。部品の組み立てに使う小型の産業用ロボット（スカラロボット）でも世界の大手です。"
+      "about": "プリンターが主力。部品の組み立てに使う小型の産業用ロボット（スカラロボット）でも世界の大手です。",
+      "also": {
+        "software": "パソコン・IT機器"
+      }
     },
     {
       "id": "7272",
@@ -3818,7 +3856,8 @@
       "also": {
         "space": "防衛の大手",
         "cyber": "大手IT・警備",
-        "quantum": "量子コンピュータをつくる"
+        "quantum": "量子コンピュータをつくる",
+        "software": "システム開発・コンサル"
       }
     },
     {
@@ -3839,7 +3878,10 @@
       ],
       "manual": true,
       "manual_reason": "会社のサイトが自動取得を断っているか、予定のページから決算日を機械で読めないため、Yahoo Finance の確定日と、週2回の確認（manual_dates.json）で補う（2026-12-23 確認）",
-      "about": "企業のAI導入を支える会社。ロボットを動かすAIモデルの開発にも取り組んでいます。"
+      "about": "企業のAI導入を支える会社。ロボットを動かすAIモデルの開発にも取り組んでいます。",
+      "also": {
+        "software": "AI・データ・開発の道具"
+      }
     },
     {
       "id": "AGLT",
@@ -6225,7 +6267,10 @@
       ],
       "manual": true,
       "manual_reason": "会社のサイトが自動取得を断っているか、予定のページから決算日を機械で読めないため、Yahoo Finance の確定日と、週2回の確認（manual_dates.json）で補う（2026-12-23 確認）",
-      "about": "スマホゲームの会社。「Pokémon Trading Card Game Pocket」の開発に関わり、横浜DeNAベイスターズも運営しています。"
+      "about": "スマホゲームの会社。「Pokémon Trading Card Game Pocket」の開発に関わり、横浜DeNAベイスターズも運営しています。",
+      "also": {
+        "software": "ネットサービス・広告・人材"
+      }
     },
     {
       "id": "3632",
@@ -6264,7 +6309,10 @@
           "next_only": true
         }
       ],
-      "about": "「ウマ娘 プリティーダービー」のCygamesを傘下に持つ会社。ネット広告と、動画配信の「ABEMA」も大きな事業です。"
+      "about": "「ウマ娘 プリティーダービー」のCygamesを傘下に持つ会社。ネット広告と、動画配信の「ABEMA」も大きな事業です。",
+      "also": {
+        "software": "ネットサービス・広告・人材"
+      }
     },
     {
       "id": "2121",
@@ -9259,7 +9307,8 @@
       "about": "防衛のレーダーや通信、人工衛星、海底ケーブルを作るIT大手。防衛事業の売上が伸びています。",
       "also": {
         "cyber": "大手IT・警備",
-        "quantum": "量子のソフト・通信・暗号"
+        "quantum": "量子のソフト・通信・暗号",
+        "software": "システム開発・コンサル"
       }
     },
     {
@@ -9323,7 +9372,10 @@
       ],
       "manual": true,
       "manual_reason": "会社のサイトが自動取得を断っているか、予定のページから決算日を機械で読めないため、Yahoo Finance の確定日と、週2回の確認（manual_dates.json）で補う（2026-12-23 確認）",
-      "about": "軍や企業のデータをまとめて判断を助けるAIソフトの会社。米軍の作戦システムに使われています。"
+      "about": "軍や企業のデータをまとめて判断を助けるAIソフトの会社。米軍の作戦システムに使われています。",
+      "also": {
+        "software": "AI・データ・開発の道具"
+      }
     },
     {
       "id": "ONDS",
@@ -12556,7 +12608,10 @@
       ],
       "manual": true,
       "manual_reason": "会社のサイトが自動取得を断っているか、予定のページから決算日を機械で読めないため、Yahoo Finance の確定日と、週2回の確認（manual_dates.json）で補う（2026-12-24 確認）",
-      "about": "通信機器の世界最大手。ログ分析のスプランクを買収し、セキュリティを柱の一つにしています。AIデータセンター向けの機器も伸びています。"
+      "about": "通信機器の世界最大手。ログ分析のスプランクを買収し、セキュリティを柱の一つにしています。AIデータセンター向けの機器も伸びています。",
+      "also": {
+        "software": "パソコン・IT機器"
+      }
     },
     {
       "id": "FFIV",
@@ -13124,7 +13179,10 @@
           "next_only": true
         }
       ],
-      "about": "会社で使うクラウドのログインとメールの守りをまとめた「HENNGE One」の会社。毎月の利用料が積み上がる事業です。"
+      "about": "会社で使うクラウドのログインとメールの守りをまとめた「HENNGE One」の会社。毎月の利用料が積み上がる事業です。",
+      "also": {
+        "software": "業務ソフト・クラウド"
+      }
     },
     {
       "id": "5246",
@@ -13287,7 +13345,10 @@
       ],
       "manual": true,
       "manual_reason": "会社のサイトが自動取得を断っているか、予定のページから決算日を機械で読めないため、Yahoo Finance の確定日と、週2回の確認（manual_dates.json）で補う（2026-12-24 確認）",
-      "about": "カナダの大手ソフト会社。会社の書類の管理と、データやメールを守るソフトを売っています。"
+      "about": "カナダの大手ソフト会社。会社の書類の管理と、データやメールを守るソフトを売っています。",
+      "also": {
+        "software": "業務ソフト・クラウド"
+      }
     },
     {
       "id": "2326",
@@ -13475,7 +13536,10 @@
       ],
       "manual": true,
       "manual_reason": "会社のサイトが自動取得を断っているか、予定のページから決算日を機械で読めないため、Yahoo Finance の確定日と、週2回の確認（manual_dates.json）で補う（2026-12-24 確認）",
-      "about": "大量の記録から必要な情報をすぐ探し出すソフトの会社。攻撃の痕跡を探す見張りの道具としても使われます。"
+      "about": "大量の記録から必要な情報をすぐ探し出すソフトの会社。攻撃の痕跡を探す見張りの道具としても使われます。",
+      "also": {
+        "software": "AI・データ・開発の道具"
+      }
     },
     {
       "id": "NTCT",
@@ -13865,7 +13929,10 @@
           "next_only": true
         }
       ],
-      "about": "パロアルトネットワークスなど海外の有力なセキュリティ製品を日本で売る大手。医療の画像の管理も柱です。"
+      "about": "パロアルトネットワークスなど海外の有力なセキュリティ製品を日本で売る大手。医療の画像の管理も柱です。",
+      "also": {
+        "software": "システム開発・コンサル"
+      }
     },
     {
       "id": "6050",
@@ -13908,7 +13975,8 @@
       "manual_reason": "会社のサイトが自動取得を断っているか、予定のページから決算日を機械で読めないため、Yahoo Finance の確定日と、週2回の確認（manual_dates.json）で補う（2026-12-24 確認）",
       "about": "企業向けのITの大手。攻撃の見張りと対応、暗号の技術に強く、量子コンピュータの開発でも先頭を走ります。",
       "also": {
-        "quantum": "量子コンピュータをつくる"
+        "quantum": "量子コンピュータをつくる",
+        "software": "システム開発・コンサル"
       }
     },
     {
@@ -13930,7 +13998,10 @@
           "next_only": true
         }
       ],
-      "about": "日本で最初の商用インターネットの会社。企業のネットワークとその守りをまとめて引き受けます。"
+      "about": "日本で最初の商用インターネットの会社。企業のネットワークとその守りをまとめて引き受けます。",
+      "also": {
+        "software": "システム開発・コンサル"
+      }
     },
     {
       "id": "4307",
@@ -13949,7 +14020,10 @@
           "next_only": true
         }
       ],
-      "about": "証券や金融のシステムとコンサルティングの大手。子会社のNRIセキュアテクノロジーズは、国内有数のセキュリティ会社です。"
+      "about": "証券や金融のシステムとコンサルティングの大手。子会社のNRIセキュアテクノロジーズは、国内有数のセキュリティ会社です。",
+      "also": {
+        "software": "システム開発・コンサル"
+      }
     },
     {
       "id": "9433",
@@ -13991,7 +14065,10 @@
       ],
       "manual": true,
       "manual_reason": "会社のサイトが自動取得を断っているか、予定のページから決算日を機械で読めないため、Yahoo Finance の確定日と、週2回の確認（manual_dates.json）で補う（2026-12-24 確認）",
-      "about": "サイトの住所（ドメイン）やサーバーの国内最大手。電子証明書や、善玉ハッカーによる検査の会社をグループに持ちます。"
+      "about": "サイトの住所（ドメイン）やサーバーの国内最大手。電子証明書や、善玉ハッカーによる検査の会社をグループに持ちます。",
+      "also": {
+        "software": "システム開発・コンサル"
+      }
     },
     {
       "id": "9889",
@@ -14011,7 +14088,10 @@
           "next_only": true
         }
       ],
-      "about": "中堅企業のシステムを支える会社。クラウドとセキュリティの見張りの、毎月の利用料が伸びています。"
+      "about": "中堅企業のシステムを支える会社。クラウドとセキュリティの見張りの、毎月の利用料が伸びています。",
+      "also": {
+        "software": "システム開発・コンサル"
+      }
     },
     {
       "id": "9735",
@@ -16770,7 +16850,10 @@
           "next_only": true
         }
       ],
-      "about": "プログラムを速く動かす技術の会社。Dウェーブと早くから組み、量子コンピュータを使うための環境「Fixstars Amplify」を提供しています。"
+      "about": "プログラムを速く動かす技術の会社。Dウェーブと早くから組み、量子コンピュータを使うための環境「Fixstars Amplify」を提供しています。",
+      "also": {
+        "software": "AI・データ・開発の道具"
+      }
     },
     {
       "id": "3915",
@@ -16790,7 +16873,10 @@
       ],
       "manual": true,
       "manual_reason": "会社のサイトが自動取得を断っているか、予定のページから決算日を機械で読めないため、Yahoo Finance の確定日と、週2回の確認（manual_dates.json）で補う（2026-12-24 確認）",
-      "about": "セールスフォースの導入支援が本業。子会社のキュエミックス（Quemix）が、材料の計算などに使う量子コンピュータのソフトを開発しています。"
+      "about": "セールスフォースの導入支援が本業。子会社のキュエミックス（Quemix）が、材料の計算などに使う量子コンピュータのソフトを開発しています。",
+      "also": {
+        "software": "システム開発・コンサル"
+      }
     },
     {
       "id": "4736",
@@ -19188,7 +19274,10 @@
           "style": "calendar"
         }
       ],
-      "about": "フリマアプリの国内最大手。スマホ決済の「メルペイ」と、米国の事業も手がけます。"
+      "about": "フリマアプリの国内最大手。スマホ決済の「メルペイ」と、米国の事業も手がけます。",
+      "also": {
+        "software": "ネットサービス・広告・人材"
+      }
     },
     {
       "id": "4755",
@@ -19208,7 +19297,10 @@
           "style": "calendar"
         }
       ],
-      "about": "ネット通販「楽天市場」とカード、銀行の会社。携帯電話の赤字がどこまで減るかが見どころです。"
+      "about": "ネット通販「楽天市場」とカード、銀行の会社。携帯電話の赤字がどこまで減るかが見どころです。",
+      "also": {
+        "software": "ネットサービス・広告・人材"
+      }
     },
     {
       "id": "4689",
@@ -19228,7 +19320,10 @@
       ],
       "manual": true,
       "manual_reason": "会社のサイトが自動取得を断っているか、予定のページから決算日を機械で読めないため、Yahoo Finance の確定日と、週2回の確認（manual_dates.json）で補う（2026-12-24 確認）",
-      "about": "LINE、Yahoo! JAPAN、PayPayの会社。ZOZOとアスクルも傘下にあります。"
+      "about": "LINE、Yahoo! JAPAN、PayPayの会社。ZOZOとアスクルも傘下にあります。",
+      "also": {
+        "software": "ネットサービス・広告・人材"
+      }
     },
     {
       "id": "3064",
@@ -31019,6 +31114,5003 @@
       "manual": true,
       "manual_reason": "会社のサイトが自動取得を断っているか、予定のページから決算日を機械で読めないため、Yahoo Finance の予定日と、定期の確認（manual_dates.json）で補う（2026-12-24 確認）",
       "about": "北京と上海を結ぶ高速鉄道の会社。中国でいちばん稼ぐ高速鉄道といわれます。"
+    },
+    {
+      "id": "CRM",
+      "name": "セールスフォース",
+      "name_en": "Salesforce",
+      "market": "US",
+      "role": "leader",
+      "industry": "software",
+      "category": "業務ソフト・クラウド",
+      "lang": "en",
+      "tz": "America/New_York",
+      "usual_time": "16:05",
+      "ir_url": "https://www.salesforce.com",
+      "sources": [
+        {
+          "url": "https://www.salesforce.com"
+        }
+      ],
+      "manual": true,
+      "manual_reason": "会社のサイトが自動取得を断っているか、予定のページから決算日を機械で読めないため、Yahoo Finance の予定日と、会社の発表の確認（manual_dates.json）で補う（2026-12-26 確認）",
+      "about": "営業や顧客の管理をネット上で行うソフトの世界最大手。AIが仕事を代わりに進める「エージェントフォース」に力を入れています。"
+    },
+    {
+      "id": "ADBE",
+      "name": "アドビ",
+      "name_en": "Adobe",
+      "market": "US",
+      "role": "leader",
+      "industry": "software",
+      "category": "業務ソフト・クラウド",
+      "lang": "en",
+      "tz": "America/New_York",
+      "usual_time": "16:05",
+      "ir_url": "https://www.adobe.com",
+      "sources": [
+        {
+          "url": "https://www.adobe.com"
+        }
+      ],
+      "manual": true,
+      "manual_reason": "会社のサイトが自動取得を断っているか、予定のページから決算日を機械で読めないため、Yahoo Finance の予定日と、会社の発表の確認（manual_dates.json）で補う（2026-12-26 確認）",
+      "about": "画像の「フォトショップ」、PDFの「アクロバット」の会社。AIで絵や動画が作れる時代に、利用者をつなぎとめられるかが見どころです。"
+    },
+    {
+      "id": "NOW",
+      "name": "サービスナウ",
+      "name_en": "ServiceNow",
+      "market": "US",
+      "role": "leader",
+      "industry": "software",
+      "category": "業務ソフト・クラウド",
+      "lang": "en",
+      "tz": "America/New_York",
+      "usual_time": "16:10",
+      "ir_url": "https://www.servicenow.com",
+      "sources": [
+        {
+          "url": "https://www.servicenow.com"
+        }
+      ],
+      "manual": true,
+      "manual_reason": "会社のサイトが自動取得を断っているか、予定のページから決算日を機械で読めないため、Yahoo Finance の予定日と、会社の発表の確認（manual_dates.json）で補う（2026-12-26 確認）",
+      "about": "会社の中の申請や問い合わせ、ITの管理をまとめて自動にするソフトの大手です。"
+    },
+    {
+      "id": "INTU",
+      "name": "インテュイット",
+      "name_en": "Intuit",
+      "market": "US",
+      "role": "leader",
+      "industry": "software",
+      "category": "業務ソフト・クラウド",
+      "lang": "en",
+      "tz": "America/New_York",
+      "usual_time": "16:00",
+      "ir_url": "https://www.intuit.com",
+      "sources": [
+        {
+          "url": "https://www.intuit.com"
+        }
+      ],
+      "manual": true,
+      "manual_reason": "会社のサイトが自動取得を断っているか、予定のページから決算日を機械で読めないため、Yahoo Finance の予定日と、会社の発表の確認（manual_dates.json）で補う（2026-12-26 確認）",
+      "about": "米国の会計ソフト「クイックブックス」と、確定申告ソフト「ターボタックス」の会社。税の季節の2〜4月期に利益が集まります。"
+    },
+    {
+      "id": "WDAY",
+      "name": "ワークデイ",
+      "name_en": "Workday",
+      "market": "US",
+      "role": "leader",
+      "industry": "software",
+      "category": "業務ソフト・クラウド",
+      "lang": "en",
+      "tz": "America/New_York",
+      "usual_time": "16:01",
+      "ir_url": "https://www.workday.com",
+      "sources": [
+        {
+          "url": "https://www.workday.com"
+        }
+      ],
+      "manual": true,
+      "manual_reason": "会社のサイトが自動取得を断っているか、予定のページから決算日を機械で読めないため、Yahoo Finance の予定日と、会社の発表の確認（manual_dates.json）で補う（2026-12-26 確認）",
+      "about": "人事と会計のソフトをネット上で提供する米国の大手です。"
+    },
+    {
+      "id": "SHOP",
+      "name": "ショッピファイ",
+      "name_en": "Shopify",
+      "market": "INTL",
+      "role": "leader",
+      "industry": "software",
+      "category": "業務ソフト・クラウド",
+      "lang": "en",
+      "tz": "America/New_York",
+      "usual_time": "07:00",
+      "ir_url": "https://www.shopify.com",
+      "sources": [
+        {
+          "url": "https://www.shopify.com"
+        }
+      ],
+      "manual": true,
+      "manual_reason": "会社のサイトが自動取得を断っているか、予定のページから決算日を機械で読めないため、Yahoo Finance の予定日と、会社の発表の確認（manual_dates.json）で補う（2026-12-26 確認）",
+      "about": "ネットの店を簡単に開けるしくみを提供するカナダの会社。世界の店の売れ行きが分かります。"
+    },
+    {
+      "id": "HUBS",
+      "name": "ハブスポット",
+      "name_en": "HubSpot",
+      "market": "US",
+      "role": "leader",
+      "industry": "software",
+      "category": "業務ソフト・クラウド",
+      "lang": "en",
+      "tz": "America/New_York",
+      "usual_time": "16:05",
+      "ir_url": "https://www.hubspot.com",
+      "sources": [
+        {
+          "url": "https://www.hubspot.com"
+        }
+      ],
+      "manual": true,
+      "manual_reason": "会社のサイトが自動取得を断っているか、予定のページから決算日を機械で読めないため、Yahoo Finance の予定日と、会社の発表の確認（manual_dates.json）で補う（2026-12-26 確認）",
+      "about": "中小企業向けに、宣伝・営業・問い合わせ対応のソフトをまとめて提供する米国の会社です。"
+    },
+    {
+      "id": "ZM",
+      "name": "ズーム",
+      "name_en": "Zoom Communications",
+      "market": "US",
+      "role": "leader",
+      "industry": "software",
+      "category": "業務ソフト・クラウド",
+      "lang": "en",
+      "tz": "America/New_York",
+      "usual_time": "16:05",
+      "ir_url": "https://www.zoom.com",
+      "sources": [
+        {
+          "url": "https://www.zoom.com"
+        }
+      ],
+      "manual": true,
+      "manual_reason": "会社のサイトが自動取得を断っているか、予定のページから決算日を機械で読めないため、Yahoo Finance の予定日と、会社の発表の確認（manual_dates.json）で補う（2026-12-26 確認）",
+      "about": "ビデオ会議の「Zoom」の会社。電話やAIの議事録などに広げています。"
+    },
+    {
+      "id": "DOCU",
+      "name": "ドキュサイン",
+      "name_en": "DocuSign",
+      "market": "US",
+      "role": "leader",
+      "industry": "software",
+      "category": "業務ソフト・クラウド",
+      "lang": "en",
+      "tz": "America/New_York",
+      "usual_time": "16:05",
+      "ir_url": "https://www.docusign.com",
+      "sources": [
+        {
+          "url": "https://www.docusign.com"
+        }
+      ],
+      "manual": true,
+      "manual_reason": "会社のサイトが自動取得を断っているか、予定のページから決算日を機械で読めないため、Yahoo Finance の予定日と、会社の発表の確認（manual_dates.json）で補う（2026-12-26 確認）",
+      "about": "契約書にネット上で署名するサービスの世界最大手です。"
+    },
+    {
+      "id": "BOX",
+      "name": "ボックス",
+      "name_en": "Box",
+      "market": "US",
+      "role": "leader",
+      "industry": "software",
+      "category": "業務ソフト・クラウド",
+      "lang": "en",
+      "tz": "America/New_York",
+      "usual_time": "16:05",
+      "ir_url": "https://www.box.com",
+      "sources": [
+        {
+          "url": "https://www.box.com"
+        }
+      ],
+      "manual": true,
+      "manual_reason": "会社のサイトが自動取得を断っているか、予定のページから決算日を機械で読めないため、Yahoo Finance の予定日と、会社の発表の確認（manual_dates.json）で補う（2026-12-26 確認）",
+      "about": "会社の書類をネット上で安全に保管し、共有するサービスの会社です。"
+    },
+    {
+      "id": "DBX",
+      "name": "ドロップボックス",
+      "name_en": "Dropbox",
+      "market": "US",
+      "role": "leader",
+      "industry": "software",
+      "category": "業務ソフト・クラウド",
+      "lang": "en",
+      "tz": "America/New_York",
+      "usual_time": "16:05",
+      "ir_url": "https://www.dropbox.com",
+      "sources": [
+        {
+          "url": "https://www.dropbox.com"
+        }
+      ],
+      "manual": true,
+      "manual_reason": "会社のサイトが自動取得を断っているか、予定のページから決算日を機械で読めないため、Yahoo Finance の予定日と、会社の発表の確認（manual_dates.json）で補う（2026-12-26 確認）",
+      "about": "ファイルをネット上に保管して共有する「ドロップボックス」の会社です。"
+    },
+    {
+      "id": "TWLO",
+      "name": "トゥイリオ",
+      "name_en": "Twilio",
+      "market": "US",
+      "role": "leader",
+      "industry": "software",
+      "category": "業務ソフト・クラウド",
+      "lang": "en",
+      "tz": "America/New_York",
+      "usual_time": "16:05",
+      "ir_url": "https://www.twilio.com",
+      "sources": [
+        {
+          "url": "https://www.twilio.com"
+        }
+      ],
+      "manual": true,
+      "manual_reason": "会社のサイトが自動取得を断っているか、予定のページから決算日を機械で読めないため、Yahoo Finance の予定日と、会社の発表の確認（manual_dates.json）で補う（2026-12-26 確認）",
+      "about": "アプリにSMSや電話の機能を組み込むためのサービスの会社です。"
+    },
+    {
+      "id": "MNDY",
+      "name": "マンデードットコム",
+      "name_en": "monday.com",
+      "market": "INTL",
+      "role": "leader",
+      "industry": "software",
+      "category": "業務ソフト・クラウド",
+      "lang": "en",
+      "tz": "America/New_York",
+      "usual_time": "07:00",
+      "ir_url": "https://monday.com",
+      "sources": [
+        {
+          "url": "https://monday.com"
+        }
+      ],
+      "manual": true,
+      "manual_reason": "会社のサイトが自動取得を断っているか、予定のページから決算日を機械で読めないため、Yahoo Finance の予定日と、会社の発表の確認（manual_dates.json）で補う（2026-12-26 確認）",
+      "about": "仕事の進み具合をチームで共有するソフトの、イスラエルの会社です。"
+    },
+    {
+      "id": "ASAN",
+      "name": "アサナ",
+      "name_en": "Asana",
+      "market": "US",
+      "role": "leader",
+      "industry": "software",
+      "category": "業務ソフト・クラウド",
+      "lang": "en",
+      "tz": "America/New_York",
+      "usual_time": "16:05",
+      "ir_url": "https://asana.com",
+      "sources": [
+        {
+          "url": "https://asana.com"
+        }
+      ],
+      "manual": true,
+      "manual_reason": "会社のサイトが自動取得を断っているか、予定のページから決算日を機械で読めないため、Yahoo Finance の予定日と、会社の発表の確認（manual_dates.json）で補う（2026-12-26 確認）",
+      "about": "チームの作業と締め切りを管理するソフトの会社です。"
+    },
+    {
+      "id": "FRSH",
+      "name": "フレッシュワークス",
+      "name_en": "Freshworks",
+      "market": "US",
+      "role": "leader",
+      "industry": "software",
+      "category": "業務ソフト・クラウド",
+      "lang": "en",
+      "tz": "America/New_York",
+      "usual_time": "16:05",
+      "ir_url": "https://www.freshworks.com",
+      "sources": [
+        {
+          "url": "https://www.freshworks.com"
+        }
+      ],
+      "manual": true,
+      "manual_reason": "会社のサイトが自動取得を断っているか、予定のページから決算日を機械で読めないため、Yahoo Finance の予定日と、会社の発表の確認（manual_dates.json）で補う（2026-12-26 確認）",
+      "about": "問い合わせ対応と社内のITの管理のソフトを、中小企業にも使いやすい値段で提供する会社です。"
+    },
+    {
+      "id": "KVYO",
+      "name": "クラビヨ",
+      "name_en": "Klaviyo",
+      "market": "US",
+      "role": "leader",
+      "industry": "software",
+      "category": "業務ソフト・クラウド",
+      "lang": "en",
+      "tz": "America/New_York",
+      "usual_time": "16:05",
+      "ir_url": "https://www.klaviyo.com",
+      "sources": [
+        {
+          "url": "https://www.klaviyo.com"
+        }
+      ],
+      "manual": true,
+      "manual_reason": "会社のサイトが自動取得を断っているか、予定のページから決算日を機械で読めないため、Yahoo Finance の予定日と、会社の発表の確認（manual_dates.json）で補う（2026-12-26 確認）",
+      "about": "ネットの店が、客に合わせたメールやSMSを送るためのソフトの会社です。"
+    },
+    {
+      "id": "ADP",
+      "name": "ADP",
+      "name_en": "Automatic Data Processing",
+      "market": "US",
+      "role": "leader",
+      "industry": "software",
+      "category": "業務ソフト・クラウド",
+      "lang": "en",
+      "tz": "America/New_York",
+      "usual_time": "07:30",
+      "ir_url": "https://www.adp.com",
+      "sources": [
+        {
+          "url": "https://www.adp.com"
+        }
+      ],
+      "manual": true,
+      "manual_reason": "会社のサイトが自動取得を断っているか、予定のページから決算日を機械で読めないため、Yahoo Finance の予定日と、会社の発表の確認（manual_dates.json）で補う（2026-12-26 確認）",
+      "about": "米国の給与計算の代行の最大手。毎月、米国の民間の雇用者数の統計も発表します。"
+    },
+    {
+      "id": "PAYX",
+      "name": "ペイチェックス",
+      "name_en": "Paychex",
+      "market": "US",
+      "role": "leader",
+      "industry": "software",
+      "category": "業務ソフト・クラウド",
+      "lang": "en",
+      "tz": "America/New_York",
+      "usual_time": "08:30",
+      "ir_url": "https://www.paychex.com",
+      "sources": [
+        {
+          "url": "https://www.paychex.com"
+        }
+      ],
+      "manual": true,
+      "manual_reason": "会社のサイトが自動取得を断っているか、予定のページから決算日を機械で読めないため、Yahoo Finance の予定日と、会社の発表の確認（manual_dates.json）で補う（2026-12-26 確認）",
+      "about": "米国の中小企業向けの給与計算と人事の代行の大手です。"
+    },
+    {
+      "id": "PAYC",
+      "name": "ペイコム",
+      "name_en": "Paycom Software",
+      "market": "US",
+      "role": "leader",
+      "industry": "software",
+      "category": "業務ソフト・クラウド",
+      "lang": "en",
+      "tz": "America/New_York",
+      "usual_time": "16:05",
+      "ir_url": "https://www.paycom.com",
+      "sources": [
+        {
+          "url": "https://www.paycom.com"
+        }
+      ],
+      "manual": true,
+      "manual_reason": "会社のサイトが自動取得を断っているか、予定のページから決算日を機械で読めないため、Yahoo Finance の予定日と、会社の発表の確認（manual_dates.json）で補う（2026-12-26 確認）",
+      "about": "給与計算と人事のソフトの、米国の会社です。"
+    },
+    {
+      "id": "PCTY",
+      "name": "ペイロシティ",
+      "name_en": "Paylocity",
+      "market": "US",
+      "role": "leader",
+      "industry": "software",
+      "category": "業務ソフト・クラウド",
+      "lang": "en",
+      "tz": "America/New_York",
+      "usual_time": "16:05",
+      "ir_url": "https://www.paylocity.com",
+      "sources": [
+        {
+          "url": "https://www.paylocity.com"
+        }
+      ],
+      "manual": true,
+      "manual_reason": "会社のサイトが自動取得を断っているか、予定のページから決算日を機械で読めないため、Yahoo Finance の予定日と、会社の発表の確認（manual_dates.json）で補う（2026-12-26 確認）",
+      "about": "中堅の会社向けに、給与計算と人事のソフトを提供する米国の会社です。"
+    },
+    {
+      "id": "WIX",
+      "name": "ウィックス",
+      "name_en": "Wix.com",
+      "market": "INTL",
+      "role": "leader",
+      "industry": "software",
+      "category": "業務ソフト・クラウド",
+      "lang": "en",
+      "tz": "America/New_York",
+      "usual_time": "07:00",
+      "ir_url": "https://www.wix.com",
+      "sources": [
+        {
+          "url": "https://www.wix.com"
+        }
+      ],
+      "manual": true,
+      "manual_reason": "会社のサイトが自動取得を断っているか、予定のページから決算日を機械で読めないため、Yahoo Finance の予定日と、会社の発表の確認（manual_dates.json）で補う（2026-12-26 確認）",
+      "about": "専門の知識がなくてもホームページが作れるサービスの、イスラエルの会社です。"
+    },
+    {
+      "id": "GDDY",
+      "name": "ゴーダディ",
+      "name_en": "GoDaddy",
+      "market": "US",
+      "role": "leader",
+      "industry": "software",
+      "category": "業務ソフト・クラウド",
+      "lang": "en",
+      "tz": "America/New_York",
+      "usual_time": "16:05",
+      "ir_url": "https://www.godaddy.com",
+      "sources": [
+        {
+          "url": "https://www.godaddy.com"
+        }
+      ],
+      "manual": true,
+      "manual_reason": "会社のサイトが自動取得を断っているか、予定のページから決算日を機械で読めないため、Yahoo Finance の予定日と、会社の発表の確認（manual_dates.json）で補う（2026-12-26 確認）",
+      "about": "ホームページの住所にあたるドメインの登録で世界最大手。小さな店のネット進出を助けます。"
+    },
+    {
+      "id": "INTA",
+      "name": "インタップ",
+      "name_en": "Intapp",
+      "market": "US",
+      "role": "leader",
+      "industry": "software",
+      "category": "業務ソフト・クラウド",
+      "lang": "en",
+      "tz": "America/New_York",
+      "usual_time": "16:05",
+      "ir_url": "https://www.intapp.com",
+      "sources": [
+        {
+          "url": "https://www.intapp.com"
+        }
+      ],
+      "manual": true,
+      "manual_reason": "会社のサイトが自動取得を断っているか、予定のページから決算日を機械で読めないため、Yahoo Finance の予定日と、会社の発表の確認（manual_dates.json）で補う（2026-12-26 確認）",
+      "about": "法律事務所や会計事務所、投資会社向けのソフトの会社です。"
+    },
+    {
+      "id": "NAVN",
+      "name": "ナバン",
+      "name_en": "Navan",
+      "market": "US",
+      "role": "leader",
+      "industry": "software",
+      "category": "業務ソフト・クラウド",
+      "lang": "en",
+      "tz": "America/New_York",
+      "usual_time": "16:05",
+      "ir_url": "https://navan.com",
+      "sources": [
+        {
+          "url": "https://navan.com"
+        }
+      ],
+      "manual": true,
+      "manual_reason": "会社のサイトが自動取得を断っているか、予定のページから決算日を機械で読めないため、Yahoo Finance の予定日と、会社の発表の確認（manual_dates.json）で補う（2026-12-26 確認）",
+      "about": "会社の出張の予約と経費の精算をまとめるサービス。2025年に上場しました。"
+    },
+    {
+      "id": "SAP.DE",
+      "name": "SAP",
+      "name_en": "SAP",
+      "market": "INTL",
+      "role": "leader",
+      "industry": "software",
+      "category": "業務ソフト・クラウド",
+      "lang": "en",
+      "tz": "Europe/Berlin",
+      "usual_time": "22:05",
+      "ir_url": "https://www.sap.com",
+      "sources": [
+        {
+          "url": "https://www.sap.com"
+        }
+      ],
+      "manual": true,
+      "manual_reason": "会社のサイトが自動取得を断っているか、予定のページから決算日を機械で読めないため、Yahoo Finance の予定日と、会社の発表の確認（manual_dates.json）で補う（2026-12-26 確認）",
+      "about": "会計や在庫など、会社の基幹のシステムの世界最大手。ドイツの会社で、クラウドへの切り替えが進んでいます。"
+    },
+    {
+      "id": "SGE.L",
+      "name": "セージ・グループ",
+      "name_en": "Sage Group",
+      "market": "INTL",
+      "role": "leader",
+      "industry": "software",
+      "category": "業務ソフト・クラウド",
+      "lang": "en",
+      "tz": "Europe/London",
+      "usual_time": "07:00",
+      "ir_url": "https://www.sage.com",
+      "sources": [
+        {
+          "url": "https://www.sage.com"
+        }
+      ],
+      "manual": true,
+      "manual_reason": "会社のサイトが自動取得を断っているか、予定のページから決算日を機械で読めないため、Yahoo Finance の予定日と、会社の発表の確認（manual_dates.json）で補う（2026-12-26 確認）",
+      "about": "英国の会計・給与ソフトの大手。中小企業が主な客で、決算は年2回です。"
+    },
+    {
+      "id": "XRO.AX",
+      "name": "ゼロ",
+      "name_en": "Xero",
+      "market": "INTL",
+      "role": "leader",
+      "industry": "software",
+      "category": "業務ソフト・クラウド",
+      "lang": "en",
+      "tz": "Australia/Sydney",
+      "usual_time": "08:30",
+      "ir_url": "https://www.xero.com",
+      "sources": [
+        {
+          "url": "https://www.xero.com"
+        }
+      ],
+      "manual": true,
+      "manual_reason": "会社のサイトが自動取得を断っているか、予定のページから決算日を機械で読めないため、Yahoo Finance の予定日と、会社の発表の確認（manual_dates.json）で補う（2026-12-26 確認）",
+      "about": "中小企業向けのネット会計のソフト。ニュージーランドの会社で、オーストラリアに上場しています。"
+    },
+    {
+      "id": "0268.HK",
+      "name": "キングディー（金蝶国際）",
+      "name_en": "Kingdee International",
+      "market": "INTL",
+      "role": "leader",
+      "industry": "software",
+      "category": "業務ソフト・クラウド",
+      "lang": "en",
+      "tz": "Asia/Hong_Kong",
+      "usual_time": "18:00",
+      "ir_url": "https://www.kingdee.com",
+      "sources": [
+        {
+          "url": "https://www.kingdee.com"
+        }
+      ],
+      "manual": true,
+      "manual_reason": "会社のサイトが自動取得を断っているか、予定のページから決算日を機械で読めないため、Yahoo Finance の予定日と、会社の発表の確認（manual_dates.json）で補う（2026-12-26 確認）",
+      "about": "中国の会計・業務ソフトの大手。クラウドへの切り替えを進めています。"
+    },
+    {
+      "id": "3888.HK",
+      "name": "キングソフト（金山軟件）",
+      "name_en": "Kingsoft",
+      "market": "INTL",
+      "role": "leader",
+      "industry": "software",
+      "category": "業務ソフト・クラウド",
+      "lang": "en",
+      "tz": "Asia/Hong_Kong",
+      "usual_time": "18:00",
+      "ir_url": "https://www.kingsoft.com",
+      "sources": [
+        {
+          "url": "https://www.kingsoft.com"
+        }
+      ],
+      "manual": true,
+      "manual_reason": "会社のサイトが自動取得を断っているか、予定のページから決算日を機械で読めないため、Yahoo Finance の予定日と、会社の発表の確認（manual_dates.json）で補う（2026-12-26 確認）",
+      "about": "文書ソフトの「WPSオフィス」とゲームの、中国の会社です。"
+    },
+    {
+      "id": "TMV.DE",
+      "name": "チームビューワー",
+      "name_en": "TeamViewer",
+      "market": "INTL",
+      "role": "leader",
+      "industry": "software",
+      "category": "業務ソフト・クラウド",
+      "lang": "en",
+      "tz": "Europe/Berlin",
+      "usual_time": "07:00",
+      "ir_url": "https://www.teamviewer.com",
+      "sources": [
+        {
+          "url": "https://www.teamviewer.com"
+        }
+      ],
+      "manual": true,
+      "manual_reason": "会社のサイトが自動取得を断っているか、予定のページから決算日を機械で読めないため、Yahoo Finance の予定日と、会社の発表の確認（manual_dates.json）で補う（2026-12-26 確認）",
+      "about": "離れた場所のパソコンを操作するソフトの、ドイツの会社です。"
+    },
+    {
+      "id": "4733",
+      "name": "オービックビジネスコンサルタント",
+      "name_en": "OBIC Business Consultants",
+      "market": "JP",
+      "role": "leader",
+      "industry": "software",
+      "category": "業務ソフト・クラウド",
+      "lang": "ja",
+      "tz": "Asia/Tokyo",
+      "usual_time": "14:00",
+      "ir_url": "https://corp.obc.co.jp/ir/",
+      "sources": [
+        {
+          "url": "https://corp.obc.co.jp/ir/"
+        }
+      ],
+      "manual": true,
+      "manual_reason": "会社のサイトが自動取得を断っているか、予定のページから決算日を機械で読めないため、Yahoo Finance の予定日と、会社の発表の確認（manual_dates.json）で補う（2026-12-26 確認）",
+      "about": "会計・給与ソフト「奉行シリーズ」の会社。オービックのグループで、中堅・中小企業に強いです。"
+    },
+    {
+      "id": "4443",
+      "name": "Sansan",
+      "name_en": "Sansan",
+      "market": "JP",
+      "role": "leader",
+      "industry": "software",
+      "category": "業務ソフト・クラウド",
+      "lang": "ja",
+      "tz": "Asia/Tokyo",
+      "ir_url": "https://ir.corp-sansan.com/en/ir.html",
+      "sources": [
+        {
+          "url": "https://ir.corp-sansan.com/en/ir/event.html",
+          "style": "calendar",
+          "next_only": true
+        }
+      ],
+      "about": "名刺の管理サービスで国内最大手。請求書の「Bill One」も伸びています。"
+    },
+    {
+      "id": "3994",
+      "name": "マネーフォワード",
+      "name_en": "Money Forward",
+      "market": "JP",
+      "role": "leader",
+      "industry": "software",
+      "category": "業務ソフト・クラウド",
+      "lang": "ja",
+      "tz": "Asia/Tokyo",
+      "ir_url": "https://www.moneyforward.com",
+      "sources": [
+        {
+          "url": "https://www.moneyforward.com"
+        }
+      ],
+      "manual": true,
+      "manual_reason": "会社のサイトが自動取得を断っているか、予定のページから決算日を機械で読めないため、Yahoo Finance の予定日と、会社の発表の確認（manual_dates.json）で補う（2026-12-26 確認）",
+      "about": "会社向けのネット会計と、家計簿アプリの会社です。"
+    },
+    {
+      "id": "4478",
+      "name": "freee",
+      "name_en": "freee",
+      "market": "JP",
+      "role": "leader",
+      "industry": "software",
+      "category": "業務ソフト・クラウド",
+      "lang": "ja",
+      "tz": "Asia/Tokyo",
+      "ir_url": "https://corp.freee.co.jp/ir/",
+      "sources": [
+        {
+          "url": "https://corp.freee.co.jp/ir/"
+        }
+      ],
+      "manual": true,
+      "manual_reason": "会社のサイトが自動取得を断っているか、予定のページから決算日を機械で読めないため、Yahoo Finance の予定日と、会社の発表の確認（manual_dates.json）で補う（2026-12-26 確認）",
+      "about": "個人事業主と中小企業向けの、ネット会計と人事のソフトの会社です。"
+    },
+    {
+      "id": "3923",
+      "name": "ラクス",
+      "name_en": "Rakus",
+      "market": "JP",
+      "role": "leader",
+      "industry": "software",
+      "category": "業務ソフト・クラウド",
+      "lang": "ja",
+      "tz": "Asia/Tokyo",
+      "ir_url": "https://www.rakus.co.jp/ir/",
+      "sources": [
+        {
+          "url": "https://www.rakus.co.jp/ir/ir-calendar/",
+          "render": true,
+          "next_only": true
+        }
+      ],
+      "about": "経費精算の「楽楽精算」など、経理の仕事を楽にするクラウドサービスの大手です。"
+    },
+    {
+      "id": "4776",
+      "name": "サイボウズ",
+      "name_en": "Cybozu",
+      "market": "JP",
+      "role": "leader",
+      "industry": "software",
+      "category": "業務ソフト・クラウド",
+      "lang": "ja",
+      "tz": "Asia/Tokyo",
+      "ir_url": "https://cybozu.co.jp",
+      "sources": [
+        {
+          "url": "https://cybozu.co.jp"
+        }
+      ],
+      "manual": true,
+      "manual_reason": "会社のサイトが自動取得を断っているか、予定のページから決算日を機械で読めないため、Yahoo Finance の予定日と、会社の発表の確認（manual_dates.json）で補う（2026-12-26 確認）",
+      "about": "グループウェアと、仕事のアプリを自分で作れる「キントーン」の会社です。"
+    },
+    {
+      "id": "4432",
+      "name": "ウイングアーク1st",
+      "name_en": "WingArc1st",
+      "market": "JP",
+      "role": "leader",
+      "industry": "software",
+      "category": "業務ソフト・クラウド",
+      "lang": "ja",
+      "tz": "Asia/Tokyo",
+      "ir_url": "https://www.wingarc.com",
+      "sources": [
+        {
+          "url": "https://www.wingarc.com"
+        }
+      ],
+      "manual": true,
+      "manual_reason": "会社のサイトが自動取得を断っているか、予定のページから決算日を機械で読めないため、Yahoo Finance の予定日と、会社の発表の確認（manual_dates.json）で補う（2026-12-26 確認）",
+      "about": "帳票をつくるソフトで国内最大手。会社のデータを見やすくするソフトも手がけます。"
+    },
+    {
+      "id": "9928",
+      "name": "ミロク情報サービス",
+      "name_en": "Miroku Jyoho Service",
+      "market": "JP",
+      "role": "leader",
+      "industry": "software",
+      "category": "業務ソフト・クラウド",
+      "lang": "ja",
+      "tz": "Asia/Tokyo",
+      "ir_url": "https://www.mjs.co.jp",
+      "sources": [
+        {
+          "url": "https://www.mjs.co.jp"
+        }
+      ],
+      "manual": true,
+      "manual_reason": "会社のサイトが自動取得を断っているか、予定のページから決算日を機械で読めないため、Yahoo Finance の予定日と、会社の発表の確認（manual_dates.json）で補う（2026-12-26 確認）",
+      "about": "会計事務所と中小企業向けの、会計ソフトの会社です。"
+    },
+    {
+      "id": "9746",
+      "name": "TKC",
+      "name_en": "TKC",
+      "market": "JP",
+      "role": "leader",
+      "industry": "software",
+      "category": "業務ソフト・クラウド",
+      "lang": "ja",
+      "tz": "Asia/Tokyo",
+      "ir_url": "https://www.tkc.jp/ir/",
+      "sources": [
+        {
+          "url": "https://www.tkc.jp/ir/"
+        }
+      ],
+      "manual": true,
+      "manual_reason": "会社のサイトが自動取得を断っているか、予定のページから決算日を機械で読めないため、Yahoo Finance の予定日と、会社の発表の確認（manual_dates.json）で補う（2026-12-26 確認）",
+      "about": "税理士・会計事務所と、市区町村向けのシステムの会社です。"
+    },
+    {
+      "id": "4431",
+      "name": "スマレジ",
+      "name_en": "Smaregi",
+      "market": "JP",
+      "role": "leader",
+      "industry": "software",
+      "category": "業務ソフト・クラウド",
+      "lang": "ja",
+      "tz": "Asia/Tokyo",
+      "ir_url": "https://corp.smaregi.jp",
+      "sources": [
+        {
+          "url": "https://corp.smaregi.jp"
+        }
+      ],
+      "manual": true,
+      "manual_reason": "会社のサイトが自動取得を断っているか、予定のページから決算日を機械で読めないため、Yahoo Finance の予定日と、会社の発表の確認（manual_dates.json）で補う（2026-12-26 確認）",
+      "about": "タブレットで使うレジのサービス。飲食店や小売店に広がっています。"
+    },
+    {
+      "id": "4071",
+      "name": "プラスアルファ・コンサルティング",
+      "name_en": "Plus Alpha Consulting",
+      "market": "JP",
+      "role": "leader",
+      "industry": "software",
+      "category": "業務ソフト・クラウド",
+      "lang": "ja",
+      "tz": "Asia/Tokyo",
+      "ir_url": "https://www.pa-consul.co.jp",
+      "sources": [
+        {
+          "url": "https://www.pa-consul.co.jp"
+        }
+      ],
+      "manual": true,
+      "manual_reason": "会社のサイトが自動取得を断っているか、予定のページから決算日を機械で読めないため、Yahoo Finance の予定日と、会社の発表の確認（manual_dates.json）で補う（2026-12-26 確認）",
+      "about": "社員の適性や配置をデータで管理する「タレントパレット」の会社です。"
+    },
+    {
+      "id": "4828",
+      "name": "ビジネスエンジニアリング",
+      "name_en": "Business Engineering",
+      "market": "JP",
+      "role": "leader",
+      "industry": "software",
+      "category": "業務ソフト・クラウド",
+      "lang": "ja",
+      "tz": "Asia/Tokyo",
+      "ir_url": "https://www.b-en-g.co.jp",
+      "sources": [
+        {
+          "url": "https://www.b-en-g.co.jp"
+        }
+      ],
+      "manual": true,
+      "manual_reason": "会社のサイトが自動取得を断っているか、予定のページから決算日を機械で読めないため、Yahoo Finance の予定日と、会社の発表の確認（manual_dates.json）で補う（2026-12-26 確認）",
+      "about": "製造業向けの生産管理ソフト「mcframe」の会社です。"
+    },
+    {
+      "id": "4480",
+      "name": "メドレー",
+      "name_en": "Medley",
+      "market": "JP",
+      "role": "leader",
+      "industry": "software",
+      "category": "業務ソフト・クラウド",
+      "lang": "ja",
+      "tz": "Asia/Tokyo",
+      "ir_url": "https://www.medley.jp/ir/governance/",
+      "sources": [
+        {
+          "url": "https://www.medley.jp/ir/calendar/",
+          "render": true,
+          "next_only": true
+        }
+      ],
+      "about": "医療と介護の人材採用サイトと、病院・診療所向けのシステムの会社です。"
+    },
+    {
+      "id": "2158",
+      "name": "FRONTEO",
+      "name_en": "FRONTEO",
+      "market": "JP",
+      "role": "leader",
+      "industry": "software",
+      "category": "業務ソフト・クラウド",
+      "lang": "ja",
+      "tz": "Asia/Tokyo",
+      "ir_url": "https://www.fronteo.com/ir/?hsLang=ja",
+      "sources": [
+        {
+          "url": "https://www.fronteo.com/ir/?hsLang=ja"
+        }
+      ],
+      "manual": true,
+      "manual_reason": "会社のサイトが自動取得を断っているか、予定のページから決算日を機械で読めないため、Yahoo Finance の予定日と、会社の発表の確認（manual_dates.json）で補う（2026-12-26 確認）",
+      "about": "文章を読み解くAIの会社。裁判の証拠調べや、創薬の支援に使われています。"
+    },
+    {
+      "id": "4165",
+      "name": "プレイド",
+      "name_en": "PLAID",
+      "market": "JP",
+      "role": "leader",
+      "industry": "software",
+      "category": "業務ソフト・クラウド",
+      "lang": "ja",
+      "tz": "Asia/Tokyo",
+      "ir_url": "https://plaid.co.jp/ir/",
+      "sources": [
+        {
+          "url": "https://plaid.co.jp/ir/calendar/",
+          "style": "calendar",
+          "next_only": true
+        }
+      ],
+      "about": "ホームページの訪問者に合わせて案内を変える「カルテ」の会社です。"
+    },
+    {
+      "id": "4448",
+      "name": "kubell",
+      "name_en": "kubell",
+      "market": "JP",
+      "role": "leader",
+      "industry": "software",
+      "category": "業務ソフト・クラウド",
+      "lang": "ja",
+      "tz": "Asia/Tokyo",
+      "ir_url": "https://www.kubell.com/ir/",
+      "sources": [
+        {
+          "url": "https://www.kubell.com/ir/"
+        }
+      ],
+      "manual": true,
+      "manual_reason": "会社のサイトが自動取得を断っているか、予定のページから決算日を機械で読めないため、Yahoo Finance の予定日と、会社の発表の確認（manual_dates.json）で補う（2026-12-26 確認）",
+      "about": "ビジネスチャット「Chatwork」の会社。中小企業の事務の代行にも広げています。"
+    },
+    {
+      "id": "4397",
+      "name": "チームスピリット",
+      "name_en": "TeamSpirit",
+      "market": "JP",
+      "role": "leader",
+      "industry": "software",
+      "category": "業務ソフト・クラウド",
+      "lang": "ja",
+      "tz": "Asia/Tokyo",
+      "ir_url": "https://www.teamspirit.co.jp",
+      "sources": [
+        {
+          "url": "https://www.teamspirit.co.jp"
+        }
+      ],
+      "manual": true,
+      "manual_reason": "会社のサイトが自動取得を断っているか、予定のページから決算日を機械で読めないため、Yahoo Finance の予定日と、会社の発表の確認（manual_dates.json）で補う（2026-12-26 確認）",
+      "about": "勤怠の管理と経費精算をまとめたクラウドサービスの会社です。"
+    },
+    {
+      "id": "3983",
+      "name": "オロ",
+      "name_en": "oRo",
+      "market": "JP",
+      "role": "leader",
+      "industry": "software",
+      "category": "業務ソフト・クラウド",
+      "lang": "ja",
+      "tz": "Asia/Tokyo",
+      "ir_url": "https://www.oro.com",
+      "sources": [
+        {
+          "url": "https://www.oro.com/ja/ir/calendar/",
+          "next_only": true
+        }
+      ],
+      "about": "広告会社やIT企業向けの業務管理ソフト「ZAC」と、ネット広告の支援の会社です。"
+    },
+    {
+      "id": "4058",
+      "name": "トヨクモ",
+      "name_en": "Toyokumo",
+      "market": "JP",
+      "role": "leader",
+      "industry": "software",
+      "category": "業務ソフト・クラウド",
+      "lang": "ja",
+      "tz": "Asia/Tokyo",
+      "ir_url": "https://toyokumo.co.jp/ir",
+      "sources": [
+        {
+          "url": "https://toyokumo.co.jp/ir/calendar",
+          "next_only": true
+        }
+      ],
+      "about": "災害のときの安否確認サービスと、キントーンとつなぐサービスの会社です。"
+    },
+    {
+      "id": "3921",
+      "name": "ネオジャパン",
+      "name_en": "NEOJAPAN",
+      "market": "JP",
+      "role": "leader",
+      "industry": "software",
+      "category": "業務ソフト・クラウド",
+      "lang": "ja",
+      "tz": "Asia/Tokyo",
+      "ir_url": "https://www.neo.co.jp/ir/",
+      "sources": [
+        {
+          "url": "https://www.neo.co.jp/ir/"
+        }
+      ],
+      "manual": true,
+      "manual_reason": "会社のサイトが自動取得を断っているか、予定のページから決算日を機械で読めないため、Yahoo Finance の予定日と、会社の発表の確認（manual_dates.json）で補う（2026-12-26 確認）",
+      "about": "グループウェア「デスクネッツ」の会社です。"
+    },
+    {
+      "id": "4419",
+      "name": "Finatextホールディングス",
+      "name_en": "Finatext Holdings",
+      "market": "JP",
+      "role": "leader",
+      "industry": "software",
+      "category": "業務ソフト・クラウド",
+      "lang": "ja",
+      "tz": "Asia/Tokyo",
+      "ir_url": "https://hd.finatext.com",
+      "sources": [
+        {
+          "url": "https://hd.finatext.com"
+        }
+      ],
+      "manual": true,
+      "manual_reason": "会社のサイトが自動取得を断っているか、予定のページから決算日を機械で読めないため、Yahoo Finance の予定日と、会社の発表の確認（manual_dates.json）で補う（2026-12-26 確認）",
+      "about": "証券や保険、貸付のしくみを、クラウドで金融機関や企業に提供する会社です。"
+    },
+    {
+      "id": "664A",
+      "name": "TOKIUM",
+      "name_en": "TOKIUM",
+      "market": "JP",
+      "role": "leader",
+      "industry": "software",
+      "category": "業務ソフト・クラウド",
+      "lang": "ja",
+      "tz": "Asia/Tokyo",
+      "ir_url": "https://www.keihi.com",
+      "sources": [
+        {
+          "url": "https://www.keihi.com"
+        }
+      ],
+      "manual": true,
+      "manual_reason": "会社のサイトが自動取得を断っているか、予定のページから決算日を機械で読めないため、Yahoo Finance の予定日と、会社の発表の確認（manual_dates.json）で補う（2026-12-26 確認）",
+      "estimate": false,
+      "about": "請求書と経費の処理を代わりに行うサービス。2026年11月に上場しました。"
+    },
+    {
+      "id": "660A",
+      "name": "RECEPTIONIST",
+      "name_en": "RECEPTIONIST",
+      "market": "JP",
+      "role": "leader",
+      "industry": "software",
+      "category": "業務ソフト・クラウド",
+      "lang": "ja",
+      "tz": "Asia/Tokyo",
+      "ir_url": "https://receptionist.co.jp",
+      "sources": [
+        {
+          "url": "https://receptionist.co.jp"
+        }
+      ],
+      "manual": true,
+      "manual_reason": "会社のサイトが自動取得を断っているか、予定のページから決算日を機械で読めないため、Yahoo Finance の予定日と、会社の発表の確認（manual_dates.json）で補う（2026-12-26 確認）",
+      "estimate": false,
+      "about": "会社の受付をタブレットで行うクラウドサービス。2026年11月に上場しました。"
+    },
+    {
+      "id": "688A",
+      "name": "コネクティ",
+      "name_en": "Connecty",
+      "market": "JP",
+      "role": "leader",
+      "industry": "software",
+      "category": "業務ソフト・クラウド",
+      "lang": "ja",
+      "tz": "Asia/Tokyo",
+      "ir_url": "https://www.connecty.co.jp",
+      "sources": [
+        {
+          "url": "https://www.connecty.co.jp"
+        }
+      ],
+      "manual": true,
+      "manual_reason": "会社のサイトが自動取得を断っているか、予定のページから決算日を機械で読めないため、Yahoo Finance の予定日と、会社の発表の確認（manual_dates.json）で補う（2026-12-26 確認）",
+      "estimate": false,
+      "about": "会社のホームページと顧客データを管理するソフトの会社。2026年12月に上場しました。"
+    },
+    {
+      "id": "SNPS",
+      "name": "シノプシス",
+      "name_en": "Synopsys",
+      "market": "US",
+      "role": "leader",
+      "industry": "software",
+      "category": "設計・業界向けソフト",
+      "lang": "en",
+      "tz": "America/New_York",
+      "usual_time": "16:05",
+      "ir_url": "https://www.synopsys.com",
+      "sources": [
+        {
+          "url": "https://www.synopsys.com"
+        }
+      ],
+      "manual": true,
+      "manual_reason": "会社のサイトが自動取得を断っているか、予定のページから決算日を機械で読めないため、Yahoo Finance の予定日と、会社の発表の確認（manual_dates.json）で補う（2026-12-26 確認）",
+      "about": "半導体の回路を設計するソフトの世界大手。AI半導体をつくる会社がみな使い、2025年に解析ソフトのアンシスを買収しました。"
+    },
+    {
+      "id": "CDNS",
+      "name": "ケイデンス・デザイン・システムズ",
+      "name_en": "Cadence Design Systems",
+      "market": "US",
+      "role": "leader",
+      "industry": "software",
+      "category": "設計・業界向けソフト",
+      "lang": "en",
+      "tz": "America/New_York",
+      "usual_time": "16:05",
+      "ir_url": "https://www.cadence.com",
+      "sources": [
+        {
+          "url": "https://www.cadence.com"
+        }
+      ],
+      "manual": true,
+      "manual_reason": "会社のサイトが自動取得を断っているか、予定のページから決算日を機械で読めないため、Yahoo Finance の予定日と、会社の発表の確認（manual_dates.json）で補う（2026-12-26 確認）",
+      "about": "半導体や電子基板の設計ソフトで、シノプシスと並ぶ大手です。"
+    },
+    {
+      "id": "ADSK",
+      "name": "オートデスク",
+      "name_en": "Autodesk",
+      "market": "US",
+      "role": "leader",
+      "industry": "software",
+      "category": "設計・業界向けソフト",
+      "lang": "en",
+      "tz": "America/New_York",
+      "usual_time": "16:05",
+      "ir_url": "https://www.autodesk.com",
+      "sources": [
+        {
+          "url": "https://www.autodesk.com"
+        }
+      ],
+      "manual": true,
+      "manual_reason": "会社のサイトが自動取得を断っているか、予定のページから決算日を機械で読めないため、Yahoo Finance の予定日と、会社の発表の確認（manual_dates.json）で補う（2026-12-26 確認）",
+      "about": "建物や機械の設計図をかくソフト「オートキャド」の会社です。"
+    },
+    {
+      "id": "ROP",
+      "name": "ローパー・テクノロジーズ",
+      "name_en": "Roper Technologies",
+      "market": "US",
+      "role": "leader",
+      "industry": "software",
+      "category": "設計・業界向けソフト",
+      "lang": "en",
+      "tz": "America/New_York",
+      "usual_time": "06:55",
+      "ir_url": "https://www.ropertech.com",
+      "sources": [
+        {
+          "url": "https://www.ropertech.com"
+        }
+      ],
+      "manual": true,
+      "manual_reason": "会社のサイトが自動取得を断っているか、予定のページから決算日を機械で読めないため、Yahoo Finance の予定日と、会社の発表の確認（manual_dates.json）で補う（2026-12-26 確認）",
+      "about": "病院や保険、学校など、業界ごとの業務ソフトの会社を次々に買って育てる米国の会社です。"
+    },
+    {
+      "id": "TYL",
+      "name": "タイラー・テクノロジーズ",
+      "name_en": "Tyler Technologies",
+      "market": "US",
+      "role": "leader",
+      "industry": "software",
+      "category": "設計・業界向けソフト",
+      "lang": "en",
+      "tz": "America/New_York",
+      "usual_time": "16:15",
+      "ir_url": "https://www.tylertech.com",
+      "sources": [
+        {
+          "url": "https://www.tylertech.com"
+        }
+      ],
+      "manual": true,
+      "manual_reason": "会社のサイトが自動取得を断っているか、予定のページから決算日を機械で読めないため、Yahoo Finance の予定日と、会社の発表の確認（manual_dates.json）で補う（2026-12-26 確認）",
+      "about": "米国の市や州、裁判所などの役所向けのソフトの最大手です。"
+    },
+    {
+      "id": "VEEV",
+      "name": "ヴィーバ・システムズ",
+      "name_en": "Veeva Systems",
+      "market": "US",
+      "role": "leader",
+      "industry": "software",
+      "category": "設計・業界向けソフト",
+      "lang": "en",
+      "tz": "America/New_York",
+      "usual_time": "16:05",
+      "ir_url": "https://www.veeva.com",
+      "sources": [
+        {
+          "url": "https://www.veeva.com"
+        }
+      ],
+      "manual": true,
+      "manual_reason": "会社のサイトが自動取得を断っているか、予定のページから決算日を機械で読めないため、Yahoo Finance の予定日と、会社の発表の確認（manual_dates.json）で補う（2026-12-26 確認）",
+      "about": "製薬会社の営業と治験の管理に使われるソフトの会社です。"
+    },
+    {
+      "id": "GWRE",
+      "name": "ガイドワイヤ・ソフトウェア",
+      "name_en": "Guidewire Software",
+      "market": "US",
+      "role": "leader",
+      "industry": "software",
+      "category": "設計・業界向けソフト",
+      "lang": "en",
+      "tz": "America/New_York",
+      "usual_time": "16:15",
+      "ir_url": "https://www.guidewire.com",
+      "sources": [
+        {
+          "url": "https://www.guidewire.com"
+        }
+      ],
+      "manual": true,
+      "manual_reason": "会社のサイトが自動取得を断っているか、予定のページから決算日を機械で読めないため、Yahoo Finance の予定日と、会社の発表の確認（manual_dates.json）で補う（2026-12-26 確認）",
+      "about": "損害保険会社の契約と支払いを管理するソフトの大手です。"
+    },
+    {
+      "id": "MANH",
+      "name": "マンハッタン・アソシエイツ",
+      "name_en": "Manhattan Associates",
+      "market": "US",
+      "role": "leader",
+      "industry": "software",
+      "category": "設計・業界向けソフト",
+      "lang": "en",
+      "tz": "America/New_York",
+      "usual_time": "16:05",
+      "ir_url": "https://www.manh.com",
+      "sources": [
+        {
+          "url": "https://www.manh.com"
+        }
+      ],
+      "manual": true,
+      "manual_reason": "会社のサイトが自動取得を断っているか、予定のページから決算日を機械で読めないため、Yahoo Finance の予定日と、会社の発表の確認（manual_dates.json）で補う（2026-12-26 確認）",
+      "about": "倉庫と配送を管理するソフトの大手。小売や物流の会社が使います。"
+    },
+    {
+      "id": "PCOR",
+      "name": "プロコア・テクノロジーズ",
+      "name_en": "Procore Technologies",
+      "market": "US",
+      "role": "leader",
+      "industry": "software",
+      "category": "設計・業界向けソフト",
+      "lang": "en",
+      "tz": "America/New_York",
+      "usual_time": "16:05",
+      "ir_url": "https://www.procore.com",
+      "sources": [
+        {
+          "url": "https://www.procore.com"
+        }
+      ],
+      "manual": true,
+      "manual_reason": "会社のサイトが自動取得を断っているか、予定のページから決算日を機械で読めないため、Yahoo Finance の予定日と、会社の発表の確認（manual_dates.json）で補う（2026-12-26 確認）",
+      "about": "建設の現場の図面と費用、工程を管理するソフトの会社です。"
+    },
+    {
+      "id": "BSY",
+      "name": "ベントレー・システムズ",
+      "name_en": "Bentley Systems",
+      "market": "US",
+      "role": "leader",
+      "industry": "software",
+      "category": "設計・業界向けソフト",
+      "lang": "en",
+      "tz": "America/New_York",
+      "usual_time": "07:00",
+      "ir_url": "https://www.bentley.com",
+      "sources": [
+        {
+          "url": "https://www.bentley.com"
+        }
+      ],
+      "manual": true,
+      "manual_reason": "会社のサイトが自動取得を断っているか、予定のページから決算日を機械で読めないため、Yahoo Finance の予定日と、会社の発表の確認（manual_dates.json）で補う（2026-12-26 確認）",
+      "about": "道路や橋、鉄道、送電網などを設計するソフトの会社です。"
+    },
+    {
+      "id": "APPF",
+      "name": "アップフォリオ",
+      "name_en": "AppFolio",
+      "market": "US",
+      "role": "leader",
+      "industry": "software",
+      "category": "設計・業界向けソフト",
+      "lang": "en",
+      "tz": "America/New_York",
+      "usual_time": "16:05",
+      "ir_url": "https://www.appfolio.com",
+      "sources": [
+        {
+          "url": "https://www.appfolio.com"
+        }
+      ],
+      "manual": true,
+      "manual_reason": "会社のサイトが自動取得を断っているか、予定のページから決算日を機械で読めないため、Yahoo Finance の予定日と、会社の発表の確認（manual_dates.json）で補う（2026-12-26 確認）",
+      "about": "賃貸の物件を管理する会社向けのソフトの、米国の会社です。"
+    },
+    {
+      "id": "FICO",
+      "name": "フェア・アイザック（FICO）",
+      "name_en": "Fair Isaac",
+      "market": "US",
+      "role": "leader",
+      "industry": "software",
+      "category": "設計・業界向けソフト",
+      "lang": "en",
+      "tz": "America/New_York",
+      "usual_time": "16:15",
+      "ir_url": "https://www.fico.com",
+      "sources": [
+        {
+          "url": "https://www.fico.com"
+        }
+      ],
+      "manual": true,
+      "manual_reason": "会社のサイトが自動取得を断っているか、予定のページから決算日を機械で読めないため、Yahoo Finance の予定日と、会社の発表の確認（manual_dates.json）で補う（2026-12-26 確認）",
+      "about": "米国のローン審査で使われる信用の点数「FICOスコア」の会社です。"
+    },
+    {
+      "id": "SSNC",
+      "name": "SS&Cテクノロジーズ",
+      "name_en": "SS&C Technologies",
+      "market": "US",
+      "role": "leader",
+      "industry": "software",
+      "category": "設計・業界向けソフト",
+      "lang": "en",
+      "tz": "America/New_York",
+      "usual_time": "16:05",
+      "ir_url": "https://www.ssctech.com",
+      "sources": [
+        {
+          "url": "https://www.ssctech.com"
+        }
+      ],
+      "manual": true,
+      "manual_reason": "会社のサイトが自動取得を断っているか、予定のページから決算日を機械で読めないため、Yahoo Finance の予定日と、会社の発表の確認（manual_dates.json）で補う（2026-12-26 確認）",
+      "about": "投資会社や年金の、資産の計算と事務をまとめるソフトの会社です。"
+    },
+    {
+      "id": "FISV",
+      "name": "ファイサーブ",
+      "name_en": "Fiserv",
+      "market": "US",
+      "role": "leader",
+      "industry": "software",
+      "category": "設計・業界向けソフト",
+      "lang": "en",
+      "tz": "America/New_York",
+      "usual_time": "07:00",
+      "ir_url": "https://www.fiserv.com/",
+      "sources": [
+        {
+          "url": "https://www.fiserv.com/"
+        }
+      ],
+      "manual": true,
+      "manual_reason": "会社のサイトが自動取得を断っているか、予定のページから決算日を機械で読めないため、Yahoo Finance の予定日と、会社の発表の確認（manual_dates.json）で補う（2026-12-26 確認）",
+      "about": "米国の銀行のシステムと、店のカード払いの端末「クローバー」の会社です。"
+    },
+    {
+      "id": "FIS",
+      "name": "FIS",
+      "name_en": "Fidelity National Information Services",
+      "market": "US",
+      "role": "leader",
+      "industry": "software",
+      "category": "設計・業界向けソフト",
+      "lang": "en",
+      "tz": "America/New_York",
+      "usual_time": "07:00",
+      "ir_url": "https://www.fisglobal.com",
+      "sources": [
+        {
+          "url": "https://www.fisglobal.com"
+        }
+      ],
+      "manual": true,
+      "manual_reason": "会社のサイトが自動取得を断っているか、予定のページから決算日を機械で読めないため、Yahoo Finance の予定日と、会社の発表の確認（manual_dates.json）で補う（2026-12-26 確認）",
+      "about": "銀行の勘定系のシステムと、カードの発行を支える米国の会社です。"
+    },
+    {
+      "id": "DOCS",
+      "name": "ドクシミティ",
+      "name_en": "Doximity",
+      "market": "US",
+      "role": "leader",
+      "industry": "software",
+      "category": "設計・業界向けソフト",
+      "lang": "en",
+      "tz": "America/New_York",
+      "usual_time": "16:05",
+      "ir_url": "https://www.doximity.com",
+      "sources": [
+        {
+          "url": "https://www.doximity.com"
+        }
+      ],
+      "manual": true,
+      "manual_reason": "会社のサイトが自動取得を断っているか、予定のページから決算日を機械で読めないため、Yahoo Finance の予定日と、会社の発表の確認（manual_dates.json）で補う（2026-12-26 確認）",
+      "about": "米国の医師が使う会員制サイト。製薬会社の広告が主な収入です。"
+    },
+    {
+      "id": "TEM",
+      "name": "テンパスAI",
+      "name_en": "Tempus AI",
+      "market": "US",
+      "role": "leader",
+      "industry": "software",
+      "category": "設計・業界向けソフト",
+      "lang": "en",
+      "tz": "America/New_York",
+      "usual_time": "16:05",
+      "ir_url": "https://www.tempus.com",
+      "sources": [
+        {
+          "url": "https://www.tempus.com"
+        }
+      ],
+      "manual": true,
+      "manual_reason": "会社のサイトが自動取得を断っているか、予定のページから決算日を機械で読めないため、Yahoo Finance の予定日と、会社の発表の確認（manual_dates.json）で補う（2026-12-26 確認）",
+      "about": "がんなどの検査のデータをAIで調べ、治療選びと薬の開発を助ける会社です。"
+    },
+    {
+      "id": "TRI",
+      "name": "トムソン・ロイター",
+      "name_en": "Thomson Reuters",
+      "market": "INTL",
+      "role": "leader",
+      "industry": "software",
+      "category": "設計・業界向けソフト",
+      "lang": "en",
+      "tz": "America/New_York",
+      "usual_time": "06:30",
+      "ir_url": "https://www.thomsonreuters.com",
+      "sources": [
+        {
+          "url": "https://www.thomsonreuters.com"
+        }
+      ],
+      "manual": true,
+      "manual_reason": "会社のサイトが自動取得を断っているか、予定のページから決算日を機械で読めないため、Yahoo Finance の予定日と、会社の発表の確認（manual_dates.json）で補う（2026-12-26 確認）",
+      "about": "弁護士や税理士が使う調べもののサービスの大手。ロイター通信の親会社です。"
+    },
+    {
+      "id": "DSY.PA",
+      "name": "ダッソー・システムズ",
+      "name_en": "Dassault Systèmes",
+      "market": "INTL",
+      "role": "leader",
+      "industry": "software",
+      "category": "設計・業界向けソフト",
+      "lang": "en",
+      "tz": "Europe/Paris",
+      "usual_time": "07:00",
+      "ir_url": "https://www.3ds.com",
+      "sources": [
+        {
+          "url": "https://www.3ds.com"
+        }
+      ],
+      "manual": true,
+      "manual_reason": "会社のサイトが自動取得を断っているか、予定のページから決算日を機械で読めないため、Yahoo Finance の予定日と、会社の発表の確認（manual_dates.json）で補う（2026-12-26 確認）",
+      "about": "飛行機や車を立体で設計するソフト「CATIA」の、フランスの会社です。"
+    },
+    {
+      "id": "NEM.DE",
+      "name": "ネメチェック",
+      "name_en": "Nemetschek",
+      "market": "INTL",
+      "role": "leader",
+      "industry": "software",
+      "category": "設計・業界向けソフト",
+      "lang": "en",
+      "tz": "Europe/Berlin",
+      "usual_time": "07:00",
+      "ir_url": "https://www.nemetschek.com",
+      "sources": [
+        {
+          "url": "https://www.nemetschek.com"
+        }
+      ],
+      "manual": true,
+      "manual_reason": "会社のサイトが自動取得を断っているか、予定のページから決算日を機械で読めないため、Yahoo Finance の予定日と、会社の発表の確認（manual_dates.json）で補う（2026-12-26 確認）",
+      "about": "建物の設計と工事の管理のソフトの、ドイツの大手です。"
+    },
+    {
+      "id": "WTC.AX",
+      "name": "ワイズテック・グローバル",
+      "name_en": "WiseTech Global",
+      "market": "INTL",
+      "role": "leader",
+      "industry": "software",
+      "category": "設計・業界向けソフト",
+      "lang": "en",
+      "tz": "Australia/Sydney",
+      "usual_time": "08:30",
+      "ir_url": "https://www.wisetechglobal.com",
+      "sources": [
+        {
+          "url": "https://www.wisetechglobal.com"
+        }
+      ],
+      "manual": true,
+      "manual_reason": "会社のサイトが自動取得を断っているか、予定のページから決算日を機械で読めないため、Yahoo Finance の予定日と、会社の発表の確認（manual_dates.json）で補う（2026-12-26 確認）",
+      "about": "国際的な荷物の輸送と通関を管理するソフトの会社。オーストラリアに上場しています。"
+    },
+    {
+      "id": "CSU.TO",
+      "name": "コンステレーション・ソフトウェア",
+      "name_en": "Constellation Software",
+      "market": "INTL",
+      "role": "leader",
+      "industry": "software",
+      "category": "設計・業界向けソフト",
+      "lang": "en",
+      "tz": "America/Toronto",
+      "usual_time": "17:00",
+      "ir_url": "https://www.csisoftware.com",
+      "sources": [
+        {
+          "url": "https://www.csisoftware.com"
+        }
+      ],
+      "manual": true,
+      "manual_reason": "会社のサイトが自動取得を断っているか、予定のページから決算日を機械で読めないため、Yahoo Finance の予定日と、会社の発表の確認（manual_dates.json）で補う（2026-12-26 確認）",
+      "about": "小さな業界向けソフトの会社を、世界で数多く買い集めるカナダの会社です。"
+    },
+    {
+      "id": "REL.L",
+      "name": "レレックス",
+      "name_en": "RELX",
+      "market": "INTL",
+      "role": "leader",
+      "industry": "software",
+      "category": "設計・業界向けソフト",
+      "lang": "en",
+      "tz": "Europe/London",
+      "usual_time": "07:00",
+      "ir_url": "https://www.relx.com",
+      "sources": [
+        {
+          "url": "https://www.relx.com"
+        }
+      ],
+      "manual": true,
+      "manual_reason": "会社のサイトが自動取得を断っているか、予定のページから決算日を機械で読めないため、Yahoo Finance の予定日と、会社の発表の確認（manual_dates.json）で補う（2026-12-26 確認）",
+      "about": "論文や法律のデータベースと、保険会社向けのデータの英国の大手です。"
+    },
+    {
+      "id": "7595",
+      "name": "アルゴグラフィックス",
+      "name_en": "Argo Graphics",
+      "market": "JP",
+      "role": "leader",
+      "industry": "software",
+      "category": "設計・業界向けソフト",
+      "lang": "ja",
+      "tz": "Asia/Tokyo",
+      "ir_url": "https://corp.argo-graph.co.jp/ir/",
+      "sources": [
+        {
+          "url": "https://corp.argo-graph.co.jp/ir/"
+        }
+      ],
+      "manual": true,
+      "manual_reason": "会社のサイトが自動取得を断っているか、予定のページから決算日を機械で読めないため、Yahoo Finance の予定日と、会社の発表の確認（manual_dates.json）で補う（2026-12-26 確認）",
+      "about": "自動車や半導体の会社に、設計ソフトと計算用の機械を売り、使い方まで支える会社です。"
+    },
+    {
+      "id": "9742",
+      "name": "アイネス",
+      "name_en": "INES",
+      "market": "JP",
+      "role": "leader",
+      "industry": "software",
+      "category": "設計・業界向けソフト",
+      "lang": "ja",
+      "tz": "Asia/Tokyo",
+      "ir_url": "https://www.ines.co.jp/ir.html",
+      "sources": [
+        {
+          "url": "https://www.ines.co.jp/ir.html"
+        }
+      ],
+      "manual": true,
+      "manual_reason": "会社のサイトが自動取得を断っているか、予定のページから決算日を機械で読めないため、Yahoo Finance の予定日と、会社の発表の確認（manual_dates.json）で補う（2026-12-26 確認）",
+      "about": "市区町村の住民情報などのシステムをつくる会社です。"
+    },
+    {
+      "id": "5254",
+      "name": "Arent",
+      "name_en": "Arent",
+      "market": "JP",
+      "role": "leader",
+      "industry": "software",
+      "category": "設計・業界向けソフト",
+      "lang": "ja",
+      "tz": "Asia/Tokyo",
+      "ir_url": "https://arent.co.jp/ir/",
+      "sources": [
+        {
+          "url": "https://arent.co.jp/ir/calendar/",
+          "render": true,
+          "next_only": true
+        }
+      ],
+      "about": "建設の設計をデジタルに変えるシステムとソフトの会社です。"
+    },
+    {
+      "id": "3712",
+      "name": "情報企画",
+      "name_en": "Information Planning",
+      "market": "JP",
+      "role": "leader",
+      "industry": "software",
+      "category": "設計・業界向けソフト",
+      "lang": "ja",
+      "tz": "Asia/Tokyo",
+      "ir_url": "https://www.jyohokikaku.co.jp",
+      "sources": [
+        {
+          "url": "https://www.jyohokikaku.co.jp"
+        }
+      ],
+      "manual": true,
+      "manual_reason": "会社のサイトが自動取得を断っているか、予定のページから決算日を機械で読めないため、Yahoo Finance の予定日と、会社の発表の確認（manual_dates.json）で補う（2026-12-26 確認）",
+      "about": "銀行や信用金庫向けの、融資の審査を助けるシステムの会社です。"
+    },
+    {
+      "id": "SNOW",
+      "name": "スノーフレイク",
+      "name_en": "Snowflake",
+      "market": "US",
+      "role": "leader",
+      "industry": "software",
+      "category": "AI・データ・開発の道具",
+      "lang": "en",
+      "tz": "America/New_York",
+      "usual_time": "16:05",
+      "ir_url": "https://www.snowflake.com",
+      "sources": [
+        {
+          "url": "https://www.snowflake.com"
+        }
+      ],
+      "manual": true,
+      "manual_reason": "会社のサイトが自動取得を断っているか、予定のページから決算日を機械で読めないため、Yahoo Finance の予定日と、会社の発表の確認（manual_dates.json）で補う（2026-12-26 確認）",
+      "about": "会社のデータをネット上で一つに集め、分析やAIに使えるようにするサービスの大手です。"
+    },
+    {
+      "id": "DDOG",
+      "name": "データドッグ",
+      "name_en": "Datadog",
+      "market": "US",
+      "role": "leader",
+      "industry": "software",
+      "category": "AI・データ・開発の道具",
+      "lang": "en",
+      "tz": "America/New_York",
+      "usual_time": "07:00",
+      "ir_url": "https://www.datadoghq.com",
+      "sources": [
+        {
+          "url": "https://www.datadoghq.com"
+        }
+      ],
+      "manual": true,
+      "manual_reason": "会社のサイトが自動取得を断っているか、予定のページから決算日を機械で読めないため、Yahoo Finance の予定日と、会社の発表の確認（manual_dates.json）で補う（2026-12-26 確認）",
+      "about": "システムが正しく動いているかを見張るサービスの大手。AIの会社の利用が増えています。"
+    },
+    {
+      "id": "MDB",
+      "name": "モンゴDB",
+      "name_en": "MongoDB",
+      "market": "US",
+      "role": "leader",
+      "industry": "software",
+      "category": "AI・データ・開発の道具",
+      "lang": "en",
+      "tz": "America/New_York",
+      "usual_time": "16:05",
+      "ir_url": "https://www.mongodb.com",
+      "sources": [
+        {
+          "url": "https://www.mongodb.com"
+        }
+      ],
+      "manual": true,
+      "manual_reason": "会社のサイトが自動取得を断っているか、予定のページから決算日を機械で読めないため、Yahoo Finance の予定日と、会社の発表の確認（manual_dates.json）で補う（2026-12-26 確認）",
+      "about": "アプリ開発で広く使われるデータベースの会社です。"
+    },
+    {
+      "id": "TEAM",
+      "name": "アトラシアン",
+      "name_en": "Atlassian",
+      "market": "US",
+      "role": "leader",
+      "industry": "software",
+      "category": "AI・データ・開発の道具",
+      "lang": "en",
+      "tz": "America/New_York",
+      "usual_time": "16:05",
+      "ir_url": "https://www.atlassian.com",
+      "sources": [
+        {
+          "url": "https://www.atlassian.com"
+        }
+      ],
+      "manual": true,
+      "manual_reason": "会社のサイトが自動取得を断っているか、予定のページから決算日を機械で読めないため、Yahoo Finance の予定日と、会社の発表の確認（manual_dates.json）で補う（2026-12-26 確認）",
+      "about": "開発チームの作業を管理する「Jira（ジラ）」の会社です。"
+    },
+    {
+      "id": "DT",
+      "name": "ダイナトレース",
+      "name_en": "Dynatrace",
+      "market": "US",
+      "role": "leader",
+      "industry": "software",
+      "category": "AI・データ・開発の道具",
+      "lang": "en",
+      "tz": "America/New_York",
+      "usual_time": "07:00",
+      "ir_url": "https://www.dynatrace.com",
+      "sources": [
+        {
+          "url": "https://www.dynatrace.com"
+        }
+      ],
+      "manual": true,
+      "manual_reason": "会社のサイトが自動取得を断っているか、予定のページから決算日を機械で読めないため、Yahoo Finance の予定日と、会社の発表の確認（manual_dates.json）で補う（2026-12-26 確認）",
+      "about": "大きな会社のシステムの不具合を、AIで見つけるサービスの会社です。"
+    },
+    {
+      "id": "GTLB",
+      "name": "ギットラボ",
+      "name_en": "GitLab",
+      "market": "US",
+      "role": "leader",
+      "industry": "software",
+      "category": "AI・データ・開発の道具",
+      "lang": "en",
+      "tz": "America/New_York",
+      "usual_time": "16:05",
+      "ir_url": "https://about.gitlab.com",
+      "sources": [
+        {
+          "url": "https://about.gitlab.com"
+        }
+      ],
+      "manual": true,
+      "manual_reason": "会社のサイトが自動取得を断っているか、予定のページから決算日を機械で読めないため、Yahoo Finance の予定日と、会社の発表の確認（manual_dates.json）で補う（2026-12-26 確認）",
+      "about": "プログラムの開発から公開までを、一つにまとめた道具の会社です。"
+    },
+    {
+      "id": "FROG",
+      "name": "ジェイフロッグ",
+      "name_en": "JFrog",
+      "market": "US",
+      "role": "leader",
+      "industry": "software",
+      "category": "AI・データ・開発の道具",
+      "lang": "en",
+      "tz": "America/New_York",
+      "usual_time": "16:05",
+      "ir_url": "https://www.jfrog.com",
+      "sources": [
+        {
+          "url": "https://www.jfrog.com"
+        }
+      ],
+      "manual": true,
+      "manual_reason": "会社のサイトが自動取得を断っているか、予定のページから決算日を機械で読めないため、Yahoo Finance の予定日と、会社の発表の確認（manual_dates.json）で補う（2026-12-26 確認）",
+      "about": "完成したソフトの部品を保管し、安全に配るための道具の会社です。"
+    },
+    {
+      "id": "PATH",
+      "name": "ユーアイパス",
+      "name_en": "UiPath",
+      "market": "US",
+      "role": "leader",
+      "industry": "software",
+      "category": "AI・データ・開発の道具",
+      "lang": "en",
+      "tz": "America/New_York",
+      "usual_time": "16:05",
+      "ir_url": "https://www.uipath.com",
+      "sources": [
+        {
+          "url": "https://www.uipath.com"
+        }
+      ],
+      "manual": true,
+      "manual_reason": "会社のサイトが自動取得を断っているか、予定のページから決算日を機械で読めないため、Yahoo Finance の予定日と、会社の発表の確認（manual_dates.json）で補う（2026-12-26 確認）",
+      "about": "パソコンのくり返しの作業を自動にするソフト（RPA）の大手。日本でも多く使われています。"
+    },
+    {
+      "id": "AI",
+      "name": "C3.ai",
+      "name_en": "C3.ai",
+      "market": "US",
+      "role": "leader",
+      "industry": "software",
+      "category": "AI・データ・開発の道具",
+      "lang": "en",
+      "tz": "America/New_York",
+      "usual_time": "16:05",
+      "ir_url": "https://www.c3.ai",
+      "sources": [
+        {
+          "url": "https://www.c3.ai"
+        }
+      ],
+      "manual": true,
+      "manual_reason": "会社のサイトが自動取得を断っているか、予定のページから決算日を機械で読めないため、Yahoo Finance の予定日と、会社の発表の確認（manual_dates.json）で補う（2026-12-26 確認）",
+      "about": "工場や役所向けのAIソフトの会社です。"
+    },
+    {
+      "id": "SOUN",
+      "name": "サウンドハウンドAI",
+      "name_en": "SoundHound AI",
+      "market": "US",
+      "role": "leader",
+      "industry": "software",
+      "category": "AI・データ・開発の道具",
+      "lang": "en",
+      "tz": "America/New_York",
+      "usual_time": "16:05",
+      "ir_url": "https://www.soundhound.com",
+      "sources": [
+        {
+          "url": "https://www.soundhound.com"
+        }
+      ],
+      "manual": true,
+      "manual_reason": "会社のサイトが自動取得を断っているか、予定のページから決算日を機械で読めないため、Yahoo Finance の予定日と、会社の発表の確認（manual_dates.json）で補う（2026-12-26 確認）",
+      "about": "声を聞き取るAIの会社。車や、飲食店の注文の電話に使われています。"
+    },
+    {
+      "id": "BBAI",
+      "name": "ビッグベアAI",
+      "name_en": "BigBear.ai",
+      "market": "US",
+      "role": "leader",
+      "industry": "software",
+      "category": "AI・データ・開発の道具",
+      "lang": "en",
+      "tz": "America/New_York",
+      "usual_time": "16:15",
+      "ir_url": "https://bigbear.ai",
+      "sources": [
+        {
+          "url": "https://bigbear.ai"
+        }
+      ],
+      "manual": true,
+      "manual_reason": "会社のサイトが自動取得を断っているか、予定のページから決算日を機械で読めないため、Yahoo Finance の予定日と、会社の発表の確認（manual_dates.json）で補う（2026-12-26 確認）",
+      "about": "防衛や空港の警備向けのAIの会社です。"
+    },
+    {
+      "id": "DOCN",
+      "name": "デジタルオーシャン",
+      "name_en": "DigitalOcean",
+      "market": "US",
+      "role": "leader",
+      "industry": "software",
+      "category": "AI・データ・開発の道具",
+      "lang": "en",
+      "tz": "America/New_York",
+      "usual_time": "07:00",
+      "ir_url": "https://www.digitalocean.com",
+      "sources": [
+        {
+          "url": "https://www.digitalocean.com"
+        }
+      ],
+      "manual": true,
+      "manual_reason": "会社のサイトが自動取得を断っているか、予定のページから決算日を機械で読めないため、Yahoo Finance の予定日と、会社の発表の確認（manual_dates.json）で補う（2026-12-26 確認）",
+      "about": "開発者と小さな会社向けに、使いやすいクラウドを貸し出す会社です。"
+    },
+    {
+      "id": "NTNX",
+      "name": "ニュータニックス",
+      "name_en": "Nutanix",
+      "market": "US",
+      "role": "leader",
+      "industry": "software",
+      "category": "AI・データ・開発の道具",
+      "lang": "en",
+      "tz": "America/New_York",
+      "usual_time": "16:05",
+      "ir_url": "https://www.nutanix.com",
+      "sources": [
+        {
+          "url": "https://www.nutanix.com"
+        }
+      ],
+      "manual": true,
+      "manual_reason": "会社のサイトが自動取得を断っているか、予定のページから決算日を機械で読めないため、Yahoo Finance の予定日と、会社の発表の確認（manual_dates.json）で補う（2026-12-26 確認）",
+      "about": "社内のサーバーとクラウドを、同じように動かすためのソフトの会社です。"
+    },
+    {
+      "id": "FIG",
+      "name": "フィグマ",
+      "name_en": "Figma",
+      "market": "US",
+      "role": "leader",
+      "industry": "software",
+      "category": "AI・データ・開発の道具",
+      "lang": "en",
+      "tz": "America/New_York",
+      "usual_time": "16:05",
+      "ir_url": "https://www.figma.com",
+      "sources": [
+        {
+          "url": "https://www.figma.com"
+        }
+      ],
+      "manual": true,
+      "manual_reason": "会社のサイトが自動取得を断っているか、予定のページから決算日を機械で読めないため、Yahoo Finance の予定日と、会社の発表の確認（manual_dates.json）で補う（2026-12-26 確認）",
+      "about": "アプリや画面のデザインを、何人かで同時に作れる道具の会社。2025年に上場しました。"
+    },
+    {
+      "id": "PEGA",
+      "name": "ペガシステムズ",
+      "name_en": "Pegasystems",
+      "market": "US",
+      "role": "leader",
+      "industry": "software",
+      "category": "AI・データ・開発の道具",
+      "lang": "en",
+      "tz": "America/New_York",
+      "usual_time": "16:05",
+      "ir_url": "https://www.pega.com",
+      "sources": [
+        {
+          "url": "https://www.pega.com"
+        }
+      ],
+      "manual": true,
+      "manual_reason": "会社のサイトが自動取得を断っているか、予定のページから決算日を機械で読めないため、Yahoo Finance の予定日と、会社の発表の確認（manual_dates.json）で補う（2026-12-26 確認）",
+      "about": "銀行や保険会社の、顧客対応の手続きを自動にするソフトの会社です。"
+    },
+    {
+      "id": "CBRS",
+      "name": "セレブラス・システムズ",
+      "name_en": "Cerebras Systems",
+      "market": "US",
+      "role": "leader",
+      "industry": "software",
+      "category": "AI・データ・開発の道具",
+      "lang": "en",
+      "tz": "America/New_York",
+      "usual_time": "16:05",
+      "ir_url": "https://www.cerebras.ai",
+      "sources": [
+        {
+          "url": "https://www.cerebras.ai"
+        }
+      ],
+      "manual": true,
+      "manual_reason": "会社のサイトが自動取得を断っているか、予定のページから決算日を機械で読めないため、Yahoo Finance の予定日と、会社の発表の確認（manual_dates.json）で補う（2026-12-26 確認）",
+      "estimate": false,
+      "about": "とても大きなAI半導体と、それで動く計算サービスの会社。2026年5月に上場しました。"
+    },
+    {
+      "id": "KC",
+      "name": "キングソフト・クラウド（金山雲）",
+      "name_en": "Kingsoft Cloud",
+      "market": "INTL",
+      "role": "leader",
+      "industry": "software",
+      "category": "AI・データ・開発の道具",
+      "lang": "en",
+      "tz": "America/New_York",
+      "usual_time": "06:00",
+      "ir_url": "https://www.ksyun.com",
+      "sources": [
+        {
+          "url": "https://www.ksyun.com"
+        }
+      ],
+      "manual": true,
+      "manual_reason": "会社のサイトが自動取得を断っているか、予定のページから決算日を機械で読めないため、Yahoo Finance の予定日と、会社の発表の確認（manual_dates.json）で補う（2026-12-26 確認）",
+      "about": "中国のクラウドの会社。シャオミのグループの利用が多い会社です。"
+    },
+    {
+      "id": "AVPT",
+      "name": "アブポイント",
+      "name_en": "AvePoint",
+      "market": "US",
+      "role": "leader",
+      "industry": "software",
+      "category": "AI・データ・開発の道具",
+      "lang": "en",
+      "tz": "America/New_York",
+      "usual_time": "16:05",
+      "ir_url": "https://www.avepoint.com",
+      "sources": [
+        {
+          "url": "https://www.avepoint.com"
+        }
+      ],
+      "manual": true,
+      "manual_reason": "会社のサイトが自動取得を断っているか、予定のページから決算日を機械で読めないため、Yahoo Finance の予定日と、会社の発表の確認（manual_dates.json）で補う（2026-12-26 確認）",
+      "about": "マイクロソフトのクラウドに置いたデータを守り、整理するソフトの会社です。"
+    },
+    {
+      "id": "3993",
+      "name": "PKSHA Technology",
+      "name_en": "PKSHA Technology",
+      "market": "JP",
+      "role": "leader",
+      "industry": "software",
+      "category": "AI・データ・開発の道具",
+      "lang": "ja",
+      "tz": "Asia/Tokyo",
+      "ir_url": "https://www.pkshatech.com/ir/",
+      "sources": [
+        {
+          "url": "https://www.pkshatech.com/ir/"
+        }
+      ],
+      "manual": true,
+      "manual_reason": "会社のサイトが自動取得を断っているか、予定のページから決算日を機械で読めないため、Yahoo Finance の予定日と、会社の発表の確認（manual_dates.json）で補う（2026-12-26 確認）",
+      "about": "電話やチャットの自動の応対など、日本語のAIを企業に提供する会社です。"
+    },
+    {
+      "id": "4180",
+      "name": "Appier Group",
+      "name_en": "Appier Group",
+      "market": "JP",
+      "role": "leader",
+      "industry": "software",
+      "category": "AI・データ・開発の道具",
+      "lang": "ja",
+      "tz": "Asia/Tokyo",
+      "ir_url": "https://www.appier.com/en/investor-relations?hsLang=en",
+      "sources": [
+        {
+          "url": "https://www.appier.com/en/investor-relations?hsLang=en"
+        }
+      ],
+      "manual": true,
+      "manual_reason": "会社のサイトが自動取得を断っているか、予定のページから決算日を機械で読めないため、Yahoo Finance の予定日と、会社の発表の確認（manual_dates.json）で補う（2026-12-26 確認）",
+      "about": "広告とネット通販向けのAIの会社。台湾で生まれ、東京に上場しています。"
+    },
+    {
+      "id": "4259",
+      "name": "エクサウィザーズ",
+      "name_en": "ExaWizards",
+      "market": "JP",
+      "role": "leader",
+      "industry": "software",
+      "category": "AI・データ・開発の道具",
+      "lang": "ja",
+      "tz": "Asia/Tokyo",
+      "ir_url": "https://exawizards.com/exabase/ir-assistant/",
+      "sources": [
+        {
+          "url": "https://exawizards.com/exabase/ir-assistant/"
+        }
+      ],
+      "manual": true,
+      "manual_reason": "会社のサイトが自動取得を断っているか、予定のページから決算日を機械で読めないため、Yahoo Finance の予定日と、会社の発表の確認（manual_dates.json）で補う（2026-12-26 確認）",
+      "about": "企業と介護の現場向けのAIの会社。会社で使う生成AIのサービスが伸びています。"
+    },
+    {
+      "id": "4382",
+      "name": "HEROZ",
+      "name_en": "HEROZ",
+      "market": "JP",
+      "role": "leader",
+      "industry": "software",
+      "category": "AI・データ・開発の道具",
+      "lang": "ja",
+      "tz": "Asia/Tokyo",
+      "ir_url": "https://heroz.co.jp/ir/",
+      "sources": [
+        {
+          "url": "https://heroz.co.jp/ir/"
+        }
+      ],
+      "manual": true,
+      "manual_reason": "会社のサイトが自動取得を断っているか、予定のページから決算日を機械で読めないため、Yahoo Finance の予定日と、会社の発表の確認（manual_dates.json）で補う（2026-12-26 確認）",
+      "about": "将棋のAIで知られる会社。その技術を建設や金融に使っています。"
+    },
+    {
+      "id": "5586",
+      "name": "Laboro.AI",
+      "name_en": "Laboro.AI",
+      "market": "JP",
+      "role": "leader",
+      "industry": "software",
+      "category": "AI・データ・開発の道具",
+      "lang": "ja",
+      "tz": "Asia/Tokyo",
+      "ir_url": "https://laboro.ai",
+      "sources": [
+        {
+          "url": "https://laboro.ai"
+        }
+      ],
+      "manual": true,
+      "manual_reason": "会社のサイトが自動取得を断っているか、予定のページから決算日を機械で読めないため、Yahoo Finance の予定日と、会社の発表の確認（manual_dates.json）で補う（2026-12-26 確認）",
+      "about": "会社ごとに合わせたAIを、いっしょに開発する会社です。"
+    },
+    {
+      "id": "4488",
+      "name": "AI inside",
+      "name_en": "AI inside",
+      "market": "JP",
+      "role": "leader",
+      "industry": "software",
+      "category": "AI・データ・開発の道具",
+      "lang": "ja",
+      "tz": "Asia/Tokyo",
+      "ir_url": "https://inside.ai/ir/",
+      "sources": [
+        {
+          "url": "https://inside.ai/ir/"
+        }
+      ],
+      "manual": true,
+      "manual_reason": "会社のサイトが自動取得を断っているか、予定のページから決算日を機械で読めないため、Yahoo Finance の予定日と、会社の発表の確認（manual_dates.json）で補う（2026-12-26 確認）",
+      "about": "手書きの書類をAIで読み取るサービスの会社です。"
+    },
+    {
+      "id": "3694",
+      "name": "オプティム",
+      "name_en": "OPTiM",
+      "market": "JP",
+      "role": "leader",
+      "industry": "software",
+      "category": "AI・データ・開発の道具",
+      "lang": "ja",
+      "tz": "Asia/Tokyo",
+      "ir_url": "https://www.optim.co.jp/investors",
+      "sources": [
+        {
+          "url": "https://www.optim.co.jp/investors/calendar",
+          "next_only": true
+        }
+      ],
+      "about": "スマホの管理と、農業や医療のAIサービスの会社です。"
+    },
+    {
+      "id": "3853",
+      "name": "アステリア",
+      "name_en": "Asteria",
+      "market": "JP",
+      "role": "leader",
+      "industry": "software",
+      "category": "AI・データ・開発の道具",
+      "lang": "ja",
+      "tz": "Asia/Tokyo",
+      "ir_url": "https://en.asteria.com/ir/",
+      "sources": [
+        {
+          "url": "https://en.asteria.com/ir/"
+        }
+      ],
+      "manual": true,
+      "manual_reason": "会社のサイトが自動取得を断っているか、予定のページから決算日を機械で読めないため、Yahoo Finance の予定日と、会社の発表の確認（manual_dates.json）で補う（2026-12-26 確認）",
+      "about": "会社の中のシステムどうしを、プログラムなしでつなぐソフトの会社です。"
+    },
+    {
+      "id": "4344",
+      "name": "ソースネクスト",
+      "name_en": "Sourcenext",
+      "market": "JP",
+      "role": "leader",
+      "industry": "software",
+      "category": "AI・データ・開発の道具",
+      "lang": "ja",
+      "tz": "Asia/Tokyo",
+      "ir_url": "https://www.sourcenext.com/support/i/2026/1211_02_info/",
+      "sources": [
+        {
+          "url": "https://www.sourcenext.com/support/i/2026/1211_02_info/"
+        }
+      ],
+      "manual": true,
+      "manual_reason": "会社のサイトが自動取得を断っているか、予定のページから決算日を機械で読めないため、Yahoo Finance の予定日と、会社の発表の確認（manual_dates.json）で補う（2026-12-26 確認）",
+      "about": "パソコンソフトと、AIの通訳機「ポケトーク」の会社です。"
+    },
+    {
+      "id": "656A",
+      "name": "Allganize Holdings",
+      "name_en": "Allganize Holdings",
+      "market": "JP",
+      "role": "leader",
+      "industry": "software",
+      "category": "AI・データ・開発の道具",
+      "lang": "ja",
+      "tz": "Asia/Tokyo",
+      "ir_url": "https://www.allganize.ai",
+      "sources": [
+        {
+          "url": "https://www.allganize.ai"
+        }
+      ],
+      "manual": true,
+      "manual_reason": "会社のサイトが自動取得を断っているか、予定のページから決算日を機械で読めないため、Yahoo Finance の予定日と、会社の発表の確認（manual_dates.json）で補う（2026-12-26 確認）",
+      "estimate": false,
+      "about": "会社向けの生成AIとAIエージェントのサービス。2026年11月に上場しました。"
+    },
+    {
+      "id": "710A",
+      "name": "GROWTH VERSE",
+      "name_en": "GROWTH VERSE",
+      "market": "JP",
+      "role": "leader",
+      "industry": "software",
+      "category": "AI・データ・開発の道具",
+      "lang": "ja",
+      "tz": "Asia/Tokyo",
+      "ir_url": "https://growth-verse.ai",
+      "sources": [
+        {
+          "url": "https://growth-verse.ai"
+        }
+      ],
+      "manual": true,
+      "manual_reason": "会社のサイトが自動取得を断っているか、予定のページから決算日を機械で読めないため、Yahoo Finance の予定日と、会社の発表の確認（manual_dates.json）で補う（2026-12-26 確認）",
+      "estimate": false,
+      "about": "宣伝と業務に使うAIエージェントを開発する会社。2026年12月に上場しました。"
+    },
+    {
+      "id": "598A",
+      "name": "チャットプラス",
+      "name_en": "ChatPlus",
+      "market": "JP",
+      "role": "leader",
+      "industry": "software",
+      "category": "AI・データ・開発の道具",
+      "lang": "ja",
+      "tz": "Asia/Tokyo",
+      "ir_url": "https://chatplus.jp",
+      "sources": [
+        {
+          "url": "https://chatplus.jp"
+        }
+      ],
+      "manual": true,
+      "manual_reason": "会社のサイトが自動取得を断っているか、予定のページから決算日を機械で読めないため、Yahoo Finance の予定日と、会社の発表の確認（manual_dates.json）で補う（2026-12-26 確認）",
+      "estimate": false,
+      "about": "ホームページの問い合わせに、AIが答えるサービスの会社。2026年7月に上場しました。"
+    },
+    {
+      "id": "ACN",
+      "name": "アクセンチュア",
+      "name_en": "Accenture",
+      "market": "US",
+      "role": "leader",
+      "industry": "software",
+      "category": "システム開発・コンサル",
+      "lang": "en",
+      "tz": "America/New_York",
+      "usual_time": "06:45",
+      "ir_url": "https://www.accenture.com",
+      "sources": [
+        {
+          "url": "https://www.accenture.com"
+        }
+      ],
+      "manual": true,
+      "manual_reason": "会社のサイトが自動取得を断っているか、予定のページから決算日を機械で読めないため、Yahoo Finance の予定日と、会社の発表の確認（manual_dates.json）で補う（2026-12-26 確認）",
+      "about": "世界最大のITコンサルティング会社。受注の額が、企業のIT投資の先行きを示します。"
+    },
+    {
+      "id": "CTSH",
+      "name": "コグニザント",
+      "name_en": "Cognizant",
+      "market": "US",
+      "role": "leader",
+      "industry": "software",
+      "category": "システム開発・コンサル",
+      "lang": "en",
+      "tz": "America/New_York",
+      "usual_time": "16:05",
+      "ir_url": "https://www.cognizant.com",
+      "sources": [
+        {
+          "url": "https://www.cognizant.com"
+        }
+      ],
+      "manual": true,
+      "manual_reason": "会社のサイトが自動取得を断っているか、予定のページから決算日を機械で読めないため、Yahoo Finance の予定日と、会社の発表の確認（manual_dates.json）で補う（2026-12-26 確認）",
+      "about": "銀行や医療の会社のシステム開発を、インドの技術者を中心に引き受ける米国の会社です。"
+    },
+    {
+      "id": "EPAM",
+      "name": "EPAMシステムズ",
+      "name_en": "EPAM Systems",
+      "market": "US",
+      "role": "leader",
+      "industry": "software",
+      "category": "システム開発・コンサル",
+      "lang": "en",
+      "tz": "America/New_York",
+      "usual_time": "06:55",
+      "ir_url": "https://www.epam.com",
+      "sources": [
+        {
+          "url": "https://www.epam.com"
+        }
+      ],
+      "manual": true,
+      "manual_reason": "会社のサイトが自動取得を断っているか、予定のページから決算日を機械で読めないため、Yahoo Finance の予定日と、会社の発表の確認（manual_dates.json）で補う（2026-12-26 確認）",
+      "about": "東欧などの技術者が、企業のソフトの開発を引き受ける会社です。"
+    },
+    {
+      "id": "IT",
+      "name": "ガートナー",
+      "name_en": "Gartner",
+      "market": "US",
+      "role": "leader",
+      "industry": "software",
+      "category": "システム開発・コンサル",
+      "lang": "en",
+      "tz": "America/New_York",
+      "usual_time": "06:00",
+      "ir_url": "https://www.gartner.com",
+      "sources": [
+        {
+          "url": "https://www.gartner.com"
+        }
+      ],
+      "manual": true,
+      "manual_reason": "会社のサイトが自動取得を断っているか、予定のページから決算日を機械で読めないため、Yahoo Finance の予定日と、会社の発表の確認（manual_dates.json）で補う（2026-12-26 確認）",
+      "about": "IT製品の調査と助言で世界最大手。企業のIT予算の動きが分かります。"
+    },
+    {
+      "id": "GLOB",
+      "name": "グローバント",
+      "name_en": "Globant",
+      "market": "INTL",
+      "role": "leader",
+      "industry": "software",
+      "category": "システム開発・コンサル",
+      "lang": "en",
+      "tz": "America/New_York",
+      "usual_time": "16:05",
+      "ir_url": "https://www.globant.com",
+      "sources": [
+        {
+          "url": "https://www.globant.com"
+        }
+      ],
+      "manual": true,
+      "manual_reason": "会社のサイトが自動取得を断っているか、予定のページから決算日を機械で読めないため、Yahoo Finance の予定日と、会社の発表の確認（manual_dates.json）で補う（2026-12-26 確認）",
+      "about": "中南米の技術者が中心の、ソフト開発の会社です。"
+    },
+    {
+      "id": "DXC",
+      "name": "DXCテクノロジー",
+      "name_en": "DXC Technology",
+      "market": "US",
+      "role": "leader",
+      "industry": "software",
+      "category": "システム開発・コンサル",
+      "lang": "en",
+      "tz": "America/New_York",
+      "usual_time": "16:15",
+      "ir_url": "https://dxc.com",
+      "sources": [
+        {
+          "url": "https://dxc.com"
+        }
+      ],
+      "manual": true,
+      "manual_reason": "会社のサイトが自動取得を断っているか、予定のページから決算日を機械で読めないため、Yahoo Finance の予定日と、会社の発表の確認（manual_dates.json）で補う（2026-12-26 確認）",
+      "about": "大企業の古いシステムの保守と運用を引き受ける米国の会社です。"
+    },
+    {
+      "id": "KD",
+      "name": "キンドリル",
+      "name_en": "Kyndryl",
+      "market": "US",
+      "role": "leader",
+      "industry": "software",
+      "category": "システム開発・コンサル",
+      "lang": "en",
+      "tz": "America/New_York",
+      "usual_time": "16:05",
+      "ir_url": "https://www.kyndryl.com",
+      "sources": [
+        {
+          "url": "https://www.kyndryl.com"
+        }
+      ],
+      "manual": true,
+      "manual_reason": "会社のサイトが自動取得を断っているか、予定のページから決算日を機械で読めないため、Yahoo Finance の予定日と、会社の発表の確認（manual_dates.json）で補う（2026-12-26 確認）",
+      "about": "IBMから分かれた、システムの運用の世界最大手です。"
+    },
+    {
+      "id": "G",
+      "name": "ジェンパクト",
+      "name_en": "Genpact",
+      "market": "US",
+      "role": "leader",
+      "industry": "software",
+      "category": "システム開発・コンサル",
+      "lang": "en",
+      "tz": "America/New_York",
+      "usual_time": "16:05",
+      "ir_url": "https://www.genpact.com",
+      "sources": [
+        {
+          "url": "https://www.genpact.com"
+        }
+      ],
+      "manual": true,
+      "manual_reason": "会社のサイトが自動取得を断っているか、予定のページから決算日を機械で読めないため、Yahoo Finance の予定日と、会社の発表の確認（manual_dates.json）で補う（2026-12-26 確認）",
+      "about": "経理や購買などの事務を、AIと人で引き受ける会社です。"
+    },
+    {
+      "id": "EXLS",
+      "name": "EXLサービス",
+      "name_en": "ExlService",
+      "market": "US",
+      "role": "leader",
+      "industry": "software",
+      "category": "システム開発・コンサル",
+      "lang": "en",
+      "tz": "America/New_York",
+      "usual_time": "16:05",
+      "ir_url": "https://www.exlservice.com",
+      "sources": [
+        {
+          "url": "https://www.exlservice.com"
+        }
+      ],
+      "manual": true,
+      "manual_reason": "会社のサイトが自動取得を断っているか、予定のページから決算日を機械で読めないため、Yahoo Finance の予定日と、会社の発表の確認（manual_dates.json）で補う（2026-12-26 確認）",
+      "about": "保険と医療の会社の事務と、データの分析を引き受ける会社です。"
+    },
+    {
+      "id": "CDW",
+      "name": "CDW",
+      "name_en": "CDW",
+      "market": "US",
+      "role": "leader",
+      "industry": "software",
+      "category": "システム開発・コンサル",
+      "lang": "en",
+      "tz": "America/New_York",
+      "usual_time": "07:00",
+      "ir_url": "https://www.cdw.com",
+      "sources": [
+        {
+          "url": "https://www.cdw.com"
+        }
+      ],
+      "manual": true,
+      "manual_reason": "会社のサイトが自動取得を断っているか、予定のページから決算日を機械で読めないため、Yahoo Finance の予定日と、会社の発表の確認（manual_dates.json）で補う（2026-12-26 確認）",
+      "about": "米国の企業と学校に、パソコンやソフトをまとめて売り、設定まで行う会社です。"
+    },
+    {
+      "id": "INFY",
+      "name": "インフォシス",
+      "name_en": "Infosys",
+      "market": "INTL",
+      "role": "leader",
+      "industry": "software",
+      "category": "システム開発・コンサル",
+      "lang": "en",
+      "tz": "America/New_York",
+      "usual_time": "06:15",
+      "ir_url": "https://www.infosys.com",
+      "sources": [
+        {
+          "url": "https://www.infosys.com"
+        }
+      ],
+      "manual": true,
+      "manual_reason": "会社のサイトが自動取得を断っているか、予定のページから決算日を機械で読めないため、Yahoo Finance の予定日と、会社の発表の確認（manual_dates.json）で補う（2026-12-26 確認）",
+      "about": "インドのシステム開発の大手。米国と欧州の企業が主な客です。"
+    },
+    {
+      "id": "WIT",
+      "name": "ウィプロ",
+      "name_en": "Wipro",
+      "market": "INTL",
+      "role": "leader",
+      "industry": "software",
+      "category": "システム開発・コンサル",
+      "lang": "en",
+      "tz": "America/New_York",
+      "usual_time": "06:15",
+      "ir_url": "https://www.wipro.com",
+      "sources": [
+        {
+          "url": "https://www.wipro.com"
+        }
+      ],
+      "manual": true,
+      "manual_reason": "会社のサイトが自動取得を断っているか、予定のページから決算日を機械で読めないため、Yahoo Finance の予定日と、会社の発表の確認（manual_dates.json）で補う（2026-12-26 確認）",
+      "about": "インドのシステム開発の大手です。"
+    },
+    {
+      "id": "TCS.NS",
+      "name": "タタ・コンサルタンシー・サービシズ",
+      "name_en": "Tata Consultancy Services",
+      "market": "INTL",
+      "role": "leader",
+      "industry": "software",
+      "category": "システム開発・コンサル",
+      "lang": "en",
+      "tz": "Asia/Kolkata",
+      "usual_time": "15:45",
+      "ir_url": "https://www.tcs.com",
+      "sources": [
+        {
+          "url": "https://www.tcs.com"
+        }
+      ],
+      "manual": true,
+      "manual_reason": "会社のサイトが自動取得を断っているか、予定のページから決算日を機械で読めないため、Yahoo Finance の予定日と、会社の発表の確認（manual_dates.json）で補う（2026-12-26 確認）",
+      "about": "インド最大のシステム開発の会社。IT各社の先頭を切って決算を発表します。"
+    },
+    {
+      "id": "CAP.PA",
+      "name": "キャップジェミニ",
+      "name_en": "Capgemini",
+      "market": "INTL",
+      "role": "leader",
+      "industry": "software",
+      "category": "システム開発・コンサル",
+      "lang": "en",
+      "tz": "Europe/Paris",
+      "usual_time": "07:00",
+      "ir_url": "https://www.capgemini.com",
+      "sources": [
+        {
+          "url": "https://www.capgemini.com"
+        }
+      ],
+      "manual": true,
+      "manual_reason": "会社のサイトが自動取得を断っているか、予定のページから決算日を機械で読めないため、Yahoo Finance の予定日と、会社の発表の確認（manual_dates.json）で補う（2026-12-26 確認）",
+      "about": "フランスのITコンサルティングの大手。欧州の企業のIT投資が分かります。"
+    },
+    {
+      "id": "018260.KS",
+      "name": "サムスンSDS",
+      "name_en": "Samsung SDS",
+      "market": "INTL",
+      "role": "leader",
+      "industry": "software",
+      "category": "システム開発・コンサル",
+      "lang": "en",
+      "tz": "Asia/Seoul",
+      "usual_time": "14:00",
+      "ir_url": "https://www.samsungsds.com",
+      "sources": [
+        {
+          "url": "https://www.samsungsds.com"
+        }
+      ],
+      "manual": true,
+      "manual_reason": "会社のサイトが自動取得を断っているか、予定のページから決算日を機械で読めないため、Yahoo Finance の予定日と、会社の発表の確認（manual_dates.json）で補う（2026-12-26 確認）",
+      "backfill": false,
+      "about": "サムスングループのシステム会社。クラウドと物流のシステムが柱です。"
+    },
+    {
+      "id": "4684",
+      "name": "オービック",
+      "name_en": "OBIC",
+      "market": "JP",
+      "role": "leader",
+      "industry": "software",
+      "category": "システム開発・コンサル",
+      "lang": "ja",
+      "tz": "Asia/Tokyo",
+      "usual_time": "14:00",
+      "ir_url": "https://www.obic.co.jp/ir/",
+      "sources": [
+        {
+          "url": "https://www.obic.co.jp/ir/calendar.html",
+          "next_only": true
+        }
+      ],
+      "about": "会計を中心とした基幹システムを、自社で開発から保守まで行う会社。利益率の高さと長く続く増益で知られます。"
+    },
+    {
+      "id": "3626",
+      "name": "TIS",
+      "name_en": "TIS",
+      "market": "JP",
+      "role": "leader",
+      "industry": "software",
+      "category": "システム開発・コンサル",
+      "lang": "ja",
+      "tz": "Asia/Tokyo",
+      "ir_url": "https://www.tisi.jp/ir/",
+      "sources": [
+        {
+          "url": "https://www.tisi.jp/ir/other/calendar/index.html",
+          "next_only": true
+        }
+      ],
+      "about": "カード会社や銀行のシステムに強い、独立系の大手です。"
+    },
+    {
+      "id": "2327",
+      "name": "日鉄ソリューションズ",
+      "name_en": "NS Solutions",
+      "market": "JP",
+      "role": "leader",
+      "industry": "software",
+      "category": "システム開発・コンサル",
+      "lang": "ja",
+      "tz": "Asia/Tokyo",
+      "ir_url": "https://www.nssol.nipponsteel.com/ir/",
+      "sources": [
+        {
+          "url": "https://www.nssol.nipponsteel.com/ir/index.html",
+          "next_only": true
+        }
+      ],
+      "about": "日本製鉄のグループのシステム会社。製造業と金融に強いです。"
+    },
+    {
+      "id": "8056",
+      "name": "BIPROGY",
+      "name_en": "BIPROGY",
+      "market": "JP",
+      "role": "leader",
+      "industry": "software",
+      "category": "システム開発・コンサル",
+      "lang": "ja",
+      "tz": "Asia/Tokyo",
+      "ir_url": "https://www.biprogy.com/invest-j",
+      "sources": [
+        {
+          "url": "https://www.biprogy.com/invest-j"
+        }
+      ],
+      "manual": true,
+      "manual_reason": "会社のサイトが自動取得を断っているか、予定のページから決算日を機械で読めないため、Yahoo Finance の予定日と、会社の発表の確認（manual_dates.json）で補う（2026-12-26 確認）",
+      "about": "もとの日本ユニシス。銀行や小売のシステムに強い会社です。"
+    },
+    {
+      "id": "6532",
+      "name": "ベイカレント",
+      "name_en": "Baycurrent",
+      "market": "JP",
+      "role": "leader",
+      "industry": "software",
+      "category": "システム開発・コンサル",
+      "lang": "ja",
+      "tz": "Asia/Tokyo",
+      "ir_url": "https://www.baycurrent.co.jp/ir/",
+      "sources": [
+        {
+          "url": "https://www.baycurrent.co.jp/ir/",
+          "render": true,
+          "next_only": true
+        }
+      ],
+      "about": "国内のコンサルティングの大手。AIと業務の改革の相談が増えています。"
+    },
+    {
+      "id": "4373",
+      "name": "シンプレクス・ホールディングス",
+      "name_en": "Simplex Holdings",
+      "market": "JP",
+      "role": "leader",
+      "industry": "software",
+      "category": "システム開発・コンサル",
+      "lang": "ja",
+      "tz": "Asia/Tokyo",
+      "ir_url": "https://www.simplex.holdings/ir/",
+      "sources": [
+        {
+          "url": "https://www.simplex.holdings/ir/"
+        }
+      ],
+      "manual": true,
+      "manual_reason": "会社のサイトが自動取得を断っているか、予定のページから決算日を機械で読めないため、Yahoo Finance の予定日と、会社の発表の確認（manual_dates.json）で補う（2026-12-26 確認）",
+      "about": "証券会社や銀行の、取引のシステムに強い会社です。"
+    },
+    {
+      "id": "3697",
+      "name": "SHIFT",
+      "name_en": "SHIFT",
+      "market": "JP",
+      "role": "leader",
+      "industry": "software",
+      "category": "システム開発・コンサル",
+      "lang": "ja",
+      "tz": "Asia/Tokyo",
+      "ir_url": "https://www.shiftinc.jp",
+      "sources": [
+        {
+          "url": "https://www.shiftinc.jp"
+        }
+      ],
+      "manual": true,
+      "manual_reason": "会社のサイトが自動取得を断っているか、予定のページから決算日を機械で読めないため、Yahoo Finance の予定日と、会社の発表の確認（manual_dates.json）で補う（2026-12-26 確認）",
+      "about": "ソフトに不具合がないかを調べるテストの代行で国内最大手。買収で大きくなってきました。"
+    },
+    {
+      "id": "3636",
+      "name": "三菱総合研究所",
+      "name_en": "Mitsubishi Research Institute",
+      "market": "JP",
+      "role": "leader",
+      "industry": "software",
+      "category": "システム開発・コンサル",
+      "lang": "ja",
+      "tz": "Asia/Tokyo",
+      "ir_url": "https://www.mri.co.jp",
+      "sources": [
+        {
+          "url": "https://www.mri.co.jp"
+        }
+      ],
+      "manual": true,
+      "manual_reason": "会社のサイトが自動取得を断っているか、予定のページから決算日を機械で読めないため、Yahoo Finance の予定日と、会社の発表の確認（manual_dates.json）で補う（2026-12-26 確認）",
+      "about": "国や企業の調査の仕事と、金融のシステム開発の会社です。"
+    },
+    {
+      "id": "9759",
+      "name": "NSD",
+      "name_en": "NSD",
+      "market": "JP",
+      "role": "leader",
+      "industry": "software",
+      "category": "システム開発・コンサル",
+      "lang": "ja",
+      "tz": "Asia/Tokyo",
+      "ir_url": "https://www.nsd.co.jp/ir/irmaterial/intgreport.html",
+      "sources": [
+        {
+          "url": "https://www.nsd.co.jp/ir/calendar.html",
+          "render": true,
+          "next_only": true
+        }
+      ],
+      "about": "銀行や保険のシステム開発が主力の、独立系の会社です。"
+    },
+    {
+      "id": "9682",
+      "name": "DTS",
+      "name_en": "DTS",
+      "market": "JP",
+      "role": "leader",
+      "industry": "software",
+      "category": "システム開発・コンサル",
+      "lang": "ja",
+      "tz": "Asia/Tokyo",
+      "ir_url": "https://www.dts.co.jp/ir/",
+      "sources": [
+        {
+          "url": "https://www.dts.co.jp/ir/library/calendar/",
+          "next_only": true
+        }
+      ],
+      "about": "銀行のシステム開発に強い、独立系の会社です。"
+    },
+    {
+      "id": "2317",
+      "name": "システナ",
+      "name_en": "Systena",
+      "market": "JP",
+      "role": "leader",
+      "industry": "software",
+      "category": "システム開発・コンサル",
+      "lang": "ja",
+      "tz": "Asia/Tokyo",
+      "ir_url": "https://www.systena.co.jp/ir/management/business.html",
+      "sources": [
+        {
+          "url": "https://www.systena.co.jp/ir/calendar/",
+          "next_only": true
+        }
+      ],
+      "about": "スマホや車のソフト開発と、企業のパソコンの導入を手がける会社です。"
+    },
+    {
+      "id": "4674",
+      "name": "クレスコ",
+      "name_en": "Cresco",
+      "market": "JP",
+      "role": "leader",
+      "industry": "software",
+      "category": "システム開発・コンサル",
+      "lang": "ja",
+      "tz": "Asia/Tokyo",
+      "ir_url": "https://www.cresco.co.jp/ja/ir.html",
+      "sources": [
+        {
+          "url": "https://www.cresco.co.jp/ja/ir/event/calendar.html",
+          "next_only": true
+        }
+      ],
+      "about": "金融や航空のシステム開発と、機器に組み込むソフトの会社です。"
+    },
+    {
+      "id": "4687",
+      "name": "TDCソフト",
+      "name_en": "TDC SOFT",
+      "market": "JP",
+      "role": "leader",
+      "industry": "software",
+      "category": "システム開発・コンサル",
+      "lang": "ja",
+      "tz": "Asia/Tokyo",
+      "ir_url": "https://www.tdc.co.jp/ir/",
+      "sources": [
+        {
+          "url": "https://www.tdc.co.jp/ir/calendar/",
+          "next_only": true
+        }
+      ],
+      "about": "銀行やカード会社のシステム開発の会社です。"
+    },
+    {
+      "id": "9739",
+      "name": "NSW",
+      "name_en": "NSW",
+      "market": "JP",
+      "role": "leader",
+      "industry": "software",
+      "category": "システム開発・コンサル",
+      "lang": "ja",
+      "tz": "Asia/Tokyo",
+      "ir_url": "https://www.nsw.co.jp/ir/index.html",
+      "sources": [
+        {
+          "url": "https://www.nsw.co.jp/ir/schedule.html",
+          "next_only": true
+        }
+      ],
+      "about": "小売や自治体のシステムと、機器に組み込むソフトの会社です。"
+    },
+    {
+      "id": "4725",
+      "name": "CAC Holdings",
+      "name_en": "CAC Holdings",
+      "market": "JP",
+      "role": "leader",
+      "industry": "software",
+      "category": "システム開発・コンサル",
+      "lang": "ja",
+      "tz": "Asia/Tokyo",
+      "ir_url": "https://www.cac-holdings.com",
+      "sources": [
+        {
+          "url": "https://www.cac-holdings.com"
+        }
+      ],
+      "manual": true,
+      "manual_reason": "会社のサイトが自動取得を断っているか、予定のページから決算日を機械で読めないため、Yahoo Finance の予定日と、会社の発表の確認（manual_dates.json）で補う（2026-12-26 確認）",
+      "about": "製薬や銀行のシステムの開発と運用の会社です。"
+    },
+    {
+      "id": "4709",
+      "name": "IDホールディングス",
+      "name_en": "ID Holdings",
+      "market": "JP",
+      "role": "leader",
+      "industry": "software",
+      "category": "システム開発・コンサル",
+      "lang": "ja",
+      "tz": "Asia/Tokyo",
+      "ir_url": "https://www.idnet.co.jp",
+      "sources": [
+        {
+          "url": "https://www.idnet.co.jp"
+        }
+      ],
+      "manual": true,
+      "manual_reason": "会社のサイトが自動取得を断っているか、予定のページから決算日を機械で読めないため、Yahoo Finance の予定日と、会社の発表の確認（manual_dates.json）で補う（2026-12-26 確認）",
+      "about": "銀行などのシステムを、昼も夜も見守る運用に強い会社です。"
+    },
+    {
+      "id": "2349",
+      "name": "エヌアイデイ",
+      "name_en": "NID",
+      "market": "JP",
+      "role": "leader",
+      "industry": "software",
+      "category": "システム開発・コンサル",
+      "lang": "ja",
+      "tz": "Asia/Tokyo",
+      "ir_url": "https://www.nid.co.jp",
+      "sources": [
+        {
+          "url": "https://www.nid.co.jp"
+        }
+      ],
+      "manual": true,
+      "manual_reason": "会社のサイトが自動取得を断っているか、予定のページから決算日を機械で読めないため、Yahoo Finance の予定日と、会社の発表の確認（manual_dates.json）で補う（2026-12-26 確認）",
+      "about": "通信や車に組み込むソフトと、業務システムの開発の会社です。"
+    },
+    {
+      "id": "2335",
+      "name": "キューブシステム",
+      "name_en": "Cube System",
+      "market": "JP",
+      "role": "leader",
+      "industry": "software",
+      "category": "システム開発・コンサル",
+      "lang": "ja",
+      "tz": "Asia/Tokyo",
+      "ir_url": "https://www.cubesystem.co.jp/ir/",
+      "sources": [
+        {
+          "url": "https://www.cubesystem.co.jp/ir/"
+        }
+      ],
+      "manual": true,
+      "manual_reason": "会社のサイトが自動取得を断っているか、予定のページから決算日を機械で読めないため、Yahoo Finance の予定日と、会社の発表の確認（manual_dates.json）で補う（2026-12-26 確認）",
+      "about": "金融や流通のシステム開発の会社です。"
+    },
+    {
+      "id": "9651",
+      "name": "日本プロセス",
+      "name_en": "Japan Process Development",
+      "market": "JP",
+      "role": "leader",
+      "industry": "software",
+      "category": "システム開発・コンサル",
+      "lang": "ja",
+      "tz": "Asia/Tokyo",
+      "ir_url": "https://www.jpd.co.jp/ir/index.html",
+      "sources": [
+        {
+          "url": "https://www.jpd.co.jp/ir/ircalendar.html",
+          "next_only": true
+        }
+      ],
+      "about": "発電所や鉄道などを動かす、制御のソフトの開発に強い会社です。"
+    },
+    {
+      "id": "3844",
+      "name": "コムチュア",
+      "name_en": "Comture",
+      "market": "JP",
+      "role": "leader",
+      "industry": "software",
+      "category": "システム開発・コンサル",
+      "lang": "ja",
+      "tz": "Asia/Tokyo",
+      "ir_url": "https://www.comture.com/ir",
+      "sources": [
+        {
+          "url": "https://www.comture.com/ir"
+        }
+      ],
+      "manual": true,
+      "manual_reason": "会社のサイトが自動取得を断っているか、予定のページから決算日を機械で読めないため、Yahoo Finance の予定日と、会社の発表の確認（manual_dates.json）で補う（2026-12-26 確認）",
+      "about": "クラウドの導入を助けるシステム会社。長く増収を続けています。"
+    },
+    {
+      "id": "4746",
+      "name": "東計電算",
+      "name_en": "Toukei Computer",
+      "market": "JP",
+      "role": "leader",
+      "industry": "software",
+      "category": "システム開発・コンサル",
+      "lang": "ja",
+      "tz": "Asia/Tokyo",
+      "ir_url": "https://www.toukei.co.jp/category/news-release/ir/",
+      "sources": [
+        {
+          "url": "https://www.toukei.co.jp/category/news-release/ir/"
+        }
+      ],
+      "manual": true,
+      "manual_reason": "会社のサイトが自動取得を断っているか、予定のページから決算日を機械で読めないため、Yahoo Finance の予定日と、会社の発表の確認（manual_dates.json）で補う（2026-12-26 確認）",
+      "about": "給食や住宅など、業種ごとの業務システムを、データセンターから提供する会社です。"
+    },
+    {
+      "id": "9640",
+      "name": "セゾンテクノロジー",
+      "name_en": "Saison Technology",
+      "market": "JP",
+      "role": "leader",
+      "industry": "software",
+      "category": "システム開発・コンサル",
+      "lang": "ja",
+      "tz": "Asia/Tokyo",
+      "ir_url": "https://www.saison-technology.com/ir/",
+      "sources": [
+        {
+          "url": "https://www.saison-technology.com/ir/schedule/",
+          "next_only": true
+        }
+      ],
+      "about": "システムどうしのデータの受け渡しソフト「HULFT」の会社です。"
+    },
+    {
+      "id": "4371",
+      "name": "コアコンセプト・テクノロジー",
+      "name_en": "Core Concept Technologies",
+      "market": "JP",
+      "role": "leader",
+      "industry": "software",
+      "category": "システム開発・コンサル",
+      "lang": "ja",
+      "tz": "Asia/Tokyo",
+      "ir_url": "https://www.cct-inc.co.jp/ir/",
+      "sources": [
+        {
+          "url": "https://www.cct-inc.co.jp/ir/calendar/",
+          "next_only": true
+        }
+      ],
+      "about": "製造業のデジタル化の支援と、技術者の紹介の会社です。"
+    },
+    {
+      "id": "3798",
+      "name": "ULSグループ",
+      "name_en": "ULS Group",
+      "market": "JP",
+      "role": "leader",
+      "industry": "software",
+      "category": "システム開発・コンサル",
+      "lang": "ja",
+      "tz": "Asia/Tokyo",
+      "ir_url": "https://www.ulsgroup.co.jp/ir_data/stock_information/",
+      "sources": [
+        {
+          "url": "https://www.ulsgroup.co.jp/ir_data/stock_information/"
+        }
+      ],
+      "manual": true,
+      "manual_reason": "会社のサイトが自動取得を断っているか、予定のページから決算日を機械で読めないため、Yahoo Finance の予定日と、会社の発表の確認（manual_dates.json）で補う（2026-12-26 確認）",
+      "about": "大企業のシステムの設計を助ける、技術に強いコンサルティングの会社です。"
+    },
+    {
+      "id": "4053",
+      "name": "Sun Asterisk",
+      "name_en": "Sun Asterisk",
+      "market": "JP",
+      "role": "leader",
+      "industry": "software",
+      "category": "システム開発・コンサル",
+      "lang": "ja",
+      "tz": "Asia/Tokyo",
+      "ir_url": "https://sun-asterisk.com/ir/",
+      "sources": [
+        {
+          "url": "https://sun-asterisk.com/ir/"
+        }
+      ],
+      "manual": true,
+      "manual_reason": "会社のサイトが自動取得を断っているか、予定のページから決算日を機械で読めないため、Yahoo Finance の予定日と、会社の発表の確認（manual_dates.json）で補う（2026-12-26 確認）",
+      "about": "ベトナムの技術者とともに、新しい事業のアプリをつくる会社です。"
+    },
+    {
+      "id": "4434",
+      "name": "サーバーワークス",
+      "name_en": "Serverworks",
+      "market": "JP",
+      "role": "leader",
+      "industry": "software",
+      "category": "システム開発・コンサル",
+      "lang": "ja",
+      "tz": "Asia/Tokyo",
+      "ir_url": "https://www.serverworks.co.jp/ir/",
+      "sources": [
+        {
+          "url": "https://www.serverworks.co.jp/ir/"
+        }
+      ],
+      "manual": true,
+      "manual_reason": "会社のサイトが自動取得を断っているか、予定のページから決算日を機械で読めないため、Yahoo Finance の予定日と、会社の発表の確認（manual_dates.json）で補う（2026-12-26 確認）",
+      "about": "アマゾンのクラウド（AWS）への引っ越しと運用に特化した会社です。"
+    },
+    {
+      "id": "4011",
+      "name": "ヘッドウォータース",
+      "name_en": "Headwaters",
+      "market": "JP",
+      "role": "leader",
+      "industry": "software",
+      "category": "システム開発・コンサル",
+      "lang": "ja",
+      "tz": "Asia/Tokyo",
+      "ir_url": "https://www.headwaters.co.jp/ir/",
+      "sources": [
+        {
+          "url": "https://www.headwaters.co.jp/ir/calender/",
+          "next_only": true
+        }
+      ],
+      "about": "マイクロソフトのAIを使ったシステム開発に強い会社です。"
+    },
+    {
+      "id": "6088",
+      "name": "シグマクシス・ホールディングス",
+      "name_en": "SIGMAXYZ Holdings",
+      "market": "JP",
+      "role": "leader",
+      "industry": "software",
+      "category": "システム開発・コンサル",
+      "lang": "ja",
+      "tz": "Asia/Tokyo",
+      "ir_url": "https://www.sigmaxyz.com/ja/ir.html",
+      "sources": [
+        {
+          "url": "https://www.sigmaxyz.com/ja/ir.html"
+        }
+      ],
+      "manual": true,
+      "manual_reason": "会社のサイトが自動取得を断っているか、予定のページから決算日を機械で読めないため、Yahoo Finance の予定日と、会社の発表の確認（manual_dates.json）で補う（2026-12-26 確認）",
+      "about": "会社の改革を助けるコンサルティングの会社です。"
+    },
+    {
+      "id": "9757",
+      "name": "船井総研ホールディングス",
+      "name_en": "Funai Soken Holdings",
+      "market": "JP",
+      "role": "leader",
+      "industry": "software",
+      "category": "システム開発・コンサル",
+      "lang": "ja",
+      "tz": "Asia/Tokyo",
+      "ir_url": "https://hd.funaisoken.co.jp/pages/ir-meeting",
+      "sources": [
+        {
+          "url": "https://hd.funaisoken.co.jp/blogs/ir-calendar",
+          "next_only": true
+        }
+      ],
+      "about": "中小企業向けの経営コンサルティングの大手です。"
+    },
+    {
+      "id": "2130",
+      "name": "メンバーズ",
+      "name_en": "Members",
+      "market": "JP",
+      "role": "leader",
+      "industry": "software",
+      "category": "システム開発・コンサル",
+      "lang": "ja",
+      "tz": "Asia/Tokyo",
+      "ir_url": "https://www.members.co.jp/ir/message",
+      "sources": [
+        {
+          "url": "https://www.members.co.jp/ir/calendar",
+          "next_only": true
+        }
+      ],
+      "about": "企業のホームページとデジタルの仕事を、専任のチームで引き受ける会社です。"
+    },
+    {
+      "id": "3962",
+      "name": "チェンジホールディングス",
+      "name_en": "CHANGE Holdings",
+      "market": "JP",
+      "role": "leader",
+      "industry": "software",
+      "category": "システム開発・コンサル",
+      "lang": "ja",
+      "tz": "Asia/Tokyo",
+      "ir_url": "https://www.changeholdings.co.jp/ir/",
+      "sources": [
+        {
+          "url": "https://www.changeholdings.co.jp/ir/"
+        }
+      ],
+      "manual": true,
+      "manual_reason": "会社のサイトが自動取得を断っているか、予定のページから決算日を機械で読めないため、Yahoo Finance の予定日と、会社の発表の確認（manual_dates.json）で補う（2026-12-26 確認）",
+      "about": "ふるさと納税の「ふるさとチョイス」と、役所や企業のデジタル化の会社です。"
+    },
+    {
+      "id": "9715",
+      "name": "トランスコスモス",
+      "name_en": "transcosmos",
+      "market": "JP",
+      "role": "leader",
+      "industry": "software",
+      "category": "システム開発・コンサル",
+      "lang": "ja",
+      "tz": "Asia/Tokyo",
+      "ir_url": "https://www.trans-cosmos.co.jp/ja-jp/ir",
+      "sources": [
+        {
+          "url": "https://www.trans-cosmos.co.jp/ja-jp/ir"
+        }
+      ],
+      "manual": true,
+      "manual_reason": "会社のサイトが自動取得を断っているか、予定のページから決算日を機械で読めないため、Yahoo Finance の予定日と、会社の発表の確認（manual_dates.json）で補う（2026-12-26 確認）",
+      "about": "電話の応対と、企業の事務やネット通販の運営を引き受ける大手です。"
+    },
+    {
+      "id": "6183",
+      "name": "ベルシステム24ホールディングス",
+      "name_en": "BELLSYSTEM24 Holdings",
+      "market": "JP",
+      "role": "leader",
+      "industry": "software",
+      "category": "システム開発・コンサル",
+      "lang": "ja",
+      "tz": "Asia/Tokyo",
+      "ir_url": "https://www.bell24.co.jp/ja/ir/news/",
+      "sources": [
+        {
+          "url": "https://www.bell24.co.jp/ja/ir/ircalendar/",
+          "next_only": true
+        }
+      ],
+      "about": "電話の応対（コールセンター）を引き受ける国内の大手です。"
+    },
+    {
+      "id": "584A",
+      "name": "LiNKX",
+      "name_en": "LiNKX",
+      "market": "JP",
+      "role": "leader",
+      "industry": "software",
+      "category": "システム開発・コンサル",
+      "lang": "ja",
+      "tz": "Asia/Tokyo",
+      "ir_url": "https://www.linkx.dev",
+      "sources": [
+        {
+          "url": "https://www.linkx.dev"
+        }
+      ],
+      "manual": true,
+      "manual_reason": "会社のサイトが自動取得を断っているか、予定のページから決算日を機械で読めないため、Yahoo Finance の予定日と、会社の発表の確認（manual_dates.json）で補う（2026-12-26 確認）",
+      "estimate": false,
+      "about": "銀行など、金融機関の古いシステムを作り直す会社。2026年6月に上場しました。"
+    },
+    {
+      "id": "548A",
+      "name": "システムエグゼ",
+      "name_en": "System Exe",
+      "market": "JP",
+      "role": "leader",
+      "industry": "software",
+      "category": "システム開発・コンサル",
+      "lang": "ja",
+      "tz": "Asia/Tokyo",
+      "ir_url": "https://www.system-exe.co.jp",
+      "sources": [
+        {
+          "url": "https://www.system-exe.co.jp"
+        }
+      ],
+      "manual": true,
+      "manual_reason": "会社のサイトが自動取得を断っているか、予定のページから決算日を機械で読めないため、Yahoo Finance の予定日と、会社の発表の確認（manual_dates.json）で補う（2026-12-26 確認）",
+      "estimate": false,
+      "about": "保険や製造業のシステム開発の会社。2026年4月に上場しました。"
+    },
+    {
+      "id": "RDDT",
+      "name": "レディット",
+      "name_en": "Reddit",
+      "market": "US",
+      "role": "leader",
+      "industry": "software",
+      "category": "ネットサービス・広告・人材",
+      "lang": "en",
+      "tz": "America/New_York",
+      "usual_time": "16:05",
+      "ir_url": "https://redditinc.com",
+      "sources": [
+        {
+          "url": "https://redditinc.com"
+        }
+      ],
+      "manual": true,
+      "manual_reason": "会社のサイトが自動取得を断っているか、予定のページから決算日を機械で読めないため、Yahoo Finance の予定日と、会社の発表の確認（manual_dates.json）で補う（2026-12-26 確認）",
+      "about": "米国の大きな掲示板サイト。広告と、AIの学習用のデータの提供が収入です。"
+    },
+    {
+      "id": "PINS",
+      "name": "ピンタレスト",
+      "name_en": "Pinterest",
+      "market": "US",
+      "role": "leader",
+      "industry": "software",
+      "category": "ネットサービス・広告・人材",
+      "lang": "en",
+      "tz": "America/New_York",
+      "usual_time": "16:05",
+      "ir_url": "https://www.pinterest.com",
+      "sources": [
+        {
+          "url": "https://www.pinterest.com"
+        }
+      ],
+      "manual": true,
+      "manual_reason": "会社のサイトが自動取得を断っているか、予定のページから決算日を機械で読めないため、Yahoo Finance の予定日と、会社の発表の確認（manual_dates.json）で補う（2026-12-26 確認）",
+      "about": "気に入った写真を集めるサイト。買い物につながる広告が収入です。"
+    },
+    {
+      "id": "SNAP",
+      "name": "スナップ",
+      "name_en": "Snap",
+      "market": "US",
+      "role": "leader",
+      "industry": "software",
+      "category": "ネットサービス・広告・人材",
+      "lang": "en",
+      "tz": "America/New_York",
+      "usual_time": "16:10",
+      "ir_url": "https://www.snap.com",
+      "sources": [
+        {
+          "url": "https://www.snap.com"
+        }
+      ],
+      "manual": true,
+      "manual_reason": "会社のサイトが自動取得を断っているか、予定のページから決算日を機械で読めないため、Yahoo Finance の予定日と、会社の発表の確認（manual_dates.json）で補う（2026-12-26 確認）",
+      "about": "若い人に人気の写真のやりとりアプリ「スナップチャット」の会社。メガネ型の機器も開発しています。"
+    },
+    {
+      "id": "APP",
+      "name": "アップラビン",
+      "name_en": "AppLovin",
+      "market": "US",
+      "role": "leader",
+      "industry": "software",
+      "category": "ネットサービス・広告・人材",
+      "lang": "en",
+      "tz": "America/New_York",
+      "usual_time": "16:05",
+      "ir_url": "https://www.applovin.com",
+      "sources": [
+        {
+          "url": "https://www.applovin.com"
+        }
+      ],
+      "manual": true,
+      "manual_reason": "会社のサイトが自動取得を断っているか、予定のページから決算日を機械で読めないため、Yahoo Finance の予定日と、会社の発表の確認（manual_dates.json）で補う（2026-12-26 確認）",
+      "about": "スマホのゲームなどに出す広告を、AIで選ぶしくみの大手です。"
+    },
+    {
+      "id": "TTD",
+      "name": "トレードデスク",
+      "name_en": "The Trade Desk",
+      "market": "US",
+      "role": "leader",
+      "industry": "software",
+      "category": "ネットサービス・広告・人材",
+      "lang": "en",
+      "tz": "America/New_York",
+      "usual_time": "16:05",
+      "ir_url": "https://www.thetradedesk.com",
+      "sources": [
+        {
+          "url": "https://www.thetradedesk.com"
+        }
+      ],
+      "manual": true,
+      "manual_reason": "会社のサイトが自動取得を断っているか、予定のページから決算日を機械で読めないため、Yahoo Finance の予定日と、会社の発表の確認（manual_dates.json）で補う（2026-12-26 確認）",
+      "about": "ネットやテレビの広告枠を、広告主の側から自動で買うしくみの大手です。"
+    },
+    {
+      "id": "ZETA",
+      "name": "ゼータ・グローバル",
+      "name_en": "Zeta Global",
+      "market": "US",
+      "role": "leader",
+      "industry": "software",
+      "category": "ネットサービス・広告・人材",
+      "lang": "en",
+      "tz": "America/New_York",
+      "usual_time": "16:05",
+      "ir_url": "https://www.zetaglobal.com",
+      "sources": [
+        {
+          "url": "https://www.zetaglobal.com"
+        }
+      ],
+      "manual": true,
+      "manual_reason": "会社のサイトが自動取得を断っているか、予定のページから決算日を機械で読めないため、Yahoo Finance の予定日と、会社の発表の確認（manual_dates.json）で補う（2026-12-26 確認）",
+      "about": "消費者のデータとAIで、広告とメールの効き目を高めるサービスの会社です。"
+    },
+    {
+      "id": "MTCH",
+      "name": "マッチ・グループ",
+      "name_en": "Match Group",
+      "market": "US",
+      "role": "leader",
+      "industry": "software",
+      "category": "ネットサービス・広告・人材",
+      "lang": "en",
+      "tz": "America/New_York",
+      "usual_time": "16:05",
+      "ir_url": "https://mtch.com",
+      "sources": [
+        {
+          "url": "https://mtch.com"
+        }
+      ],
+      "manual": true,
+      "manual_reason": "会社のサイトが自動取得を断っているか、予定のページから決算日を機械で読めないため、Yahoo Finance の予定日と、会社の発表の確認（manual_dates.json）で補う（2026-12-26 確認）",
+      "about": "「ティンダー」など、出会いのアプリの世界最大手。日本の「ペアーズ」も持ちます。"
+    },
+    {
+      "id": "DUOL",
+      "name": "デュオリンゴ",
+      "name_en": "Duolingo",
+      "market": "US",
+      "role": "leader",
+      "industry": "software",
+      "category": "ネットサービス・広告・人材",
+      "lang": "en",
+      "tz": "America/New_York",
+      "usual_time": "16:05",
+      "ir_url": "https://www.duolingo.com",
+      "sources": [
+        {
+          "url": "https://www.duolingo.com"
+        }
+      ],
+      "manual": true,
+      "manual_reason": "会社のサイトが自動取得を断っているか、予定のページから決算日を機械で読めないため、Yahoo Finance の予定日と、会社の発表の確認（manual_dates.json）で補う（2026-12-26 確認）",
+      "about": "語学の学習アプリの世界最大手です。"
+    },
+    {
+      "id": "ETSY",
+      "name": "エッツィ",
+      "name_en": "Etsy",
+      "market": "US",
+      "role": "leader",
+      "industry": "software",
+      "category": "ネットサービス・広告・人材",
+      "lang": "en",
+      "tz": "America/New_York",
+      "usual_time": "07:00",
+      "ir_url": "https://www.etsy.com",
+      "sources": [
+        {
+          "url": "https://www.etsy.com"
+        }
+      ],
+      "manual": true,
+      "manual_reason": "会社のサイトが自動取得を断っているか、予定のページから決算日を機械で読めないため、Yahoo Finance の予定日と、会社の発表の確認（manual_dates.json）で補う（2026-12-26 確認）",
+      "about": "手作りの品物を売り買いする、ネットの市場の会社です。"
+    },
+    {
+      "id": "LIF",
+      "name": "ライフ360",
+      "name_en": "Life360",
+      "market": "US",
+      "role": "leader",
+      "industry": "software",
+      "category": "ネットサービス・広告・人材",
+      "lang": "en",
+      "tz": "America/New_York",
+      "usual_time": "16:05",
+      "ir_url": "https://www.life360.com",
+      "sources": [
+        {
+          "url": "https://www.life360.com"
+        }
+      ],
+      "manual": true,
+      "manual_reason": "会社のサイトが自動取得を断っているか、予定のページから決算日を機械で読めないため、Yahoo Finance の予定日と、会社の発表の確認（manual_dates.json）で補う（2026-12-26 確認）",
+      "about": "家族のいる場所を確かめるアプリの会社。米国で広く使われています。"
+    },
+    {
+      "id": "KLAR",
+      "name": "クラーナ",
+      "name_en": "Klarna",
+      "market": "INTL",
+      "role": "leader",
+      "industry": "software",
+      "category": "ネットサービス・広告・人材",
+      "lang": "en",
+      "tz": "America/New_York",
+      "usual_time": "06:00",
+      "ir_url": "https://www.klarna.com",
+      "sources": [
+        {
+          "url": "https://www.klarna.com"
+        }
+      ],
+      "manual": true,
+      "manual_reason": "会社のサイトが自動取得を断っているか、予定のページから決算日を機械で読めないため、Yahoo Finance の予定日と、会社の発表の確認（manual_dates.json）で補う（2026-12-26 確認）",
+      "about": "買い物の代金を後から分けて払えるサービスの、スウェーデンの会社。2025年に上場しました。"
+    },
+    {
+      "id": "BSP",
+      "name": "ベンディング・スプーンズ",
+      "name_en": "Bending Spoons",
+      "market": "INTL",
+      "role": "leader",
+      "industry": "software",
+      "category": "ネットサービス・広告・人材",
+      "lang": "en",
+      "tz": "America/New_York",
+      "usual_time": "16:05",
+      "ir_url": "https://www.bendingspoons.com",
+      "sources": [
+        {
+          "url": "https://www.bendingspoons.com"
+        }
+      ],
+      "manual": true,
+      "manual_reason": "会社のサイトが自動取得を断っているか、予定のページから決算日を機械で読めないため、Yahoo Finance の予定日と、会社の発表の確認（manual_dates.json）で補う（2026-12-26 確認）",
+      "estimate": false,
+      "about": "「エバーノート」や「ビメオ」など、よく知られたアプリを買って立て直すイタリアの会社。2026年6月に上場しました。"
+    },
+    {
+      "id": "3690.HK",
+      "name": "美団（メイトゥアン）",
+      "name_en": "Meituan",
+      "market": "INTL",
+      "role": "leader",
+      "industry": "software",
+      "category": "ネットサービス・広告・人材",
+      "lang": "en",
+      "tz": "Asia/Hong_Kong",
+      "usual_time": "17:00",
+      "ir_url": "https://www.meituan.com",
+      "sources": [
+        {
+          "url": "https://www.meituan.com"
+        }
+      ],
+      "manual": true,
+      "manual_reason": "会社のサイトが自動取得を断っているか、予定のページから決算日を機械で読めないため、Yahoo Finance の予定日と、会社の発表の確認（manual_dates.json）で補う（2026-12-26 確認）",
+      "about": "中国の食べ物の宅配と、店の予約の最大手です。"
+    },
+    {
+      "id": "1024.HK",
+      "name": "快手（クアイショウ）",
+      "name_en": "Kuaishou Technology",
+      "market": "INTL",
+      "role": "leader",
+      "industry": "software",
+      "category": "ネットサービス・広告・人材",
+      "lang": "en",
+      "tz": "Asia/Hong_Kong",
+      "usual_time": "17:00",
+      "ir_url": "https://www.kuaishou.com",
+      "sources": [
+        {
+          "url": "https://www.kuaishou.com"
+        }
+      ],
+      "manual": true,
+      "manual_reason": "会社のサイトが自動取得を断っているか、予定のページから決算日を機械で読めないため、Yahoo Finance の予定日と、会社の発表の確認（manual_dates.json）で補う（2026-12-26 確認）",
+      "about": "中国の短い動画のアプリの大手。動画をつくるAI「クリング」も持ちます。"
+    },
+    {
+      "id": "WB",
+      "name": "ウェイボー（微博）",
+      "name_en": "Weibo",
+      "market": "INTL",
+      "role": "leader",
+      "industry": "software",
+      "category": "ネットサービス・広告・人材",
+      "lang": "en",
+      "tz": "America/New_York",
+      "usual_time": "05:00",
+      "ir_url": "https://weibo.com",
+      "sources": [
+        {
+          "url": "https://weibo.com"
+        }
+      ],
+      "manual": true,
+      "manual_reason": "会社のサイトが自動取得を断っているか、予定のページから決算日を機械で読めないため、Yahoo Finance の予定日と、会社の発表の確認（manual_dates.json）で補う（2026-12-26 確認）",
+      "about": "中国版のXともいわれるSNSの会社です。"
+    },
+    {
+      "id": "035420.KS",
+      "name": "ネイバー",
+      "name_en": "NAVER",
+      "market": "INTL",
+      "role": "leader",
+      "industry": "software",
+      "category": "ネットサービス・広告・人材",
+      "lang": "en",
+      "tz": "Asia/Seoul",
+      "usual_time": "08:30",
+      "ir_url": "https://www.navercorp.com",
+      "sources": [
+        {
+          "url": "https://www.navercorp.com"
+        }
+      ],
+      "manual": true,
+      "manual_reason": "会社のサイトが自動取得を断っているか、予定のページから決算日を機械で読めないため、Yahoo Finance の予定日と、会社の発表の確認（manual_dates.json）で補う（2026-12-26 確認）",
+      "backfill": false,
+      "about": "韓国の検索と通販の最大手。LINEヤフーの親会社に、ソフトバンクと共同で出資しています。"
+    },
+    {
+      "id": "035720.KS",
+      "name": "カカオ",
+      "name_en": "Kakao",
+      "market": "INTL",
+      "role": "leader",
+      "industry": "software",
+      "category": "ネットサービス・広告・人材",
+      "lang": "en",
+      "tz": "Asia/Seoul",
+      "usual_time": "08:30",
+      "ir_url": "https://www.kakaocorp.com",
+      "sources": [
+        {
+          "url": "https://www.kakaocorp.com"
+        }
+      ],
+      "manual": true,
+      "manual_reason": "会社のサイトが自動取得を断っているか、予定のページから決算日を機械で読めないため、Yahoo Finance の予定日と、会社の発表の確認（manual_dates.json）で補う（2026-12-26 確認）",
+      "backfill": false,
+      "about": "韓国の人のほとんどが使う対話アプリ「カカオトーク」の会社。日本の漫画アプリ「ピッコマ」も手がけます。"
+    },
+    {
+      "id": "GRAB",
+      "name": "グラブ",
+      "name_en": "Grab Holdings",
+      "market": "INTL",
+      "role": "leader",
+      "industry": "software",
+      "category": "ネットサービス・広告・人材",
+      "lang": "en",
+      "tz": "America/New_York",
+      "usual_time": "16:05",
+      "ir_url": "https://www.grab.com/sg",
+      "sources": [
+        {
+          "url": "https://www.grab.com/sg"
+        }
+      ],
+      "manual": true,
+      "manual_reason": "会社のサイトが自動取得を断っているか、予定のページから決算日を機械で読めないため、Yahoo Finance の予定日と、会社の発表の確認（manual_dates.json）で補う（2026-12-26 確認）",
+      "about": "東南アジアの配車と食べ物の宅配の最大手です。"
+    },
+    {
+      "id": "PRX.AS",
+      "name": "プロサス",
+      "name_en": "Prosus",
+      "market": "INTL",
+      "role": "leader",
+      "industry": "software",
+      "category": "ネットサービス・広告・人材",
+      "lang": "en",
+      "tz": "Europe/Amsterdam",
+      "usual_time": "08:00",
+      "ir_url": "https://www.prosus.com",
+      "sources": [
+        {
+          "url": "https://www.prosus.com"
+        }
+      ],
+      "manual": true,
+      "manual_reason": "会社のサイトが自動取得を断っているか、予定のページから決算日を機械で読めないため、Yahoo Finance の予定日と、会社の発表の確認（manual_dates.json）で補う（2026-12-26 確認）",
+      "about": "中国テンセントの大株主。世界の食べ物の宅配やネット決済の会社に投資しています。"
+    },
+    {
+      "id": "6098",
+      "name": "リクルートホールディングス",
+      "name_en": "Recruit Holdings",
+      "market": "JP",
+      "role": "leader",
+      "industry": "software",
+      "category": "ネットサービス・広告・人材",
+      "lang": "ja",
+      "tz": "Asia/Tokyo",
+      "ir_url": "https://recruit-holdings.com",
+      "sources": [
+        {
+          "url": "https://recruit-holdings.com"
+        }
+      ],
+      "manual": true,
+      "manual_reason": "会社のサイトが自動取得を断っているか、予定のページから決算日を機械で読めないため、Yahoo Finance の予定日と、会社の発表の確認（manual_dates.json）で補う（2026-12-26 確認）",
+      "about": "求人サイトの世界最大手「インディード」を持つ会社。「SUUMO」や「ホットペッパー」も手がけます。"
+    },
+    {
+      "id": "2413",
+      "name": "エムスリー",
+      "name_en": "M3",
+      "market": "JP",
+      "role": "leader",
+      "industry": "software",
+      "category": "ネットサービス・広告・人材",
+      "lang": "ja",
+      "tz": "Asia/Tokyo",
+      "ir_url": "https://corporate.m3.com/news",
+      "sources": [
+        {
+          "url": "https://corporate.m3.com/news"
+        }
+      ],
+      "manual": true,
+      "manual_reason": "会社のサイトが自動取得を断っているか、予定のページから決算日を機械で読めないため、Yahoo Finance の予定日と、会社の発表の確認（manual_dates.json）で補う（2026-12-26 確認）",
+      "about": "国内の医師の多くが使うサイトを持ち、製薬会社の情報の提供や治験を助ける会社です。"
+    },
+    {
+      "id": "4324",
+      "name": "電通グループ",
+      "name_en": "Dentsu Group",
+      "market": "JP",
+      "role": "leader",
+      "industry": "software",
+      "category": "ネットサービス・広告・人材",
+      "lang": "ja",
+      "tz": "Asia/Tokyo",
+      "ir_url": "https://www.group.dentsu.com/jp/ir/data/annual/2015/",
+      "sources": [
+        {
+          "url": "https://www.group.dentsu.com/jp/ir/data/annual/2015/"
+        }
+      ],
+      "manual": true,
+      "manual_reason": "会社のサイトが自動取得を断っているか、予定のページから決算日を機械で読めないため、Yahoo Finance の予定日と、会社の発表の確認（manual_dates.json）で補う（2026-12-26 確認）",
+      "about": "国内最大の広告会社。海外の事業の立て直しと人員の削減を進めています。"
+    },
+    {
+      "id": "2433",
+      "name": "博報堂DYホールディングス",
+      "name_en": "Hakuhodo DY Holdings",
+      "market": "JP",
+      "role": "leader",
+      "industry": "software",
+      "category": "ネットサービス・広告・人材",
+      "lang": "ja",
+      "tz": "Asia/Tokyo",
+      "ir_url": "https://www.hakuhodody-holdings.co.jp/ir/",
+      "sources": [
+        {
+          "url": "https://www.hakuhodody-holdings.co.jp/ir/"
+        }
+      ],
+      "manual": true,
+      "manual_reason": "会社のサイトが自動取得を断っているか、予定のページから決算日を機械で読めないため、Yahoo Finance の予定日と、会社の発表の確認（manual_dates.json）で補う（2026-12-26 確認）",
+      "about": "国内2位の広告会社。ネット広告に力を入れています。"
+    },
+    {
+      "id": "2181",
+      "name": "パーソルホールディングス",
+      "name_en": "Persol Holdings",
+      "market": "JP",
+      "role": "leader",
+      "industry": "software",
+      "category": "ネットサービス・広告・人材",
+      "lang": "ja",
+      "tz": "Asia/Tokyo",
+      "ir_url": "https://www.persol-group.co.jp/ir/",
+      "sources": [
+        {
+          "url": "https://www.persol-group.co.jp/ir/calendar/",
+          "next_only": true
+        }
+      ],
+      "about": "人材派遣の大手。転職サービスの「doda」も運営しています。"
+    },
+    {
+      "id": "4194",
+      "name": "ビジョナル",
+      "name_en": "Visional",
+      "market": "JP",
+      "role": "leader",
+      "industry": "software",
+      "category": "ネットサービス・広告・人材",
+      "lang": "ja",
+      "tz": "Asia/Tokyo",
+      "ir_url": "https://www.visional.inc/ja/ir.html",
+      "sources": [
+        {
+          "url": "https://www.visional.inc/ja/ir.html"
+        }
+      ],
+      "manual": true,
+      "manual_reason": "会社のサイトが自動取得を断っているか、予定のページから決算日を機械で読めないため、Yahoo Finance の予定日と、会社の発表の確認（manual_dates.json）で補う（2026-12-26 確認）",
+      "about": "即戦力の人材向けの転職サイト「ビズリーチ」の会社です。"
+    },
+    {
+      "id": "2175",
+      "name": "エス・エム・エス",
+      "name_en": "SMS",
+      "market": "JP",
+      "role": "leader",
+      "industry": "software",
+      "category": "ネットサービス・広告・人材",
+      "lang": "ja",
+      "tz": "Asia/Tokyo",
+      "ir_url": "https://www.bm-sms.co.jp",
+      "sources": [
+        {
+          "url": "https://www.bm-sms.co.jp"
+        }
+      ],
+      "manual": true,
+      "manual_reason": "会社のサイトが自動取得を断っているか、予定のページから決算日を機械で読めないため、Yahoo Finance の予定日と、会社の発表の確認（manual_dates.json）で補う（2026-12-26 確認）",
+      "about": "介護と看護の人材紹介と、介護の事業所向けのソフトの会社です。"
+    },
+    {
+      "id": "2124",
+      "name": "ジェイエイシーリクルートメント",
+      "name_en": "JAC Recruitment",
+      "market": "JP",
+      "role": "leader",
+      "industry": "software",
+      "category": "ネットサービス・広告・人材",
+      "lang": "ja",
+      "tz": "Asia/Tokyo",
+      "ir_url": "https://corp.jac-recruitment.jp/jp/for-investors.html",
+      "sources": [
+        {
+          "url": "https://corp.jac-recruitment.jp/jp/for-investors.html"
+        }
+      ],
+      "manual": true,
+      "manual_reason": "会社のサイトが自動取得を断っているか、予定のページから決算日を機械で読めないため、Yahoo Finance の予定日と、会社の発表の確認（manual_dates.json）で補う（2026-12-26 確認）",
+      "about": "管理職や専門職の転職の紹介に強い会社です。"
+    },
+    {
+      "id": "4849",
+      "name": "エン",
+      "name_en": "en",
+      "market": "JP",
+      "role": "leader",
+      "industry": "software",
+      "category": "ネットサービス・広告・人材",
+      "lang": "ja",
+      "tz": "Asia/Tokyo",
+      "ir_url": "https://corp.en-japan.com/IR/",
+      "sources": [
+        {
+          "url": "https://corp.en-japan.com/IR/"
+        }
+      ],
+      "manual": true,
+      "manual_reason": "会社のサイトが自動取得を断っているか、予定のページから決算日を機械で読めないため、Yahoo Finance の予定日と、会社の発表の確認（manual_dates.json）で補う（2026-12-26 確認）",
+      "about": "求人サイト「エン転職」の会社です。"
+    },
+    {
+      "id": "2146",
+      "name": "UTグループ",
+      "name_en": "UT Group",
+      "market": "JP",
+      "role": "leader",
+      "industry": "software",
+      "category": "ネットサービス・広告・人材",
+      "lang": "ja",
+      "tz": "Asia/Tokyo",
+      "ir_url": "https://lp.jobpal.jp/mc/r/corp.php?linkid=6",
+      "sources": [
+        {
+          "url": "https://lp.jobpal.jp/mc/r/corp.php?linkid=6"
+        }
+      ],
+      "manual": true,
+      "manual_reason": "会社のサイトが自動取得を断っているか、予定のページから決算日を機械で読めないため、Yahoo Finance の予定日と、会社の発表の確認（manual_dates.json）で補う（2026-12-26 確認）",
+      "about": "工場で働く人の派遣の大手。半導体と自動車の工場が主な客です。"
+    },
+    {
+      "id": "215A",
+      "name": "タイミー",
+      "name_en": "Timee",
+      "market": "JP",
+      "role": "leader",
+      "industry": "software",
+      "category": "ネットサービス・広告・人材",
+      "lang": "ja",
+      "tz": "Asia/Tokyo",
+      "ir_url": "https://corp.timee.co.jp/ir/",
+      "sources": [
+        {
+          "url": "https://corp.timee.co.jp/ir/calendar/",
+          "next_only": true
+        }
+      ],
+      "about": "すきま時間に働ける「スキマバイト」の最大手です。"
+    },
+    {
+      "id": "4819",
+      "name": "デジタルガレージ",
+      "name_en": "Digital Garage",
+      "market": "JP",
+      "role": "leader",
+      "industry": "software",
+      "category": "ネットサービス・広告・人材",
+      "lang": "ja",
+      "tz": "Asia/Tokyo",
+      "ir_url": "https://ir.garage.co.jp/en/",
+      "sources": [
+        {
+          "url": "https://ir.garage.co.jp/en/"
+        }
+      ],
+      "manual": true,
+      "manual_reason": "会社のサイトが自動取得を断っているか、予定のページから決算日を機械で読めないため、Yahoo Finance の予定日と、会社の発表の確認（manual_dates.json）で補う（2026-12-26 確認）",
+      "about": "ネットの支払いの代行の大手。「価格.com」のカカクコムの大株主です。"
+    },
+    {
+      "id": "299A",
+      "name": "クラシル",
+      "name_en": "Kurashiru",
+      "market": "JP",
+      "role": "leader",
+      "industry": "software",
+      "category": "ネットサービス・広告・人材",
+      "lang": "ja",
+      "tz": "Asia/Tokyo",
+      "ir_url": "https://kurashiru.co.jp/ir",
+      "sources": [
+        {
+          "url": "https://kurashiru.co.jp/ir"
+        }
+      ],
+      "manual": true,
+      "manual_reason": "会社のサイトが自動取得を断っているか、予定のページから決算日を機械で読めないため、Yahoo Finance の予定日と、会社の発表の確認（manual_dates.json）で補う（2026-12-26 確認）",
+      "about": "料理の動画アプリの会社。買い物でポイントがたまるサービスも伸びています。"
+    },
+    {
+      "id": "5243",
+      "name": "note",
+      "name_en": "note",
+      "market": "JP",
+      "role": "leader",
+      "industry": "software",
+      "category": "ネットサービス・広告・人材",
+      "lang": "ja",
+      "tz": "Asia/Tokyo",
+      "ir_url": "https://note.com/note_ir",
+      "sources": [
+        {
+          "url": "https://note.com/note_ir"
+        }
+      ],
+      "manual": true,
+      "manual_reason": "会社のサイトが自動取得を断っているか、予定のページから決算日を機械で読めないため、Yahoo Finance の予定日と、会社の発表の確認（manual_dates.json）で補う（2026-12-26 確認）",
+      "about": "文章や写真を発表し、売ることもできるサイト「note」の会社です。"
+    },
+    {
+      "id": "4477",
+      "name": "BASE",
+      "name_en": "BASE",
+      "market": "JP",
+      "role": "leader",
+      "industry": "software",
+      "category": "ネットサービス・広告・人材",
+      "lang": "ja",
+      "tz": "Asia/Tokyo",
+      "ir_url": "https://binc.jp/ir",
+      "sources": [
+        {
+          "url": "https://binc.jp/ir"
+        }
+      ],
+      "manual": true,
+      "manual_reason": "会社のサイトが自動取得を断っているか、予定のページから決算日を機械で読めないため、Yahoo Finance の予定日と、会社の発表の確認（manual_dates.json）で補う（2026-12-26 確認）",
+      "about": "だれでもネットの店を開ける「BASE」と、ネット決済の会社です。"
+    },
+    {
+      "id": "2148",
+      "name": "アイティメディア",
+      "name_en": "ITmedia",
+      "market": "JP",
+      "role": "leader",
+      "industry": "software",
+      "category": "ネットサービス・広告・人材",
+      "lang": "ja",
+      "tz": "Asia/Tokyo",
+      "ir_url": "https://corp.itmedia.co.jp/ir/",
+      "sources": [
+        {
+          "url": "https://corp.itmedia.co.jp/ir/",
+          "next_only": true
+        }
+      ],
+      "about": "ITの専門のニュースサイトの会社。IT製品を売る企業に、見込み客を紹介します。"
+    },
+    {
+      "id": "3901",
+      "name": "マークラインズ",
+      "name_en": "MarkLines",
+      "market": "JP",
+      "role": "leader",
+      "industry": "software",
+      "category": "ネットサービス・広告・人材",
+      "lang": "ja",
+      "tz": "Asia/Tokyo",
+      "ir_url": "https://www.marklines.com",
+      "sources": [
+        {
+          "url": "https://www.marklines.com"
+        }
+      ],
+      "manual": true,
+      "manual_reason": "会社のサイトが自動取得を断っているか、予定のページから決算日を機械で読めないため、Yahoo Finance の予定日と、会社の発表の確認（manual_dates.json）で補う（2026-12-26 確認）",
+      "about": "世界の自動車の生産や販売の情報を、会員の企業に提供する会社です。"
+    },
+    {
+      "id": "5139",
+      "name": "オープンワーク",
+      "name_en": "OpenWork",
+      "market": "JP",
+      "role": "leader",
+      "industry": "software",
+      "category": "ネットサービス・広告・人材",
+      "lang": "ja",
+      "tz": "Asia/Tokyo",
+      "ir_url": "https://www.openwork.co.jp",
+      "sources": [
+        {
+          "url": "https://www.openwork.co.jp"
+        }
+      ],
+      "manual": true,
+      "manual_reason": "会社のサイトが自動取得を断っているか、予定のページから決算日を機械で読めないため、Yahoo Finance の予定日と、会社の発表の確認（manual_dates.json）で補う（2026-12-26 確認）",
+      "about": "社員の口コミで会社の中が分かる、就職・転職の情報サイトの会社です。"
+    },
+    {
+      "id": "5027",
+      "name": "AnyMind Group",
+      "name_en": "AnyMind Group",
+      "market": "JP",
+      "role": "leader",
+      "industry": "software",
+      "category": "ネットサービス・広告・人材",
+      "lang": "ja",
+      "tz": "Asia/Tokyo",
+      "ir_url": "https://anymindgroup.com/ir/",
+      "sources": [
+        {
+          "url": "https://anymindgroup.com/ir/"
+        }
+      ],
+      "manual": true,
+      "manual_reason": "会社のサイトが自動取得を断っているか、予定のページから決算日を機械で読めないため、Yahoo Finance の予定日と、会社の発表の確認（manual_dates.json）で補う（2026-12-26 確認）",
+      "about": "アジアで、ネット通販の支援と動画の作り手を使った宣伝を手がける会社です。"
+    },
+    {
+      "id": "2489",
+      "name": "アドウェイズ",
+      "name_en": "Adways",
+      "market": "JP",
+      "role": "leader",
+      "industry": "software",
+      "category": "ネットサービス・広告・人材",
+      "lang": "ja",
+      "tz": "Asia/Tokyo",
+      "ir_url": "https://ir.adways.net/",
+      "sources": [
+        {
+          "url": "https://ir.adways.net/"
+        }
+      ],
+      "manual": true,
+      "manual_reason": "会社のサイトが自動取得を断っているか、予定のページから決算日を機械で読めないため、Yahoo Finance の予定日と、会社の発表の確認（manual_dates.json）で補う（2026-12-26 確認）",
+      "about": "スマホのアプリの広告の会社です。"
+    },
+    {
+      "id": "3633",
+      "name": "GMOペパボ",
+      "name_en": "GMO Pepabo",
+      "market": "JP",
+      "role": "leader",
+      "industry": "software",
+      "category": "ネットサービス・広告・人材",
+      "lang": "ja",
+      "tz": "Asia/Tokyo",
+      "ir_url": "https://pepabo.com/ir/",
+      "sources": [
+        {
+          "url": "https://pepabo.com/ir/"
+        }
+      ],
+      "manual": true,
+      "manual_reason": "会社のサイトが自動取得を断っているか、予定のページから決算日を機械で読めないため、Yahoo Finance の予定日と、会社の発表の確認（manual_dates.json）で補う（2026-12-26 確認）",
+      "about": "ホームページの置き場所の貸し出しと、手作りの市場「minne」の会社です。"
+    },
+    {
+      "id": "3900",
+      "name": "クラウドワークス",
+      "name_en": "CrowdWorks",
+      "market": "JP",
+      "role": "leader",
+      "industry": "software",
+      "category": "ネットサービス・広告・人材",
+      "lang": "ja",
+      "tz": "Asia/Tokyo",
+      "ir_url": "https://crowdworks.co.jp/ir/",
+      "sources": [
+        {
+          "url": "https://crowdworks.co.jp/ir/"
+        }
+      ],
+      "manual": true,
+      "manual_reason": "会社のサイトが自動取得を断っているか、予定のページから決算日を機械で読めないため、Yahoo Finance の予定日と、会社の発表の確認（manual_dates.json）で補う（2026-12-26 確認）",
+      "about": "仕事を頼みたい会社と個人をネットでつなぐ会社です。"
+    },
+    {
+      "id": "3984",
+      "name": "ユーザーローカル",
+      "name_en": "User Local",
+      "market": "JP",
+      "role": "leader",
+      "industry": "software",
+      "category": "ネットサービス・広告・人材",
+      "lang": "ja",
+      "tz": "Asia/Tokyo",
+      "ir_url": "https://ir.userlocal.jp/",
+      "sources": [
+        {
+          "url": "https://ir.userlocal.jp/calendar/",
+          "next_only": true
+        }
+      ],
+      "about": "ホームページやSNSを調べる道具と、生成AIのサービスの会社です。"
+    },
+    {
+      "id": "6200",
+      "name": "インソース",
+      "name_en": "Insource",
+      "market": "JP",
+      "role": "leader",
+      "industry": "software",
+      "category": "ネットサービス・広告・人材",
+      "lang": "ja",
+      "tz": "Asia/Tokyo",
+      "ir_url": "https://www.insource.co.jp/gaiyo/news26121802.html",
+      "sources": [
+        {
+          "url": "https://www.insource.co.jp/gaiyo/news26121802.html"
+        }
+      ],
+      "manual": true,
+      "manual_reason": "会社のサイトが自動取得を断っているか、予定のページから決算日を機械で読めないため、Yahoo Finance の予定日と、会社の発表の確認（manual_dates.json）で補う（2026-12-26 確認）",
+      "about": "会社員向けの研修の大手。AIやデジタルの講座も増えています。"
+    },
+    {
+      "id": "590A",
+      "name": "ギフティグループ",
+      "name_en": "giftee Group",
+      "market": "JP",
+      "role": "leader",
+      "industry": "software",
+      "category": "ネットサービス・広告・人材",
+      "lang": "ja",
+      "tz": "Asia/Tokyo",
+      "ir_url": "https://giftee.co.jp",
+      "sources": [
+        {
+          "url": "https://giftee.co.jp"
+        }
+      ],
+      "manual": true,
+      "manual_reason": "会社のサイトが自動取得を断っているか、予定のページから決算日を機械で読めないため、Yahoo Finance の予定日と、会社の発表の確認（manual_dates.json）で補う（2026-12-26 確認）",
+      "estimate": false,
+      "about": "コーヒーなどのギフト券を、スマホで贈れるサービスの会社です。"
+    },
+    {
+      "id": "676A",
+      "name": "スマートニュース",
+      "name_en": "SmartNews",
+      "market": "JP",
+      "role": "leader",
+      "industry": "software",
+      "category": "ネットサービス・広告・人材",
+      "lang": "ja",
+      "tz": "Asia/Tokyo",
+      "ir_url": "https://about.smartnews.com",
+      "sources": [
+        {
+          "url": "https://about.smartnews.com"
+        }
+      ],
+      "manual": true,
+      "manual_reason": "会社のサイトが自動取得を断っているか、予定のページから決算日を機械で読めないため、Yahoo Finance の予定日と、会社の発表の確認（manual_dates.json）で補う（2026-12-26 確認）",
+      "estimate": false,
+      "about": "無料のニュースアプリの会社。2026年12月に上場しました。"
+    },
+    {
+      "id": "658A",
+      "name": "estie",
+      "name_en": "estie",
+      "market": "JP",
+      "role": "leader",
+      "industry": "software",
+      "category": "ネットサービス・広告・人材",
+      "lang": "ja",
+      "tz": "Asia/Tokyo",
+      "ir_url": "https://www.estie.jp",
+      "sources": [
+        {
+          "url": "https://www.estie.jp"
+        }
+      ],
+      "manual": true,
+      "manual_reason": "会社のサイトが自動取得を断っているか、予定のページから決算日を機械で読めないため、Yahoo Finance の予定日と、会社の発表の確認（manual_dates.json）で補う（2026-12-26 確認）",
+      "estimate": false,
+      "about": "オフィスビルなど、業務用の不動産のデータを提供する会社。2026年11月に上場しました。"
+    },
+    {
+      "id": "AAPL",
+      "name": "アップル",
+      "name_en": "Apple",
+      "market": "US",
+      "role": "leader",
+      "industry": "software",
+      "category": "パソコン・IT機器",
+      "lang": "en",
+      "tz": "America/New_York",
+      "usual_time": "16:30",
+      "ir_url": "https://www.apple.com",
+      "sources": [
+        {
+          "url": "https://www.apple.com"
+        }
+      ],
+      "manual": true,
+      "manual_reason": "会社のサイトが自動取得を断っているか、予定のページから決算日を機械で読めないため、Yahoo Finance の予定日と、会社の発表の確認（manual_dates.json）で補う（2026-12-26 確認）",
+      "about": "iPhone（アイフォーン）とMacの会社。アプリや音楽のサービスの売上も大きく、日本の電子部品の会社の業績も左右します。"
+    },
+    {
+      "id": "HPQ",
+      "name": "HP",
+      "name_en": "HP",
+      "market": "US",
+      "role": "leader",
+      "industry": "software",
+      "category": "パソコン・IT機器",
+      "lang": "en",
+      "tz": "America/New_York",
+      "usual_time": "16:15",
+      "ir_url": "https://www.hp.com",
+      "sources": [
+        {
+          "url": "https://www.hp.com"
+        }
+      ],
+      "manual": true,
+      "manual_reason": "会社のサイトが自動取得を断っているか、予定のページから決算日を機械で読めないため、Yahoo Finance の予定日と、会社の発表の確認（manual_dates.json）で補う（2026-12-26 確認）",
+      "about": "パソコンとプリンターの世界大手。メモリーの値上がりが利益を左右します。"
+    },
+    {
+      "id": "HPE",
+      "name": "ヒューレット・パッカード・エンタープライズ",
+      "name_en": "Hewlett Packard Enterprise",
+      "market": "US",
+      "role": "leader",
+      "industry": "software",
+      "category": "パソコン・IT機器",
+      "lang": "en",
+      "tz": "America/New_York",
+      "usual_time": "16:05",
+      "ir_url": "https://www.hpe.com",
+      "sources": [
+        {
+          "url": "https://www.hpe.com"
+        }
+      ],
+      "manual": true,
+      "manual_reason": "会社のサイトが自動取得を断っているか、予定のページから決算日を機械で読めないため、Yahoo Finance の予定日と、会社の発表の確認（manual_dates.json）で補う（2026-12-26 確認）",
+      "about": "企業向けのサーバーとネットワーク機器の大手。AI向けのサーバーも伸びています。"
+    },
+    {
+      "id": "STX",
+      "name": "シーゲイト・テクノロジー",
+      "name_en": "Seagate Technology",
+      "market": "US",
+      "role": "leader",
+      "industry": "software",
+      "category": "パソコン・IT機器",
+      "lang": "en",
+      "tz": "America/New_York",
+      "usual_time": "16:05",
+      "ir_url": "https://www.seagate.com",
+      "sources": [
+        {
+          "url": "https://www.seagate.com"
+        }
+      ],
+      "manual": true,
+      "manual_reason": "会社のサイトが自動取得を断っているか、予定のページから決算日を機械で読めないため、Yahoo Finance の予定日と、会社の発表の確認（manual_dates.json）で補う（2026-12-26 確認）",
+      "about": "データを保管するハードディスクの大手。AIのデータセンター向けの注文が増えています。"
+    },
+    {
+      "id": "WDC",
+      "name": "ウエスタンデジタル",
+      "name_en": "Western Digital",
+      "market": "US",
+      "role": "leader",
+      "industry": "software",
+      "category": "パソコン・IT機器",
+      "lang": "en",
+      "tz": "America/New_York",
+      "usual_time": "16:05",
+      "ir_url": "https://www.westerndigital.com",
+      "sources": [
+        {
+          "url": "https://www.westerndigital.com"
+        }
+      ],
+      "manual": true,
+      "manual_reason": "会社のサイトが自動取得を断っているか、予定のページから決算日を機械で読めないため、Yahoo Finance の予定日と、会社の発表の確認（manual_dates.json）で補う（2026-12-26 確認）",
+      "about": "シーゲイトと並ぶハードディスクの大手。メモリーの事業はサンディスクとして切り離しました。"
+    },
+    {
+      "id": "NTAP",
+      "name": "ネットアップ",
+      "name_en": "NetApp",
+      "market": "US",
+      "role": "leader",
+      "industry": "software",
+      "category": "パソコン・IT機器",
+      "lang": "en",
+      "tz": "America/New_York",
+      "usual_time": "16:05",
+      "ir_url": "https://www.netapp.com",
+      "sources": [
+        {
+          "url": "https://www.netapp.com"
+        }
+      ],
+      "manual": true,
+      "manual_reason": "会社のサイトが自動取得を断っているか、予定のページから決算日を機械で読めないため、Yahoo Finance の予定日と、会社の発表の確認（manual_dates.json）で補う（2026-12-26 確認）",
+      "about": "企業のデータを保管する装置と、そのソフトの会社です。"
+    },
+    {
+      "id": "P",
+      "name": "エバーピュア",
+      "name_en": "Everpure",
+      "market": "US",
+      "role": "leader",
+      "industry": "software",
+      "category": "パソコン・IT機器",
+      "lang": "en",
+      "tz": "America/New_York",
+      "usual_time": "16:05",
+      "ir_url": "https://www.everpuredata.com",
+      "sources": [
+        {
+          "url": "https://www.everpuredata.com"
+        }
+      ],
+      "manual": true,
+      "manual_reason": "会社のサイトが自動取得を断っているか、予定のページから決算日を機械で読めないため、Yahoo Finance の予定日と、会社の発表の確認（manual_dates.json）で補う（2026-12-26 確認）",
+      "about": "もとのピュア・ストレージ。メモリーを使った速い保管の装置の会社で、2026年に社名を変えました。"
+    },
+    {
+      "id": "LOGI",
+      "name": "ロジテック（ロジクール）",
+      "name_en": "Logitech",
+      "market": "INTL",
+      "role": "leader",
+      "industry": "software",
+      "category": "パソコン・IT機器",
+      "lang": "en",
+      "tz": "America/New_York",
+      "usual_time": "16:05",
+      "ir_url": "https://www.logitech.com",
+      "sources": [
+        {
+          "url": "https://www.logitech.com"
+        }
+      ],
+      "manual": true,
+      "manual_reason": "会社のサイトが自動取得を断っているか、予定のページから決算日を機械で読めないため、Yahoo Finance の予定日と、会社の発表の確認（manual_dates.json）で補う（2026-12-26 確認）",
+      "about": "マウスとキーボードの世界最大手。日本では「ロジクール」の名前で売っています。"
+    },
+    {
+      "id": "GRMN",
+      "name": "ガーミン",
+      "name_en": "Garmin",
+      "market": "US",
+      "role": "leader",
+      "industry": "software",
+      "category": "パソコン・IT機器",
+      "lang": "en",
+      "tz": "America/New_York",
+      "usual_time": "07:00",
+      "ir_url": "https://www.garmin.com",
+      "sources": [
+        {
+          "url": "https://www.garmin.com"
+        }
+      ],
+      "manual": true,
+      "manual_reason": "会社のサイトが自動取得を断っているか、予定のページから決算日を機械で読めないため、Yahoo Finance の予定日と、会社の発表の確認（manual_dates.json）で補う（2026-12-26 確認）",
+      "about": "運動用の腕時計と、飛行機や船の位置を知る機器の会社です。"
+    },
+    {
+      "id": "SONO",
+      "name": "ソノス",
+      "name_en": "Sonos",
+      "market": "US",
+      "role": "leader",
+      "industry": "software",
+      "category": "パソコン・IT機器",
+      "lang": "en",
+      "tz": "America/New_York",
+      "usual_time": "16:05",
+      "ir_url": "https://www.sonos.com",
+      "sources": [
+        {
+          "url": "https://www.sonos.com"
+        }
+      ],
+      "manual": true,
+      "manual_reason": "会社のサイトが自動取得を断っているか、予定のページから決算日を機械で読めないため、Yahoo Finance の予定日と、会社の発表の確認（manual_dates.json）で補う（2026-12-26 確認）",
+      "about": "家の中の無線のスピーカーの会社です。"
+    },
+    {
+      "id": "XRX",
+      "name": "ゼロックス",
+      "name_en": "Xerox",
+      "market": "US",
+      "role": "leader",
+      "industry": "software",
+      "category": "パソコン・IT機器",
+      "lang": "en",
+      "tz": "America/New_York",
+      "usual_time": "06:30",
+      "ir_url": "https://www.xerox.com",
+      "sources": [
+        {
+          "url": "https://www.xerox.com"
+        }
+      ],
+      "manual": true,
+      "manual_reason": "会社のサイトが自動取得を断っているか、予定のページから決算日を機械で読めないため、Yahoo Finance の予定日と、会社の発表の確認（manual_dates.json）で補う（2026-12-26 確認）",
+      "about": "米国の複合機の会社。同業のレックスマークを買収し、立て直しを進めています。"
+    },
+    {
+      "id": "NOK",
+      "name": "ノキア",
+      "name_en": "Nokia",
+      "market": "INTL",
+      "role": "leader",
+      "industry": "software",
+      "category": "パソコン・IT機器",
+      "lang": "en",
+      "tz": "America/New_York",
+      "usual_time": "01:00",
+      "ir_url": "https://www.nokia.com",
+      "sources": [
+        {
+          "url": "https://www.nokia.com"
+        }
+      ],
+      "manual": true,
+      "manual_reason": "会社のサイトが自動取得を断っているか、予定のページから決算日を機械で読めないため、Yahoo Finance の予定日と、会社の発表の確認（manual_dates.json）で補う（2026-12-26 確認）",
+      "about": "携帯電話の基地局と通信機器の、フィンランドの大手です。"
+    },
+    {
+      "id": "ERIC-B.ST",
+      "name": "エリクソン",
+      "name_en": "Ericsson",
+      "market": "INTL",
+      "role": "leader",
+      "industry": "software",
+      "category": "パソコン・IT機器",
+      "lang": "en",
+      "tz": "Europe/Stockholm",
+      "usual_time": "07:00",
+      "ir_url": "https://www.ericsson.com",
+      "sources": [
+        {
+          "url": "https://www.ericsson.com"
+        }
+      ],
+      "manual": true,
+      "manual_reason": "会社のサイトが自動取得を断っているか、予定のページから決算日を機械で読めないため、Yahoo Finance の予定日と、会社の発表の確認（manual_dates.json）で補う（2026-12-26 確認）",
+      "about": "携帯電話の基地局の世界大手で、スウェーデンの会社です。"
+    },
+    {
+      "id": "0992.HK",
+      "name": "レノボ・グループ",
+      "name_en": "Lenovo Group",
+      "market": "INTL",
+      "role": "leader",
+      "industry": "software",
+      "category": "パソコン・IT機器",
+      "lang": "en",
+      "tz": "Asia/Hong_Kong",
+      "usual_time": "12:00",
+      "ir_url": "https://www.lenovo.com",
+      "sources": [
+        {
+          "url": "https://www.lenovo.com"
+        }
+      ],
+      "manual": true,
+      "manual_reason": "会社のサイトが自動取得を断っているか、予定のページから決算日を機械で読めないため、Yahoo Finance の予定日と、会社の発表の確認（manual_dates.json）で補う（2026-12-26 確認）",
+      "about": "パソコンの世界最大手。NECや富士通のパソコンの会社にも出資しています。"
+    },
+    {
+      "id": "2357.TW",
+      "name": "エイスース（ASUS）",
+      "name_en": "ASUSTeK Computer",
+      "market": "INTL",
+      "role": "leader",
+      "industry": "software",
+      "category": "パソコン・IT機器",
+      "lang": "en",
+      "tz": "Asia/Taipei",
+      "usual_time": "15:00",
+      "ir_url": "https://www.asus.com",
+      "sources": [
+        {
+          "url": "https://www.asus.com"
+        }
+      ],
+      "manual": true,
+      "manual_reason": "会社のサイトが自動取得を断っているか、予定のページから決算日を機械で読めないため、Yahoo Finance の予定日と、会社の発表の確認（manual_dates.json）で補う（2026-12-26 確認）",
+      "about": "台湾のパソコンの大手。ゲーム用のパソコンと基板に強い会社です。"
+    },
+    {
+      "id": "2353.TW",
+      "name": "エイサー",
+      "name_en": "Acer",
+      "market": "INTL",
+      "role": "leader",
+      "industry": "software",
+      "category": "パソコン・IT機器",
+      "lang": "en",
+      "tz": "Asia/Taipei",
+      "usual_time": "15:00",
+      "ir_url": "https://www.acer.com",
+      "sources": [
+        {
+          "url": "https://www.acer.com"
+        }
+      ],
+      "manual": true,
+      "manual_reason": "会社のサイトが自動取得を断っているか、予定のページから決算日を機械で読めないため、Yahoo Finance の予定日と、会社の発表の確認（manual_dates.json）で補う（2026-12-26 確認）",
+      "about": "台湾のパソコンの大手です。"
+    },
+    {
+      "id": "2376.TW",
+      "name": "ギガバイト・テクノロジー",
+      "name_en": "Giga-Byte Technology",
+      "market": "INTL",
+      "role": "leader",
+      "industry": "software",
+      "category": "パソコン・IT機器",
+      "lang": "en",
+      "tz": "Asia/Taipei",
+      "usual_time": "15:00",
+      "ir_url": "https://www.gigabyte.com",
+      "sources": [
+        {
+          "url": "https://www.gigabyte.com"
+        }
+      ],
+      "manual": true,
+      "manual_reason": "会社のサイトが自動取得を断っているか、予定のページから決算日を機械で読めないため、Yahoo Finance の予定日と、会社の発表の確認（manual_dates.json）で補う（2026-12-26 確認）",
+      "about": "パソコンの基板と、AI向けのサーバーの台湾の会社です。"
+    },
+    {
+      "id": "2377.TW",
+      "name": "マイクロスター（MSI）",
+      "name_en": "Micro-Star International",
+      "market": "INTL",
+      "role": "leader",
+      "industry": "software",
+      "category": "パソコン・IT機器",
+      "lang": "en",
+      "tz": "Asia/Taipei",
+      "usual_time": "15:00",
+      "ir_url": "https://www.msi.com",
+      "sources": [
+        {
+          "url": "https://www.msi.com"
+        }
+      ],
+      "manual": true,
+      "manual_reason": "会社のサイトが自動取得を断っているか、予定のページから決算日を機械で読めないため、Yahoo Finance の予定日と、会社の発表の確認（manual_dates.json）で補う（2026-12-26 確認）",
+      "about": "ゲーム用のパソコンと画像処理の部品の、台湾の会社です。"
+    },
+    {
+      "id": "2382.TW",
+      "name": "クアンタ・コンピュータ",
+      "name_en": "Quanta Computer",
+      "market": "INTL",
+      "role": "leader",
+      "industry": "software",
+      "category": "パソコン・IT機器",
+      "lang": "en",
+      "tz": "Asia/Taipei",
+      "usual_time": "15:00",
+      "ir_url": "https://www.quantatw.com",
+      "sources": [
+        {
+          "url": "https://www.quantatw.com"
+        }
+      ],
+      "manual": true,
+      "manual_reason": "会社のサイトが自動取得を断っているか、予定のページから決算日を機械で読めないため、Yahoo Finance の予定日と、会社の発表の確認（manual_dates.json）で補う（2026-12-26 確認）",
+      "about": "ノートパソコンとAIサーバーの組み立ての、台湾の大手です。"
+    },
+    {
+      "id": "3231.TW",
+      "name": "ウィストロン",
+      "name_en": "Wistron",
+      "market": "INTL",
+      "role": "leader",
+      "industry": "software",
+      "category": "パソコン・IT機器",
+      "lang": "en",
+      "tz": "Asia/Taipei",
+      "usual_time": "18:00",
+      "ir_url": "https://www.wistron.com",
+      "sources": [
+        {
+          "url": "https://www.wistron.com"
+        }
+      ],
+      "manual": true,
+      "manual_reason": "会社のサイトが自動取得を断っているか、予定のページから決算日を機械で読めないため、Yahoo Finance の予定日と、会社の発表の確認（manual_dates.json）で補う（2026-12-26 確認）",
+      "about": "AIサーバーとパソコンの組み立ての、台湾の大手です。"
+    },
+    {
+      "id": "7751",
+      "name": "キヤノン",
+      "name_en": "Canon",
+      "market": "JP",
+      "role": "leader",
+      "industry": "software",
+      "category": "パソコン・IT機器",
+      "lang": "ja",
+      "tz": "Asia/Tokyo",
+      "ir_url": "https://global.canon/en/news/",
+      "sources": [
+        {
+          "url": "https://global.canon/en/news/"
+        }
+      ],
+      "manual": true,
+      "manual_reason": "会社のサイトが自動取得を断っているか、予定のページから決算日を機械で読めないため、Yahoo Finance の予定日と、会社の発表の確認（manual_dates.json）で補う（2026-12-26 確認）",
+      "about": "カメラとプリンターの世界大手。半導体をつくる露光装置と、医療機器も手がけます。"
+    },
+    {
+      "id": "7752",
+      "name": "リコー",
+      "name_en": "Ricoh",
+      "market": "JP",
+      "role": "leader",
+      "industry": "software",
+      "category": "パソコン・IT機器",
+      "lang": "ja",
+      "tz": "Asia/Tokyo",
+      "ir_url": "https://www.ricoh.com",
+      "sources": [
+        {
+          "url": "https://www.ricoh.com"
+        }
+      ],
+      "manual": true,
+      "manual_reason": "会社のサイトが自動取得を断っているか、予定のページから決算日を機械で読めないため、Yahoo Finance の予定日と、会社の発表の確認（manual_dates.json）で補う（2026-12-26 確認）",
+      "about": "オフィスの複合機の大手。企業のIT導入の支援に重心を移しています。"
+    },
+    {
+      "id": "4902",
+      "name": "コニカミノルタ",
+      "name_en": "Konica Minolta",
+      "market": "JP",
+      "role": "leader",
+      "industry": "software",
+      "category": "パソコン・IT機器",
+      "lang": "ja",
+      "tz": "Asia/Tokyo",
+      "ir_url": "https://www.konicaminolta.com/us-en/investors/index.html",
+      "sources": [
+        {
+          "url": "https://www.konicaminolta.com/us-en/investors/index.html"
+        }
+      ],
+      "manual": true,
+      "manual_reason": "会社のサイトが自動取得を断っているか、予定のページから決算日を機械で読めないため、Yahoo Finance の予定日と、会社の発表の確認（manual_dates.json）で補う（2026-12-26 確認）",
+      "about": "複合機と、画面や印刷の材料の会社です。"
+    },
+    {
+      "id": "6448",
+      "name": "ブラザー工業",
+      "name_en": "Brother Industries",
+      "market": "JP",
+      "role": "leader",
+      "industry": "software",
+      "category": "パソコン・IT機器",
+      "lang": "ja",
+      "tz": "Asia/Tokyo",
+      "ir_url": "https://global.brother",
+      "sources": [
+        {
+          "url": "https://global.brother"
+        }
+      ],
+      "manual": true,
+      "manual_reason": "会社のサイトが自動取得を断っているか、予定のページから決算日を機械で読めないため、Yahoo Finance の予定日と、会社の発表の確認（manual_dates.json）で補う（2026-12-26 確認）",
+      "about": "プリンターとミシン、工作機械の会社。海外の売上が多くを占めます。"
+    },
+    {
+      "id": "7731",
+      "name": "ニコン",
+      "name_en": "Nikon",
+      "market": "JP",
+      "role": "leader",
+      "industry": "software",
+      "category": "パソコン・IT機器",
+      "lang": "ja",
+      "tz": "Asia/Tokyo",
+      "ir_url": "https://www.nikon.com",
+      "sources": [
+        {
+          "url": "https://www.nikon.com"
+        }
+      ],
+      "manual": true,
+      "manual_reason": "会社のサイトが自動取得を断っているか、予定のページから決算日を機械で読めないため、Yahoo Finance の予定日と、会社の発表の確認（manual_dates.json）で補う（2026-12-26 確認）",
+      "about": "カメラと、半導体の露光装置の会社です。"
+    },
+    {
+      "id": "6952",
+      "name": "カシオ計算機",
+      "name_en": "Casio",
+      "market": "JP",
+      "role": "leader",
+      "industry": "software",
+      "category": "パソコン・IT機器",
+      "lang": "ja",
+      "tz": "Asia/Tokyo",
+      "ir_url": "https://www.casio.com",
+      "sources": [
+        {
+          "url": "https://www.casio.com"
+        }
+      ],
+      "manual": true,
+      "manual_reason": "会社のサイトが自動取得を断っているか、予定のページから決算日を機械で読めないため、Yahoo Finance の予定日と、会社の発表の確認（manual_dates.json）で補う（2026-12-26 確認）",
+      "about": "腕時計の「G-SHOCK」と電卓、電子辞書の会社です。"
+    },
+    {
+      "id": "6753",
+      "name": "シャープ",
+      "name_en": "Sharp",
+      "market": "JP",
+      "role": "leader",
+      "industry": "software",
+      "category": "パソコン・IT機器",
+      "lang": "ja",
+      "tz": "Asia/Tokyo",
+      "ir_url": "https://corporate.jp.sharp/ir/",
+      "sources": [
+        {
+          "url": "https://corporate.jp.sharp/ir/"
+        }
+      ],
+      "manual": true,
+      "manual_reason": "会社のサイトが自動取得を断っているか、予定のページから決算日を機械で読めないため、Yahoo Finance の予定日と、会社の発表の確認（manual_dates.json）で補う（2026-12-26 確認）",
+      "about": "家電とパソコンの会社。台湾の鴻海精密工業のグループです。"
+    },
+    {
+      "id": "6588",
+      "name": "東芝テック",
+      "name_en": "Toshiba Tec",
+      "market": "JP",
+      "role": "leader",
+      "industry": "software",
+      "category": "パソコン・IT機器",
+      "lang": "ja",
+      "tz": "Asia/Tokyo",
+      "ir_url": "https://www.toshibatec.co.jp/company/ir/",
+      "sources": [
+        {
+          "url": "https://www.toshibatec.co.jp/company/ir/"
+        }
+      ],
+      "manual": true,
+      "manual_reason": "会社のサイトが自動取得を断っているか、予定のページから決算日を機械で読めないため、Yahoo Finance の予定日と、会社の発表の確認（manual_dates.json）で補う（2026-12-26 確認）",
+      "about": "店のレジ（POS）で国内最大手。複合機も手がけます。"
+    },
+    {
+      "id": "6457",
+      "name": "グローリー",
+      "name_en": "Glory",
+      "market": "JP",
+      "role": "leader",
+      "industry": "software",
+      "category": "パソコン・IT機器",
+      "lang": "ja",
+      "tz": "Asia/Tokyo",
+      "ir_url": "https://corporate.glory-global.com/ir/?_gl=1*1hw74pn*_gcl_au*MTg4NDM1NDYxNC4xNzM0NDI2MDgz",
+      "sources": [
+        {
+          "url": "https://corporate.glory-global.com/ir/?_gl=1*1hw74pn*_gcl_au*MTg4NDM1NDYxNC4xNzM0NDI2MDgz"
+        }
+      ],
+      "manual": true,
+      "manual_reason": "会社のサイトが自動取得を断っているか、予定のページから決算日を機械で読めないため、Yahoo Finance の予定日と、会社の発表の確認（manual_dates.json）で補う（2026-12-26 確認）",
+      "about": "お金を数える機械と、店の自動のつり銭機の大手です。"
+    },
+    {
+      "id": "6737",
+      "name": "EIZO",
+      "name_en": "EIZO",
+      "market": "JP",
+      "role": "leader",
+      "industry": "software",
+      "category": "パソコン・IT機器",
+      "lang": "ja",
+      "tz": "Asia/Tokyo",
+      "ir_url": "https://www.eizoglobal.com/ir/",
+      "sources": [
+        {
+          "url": "https://www.eizoglobal.com/ir/calendar/",
+          "style": "calendar",
+          "next_only": true
+        }
+      ],
+      "about": "病院や設計の仕事で使う、高い品質のモニターの会社です。"
+    },
+    {
+      "id": "6750",
+      "name": "エレコム",
+      "name_en": "Elecom",
+      "market": "JP",
+      "role": "leader",
+      "industry": "software",
+      "category": "パソコン・IT機器",
+      "lang": "ja",
+      "tz": "Asia/Tokyo",
+      "ir_url": "https://www.elecom.co.jp",
+      "sources": [
+        {
+          "url": "https://www.elecom.co.jp"
+        }
+      ],
+      "manual": true,
+      "manual_reason": "会社のサイトが自動取得を断っているか、予定のページから決算日を機械で読めないため、Yahoo Finance の予定日と、会社の発表の確認（manual_dates.json）で補う（2026-12-26 確認）",
+      "about": "マウスやケーブルなど、パソコンとスマホの周辺機器の大手です。"
+    },
+    {
+      "id": "6676",
+      "name": "バッファロー",
+      "name_en": "Buffalo",
+      "market": "JP",
+      "role": "leader",
+      "industry": "software",
+      "category": "パソコン・IT機器",
+      "lang": "ja",
+      "tz": "Asia/Tokyo",
+      "ir_url": "https://www.buffalo.jp",
+      "sources": [
+        {
+          "url": "https://www.buffalo.jp/ir/calender/index.html",
+          "next_only": true
+        }
+      ],
+      "about": "無線LANの親機と外付けの保管装置で国内最大手。社名をメルコから変えました。"
+    },
+    {
+      "id": "7911",
+      "name": "TOPPANホールディングス",
+      "name_en": "TOPPAN Holdings",
+      "market": "JP",
+      "role": "leader",
+      "industry": "software",
+      "category": "パソコン・IT機器",
+      "lang": "ja",
+      "tz": "Asia/Tokyo",
+      "ir_url": "https://www.holdings.toppan.com/ja/ir/governance/governance-policy.html",
+      "sources": [
+        {
+          "url": "https://www.holdings.toppan.com/ja/ir/governance/governance-policy.html"
+        }
+      ],
+      "manual": true,
+      "manual_reason": "会社のサイトが自動取得を断っているか、予定のページから決算日を機械で読めないため、Yahoo Finance の予定日と、会社の発表の確認（manual_dates.json）で補う（2026-12-26 確認）",
+      "about": "印刷の大手。半導体の部品や、企業のデジタル化の支援に広げています。"
+    },
+    {
+      "id": "7912",
+      "name": "大日本印刷",
+      "name_en": "Dai Nippon Printing",
+      "market": "JP",
+      "role": "leader",
+      "industry": "software",
+      "category": "パソコン・IT機器",
+      "lang": "ja",
+      "tz": "Asia/Tokyo",
+      "ir_url": "https://www.dnp.co.jp/ir/",
+      "sources": [
+        {
+          "url": "https://www.dnp.co.jp/ir/schedule/",
+          "next_only": true
+        }
+      ],
+      "about": "印刷の大手。電池の包みや、スマホの画面の部品で世界の上位に入ります。"
+    },
+    {
+      "id": "4768",
+      "name": "大塚商会",
+      "name_en": "Otsuka Corporation",
+      "market": "JP",
+      "role": "leader",
+      "industry": "software",
+      "category": "パソコン・IT機器",
+      "lang": "ja",
+      "tz": "Asia/Tokyo",
+      "ir_url": "https://www.otsuka-shokai.co.jp/corporate/ir/",
+      "sources": [
+        {
+          "url": "https://www.otsuka-shokai.co.jp/corporate/ir/calendar/",
+          "next_only": true
+        }
+      ],
+      "about": "中小企業にパソコンや複合機をまとめて売り、保守も行う会社。通販の「たのめーる」も持ちます。"
+    },
+    {
+      "id": "8060",
+      "name": "キヤノンマーケティングジャパン",
+      "name_en": "Canon Marketing Japan",
+      "market": "JP",
+      "role": "leader",
+      "industry": "software",
+      "category": "パソコン・IT機器",
+      "lang": "ja",
+      "tz": "Asia/Tokyo",
+      "ir_url": "https://corporate.jp.canon/ir/?id=hn",
+      "sources": [
+        {
+          "url": "https://corporate.jp.canon/ir/calendar",
+          "next_only": true
+        }
+      ],
+      "about": "キヤノンの製品を国内で売る会社。企業のシステム開発が伸びています。"
+    },
+    {
+      "id": "8157",
+      "name": "都築電気",
+      "name_en": "Tsuzuki Denki",
+      "market": "JP",
+      "role": "leader",
+      "industry": "software",
+      "category": "パソコン・IT機器",
+      "lang": "ja",
+      "tz": "Asia/Tokyo",
+      "ir_url": "https://www.tsuzuki.co.jp/ir/",
+      "sources": [
+        {
+          "url": "https://www.tsuzuki.co.jp/ir/"
+        }
+      ],
+      "manual": true,
+      "manual_reason": "会社のサイトが自動取得を断っているか、予定のページから決算日を機械で読めないため、Yahoo Finance の予定日と、会社の発表の確認（manual_dates.json）で補う（2026-12-26 確認）",
+      "about": "富士通の製品を中心に、通信と業務のシステムを企業に納める会社です。"
     }
   ]
 }
