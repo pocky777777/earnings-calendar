@@ -312,3 +312,19 @@ def test_rail_news_rules():
     assert pick("ホテルのクリスマスディナーおすすめ10選を紹介") is None
     assert pick("三菱重工、新型ロケットの打ち上げに成功") is None
     assert pick("Walmart raises outlook as holiday sales grow", "en") is None
+
+
+def test_steel_news_rules():
+    from scraper.news import Rules, load_config
+    r = Rules(load_config(), "steel")
+    pick = lambda t, lang="ja": r.pick(lang, "nikkei.com" if lang == "ja" else "reuters.com", "https://example.com/a", t)
+    got = pick("日本製鉄、薄板を5000円値上げへ 1月から")
+    assert got and got["topic"] == "鋼材の値段" and "5401" in got["companies"]
+    assert pick("日軽金HDと神戸製鋼、アルミ押し出し事業を統合")["topic"] == "買収・再編"
+    assert pick("EU、日本の鉄鋼の無税枠を1割拡大")["topic"] == "関税・政策"
+    assert pick("Nucor sees higher fourth-quarter profit on steel prices", "en")["companies"] == ["NUE"]
+    assert pick("Alcoa shares jump as aluminum prices rise", "en")["companies"] == ["AA"]
+    assert pick("コベルコ神戸スティーラーズ、開幕3連勝 ラグビー") is None
+    assert pick("Steelers beat Ravens in overtime thriller", "en") is None
+    assert pick("ステンレスの水筒おすすめ10選") is None
+    assert pick("ニトリ、都心の小型店を2倍に") is None

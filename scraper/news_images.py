@@ -262,6 +262,20 @@ INDUSTRY_TABLES = {
         (r"訪日|インバウンド|観光|旅行|travel|touris", "trip_ryokan retail_street air_port rail_station"),
         (r"株(?!式会社)|決算|ETF|投資家|stocks?\b|shares|investors|earnings", "chart1 chart2 newyork tokyo1"),
     ]], {}, "rail_station air_wing trip_ryokan rail_track air_port rail_bus air_wing2 tokyo2".split()),
+    "steel": ([(re.compile(p, re.I), v.split()) for p, v in [
+        (r"関税|無税枠|規制|制裁|不当廉売|ダンピング|tariff|quota|dumping|duties|sanction|lawsuit|court", "wafer1 gavel port capitol"),
+        (r"トランプ|Trump|White House", "whitehouse capitol wafer1"),
+        (r"スクラップ|リサイクル|scrap|recycl", "wafer1 wafer1"),
+        (r"電炉|electric arc|東京製鉄|共英|Nucor|ニューコア|Steel Dynamics", "wafer1 wafer1 wafer1"),
+        (r"高炉|製鉄所|blast furnace|steelworks", "wafer1 wafer1"),
+        (r"アルミ|alumini?um|UACJ|ＵＡＣＪ|日軽金|日本軽金属|Alcoa|アルコア|Hydro|Novelis", "wafer1"),
+        (r"銅|copper|亜鉛|zinc|Aurubis", "wafer1"),
+        (r"鉄鉱石|原料炭|石炭|iron ore|coking coal|met(?:allurgical)? coal", "wafer1"),
+        (r"鋼管|パイプ|pipe|tube|Tenaris|Vallourec", "wafer1"),
+        (r"H形鋼|形鋼|鉄筋|鉄骨|建設|beam|rebar|construction", "wafer1 wafer1"),
+        (r"株(?!式会社)|決算|投資家|stocks?\b|shares|investors|earnings|profit", "chart1 chart2 wafer1 newyork"),
+        (r"鋼板|鋼材|薄板|厚板|値上げ|\bpric", "wafer1 wafer1"),
+    ]], {}, "wafer1 wafer1 wafer1 wafer1 wafer1 wafer1".split()),
 }
 
 

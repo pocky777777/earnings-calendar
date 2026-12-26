@@ -23051,5 +23051,683 @@
     "url": "https://cruiseindustrynews.com/cruise-news/2026/12/carnival-announces-2026-q4-and-full-year-earnings/"
    }
   ]
+ },
+ "steel": {
+  "updated": "2026-12-26",
+  "items": [
+   {
+    "id": "st_aa3",
+    "date": "2026-10-15",
+    "name": "アルコア（7〜9月期）",
+    "when": "米国10/15（木）の引け後に発表 → 10/16に反応",
+    "kind": "earnings",
+    "companies": [
+     "AA"
+    ],
+    "done": true,
+    "watch": [
+     "アルミの値段",
+     "米国の関税"
+    ],
+    "impact": [
+     {
+      "names": [
+       {
+        "name": "センチュリー・アルミニウム",
+        "id": "CENX"
+       },
+       {
+        "name": "カイザー・アルミナム",
+        "id": "KALU"
+       },
+       {
+        "name": "ノルスク・ハイドロ",
+        "id": "NHY.OL"
+       }
+      ],
+      "reason": "アルミの会社"
+     },
+     {
+      "names": [
+       {
+        "name": "日本軽金属ホールディングス",
+        "id": "5703"
+       },
+       {
+        "name": "UACJ",
+        "id": "5741"
+       },
+       {
+        "name": "大紀アルミニウム工業所",
+        "id": "5702"
+       }
+      ],
+      "reason": "日本のアルミの会社"
+     }
+    ],
+    "verdict": {
+     "grade": "good",
+     "label": "利益が前の年の2倍に",
+     "text": "純利益は4億8,300万ドル、前の年は2億3,200万ドル。売上は約24%増の37億ドル"
+    },
+    "reaction": {
+     "grade": "mixed",
+     "label": "",
+     "text": ""
+    },
+    "result": "アルミの値上がりで、前の年より大きく増えた。ただし、特別な項目を除く利益は、4〜6月の5億6,200万ドルから4億8,500万ドルに減った。"
+   },
+   {
+    "id": "st_clf3",
+    "date": "2026-10-19",
+    "name": "クリーブランド・クリフス（7〜9月期）",
+    "when": "米国10/19（月）の朝に発表 → 同じ日に反応",
+    "kind": "earnings",
+    "companies": [
+     "CLF"
+    ],
+    "done": true,
+    "watch": [
+     "自動車向けの鋼板の値段",
+     "2027年の見通し"
+    ],
+    "impact": [
+     {
+      "names": [
+       {
+        "name": "ニューコア",
+        "id": "NUE"
+       },
+       {
+        "name": "スチール・ダイナミクス",
+        "id": "STLD"
+       }
+      ],
+      "reason": "米国の鉄鋼会社"
+     },
+     {
+      "names": [
+       {
+        "name": "ポスコホールディングス",
+        "id": "005490.KS"
+       },
+       {
+        "name": "日本製鉄",
+        "id": "5401"
+       }
+      ],
+      "reason": "米国で組む・競う会社"
+     }
+    ],
+    "verdict": {
+     "grade": "good",
+     "label": "黒字に転換、2027年の見通しも強い",
+     "text": "1株利益0.28ドルで、市場予想の0.21ドルを上回った。純利益は1億6,500万ドル"
+    },
+    "reaction": {
+     "grade": "mixed",
+     "label": "",
+     "text": ""
+    },
+    "result": "2027年の調整後EBITDA（利払いや税、償却を引く前の利益）は40億ドルを超えるとの見通しを出した。鋼材の平均の値段は、前の年より14%高い。"
+   },
+   {
+    "id": "st_nue3",
+    "date": "2026-10-26",
+    "name": "ニューコア（7〜9月期）",
+    "when": "米国10/26（月）の引け後に発表 → 10/27に反応",
+    "kind": "earnings",
+    "companies": [
+     "NUE"
+    ],
+    "done": true,
+    "watch": [
+     "鋼材の値段",
+     "10〜12月の見通し"
+    ],
+    "impact": [
+     {
+      "names": [
+       {
+        "name": "クリーブランド・クリフス",
+        "id": "CLF"
+       },
+       {
+        "name": "スチール・ダイナミクス",
+        "id": "STLD"
+       },
+       {
+        "name": "コマーシャル・メタルズ",
+        "id": "CMC"
+       }
+      ],
+      "reason": "米国の鉄鋼会社"
+     },
+     {
+      "names": [
+       {
+        "name": "日本製鉄",
+        "id": "5401"
+       },
+       {
+        "name": "東京製鐵",
+        "id": "5423"
+       }
+      ],
+      "reason": "米国で鋼をつくる会社・電炉の会社"
+     }
+    ],
+    "verdict": {
+     "grade": "good",
+     "label": "市場予想を少し上回る",
+     "text": "1株利益5.80ドルで、市場予想は5.77ドル。売上は112億ドルで32%増"
+    },
+    "reaction": {
+     "grade": "mixed",
+     "label": "",
+     "text": ""
+    },
+    "result": "鋼材の値上がりで、利益が大きく増えた。12月17日には、10〜12月の1株利益が6.70〜6.80ドルになるとの見通しを出した。"
+   },
+   {
+    "id": "st_nsc2",
+    "date": "2026-11-05",
+    "name": "日本製鉄（4〜9月期）",
+    "when": "11/5（木）に発表",
+    "kind": "earnings",
+    "companies": [
+     "5401"
+    ],
+    "done": true,
+    "watch": [
+     "USスチールの利益",
+     "通期の予想"
+    ],
+    "impact": [
+     {
+      "names": [
+       {
+        "name": "JFEホールディングス",
+        "id": "5411"
+       },
+       {
+        "name": "神戸製鋼所",
+        "id": "5406"
+       },
+       {
+        "name": "東京製鐵",
+        "id": "5423"
+       }
+      ],
+      "reason": "高炉と電炉の大手"
+     },
+     {
+      "names": [
+       {
+        "name": "ニューコア",
+        "id": "NUE"
+       },
+       {
+        "name": "クリーブランド・クリフス",
+        "id": "CLF"
+       }
+      ],
+      "reason": "米国の鉄鋼会社"
+     },
+     {
+      "names": [
+       {
+        "name": "阪和興業",
+        "id": "8078"
+       },
+       {
+        "name": "神鋼商事",
+        "id": "8075"
+       }
+      ],
+      "reason": "鉄鋼の商社"
+     }
+    ],
+    "verdict": {
+     "grade": "good",
+     "label": "通期の予想を大きく引き上げ",
+     "text": "事業利益3,074億円、前の年より35.1%増。通期の純利益の予想は2,900億円から4,400億円に"
+    },
+    "reaction": {
+     "grade": "mixed",
+     "label": "",
+     "text": ""
+    },
+    "result": "USスチールの利益が伸びた。純利益の引き上げには、税の一時的な効果961億円も入っている。年24円の配当の予想は変えなかった。"
+   },
+   {
+    "id": "st_mt3",
+    "date": "2026-11-05",
+    "name": "アルセロール・ミタル（7〜9月期）",
+    "when": "現地11/5（木）の朝 → 日本は同じ日の午後",
+    "kind": "earnings",
+    "companies": [
+     "MT"
+    ],
+    "done": true,
+    "watch": [
+     "欧州の輸入の枠の効果",
+     "ウクライナの工場"
+    ],
+    "impact": [
+     {
+      "names": [
+       {
+        "name": "ティッセンクルップ",
+        "id": "TKA.DE"
+       },
+       {
+        "name": "ザルツギッター",
+        "id": "SZG.DE"
+       },
+       {
+        "name": "フェストアルピーネ",
+        "id": "VOE.VI"
+       },
+       {
+        "name": "SSAB",
+        "id": "SSAB-A.ST"
+       }
+      ],
+      "reason": "欧州の鉄鋼会社"
+     },
+     {
+      "names": [
+       {
+        "name": "日本製鉄",
+        "id": "5401"
+       }
+      ],
+      "reason": "インドで一緒に製鉄所を持つ会社"
+     }
+    ],
+    "verdict": {
+     "grade": "mixed",
+     "label": "本業は伸びたが、特別な損で赤字",
+     "text": "EBITDA（利払いや税、償却を引く前の利益）は34%増の20億2,000万ドル。純損失は3億9,100万ドル"
+    },
+    "reaction": {
+     "grade": "mixed",
+     "label": "",
+     "text": ""
+    },
+    "result": "ウクライナの工場を止めたことなどで、大きな損を計上した。それを除く利益は、4〜6月の6億8,300万ドルから8億6,800万ドルに増えた。"
+   },
+   {
+    "id": "st_jfe2",
+    "date": "2026-11-06",
+    "name": "JFEホールディングス（4〜9月期）",
+    "when": "11/6（金）に発表",
+    "kind": "earnings",
+    "companies": [
+     "5411"
+    ],
+    "done": true,
+    "watch": [
+     "千葉の製鉄所の減産",
+     "通期の予想"
+    ],
+    "impact": [
+     {
+      "names": [
+       {
+        "name": "日本製鉄",
+        "id": "5401"
+       },
+       {
+        "name": "神戸製鋼所",
+        "id": "5406"
+       }
+      ],
+      "reason": "高炉の大手"
+     },
+     {
+      "names": [
+       {
+        "name": "JSWスチール",
+        "id": "JSWSTEEL.NS"
+       }
+      ],
+      "reason": "インドで組む会社"
+     }
+    ],
+    "verdict": {
+     "grade": "mixed",
+     "label": "2倍の増益だが、通期は引き下げ",
+     "text": "純利益538億円で前の年の2倍。通期の予想は1,500億円から1,300億円に下げた"
+    },
+    "reaction": {
+     "grade": "mixed",
+     "label": "",
+     "text": ""
+    },
+    "result": "千葉の製鉄所が大雨の被害で減産し、約500億円の影響が出る見込み。1年の鋼の生産の計画も、2,150万トンから2,080万トンに減らした。"
+   },
+   {
+    "id": "st_kobe2",
+    "date": "2026-11-10",
+    "name": "神戸製鋼所（4〜9月期）",
+    "when": "11/10（火）13:00に発表 → その日に反応",
+    "kind": "earnings",
+    "companies": [
+     "5406"
+    ],
+    "done": true,
+    "watch": [
+     "機械と電力の利益",
+     "通期の予想"
+    ],
+    "impact": [
+     {
+      "names": [
+       {
+        "name": "日本製鉄",
+        "id": "5401"
+       },
+       {
+        "name": "JFEホールディングス",
+        "id": "5411"
+       }
+      ],
+      "reason": "高炉の大手"
+     },
+     {
+      "names": [
+       {
+        "name": "日本軽金属ホールディングス",
+        "id": "5703"
+       },
+       {
+        "name": "神鋼商事",
+        "id": "8075"
+       }
+      ],
+      "reason": "アルミで組む会社とグループの会社"
+     }
+    ],
+    "verdict": {
+     "grade": "good",
+     "label": "減益の予想から、一転して増益に",
+     "text": "経常利益572億円、前の年より0.7%減。通期の予想は1,200億円から1,350億円に"
+    },
+    "reaction": {
+     "grade": "mixed",
+     "label": "",
+     "text": ""
+    },
+    "result": "通期は一転して11%の経常増益の見込みになった。純利益の予想も1,000億円から1,050億円に上げ、年80円の配当の予想は変えなかった。"
+   },
+   {
+    "id": "st_uacj2",
+    "date": "2026-11-10",
+    "name": "UACJ（4〜9月期）",
+    "when": "11/10（火）14:00に発表 → その日に反応",
+    "kind": "earnings",
+    "companies": [
+     "5741"
+    ],
+    "done": true,
+    "watch": [
+     "缶の材料の利益",
+     "アルミの値段と在庫"
+    ],
+    "impact": [
+     {
+      "names": [
+       {
+        "name": "日本軽金属ホールディングス",
+        "id": "5703"
+       },
+       {
+        "name": "大紀アルミニウム工業所",
+        "id": "5702"
+       },
+       {
+        "name": "東洋製罐グループホールディングス",
+        "id": "5901"
+       }
+      ],
+      "reason": "アルミと缶の会社"
+     },
+     {
+      "names": [
+       {
+        "name": "アルコア",
+        "id": "AA"
+       },
+       {
+        "name": "コンステリウム",
+        "id": "CSTM"
+       },
+       {
+        "name": "ヒンダルコ",
+        "id": "HINDALCO.NS"
+       }
+      ],
+      "reason": "海外のアルミの会社"
+     }
+    ],
+    "verdict": {
+     "grade": "good",
+     "label": "最高益の予想を引き上げ",
+     "text": "純利益は454億円で、前の年の6.2倍。通期の予想は420億円から520億円に"
+    },
+    "reaction": {
+     "grade": "mixed",
+     "label": "",
+     "text": ""
+    },
+    "result": "通期の純利益の予想は、これまでの最高益をさらに上回る。年70円の配当の予想は変えなかった。"
+   },
+   {
+    "id": "st_aa4",
+    "date": "2027-01-21",
+    "name": "アルコア（10〜12月期）",
+    "when": "米国1/21（木）の引け後 → 日本は1/22（金）の朝",
+    "kind": "earnings",
+    "companies": [
+     "AA"
+    ],
+    "done": false,
+    "watch": [
+     "アルミの値段",
+     "2027年の生産の計画"
+    ],
+    "impact": [
+     {
+      "names": [
+       {
+        "name": "センチュリー・アルミニウム",
+        "id": "CENX"
+       },
+       {
+        "name": "カイザー・アルミナム",
+        "id": "KALU"
+       }
+      ],
+      "reason": "米国のアルミの会社"
+     },
+     {
+      "names": [
+       {
+        "name": "日本軽金属ホールディングス",
+        "id": "5703"
+       },
+       {
+        "name": "UACJ",
+        "id": "5741"
+       }
+      ],
+      "reason": "日本のアルミの会社"
+     }
+    ]
+   },
+   {
+    "id": "st_nue4",
+    "date": "2027-01-27",
+    "name": "ニューコア（10〜12月期）",
+    "when": "米国1/27（水）の引け後 → 日本は1/28（木）の朝",
+    "kind": "earnings",
+    "companies": [
+     "NUE"
+    ],
+    "done": false,
+    "watch": [
+     "1株利益6.70〜6.80ドルの見通しに届くか",
+     "2027年の鋼材の値段"
+    ],
+    "impact": [
+     {
+      "names": [
+       {
+        "name": "クリーブランド・クリフス",
+        "id": "CLF"
+       },
+       {
+        "name": "スチール・ダイナミクス",
+        "id": "STLD"
+       },
+       {
+        "name": "コマーシャル・メタルズ",
+        "id": "CMC"
+       }
+      ],
+      "reason": "米国の鉄鋼会社"
+     },
+     {
+      "names": [
+       {
+        "name": "日本製鉄",
+        "id": "5401"
+       }
+      ],
+      "reason": "USスチールの親会社"
+     }
+    ]
+   },
+   {
+    "id": "st_stld4",
+    "date": "2027-01-27",
+    "name": "スチール・ダイナミクス（10〜12月期）",
+    "when": "米国1/27（水）の引け後 → 日本は1/28（木）の朝",
+    "kind": "earnings",
+    "companies": [
+     "STLD"
+    ],
+    "done": false,
+    "watch": [
+     "1株利益5.51〜5.55ドルの見通しに届くか",
+     "アルミの新工場"
+    ],
+    "impact": [
+     {
+      "names": [
+       {
+        "name": "ニューコア",
+        "id": "NUE"
+       },
+       {
+        "name": "クリーブランド・クリフス",
+        "id": "CLF"
+       },
+       {
+        "name": "コマーシャル・メタルズ",
+        "id": "CMC"
+       }
+      ],
+      "reason": "米国の鉄鋼会社"
+     }
+    ]
+   },
+   {
+    "id": "st_mt4",
+    "date": "2027-02-04",
+    "name": "アルセロール・ミタル（10〜12月期）",
+    "when": "現地2/4（木）の朝 → 日本は同じ日の午後",
+    "kind": "earnings",
+    "companies": [
+     "MT"
+    ],
+    "done": false,
+    "watch": [
+     "欧州の輸入の枠が効くか",
+     "2027年の鉄鋼の需要の見方"
+    ],
+    "impact": [
+     {
+      "names": [
+       {
+        "name": "ティッセンクルップ",
+        "id": "TKA.DE"
+       },
+       {
+        "name": "ザルツギッター",
+        "id": "SZG.DE"
+       },
+       {
+        "name": "フェストアルピーネ",
+        "id": "VOE.VI"
+       }
+      ],
+      "reason": "欧州の鉄鋼会社"
+     }
+    ]
+   }
+  ],
+  "sources": [
+   {
+    "name": "高炉3社の4〜9月期（産業新聞）",
+    "url": "https://www.japanmetal.com/news-t20261111151460.html"
+   },
+   {
+    "name": "日本製鉄の予想の引き上げ（タグの株ブログ）",
+    "url": "https://kabu.tagu-blog.com/nippon-steel-earnings-202611-us-steel-dividend/"
+   },
+   {
+    "name": "JFEの4〜9月期（SteelOrbis）",
+    "url": "https://www.steelorbis.com/steel-news/latest-news/jfe-steel-posts-higher-net-profit-for-h1-2026-27-crude-steel-output-declines-1490539.htm"
+   },
+   {
+    "name": "JFEの予想の引き下げ（Finimize）",
+    "url": "https://finimize.com/content/jfe-cuts-profit-outlook-after-chiba-steelworks-storm-damage"
+   },
+   {
+    "name": "神戸製鋼の予想の引き上げ（株探）",
+    "url": "https://s.kabutan.jp/news/k202611100028/"
+   },
+   {
+    "name": "UACJの予想の引き上げ（株探）",
+    "url": "https://s.kabutan.jp/news/k202611100057/"
+   },
+   {
+    "name": "ニューコアの10〜12月の見通し（PR Newswire）",
+    "url": "https://www.prnewswire.com/news-releases/nucor-announces-guidance-for-the-fourth-quarter-of-2026-earnings-302970114.html"
+   },
+   {
+    "name": "ニューコアの7〜9月期（GMK Center）",
+    "url": "https://gmk.center/en/news/nucor-s-profit-beat-forecasts-thanks-to-rising-steel-prices/?category=state"
+   },
+   {
+    "name": "クリーブランド・クリフスの7〜9月期（BigGo）",
+    "url": "https://finance.biggo.com/news/f39b0938-b410-48f5-9464-0e8480f40184"
+   },
+   {
+    "name": "アルコアの7〜9月期（Medianet）",
+    "url": "https://newshub.medianet.com.au/2026/10/alcoa-corporation-reports-third-quarter-2026-results/176963/"
+   },
+   {
+    "name": "アルセロール・ミタルの7〜9月期（EUROMETAL）",
+    "url": "https://eurometal.net/arcelormittals-third-quarter-ebitda-increases-34-year-on-year-to-usd-2-02-billion/"
+   },
+   {
+    "name": "株価の動き（Yahoo Finance）",
+    "url": "https://finance.yahoo.com/"
+   }
+  ]
  }
 }

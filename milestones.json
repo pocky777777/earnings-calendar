@@ -5543,6 +5543,249 @@
    "source_name": "Reuters（Investing.com）",
    "source": "https://www.investing.com/news/stock-market-news/imperial-provisionally-backs-final-385-billion-altria-japan-tobacco-offer-5103719",
    "checked": "2026-12-24"
+  },
+  {
+   "id": "st-gi-ad",
+   "industry": "steel",
+   "companies": [
+    "5401",
+    "5411",
+    "5406",
+    "005490.KS",
+    "004020.KS"
+   ],
+   "kind": "ruling",
+   "title": "韓国・中国産のめっき鋼板に、不当廉売関税の本課税",
+   "short": "めっき鋼板の関税",
+   "note": "安すぎる値段で輸入された溶融亜鉛めっき鋼板に、5年間の関税をかけます。国内の鉄鋼会社には、値段の競争がやわらぐ材料です。",
+   "date": "2026-12-03",
+   "tz": "Asia/Tokyo",
+   "result": "韓国産は29.2〜38.0%、中国産は50.1〜55.3%で始まった。期間は2031年12月2日まで",
+   "source_name": "菊本税理士FP事務所",
+   "source": "https://kikumoto-taxfp.com/%E4%BA%9C%E9%89%9B%E3%82%81%E3%81%A3%E3%81%8D%E9%8B%BC%E6%9D%BF%E3%81%AE%E4%B8%8D%E5%BD%93%E5%BB%89%E5%A3%B2%E9%96%A2%E7%A8%8E%E3%81%8C%E6%9C%AC%E8%AA%B2%E7%A8%8E%E3%81%B8%E3%80%8012%E6%9C%883/",
+   "checked": "2026-12-26"
+  },
+  {
+   "id": "st-ws-nov",
+   "industry": "steel",
+   "companies": [
+    "5401",
+    "5411",
+    "NUE",
+    "MT"
+   ],
+   "kind": "stats",
+   "title": "世界の粗鋼の生産量（11月分）",
+   "short": "世界の粗鋼生産",
+   "note": "世界の鉄鋼業の忙しさが分かる、毎月の数字です。",
+   "date": "2026-12-22",
+   "tz": "Europe/Brussels",
+   "result": "世界で1億3,760万トン、前の年より2.4%減。中国は6,790万トン、日本は680万トンだった",
+   "source_name": "世界鉄鋼協会",
+   "source": "https://worldsteel.org/media/press-releases/2026/november-2026-crude-steel-production/",
+   "checked": "2026-12-26"
+  },
+  {
+   "id": "st-eu-quota",
+   "industry": "steel",
+   "companies": [
+    "5401",
+    "5411",
+    "5406"
+   ],
+   "kind": "policy",
+   "title": "EUの鉄鋼の輸入枠で、日本の無税の枠が広がる",
+   "short": "EUの無税枠が拡大",
+   "note": "日本から関税なしで輸出できる量が、年に約79万8,000トンから約89万1,000トンに増えます。枠を超えた分の関税は50%のままです。",
+   "date": "2027-01-01",
+   "tz": "Europe/Brussels",
+   "source_name": "日本インタビュ新聞",
+   "source": "https://www.media-ir.com/news/?p=192099",
+   "checked": "2026-12-26"
+  },
+  {
+   "id": "st-nsc-price",
+   "industry": "steel",
+   "companies": [
+    "5401",
+    "8078",
+    "8075"
+   ],
+   "kind": "price",
+   "title": "日本製鉄が薄い鋼板を1トン5,000円値上げ（1月から）",
+   "short": "日本製鉄の薄板値上げ",
+   "note": "店で売る分や、パイプの材料になる分が対象です。2026年度の値上げは、合わせて2万5,000円になります。",
+   "approx": "2027年1月",
+   "from": "2027-01-01",
+   "to": "2027-01-31",
+   "source_name": "鉄鋼新聞（清鋼材）",
+   "source": "https://www.seiko-steel.co.jp/metal-news/11134",
+   "checked": "2026-12-26"
+  },
+  {
+   "id": "st-ws-dec",
+   "industry": "steel",
+   "companies": [
+    "5401",
+    "5411",
+    "NUE",
+    "MT"
+   ],
+   "kind": "stats",
+   "title": "世界の粗鋼の生産量（12月分と2026年の合計）",
+   "short": "世界の粗鋼生産",
+   "note": "中国の1年の生産量が、2年続けて10億トンを下回るかが見どころです。日付はまだ出ていません。前の年は1月23日でした。",
+   "approx": "2027年1月下旬（例年）",
+   "from": "2027-01-20",
+   "to": "2027-01-31",
+   "source_name": "世界鉄鋼協会",
+   "source": "https://worldsteel.org/media/press-releases/2026/november-2026-crude-steel-production/",
+   "checked": "2026-12-26"
+  },
+  {
+   "id": "st-cbam-sale",
+   "industry": "steel",
+   "companies": [
+    "5401",
+    "5411",
+    "MT",
+    "TATASTEEL.NS"
+   ],
+   "kind": "policy",
+   "title": "EUの炭素国境調整（CBAM）、証書の販売が始まる",
+   "short": "CBAMの証書の販売",
+   "note": "二酸化炭素を多く出してつくった鉄やアルミをEUに入れる会社は、その分の証書を買います。EUの外の鉄鋼会社には負担になります。",
+   "date": "2027-02-01",
+   "tz": "Europe/Brussels",
+   "source_name": "IndexBox",
+   "source": "https://www.indexbox.io/blog/europes-steel-sector-faces-tighter-trade-rules-and-cbam-costs-in-2027/",
+   "checked": "2026-12-26"
+  },
+  {
+   "id": "st-kobe-price",
+   "industry": "steel",
+   "companies": [
+    "5406",
+    "8075"
+   ],
+   "kind": "price",
+   "title": "神戸製鋼が厚い鋼板と薄い鋼板を1トン5,000円以上値上げ（2月の出荷から）",
+   "short": "神戸製鋼の値上げ",
+   "note": "石炭やエネルギー、物流の費用が上がり、自社の努力では吸収しきれないと説明しています。10月以来の値上げです。",
+   "date": "2027-02-01",
+   "tz": "Asia/Tokyo",
+   "source_name": "神戸経済ニュース",
+   "source": "https://news.kobekeizai.jp/blog-entry-24230.html",
+   "checked": "2026-12-26"
+  },
+  {
+   "id": "st-nactex",
+   "industry": "steel",
+   "companies": [
+    "5703",
+    "5406"
+   ],
+   "kind": "merger",
+   "title": "日本軽金属と神戸製鋼のアルミ押し出し材の事業が統合",
+   "short": "アルミ押出の統合",
+   "note": "持ち株会社「ナクテクス」をつくり、日本軽金属が77%、神戸製鋼が23%を持ちます。2つの事業の売上は合わせて729億円です。",
+   "date": "2027-04-01",
+   "tz": "Asia/Tokyo",
+   "source_name": "神戸経済ニュース",
+   "source": "https://news.kobekeizai.jp/blog-entry-24245.html",
+   "checked": "2026-12-26"
+  },
+  {
+   "id": "st-hrc-ad",
+   "industry": "steel",
+   "companies": [
+    "5401",
+    "5411",
+    "5406",
+    "005490.KS",
+    "2002.TW"
+   ],
+   "kind": "ruling",
+   "title": "中国・韓国・台湾産の熱延・冷延鋼板の不当廉売の調査、1年の目安",
+   "short": "熱延鋼板の調査の期限",
+   "note": "調査は2026年6月1日に始まり、原則1年以内に結論を出します。自動車や家電に使う量の多い鋼板なので、国内の値段への影響が大きい調査です。",
+   "approx": "2027年5月末ごろまで（原則）",
+   "from": "2027-05-01",
+   "to": "2027-06-01",
+   "source_name": "OANDA（共同通信）",
+   "source": "https://www.oanda.jp/lab-education/market_news/kn_2026060101002087/",
+   "checked": "2026-12-26"
+  },
+  {
+   "id": "st-metec",
+   "industry": "steel",
+   "companies": [],
+   "kind": "event",
+   "title": "鉄鋼・鋳物の世界最大級の見本市「METEC・GIFA」（ドイツ）",
+   "short": "METEC・GIFA",
+   "note": "製鉄と鋳物の設備の会社が集まる、4年に1度の見本市です。水素や電気を使う製鉄の発表が出やすい場です。",
+   "date": "2027-06-21",
+   "date_end": "2027-06-25",
+   "tz": "Europe/Berlin",
+   "source_name": "フラウンホーファー研究機構",
+   "source": "https://www.ikts.fraunhofer.de/en/communication/trade_fairs/gifa-2027.html",
+   "checked": "2026-12-26"
+  },
+  {
+   "id": "st-cbam-due",
+   "industry": "steel",
+   "companies": [
+    "5401",
+    "5411",
+    "MT",
+    "TATASTEEL.NS"
+   ],
+   "kind": "policy",
+   "title": "EUの炭素国境調整（CBAM）、2026年分の証書を出す期限",
+   "short": "CBAMの最初の期限",
+   "note": "2026年にEUへ入れた鉄やアルミの分を、初めて精算する日です。",
+   "date": "2027-09-30",
+   "tz": "Europe/Brussels",
+   "source_name": "IndexBox",
+   "source": "https://www.indexbox.io/blog/europes-steel-sector-faces-tighter-trade-rules-and-cbam-costs-in-2027/",
+   "checked": "2026-12-26"
+  },
+  {
+   "id": "st-us232",
+   "industry": "steel",
+   "companies": [
+    "5401",
+    "NUE",
+    "005490.KS"
+   ],
+   "kind": "policy",
+   "title": "米国の鉄鋼・アルミ関税、一部の機械への低い税率の期限",
+   "short": "米関税の軽減の期限",
+   "note": "農業機械や建設機械などの税率を、一時的に15%などに下げている措置の期限です。",
+   "date": "2027-12-31",
+   "tz": "America/New_York",
+   "time": "23:59",
+   "source_name": "ホワイトハウス",
+   "source": "https://www.whitehouse.gov/fact-sheets/2026/06/fact-sheet-president-donald-j-trump-updates-tariffs-on-steel-aluminum-and-copper-imports/",
+   "checked": "2026-12-26"
+  },
+  {
+   "id": "st-kurashiki",
+   "industry": "steel",
+   "companies": [
+    "5411",
+    "5423"
+   ],
+   "kind": "step",
+   "title": "JFEスチールの倉敷の大型電気炉が動き出す予定",
+   "short": "JFE倉敷の電気炉",
+   "note": "1年に約200万トンをつくる大きな電気炉です。高炉を1つ止めて置き換え、二酸化炭素を減らします。",
+   "approx": "2028年4〜6月",
+   "from": "2028-04-01",
+   "to": "2028-06-30",
+   "source_name": "セルウェル",
+   "source": "https://sellwell.jp/column/steel-industry-maker-ranking-2026/",
+   "checked": "2026-12-26"
   }
  ]
 }

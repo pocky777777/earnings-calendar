@@ -1,0 +1,22 @@
+name: probe-steel2
+on: { push: { branches: [probe-steel2], paths: ["probe/*.py"] } }
+permissions: { contents: write }
+jobs:
+  p:
+    runs-on: ubuntu-latest
+    timeout-minutes: 40
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with: { python-version: "3.12" }
+      - run: pip install -q -r requirements.txt pillow && python -m playwright install --with-deps chromium
+      - run: |
+          mkdir -p probe/ph3
+          PYTHONPATH=. timeout 700 python probe/photos.py > probe/ph.log 2>&1 &
+          for n in 0 1 2 3 4 5; do PYTHONPATH=. timeout 900 python probe/tan.py $n 6 & done
+          PYTHONPATH=. timeout 1500 python probe/collect.py > probe/collect.log 2>&1 || true
+          wait
+      - if: always()
+        run: |
+          git config user.name x; git config user.email x@users.noreply.github.com
+          git add -f probe; git commit -qm out; git push
