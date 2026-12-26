@@ -372,6 +372,8 @@ XやLINEにリンクを貼ったときに出る画像は `scraper/og.py` が作�
 
 IT・ソフトウェア（`software.html`、`software-pipeline.html`）には、CES・MWC・Build などの発表会と展示会、IT企業の買収の期限、裁判、AIの規制の始まる日を出す。`kind` は event・deal・policy・ruling。WWDC や Google I/O は、日程が出たら `approx` を `date` に直す。買収が終わったら `result` を書き、上場廃止になった会社は一覧から外す。
 
+素材・化学（`chem.html`、`chem-pipeline.html`）には、エチレン設備の集約・大きな買収と合併・貿易統計・素材の展示会の予定を出す。`kind` は plan（設備の停止・会社の予定）・merger・deal・stats・event。貿易統計は税関の「公表予定」のページで次の日程が出たら足し、終わったら `result` に結果を書く。鉄鋼・非鉄金属の会社は鉄鋼の業種に入れる。
+
 創薬のカレンダーには、決算のほかに承認申請・審査の期限（PDUFA）・承認・治験の結果・学会・国の審議会も出す。元のデータは `milestones.json` で、手で書く。
 
 - 載せるのは会社か当局が発表した日付・時期だけ。まとめサイトは古い日付が残っていることがあるので使わない。`source` に発表のURLを書く。

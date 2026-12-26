@@ -358,3 +358,19 @@ def test_software_news_rules():
     assert pick("Best deals on laptops this weekend", "en") is None
     assert pick("リコーブラックラムズ、開幕戦に勝利") is None
     assert pick("トヨタ自動車、新型SUVを来春に発売すると発表") is None
+
+
+def test_chem_news_rules():
+    from scraper.news import Rules, load_config
+    r = Rules(load_config(), "chem")
+    pick = lambda t, lang="ja": r.pick(lang, "nikkei.com" if lang == "ja" else "reuters.com", "https://example.com/a", t)
+    got = pick("三井化学、JSRを1.8兆円で買収 半導体材料を強化")
+    assert got and got["topic"] == "買収・再編" and "4183" in got["companies"]
+    assert pick("ナフサ高で化学各社が値上げ、包装材にも波及")["topic"] == "原料・値上げ"
+    assert pick("日東電工、4〜9月期の営業利益12%増")["companies"] == ["6988"]
+    assert pick("Linde raises full-year profit forecast on strong pricing", "en")["companies"] == ["LIN"]
+    assert pick("ノーベル化学賞に日本の研究者") is None
+    assert pick("化学工場で爆発、2人けが") is None
+    assert pick("ミシュランガイド東京、三つ星は12軒") is None
+    assert pick("スタッドレスタイヤの選び方と交換の時期") is None
+    assert pick("Best paint colors for your living room", "en") is None

@@ -223,6 +223,20 @@
       ]
     },
     {
+      "id": "chem",
+      "name": "素材・化学",
+      "page": "chem.html",
+      "label": "素材・化学関連",
+      "categories": [
+        "総合化学・石油化学",
+        "電子材料・機能材料",
+        "塗料・香料・添加剤",
+        "産業ガス・農薬・肥料",
+        "繊維・紙・包装",
+        "ガラス・セメント・タイヤ"
+      ]
+    },
+    {
       "id": "steel",
       "name": "鉄鋼・金属",
       "page": "steel.html",
@@ -1244,7 +1258,8 @@
       ],
       "about": "半導体の材料になるシリコンウエハーで世界首位。塩化ビニル樹脂でも世界大手です。",
       "also": {
-        "quantum": "磁石・調達・リサイクル"
+        "quantum": "磁石・調達・リサイクル",
+        "chem": "総合化学・石油化学"
       }
     },
     {
@@ -1427,7 +1442,10 @@
           "url": "https://www.nittobo.co.jp/ir/calender.htm"
         }
       ],
-      "about": "ガラス繊維の会社。高性能な基板に使う特殊なガラスクロスで高いシェアを持っています。"
+      "about": "ガラス繊維の会社。高性能な基板に使う特殊なガラスクロスで高いシェアを持っています。",
+      "also": {
+        "chem": "ガラス・セメント・タイヤ"
+      }
     },
     {
       "id": "6762",
@@ -1537,7 +1555,10 @@
           "url": "https://www.resonac.com/jp/ir"
         }
       ],
-      "about": "化学大手。半導体の後工程の材料（封止材や基板の材料）を多く手がけています。"
+      "about": "化学大手。半導体の後工程の材料（封止材や基板の材料）を多く手がけています。",
+      "also": {
+        "chem": "電子材料・機能材料"
+      }
     },
     {
       "id": "4186",
@@ -1555,7 +1576,10 @@
           "url": "https://www.tok.co.jp/ir/calender"
         }
       ],
-      "about": "回路を描く感光材（フォトレジスト）の大手。EUV向けでも高いシェアを持っています。"
+      "about": "回路を描く感光材（フォトレジスト）の大手。EUV向けでも高いシェアを持っています。",
+      "also": {
+        "chem": "電子材料・機能材料"
+      }
     },
     {
       "id": "5016",
@@ -5945,7 +5969,8 @@
       ],
       "about": "カメラと医療機器の会社ですが、バイオ医薬品の製造受託でも世界の大手。半導体の材料も作ります。",
       "also": {
-        "medical": "国内の医療機器"
+        "medical": "国内の医療機器",
+        "chem": "電子材料・機能材料"
       }
     },
     {
@@ -5967,7 +5992,8 @@
       ],
       "about": "ガラスの大手。日米欧でバイオ医薬品の製造を請け負っています。",
       "also": {
-        "realestate": "建材・住宅設備・建機"
+        "realestate": "建材・住宅設備・建機",
+        "chem": "ガラス・セメント・タイヤ"
       }
     },
     {
@@ -10067,7 +10093,10 @@
       ],
       "manual": true,
       "manual_reason": "会社のサイトが自動取得を断っているか、予定のページから決算日を機械で読めないため、Yahoo Finance の確定日と、週2回の確認（manual_dates.json）で補う（2026-12-23 確認）",
-      "about": "炭素繊維の世界最大手。ボーイングの旅客機や、ロケットの材料に使われています。"
+      "about": "炭素繊維の世界最大手。ボーイングの旅客機や、ロケットの材料に使われています。",
+      "also": {
+        "chem": "繊維・紙・包装"
+      }
     },
     {
       "id": "6807",
@@ -10106,7 +10135,10 @@
           "next_only": true
         }
       ],
-      "about": "油脂化学の会社で、H3などのロケットの固体燃料やミサイルの推進薬を作る数少ない会社です。"
+      "about": "油脂化学の会社で、H3などのロケットの固体燃料やミサイルの推進薬を作る数少ない会社です。",
+      "also": {
+        "chem": "塗料・香料・添加剤"
+      }
     },
     {
       "id": "4275",
@@ -10940,7 +10972,10 @@
           "render": true
         }
       ],
-      "about": "高い温度に耐える黒鉛の大手。半導体の製造装置向けのほか、原子炉や核融合の実験装置にも使われます。"
+      "about": "高い温度に耐える黒鉛の大手。半導体の製造装置向けのほか、原子炉や核融合の実験装置にも使われます。",
+      "also": {
+        "chem": "ガラス・セメント・タイヤ"
+      }
     },
     {
       "id": "1968",
@@ -11840,7 +11875,8 @@
       ],
       "about": "住宅と樹脂の大手。薄くて曲がる次世代の太陽電池「ペロブスカイト」の量産を進めています。",
       "also": {
-        "realestate": "建材・住宅設備・建機"
+        "realestate": "建材・住宅設備・建機",
+        "chem": "総合化学・石油化学"
       }
     },
     {
@@ -17164,7 +17200,10 @@
           "next_only": true
         }
       ],
-      "about": "産業用ガスの世界大手。極低温の技術を生かし、国の事業で量子コンピュータを冷やす技術を開発しています。"
+      "about": "産業用ガスの世界大手。極低温の技術を生かし、国の事業で量子コンピュータを冷やす技術を開発しています。",
+      "also": {
+        "chem": "産業ガス・農薬・肥料"
+      }
     },
     {
       "id": "2693",
@@ -17398,7 +17437,10 @@
           "next_only": true
         }
       ],
-      "about": "ベルギーの化学大手。フランスの工場でレアアースを分離し、磁石向けにも広げています。売上の中心はソーダ灰などの素材です。"
+      "about": "ベルギーの化学大手。フランスの工場でレアアースを分離し、磁石向けにも広げています。売上の中心はソーダ灰などの素材です。",
+      "also": {
+        "chem": "総合化学・石油化学"
+      }
     },
     {
       "id": "6330",
@@ -17729,7 +17771,10 @@
       ],
       "manual": true,
       "manual_reason": "会社のサイトが自動取得を断っているか、予定のページから決算日を機械で読めないため、Yahoo Finance の確定日と、週2回の確認（manual_dates.json）で補う（2026-12-24 確認）",
-      "about": "ジルコニウムの材料の世界大手。車の排ガスをきれいにする触媒などに使われ、混ぜるレアアースの値段と調達で業績が動きます。"
+      "about": "ジルコニウムの材料の世界大手。車の排ガスをきれいにする触媒などに使われ、混ぜるレアアースの値段と調達で業績が動きます。",
+      "also": {
+        "chem": "電子材料・機能材料"
+      }
     },
     {
       "id": "4125",
@@ -22637,7 +22682,10 @@
           "next_only": true
         }
       ],
-      "about": "「エリエール」のティッシュとおむつ、段ボールの会社です。"
+      "about": "「エリエール」のティッシュとおむつ、段ボールの会社です。",
+      "also": {
+        "chem": "繊維・紙・包装"
+      }
     },
     {
       "id": "3861",
@@ -22657,7 +22705,10 @@
       ],
       "manual": true,
       "manual_reason": "会社のサイトが自動取得を断っているか、予定のページから決算日を機械で読めないため、Yahoo Finance の予定日と、会社の発表の確認（manual_dates.json）で補う（2026-12-24 確認）",
-      "about": "製紙の国内最大手。「ネピア」のティッシュと、段ボール、パルプの会社です。"
+      "about": "製紙の国内最大手。「ネピア」のティッシュと、段ボール、パルプの会社です。",
+      "also": {
+        "chem": "繊維・紙・包装"
+      }
     },
     {
       "id": "4919",
@@ -22795,7 +22846,10 @@
           "next_only": true
         }
       ],
-      "about": "スーパーの食品トレーと弁当の容器の最大手です。"
+      "about": "スーパーの食品トレーと弁当の容器の最大手です。",
+      "also": {
+        "chem": "繊維・紙・包装"
+      }
     },
     {
       "id": "7965",
@@ -23110,7 +23164,10 @@
       ],
       "manual": true,
       "manual_reason": "会社のサイトが自動取得を断っているか、予定のページから決算日を機械で読めないため、Yahoo Finance の予定日と、会社の発表の確認（manual_dates.json）で補う（2026-12-24 確認）",
-      "about": "接着剤と洗剤、髪の化粧品のドイツの会社です。"
+      "about": "接着剤と洗剤、髪の化粧品のドイツの会社です。",
+      "also": {
+        "chem": "塗料・香料・添加剤"
+      }
     },
     {
       "id": "ESSITY-B.ST",
@@ -25252,7 +25309,10 @@
           "next_only": true
         }
       ],
-      "about": "セメントの国内最大手。米国の西海岸のセメントが、利益の大きな部分を占めます。"
+      "about": "セメントの国内最大手。米国の西海岸のセメントが、利益の大きな部分を占めます。",
+      "also": {
+        "chem": "ガラス・セメント・タイヤ"
+      }
     },
     {
       "id": "5232",
@@ -25272,7 +25332,10 @@
       ],
       "manual": true,
       "manual_reason": "会社のサイトが自動取得を断っているか、予定のページから決算日を機械で読めないため、Yahoo Finance の確定日と、週2回の確認（manual_dates.json）で補う（2026-12-24 確認）",
-      "about": "セメントの大手の一つ。半導体の製造装置の部品も作っています。"
+      "about": "セメントの大手の一つ。半導体の製造装置の部品も作っています。",
+      "also": {
+        "chem": "ガラス・セメント・タイヤ"
+      }
     },
     {
       "id": "5929",
@@ -25353,7 +25416,10 @@
           "next_only": true
         }
       ],
-      "about": "机や壁に貼る化粧板の国内最大手。建物の接着剤も作っています。"
+      "about": "机や壁に貼る化粧板の国内最大手。建物の接着剤も作っています。",
+      "also": {
+        "chem": "塗料・香料・添加剤"
+      }
     },
     {
       "id": "6305",
@@ -25519,7 +25585,10 @@
           "render": true
         }
       ],
-      "about": "工場の配管の断熱材と、建物の床材の会社。半導体の製造装置の部品も伸びています。"
+      "about": "工場の配管の断熱材と、建物の床材の会社。半導体の製造装置の部品も伸びています。",
+      "also": {
+        "chem": "ガラス・セメント・タイヤ"
+      }
     },
     {
       "id": "6432",
@@ -25599,7 +25668,10 @@
           "next_only": true
         }
       ],
-      "about": "塗料のアジア最大手。中国の住宅の塗り替えと、買収した会社の利益が柱です。12月決算です。"
+      "about": "塗料のアジア最大手。中国の住宅の塗り替えと、買収した会社の利益が柱です。12月決算です。",
+      "also": {
+        "chem": "塗料・香料・添加剤"
+      }
     },
     {
       "id": "4613",
@@ -25619,7 +25691,10 @@
       ],
       "manual": true,
       "manual_reason": "会社のサイトが自動取得を断っているか、予定のページから決算日を機械で読めないため、Yahoo Finance の確定日と、週2回の確認（manual_dates.json）で補う（2026-12-24 確認）",
-      "about": "塗料の国内大手。インドとアフリカの建物用の塗料に強みがあります。"
+      "about": "塗料の国内大手。インドとアフリカの建物用の塗料に強みがあります。",
+      "also": {
+        "chem": "塗料・香料・添加剤"
+      }
     },
     {
       "id": "5463",
@@ -25663,7 +25738,10 @@
       ],
       "manual": true,
       "manual_reason": "会社のサイトが自動取得を断っているか、予定のページから決算日を機械で読めないため、Yahoo Finance の確定日と、週2回の確認（manual_dates.json）で補う（2026-12-24 確認）",
-      "about": "塗料の世界最大手。米国の住宅の塗り替えの需要が見どころです。"
+      "about": "塗料の世界最大手。米国の住宅の塗り替えの需要が見どころです。",
+      "also": {
+        "chem": "塗料・香料・添加剤"
+      }
     },
     {
       "id": "CRH",
@@ -25684,7 +25762,10 @@
       ],
       "manual": true,
       "manual_reason": "会社のサイトが自動取得を断っているか、予定のページから決算日を機械で読めないため、Yahoo Finance の確定日と、週2回の確認（manual_dates.json）で補う（2026-12-24 確認）",
-      "about": "砂利やセメント、道路の舗装の世界大手。売上の多くは米国の道路と建物の工事です。"
+      "about": "砂利やセメント、道路の舗装の世界大手。売上の多くは米国の道路と建物の工事です。",
+      "also": {
+        "chem": "ガラス・セメント・タイヤ"
+      }
     },
     {
       "id": "VMC",
@@ -25705,7 +25786,10 @@
       ],
       "manual": true,
       "manual_reason": "会社のサイトが自動取得を断っているか、予定のページから決算日を機械で読めないため、Yahoo Finance の確定日と、週2回の確認（manual_dates.json）で補う（2026-12-24 確認）",
-      "about": "建設に使う砂利の米国最大手。道路と、データセンターなどの建設の需要が追い風です。"
+      "about": "建設に使う砂利の米国最大手。道路と、データセンターなどの建設の需要が追い風です。",
+      "also": {
+        "chem": "ガラス・セメント・タイヤ"
+      }
     },
     {
       "id": "URI",
@@ -25831,7 +25915,10 @@
       ],
       "manual": true,
       "manual_reason": "会社のサイトが自動取得を断っているか、予定のページから決算日を機械で読めないため、Yahoo Finance の確定日と、週2回の確認（manual_dates.json）で補う（2026-12-24 確認）",
-      "about": "ドイツのセメントの世界大手。二酸化炭素を閉じ込めるセメントの工場も動かしています。"
+      "about": "ドイツのセメントの世界大手。二酸化炭素を閉じ込めるセメントの工場も動かしています。",
+      "also": {
+        "chem": "ガラス・セメント・タイヤ"
+      }
     },
     {
       "id": "HOLN.SW",
@@ -25852,7 +25939,10 @@
       ],
       "manual": true,
       "manual_reason": "会社のサイトが自動取得を断っているか、予定のページから決算日を機械で読めないため、Yahoo Finance の確定日と、週2回の確認（manual_dates.json）で補う（2026-12-24 確認）",
-      "about": "スイスのセメントの世界大手。北米の事業は2025年に「アムライズ」として分けました。"
+      "about": "スイスのセメントの世界大手。北米の事業は2025年に「アムライズ」として分けました。",
+      "also": {
+        "chem": "ガラス・セメント・タイヤ"
+      }
     },
     {
       "id": "SGO.PA",
@@ -25873,7 +25963,10 @@
       ],
       "manual": true,
       "manual_reason": "会社のサイトが自動取得を断っているか、予定のページから決算日を機械で読めないため、Yahoo Finance の確定日と、週2回の確認（manual_dates.json）で補う（2026-12-24 確認）",
-      "about": "窓ガラスや断熱材、石こうボードの世界大手。欧州の建物の改修の需要が見どころです。"
+      "about": "窓ガラスや断熱材、石こうボードの世界大手。欧州の建物の改修の需要が見どころです。",
+      "also": {
+        "chem": "ガラス・セメント・タイヤ"
+      }
     },
     {
       "id": "8058",
@@ -27655,7 +27748,10 @@
       ],
       "manual": true,
       "manual_reason": "会社のサイトが自動取得を断っているか、予定のページから決算日を機械で読めないため、Yahoo Finance の確定日と、週2回の確認（manual_dates.json）で補う（2026-12-24 確認）",
-      "about": "船の底に塗る塗料の世界大手。貝などを付きにくくして、船の燃費を良くします。"
+      "about": "船の底に塗る塗料の世界大手。貝などを付きにくくして、船の燃費を良くします。",
+      "also": {
+        "chem": "塗料・香料・添加剤"
+      }
     },
     {
       "id": "6814",
@@ -32325,7 +32421,10 @@
           "render": true
         }
       ],
-      "about": "飲み物の缶などの容器で国内最大手。鋼板やアルミの値段が利益に影響します。"
+      "about": "飲み物の缶などの容器で国内最大手。鋼板やアルミの値段が利益に影響します。",
+      "also": {
+        "chem": "繊維・紙・包装"
+      }
     },
     {
       "id": "5902",
@@ -34348,7 +34447,8 @@
       "manual_reason": "会社のサイトが自動取得を断っているか、予定のページから決算日を機械で読めないため、Yahoo Finance の予定日と、定期の確認（manual_dates.json）で補う（2026-12-26 確認）",
       "about": "複合機が主力で、レントゲンや超音波などの医療の画像機器も手がけます。",
       "also": {
-        "software": "パソコン・IT機器"
+        "software": "パソコン・IT機器",
+        "chem": "電子材料・機能材料"
       }
     },
     {
@@ -42142,7 +42242,10 @@
       ],
       "manual": true,
       "manual_reason": "会社のサイトが自動取得を断っているか、予定のページから決算日を機械で読めないため、Yahoo Finance の予定日と、会社の発表の確認（manual_dates.json）で補う（2026-12-26 確認）",
-      "about": "印刷の大手。半導体の部品や、企業のデジタル化の支援に広げています。"
+      "about": "印刷の大手。半導体の部品や、企業のデジタル化の支援に広げています。",
+      "also": {
+        "chem": "繊維・紙・包装"
+      }
     },
     {
       "id": "7912",
@@ -42161,7 +42264,10 @@
           "next_only": true
         }
       ],
-      "about": "印刷の大手。電池の包みや、スマホの画面の部品で世界の上位に入ります。"
+      "about": "印刷の大手。電池の包みや、スマホの画面の部品で世界の上位に入ります。",
+      "also": {
+        "chem": "繊維・紙・包装"
+      }
     },
     {
       "id": "4768",
@@ -42220,6 +42326,3516 @@
       "manual": true,
       "manual_reason": "会社のサイトが自動取得を断っているか、予定のページから決算日を機械で読めないため、Yahoo Finance の予定日と、会社の発表の確認（manual_dates.json）で補う（2026-12-26 確認）",
       "about": "富士通の製品を中心に、通信と業務のシステムを企業に納める会社です。"
+    },
+    {
+      "id": "4188",
+      "name": "三菱ケミカルグループ",
+      "name_en": "Mitsubishi Chemical Group",
+      "market": "JP",
+      "role": "leader",
+      "industry": "chem",
+      "category": "総合化学・石油化学",
+      "lang": "ja",
+      "tz": "Asia/Tokyo",
+      "usual_time": "13:30",
+      "ir_url": "https://www.mcgc.com/ir/ir_calendar.html",
+      "sources": [
+        {
+          "url": "https://www.mcgc.com/ir/ir_calendar.html"
+        }
+      ],
+      "manual": true,
+      "manual_reason": "会社のサイトが自動取得を断っているか、予定のページから決算日を機械で読めないため、Yahoo Finance の予定日と、会社の発表の確認（manual_dates.json）で補う（2026-12-26 確認）",
+      "about": "国内の化学メーカーで最大級。樹脂やアクリル原料から、半導体や自動車向けの素材まで手がけます。"
+    },
+    {
+      "id": "4005",
+      "name": "住友化学",
+      "name_en": "Sumitomo Chemical",
+      "market": "JP",
+      "role": "leader",
+      "industry": "chem",
+      "category": "総合化学・石油化学",
+      "lang": "ja",
+      "tz": "Asia/Tokyo",
+      "usual_time": "13:00",
+      "ir_url": "https://www.sumitomo-chem.co.jp/ir/event/",
+      "sources": [
+        {
+          "url": "https://www.sumitomo-chem.co.jp/ir/event/"
+        }
+      ],
+      "manual": true,
+      "manual_reason": "会社のサイトが自動取得を断っているか、予定のページから決算日を機械で読めないため、Yahoo Finance の予定日と、会社の発表の確認（manual_dates.json）で補う（2026-12-26 確認）",
+      "about": "総合化学の大手。農薬と、半導体やディスプレー向けの材料に力を入れています。"
+    },
+    {
+      "id": "3407",
+      "name": "旭化成",
+      "name_en": "Asahi Kasei",
+      "market": "JP",
+      "role": "leader",
+      "industry": "chem",
+      "category": "総合化学・石油化学",
+      "lang": "ja",
+      "tz": "Asia/Tokyo",
+      "usual_time": "13:00",
+      "ir_url": "https://www.asahi-kasei.com/ir/calendar",
+      "sources": [
+        {
+          "url": "https://www.asahi-kasei.com/ir/calendar",
+          "next_only": true,
+          "style": "calendar"
+        }
+      ],
+      "about": "素材、住宅（ヘーベルハウス）、医療の3つが柱の総合化学。電池の材料のセパレーターも手がけます。",
+      "also": {
+        "medical": "国内の医療機器"
+      }
+    },
+    {
+      "id": "4183",
+      "name": "三井化学",
+      "name_en": "Mitsui Chemicals",
+      "market": "JP",
+      "role": "leader",
+      "industry": "chem",
+      "category": "総合化学・石油化学",
+      "lang": "ja",
+      "tz": "Asia/Tokyo",
+      "usual_time": "13:00",
+      "ir_url": "https://jp.mitsuichemicals.com/en/ir/library/calendar/index.htm",
+      "sources": [
+        {
+          "url": "https://jp.mitsuichemicals.com/en/ir/library/calendar/index.htm",
+          "next_only": true,
+          "style": "calendar"
+        }
+      ],
+      "about": "総合化学の大手。めがねレンズの材料や自動車向けの樹脂、半導体の製造に使う材料が伸びています。"
+    },
+    {
+      "id": "4042",
+      "name": "東ソー",
+      "name_en": "Tosoh",
+      "market": "JP",
+      "role": "leader",
+      "industry": "chem",
+      "category": "総合化学・石油化学",
+      "lang": "ja",
+      "tz": "Asia/Tokyo",
+      "usual_time": "14:00",
+      "ir_url": "https://www.tosoh.com/Investors/",
+      "sources": [
+        {
+          "url": "https://www.tosoh.com/Investors/"
+        }
+      ],
+      "manual": true,
+      "manual_reason": "会社のサイトが自動取得を断っているか、予定のページから決算日を機械で読めないため、Yahoo Finance の予定日と、会社の発表の確認（manual_dates.json）で補う（2026-12-26 確認）",
+      "about": "塩化ビニルと苛性ソーダが柱の化学会社。分析の機器や、歯の材料になるジルコニアもつくります。"
+    },
+    {
+      "id": "4208",
+      "name": "UBE",
+      "name_en": "UBE Corporation",
+      "market": "JP",
+      "role": "leader",
+      "industry": "chem",
+      "category": "総合化学・石油化学",
+      "lang": "ja",
+      "tz": "Asia/Tokyo",
+      "ir_url": "https://www.ube.com/ube/ir/cal",
+      "sources": [
+        {
+          "url": "https://www.ube.com/ube/ir/cal",
+          "next_only": true
+        }
+      ],
+      "about": "ナイロンや合成ゴムの原料、電子機器に使うポリイミドなどをつくる化学会社。セメントの会社にも出資しています。"
+    },
+    {
+      "id": "4182",
+      "name": "三菱瓦斯化学",
+      "name_en": "Mitsubishi Gas Chemical",
+      "market": "JP",
+      "role": "leader",
+      "industry": "chem",
+      "category": "総合化学・石油化学",
+      "lang": "ja",
+      "tz": "Asia/Tokyo",
+      "ir_url": "https://www.mgc.co.jp/ir/calendar.html",
+      "sources": [
+        {
+          "url": "https://www.mgc.co.jp/ir/calendar.html",
+          "next_only": true
+        }
+      ],
+      "about": "メタノールと、半導体のパッケージ基板に使うBT樹脂に強い化学会社。脱酸素剤「エージレス」も有名です。"
+    },
+    {
+      "id": "4118",
+      "name": "カネカ",
+      "name_en": "Kaneka",
+      "market": "JP",
+      "role": "leader",
+      "industry": "chem",
+      "category": "総合化学・石油化学",
+      "lang": "ja",
+      "tz": "Asia/Tokyo",
+      "ir_url": "https://www.kaneka.co.jp/ir/calendar/",
+      "sources": [
+        {
+          "url": "https://www.kaneka.co.jp/ir/calendar/"
+        }
+      ],
+      "manual": true,
+      "manual_reason": "会社のサイトが自動取得を断っているか、予定のページから決算日を機械で読めないため、Yahoo Finance の予定日と、会社の発表の確認（manual_dates.json）で補う（2026-12-26 確認）",
+      "about": "塩化ビニル、食品の原料、医薬品の原料、サプリの還元型コエンザイムQ10まで幅広い化学会社です。"
+    },
+    {
+      "id": "3405",
+      "name": "クラレ",
+      "name_en": "Kuraray",
+      "market": "JP",
+      "role": "leader",
+      "industry": "chem",
+      "category": "総合化学・石油化学",
+      "lang": "ja",
+      "tz": "Asia/Tokyo",
+      "usual_time": "13:00",
+      "ir_url": "https://www.kuraray.com/global-en/ir/calendar/",
+      "sources": [
+        {
+          "url": "https://www.kuraray.com/global-en/ir/calendar/"
+        }
+      ],
+      "manual": true,
+      "manual_reason": "会社のサイトが自動取得を断っているか、予定のページから決算日を機械で読めないため、Yahoo Finance の予定日と、会社の発表の確認（manual_dates.json）で補う（2026-12-26 確認）",
+      "about": "液晶や食品の包装に使うポバールと「エバール」で世界大手。水をきれいにする活性炭も手がけます。"
+    },
+    {
+      "id": "4061",
+      "name": "デンカ",
+      "name_en": "Denka",
+      "market": "JP",
+      "role": "leader",
+      "industry": "chem",
+      "category": "総合化学・石油化学",
+      "lang": "ja",
+      "tz": "Asia/Tokyo",
+      "usual_time": "11:00",
+      "ir_url": "https://www.denka.co.jp/ir/event/",
+      "sources": [
+        {
+          "url": "https://www.denka.co.jp/ir/event/",
+          "next_only": true
+        }
+      ],
+      "about": "電子部品向けの球状の材料、合成ゴム、セメント、ワクチンや検査薬をつくる化学会社です。"
+    },
+    {
+      "id": "4043",
+      "name": "トクヤマ",
+      "name_en": "Tokuyama",
+      "market": "JP",
+      "role": "leader",
+      "industry": "chem",
+      "category": "総合化学・石油化学",
+      "lang": "ja",
+      "tz": "Asia/Tokyo",
+      "ir_url": "https://www.tokuyama.co.jp/ir/event/calendar.html",
+      "sources": [
+        {
+          "url": "https://www.tokuyama.co.jp/ir/event/calendar.html",
+          "next_only": true
+        }
+      ],
+      "about": "半導体用の多結晶シリコンで世界大手の一つ。セメントや塩化ビニル、歯科の材料もつくります。"
+    },
+    {
+      "id": "4114",
+      "name": "日本触媒",
+      "name_en": "Nippon Shokubai",
+      "market": "JP",
+      "role": "leader",
+      "industry": "chem",
+      "category": "総合化学・石油化学",
+      "lang": "ja",
+      "tz": "Asia/Tokyo",
+      "ir_url": "https://www.shokubai.co.jp/ja/ir/calendar/",
+      "sources": [
+        {
+          "url": "https://www.shokubai.co.jp/ja/ir/calendar/",
+          "next_only": true,
+          "render": true
+        }
+      ],
+      "about": "紙おむつに使う高吸水性樹脂で世界大手。原料のアクリル酸から自社でつくります。"
+    },
+    {
+      "id": "4202",
+      "name": "ダイセル",
+      "name_en": "Daicel",
+      "market": "JP",
+      "role": "leader",
+      "industry": "chem",
+      "category": "総合化学・石油化学",
+      "lang": "ja",
+      "tz": "Asia/Tokyo",
+      "usual_time": "13:00",
+      "ir_url": "https://www.daicel.com/ir/calendar/",
+      "sources": [
+        {
+          "url": "https://www.daicel.com/ir/calendar/"
+        }
+      ],
+      "manual": true,
+      "manual_reason": "会社のサイトが自動取得を断っているか、予定のページから決算日を機械で読めないため、Yahoo Finance の予定日と、会社の発表の確認（manual_dates.json）で補う（2026-12-26 確認）",
+      "about": "たばこのフィルターの材料、自動車のエアバッグを膨らませる部品、エンジニアリング樹脂が柱です。"
+    },
+    {
+      "id": "4205",
+      "name": "日本ゼオン",
+      "name_en": "Zeon",
+      "market": "JP",
+      "role": "leader",
+      "industry": "chem",
+      "category": "総合化学・石油化学",
+      "lang": "ja",
+      "tz": "Asia/Tokyo",
+      "usual_time": "11:00",
+      "ir_url": "https://www.zeon.co.jp/ir/calendar/",
+      "sources": [
+        {
+          "url": "https://www.zeon.co.jp/ir/calendar/"
+        }
+      ],
+      "manual": true,
+      "manual_reason": "会社のサイトが自動取得を断っているか、予定のページから決算日を機械で読めないため、Yahoo Finance の予定日と、会社の発表の確認（manual_dates.json）で補う（2026-12-26 確認）",
+      "about": "合成ゴムの大手。スマートフォンやテレビに使う光学フィルムと、電池の材料が伸びる分野です。"
+    },
+    {
+      "id": "4046",
+      "name": "大阪ソーダ",
+      "name_en": "Osaka Soda",
+      "market": "JP",
+      "role": "leader",
+      "industry": "chem",
+      "category": "総合化学・石油化学",
+      "lang": "ja",
+      "tz": "Asia/Tokyo",
+      "ir_url": "https://www.osaka-soda.co.jp/ja/ir/calendar.html",
+      "sources": [
+        {
+          "url": "https://www.osaka-soda.co.jp/ja/ir/calendar.html",
+          "next_only": true
+        }
+      ],
+      "about": "苛性ソーダなどの基礎化学品に加え、肥満症の薬などの精製に使うシリカゲルが伸びています。"
+    },
+    {
+      "id": "4045",
+      "name": "東亞合成",
+      "name_en": "Toagosei",
+      "market": "JP",
+      "role": "leader",
+      "industry": "chem",
+      "category": "総合化学・石油化学",
+      "lang": "ja",
+      "tz": "Asia/Tokyo",
+      "ir_url": "https://www.toagosei.co.jp/ir/index.html",
+      "sources": [
+        {
+          "url": "https://www.toagosei.co.jp/ir/index.html",
+          "next_only": true
+        }
+      ],
+      "about": "「アロンアルフア」で知られる化学会社。アクリル製品と苛性ソーダ、管の材料が柱です。"
+    },
+    {
+      "id": "4189",
+      "name": "KHネオケム",
+      "name_en": "KH Neochem",
+      "market": "JP",
+      "role": "leader",
+      "industry": "chem",
+      "category": "総合化学・石油化学",
+      "lang": "ja",
+      "tz": "Asia/Tokyo",
+      "ir_url": "https://www.khneochem.co.jp/ir/calendar/",
+      "sources": [
+        {
+          "url": "https://www.khneochem.co.jp/ir/calendar/"
+        }
+      ],
+      "manual": true,
+      "manual_reason": "会社のサイトが自動取得を断っているか、予定のページから決算日を機械で読めないため、Yahoo Finance の予定日と、会社の発表の確認（manual_dates.json）で補う（2026-12-26 確認）",
+      "about": "エアコンの冷凍機油の原料で高いシェアを持つ会社。化粧品や半導体向けの溶剤もつくります。"
+    },
+    {
+      "id": "4023",
+      "name": "クレハ",
+      "name_en": "Kureha",
+      "market": "JP",
+      "role": "leader",
+      "industry": "chem",
+      "category": "総合化学・石油化学",
+      "lang": "ja",
+      "tz": "Asia/Tokyo",
+      "ir_url": "https://www.kureha.co.jp/ir/event/calender.html",
+      "sources": [
+        {
+          "url": "https://www.kureha.co.jp/ir/event/calender.html",
+          "next_only": true
+        }
+      ],
+      "about": "電池に使うフッ化ビニリデン樹脂と、家庭用の「NEWクレラップ」で知られる化学会社です。"
+    },
+    {
+      "id": "4044",
+      "name": "セントラル硝子",
+      "name_en": "Central Glass",
+      "market": "JP",
+      "role": "leader",
+      "industry": "chem",
+      "category": "総合化学・石油化学",
+      "lang": "ja",
+      "tz": "Asia/Tokyo",
+      "ir_url": "https://www.cgco.co.jp/ir/schedule.html",
+      "sources": [
+        {
+          "url": "https://www.cgco.co.jp/ir/schedule.html",
+          "next_only": true,
+          "render": true
+        }
+      ],
+      "about": "フッ素の化学品と半導体向けのガス、自動車や建物のガラスをつくる会社です。"
+    },
+    {
+      "id": "4008",
+      "name": "住友精化",
+      "name_en": "Sumitomo Seika Chemicals",
+      "market": "JP",
+      "role": "leader",
+      "industry": "chem",
+      "category": "総合化学・石油化学",
+      "lang": "ja",
+      "tz": "Asia/Tokyo",
+      "ir_url": "https://www.sumitomoseika.co.jp/ir/",
+      "sources": [
+        {
+          "url": "https://www.sumitomoseika.co.jp/ir/"
+        }
+      ],
+      "manual": true,
+      "manual_reason": "会社のサイトが自動取得を断っているか、予定のページから決算日を機械で読めないため、Yahoo Finance の予定日と、会社の発表の確認（manual_dates.json）で補う（2026-12-26 確認）",
+      "about": "住友化学系。紙おむつに使う高吸水性樹脂と、半導体向けのガスが柱です。"
+    },
+    {
+      "id": "4064",
+      "name": "日本カーバイド工業",
+      "name_en": "Nippon Carbide Industries",
+      "market": "JP",
+      "role": "leader",
+      "industry": "chem",
+      "category": "総合化学・石油化学",
+      "lang": "ja",
+      "tz": "Asia/Tokyo",
+      "ir_url": "https://www.carbide.co.jp/ir/calendar/",
+      "sources": [
+        {
+          "url": "https://www.carbide.co.jp/ir/calendar/",
+          "next_only": true
+        }
+      ],
+      "about": "化学品のほか、ステッカー用のフィルムやセラミックの基板を手がけます。"
+    },
+    {
+      "id": "4028",
+      "name": "石原産業",
+      "name_en": "Ishihara Sangyo Kaisha",
+      "market": "JP",
+      "role": "leader",
+      "industry": "chem",
+      "category": "総合化学・石油化学",
+      "lang": "ja",
+      "tz": "Asia/Tokyo",
+      "ir_url": "https://www.iskweb.co.jp/ir/calendar.html",
+      "sources": [
+        {
+          "url": "https://www.iskweb.co.jp/ir/calendar.html",
+          "next_only": true
+        }
+      ],
+      "about": "白い顔料の酸化チタンと、農薬が2本柱の化学会社です。"
+    },
+    {
+      "id": "DOW",
+      "name": "ダウ",
+      "name_en": "Dow",
+      "market": "US",
+      "role": "leader",
+      "industry": "chem",
+      "category": "総合化学・石油化学",
+      "lang": "en",
+      "tz": "America/New_York",
+      "usual_time": "06:00",
+      "ir_url": "https://www.dow.com",
+      "sources": [
+        {
+          "url": "https://www.dow.com"
+        }
+      ],
+      "manual": true,
+      "manual_reason": "会社のサイトが自動取得を断っているか、予定のページから決算日を機械で読めないため、Yahoo Finance の予定日と、会社の発表の確認（manual_dates.json）で補う（2026-12-26 確認）",
+      "about": "米国の化学最大手の一つ。包装や建物に使うポリエチレンなどを世界で売り、景気の動きを映します。"
+    },
+    {
+      "id": "LYB",
+      "name": "ライオンデルバセル",
+      "name_en": "LyondellBasell",
+      "market": "US",
+      "role": "leader",
+      "industry": "chem",
+      "category": "総合化学・石油化学",
+      "lang": "en",
+      "tz": "America/New_York",
+      "usual_time": "06:30",
+      "ir_url": "https://www.lyondellbasell.com",
+      "sources": [
+        {
+          "url": "https://www.lyondellbasell.com"
+        }
+      ],
+      "manual": true,
+      "manual_reason": "会社のサイトが自動取得を断っているか、予定のページから決算日を機械で読めないため、Yahoo Finance の予定日と、会社の発表の確認（manual_dates.json）で補う（2026-12-26 確認）",
+      "about": "ポリエチレンとポリプロピレンの世界大手。原料の天然ガスや石油の値段で利益が動きます。"
+    },
+    {
+      "id": "WLK",
+      "name": "ウエストレイク",
+      "name_en": "Westlake",
+      "market": "US",
+      "role": "leader",
+      "industry": "chem",
+      "category": "総合化学・石油化学",
+      "lang": "en",
+      "tz": "America/New_York",
+      "usual_time": "06:30",
+      "ir_url": "https://www.westlake.com",
+      "sources": [
+        {
+          "url": "https://www.westlake.com"
+        }
+      ],
+      "manual": true,
+      "manual_reason": "会社のサイトが自動取得を断っているか、予定のページから決算日を機械で読めないため、Yahoo Finance の予定日と、会社の発表の確認（manual_dates.json）で補う（2026-12-26 確認）",
+      "about": "塩化ビニルと、それを使った住宅の外壁や配管をつくる米国の会社です。"
+    },
+    {
+      "id": "OLN",
+      "name": "オーリン",
+      "name_en": "Olin",
+      "market": "US",
+      "role": "leader",
+      "industry": "chem",
+      "category": "総合化学・石油化学",
+      "lang": "en",
+      "tz": "America/New_York",
+      "usual_time": "17:00",
+      "ir_url": "https://www.olin.com",
+      "sources": [
+        {
+          "url": "https://www.olin.com"
+        }
+      ],
+      "manual": true,
+      "manual_reason": "会社のサイトが自動取得を断っているか、予定のページから決算日を機械で読めないため、Yahoo Finance の予定日と、会社の発表の確認（manual_dates.json）で補う（2026-12-26 確認）",
+      "about": "塩素と苛性ソーダの世界大手。「ウィンチェスター」の弾薬の事業も持つ米国の会社です。"
+    },
+    {
+      "id": "CE",
+      "name": "セラニーズ",
+      "name_en": "Celanese",
+      "market": "US",
+      "role": "leader",
+      "industry": "chem",
+      "category": "総合化学・石油化学",
+      "lang": "en",
+      "tz": "America/New_York",
+      "usual_time": "17:00",
+      "ir_url": "https://www.celanese.com",
+      "sources": [
+        {
+          "url": "https://www.celanese.com"
+        }
+      ],
+      "manual": true,
+      "manual_reason": "会社のサイトが自動取得を断っているか、予定のページから決算日を機械で読めないため、Yahoo Finance の予定日と、会社の発表の確認（manual_dates.json）で補う（2026-12-26 確認）",
+      "about": "自動車や電子機器に使うエンジニアリング樹脂と、酢酸の世界大手です。"
+    },
+    {
+      "id": "EMN",
+      "name": "イーストマン・ケミカル",
+      "name_en": "Eastman Chemical",
+      "market": "US",
+      "role": "leader",
+      "industry": "chem",
+      "category": "総合化学・石油化学",
+      "lang": "en",
+      "tz": "America/New_York",
+      "usual_time": "16:30",
+      "ir_url": "https://www.eastman.com/Company/Investors/Pages/Introduction.aspx",
+      "sources": [
+        {
+          "url": "https://www.eastman.com/Company/Investors/Pages/Introduction.aspx"
+        }
+      ],
+      "manual": true,
+      "manual_reason": "会社のサイトが自動取得を断っているか、予定のページから決算日を機械で読めないため、Yahoo Finance の予定日と、会社の発表の確認（manual_dates.json）で補う（2026-12-26 確認）",
+      "about": "特殊な樹脂やフィルム、たばこのフィルターの材料をつくる米国の会社。樹脂の再利用にも力を入れます。"
+    },
+    {
+      "id": "HUN",
+      "name": "ハンツマン",
+      "name_en": "Huntsman",
+      "market": "US",
+      "role": "leader",
+      "industry": "chem",
+      "category": "総合化学・石油化学",
+      "lang": "en",
+      "tz": "America/New_York",
+      "usual_time": "16:15",
+      "ir_url": "https://ir.huntsman.com/phoenix.zhtml?c=186725&p=irol-irhome",
+      "sources": [
+        {
+          "url": "https://ir.huntsman.com/phoenix.zhtml?c=186725&p=irol-irhome"
+        }
+      ],
+      "manual": true,
+      "manual_reason": "会社のサイトが自動取得を断っているか、予定のページから決算日を機械で読めないため、Yahoo Finance の予定日と、会社の発表の確認（manual_dates.json）で補う（2026-12-26 確認）",
+      "about": "断熱材などに使うポリウレタンの原料に強い米国の化学会社です。"
+    },
+    {
+      "id": "BAS.DE",
+      "name": "BASF",
+      "name_en": "BASF",
+      "market": "INTL",
+      "role": "leader",
+      "industry": "chem",
+      "category": "総合化学・石油化学",
+      "lang": "en",
+      "tz": "Europe/Berlin",
+      "usual_time": "07:00",
+      "ir_url": "https://www.basf.com/group/investor-relations_en/index",
+      "sources": [
+        {
+          "url": "https://www.basf.com/group/investor-relations_en/index"
+        }
+      ],
+      "manual": true,
+      "manual_reason": "会社のサイトが自動取得を断っているか、予定のページから決算日を機械で読めないため、Yahoo Finance の予定日と、会社の発表の確認（manual_dates.json）で補う（2026-12-26 確認）",
+      "about": "世界最大級の総合化学会社。ドイツが本拠で、化学業界全体の景気を見るうえで注目されます。"
+    },
+    {
+      "id": "EVK.DE",
+      "name": "エボニック",
+      "name_en": "Evonik Industries",
+      "market": "INTL",
+      "role": "leader",
+      "industry": "chem",
+      "category": "総合化学・石油化学",
+      "lang": "en",
+      "tz": "Europe/Berlin",
+      "usual_time": "07:00",
+      "ir_url": "https://corporate.evonik.com/en/investor-relations/pages/default.aspx",
+      "sources": [
+        {
+          "url": "https://corporate.evonik.com/en/investor-relations/pages/default.aspx"
+        }
+      ],
+      "manual": true,
+      "manual_reason": "会社のサイトが自動取得を断っているか、予定のページから決算日を機械で読めないため、Yahoo Finance の予定日と、会社の発表の確認（manual_dates.json）で補う（2026-12-26 確認）",
+      "about": "飼料に加えるアミノ酸や、シリカなどの特殊な化学品をつくるドイツの会社です。"
+    },
+    {
+      "id": "AKE.PA",
+      "name": "アルケマ",
+      "name_en": "Arkema",
+      "market": "INTL",
+      "role": "leader",
+      "industry": "chem",
+      "category": "総合化学・石油化学",
+      "lang": "en",
+      "tz": "Europe/Paris",
+      "usual_time": "07:30",
+      "ir_url": "https://www.arkema.com",
+      "sources": [
+        {
+          "url": "https://www.arkema.com"
+        }
+      ],
+      "manual": true,
+      "manual_reason": "会社のサイトが自動取得を断っているか、予定のページから決算日を機械で読めないため、Yahoo Finance の予定日と、会社の発表の確認（manual_dates.json）で補う（2026-12-26 確認）",
+      "about": "接着剤、電池や自動車向けの高機能な樹脂をつくるフランスの化学会社です。"
+    },
+    {
+      "id": "051910.KS",
+      "name": "LG化学",
+      "name_en": "LG Chem",
+      "market": "INTL",
+      "role": "leader",
+      "industry": "chem",
+      "category": "総合化学・石油化学",
+      "lang": "en",
+      "tz": "Asia/Seoul",
+      "ir_url": "https://www.lgchem.com",
+      "sources": [
+        {
+          "url": "https://www.lgchem.com"
+        }
+      ],
+      "manual": true,
+      "manual_reason": "会社のサイトが自動取得を断っているか、予定のページから決算日を機械で読めないため、Yahoo Finance の予定日と、会社の発表の確認（manual_dates.json）で補う（2026-12-26 確認）",
+      "backfill": false,
+      "about": "韓国最大の化学会社。電気自動車の電池の材料をつくり、電池大手LGエナジーソリューションの親会社です。"
+    },
+    {
+      "id": "1301.TW",
+      "name": "台湾プラスチック",
+      "name_en": "Formosa Plastics",
+      "market": "INTL",
+      "role": "leader",
+      "industry": "chem",
+      "category": "総合化学・石油化学",
+      "lang": "en",
+      "tz": "Asia/Taipei",
+      "ir_url": "https://www.fpc.com.tw",
+      "sources": [
+        {
+          "url": "https://www.fpc.com.tw"
+        }
+      ],
+      "manual": true,
+      "manual_reason": "会社のサイトが自動取得を断っているか、予定のページから決算日を機械で読めないため、Yahoo Finance の予定日と、会社の発表の確認（manual_dates.json）で補う（2026-12-26 確認）",
+      "about": "塩化ビニルなどをつくる台湾の化学大手。台湾プラスチックグループの中心の会社です。"
+    },
+    {
+      "id": "2010.SR",
+      "name": "SABIC",
+      "name_en": "SABIC",
+      "market": "INTL",
+      "role": "leader",
+      "industry": "chem",
+      "category": "総合化学・石油化学",
+      "lang": "en",
+      "tz": "Asia/Riyadh",
+      "ir_url": "https://www.sabic.com",
+      "sources": [
+        {
+          "url": "https://www.sabic.com"
+        }
+      ],
+      "manual": true,
+      "manual_reason": "会社のサイトが自動取得を断っているか、予定のページから決算日を機械で読めないため、Yahoo Finance の予定日と、会社の発表の確認（manual_dates.json）で補う（2026-12-26 確認）",
+      "about": "サウジアラビアの化学大手。石油大手サウジアラムコのグループで、世界有数の規模です。"
+    },
+    {
+      "id": "6988",
+      "name": "日東電工",
+      "name_en": "Nitto Denko",
+      "market": "JP",
+      "role": "leader",
+      "industry": "chem",
+      "category": "電子材料・機能材料",
+      "lang": "ja",
+      "tz": "Asia/Tokyo",
+      "ir_url": "https://www.nitto.com/ir/index.html",
+      "sources": [
+        {
+          "url": "https://www.nitto.com/ir/index.html"
+        }
+      ],
+      "manual": true,
+      "manual_reason": "会社のサイトが自動取得を断っているか、予定のページから決算日を機械で読めないため、Yahoo Finance の予定日と、会社の発表の確認（manual_dates.json）で補う（2026-12-26 確認）",
+      "about": "スマートフォンやディスプレー向けの光学フィルムと粘着テープの大手。電子回路の基板や核酸医薬の受託製造も手がけます。"
+    },
+    {
+      "id": "4021",
+      "name": "日産化学",
+      "name_en": "Nissan Chemical",
+      "market": "JP",
+      "role": "leader",
+      "industry": "chem",
+      "category": "電子材料・機能材料",
+      "lang": "ja",
+      "tz": "Asia/Tokyo",
+      "ir_url": "https://www.nissanchem.co.jp/ir_info/calendar/calendar.html",
+      "sources": [
+        {
+          "url": "https://www.nissanchem.co.jp/ir_info/calendar/calendar.html",
+          "next_only": true
+        }
+      ],
+      "about": "ディスプレーと半導体の材料、農薬が柱。利益率の高さで知られる化学会社です。"
+    },
+    {
+      "id": "4401",
+      "name": "ADEKA",
+      "name_en": "ADEKA",
+      "market": "JP",
+      "role": "leader",
+      "industry": "chem",
+      "category": "電子材料・機能材料",
+      "lang": "ja",
+      "tz": "Asia/Tokyo",
+      "usual_time": "13:00",
+      "ir_url": "https://www.adeka.co.jp/ir/",
+      "sources": [
+        {
+          "url": "https://www.adeka.co.jp/ir/",
+          "next_only": true
+        }
+      ],
+      "about": "先端のメモリ半導体に使う材料と、樹脂に加える添加剤に強い会社。マーガリンなどの食品も手がけます。"
+    },
+    {
+      "id": "4203",
+      "name": "住友ベークライト",
+      "name_en": "Sumitomo Bakelite",
+      "market": "JP",
+      "role": "leader",
+      "industry": "chem",
+      "category": "電子材料・機能材料",
+      "lang": "ja",
+      "tz": "Asia/Tokyo",
+      "ir_url": "https://www.sumibe.co.jp/ir/calendar/",
+      "sources": [
+        {
+          "url": "https://www.sumibe.co.jp/ir/calendar/",
+          "next_only": true
+        }
+      ],
+      "about": "半導体を包んで守る封止材で世界首位。樹脂の板や医療機器の部品もつくります。"
+    },
+    {
+      "id": "4980",
+      "name": "デクセリアルズ",
+      "name_en": "Dexerials",
+      "market": "JP",
+      "role": "leader",
+      "industry": "chem",
+      "category": "電子材料・機能材料",
+      "lang": "ja",
+      "tz": "Asia/Tokyo",
+      "ir_url": "https://www.dexerials.jp/ir/calendar/",
+      "sources": [
+        {
+          "url": "https://www.dexerials.jp/ir/calendar/",
+          "next_only": true,
+          "render": true
+        }
+      ],
+      "about": "スマートフォンや車の画面に使う反射防止フィルムと、部品をつなぐ導電フィルムで高いシェアを持ちます。"
+    },
+    {
+      "id": "4971",
+      "name": "メック",
+      "name_en": "MEC",
+      "market": "JP",
+      "role": "leader",
+      "industry": "chem",
+      "category": "電子材料・機能材料",
+      "lang": "ja",
+      "tz": "Asia/Tokyo",
+      "ir_url": "https://www.mec-co.com/en/ir/",
+      "sources": [
+        {
+          "url": "https://www.mec-co.com/en/ir/"
+        }
+      ],
+      "manual": true,
+      "manual_reason": "会社のサイトが自動取得を断っているか、予定のページから決算日を機械で読めないため、Yahoo Finance の予定日と、会社の発表の確認（manual_dates.json）で補う（2026-12-26 確認）",
+      "about": "半導体のパッケージ基板で、銅と樹脂を密着させる薬品に強い会社です。"
+    },
+    {
+      "id": "4369",
+      "name": "トリケミカル研究所",
+      "name_en": "Tri Chemical Laboratories",
+      "market": "JP",
+      "role": "leader",
+      "industry": "chem",
+      "category": "電子材料・機能材料",
+      "lang": "ja",
+      "tz": "Asia/Tokyo",
+      "ir_url": "https://trichemical.com/ir/calendar.html",
+      "sources": [
+        {
+          "url": "https://trichemical.com/ir/calendar.html"
+        }
+      ],
+      "manual": true,
+      "manual_reason": "会社のサイトが自動取得を断っているか、予定のページから決算日を機械で読めないため、Yahoo Finance の予定日と、会社の発表の確認（manual_dates.json）で補う（2026-12-26 確認）",
+      "about": "半導体の膜をつくるための高純度の化学材料に特化した、山梨の会社です。"
+    },
+    {
+      "id": "4109",
+      "name": "ステラ ケミファ",
+      "name_en": "Stella Chemifa",
+      "market": "JP",
+      "role": "leader",
+      "industry": "chem",
+      "category": "電子材料・機能材料",
+      "lang": "ja",
+      "tz": "Asia/Tokyo",
+      "ir_url": "https://www.stella-chemifa.co.jp/ir/calendar.html",
+      "sources": [
+        {
+          "url": "https://www.stella-chemifa.co.jp/ir/calendar.html",
+          "next_only": true
+        }
+      ],
+      "about": "半導体を洗うための高純度のフッ化水素酸で世界大手。電池の材料もつくります。"
+    },
+    {
+      "id": "4970",
+      "name": "東洋合成工業",
+      "name_en": "Toyo Gosei",
+      "market": "JP",
+      "role": "leader",
+      "industry": "chem",
+      "category": "電子材料・機能材料",
+      "lang": "ja",
+      "tz": "Asia/Tokyo",
+      "ir_url": "https://www.toyogosei.co.jp/ir/event/calendar.html",
+      "sources": [
+        {
+          "url": "https://www.toyogosei.co.jp/ir/event/calendar.html",
+          "next_only": true
+        }
+      ],
+      "about": "半導体の回路を焼き付ける材料（フォトレジスト）に使う感光材で世界大手です。"
+    },
+    {
+      "id": "4187",
+      "name": "大阪有機化学工業",
+      "name_en": "Osaka Organic Chemical",
+      "market": "JP",
+      "role": "leader",
+      "industry": "chem",
+      "category": "電子材料・機能材料",
+      "lang": "ja",
+      "tz": "Asia/Tokyo",
+      "ir_url": "https://www.ooc.co.jp/08_ir/08_1.html",
+      "sources": [
+        {
+          "url": "https://www.ooc.co.jp/08_ir/08_1.html"
+        }
+      ],
+      "manual": true,
+      "manual_reason": "会社のサイトが自動取得を断っているか、予定のページから決算日を機械で読めないため、Yahoo Finance の予定日と、会社の発表の確認（manual_dates.json）で補う（2026-12-26 確認）",
+      "about": "先端の半導体のフォトレジストに使う、特殊なアクリル酸エステルの大手です。"
+    },
+    {
+      "id": "4368",
+      "name": "扶桑化学工業",
+      "name_en": "Fuso Chemical",
+      "market": "JP",
+      "role": "leader",
+      "industry": "chem",
+      "category": "電子材料・機能材料",
+      "lang": "ja",
+      "tz": "Asia/Tokyo",
+      "ir_url": "https://fusokk.co.jp/ir/ir_cat/ir-calendar",
+      "sources": [
+        {
+          "url": "https://fusokk.co.jp/ir/ir_cat/ir-calendar",
+          "next_only": true
+        }
+      ],
+      "about": "半導体の研磨材に使う超高純度のコロイダルシリカで世界大手。食品にも使う果実酸も手がけます。"
+    },
+    {
+      "id": "4047",
+      "name": "関東電化工業",
+      "name_en": "Kanto Denka Kogyo",
+      "market": "JP",
+      "role": "leader",
+      "industry": "chem",
+      "category": "電子材料・機能材料",
+      "lang": "ja",
+      "tz": "Asia/Tokyo",
+      "ir_url": "https://www.kantodenka.co.jp/ir/calendar/",
+      "sources": [
+        {
+          "url": "https://www.kantodenka.co.jp/ir/calendar/"
+        }
+      ],
+      "manual": true,
+      "manual_reason": "会社のサイトが自動取得を断っているか、予定のページから決算日を機械で読めないため、Yahoo Finance の予定日と、会社の発表の確認（manual_dates.json）で補う（2026-12-26 確認）",
+      "about": "半導体の製造に使うフッ素系の特殊ガスの大手。電池の材料もつくります。"
+    },
+    {
+      "id": "4099",
+      "name": "四国化成ホールディングス",
+      "name_en": "Shikoku Kasei Holdings",
+      "market": "JP",
+      "role": "leader",
+      "industry": "chem",
+      "category": "電子材料・機能材料",
+      "lang": "ja",
+      "tz": "Asia/Tokyo",
+      "ir_url": "https://www.shikoku.co.jp/ir/calendar/",
+      "sources": [
+        {
+          "url": "https://www.shikoku.co.jp/ir/calendar/"
+        }
+      ],
+      "manual": true,
+      "manual_reason": "会社のサイトが自動取得を断っているか、予定のページから決算日を機械で読めないため、Yahoo Finance の予定日と、会社の発表の確認（manual_dates.json）で補う（2026-12-26 確認）",
+      "about": "プリント基板の銅を守る薬品やタイヤの材料と、門扉やカーポートなどの建材が柱です。"
+    },
+    {
+      "id": "4975",
+      "name": "JCU",
+      "name_en": "JCU",
+      "market": "JP",
+      "role": "leader",
+      "industry": "chem",
+      "category": "電子材料・機能材料",
+      "lang": "ja",
+      "tz": "Asia/Tokyo",
+      "ir_url": "https://www.jcu-i.com/ir/others/electronic_public_notice/",
+      "sources": [
+        {
+          "url": "https://www.jcu-i.com/ir/others/electronic_public_notice/",
+          "next_only": true
+        }
+      ],
+      "about": "電子基板や自動車の部品に使う、めっき用の薬品の大手。利益率が高い会社です。"
+    },
+    {
+      "id": "4973",
+      "name": "日本高純度化学",
+      "name_en": "Japan Pure Chemical",
+      "market": "JP",
+      "role": "leader",
+      "industry": "chem",
+      "category": "電子材料・機能材料",
+      "lang": "ja",
+      "tz": "Asia/Tokyo",
+      "ir_url": "https://www.netjpc.com/ir/calendar/",
+      "sources": [
+        {
+          "url": "https://www.netjpc.com/ir/calendar/"
+        }
+      ],
+      "manual": true,
+      "manual_reason": "会社のサイトが自動取得を断っているか、予定のページから決算日を機械で読めないため、Yahoo Finance の予定日と、会社の発表の確認（manual_dates.json）で補う（2026-12-26 確認）",
+      "about": "半導体のパッケージやコネクターに使う、金などの貴金属めっきの薬品に特化した会社です。"
+    },
+    {
+      "id": "4462",
+      "name": "石原ケミカル",
+      "name_en": "Ishihara Chemical",
+      "market": "JP",
+      "role": "leader",
+      "industry": "chem",
+      "category": "電子材料・機能材料",
+      "lang": "ja",
+      "tz": "Asia/Tokyo",
+      "ir_url": "https://www.unicon.co.jp/ir/calendar/",
+      "sources": [
+        {
+          "url": "https://www.unicon.co.jp/ir/calendar/",
+          "next_only": true
+        }
+      ],
+      "about": "電子部品をつなぐ、すずめっきの薬品の大手。自動車用のワックスなどもつくります。"
+    },
+    {
+      "id": "4272",
+      "name": "日本化薬",
+      "name_en": "Nippon Kayaku",
+      "market": "JP",
+      "role": "leader",
+      "industry": "chem",
+      "category": "電子材料・機能材料",
+      "lang": "ja",
+      "tz": "Asia/Tokyo",
+      "ir_url": "https://www.nipponkayaku.co.jp/ir/calendar.html",
+      "sources": [
+        {
+          "url": "https://www.nipponkayaku.co.jp/ir/calendar.html",
+          "next_only": true
+        }
+      ],
+      "about": "電子材料の樹脂、自動車のエアバッグの部品、がんの薬、農薬と幅広く手がけます。"
+    },
+    {
+      "id": "4078",
+      "name": "堺化学工業",
+      "name_en": "Sakai Chemical Industry",
+      "market": "JP",
+      "role": "leader",
+      "industry": "chem",
+      "category": "電子材料・機能材料",
+      "lang": "ja",
+      "tz": "Asia/Tokyo",
+      "ir_url": "https://www.sakai-chem.co.jp/ir/index.html",
+      "sources": [
+        {
+          "url": "https://www.sakai-chem.co.jp/ir/index.html"
+        }
+      ],
+      "manual": true,
+      "manual_reason": "会社のサイトが自動取得を断っているか、予定のページから決算日を機械で読めないため、Yahoo Finance の予定日と、会社の発表の確認（manual_dates.json）で補う（2026-12-26 確認）",
+      "about": "電子部品のコンデンサーに使うチタン酸バリウムと、化粧品の材料が柱です。"
+    },
+    {
+      "id": "4092",
+      "name": "日本化学工業",
+      "name_en": "Nippon Chemical Industrial",
+      "market": "JP",
+      "role": "leader",
+      "industry": "chem",
+      "category": "電子材料・機能材料",
+      "lang": "ja",
+      "tz": "Asia/Tokyo",
+      "ir_url": "https://www.nippon-chem.co.jp/ir/calendar/",
+      "sources": [
+        {
+          "url": "https://www.nippon-chem.co.jp/ir/calendar/"
+        }
+      ],
+      "manual": true,
+      "manual_reason": "会社のサイトが自動取得を断っているか、予定のページから決算日を機械で読めないため、Yahoo Finance の予定日と、会社の発表の確認（manual_dates.json）で補う（2026-12-26 確認）",
+      "about": "電子部品の材料とクロム、りんの化合物をつくる、歴史の長い会社です。"
+    },
+    {
+      "id": "4022",
+      "name": "ラサ工業",
+      "name_en": "Rasa Industries",
+      "market": "JP",
+      "role": "leader",
+      "industry": "chem",
+      "category": "電子材料・機能材料",
+      "lang": "ja",
+      "tz": "Asia/Tokyo",
+      "ir_url": "https://www.rasa.co.jp/ir/calendar/index.html",
+      "sources": [
+        {
+          "url": "https://www.rasa.co.jp/ir/calendar/index.html"
+        }
+      ],
+      "manual": true,
+      "manual_reason": "会社のサイトが自動取得を断っているか、予定のページから決算日を機械で読めないため、Yahoo Finance の予定日と、会社の発表の確認（manual_dates.json）で補う（2026-12-26 確認）",
+      "about": "半導体の洗浄や加工に使う、高純度のりん酸の大手です。"
+    },
+    {
+      "id": "4027",
+      "name": "テイカ",
+      "name_en": "Tayca",
+      "market": "JP",
+      "role": "leader",
+      "industry": "chem",
+      "category": "電子材料・機能材料",
+      "lang": "ja",
+      "tz": "Asia/Tokyo",
+      "ir_url": "https://www.tayca.co.jp/ir/ir_calendar.php",
+      "sources": [
+        {
+          "url": "https://www.tayca.co.jp/ir/ir_calendar.php"
+        }
+      ],
+      "manual": true,
+      "manual_reason": "会社のサイトが自動取得を断っているか、予定のページから決算日を機械で読めないため、Yahoo Finance の予定日と、会社の発表の確認（manual_dates.json）で補う（2026-12-26 確認）",
+      "about": "化粧品の日焼け止めに使う微粒子の酸化チタンと、洗剤の原料が柱です。"
+    },
+    {
+      "id": "4112",
+      "name": "保土谷化学工業",
+      "name_en": "Hodogaya Chemical",
+      "market": "JP",
+      "role": "leader",
+      "industry": "chem",
+      "category": "電子材料・機能材料",
+      "lang": "ja",
+      "tz": "Asia/Tokyo",
+      "ir_url": "https://www.hodogaya.co.jp/investors/schedule/",
+      "sources": [
+        {
+          "url": "https://www.hodogaya.co.jp/investors/schedule/",
+          "next_only": true
+        }
+      ],
+      "about": "有機ELの材料、染料、農薬などをつくる化学会社。韓国に有機EL材料の子会社があります。"
+    },
+    {
+      "id": "4100",
+      "name": "戸田工業",
+      "name_en": "Toda Kogyo",
+      "market": "JP",
+      "role": "leader",
+      "industry": "chem",
+      "category": "電子材料・機能材料",
+      "lang": "ja",
+      "tz": "Asia/Tokyo",
+      "ir_url": "https://www.todakogyo.co.jp/ir/calendar.html",
+      "sources": [
+        {
+          "url": "https://www.todakogyo.co.jp/ir/calendar.html",
+          "next_only": true,
+          "render": true
+        }
+      ],
+      "about": "磁石の材料や電子部品に使う酸化鉄の大手。電池の材料も手がけます。"
+    },
+    {
+      "id": "4107",
+      "name": "伊勢化学工業",
+      "name_en": "Ise Chemicals",
+      "market": "JP",
+      "role": "leader",
+      "industry": "chem",
+      "category": "電子材料・機能材料",
+      "lang": "ja",
+      "tz": "Asia/Tokyo",
+      "ir_url": "https://www.isechem.co.jp",
+      "sources": [
+        {
+          "url": "https://www.isechem.co.jp"
+        }
+      ],
+      "manual": true,
+      "manual_reason": "会社のサイトが自動取得を断っているか、予定のページから決算日を機械で読めないため、Yahoo Finance の予定日と、会社の発表の確認（manual_dates.json）で補う（2026-12-26 確認）",
+      "about": "ヨウ素の生産で世界大手。次世代の太陽電池ペロブスカイトの材料として注目され、値動きの大きい株です。"
+    },
+    {
+      "id": "4216",
+      "name": "旭有機材",
+      "name_en": "Asahi Yukizai",
+      "market": "JP",
+      "role": "leader",
+      "industry": "chem",
+      "category": "電子材料・機能材料",
+      "lang": "ja",
+      "tz": "Asia/Tokyo",
+      "ir_url": "https://www.asahi-yukizai.co.jp/ir/",
+      "sources": [
+        {
+          "url": "https://www.asahi-yukizai.co.jp/ir/"
+        }
+      ],
+      "manual": true,
+      "manual_reason": "会社のサイトが自動取得を断っているか、予定のページから決算日を機械で読めないため、Yahoo Finance の予定日と、会社の発表の確認（manual_dates.json）で補う（2026-12-26 確認）",
+      "about": "半導体の工場などで使う樹脂のバルブと、鋳物やブレーキに使う樹脂をつくる会社です。"
+    },
+    {
+      "id": "4972",
+      "name": "綜研化学",
+      "name_en": "Soken Chemical",
+      "market": "JP",
+      "role": "leader",
+      "industry": "chem",
+      "category": "電子材料・機能材料",
+      "lang": "ja",
+      "tz": "Asia/Tokyo",
+      "ir_url": "https://www.soken-ce.co.jp",
+      "sources": [
+        {
+          "url": "https://www.soken-ce.co.jp"
+        }
+      ],
+      "manual": true,
+      "manual_reason": "会社のサイトが自動取得を断っているか、予定のページから決算日を機械で読めないため、Yahoo Finance の予定日と、会社の発表の確認（manual_dates.json）で補う（2026-12-26 確認）",
+      "about": "液晶ディスプレーなどに使う粘着剤の大手。樹脂の微粒子や加工製品も手がけます。"
+    },
+    {
+      "id": "7970",
+      "name": "信越ポリマー",
+      "name_en": "Shin-Etsu Polymer",
+      "market": "JP",
+      "role": "leader",
+      "industry": "chem",
+      "category": "電子材料・機能材料",
+      "lang": "ja",
+      "tz": "Asia/Tokyo",
+      "ir_url": "https://www.shinpoly.co.jp/ja/ir/event.html",
+      "sources": [
+        {
+          "url": "https://www.shinpoly.co.jp/ja/ir/event.html"
+        }
+      ],
+      "manual": true,
+      "manual_reason": "会社のサイトが自動取得を断っているか、予定のページから決算日を機械で読めないため、Yahoo Finance の予定日と、会社の発表の確認（manual_dates.json）で補う（2026-12-26 確認）",
+      "about": "信越化学のグループ会社。シリコンウエハーを運ぶケースと、自動車や電子機器向けの部品をつくります。"
+    },
+    {
+      "id": "7966",
+      "name": "リンテック",
+      "name_en": "Lintec",
+      "market": "JP",
+      "role": "leader",
+      "industry": "chem",
+      "category": "電子材料・機能材料",
+      "lang": "ja",
+      "tz": "Asia/Tokyo",
+      "usual_time": "13:00",
+      "ir_url": "https://www.lintec-global.com/ir/calendar/",
+      "sources": [
+        {
+          "url": "https://www.lintec-global.com/ir/calendar/"
+        }
+      ],
+      "manual": true,
+      "manual_reason": "会社のサイトが自動取得を断っているか、予定のページから決算日を機械で読めないため、Yahoo Finance の予定日と、会社の発表の確認（manual_dates.json）で補う（2026-12-26 確認）",
+      "about": "粘着のシールやラベルの大手。半導体を切るときに使うテープや、その装置にも強い会社です。"
+    },
+    {
+      "id": "5208",
+      "name": "有沢製作所",
+      "name_en": "Arisawa",
+      "market": "JP",
+      "role": "leader",
+      "industry": "chem",
+      "category": "電子材料・機能材料",
+      "lang": "ja",
+      "tz": "Asia/Tokyo",
+      "ir_url": "https://www.arisawa.co.jp/jp/ir/ir_calendar.html",
+      "sources": [
+        {
+          "url": "https://www.arisawa.co.jp/jp/ir/ir_calendar.html"
+        }
+      ],
+      "manual": true,
+      "manual_reason": "会社のサイトが自動取得を断っているか、予定のページから決算日を機械で読めないため、Yahoo Finance の予定日と、会社の発表の確認（manual_dates.json）で補う（2026-12-26 確認）",
+      "about": "スマートフォンなどの曲がる基板の材料と、3D用の光学材料、水処理用の容器をつくります。"
+    },
+    {
+      "id": "DD",
+      "name": "デュポン",
+      "name_en": "DuPont",
+      "market": "US",
+      "role": "leader",
+      "industry": "chem",
+      "category": "電子材料・機能材料",
+      "lang": "en",
+      "tz": "America/New_York",
+      "usual_time": "06:00",
+      "ir_url": "https://www.dupont.com",
+      "sources": [
+        {
+          "url": "https://www.dupont.com"
+        }
+      ],
+      "manual": true,
+      "manual_reason": "会社のサイトが自動取得を断っているか、予定のページから決算日を機械で読めないため、Yahoo Finance の予定日と、会社の発表の確認（manual_dates.json）で補う（2026-12-26 確認）",
+      "about": "防護服の「タイベック」や水処理の膜などをつくる米国の素材大手。電子材料の事業は2025年に分けました。"
+    },
+    {
+      "id": "Q",
+      "name": "キューニティ・エレクトロニクス",
+      "name_en": "Qnity Electronics",
+      "market": "US",
+      "role": "leader",
+      "industry": "chem",
+      "category": "電子材料・機能材料",
+      "lang": "en",
+      "tz": "America/New_York",
+      "usual_time": "06:00",
+      "ir_url": "https://www.qnityelectronics.com",
+      "sources": [
+        {
+          "url": "https://www.qnityelectronics.com"
+        }
+      ],
+      "manual": true,
+      "manual_reason": "会社のサイトが自動取得を断っているか、予定のページから決算日を機械で読めないため、Yahoo Finance の予定日と、会社の発表の確認（manual_dates.json）で補う（2026-12-26 確認）",
+      "about": "デュポンから2025年に分かれて上場した電子材料の会社。半導体の研磨パッドなどを手がけます。"
+    },
+    {
+      "id": "MMM",
+      "name": "3M",
+      "name_en": "3M",
+      "market": "US",
+      "role": "leader",
+      "industry": "chem",
+      "category": "電子材料・機能材料",
+      "lang": "en",
+      "tz": "America/New_York",
+      "usual_time": "06:30",
+      "ir_url": "https://phx.corporate-ir.net/phoenix.zhtml?c=80574&p=irol-IRHome",
+      "sources": [
+        {
+          "url": "https://phx.corporate-ir.net/phoenix.zhtml?c=80574&p=irol-IRHome"
+        }
+      ],
+      "manual": true,
+      "manual_reason": "会社のサイトが自動取得を断っているか、予定のページから決算日を機械で読めないため、Yahoo Finance の予定日と、会社の発表の確認（manual_dates.json）で補う（2026-12-26 確認）",
+      "about": "「ポスト・イット」で知られる米国の素材と工業製品の大手。接着剤やフィルム、保護具など製品は数万点あります。"
+    },
+    {
+      "id": "GLW",
+      "name": "コーニング",
+      "name_en": "Corning",
+      "market": "US",
+      "role": "leader",
+      "industry": "chem",
+      "category": "電子材料・機能材料",
+      "lang": "en",
+      "tz": "America/New_York",
+      "usual_time": "07:00",
+      "ir_url": "https://www.corning.com/investor_relations/index.aspx",
+      "sources": [
+        {
+          "url": "https://www.corning.com/investor_relations/index.aspx"
+        }
+      ],
+      "manual": true,
+      "manual_reason": "会社のサイトが自動取得を断っているか、予定のページから決算日を機械で読めないため、Yahoo Finance の予定日と、会社の発表の確認（manual_dates.json）で補う（2026-12-26 確認）",
+      "about": "スマートフォンの「ゴリラガラス」と光ファイバーの世界大手。AIデータセンター向けの光通信の部品が伸びています。"
+    },
+    {
+      "id": "ENTG",
+      "name": "インテグリス",
+      "name_en": "Entegris",
+      "market": "US",
+      "role": "leader",
+      "industry": "chem",
+      "category": "電子材料・機能材料",
+      "lang": "en",
+      "tz": "America/New_York",
+      "usual_time": "06:00",
+      "ir_url": "https://investor.entegris.com/",
+      "sources": [
+        {
+          "url": "https://investor.entegris.com/"
+        }
+      ],
+      "manual": true,
+      "manual_reason": "会社のサイトが自動取得を断っているか、予定のページから決算日を機械で読めないため、Yahoo Finance の予定日と、会社の発表の確認（manual_dates.json）で補う（2026-12-26 確認）",
+      "about": "半導体の工場で使うフィルターや薬品、ウエハーを運ぶ容器の大手です。"
+    },
+    {
+      "id": "ESI",
+      "name": "エレメント・ソリューションズ",
+      "name_en": "Element Solutions",
+      "market": "US",
+      "role": "leader",
+      "industry": "chem",
+      "category": "電子材料・機能材料",
+      "lang": "en",
+      "tz": "America/New_York",
+      "usual_time": "16:30",
+      "ir_url": "https://elementsolutionsinc.com",
+      "sources": [
+        {
+          "url": "https://elementsolutionsinc.com"
+        }
+      ],
+      "manual": true,
+      "manual_reason": "会社のサイトが自動取得を断っているか、予定のページから決算日を機械で読めないため、Yahoo Finance の予定日と、会社の発表の確認（manual_dates.json）で補う（2026-12-26 確認）",
+      "about": "電子回路の基板や半導体向けの、めっき薬品とはんだの大手です。"
+    },
+    {
+      "id": "ALB",
+      "name": "アルベマール",
+      "name_en": "Albemarle",
+      "market": "US",
+      "role": "leader",
+      "industry": "chem",
+      "category": "電子材料・機能材料",
+      "lang": "en",
+      "tz": "America/New_York",
+      "usual_time": "16:15",
+      "ir_url": "https://phx.corporate-ir.net/phoenix.zhtml?c=117031&p=irol-IRHome",
+      "sources": [
+        {
+          "url": "https://phx.corporate-ir.net/phoenix.zhtml?c=117031&p=irol-IRHome"
+        }
+      ],
+      "manual": true,
+      "manual_reason": "会社のサイトが自動取得を断っているか、予定のページから決算日を機械で読めないため、Yahoo Finance の予定日と、会社の発表の確認（manual_dates.json）で補う（2026-12-26 確認）",
+      "about": "電気自動車の電池に欠かせないリチウムで世界最大級。リチウムの値段で業績が大きく動きます。"
+    },
+    {
+      "id": "SQM",
+      "name": "SQM",
+      "name_en": "SQM",
+      "market": "INTL",
+      "role": "leader",
+      "industry": "chem",
+      "category": "電子材料・機能材料",
+      "lang": "en",
+      "tz": "America/New_York",
+      "ir_url": "https://ir.sqm.com/English/investor-relation/default.aspx",
+      "sources": [
+        {
+          "url": "https://ir.sqm.com/English/investor-relation/default.aspx"
+        }
+      ],
+      "manual": true,
+      "manual_reason": "会社のサイトが自動取得を断っているか、予定のページから決算日を機械で読めないため、Yahoo Finance の予定日と、会社の発表の確認（manual_dates.json）で補う（2026-12-26 確認）",
+      "about": "チリのリチウム大手。肥料とヨウ素でも世界有数の会社です。"
+    },
+    {
+      "id": "4631",
+      "name": "DIC",
+      "name_en": "DIC",
+      "market": "JP",
+      "role": "leader",
+      "industry": "chem",
+      "category": "塗料・香料・添加剤",
+      "lang": "ja",
+      "tz": "Asia/Tokyo",
+      "ir_url": "https://www.dic-global.com/en/ir/calendar.html",
+      "sources": [
+        {
+          "url": "https://www.dic-global.com/en/ir/calendar.html"
+        }
+      ],
+      "manual": true,
+      "manual_reason": "会社のサイトが自動取得を断っているか、予定のページから決算日を機械で読めないため、Yahoo Finance の予定日と、会社の発表の確認（manual_dates.json）で補う（2026-12-26 確認）",
+      "about": "印刷インキで世界最大手。食品の包装やディスプレーの顔料、樹脂も手がけます。"
+    },
+    {
+      "id": "4634",
+      "name": "artience",
+      "name_en": "artience",
+      "market": "JP",
+      "role": "leader",
+      "industry": "chem",
+      "category": "塗料・香料・添加剤",
+      "lang": "ja",
+      "tz": "Asia/Tokyo",
+      "ir_url": "https://www.artiencegroup.com/ja/corporate/ir/stock-information/calendar.html",
+      "sources": [
+        {
+          "url": "https://www.artiencegroup.com/ja/corporate/ir/stock-information/calendar.html",
+          "next_only": true
+        }
+      ],
+      "about": "旧東洋インキ。印刷インキに加え、電気自動車の電池の材料と電子材料に力を入れています。"
+    },
+    {
+      "id": "4633",
+      "name": "サカタインクス",
+      "name_en": "Sakata INX",
+      "market": "JP",
+      "role": "leader",
+      "industry": "chem",
+      "category": "塗料・香料・添加剤",
+      "lang": "ja",
+      "tz": "Asia/Tokyo",
+      "ir_url": "https://www.inx.co.jp/ir/stocks/calendar.html",
+      "sources": [
+        {
+          "url": "https://www.inx.co.jp/ir/stocks/calendar.html",
+          "next_only": true
+        }
+      ],
+      "about": "新聞や食品包装に使う印刷インキの世界大手。海外の売上が多い会社です。"
+    },
+    {
+      "id": "4116",
+      "name": "大日精化工業",
+      "name_en": "Dainichiseika",
+      "market": "JP",
+      "role": "leader",
+      "industry": "chem",
+      "category": "塗料・香料・添加剤",
+      "lang": "ja",
+      "tz": "Asia/Tokyo",
+      "usual_time": "14:30",
+      "ir_url": "https://www.daicolor.co.jp",
+      "sources": [
+        {
+          "url": "https://www.daicolor.co.jp"
+        }
+      ],
+      "manual": true,
+      "manual_reason": "会社のサイトが自動取得を断っているか、予定のページから決算日を機械で読めないため、Yahoo Finance の予定日と、会社の発表の確認（manual_dates.json）で補う（2026-12-26 確認）",
+      "about": "樹脂や化粧品などに使う顔料と、着色剤の大手です。"
+    },
+    {
+      "id": "4611",
+      "name": "大日本塗料",
+      "name_en": "Dai Nippon Toryo",
+      "market": "JP",
+      "role": "leader",
+      "industry": "chem",
+      "category": "塗料・香料・添加剤",
+      "lang": "ja",
+      "tz": "Asia/Tokyo",
+      "usual_time": "14:00",
+      "ir_url": "https://www.dnt.co.jp/ir/library/integrated.html",
+      "sources": [
+        {
+          "url": "https://www.dnt.co.jp/ir/library/integrated.html"
+        }
+      ],
+      "manual": true,
+      "manual_reason": "会社のサイトが自動取得を断っているか、予定のページから決算日を機械で読めないため、Yahoo Finance の予定日と、会社の発表の確認（manual_dates.json）で補う（2026-12-26 確認）",
+      "about": "橋や工場などのさびを防ぐ塗料に強い会社。照明の事業も持ちます。"
+    },
+    {
+      "id": "4628",
+      "name": "エスケー化研",
+      "name_en": "SK Kaken",
+      "market": "JP",
+      "role": "leader",
+      "industry": "chem",
+      "category": "塗料・香料・添加剤",
+      "lang": "ja",
+      "tz": "Asia/Tokyo",
+      "ir_url": "https://www.sk-kaken.co.jp/ir/",
+      "sources": [
+        {
+          "url": "https://www.sk-kaken.co.jp/ir/"
+        }
+      ],
+      "manual": true,
+      "manual_reason": "会社のサイトが自動取得を断っているか、予定のページから決算日を機械で読めないため、Yahoo Finance の予定日と、会社の発表の確認（manual_dates.json）で補う（2026-12-26 確認）",
+      "about": "建物の外壁に塗る塗料の国内最大手です。"
+    },
+    {
+      "id": "4619",
+      "name": "日本特殊塗料",
+      "name_en": "Nihon Tokushu Toryo",
+      "market": "JP",
+      "role": "leader",
+      "industry": "chem",
+      "category": "塗料・香料・添加剤",
+      "lang": "ja",
+      "tz": "Asia/Tokyo",
+      "usual_time": "13:00",
+      "ir_url": "https://www.nttoryo.co.jp/ir/calender.html",
+      "sources": [
+        {
+          "url": "https://www.nttoryo.co.jp/ir/calender.html",
+          "next_only": true,
+          "style": "calendar"
+        }
+      ],
+      "about": "塗料と、自動車の防音の部品をつくる会社です。"
+    },
+    {
+      "id": "4471",
+      "name": "三洋化成工業",
+      "name_en": "Sanyo Chemical Industries",
+      "market": "JP",
+      "role": "leader",
+      "industry": "chem",
+      "category": "塗料・香料・添加剤",
+      "lang": "ja",
+      "tz": "Asia/Tokyo",
+      "ir_url": "https://www.sanyo-chemical.co.jp/ir/other/calendar/",
+      "sources": [
+        {
+          "url": "https://www.sanyo-chemical.co.jp/ir/other/calendar/",
+          "next_only": true
+        }
+      ],
+      "about": "洗剤や潤滑油、化粧品などに使う界面活性剤や添加剤をつくる京都の会社です。"
+    },
+    {
+      "id": "4461",
+      "name": "第一工業製薬",
+      "name_en": "DKS",
+      "market": "JP",
+      "role": "leader",
+      "industry": "chem",
+      "category": "塗料・香料・添加剤",
+      "lang": "ja",
+      "tz": "Asia/Tokyo",
+      "ir_url": "https://www.dks-web.co.jp/ir/ir-events/calendar/",
+      "sources": [
+        {
+          "url": "https://www.dks-web.co.jp/ir/ir-events/calendar/"
+        }
+      ],
+      "manual": true,
+      "manual_reason": "会社のサイトが自動取得を断っているか、予定のページから決算日を機械で読めないため、Yahoo Finance の予定日と、会社の発表の確認（manual_dates.json）で補う（2026-12-26 確認）",
+      "about": "工業用の界面活性剤の大手。AIサーバー向けの基板の材料も手がける京都の会社です。"
+    },
+    {
+      "id": "4463",
+      "name": "日華化学",
+      "name_en": "Nicca Chemical",
+      "market": "JP",
+      "role": "leader",
+      "industry": "chem",
+      "category": "塗料・香料・添加剤",
+      "lang": "ja",
+      "tz": "Asia/Tokyo",
+      "ir_url": "https://www.nicca.co.jp/ir/calendar.html",
+      "sources": [
+        {
+          "url": "https://www.nicca.co.jp/ir/calendar.html",
+          "next_only": true,
+          "render": true
+        }
+      ],
+      "about": "繊維を加工する薬品の大手。美容室向けの化粧品も手がける福井の会社です。"
+    },
+    {
+      "id": "4968",
+      "name": "荒川化学工業",
+      "name_en": "Arakawa Chemical",
+      "market": "JP",
+      "role": "leader",
+      "industry": "chem",
+      "category": "塗料・香料・添加剤",
+      "lang": "ja",
+      "tz": "Asia/Tokyo",
+      "ir_url": "https://arakawachem.co.jp/ir/ir_calendar",
+      "sources": [
+        {
+          "url": "https://arakawachem.co.jp/ir/ir_calendar",
+          "next_only": true
+        }
+      ],
+      "about": "松やにを使った紙の薬品や粘着剤の樹脂の大手です。"
+    },
+    {
+      "id": "4410",
+      "name": "ハリマ化成グループ",
+      "name_en": "Harima Chemicals Group",
+      "market": "JP",
+      "role": "leader",
+      "industry": "chem",
+      "category": "塗料・香料・添加剤",
+      "lang": "ja",
+      "tz": "Asia/Tokyo",
+      "ir_url": "https://www.harima.co.jp/ir/library/calendar.html",
+      "sources": [
+        {
+          "url": "https://www.harima.co.jp/ir/library/calendar.html"
+        }
+      ],
+      "manual": true,
+      "manual_reason": "会社のサイトが自動取得を断っているか、予定のページから決算日を機械で読めないため、Yahoo Finance の予定日と、会社の発表の確認（manual_dates.json）で補う（2026-12-26 確認）",
+      "about": "松からとれる油を使い、インキや塗料の樹脂、はんだなどの電子材料をつくります。"
+    },
+    {
+      "id": "4914",
+      "name": "高砂香料工業",
+      "name_en": "Takasago International",
+      "market": "JP",
+      "role": "leader",
+      "industry": "chem",
+      "category": "塗料・香料・添加剤",
+      "lang": "ja",
+      "tz": "Asia/Tokyo",
+      "ir_url": "https://www.takasago.com/ja/ir/schedule.html",
+      "sources": [
+        {
+          "url": "https://www.takasago.com/ja/ir/schedule.html"
+        }
+      ],
+      "manual": true,
+      "manual_reason": "会社のサイトが自動取得を断っているか、予定のページから決算日を機械で読めないため、Yahoo Finance の予定日と、会社の発表の確認（manual_dates.json）で補う（2026-12-26 確認）",
+      "about": "香料の国内最大手で、世界でも上位。飲料や食品、香水や洗剤の香りをつくります。"
+    },
+    {
+      "id": "4958",
+      "name": "長谷川香料",
+      "name_en": "T. Hasegawa",
+      "market": "JP",
+      "role": "leader",
+      "industry": "chem",
+      "category": "塗料・香料・添加剤",
+      "lang": "ja",
+      "tz": "Asia/Tokyo",
+      "ir_url": "https://www.t-hasegawa.co.jp/ir/calendar",
+      "sources": [
+        {
+          "url": "https://www.t-hasegawa.co.jp/ir/calendar"
+        }
+      ],
+      "manual": true,
+      "manual_reason": "会社のサイトが自動取得を断っているか、予定のページから決算日を機械で読めないため、Yahoo Finance の予定日と、会社の発表の確認（manual_dates.json）で補う（2026-12-26 確認）",
+      "about": "飲料や食品向けに強い、香料の国内大手です。"
+    },
+    {
+      "id": "4362",
+      "name": "日本精化",
+      "name_en": "Nippon Fine Chemical",
+      "market": "JP",
+      "role": "leader",
+      "industry": "chem",
+      "category": "塗料・香料・添加剤",
+      "lang": "ja",
+      "tz": "Asia/Tokyo",
+      "ir_url": "https://www.nipponseika.co.jp/investors/calendar/",
+      "sources": [
+        {
+          "url": "https://www.nipponseika.co.jp/investors/calendar/"
+        }
+      ],
+      "manual": true,
+      "manual_reason": "会社のサイトが自動取得を断っているか、予定のページから決算日を機械で読めないため、Yahoo Finance の予定日と、会社の発表の確認（manual_dates.json）で補う（2026-12-26 確認）",
+      "about": "化粧品や医薬品に使うリン脂質などの材料をつくる会社です。"
+    },
+    {
+      "id": "4095",
+      "name": "日本パーカライジング",
+      "name_en": "Nihon Parkerizing",
+      "market": "JP",
+      "role": "leader",
+      "industry": "chem",
+      "category": "塗料・香料・添加剤",
+      "lang": "ja",
+      "tz": "Asia/Tokyo",
+      "ir_url": "https://www.parker.co.jp/ja/ir/calendar.html",
+      "sources": [
+        {
+          "url": "https://www.parker.co.jp/ja/ir/calendar.html"
+        }
+      ],
+      "manual": true,
+      "manual_reason": "会社のサイトが自動取得を断っているか、予定のページから決算日を機械で読めないため、Yahoo Finance の予定日と、会社の発表の確認（manual_dates.json）で補う（2026-12-26 確認）",
+      "about": "金属のさびを防ぐ表面処理の薬品の最大手。自動車の部品の加工も請け負います。"
+    },
+    {
+      "id": "4218",
+      "name": "ニチバン",
+      "name_en": "Nichiban",
+      "market": "JP",
+      "role": "leader",
+      "industry": "chem",
+      "category": "塗料・香料・添加剤",
+      "lang": "ja",
+      "tz": "Asia/Tokyo",
+      "ir_url": "https://www.nichiban.co.jp/corp/ir/event/calendar/",
+      "sources": [
+        {
+          "url": "https://www.nichiban.co.jp/corp/ir/event/calendar/"
+        }
+      ],
+      "manual": true,
+      "manual_reason": "会社のサイトが自動取得を断っているか、予定のページから決算日を機械で読めないため、Yahoo Finance の予定日と、会社の発表の確認（manual_dates.json）で補う（2026-12-26 確認）",
+      "about": "「セロテープ」とばんそうこうの「ケアリーヴ」で知られるテープの会社です。"
+    },
+    {
+      "id": "PPG",
+      "name": "PPGインダストリーズ",
+      "name_en": "PPG Industries",
+      "market": "US",
+      "role": "leader",
+      "industry": "chem",
+      "category": "塗料・香料・添加剤",
+      "lang": "en",
+      "tz": "America/New_York",
+      "usual_time": "16:15",
+      "ir_url": "https://www.ppg.com/corporate/investorcenter/Pages/new.aspx",
+      "sources": [
+        {
+          "url": "https://www.ppg.com/corporate/investorcenter/Pages/new.aspx"
+        }
+      ],
+      "manual": true,
+      "manual_reason": "会社のサイトが自動取得を断っているか、予定のページから決算日を機械で読めないため、Yahoo Finance の予定日と、会社の発表の確認（manual_dates.json）で補う（2026-12-26 確認）",
+      "about": "塗料の世界大手。自動車、飛行機、建物、包装などに幅広く使われています。"
+    },
+    {
+      "id": "RPM",
+      "name": "RPMインターナショナル",
+      "name_en": "RPM International",
+      "market": "US",
+      "role": "leader",
+      "industry": "chem",
+      "category": "塗料・香料・添加剤",
+      "lang": "en",
+      "tz": "America/New_York",
+      "usual_time": "06:45",
+      "ir_url": "https://ir.rpminc.com/phoenix.zhtml?c=75922&p=irol-irhome",
+      "sources": [
+        {
+          "url": "https://ir.rpminc.com/phoenix.zhtml?c=75922&p=irol-irhome"
+        }
+      ],
+      "manual": true,
+      "manual_reason": "会社のサイトが自動取得を断っているか、予定のページから決算日を機械で読めないため、Yahoo Finance の予定日と、会社の発表の確認（manual_dates.json）で補う（2026-12-26 確認）",
+      "about": "建物の防水材やさび止めの塗料などをつくる米国の会社。決算は1月・4月・7月・10月に発表します。"
+    },
+    {
+      "id": "AXTA",
+      "name": "アクサルタ",
+      "name_en": "Axalta Coating Systems",
+      "market": "US",
+      "role": "leader",
+      "industry": "chem",
+      "category": "塗料・香料・添加剤",
+      "lang": "en",
+      "tz": "America/New_York",
+      "usual_time": "06:00",
+      "ir_url": "https://www.axalta.com",
+      "sources": [
+        {
+          "url": "https://www.axalta.com"
+        }
+      ],
+      "manual": true,
+      "manual_reason": "会社のサイトが自動取得を断っているか、予定のページから決算日を機械で読めないため、Yahoo Finance の予定日と、会社の発表の確認（manual_dates.json）で補う（2026-12-26 確認）",
+      "about": "自動車の補修用の塗料で世界大手の会社です。"
+    },
+    {
+      "id": "ECL",
+      "name": "エコラボ",
+      "name_en": "Ecolab",
+      "market": "US",
+      "role": "leader",
+      "industry": "chem",
+      "category": "塗料・香料・添加剤",
+      "lang": "en",
+      "tz": "America/New_York",
+      "usual_time": "07:00",
+      "ir_url": "https://investor.ecolab.com/",
+      "sources": [
+        {
+          "url": "https://investor.ecolab.com/"
+        }
+      ],
+      "manual": true,
+      "manual_reason": "会社のサイトが自動取得を断っているか、予定のページから決算日を機械で読めないため、Yahoo Finance の予定日と、会社の発表の確認（manual_dates.json）で補う（2026-12-26 確認）",
+      "about": "レストランや工場の洗浄と水処理の世界最大手。データセンターの冷却用の水も手がけます。"
+    },
+    {
+      "id": "IFF",
+      "name": "IFF",
+      "name_en": "International Flavors & Fragrances",
+      "market": "US",
+      "role": "leader",
+      "industry": "chem",
+      "category": "塗料・香料・添加剤",
+      "lang": "en",
+      "tz": "America/New_York",
+      "usual_time": "16:15",
+      "ir_url": "https://phx.corporate-ir.net/phoenix.zhtml?c=65743&p=irol-irhome",
+      "sources": [
+        {
+          "url": "https://phx.corporate-ir.net/phoenix.zhtml?c=65743&p=irol-irhome"
+        }
+      ],
+      "manual": true,
+      "manual_reason": "会社のサイトが自動取得を断っているか、予定のページから決算日を機械で読めないため、Yahoo Finance の予定日と、会社の発表の確認（manual_dates.json）で補う（2026-12-26 確認）",
+      "about": "食品の味と香り、香水の香料、酵素をつくる世界大手です。"
+    },
+    {
+      "id": "AKZA.AS",
+      "name": "アクゾノーベル",
+      "name_en": "Akzo Nobel",
+      "market": "INTL",
+      "role": "leader",
+      "industry": "chem",
+      "category": "塗料・香料・添加剤",
+      "lang": "en",
+      "tz": "Europe/Amsterdam",
+      "usual_time": "07:00",
+      "ir_url": "https://www.akzonobel.com/investor_relations/",
+      "sources": [
+        {
+          "url": "https://www.akzonobel.com/investor_relations/"
+        }
+      ],
+      "manual": true,
+      "manual_reason": "会社のサイトが自動取得を断っているか、予定のページから決算日を機械で読めないため、Yahoo Finance の予定日と、会社の発表の確認（manual_dates.json）で補う（2026-12-26 確認）",
+      "about": "「デュラックス」などの塗料で世界大手。オランダの会社です。"
+    },
+    {
+      "id": "SIKA.SW",
+      "name": "シーカ",
+      "name_en": "Sika",
+      "market": "INTL",
+      "role": "leader",
+      "industry": "chem",
+      "category": "塗料・香料・添加剤",
+      "lang": "en",
+      "tz": "Europe/Zurich",
+      "usual_time": "07:00",
+      "ir_url": "https://www.sika.com/en/investors/events/financial-calendar.html",
+      "sources": [
+        {
+          "url": "https://www.sika.com/en/investors/events/financial-calendar.html",
+          "next_only": true,
+          "style": "calendar"
+        }
+      ],
+      "about": "建物の防水材や接着剤で世界首位のスイスの会社です。"
+    },
+    {
+      "id": "GIVN.SW",
+      "name": "ジボダン",
+      "name_en": "Givaudan",
+      "market": "INTL",
+      "role": "leader",
+      "industry": "chem",
+      "category": "塗料・香料・添加剤",
+      "lang": "en",
+      "tz": "Europe/Zurich",
+      "usual_time": "07:00",
+      "ir_url": "https://www.givaudan.com/investors/investor-events/events-calendar",
+      "sources": [
+        {
+          "url": "https://www.givaudan.com/investors/investor-events/events-calendar",
+          "next_only": true,
+          "style": "calendar"
+        }
+      ],
+      "about": "香料の世界最大手。香水と食品の両方に強いスイスの会社です。"
+    },
+    {
+      "id": "SY1.DE",
+      "name": "シムライズ",
+      "name_en": "Symrise",
+      "market": "INTL",
+      "role": "leader",
+      "industry": "chem",
+      "category": "塗料・香料・添加剤",
+      "lang": "en",
+      "tz": "Europe/Berlin",
+      "usual_time": "07:00",
+      "ir_url": "https://www.symrise.com/en/investor-relations.html",
+      "sources": [
+        {
+          "url": "https://www.symrise.com/en/investor-relations.html"
+        }
+      ],
+      "manual": true,
+      "manual_reason": "会社のサイトが自動取得を断っているか、予定のページから決算日を機械で読めないため、Yahoo Finance の予定日と、会社の発表の確認（manual_dates.json）で補う（2026-12-26 確認）",
+      "about": "香料と化粧品の原料をつくるドイツの大手です。"
+    },
+    {
+      "id": "DSFIR.AS",
+      "name": "DSMフィルメニッヒ",
+      "name_en": "DSM-Firmenich",
+      "market": "INTL",
+      "role": "leader",
+      "industry": "chem",
+      "category": "塗料・香料・添加剤",
+      "lang": "en",
+      "tz": "Europe/Amsterdam",
+      "usual_time": "07:00",
+      "ir_url": "https://www.dsm-firmenich.com",
+      "sources": [
+        {
+          "url": "https://www.dsm-firmenich.com"
+        }
+      ],
+      "manual": true,
+      "manual_reason": "会社のサイトが自動取得を断っているか、予定のページから決算日を機械で読めないため、Yahoo Finance の予定日と、会社の発表の確認（manual_dates.json）で補う（2026-12-26 確認）",
+      "about": "香料と、ビタミンなど栄養の原料の世界大手です。"
+    },
+    {
+      "id": "4088",
+      "name": "エア・ウォーター",
+      "name_en": "Air Water",
+      "market": "JP",
+      "role": "leader",
+      "industry": "chem",
+      "category": "産業ガス・農薬・肥料",
+      "lang": "ja",
+      "tz": "Asia/Tokyo",
+      "ir_url": "https://www.awi.co.jp",
+      "sources": [
+        {
+          "url": "https://www.awi.co.jp"
+        }
+      ],
+      "manual": true,
+      "manual_reason": "会社のサイトが自動取得を断っているか、予定のページから決算日を機械で読めないため、Yahoo Finance の予定日と、会社の発表の確認（manual_dates.json）で補う（2026-12-26 確認）",
+      "about": "酸素や窒素などの産業ガスの大手。医療用の酸素、食品、農業まで幅広い事業を持ちます。"
+    },
+    {
+      "id": "4097",
+      "name": "高圧ガス工業",
+      "name_en": "Koatsu Gas Kogyo",
+      "market": "JP",
+      "role": "leader",
+      "industry": "chem",
+      "category": "産業ガス・農薬・肥料",
+      "lang": "ja",
+      "tz": "Asia/Tokyo",
+      "ir_url": "https://www.koatsugas.co.jp/ir/",
+      "sources": [
+        {
+          "url": "https://www.koatsugas.co.jp/ir/"
+        }
+      ],
+      "manual": true,
+      "manual_reason": "会社のサイトが自動取得を断っているか、予定のページから決算日を機械で読めないため、Yahoo Finance の予定日と、会社の発表の確認（manual_dates.json）で補う（2026-12-26 確認）",
+      "about": "溶接に使うアセチレンなどの産業ガスと、接着剤をつくる会社です。"
+    },
+    {
+      "id": "4093",
+      "name": "東邦アセチレン",
+      "name_en": "Toho Acetylene",
+      "market": "JP",
+      "role": "leader",
+      "industry": "chem",
+      "category": "産業ガス・農薬・肥料",
+      "lang": "ja",
+      "tz": "Asia/Tokyo",
+      "ir_url": "https://www.toho-ace.co.jp/ir/calendar/",
+      "sources": [
+        {
+          "url": "https://www.toho-ace.co.jp/ir/calendar/"
+        }
+      ],
+      "manual": true,
+      "manual_reason": "会社のサイトが自動取得を断っているか、予定のページから決算日を機械で読めないため、Yahoo Finance の予定日と、会社の発表の確認（manual_dates.json）で補う（2026-12-26 確認）",
+      "about": "東北を中心に、産業ガスとLPガスを売る会社です。"
+    },
+    {
+      "id": "4996",
+      "name": "クミアイ化学工業",
+      "name_en": "Kumiai Chemical",
+      "market": "JP",
+      "role": "leader",
+      "industry": "chem",
+      "category": "産業ガス・農薬・肥料",
+      "lang": "ja",
+      "tz": "Asia/Tokyo",
+      "ir_url": "https://ir.kumiai-chem.co.jp/ja/event.html",
+      "sources": [
+        {
+          "url": "https://ir.kumiai-chem.co.jp/ja/event.html"
+        }
+      ],
+      "manual": true,
+      "manual_reason": "会社のサイトが自動取得を断っているか、予定のページから決算日を機械で読めないため、Yahoo Finance の予定日と、会社の発表の確認（manual_dates.json）で補う（2026-12-26 確認）",
+      "about": "畑の雑草を防ぐ除草剤「アクシーブ」を世界で売る農薬の大手です。"
+    },
+    {
+      "id": "4997",
+      "name": "日本農薬",
+      "name_en": "Nihon Nohyaku",
+      "market": "JP",
+      "role": "leader",
+      "industry": "chem",
+      "category": "産業ガス・農薬・肥料",
+      "lang": "ja",
+      "tz": "Asia/Tokyo",
+      "ir_url": "https://www.nichino.co.jp/ir/page_10091.html",
+      "sources": [
+        {
+          "url": "https://www.nichino.co.jp/ir/page_10091.html"
+        }
+      ],
+      "manual": true,
+      "manual_reason": "会社のサイトが自動取得を断っているか、予定のページから決算日を機械で読めないため、Yahoo Finance の予定日と、会社の発表の確認（manual_dates.json）で補う（2026-12-26 確認）",
+      "about": "農薬の専業の大手。ブラジルやインドなど海外の売上が多い会社です。"
+    },
+    {
+      "id": "4992",
+      "name": "北興化学工業",
+      "name_en": "Hokko Chemical",
+      "market": "JP",
+      "role": "leader",
+      "industry": "chem",
+      "category": "産業ガス・農薬・肥料",
+      "lang": "ja",
+      "tz": "Asia/Tokyo",
+      "ir_url": "https://www.hokkochem.co.jp/ir/ir-event/ir-calendar",
+      "sources": [
+        {
+          "url": "https://www.hokkochem.co.jp/ir/ir-event/ir-calendar"
+        }
+      ],
+      "manual": true,
+      "manual_reason": "会社のサイトが自動取得を断っているか、予定のページから決算日を機械で読めないため、Yahoo Finance の予定日と、会社の発表の確認（manual_dates.json）で補う（2026-12-26 確認）",
+      "about": "農薬と、半導体や医薬品の原料になる化学品をつくる会社です。"
+    },
+    {
+      "id": "4025",
+      "name": "多木化学",
+      "name_en": "Taki Chemical",
+      "market": "JP",
+      "role": "leader",
+      "industry": "chem",
+      "category": "産業ガス・農薬・肥料",
+      "lang": "ja",
+      "tz": "Asia/Tokyo",
+      "usual_time": "13:00",
+      "ir_url": "https://www.takichem.co.jp",
+      "sources": [
+        {
+          "url": "https://www.takichem.co.jp"
+        }
+      ],
+      "manual": true,
+      "manual_reason": "会社のサイトが自動取得を断っているか、予定のページから決算日を機械で読めないため、Yahoo Finance の予定日と、会社の発表の確認（manual_dates.json）で補う（2026-12-26 確認）",
+      "about": "肥料と、水をきれいにする薬品の会社。魚の養殖などの研究でも知られます。"
+    },
+    {
+      "id": "4031",
+      "name": "片倉コープアグリ",
+      "name_en": "Katakura & Co-op Agri",
+      "market": "JP",
+      "role": "leader",
+      "industry": "chem",
+      "category": "産業ガス・農薬・肥料",
+      "lang": "ja",
+      "tz": "Asia/Tokyo",
+      "ir_url": "https://www.katakuraco-op.com/ir/calendar/",
+      "sources": [
+        {
+          "url": "https://www.katakuraco-op.com/ir/calendar/"
+        }
+      ],
+      "manual": true,
+      "manual_reason": "会社のサイトが自動取得を断っているか、予定のページから決算日を機械で読めないため、Yahoo Finance の予定日と、会社の発表の確認（manual_dates.json）で補う（2026-12-26 確認）",
+      "about": "国内最大手の肥料メーカーの一つ。JAグループとの関わりが深い会社です。"
+    },
+    {
+      "id": "4979",
+      "name": "OATアグリオ",
+      "name_en": "OAT Agrio",
+      "market": "JP",
+      "role": "leader",
+      "industry": "chem",
+      "category": "産業ガス・農薬・肥料",
+      "lang": "ja",
+      "tz": "Asia/Tokyo",
+      "ir_url": "https://www.oat-agrio.co.jp/ir/event/",
+      "sources": [
+        {
+          "url": "https://www.oat-agrio.co.jp/ir/event/"
+        }
+      ],
+      "manual": true,
+      "manual_reason": "会社のサイトが自動取得を断っているか、予定のページから決算日を機械で読めないため、Yahoo Finance の予定日と、会社の発表の確認（manual_dates.json）で補う（2026-12-26 確認）",
+      "about": "農薬と、水や肥料をむだなく与える栽培の技術を世界で売る会社です。"
+    },
+    {
+      "id": "LIN",
+      "name": "リンデ",
+      "name_en": "Linde",
+      "market": "US",
+      "role": "leader",
+      "industry": "chem",
+      "category": "産業ガス・農薬・肥料",
+      "lang": "en",
+      "tz": "America/New_York",
+      "usual_time": "06:00",
+      "ir_url": "https://www.linde.com",
+      "sources": [
+        {
+          "url": "https://www.linde.com"
+        }
+      ],
+      "manual": true,
+      "manual_reason": "会社のサイトが自動取得を断っているか、予定のページから決算日を機械で読めないため、Yahoo Finance の予定日と、会社の発表の確認（manual_dates.json）で補う（2026-12-26 確認）",
+      "about": "産業ガスの世界最大手。半導体の工場や製鉄所、病院に酸素や窒素、水素を届けます。"
+    },
+    {
+      "id": "APD",
+      "name": "エアープロダクツ",
+      "name_en": "Air Products",
+      "market": "US",
+      "role": "leader",
+      "industry": "chem",
+      "category": "産業ガス・農薬・肥料",
+      "lang": "en",
+      "tz": "America/New_York",
+      "usual_time": "06:00",
+      "ir_url": "https://www.airproducts.com/investors/overview.aspx",
+      "sources": [
+        {
+          "url": "https://www.airproducts.com/investors/overview.aspx"
+        }
+      ],
+      "manual": true,
+      "manual_reason": "会社のサイトが自動取得を断っているか、予定のページから決算日を機械で読めないため、Yahoo Finance の予定日と、会社の発表の確認（manual_dates.json）で補う（2026-12-26 確認）",
+      "about": "米国の産業ガス大手。大型の水素の計画を見直し、本業のガスに力を戻しています。"
+    },
+    {
+      "id": "AI.PA",
+      "name": "エア・リキード",
+      "name_en": "Air Liquide",
+      "market": "INTL",
+      "role": "leader",
+      "industry": "chem",
+      "category": "産業ガス・農薬・肥料",
+      "lang": "en",
+      "tz": "Europe/Paris",
+      "usual_time": "07:30",
+      "ir_url": "https://www.airliquide.com",
+      "sources": [
+        {
+          "url": "https://www.airliquide.com"
+        }
+      ],
+      "manual": true,
+      "manual_reason": "会社のサイトが自動取得を断っているか、予定のページから決算日を機械で読めないため、Yahoo Finance の予定日と、会社の発表の確認（manual_dates.json）で補う（2026-12-26 確認）",
+      "about": "フランスの産業ガス大手で、世界2位級。半導体向けのガスの工場に投資しています。"
+    },
+    {
+      "id": "CTVA",
+      "name": "コルテバ",
+      "name_en": "Corteva",
+      "market": "US",
+      "role": "leader",
+      "industry": "chem",
+      "category": "産業ガス・農薬・肥料",
+      "lang": "en",
+      "tz": "America/New_York",
+      "usual_time": "16:15",
+      "ir_url": "https://www.corteva.com",
+      "sources": [
+        {
+          "url": "https://www.corteva.com"
+        }
+      ],
+      "manual": true,
+      "manual_reason": "会社のサイトが自動取得を断っているか、予定のページから決算日を機械で読めないため、Yahoo Finance の予定日と、会社の発表の確認（manual_dates.json）で補う（2026-12-26 確認）",
+      "about": "農薬の世界大手。2026年10月に種の事業を別の会社（ヴァイラー）に分け、農薬の会社になりました。"
+    },
+    {
+      "id": "VYLR",
+      "name": "ヴァイラー",
+      "name_en": "Vylor",
+      "market": "US",
+      "role": "leader",
+      "industry": "chem",
+      "category": "産業ガス・農薬・肥料",
+      "lang": "en",
+      "tz": "America/New_York",
+      "usual_time": "16:15",
+      "ir_url": "",
+      "sources": [
+        {
+          "url": ""
+        }
+      ],
+      "manual": true,
+      "manual_reason": "会社のサイトが自動取得を断っているか、予定のページから決算日を機械で読めないため、Yahoo Finance の予定日と、会社の発表の確認（manual_dates.json）で補う（2026-12-26 確認）",
+      "about": "トウモロコシや大豆の種の世界大手。2026年10月にコルテバから分かれて上場しました。"
+    },
+    {
+      "id": "FMC",
+      "name": "FMC",
+      "name_en": "FMC Corporation",
+      "market": "US",
+      "role": "leader",
+      "industry": "chem",
+      "category": "産業ガス・農薬・肥料",
+      "lang": "en",
+      "tz": "America/New_York",
+      "usual_time": "16:15",
+      "ir_url": "https://phx.corporate-ir.net/phoenix.zhtml?c=117919&p=irol-irhome",
+      "sources": [
+        {
+          "url": "https://phx.corporate-ir.net/phoenix.zhtml?c=117919&p=irol-irhome"
+        }
+      ],
+      "manual": true,
+      "manual_reason": "会社のサイトが自動取得を断っているか、予定のページから決算日を機械で読めないため、Yahoo Finance の予定日と、会社の発表の確認（manual_dates.json）で補う（2026-12-26 確認）",
+      "about": "農薬の専業で世界大手の、米国の会社です。"
+    },
+    {
+      "id": "NTR",
+      "name": "ニュートリエン",
+      "name_en": "Nutrien",
+      "market": "INTL",
+      "role": "leader",
+      "industry": "chem",
+      "category": "産業ガス・農薬・肥料",
+      "lang": "en",
+      "tz": "America/New_York",
+      "usual_time": "17:00",
+      "ir_url": "https://www.nutrien.com/news/events/2026-q4-earnings-conference-call",
+      "sources": [
+        {
+          "url": "https://www.nutrien.com/news/events/2026-q4-earnings-conference-call",
+          "next_only": true,
+          "render": true,
+          "style": "calendar"
+        }
+      ],
+      "about": "カリ肥料の世界最大手。農家に種や農薬を売る店も世界で展開する、カナダの会社です。"
+    },
+    {
+      "id": "MOS",
+      "name": "モザイク",
+      "name_en": "Mosaic",
+      "market": "US",
+      "role": "leader",
+      "industry": "chem",
+      "category": "産業ガス・農薬・肥料",
+      "lang": "en",
+      "tz": "America/New_York",
+      "usual_time": "16:15",
+      "ir_url": "https://phx.corporate-ir.net/phoenix.zhtml?c=70455&p=irol-irhome",
+      "sources": [
+        {
+          "url": "https://phx.corporate-ir.net/phoenix.zhtml?c=70455&p=irol-irhome"
+        }
+      ],
+      "manual": true,
+      "manual_reason": "会社のサイトが自動取得を断っているか、予定のページから決算日を機械で読めないため、Yahoo Finance の予定日と、会社の発表の確認（manual_dates.json）で補う（2026-12-26 確認）",
+      "about": "りん酸肥料とカリ肥料の世界大手の、米国の会社です。"
+    },
+    {
+      "id": "CF",
+      "name": "CFインダストリーズ",
+      "name_en": "CF Industries",
+      "market": "US",
+      "role": "leader",
+      "industry": "chem",
+      "category": "産業ガス・農薬・肥料",
+      "lang": "en",
+      "tz": "America/New_York",
+      "usual_time": "16:15",
+      "ir_url": "https://phx.corporate-ir.net/phoenix.zhtml?c=115908&p=irol-IRHome",
+      "sources": [
+        {
+          "url": "https://phx.corporate-ir.net/phoenix.zhtml?c=115908&p=irol-IRHome"
+        }
+      ],
+      "manual": true,
+      "manual_reason": "会社のサイトが自動取得を断っているか、予定のページから決算日を機械で読めないため、Yahoo Finance の予定日と、会社の発表の確認（manual_dates.json）で補う（2026-12-26 確認）",
+      "about": "窒素肥料とアンモニアの世界大手。天然ガスの値段で利益が動きます。"
+    },
+    {
+      "id": "YAR.OL",
+      "name": "ヤラ・インターナショナル",
+      "name_en": "Yara International",
+      "market": "INTL",
+      "role": "leader",
+      "industry": "chem",
+      "category": "産業ガス・農薬・肥料",
+      "lang": "en",
+      "tz": "Europe/Oslo",
+      "usual_time": "07:00",
+      "ir_url": "https://www.yara.com",
+      "sources": [
+        {
+          "url": "https://www.yara.com"
+        }
+      ],
+      "manual": true,
+      "manual_reason": "会社のサイトが自動取得を断っているか、予定のページから決算日を機械で読めないため、Yahoo Finance の予定日と、会社の発表の確認（manual_dates.json）で補う（2026-12-26 確認）",
+      "about": "窒素肥料の世界大手。ノルウェーの会社です。"
+    },
+    {
+      "id": "3401",
+      "name": "帝人",
+      "name_en": "Teijin",
+      "market": "JP",
+      "role": "leader",
+      "industry": "chem",
+      "category": "繊維・紙・包装",
+      "lang": "ja",
+      "tz": "Asia/Tokyo",
+      "usual_time": "11:30",
+      "ir_url": "https://www.teijin.com/ir/calendar/",
+      "sources": [
+        {
+          "url": "https://www.teijin.com/ir/calendar/"
+        }
+      ],
+      "manual": true,
+      "manual_reason": "会社のサイトが自動取得を断っているか、予定のページから決算日を機械で読めないため、Yahoo Finance の予定日と、会社の発表の確認（manual_dates.json）で補う（2026-12-26 確認）",
+      "about": "防弾や防火に使うアラミド繊維と、炭素繊維、医薬品と在宅医療が柱の会社です。"
+    },
+    {
+      "id": "3101",
+      "name": "東洋紡",
+      "name_en": "Toyobo",
+      "market": "JP",
+      "role": "leader",
+      "industry": "chem",
+      "category": "繊維・紙・包装",
+      "lang": "ja",
+      "tz": "Asia/Tokyo",
+      "ir_url": "https://ir.toyobo.co.jp/en/ir/calendar.html",
+      "sources": [
+        {
+          "url": "https://ir.toyobo.co.jp/en/ir/calendar.html",
+          "next_only": true,
+          "style": "calendar"
+        }
+      ],
+      "about": "食品の包装や工業用のフィルムの大手。診断薬の原料や、海水を真水にする膜も手がけます。"
+    },
+    {
+      "id": "3103",
+      "name": "ユニチカ",
+      "name_en": "Unitika",
+      "market": "JP",
+      "role": "leader",
+      "industry": "chem",
+      "category": "繊維・紙・包装",
+      "lang": "ja",
+      "tz": "Asia/Tokyo",
+      "usual_time": "11:00",
+      "ir_url": "https://www.unitika.co.jp/ir/ir-calendar/",
+      "sources": [
+        {
+          "url": "https://www.unitika.co.jp/ir/ir-calendar/",
+          "next_only": true
+        }
+      ],
+      "about": "ナイロンのフィルムや樹脂の会社。繊維の事業から退く立て直しを進めています。"
+    },
+    {
+      "id": "3105",
+      "name": "日清紡ホールディングス",
+      "name_en": "Nisshinbo Holdings",
+      "market": "JP",
+      "role": "leader",
+      "industry": "chem",
+      "category": "繊維・紙・包装",
+      "lang": "ja",
+      "tz": "Asia/Tokyo",
+      "ir_url": "https://www.nisshinbo.co.jp/nish/ir/stock/calendar.html",
+      "sources": [
+        {
+          "url": "https://www.nisshinbo.co.jp/nish/ir/stock/calendar.html"
+        }
+      ],
+      "manual": true,
+      "manual_reason": "会社のサイトが自動取得を断っているか、予定のページから決算日を機械で読めないため、Yahoo Finance の予定日と、会社の発表の確認（manual_dates.json）で補う（2026-12-26 確認）",
+      "about": "繊維から始まり、今は無線と半導体の事業、自動車のブレーキの部品が柱です。"
+    },
+    {
+      "id": "3106",
+      "name": "倉敷紡績",
+      "name_en": "Kurabo Industries",
+      "market": "JP",
+      "role": "leader",
+      "industry": "chem",
+      "category": "繊維・紙・包装",
+      "lang": "ja",
+      "tz": "Asia/Tokyo",
+      "ir_url": "https://www.kurabo.co.jp/ir/calendar/",
+      "sources": [
+        {
+          "url": "https://www.kurabo.co.jp/ir/calendar/"
+        }
+      ],
+      "manual": true,
+      "manual_reason": "会社のサイトが自動取得を断っているか、予定のページから決算日を機械で読めないため、Yahoo Finance の予定日と、会社の発表の確認（manual_dates.json）で補う（2026-12-26 確認）",
+      "about": "「クラボウ」の名で知られる会社。半導体の製造に使う装置や樹脂の部品が伸びています。"
+    },
+    {
+      "id": "3104",
+      "name": "富士紡ホールディングス",
+      "name_en": "Fujibo Holdings",
+      "market": "JP",
+      "role": "leader",
+      "industry": "chem",
+      "category": "繊維・紙・包装",
+      "lang": "ja",
+      "tz": "Asia/Tokyo",
+      "usual_time": "11:00",
+      "ir_url": "https://www.fujibo.co.jp/ir/calender/",
+      "sources": [
+        {
+          "url": "https://www.fujibo.co.jp/ir/calender/",
+          "next_only": true
+        }
+      ],
+      "about": "半導体の表面をみがく研磨材と、下着の「B.V.D.」を手がける会社です。"
+    },
+    {
+      "id": "3201",
+      "name": "ニッケ",
+      "name_en": "The Japan Wool Textile",
+      "market": "JP",
+      "role": "leader",
+      "industry": "chem",
+      "category": "繊維・紙・包装",
+      "lang": "ja",
+      "tz": "Asia/Tokyo",
+      "ir_url": "https://www.nikke.co.jp/investor/calendar/",
+      "sources": [
+        {
+          "url": "https://www.nikke.co.jp/investor/calendar/"
+        }
+      ],
+      "manual": true,
+      "manual_reason": "会社のサイトが自動取得を断っているか、予定のページから決算日を機械で読めないため、Yahoo Finance の予定日と、会社の発表の確認（manual_dates.json）で補う（2026-12-26 確認）",
+      "about": "旧社名は日本毛織。学校の制服などのウール生地と、ショッピングセンターなどの開発が柱です。"
+    },
+    {
+      "id": "3569",
+      "name": "セーレン",
+      "name_en": "Seiren",
+      "market": "JP",
+      "role": "leader",
+      "industry": "chem",
+      "category": "繊維・紙・包装",
+      "lang": "ja",
+      "tz": "Asia/Tokyo",
+      "ir_url": "https://www.seiren.com/invest/ir_calendar/index.html",
+      "sources": [
+        {
+          "url": "https://www.seiren.com/invest/ir_calendar/index.html"
+        }
+      ],
+      "manual": true,
+      "manual_reason": "会社のサイトが自動取得を断っているか、予定のページから決算日を機械で読めないため、Yahoo Finance の予定日と、会社の発表の確認（manual_dates.json）で補う（2026-12-26 確認）",
+      "about": "自動車のシート材の世界大手。人工衛星や電子材料も手がける福井の会社です。"
+    },
+    {
+      "id": "3002",
+      "name": "グンゼ",
+      "name_en": "Gunze",
+      "market": "JP",
+      "role": "leader",
+      "industry": "chem",
+      "category": "繊維・紙・包装",
+      "lang": "ja",
+      "tz": "Asia/Tokyo",
+      "ir_url": "https://www.gunze.co.jp/ir/support/calendar/",
+      "sources": [
+        {
+          "url": "https://www.gunze.co.jp/ir/support/calendar/"
+        }
+      ],
+      "manual": true,
+      "manual_reason": "会社のサイトが自動取得を断っているか、予定のページから決算日を機械で読めないため、Yahoo Finance の予定日と、会社の発表の確認（manual_dates.json）で補う（2026-12-26 確認）",
+      "about": "下着で知られる会社。食品の包装フィルムと、体の中で溶ける縫合糸などの医療の事業が柱です。"
+    },
+    {
+      "id": "3529",
+      "name": "アツギ",
+      "name_en": "Atsugi",
+      "market": "JP",
+      "role": "leader",
+      "industry": "chem",
+      "category": "繊維・紙・包装",
+      "lang": "ja",
+      "tz": "Asia/Tokyo",
+      "ir_url": "https://www.atsugi.co.jp/ir/calender.html",
+      "sources": [
+        {
+          "url": "https://www.atsugi.co.jp/ir/calender.html"
+        }
+      ],
+      "manual": true,
+      "manual_reason": "会社のサイトが自動取得を断っているか、予定のページから決算日を機械で読めないため、Yahoo Finance の予定日と、会社の発表の確認（manual_dates.json）で補う（2026-12-26 確認）",
+      "about": "ストッキングと下着の国内大手です。"
+    },
+    {
+      "id": "3863",
+      "name": "日本製紙",
+      "name_en": "Nippon Paper Industries",
+      "market": "JP",
+      "role": "leader",
+      "industry": "chem",
+      "category": "繊維・紙・包装",
+      "lang": "ja",
+      "tz": "Asia/Tokyo",
+      "ir_url": "https://www.nipponpapergroup.com/ir/event/index.html",
+      "sources": [
+        {
+          "url": "https://www.nipponpapergroup.com/ir/event/index.html"
+        }
+      ],
+      "manual": true,
+      "manual_reason": "会社のサイトが自動取得を断っているか、予定のページから決算日を機械で読めないため、Yahoo Finance の予定日と、会社の発表の確認（manual_dates.json）で補う（2026-12-26 確認）",
+      "about": "製紙の国内大手。紙から、紙のコップなどの包装と、トイレットペーパー、バイオマス素材へ軸を移しています。"
+    },
+    {
+      "id": "3865",
+      "name": "北越コーポレーション",
+      "name_en": "Hokuetsu",
+      "market": "JP",
+      "role": "leader",
+      "industry": "chem",
+      "category": "繊維・紙・包装",
+      "lang": "ja",
+      "tz": "Asia/Tokyo",
+      "ir_url": "https://www.hokuetsucorp.com/ir/ir_calendar/",
+      "sources": [
+        {
+          "url": "https://www.hokuetsucorp.com/ir/ir_calendar/"
+        }
+      ],
+      "manual": true,
+      "manual_reason": "会社のサイトが自動取得を断っているか、予定のページから決算日を機械で読めないため、Yahoo Finance の予定日と、会社の発表の確認（manual_dates.json）で補う（2026-12-26 確認）",
+      "about": "新潟に大きな工場を持つ製紙大手。大王製紙の株も多く持っています。"
+    },
+    {
+      "id": "3864",
+      "name": "三菱製紙",
+      "name_en": "Mitsubishi Paper Mills",
+      "market": "JP",
+      "role": "leader",
+      "industry": "chem",
+      "category": "繊維・紙・包装",
+      "lang": "ja",
+      "tz": "Asia/Tokyo",
+      "ir_url": "https://www.mpm.co.jp/ir/calendar.html",
+      "sources": [
+        {
+          "url": "https://www.mpm.co.jp/ir/calendar.html"
+        }
+      ],
+      "manual": true,
+      "manual_reason": "会社のサイトが自動取得を断っているか、予定のページから決算日を機械で読めないため、Yahoo Finance の予定日と、会社の発表の確認（manual_dates.json）で補う（2026-12-26 確認）",
+      "about": "印刷用の紙と、蓄電や水処理に使う不織布などをつくる会社です。"
+    },
+    {
+      "id": "3708",
+      "name": "特種東海製紙",
+      "name_en": "Tokushu Tokai Paper",
+      "market": "JP",
+      "role": "leader",
+      "industry": "chem",
+      "category": "繊維・紙・包装",
+      "lang": "ja",
+      "tz": "Asia/Tokyo",
+      "ir_url": "https://www.tt-paper.co.jp/ir/calendar/",
+      "sources": [
+        {
+          "url": "https://www.tt-paper.co.jp/ir/calendar/"
+        }
+      ],
+      "manual": true,
+      "manual_reason": "会社のサイトが自動取得を断っているか、予定のページから決算日を機械で読めないため、Yahoo Finance の予定日と、会社の発表の確認（manual_dates.json）で補う（2026-12-26 確認）",
+      "about": "特殊な紙とトイレットペーパーなどの会社。南アルプスに広い森を持ちます。"
+    },
+    {
+      "id": "3941",
+      "name": "レンゴー",
+      "name_en": "Rengo",
+      "market": "JP",
+      "role": "leader",
+      "industry": "chem",
+      "category": "繊維・紙・包装",
+      "lang": "ja",
+      "tz": "Asia/Tokyo",
+      "ir_url": "https://www.rengo.co.jp/financial/calendar.html",
+      "sources": [
+        {
+          "url": "https://www.rengo.co.jp/financial/calendar.html"
+        }
+      ],
+      "manual": true,
+      "manual_reason": "会社のサイトが自動取得を断っているか、予定のページから決算日を機械で読めないため、Yahoo Finance の予定日と、会社の発表の確認（manual_dates.json）で補う（2026-12-26 確認）",
+      "about": "段ボールの国内最大手。ネット通販の荷物と、飲料や食品の動きで業績が動きます。"
+    },
+    {
+      "id": "3946",
+      "name": "トーモク",
+      "name_en": "Tomoku",
+      "market": "JP",
+      "role": "leader",
+      "industry": "chem",
+      "category": "繊維・紙・包装",
+      "lang": "ja",
+      "tz": "Asia/Tokyo",
+      "ir_url": "https://www.tomoku.co.jp/ir/ir-calendar/",
+      "sources": [
+        {
+          "url": "https://www.tomoku.co.jp/ir/ir-calendar/"
+        }
+      ],
+      "manual": true,
+      "manual_reason": "会社のサイトが自動取得を断っているか、予定のページから決算日を機械で読めないため、Yahoo Finance の予定日と、会社の発表の確認（manual_dates.json）で補う（2026-12-26 確認）",
+      "about": "段ボールの大手で、住宅の「スウェーデンハウス」の親会社です。"
+    },
+    {
+      "id": "3950",
+      "name": "ザ・パック",
+      "name_en": "The Pack",
+      "market": "JP",
+      "role": "leader",
+      "industry": "chem",
+      "category": "繊維・紙・包装",
+      "lang": "ja",
+      "tz": "Asia/Tokyo",
+      "ir_url": "https://www.thepack.co.jp/ir.html",
+      "sources": [
+        {
+          "url": "https://www.thepack.co.jp/ir.html"
+        }
+      ],
+      "manual": true,
+      "manual_reason": "会社のサイトが自動取得を断っているか、予定のページから決算日を機械で読めないため、Yahoo Finance の予定日と、会社の発表の確認（manual_dates.json）で補う（2026-12-26 確認）",
+      "about": "百貨店や店の紙袋と、紙の箱の大手です。"
+    },
+    {
+      "id": "7942",
+      "name": "JSP",
+      "name_en": "JSP",
+      "market": "JP",
+      "role": "leader",
+      "industry": "chem",
+      "category": "繊維・紙・包装",
+      "lang": "ja",
+      "tz": "Asia/Tokyo",
+      "ir_url": "https://www.jsp.com/en/IR/",
+      "sources": [
+        {
+          "url": "https://www.jsp.com/en/IR/"
+        }
+      ],
+      "manual": true,
+      "manual_reason": "会社のサイトが自動取得を断っているか、予定のページから決算日を機械で読めないため、Yahoo Finance の予定日と、会社の発表の確認（manual_dates.json）で補う（2026-12-26 確認）",
+      "about": "自動車の部品や食品のトレー、住宅の断熱材に使う発泡プラスチックの大手です。"
+    },
+    {
+      "id": "4228",
+      "name": "積水化成品工業",
+      "name_en": "Sekisui Kasei",
+      "market": "JP",
+      "role": "leader",
+      "industry": "chem",
+      "category": "繊維・紙・包装",
+      "lang": "ja",
+      "tz": "Asia/Tokyo",
+      "ir_url": "https://www.sekisuikasei.com/jp/ir/ir-related_info/ir-calendar/",
+      "sources": [
+        {
+          "url": "https://www.sekisuikasei.com/jp/ir/ir-related_info/ir-calendar/"
+        }
+      ],
+      "manual": true,
+      "manual_reason": "会社のサイトが自動取得を断っているか、予定のページから決算日を機械で読めないため、Yahoo Finance の予定日と、会社の発表の確認（manual_dates.json）で補う（2026-12-26 確認）",
+      "about": "発泡スチロールなどの発泡プラスチックの大手です。"
+    },
+    {
+      "id": "4220",
+      "name": "リケンテクノス",
+      "name_en": "Riken Technos",
+      "market": "JP",
+      "role": "leader",
+      "industry": "chem",
+      "category": "繊維・紙・包装",
+      "lang": "ja",
+      "tz": "Asia/Tokyo",
+      "ir_url": "https://www.rikentechnos.co.jp/ir/calendar/",
+      "sources": [
+        {
+          "url": "https://www.rikentechnos.co.jp/ir/calendar/",
+          "next_only": true
+        }
+      ],
+      "about": "電線や車、建材に使う塩化ビニルなどの樹脂の材料と、フィルムをつくります。"
+    },
+    {
+      "id": "7995",
+      "name": "バルカー",
+      "name_en": "Valqua",
+      "market": "JP",
+      "role": "leader",
+      "industry": "chem",
+      "category": "繊維・紙・包装",
+      "lang": "ja",
+      "tz": "Asia/Tokyo",
+      "ir_url": "https://www.valqua.co.jp/ir/calendar/",
+      "sources": [
+        {
+          "url": "https://www.valqua.co.jp/ir/calendar/"
+        }
+      ],
+      "manual": true,
+      "manual_reason": "会社のサイトが自動取得を断っているか、予定のページから決算日を機械で読めないため、Yahoo Finance の予定日と、会社の発表の確認（manual_dates.json）で補う（2026-12-26 確認）",
+      "about": "半導体の装置や工場で、液やガスの漏れを防ぐシール材の大手です。"
+    },
+    {
+      "id": "IP",
+      "name": "インターナショナル・ペーパー",
+      "name_en": "International Paper",
+      "market": "US",
+      "role": "leader",
+      "industry": "chem",
+      "category": "繊維・紙・包装",
+      "lang": "en",
+      "tz": "America/New_York",
+      "usual_time": "06:30",
+      "ir_url": "https://www.internationalpaper.com/US/EN/Company/Investors/index.html",
+      "sources": [
+        {
+          "url": "https://www.internationalpaper.com/US/EN/Company/Investors/index.html"
+        }
+      ],
+      "manual": true,
+      "manual_reason": "会社のサイトが自動取得を断っているか、予定のページから決算日を機械で読めないため、Yahoo Finance の予定日と、会社の発表の確認（manual_dates.json）で補う（2026-12-26 確認）",
+      "about": "段ボールの世界最大手の一つ。2025年に英国の同業を買収し、欧州でも大手になりました。"
+    },
+    {
+      "id": "PKG",
+      "name": "パッケージング・コーポ・オブ・アメリカ",
+      "name_en": "Packaging Corporation of America",
+      "market": "US",
+      "role": "leader",
+      "industry": "chem",
+      "category": "繊維・紙・包装",
+      "lang": "en",
+      "tz": "America/New_York",
+      "usual_time": "16:30",
+      "ir_url": "https://phx.corporate-ir.net/phoenix.zhtml?c=113281&p=irol-IRHome",
+      "sources": [
+        {
+          "url": "https://phx.corporate-ir.net/phoenix.zhtml?c=113281&p=irol-IRHome"
+        }
+      ],
+      "manual": true,
+      "manual_reason": "会社のサイトが自動取得を断っているか、予定のページから決算日を機械で読めないため、Yahoo Finance の予定日と、会社の発表の確認（manual_dates.json）で補う（2026-12-26 確認）",
+      "about": "米国の段ボール大手。段ボールの需要は、米国の景気の目安になります。"
+    },
+    {
+      "id": "SW",
+      "name": "スマーフィット・ウェストロック",
+      "name_en": "Smurfit Westrock",
+      "market": "US",
+      "role": "leader",
+      "industry": "chem",
+      "category": "繊維・紙・包装",
+      "lang": "en",
+      "tz": "America/New_York",
+      "usual_time": "06:30",
+      "ir_url": "https://www.smurfitwestrock.com",
+      "sources": [
+        {
+          "url": "https://www.smurfitwestrock.com"
+        }
+      ],
+      "manual": true,
+      "manual_reason": "会社のサイトが自動取得を断っているか、予定のページから決算日を機械で読めないため、Yahoo Finance の予定日と、会社の発表の確認（manual_dates.json）で補う（2026-12-26 確認）",
+      "about": "アイルランドと米国の会社が一緒になってできた、段ボールと紙の包装の世界最大手です。"
+    },
+    {
+      "id": "AMCR",
+      "name": "アムコア",
+      "name_en": "Amcor",
+      "market": "US",
+      "role": "leader",
+      "industry": "chem",
+      "category": "繊維・紙・包装",
+      "lang": "en",
+      "tz": "America/New_York",
+      "usual_time": "16:15",
+      "ir_url": "https://www.amcor.com",
+      "sources": [
+        {
+          "url": "https://www.amcor.com"
+        }
+      ],
+      "manual": true,
+      "manual_reason": "会社のサイトが自動取得を断っているか、予定のページから決算日を機械で読めないため、Yahoo Finance の予定日と、会社の発表の確認（manual_dates.json）で補う（2026-12-26 確認）",
+      "about": "食品や薬の包装の世界最大手。2025年に米国の包装大手ベリーと一緒になりました。"
+    },
+    {
+      "id": "BALL",
+      "name": "ボール",
+      "name_en": "Ball Corporation",
+      "market": "US",
+      "role": "leader",
+      "industry": "chem",
+      "category": "繊維・紙・包装",
+      "lang": "en",
+      "tz": "America/New_York",
+      "usual_time": "06:00",
+      "ir_url": "https://phx.corporate-ir.net/phoenix.zhtml?c=115234&p=irol-IRHome",
+      "sources": [
+        {
+          "url": "https://phx.corporate-ir.net/phoenix.zhtml?c=115234&p=irol-IRHome"
+        }
+      ],
+      "manual": true,
+      "manual_reason": "会社のサイトが自動取得を断っているか、予定のページから決算日を機械で読めないため、Yahoo Finance の予定日と、会社の発表の確認（manual_dates.json）で補う（2026-12-26 確認）",
+      "about": "飲料のアルミ缶で世界最大手の、米国の会社です。"
+    },
+    {
+      "id": "CCK",
+      "name": "クラウン・ホールディングス",
+      "name_en": "Crown Holdings",
+      "market": "US",
+      "role": "leader",
+      "industry": "chem",
+      "category": "繊維・紙・包装",
+      "lang": "en",
+      "tz": "America/New_York",
+      "usual_time": "16:15",
+      "ir_url": "https://investors.crowncork.com/phoenix.zhtml?c=85121&p=irol-IRHome",
+      "sources": [
+        {
+          "url": "https://investors.crowncork.com/phoenix.zhtml?c=85121&p=irol-IRHome"
+        }
+      ],
+      "manual": true,
+      "manual_reason": "会社のサイトが自動取得を断っているか、予定のページから決算日を機械で読めないため、Yahoo Finance の予定日と、会社の発表の確認（manual_dates.json）で補う（2026-12-26 確認）",
+      "about": "飲料や食品の缶の世界大手の、米国の会社です。"
+    },
+    {
+      "id": "AVY",
+      "name": "エイブリィ・デニソン",
+      "name_en": "Avery Dennison",
+      "market": "US",
+      "role": "leader",
+      "industry": "chem",
+      "category": "繊維・紙・包装",
+      "lang": "en",
+      "tz": "America/New_York",
+      "usual_time": "06:45",
+      "ir_url": "https://www.investors.averydennison.com/phoenix.zhtml?c=97892&p=irol-irhome",
+      "sources": [
+        {
+          "url": "https://www.investors.averydennison.com/phoenix.zhtml?c=97892&p=irol-irhome"
+        }
+      ],
+      "manual": true,
+      "manual_reason": "会社のサイトが自動取得を断っているか、予定のページから決算日を機械で読めないため、Yahoo Finance の予定日と、会社の発表の確認（manual_dates.json）で補う（2026-12-26 確認）",
+      "about": "ラベルの材料と、服などに付ける電子タグ（RFID）の世界大手です。"
+    },
+    {
+      "id": "UPM.HE",
+      "name": "UPMキュンメネ",
+      "name_en": "UPM-Kymmene",
+      "market": "INTL",
+      "role": "leader",
+      "industry": "chem",
+      "category": "繊維・紙・包装",
+      "lang": "en",
+      "tz": "Europe/Helsinki",
+      "usual_time": "08:30",
+      "ir_url": "https://www.upm.com",
+      "sources": [
+        {
+          "url": "https://www.upm.com"
+        }
+      ],
+      "manual": true,
+      "manual_reason": "会社のサイトが自動取得を断っているか、予定のページから決算日を機械で読めないため、Yahoo Finance の予定日と、会社の発表の確認（manual_dates.json）で補う（2026-12-26 確認）",
+      "about": "紙とパルプの世界大手。木からつくる燃料や化学品も手がけるフィンランドの会社です。"
+    },
+    {
+      "id": "MNDI.L",
+      "name": "モンディ",
+      "name_en": "Mondi",
+      "market": "INTL",
+      "role": "leader",
+      "industry": "chem",
+      "category": "繊維・紙・包装",
+      "lang": "en",
+      "tz": "Europe/London",
+      "usual_time": "07:00",
+      "ir_url": "https://www.mondigroup.com/investors/",
+      "sources": [
+        {
+          "url": "https://www.mondigroup.com/investors/",
+          "next_only": true,
+          "style": "calendar"
+        }
+      ],
+      "about": "段ボールと紙袋の欧州大手。本社は英国です。"
+    },
+    {
+      "id": "5214",
+      "name": "日本電気硝子",
+      "name_en": "Nippon Electric Glass",
+      "market": "JP",
+      "role": "leader",
+      "industry": "chem",
+      "category": "ガラス・セメント・タイヤ",
+      "lang": "ja",
+      "tz": "Asia/Tokyo",
+      "ir_url": "https://www.neg.co.jp/ir/event/",
+      "sources": [
+        {
+          "url": "https://www.neg.co.jp/ir/event/"
+        }
+      ],
+      "manual": true,
+      "manual_reason": "会社のサイトが自動取得を断っているか、予定のページから決算日を機械で読めないため、Yahoo Finance の予定日と、会社の発表の確認（manual_dates.json）で補う（2026-12-26 確認）",
+      "about": "ディスプレーのガラスと、樹脂を強くするガラス繊維の大手。半導体向けのガラス基板も開発しています。"
+    },
+    {
+      "id": "5218",
+      "name": "オハラ",
+      "name_en": "Ohara",
+      "market": "JP",
+      "role": "leader",
+      "industry": "chem",
+      "category": "ガラス・セメント・タイヤ",
+      "lang": "ja",
+      "tz": "Asia/Tokyo",
+      "ir_url": "https://www.ohara-inc.co.jp/company/calendar/",
+      "sources": [
+        {
+          "url": "https://www.ohara-inc.co.jp/company/calendar/"
+        }
+      ],
+      "manual": true,
+      "manual_reason": "会社のサイトが自動取得を断っているか、予定のページから決算日を機械で読めないため、Yahoo Finance の予定日と、会社の発表の確認（manual_dates.json）で補う（2026-12-26 確認）",
+      "about": "カメラなどに使う光学ガラスの大手。電池の材料や、半導体の装置に使うガラスもつくります。"
+    },
+    {
+      "id": "5331",
+      "name": "ノリタケ",
+      "name_en": "Noritake",
+      "market": "JP",
+      "role": "leader",
+      "industry": "chem",
+      "category": "ガラス・セメント・タイヤ",
+      "lang": "ja",
+      "tz": "Asia/Tokyo",
+      "ir_url": "https://www.noritake.co.jp/company/ir/calendar/",
+      "sources": [
+        {
+          "url": "https://www.noritake.co.jp/company/ir/calendar/"
+        }
+      ],
+      "manual": true,
+      "manual_reason": "会社のサイトが自動取得を断っているか、予定のページから決算日を機械で読めないため、Yahoo Finance の予定日と、会社の発表の確認（manual_dates.json）で補う（2026-12-26 確認）",
+      "about": "食器で有名ですが、今は研削砥石と、電子部品の材料、焼成炉が柱です。"
+    },
+    {
+      "id": "5333",
+      "name": "日本ガイシ",
+      "name_en": "NGK Insulators",
+      "market": "JP",
+      "role": "leader",
+      "industry": "chem",
+      "category": "ガラス・セメント・タイヤ",
+      "lang": "ja",
+      "tz": "Asia/Tokyo",
+      "ir_url": "https://www.ngk.co.jp/ir/calendar/",
+      "sources": [
+        {
+          "url": "https://www.ngk.co.jp/ir/calendar/",
+          "next_only": true
+        }
+      ],
+      "about": "排ガスをきれいにするセラミックの大手。半導体の製造装置の部品が伸びています。"
+    },
+    {
+      "id": "5334",
+      "name": "日本特殊陶業",
+      "name_en": "Niterra",
+      "market": "JP",
+      "role": "leader",
+      "industry": "chem",
+      "category": "ガラス・セメント・タイヤ",
+      "lang": "ja",
+      "tz": "Asia/Tokyo",
+      "ir_url": "https://www.niterragroup.com/ir/events/calendar.html",
+      "sources": [
+        {
+          "url": "https://www.niterragroup.com/ir/events/calendar.html",
+          "next_only": true
+        }
+      ],
+      "about": "自動車の点火プラグとセンサーの世界最大手。英語の社名はNiterra（ニテラ）です。"
+    },
+    {
+      "id": "5344",
+      "name": "MARUWA",
+      "name_en": "MARUWA",
+      "market": "JP",
+      "role": "leader",
+      "industry": "chem",
+      "category": "ガラス・セメント・タイヤ",
+      "lang": "ja",
+      "tz": "Asia/Tokyo",
+      "ir_url": "https://www.maruwa-g.com/ir/calendar.html",
+      "sources": [
+        {
+          "url": "https://www.maruwa-g.com/ir/calendar.html"
+        }
+      ],
+      "manual": true,
+      "manual_reason": "会社のサイトが自動取得を断っているか、予定のページから決算日を機械で読めないため、Yahoo Finance の予定日と、会社の発表の確認（manual_dates.json）で補う（2026-12-26 確認）",
+      "about": "通信の基地局やAIのデータセンター、電気自動車に使う、熱に強いセラミックの基板の会社です。"
+    },
+    {
+      "id": "5301",
+      "name": "東海カーボン",
+      "name_en": "Tokai Carbon",
+      "market": "JP",
+      "role": "leader",
+      "industry": "chem",
+      "category": "ガラス・セメント・タイヤ",
+      "lang": "ja",
+      "tz": "Asia/Tokyo",
+      "ir_url": "https://www.tokaicarbon.co.jp/ir/event.html",
+      "sources": [
+        {
+          "url": "https://www.tokaicarbon.co.jp/ir/event.html",
+          "next_only": true,
+          "render": true
+        }
+      ],
+      "about": "タイヤに使うカーボンブラックと、製鉄の電気炉に使う黒鉛の電極の大手です。"
+    },
+    {
+      "id": "5302",
+      "name": "日本カーボン",
+      "name_en": "Nippon Carbon",
+      "market": "JP",
+      "role": "leader",
+      "industry": "chem",
+      "category": "ガラス・セメント・タイヤ",
+      "lang": "ja",
+      "tz": "Asia/Tokyo",
+      "usual_time": "13:00",
+      "ir_url": "https://www.carbon.co.jp/ir/calendar/",
+      "sources": [
+        {
+          "url": "https://www.carbon.co.jp/ir/calendar/"
+        }
+      ],
+      "manual": true,
+      "manual_reason": "会社のサイトが自動取得を断っているか、予定のページから決算日を機械で読めないため、Yahoo Finance の予定日と、会社の発表の確認（manual_dates.json）で補う（2026-12-26 確認）",
+      "about": "炭素製品の会社。飛行機のエンジンに使う炭化ケイ素の繊維も手がけます。"
+    },
+    {
+      "id": "5304",
+      "name": "SECカーボン",
+      "name_en": "SEC Carbon",
+      "market": "JP",
+      "role": "leader",
+      "industry": "chem",
+      "category": "ガラス・セメント・タイヤ",
+      "lang": "ja",
+      "tz": "Asia/Tokyo",
+      "ir_url": "https://www.sec-carbon.com/finance/index.html",
+      "sources": [
+        {
+          "url": "https://www.sec-carbon.com/finance/index.html"
+        }
+      ],
+      "manual": true,
+      "manual_reason": "会社のサイトが自動取得を断っているか、予定のページから決算日を機械で読めないため、Yahoo Finance の予定日と、会社の発表の確認（manual_dates.json）で補う（2026-12-26 確認）",
+      "about": "アルミをつくるときに使う炭素のブロックと、黒鉛の電極をつくります。"
+    },
+    {
+      "id": "5384",
+      "name": "フジミインコーポレーテッド",
+      "name_en": "Fujimi",
+      "market": "JP",
+      "role": "leader",
+      "industry": "chem",
+      "category": "ガラス・セメント・タイヤ",
+      "lang": "ja",
+      "tz": "Asia/Tokyo",
+      "ir_url": "https://www.fujimiinc.co.jp/ir/event/calendar.html",
+      "sources": [
+        {
+          "url": "https://www.fujimiinc.co.jp/ir/event/calendar.html"
+        }
+      ],
+      "manual": true,
+      "manual_reason": "会社のサイトが自動取得を断っているか、予定のページから決算日を機械で読めないため、Yahoo Finance の予定日と、会社の発表の確認（manual_dates.json）で補う（2026-12-26 確認）",
+      "about": "シリコンウエハーや半導体をみがく研磨材で世界大手です。"
+    },
+    {
+      "id": "5108",
+      "name": "ブリヂストン",
+      "name_en": "Bridgestone",
+      "market": "JP",
+      "role": "leader",
+      "industry": "chem",
+      "category": "ガラス・セメント・タイヤ",
+      "lang": "ja",
+      "tz": "Asia/Tokyo",
+      "usual_time": "14:00",
+      "ir_url": "https://www.bridgestone.co.jp/ir/library/calendar/index.html",
+      "sources": [
+        {
+          "url": "https://www.bridgestone.co.jp/ir/library/calendar/index.html",
+          "next_only": true
+        }
+      ],
+      "about": "タイヤの世界最大手の一つ。鉱山用や飛行機用のタイヤにも強い会社です。"
+    },
+    {
+      "id": "5101",
+      "name": "横浜ゴム",
+      "name_en": "Yokohama Rubber",
+      "market": "JP",
+      "role": "leader",
+      "industry": "chem",
+      "category": "ガラス・セメント・タイヤ",
+      "lang": "ja",
+      "tz": "Asia/Tokyo",
+      "usual_time": "14:00",
+      "ir_url": "https://www.y-yokohama.com/ir/calendar/",
+      "sources": [
+        {
+          "url": "https://www.y-yokohama.com/ir/calendar/",
+          "next_only": true
+        }
+      ],
+      "about": "タイヤの大手。農業や建設の機械用のタイヤを、買収で大きくしています。"
+    },
+    {
+      "id": "5110",
+      "name": "住友ゴム工業",
+      "name_en": "Sumitomo Rubber Industries",
+      "market": "JP",
+      "role": "leader",
+      "industry": "chem",
+      "category": "ガラス・セメント・タイヤ",
+      "lang": "ja",
+      "tz": "Asia/Tokyo",
+      "usual_time": "13:00",
+      "ir_url": "https://www.srigroup.co.jp/ir/shareholder/ircalendar.html",
+      "sources": [
+        {
+          "url": "https://www.srigroup.co.jp/ir/shareholder/ircalendar.html"
+        }
+      ],
+      "manual": true,
+      "manual_reason": "会社のサイトが自動取得を断っているか、予定のページから決算日を機械で読めないため、Yahoo Finance の予定日と、会社の発表の確認（manual_dates.json）で補う（2026-12-26 確認）",
+      "about": "「ダンロップ」のタイヤで知られる大手。ゴルフとテニスの用品も手がけます。"
+    },
+    {
+      "id": "5105",
+      "name": "TOYO TIRE",
+      "name_en": "Toyo Tire",
+      "market": "JP",
+      "role": "leader",
+      "industry": "chem",
+      "category": "ガラス・セメント・タイヤ",
+      "lang": "ja",
+      "tz": "Asia/Tokyo",
+      "ir_url": "https://www.toyotires.co.jp",
+      "sources": [
+        {
+          "url": "https://www.toyotires.co.jp"
+        }
+      ],
+      "manual": true,
+      "manual_reason": "会社のサイトが自動取得を断っているか、予定のページから決算日を機械で読めないため、Yahoo Finance の予定日と、会社の発表の確認（manual_dates.json）で補う（2026-12-26 確認）",
+      "about": "北米のSUVやピックアップトラック向けの大きなタイヤに強い会社です。"
+    },
+    {
+      "id": "5192",
+      "name": "三ツ星ベルト",
+      "name_en": "Mitsuboshi Belting",
+      "market": "JP",
+      "role": "leader",
+      "industry": "chem",
+      "category": "ガラス・セメント・タイヤ",
+      "lang": "ja",
+      "tz": "Asia/Tokyo",
+      "ir_url": "https://www.mitsuboshi.com/stockholder/calendar/",
+      "sources": [
+        {
+          "url": "https://www.mitsuboshi.com/stockholder/calendar/"
+        }
+      ],
+      "manual": true,
+      "manual_reason": "会社のサイトが自動取得を断っているか、予定のページから決算日を機械で読めないため、Yahoo Finance の予定日と、会社の発表の確認（manual_dates.json）で補う（2026-12-26 確認）",
+      "about": "自動車や機械に使う、動力を伝えるゴムのベルトの大手です。"
+    },
+    {
+      "id": "5195",
+      "name": "バンドー化学",
+      "name_en": "Bando Chemical Industries",
+      "market": "JP",
+      "role": "leader",
+      "industry": "chem",
+      "category": "ガラス・セメント・タイヤ",
+      "lang": "ja",
+      "tz": "Asia/Tokyo",
+      "usual_time": "14:00",
+      "ir_url": "https://www.bando.co.jp/english-1/en-nt2-5.html",
+      "sources": [
+        {
+          "url": "https://www.bando.co.jp/english-1/en-nt2-5.html"
+        }
+      ],
+      "manual": true,
+      "manual_reason": "会社のサイトが自動取得を断っているか、予定のページから決算日を機械で読めないため、Yahoo Finance の予定日と、会社の発表の確認（manual_dates.json）で補う（2026-12-26 確認）",
+      "about": "自動車や農業の機械、工場の搬送に使うゴムのベルトの大手です。"
+    },
+    {
+      "id": "5186",
+      "name": "ニッタ",
+      "name_en": "Nitta",
+      "market": "JP",
+      "role": "leader",
+      "industry": "chem",
+      "category": "ガラス・セメント・タイヤ",
+      "lang": "ja",
+      "tz": "Asia/Tokyo",
+      "ir_url": "https://www.nittagroup.com/jp/investment/ir_calendar/",
+      "sources": [
+        {
+          "url": "https://www.nittagroup.com/jp/investment/ir_calendar/",
+          "next_only": true,
+          "render": true,
+          "style": "calendar"
+        }
+      ],
+      "about": "工場の搬送用のベルトと、空気を送るホースの会社。半導体の研磨の材料の会社にも出資しています。"
+    },
+    {
+      "id": "5185",
+      "name": "フコク",
+      "name_en": "Fukoku",
+      "market": "JP",
+      "role": "leader",
+      "industry": "chem",
+      "category": "ガラス・セメント・タイヤ",
+      "lang": "ja",
+      "tz": "Asia/Tokyo",
+      "ir_url": "https://www.fukoku-rubber.co.jp/media/cell-overconfluence",
+      "sources": [
+        {
+          "url": "https://www.fukoku-rubber.co.jp/media/cell-overconfluence"
+        }
+      ],
+      "manual": true,
+      "manual_reason": "会社のサイトが自動取得を断っているか、予定のページから決算日を機械で読めないため、Yahoo Finance の予定日と、会社の発表の確認（manual_dates.json）で補う（2026-12-26 確認）",
+      "about": "自動車のワイパーのゴムや、ブレーキ用のシールをつくる会社です。"
+    },
+    {
+      "id": "GT",
+      "name": "グッドイヤー",
+      "name_en": "Goodyear",
+      "market": "US",
+      "role": "leader",
+      "industry": "chem",
+      "category": "ガラス・セメント・タイヤ",
+      "lang": "en",
+      "tz": "America/New_York",
+      "usual_time": "16:15",
+      "ir_url": "https://www.goodyear.com/investor/",
+      "sources": [
+        {
+          "url": "https://www.goodyear.com/investor/"
+        }
+      ],
+      "manual": true,
+      "manual_reason": "会社のサイトが自動取得を断っているか、予定のページから決算日を機械で読めないため、Yahoo Finance の予定日と、会社の発表の確認（manual_dates.json）で補う（2026-12-26 確認）",
+      "about": "米国のタイヤ最大手。工場の閉鎖などの立て直しを進めています。"
+    },
+    {
+      "id": "OC",
+      "name": "オーウェンス・コーニング",
+      "name_en": "Owens Corning",
+      "market": "US",
+      "role": "leader",
+      "industry": "chem",
+      "category": "ガラス・セメント・タイヤ",
+      "lang": "en",
+      "tz": "America/New_York",
+      "usual_time": "06:00",
+      "ir_url": "https://investor.owenscorning.com/investors/investor-relations-home",
+      "sources": [
+        {
+          "url": "https://investor.owenscorning.com/investors/investor-relations-home"
+        }
+      ],
+      "manual": true,
+      "manual_reason": "会社のサイトが自動取得を断っているか、予定のページから決算日を機械で読めないため、Yahoo Finance の予定日と、会社の発表の確認（manual_dates.json）で補う（2026-12-26 確認）",
+      "about": "屋根材と、ピンク色のグラスウールの断熱材で知られる米国の住宅建材大手です。"
+    },
+    {
+      "id": "MLM",
+      "name": "マーティン・マリエッタ",
+      "name_en": "Martin Marietta Materials",
+      "market": "US",
+      "role": "leader",
+      "industry": "chem",
+      "category": "ガラス・セメント・タイヤ",
+      "lang": "en",
+      "tz": "America/New_York",
+      "usual_time": "07:00",
+      "ir_url": "https://ir.martinmarietta.com/index.cfm",
+      "sources": [
+        {
+          "url": "https://ir.martinmarietta.com/index.cfm"
+        }
+      ],
+      "manual": true,
+      "manual_reason": "会社のサイトが自動取得を断っているか、予定のページから決算日を機械で読めないため、Yahoo Finance の予定日と、会社の発表の確認（manual_dates.json）で補う（2026-12-26 確認）",
+      "about": "道路や建物に使う砕石の米国大手。公共の工事と住宅の動きで業績が動きます。"
+    },
+    {
+      "id": "CX",
+      "name": "セメックス",
+      "name_en": "Cemex",
+      "market": "INTL",
+      "role": "leader",
+      "industry": "chem",
+      "category": "ガラス・セメント・タイヤ",
+      "lang": "en",
+      "tz": "America/New_York",
+      "ir_url": "https://www.cemex.com/InvestorCenter.aspx",
+      "sources": [
+        {
+          "url": "https://www.cemex.com/InvestorCenter.aspx"
+        }
+      ],
+      "manual": true,
+      "manual_reason": "会社のサイトが自動取得を断っているか、予定のページから決算日を機械で読めないため、Yahoo Finance の予定日と、会社の発表の確認（manual_dates.json）で補う（2026-12-26 確認）",
+      "about": "メキシコのセメント大手。米国と欧州でも売っています。"
+    },
+    {
+      "id": "ML.PA",
+      "name": "ミシュラン",
+      "name_en": "Michelin",
+      "market": "INTL",
+      "role": "leader",
+      "industry": "chem",
+      "category": "ガラス・セメント・タイヤ",
+      "lang": "en",
+      "tz": "Europe/Paris",
+      "usual_time": "18:00",
+      "ir_url": "",
+      "sources": [
+        {
+          "url": ""
+        }
+      ],
+      "manual": true,
+      "manual_reason": "会社のサイトが自動取得を断っているか、予定のページから決算日を機械で読めないため、Yahoo Finance の予定日と、会社の発表の確認（manual_dates.json）で補う（2026-12-26 確認）",
+      "about": "フランスのタイヤ大手で、売上は世界最大級。売上だけの発表が4月と10月、利益の発表が2月と7月にあります。"
+    },
+    {
+      "id": "PIRC.MI",
+      "name": "ピレリ",
+      "name_en": "Pirelli",
+      "market": "INTL",
+      "role": "leader",
+      "industry": "chem",
+      "category": "ガラス・セメント・タイヤ",
+      "lang": "en",
+      "tz": "Europe/Rome",
+      "ir_url": "https://www.pirelli.com",
+      "sources": [
+        {
+          "url": "https://www.pirelli.com"
+        }
+      ],
+      "manual": true,
+      "manual_reason": "会社のサイトが自動取得を断っているか、予定のページから決算日を機械で読めないため、Yahoo Finance の予定日と、会社の発表の確認（manual_dates.json）で補う（2026-12-26 確認）",
+      "about": "高級車とレース用のタイヤに強い、イタリアの会社です。"
+    },
+    {
+      "id": "161390.KS",
+      "name": "ハンコックタイヤ",
+      "name_en": "Hankook Tire & Technology",
+      "market": "INTL",
+      "role": "leader",
+      "industry": "chem",
+      "category": "ガラス・セメント・タイヤ",
+      "lang": "en",
+      "tz": "Asia/Seoul",
+      "ir_url": "https://www.hankooktire.com",
+      "sources": [
+        {
+          "url": "https://www.hankooktire.com"
+        }
+      ],
+      "manual": true,
+      "manual_reason": "会社のサイトが自動取得を断っているか、予定のページから決算日を機械で読めないため、Yahoo Finance の予定日と、会社の発表の確認（manual_dates.json）で補う（2026-12-26 確認）",
+      "backfill": false,
+      "about": "韓国最大のタイヤ会社。電気自動車向けのタイヤに力を入れています。"
     }
   ]
 }

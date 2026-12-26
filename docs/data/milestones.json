@@ -1209,6 +1209,52 @@
    "state": "plan"
   },
   {
+   "id": "ch-axanzo",
+   "industry": "chem",
+   "companies": [
+    "AKZA.AS",
+    "AXTA"
+   ],
+   "kind": "merger",
+   "title": "塗料のアクゾノーベルとアクサルタが合併",
+   "short": "アクゾとアクサルタの合併",
+   "note": "新しい社名は「アクサンゾ」です。欧州の当局は、欧州の自動車補修用の塗料の事業を売ることを条件に認めました。残る国の承認を待っています。",
+   "approx": "2027年の初め",
+   "from": "2027-01-01",
+   "to": "2027-03-31",
+   "tz": "Europe/Amsterdam",
+   "source_name": "アクゾノーベル",
+   "source": "https://www.akzonobel.com/en/media/media-releases/european-commission-approves-akzonobel-and-axalta-merger-of-equals",
+   "checked": "2026-12-26",
+   "kind_name": "統合・合併",
+   "start": "2027-01-01",
+   "end": "2027-03-31",
+   "state": "plan"
+  },
+  {
+   "id": "ch-maruzen",
+   "industry": "chem",
+   "companies": [
+    "4005",
+    "5021"
+   ],
+   "kind": "plan",
+   "title": "丸善石油化学が千葉のエチレン設備を止める目安",
+   "short": "丸善石油化学のエチレン停止",
+   "note": "生産は、住友化学と共同で持つ京葉エチレンにまとめます。残った設備の稼働率が上がり、採算が良くなることをねらっています。",
+   "approx": "2026年度中が目安",
+   "from": "2027-01-01",
+   "to": "2027-03-31",
+   "tz": "Asia/Tokyo",
+   "source_name": "コスモエネルギーHD・住友化学",
+   "source": "https://cosmo-energy.co.jp/content/dam/corp/jp/ja/press/2025/250401-02/250401jp_02.pdf",
+   "checked": "2026-12-26",
+   "kind_name": "会社の予定",
+   "start": "2027-01-01",
+   "end": "2027-03-31",
+   "state": "plan"
+  },
+  {
    "id": "fda-tozorakimab",
    "industry": "bio",
    "companies": [
@@ -2789,6 +2835,31 @@
    "state": "plan"
   },
   {
+   "id": "ch-trade2701",
+   "industry": "chem",
+   "companies": [
+    "4188",
+    "4005",
+    "4183"
+   ],
+   "kind": "stats",
+   "title": "貿易統計（12月分の速報）",
+   "short": "貿易統計（12月分）",
+   "note": "日本が輸入したナフサや、輸出した化学品の量と金額が分かります。8時50分の発表です。",
+   "date": "2027-01-21",
+   "time": "08:50",
+   "tz": "Asia/Tokyo",
+   "source_name": "税関（公表予定）",
+   "source": "https://www.customs.go.jp/toukei/calendar/calend.htm",
+   "checked": "2026-12-26",
+   "kind_name": "経済の統計",
+   "day": "2027-01-21",
+   "start": "2027-01-21",
+   "until": "2027-01-21",
+   "end": "2027-01-21",
+   "state": "plan"
+  },
+  {
    "id": "tr-bhp-q2",
    "industry": "trade",
    "companies": [
@@ -3708,6 +3779,31 @@
    "start": "2027-02-16",
    "until": "2027-02-16",
    "end": "2027-02-16",
+   "state": "plan"
+  },
+  {
+   "id": "ch-trade2702",
+   "industry": "chem",
+   "companies": [
+    "4188",
+    "4005",
+    "4183"
+   ],
+   "kind": "stats",
+   "title": "貿易統計（1月分の速報）",
+   "short": "貿易統計（1月分）",
+   "note": "日本が輸入したナフサや、輸出した化学品の量と金額が分かります。8時50分の発表です。",
+   "date": "2027-02-17",
+   "time": "08:50",
+   "tz": "Asia/Tokyo",
+   "source_name": "税関（公表予定）",
+   "source": "https://www.customs.go.jp/toukei/calendar/calend.htm",
+   "checked": "2026-12-26",
+   "kind_name": "経済の統計",
+   "day": "2027-02-17",
+   "start": "2027-02-17",
+   "until": "2027-02-17",
+   "end": "2027-02-17",
    "state": "plan"
   },
   {
@@ -4874,6 +4970,31 @@
    "state": "plan"
   },
   {
+   "id": "ch-trade2703",
+   "industry": "chem",
+   "companies": [
+    "4188",
+    "4005",
+    "4183"
+   ],
+   "kind": "stats",
+   "title": "貿易統計（2月分の速報）",
+   "short": "貿易統計（2月分）",
+   "note": "日本が輸入したナフサや、輸出した化学品の量と金額が分かります。8時50分の発表です。",
+   "date": "2027-03-17",
+   "time": "08:50",
+   "tz": "Asia/Tokyo",
+   "source_name": "税関（公表予定）",
+   "source": "https://www.customs.go.jp/toukei/calendar/calend.htm",
+   "checked": "2026-12-26",
+   "kind_name": "経済の統計",
+   "day": "2027-03-17",
+   "start": "2027-03-17",
+   "until": "2027-03-17",
+   "end": "2027-03-17",
+   "state": "plan"
+  },
+  {
    "id": "re-us2703",
    "industry": "realestate",
    "companies": [
@@ -6030,6 +6151,31 @@
    "state": "plan"
   },
   {
+   "id": "ch-trade2704",
+   "industry": "chem",
+   "companies": [
+    "4188",
+    "4005",
+    "4183"
+   ],
+   "kind": "stats",
+   "title": "貿易統計（3月分の速報）",
+   "short": "貿易統計（3月分）",
+   "note": "日本が輸入したナフサや、輸出した化学品の量と金額が分かります。8時50分の発表です。",
+   "date": "2027-04-21",
+   "time": "08:50",
+   "tz": "Asia/Tokyo",
+   "source_name": "税関（公表予定）",
+   "source": "https://www.customs.go.jp/toukei/calendar/calend.htm",
+   "checked": "2026-12-26",
+   "kind_name": "経済の統計",
+   "day": "2027-04-21",
+   "start": "2027-04-21",
+   "until": "2027-04-21",
+   "end": "2027-04-21",
+   "state": "plan"
+  },
+  {
    "id": "me-medtec",
    "industry": "medical",
    "companies": [
@@ -6502,6 +6648,26 @@
    "kind_name": "催し・見本市",
    "start": "2027-05-11",
    "end": "2027-05-28",
+   "state": "plan"
+  },
+  {
+   "id": "ch-expo-osaka",
+   "industry": "chem",
+   "companies": [],
+   "kind": "event",
+   "title": "素材の展示会「高機能素材Week 大阪」（インテックス大阪）",
+   "short": "高機能素材Week 大阪",
+   "note": "5月14日まで。フィルム、樹脂、接着の会社が集まり、新しい素材の発表が出やすい場です。",
+   "date": "2027-05-12",
+   "tz": "Asia/Tokyo",
+   "source_name": "高機能素材Week（主催者）",
+   "source": "https://www.material-expo.jp/en/",
+   "checked": "2026-12-26",
+   "kind_name": "催し・見本市",
+   "day": "2027-05-12",
+   "start": "2027-05-12",
+   "until": "2027-05-12",
+   "end": "2027-05-12",
    "state": "plan"
   },
   {
@@ -7151,6 +7317,29 @@
    "state": "plan"
   },
   {
+   "id": "ch-chiba",
+   "industry": "chem",
+   "companies": [
+    "4183",
+    "5019"
+   ],
+   "kind": "plan",
+   "title": "出光興産が千葉のエチレン設備を止め、三井化学の設備に集約",
+   "short": "千葉のエチレン設備の集約",
+   "note": "2社で三井化学の設備1基を動かします。国内のエチレン設備は使われる割合が低く、数を減らして採算を良くするねらいです。",
+   "approx": "2027年7月",
+   "from": "2027-07-01",
+   "to": "2027-07-31",
+   "tz": "Asia/Tokyo",
+   "source_name": "出光興産・三井化学",
+   "source": "https://www.idemitsu.com/jp/news/2025/251219_1.pdf",
+   "checked": "2026-12-26",
+   "kind_name": "会社の予定",
+   "start": "2027-07-01",
+   "end": "2027-07-31",
+   "state": "plan"
+  },
+  {
    "id": "en-pokemovie",
    "industry": "ent",
    "companies": [
@@ -7688,6 +7877,28 @@
    "state": "plan"
   },
   {
+   "id": "ch-jsr",
+   "industry": "chem",
+   "companies": [
+    "4183"
+   ],
+   "kind": "deal",
+   "title": "三井化学が半導体材料のJSRを買収する予定",
+   "short": "三井化学のJSR買収",
+   "note": "金額は約1兆8,400億円で、日本政策投資銀行も2,000億円を出します。各国の当局の承認が必要です。三井化学の借金が増えることを、株式市場は心配しています。",
+   "approx": "2027年10月〜2028年3月",
+   "from": "2027-10-01",
+   "to": "2028-03-31",
+   "tz": "Asia/Tokyo",
+   "source_name": "M&A Online",
+   "source": "https://maonline.jp/news/20261109f",
+   "checked": "2026-12-26",
+   "kind_name": "買収・裁判",
+   "start": "2027-10-01",
+   "end": "2028-03-31",
+   "state": "plan"
+  },
+  {
    "id": "tr-mepc87",
    "industry": "trade",
    "companies": [
@@ -7710,6 +7921,26 @@
    "start": "2027-10-11",
    "until": "2027-10-14",
    "end": "2027-10-14",
+   "state": "plan"
+  },
+  {
+   "id": "ch-expo-tokyo",
+   "industry": "chem",
+   "companies": [],
+   "kind": "event",
+   "title": "素材の展示会「高機能素材Week 東京」（幕張メッセ）",
+   "short": "高機能素材Week 東京",
+   "note": "10月29日まで。国内最大級の素材の展示会です。",
+   "date": "2027-10-27",
+   "tz": "Asia/Tokyo",
+   "source_name": "高機能素材Week（主催者）",
+   "source": "https://www.material-expo.jp/en/",
+   "checked": "2026-12-26",
+   "kind_name": "催し・見本市",
+   "day": "2027-10-27",
+   "start": "2027-10-27",
+   "until": "2027-10-27",
+   "end": "2027-10-27",
    "state": "plan"
   },
   {
@@ -7797,6 +8028,26 @@
    "start": "2027-12-02",
    "until": "2027-12-02",
    "end": "2027-12-02",
+   "state": "plan"
+  },
+  {
+   "id": "ch-nanotech",
+   "industry": "chem",
+   "companies": [],
+   "kind": "event",
+   "title": "ナノテクの展示会「nano tech 2027」（東京ビッグサイト）",
+   "short": "nano tech 2027",
+   "note": "12月10日まで。新しい素材と、とても細かい加工の技術が集まります。",
+   "date": "2027-12-08",
+   "tz": "Asia/Tokyo",
+   "source_name": "nano tech",
+   "source": "https://www.nanotechexpo.jp/en/",
+   "checked": "2026-12-26",
+   "kind_name": "催し・見本市",
+   "day": "2027-12-08",
+   "start": "2027-12-08",
+   "until": "2027-12-08",
+   "end": "2027-12-08",
    "state": "plan"
   },
   {
@@ -8076,6 +8327,30 @@
    "start": "2029-04-01",
    "until": "2029-04-01",
    "end": "2029-04-01",
+   "state": "plan"
+  },
+  {
+   "id": "ch-mizushima",
+   "industry": "chem",
+   "companies": [
+    "4188",
+    "3407",
+    "4183"
+   ],
+   "kind": "plan",
+   "title": "三菱ケミカルと旭化成が水島のエチレン設備を止め、大阪に集約",
+   "short": "水島のエチレン設備の停止",
+   "note": "岡山県倉敷市の共同の設備を止め、三井化学の大阪の設備に3社でまとめます。つくれる量は年95.1万トンから45.5万トンに減ります。",
+   "approx": "2030年度が目安",
+   "from": "2030-04-01",
+   "to": "2031-03-31",
+   "tz": "Asia/Tokyo",
+   "source_name": "ニュースイッチ（日刊工業新聞）",
+   "source": "https://newswitch.jp/p/48206",
+   "checked": "2026-12-26",
+   "kind_name": "会社の予定",
+   "start": "2030-04-01",
+   "end": "2031-03-31",
    "state": "plan"
   }
  ]

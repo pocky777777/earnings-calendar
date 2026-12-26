@@ -26282,5 +26282,1291 @@
     "url": "https://www.gamebusiness.jp/article/2026/11/18/28742.html"
    }
   ]
+ },
+ "chem": {
+  "updated": "2026-12-26",
+  "items": [
+   {
+    "id": "ch_mmm3",
+    "date": "2026-10-20",
+    "name": "3M（7〜9月期）",
+    "when": "10/20（火）米国の取引前に発表",
+    "kind": "earnings",
+    "companies": [
+     "MMM"
+    ],
+    "done": true,
+    "watch": [
+     "電子機器向けの売れ行き",
+     "通期の見通し"
+    ],
+    "impact": [
+     {
+      "names": [
+       {
+        "name": "デュポン",
+        "id": "DD"
+       },
+       {
+        "name": "エイブリィ・デニソン",
+        "id": "AVY"
+       }
+      ],
+      "reason": "米国の素材・接着の会社"
+     },
+     {
+      "names": [
+       {
+        "name": "日東電工",
+        "id": "6988"
+       },
+       {
+        "name": "リンテック",
+        "id": "7966"
+       }
+      ],
+      "reason": "テープとフィルムの日本の会社"
+     }
+    ],
+    "verdict": {
+     "grade": "good",
+     "label": "1株利益12%増、通期の見通しを上げた",
+     "text": "調整後の1株利益は2.50ドルで、前の年の2.23ドルから12%増。売上は66億ドルで1.0%増"
+    },
+    "reaction": {
+     "grade": "good",
+     "label": "大きく上げた",
+     "text": "当日は+5.8%"
+    },
+    "result": "通期の調整後の1株利益の見通しは9.10〜9.15ドルになった。売上の伸びは小さいが、利益率が良くなった。"
+   },
+   {
+    "id": "ch_dow3",
+    "date": "2026-10-22",
+    "name": "ダウ（7〜9月期）",
+    "when": "10/22（木）米国の取引前に発表",
+    "kind": "earnings",
+    "companies": [
+     "DOW"
+    ],
+    "done": true,
+    "watch": [
+     "ポリエチレンの値段",
+     "費用の削減"
+    ],
+    "impact": [
+     {
+      "names": [
+       {
+        "name": "ライオンデルバセル",
+        "id": "LYB"
+       },
+       {
+        "name": "ウエストレイク",
+        "id": "WLK"
+       }
+      ],
+      "reason": "米国の石油化学の大手"
+     },
+     {
+      "names": [
+       {
+        "name": "三菱ケミカルグループ",
+        "id": "4188"
+       },
+       {
+        "name": "住友化学",
+        "id": "4005"
+       },
+       {
+        "name": "三井化学",
+        "id": "4183"
+       }
+      ],
+      "reason": "国内の総合化学の大手"
+     }
+    ],
+    "verdict": {
+     "grade": "good",
+     "label": "売上13%増、予想超え",
+     "text": "調整後の1株利益は0.71ドルで、予想の0.61ドルを上回った。売上は113億ドル"
+    },
+    "reaction": {
+     "grade": "good",
+     "label": "上げた",
+     "text": "当日は+4.7%"
+    },
+    "result": "ポリエチレンの値上げと費用の削減が効いた。10〜12月の本業の利益（EBITDA）は約15億ドルの見通し。"
+   },
+   {
+    "id": "ch_glw3",
+    "date": "2026-10-27",
+    "name": "コーニング（7〜9月期）",
+    "when": "10/27（火）米国の取引前に発表",
+    "kind": "earnings",
+    "companies": [
+     "GLW"
+    ],
+    "done": true,
+    "watch": [
+     "AIデータセンター向けの光ファイバー",
+     "10〜12月の見通し"
+    ],
+    "impact": [
+     {
+      "names": [
+       {
+        "name": "古河電工",
+        "id": "5801"
+       },
+       {
+        "name": "住友電工",
+        "id": "5802"
+       },
+       {
+        "name": "フジクラ",
+        "id": "5803"
+       }
+      ],
+      "reason": "光ファイバーをつくる日本の会社"
+     },
+     {
+      "names": [
+       {
+        "name": "日本電気硝子",
+        "id": "5214"
+       },
+       {
+        "name": "AGC",
+        "id": "5201"
+       }
+      ],
+      "reason": "ガラスの大手"
+     }
+    ],
+    "verdict": {
+     "grade": "good",
+     "label": "1株利益36%増",
+     "text": "コア売上は50.8億ドルで19%増。コア1株利益は0.91ドルで、予想の0.88ドルを上回った"
+    },
+    "reaction": {
+     "grade": "bad",
+     "label": "下げた",
+     "text": "当日は−1.1%"
+    },
+    "result": "光通信の売上が44%伸びた。10〜12月のコア1株利益は0.96〜1.00ドルの見通し。"
+   },
+   {
+    "id": "ch_maruwa2",
+    "date": "2026-10-27",
+    "name": "MARUWA（4〜9月期）",
+    "when": "10/27（火）に発表",
+    "kind": "earnings",
+    "companies": [
+     "5344"
+    ],
+    "done": true,
+    "watch": [
+     "AIデータセンター向けの基板",
+     "通期の見通し"
+    ],
+    "impact": [
+     {
+      "names": [
+       {
+        "name": "日本ガイシ",
+        "id": "5333"
+       },
+       {
+        "name": "日本特殊陶業",
+        "id": "5334"
+       }
+      ],
+      "reason": "セラミックの大手"
+     },
+     {
+      "names": [
+       {
+        "name": "京セラ",
+        "id": "6971"
+       },
+       {
+        "name": "村田製作所",
+        "id": "6981"
+       }
+      ],
+      "reason": "電子部品の大手"
+     }
+    ],
+    "verdict": {
+     "grade": "good",
+     "label": "営業利益62%増、通期を上方修正",
+     "text": "売上は469億円で41.7%増、営業利益は176億円で62.4%増"
+    },
+    "reaction": {
+     "grade": "good",
+     "label": "大きく上げた",
+     "text": "発表をはさんだ2日間で+16.4%"
+    },
+    "result": "通期の営業利益の予想を383億円に上げた。純利益は121億円で63.5%増。"
+   },
+   {
+    "id": "ch_nitto2",
+    "date": "2026-10-27",
+    "name": "日東電工（4〜9月期）",
+    "when": "10/27（火）16:00に発表 → 10/28に反応",
+    "kind": "earnings",
+    "companies": [
+     "6988"
+    ],
+    "done": true,
+    "watch": [
+     "スマートフォン向けの部材",
+     "AI向けの基板"
+    ],
+    "impact": [
+     {
+      "names": [
+       {
+        "name": "デクセリアルズ",
+        "id": "4980"
+       },
+       {
+        "name": "リンテック",
+        "id": "7966"
+       }
+      ],
+      "reason": "フィルムとテープの会社"
+     },
+     {
+      "names": [
+       {
+        "name": "3M",
+        "id": "MMM"
+       }
+      ],
+      "reason": "接着の技術で競う会社"
+     }
+    ],
+    "verdict": {
+     "grade": "good",
+     "label": "営業利益12%増、配当を増やす",
+     "text": "売上は5,584億円で8.7%増、営業利益は1,058億円、純利益は765億円で11.0%増"
+    },
+    "reaction": {
+     "grade": "bad",
+     "label": "急落",
+     "text": "次の取引日は−5.9%"
+    },
+    "result": "通期の営業利益2,000億円の予想は変えなかった。年間の配当は8円増やし、自社株買いも発表した。"
+   },
+   {
+    "id": "ch_basf3",
+    "date": "2026-10-28",
+    "name": "BASF（7〜9月期）",
+    "when": "10/28（水）の午後（日本時間）に発表",
+    "kind": "earnings",
+    "companies": [
+     "BAS.DE"
+    ],
+    "done": true,
+    "watch": [
+     "値上げの効果",
+     "通期の見通し"
+    ],
+    "impact": [
+     {
+      "names": [
+       {
+        "name": "エボニック",
+        "id": "EVK.DE"
+       },
+       {
+        "name": "ソルベイ",
+        "id": "SOLB.BR"
+       },
+       {
+        "name": "アルケマ",
+        "id": "AKE.PA"
+       }
+      ],
+      "reason": "欧州の化学の大手"
+     },
+     {
+      "names": [
+       {
+        "name": "ダウ",
+        "id": "DOW"
+       },
+       {
+        "name": "三菱ケミカルグループ",
+        "id": "4188"
+       }
+      ],
+      "reason": "世界の総合化学"
+     }
+    ],
+    "verdict": {
+     "grade": "good",
+     "label": "本業の利益15%増、見通しを上げた",
+     "text": "特別な損益を除くEBITDAは16億ユーロ。売上は164億ユーロで14%増"
+    },
+    "reaction": {
+     "grade": "good",
+     "label": "上げた",
+     "text": "当日は+1.4%"
+    },
+    "result": "通期のEBITDAの見通しを74億〜78億ユーロに上げた。最終的な純利益は1.55億ユーロで、前の年より少し減った。"
+   },
+   {
+    "id": "ch_lin3",
+    "date": "2026-10-29",
+    "name": "リンデ（7〜9月期）",
+    "when": "10/29（木）米国の取引前に発表",
+    "kind": "earnings",
+    "companies": [
+     "LIN"
+    ],
+    "done": true,
+    "watch": [
+     "値上げが通るか",
+     "半導体の工場向けのガス"
+    ],
+    "impact": [
+     {
+      "names": [
+       {
+        "name": "エアープロダクツ",
+        "id": "APD"
+       },
+       {
+        "name": "エア・リキード",
+        "id": "AI.PA"
+       }
+      ],
+      "reason": "産業ガスの世界大手"
+     },
+     {
+      "names": [
+       {
+        "name": "日本酸素ホールディングス",
+        "id": "4091"
+       },
+       {
+        "name": "エア・ウォーター",
+        "id": "4088"
+       }
+      ],
+      "reason": "日本の産業ガスの大手"
+     }
+    ],
+    "verdict": {
+     "grade": "good",
+     "label": "1株利益9%増",
+     "text": "調整後の1株利益は4.59ドル。売上は94億ドルで9%増"
+    },
+    "reaction": {
+     "grade": "mixed",
+     "label": "ほぼ横ばい",
+     "text": "当日は−1.0%"
+    },
+    "result": "通期の調整後の1株利益は17.82〜17.92ドルの見通し。値上げと量の両方が伸びた。"
+   },
+   {
+    "id": "ch_sumika2",
+    "date": "2026-11-02",
+    "name": "住友化学（4〜9月期）",
+    "when": "11/2（月）13:00ごろに発表",
+    "kind": "earnings",
+    "companies": [
+     "4005"
+    ],
+    "done": true,
+    "watch": [
+     "石油化学の立て直し",
+     "半導体の材料と農薬"
+    ],
+    "impact": [
+     {
+      "names": [
+       {
+        "name": "三菱ケミカルグループ",
+        "id": "4188"
+       },
+       {
+        "name": "旭化成",
+        "id": "3407"
+       },
+       {
+        "name": "三井化学",
+        "id": "4183"
+       }
+      ],
+      "reason": "国内の総合化学の大手"
+     },
+     {
+      "names": [
+       {
+        "name": "住友ファーマ",
+        "id": "4506"
+       }
+      ],
+      "reason": "グループの製薬会社"
+     }
+    ],
+    "verdict": {
+     "grade": "good",
+     "label": "純利益2倍、通期を上方修正",
+     "text": "コア営業利益は1,445億円で32.9%増、純利益は829億円で108.8%増"
+    },
+    "reaction": {
+     "grade": "bad",
+     "label": "急落",
+     "text": "発表をはさんだ2日間で−7.7%"
+    },
+    "result": "通期のコア営業利益の予想を2,150億円から2,700億円に上げ、年間の配当も16円から17円に増やす。"
+   },
+   {
+    "id": "ch_alb3",
+    "date": "2026-11-04",
+    "name": "アルベマール（7〜9月期）",
+    "when": "11/4（水）米国の引け後 → 11/5に反応",
+    "kind": "earnings",
+    "companies": [
+     "ALB"
+    ],
+    "done": true,
+    "watch": [
+     "リチウムの値段",
+     "蓄電池向けの量"
+    ],
+    "impact": [
+     {
+      "names": [
+       {
+        "name": "SQM",
+        "id": "SQM"
+       }
+      ],
+      "reason": "リチウムの大手"
+     },
+     {
+      "names": [
+       {
+        "name": "パナソニックホールディングス",
+        "id": "6752"
+       },
+       {
+        "name": "トヨタ自動車",
+        "id": "7203"
+       }
+      ],
+      "reason": "電池を使う日本の会社"
+     }
+    ],
+    "verdict": {
+     "grade": "good",
+     "label": "赤字から黒字へ",
+     "text": "調整後の1株利益は2.58ドルで、前の年は0.19ドルの赤字。売上は15.5億ドルで19%増"
+    },
+    "reaction": {
+     "grade": "good",
+     "label": "上げた",
+     "text": "次の取引日は+3.6%"
+    },
+    "result": "リチウムの値上がりが効いた。設備投資は3億〜3.5億ドルに抑える。"
+   },
+   {
+    "id": "ch_mcg2",
+    "date": "2026-11-05",
+    "name": "三菱ケミカルグループ（4〜9月期）",
+    "when": "11/5（木）に発表",
+    "kind": "earnings",
+    "companies": [
+     "4188"
+    ],
+    "done": true,
+    "watch": [
+     "ナフサの値段と在庫の評価",
+     "半導体向けの素材"
+    ],
+    "impact": [
+     {
+      "names": [
+       {
+        "name": "住友化学",
+        "id": "4005"
+       },
+       {
+        "name": "旭化成",
+        "id": "3407"
+       },
+       {
+        "name": "三井化学",
+        "id": "4183"
+       }
+      ],
+      "reason": "国内の総合化学の大手"
+     },
+     {
+      "names": [
+       {
+        "name": "日本酸素ホールディングス",
+        "id": "4091"
+       }
+      ],
+      "reason": "グループの産業ガスの会社"
+     }
+    ],
+    "verdict": {
+     "grade": "good",
+     "label": "コア営業利益61%増、通期を上方修正",
+     "text": "コア営業利益は2,028億円。売上は2兆371億円で13%増"
+    },
+    "reaction": {
+     "grade": "bad",
+     "label": "急落",
+     "text": "発表をはさんだ2日間で−13.3%"
+    },
+    "result": "通期のコア営業利益の予想を3,050億円から3,400億円に上げた。増えた利益の約3分の2は、原料の値上がりによる在庫の評価益だった。"
+   },
+   {
+    "id": "ch_asahi2",
+    "date": "2026-11-05",
+    "name": "旭化成（4〜9月期）",
+    "when": "11/5（木）の取引時間中に発表",
+    "kind": "earnings",
+    "companies": [
+     "3407"
+    ],
+    "done": true,
+    "watch": [
+     "半導体の材料と医療",
+     "北米の住宅"
+    ],
+    "impact": [
+     {
+      "names": [
+       {
+        "name": "三菱ケミカルグループ",
+        "id": "4188"
+       },
+       {
+        "name": "住友化学",
+        "id": "4005"
+       },
+       {
+        "name": "三井化学",
+        "id": "4183"
+       }
+      ],
+      "reason": "国内の総合化学の大手"
+     },
+     {
+      "names": [
+       {
+        "name": "帝人",
+        "id": "3401"
+       },
+       {
+        "name": "東レ",
+        "id": "3402"
+       }
+      ],
+      "reason": "繊維と医療の会社"
+     }
+    ],
+    "verdict": {
+     "grade": "good",
+     "label": "営業利益54%増、通期を上方修正",
+     "text": "営業利益は1,654億円、純利益は1,022億円で54.2%増"
+    },
+    "reaction": {
+     "grade": "bad",
+     "label": "急落",
+     "text": "発表をはさんだ2日間で−5.4%"
+    },
+    "result": "通期の営業利益の予想を2,900億円に上げ、配当の予想も増やした。北米の住宅の事業は減益だった。"
+   },
+   {
+    "id": "ch_mitsui2",
+    "date": "2026-11-11",
+    "name": "三井化学（4〜9月期）",
+    "when": "11/11（水）13:00に発表",
+    "kind": "earnings",
+    "companies": [
+     "4183"
+    ],
+    "done": true,
+    "watch": [
+     "石油化学の採算",
+     "JSRの買収の資金"
+    ],
+    "impact": [
+     {
+      "names": [
+       {
+        "name": "三菱ケミカルグループ",
+        "id": "4188"
+       },
+       {
+        "name": "住友化学",
+        "id": "4005"
+       },
+       {
+        "name": "旭化成",
+        "id": "3407"
+       }
+      ],
+      "reason": "国内の総合化学の大手"
+     },
+     {
+      "names": [
+       {
+        "name": "東京応化工業",
+        "id": "4186"
+       },
+       {
+        "name": "信越化学",
+        "id": "4063"
+       }
+      ],
+      "reason": "半導体の材料の大手"
+     }
+    ],
+    "verdict": {
+     "grade": "good",
+     "label": "純利益7.5倍、通期を上方修正",
+     "text": "純利益は588億円で、会社の予想の340億円を上回った"
+    },
+    "reaction": {
+     "grade": "good",
+     "label": "大きく上げた",
+     "text": "発表をはさんだ2日間で+7.2%"
+    },
+    "result": "通期の純利益の予想を450億円から530億円に上げた。2日前に、半導体の材料のJSRを約1.84兆円で買収すると発表している。"
+   },
+   {
+    "id": "ch_kuraray3",
+    "date": "2026-11-11",
+    "name": "クラレ（1〜9月期）",
+    "when": "11/11（水）13:00に発表",
+    "kind": "earnings",
+    "companies": [
+     "3405"
+    ],
+    "done": true,
+    "watch": [
+     "ポバールとエバールの値段",
+     "米国の工場の稼働"
+    ],
+    "impact": [
+     {
+      "names": [
+       {
+        "name": "ダイセル",
+        "id": "4202"
+       },
+       {
+        "name": "日本ゼオン",
+        "id": "4205"
+       }
+      ],
+      "reason": "機能樹脂の会社"
+     }
+    ],
+    "verdict": {
+     "grade": "good",
+     "label": "純利益78%増、通期の予想を超えた",
+     "text": "営業利益は697億円で50.4%増、純利益は406億円"
+    },
+    "reaction": {
+     "grade": "bad",
+     "label": "下げた",
+     "text": "発表をはさんだ2日間で−1.4%"
+    },
+    "result": "9月までで通期の純利益の予想400億円を超えたが、予想は変えなかった。"
+   },
+   {
+    "id": "ch_bs3",
+    "date": "2026-11-12",
+    "name": "ブリヂストン（1〜9月期）",
+    "when": "11/12（木）に発表",
+    "kind": "earnings",
+    "companies": [
+     "5108"
+    ],
+    "done": true,
+    "watch": [
+     "北米のタイヤの量",
+     "値上げと品ぞろえの効果"
+    ],
+    "impact": [
+     {
+      "names": [
+       {
+        "name": "横浜ゴム",
+        "id": "5101"
+       },
+       {
+        "name": "住友ゴム工業",
+        "id": "5110"
+       },
+       {
+        "name": "TOYO TIRE",
+        "id": "5105"
+       },
+       {
+        "name": "ミシュラン",
+        "id": "ML.PA"
+       },
+       {
+        "name": "グッドイヤー",
+        "id": "GT"
+       }
+      ],
+      "reason": "世界のタイヤの大手"
+     }
+    ],
+    "verdict": {
+     "grade": "good",
+     "label": "売上と本業の利益が最高",
+     "text": "継続事業の調整後営業利益は4,426億円で51.7%増、純利益は3,189億円で56.8%増"
+    },
+    "reaction": {
+     "grade": "good",
+     "label": "大きく上げた",
+     "text": "発表をはさんだ2日間で+6.0%"
+    },
+    "result": "通期の売上の予想を4兆5,000億円から4兆7,000億円に上げた。調整後営業利益5,150億円の予想は変えなかった。"
+   },
+   {
+    "id": "ch_rpm2",
+    "date": "2027-01-05",
+    "name": "RPMインターナショナル（9〜11月期）",
+    "when": "1/5（火）20:45に発表（日本時間）",
+    "kind": "earnings",
+    "companies": [
+     "RPM"
+    ],
+    "done": false,
+    "watch": [
+     "値上げが通っているか",
+     "住宅向けの塗料"
+    ],
+    "impact": [
+     {
+      "names": [
+       {
+        "name": "PPGインダストリーズ",
+        "id": "PPG"
+       },
+       {
+        "name": "シャーウィン・ウィリアムズ",
+        "id": "SHW"
+       }
+      ],
+      "reason": "米国の塗料の大手"
+     }
+    ]
+   },
+   {
+    "id": "ch_nitto3",
+    "date": "2027-01-25",
+    "name": "日東電工（4〜12月期）",
+    "when": "1/25（月）ごろ発表（予想）",
+    "kind": "earnings",
+    "companies": [
+     "6988"
+    ],
+    "done": false,
+    "watch": [
+     "通期の見通し",
+     "スマートフォンの生産の量"
+    ],
+    "impact": [
+     {
+      "names": [
+       {
+        "name": "デクセリアルズ",
+        "id": "4980"
+       },
+       {
+        "name": "リンテック",
+        "id": "7966"
+       }
+      ],
+      "reason": "フィルムとテープの会社"
+     }
+    ]
+   },
+   {
+    "id": "ch_ppg4",
+    "date": "2027-01-26",
+    "name": "PPG（10〜12月期）",
+    "when": "1/26（火）米国の引け後に発表",
+    "kind": "earnings",
+    "companies": [
+     "PPG"
+    ],
+    "done": false,
+    "watch": [
+     "自動車向けの塗料",
+     "今年の見通し"
+    ],
+    "impact": [
+     {
+      "names": [
+       {
+        "name": "シャーウィン・ウィリアムズ",
+        "id": "SHW"
+       },
+       {
+        "name": "アクサルタ",
+        "id": "AXTA"
+       }
+      ],
+      "reason": "米国の塗料の大手"
+     },
+     {
+      "names": [
+       {
+        "name": "日本ペイントホールディングス",
+        "id": "4612"
+       },
+       {
+        "name": "関西ペイント",
+        "id": "4613"
+       }
+      ],
+      "reason": "日本の塗料の大手"
+     }
+    ]
+   },
+   {
+    "id": "ch_dow4",
+    "date": "2027-01-28",
+    "name": "ダウ（10〜12月期）",
+    "when": "1/28（木）ごろ発表（予想）",
+    "kind": "earnings",
+    "companies": [
+     "DOW"
+    ],
+    "done": false,
+    "watch": [
+     "ポリエチレンの値段",
+     "今年の費用の削減"
+    ],
+    "impact": [
+     {
+      "names": [
+       {
+        "name": "ライオンデルバセル",
+        "id": "LYB"
+       },
+       {
+        "name": "ウエストレイク",
+        "id": "WLK"
+       }
+      ],
+      "reason": "米国の石油化学の大手"
+     }
+    ]
+   },
+   {
+    "id": "ch_sumika3",
+    "date": "2027-02-02",
+    "name": "住友化学（4〜12月期）",
+    "when": "2/2（火）ごろ発表（予想）",
+    "kind": "earnings",
+    "companies": [
+     "4005"
+    ],
+    "done": false,
+    "watch": [
+     "11月に上げた予想の進み具合",
+     "農薬の売れ行き"
+    ],
+    "impact": [
+     {
+      "names": [
+       {
+        "name": "三菱ケミカルグループ",
+        "id": "4188"
+       },
+       {
+        "name": "旭化成",
+        "id": "3407"
+       },
+       {
+        "name": "三井化学",
+        "id": "4183"
+       }
+      ],
+      "reason": "国内の総合化学の大手"
+     }
+    ]
+   },
+   {
+    "id": "ch_lin4",
+    "date": "2027-02-04",
+    "name": "リンデ（10〜12月期）",
+    "when": "2/4（木）ごろ発表（予想）",
+    "kind": "earnings",
+    "companies": [
+     "LIN"
+    ],
+    "done": false,
+    "watch": [
+     "今年の利益の見通し",
+     "大きな工事の受注の残り"
+    ],
+    "impact": [
+     {
+      "names": [
+       {
+        "name": "エアープロダクツ",
+        "id": "APD"
+       },
+       {
+        "name": "エア・リキード",
+        "id": "AI.PA"
+       }
+      ],
+      "reason": "産業ガスの世界大手"
+     },
+     {
+      "names": [
+       {
+        "name": "日本酸素ホールディングス",
+        "id": "4091"
+       },
+       {
+        "name": "エア・ウォーター",
+        "id": "4088"
+       }
+      ],
+      "reason": "日本の産業ガスの大手"
+     }
+    ]
+   },
+   {
+    "id": "ch_asahi3",
+    "date": "2027-02-04",
+    "name": "旭化成（4〜12月期）",
+    "when": "2/4（木）に発表",
+    "kind": "earnings",
+    "companies": [
+     "3407"
+    ],
+    "done": false,
+    "watch": [
+     "半導体の材料と医療の伸び",
+     "住宅の受注"
+    ],
+    "impact": [
+     {
+      "names": [
+       {
+        "name": "三菱ケミカルグループ",
+        "id": "4188"
+       },
+       {
+        "name": "住友化学",
+        "id": "4005"
+       },
+       {
+        "name": "三井化学",
+        "id": "4183"
+       }
+      ],
+      "reason": "国内の総合化学の大手"
+     }
+    ]
+   },
+   {
+    "id": "ch_mcg3",
+    "date": "2027-02-04",
+    "name": "三菱ケミカルグループ（4〜12月期）",
+    "when": "2/4（木）ごろ発表（予想）",
+    "kind": "earnings",
+    "companies": [
+     "4188"
+    ],
+    "done": false,
+    "watch": [
+     "在庫の評価益がなくなったあとの利益",
+     "半導体向けの素材"
+    ],
+    "impact": [
+     {
+      "names": [
+       {
+        "name": "住友化学",
+        "id": "4005"
+       },
+       {
+        "name": "旭化成",
+        "id": "3407"
+       },
+       {
+        "name": "三井化学",
+        "id": "4183"
+       }
+      ],
+      "reason": "国内の総合化学の大手"
+     }
+    ]
+   },
+   {
+    "id": "ch_mitsui3",
+    "date": "2027-02-09",
+    "name": "三井化学（4〜12月期）",
+    "when": "2/9（火）に発表",
+    "kind": "earnings",
+    "companies": [
+     "4183"
+    ],
+    "done": false,
+    "watch": [
+     "JSRの買収の準備",
+     "下期の赤字の見込みが縮むか"
+    ],
+    "impact": [
+     {
+      "names": [
+       {
+        "name": "三菱ケミカルグループ",
+        "id": "4188"
+       },
+       {
+        "name": "住友化学",
+        "id": "4005"
+       },
+       {
+        "name": "旭化成",
+        "id": "3407"
+       }
+      ],
+      "reason": "国内の総合化学の大手"
+     }
+    ]
+   },
+   {
+    "id": "ch_ml4",
+    "date": "2027-02-11",
+    "name": "ミシュラン（12月期通期）",
+    "when": "2/12（金）未明に発表（日本時間）",
+    "kind": "earnings",
+    "companies": [
+     "ML.PA"
+    ],
+    "done": false,
+    "watch": [
+     "タイヤの量の回復",
+     "今年の見通し"
+    ],
+    "impact": [
+     {
+      "names": [
+       {
+        "name": "ブリヂストン",
+        "id": "5108"
+       },
+       {
+        "name": "横浜ゴム",
+        "id": "5101"
+       },
+       {
+        "name": "住友ゴム工業",
+        "id": "5110"
+       }
+      ],
+      "reason": "日本のタイヤの大手"
+     }
+    ]
+   },
+   {
+    "id": "ch_bs4",
+    "date": "2027-02-16",
+    "name": "ブリヂストン（12月期通期）",
+    "when": "2/16（火）に発表",
+    "kind": "earnings",
+    "companies": [
+     "5108"
+    ],
+    "done": false,
+    "watch": [
+     "新しい1年の見通し",
+     "株主への還元"
+    ],
+    "impact": [
+     {
+      "names": [
+       {
+        "name": "横浜ゴム",
+        "id": "5101"
+       },
+       {
+        "name": "住友ゴム工業",
+        "id": "5110"
+       },
+       {
+        "name": "TOYO TIRE",
+        "id": "5105"
+       },
+       {
+        "name": "ミシュラン",
+        "id": "ML.PA"
+       },
+       {
+        "name": "グッドイヤー",
+        "id": "GT"
+       }
+      ],
+      "reason": "世界のタイヤの大手"
+     }
+    ]
+   },
+   {
+    "id": "ch_ail4",
+    "date": "2027-02-19",
+    "name": "エア・リキード（12月期通期）",
+    "when": "2/19（金）に発表",
+    "kind": "earnings",
+    "companies": [
+     "AI.PA"
+    ],
+    "done": false,
+    "watch": [
+     "半導体向けの投資",
+     "利益率の見通し"
+    ],
+    "impact": [
+     {
+      "names": [
+       {
+        "name": "リンデ",
+        "id": "LIN"
+       },
+       {
+        "name": "エアープロダクツ",
+        "id": "APD"
+       }
+      ],
+      "reason": "産業ガスの世界大手"
+     }
+    ]
+   },
+   {
+    "id": "ch_basf4",
+    "date": "2027-02-26",
+    "name": "BASF（12月期通期）",
+    "when": "2/26（金）に発表",
+    "kind": "earnings",
+    "companies": [
+     "BAS.DE"
+    ],
+    "done": false,
+    "watch": [
+     "今年の見通し",
+     "中国の新しい工場"
+    ],
+    "impact": [
+     {
+      "names": [
+       {
+        "name": "エボニック",
+        "id": "EVK.DE"
+       },
+       {
+        "name": "ソルベイ",
+        "id": "SOLB.BR"
+       }
+      ],
+      "reason": "欧州の化学の大手"
+     },
+     {
+      "names": [
+       {
+        "name": "三菱ケミカルグループ",
+        "id": "4188"
+       },
+       {
+        "name": "住友化学",
+        "id": "4005"
+       }
+      ],
+      "reason": "日本の総合化学"
+     }
+    ]
+   }
+  ],
+  "sources": [
+   {
+    "name": "化学各社の増益の理由（MONOist）",
+    "url": "https://monoist.itmedia.co.jp/mn/articles/2612/14/news005.html"
+   },
+   {
+    "name": "化学大手の通期の予想（ニュースイッチ）",
+    "url": "https://newswitch.jp/p/50799"
+   },
+   {
+    "name": "三菱ケミカルグループの決算（MONOist）",
+    "url": "https://monoist.itmedia.co.jp/mn/articles/2611/12/news018.html"
+   },
+   {
+    "name": "旭化成の決算（EDINET DB）",
+    "url": "https://edinetdb.jp/company/E00877/earnings/FY2027-Q2"
+   },
+   {
+    "name": "三井化学の決算（株探）",
+    "url": "https://s.kabutan.jp/news/k202611110029/"
+   },
+   {
+    "name": "住友化学の決算（優分析）",
+    "url": "https://uanalyze.com.tw/articles/7606658180"
+   },
+   {
+    "name": "クラレの決算（株探）",
+    "url": "https://s.kabutan.jp/news/k202611110030/"
+   },
+   {
+    "name": "日東電工の決算（業界ダイジェスト）",
+    "url": "https://www.gyokaidigest.com/companies/nitto-denko/report/2027-Q2"
+   },
+   {
+    "name": "MARUWAの決算（業界ダイジェスト）",
+    "url": "https://www.gyokaidigest.com/companies/maruwa/report/2027-Q2"
+   },
+   {
+    "name": "ブリヂストンの決算（Quartr）",
+    "url": "https://quartr.com/events/bridgestone-corporation-5108-q3-2026_F9AcRzPh"
+   },
+   {
+    "name": "3Mの決算",
+    "url": "https://finviz.com/news/404345/3m-reports-third-quarter-2026-results-raises-full-year-eps-guidance"
+   },
+   {
+    "name": "ダウの決算（PlasticsToday）",
+    "url": "https://www.plasticstoday.com/materials/polyethylene-pricing-cost-cuts-lift-dow-s-results"
+   },
+   {
+    "name": "コーニングの決算",
+    "url": "https://finviz.com/news/408572/corning-delivers-outstanding-third-quarter-results1"
+   },
+   {
+    "name": "リンデの決算",
+    "url": "https://finviz.com/news/411123/linde-reports-third-quarter-2026-results"
+   },
+   {
+    "name": "BASFの決算（RTTNews）",
+    "url": "https://www.rttnews.com/3703922/basf-group-q3-net-income-declines-updates-fy26-guidance.aspx"
+   },
+   {
+    "name": "アルベマールの決算",
+    "url": "https://www.morningstar.com/news/pr-newswire/20261104ph88312/albemarle-reports-third-quarter-2026-results"
+   }
+  ]
  }
 }

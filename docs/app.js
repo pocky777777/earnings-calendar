@@ -115,7 +115,12 @@
     { step: "③ 会社に入れて動かす", cats: ["システム開発・コンサル"], grow: 1 },
     { step: "④ 人が使う", cats: ["パソコン・IT機器", "ネットサービス・広告・人材"], grow: 2 },
   ];
-  const STAGES = { software: SOFTWARE_STAGES, medical: MEDICAL_STAGES, steel: STEEL_STAGES, trade: TRADE_STAGES, realestate: REALESTATE_STAGES, food: FOOD_STAGES, car: CAR_STAGES, robot: ROBOT_STAGES, bio: BIO_STAGES, ent: ENT_STAGES, space: SPACE_STAGES, energy: ENERGY_STAGES, cyber: CYBER_STAGES, quantum: QUANTUM_STAGES, bank: BANK_STAGES, retail: RETAIL_STAGES, rail: RAIL_STAGES }[INDUSTRY] || [
+  const CHEM_STAGES = [
+    { step: "① もとをつくる", cats: ["総合化学・石油化学", "産業ガス・農薬・肥料"], grow: 2 },
+    { step: "② 働きを加える", cats: ["電子材料・機能材料", "塗料・香料・添加剤"], grow: 2 },
+    { step: "③ 身近な形にする", cats: ["繊維・紙・包装", "ガラス・セメント・タイヤ"], grow: 2 },
+  ];
+  const STAGES = { chem: CHEM_STAGES, software: SOFTWARE_STAGES, medical: MEDICAL_STAGES, steel: STEEL_STAGES, trade: TRADE_STAGES, realestate: REALESTATE_STAGES, food: FOOD_STAGES, car: CAR_STAGES, robot: ROBOT_STAGES, bio: BIO_STAGES, ent: ENT_STAGES, space: SPACE_STAGES, energy: ENERGY_STAGES, cyber: CYBER_STAGES, quantum: QUANTUM_STAGES, bank: BANK_STAGES, retail: RETAIL_STAGES, rail: RAIL_STAGES }[INDUSTRY] || [
     { step: "① 買う", cats: ["AIの買い手"], grow: 1 },
     { step: "② つなぐ・動かす", cats: ["AIサーバー・ネットワーク", "光・電線", "電力・冷却"], grow: 3 },
     { step: "③ 頭脳と記憶", cats: ["AI半導体", "メモリ・素材"], grow: 2 },
@@ -123,6 +128,36 @@
   ];
   // icon は docs/img/map/ の絵の名前（拡張子なし）
   const CAT_INFO = {
+    "総合化学・石油化学": {
+      short: "総合化学・石油化学", sub: "プラスチックやゴムのもと",
+      desc: "石油からできるナフサなどを原料に、プラスチックやゴムのもとをつくる会社。原料の値段と、製品との値段の差で利益が大きく動きます。",
+      icon: "flask",
+    },
+    "電子材料・機能材料": {
+      short: "電子材料・機能材料", sub: "半導体・電池・画面向け",
+      desc: "半導体や電子基板、ディスプレー、電池に使う特別な薬品とフィルムの会社。AI向けの半導体が増えると売上が伸びやすい分野です。",
+      icon: "froll",
+    },
+    "塗料・香料・添加剤": {
+      short: "塗料・香料・添加剤", sub: "インキや接着剤も",
+      desc: "塗料、インキ、香料、洗剤や樹脂に混ぜる薬品をつくる会社。値上げが通るかと、住宅や自動車の動きが見どころです。",
+      icon: "paint",
+    },
+    "産業ガス・農薬・肥料": {
+      short: "産業ガス・農薬・肥料", sub: "酸素・窒素・水素も",
+      desc: "工場や病院に酸素や窒素を届ける会社と、農薬・肥料の会社。ガスは安定した利益、農薬と肥料は穀物の値段と季節が見どころです。",
+      icon: "gascyl",
+    },
+    "繊維・紙・包装": {
+      short: "繊維・紙・包装", sub: "段ボール・缶・フィルム",
+      desc: "服や車に使う繊維、紙、段ボール、缶やフィルムの包装をつくる会社。段ボールの量は景気の目安にもなります。",
+      icon: "carton",
+    },
+    "ガラス・セメント・タイヤ": {
+      short: "ガラス・セメント・タイヤ", sub: "セラミック・炭素も",
+      desc: "ガラス、セメント、セラミック、炭素製品、タイヤやゴム製品の会社。建設と自動車の動き、燃料の値段で利益が変わります。",
+      icon: "tire",
+    },
     "国内の医療機器": {
       short: "国内の医療機器", sub: "内視鏡・カテーテルなど",
       desc: "内視鏡のオリンパス、カテーテルのテルモなど、世界で売れる医療機器をつくる日本の会社。海外の売上が多く、円相場と品質の問題が材料になります。",
@@ -820,6 +855,7 @@
   const MARKETS = [["all", "すべて"], ["JP", "日本株"], ["US", "米国株"], ["INTL", "海外株"]];
   // 決算以外の予定の呼び方（業種ごと。scraper/milestones.py の WORDS と合わせる）
   const MS_WORDS = {
+    chem: { only: "再編・統計だけ", badge: "再編・統計", legend: "エチレン設備の停止、大きな買収と合併、貿易統計、素材の展示会など、決算以外の予定", group: "設備の集約・買収・統計など", month: "再編・統計などの予定", count: "再編・統計など" },
     software: { only: "発表会・買収だけ", badge: "発表会・買収", legend: "CESやWWDCなどの発表会、IT企業の買収、裁判、AIの規制など、決算以外の予定", group: "発表会・買収・規制など", month: "発表会・買収などの予定", count: "発表会・買収など" },
     medical: { only: "介護報酬・買収だけ", badge: "介護報酬・買収", legend: "介護報酬の改定、米国の公的な医療保険の発表、大きな買収など、決算以外の予定", group: "介護報酬・米国の医療保険・買収など", month: "介護報酬・買収などの予定", count: "介護報酬・買収など" },
     steel: { only: "関税・値上げだけ", badge: "関税・値上げ", legend: "鉄鋼の関税と輸入の枠、鋼材の値上げ、生産量の統計、会社の統合など、決算以外の予定", group: "関税・値上げ・生産量など", month: "関税・値上げなどの予定", count: "関税・値上げなど" },
