@@ -11,7 +11,8 @@
     python -m scraper.dividends            過去の配当と株価を取り直して計算する（1日1回、更新の中で動く）
     python -m scraper.dividends --check    手で書いた分の形を点検する
     python -m scraper.dividends --todo     額を確かめ直す会社を並べる
-    python -m scraper.dividends --drops    株価の下げで利回りが高く見える会社を並べる
+    python -m scraper.dividends --drops    株価の下げで利回りが高く見える会社を並べる（--new を付けると、理由を調べる番の会社だけ）
+    python -m scraper.dividends --gifts    次の権利の日が近く、優待を確かめ直す番の会社を並べる
 """
 from __future__ import annotations
 
@@ -43,6 +44,8 @@ AUTO_DAYS = 200     # 短信から読んだ額を使う日数
 SPECIAL = 2.5       # 前の年度の何倍までなら、機械で読んだ額をそのまま使うか（超えたら特別配当や読み違いを疑う）
 DROP_YIELD = 0.035  # 利回りがこれ以上で、
 DROP_HIGH = -0.25   # 株価がこの1年の高値からこれ以上下がり、
+GIFT_DAYS = 100     # 優待は、次の権利付き最終日までの、この日数のあいだに1回確かめ直す
+WARN_DAYS = 60      # 株価が下がった理由は、この日数が過ぎたら調べ直す（四半期の決算で変わるため）
 DROP_YEAR = -0.10   # 1年前と比べてもこれ以上下がっていれば「株価の下げに注意」と出す
 
 
@@ -336,6 +339,23 @@ def company_stats(cid: str, px: list, div: dict, hand: dict, auto: dict, today: 
     return stats(px, div, end, today, x.get("since", 0))
 
 
+def warn_due(cid: str, warn: dict, seen: dict, today: date) -> bool:
+    """株価が下がった理由を調べる番か。seen は、調べたが悪い理由が見つからなかった会社と、調べた日。"""
+    day = warn[cid]["checked"] if cid in warn else seen.get(cid)
+    return not day or (today - date.fromisoformat(day)).days > WARN_DAYS
+
+
+def gifts_due(yutai: dict, items: dict, today: date) -> list[tuple[date, str]]:
+    """優待を確かめ直す番の会社。権利の日が近い順。"""
+    out = []
+    for cid, g in yutai.items():
+        if cid in items:
+            last = next_right(items[cid]["when"], today)[1]
+            if (last - today).days <= GIFT_DAYS and (last - date.fromisoformat(g["checked"])).days > GIFT_DAYS:
+                out.append((last, cid))
+    return sorted(out)
+
+
 def load_hold(path: Path = SRC) -> list[str]:
     return load_plain(path).get("hold", [])
 
@@ -364,15 +384,20 @@ def main(argv: list[str]) -> int:
             if x.get("hold"):
                 print(f"{cid} {conf[cid]['name']}  会社の予想が未確認（確かめたら companies に書き、hold から外す）")
         return 0
+    today = datetime.now(timezone(timedelta(hours=9))).date()
+    if "--gifts" in argv:
+        yutai = load(YUTAI)
+        for last, cid in gifts_due(yutai, merge(items, load_plain(AUTO), load_plain(STATS)["companies"]), today):
+            print(f"{cid} {conf[cid]['name']}  権利付き最終日 {last}  確かめた日 {yutai[cid]['checked']}  {yutai[cid]['source']}")
+        return 0
     if "--drops" in argv:   # 株価の下げで利回りが高く見えている会社。理由を確かめて dividend_warn.json に書く
-        stats, warn = load_plain(STATS)["companies"], load(WARN)
+        stats, warn, seen = load_plain(STATS)["companies"], load(WARN), load_plain(WARN).get("seen", {})
         for cid, x in merge(items, load_plain(AUTO), stats, load_hold()).items():
             s = stats.get(cid)
             rate = s and not x.get("hold") and (x.get("year") or s["year"]) / s["price"]
-            if s and dropped(s, rate):
+            if s and dropped(s, rate) and ("--new" not in argv or warn_due(cid, warn, seen, today)):
                 print(f"{cid} {conf[cid]['name']}  利回り{rate:.1%}  高値から{s['high']:.0%}  1年で{s['chg']:.0%}  {'書いてある' if cid in warn else ''}")
         return 0
-    today = datetime.now(timezone(timedelta(hours=9))).date()
     out = fetch(conf, today)
     STATS.write_text(json.dumps({"generated_at": f"{datetime.now(timezone.utc):%Y-%m-%dT%H:%M:%SZ}", "companies": out}, ensure_ascii=False, separators=(",", ":")) + "\n", encoding="utf-8")
     return 0

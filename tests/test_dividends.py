@@ -106,3 +106,12 @@ def test_guess_when():
 def test_page_has_no_advice_words():
     text = (ROOT / "docs" / "dividend.html").read_text(encoding="utf-8")
     assert not [w for w in ("買い時", "おすすめ", "お得", "狙い目") if w in text]
+
+
+def test_due_lists():
+    d = date(2026, 12, 26)
+    assert dv.warn_due("1", {}, {}, d) and not dv.warn_due("1", {}, {"1": "2026-12-01"}, d) and dv.warn_due("1", {"1": {"checked": "2026-10-01"}}, {}, d)
+    items = {"1": {"when": ["3"]}, "2": {"when": ["9"]}}
+    old = {"1": {"checked": "2026-06-01"}, "2": {"checked": "2026-06-01"}}
+    assert [c for _, c in dv.gifts_due(old, items, d)] == ["1"]
+    assert not dv.gifts_due({"1": {"checked": "2026-12-26"}}, items, d)
