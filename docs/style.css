@@ -1110,3 +1110,62 @@ a.btn-analysis, a.btn-analysis:hover { color: #fff; }
   .yt-banner[aria-label="決算の解説"] { background-size: 78px auto, auto; background-position: 18px 50%, 0 0; }
 }
 @media (max-width: 379px) { .head-btns button { font-size: 14px; } .brand-name::before { width: 24px; height: 24px; } }
+
+/* ---------- 権利落ち日カレンダー（dividend.html） ---------- */
+.dv-tabs { display: flex; gap: 8px; margin: 16px 0; overflow-x: auto; padding-bottom: 4px; }
+.dv-tab { flex: 0 0 auto; display: grid; justify-items: start; min-width: 118px; padding: 10px 14px; border: 1px solid var(--line); border-radius: 8px; background: var(--surface); color: var(--ink); text-align: left; line-height: 1.5; }
+.dv-tab b { color: var(--navy); font-size: 16px; }
+.dv-tab span { font-size: 14px; }
+.dv-tab small { font-size: 13px; color: var(--muted); }
+.dv-tab[aria-pressed="true"] { background: var(--navy); border-color: var(--navy); color: #fff; }
+.dv-tab[aria-pressed="true"] :is(b, small) { color: #fff; }
+.dv-tools { padding: 14px 0; border-top: 1px solid var(--line); }
+.dv-tools-h { margin: 0 0 8px; font-weight: 700; }
+.dv-tools-h span { margin-left: 8px; font-weight: 400; }
+.dv-chips { display: flex; flex-wrap: wrap; gap: 8px; }
+.dv-chip { min-height: 44px; }
+.dv-chip small { margin-left: 6px; font-size: 13px; font-weight: 400; }
+.dv-chip[aria-pressed="true"] { background: var(--navy); color: #fff; }
+.dv-state { display: flex; flex-wrap: wrap; justify-content: space-between; align-items: center; gap: 8px 16px; margin: 12px 0 0; }
+.dv-state > span { font-weight: 700; font-size: 18px; color: var(--navy); }
+.dv-state select { min-height: 44px; padding: 4px 8px; border: 1px solid var(--line); border-radius: 6px; background: var(--surface); color: var(--ink); font: inherit; font-size: 16px; }
+.dv-group { margin: 8px 0 32px; }
+.dv-head { display: flex; flex-wrap: wrap; align-items: baseline; gap: 2px 20px; padding-bottom: 8px; border-bottom: 2px solid var(--navy); }
+.dv-head h2 { font-size: 20px; color: var(--navy); }
+.dv-head p { margin: 0; font-size: 14px; }
+.dv-head p b { margin-right: 6px; font-size: 16px; }
+.dv-left { color: var(--orange); font-weight: 700; }
+.dv-cols, .dv-list li { display: grid; grid-template-columns: minmax(200px, 1.7fr) .8fr 1.2fr 1.1fr .8fr .9fr 104px; column-gap: 14px; align-items: center; }
+.dv-cols { padding: 8px 0; font-size: 13px; color: var(--muted); border-bottom: 1px solid var(--line); }
+.dv-cols small { display: block; font-size: 13px; }
+.dv-list { list-style: none; margin: 0; padding: 0; }
+.dv-list li { padding: 10px 0; border-bottom: 1px solid var(--line-2); }
+.dv-name { display: flex; flex-wrap: wrap; align-items: baseline; gap: 2px 8px; }
+.dv-name a { font-weight: 700; }
+.dv-k { display: none; }
+.dv-cell small { display: block; font-size: 13px; color: var(--muted); }
+.dv-cell .dv-cut { color: var(--blue); }
+.dv-rate { display: inline-block; margin-left: 8px; color: var(--navy); }
+.dv-more { min-height: 44px; padding: 4px 8px; border: 1px solid var(--line); border-radius: 6px; background: var(--surface); color: var(--navy); font-size: 14px; }
+.dv-more[aria-expanded="true"] { background: var(--soft); }
+.dv-past { grid-column: 1 / -1; padding: 8px 0 12px; overflow-x: auto; }
+.dv-past h3 { margin: 8px 0 4px; font-size: 14px; }
+.dv-past table { border-collapse: collapse; font-size: 14px; }
+.dv-past :is(th, td) { padding: 5px 16px 5px 0; text-align: left; white-space: nowrap; border-bottom: 1px solid var(--line-2); }
+.dv-past th { font-weight: 400; color: var(--muted); }
+.dv-past .up { color: var(--red); }
+.dv-past .down { color: var(--blue); }
+@media (max-width: 860px) {
+  .dv-cols { display: none; }
+  .dv-list li { grid-template-columns: 1fr 1fr; gap: 6px 12px; padding: 14px 0; }
+  .dv-name { grid-column: 1 / -1; }
+  .dv-cell { display: grid; line-height: 1.5; }
+  .dv-k { display: block; font-size: 13px; color: var(--muted); }
+  .dv-past { padding-top: 0; }
+}
+/* メニューが6項目になったので、検索の欄を少し詰めて1段に収める */
+@media (min-width: 901px) {
+  .header-row { column-gap: 20px; }
+  .tabs { gap: 0 14px; }
+  .search { flex-basis: 208px; }
+}

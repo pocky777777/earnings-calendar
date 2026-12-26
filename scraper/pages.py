@@ -31,7 +31,7 @@ YOUTUBE = "https://www.youtube.com/@hitokuchi_kessan"
 X_URL = "https://x.com/hitokuchikessan"
 ANALYSIS = DOCS / "data" / "analysis.json"   # 決算の解説（毎週月曜に更新。scraper/analysis.py が作る）
 MORE = DOCS / "data" / "analysis_more.json"   # 半導体以外の業種の決算の解説 {業種: {updated, items, sources}}。形は analysis.json と同じ
-ASSET_V = "20261225i"   # style.css を変えたら上げる（ブラウザの古いキャッシュを使わせないため。docs/index.html も同じ値に）
+ASSET_V = "20261226d"   # style.css を変えたら上げる（ブラウザの古いキャッシュを使わせないため。docs/index.html も同じ値に）
 # AdSense のコード。全ページの head に入れる（docs/index.html は手書きで同じもの、docs/ads.txt も同じIDに）。
 # my.html だけは入れない。共有リンク（my.html#c=7203,NVDA）に会社のコードが入り、外部に送らないと決めているため
 ADSENSE = '<script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-8999542425749563" crossorigin="anonymous"></script>'
@@ -246,7 +246,7 @@ INDUSTRY_NAV = {
 }
 # メニュー。どのページ・どの業種でも同じ項目を同じ順に出す（docs/index.html も同じ並び。tests/test_industries.py が見る）。
 # 業種によってあったりなかったりするページ（決算以外の予定・薬の解説）と、カレンダーと重なる週のページは、ここに入れない
-MENU = [("#month", "カレンダー"), ("kessan/today.html", "今日・明日の決算"), ("picks.html", "注目銘柄"), ("my.html", "マイ銘柄"), ("news.html", "ニュース")]
+MENU = [("#month", "カレンダー"), ("kessan/today.html", "今日・明日の決算"), ("picks.html", "注目銘柄"), ("dividend.html", "権利落ち日"), ("my.html", "マイ銘柄"), ("news.html", "ニュース")]
 MENU_MORE = [("analysis.html", "決算の解説"), ("ranking.html", "株価の反応"), ("c/", "銘柄一覧"), ("#map", "業界マップ")]
 SECTIONS = ("analysis.html", "news.html", "week.html", "ranking.html", "pipeline.html", "guide.html")
 
@@ -297,7 +297,7 @@ def menu(path: str, industry: str, depth: str) -> str:
         if link.startswith("#"):
             url = INDUSTRY_NAV[ind]["home"] + link
         else:
-            url = link if link in ("kessan/today.html", "picks.html", "my.html") else section_url(link, ind)
+            url = link if link in ("kessan/today.html", "picks.html", "dividend.html", "my.html") else section_url(link, ind)
         cur = "" if here != link else ' aria-current="page"' if path == url else ' aria-current="true"'
         return f'<a href="{depth}{url}"{cur}>{name}</a>'
 
@@ -423,7 +423,7 @@ def recent_results(code: str, events: list[dict], results: dict, today: date) ->
 
 def company_page(c: dict, events: list[dict], peers: list[tuple[dict, dict | None]], today: date, generated: str,
                  results: dict | None = None, analysis: dict | None = None, image: str | None = None,
-                 flash: dict | None = None, plans: list[dict] = (), guide: dict | None = None, stage: dict | None = None, matome_html: str = "", peer_results: list[list[dict]] = ()) -> str:
+                 flash: dict | None = None, plans: list[dict] = (), guide: dict | None = None, stage: dict | None = None, matome_html: str = "", peer_results: list[list[dict]] = (), dividend_html: str = "") -> str:
     results = results or {}
     industry = c.get("industry", "chip")   # その会社が主に載っている業種
     home = "../" + INDUSTRY_NAV[industry]["home"]
@@ -586,7 +586,7 @@ def company_page(c: dict, events: list[dict], peers: list[tuple[dict, dict | Non
       </div>
       <aside class="company-side">{next_html}
         <p class="co-fav" data-fav="{esc(code)}" hidden></p>
-        <script src="../fav.js?v={ASSET_V}"></script>
+        <script src="../fav.js?v={ASSET_V}"></script>{dividend_html}
         <section class="panel" aria-labelledby="about-h">
           <div class="panel-head"><h2 id="about-h">{esc(name)}について</h2></div>
           <div class="next-body"><p>{esc(c.get("about") or "")}</p></div>
@@ -1653,6 +1653,9 @@ def build(data: dict, today: date, out: Path = OUT, docs: Path = DOCS, results: 
     flashes = flash.build(data, results or {}, docs)
     latest_flash = {f["company"]: f for f in reversed(flashes)}
     written = [docs / "flash" / f"{flash.key(f)}.html" for f in flashes]
+    from scraper import dividend_page   # 同じ理由で、ここで読む
+    rights, div_stats = dividend_page.load_rows(data, today, docs)
+    right_of = {r.c["id"]: dividend_page.panel(r) for r in rights}
     ids = []
     members = {i: only(data, i) for i in INDUSTRY_NAV}   # 業種ごとの会社（両方に載る会社は両方に入る）
     everything = all_analysis(analysis, more)
@@ -1664,7 +1667,7 @@ def build(data: dict, today: date, out: Path = OUT, docs: Path = DOCS, results: 
         path = out / f"{c['id']}.html"
         path.write_text(company_page(c, by_company.get(c["id"], []), peers, today, generated, results, everything,
                                      share_image(out, c["id"], company_card(c, nexts[c["id"]])), latest_flash.get(c["id"]), plans, guide_of.get(c["id"]), (stages or {}).get(c["id"]), matome.section(c, summaries),
-                                     [recents[p["id"]] for p, _ in peers]), encoding="utf-8")
+                                     [recents[p["id"]] for p, _ in peers], right_of.get(c["id"], "")), encoding="utf-8")
         written.append(path)
         ids.append(c["id"])
     (out / "index.html").write_text(index_page(members["chip"], nexts, generated), encoding="utf-8")
@@ -1740,6 +1743,9 @@ def build(data: dict, today: date, out: Path = OUT, docs: Path = DOCS, results: 
     if picks.build(data, today, out, docs, list(plans)):
         pages.append("picks.html")
         written.append(docs / "picks.html")
+    if dividend_page.build(rights, div_stats, today, docs):   # 権利落ち日カレンダー
+        pages.append(dividend_page.FILE)
+        written.append(docs / dividend_page.FILE)
     if guides:
         from scraper import guides as gd   # guides.py もこのファイルの部品を使うので、ここで読む
         made = gd.build(guides, {c["id"]: c["name"] for c in data["companies"]}, nexts, docs)
