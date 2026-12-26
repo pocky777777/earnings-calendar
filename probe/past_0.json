@@ -1,0 +1,160 @@
+{
+ "4776": {
+  "tried": []
+ },
+ "4397": {
+  "tried": []
+ },
+ "4180": {
+  "tried": [
+   "https://www.appier.com/en/investor-relations?hsLang=en",
+   "https://www.appier.com/en/ir-news?hsLang=en",
+   "https://www.appier.com/en/ir-contact?hsLang=en",
+   "https://www.appier.com/en/ir-news?hsLang=en",
+   "https://www.appier.com/en/ir-news",
+   "https://www.appier.com/ja-jp/ir-news"
+  ]
+ },
+ "3697": {
+  "fatal": "HTTP 403: https://www.shiftinc.jp"
+ },
+ "2349": {
+  "fatal": "HTTP 404: https://www.nid.co.jp"
+ },
+ "4011": {
+  "err": [
+   "表示できませんでした: Page.goto: Timeout 25000ms exceeded.\nCall log:\n  - navigating to \"https://www.headwaters",
+   "表示できませんでした: Page.goto: Timeout 25000ms exceeded.\nCall log:\n  - navigating to \"https://www.headwaters",
+   "表示できませんでした: Page.goto: Timeout 25000ms exceeded.\nCall log:\n  - navigating to \"https://www.headwaters",
+   "表示できませんでした: Page.goto: Timeout 25000ms exceeded.\nCall log:\n  - navigating to \"https://www.headwaters"
+  ],
+  "tried": [
+   "https://www.headwaters.co.jp/ir/",
+   "https://www.headwaters.co.jp/ir/message/",
+   "https://www.headwaters.co.jp/ir/news/",
+   "https://www.headwaters.co.jp/ir/news/",
+   "https://www.headwaters.co.jp/ir/library/",
+   "https://www.headwaters.co.jp/ir/calender/",
+   "https://www.headwaters.co.jp/ir/disclosure/"
+  ]
+ },
+ "2124": {
+  "err": [
+   "HTTP 404: https://corp.jac-recruitment.jp/jp/for-investors.html",
+   "HTTP 404: https://corp.jac-recruitment.jp/jp/for-investors.html"
+  ],
+  "tried": [
+   "https://corp.jac-recruitment.jp/jp/for-investors.html"
+  ]
+ },
+ "5027": {
+  "tried": [
+   "https://anymindgroup.com/ir/",
+   "https://anymindgroup.com/ir/news/",
+   "https://anymindgroup.com/ir/message/",
+   "https://anymindgroup.com/ir/news/",
+   "https://anymindgroup.com/ir/library/",
+   "https://events.anymindgroup.com/-iren-news-letter",
+   "https://anymindgroup.com/ja/ir/news/",
+   "https://anymindgroup.com/th/ir/news/",
+   "https://anymindgroup.com/vi/ir/news/",
+   "https://anymindgroup.com/id/ir/news/",
+   "https://anymindgroup.com/cn/ir/news/"
+  ]
+ },
+ "6676": {
+  "https://www.buffalo.jp/ir/news/index.html": [
+   [
+    "2026-11-13",
+    "2026年３月期 第２四半期（中間期）決算短信〔日本基準〕（連結）",
+    -1
+   ],
+   [
+    "2026-08-06",
+    "2027年3月期 第1四半期決算短信〔日本基準〕（連結）",
+    -1
+   ],
+   [
+    "2026-05-14",
+    "2026年3月期 決算短信〔日本基準〕（連結）",
+    -1
+   ],
+   [
+    "2026-02-12",
+    "2026年3月期第3四半期決算短信〔日本基準〕（連結）",
+    -1
+   ]
+  ],
+  "https://www.buffalo.jp/ir/news/": [
+   [
+    "2026-11-13",
+    "2026年３月期 第２四半期（中間期）決算短信〔日本基準〕（連結）",
+    -1
+   ],
+   [
+    "2026-08-06",
+    "2027年3月期 第1四半期決算短信〔日本基準〕（連結）",
+    -1
+   ],
+   [
+    "2026-05-14",
+    "2026年3月期 決算短信〔日本基準〕（連結）",
+    -1
+   ],
+   [
+    "2026-02-12",
+    "2026年3月期第3四半期決算短信〔日本基準〕（連結）",
+    -1
+   ]
+  ],
+  "https://www.buffalo.jp/ir/calender/index.html": [
+   [
+    "2026-11-13",
+    "2026/11/13 2027年3月期 中間決算発表",
+    0
+   ],
+   [
+    "2026-05-14",
+    "2026/05/14 2026年3月期 決算発表",
+    0
+   ],
+   [
+    "2025-11-12",
+    "2025/11/12 2026年3月期 中間決算発表",
+    0
+   ],
+   [
+    "2025-05-07",
+    "2025/05/07 2025年3月期 決算発表",
+    0
+   ],
+   [
+    "2024-11-12",
+    "2024/11/12 2025年3月期 中間決算発表",
+    0
+   ],
+   [
+    "2024-05-13",
+    "2024/05/13 2024年3月期 決算発表",
+    0
+   ],
+   [
+    "2023-11-13",
+    "2023/11/13 2024年3月期 中間決算発表",
+    0
+   ]
+  ],
+  "tried": [
+   "https://www.buffalo.jp",
+   "https://www.buffalo.jp/ir/",
+   "https://www.buffalo.jp/ir/news/index.html",
+   "https://www.buffalo.jp/ir/news/index.html",
+   "https://www.buffalo.jp/ir/news/",
+   "https://www.buffalo.jp/ir/news_english/",
+   "https://www.buffalo.jp/ir/news_english/index.html",
+   "https://www.buffalo.jp/ir/documents/index.html",
+   "https://www.buffalo.jp/ir/calender/index.html",
+   "https://www.buffalo.jp/ir/documents/financial_reports.html"
+  ]
+ }
+}
