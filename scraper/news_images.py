@@ -68,6 +68,23 @@ KEEP_APART = 6   # 直近のこの本数で使った画像は、ほかに候補�
 
 # 半導体・AI 以外の業種の表 {業種: (言葉の表, 話題ごとの画像, どれにも当たらないときの画像)}
 INDUSTRY_TABLES = {
+    "chem": ([(re.compile(p, re.I), v.split()) for p, v in [
+        (r"関税|規制|政府|訴訟|PFAS|tariff|regulat|lawsuit|court|EPA", "gavel capitol energy_plant energy_fuel"),
+        (r"タイヤ|ゴム|ブリヂストン|ミシュラン|\bt[iy]re|Goodyear|Michelin|Bridgestone|Pirelli", "chem_tire"),
+        (r"リチウム|lithium|Albemarle", "quantum_mine quantum_powder"),
+        (r"農薬|肥料|種子|fertili|potash|crop|pesticid|Corteva|Vylor|Nutrien|Mosaic|\bseeds?\b", "trade_wheat food_wheat"),
+        (r"段ボール|包装|印刷|packag|corrugated|containerboard|Amcor|Smurfit|International Paper", "retail_box"),
+        (r"製紙|パルプ|古紙|paper|pulp", "retail_box trade_yokohama"),
+        (r"塗料|インキ|ペイント|paint|coating|Sherwin|Axalta|Akzo|PPG", "bio_tube1 bio_tube3"),
+        (r"セメント|cement|Holcim|Cemex", "re_mixer re_dump"),
+        (r"ガラス|硝子|glass|Corning", "light1 fiber"),
+        (r"産業ガス|酸素|水素|窒素|Linde|Air Products|Air Liquide|industrial gas|hydrogen", "energy_lng trade_lng1"),
+        (r"半導体|電子材料|レジスト|ウエハー|JSR|ＪＳＲ|信越|日東電工|semiconductor|photoresist|\bchips?\b|wafer|Qnity|Entegris", "chem_wafer chem_clean wafer1 bio_lab3 bio_tube2 bio_lab4"),
+        (r"ナフサ|エチレン|石油化学|石化|原油|樹脂|naphtha|ethylene|petrochemical|Dow|Lyondell|BASF|resin", "energy_plant energy_fuel"),
+        (r"繊維|東レ|帝人|東洋紡|textile|fib(?:er|re)", "chem_loom2 chem_loom1"),
+        (r"株(?!式会社)|決算|純利益|営業利益|投資家|stocks?\b|shares|investors|earnings|profit", "chart1 chart2 newyork energy_plant energy_fuel"),
+        (r"化学|素材|chemical|material", "bio_lab3 bio_tube2 bio_lab4 energy_plant energy_fuel"),
+    ]], {}, "energy_plant trade_yokohama bio_tube1 chem_clean port".split()),
     "realestate": ([(re.compile(p, re.I), v.split()) for p, v in [
         (r"税制|減税|規制|法案|国交省|政府|\btax\b|congress|senat", "diet capitol tokyo1"),
         (r"住宅ローン|金利|日銀|利上げ|国債|mortgage|yields?|\bFed\b", "coins bank_yen bank_nihonbashi dollar"),

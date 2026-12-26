@@ -17,3 +17,4 @@ from scraper import results as R
 d=json.loads(df.read_text()); out=R.run(d,tr,{},datetime.now(timezone.utc)); Path('probe/results.json').write_text(json.dumps(out,ensure_ascii=False))
 st=N.refresh(N.store_path('chem'),N.Rules(N.load_config(),'chem'),True); print('news',len((st or {}).get('items',[])))
 import shutil; shutil.copy(N.store_path('chem'),'probe/news_chem.json')
+# 2

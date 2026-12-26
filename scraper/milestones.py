@@ -50,6 +50,7 @@ NO_COMPANY = ("meeting", "event", "panel", "policy", "council", "auction", "cent
 
 # 業種ごとの言葉（画面の docs/app.js の MS_WORDS と合わせる）。業種を足すときはここに1つ足す
 WORDS = {
+    "chem": {"what": "再編・統計", "list": "設備の集約・買収・統計・展示会など", "ask": "に関わる再編・統計などの予定", "title": False},
     "bio": {"what": "治験・承認", "list": "申請・承認・治験など", "ask": "の治験・承認はいつ？", "title": True},
     # title: 会社ページの題名に what を入れるか。会社名と決算日で探す人が多い業種では入れない
     "space": {"what": "打ち上げや国の政策", "list": "打ち上げ・国会など", "ask": "に関わる打ち上げ・国の予定", "title": False},

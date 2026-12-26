@@ -288,6 +288,30 @@ RAIL_TOPICS = [
     ("鉄道・再開発", re.compile(r"鉄道|新幹線|リニア|私鉄|地下鉄|メトロ|JR|ＪＲ|駅|再開発|ダイヤ|電鉄|東急|小田急|京王|西武|\brail|train|Union Pacific|Norfolk|CSX|Alstom", re.I)),
 ]
 
+# 素材・化学のニュース。会社の決算、原料の値段、買収と設備の集約、半導体の材料の話を選び、事故や学校の実験、商品の宣伝は載せない
+CHEM_JA = re.compile(r"化学(?:大手|メーカー|各社|会社|業界|株|品|工業|事業|・素材)|総合化学|石油化学|石化(?!石|燃料)|素材(?:大手|メーカー|各社|株|産業|業界)|ナフサ|エチレン|ポリエチレン|塩ビ|塩化ビニ|合成ゴム|樹脂(?:大手|メーカー|の値上げ|事業)|"
+                     r"半導体(?:の)?(?:材料|素材)|電子材料|フォトレジスト|封止材|電池(?:の)?(?:材料|素材)|炭素繊維|リチウム(?!イオン電池(?:を|が|から)(?:発火|火災))|カーボンブラック|"
+                     r"塗料|インキ|香料|産業ガス|工業ガス|農薬|化学肥料|肥料(?:価格|大手|高|の)|製紙|段ボール|(?:古紙|パルプ)価格|セメント|板ガラス|ガラス基板|タイヤ(?:大手|メーカー|各社|の値上げ|事業|工場|関税)|"
+                     r"三菱ケミカル|住友化学|旭化成|三井化学|東ソー|信越化学|レゾナック|クラレ|カネカ|トクヤマ|日本触媒|日東電工|東レ|帝人|東洋紡|ユニチカ|日産化学|JSR|ＪＳＲ|富士フイルム|日本ペイント|関西ペイント|エア・ウォーター|日本酸素|AGC|ＡＧＣ|日本板硝子|日本電気硝子|太平洋セメント|日本ガイシ|日本特殊陶業|ブリヂストン|横浜ゴム|住友ゴム|TOYO ?TIRE|王子(?:HD|ホールディングス|製紙)|日本製紙|レンゴー|TOPPAN|大日本印刷|"
+                     r"BASF|ダウ・ケミカル|デュポン|リンデ|エア・リキード|スリーエム|米3M|コーニング|アルベマール|ミシュラン|グッドイヤー")
+CHEM_EN = re.compile(r"\b(?:petro|agro|specialty )?chemicals? (?:makers?|companies|company|giants?|industry|producers?|stocks?|sector|prices?|firms?|group|maker's|plants?)\b|\bpetrochemicals?\b|\bnaphtha\b|\bethylene\b|\bpolyethylene\b|\bpolypropylene\b|\bPVC (?:prices?|makers?)\b|\bresin prices?\b|\bindustrial gas(?:es)?\b|\bphotoresists?\b|\bspecialty materials?\b|\bcarbon fib(?:er|re)\b|"
+                     r"\blithium (?:prices?|producers?|miners?|giant|supply|demand|stocks?|output|market)\b|\bfertili[sz]ers?\b|\bpotash\b|\bcrop (?:protection|chemicals?)\b|\bpesticides?\b|\bpaints? (?:makers?|giants?|companies|company)\b|\bcoatings? (?:makers?|giants?|companies|company|merger)\b|\bpackaging (?:makers?|giants?|companies|company|firm|group)\b|\bcorrugated\b|\bcontainerboard\b|\bcement (?:makers?|prices?|producers?)\b|\btire ?makers?\b|\btyre ?makers?\b|\btire (?:companies|company|tariffs?|prices?)\b|"
+                     r"\bBASF\b|\bDow (?:Inc|Chemical|to (?:cut|close|shut|sell))\b|\bLyondellBasell\b|\bDuPont\b|\bQnity\b|\bLinde\b|\bAir Products\b|\bAir Liquide\b|\b3M(?:'s| Co| to| raises| cuts| shares| stock| profit| beats)\b|\bCorning\b|\bAlbemarle\b|\bCorteva\b|\bVylor\b|\bNutrien\b|\bMosaic Co|\bCF Industries\b|\bSherwin[- ]Williams\b|\bPPG\b|\bAkzo ?Nobel\b|\bAxalta\b|\bEcolab\b|\bEvonik\b|\bArkema\b|\bSolvay\b|\bLG Chem\b|\bAsahi Kasei\b|\bMitsui Chemicals\b|\bMitsubishi Chemical\b|\bSumitomo Chemical\b|\bShin-Etsu\b|\bInternational Paper\b|\bSmurfit\b|\bAmcor\b|\bMichelin\b|\bGoodyear\b|\bBridgestone\b|\bPirelli\b", re.I)
+CHEM_NOISE = re.compile(r"化学(?:賞|の授業|反応(?:が|する)?(?:起き|バツグン|抜群)|実験|部|兵器|療法|物質過敏)|ノーベル化学|生化学|入試|高校|中学|大学受験|理科|自由研究|石綿|アスベスト|異臭|爆発|火災|火事|出火|けが|死亡|書類送検|逮捕|訴えた|[0-9０-９]+歳|"
+                        r"タイヤ(?:交換|チェーン|の選び方|館)|スタッドレス|冬用タイヤ|パンク|脱輪|雪道|セール|おすすめ|オススメ|ランキング|新発売|キャンペーン|プレゼント|駅伝|陸上|バレー|ラグビー|ゴルフ|テニス|野球|サッカー|サンガスタジアム|"
+                        r"就活|採用|転職|年収|インターン|新卒|内定|人事異動|求人|DIY|塗り替え|香水|手荒れ|折り紙|和紙|"
+                        r"\bchemical (?:weapons?|spill|leak|attack|peel|romance|burns?)|\bexplosion|\bfire at\b|\bkilled\b|\bdies\b|\binjur|\barrest|\bpainting\b|\bpaint colou?rs?\b|\bhow to\b|\bbest (?:tires?|paint)|\bwinter tires?\b|\bblack friday|\bclass action|law firm|shareholder alert|market size|\bCAGR\b|\bGoodyear blimp|\bblimp\b|\bfootball\b|\bMichelin[- ](?:star|guide|restaurant|chef)|\bstarred\b|ミシュラン(?:ガイド|の星|.{0,3}つ星)|星付き|ビブグルマン|\bCorning,? (?:N\.?Y|New York|city|school|police|museum)", re.I)
+CHEM_TOPICS = [
+    ("買収・再編", re.compile(r"買収|TOB|ＴＯＢ|MBO|ＭＢＯ|統合|合併|集約|再編|出資|提携|売却|撤退|子会社|\bacqui|\bmerg|takeover|\bbuyout|\bto buy\b|\bspin[- ]?off|\bstake\b|\bdivest|\bto sell\b", re.I)),
+    ("原料・値上げ", re.compile(r"ナフサ|エチレン|値上げ|値下げ|原料|市況|価格|原油|リチウム|naphtha|ethylene|\bprices?\b|\bpricing\b|feedstock|\boil\b|lithium|\bresin", re.I)),
+    ("株価・決算", TOPICS[1][1]),
+    ("半導体・電池の材料", re.compile(r"半導体|電子材料|フォトレジスト|封止材|基板|電池|ウエハー|AI(?![a-z])|ＡＩ|semiconductor|\bchips?\b|photoresist|batter|wafer|data ?cent", re.I)),
+    ("政策・関税", re.compile(r"関税|規制|政府|経産省|環境省|補助|PFAS|ＰＦＡＳ|脱炭素|tariff|regulat|\bEPA\b|sanction|forever chemicals|lawsuit", re.I)),
+    ("農薬・肥料", re.compile(r"農薬|肥料|fertili|potash|crop|pesticid|herbicid|\bseeds?\b", re.I)),
+    ("紙・包装・タイヤ", re.compile(r"製紙|段ボール|紙|包装|印刷|タイヤ|ゴム|ガラス|セメント|paper|packag|\bt[iy]res?\b|tiremaker|glass|cement", re.I)),
+    ("設備・技術", re.compile(r"工場|設備|増産|新素材|開発|量産|plant|factory|capacity|expan", re.I)),
+]
+
 # 半導体・AI 以外の業種のニュースのページ。ファイルは、見出しが news_業種.json、今日のポイントが digest_業種.json、
 # 日ごとの記録が data/news_業種/ と 業種-news/ にある（業種の名前は companies.json の industries の id）
 # noise（任意）に当たる見出しは載せない
@@ -330,6 +354,10 @@ FOOD_TOPICS = [
 ]
 
 INDUSTRY_NEWS = {
+    "chem": {
+        "ja": CHEM_JA, "en": CHEM_EN, "noise": CHEM_NOISE, "topics": CHEM_TOPICS, "about": "化学・素材の会社の決算、ナフサなど原料の値段、買収と設備の集約、半導体と電池の材料",
+        "title": "化学株・素材株・ナフサ・半導体材料", "examples": "買収・再編、原料・値上げ、株価・決算",
+    },
     "trade": {
         "ja": TRADE_JA, "en": TRADE_EN, "noise": TRADE_NOISE, "topics": TRADE_TOPICS, "about": "商社の投資と自社株買い、船の運賃とスエズ・ホルムズの状況、造船、物流の買収、銅や鉄鉱石の値段",
         "title": "商社株・海運株・運賃・資源", "examples": "海の通り道・中東、運賃・海運、買収・再編",
@@ -417,6 +445,10 @@ def _alias_regex(alias: str) -> re.Pattern:
         return re.compile(rf"(?<![A-Za-z0-9]){a}(?![A-Za-z0-9])", flags)
     if alias in ("メタ", "ロシュ", "シスコ", "ガスト", "カスミ", "ツルハ", "テスコ", "ナイキ", "ニトリ", "ノジマ", "コメリ", "コメダ", "ジンズ", "パルコ", "スタバ", "クボタ"):   # 「メタバース」「ゼロシュガー」「サンフランシスコ」「ニトリル」などに当たらないように
         return re.compile(rf"(?<![ァ-ヶー]){a}(?![ァ-ヶー])")
+    if alias in ("デンカ", "カネカ", "クラレ", "クレハ", "グンゼ", "リンデ", "ピレリ", "トクヤマ", "バルカー", "コルテバ"):
+        return re.compile(rf"(?<![ァ-ヶー]){a}(?![ァ-ヶー])")
+    if alias == "東電":   # 「日東電工」に当たらないように
+        return re.compile(rf"(?<!日){a}")
     if alias.startswith("イオン"):   # 「タイオン」（ダウンの会社）などに当たらないように
         return re.compile(rf"(?<![ァ-ヶー]){a}")
     return re.compile(a)
