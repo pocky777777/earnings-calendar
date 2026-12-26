@@ -9,6 +9,8 @@ data="docs/data/earnings.json docs/data/results.json"
 keep=$(mktemp -d)
 movers="docs/data/movers.json"
 attention="attention.json"   # 会社ごとの注目度
+dividends="docs/data/dividend_stats.json"   # 権利落ち日前後の値動き
+[ -f "$dividends" ] && cp "$dividends" "$keep/"
 cp $data $movers $attention "$keep/"
 git config user.name "github-actions[bot]"
 git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
@@ -18,11 +20,12 @@ for i in 1 2 3 4 5; do
   python scripts/merge_data.py "$keep"   # 途中で足された会社の過去の決算日と値動きは main のものを残す
   cp "$keep/movers.json" $movers
   cp "$keep/attention.json" $attention
+  if [ -f "$keep/dividend_stats.json" ]; then cp "$keep/dividend_stats.json" "$dividends"; fi
   python -m scraper.picks_log || true   # 注目銘柄のその後。最新の原稿で調べる。株価が取れなければ次の回に残す
   python -m scraper.update --offline > /dev/null   # 途中で足された会社と手入力の日付を反映する
   python -m scraper.pages
   # 業種を足しても直さなくてよいよう、まとめて指定する
-  git add $data $movers $attention docs/data/picks_log.json docs/data/flash.json docs/data/milestones.json docs/data/drug_stages.json docs/data/my.json docs/data/search.json docs/data/famous.json docs/data/closed.json docs/c docs/ics docs/kessan docs/drug docs/flash docs/*.html docs/*.ics docs/sitemap.xml
+  git add $data $movers $attention $dividends docs/data/picks_log.json docs/data/flash.json docs/data/milestones.json docs/data/drug_stages.json docs/data/my.json docs/data/search.json docs/data/famous.json docs/data/closed.json docs/c docs/ics docs/kessan docs/drug docs/flash docs/*.html docs/*.ics docs/sitemap.xml
   if git diff --cached --quiet; then echo "変わったところはありません"; exit 0; fi
   git commit -q -m "$1"
   if git push origin HEAD:main; then exit 0; fi

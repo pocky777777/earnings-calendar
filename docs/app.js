@@ -97,7 +97,13 @@
     { step: "③ 遠くへ運ぶ", cats: ["航空・空港", "海外の鉄道"], grow: 2 },
     { step: "④ 泊まる・予約する", cats: ["旅行・ホテル"], grow: 1 },
   ];
-  const STAGES = { trade: TRADE_STAGES, realestate: REALESTATE_STAGES, food: FOOD_STAGES, car: CAR_STAGES, robot: ROBOT_STAGES, bio: BIO_STAGES, ent: ENT_STAGES, space: SPACE_STAGES, energy: ENERGY_STAGES, cyber: CYBER_STAGES, quantum: QUANTUM_STAGES, bank: BANK_STAGES, retail: RETAIL_STAGES, rail: RAIL_STAGES }[INDUSTRY] || [
+  const STEEL_STAGES = [
+    { step: "① 原料を集める", cats: ["原料・耐火物・鉄の流通"], grow: 1 },
+    { step: "② 金属をつくる", cats: ["高炉・電炉", "アルミ・銅・チタン"], grow: 2 },
+    { step: "③ 仕上げる", cats: ["特殊鋼・ステンレス", "鋼管・線材・鋳物"], grow: 2 },
+    { step: "④ 製品にする", cats: ["ばね・ボルト・金属製品"], grow: 1 },
+  ];
+  const STAGES = { steel: STEEL_STAGES, trade: TRADE_STAGES, realestate: REALESTATE_STAGES, food: FOOD_STAGES, car: CAR_STAGES, robot: ROBOT_STAGES, bio: BIO_STAGES, ent: ENT_STAGES, space: SPACE_STAGES, energy: ENERGY_STAGES, cyber: CYBER_STAGES, quantum: QUANTUM_STAGES, bank: BANK_STAGES, retail: RETAIL_STAGES, rail: RAIL_STAGES }[INDUSTRY] || [
     { step: "① 買う", cats: ["AIの買い手"], grow: 1 },
     { step: "② つなぐ・動かす", cats: ["AIサーバー・ネットワーク", "光・電線", "電力・冷却"], grow: 3 },
     { step: "③ 頭脳と記憶", cats: ["AI半導体", "メモリ・素材"], grow: 2 },
@@ -105,6 +111,36 @@
   ];
   // icon は docs/img/map/ の絵の名前（拡張子なし）
   const CAT_INFO = {
+    "高炉・電炉": {
+      short: "高炉・電炉", sub: "鉄をつくる会社",
+      desc: "鉄鉱石と石炭から鉄をつくる高炉の会社と、鉄スクラップを電気で溶かす電炉の会社。鋼材の値段と原料の値段の差が利益になります。",
+      icon: "factory",
+    },
+    "特殊鋼・ステンレス": {
+      short: "特殊鋼・ステンレス", sub: "さびにくい・強い鋼",
+      desc: "ニッケルやクロムなどを混ぜて、さびにくさや強さを高めた鋼の会社。自動車、航空機、半導体の工場で使われます。",
+      icon: "coil",
+    },
+    "鋼管・線材・鋳物": {
+      short: "鋼管・線材・鋳物", sub: "パイプ・ロープ・鋳物",
+      desc: "鉄をパイプや線にしたり、型に流して部品にしたりする会社。水道、橋、石油の井戸、自動車などに使われます。",
+      icon: "pipes",
+    },
+    "アルミ・銅・チタン": {
+      short: "アルミ・銅・チタン", sub: "鉄以外の金属",
+      desc: "鉄以外の金属をつくり、加工する会社。飲み物の缶、航空機、電線などに使われ、アルミや銅の値段で利益が動きます。",
+      icon: "ingot",
+    },
+    "ばね・ボルト・金属製品": {
+      short: "金属製品", sub: "ばね・ねじ・缶・車体",
+      desc: "金属を加工して、ばね、ねじ、車体の骨組み、缶、工具などをつくる会社。自動車と建設の需要、材料の値上がりが見どころです。",
+      icon: "screw",
+    },
+    "原料・耐火物・鉄の流通": {
+      short: "原料・耐火物・流通", sub: "石炭・スクラップ・商社",
+      desc: "製鉄用の石炭やコークス、炉の内側の耐火物、鉄スクラップ、鋼材の商社。製鉄所がどれだけ動くかで売上が変わります。",
+      icon: "ore",
+    },
     "車両・機体・設備": {
       short: "車両・機体・設備", sub: "",
       desc: "鉄道の車両や飛行機、信号などの設備をつくる会社。受注の残りと、納める時期で売上が動きます。",
@@ -712,6 +748,7 @@
   const MARKETS = [["all", "すべて"], ["JP", "日本株"], ["US", "米国株"], ["INTL", "海外株"]];
   // 決算以外の予定の呼び方（業種ごと。scraper/milestones.py の WORDS と合わせる）
   const MS_WORDS = {
+    steel: { only: "関税・値上げだけ", badge: "関税・値上げ", legend: "鉄鋼の関税と輸入の枠、鋼材の値上げ、生産量の統計、会社の統合など、決算以外の予定", group: "関税・値上げ・生産量など", month: "関税・値上げなどの予定", count: "関税・値上げなど" },
     rail: { only: "運賃・訪日客だけ", badge: "運賃・訪日客", legend: "運賃の改定、訪日客の統計、ダイヤ改正、鉄道の合併の審査など、決算以外の予定", group: "運賃・訪日客・ダイヤ改正など", month: "運賃・訪日客などの予定", count: "運賃・訪日客など" },
     trade: { only: "運河・関税だけ", badge: "運河・関税", legend: "スエズ運河の再開、米国の関税、船の環境の国際会議、買収など、決算以外の予定", group: "運河・関税・国際会議など", month: "運河・関税などの予定", count: "運河・関税など" },
     realestate: { only: "税制・統計だけ", badge: "税制・統計", legend: "不動産の税制、住宅着工や公示地価の統計、買収など、決算以外の予定", group: "税制・住宅の統計・買収など", month: "税制・統計などの予定", count: "税制・統計など" },

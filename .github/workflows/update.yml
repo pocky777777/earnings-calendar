@@ -46,6 +46,9 @@ jobs:
       - name: いま動いている業種を選ぶ（失敗しても前回の結果で続ける）
         run: python -m scraper.movers
         continue-on-error: true
+      - name: 過去の配当と権利落ち日前後の値動きを計算する（失敗しても前回の結果で続ける）
+        run: python -m scraper.dividends
+        continue-on-error: true
       - name: ページを作り直し、変わっていたらコミット（GitHub Pages が自動で更新される）
         run: bash scripts/push_data.sh "決算予定日を更新 $(date -u +%Y-%m-%d)"
 

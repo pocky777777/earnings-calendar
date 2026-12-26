@@ -1,0 +1,72 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//hitokuchi-kessan//earnings-calendar//JA
+CALSCALE:GREGORIAN
+X-WR-CALNAME:アルセロール・ミタルの決算予定
+X-WR-TIMEZONE:Asia/Tokyo
+REFRESH-INTERVAL;VALUE=DURATION:PT12H
+BEGIN:VEVENT
+UID:MT-2026-11-05@hitokuchi-kessan
+DTSTAMP:20261226T115941Z
+DTSTART;VALUE=DATE:20261105
+DTEND;VALUE=DATE:20261106
+SUMMARY:アルセロール・ミタル（MT）決算 15:00頃［発表済み］
+URL:https://hitokuchi-kessan.com/c/MT.html
+END:VEVENT
+BEGIN:VEVENT
+UID:MT-2027-02-04@hitokuchi-kessan
+DTSTAMP:20261226T115941Z
+DTSTART;VALUE=DATE:20270204
+DTEND;VALUE=DATE:20270205
+SUMMARY:アルセロール・ミタル（MT）決算 15:00頃
+URL:https://hitokuchi-kessan.com/c/MT.html
+END:VEVENT
+BEGIN:VEVENT
+UID:MT-2027-05-06@hitokuchi-kessan
+DTSTAMP:20261226T115941Z
+DTSTART;VALUE=DATE:20270506
+DTEND;VALUE=DATE:20270507
+SUMMARY:アルセロール・ミタル（MT）決算 14:00頃
+URL:https://hitokuchi-kessan.com/c/MT.html
+END:VEVENT
+BEGIN:VEVENT
+UID:MT-2027-07-29@hitokuchi-kessan
+DTSTAMP:20261226T115941Z
+DTSTART;VALUE=DATE:20270729
+DTEND;VALUE=DATE:20270730
+SUMMARY:アルセロール・ミタル（MT）決算 14:00頃
+URL:https://hitokuchi-kessan.com/c/MT.html
+END:VEVENT
+BEGIN:VEVENT
+UID:MT-2027-11-04@hitokuchi-kessan
+DTSTAMP:20261226T115941Z
+DTSTART;VALUE=DATE:20271104
+DTEND;VALUE=DATE:20271105
+SUMMARY:アルセロール・ミタル（MT）決算 15:00頃
+URL:https://hitokuchi-kessan.com/c/MT.html
+END:VEVENT
+BEGIN:VEVENT
+UID:st-ws-nov@hitokuchi-kessan
+DTSTAMP:20261226T115941Z
+DTSTART;VALUE=DATE:20261222
+DTEND;VALUE=DATE:20261223
+SUMMARY:経済の統計：アルセロール・ミタル 世界の粗鋼生産［終了］
+URL:https://hitokuchi-kessan.com/steel-pipeline.html#st-ws-nov
+END:VEVENT
+BEGIN:VEVENT
+UID:st-cbam-sale@hitokuchi-kessan
+DTSTAMP:20261226T115941Z
+DTSTART;VALUE=DATE:20270201
+DTEND;VALUE=DATE:20270202
+SUMMARY:予算・政策：アルセロール・ミタル CBAMの証書の販売
+URL:https://hitokuchi-kessan.com/steel-pipeline.html#st-cbam-sale
+END:VEVENT
+BEGIN:VEVENT
+UID:st-cbam-due@hitokuchi-kessan
+DTSTAMP:20261226T115941Z
+DTSTART;VALUE=DATE:20270930
+DTEND;VALUE=DATE:20271001
+SUMMARY:予算・政策：アルセロール・ミタル CBAMの最初の期限
+URL:https://hitokuchi-kessan.com/steel-pipeline.html#st-cbam-due
+END:VEVENT
+END:VCALENDAR

@@ -31,7 +31,7 @@ YOUTUBE = "https://www.youtube.com/@hitokuchi_kessan"
 X_URL = "https://x.com/hitokuchikessan"
 ANALYSIS = DOCS / "data" / "analysis.json"   # 決算の解説（毎週月曜に更新。scraper/analysis.py が作る）
 MORE = DOCS / "data" / "analysis_more.json"   # 半導体以外の業種の決算の解説 {業種: {updated, items, sources}}。形は analysis.json と同じ
-ASSET_V = "20261225i"   # style.css を変えたら上げる（ブラウザの古いキャッシュを使わせないため。docs/index.html も同じ値に）
+ASSET_V = "20261226steel"   # style.css を変えたら上げる（ブラウザの古いキャッシュを使わせないため。docs/index.html も同じ値に）
 # AdSense のコード。全ページの head に入れる（docs/index.html は手書きで同じもの、docs/ads.txt も同じIDに）。
 # my.html だけは入れない。共有リンク（my.html#c=7203,NVDA）に会社のコードが入り、外部に送らないと決めているため
 ADSENSE = '<script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-8999542425749563" crossorigin="anonymous"></script>'
@@ -112,6 +112,12 @@ CAT_DESC = {
     "ゼネコン・土木": "ビル、工場、道路、トンネルなどの工事をまとめて請け負う会社。工事の利益率と、受注した工事の残りの量が見どころです。",
     "設備工事・プラント": "空調、電気、通信の工事と、工場を建てる会社。データセンターと半導体の工場の建設で、仕事が増えています。",
     "建材・住宅設備・建機": "窓、トイレ、エアコン、セメント、塗料、建設機械の会社。新築の家の数と、米国の住宅市場が売上を左右します。",
+    "高炉・電炉": "鉄鉱石と石炭から鉄をつくる高炉の会社と、鉄スクラップを電気で溶かす電炉の会社。鋼材の値段と原料の値段の差が利益になります。",
+    "特殊鋼・ステンレス": "ニッケルやクロムなどを混ぜて、さびにくさや強さを高めた鋼の会社。自動車、航空機、半導体の工場で使われます。",
+    "鋼管・線材・鋳物": "鉄をパイプや線にしたり、型に流して部品にしたりする会社。水道、橋、石油の井戸、自動車などに使われます。",
+    "アルミ・銅・チタン": "鉄以外の金属をつくり、加工する会社。飲み物の缶、航空機、電線などに使われ、アルミや銅の値段で利益が動きます。",
+    "ばね・ボルト・金属製品": "金属を加工して、ばね、ねじ、車体の骨組み、缶、工具などをつくる会社。自動車と建設の需要、材料の値上がりが見どころです。",
+    "原料・耐火物・鉄の流通": "製鉄用の石炭やコークス、炉の内側の耐火物、鉄スクラップ、鋼材の商社。製鉄所がどれだけ動くかで売上が変わります。",
 }
 
 # 市場の表示名。INTL は米国・日本以外（中国・台湾・韓国・欧州など）の会社
@@ -243,10 +249,12 @@ INDUSTRY_NAV = {
                    "pipeline": "税制・統計の予定"},
     "rail": {"name": "鉄道・航空", "home": "rail.html", "pre": "rail-", "list": "c/rail.html", "news": "鉄道・航空・旅行ニュース", "brand": "鉄道・航空・旅行関連", "short": "鉄道・航空関連",
              "pipeline": "運賃・訪日客の予定"},
+    "steel": {"name": "鉄鋼・金属", "home": "steel.html", "pre": "steel-", "list": "c/steel.html", "news": "鉄鋼・金属ニュース", "brand": "鉄鋼・アルミ・金属製品関連", "short": "鉄鋼・金属関連",
+              "pipeline": "関税・値上げの予定"},
 }
 # メニュー。どのページ・どの業種でも同じ項目を同じ順に出す（docs/index.html も同じ並び。tests/test_industries.py が見る）。
 # 業種によってあったりなかったりするページ（決算以外の予定・薬の解説）と、カレンダーと重なる週のページは、ここに入れない
-MENU = [("#month", "カレンダー"), ("kessan/today.html", "今日・明日の決算"), ("picks.html", "注目銘柄"), ("my.html", "マイ銘柄"), ("news.html", "ニュース")]
+MENU = [("#month", "カレンダー"), ("kessan/today.html", "今日・明日の決算"), ("picks.html", "注目銘柄"), ("dividend.html", "権利落ち日"), ("my.html", "マイ銘柄"), ("news.html", "ニュース")]
 MENU_MORE = [("analysis.html", "決算の解説"), ("ranking.html", "株価の反応"), ("c/", "銘柄一覧"), ("#map", "業界マップ")]
 SECTIONS = ("analysis.html", "news.html", "week.html", "ranking.html", "pipeline.html", "guide.html")
 
@@ -297,7 +305,7 @@ def menu(path: str, industry: str, depth: str) -> str:
         if link.startswith("#"):
             url = INDUSTRY_NAV[ind]["home"] + link
         else:
-            url = link if link in ("kessan/today.html", "picks.html", "my.html") else section_url(link, ind)
+            url = link if link in ("kessan/today.html", "picks.html", "dividend.html", "my.html") else section_url(link, ind)
         cur = "" if here != link else ' aria-current="page"' if path == url else ' aria-current="true"'
         return f'<a href="{depth}{url}"{cur}>{name}</a>'
 
@@ -423,7 +431,7 @@ def recent_results(code: str, events: list[dict], results: dict, today: date) ->
 
 def company_page(c: dict, events: list[dict], peers: list[tuple[dict, dict | None]], today: date, generated: str,
                  results: dict | None = None, analysis: dict | None = None, image: str | None = None,
-                 flash: dict | None = None, plans: list[dict] = (), guide: dict | None = None, stage: dict | None = None, matome_html: str = "", peer_results: list[list[dict]] = ()) -> str:
+                 flash: dict | None = None, plans: list[dict] = (), guide: dict | None = None, stage: dict | None = None, matome_html: str = "", peer_results: list[list[dict]] = (), dividend_html: str = "") -> str:
     results = results or {}
     industry = c.get("industry", "chip")   # その会社が主に載っている業種
     home = "../" + INDUSTRY_NAV[industry]["home"]
@@ -586,7 +594,7 @@ def company_page(c: dict, events: list[dict], peers: list[tuple[dict, dict | Non
       </div>
       <aside class="company-side">{next_html}
         <p class="co-fav" data-fav="{esc(code)}" hidden></p>
-        <script src="../fav.js?v={ASSET_V}"></script>
+        <script src="../fav.js?v={ASSET_V}"></script>{dividend_html}
         <section class="panel" aria-labelledby="about-h">
           <div class="panel-head"><h2 id="about-h">{esc(name)}について</h2></div>
           <div class="next-body"><p>{esc(c.get("about") or "")}</p></div>
@@ -872,6 +880,23 @@ PIPELINE_TEXT = {
             ("インバウンド", "日本に来る外国人の旅行です。ホテル、新幹線、空港の売店の売上に響きます。"),
             ("ダイヤ改正", "列車の時刻や本数の見直しです。JR各社は毎年3月にそろって行います。"),
             ("RevPAR", "客室1室あたりの売上です。部屋の値段と、埋まった割合をかけて出します。ホテル株の決算でいちばん見られる数字です。"),
+        ],
+        "note": "日程は変わることがあります。最終確認は出典でお願いします。投資の助言ではありません。",
+    },
+    "steel": {
+        "first": "policy",
+        "title": "鉄鋼の関税・値上げ・不当廉売の調査はいつ？鉄鋼株の予定カレンダー",
+        "desc": "EUの鉄鋼の輸入の枠と炭素の国境調整、日本の安い輸入鋼材への調査、日本製鉄や神戸製鋼の値上げ、粗鋼の生産量の発表など、鉄鋼株が動きやすい予定を日本時間で一覧に。",
+        "desc_end": "出典へのリンクつき。",
+        "h1": "鉄鋼の関税・値上げ・生産量の発表の予定",
+        "lead": "鉄鋼と金属の株は、決算のほかに関税、鋼材の値上げ、世界の生産量でも動きます。その予定を、関わる上場企業と一緒にまとめました。日付は日本時間です（{generated} 時点）。",
+        "terms": [
+            ("粗鋼（そこう）", "形を整える前の、できたばかりの鋼です。その量は、鉄鋼業の忙しさをはかる基本の数字です。"),
+            ("高炉と電炉", "高炉は鉄鉱石と石炭から、電炉は鉄スクラップを電気で溶かして鋼をつくります。電炉のほうが二酸化炭素が少なくなります。"),
+            ("マージン（スプレッド）", "鋼材の値段から、鉄鉱石や石炭など原料の値段を引いた差です。鉄鋼会社の利益は、この差でほぼ決まります。"),
+            ("アンチダンピング関税", "自国より安すぎる値段で輸出された品物に、上乗せする関税です。不当廉売関税ともいい、国内の会社を守るために使います。"),
+            ("CBAM（炭素国境調整）", "二酸化炭素を多く出してつくった鉄やアルミなどをEUに入れるとき、その分のお金を払う仕組みです。"),
+            ("在庫評価差", "原料や製品の値段が動いたとき、持っている在庫の値打ちが変わって出る利益や損です。日本製鉄やJFEは、これを除いた「実力」の利益も出します。"),
         ],
         "note": "日程は変わることがあります。最終確認は出典でお願いします。投資の助言ではありません。",
     },
@@ -1357,7 +1382,8 @@ def index_page(data: dict, nexts: dict[str, dict | None], generated: str, indust
            "retail": "ウォルマートやコストコなど米国株と、ファーストリテイリングやイオン、ゼンショーなど日本株、インディテックス（ZARA）など海外株",
            "realestate": "D.R.ホートンやCBREなど米国株と、三井不動産や大和ハウス工業、鹿島など日本株、ヴァンシなど海外株",
            "food": "コカ・コーラやP&Gなど米国株と、JTやアサヒ、味の素、花王など日本株、ネスレやロレアルなど海外株",
-           "rail": "デルタ航空やブッキング、ユニオン・パシフィックなど米国株と、JR東日本やJR東海、JAL、ANAなど日本株、ライアンエアーやシンガポール航空など海外株"}[industry]
+           "rail": "デルタ航空やブッキング、ユニオン・パシフィックなど米国株と、JR東日本やJR東海、JAL、ANAなど日本株、ライアンエアーやシンガポール航空など海外株",
+           "steel": "ニューコアやアルコアなど米国株と、日本製鉄やJFE、神戸製鋼所など日本株、アルセロール・ミタルやポスコなど海外株"}[industry]
     return page_shell(f"{nav['name']}株の決算発表日はいつ？{n}社の一覧｜日本株・米国株・海外株の決算スケジュール｜{BRAND}",
                       f"{who}、{nav['brand']}{n}社の決算発表日を会社ごとにまとめています。海外の会社も日本時間で表示。",
                       SITE + nav["list"], body, industry=industry)
@@ -1443,7 +1469,7 @@ def about_page() -> str:
         <tr><th style="white-space:nowrap">URL</th><td><a href="{SITE}">{SITE}</a></td></tr>
         <tr><th style="white-space:nowrap">運営</th><td>ひとくち決算（<a href="{YOUTUBE}" target="_blank" rel="noopener">YouTubeチャンネル</a>・<a href="{X_URL}" target="_blank" rel="noopener">X</a>）</td></tr>
         <tr><th style="white-space:nowrap">連絡先</th><td><a href="mailto:{CONTACT_MAIL}">{CONTACT_MAIL}</a></td></tr>
-        <tr><th style="white-space:nowrap">内容</th><td>AI・半導体、自動運転、フィジカルAI（ロボット）、創薬、エンタメ（ゲーム・アニメ・映画・音楽）、宇宙・防衛、電力・エネルギー、サイバーセキュリティ、銀行・保険、量子・レアアース、小売・外食、商社・海運、食品・日用品、不動産・建設、鉄道・航空・旅行の関連企業について、決算発表日と発表後の株価の動きを日本時間でまとめた無料のカレンダーです。</td></tr>
+        <tr><th style="white-space:nowrap">内容</th><td>AI・半導体、自動運転、フィジカルAI（ロボット）、創薬、エンタメ（ゲーム・アニメ・映画・音楽）、宇宙・防衛、電力・エネルギー、サイバーセキュリティ、銀行・保険、量子・レアアース、小売・外食、商社・海運、食品・日用品、不動産・建設、鉄道・航空、鉄鋼・金属・旅行の関連企業について、決算発表日と発表後の株価の動きを日本時間でまとめた無料のカレンダーです。</td></tr>
         <tr><th style="white-space:nowrap">更新</th><td>毎晩、各社のIRページなどから日程を取り直して自動で更新しています。</td></tr>
       </table>
       <h2>作った理由</h2>
@@ -1591,6 +1617,13 @@ INDUSTRY_PAGE = {
         "map": "移動と旅行を支える会社",
         "map_note": "左から、車両や機体をつくる会社、毎日の足になる鉄道とバス、遠くへ運ぶ航空と海外の鉄道、旅先で泊まる・予約する会社です。右へ行くほど、景気や円安、訪日客の数で売上が変わりやすくなります。",
     },
+    "steel": {
+        "title": "鉄鋼株の決算発表日カレンダー｜日本製鉄・JFE・神戸製鋼など{n}社｜ひとくち決算カレンダー",
+        "desc": "日本製鉄、JFE、神戸製鋼所、東京製鐵、UACJ、日本発条、ニューコア、アルコア、アルセロール・ミタル、ポスコなど、鉄鋼・アルミ・金属製品の日米と海外{n}社の決算発表日カレンダー。海外の会社も日本時間で表示し、毎晩自動更新。高炉・電炉、特殊鋼、鋼管、アルミ・銅、金属製品、原料の分野ごとに絞り込めます。",
+        "about": "米国では高い関税で鋼材の値段が上がり、日本製鉄はUSスチールの利益で業績を伸ばしています。日本製鉄、JFE、神戸製鋼所の高炉3社と、電炉、特殊鋼、アルミ、ばねや缶などの金属製品の日本株に、ニューコアなどの米国株、アルセロール・ミタルやポスコなど海外の大手を合わせた、鉄鋼・金属関連{n}社の決算スケジュールです。海外の会社の決算発表日も日本時間で表示しています。",
+        "map": "鉄が製品になるまでの流れ",
+        "map_note": "左から、原料を集め、鉄やアルミをつくり、パイプや特別な鋼に仕上げ、部品や製品にします。鋼材の値上がりは左の会社には追い風で、材料を買う右の会社には負担になります。",
+    },
 }
 
 
@@ -1653,6 +1686,9 @@ def build(data: dict, today: date, out: Path = OUT, docs: Path = DOCS, results: 
     flashes = flash.build(data, results or {}, docs)
     latest_flash = {f["company"]: f for f in reversed(flashes)}
     written = [docs / "flash" / f"{flash.key(f)}.html" for f in flashes]
+    from scraper import dividend_page   # 同じ理由で、ここで読む
+    rights, div_stats = dividend_page.load_rows(data, today, docs)
+    right_of = {r.c["id"]: dividend_page.panel(r) for r in rights}
     ids = []
     members = {i: only(data, i) for i in INDUSTRY_NAV}   # 業種ごとの会社（両方に載る会社は両方に入る）
     everything = all_analysis(analysis, more)
@@ -1664,7 +1700,7 @@ def build(data: dict, today: date, out: Path = OUT, docs: Path = DOCS, results: 
         path = out / f"{c['id']}.html"
         path.write_text(company_page(c, by_company.get(c["id"], []), peers, today, generated, results, everything,
                                      share_image(out, c["id"], company_card(c, nexts[c["id"]])), latest_flash.get(c["id"]), plans, guide_of.get(c["id"]), (stages or {}).get(c["id"]), matome.section(c, summaries),
-                                     [recents[p["id"]] for p, _ in peers]), encoding="utf-8")
+                                     [recents[p["id"]] for p, _ in peers], right_of.get(c["id"], "")), encoding="utf-8")
         written.append(path)
         ids.append(c["id"])
     (out / "index.html").write_text(index_page(members["chip"], nexts, generated), encoding="utf-8")
@@ -1740,6 +1776,9 @@ def build(data: dict, today: date, out: Path = OUT, docs: Path = DOCS, results: 
     if picks.build(data, today, out, docs, list(plans)):
         pages.append("picks.html")
         written.append(docs / "picks.html")
+    if dividend_page.build(rights, div_stats, today, docs):   # 権利落ち日カレンダー
+        pages.append(dividend_page.FILE)
+        written.append(docs / dividend_page.FILE)
     if guides:
         from scraper import guides as gd   # guides.py もこのファイルの部品を使うので、ここで読む
         made = gd.build(guides, {c["id"]: c["name"] for c in data["companies"]}, nexts, docs)

@@ -1,0 +1,56 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//hitokuchi-kessan//earnings-calendar//JA
+CALSCALE:GREGORIAN
+X-WR-CALNAME:神戸製鋼所の決算予定
+X-WR-TIMEZONE:Asia/Tokyo
+REFRESH-INTERVAL;VALUE=DURATION:PT12H
+BEGIN:VEVENT
+UID:5406-2026-11-10@hitokuchi-kessan
+DTSTAMP:20261226T115941Z
+DTSTART;VALUE=DATE:20261110
+DTEND;VALUE=DATE:20261111
+SUMMARY:神戸製鋼所（5406）決算［発表済み］
+URL:https://hitokuchi-kessan.com/c/5406.html
+END:VEVENT
+BEGIN:VEVENT
+UID:5406-2027-02-05@hitokuchi-kessan
+DTSTAMP:20261226T115941Z
+DTSTART;VALUE=DATE:20270205
+DTEND;VALUE=DATE:20270206
+SUMMARY:神戸製鋼所（5406）決算［予想］
+URL:https://hitokuchi-kessan.com/c/5406.html
+END:VEVENT
+BEGIN:VEVENT
+UID:st-gi-ad@hitokuchi-kessan
+DTSTAMP:20261226T115941Z
+DTSTART;VALUE=DATE:20261203
+DTEND;VALUE=DATE:20261204
+SUMMARY:審査・認可：神戸製鋼所 めっき鋼板の関税［終了］
+URL:https://hitokuchi-kessan.com/steel-pipeline.html#st-gi-ad
+END:VEVENT
+BEGIN:VEVENT
+UID:st-eu-quota@hitokuchi-kessan
+DTSTAMP:20261226T115941Z
+DTSTART;VALUE=DATE:20270101
+DTEND;VALUE=DATE:20270102
+SUMMARY:予算・政策：神戸製鋼所 EUの無税枠が拡大
+URL:https://hitokuchi-kessan.com/steel-pipeline.html#st-eu-quota
+END:VEVENT
+BEGIN:VEVENT
+UID:st-kobe-price@hitokuchi-kessan
+DTSTAMP:20261226T115941Z
+DTSTART;VALUE=DATE:20270201
+DTEND;VALUE=DATE:20270202
+SUMMARY:値段の改定：神戸製鋼所 神戸製鋼の値上げ
+URL:https://hitokuchi-kessan.com/steel-pipeline.html#st-kobe-price
+END:VEVENT
+BEGIN:VEVENT
+UID:st-nactex@hitokuchi-kessan
+DTSTAMP:20261226T115941Z
+DTSTART;VALUE=DATE:20270401
+DTEND;VALUE=DATE:20270402
+SUMMARY:統合・合併：神戸製鋼所 アルミ押出の統合
+URL:https://hitokuchi-kessan.com/steel-pipeline.html#st-nactex
+END:VEVENT
+END:VCALENDAR

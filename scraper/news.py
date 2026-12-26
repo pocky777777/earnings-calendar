@@ -288,6 +288,26 @@ RAIL_TOPICS = [
     ("鉄道・再開発", re.compile(r"鉄道|新幹線|リニア|私鉄|地下鉄|メトロ|JR|ＪＲ|駅|再開発|ダイヤ|電鉄|東急|小田急|京王|西武|\brail|train|Union Pacific|Norfolk|CSX|Alstom", re.I)),
 ]
 
+# 鉄鋼・金属のニュース。鉄鋼・アルミ・銅の会社の決算と投資、鋼材の値段、関税、再編を選び、工場の事故や鉄道、部活動の記事は載せない
+STEEL_JA = re.compile(r"鉄鋼|日本製鉄|日鉄|(?<![A-Za-z])JFE|ＪＦＥ|神戸製鋼|神鋼|USスチール|ＵＳスチール|USスティール|製鉄(?:所|大手|会社|株)|高炉|電炉|粗鋼|鋼材|鋼板|厚板|形鋼|鉄筋(?:価格|の値|相場)|特殊鋼|ステンレス(?:鋼|大手|の値|価格|関税)|鉄スクラップ|東京製鉄|東京製鐵|共英製鋼|大同特殊鋼|愛知製鋼|日本冶金|淀川製鋼|丸一鋼管|大和工業|"
+                      r"アルミ(?!ホイル|缶バッジ)(?:の|価格|地金|相場|製錬|圧延|大手|関税|材|事業|ニウム(?:価格|大手|製錬|関税|地金))|UACJ|ＵＡＣＪ|日本軽金属|日軽金|大紀アルミ|アルコア|チタン(?:大手|の値|材料|価格)|東邦チタニウム|大阪チタニウム|銅(?:製錬|加工|管|価格|相場|関税)|伸銅|"
+                      r"ニッパツ|日本発条|東洋製罐|品川リフラ|黒崎播磨|(?:原料炭|鉄鉱石)|アルセロール|ティッセン|ポスコ|(?<![A-Za-z])POSCO|宝武|宝山鋼鉄|現代製鉄|タタ・?スチール|ニューコア|クリーブランド・?クリフス|高麗亜鉛")
+STEEL_EN = re.compile(r"\bsteel(?:maker|making|works|makers)\b|\bsteel (?:prices?|tariffs?|stocks?|imports?|exports?|output|production|demand|mills?|industry|sector|plant|giant|producers?|quota|safeguards?|scrap|capacity)\b|\bcrude steel\b|\bgreen steel\b|\bstainless steel (?:prices?|imports?|maker|producer)|\bblast furnaces?\b|\belectric arc furnaces?\b|\bscrap (?:steel|metal prices)\b|"
+                      r"\bU\.?S\.? Steel\b|\bNippon Steel\b|\bJFE\b|\bKobe Steel\b|\bNucor\b|\bSteel Dynamics\b|\bCleveland[- ]Cliffs\b|\bArcelorMittal\b|\bThyssenkrupp Steel\b|\bPOSCO\b|\bHyundai Steel\b|\bBaosteel\b|\bBaowu\b|\bTata Steel\b|\bJSW Steel\b|\bJindal Steel\b|\bBlueScope\b|\bGerdau\b|\bSalzgitter\b|\bvoestalpine\b|\bSSAB\b|\bOutokumpu\b|\bTernium\b|\bTenaris\b|"
+                      r"\balumini?um (?:prices?|tariffs?|smelters?|producers?|stocks?|imports?|output|supply|premiums?|giant|maker)\b|\bAlcoa\b|\bCentury Aluminum\b|\bNorsk Hydro\b|\bNovelis\b|\bHindalco\b|\bConstellium\b|\bAurubis\b|\bKorea Zinc\b|\bcopper (?:tariffs?|smelt\w*)\b|\bmet(?:allurgical)? coal\b|\bcoking coal\b", re.I)
+STEEL_NOISE = re.compile(r"日鉄ソリューションズ|social contribution|ラグビー|野球|サッカー|バレー|バスケ|陸上部|駅伝|鹿島アントラーズ|スティーラーズ|ブレイブルーパス|選手|監督|試合|逮捕|容疑|書類送検|死亡|けが|重傷|労災|火災|爆発|求人|募集|採用|転職|年収|就活|インターン|人事異動|年金|老後|見学|体験|イベント|世界遺産|遺構|観光|イルミネーション|夜景|"
+                         r"フライパン|水筒|タンブラー|鍋|包丁|キッチン|ボトル|腕時計|時計|アクセサリー|セール(?!ス)|おすすめ|オススメ|ランキング|レビュー|プレゼント|"
+                         r"\bSteelers?\b|\bPittsburgh\b.*\b(?:game|coach|quarterback)|\bMan of Steel\b|\bsteel drum|\bdamascus\b|\bstainless steel (?:watch|cookware|bottle|appliance|sink|tumbler|pan)|\bcookware\b|\bknife\b|\bknives\b|\bnerves of steel\b|\bsteelhead|\bReal Steel\b|\bfootball\b|\bkilled\b|\bdies\b|\bexplosion\b|\bfire at\b|class action|law firm|shareholder alert|market size|\bbest \d", re.I)
+STEEL_TOPICS = [
+    ("買収・再編", re.compile(r"買収|TOB|ＴＯＢ|MBO|ＭＢＯ|統合|合併|出資|提携|上場(?!来)|売却|子会社化|\bacqui|\bmerger|takeover|\bbuyout|\bto buy\b|\bstake\b|joint venture|\bbid\b", re.I)),
+    ("関税・政策", re.compile(r"関税|無税枠|規制|制裁|不当廉売|ダンピング|政府|経産省|補助|トランプ|セーフガード|tariff|sanction|dumping|quota|safeguard|\bCBAM\b|Trump|\bEU\b|Brussels|senat|congress|\bduty\b|\bduties\b", re.I)),
+    ("鋼材の値段", re.compile(r"値上げ|値下げ|価格|相場|市況|販価|\bpric|premium", re.I)),
+    ("株価・決算", TOPICS[1][1]),
+    ("アルミ・銅・その他の金属", re.compile(r"アルミ|銅|チタン|亜鉛|ニッケル|UACJ|日軽金|日本軽金属|alumini?um|copper|zinc|titanium|nickel|Alcoa", re.I)),
+    ("工場・脱炭素", re.compile(r"高炉|電炉|水素|脱炭素|設備|投資|新設|休止|工場|製鉄所|furnace|hydrogen|green steel|\bplant\b|\bmill|invest|capacity", re.I)),
+    ("生産・需要", re.compile(r"粗鋼|生産|需要|輸出|輸入|減産|output|production|demand|export|import", re.I)),
+]
+
 # 半導体・AI 以外の業種のニュースのページ。ファイルは、見出しが news_業種.json、今日のポイントが digest_業種.json、
 # 日ごとの記録が data/news_業種/ と 業種-news/ にある（業種の名前は companies.json の industries の id）
 # noise（任意）に当たる見出しは載せない
@@ -386,6 +406,11 @@ INDUSTRY_NEWS = {
         "ja": RAIL_JA, "en": RAIL_EN, "noise": RAIL_NOISE, "topics": RAIL_TOPICS, "about": "鉄道・航空・ホテルと旅行の会社の決算、運賃の改定、訪日客の数、買収と再編",
         "title": "鉄道株・航空株・運賃・訪日客", "examples": "運賃・燃料、訪日客・旅行、株価・決算",
     },
+    "steel": {
+        "ja": STEEL_JA, "en": STEEL_EN, "noise": STEEL_NOISE, "topics": STEEL_TOPICS, "about": "鉄鋼・アルミ・銅の会社の決算と投資、鋼材の値上げ、関税と安い輸入品への対策、買収と再編",
+        "title": "鉄鋼株・鋼材の値段・関税", "examples": "関税・政策、鋼材の値段、買収・再編",
+        "en_sources": {"mining.com": "MINING.COM", "argusmedia.com": "Argus"},   # この業種だけで読む英語の専門媒体
+    },
 }
 
 
@@ -449,11 +474,12 @@ class Rules:
     def pick(self, lang: str, domain: str, url: str, title: str) -> dict | None:
         if not re.match(r"https?://", url) or PR_URL.search(urlparse(url).path):
             return None
-        name = self.source(lang, domain)
+        own = INDUSTRY_NEWS.get(self.industry)
+        extra = (own or {}).get("en_sources", {}) if lang == "en" else {}
+        name = self.source(lang, domain) or next((v for k, v in extra.items() if domain == k or domain.endswith("." + k)), None)
         if not name:
             return None
         title = clean_title(title)
-        own = INDUSTRY_NEWS.get(self.industry)
         # どの業種でも外す言葉には「ゲーム」もあるので、エンタメでは PR と調査会社の宣伝だけを外す
         if len(title) < 10 or (ENT_PR if self.industry == "ent" else NOISE).search(title):
             return None

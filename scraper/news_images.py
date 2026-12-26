@@ -262,6 +262,20 @@ INDUSTRY_TABLES = {
         (r"訪日|インバウンド|観光|旅行|travel|touris", "trip_ryokan retail_street air_port rail_station"),
         (r"株(?!式会社)|決算|ETF|投資家|stocks?\b|shares|investors|earnings", "chart1 chart2 newyork tokyo1"),
     ]], {}, "rail_station air_wing trip_ryokan rail_track air_port rail_bus air_wing2 tokyo2".split()),
+    "steel": ([(re.compile(p, re.I), v.split()) for p, v in [
+        (r"関税|無税枠|規制|制裁|不当廉売|ダンピング|tariff|quota|dumping|duties|sanction|lawsuit|court", "steel_coil steel_rail gavel port capitol"),
+        (r"トランプ|Trump|White House", "whitehouse capitol steel_coil steel_rail"),
+        (r"スクラップ|リサイクル|scrap|recycl", "steel_mill steel_rebar steel_rail"),
+        (r"電炉|electric arc|東京製鉄|共英|Nucor|ニューコア|Steel Dynamics", "steel_rebar steel_rail steel_mill steel_mill steel_coil"),
+        (r"高炉|製鉄所|blast furnace|steelworks", "steel_mill steel_mill steel_coil"),
+        (r"アルミ|alumini?um|UACJ|ＵＡＣＪ|日軽金|日本軽金属|Alcoa|アルコア|Hydro|Novelis", "steel_ingot"),
+        (r"銅|copper|亜鉛|zinc|Aurubis", "steel_mill steel_ingot"),
+        (r"鉄鉱石|原料炭|石炭|iron ore|coking coal|met(?:allurgical)? coal", "steel_ore"),
+        (r"鋼管|パイプ|pipe|tube|Tenaris|Vallourec", "steel_coil"),
+        (r"H形鋼|形鋼|鉄筋|鉄骨|建設|beam|rebar|construction", "steel_rebar steel_coil steel_rail"),
+        (r"株(?!式会社)|決算|投資家|stocks?\b|shares|investors|earnings|profit", "chart1 chart2 steel_mill steel_coil newyork"),
+        (r"鋼板|鋼材|薄板|厚板|値上げ|\bpric", "steel_coil steel_rail steel_rebar"),
+    ]], {}, "steel_mill steel_coil steel_coil steel_rail steel_mill steel_rebar steel_rebar steel_rail steel_coil".split()),
 }
 
 
