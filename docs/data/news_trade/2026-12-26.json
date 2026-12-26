@@ -2,6 +2,16 @@
  "date": "2026-12-26",
  "items": [
   {
+   "title": "Fifty years on the Clyde: The shipbuilder who refused to give up",
+   "url": "https://www.bbc.co.uk/news/articles/cq5y1n2vlm49o",
+   "source": "BBC",
+   "lang": "en",
+   "topic": "造船",
+   "companies": [],
+   "seen": "2026-12-26T12:00:00Z",
+   "others": []
+  },
+  {
    "title": "Coast Guard investigating cause of oil tanker collision off southwestern coast",
    "url": "https://www.koreaherald.com/article/10980541",
    "source": "The Korea Herald",
@@ -9,7 +19,9 @@
    "topic": "運賃・海運",
    "companies": [],
    "seen": "2026-12-26T04:30:00Z",
-   "others": [],
+   "others": [
+    "The Korea Times"
+   ],
    "ja": "韓国南西の沖で石油タンカーが衝突、海洋警察が原因を調査",
    "imp": 2
   },
