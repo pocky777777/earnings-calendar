@@ -1,5 +1,5 @@
-name: probe-steel4
-on: { push: { branches: [probe-steel4], paths: ["probe/*.py"] } }
+name: probe-steel5
+on: { push: { branches: [probe-steel5], paths: ["probe/*.py"] } }
 permissions: { contents: write }
 jobs:
   p:
