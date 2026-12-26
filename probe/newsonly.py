@@ -1,4 +1,6 @@
 from scraper import news
+from datetime import timedelta
+news.LOOKBACK=timedelta(days=7)
 from pathlib import Path
 import json
 cfg=news.load_config(); s=news.refresh(news.store_path("steel"),news.Rules(cfg,"steel"),True)
