@@ -1,7 +1,7 @@
 {
  "cursor": {
-  "en": "2026-12-27T15:45:00Z",
-  "ja": "2026-12-27T15:30:00Z"
+  "en": "2026-12-27T16:15:00Z",
+  "ja": "2026-12-27T16:00:00Z"
  },
  "items": [
   {
@@ -1974,7 +1974,39 @@
    "companies": [],
    "seen": "2026-12-27T15:00:00Z",
    "others": []
+  },
+  {
+   "title": "クレディセゾンに不正アクセス、個人情報流出か カード番号の流出は確認されず",
+   "url": "https://japan.cnet.com/article/35257077/",
+   "source": "CNET Japan",
+   "lang": "ja",
+   "topic": "攻撃・被害",
+   "companies": [
+    "8253"
+   ],
+   "seen": "2026-12-27T15:45:00Z",
+   "others": []
+  },
+  {
+   "title": "Vodafone says 'limited information about some customers' accessed in cyber-attack",
+   "url": "https://www.theguardian.com/business/2026/dec/27/vodafone-says-limited-information-about-some-customers-affected-by-cyber-attack",
+   "source": "The Guardian",
+   "lang": "en",
+   "topic": "攻撃・被害",
+   "companies": [],
+   "seen": "2026-12-27T16:00:00Z",
+   "others": []
+  },
+  {
+   "title": "Maybank2u SG hit by cyberattack; 1,160 customers affected",
+   "url": "https://www.businesstimes.com.sg/companies-markets/banking-finance/maybank-singapore-hit-cyberattack-unauthorised-fund-transfers-total-s227000",
+   "source": "The Business Times",
+   "lang": "en",
+   "topic": "攻撃・被害",
+   "companies": [],
+   "seen": "2026-12-27T16:15:00Z",
+   "others": []
   }
  ],
- "generated_at": "2026-12-27T15:36:20Z"
+ "generated_at": "2026-12-27T16:05:38Z"
 }

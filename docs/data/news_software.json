@@ -1,7 +1,7 @@
 {
  "cursor": {
-  "en": "2026-12-27T15:45:00Z",
-  "ja": "2026-12-27T15:30:00Z"
+  "en": "2026-12-27T16:15:00Z",
+  "ja": "2026-12-27T16:00:00Z"
  },
  "items": [
   {
@@ -466,7 +466,19 @@
    ],
    "seen": "2026-12-27T15:30:00Z",
    "others": []
+  },
+  {
+   "title": "Former Microsoft tester recalls the bugs that kept Windows printing on hold",
+   "url": "https://www.theregister.com/software/2026/12/27/former-microsoft-tester-recalls-the-bugs-that-kept-windows-printing-on-hold/5309834",
+   "source": "The Register",
+   "lang": "en",
+   "topic": "製品・企業",
+   "companies": [
+    "MSFT"
+   ],
+   "seen": "2026-12-27T16:00:00Z",
+   "others": []
   }
  ],
- "generated_at": "2026-12-27T15:36:42Z"
+ "generated_at": "2026-12-27T16:05:47Z"
 }
