@@ -36,9 +36,11 @@ def test_choose_checks_the_note_and_sorts_by_date():
 def test_posts_mark_estimates_and_fit_x():
     b = book(["2026-12-28", "2027-01-06", "2027-01-08"])
     start, end, evs = w.period(b)
-    x, yt = w.posts(b, "注目決算", start, end, 3, w.choose(b, evs, note("C0", "C1", "C2")))
+    x, reply, yt = w.posts(b, "注目決算", start, end, 3, w.choose(b, evs, note("C0", "C1", "C2")))
     assert "会社1HD※" in x and "※は予想日" in x and "会社1HD（予想）" in yt
-    assert "kessan/2027-01.html" in x and w.weight(x) <= w.X_LIMIT
+    assert "https://" not in x and "リプ" in x and w.weight(x) <= w.X_LIMIT
+    assert reply.endswith("https://hitokuchi-kessan.com/") and w.weight(reply) <= w.X_LIMIT
+    assert "kessan/2027-01.html" in yt
 
 
 def test_weight_counts_like_x():

@@ -200,7 +200,8 @@ def weight(text: str) -> int:
     return 23 * len(re.findall(r"https://[!-~]+", text)) + sum(2 if unicodedata.east_asian_width(c) in "WFA" else 1 for c in bare)
 
 
-def posts(b: k.Book, title: str, start: date, end: date, total: int, picks: list[tuple[dict, str]]) -> tuple[str, str]:
+def posts(b: k.Book, title: str, start: date, end: date, total: int, picks: list[tuple[dict, str]]) -> tuple[str, str, str]:
+    """Xの本文、Xのリプ、YouTubeの投稿文。Xは本文にURLを入れず、紹介文と一緒にリプへ載せる。"""
     # 「来週」のページは月曜に中身が入れ替わるので、あとから見ても合うように月のページへつなぐ
     ms = [(p.place(e).year, p.place(e).month) for e, _ in picks]
     url = f"{p.SITE}kessan/{k.file_of(max(sorted(set(ms)), key=ms.count))}"
@@ -212,16 +213,18 @@ def posts(b: k.Book, title: str, start: date, end: date, total: int, picks: list
     def x_text(per_day: int) -> str:
         rows = [when(d) + "・".join(short(b, e) + ("※" if mark(e) == "予想" else "") for e, _ in v[:per_day]) + ("ほか" if len(v) > per_day else "") for d, v in days.items()]
         star = ["※は予想日"] if any("※" in r for r in rows) else []
-        return "\n".join([head, "", *rows, *star, "", f"ほかの会社の日程はこちら（予定{total}社）", url])
+        return "\n".join([head, "", *rows, *star, "", "ほかの会社の日程はリプ欄のカレンダーから👇"])
 
     x = next((t for t in map(x_text, (7, 3, 2, 1)) if weight(t) <= X_LIMIT), None)
     if x is None:
         raise ValueError("Xの投稿文が280（全角140字）を超えます。会社を減らしてください")
+    reply = "\n".join(["「あの会社の決算、いつ？」がすぐわかる", f"📅{p.BRAND}", "", f"・日本と米国など{len(b.comp) // 500 * 500:,}社以上の決算日",
+                       "・配当の権利落ち日や株主優待も", "・無料、登録なし", "", p.SITE])
     yt = [head, f"この期間の決算発表は{total}社の予定。注目の{len(picks)}社をまとめました。", ""]
     for d, v in days.items():
         yt += [f"■ {when(d)}"] + [f"・{short(b, e)}（{mark(e)}）{point}" for e, point in v]
     yt += ["", "「予想」は、会社の発表前の目安の日付です。日付は日本時間。", f"全社の日程：{url}", "", "気になる会社はどれですか？ コメントで教えてください。", "※投資の助言ではありません。"]
-    return x, "\n".join(yt)
+    return x, reply, "\n".join(yt)
 
 
 def main() -> None:
@@ -249,15 +252,15 @@ def main() -> None:
     try:
         picks = choose(b, evs, note)
         title = note.get("title") or ("来週の注目決算" if (end - start).days < 7 else "2週間の注目決算")
-        x, yt = posts(b, title, start, end, len(evs), picks)
+        x, reply, yt = posts(b, title, start, end, len(evs), picks)
         a.out.mkdir(parents=True, exist_ok=True)
         shoot(html(b, title, start, end, len(evs), picks), a.out / "来週の注目決算.png")
         if a.publish:
             publish(a.out / "来週の注目決算.png", share_html(b, title, start, end, picks), title, start, end, picks)
     except ValueError as e:
         sys.exit(str(e))
-    (a.out / "投稿文.txt").write_text(f"――― X用 ―――\n{x}\n\n――― YouTube用 ―――\n{yt}\n", encoding="utf-8")
-    print(x, f"\n（Xの文字数 {weight(x)}/{X_LIMIT}）\n\n{yt}")
+    (a.out / "投稿文.txt").write_text(f"――― X用（本文） ―――\n{x}\n\n――― X用（リプ） ―――\n{reply}\n\n――― YouTube用 ―――\n{yt}\n", encoding="utf-8")
+    print(x, f"\n（Xの文字数 {weight(x)}/{X_LIMIT}）\n\n{reply}\n（リプの文字数 {weight(reply)}/{X_LIMIT}）\n\n{yt}")
 
 
 if __name__ == "__main__":
