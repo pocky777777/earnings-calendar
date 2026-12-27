@@ -299,6 +299,16 @@ def check_yutai(items: dict, companies: dict) -> list[str]:
                 bad.append(f"優待 {cid}: {k} がありません")
         if len(x.get("text", "")) > 60:
             bad.append(f"優待 {cid}: text は60字までにします")
+        try:
+            for w in x.get("when", []):
+                record_day(2027, w)
+        except ValueError:
+            bad.append(f"優待 {cid}: when の書き方が違います")
+        rows = x.get("rows", [])
+        if any(len(row) != len(x.get("head", [])) + 1 for row in rows):
+            bad.append(f"優待 {cid}: rows の列の数が head と合いません")
+        if rows and (rows[0][0] != x.get("shares") or [row[0] for row in rows] != sorted({row[0] for row in rows})):
+            bad.append(f"優待 {cid}: rows は shares の株数から、少ない順に書きます")
     return bad
 
 

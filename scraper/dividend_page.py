@@ -111,7 +111,7 @@ class Row:
             return f'<p class="dv-alert why"><b>高い理由</b>{p.esc(self.why["text"] if self.why else dv.reason(s, self.annual))}{src}</p>'
         return ""
 
-    def html(self, late: bool) -> str:
+    def html(self, late: bool, own: bool = False) -> str:
         c, s = self.c, self.s
         up = s.get("up", 0) if self.plan != "cut" else 0
         note = f' data-note="{p.esc(self.x["note"])}"' if self.x.get("note") else ""
@@ -124,10 +124,11 @@ class Row:
         year = f'{yen(self.annual)}<small>{"会社の予想" if self.year else "この1年の実績"}</small>' if self.annual else '<span class="muted">確認中</span>'
         pay = f"<small>次は{yen(self.pay)}</small>" if self.pay else ""
         gift = ""
+        link = f' <a href="dividend/{p.esc(c["id"])}.html">{"優待と配当をくわしく" if self.gift else "配当をくわしく"}</a>' if own else ""
         if self.gift:
             g = self.gift
             worth = f'年{g["value"]:,}円分' if g.get("value") else "金額にできない優待"
-            gift = f'<p class="dv-gift"><b>優待</b>{p.esc(g["text"])}<small>{g["shares"]:,}株・{worth}{"・" + p.esc(g["cond"]) if g.get("cond") else ""}</small></p>'
+            gift = f'<p class="dv-gift"><b>優待</b>{p.esc(g["text"])}<small>{g["shares"]:,}株・{worth}{"・" + p.esc(g["cond"]) if g.get("cond") else ""}</small>{link}</p>'
         return (f'<li{" class=late" if late else ""} data-id="{p.esc(c["id"])}" data-tags="{" ".join(self.tags)}" data-ind="{c.get("industry", "chip")}" data-r="{r:.4f}" data-t="{t:.4f}" data-up="{up}" '
                 f'data-swing="{s["swing"] if s.get("times", 0) >= dv.MIN_TIMES else 9}"{src}{note}>'
                 f'<div class="dv-name"><a href="c/{p.esc(c["id"])}.html">{p.esc(c["name"])}</a><span class="muted small">{p.esc(c["id"])}・{name}</span>{marks}</div>'
@@ -152,7 +153,7 @@ def rows(data: dict, today: date, items: dict, stats: dict, gifts: dict | None =
 KNOWN = "2914 1605 4452 2503 8267 3086 8306 8058 9432 7203".split()   # はじめの説明で名前を出す、よく知られた会社
 
 
-def page(rs: list[Row], price_day: str) -> str:
+def page(rs: list[Row], price_day: str, own: set[str] = frozenset()) -> str:
     groups: dict[str, list[Row]] = {}
     for r in rs:
         groups.setdefault(r.key, []).append(r)
@@ -174,7 +175,7 @@ def page(rs: list[Row], price_day: str) -> str:
       <section class="dv-group" data-key="{k}" aria-labelledby="d{k}"{"" if i == 0 else " hidden"}><div class="dv-head"><h2 id="d{k}">{when_name(g[0].record)}の配当</h2>
         <p><b>{md(g[0].last)}</b>権利付き最終日 <span class="dv-left" data-days-to="{k}"></span></p><p><b>{md(g[0].ex)}</b>権利落ち日</p></div>
         <div class="dv-cols" aria-hidden="true"><span>会社</span><span class="dv-rh">利回り</span><span>年間の配当</span><span>配当の推移</span><span>前後の揺れ</span><span>戻るまで</span><span></span></div>
-        <ul class="dv-list">{"".join(r.html(n >= SHOW) for n, r in enumerate(g))}</ul>
+        <ul class="dv-list">{"".join(r.html(n >= SHOW, r.c["id"] in own) for n, r in enumerate(g))}</ul>
         <button type="button" class="dv-all"{" hidden" if len(g) <= SHOW else ""}>残りの{len(g) - SHOW}社も見る</button></section>""" for i, (k, g) in enumerate(groups.items()))
     explain = "".join(f"<dt>{n}</dt><dd>{p.esc(t)}。</dd>" for _, n, t in FILTERS)
     faq = [
@@ -227,8 +228,9 @@ def page(rs: list[Row], price_day: str) -> str:
     </div>""")
 
 
-def panel(r: Row) -> str:
-    """会社ページの横に出す枠。"""
+def panel(r: Row, own: bool = False) -> str:
+    """会社ページの横に出す枠。own は、会社ごとの配当・優待のページがあるか。"""
+    link = f'<p><a href="../dividend/{p.esc(r.c["id"])}.html">{p.esc(r.c["name"])}の{"優待の内容と" if r.gift else ""}権利落ち日をくわしく</a></p>' if own else ""
     amount = f"<p>1株 <b>{yen(r.pay)}</b>（会社の予想）{'・決算後の額は確認中' if r.stale else ''}</p>" if r.pay else ""
     rate = f"<p>利回り <b>{percent(r.rate)}</b>（{'会社の予想' if r.year else 'この1年の実績'}・{int(r.s['price_day'][5:7])}/{int(r.s['price_day'][8:])}の終値）</p>" if r.rate else ""
     up = r.s.get("up", 0)
@@ -237,7 +239,7 @@ def panel(r: Row) -> str:
     return f"""
         <section class="panel" aria-labelledby="dv-h">
           <div class="panel-head"><h2 id="dv-h">次の配当の権利</h2></div>
-          <div class="next-body"><p>権利付き最終日 <b>{md(r.last)}</b><br>権利落ち日 {md(r.ex)}</p>{amount}{rate}{more}{r.alerts()}{gift}
+          <div class="next-body"><p>権利付き最終日 <b>{md(r.last)}</b><br>権利落ち日 {md(r.ex)}</p>{amount}{rate}{more}{r.alerts()}{gift}{link}
             <p class="small"><a href="../{FILE}?key={r.key}">権利落ち日カレンダーで比べる</a></p></div>
         </section>"""
 
@@ -251,8 +253,8 @@ def load_rows(data: dict, today: date, docs: Path) -> tuple[list[Row], str]:
     return rs, max((s["price_day"] for s in stats.values()), default="")
 
 
-def build(rs: list[Row], price_day: str, docs: Path) -> bool:
+def build(rs: list[Row], price_day: str, docs: Path, own: set[str] = frozenset()) -> bool:
     if not rs:
         return False
-    (docs / FILE).write_text(page(rs, price_day), encoding="utf-8")
+    (docs / FILE).write_text(page(rs, price_day, own), encoding="utf-8")
     return True

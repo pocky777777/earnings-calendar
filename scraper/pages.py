@@ -33,7 +33,7 @@ YOUTUBE = "https://www.youtube.com/@hitokuchi_kessan"
 X_URL = "https://x.com/hitokuchikessan"
 ANALYSIS = DOCS / "data" / "analysis.json"   # 決算の解説（毎週月曜に更新。scraper/analysis.py が作る）
 MORE = DOCS / "data" / "analysis_more.json"   # 半導体以外の業種の決算の解説 {業種: {updated, items, sources}}。形は analysis.json と同じ
-ASSET_V = "20261227a"   # style.css を変えたら上げる（ブラウザの古いキャッシュを使わせないため。docs/index.html も同じ値に）
+ASSET_V = "20261227b"   # style.css を変えたら上げる（ブラウザの古いキャッシュを使わせないため。docs/index.html も同じ値に）
 # AdSense のコード。全ページの head に入れる（docs/index.html は手書きで同じもの、docs/ads.txt も同じIDに）。
 # my.html だけは入れない。共有リンク（my.html#c=7203,NVDA）に会社のコードが入り、外部に送らないと決めているため
 ADSENSE = '<script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-8999542425749563" crossorigin="anonymous"></script>'
@@ -330,6 +330,8 @@ def industry_switch(path: str, industry: str, depth: str) -> str:
 def menu_here(path: str, industry: str) -> str:
     """そのページが、メニューか2つのカレンダーのどれに当たるか。"""
     here = section_of(path, industry) if industry else path
+    if path.startswith("dividend/"):
+        return "dividend.html"   # 会社ごとの配当・優待のページ
     if path in ("kessan/today.html", "kessan/tomorrow.html"):
         return "kessan/today.html"
     if here in ("week.html", "pipeline.html", "guide.html") or path.startswith("kessan/"):
@@ -1848,9 +1850,11 @@ def build(data: dict, today: date, out: Path = OUT, docs: Path = DOCS, results: 
     flashes = flash.build(data, results or {}, docs)
     latest_flash = {f["company"]: f for f in reversed(flashes)}
     written = [docs / "flash" / f"{flash.key(f)}.html" for f in flashes]
-    from scraper import dividend_page   # 同じ理由で、ここで読む
+    from scraper import dividend_company, dividend_page   # 同じ理由で、ここで読む
     rights, price_day = dividend_page.load_rows(data, today, docs)
-    right_of = {r.c["id"]: dividend_page.panel(r) for r in rights}
+    own_right = [r for r in rights if dividend_company.wanted(r, docs)]   # 配当・優待のページを作る会社
+    right_ids = {r.c["id"] for r in own_right}
+    right_of = {r.c["id"]: dividend_page.panel(r, r.c["id"] in right_ids) for r in rights}
     ids = []
     members = {i: only(data, i) for i in INDUSTRY_NAV}   # 業種ごとの会社（両方に載る会社は両方に入る）
     everything = all_analysis(analysis, more)
@@ -1940,9 +1944,12 @@ def build(data: dict, today: date, out: Path = OUT, docs: Path = DOCS, results: 
         written.append(docs / "picks.html")
     days = Counter(r.last.isoformat() for r in rights if r.last >= today)
     (docs / "data" / "next.json").write_text(json.dumps(next_days(data, sorted(days.items()), today)) + "\n", encoding="utf-8")
-    if dividend_page.build(rights, price_day, docs):   # 権利落ち日カレンダー
+    if dividend_page.build(rights, price_day, docs, right_ids):   # 権利落ち日カレンダー
         pages.append(dividend_page.FILE)
         written.append(docs / dividend_page.FILE)
+        made = dividend_company.build(own_right, nexts, today, docs)   # 会社ごとの配当・優待のページ
+        pages += made
+        written += [docs / x for x in made]
     if guides:
         from scraper import guides as gd   # guides.py もこのファイルの部品を使うので、ここで読む
         made = gd.build(guides, {c["id"]: c["name"] for c in data["companies"]}, nexts, docs)

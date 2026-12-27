@@ -1146,6 +1146,19 @@ a.btn-analysis, a.btn-analysis:hover { color: #fff; }
 .dv-list .dv-cut { color: var(--blue); }
 .dv-more { min-height: 44px; padding: 4px 8px; border: 1px solid var(--line); border-radius: 6px; background: var(--surface); color: var(--navy); font-size: 14px; }
 .dv-more[aria-expanded="true"] { background: var(--soft); }
+/* 会社ごとの配当・優待のページ（docs/dividend/） */
+.dc-table { width: 100%; margin-top: 8px; border-collapse: collapse; font-variant-numeric: tabular-nums; }
+.dc-table :is(th, td) { padding: 10px 14px 10px 0; border-bottom: 1px solid var(--line); text-align: left; vertical-align: middle; line-height: 1.6; }
+.dc-table thead th { font-size: 14px; font-weight: 400; color: var(--muted); }
+.dc-table tbody th { font-weight: 400; white-space: nowrap; }
+.dc-table :is(th, td) small { display: block; font-size: 13px; font-weight: 400; color: var(--muted); }
+.dc-table .up { color: var(--red); }
+.dc-table .down { color: var(--blue); }
+.dc-peers li { display: block; }
+.dc-peers span { display: block; }
+.dc-bar { width: 45%; }
+.dc-bar i { display: block; height: 12px; border-radius: 2px; background: #7d93c4; }
+.dc-bar .n { background: #c3cee6; }
 .dv-gift, .dv-alert { grid-column: 1 / -1; margin: 6px 0 0; font-size: 14px; line-height: 1.6; }
 .dv-gift b, .dv-alert b { margin-right: 8px; padding: 1px 7px; border-radius: 4px; font-size: 13px; background: var(--soft); color: var(--navy); }
 .dv-list .dv-gift small { display: inline; margin-left: 8px; }

@@ -123,3 +123,28 @@ def test_high_yield_needs_company_forecast():
     assert "hold" not in dv.merge({}, {}, {"9999": s}, (), ["9999"])["9999"]
     assert "hold" not in dv.merge({}, {}, {"9999": {**s, "price": 2000.0}})["9999"]
     assert dv.reason(s, 53.0) == "年間の配当が3年前の1.9倍に増えています"
+
+
+def test_company_page_answers_when_gift_and_dividend_days_differ():
+    from scraper import dividend_company as dc
+    c = {"id": "9999", "name": "テスト", "market": "JP", "industry": "bank"}
+    x = {"when": ["3", "9"], "end": "3", "pay": {}, "year": 100, "fy": 2027, "source": "https://example.com", "checked": "2026-12-26"}
+    g = {"text": "クオカード 1,000円分", "shares": 200, "value": 1000, "when": ["12"], "head": ["内容"], "rows": [[200, "1,000円分"]], "source": "https://example.com", "checked": "2026-12-26"}
+    r = page.Row(c, x, {"price": 1000.0, "price_day": "2026-12-25"}, [], date(2027, 1, 5), g)
+    days = dc.upcoming(r, date(2027, 1, 5))
+    assert [d["what"] for d in days] == [["配当"], ["配当"], ["優待"]]
+    text = dc.answer_text(r, days)
+    assert "次の権利落ち日は2027年3月30日（火）" in text and "株主優待の次の権利付き最終日は2027年12月28日" in text
+    h = dc.page(r, [], None, date(2027, 1, 5))
+    assert "200株以上" in h and "約200,000円" in h and "None" not in h
+    title, _ = dc.head_text(r, days)
+    assert title.startswith("テストの権利落ち日はいつ？株主優待の内容と利回り")
+
+
+def test_every_known_gift_has_its_own_page():
+    """優待を載せた会社は、カレンダーに出ていれば必ず会社ごとのページがあり、サイトマップにも入る。"""
+    sm = (ROOT / "docs" / "sitemap.xml").read_text(encoding="utf-8")
+    cal = (ROOT / "docs" / "dividend.html").read_text(encoding="utf-8")
+    for cid in dv.load(dv.YUTAI):
+        if f'data-id="{cid}"' in cal:
+            assert f"/dividend/{cid}.html</loc>" in sm and f'href="dividend/{cid}.html"' in cal, cid
