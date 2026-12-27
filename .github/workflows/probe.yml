@@ -1,0 +1,19 @@
+name: probe-yutai2
+on: { push: { branches: [probe-yutai2], paths: ["scripts/probe_*.py"] } }
+permissions: { contents: write }
+jobs:
+  p:
+    runs-on: ubuntu-latest
+    timeout-minutes: 40
+    strategy: { fail-fast: false, matrix: { n: [0,1,2,3,4,5,6,7,8,9] } }
+    steps:
+      - uses: actions/checkout@v4
+        with: { ref: probe-yutai2 }
+      - uses: actions/setup-python@v5
+        with: { python-version: "3.12" }
+      - run: pip install -q -r requirements.txt && python -m playwright install --with-deps chromium && mkdir -p out
+      - run: timeout 2000 python -m scripts.probe_y2 ${{ matrix.n }}/10 || true
+      - run: |
+          git config user.name bot; git config user.email bot@users.noreply.github.com
+          git add out; git commit -qm "out ${{ matrix.n }}" || exit 0
+          for i in 1 2 3 4 5 6 7 8; do git pull -q --rebase origin probe-yutai2 && git push -q origin HEAD:probe-yutai2 && exit 0; sleep $((RANDOM % 6 + 2)); done
