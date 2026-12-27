@@ -1155,7 +1155,7 @@ a.btn-analysis, a.btn-analysis:hover { color: #fff; }
 .dc-table .up { color: var(--red); }
 .dc-table .down { color: var(--blue); }
 .dc-peers li { display: block; }
-.dc-peers span { display: block; }
+.peer-list.dc-peers li > span { display: block; white-space: normal; }
 .dc-bar { width: 45%; }
 .dc-bar i { display: block; height: 12px; border-radius: 2px; background: #7d93c4; }
 .dc-bar .n { background: #c3cee6; }
