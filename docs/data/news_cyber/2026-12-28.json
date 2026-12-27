@@ -9,7 +9,8 @@
    "topic": "攻撃・被害",
    "companies": [],
    "seen": "2026-12-27T21:30:00Z",
-   "others": []
+   "others": [],
+   "imp": 1
   },
   {
    "title": "Vodafone says cyberattack affected 'limited information about some customers'",
@@ -19,7 +20,8 @@
    "topic": "攻撃・被害",
    "companies": [],
    "seen": "2026-12-27T18:45:00Z",
-   "others": []
+   "others": [],
+   "imp": 1
   },
   {
    "title": "Maybank Singapore hit by cyberattack; unauthorised fund transfers total $227,000",
@@ -29,7 +31,9 @@
    "topic": "攻撃・被害",
    "companies": [],
    "seen": "2026-12-27T18:15:00Z",
-   "others": []
+   "others": [],
+   "ja": "メイバンク・シンガポールにサイバー攻撃、不正送金は計22万7,000ドル",
+   "imp": 2
   },
   {
    "title": "Hackers strike new targets in Asia on holiday weekend",
@@ -39,7 +43,8 @@
    "topic": "攻撃・被害",
    "companies": [],
    "seen": "2026-12-27T17:00:00Z",
-   "others": []
+   "others": [],
+   "imp": 1
   },
   {
    "title": "Popular torrent site EZTV hijacked with Windows malware — 498 of 500 tested listings affected, some antivirus tools fail to flag it",
@@ -49,7 +54,8 @@
    "topic": "攻撃・被害",
    "companies": [],
    "seen": "2026-12-27T16:45:00Z",
-   "others": []
+   "others": [],
+   "imp": 1
   },
   {
    "title": "Maybank2u SG hit by cyberattack; 1,160 customers affected",
@@ -59,7 +65,8 @@
    "topic": "攻撃・被害",
    "companies": [],
    "seen": "2026-12-27T16:15:00Z",
-   "others": []
+   "others": [],
+   "imp": 1
   },
   {
    "title": "Vodafone says 'limited information about some customers' accessed in cyber-attack",
@@ -69,7 +76,9 @@
    "topic": "攻撃・被害",
    "companies": [],
    "seen": "2026-12-27T16:00:00Z",
-   "others": []
+   "others": [],
+   "ja": "ボーダフォン、サイバー攻撃で「一部顧客の限られた情報」に不正アクセス",
+   "imp": 2
   },
   {
    "title": "クレディセゾンに不正アクセス、個人情報流出か カード番号の流出は確認されず",
@@ -81,7 +90,8 @@
     "8253"
    ],
    "seen": "2026-12-27T15:45:00Z",
-   "others": []
+   "others": [],
+   "imp": 2
   },
   {
    "title": "Recent data breaches aided by AI-enabled tools: SPF, CSA",
@@ -91,7 +101,26 @@
    "topic": "AI・量子",
    "companies": [],
    "seen": "2026-12-27T15:00:00Z",
-   "others": []
+   "others": [],
+   "imp": 1
   }
- ]
+ ],
+ "digest": {
+  "updated_at": "2026-12-27T23:02:51Z",
+  "points": [
+   {
+    "title": "クレディセゾンに不正アクセス、認証用トークンなど5,919件漏えいのおそれ",
+    "body": "クレディセゾンは27日、社内の監視システムが不正アクセスを受け、認証用のトークンなど5,919件と、顧客の識別番号1,562人分などが漏れたおそれがあると発表しました。カード番号や暗証番号の漏えいは確認されていません。対象の利用者には28日以降、メールなどで個別に知らせます。",
+    "companies": [
+     "8253"
+    ],
+    "links": [
+     {
+      "source": "情報漏洩のニュース（ロケットボーイズ）",
+      "url": "https://rocket-boys.co.jp/security-measures-lab/credit-saison-monitoring-system-cyberattack-log-data-breach-5919-tokens-20261227/"
+     }
+    ]
+   }
+  ]
+ }
 }

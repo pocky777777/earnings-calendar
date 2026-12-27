@@ -2,6 +2,18 @@
  "date": "2026-12-28",
  "items": [
   {
+   "title": "「PayPay」で最大20％還元、福岡県みやま市で2027年2月に",
+   "url": "https://k-tai.watch.impress.co.jp/docs/news/2168300.html",
+   "source": "Impress Watch",
+   "lang": "ja",
+   "topic": "カード・決済",
+   "companies": [
+    "PAYP"
+   ],
+   "seen": "2026-12-27T23:00:00Z",
+   "others": []
+  },
+  {
    "title": "S'pore investors, home owners can look to upcoming Fed minutes for clues on further rate hikes",
    "url": "https://www.straitstimes.com/business/companies-markets/singapore-investors-home-owners-can-look-to-fed-minutes-for-clues-on-further-rate-hikes",
    "source": "The Straits Times",
@@ -9,7 +21,9 @@
    "topic": "金利・中央銀行",
    "companies": [],
    "seen": "2026-12-27T22:45:00Z",
-   "others": []
+   "others": [],
+   "ja": "シンガポールの投資家と住宅所有者、追加利上げの手がかりは近く出るFRB議事要旨に",
+   "imp": 1
   },
   {
    "title": "クレディセゾンに不正アクセス、個人情報流出か カード番号の流出は確認されず",
@@ -21,7 +35,8 @@
     "8253"
    ],
    "seen": "2026-12-27T15:45:00Z",
-   "others": []
+   "others": [],
+   "imp": 2
   },
   {
    "title": "三井住友ＦＧが印イエス銀買収へ 株式過半取得、取引拡大",
@@ -36,7 +51,39 @@
    "others": [
     "shikoku-np.co.jp",
     "福島民友新聞"
-   ]
+   ],
+   "imp": 3
   }
- ]
+ ],
+ "digest": {
+  "updated_at": "2026-12-27T23:02:51Z",
+  "points": [
+   {
+    "title": "三井住友FG、インドのイエス銀行を買収へ。株式の過半数を取得",
+    "body": "三井住友フィナンシャルグループが、インドのイエス銀行の株式の過半数を取得する方向で調整していると、共同通信が27日に報じました。数千億円規模の増資を引き受けるなどして、いまの24.9%から60%台への引き上げを目指すとされます。イエス銀行は30日に、増資を議論する取締役会を開きます。",
+    "companies": [
+     "8316"
+    ],
+    "links": [
+     {
+      "source": "熊本日日新聞（共同通信）",
+      "url": "https://kumanichi.com/articles/2073572"
+     }
+    ]
+   },
+   {
+    "title": "クレディセゾンに不正アクセス、認証用トークンなど5,919件漏えいのおそれ",
+    "body": "クレディセゾンは27日、社内の監視システムが不正アクセスを受け、認証用のトークンなど5,919件と、顧客の識別番号1,562人分などが漏れたおそれがあると発表しました。カード番号や暗証番号の漏えいは確認されていません。対象の利用者には28日以降、メールなどで個別に知らせます。",
+    "companies": [
+     "8253"
+    ],
+    "links": [
+     {
+      "source": "情報漏洩のニュース（ロケットボーイズ）",
+      "url": "https://rocket-boys.co.jp/security-measures-lab/credit-saison-monitoring-system-cyberattack-log-data-breach-5919-tokens-20261227/"
+     }
+    ]
+   }
+  ]
+ }
 }

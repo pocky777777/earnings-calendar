@@ -9,7 +9,9 @@
    "topic": "規制・政策",
    "companies": [],
    "seen": "2026-12-27T22:45:00Z",
-   "others": []
+   "others": [],
+   "ja": "トランプ氏が署名しない半導体輸出規制法案、成立へ",
+   "imp": 3
   },
   {
    "title": "Trump says he will not sign bill that puts tight limits on AI chip exports",
@@ -19,7 +21,9 @@
    "topic": "規制・政策",
    "companies": [],
    "seen": "2026-12-27T22:15:00Z",
-   "others": []
+   "others": [],
+   "ja": "トランプ氏、AI半導体の輸出を厳しく制限する法案に署名しないと表明",
+   "imp": 3
   },
   {
    "title": "印西市長への不信がリコール運動に発展 データセンター建設計画、反対住民は「市長は対応力を欠いている」",
@@ -29,7 +33,8 @@
    "topic": "データセンター・電力",
    "companies": [],
    "seen": "2026-12-27T21:00:00Z",
-   "others": []
+   "others": [],
+   "imp": 2
   },
   {
    "title": "Data centers defined 2026, but they defined one county for much longer.",
@@ -39,7 +44,8 @@
    "topic": "データセンター・電力",
    "companies": [],
    "seen": "2026-12-27T20:00:00Z",
-   "others": []
+   "others": [],
+   "imp": 1
   },
   {
    "title": "China's DeepSeek, Moonshot AI adopt Huawei chips to cut Nvidia reliance",
@@ -51,7 +57,9 @@
     "NVDA"
    ],
    "seen": "2026-12-27T18:30:00Z",
-   "others": []
+   "others": [],
+   "ja": "中国のDeepSeekとMoonshot AI、ファーウェイ製半導体を採用 エヌビディア依存を減らす",
+   "imp": 3
   },
   {
    "title": "SK Hynix launches next-gen chip mass production",
@@ -63,7 +71,9 @@
     "SKHY"
    ],
    "seen": "2026-12-27T17:00:00Z",
-   "others": []
+   "others": [],
+   "ja": "SKハイニックス、次世代半導体の量産を開始",
+   "imp": 2
   },
   {
    "title": "Nvidia plans to become a frontier model company, will rent out AI hardware and monitor chips for decades — Jensen Huang eyes massive recurring revenue while rivaling top customers",
@@ -75,7 +85,9 @@
     "NVDA"
    ],
    "seen": "2026-12-27T16:30:00Z",
-   "others": []
+   "others": [],
+   "ja": "エヌビディア、最先端AIモデルの会社を目指す AI機器を貸し出し、半導体を数十年監視へ ファンCEOは巨額の継続収入を狙い、大口顧客とも競合",
+   "imp": 3
   },
   {
    "title": "Santa Claus rally hopes collide with chip export concerns. How we're positioning our portfolio",
@@ -85,7 +97,56 @@
    "topic": "株価・決算",
    "companies": [],
    "seen": "2026-12-27T16:00:00Z",
-   "others": []
+   "others": [],
+   "imp": 1
   }
- ]
+ ],
+ "digest": {
+  "updated_at": "2026-12-27T23:02:51Z",
+  "points": [
+   {
+    "title": "米国のAI半導体の輸出規制法案、大統領の署名なしで1月1日に成立へ",
+    "body": "トランプ大統領は27日、AI向けなどの先端半導体の輸出規制を強める法案に署名しないと表明しました。拒否はしないため、1月1日に法律になる見通しです。エヌビディアの「Blackwell」の中国への販売を禁じ、製造装置の輸出では同盟国との連携を強める内容で、日本の装置会社にも関わる可能性があります。",
+    "companies": [
+     "NVDA",
+     "AMAT",
+     "LRCX",
+     "8035"
+    ],
+    "links": [
+     {
+      "source": "PBS News",
+      "url": "https://www.pbs.org/newshour/politics/trump-says-he-wont-sign-ai-chips-export-control-bill-but-it-can-become-law-without-him"
+     }
+    ]
+   },
+   {
+    "title": "エヌビディア、AI機器を「売る」から「貸す」形へ。自社のAIモデルにも力",
+    "body": "エヌビディアのジェンスン・ファンCEOがポッドキャストで、AI機器を売り切らず、自社で持ったまま貸し出す考えを示しました。機器の行方を廃棄まで長く見守り、継続して入る収入を大きくするねらいです。最先端のAIモデルを作る会社になるとも話していて、顧客のAI企業と競う場面が増えそうです。",
+    "companies": [
+     "NVDA"
+    ],
+    "links": [
+     {
+      "source": "Tom's Hardware",
+      "url": "https://www.tomshardware.com/tech-industry/artificial-intelligence/nvidia-plans-to-become-a-frontier-model-company-will-rent-out-ai-hardware-and-monitor-chips-for-decades-jensen-huang-eyes-massive-recurring-revenue-while-rivaling-top-customers"
+     }
+    ]
+   },
+   {
+    "title": "SKハイニックスの米国上場分、韓国の株価より約4割高い状態が続く",
+    "body": "SKハイニックスが米国に上場しているADR（預託証券）は、12月の平均で韓国の株価より約40.8%高く取引されています。11月の43.8%からは少し縮みました。TSMCの差は過去1年の平均で約18%で、それと比べても大きな開きです。",
+    "companies": [
+     "SKHY",
+     "TSM"
+    ],
+    "links": [
+     {
+      "source": "The Korea Times",
+      "url": "https://www.koreatimes.co.kr/economy/20261227/korea-discount-keeps-sk-hynix-adrs-trading-at-premium"
+     }
+    ]
+   }
+  ]
+ }
 }
