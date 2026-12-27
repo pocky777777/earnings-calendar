@@ -1,7 +1,7 @@
 {
  "cursor": {
-  "en": "2026-12-27T01:30:00Z",
-  "ja": "2026-12-27T01:15:00Z"
+  "en": "2026-12-27T03:30:00Z",
+  "ja": "2026-12-27T03:15:00Z"
  },
  "items": [
   {
@@ -4644,7 +4644,61 @@
    "companies": [],
    "seen": "2026-12-26T21:15:00Z",
    "others": []
+  },
+  {
+   "title": "Chips lose their shine as medical schools regain ground",
+   "url": "https://www.koreaherald.com/article/10980797",
+   "source": "The Korea Herald",
+   "lang": "en",
+   "topic": "製品・企業",
+   "companies": [],
+   "seen": "2026-12-27T02:00:00Z",
+   "others": []
+  },
+  {
+   "title": "'I let you down': Nvidia CEO Jensen Huang apologizes to staff and pledges sweeping new security controls after a turbulent month",
+   "url": "https://www.techradar.com/pro/the-last-several-weeks-have-been-incredibly-difficult-for-you-and-humbling-for-me-i-let-you-down-nvidia-ceo-jensen-huang-tells-employees-he-will-work-tirelessly-to-rebuild-trust-in-2027",
+   "source": "TechRadar",
+   "lang": "en",
+   "topic": "製品・企業",
+   "companies": [
+    "NVDA"
+   ],
+   "seen": "2026-12-27T02:15:00Z",
+   "others": []
+  },
+  {
+   "title": "China's push to build its own AI chip supply chain faces a critical test in 2028",
+   "url": "https://www.businesstimes.com.sg/international/global/chinas-push-build-its-own-ai-chip-supply-chain-faces-critical-test-2028",
+   "source": "The Business Times",
+   "lang": "en",
+   "topic": "製品・企業",
+   "companies": [],
+   "seen": "2026-12-27T02:30:00Z",
+   "others": []
+  },
+  {
+   "title": "Korean retail margin debt rises yet again despite foreign chip selloff",
+   "url": "https://www.koreaherald.com/article/10980840",
+   "source": "The Korea Herald",
+   "lang": "en",
+   "topic": "株価・決算",
+   "companies": [],
+   "seen": "2026-12-27T02:45:00Z",
+   "others": []
+  },
+  {
+   "title": "SK hynix begins mass production of HBM4E",
+   "url": "https://www.koreaherald.com/article/10980844",
+   "source": "The Korea Herald",
+   "lang": "en",
+   "topic": "メモリ",
+   "companies": [
+    "SKHY"
+   ],
+   "seen": "2026-12-27T03:00:00Z",
+   "others": []
   }
  ],
- "generated_at": "2026-12-27T01:27:52Z"
+ "generated_at": "2026-12-27T03:30:53Z"
 }
