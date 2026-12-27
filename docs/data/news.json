@@ -1,29 +1,9 @@
 {
  "cursor": {
-  "en": "2026-12-27T11:30:00Z",
-  "ja": "2026-12-27T11:30:00Z"
+  "en": "2026-12-27T13:45:00Z",
+  "ja": "2026-12-27T13:30:00Z"
  },
  "items": [
-  {
-   "title": "What does Trump's 'made in China' remark expose about US chip export policy?",
-   "url": "https://www.digitimes.com/news/a20261220VL201/policy-chips-taiwan-donald-trump-entity-list.html",
-   "source": "DIGITIMES",
-   "lang": "en",
-   "topic": "規制・政策",
-   "companies": [],
-   "seen": "2026-12-20T11:45:00Z",
-   "others": []
-  },
-  {
-   "title": "Grist report warns 130 AI data center gas plants in US could rival Canada's entire 2024 emissions — 56 added in eight months, highlighting calls for geothermal and small modular reactors",
-   "url": "https://www.tomshardware.com/tech-industry/data-centers/grist-report-warns-130-ai-data-center-gas-plants-in-us-could-rival-canadas-entire-2024-emissions-56-added-in-eight-months-highlighting-calls-for-geothermal-and-small-modular-reactors",
-   "source": "Tom's Hardware",
-   "lang": "en",
-   "topic": "データセンター・電力",
-   "companies": [],
-   "seen": "2026-12-20T12:15:00Z",
-   "others": []
-  },
   {
    "title": "AMD runs DeepSeek's massive 763-billion-parameter AI model on a single 192GB Ryzen chip by keeping a 135GB lookup table on the SSD — hits up to 32 tokens per second with a drafter",
    "url": "https://www.tomshardware.com/tech-industry/artificial-intelligence/amd-runs-deepseeks-massive-763-billion-parameter-flash-ai-model-on-a-single-192gb-ryzen-chip-by-keeping-a-135gb-lookup-table-on-the-ssd-hits-up-to-32-tokens-per-second-with-a-drafter",
@@ -4731,7 +4711,29 @@
    ],
    "seen": "2026-12-27T09:15:00Z",
    "others": []
+  },
+  {
+   "title": "SK hynix's HBM4E Memory Enters Mass Production Early With 8-Hi Design That Stacks 32 GB Capacity, 16 Gbps+ Pin Speeds & 20% Better Power Efficiency",
+   "url": "https://wccftech.com/sk-hynix-hbm4e-memory-enters-mass-production-8-hi-16-gbps/",
+   "source": "Wccftech",
+   "lang": "en",
+   "topic": "メモリ",
+   "companies": [
+    "SKHY"
+   ],
+   "seen": "2026-12-27T11:45:00Z",
+   "others": []
+  },
+  {
+   "title": "India's AI data centre boom hits a crossroads as officials urge states to weigh costs",
+   "url": "https://www.straitstimes.com/asia/south-asia/indias-ai-data-centre-boom-hits-a-crossroads-as-officials-urge-states-to-weigh-costs",
+   "source": "The Straits Times",
+   "lang": "en",
+   "topic": "データセンター・電力",
+   "companies": [],
+   "seen": "2026-12-27T13:15:00Z",
+   "others": []
   }
  ],
- "generated_at": "2026-12-27T11:34:25Z"
+ "generated_at": "2026-12-27T13:35:11Z"
 }
