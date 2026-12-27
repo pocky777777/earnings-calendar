@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-21",
+ "updated": "2026-12-28",
  "items": [
   {
    "id": "sam3",
@@ -271,7 +271,9 @@
    "name": "テキサス・インスツルメンツ（7〜9月）",
    "when": "米国 10/21（水）大引け後 → 日本 10/22",
    "kind": "earnings",
-   "companies": [],
+   "companies": [
+    "TXN"
+   ],
    "done": true,
    "watch": [
     "工場の機械・自動車向け半導体の回復"
@@ -1809,7 +1811,7 @@
    "id": "tsmc4",
    "date": "2027-01-15",
    "name": "TSMC（10〜12月の決算）",
-   "when": "台湾 1/14（木）ごろ午後（例年 1月中旬の木曜）→ 日本 1/15ごろ",
+   "when": "台湾 1/14（木）14:00（日本時間 15:00）→ 日本 1/15（金）",
    "kind": "earnings",
    "companies": [
     "TSM"
@@ -1929,7 +1931,9 @@
    "name": "テキサス・インスツルメンツ（10〜12月）",
    "when": "米国 1/26（火）ごろ 大引け後（例年 1月下旬）→ 日本 1/27ごろ",
    "kind": "earnings",
-   "companies": [],
+   "companies": [
+    "TXN"
+   ],
    "done": false,
    "watch": [
     "工場の機械・自動車向け半導体の回復が続くか"
@@ -1947,6 +1951,80 @@
       }
      ],
      "reason": "産業・自動車向けのアナログ・パワー半導体"
+    }
+   ]
+  },
+  {
+   "id": "advt4",
+   "date": "2027-01-28",
+   "name": "アドバンテスト（4〜12月）",
+   "when": "日本 1/27（水）15:30 → 1/28（木）",
+   "kind": "earnings",
+   "companies": [
+    "6857"
+   ],
+   "done": false,
+   "watch": [
+    "AI向けの検査装置の受注",
+    "通期の予想の修正"
+   ],
+   "impact": [
+    {
+     "names": [
+      {
+       "name": "アドバンテスト",
+       "id": "6857"
+      }
+     ],
+     "reason": "本体"
+    },
+    {
+     "names": [
+      {
+       "name": "東京エレクトロン",
+       "id": "8035"
+      },
+      {
+       "name": "ディスコ",
+       "id": "6146"
+      }
+     ],
+     "reason": "AI向けの装置の需要の見方"
+    }
+   ]
+  },
+  {
+   "id": "shin4",
+   "date": "2027-01-28",
+   "name": "信越化学（4〜12月）",
+   "when": "日本 1/27（水）15:30 → 1/28（木）",
+   "kind": "earnings",
+   "companies": [
+    "4063"
+   ],
+   "done": false,
+   "watch": [
+    "シリコンウエハーの出荷と値段",
+    "半導体の材料の需要"
+   ],
+   "impact": [
+    {
+     "names": [
+      {
+       "name": "信越化学",
+       "id": "4063"
+      }
+     ],
+     "reason": "本体"
+    },
+    {
+     "names": [
+      {
+       "name": "SUMCO",
+       "id": "3436"
+      }
+     ],
+     "reason": "同じシリコンウエハー。需要の見方が連動"
     }
    ]
   },
@@ -2137,12 +2215,53 @@
    ]
   },
   {
+   "id": "disco4",
+   "date": "2027-01-29",
+   "name": "ディスコ（4〜12月）",
+   "when": "日本 1/28（木）16:00（予定）→ 1/29（金）",
+   "kind": "earnings",
+   "companies": [
+    "6146"
+   ],
+   "done": false,
+   "watch": [
+    "AI向け（HBM・先端パッケージ）の出荷",
+    "次の四半期の予想"
+   ],
+   "impact": [
+    {
+     "names": [
+      {
+       "name": "ディスコ",
+       "id": "6146"
+      }
+     ],
+     "reason": "本体"
+    },
+    {
+     "names": [
+      {
+       "name": "東京エレクトロン",
+       "id": "8035"
+      },
+      {
+       "name": "アドバンテスト",
+       "id": "6857"
+      }
+     ],
+     "reason": "AI向けの装置の需要の見方"
+    }
+   ]
+  },
+  {
    "id": "aapl4",
    "date": "2027-01-29",
    "name": "アップル（10〜12月）",
    "when": "米国 1/28（木）ごろ 大引け後（例年 1月下旬）→ 日本 1/29ごろ",
    "kind": "earnings",
-   "companies": [],
+   "companies": [
+    "AAPL"
+   ],
    "done": false,
    "watch": [
     "iPhoneの販売",
@@ -2170,7 +2289,7 @@
      "names": [
       {
        "name": "ソニーグループ",
-       "id": null
+       "id": "6758"
       }
      ],
      "reason": "iPhoneのカメラのイメージセンサー"
@@ -2178,25 +2297,79 @@
    ]
   },
   {
-   "id": "nmic3",
-   "date": "2027-01-29",
-   "name": "日本マイクロニクス（4〜12月）",
-   "when": "日本 1/29（金）（会社のIRの予定。時刻は未公表で、大引け後なら反応は2/1（月））",
+   "id": "jpq3",
+   "date": null,
+   "name": "そのほかの日本の半導体・電線株の10〜12月期決算",
+   "when": "1月下旬〜2月上旬の見込み（会社の日付をまだ確かめられていない会社）",
    "kind": "earnings",
-   "companies": [
-    "6871"
-   ],
+   "companies": [],
    "done": false,
    "watch": [
-    "DRAM・HBM向けのプローブカードの受注",
-    "来期の見通し"
+    "AI向けの受注",
+    "来期（2027年度）の見通し"
    ],
    "impact": [
     {
      "names": [
       {
-       "name": "日本マイクロニクス",
-       "id": "6871"
+       "name": "レーザーテック",
+       "id": "6920"
+      }
+     ],
+     "reason": "例年は1月下旬に発表"
+    },
+    {
+     "names": [
+      {
+       "name": "イビデン",
+       "id": "4062"
+      },
+      {
+       "name": "住友電工",
+       "id": "5802"
+      },
+      {
+       "name": "ルネサス",
+       "id": "6723"
+      }
+     ],
+     "reason": "例年は2月上旬に発表"
+    },
+    {
+     "names": [
+      {
+       "name": "フジクラ",
+       "id": "5803"
+      },
+      {
+       "name": "ソフトバンクG",
+       "id": "9984"
+      }
+     ],
+     "reason": "例年は2月上旬〜中旬に発表"
+    }
+   ]
+  },
+  {
+   "id": "kx4",
+   "date": "2027-02-01",
+   "name": "キオクシア（4〜12月）",
+   "when": "日本 1/29（金）15:30（予定）→ 2/1（月）",
+   "kind": "earnings",
+   "companies": [
+    "285A"
+   ],
+   "done": false,
+   "watch": [
+    "NANDの値段",
+    "次の四半期の予想"
+   ],
+   "impact": [
+    {
+     "names": [
+      {
+       "name": "キオクシア",
+       "id": "285A"
       }
      ],
      "reason": "本体"
@@ -2212,39 +2385,33 @@
        "id": "6315"
       }
      ],
-     "reason": "メモリー・HBMの検査・封止の需要の見方"
+     "reason": "メモリー関連の装置の見方"
     }
    ]
   },
   {
-   "id": "jpq3",
-   "date": null,
-   "name": "日本の半導体株の10〜12月期決算",
-   "when": "1月下旬〜2月上旬に集中（各社が1月上旬までに日付を公表）",
+   "id": "scrn4",
+   "date": "2027-02-01",
+   "name": "SCREEN（4〜12月）",
+   "when": "日本 1/29（金）15:35（予定）→ 2/1（月）",
    "kind": "earnings",
-   "companies": [],
+   "companies": [
+    "7735"
+   ],
    "done": false,
    "watch": [
-    "AI向けの受注",
-    "来期（2027年度）の見通し"
+    "洗浄装置の受注",
+    "中国向けの売上の割合"
    ],
    "impact": [
     {
      "names": [
       {
-       "name": "アドバンテスト",
-       "id": "6857"
-      },
-      {
-       "name": "ディスコ",
-       "id": "6146"
-      },
-      {
-       "name": "信越化学",
-       "id": "4063"
+       "name": "SCREEN",
+       "id": "7735"
       }
      ],
-     "reason": "例年は1月下旬に発表"
+     "reason": "本体"
     },
     {
      "names": [
@@ -2253,19 +2420,89 @@
        "id": "8035"
       },
       {
-       "name": "キオクシア",
-       "id": "285A"
+       "name": "KOKUSAI",
+       "id": "6525"
+      }
+     ],
+     "reason": "同じ製造装置の見方"
+    }
+   ]
+  },
+  {
+   "id": "tdk4",
+   "date": "2027-02-01",
+   "name": "TDK（4〜12月）",
+   "when": "日本 1/29（金）15:30 → 2/1（月）",
+   "kind": "earnings",
+   "companies": [
+    "6762"
+   ],
+   "done": false,
+   "watch": [
+    "スマホ向けの電池の需要",
+    "データセンター向けの部品の伸び"
+   ],
+   "impact": [
+    {
+     "names": [
+      {
+       "name": "TDK",
+       "id": "6762"
+      }
+     ],
+     "reason": "本体"
+    },
+    {
+     "names": [
+      {
+       "name": "村田製作所",
+       "id": "6981"
       },
       {
-       "name": "イビデン",
-       "id": "4062"
-      },
+       "name": "太陽誘電",
+       "id": null
+      }
+     ],
+     "reason": "同じ電子部品の需要の見方"
+    }
+   ]
+  },
+  {
+   "id": "mura4",
+   "date": "2027-02-02",
+   "name": "村田製作所（4〜12月）",
+   "when": "日本 2/2（火）14:00（予定）。取引時間中なので当日に反応",
+   "kind": "earnings",
+   "companies": [
+    "6981"
+   ],
+   "done": false,
+   "watch": [
+    "AIサーバー向けのコンデンサの受注",
+    "スマホ向けの需要"
+   ],
+   "impact": [
+    {
+     "names": [
       {
        "name": "村田製作所",
        "id": "6981"
       }
      ],
-     "reason": "例年は1月末〜2月上旬に発表"
+     "reason": "本体"
+    },
+    {
+     "names": [
+      {
+       "name": "TDK",
+       "id": "6762"
+      },
+      {
+       "name": "太陽誘電",
+       "id": null
+      }
+     ],
+     "reason": "同じ電子部品の需要の見方"
     }
    ]
   },
@@ -2427,6 +2664,117 @@
    ]
   },
   {
+   "id": "furu4",
+   "date": "2027-02-08",
+   "name": "古河電工（4〜12月）",
+   "when": "日本 2/8（月）14:00（予定）。取引時間中なので当日に反応",
+   "kind": "earnings",
+   "companies": [
+    "5801"
+   ],
+   "done": false,
+   "watch": [
+    "データセンター向けの光ファイバー・水冷の部品",
+    "通期の予想の修正"
+   ],
+   "impact": [
+    {
+     "names": [
+      {
+       "name": "古河電工",
+       "id": "5801"
+      }
+     ],
+     "reason": "本体"
+    },
+    {
+     "names": [
+      {
+       "name": "フジクラ",
+       "id": "5803"
+      },
+      {
+       "name": "住友電工",
+       "id": "5802"
+      }
+     ],
+     "reason": "同じ光・電線の需要の見方"
+    }
+   ]
+  },
+  {
+   "id": "koku4",
+   "date": "2027-02-09",
+   "name": "KOKUSAI（4〜12月）",
+   "when": "日本 2/9（火）14:00。取引時間中なので当日に反応",
+   "kind": "earnings",
+   "companies": [
+    "6525"
+   ],
+   "done": false,
+   "watch": [
+    "メモリー向けの成膜装置の受注",
+    "通期の予想の修正"
+   ],
+   "impact": [
+    {
+     "names": [
+      {
+       "name": "KOKUSAI",
+       "id": "6525"
+      }
+     ],
+     "reason": "本体"
+    },
+    {
+     "names": [
+      {
+       "name": "東京エレクトロン",
+       "id": "8035"
+      },
+      {
+       "name": "SCREEN",
+       "id": "7735"
+      }
+     ],
+     "reason": "同じ製造装置の見方"
+    }
+   ]
+  },
+  {
+   "id": "rohm4",
+   "date": "2027-02-10",
+   "name": "ローム（4〜12月）",
+   "when": "日本 2/9（火）15:30 → 2/10（水）",
+   "kind": "earnings",
+   "companies": [],
+   "done": false,
+   "watch": [
+    "パワー半導体（SiC）の採算",
+    "自動車・産業向けの回復"
+   ],
+   "impact": [
+    {
+     "names": [
+      {
+       "name": "ローム",
+       "id": null
+      }
+     ],
+     "reason": "本体"
+    },
+    {
+     "names": [
+      {
+       "name": "ルネサス",
+       "id": "6723"
+      }
+     ],
+     "reason": "同じ自動車・産業向けの需要の見方"
+    }
+   ]
+  },
+  {
    "id": "smic4",
    "date": "2027-02-10",
    "name": "SMIC（10〜12月）",
@@ -2474,6 +2822,80 @@
    ]
   },
   {
+   "id": "sumco4",
+   "date": "2027-02-12",
+   "name": "SUMCO（1〜12月）",
+   "when": "日本 2/10（水）15:30 → 2/12（金）（2/11は祝日）",
+   "kind": "earnings",
+   "companies": [
+    "3436"
+   ],
+   "done": false,
+   "watch": [
+    "シリコンウエハーの在庫と出荷",
+    "2027年の見通し"
+   ],
+   "impact": [
+    {
+     "names": [
+      {
+       "name": "SUMCO",
+       "id": "3436"
+      }
+     ],
+     "reason": "本体"
+    },
+    {
+     "names": [
+      {
+       "name": "信越化学",
+       "id": "4063"
+      }
+     ],
+     "reason": "同じシリコンウエハー。需要の見方が連動"
+    }
+   ]
+  },
+  {
+   "id": "nmic3",
+   "date": "2027-02-15",
+   "name": "日本マイクロニクス（1〜12月）",
+   "when": "日本 2/12（金）ごろ（前の年は2/13。会社の発表はまだ）→ 2/15（月）ごろ",
+   "kind": "earnings",
+   "companies": [
+    "6871"
+   ],
+   "done": false,
+   "watch": [
+    "DRAM・HBM向けのプローブカードの受注",
+    "来期の見通し"
+   ],
+   "impact": [
+    {
+     "names": [
+      {
+       "name": "日本マイクロニクス",
+       "id": "6871"
+      }
+     ],
+     "reason": "本体"
+    },
+    {
+     "names": [
+      {
+       "name": "アドバンテスト",
+       "id": "6857"
+      },
+      {
+       "name": "TOWA",
+       "id": "6315"
+      }
+     ],
+     "reason": "メモリー・HBMの検査・封止の需要の見方"
+    }
+   ]
+  },
+  {
    "id": "baba4",
    "date": "2027-02-19",
    "name": "アリババ（10〜12月）",
@@ -2504,6 +2926,77 @@
       }
      ],
      "reason": "中国のAI投資が製造装置の需要に効く"
+    }
+   ]
+  },
+  {
+   "id": "su4",
+   "date": "2027-02-19",
+   "name": "シュナイダーエレクトリック（2026年通期）",
+   "when": "フランス 2/18（木）朝（日本時間 2/18 午後）→ 日本 2/19（金）",
+   "kind": "earnings",
+   "companies": [
+    "SU"
+   ],
+   "done": false,
+   "watch": [
+    "データセンター向けの電源・冷却の受注"
+   ],
+   "impact": [
+    {
+     "names": [
+      {
+       "name": "富士電機",
+       "id": "6504"
+      },
+      {
+       "name": "三菱電機",
+       "id": "6503"
+      },
+      {
+       "name": "日立製作所",
+       "id": "6501"
+      }
+     ],
+     "reason": "データセンターの電源・変電設備"
+    },
+    {
+     "names": [
+      {
+       "name": "古河電工",
+       "id": "5801"
+      }
+     ],
+     "reason": "データセンターの水冷"
+    }
+   ]
+  },
+  {
+   "id": "asmi4",
+   "date": "2027-02-24",
+   "name": "ASMインターナショナル（10〜12月）",
+   "when": "オランダ 2/23（火）18:00（日本時間 2/24 午前2時）→ 日本 2/24（水）",
+   "kind": "earnings",
+   "companies": [
+    "ASM"
+   ],
+   "done": false,
+   "watch": [
+    "最先端ロジック（2nm）向けの成膜装置の受注"
+   ],
+   "impact": [
+    {
+     "names": [
+      {
+       "name": "東京エレクトロン",
+       "id": "8035"
+      },
+      {
+       "name": "KOKUSAI",
+       "id": "6525"
+      }
+     ],
+     "reason": "同じ成膜装置。需要の見方が比べられる"
     }
    ]
   },
@@ -2576,77 +3069,6 @@
       }
      ],
      "reason": "ウエハーの貼り合わせ装置"
-    }
-   ]
-  },
-  {
-   "id": "su4",
-   "date": "2027-02-26",
-   "name": "シュナイダーエレクトリック（2026年通期）",
-   "when": "フランス 2/25（木）ごろ朝（例年 2月下旬）→ 日本 2/26ごろ",
-   "kind": "earnings",
-   "companies": [
-    "SU"
-   ],
-   "done": false,
-   "watch": [
-    "データセンター向けの電源・冷却の受注"
-   ],
-   "impact": [
-    {
-     "names": [
-      {
-       "name": "富士電機",
-       "id": "6504"
-      },
-      {
-       "name": "三菱電機",
-       "id": "6503"
-      },
-      {
-       "name": "日立製作所",
-       "id": "6501"
-      }
-     ],
-     "reason": "データセンターの電源・変電設備"
-    },
-    {
-     "names": [
-      {
-       "name": "古河電工",
-       "id": "5801"
-      }
-     ],
-     "reason": "データセンターの水冷"
-    }
-   ]
-  },
-  {
-   "id": "asmi4",
-   "date": "2027-03-03",
-   "name": "ASMインターナショナル（10〜12月）",
-   "when": "オランダ 3/2（火）ごろ夕方（例年 2月下旬〜3月上旬）→ 日本 3/3ごろ",
-   "kind": "earnings",
-   "companies": [
-    "ASM"
-   ],
-   "done": false,
-   "watch": [
-    "最先端ロジック（2nm）向けの成膜装置の受注"
-   ],
-   "impact": [
-    {
-     "names": [
-      {
-       "name": "東京エレクトロン",
-       "id": "8035"
-      },
-      {
-       "name": "KOKUSAI",
-       "id": "6525"
-      }
-     ],
-     "reason": "同じ成膜装置。需要の見方が比べられる"
     }
    ]
   },
@@ -2942,7 +3364,7 @@
   },
   {
    "name": "日本マイクロニクス IRカレンダー",
-   "url": "https://www.nihon-ma.co.jp/groups/ir/calender.html"
+   "url": "https://www.mjc.co.jp/en/ir/ir_calendar/"
   },
   {
    "name": "オラクル Q2 FY27（Stock Analysis）",
@@ -2967,6 +3389,62 @@
   {
    "name": "東京エレクトロン IRカレンダー",
    "url": "https://www.tel.co.jp/ir/calendar/index.html"
+  },
+  {
+   "name": "TSMC 10〜12月の決算の日程（TSMC）",
+   "url": "https://investor.tsmc.com/english/quarterly-results/2026/q4"
+  },
+  {
+   "name": "アドバンテスト IRカレンダー",
+   "url": "https://www.advantest.com/ja/investors/ir-calendar/"
+  },
+  {
+   "name": "信越化学 IRカレンダー",
+   "url": "https://www.shinetsu.co.jp/jp/ir/ir-calendar/"
+  },
+  {
+   "name": "ディスコ IRカレンダー",
+   "url": "https://www.disco.co.jp/jp/ir/calendar/"
+  },
+  {
+   "name": "キオクシア IR",
+   "url": "https://www.kioxia-holdings.com/ja-jp/ir.html"
+  },
+  {
+   "name": "SCREEN IRカレンダー",
+   "url": "https://www.screen.co.jp/ir/calendar"
+  },
+  {
+   "name": "TDK IR",
+   "url": "https://www.tdk.com/en/ir/index.html"
+  },
+  {
+   "name": "村田製作所 IRカレンダー",
+   "url": "https://corporate.murata.com/ja-jp/ir/calendar"
+  },
+  {
+   "name": "古河電工 IRカレンダー",
+   "url": "https://www.furukawaelectric.com/ir/stock/event.html"
+  },
+  {
+   "name": "KOKUSAI ELECTRIC IRカレンダー",
+   "url": "https://www.kokusai-electric.com/ir/calendar"
+  },
+  {
+   "name": "ローム IRカレンダー",
+   "url": "https://www.rohm.co.jp/ir/stock/calendar"
+  },
+  {
+   "name": "SUMCO IRカレンダー",
+   "url": "https://www.sumcosi.com/ir/event/calendar.html"
+  },
+  {
+   "name": "シュナイダーエレクトリック 決算の日程",
+   "url": "https://www.se.com/ww/en/about-us/investor-relations/financial-results.jsp"
+  },
+  {
+   "name": "ASMインターナショナル カレンダー",
+   "url": "https://www.asm.com/calendar"
   }
  ]
 }
