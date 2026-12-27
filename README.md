@@ -327,6 +327,8 @@ python scripts/verify_jquants.py
 
 XやLINEにリンクを貼ったときに出る画像は `scraper/og.py` が作ります。会社ごとのページ（会社名・次回の決算日・確定/予想）と今週の決算のページは専用の画像（`docs/c/og/`）で、毎晩の更新で変わったものだけ書き直します。ほかのページは共通の `docs/og.png` です。文字は Noto Sans JP（SIL Open Font License、`scraper/fonts/OFL.txt`）を必要な字だけに絞ったものを使っています。
 
+Xはカードの画像をページの正式なURL（og:url・canonical）ごとに控えていて、`?x=1` のような文字を足しても古い画像のままです。そこで、Xに貼る用の入口 `docs/x.html`（https://hitokuchi-kessan.com/x 。開くとトップへ移る）を置いています。`docs/og.png` を変えたら、`x.html` を別の名前で作り直し、中の `og:url` と `?v=` も直します。
+
 ## 業種を足す
 
 業種（半導体・AI、自動運転など）ごとに、カレンダー・今週の決算・株価の反応・決算の解説・ニュース・銘柄一覧がそろいます。足すときに直す場所は次のとおりです。
