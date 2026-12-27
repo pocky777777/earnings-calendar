@@ -219,7 +219,7 @@ def posts(b: k.Book, title: str, start: date, end: date, total: int, picks: list
     if x is None:
         raise ValueError("Xの投稿文が280（全角140字）を超えます。会社を減らしてください")
     reply = "\n".join(["「あの会社の決算、いつ？」がすぐわかる", f"📅{p.BRAND}", "", f"・日本と米国など{len(b.comp) // 500 * 500:,}社以上の決算日",
-                       "・配当の権利落ち日や株主優待も", "・無料、登録なし", "", p.SITE])
+                       "・配当の権利落ち日や株主優待も", "・無料、登録なし", "", f"{p.SITE}x"])   # /x はX用の入口（docs/x.html）。トップのURLだと古い画像が出る
     yt = [head, f"この期間の決算発表は{total}社の予定。注目の{len(picks)}社をまとめました。", ""]
     for d, v in days.items():
         yt += [f"■ {when(d)}"] + [f"・{short(b, e)}（{mark(e)}）{point}" for e, point in v]

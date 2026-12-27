@@ -39,7 +39,7 @@ def test_posts_mark_estimates_and_fit_x():
     x, reply, yt = w.posts(b, "注目決算", start, end, 3, w.choose(b, evs, note("C0", "C1", "C2")))
     assert "会社1HD※" in x and "※は予想日" in x and "会社1HD（予想）" in yt
     assert "https://" not in x and "リプ" in x and w.weight(x) <= w.X_LIMIT
-    assert reply.endswith("https://hitokuchi-kessan.com/") and w.weight(reply) <= w.X_LIMIT
+    assert reply.endswith("https://hitokuchi-kessan.com/x") and w.weight(reply) <= w.X_LIMIT
     assert "kessan/2027-01.html" in yt
 
 
