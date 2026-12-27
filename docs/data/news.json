@@ -1,45 +1,9 @@
 {
  "cursor": {
-  "en": "2026-12-27T16:15:00Z",
-  "ja": "2026-12-27T16:00:00Z"
+  "en": "2026-12-27T18:45:00Z",
+  "ja": "2026-12-27T18:30:00Z"
  },
  "items": [
-  {
-   "title": "AMD runs DeepSeek's massive 763-billion-parameter AI model on a single 192GB Ryzen chip by keeping a 135GB lookup table on the SSD — hits up to 32 tokens per second with a drafter",
-   "url": "https://www.tomshardware.com/tech-industry/artificial-intelligence/amd-runs-deepseeks-massive-763-billion-parameter-flash-ai-model-on-a-single-192gb-ryzen-chip-by-keeping-a-135gb-lookup-table-on-the-ssd-hits-up-to-32-tokens-per-second-with-a-drafter",
-   "source": "Tom's Hardware",
-   "lang": "en",
-   "topic": "製品・企業",
-   "companies": [
-    "AMD"
-   ],
-   "seen": "2026-12-20T16:45:00Z",
-   "others": []
-  },
-  {
-   "title": "US blacklists three Nvidia-backed Japanese AI firms for chip smuggling, adds them to Entity List — move comes amid scrutiny of Nvidia, Commerce Sec. Lutnick for chip smuggling",
-   "url": "https://www.tomshardware.com/tech-industry/policy/us-blacklists-three-nvidia-backed-japanese-ai-firms-for-chip-smuggling-adds-them-to-entity-list-move-comes-amid-scrutiny-of-nvidia-commerce-sec-lutnick-for-chip-smuggling",
-   "source": "Tom's Hardware",
-   "lang": "en",
-   "topic": "規制・政策",
-   "companies": [
-    "NVDA"
-   ],
-   "seen": "2026-12-20T17:15:00Z",
-   "others": []
-  },
-  {
-   "title": "Senate approves chip export control bills amid Nvidia scandal",
-   "url": "https://www.cnbc.com/2026/12/20/senate-passed-chip-export-control-bills-nvidia-scandal-china.html",
-   "source": "CNBC",
-   "lang": "en",
-   "topic": "規制・政策",
-   "companies": [
-    "NVDA"
-   ],
-   "seen": "2026-12-20T18:15:00Z",
-   "others": []
-  },
   {
    "title": "Anthropic is taking on $125 million a year in junk-bond interest for a $5.25 billion Kentucky AI data center — an unusual deal as landlords struggle to raise cash",
    "url": "https://www.techradar.com/pro/anthropic-is-offering-to-pay-the-interest-on-a-data-center-landlords-usd5-25-billion-debt-financing",
@@ -4743,7 +4707,43 @@
    "companies": [],
    "seen": "2026-12-27T16:00:00Z",
    "others": []
+  },
+  {
+   "title": "Nvidia plans to become a frontier model company, will rent out AI hardware and monitor chips for decades — Jensen Huang eyes massive recurring revenue while rivaling top customers",
+   "url": "https://www.tomshardware.com/tech-industry/artificial-intelligence/nvidia-plans-to-become-a-frontier-model-company-will-rent-out-ai-hardware-and-monitor-chips-for-decades-jensen-huang-eyes-massive-recurring-revenue-while-rivaling-top-customers",
+   "source": "Tom's Hardware",
+   "lang": "en",
+   "topic": "株価・決算",
+   "companies": [
+    "NVDA"
+   ],
+   "seen": "2026-12-27T16:30:00Z",
+   "others": []
+  },
+  {
+   "title": "SK Hynix launches next-gen chip mass production",
+   "url": "https://www.taipeitimes.com/News/biz/archives/2026/12/28/2003870184",
+   "source": "Taipei Times",
+   "lang": "en",
+   "topic": "メモリ",
+   "companies": [
+    "SKHY"
+   ],
+   "seen": "2026-12-27T17:00:00Z",
+   "others": []
+  },
+  {
+   "title": "China's DeepSeek, Moonshot AI adopt Huawei chips to cut Nvidia reliance",
+   "url": "https://asia.nikkei.com/business/technology/artificial-intelligence/china-s-deepseek-moonshot-ai-adopt-huawei-chips-to-cut-nvidia-reliance",
+   "source": "Nikkei Asia",
+   "lang": "en",
+   "topic": "製品・企業",
+   "companies": [
+    "NVDA"
+   ],
+   "seen": "2026-12-27T18:30:00Z",
+   "others": []
   }
  ],
- "generated_at": "2026-12-27T16:05:27Z"
+ "generated_at": "2026-12-27T18:37:19Z"
 }
