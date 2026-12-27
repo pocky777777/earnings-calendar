@@ -11,7 +11,9 @@
     "MSFT"
    ],
    "seen": "2026-12-25T12:45:00Z",
-   "others": []
+   "others": [],
+   "ja": "マイクロソフト、メモ帳の7つのAI機能とペイントの画像生成を有料に 月9.99ドルから、生成消去は無料のまま",
+   "imp": 2
   },
   {
    "title": "中国銀行、マネーフォワード子会社に出資 デジタルの顧客接点を強化",
@@ -50,7 +52,8 @@
     "4689"
    ],
    "seen": "2026-12-25T07:30:00Z",
-   "others": []
+   "others": [],
+   "imp": 3
   },
   {
    "title": "アップル子会社とマイクロソフト、天気予報業務の許可を取得",
@@ -63,7 +66,8 @@
     "MSFT"
    ],
    "seen": "2026-12-25T07:15:00Z",
-   "others": []
+   "others": [],
+   "imp": 2
   },
   {
    "title": "富士通、量子コンピューター耐性暗号へ段階移行 27〜29年度",
@@ -101,7 +105,8 @@
     "0992.HK"
    ],
    "seen": "2026-12-25T05:30:00Z",
-   "others": []
+   "others": [],
+   "imp": 1
   },
   {
    "title": "AIエージェント普及で「誰が責任を負うのか」が問われる--2027年予測",
@@ -111,7 +116,8 @@
    "topic": "AIとソフト",
    "companies": [],
    "seen": "2026-12-25T05:30:00Z",
-   "others": []
+   "others": [],
+   "imp": 1
   },
   {
    "title": "国内企業のIT投資意欲が過去最高に、AI・DXとセキュリティへの投資が加速─ITRアナリストが調査結果を解説",
@@ -121,7 +127,8 @@
    "topic": "AIとソフト",
    "companies": [],
    "seen": "2026-12-25T05:00:00Z",
-   "others": []
+   "others": [],
+   "imp": 2
   },
   {
    "title": "ソフトバンク、スマホなど9機種のソフトウェア更新を一時停止 セキュリティ強化のため",
@@ -131,7 +138,8 @@
    "topic": "スマホ・パソコン",
    "companies": [],
    "seen": "2026-12-25T02:45:00Z",
-   "others": []
+   "others": [],
+   "imp": 2
   },
   {
    "title": "GMO、不正アクセス受けたクラウドサービス終了 利用者の保存データは原則返却できず",
@@ -155,7 +163,8 @@
     "6702"
    ],
    "seen": "2026-12-25T00:45:00Z",
-   "others": []
+   "others": [],
+   "imp": 2
   },
   {
    "title": "NTTデータ、ソブリンクラウド「OpenCanvas Type-Oracle Alloy」を西日本でも提供",
@@ -169,7 +178,8 @@
    "seen": "2026-12-25T00:45:00Z",
    "others": [
     "zdnet.com"
-   ]
+   ],
+   "imp": 2
   },
   {
    "title": "Hitachi VantaraとHammerspace、企業向けAIデータソリューションの提携に向け戦略的パートナーシップを拡大",
@@ -181,7 +191,8 @@
     "6501"
    ],
    "seen": "2026-12-25T00:45:00Z",
-   "others": []
+   "others": [],
+   "imp": 2
   },
   {
    "title": "Microsoft just moved up its quantum security deadline from 2029 to 2027 — warns that AI could uncover new ways to break encryption",
@@ -193,7 +204,9 @@
     "MSFT"
    ],
    "seen": "2026-12-24T21:45:00Z",
-   "others": []
+   "others": [],
+   "ja": "マイクロソフト、量子対応のセキュリティの期限を2029年から2027年に前倒し AIが暗号を破る新しい方法を見つける可能性を警告",
+   "imp": 3
   },
   {
    "title": "Microsoft to bring native NVMe driver to Windows 11, dramatically improving SSD performance and reducing CPU usage — new driver ships alongside improvements for psuedo-SLC drives to Windows Insiders",
@@ -205,7 +218,9 @@
     "MSFT"
    ],
    "seen": "2026-12-24T17:45:00Z",
-   "others": []
+   "others": [],
+   "ja": "マイクロソフト、Windows 11にネイティブNVMeドライバーを導入へ SSD性能を大きく改善しCPU使用率も低減 疑似SLCドライブの改善とともにWindows Insider向けに提供",
+   "imp": 2
   },
   {
    "title": "Solaris gets closer to a final sunset as Oracle ends support for all but one version",
@@ -217,7 +232,9 @@
     "ORCL"
    ],
    "seen": "2026-12-24T16:00:00Z",
-   "others": []
+   "others": [],
+   "ja": "Solaris、終わりにまた一歩 オラクルが1つを除く全バージョンのサポートを終了",
+   "imp": 2
   },
   {
    "title": "Microsoft gives admins some festive cheer with a long-awaited Office sign-in fix",
@@ -229,7 +246,8 @@
     "MSFT"
    ],
    "seen": "2026-12-24T16:00:00Z",
-   "others": []
+   "others": [],
+   "imp": 1
   },
   {
    "title": "Designed to 'hit every day iPhone users': Experts warn iPhone exploit kits used to hijack Instagram and Telegram accounts",
@@ -239,7 +257,8 @@
    "topic": "スマホ・パソコン",
    "companies": [],
    "seen": "2026-12-24T15:00:00Z",
-   "others": []
+   "others": [],
+   "imp": 1
   }
  ]
 }

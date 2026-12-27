@@ -2,6 +2,17 @@
  "date": "2026-12-27",
  "items": [
   {
+   "title": "AI悪用で中国の決済企業50社超にサイバー攻撃、中国本土での確認は初めて＝財新報道",
+   "url": "https://www.newsweekjapan.jp/articles/-/344551",
+   "source": "ニューズウィーク日本版",
+   "lang": "ja",
+   "topic": "AI・量子",
+   "companies": [],
+   "seen": "2026-12-27T08:45:00Z",
+   "others": [],
+   "imp": 3
+  },
+  {
    "title": "今年の個人情報漏えい６億件に 過去最多、昨年の１９倍に激増",
    "url": "https://www.toonippo.co.jp/articles/-/2433304",
    "source": "toonippo.co.jp",
@@ -11,7 +22,8 @@
    "seen": "2026-12-27T08:30:00Z",
    "others": [
     "福島民友新聞"
-   ]
+   ],
+   "imp": 2
   },
   {
    "title": "Electrolux cyberattack may impact 18,000 customers",
@@ -21,7 +33,9 @@
    "topic": "攻撃・被害",
    "companies": [],
    "seen": "2026-12-27T08:30:00Z",
-   "others": []
+   "others": [],
+   "ja": "エレクトロラックスへのサイバー攻撃、顧客1万8,000人に影響の可能性",
+   "imp": 2
   },
   {
    "title": "China payment accounts hit in Christmas Eve cyberattacks: report",
@@ -31,7 +45,9 @@
    "topic": "攻撃・被害",
    "companies": [],
    "seen": "2026-12-27T05:30:00Z",
-   "others": []
+   "others": [],
+   "ja": "中国の決済口座、クリスマスイブにサイバー攻撃の被害 報道",
+   "imp": 2
   },
   {
    "title": "Recent data breaches in Singapore involved use of AI-enabled tools including agentic offensive frameworks: SPF, CSA",
@@ -41,7 +57,9 @@
    "topic": "AI・量子",
    "companies": [],
    "seen": "2026-12-27T05:15:00Z",
-   "others": []
+   "others": [],
+   "ja": "シンガポールの最近の情報漏えい、AIエージェント型の攻撃ツールなどが使われた 警察とサイバーセキュリティ庁",
+   "imp": 2
   },
   {
    "title": "自民大勝・株価7万円・個人情報漏洩…2026年のニュースを振り返る",
@@ -51,7 +69,8 @@
    "topic": "株価・決算",
    "companies": [],
    "seen": "2026-12-27T04:15:00Z",
-   "others": []
+   "others": [],
+   "imp": 1
   },
   {
    "title": "Recent data breaches involved use of AI agentic offensive frameworks such as Artex: Police, CSA",
@@ -63,7 +82,9 @@
    "seen": "2026-12-27T04:00:00Z",
    "others": [
     "The Business Times"
-   ]
+   ],
+   "ja": "最近の情報漏えいに「Artex」などのAIエージェント型攻撃ツールが使われた シンガポール警察とサイバーセキュリティ庁",
+   "imp": 2
   },
   {
    "title": "Your holiday cyber-attack safety checklist: what to do before, during and after your trip",
@@ -73,7 +94,8 @@
    "topic": "攻撃・被害",
    "companies": [],
    "seen": "2026-12-27T03:00:00Z",
-   "others": []
+   "others": [],
+   "imp": 1
   },
   {
    "title": "Coinbase says hackers exploited bug to steal corporate cash",
@@ -85,7 +107,9 @@
     "COIN"
    ],
    "seen": "2026-12-27T02:30:00Z",
-   "others": []
+   "others": [],
+   "ja": "コインベース、ハッカーが不具合を悪用して会社の資金を盗んだと発表",
+   "imp": 2
   },
   {
    "title": "射水ケーブル 顧客情報３万６０００件流出か 商品券３２万９０００円分も 不正アクセス、県警に被害説明",
@@ -95,7 +119,8 @@
    "topic": "攻撃・被害",
    "companies": [],
    "seen": "2026-12-27T00:45:00Z",
-   "others": []
+   "others": [],
+   "imp": 2
   },
   {
    "title": "Electrolux online payments restored on Australian websites after 'malicious script' discovered in cyber-attack",
@@ -105,7 +130,8 @@
    "topic": "攻撃・被害",
    "companies": [],
    "seen": "2026-12-27T00:15:00Z",
-   "others": []
+   "others": [],
+   "imp": 1
   },
   {
    "title": "「冬休みなのに勉強ができない」--ベネッセ、全デジタルサービス停止で保護者困惑 不正アクセス影響",
@@ -115,7 +141,8 @@
    "topic": "攻撃・被害",
    "companies": [],
    "seen": "2026-12-26T22:30:00Z",
-   "others": []
+   "others": [],
+   "imp": 2
   },
   {
    "title": "'As AI advances, are we breaking more things than we're building?' Microsoft CEO Satya Nadella calls for cybersecurity experts to get cheaper AI access to help fight back",
@@ -127,7 +154,8 @@
     "MSFT"
    ],
    "seen": "2026-12-26T21:45:00Z",
-   "others": []
+   "others": [],
+   "imp": 1
   },
   {
    "title": "Xerox just soared 42% in a single day after the WSJ reported that companies are printing critical records to survive cyberattacks",
@@ -139,7 +167,9 @@
     "XRX"
    ],
    "seen": "2026-12-26T21:45:00Z",
-   "others": []
+   "others": [],
+   "ja": "ゼロックス株が1日で42%急騰 サイバー攻撃に備え企業が重要記録を印刷しているとのWSJ報道を受け",
+   "imp": 2
   },
   {
    "title": "ベネッセに不正アクセス、進研ゼミなど停止続く 学校向けの一部は1月5日ごろまで",
@@ -149,7 +179,8 @@
    "topic": "攻撃・被害",
    "companies": [],
    "seen": "2026-12-26T15:30:00Z",
-   "others": []
+   "others": [],
+   "imp": 2
   },
   {
    "title": "CNA Explains: After a spate of data breaches, what could be next?",
@@ -159,7 +190,8 @@
    "topic": "攻撃・被害",
    "companies": [],
    "seen": "2026-12-26T15:00:00Z",
-   "others": []
+   "others": [],
+   "imp": 1
   },
   {
    "title": "Cybersecurity teams clocking longer hours amid wave of data breaches",
@@ -169,7 +201,54 @@
    "topic": "攻撃・被害",
    "companies": [],
    "seen": "2026-12-26T15:00:00Z",
-   "others": []
+   "others": [],
+   "imp": 1
   }
- ]
+ ],
+ "digest": {
+  "updated_at": "2026-12-27T08:53:43Z",
+  "points": [
+   {
+    "title": "企業などからの個人情報の漏えい、今年は約6億件で過去最多",
+    "body": "セキュリティ会社マクニカの集計で、今年漏えいしたおそれのある個人情報は約6億3,800万件となり、昨年の約19倍に増えました。1月から12月14日までに公表された642件の被害をまとめたものです。10月から急に増えていて、AIを悪用したとみられる不正アクセスが原因とされています。",
+    "companies": [
+     "3132"
+    ],
+    "links": [
+     {
+      "source": "Web東奥（共同通信）",
+      "url": "https://www.toonippo.co.jp/articles/-/2433304"
+     }
+    ]
+   },
+   {
+    "title": "中国の決済会社50社超にAIを使ったサイバー攻撃、財新が報道",
+    "body": "中国の経済誌「財新」は26日、AIを悪用した攻撃で、50社を超える決済会社の口座に侵入があったと報じました。攻撃は24日の夜に起き、社内の管理システムの弱点を突いて銀行に送金を指示する手口です。数百万元の被害が出た会社もあります。",
+    "companies": [
+     "0268.HK"
+    ],
+    "links": [
+     {
+      "source": "ニューズウィーク日本版（ロイター）",
+      "url": "https://www.newsweekjapan.jp/articles/-/344551"
+     }
+    ]
+   },
+   {
+    "title": "ベネッセ、不正アクセスですべてのデジタルサービスを停止",
+    "body": "ベネッセは24日に一部の会員サイトへの不正アクセスを見つけ、「進研ゼミ」や学校向けを含むすべてのデジタルサービスを止めました。26日昼の時点でも原因を調べていて、全体の再開時期は示していません。",
+    "companies": [],
+    "links": [
+     {
+      "source": "ベネッセ",
+      "url": "https://faq.benesse.co.jp/info_and_news/show/1859?site_domain=help"
+     },
+     {
+      "source": "セキュリティ対策Lab",
+      "url": "https://rocket-boys.co.jp/security-measures-lab/benesse-cyberattack-digital-services-suspension-20261225/"
+     }
+    ]
+   }
+  ]
+ }
 }

@@ -9,7 +9,9 @@
    "topic": "製品・企業",
    "companies": [],
    "seen": "2026-12-27T07:30:00Z",
-   "others": []
+   "others": [],
+   "ja": "インタビュー：無人潜水機の喪失と法廷闘争を経て、台湾・国家実験研究院のトップが語る海洋技術、ソブリンAI、ロボットの構想",
+   "imp": 1
   },
   {
    "title": "Korean giants step up humanoid robot race at CES",
@@ -19,7 +21,30 @@
    "topic": "人型ロボット",
    "companies": [],
    "seen": "2026-12-27T06:45:00Z",
-   "others": []
+   "others": [],
+   "ja": "韓国大手、CESで人型ロボットの競争を加速",
+   "imp": 2
   }
- ]
+ ],
+ "digest": {
+  "updated_at": "2026-12-27T08:53:43Z",
+  "points": [
+   {
+    "title": "サムスン・LG・現代自動車、1月のCESで人型ロボットを競う",
+    "body": "サムスン電子は1月4日、米ラスベガスで自社初の人型ロボット2種類を公開します。2027年後半に家電や半導体の生産ラインで試す可能性があります。LGエレクトロニクスは階段を上れる二足歩行型を、現代自動車グループは「アトラス」を使う物流の計画を示す予定です。",
+    "companies": [
+     "005930.KS",
+     "066570.KS",
+     "005380.KS",
+     "012330.KS"
+    ],
+    "links": [
+     {
+      "source": "The Korea Herald",
+      "url": "https://www.koreaherald.com/article/10980937"
+     }
+    ]
+   }
+  ]
+ }
 }

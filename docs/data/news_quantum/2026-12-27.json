@@ -9,7 +9,9 @@
    "topic": "輸出規制・政策",
    "companies": [],
    "seen": "2026-12-26T16:15:00Z",
-   "others": []
+   "others": [],
+   "ja": "中国、レアアースの割当量の違反に操業停止と10倍の罰金を警告 米国の半導体規制への対抗に備え、工業情報化省が罰則を全国で統一",
+   "imp": 3
   },
   {
    "title": "One company says Congress just gave it a green light for deep-sea mining",
@@ -19,7 +21,42 @@
    "topic": "輸出規制・政策",
    "companies": [],
    "seen": "2026-12-26T15:00:00Z",
-   "others": []
+   "others": [],
+   "ja": "深海採掘、米議会が事実上の許可を出したとある企業が主張",
+   "imp": 2
   }
- ]
+ ],
+ "digest": {
+  "updated_at": "2026-12-27T08:53:43Z",
+  "points": [
+   {
+    "title": "中国、レアアースの割り当て違反に操業停止と最大10倍の罰金",
+    "body": "中国の工業情報化省は、レアアースの生産枠や流通記録の決まりに違反した会社への罰則を全国でそろえ、23日から適用しました。枠を3割超えると、違法に得た利益の8〜10倍の罰金と操業停止です。これまでは地方ごとの判断に任せる部分が大きく、枠の外で出回る分が減る可能性があります。",
+    "companies": [
+     "600111.SS",
+     "MP",
+     "LYC.AX"
+    ],
+    "links": [
+     {
+      "source": "Tom's Hardware",
+      "url": "https://www.tomshardware.com/tech-industry/semiconductors/china-threatens-shutdowns-and-10x-fines-for-rare-earth-quota-violators-as-it-girds-for-retaliation-against-us-chip-curbs-miit-standardizes-penalties-nationwide-to-curb-off-channel-supply"
+     }
+    ]
+   },
+   {
+    "title": "マイクロソフト、量子計算機に強い暗号への切り替えを2年前倒し",
+    "body": "マイクロソフトは、重要な製品やサービスを量子計算機でも破られにくい暗号に切り替える目標を、2029年から2027年12月に早めました。AIが今の暗号の弱点を見つけるおそれが新しく加わったことを理由に挙げています。",
+    "companies": [
+     "MSFT"
+    ],
+    "links": [
+     {
+      "source": "TechRadar",
+      "url": "https://www.techradar.com/pro/security/this-new-ai-risk-solidifies-the-need-to-move-to-pqc-more-quickly-microsoft-says-stronger-cryptography-could-be-the-key-to-staying-safe-from-ai-boosted-cyberattacks"
+     }
+    ]
+   }
+  ]
+ }
 }

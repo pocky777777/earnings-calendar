@@ -11,7 +11,8 @@
     "NVDA"
    ],
    "seen": "2026-12-27T07:30:00Z",
-   "others": []
+   "others": [],
+   "imp": 1
   },
   {
    "title": "SK hynix starts HBM4E mass production early in race with Samsung",
@@ -24,7 +25,9 @@
     "005930.KS"
    ],
    "seen": "2026-12-27T05:45:00Z",
-   "others": []
+   "others": [],
+   "ja": "SKハイニックス、サムスンとの競争で早々にHBM4Eの量産を開始",
+   "imp": 2
   },
   {
    "title": "SK Hynix starts making next-generation AI memory chips as Samsung closes in",
@@ -37,7 +40,9 @@
     "005930.KS"
    ],
    "seen": "2026-12-27T05:30:00Z",
-   "others": []
+   "others": [],
+   "ja": "SKハイニックス、次世代AIメモリーの製造を開始 サムスンが差を詰める中",
+   "imp": 2
   },
   {
    "title": "SK Hynix starts HBM4E chip production as Samsung rivalry intensifies",
@@ -50,7 +55,9 @@
     "005930.KS"
    ],
    "seen": "2026-12-27T04:15:00Z",
-   "others": []
+   "others": [],
+   "ja": "SKハイニックス、HBM4Eの生産を開始 サムスンとの競争が激化",
+   "imp": 2
   },
   {
    "title": "SK hynix begins mass production of HBM4E",
@@ -64,7 +71,9 @@
    "seen": "2026-12-27T03:00:00Z",
    "others": [
     "The Korea Times"
-   ]
+   ],
+   "ja": "SKハイニックス、HBM4Eの量産を開始",
+   "imp": 3
   },
   {
    "title": "Korean retail margin debt rises yet again despite foreign chip selloff",
@@ -74,7 +83,9 @@
    "topic": "株価・決算",
    "companies": [],
    "seen": "2026-12-27T02:45:00Z",
-   "others": []
+   "others": [],
+   "ja": "韓国の個人投資家の信用取引残高がまた増加、外国人の半導体株売りの中でも",
+   "imp": 2
   },
   {
    "title": "China's push to build its own AI chip supply chain faces a critical test in 2028",
@@ -84,7 +95,9 @@
    "topic": "製品・企業",
    "companies": [],
    "seen": "2026-12-27T02:30:00Z",
-   "others": []
+   "others": [],
+   "ja": "中国の独自AI半導体供給網づくり、2028年に重要な試練",
+   "imp": 2
   },
   {
    "title": "'I let you down': Nvidia CEO Jensen Huang apologizes to staff and pledges sweeping new security controls after a turbulent month",
@@ -96,7 +109,9 @@
     "NVDA"
    ],
    "seen": "2026-12-27T02:15:00Z",
-   "others": []
+   "others": [],
+   "ja": "「皆さんを失望させた」 エヌビディアのジェンスン・ファンCEOが社員に謝罪、波乱の1カ月を受けて大規模なセキュリティ強化を約束",
+   "imp": 2
   },
   {
    "title": "Chips lose their shine as medical schools regain ground",
@@ -106,7 +121,8 @@
    "topic": "製品・企業",
    "companies": [],
    "seen": "2026-12-27T02:00:00Z",
-   "others": []
+   "others": [],
+   "imp": 1
   },
   {
    "title": "Thermalright's new GPU support bracket packs a 4.58-inch LCD — $60 anti-sag accessory shows system stats and GIFs while propping up your graphics card",
@@ -116,7 +132,8 @@
    "topic": "製品・企業",
    "companies": [],
    "seen": "2026-12-26T21:15:00Z",
-   "others": []
+   "others": [],
+   "imp": 1
   },
   {
    "title": "半導体は63種類もある！工場労働は汗だく！ 駆け出し記者の取材記",
@@ -126,7 +143,8 @@
    "topic": "製造・装置",
    "companies": [],
    "seen": "2026-12-26T21:15:00Z",
-   "others": []
+   "others": [],
+   "imp": 1
   },
   {
    "title": "NVIDIA's GTX 1080 Ti Refuses to Die: AI-Assisted DOOM: The Dark Ages Mod Bypasses Mandatory Ray Tracing, Achieves 64 FPS at Native 1080p",
@@ -138,7 +156,8 @@
     "NVDA"
    ],
    "seen": "2026-12-26T17:15:00Z",
-   "others": []
+   "others": [],
+   "imp": 1
   },
   {
    "title": "China threatens shutdowns and 10x fines for rare earth quota violators as it girds for retaliation against US chip curbs — MIIT standardizes penalties nationwide to curb off-channel supply",
@@ -148,7 +167,9 @@
    "topic": "規制・政策",
    "companies": [],
    "seen": "2026-12-26T16:15:00Z",
-   "others": []
+   "others": [],
+   "ja": "中国、レアアースの割当量の違反に操業停止と10倍の罰金を警告 米国の半導体規制への対抗に備え、工業情報化省が罰則を全国で統一",
+   "imp": 3
   },
   {
    "title": "AI startup crams 26.4B reasoning model into 4.8GB file for fanless MacBook Air and 8GB Nvidia GPUs — Neutrino-2 hits 102 tokens per second, but early testers report endless loops",
@@ -160,7 +181,8 @@
     "NVDA"
    ],
    "seen": "2026-12-26T16:15:00Z",
-   "others": []
+   "others": [],
+   "imp": 1
   },
   {
    "title": "台湾TSMCの世界シェアが75%に拡大 半導体受託製造 AI需要で一極集中",
@@ -172,7 +194,40 @@
     "TSM"
    ],
    "seen": "2026-12-26T15:30:00Z",
-   "others": []
+   "others": [],
+   "imp": 3
   }
- ]
+ ],
+ "digest": {
+  "updated_at": "2026-12-27T08:53:43Z",
+  "points": [
+   {
+    "title": "SKハイニックス、次世代メモリー「HBM4E」の量産を開始",
+    "body": "SKハイニックスは27日、AI向けの次世代メモリー「HBM4E」の量産を始めたと発表しました。8層で容量は32GB、電力効率は前の世代のHBM4より2割以上高いとしています。サムスン電子は2027年前半の量産開始を予定していて、先に動いた形です。納入先の会社名は明かしていません。",
+    "companies": [
+     "SKHY",
+     "005930.KS"
+    ],
+    "links": [
+     {
+      "source": "The Korea Herald",
+      "url": "https://www.koreaherald.com/article/10980844"
+     }
+    ]
+   },
+   {
+    "title": "中国、レアアースの割り当て違反への罰則を全国で統一",
+    "body": "中国の工業情報化省は、レアアースの生産枠を超えた会社などへの罰則の基準を全国でそろえ、23日から適用しました。枠を3割超えて生産すると、違法に得た利益の8〜10倍の罰金と操業停止になります。輸出の制限を新しく加えるものではありませんが、正規の経路以外からの調達は難しくなりそうです。",
+    "companies": [
+     "600111.SS"
+    ],
+    "links": [
+     {
+      "source": "Tom's Hardware",
+      "url": "https://www.tomshardware.com/tech-industry/semiconductors/china-threatens-shutdowns-and-10x-fines-for-rare-earth-quota-violators-as-it-girds-for-retaliation-against-us-chip-curbs-miit-standardizes-penalties-nationwide-to-curb-off-channel-supply"
+     }
+    ]
+   }
+  ]
+ }
 }
