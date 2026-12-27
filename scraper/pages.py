@@ -12,6 +12,7 @@ from __future__ import annotations
 import html
 import json
 import re
+from collections import Counter
 from datetime import date, datetime, timedelta
 from pathlib import Path
 from urllib.parse import quote
@@ -27,11 +28,12 @@ RESULTS = DOCS / "data" / "results.json"   # 発表済みの決算への株価�
 OUT = DOCS / "c"
 SITE = "https://hitokuchi-kessan.com/"
 BRAND = "ひとくち決算カレンダー"
+BRAND_SHORT = "ひとくち決算"   # 上の帯に出す名前。決算と権利落ち日の2つのカレンダーを、その下に同じ大きさで並べる
 YOUTUBE = "https://www.youtube.com/@hitokuchi_kessan"
 X_URL = "https://x.com/hitokuchikessan"
 ANALYSIS = DOCS / "data" / "analysis.json"   # 決算の解説（毎週月曜に更新。scraper/analysis.py が作る）
 MORE = DOCS / "data" / "analysis_more.json"   # 半導体以外の業種の決算の解説 {業種: {updated, items, sources}}。形は analysis.json と同じ
-ASSET_V = "20261226rc"   # style.css を変えたら上げる（ブラウザの古いキャッシュを使わせないため。docs/index.html も同じ値に）
+ASSET_V = "20261227a"   # style.css を変えたら上げる（ブラウザの古いキャッシュを使わせないため。docs/index.html も同じ値に）
 # AdSense のコード。全ページの head に入れる（docs/index.html は手書きで同じもの、docs/ads.txt も同じIDに）。
 # my.html だけは入れない。共有リンク（my.html#c=7203,NVDA）に会社のコードが入り、外部に送らないと決めているため
 ADSENSE = '<script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-8999542425749563" crossorigin="anonymous"></script>'
@@ -287,7 +289,7 @@ INDUSTRY_NAV = {
 }
 # メニュー。どのページ・どの業種でも同じ項目を同じ順に出す（docs/index.html も同じ並び。tests/test_industries.py が見る）。
 # 業種によってあったりなかったりするページ（決算以外の予定・薬の解説）と、カレンダーと重なる週のページは、ここに入れない
-MENU = [("#month", "カレンダー"), ("kessan/today.html", "今日・明日の決算"), ("picks.html", "注目銘柄"), ("dividend.html", "権利落ち日"), ("my.html", "マイ銘柄"), ("news.html", "ニュース")]
+MENU = [("kessan/today.html", "今日・明日の決算"), ("picks.html", "注目銘柄"), ("my.html", "マイ銘柄"), ("news.html", "ニュース")]
 MENU_MORE = [("analysis.html", "決算の解説"), ("ranking.html", "株価の反応"), ("c/", "銘柄一覧"), ("#map", "業界マップ")]
 SECTIONS = ("analysis.html", "news.html", "week.html", "ranking.html", "pipeline.html", "guide.html")
 
@@ -325,14 +327,41 @@ def industry_switch(path: str, industry: str, depth: str) -> str:
     <script src="{depth}industries.js?v={ASSET_V}"></script>"""
 
 
+def menu_here(path: str, industry: str) -> str:
+    """そのページが、メニューか2つのカレンダーのどれに当たるか。"""
+    here = section_of(path, industry) if industry else path
+    if path in ("kessan/today.html", "kessan/tomorrow.html"):
+        return "kessan/today.html"
+    if here in ("week.html", "pipeline.html", "guide.html") or path.startswith("kessan/"):
+        return "#month"   # 週・月ごとの決算と、業種ごとの予定のページは、決算カレンダーの仲間
+    return here
+
+
+def pillars(path: str, industry: str, depth: str) -> str:
+    """上の帯の、決算カレンダーと権利落ち日カレンダーの切り替え（docs/index.html も同じ形）。次の日付は docs/site.js が data/next.json から入れる。"""
+    here = menu_here(path, industry)
+
+    def tab(link: str, url: str, key: str, name: str, sub: str) -> str:
+        cur = "" if here != link else ' aria-current="page"' if path == url else ' aria-current="true"'
+        return (f'<a href="{depth}{url}"{cur}><img src="{depth}img/3d/tab-{key}.webp" alt="" width="84" height="56">'
+                f'<b>{name}<i>カレンダー</i></b><small data-next="{key}">{sub}</small></a>')
+    return f"""
+    <nav class="wrap pillars" aria-label="カレンダーの切り替え">
+      {tab("#month", INDUSTRY_NAV[industry or "chip"]["home"] + "#month", "earnings", "決算", "発表日がわかる")}
+      {tab("dividend.html", "dividend.html", "rights", "権利落ち日", "権利の日がわかる")}
+    </nav>"""
+
+
+def next_days(data: dict, rights: list[tuple[str, int]], today: date) -> dict:
+    """上の帯に出す「次の日付と社数」。更新が遅れても次へ進めるよう、先の分まで入れる。"""
+    n = Counter(place(e).isoformat() for e in data["events"] if not e.get("approx") and place(e) >= today)
+    return {"earnings": sorted(n.items())[:30], "rights": rights[:12]}
+
+
 def menu(path: str, industry: str, depth: str) -> str:
     """上の帯のメニュー。industry が空なら業種をまたぐページで、行き先は半導体・AI のページにする。"""
     ind = industry or "chip"
-    here = section_of(path, ind) if industry else path
-    if path in ("kessan/today.html", "kessan/tomorrow.html"):
-        here = "kessan/today.html"
-    elif here in ("week.html", "pipeline.html", "guide.html") or path.startswith("kessan/"):
-        here = "#month"   # 週・月ごとの決算と、業種ごとの予定のページは、カレンダーの仲間
+    here = menu_here(path, industry)
 
     def item(link: str, name: str) -> str:
         if link.startswith("#"):
@@ -360,11 +389,13 @@ def own_pages(industry: str, depth: str) -> str:
 
 
 def page_shell(title: str, description: str, canonical: str, body: str, depth: str = "../", jsonld: list | None = None,
-               image: str | None = None, industry: str = "chip") -> str:
+               image: str | None = None, industry: str = "chip", switch: str | None = None) -> str:
+    """switch を渡すと、業種の切り替えの代わりに出す（権利落ち日カレンダーの月の切り替え）。"""
     depth = depth or "./"   # 空のままだと「#month」がカレンダーではなく今のページの中を指し、押しても動かない
     path = canonical.removeprefix(SITE)
     whole = not industry   # 業種をまたぐページ（scraper/kessan.py）
-    switch = industry_switch(path, industry, depth)
+    switch = industry_switch(path, industry, depth) if switch is None else switch
+    both = pillars(path, industry, depth)
     industry = industry or "chip"
     nav = INDUSTRY_NAV[industry]
     home = depth + nav["home"]
@@ -403,7 +434,7 @@ def page_shell(title: str, description: str, canonical: str, body: str, depth: s
 <body>
   <header class="site-header">
     <div class="wrap header-row">
-      <a class="brand" href="{home}"><span class="brand-name">{BRAND}</span></a>
+      <a class="brand" href="{home}"><span class="brand-name">{BRAND_SHORT}</span></a>
       <div class="head-btns">
         <button type="button" data-opens="search" aria-expanded="false" aria-controls="search" class="find-btn">探す</button>
         <button type="button" data-opens="site-menu" aria-expanded="false" aria-controls="site-menu">メニュー</button>
@@ -413,7 +444,7 @@ def page_shell(title: str, description: str, canonical: str, body: str, depth: s
         <input type="search" id="search-input" placeholder="会社名・コードで探す…" aria-label="会社を探す" autocomplete="off">
         <div class="search-panel" id="search-panel" hidden></div>
       </form>
-    </div>{switch}
+    </div>{both}{switch}
   </header>
   <main class="wrap main company-page">
 {body}
@@ -1907,6 +1938,8 @@ def build(data: dict, today: date, out: Path = OUT, docs: Path = DOCS, results: 
     if picks.build(data, today, out, docs, list(plans)):
         pages.append("picks.html")
         written.append(docs / "picks.html")
+    days = Counter(r.last.isoformat() for r in rights if r.last >= today)
+    (docs / "data" / "next.json").write_text(json.dumps(next_days(data, sorted(days.items()), today)) + "\n", encoding="utf-8")
     if dividend_page.build(rights, price_day, docs):   # 権利落ち日カレンダー
         pages.append(dividend_page.FILE)
         written.append(docs / dividend_page.FILE)

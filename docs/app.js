@@ -1519,7 +1519,7 @@
   // ---------- 画面の切り替え ----------
   function renderView() {
     for (const v of VIEWS) $(`view-${v}`).hidden = v !== state.view;
-    for (const a of $$(".tabs a")) {
+    for (const a of $$(".tabs a, .pillars a")) {
       if (a.dataset.view?.split(" ").includes(state.view)) a.setAttribute("aria-current", "page");
       else a.removeAttribute("aria-current");
     }

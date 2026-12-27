@@ -29,6 +29,24 @@
     opened?.[0].focus();
   });
 
+  // ---------- 2つのカレンダーの切り替えに、次の日付と社数を入れる（data/next.json は scraper/pages.py が作る。読めないときは元の言葉のまま） ----------
+  const nextDays = [...document.querySelectorAll("[data-next]")];
+  if (nextDays.length) {
+    fetch(new URL("data/next.json", base), { cache: "no-cache" }).then((r) => (r.ok ? r.json() : null)).then((d) => {
+      if (!d) return;
+      const now = new Intl.DateTimeFormat("en-CA", { timeZone: "Asia/Tokyo" }).format(new Date());
+      for (const n of nextDays) {
+        const [day, count] = d[n.dataset.next].find(([x]) => x >= now) || [];
+        if (!day) continue;
+        const date = new Date(`${day}T00:00:00Z`);
+        const word = day === now ? "今日" : `${date.getUTCMonth() + 1}/${date.getUTCDate()}（${"日月火水木金土"[date.getUTCDay()]}）`;
+        const wide = document.createElement("span");   // 社数はスマホでは出さない（style.css）
+        wide.textContent = `・${count}社`;
+        n.replaceChildren(n.dataset.next === "rights" ? `${word}まで` : day === now ? word : `次は${word}`, wide);
+      }
+    }).catch(() => { /* 元の言葉のまま */ });
+  }
+
   // ---------- 決算まであと何日（会社のページ） ----------
   for (const n of document.querySelectorAll("[data-days-to]")) {
     const today = new Intl.DateTimeFormat("en-CA", { timeZone: "Asia/Tokyo" }).format(new Date());

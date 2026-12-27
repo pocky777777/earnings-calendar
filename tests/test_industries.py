@@ -67,7 +67,7 @@ def test_menu_is_the_same_on_every_page():
     def names(h):
         return re.findall(r"<(?:a|button) [^>]*>([^<]+)</", h[h.index('<nav class="tabs"'):h.index("</nav>")])
     want = names(index)
-    assert want[:2] == ["カレンダー", "今日・明日の決算"] and "今週の決算" not in want
+    assert want[:2] == ["今日・明日の決算", "注目銘柄"] and "今週の決算" not in want and "カレンダー" not in want
     for ind in CFG["industries"]:
         if ind["id"] != "chip":
             assert names(industry_page(index, ind, 10)) == want
@@ -78,6 +78,36 @@ def test_menu_is_the_same_on_every_page():
             assert f'href="{ind["id"]}-pipeline.html"' in h[h.index('class="own-pages"'):h.index('id="movers"')]
     for path in ("kessan/today.html", "picks.html", "my.html", "about.html"):
         assert names(page_shell("題", "説明", SITE + path, "", industry="")) == want
+
+
+def test_two_calendars_stand_side_by_side_on_every_page():
+    """決算と権利落ち日の切り替えが、手で書く index.html と自動で作るページで同じ形で、今いるほうに印が付くこと。"""
+    import re
+
+    from scraper.pages import DOCS, SITE, page_shell
+    index = (DOCS / "index.html").read_text(encoding="utf-8")
+
+    def tabs(h):
+        return re.findall(r"<a .*</a>", h[h.index('<nav class="wrap pillars"'):h.index("</nav>", h.index('<nav class="wrap pillars"'))])
+
+    def inside(h):
+        return [re.sub(r"^<a [^>]*>", "", x).replace("./img/", "img/") for x in tabs(h)]
+    for path, industry, want in (("dividend.html", "", [False, True]), ("week.html", "chip", [True, False]), ("kessan/", "", [True, False]),
+                                 ("kessan/today.html", "", [False, False]), ("news.html", "chip", [False, False]), ("my.html", "", [False, False])):
+        h = page_shell("題", "説明", SITE + path, "", depth="", industry=industry)
+        assert inside(h) == inside(index) and len(tabs(h)) == 2
+        assert ["aria-current" in x for x in tabs(h)] == want, path
+    h = page_shell("題", "説明", SITE + "c/TSLA.html", "", industry="car")
+    assert 'href="../car.html#month"><img src="../img/3d/tab-earnings.webp"' in h and 'href="../dividend.html"><img src="../img/3d/tab-rights.webp"' in h
+
+
+def test_next_days_for_the_switch():
+    """切り替えに出す「次の日付」は今日から先だけで、時期しか分からない決算は数えない。"""
+    from datetime import date
+
+    from scraper.pages import next_days
+    ev = [{"date": "2026-12-25"}, {"date": "2026-12-28"}, {"date": "2026-12-27", "jst": "2026-12-28T06:00"}, {"date": "2026-12-29", "approx": "下旬"}]
+    assert next_days({"events": ev}, [("2026-12-28", 156)], date(2026, 12, 27)) == {"earnings": [("2026-12-28", 2)], "rights": [("2026-12-28", 156)]}
 
 
 def test_every_header_has_the_list_of_all_industries():

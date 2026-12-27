@@ -22,26 +22,24 @@
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Zen+Kaku+Gothic+New:wght@400;700&amp;display=swap">
-  <link rel="stylesheet" href="./style.css?v=20261226rc">
+  <link rel="stylesheet" href="./style.css?v=20261227a">
   <script src="./analytics.js" defer></script>
   <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-8999542425749563" crossorigin="anonymous"></script>
-  <script src="./site.js?v=20261226rc" defer></script>
-  <script src="./movers.js?v=20261226rc" defer></script>
+  <script src="./site.js?v=20261227a" defer></script>
+  <script src="./movers.js?v=20261227a" defer></script>
   <script type="application/ld+json">{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "権利付き最終日と権利落ち日の違いは？", "acceptedAnswer": {"@type": "Answer", "text": "権利付き最終日は、その配当を受け取るために株を持っている必要がある最後の取引日です。次の営業日が権利落ち日で、配当の分だけ株価が下がりやすい日とされています。"}}, {"@type": "Question", "name": "権利付き最終日の前の日に買えばいいですか？", "acceptedAnswer": {"@type": "Answer", "text": "権利付き最終日の取引が終わるまでに買って、そのまま持ち越せば対象になります。株の受け渡しは買った日の2営業日後なので、基準日の当日に買っても間に合いません。"}}, {"@type": "Question", "name": "権利落ち日に売っても配当はもらえますか？", "acceptedAnswer": {"@type": "Answer", "text": "権利付き最終日の取引が終わったときに持っていれば、権利落ち日に売っても配当の対象です。ただし、株価が配当の額より大きく下がることもあります。"}}, {"@type": "Question", "name": "利回りが高い株ほど得ですか？", "acceptedAnswer": {"@type": "Answer", "text": "そうとは限りません。利回りは配当を株価で割った数字なので、業績の悪化などで株価が下がっても高くなります。減配されると、利回りも下がります。"}}, {"@type": "Question", "name": "12月末の権利付き最終日はいつですか？", "acceptedAnswer": {"@type": "Answer", "text": "2026年12月28日（月）です。権利落ち日は2026年12月29日（火）です。"}}]}</script>
 </head>
 <body>
   <header class="site-header">
     <div class="wrap header-row">
-      <a class="brand" href="./"><span class="brand-name">ひとくち決算カレンダー</span></a>
+      <a class="brand" href="./"><span class="brand-name">ひとくち決算</span></a>
       <div class="head-btns">
         <button type="button" data-opens="search" aria-expanded="false" aria-controls="search" class="find-btn">探す</button>
         <button type="button" data-opens="site-menu" aria-expanded="false" aria-controls="site-menu">メニュー</button>
       </div>
       <nav class="tabs" id="site-menu" aria-label="メニュー">
-        <a href="./#month">カレンダー</a>
         <a href="./kessan/today.html">今日・明日の決算</a>
         <a href="./picks.html">注目銘柄</a>
-        <a href="./dividend.html" aria-current="page">権利落ち日</a>
         <a href="./my.html">マイ銘柄</a>
         <a href="./news.html">ニュース</a>
         <button type="button" class="more-btn" data-opens="more-list" aria-expanded="false" aria-controls="more-list">もっと見る</button>
@@ -59,41 +57,21 @@
         <div class="search-panel" id="search-panel" hidden></div>
       </form>
     </div>
-    <nav class="industries" aria-label="業種の切り替え">
-      <div class="wrap ind-row">
-        <div class="ind-strip">
-          <a href="./" data-industry-link="chip"><img src="./img/icon/chip.webp" alt="" width="20" height="20">半導体・AI</a>
-          <a href="./car.html" data-industry-link="car"><img src="./img/icon/car.webp" alt="" width="20" height="20">自動運転</a>
-          <a href="./robot.html" data-industry-link="robot"><img src="./img/icon/robot.webp" alt="" width="20" height="20">フィジカルAI</a>
-          <a href="./bio.html" data-industry-link="bio"><img src="./img/icon/bio.webp" alt="" width="20" height="20">創薬</a>
-          <a href="./ent.html" data-industry-link="ent"><img src="./img/icon/ent.webp" alt="" width="20" height="20">エンタメ</a>
-          <a href="./space.html" data-industry-link="space"><img src="./img/icon/space.webp" alt="" width="20" height="20">宇宙・防衛</a>
-          <a href="./energy.html" data-industry-link="energy"><img src="./img/icon/energy.webp" alt="" width="20" height="20">電力・エネルギー</a>
-          <a href="./cyber.html" data-industry-link="cyber"><img src="./img/icon/cyber.webp" alt="" width="20" height="20">サイバーセキュリティ</a>
-          <a href="./bank.html" data-industry-link="bank"><img src="./img/icon/bank.webp" alt="" width="20" height="20">銀行・保険</a>
-          <a href="./quantum.html" data-industry-link="quantum"><img src="./img/icon/quantum.webp" alt="" width="20" height="20">量子・レアアース</a>
-          <a href="./retail.html" data-industry-link="retail"><img src="./img/icon/retail.webp" alt="" width="20" height="20">小売・外食</a>
-          <a href="./trade.html" data-industry-link="trade"><img src="./img/icon/trade.webp" alt="" width="20" height="20">商社・海運</a>
-          <a href="./food.html" data-industry-link="food"><img src="./img/icon/food.webp" alt="" width="20" height="20">食品・日用品</a>
-          <a href="./realestate.html" data-industry-link="realestate"><img src="./img/icon/realestate.webp" alt="" width="20" height="20">不動産・建設</a>
-          <a href="./rail.html" data-industry-link="rail"><img src="./img/icon/rail.webp" alt="" width="20" height="20">鉄道・航空</a>
-          <a href="./software.html" data-industry-link="software"><img src="./img/icon/software.webp" alt="" width="20" height="20">IT・ソフトウェア</a>
-          <a href="./chem.html" data-industry-link="chem"><img src="./img/icon/chem.webp" alt="" width="20" height="20">素材・化学</a>
-          <a href="./steel.html" data-industry-link="steel"><img src="./img/icon/steel.webp" alt="" width="20" height="20">鉄鋼・金属</a>
-          <a href="./medical.html" data-industry-link="medical"><img src="./img/icon/medical.webp" alt="" width="20" height="20">医療機器・医療サービス</a>
-          <a href="./water.html" data-industry-link="water"><img src="./img/icon/water.webp" alt="" width="20" height="20">水インフラ</a>
-        </div>
-        <button type="button" class="ind-all" aria-expanded="false" aria-controls="ind-panel">全業種</button>
-      </div>
-      <div class="wrap" id="ind-panel" hidden></div>
+    <nav class="wrap pillars" aria-label="カレンダーの切り替え">
+      <a href="./#month"><img src="./img/3d/tab-earnings.webp" alt="" width="84" height="56"><b>決算<i>カレンダー</i></b><small data-next="earnings">発表日がわかる</small></a>
+      <a href="./dividend.html" aria-current="page"><img src="./img/3d/tab-rights.webp" alt="" width="84" height="56"><b>権利落ち日<i>カレンダー</i></b><small data-next="rights">権利の日がわかる</small></a>
     </nav>
-    <script src="./industries.js?v=20261226rc"></script>
+    <div class="industries months">
+      <div class="wrap ind-row">
+        <div class="ind-strip" role="group" aria-label="基準の月で選ぶ"><button type="button" class="dv-tab" data-key="" aria-pressed="false">すべて<small>1102社</small></button><button type="button" class="dv-tab" data-key="2026-12-28" aria-pressed="true" title="12/28（月）まで">12月末<small>156社</small></button><button type="button" class="dv-tab" data-key="2027-01-18" aria-pressed="false" title="1/18（月）まで">1月20日<small>1社</small></button><button type="button" class="dv-tab" data-key="2027-01-27" aria-pressed="false" title="1/27（水）まで">1月末<small>7社</small></button><button type="button" class="dv-tab" data-key="2027-02-17" aria-pressed="false" title="2/17（水）まで">2月20日<small>2社</small></button><button type="button" class="dv-tab" data-key="2027-02-24" aria-pressed="false" title="2/24（水）まで">2月末<small>51社</small></button><button type="button" class="dv-tab" data-key="2027-03-11" aria-pressed="false" title="3/11（木）まで">3月15日<small>1社</small></button><button type="button" class="dv-tab" data-key="2027-03-17" aria-pressed="false" title="3/17（水）まで">3月20日<small>2社</small></button><button type="button" class="dv-tab" data-key="2027-03-29" aria-pressed="false" title="3/29（月）まで">3月末<small>794社</small></button><button type="button" class="dv-tab" data-key="2027-04-27" aria-pressed="false" title="4/27（火）まで">4月末<small>12社</small></button><button type="button" class="dv-tab" data-key="2027-05-18" aria-pressed="false" title="5/18（火）まで">5月20日<small>3社</small></button><button type="button" class="dv-tab" data-key="2027-05-27" aria-pressed="false" title="5/27（木）まで">5月末<small>18社</small></button><button type="button" class="dv-tab" data-key="2027-06-16" aria-pressed="false" title="6/16（水）まで">6月20日<small>1社</small></button><button type="button" class="dv-tab" data-key="2027-06-28" aria-pressed="false" title="6/28（月）まで">6月末<small>16社</small></button><button type="button" class="dv-tab" data-key="2027-07-15" aria-pressed="false" title="7/15（木）まで">7月20日<small>1社</small></button><button type="button" class="dv-tab" data-key="2027-07-28" aria-pressed="false" title="7/28（水）まで">7月末<small>4社</small></button><button type="button" class="dv-tab" data-key="2027-08-27" aria-pressed="false" title="8/27（金）まで">8月末<small>5社</small></button><button type="button" class="dv-tab" data-key="2027-09-28" aria-pressed="false" title="9/28（火）まで">9月末<small>18社</small></button><button type="button" class="dv-tab" data-key="2027-10-27" aria-pressed="false" title="10/27（水）まで">10月末<small>6社</small></button><button type="button" class="dv-tab" data-key="2027-11-26" aria-pressed="false" title="11/26（金）まで">11月末<small>4社</small></button></div>
+        <button type="button" class="ind-all" id="dv-months" aria-expanded="false">すべての月</button>
+      </div>
+    </div>
   </header>
   <main class="wrap main company-page">
     <h1>権利落ち日カレンダー｜配当の権利はいつまで？</h1>
     <p class="answer">次の権利付き最終日は、12月28日（月）です。</p>
     <p class="lead">この日の取引が終わったときに株を持っていると、12月末が基準の配当を受け取る権利が付きます（JT（日本たばこ産業）、INPEX、花王など156社）。翌営業日の12/29（火）が権利落ち日で、この日から買っても今回の配当の対象にはなりません。</p>
-    <div class="dv-tabs" role="group" aria-label="基準の月で選ぶ"><button type="button" class="dv-tab" data-key="" aria-pressed="false"><b>すべて</b><span>全部の月</span><small>1102社</small></button><button type="button" class="dv-tab" data-key="2026-12-28" aria-pressed="true"><b>12月末</b><span>12/28（月）まで</span><small>156社</small></button><button type="button" class="dv-tab" data-key="2027-01-18" aria-pressed="false"><b>1月20日</b><span>1/18（月）まで</span><small>1社</small></button><button type="button" class="dv-tab" data-key="2027-01-27" aria-pressed="false"><b>1月末</b><span>1/27（水）まで</span><small>7社</small></button><button type="button" class="dv-tab" data-key="2027-02-17" aria-pressed="false"><b>2月20日</b><span>2/17（水）まで</span><small>2社</small></button><button type="button" class="dv-tab" data-key="2027-02-24" aria-pressed="false"><b>2月末</b><span>2/24（水）まで</span><small>51社</small></button><button type="button" class="dv-tab" data-key="2027-03-11" aria-pressed="false"><b>3月15日</b><span>3/11（木）まで</span><small>1社</small></button><button type="button" class="dv-tab" data-key="2027-03-17" aria-pressed="false"><b>3月20日</b><span>3/17（水）まで</span><small>2社</small></button><button type="button" class="dv-tab" data-key="2027-03-29" aria-pressed="false"><b>3月末</b><span>3/29（月）まで</span><small>794社</small></button><button type="button" class="dv-tab" data-key="2027-04-27" aria-pressed="false"><b>4月末</b><span>4/27（火）まで</span><small>12社</small></button><button type="button" class="dv-tab" data-key="2027-05-18" aria-pressed="false"><b>5月20日</b><span>5/18（火）まで</span><small>3社</small></button><button type="button" class="dv-tab" data-key="2027-05-27" aria-pressed="false"><b>5月末</b><span>5/27（木）まで</span><small>18社</small></button><button type="button" class="dv-tab" data-key="2027-06-16" aria-pressed="false"><b>6月20日</b><span>6/16（水）まで</span><small>1社</small></button><button type="button" class="dv-tab" data-key="2027-06-28" aria-pressed="false"><b>6月末</b><span>6/28（月）まで</span><small>16社</small></button><button type="button" class="dv-tab" data-key="2027-07-15" aria-pressed="false"><b>7月20日</b><span>7/15（木）まで</span><small>1社</small></button><button type="button" class="dv-tab" data-key="2027-07-28" aria-pressed="false"><b>7月末</b><span>7/28（水）まで</span><small>4社</small></button><button type="button" class="dv-tab" data-key="2027-08-27" aria-pressed="false"><b>8月末</b><span>8/27（金）まで</span><small>5社</small></button><button type="button" class="dv-tab" data-key="2027-09-28" aria-pressed="false"><b>9月末</b><span>9/28（火）まで</span><small>18社</small></button><button type="button" class="dv-tab" data-key="2027-10-27" aria-pressed="false"><b>10月末</b><span>10/27（水）まで</span><small>6社</small></button><button type="button" class="dv-tab" data-key="2027-11-26" aria-pressed="false"><b>11月末</b><span>11/26（金）まで</span><small>4社</small></button></div>
     <div class="dv-tools">
       <div class="dv-mode" role="group" aria-label="利回りの表示"><span>利回りの表示</span><div><button type="button" data-mode="r" aria-pressed="true">配当だけ</button><button type="button" data-mode="t" aria-pressed="false">配当＋優待</button><button type="button" data-mode="n" aria-pressed="false">税引き後</button></div></div>
       <div class="dv-chips" role="group" aria-label="絞り込み（重ねて使えます）"><button type="button" class="chip dv-chip" data-tag="raise" aria-pressed="false">3年以上連続で増配</button><button type="button" class="chip dv-chip" data-tag="calm" aria-pressed="false">前後の値動きが小さめ</button><button type="button" class="chip dv-chip" data-tag="fast" aria-pressed="false">株価の戻りが早め</button><button type="button" class="chip dv-chip" data-tag="first" aria-pressed="false">権利の前に決算</button><button type="button" class="chip dv-chip" data-tag="high" aria-pressed="false">利回り4%以上</button><button type="button" class="chip dv-chip" data-tag="gift" aria-pressed="false">優待あり</button><button type="button" class="chip dv-chip" data-tag="safe" aria-pressed="false">注意マークを除く</button></div>
@@ -212,7 +190,7 @@
         <p class="note">今期の配当の予想は各社の発表、株価と過去の配当は Yahoo Finance のデータによります。配当や優待は変わることがあります。過去の値動きは、これからの値動きを約束するものではありません。</p></section>
       <section class="panel" aria-labelledby="faq-h"><div class="panel-head"><h2 id="faq-h">よくある質問</h2></div><dl class="faq"><dt>権利付き最終日と権利落ち日の違いは？</dt><dd>権利付き最終日は、その配当を受け取るために株を持っている必要がある最後の取引日です。次の営業日が権利落ち日で、配当の分だけ株価が下がりやすい日とされています。</dd><dt>権利付き最終日の前の日に買えばいいですか？</dt><dd>権利付き最終日の取引が終わるまでに買って、そのまま持ち越せば対象になります。株の受け渡しは買った日の2営業日後なので、基準日の当日に買っても間に合いません。</dd><dt>権利落ち日に売っても配当はもらえますか？</dt><dd>権利付き最終日の取引が終わったときに持っていれば、権利落ち日に売っても配当の対象です。ただし、株価が配当の額より大きく下がることもあります。</dd><dt>利回りが高い株ほど得ですか？</dt><dd>そうとは限りません。利回りは配当を株価で割った数字なので、業績の悪化などで株価が下がっても高くなります。減配されると、利回りも下がります。</dd><dt>12月末の権利付き最終日はいつですか？</dt><dd>2026年12月28日（月）です。権利落ち日は2026年12月29日（火）です。</dd></dl></section>
     </div>
-    <script src="dividend.js?v=20261226rc" defer></script>
+    <script src="dividend.js?v=20261227a" defer></script>
   </main>
   <footer class="site-footer">
     <div class="wrap">

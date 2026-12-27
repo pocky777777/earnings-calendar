@@ -68,7 +68,16 @@
   chips.forEach((b) => { b.setAttribute("aria-pressed", String(first.includes(b.dataset.tag))); b.addEventListener("click", () => { b.setAttribute("aria-pressed", String(!on(b))); apply(); }); });
   const tab = q.has("key") ? tabs.find((b) => b.dataset.key === (q.get("key") === "all" ? "" : q.get("key"))) : q.has("f") ? tabs[0] : null;
   if (tab) pick(tabs, tab);
-  tabs.forEach((b) => b.addEventListener("click", () => { pick(tabs, b); apply(); }));
+  // 月は業種の切り替えと同じ場所に1列で並ぶ。選んだ月が見えるところまで動かし、「すべての月」で折り返して全部見せる
+  const strip = tabs[0].parentElement, months = $("dv-months");
+  const reveal = () => { const b = tabs.find(on); strip.scrollLeft = b === tabs[1] ? 0 : b.offsetLeft - (strip.clientWidth - b.offsetWidth) / 2; };
+  tabs.forEach((b) => b.addEventListener("click", () => { pick(tabs, b); reveal(); apply(); }));
+  months.addEventListener("click", () => {
+    const open = strip.classList.toggle("open");
+    months.setAttribute("aria-expanded", String(open));
+    if (!open) reveal();
+  });
+  reveal();
   const mode = modes.find((b) => b.dataset.mode === (q.get("y") || store.get()));
   if (mode) pick(modes, mode);
   modes.forEach((b) => b.addEventListener("click", () => { pick(modes, b); store.set(b.dataset.mode); apply(true); }));

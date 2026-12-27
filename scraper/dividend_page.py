@@ -165,9 +165,9 @@ def page(rs: list[Row], price_day: str) -> str:
             f"翌営業日の{md(a.ex)}が権利落ち日で、この日から買っても今回の配当の対象にはなりません。")
 
     # はじめは、いちばん近い基準日の会社だけを見せる
-    tabs = "".join(f'<button type="button" class="dv-tab" data-key="{k}" aria-pressed="{"true" if i == 0 else "false"}"><b>{when_name(g[0].record)}</b>'
-                   f'<span>{md(g[0].last)}まで</span><small>{len(g)}社</small></button>' for i, (k, g) in enumerate(groups.items()))
-    tabs = f'<button type="button" class="dv-tab" data-key="" aria-pressed="false"><b>すべて</b><span>全部の月</span><small>{len(rs)}社</small></button>' + tabs
+    tabs = "".join(f'<button type="button" class="dv-tab" data-key="{k}" aria-pressed="{"true" if i == 0 else "false"}" title="{md(g[0].last)}まで">{when_name(g[0].record)}'
+                   f'<small>{len(g)}社</small></button>' for i, (k, g) in enumerate(groups.items()))
+    tabs = f'<button type="button" class="dv-tab" data-key="" aria-pressed="false">すべて<small>{len(rs)}社</small></button>' + tabs
     chips = "".join(f'<button type="button" class="chip dv-chip" data-tag="{k}" aria-pressed="false">{n}</button>' for k, n, _ in FILTERS)
     inds = "".join(f'<option value="{i}">{n["name"]}</option>' for i, n in p.INDUSTRY_NAV.items() if any(r.c.get("industry", "chip") == i for r in rs))
     secs = "".join(f"""
@@ -192,7 +192,6 @@ def page(rs: list[Row], price_day: str) -> str:
     body = f"""    <h1>権利落ち日カレンダー｜配当の権利はいつまで？</h1>
     <p class="answer">{answer}</p>
     <p class="lead">{p.esc(lead)}</p>
-    <div class="dv-tabs" role="group" aria-label="基準の月で選ぶ">{tabs}</div>
     <div class="dv-tools">
       <div class="dv-mode" role="group" aria-label="利回りの表示"><span>利回りの表示</span><div><button type="button" data-mode="r" aria-pressed="true">配当だけ</button><button type="button" data-mode="t" aria-pressed="false">配当＋優待</button><button type="button" data-mode="n" aria-pressed="false">税引き後</button></div></div>
       <div class="dv-chips" role="group" aria-label="絞り込み（重ねて使えます）">{chips}</div>
@@ -219,7 +218,13 @@ def page(rs: list[Row], price_day: str) -> str:
     <script src="dividend.js?v={p.ASSET_V}" defer></script>"""
     title = f"権利落ち日カレンダー｜{word}の権利付き最終日は{a.last.month}月{a.last.day}日｜連続増配・優待込み利回りで探せる{len(rs)}社"
     desc = f"{answer}{lead}連続増配、権利落ち日前後の値動きの小ささ、配当＋優待の利回りで比べられます。毎日更新。"
-    return p.page_shell(title, desc, f"{p.SITE}{FILE}", body, depth="", jsonld=ld, industry="")
+    return p.page_shell(title, desc, f"{p.SITE}{FILE}", body, depth="", jsonld=ld, industry="", switch=f"""
+    <div class="industries months">
+      <div class="wrap ind-row">
+        <div class="ind-strip" role="group" aria-label="基準の月で選ぶ">{tabs}</div>
+        <button type="button" class="ind-all" id="dv-months" aria-expanded="false">すべての月</button>
+      </div>
+    </div>""")
 
 
 def panel(r: Row) -> str:

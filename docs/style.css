@@ -1029,29 +1029,23 @@ a.btn-analysis, a.btn-analysis:hover { color: #fff; }
 }
 
 /* ---------- 紺の帯と立体の絵 ----------
-   絵は「紺の地に立体の絵」でそろえる。上の帯の絵は3種類だけ（左端の棒グラフ、サイト名の左の決算書、右端の円グラフ） */
+   絵は「紺の地に立体の絵」でそろえる。上の帯の絵は4つだけ（サイト名の左の決算書、2つのタブのグラフとコイン、パソコンの右端の円グラフ） */
 
 /* 名前の左にアイコン */
 .brand-name { display: inline-flex; align-items: center; gap: 10px; }
 .brand-name::before { content: ""; flex: none; width: 40px; height: 42px; background: url(img/3d/doc.png) center / contain no-repeat; }
 
 /* 上の帯。絵の位置は画面の中央からの距離なので、広い画面でも本文のすぐ外側に出る */
-.site-header { border-bottom: 0; background: var(--navy) no-repeat; background-image: url(img/3d/bars.png), url(img/3d/pie.png); background-position: calc(50% - 654px) 30px, calc(50% + 656px) 16px; background-size: 55px 48px, 58px 58px; }
-.header-row { min-height: 88px; padding-top: 8px; padding-bottom: 8px; }
+.site-header { border-bottom: 0; background: var(--navy); }
+@media (min-width: 1380px) { .site-header { background: var(--navy) url(img/3d/pie.png) calc(50% + 656px) 46px / 58px 58px no-repeat; } }
+.header-row { min-height: 72px; padding-top: 8px; padding-bottom: 8px; }
 .search input { border-color: transparent; border-radius: 22px; }
 .brand-name, .header-row > .tabs > a, .more-btn, .head-btns button { color: #fff; }
 .header-row > .tabs > a:hover, .more-btn:hover, .header-row > .tabs > a[aria-current], .tabs:has(.more-list [aria-current]) .more-btn { color: #fff; }
 .header-row > .tabs > a[aria-current], .tabs:has(.more-list [aria-current]) .more-btn { text-decoration: underline; text-decoration-thickness: 2px; text-underline-offset: 7px; }
 .industries { background: #fff; border-bottom: 1px solid var(--line); }
-/* メニューが2段になる幅では、文字に重ならない右端だけに置く */
-@media (min-width: 641px) and (max-width: 1239px) {
-  .site-header { background-image: url(img/3d/pie.png), url(img/3d/bars.png); background-size: 48px 48px, 46px 40px; background-position: right 16px top 10px, right 84px top 66px; }
-}
-@media (min-width: 641px) and (max-width: 779px) { .site-header { background-size: 48px 48px, 0 0; } }
 @media (max-width: 640px) {
-  .site-header { background-image: url(img/3d/bars.png), url(img/3d/pie.png); background-position: calc(50% - 60px) 52px, calc(50% + 112px) -14px; background-size: 32px 28px, 30px 30px; }
-  .site-header:has(.tabs.open, .search.open) { background-image: none; }
-  .header-row { min-height: 72px; padding-top: 0; padding-bottom: 0; align-content: center; }
+  .header-row { min-height: 54px; padding-top: 0; padding-bottom: 0; align-content: center; }
   .head-btns .find-btn { background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='%23fff' stroke-width='2.4' stroke-linecap='round'%3E%3Ccircle cx='10.5' cy='10.5' r='6.5'/%3E%3Cpath d='m15.5 15.5 5 5'/%3E%3C/svg%3E"); }
   .site-header .tabs a, .site-header .tabs a:hover { color: #fff; border-top-color: rgba(255, 255, 255, .25); }
   .search-panel { padding: 8px; }
@@ -1117,13 +1111,6 @@ a.btn-analysis, a.btn-analysis:hover { color: #fff; }
 @media (max-width: 379px) { .head-btns button { font-size: 14px; } .brand-name::before { width: 24px; height: 24px; } }
 
 /* ---------- 権利落ち日カレンダー（dividend.html） ---------- */
-.dv-tabs { display: flex; gap: 8px; margin: 16px 0; overflow-x: auto; padding-bottom: 4px; }
-.dv-tab { flex: 0 0 auto; display: grid; justify-items: start; min-width: 112px; padding: 9px 14px; border: 1px solid var(--line); border-radius: 8px; background: var(--surface); color: var(--ink); text-align: left; line-height: 1.5; }
-.dv-tab b { color: var(--navy); font-size: 16px; }
-.dv-tab span { font-size: 14px; }
-.dv-tab small { font-size: 13px; color: var(--muted); }
-.dv-tab[aria-pressed="true"] { background: var(--navy); border-color: var(--navy); color: #fff; }
-.dv-tab[aria-pressed="true"] :is(b, small) { color: #fff; }
 .dv-tools { display: grid; gap: 12px; padding: 14px 0; border-top: 1px solid var(--line); }
 .dv-mode { display: flex; flex-wrap: wrap; align-items: center; gap: 6px 12px; font-weight: 700; }
 .dv-mode div { display: inline-flex; padding: 3px; border-radius: 8px; background: var(--soft); }
@@ -1197,4 +1184,45 @@ a.btn-analysis, a.btn-analysis:hover { color: #fff; }
   .header-row { column-gap: 20px; }
   .tabs { gap: 0 14px; }
   .search { flex-basis: 208px; }
+}
+
+/* ---------- 決算と権利落ち日、2つのカレンダーの切り替え ----------
+   選んだほうが白くなり、下の白い帯につながって見える。どちらでもないページでは、両方が紺のまま */
+.pillars { display: grid; grid-template-columns: 1fr 1fr; gap: 6px; }
+.pillars a { display: grid; grid-template-columns: auto auto; justify-content: center; align-content: center; gap: 0 18px; min-height: 72px; border-radius: 12px 12px 0 0; background: #24427f; color: #dbe4f7; text-decoration: none; white-space: nowrap; }
+.pillars a:hover b { text-decoration: underline; text-underline-offset: 5px; }
+.pillars a:focus-visible { outline-offset: -4px; }
+.pillars a[aria-current] { background: #fff; color: var(--navy); }
+.pillars img { grid-row: 1 / 3; width: 84px; height: 56px; padding: 4px; border-radius: 8px; background: var(--navy); object-fit: contain; }
+.pillars b { align-self: end; font-size: 20px; line-height: 1.35; }
+.pillars i { font-style: normal; }
+.pillars small { align-self: start; font-size: 14px; line-height: 1.4; }
+.pillars a[aria-current] small { color: var(--muted); }
+
+/* 権利落ち日カレンダーの月の切り替え（業種の切り替えと同じ場所・同じ見た目） */
+.dv-tab { flex: none; min-height: 48px; padding: 0; border: 0; border-bottom: 3px solid transparent; background: none; color: var(--muted); white-space: nowrap; }
+.dv-tab small { margin-left: 6px; font-size: 13px; }
+.dv-tab:hover { color: var(--navy); }
+.dv-tab:focus-visible { outline-offset: -2px; }
+.dv-tab[aria-pressed="true"] { color: var(--navy); font-weight: 700; border-bottom-color: var(--navy); }
+.months .ind-strip.open { flex-wrap: wrap; }
+
+@media (max-width: 640px) {
+  .pillars { padding-left: 8px; padding-right: 8px; }
+  .pillars a { gap: 0 9px; min-height: 58px; }
+  .pillars img { width: 48px; height: 42px; padding: 3px; }
+  .pillars b { font-size: 17px; }
+  .pillars i, .pillars small span { display: none; }
+  .pillars small { font-size: 13px; }
+  .months .ind-all { display: none; }   /* 指で横に動かせるので、月の並びを広く見せる */
+}
+@media (max-width: 379px) {
+  .pillars a { gap: 0 6px; }
+  .pillars img { width: 38px; height: 36px; padding: 2px; }
+  .pillars b { font-size: 16px; }
+}
+/* タブレットの幅では、検索を名前の右に、メニューをその下の1段に置く */
+@media (min-width: 641px) and (max-width: 990px) {
+  .search { margin-left: auto; }
+  .header-row > .tabs { order: 3; flex: 1 0 100%; }
 }

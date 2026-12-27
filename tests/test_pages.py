@@ -77,12 +77,12 @@ def test_menu_marks_the_current_page():
     """カレンダー以外のページでも、メニューに今いるページの印が1つだけ付くこと。"""
     import re
     from scraper.pages import SITE, page_shell
-    for path, name in {"analysis.html": "決算の解説", "news.html": "ニュース", "week.html": "カレンダー",
+    for path, name in {"analysis.html": "決算の解説", "news.html": "ニュース", "week.html": "決算",
                        "ranking.html": "株価の反応", "c/": "銘柄一覧", "c/NVDA.html": "銘柄一覧",
-                       "kessan/today.html": "今日・明日の決算", "kessan/tomorrow.html": "今日・明日の決算", "kessan/": "カレンダー"}.items():
+                       "kessan/today.html": "今日・明日の決算", "kessan/tomorrow.html": "今日・明日の決算", "kessan/": "決算"}.items():
         h = page_shell("題", "説明", SITE + path, "", depth="../" if path.startswith("c/") else "")
-        tabs = h[h.index('<nav class="tabs"'):h.index("</nav>")]
-        assert re.findall(r'<a [^>]*aria-current="\w+">([^<]+)</a>', tabs) == [name]
+        head = h[h.index('<nav class="tabs"'):h.index('<nav class="industries"')]   # メニューと、2つのカレンダーの切り替え
+        assert re.findall(r'<a [^>]*aria-current="\w+">(?:<img [^>]*><b>)?([^<]+)<', head) == [name]
 
 
 def test_share_images(tmp_path):
