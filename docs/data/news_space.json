@@ -1,7 +1,7 @@
 {
  "cursor": {
-  "en": "2026-12-27T20:45:00Z",
-  "ja": "2026-12-27T20:30:00Z"
+  "en": "2026-12-27T22:45:00Z",
+  "ja": "2026-12-27T22:30:00Z"
  },
  "items": [
   {
@@ -1261,7 +1261,39 @@
    "companies": [],
    "seen": "2026-12-27T09:30:00Z",
    "others": []
+  },
+  {
+   "title": "Trump's Space Force nominee insists the military controls SpaceX's 240-satellite Starshield network amid congressional scrutiny and billions in defense contracts.",
+   "url": "https://www.techradar.com/pro/trumps-pick-to-lead-space-force-says-the-us-military-is-in-charge-of-starshield-not-spacex-might-elon-musk-have-something-to-say-about-that",
+   "source": "TechRadar",
+   "lang": "en",
+   "topic": "衛星・月・宇宙開発",
+   "companies": [
+    "SPCX"
+   ],
+   "seen": "2026-12-27T21:30:00Z",
+   "others": []
+  },
+  {
+   "title": "H3ロケット成功、「はやぶさ2」の地球防衛実証 日本の宇宙開発前進",
+   "url": "https://www.nikkei.com/article/DGXZQOSG220S50S6A221C2000000/",
+   "source": "日本経済新聞",
+   "lang": "ja",
+   "topic": "ロケット・打ち上げ",
+   "companies": [],
+   "seen": "2026-12-27T21:30:00Z",
+   "others": []
+  },
+  {
+   "title": "緊迫する中東情勢：ガザの犠牲の上に…「戦場で培った技術」売るイスラエル防衛産業",
+   "url": "https://mainichi.jp/articles/20261226/k00/00m/030/237000c",
+   "source": "毎日新聞",
+   "lang": "ja",
+   "topic": "製品・企業",
+   "companies": [],
+   "seen": "2026-12-27T22:30:00Z",
+   "others": []
   }
  ],
- "generated_at": "2026-12-27T20:38:24Z"
+ "generated_at": "2026-12-27T22:39:27Z"
 }

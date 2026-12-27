@@ -1,53 +1,9 @@
 {
  "cursor": {
-  "en": "2026-12-27T20:45:00Z",
-  "ja": "2026-12-27T20:30:00Z"
+  "en": "2026-12-27T22:45:00Z",
+  "ja": "2026-12-27T22:30:00Z"
  },
  "items": [
-  {
-   "title": "Anthropic is taking on $125 million a year in junk-bond interest for a $5.25 billion Kentucky AI data center — an unusual deal as landlords struggle to raise cash",
-   "url": "https://www.techradar.com/pro/anthropic-is-offering-to-pay-the-interest-on-a-data-center-landlords-usd5-25-billion-debt-financing",
-   "source": "TechRadar",
-   "lang": "en",
-   "topic": "データセンター・電力",
-   "companies": [
-    "ANT"
-   ],
-   "seen": "2026-12-20T21:15:00Z",
-   "others": []
-  },
-  {
-   "title": "SpaceX's Colossus 2 AI data center is releasing 19 times more pollution than expected — and a NASA satellite just caught the plume from orbit",
-   "url": "https://www.techradar.com/pro/one-ai-data-center-belonging-to-spacex-produced-enough-pollution-to-be-seen-from-space",
-   "source": "TechRadar",
-   "lang": "en",
-   "topic": "データセンター・電力",
-   "companies": [],
-   "seen": "2026-12-20T21:15:00Z",
-   "others": []
-  },
-  {
-   "title": "US Senator Josh Hawley proposes nationwide moratorium on AI data centers until help can be given to American families who 'bear the burden of high utility bills'",
-   "url": "https://www.techradar.com/pro/us-senator-josh-hawley-proposes-nationwide-moratorium-on-ai-data-centers-until-help-can-be-given-to-american-families-who-bear-the-burden-of-high-utility-bills",
-   "source": "TechRadar",
-   "lang": "en",
-   "topic": "規制・政策",
-   "companies": [],
-   "seen": "2026-12-20T22:00:00Z",
-   "others": []
-  },
-  {
-   "title": "US Senate passes new chip export controls",
-   "url": "https://techcrunch.com/2026/12/20/us-senate-passes-new-chip-export-controls/",
-   "source": "TechCrunch",
-   "lang": "en",
-   "topic": "規制・政策",
-   "companies": [],
-   "seen": "2026-12-20T22:00:00Z",
-   "others": [
-    "The Straits Times"
-   ]
-  },
   {
    "title": "AI chip export controls pass US Senate in measure aimed at China",
    "url": "https://www.businesstimes.com.sg/companies-markets/ai-chip-export-controls-pass-us-senate-measure-aimed-china",
@@ -4753,7 +4709,37 @@
    "companies": [],
    "seen": "2026-12-27T20:00:00Z",
    "others": []
+  },
+  {
+   "title": "印西市長への不信がリコール運動に発展 データセンター建設計画、反対住民は「市長は対応力を欠いている」",
+   "url": "https://www.tokyo-np.co.jp:443/article/537846",
+   "source": "東京新聞",
+   "lang": "ja",
+   "topic": "データセンター・電力",
+   "companies": [],
+   "seen": "2026-12-27T21:00:00Z",
+   "others": []
+  },
+  {
+   "title": "Trump says he will not sign bill that puts tight limits on AI chip exports",
+   "url": "https://www.bbc.com/news/articles/cr4ggw79p2qvo",
+   "source": "BBC",
+   "lang": "en",
+   "topic": "規制・政策",
+   "companies": [],
+   "seen": "2026-12-27T22:15:00Z",
+   "others": []
+  },
+  {
+   "title": "Trump chips export control Bill becomes law",
+   "url": "https://www.straitstimes.com/world/united-states/trump-says-he-wont-sign-chips-export-control-bill-but-it-can-become-law-without-him",
+   "source": "The Straits Times",
+   "lang": "en",
+   "topic": "規制・政策",
+   "companies": [],
+   "seen": "2026-12-27T22:45:00Z",
+   "others": []
   }
  ],
- "generated_at": "2026-12-27T20:38:02Z"
+ "generated_at": "2026-12-27T22:39:05Z"
 }
