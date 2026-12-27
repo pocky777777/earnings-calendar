@@ -1,19 +1,16 @@
 {
- "updated_at": "2026-12-25T08:54:46Z",
- "points": [
-  {
-   "title": "韓国の電池大手、米国の蓄電システム向けの受注を伸ばす",
-   "body": "AIによる電力需要の増加を受け、韓国の電池メーカーが米国で蓄電システム向けの事業を広げています。サムスンSDIの今年の受注は120GWhを超え、目標を上回りました。LGエナジーソリューションは、北米の生産能力を2027年末までに70GWh超へ増やす計画です。",
-   "companies": [
-    "006400.KS",
-    "373220.KS"
-   ],
-   "links": [
+  "updated_at": "2026-12-27T08:53:43Z",
+  "points": [
     {
-     "source": "The Korea Times",
-     "url": "https://www.koreatimes.co.kr/business/tech-science/20261225/battery-makers-ramp-up-us-ess-push-as-ai-power-demand-surges"
+      "title": "ペルシャ湾からのLNG輸出、紛争前の約半分まで回復。船が不足",
+      "body": "ペルシャ湾からのLNG（液化天然ガス）の輸出は、紛争前の約半分まで戻りました。ただ、湾を行き来する船は約50隻で平均の船齢が約19年と古く、元の水準に戻すには約90隻が必要とされます。22日にもLNG船2隻が攻撃を受けていて、輸送が回復の足かせになりそうです。",
+      "companies": [],
+      "links": [
+        {
+          "source": "Rigzone（ブルームバーグ）",
+          "url": "https://www.rigzone.com/news/wire/mideast_lng_export_recovery_hinges_on_aging_fleet-23-dec-2026-185384-article/"
+        }
+      ]
     }
-   ]
-  }
- ]
+  ]
 }
