@@ -1,25 +1,16 @@
-name: probe-ind24c
-on: { push: { branches: [probe-ind24c], paths: ["probe/*.py"] } }
+name: probe-ind24p
+on: { push: { branches: [probe-ind24p], paths: ["probe/*.py"] } }
 permissions: { contents: write }
 jobs:
   p:
     runs-on: ubuntu-latest
-    timeout-minutes: 40
-    strategy: { fail-fast: false, matrix: { n: [0,1,2,3,4,5,6,7,8] } }
+    timeout-minutes: 30
     steps:
       - uses: actions/checkout@v4
       - uses: actions/setup-python@v5
         with: { python-version: "3.12" }
-      - run: pip install -q -r requirements.txt && (which pdftotext || sudo apt-get install -yq poppler-utils)
-      - if: matrix.n < 8
-        run: PYTHONPATH=. python probe/collect.py ${{ matrix.n }} 8
-      - if: matrix.n < 4
-        run: PYTHONPATH=. timeout 1200 python probe/divi.py ${{ matrix.n }} 4 || true
-      - if: matrix.n >= 4 && matrix.n < 8
-        run: PYTHONPATH=. timeout 1200 python probe/probe_tan.py $(( ${{ matrix.n }} - 4 )) 4 || true
-      - if: matrix.n == 8
-        run: python probe/photo.py
+      - run: pip install -q requests pillow
+      - run: python probe/photo.py
       - run: |
           git config user.name x; git config user.email x@users.noreply.github.com
-          git checkout -q -- companies.json docs; git add probe; git commit -qm "c ${{ matrix.n }}" || exit 0
-          for i in 1 2 3 4 5 6 7 8 9 10; do git pull -q --rebase origin probe-ind24c && git push -q origin HEAD:probe-ind24c && exit 0; sleep $((RANDOM % 8 + 2)); done
+          git add probe; git commit -qm photos && git push -q origin HEAD:probe-ind24p
