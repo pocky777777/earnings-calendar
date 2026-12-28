@@ -1,7 +1,7 @@
 {
  "cursor": {
-  "en": "2026-12-28T12:45:00Z",
-  "ja": "2026-12-28T12:30:00Z"
+  "en": "2026-12-28T13:45:00Z",
+  "ja": "2026-12-28T13:30:00Z"
  },
  "items": [
   {
@@ -966,7 +966,31 @@
    "companies": [],
    "seen": "2026-12-28T11:15:00Z",
    "others": []
+  },
+  {
+   "title": "Coinbase confirms attackers hacked its systems on Christmas Day",
+   "url": "https://www.techradar.com/pro/security/coinbase-confirms-attackers-hacked-its-systems-on-christmas-day",
+   "source": "TechRadar",
+   "lang": "en",
+   "topic": "製品・企業",
+   "companies": [
+    "COIN"
+   ],
+   "seen": "2026-12-28T13:00:00Z",
+   "others": []
+  },
+  {
+   "title": "A fintech software stock lagged in 2026 but will bounce back, Bank of America says",
+   "url": "https://www.cnbc.com/2026/12/28/a-fintech-software-stock-lagged-in-2026-but-will-bounce-back-bank-of-america-says.html",
+   "source": "CNBC",
+   "lang": "en",
+   "topic": "株価・決算",
+   "companies": [
+    "BAC"
+   ],
+   "seen": "2026-12-28T13:45:00Z",
+   "others": []
   }
  ],
- "generated_at": "2026-12-28T12:49:39Z"
+ "generated_at": "2026-12-28T13:40:17Z"
 }
