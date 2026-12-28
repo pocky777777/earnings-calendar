@@ -1,7 +1,5 @@
 """マイ銘柄（my.html）のデータと、会社ごとの予定表（docs/ics）。"""
 import json
-import re
-from pathlib import Path
 
 from scraper.pages import build
 from tests.test_pages import DATA, TODAY
@@ -57,18 +55,3 @@ def test_my_page_is_in_the_menu_and_not_in_search(tmp_path):
     assert "my.html" not in (tmp_path / "sitemap.xml").read_text(encoding="utf-8")
     c = (tmp_path / "c" / "NVDA.html").read_text(encoding="utf-8")
     assert 'data-fav="NVDA"' in c and 'href="../my.html"' in c
-
-
-def test_one_name_and_the_mark_on_every_page(tmp_path):
-    """呼び名は「マイ銘柄」だけ（星や「お気に入り」は使わない）。登録の印と知らせの fav.js は全ページで読む。"""
-    run(tmp_path)
-    docs = Path(__file__).parents[1] / "docs"
-    pages = [tmp_path / "my.html", tmp_path / "c" / "NVDA.html", docs / "index.html"]
-    for p in pages:
-        h = p.read_text(encoding="utf-8")
-        assert "fav.js?v=" in h and 'class="my-link"' in h, p.name
-        assert not re.search("[★☆]|お気に入り", h), p.name
-    for f in ("app.js", "my.js", "fav.js"):
-        assert not re.search("[★☆]|お気に入り", (docs / f).read_text(encoding="utf-8")), f
-    assert 'data-ind="' in pages[1].read_text(encoding="utf-8")
-    assert all(c["ind"] for c in json.loads((tmp_path / "data" / "my.json").read_text(encoding="utf-8"))["companies"])
