@@ -65,7 +65,7 @@ def test_menu_is_the_same_on_every_page():
     index = (DOCS / "index.html").read_text(encoding="utf-8")
 
     def names(h):
-        return re.findall(r"<(?:a|button) [^>]*>([^<]+)</", h[h.index('<nav class="tabs"'):h.index("</nav>")])
+        return re.findall(r"<(?:a|button) [^>]*>([^<]+)</", h[h.index('<nav class="tabs"'):h.index("</nav>")].split('<div class="own-menu">')[0])
     want = names(index)
     assert want[:2] == ["今日・明日の決算", "注目銘柄"] and "今週の決算" not in want and "カレンダー" not in want
     for ind in CFG["industries"]:
@@ -76,6 +76,9 @@ def test_menu_is_the_same_on_every_page():
         if "pipeline" in INDUSTRY_NAV[ind["id"]] and ind["id"] != "chip":   # 業種だけのページは、カレンダーの下から行ける
             h = industry_page(index, ind, 10)
             assert f'href="{ind["id"]}-pipeline.html"' in h[h.index('class="own-pages"'):h.index('id="movers"')]
+            for x in (h, page_shell("題", "説明", SITE + section_url("news.html", ind["id"]), "", industry=ind["id"])):   # メニューのいちばん下の枠からも行ける
+                own = x[x.index('<div class="own-menu">'):x.index("</nav>")]
+                assert f'{INDUSTRY_NAV[ind["id"]]["name"]}だけのページ' in own and f'{ind["id"]}-pipeline.html"' in own
     for path in ("kessan/today.html", "picks.html", "my.html", "about.html"):
         assert names(page_shell("題", "説明", SITE + path, "", industry="")) == want
 

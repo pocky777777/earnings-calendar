@@ -33,7 +33,7 @@ YOUTUBE = "https://www.youtube.com/@hitokuchi_kessan"
 X_URL = "https://x.com/hitokuchikessan"
 ANALYSIS = DOCS / "data" / "analysis.json"   # 決算の解説（毎週月曜に更新。scraper/analysis.py が作る）
 MORE = DOCS / "data" / "analysis_more.json"   # 半導体以外の業種の決算の解説 {業種: {updated, items, sources}}。形は analysis.json と同じ
-ASSET_V = "20261227c"   # style.css を変えたら上げる（ブラウザの古いキャッシュを使わせないため。docs/index.html も同じ値に）
+ASSET_V = "20261228p"   # style.css を変えたら上げる（ブラウザの古いキャッシュを使わせないため。docs/index.html も同じ値に）
 # AdSense のコード。全ページの head に入れる（docs/index.html は手書きで同じもの、docs/ads.txt も同じIDに）。
 # my.html だけは入れない。共有リンク（my.html#c=7203,NVDA）に会社のコードが入り、外部に送らないと決めているため
 ADSENSE = '<script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-8999542425749563" crossorigin="anonymous"></script>'
@@ -253,7 +253,7 @@ INDUSTRY_NAV = {
     "robot": {"name": "フィジカルAI", "home": "robot.html", "pre": "robot-", "list": "c/robot.html", "news": "フィジカルAIニュース", "brand": "フィジカルAI関連", "short": "フィジカルAI関連"},
     # pipeline: 決算以外の予定（milestones.json）のページがある業種だけに書く。メニューに出る名前
     "bio": {"name": "創薬", "home": "bio.html", "pre": "bio-", "list": "c/bio.html", "news": "創薬ニュース", "brand": "創薬関連", "short": "創薬関連",
-            "pipeline": "申請・承認の予定", "guide": "薬の解説"},   # guide: 銘柄ごとのくわしい解説（drug_guides.json）
+            "pipeline": "申請・承認の予定", "guide": "薬の解説", "road": "薬の段階の説明"},   # guide: 銘柄ごとのくわしい解説（drug_guides.json）。road: 予定のページにある、発売までの流れの図
     "ent": {"name": "エンタメ", "home": "ent.html", "pre": "ent-", "list": "c/ent.html", "news": "エンタメニュース", "brand": "ゲーム・アニメ・映画・音楽関連", "short": "エンタメ関連",
             "pipeline": "発売・公開の予定"},
     "space": {"name": "宇宙・防衛", "home": "space.html", "pre": "space-", "list": "c/space.html", "news": "宇宙・防衛ニュース", "brand": "宇宙・防衛関連", "short": "宇宙・防衛関連",
@@ -379,15 +379,22 @@ def menu(path: str, industry: str, depth: str) -> str:
         <button type="button" class="more-btn" data-opens="more-list" aria-expanded="false" aria-controls="more-list">もっと見る</button>
         <div class="more-list" id="more-list">{more}
           <a href="{YOUTUBE}" class="yt-link" target="_blank" rel="noopener">YouTube</a>
-          <a href="{X_URL}" target="_blank" rel="noopener">X（旧Twitter）</a>
+          <a href="{X_URL}" target="_blank" rel="noopener">X（旧Twitter）</a>{own_menu(industry, depth, path)}
         </div>
       </nav>"""
 
 
-def own_pages(industry: str, depth: str) -> str:
-    """その業種にだけあるページ（決算以外の予定、薬の解説）へのリンク。"""
+def own_menu(industry: str, depth: str, path: str = "") -> str:
+    """メニューのいちばん下の「○○だけのページ」。共通の項目の並びを変えずに、その業種にだけあるページを足す。ない業種では何も出さない。"""
+    own = own_pages(industry, depth, path) if industry else ""
+    return f'<div class="own-menu"><p>{esc(INDUSTRY_NAV[industry]["name"])}だけのページ</p>{own}</div>' if own else ""
+
+
+def own_pages(industry: str, depth: str, path: str = "") -> str:
+    """その業種にだけあるページ（決算以外の予定、薬の解説など）へのリンク。path は今のページ。"""
     nav = INDUSTRY_NAV[industry]
-    return "".join(f'<a href="{depth}{nav["pre"]}{k}.html">{nav[k]}</a>' for k in ("pipeline", "guide") if k in nav)
+    links = [(f'{nav["pre"]}{url}', nav[k]) for k, url in (("guide", "guide.html"), ("road", "pipeline.html#road"), ("pipeline", "pipeline.html")) if k in nav]
+    return "".join(f'<a href="{depth}{url}"{" aria-current=" + chr(34) + "page" + chr(34) if url == path else ""}>{name}</a>' for url, name in links)
 
 
 def page_shell(title: str, description: str, canonical: str, body: str, depth: str = "../", jsonld: list | None = None,
@@ -430,6 +437,7 @@ def page_shell(title: str, description: str, canonical: str, body: str, depth: s
   <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Zen+Kaku+Gothic+New:wght@400;700&amp;display=swap">
   <link rel="stylesheet" href="{depth}style.css?v={ASSET_V}">
   <script src="{depth}analytics.js" defer></script>{"" if path == "my.html" else chr(10) + "  " + ADSENSE}
+  <script src="{depth}fav.js?v={ASSET_V}" defer></script>
   <script src="{depth}site.js?v={ASSET_V}" defer></script>
   <script src="{depth}movers.js?v={ASSET_V}" defer></script>{ld}
 </head>
@@ -439,6 +447,7 @@ def page_shell(title: str, description: str, canonical: str, body: str, depth: s
       <a class="brand" href="{home}"><span class="brand-name">{BRAND_SHORT}</span></a>
       <div class="head-btns">
         <button type="button" data-opens="search" aria-expanded="false" aria-controls="search" class="find-btn">探す</button>
+        <a class="my-link" href="{depth}my.html">マイ銘柄<span class="my-n" hidden></span></a>
         <button type="button" data-opens="site-menu" aria-expanded="false" aria-controls="site-menu">メニュー</button>
       </div>
       {menu(path, "" if whole else industry, depth)}
@@ -659,8 +668,7 @@ def company_page(c: dict, events: list[dict], peers: list[tuple[dict, dict | Non
 {faq_block}
       </div>
       <aside class="company-side">{next_html}
-        <p class="co-fav" data-fav="{esc(code)}" hidden></p>
-        <script src="../fav.js?v={ASSET_V}"></script>{dividend_html}
+        <p class="co-fav" data-fav="{esc(code)}" data-name="{esc(name)}" data-ind="{esc(c.get("industry", "chip"))}" hidden></p>{dividend_html}
         <section class="panel" aria-labelledby="about-h">
           <div class="panel-head"><h2 id="about-h">{esc(name)}について</h2></div>
           <div class="next-body"><p>{esc(c.get("about") or "")}</p></div>
@@ -717,11 +725,14 @@ def plan_text(plans: list[dict]) -> str:
 NO_STAGE = "ほかの会社の薬づくりを手伝う会社のため、段階の表示はありません。"   # docs/app.js の NO_STAGE と同じ
 
 
+ROAD_HELP = f'<details class="road-help"><summary>各段階の意味を見る</summary>{guide_art.road()}</details>'   # docs/app.js の stageBlock と同じ
+
+
 def stage_block(st: dict, depth: str = "../") -> str:
     """中心の薬が今どの段階かの絵と説明（docs/app.js の stageBlock と同じ並び）。"""
     more = (f'<a href="{depth}{esc(st["page"])}">くわしい解説</a>' if st.get("page") else
             f'<a href="{esc(st["source"])}" target="_blank" rel="noopener">出典（{esc(st["source_name"])}）</a>')
-    return (f'<div class="co-stage"><p class="co-drug"><b>{esc(st["drug"])}</b><span class="muted small">{esc(st["what"])}</span></p>{guide_art.strip(st["stage"])}'
+    return (f'<div class="co-stage"><p class="co-drug"><b>{esc(st["drug"])}</b><span class="muted small">{esc(st["what"])}</span></p>{guide_art.strip(st["stage"])}{ROAD_HELP}'
             f'<p class="small"><b>次は：</b>{esc(st["next"])}</p><p class="small">{esc(st["note"])}{"ほかに発売中の薬があります。" if st.get("sold") else ""} {more}</p></div>')
 
 
@@ -1070,7 +1081,7 @@ def pipeline_page(data: dict, plans: list[dict], today: date, generated: str, in
     title = f"{t['title']}｜{nav['brand']}株｜{BRAND}"
     desc = f"{t['desc']}{lead + 'など。' if lead else ''}{t['desc_end']}"
     road = (f"""
-    <section class="panel road-panel"><details class="more wide"><summary>薬が発売されるまでの流れを図で見る</summary><div class="next-body">{guide_art.road()}</div></details></section>"""
+    <section class="panel road-panel" id="road"><details class="more wide"><summary>薬が発売されるまでの流れを図で見る</summary><div class="next-body">{guide_art.road()}</div></details></section>"""
             if industry == "bio" else "")
     dated = sorted((x for x in ahead if x.get("day") and x["until"] >= today.isoformat()), key=lambda x: x["day"])
     # 見出しで「打ち上げはいつ？」のように聞いている業種（ask）は、その種類の予定で答える
@@ -1434,7 +1445,7 @@ def my_files(data: dict, by_company: dict[str, list[dict]], today: date, docs: P
         near = [e for e in events if (place(e) >= today if e["status"] != "done" else place(e) >= today - timedelta(days=30))]
         companies.append({
             "id": c["id"], "name": c["name"], "en": c.get("name_en") or "", "market": c["market"],
-            "industry": names.get(c.get("industry", "chip"), ""), "category": c["category"], "ics": "BEGIN:VEVENT" in ics,
+            "industry": names.get(c.get("industry", "chip"), ""), "ind": c.get("industry", "chip"), "category": c["category"], "ics": "BEGIN:VEVENT" in ics,
             "events": [{"date": e["date"], "day": place(e).isoformat(), "time": jst_time(e).split("頃")[0], "guess": bool(e.get("jst_guess")),
                         "approx": e.get("approx"), "status": e["status"], "eps": (results.get(f"{c['id']}|{e['date']}") or {}).get("eps")}
                        for e in sorted(near, key=place)],
@@ -1455,9 +1466,9 @@ def my_files(data: dict, by_company: dict[str, list[dict]], today: date, docs: P
 
 
 def my_page(n: int) -> str:
-    """★を付けた会社だけの一覧。中身は見る人のブラウザの中で docs/my.js が作る。"""
-    body = f"""    <h1>★マイ銘柄</h1>
-    <p class="lead">★を付けた会社の決算だけを、全業種まとめて近い順に並べます。日付はすべて日本時間です。</p>
+    """マイ銘柄に登録した会社だけの一覧。中身は見る人のブラウザの中で docs/my.js が作る。"""
+    body = f"""    <h1>マイ銘柄</h1>
+    <p class="lead">マイ銘柄に登録した会社の決算だけを、全業種まとめて近い順に並べます。日付はすべて日本時間です。</p>
     <section class="panel my-add" aria-labelledby="my-add-h">
       <h2 id="my-add-h">会社を足す</h2>
       <input type="search" id="my-search" placeholder="会社名・コード（例：任天堂、7203、NVDA）" aria-label="足す会社を探す" autocomplete="off">
@@ -1467,9 +1478,8 @@ def my_page(n: int) -> str:
     <div id="my-link"></div>
     <div id="my-list"><p class="loading">読み込み中…</p></div>
     <noscript><p>この一覧を表示するには、JavaScriptを有効にしてください。</p></noscript>
-    <script src="fav.js?v={ASSET_V}"></script>
-    <script src="my.js?v={ASSET_V}"></script>"""
-    page = page_shell(f"★マイ銘柄の決算予定｜{BRAND}", "★を付けた会社の決算発表日だけを近い順に並べ、スマホのカレンダーに入れられるページです。",
+    <script src="my.js?v={ASSET_V}" defer></script>"""
+    page = page_shell(f"マイ銘柄の決算予定｜{BRAND}", "マイ銘柄に登録した会社の決算発表日だけを近い順に並べ、スマホのカレンダーに入れられるページです。",
                       f"{SITE}my.html", body, depth="", industry="")
     # 見る人ごとに中身が変わるページなので、検索結果には出さない
     return page.replace("</title>", '</title>\n  <meta name="robots" content="noindex">', 1)
@@ -1630,8 +1640,8 @@ def privacy_page() -> str:
       <p>当サイトの文字は、Googleの書体配信「Google Fonts」を使って表示しています。ページを開くと、書体を受け取るためにお使いのブラウザがGoogleのサーバーに接続し、IPアドレスなどが送られます。</p>
       <h2>広告について</h2>
       <p>当サイトでは、第三者配信の広告サービス（Googleアドセンスなど）を利用することがあります。広告配信事業者は、利用者の興味に合わせた広告を表示するためにCookieを使うことがあります。パーソナライズ広告は<a href="https://adssettings.google.com/" target="_blank" rel="noopener">Googleの広告設定</a>で無効にできます。</p>
-      <h2>お気に入り（★）について</h2>
-      <p>★を付けた会社の一覧は、お使いのブラウザの中（localStorage）だけに保存され、当サイトに送られることはありません。「マイ銘柄」のページで作るリンクには会社のコードが入りますが、リンクの「#」より後ろにあるため、開いても当サイトには送られません。</p>
+      <h2>マイ銘柄について</h2>
+      <p>マイ銘柄に登録した会社の一覧は、お使いのブラウザの中（localStorage）だけに保存され、当サイトに送られることはありません。「マイ銘柄」のページで作るリンクには会社のコードが入りますが、リンクの「#」より後ろにあるため、開いても当サイトには送られません。</p>
       <h2>免責事項</h2>
       <p>当サイトの情報は、できるだけ正確になるよう努めていますが、正確さや完全さを保証するものではありません。決算発表日は会社の都合で変わることがあるので、最終的な確認は各社の発表でお願いします。当サイトの情報は投資の助言や勧誘ではありません。投資の判断はご自身の責任でお願いします。当サイトの情報を使って生じた損害について、責任を負いかねます。</p>
       <h2>著作権・リンクについて</h2>
@@ -1823,6 +1833,8 @@ def industry_page(index: str, ind: dict, n: int, image: str | None = None) -> st
     if "pipeline" in nav:   # 決算以外の予定も出す業種
         index = index.replace(f'<body data-industry="{ind["id"]}">', f'<body data-industry="{ind["id"]}" data-milestones>')
         put(r'<nav class="own-pages" hidden></nav>', f'<nav class="own-pages" aria-label="{esc(nav["name"])}だけのページ">{own_pages(ind["id"], "")}</nav>')
+    if own_pages(ind["id"], ""):
+        put(r'(?<=X（旧Twitter）</a>)\s*</div>\s*</nav>', own_menu(ind["id"], "") + "\n        </div>\n      </nav>")
     index = index.replace('<a href="news.html">AI半導体ニュース', f'<a href="news.html">{nav["news"]}')
     index = re.sub(r'href="(analysis|news|week|ranking)\.html"', rf'href="{nav["pre"]}\1.html"', index)
     index = index.replace('href="c/"', f'href="{nav["list"]}"')

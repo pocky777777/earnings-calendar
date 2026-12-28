@@ -208,11 +208,11 @@ def index_page(items: list[dict], names: dict[str, str], industry: str = "bio") 
     """解説の一覧と比較表（docs/bio-guide.html）。"""
     nav = INDUSTRY_NAV[industry]
     cards = "".join(f"""
-      <article class="panel guide-card" id="g-{g["id"]}"><span class="art-pic">{art.icon(g["art"][-1][0], 72)}</span>
+      <article class="panel guide-card" id="g-{g["id"]}"><span class="art-pic">{art.icon(g["art"][-1][0])}</span>
         <div><h3><a href="{url(g)}">{esc(names[g["id"]])}「{esc(_short_drug(g))}」</a></h3><p class="card-stage"><span class="badge b-ms">{esc(g["row"]["stage"])}</span></p>{_points(g)}</div>
       </article>""" for g in items)
     board = '<dl class="stage-board">' + "".join(
-        f'<div{"" if mine else " class=empty"}><dt>{art.icon(art.ROAD[art.position(s)][0], 40)}{s}</dt><dd>{"".join(mine) or "—"}</dd></div>' for s in reversed(art.STAGES)
+        f'<div{"" if mine else " class=empty"}><dt><span class="stage-pic">{art.stage_icon(art.ROAD[art.position(s)][0])}</span>{s}</dt><dd>{"".join(mine) or "—"}</dd></div>' for s in reversed(art.STAGES)
         for mine in [[f'<a href="{url(g)}">{esc(names[g["id"]])}<span>{esc(_short_drug(g))}</span></a>' for g in items if g["stage"] == s]]) + "</dl>"
     title = f"バイオ株の治験結果はいつ？薬の効果・提携先・売上の見込みを{len(items)}社で比較｜{BRAND}"
     desc = f"{'、'.join(names[g['id']] for g in items)}の薬の効果、治験の結果と承認の時期、提携先、売上の見込みを、やさしい言葉で比較・解説しています。"

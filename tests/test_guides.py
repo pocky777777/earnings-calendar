@@ -74,6 +74,7 @@ def test_every_drug_maker_has_a_stage_picture():
     for s in guide_art.STAGES:
         html = guide_art.strip(s)
         assert html.count("<li") == 6 and html.count('class="now"') == 1 and f"今は{s}" in html
+        assert html.count('class="st st-') == 6 and "<svg" not in html   # 段階の絵は、ほかと同じ立体の絵
 
 
 def test_stage_is_shown_on_company_page():
@@ -81,3 +82,11 @@ def test_stage_is_shown_on_company_page():
     c = next(x for x in COMPANIES if x["id"] == "2160")
     html = company_plans(c, [], "bio", None, st)
     assert "road-strip" in html and "次は：" in html and st["source"] in html
+
+
+def test_every_picture_is_the_same_3d_art():
+    """薬の解説の絵は、どれも立体の絵のファイルがある（平らな図形に戻さない）。"""
+    from scraper import guide_art
+    from scraper.pages import DOCS
+    assert {f.stem for f in (DOCS / "img" / "drug").glob("*.webp")} == set(guide_art.ICONS)
+    assert "<svg" not in guide_art.flow([["pill", "説明"]]) + guide_art.road()
