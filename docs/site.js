@@ -95,6 +95,8 @@
   // 「#」付きのリンクで来た解説は、開いた形で見せる
   const showHash = () => {
     const target = location.hash.length > 1 && $(decodeURIComponent(location.hash.slice(1)));
+    const shut = target && target.querySelector("details");
+    if (shut) { shut.open = true; target.scrollIntoView(); }   // 「薬の段階の説明」（bio-pipeline.html#road）など
     const box = target && target.querySelector(".fold");
     if (!box) return;
     openFold(box);

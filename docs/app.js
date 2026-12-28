@@ -1006,6 +1006,7 @@
     return el("div", { class: "co-stage" },
       el("p", { class: "co-drug" }, el("b", {}, s.drug), el("span", { class: "muted small" }, s.what)),
       el("div", { html: state.stages.strips[s.stage] }),
+      long ? el("details", { class: "road-help" }, el("summary", {}, "各段階の意味を見る"), el("div", { html: state.stages.road })) : null,
       el("p", { class: "small" }, el("b", {}, "次は："), s.next),
       long ? el("p", { class: "small" }, s.note, s.sold ? "ほかに発売中の薬があります。" : "", " ",
         s.page ? el("a", { href: s.page }, "くわしい解説") : el("a", { href: s.source, target: "_blank", rel: "noopener" }, `出典（${s.source_name}）`)) : null);
