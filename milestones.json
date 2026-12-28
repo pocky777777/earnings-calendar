@@ -1208,9 +1208,10 @@
    "note": "防衛省の予算は、米軍再編の経費なども含めて13兆円を超える方向と報じられています。無人機やミサイル、衛星にいくら付くかが見どころです。",
    "date": "2026-12-25",
    "tz": "Asia/Tokyo",
-   "source_name": "共同通信（OANDA）",
-   "source": "https://www.oanda.jp/lab-education/market_news/kn_2026122301000368/",
-   "checked": "2026-12-23"
+   "result": "閣議決定した。防衛関係費は12兆6,987億円、米軍再編の経費なども含めると13兆3,891億円で、過去最大。契約の額で、宇宙に約2,461億円、無人機に約3,736億円が付いた",
+   "source_name": "防衛省",
+   "source": "https://www.mod.go.jp/j/budget/yosan_gaiyo/fy2027/yosan_20261225.pdf",
+   "checked": "2026-12-28"
   },
   {
    "id": "sp-kotei26",
@@ -2828,9 +2829,10 @@
    "note": "警察庁と防衛省、デジタル庁などのサイバー対策にいくら付くかが見どころです。",
    "date": "2026-12-25",
    "tz": "Asia/Tokyo",
-   "source_name": "共同通信（OANDA）",
-   "source": "https://www.oanda.jp/lab-education/market_news/kn_2026122301000368/",
-   "checked": "2026-12-24"
+   "result": "閣議決定した。警察庁のサイバー対策は241億円あまりで、2026年度の3倍を超えた。防衛省のサイバー分野は約1,882億円（契約の額）",
+   "source_name": "NHK",
+   "source": "https://news.web.nhk/newsweb/na/nd-20261225de97426",
+   "checked": "2026-12-28"
   },
   {
    "id": "cy-cnsa",
@@ -3151,9 +3153,10 @@
    "note": "利上げを決めた会合で、委員がどんな意見を出したかが分かります。次の利上げの時期を占う材料です。",
    "date": "2026-12-28",
    "tz": "Asia/Tokyo",
-   "source_name": "日本銀行",
-   "source": "https://www.boj.or.jp/en/mopo/mpmsche_minu/index.htm",
-   "checked": "2026-12-24"
+   "result": "「今回の会合で利上げを見送るリスクは大きい」など、利上げに前向きな意見が目立った。円安で物価がさらに上がる心配や、中小企業の資金繰りを見守る必要も挙がった",
+   "source_name": "テレビ朝日（KSB）",
+   "source": "https://news.ksb.co.jp/ann/article/17169194",
+   "checked": "2026-12-28"
   },
   {
    "id": "bk-sakura",
@@ -3627,9 +3630,10 @@
    "note": "政府は南鳥島の開発に、2027年度からの5年間で約3,000億円を投じる方向と報じられています。",
    "date": "2026-12-25",
    "tz": "Asia/Tokyo",
-   "source_name": "共同通信（OANDA）",
-   "source": "https://www.oanda.jp/lab-education/market_news/kn_2026122301000368/",
-   "checked": "2026-12-24"
+   "result": "閣議決定した。南鳥島のレアアース開発には、2027年度からの5年間で約3,700億円（初年度は約205億円）を投じる計画で、2031年度の商用生産をめざす",
+   "source_name": "NOVAIST",
+   "source": "https://novaist.jp/articles/japan-rare-earth-development/",
+   "checked": "2026-12-28"
   },
   {
    "id": "qr-dfars",
@@ -4093,9 +4097,10 @@
    "date": "2026-12-28",
    "time": "08:50",
    "tz": "Asia/Tokyo",
-   "source_name": "e-Stat",
-   "source": "https://www.e-stat.go.jp/release-calendar/statistics/00550030",
-   "checked": "2026-12-24"
+   "result": "小売業の売上は前の年の同じ月より2.2%増えた。ドラッグストアは2.4%増、スーパーと家電量販店はどちらも0.9%減",
+   "source_name": "ロイター（ニューズウィーク日本版）",
+   "source": "https://www.newsweekjapan.jp/articles/-/344562",
+   "checked": "2026-12-28"
   },
   {
    "id": "rt-jp2701",
@@ -4656,9 +4661,10 @@
    "date": "2026-12-25",
    "time": "14:00",
    "tz": "Asia/Tokyo",
-   "source_name": "e-Stat（国土交通省）",
-   "source": "https://www.e-stat.go.jp/release-calendar/statistics/00600120",
-   "checked": "2026-12-24"
+   "result": "6万2,434戸で、前の年の同じ月より4.9%増えた。増えたのは3か月ぶり。マンションが30.7%増えて全体を押し上げた",
+   "source_name": "共同通信（OANDA）",
+   "source": "https://www.oanda.jp/lab-education/market_news/kn_2026122501001264/",
+   "checked": "2026-12-28"
   },
   {
    "id": "re-jp2701",
