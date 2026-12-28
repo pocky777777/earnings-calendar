@@ -221,3 +221,11 @@ def test_last_years_calendar_is_not_read_as_next_year():
     cands = [Candidate(date=date(2027, 2, 9), label="2026年3月期 第3四半期", context="u", scheduled=True),
              Candidate(date=date(2027, 5, 14), context="u", scheduled=True)]
     assert drop_misread([], co, cands, date(2026, 12, 28))[1] == []
+
+
+def test_a_date_removed_from_manual_dates_does_not_stay_confirmed():
+    from scraper.update import drop_unwritten
+    ev = {"company": "A", "date": "2027-02-12", "status": "confirmed", "via": "manual"}
+    assert drop_unwritten([ev], "A", []) == []
+    assert drop_unwritten([ev], "A", [Candidate(date=date(2027, 2, 12))]) == [ev]
+    assert drop_unwritten([{**ev, "status": "done"}], "A", []) != []

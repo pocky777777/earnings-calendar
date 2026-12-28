@@ -255,6 +255,12 @@ def drop_old_year(events: list[dict], company: dict) -> list[dict]:
             and not (any(e is x for x in mine) and not e.get("label") and e.get("source") in pages)]
 
 
+def drop_unwritten(events: list[dict], cid: str, written: list[Candidate]) -> list[dict]:
+    """manual_dates.json から消した日付が、前のデータの「確定」として残らないようにする。"""
+    days = {c.date.isoformat() for c in written}
+    return [e for e in events if not (e["company"] == cid and e.get("via") == "manual" and e["status"] == "confirmed" and e["date"] not in days)]
+
+
 def drop_misread(events: list[dict], company: dict, cands: list[Candidate], today: date) -> tuple[list[dict], list[Candidate]]:
     """ありえない日付を、新しく読んだ候補と、前に読んで残っている予定の両方から外す（手で書いた日付とYahooの日付は対象外）。"""
     cid = company["id"]
@@ -374,6 +380,7 @@ def run(dry_run: bool = False, today: date | None = None, offline: bool = False)
     for company in config["companies"]:
         cid = company["id"]
         written = manual.get(cid, [])
+        events = drop_unwritten(events, cid, written)
         if written:   # 人が会社の発表で確かめて書いた日付
             events = merge(events, company, written, today, now)
             days = {c.date.isoformat() for c in written}
