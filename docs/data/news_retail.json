@@ -1,7 +1,7 @@
 {
  "cursor": {
-  "en": "2026-12-28T19:00:00Z",
-  "ja": "2026-12-28T18:45:00Z"
+  "en": "2026-12-28T21:00:00Z",
+  "ja": "2026-12-28T20:45:00Z"
  },
  "items": [
   {
@@ -1052,7 +1052,49 @@
    "companies": [],
    "seen": "2026-12-28T17:00:00Z",
    "others": []
+  },
+  {
+   "title": "Retail Stocks Jump In Santa Claus Rally Despite Cuba Strike. This Is Why.",
+   "url": "https://www.investors.com:443/news/retail-stocks-anf-olli-dltr-santa-claus-rally/",
+   "source": "Investor's Business Daily",
+   "lang": "en",
+   "topic": "株価・決算",
+   "companies": [],
+   "seen": "2026-12-28T19:15:00Z",
+   "others": []
+  },
+  {
+   "title": "100円ローソンのおせち",
+   "url": "https://ameblo.jp/laven1015/entry-12988541768.html",
+   "source": "ameblo.jp",
+   "lang": "ja",
+   "topic": "製品・企業",
+   "companies": [],
+   "seen": "2026-12-28T19:45:00Z",
+   "others": []
+  },
+  {
+   "title": "The Clever Trick Costco And Other Retailers Use To Sell TVs",
+   "url": "https://www.engadget.com/2354293/costco-tv-models-different-than-anywhere-else/",
+   "source": "Engadget",
+   "lang": "en",
+   "topic": "製品・企業",
+   "companies": [
+    "COST"
+   ],
+   "seen": "2026-12-28T20:00:00Z",
+   "others": []
+  },
+  {
+   "title": "AI-powered traffic lights cause gridlock in Montréal suburb during holiday shopping rush — city officials claim traffic volume overwhelmed system undergoing pilot program",
+   "url": "https://www.tomshardware.com/tech-industry/artificial-intelligence/ai-powered-traffic-lights-cause-gridlock-in-montreal-suburb-during-holiday-shopping-rush-city-officials-claim-traffic-volume-overwhelmed-system-undergoing-pilot-program",
+   "source": "Tom's Hardware",
+   "lang": "en",
+   "topic": "売上・消費の統計",
+   "companies": [],
+   "seen": "2026-12-28T20:30:00Z",
+   "others": []
   }
  ],
- "generated_at": "2026-12-28T18:57:54Z"
+ "generated_at": "2026-12-28T20:53:54Z"
 }

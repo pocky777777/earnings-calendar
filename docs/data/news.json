@@ -1,63 +1,9 @@
 {
  "cursor": {
-  "en": "2026-12-28T19:00:00Z",
-  "ja": "2026-12-28T18:45:00Z"
+  "en": "2026-12-28T21:00:00Z",
+  "ja": "2026-12-28T20:45:00Z"
  },
  "items": [
-  {
-   "title": "Huawei's Next-Gen Ascend 960 AI Chips Leak In vLLM Source Code; Two Variants, Up To 288GB HBM And 9.6TB/s Bandwidth, Beating NVIDIA B300's Memory Capacity",
-   "url": "https://wccftech.com/huawei-ascend-960-ai-chip-leak-vllm/",
-   "source": "Wccftech",
-   "lang": "en",
-   "topic": "メモリ",
-   "companies": [
-    "NVDA"
-   ],
-   "seen": "2026-12-21T19:00:00Z",
-   "others": []
-  },
-  {
-   "title": "シンガポール当局、メガスピード調査を他の3社にも拡大 半導体の対中流用巡り",
-   "url": "https://www.newsweekjapan.jp/articles/-/344041",
-   "source": "ニューズウィーク日本版",
-   "lang": "ja",
-   "topic": "規制・政策",
-   "companies": [],
-   "seen": "2026-12-21T19:30:00Z",
-   "others": []
-  },
-  {
-   "title": "Japan plans rapid renewable buildup to power AI data centers",
-   "url": "https://asia.nikkei.com/business/energy/japan-plans-rapid-renewable-buildup-to-power-ai-data-centers",
-   "source": "Nikkei Asia",
-   "lang": "en",
-   "topic": "データセンター・電力",
-   "companies": [],
-   "seen": "2026-12-21T20:00:00Z",
-   "others": []
-  },
-  {
-   "title": "Wall Street rises as megacaps extend rally, offset chip weakness",
-   "url": "https://www.channelnewsasia.com/world/wall-street-stocks-megacaps-ai-chip-nvidia-huang-6730376",
-   "source": "CNA",
-   "lang": "en",
-   "topic": "株価・決算",
-   "companies": [],
-   "seen": "2026-12-21T20:00:00Z",
-   "others": []
-  },
-  {
-   "title": "AI chip export control bills up for House vote in Nvidia scandal wake",
-   "url": "https://www.cnbc.com/2026/12/21/house-ai-chip-export-control-nvidia.html",
-   "source": "CNBC",
-   "lang": "en",
-   "topic": "規制・政策",
-   "companies": [
-    "NVDA"
-   ],
-   "seen": "2026-12-21T20:00:00Z",
-   "others": []
-  },
   {
    "title": "Nvidia CEO Jensen Huang says he'll work 'tirelessly' to regain trust",
    "url": "https://www.cnbc.com/2026/12/21/nvidia-jensen-huang-holiday-letter-employees-trust.html",
@@ -4612,7 +4558,61 @@
    "companies": [],
    "seen": "2026-12-28T18:15:00Z",
    "others": []
+  },
+  {
+   "title": "Micron Stock Drops As Pentagon Lifts Ban On China's CXMT",
+   "url": "https://www.investors.com:443/news/technology/micron-stock-drops-pentagon-lifts-china-cxmt-ban/",
+   "source": "Investor's Business Daily",
+   "lang": "en",
+   "topic": "規制・政策",
+   "companies": [
+    "MU"
+   ],
+   "seen": "2026-12-28T19:15:00Z",
+   "others": []
+  },
+  {
+   "title": "The biggest winner of data center backlash is Big Tech",
+   "url": "https://www.cnbc.com/2026/12/28/the-biggest-winner-of-data-center-backlash-is-big-tech.html",
+   "source": "CNBC",
+   "lang": "en",
+   "topic": "データセンター・電力",
+   "companies": [],
+   "seen": "2026-12-28T20:30:00Z",
+   "others": []
+  },
+  {
+   "title": "Donald Trump says he won't sign or veto new AI chip restrictions on China, but it's set to become law anyway — bundled AI legislation will pass in 2027 with veto-proof majority",
+   "url": "https://www.tomshardware.com/tech-industry/artificial-intelligence/donald-trump-says-he-wont-sign-or-veto-new-ai-chip-restrictions-on-china-but-its-set-to-become-law-anyway-bundled-ai-legislation-will-pass-in-2027-with-veto-proof-majority",
+   "source": "Tom's Hardware",
+   "lang": "en",
+   "topic": "規制・政策",
+   "companies": [],
+   "seen": "2026-12-28T20:30:00Z",
+   "others": []
+  },
+  {
+   "title": "U.S.-sanctioned Irish Kinahan cartel allegedly bribed senior Nvidia employee for AI chips for Middle Eastern supply chain — report cites $100,000 cash payment, perks, and fixer photo",
+   "url": "https://www.tomshardware.com/tech-industry/big-tech/u-s-sanctioned-irish-kinahan-cartel-allegedly-bribed-senior-nvidia-employee-for-ai-chips-for-middle-eastern-supply-chain-report-cites-usd100-000-cash-payment-perks-and-fixer-photo",
+   "source": "Tom's Hardware",
+   "lang": "en",
+   "topic": "規制・政策",
+   "companies": [
+    "NVDA"
+   ],
+   "seen": "2026-12-28T20:30:00Z",
+   "others": []
+  },
+  {
+   "title": "US removes ban from China's premiere memory chip maker to allow more DRAM to flow to federal contractors — CXMT removed from list of barred Chinese military companies",
+   "url": "https://www.tomshardware.com/pc-components/dram/us-removes-ban-from-chinas-premiere-memory-chip-maker-to-allow-more-dram-to-flow-to-federal-contractors-cxmt-removed-from-list-of-barred-chinese-military-companies",
+   "source": "Tom's Hardware",
+   "lang": "en",
+   "topic": "規制・政策",
+   "companies": [],
+   "seen": "2026-12-28T20:30:00Z",
+   "others": []
   }
  ],
- "generated_at": "2026-12-28T18:57:44Z"
+ "generated_at": "2026-12-28T20:53:13Z"
 }
