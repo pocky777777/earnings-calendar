@@ -2,6 +2,19 @@
  "date": "2026-12-28",
  "items": [
   {
+   "title": "野村ＨＤ、デジタル資産子会社を英企業に譲渡 2027年上半期めど",
+   "url": "https://www.newsweekjapan.jp/articles/-/344623",
+   "source": "ニューズウィーク日本版",
+   "lang": "ja",
+   "topic": "製品・企業",
+   "companies": [
+    "8604"
+   ],
+   "seen": "2026-12-28T08:45:00Z",
+   "others": [],
+   "imp": 2
+  },
+  {
    "title": "Samsung Biologics to introduce future biz strategy at JP Morgan Healthcare Conference next month",
    "url": "https://www.koreaherald.com/article/10981740",
    "source": "The Korea Herald",
@@ -13,7 +26,8 @@
     "JPM"
    ],
    "seen": "2026-12-28T05:45:00Z",
-   "others": []
+   "others": [],
+   "imp": 1
   },
   {
    "title": "米欧中央銀行の利上げによる円安を懸念 日銀12月会合主な意見",
@@ -23,7 +37,8 @@
    "topic": "金利・中央銀行",
    "companies": [],
    "seen": "2026-12-28T05:15:00Z",
-   "others": []
+   "others": [],
+   "imp": 3
   },
   {
    "title": "外為12時 円相場、下落 162円台前半 日銀の慎重姿勢意識",
@@ -33,7 +48,8 @@
    "topic": "金利・中央銀行",
    "companies": [],
    "seen": "2026-12-28T04:45:00Z",
-   "others": []
+   "others": [],
+   "imp": 1
   },
   {
    "title": "午前のドルは162円前半へ強含み、一段高に警戒感 日銀会合意見は反応薄",
@@ -43,7 +59,8 @@
    "topic": "金利・中央銀行",
    "companies": [],
    "seen": "2026-12-28T04:00:00Z",
-   "others": []
+   "others": [],
+   "imp": 2
   },
   {
    "title": "The Federal Reserve is the 'most dangerous enemy' of the U.S.: Trump",
@@ -53,7 +70,9 @@
    "topic": "金利・中央銀行",
    "companies": [],
    "seen": "2026-12-28T04:00:00Z",
-   "others": []
+   "others": [],
+   "ja": "トランプ氏、FRBは米国の「最も危険な敵」",
+   "imp": 2
   },
   {
    "title": "日銀利上げ・情報漏洩・プルデンシャル…キャップが選ぶ金融ニュース",
@@ -63,7 +82,8 @@
    "topic": "金利・中央銀行",
    "companies": [],
    "seen": "2026-12-27T23:30:00Z",
-   "others": []
+   "others": [],
+   "imp": 1
   },
   {
    "title": "「PayPay」で最大20％還元、福岡県みやま市で2027年2月に",
@@ -75,7 +95,8 @@
     "PAYP"
    ],
    "seen": "2026-12-27T23:00:00Z",
-   "others": []
+   "others": [],
+   "imp": 1
   },
   {
    "title": "S'pore investors, home owners can look to upcoming Fed minutes for clues on further rate hikes",
@@ -120,31 +141,37 @@
   }
  ],
  "digest": {
-  "updated_at": "2026-12-27T23:02:51Z",
+  "updated_at": "2026-12-28T08:54:20Z",
   "points": [
    {
-    "title": "三井住友FG、インドのイエス銀行を買収へ。株式の過半数を取得",
-    "body": "三井住友フィナンシャルグループが、インドのイエス銀行の株式の過半数を取得する方向で調整していると、共同通信が27日に報じました。数千億円規模の増資を引き受けるなどして、いまの24.9%から60%台への引き上げを目指すとされます。イエス銀行は30日に、増資を議論する取締役会を開きます。",
+    "title": "日銀の12月会合、利上げを見送れば円安で物価が上がる心配。「主な意見」を公表",
+    "body": "日銀は28日、政策金利を1.5%に上げた12月17〜18日の会合の「主な意見」を公表しました。円安が進んで物価がさらに上振れするおそれがあり、利上げを見送るリスクは大きいとの意見が出ました。消費の改善を待って据え置くべきだとの意見もあります。28日午前のドル円は162円台前半でした。",
     "companies": [
-     "8316"
+     "8306",
+     "8316",
+     "8411"
     ],
     "links": [
      {
-      "source": "熊本日日新聞（共同通信）",
-      "url": "https://kumanichi.com/articles/2073572"
+      "source": "nippon.com（時事通信）",
+      "url": "https://www.nippon.com/ja/articles/-/59616"
+     },
+     {
+      "source": "ニューズウィーク日本版",
+      "url": "https://www.newsweekjapan.jp/articles/-/344586"
      }
     ]
    },
    {
-    "title": "クレディセゾンに不正アクセス、認証用トークンなど5,919件漏えいのおそれ",
-    "body": "クレディセゾンは27日、社内の監視システムが不正アクセスを受け、認証用のトークンなど5,919件と、顧客の識別番号1,562人分などが漏れたおそれがあると発表しました。カード番号や暗証番号の漏えいは確認されていません。対象の利用者には28日以降、メールなどで個別に知らせます。",
+    "title": "野村HD、デジタル資産の子会社を英マレックスに譲渡へ",
+    "body": "野村ホールディングスは28日、機関投資家向けにデジタル資産を扱うレーザー・デジタルの全株式を、英国のマレックス・グループに譲渡することで合意したと発表しました。当局の承認などを経て、2027年上半期に終える見通しです。金額は公表しておらず、連結業績への影響は限定的としています。",
     "companies": [
-     "8253"
+     "8604"
     ],
     "links": [
      {
-      "source": "情報漏洩のニュース（ロケットボーイズ）",
-      "url": "https://rocket-boys.co.jp/security-measures-lab/credit-saison-monitoring-system-cyberattack-log-data-breach-5919-tokens-20261227/"
+      "source": "ニューズウィーク日本版",
+      "url": "https://www.newsweekjapan.jp/articles/-/344623"
      }
     ]
    }

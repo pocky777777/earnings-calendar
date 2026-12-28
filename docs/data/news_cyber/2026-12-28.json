@@ -2,6 +2,64 @@
  "date": "2026-12-28",
  "items": [
   {
+   "title": "Hackers breached Samsung Electronics' systems by infiltrating vendor, MP says",
+   "url": "https://www.businesstimes.com.sg/companies-markets/telcos-media-tech/hackers-breached-samsung-electronics-systems-infiltrating-vendor-mp-says",
+   "source": "The Business Times",
+   "lang": "en",
+   "topic": "攻撃・被害",
+   "companies": [
+    "005930.KS"
+   ],
+   "seen": "2026-12-28T08:30:00Z",
+   "others": [],
+   "ja": "ハッカーが取引先経由でサムスン電子のシステムに侵入 韓国の議員が指摘",
+   "imp": 2
+  },
+  {
+   "title": "Long wait at some Maybank branches after cyberattack led to unauthorised transfers",
+   "url": "https://www.businesstimes.com.sg/companies-markets/banking-finance/long-wait-some-maybank-branches-after-cyberattack-led-unauthorised-transfers",
+   "source": "The Business Times",
+   "lang": "en",
+   "topic": "攻撃・被害",
+   "companies": [],
+   "seen": "2026-12-28T08:30:00Z",
+   "others": [],
+   "imp": 1
+  },
+  {
+   "title": "26年の個人情報漏えい6億件超 昨年の19倍に激増、企業調査",
+   "url": "https://mainichi.jp/articles/20261228/kyd/00m/040/004000c",
+   "source": "毎日新聞",
+   "lang": "ja",
+   "topic": "攻撃・被害",
+   "companies": [],
+   "seen": "2026-12-28T08:30:00Z",
+   "others": [],
+   "imp": 1
+  },
+  {
+   "title": "AIで急増する脆弱性、「基本の穴」を突かれる企業―アシュアード調査",
+   "url": "https://it.impress.co.jp/articles/-/30169",
+   "source": "Impress Watch",
+   "lang": "ja",
+   "topic": "AI・量子",
+   "companies": [],
+   "seen": "2026-12-28T08:30:00Z",
+   "others": [],
+   "imp": 1
+  },
+  {
+   "title": "2026年の情報漏えい約8.7億件で前年約18倍、パスワード等流出は約3.7億件で人口超――ＭＭ総研",
+   "url": "https://k-tai.watch.impress.co.jp/docs/news/2168556.html",
+   "source": "Impress Watch",
+   "lang": "ja",
+   "topic": "攻撃・被害",
+   "companies": [],
+   "seen": "2026-12-28T08:15:00Z",
+   "others": [],
+   "imp": 2
+  },
+  {
    "title": "Maybank cyberattack prompts branch queues in Singapore",
    "url": "https://www.straitstimes.com/business/concerned-customers-head-to-maybank-branches-to-check-on-accounts-following-cyberattack",
    "source": "The Straits Times",
@@ -9,7 +67,9 @@
    "topic": "攻撃・被害",
    "companies": [],
    "seen": "2026-12-28T07:45:00Z",
-   "others": []
+   "others": [],
+   "ja": "メイバンクへのサイバー攻撃で、シンガポールの支店に行列",
+   "imp": 2
   },
   {
    "title": "Financial sector to accelerate transition to PQC-based security regime amid rising hacking attacks",
@@ -19,7 +79,9 @@
    "topic": "攻撃・被害",
    "companies": [],
    "seen": "2026-12-28T07:15:00Z",
-   "others": []
+   "others": [],
+   "ja": "韓国の金融業界、耐量子暗号（PQC）への移行を加速へ ハッキングの増加を受け",
+   "imp": 2
   },
   {
    "title": "Samsung, Toss breaches expose cybersecurity risks of outsourcing",
@@ -31,7 +93,8 @@
     "005930.KS"
    ],
    "seen": "2026-12-28T06:15:00Z",
-   "others": []
+   "others": [],
+   "imp": 1
   },
   {
    "title": "Maybank Singapore cyberattack: What customers need to know",
@@ -41,7 +104,8 @@
    "topic": "攻撃・被害",
    "companies": [],
    "seen": "2026-12-28T03:30:00Z",
-   "others": []
+   "others": [],
+   "imp": 1
   },
   {
    "title": "北海道4自治体で住基データ流出の可能性 委託先のずさんな管理 [北海道] [情報漏洩・個人情報流出の最新ニュース]",
@@ -51,7 +115,8 @@
    "topic": "攻撃・被害",
    "companies": [],
    "seen": "2026-12-28T00:45:00Z",
-   "others": []
+   "others": [],
+   "imp": 2
   },
   {
    "title": "「唯一の競合は攻撃者」--トレンドマイクロとSakana AIの両CEOが語る連帯と防御",
@@ -63,7 +128,8 @@
     "4704"
    ],
    "seen": "2026-12-28T00:45:00Z",
-   "others": []
+   "others": [],
+   "imp": 1
   },
   {
    "title": "佐賀県警のサイバー犯罪摘発件数、11月末までに128件 過去最多ペースで推移 武雄市の会社や佐賀大で被害 ＜追跡2026＞佐賀県内編（中）",
@@ -73,7 +139,8 @@
    "topic": "攻撃・被害",
    "companies": [],
    "seen": "2026-12-27T23:30:00Z",
-   "others": []
+   "others": [],
+   "imp": 1
   },
   {
    "title": "Luxury yachts face a surge in cyber attacks, including hacked CCTV used for blackmail — navigation and onboard system hacks can prove dangerous",
@@ -180,18 +247,16 @@
   }
  ],
  "digest": {
-  "updated_at": "2026-12-27T23:02:51Z",
+  "updated_at": "2026-12-28T08:54:20Z",
   "points": [
    {
-    "title": "クレディセゾンに不正アクセス、認証用トークンなど5,919件漏えいのおそれ",
-    "body": "クレディセゾンは27日、社内の監視システムが不正アクセスを受け、認証用のトークンなど5,919件と、顧客の識別番号1,562人分などが漏れたおそれがあると発表しました。カード番号や暗証番号の漏えいは確認されていません。対象の利用者には28日以降、メールなどで個別に知らせます。",
-    "companies": [
-     "8253"
-    ],
+    "title": "2026年の情報漏えいは約8.7億件、前の年の17.7倍に。委託先からの侵入が増える",
+    "body": "MM総研の調査で、2026年に漏れた、または漏れたおそれのある情報は約8億7,490万件と、前の年の17.7倍になりました。12月25日時点の集計です。パスワードなどの認証情報は約3億6,700万件でした。委託先や外部サービスを通じた侵入の割合は、8%から24%に増えています。",
+    "companies": [],
     "links": [
      {
-      "source": "情報漏洩のニュース（ロケットボーイズ）",
-      "url": "https://rocket-boys.co.jp/security-measures-lab/credit-saison-monitoring-system-cyberattack-log-data-breach-5919-tokens-20261227/"
+      "source": "ケータイ Watch",
+      "url": "https://k-tai.watch.impress.co.jp/docs/news/2168556.html"
      }
     ]
    }

@@ -2,6 +2,17 @@
  "date": "2026-12-28",
  "items": [
   {
+   "title": "松嶋尚美 都内自宅近所の住宅価格明かす 共演者はロケ先の物件情報に驚き「なかなかこの家賃は」（スポニチ）",
+   "url": "https://mainichi.jp/articles/20261228/spp/sp0/006/261000c",
+   "source": "毎日新聞",
+   "lang": "ja",
+   "topic": "地価・住宅市場",
+   "companies": [],
+   "seen": "2026-12-28T08:30:00Z",
+   "others": [],
+   "imp": 1
+  },
+  {
    "title": "Seoul's housing market cools under Lee's crackdown, but only at top",
    "url": "https://www.koreaherald.com/article/10981711",
    "source": "The Korea Herald",
@@ -9,7 +20,31 @@
    "topic": "地価・住宅市場",
    "companies": [],
    "seen": "2026-12-28T05:15:00Z",
-   "others": []
+   "others": [],
+   "ja": "ソウルの住宅市場、李政権の規制で落ち着く ただし高額帯のみ",
+   "imp": 1
   }
- ]
+ ],
+ "digest": {
+  "updated_at": "2026-12-28T08:54:20Z",
+  "points": [
+   {
+    "title": "鹿島、不動テトラを1株5,800円でTOB。買い付けは約626億円",
+    "body": "鹿島は、地盤改良などを手がける不動テトラの株を1株5,800円で買い付け、子会社にすると発表しました。24日の終値の約2倍にあたり、総額は約626億円です。期間は12月28日から2027年2月15日までで、将来は完全子会社にする想定です。不動テトラの株は28日にストップ高になりました。",
+    "companies": [
+     "1812"
+    ],
+    "links": [
+     {
+      "source": "財経新聞",
+      "url": "https://www.zaikei.co.jp/article/20261227/884580.html"
+     },
+     {
+      "source": "財経新聞（28日の株式市場）",
+      "url": "https://www.zaikei.co.jp/article/20261228/884733.html"
+     }
+    ]
+   }
+  ]
+ }
 }

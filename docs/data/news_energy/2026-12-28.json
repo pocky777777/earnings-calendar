@@ -9,7 +9,9 @@
    "topic": "バイオ燃料",
    "companies": [],
    "seen": "2026-12-28T06:30:00Z",
-   "others": []
+   "others": [],
+   "ja": "韓国、2030年に国際線の出発便で持続可能な航空燃料（SAF）3%を義務化",
+   "imp": 2
   },
   {
    "title": "イラン原子力庁長官、核開発活動を「以前よりも強力に」継続と明言",
@@ -19,7 +21,8 @@
    "topic": "原子力・核融合",
    "companies": [],
    "seen": "2026-12-28T04:00:00Z",
-   "others": []
+   "others": [],
+   "imp": 2
   },
   {
    "title": "Why sustainable aviation fuel is reaching an inflection point in Asia-Pacific",
@@ -29,7 +32,8 @@
    "topic": "バイオ燃料",
    "companies": [],
    "seen": "2026-12-28T00:15:00Z",
-   "others": []
+   "others": [],
+   "imp": 1
   },
   {
    "title": "関電美浜３号機、５０年超運転 トラブル続出、安全性に懸念も：時事ドットコム",
@@ -67,5 +71,23 @@
    "others": [],
    "imp": 1
   }
- ]
+ ],
+ "digest": {
+  "updated_at": "2026-12-28T08:54:20Z",
+  "points": [
+   {
+    "title": "韓国、国際線の燃料にSAFを義務づけへ。2027年は1%、2030年に3%",
+    "body": "韓国政府は、韓国を出発する国際線に、廃食油などからつくる持続可能な航空燃料（SAF）を混ぜるよう求める計画を示しました。割合は2027〜2029年が1%、2030年に3%へ上がります。守れない場合の罰則は2029年から始まります。基準を超えて使う航空会社には、路線の配分で加点します。",
+    "companies": [
+     "003490.KS"
+    ],
+    "links": [
+     {
+      "source": "The Korea Times",
+      "url": "https://www.koreatimes.co.kr/business/companies/20261228/korea-sets-3-sustainable-aviation-fuel-mandate-for-outbound-flights-in-2030"
+     }
+    ]
+   }
+  ]
+ }
 }

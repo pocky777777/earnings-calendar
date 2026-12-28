@@ -1,31 +1,9 @@
 {
  "cursor": {
-  "en": "2026-12-28T08:00:00Z",
-  "ja": "2026-12-28T07:45:00Z"
+  "en": "2026-12-28T09:00:00Z",
+  "ja": "2026-12-28T08:45:00Z"
  },
  "items": [
-  {
-   "title": "What to know about the Singapore-based firms hit by fresh US chip restrictions",
-   "url": "https://www.channelnewsasia.com/singapore/us-chips-restrictions-singapore-companies-6728841",
-   "source": "CNA",
-   "lang": "en",
-   "topic": "規制・政策",
-   "companies": [],
-   "seen": "2026-12-21T08:30:00Z",
-   "others": []
-  },
-  {
-   "title": "Nscale's data centre for Anthropic damaged before pause, report says",
-   "url": "https://www.businesstimes.com.sg/international/nscales-data-centre-anthropic-damaged-pause-report-says",
-   "source": "The Business Times",
-   "lang": "en",
-   "topic": "データセンター・電力",
-   "companies": [
-    "ANT"
-   ],
-   "seen": "2026-12-21T08:45:00Z",
-   "others": []
-  },
   {
    "title": "Intel CEO Lip-Bu Tan Says One Customer Has Committed Nearly $2.2 Billion To Crescent Island GPUs, With A Second Hyperscaler Expected To Follow",
    "url": "https://wccftech.com/intel-ceo-one-customer-has-committed-nearly-2-2-billion-to-crescent-island-gpus/",
@@ -4834,7 +4812,31 @@
    ],
    "seen": "2026-12-28T08:00:00Z",
    "others": []
+  },
+  {
+   "title": "Singapore charges Megaspeed over $161m Nvidia chip server transfers",
+   "url": "https://asia.nikkei.com/spotlight/society/crime/singapore-charges-megaspeed-over-161m-nvidia-chip-server-transfers",
+   "source": "Nikkei Asia",
+   "lang": "en",
+   "topic": "製品・企業",
+   "companies": [
+    "NVDA"
+   ],
+   "seen": "2026-12-28T08:30:00Z",
+   "others": []
+  },
+  {
+   "title": "エヌビディアCEOの不倫相手の元勤務先起訴 シンガポール検察",
+   "url": "https://mainichi.jp/articles/20261228/k00/00m/030/205000c",
+   "source": "毎日新聞",
+   "lang": "ja",
+   "topic": "製品・企業",
+   "companies": [
+    "NVDA"
+   ],
+   "seen": "2026-12-28T08:30:00Z",
+   "others": []
   }
  ],
- "generated_at": "2026-12-28T08:00:43Z"
+ "generated_at": "2026-12-28T08:55:16Z"
 }

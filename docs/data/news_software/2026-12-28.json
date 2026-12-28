@@ -2,6 +2,63 @@
  "date": "2026-12-28",
  "items": [
   {
+   "title": "カカクコムTOB、欧州ファンドが1月18日まで延長 価格は1円上げ",
+   "url": "https://www.nikkei.com/article/DGXZQOUB282XN0Y6A221C2000000/",
+   "source": "日本経済新聞",
+   "lang": "ja",
+   "topic": "買収・再編",
+   "companies": [],
+   "seen": "2026-12-28T08:45:00Z",
+   "others": [],
+   "imp": 2
+  },
+  {
+   "title": "生成AIを組み込んだERPをどう使いこなすか─「NetSuite Next」先行ユーザーの実践",
+   "url": "https://it.impress.co.jp/articles/-/30168",
+   "source": "Impress Watch",
+   "lang": "ja",
+   "topic": "AIとソフト",
+   "companies": [],
+   "seen": "2026-12-28T08:30:00Z",
+   "others": [],
+   "imp": 1
+  },
+  {
+   "title": "Sansanとユーザベースが協業、Sansan製品への「Speeda」の経済情報搭載を目指す",
+   "url": "https://cloud.watch.impress.co.jp/docs/news/2168106.html",
+   "source": "Impress Watch",
+   "lang": "ja",
+   "topic": "製品・企業",
+   "companies": [
+    "4443"
+   ],
+   "seen": "2026-12-28T08:30:00Z",
+   "others": [],
+   "imp": 2
+  },
+  {
+   "title": "MJS、「MJS DXコンサルティング」で生成AI活用の伴走支援サービスを提供",
+   "url": "https://cloud.watch.impress.co.jp/docs/news/2168100.html",
+   "source": "Impress Watch",
+   "lang": "ja",
+   "topic": "AIとソフト",
+   "companies": [],
+   "seen": "2026-12-28T08:30:00Z",
+   "others": [],
+   "imp": 1
+  },
+  {
+   "title": "生成AIの有料版を私用で使う人は7.7％、20代男性では2割超 ドコモ調査",
+   "url": "https://k-tai.watch.impress.co.jp/docs/news/2168590.html",
+   "source": "Impress Watch",
+   "lang": "ja",
+   "topic": "AIとソフト",
+   "companies": [],
+   "seen": "2026-12-28T08:15:00Z",
+   "others": [],
+   "imp": 1
+  },
+  {
    "title": "Singapore charges Megaspeed over transfer of Dell, Asus servers with Nvidia chips",
    "url": "https://www.digitimes.com/news/a20261228VL212/nvidia-asia-chips-asus-digitimes.html",
    "source": "DIGITIMES",
@@ -12,7 +69,9 @@
     "DELL"
    ],
    "seen": "2026-12-28T06:45:00Z",
-   "others": []
+   "others": [],
+   "ja": "シンガポール、Megaspeedを起訴 エヌビディア製半導体を載せたデルとASUSのサーバーの移転をめぐり",
+   "imp": 2
   },
   {
    "title": "Cerebras sued over AI chip lifespan, depreciation estimates",
@@ -24,7 +83,9 @@
     "CBRS"
    ],
    "seen": "2026-12-28T06:45:00Z",
-   "others": []
+   "others": [],
+   "ja": "セレブラスが提訴される AI半導体の寿命と減価償却の見積もりをめぐり",
+   "imp": 2
   },
   {
    "title": "Pickle remains S. Korea's most used AI agent app with over 3 mln users: data",
@@ -34,7 +95,8 @@
    "topic": "AIとソフト",
    "companies": [],
    "seen": "2026-12-28T05:45:00Z",
-   "others": []
+   "others": [],
+   "imp": 1
   },
   {
    "title": "独自データフローとイーサネットRDMAで進化したマイクロソフトのAIプロセッサー「Maia 200」 (1/3)",
@@ -46,7 +108,8 @@
     "MSFT"
    ],
    "seen": "2026-12-28T05:30:00Z",
-   "others": []
+   "others": [],
+   "imp": 1
   },
   {
    "title": "キヤノン「EOS R8 Mark II」が30万円切りはコスパ最強すぎる！ 初心者からプロまで刺さる理由と「手が大きい人」の注意点",
@@ -58,7 +121,8 @@
     "7751"
    ],
    "seen": "2026-12-28T05:30:00Z",
-   "others": []
+   "others": [],
+   "imp": 1
   },
   {
    "title": "Google, Amazon put AI ASICs on course to outship GPUs in 2027",
@@ -71,7 +135,9 @@
     "AMZN"
    ],
    "seen": "2026-12-28T02:45:00Z",
-   "others": []
+   "others": [],
+   "ja": "グーグルとアマゾンのAI向けASIC、2027年に出荷数でGPUを上回る見通し",
+   "imp": 2
   },
   {
    "title": "iPhone Duo's honeymoon is over, but rival foldables may not benefit",
@@ -81,7 +147,8 @@
    "topic": "スマホ・パソコン",
    "companies": [],
    "seen": "2026-12-28T02:45:00Z",
-   "others": []
+   "others": [],
+   "imp": 1
   },
   {
    "title": "業務SaaSのMCP活用最前線 Salesforce、Slack、kintoneから会計・ERPまで (1/2)",
@@ -93,7 +160,8 @@
     "CRM"
    ],
    "seen": "2026-12-28T01:15:00Z",
-   "others": []
+   "others": [],
+   "imp": 1
   },
   {
    "title": "Your Apple AirPods Can Warn You When You Leave Them Behind – Here's How",
@@ -105,7 +173,8 @@
     "AAPL"
    ],
    "seen": "2026-12-28T01:00:00Z",
-   "others": []
+   "others": [],
+   "imp": 1
   },
   {
    "title": "AIを賢くするだけで社会は良くなるのか 「答えはNo」とマイクロソフトCEO",
@@ -117,7 +186,8 @@
     "MSFT"
    ],
    "seen": "2026-12-28T01:00:00Z",
-   "others": []
+   "others": [],
+   "imp": 1
   },
   {
    "title": "Every New iPhone Expected In 2027",
@@ -127,7 +197,8 @@
    "topic": "スマホ・パソコン",
    "companies": [],
    "seen": "2026-12-28T00:00:00Z",
-   "others": []
+   "others": [],
+   "imp": 1
   },
   {
    "title": "Google says it's adding guardrails to prevent Gemini from weakening cryptography",

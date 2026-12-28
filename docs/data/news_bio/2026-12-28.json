@@ -11,7 +11,8 @@
     "4523"
    ],
    "seen": "2026-12-28T07:15:00Z",
-   "others": []
+   "others": [],
+   "imp": 2
   },
   {
    "title": "iPS細胞由来心筋シート「リハート」が承認と異なる条件で製造 「安全性への影響低い」",
@@ -21,7 +22,8 @@
    "topic": "承認・審査",
    "companies": [],
    "seen": "2026-12-28T06:15:00Z",
-   "others": []
+   "others": [],
+   "imp": 2
   },
   {
    "title": "The 38 top biotech, pharma, health, and wellness startups from Disrupt Startup Battlefield",
@@ -35,5 +37,37 @@
    "ja": "Disruptの「Startup Battlefield」から選ぶ、バイオ・製薬・健康分野の注目スタートアップ38社",
    "imp": 1
   }
- ]
+ ],
+ "digest": {
+  "updated_at": "2026-12-28T08:54:20Z",
+  "points": [
+   {
+    "title": "エーザイ、認知症薬レケンビの皮下注射を中国で発売",
+    "body": "エーザイは28日、早期アルツハイマー病の薬「レケンビ」の皮下注射タイプを、治療を始める段階から使える薬として中国で発売したと発表しました。自宅で投与できる抗アミロイドの薬は、中国では初めてで唯一だとしています。レケンビはバイオジェンと組んで手がけている薬です。",
+    "companies": [
+     "4523",
+     "BIIB"
+    ],
+    "links": [
+     {
+      "source": "エーザイ",
+      "url": "https://www.eisai.co.jp/news/2026/news202673.html"
+     }
+    ]
+   },
+   {
+    "title": "iPS細胞の心筋シート「リハート」、承認と一部異なる条件で製造",
+    "body": "医薬品医療機器総合機構（PMDA）は、iPS細胞からつくる心筋シート「リハート」が、国の承認と一部異なる条件で製造されていたと発表しました。28日に共同通信が伝えました。リハートは、重い心不全の治療向けにクオリプスが条件と期限つきの承認を得た製品です。",
+    "companies": [
+     "4894"
+    ],
+    "links": [
+     {
+      "source": "琉球新報（共同通信）",
+      "url": "https://ryukyushimpo.jp/kyodo/entry-5655632.html"
+     }
+    ]
+   }
+  ]
+ }
 }

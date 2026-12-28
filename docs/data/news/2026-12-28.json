@@ -2,6 +2,32 @@
  "date": "2026-12-28",
  "items": [
   {
+   "title": "エヌビディアCEOの不倫相手の元勤務先起訴 シンガポール検察",
+   "url": "https://mainichi.jp/articles/20261228/k00/00m/030/205000c",
+   "source": "毎日新聞",
+   "lang": "ja",
+   "topic": "製品・企業",
+   "companies": [
+    "NVDA"
+   ],
+   "seen": "2026-12-28T08:30:00Z",
+   "others": [],
+   "imp": 1
+  },
+  {
+   "title": "Singapore charges Megaspeed over $161m Nvidia chip server transfers",
+   "url": "https://asia.nikkei.com/spotlight/society/crime/singapore-charges-megaspeed-over-161m-nvidia-chip-server-transfers",
+   "source": "Nikkei Asia",
+   "lang": "en",
+   "topic": "製品・企業",
+   "companies": [
+    "NVDA"
+   ],
+   "seen": "2026-12-28T08:30:00Z",
+   "others": [],
+   "imp": 1
+  },
+  {
    "title": "Singapore charges Megaspeed in case linked to Nvidia AI chip smuggling",
    "url": "https://www.theguardian.com/technology/2026/dec/28/singapore-charges-megaspeed-case-linked-nvidia-chips-china",
    "source": "The Guardian",
@@ -11,7 +37,9 @@
     "NVDA"
    ],
    "seen": "2026-12-28T08:00:00Z",
-   "others": []
+   "others": [],
+   "ja": "シンガポール、Megaspeedを起訴 エヌビディア製AI半導体の密輸に関連する事件で",
+   "imp": 2
   },
   {
    "title": "Seoul shares fall over 2% on chip export curb woes",
@@ -21,7 +49,9 @@
    "topic": "規制・政策",
    "companies": [],
    "seen": "2026-12-28T08:00:00Z",
-   "others": []
+   "others": [],
+   "ja": "ソウル株、2%超下落 半導体の輸出規制への懸念で",
+   "imp": 2
   },
   {
    "title": "東証大引け 日経平均は続落、6万円割れ 米半導体輸出規制を懸念",
@@ -31,7 +61,8 @@
    "topic": "規制・政策",
    "companies": [],
    "seen": "2026-12-28T07:15:00Z",
-   "others": []
+   "others": [],
+   "imp": 3
   },
   {
    "title": "Why US investors are paying 40% more for SK hynix shares",
@@ -43,7 +74,8 @@
     "SKHY"
    ],
    "seen": "2026-12-28T06:45:00Z",
-   "others": []
+   "others": [],
+   "imp": 1
   },
   {
    "title": "Asian chip stocks slide as Trump clears way for US export curbs",
@@ -53,7 +85,9 @@
    "topic": "規制・政策",
    "companies": [],
    "seen": "2026-12-28T06:45:00Z",
-   "others": []
+   "others": [],
+   "ja": "アジアの半導体株が下落 トランプ氏が米国の輸出規制に道を開く",
+   "imp": 3
   },
   {
    "title": "Singapore charges Megaspeed over transfer of Dell, Asus servers with Nvidia chips",
@@ -66,7 +100,9 @@
     "DELL"
    ],
    "seen": "2026-12-28T06:45:00Z",
-   "others": []
+   "others": [],
+   "ja": "シンガポール、Megaspeedを起訴 エヌビディア製半導体を載せたデルとASUSのサーバーの移転をめぐり",
+   "imp": 2
   },
   {
    "title": "Cerebras sued over AI chip lifespan, depreciation estimates",
@@ -78,7 +114,9 @@
     "CBRS"
    ],
    "seen": "2026-12-28T06:45:00Z",
-   "others": []
+   "others": [],
+   "ja": "セレブラスが提訴される AI半導体の寿命と減価償却の見積もりをめぐり",
+   "imp": 2
   },
   {
    "title": "DeepSeek leans on Huawei chips ahead of planned US$250 billion IPO",
@@ -88,7 +126,9 @@
    "topic": "製品・企業",
    "companies": [],
    "seen": "2026-12-28T06:45:00Z",
-   "others": []
+   "others": [],
+   "ja": "DeepSeek、ファーウェイ製半導体を活用 2,500億ドル規模のIPO計画を前に",
+   "imp": 2
   },
   {
    "title": "China's new silicon photonics foundry gives itself six months to match global leaders",
@@ -98,7 +138,9 @@
    "topic": "製造・装置",
    "companies": [],
    "seen": "2026-12-28T06:45:00Z",
-   "others": []
+   "others": [],
+   "ja": "中国の新しいシリコンフォトニクス受託製造会社、6カ月で世界大手に追いつく目標",
+   "imp": 2
   },
   {
    "title": "Renesas and Atom to explore chip development for humanoid robots",
@@ -110,7 +152,9 @@
     "6723"
    ],
    "seen": "2026-12-28T06:45:00Z",
-   "others": []
+   "others": [],
+   "ja": "ルネサスとAtom、人型ロボット向け半導体の開発を検討",
+   "imp": 2
   },
   {
    "title": "Trump warns new chip control law could lead to war; Acer founder criticizes US 'winner-take-all' mindset",
@@ -120,7 +164,8 @@
    "topic": "規制・政策",
    "companies": [],
    "seen": "2026-12-28T06:45:00Z",
-   "others": []
+   "others": [],
+   "imp": 1
   },
   {
    "title": "DIGITIMES Insight: Arm's AGI CPU turns Nvidia, Qualcomm from licensees into server chip rivals",
@@ -133,7 +178,8 @@
     "QCOM"
    ],
    "seen": "2026-12-28T06:45:00Z",
-   "others": []
+   "others": [],
+   "imp": 1
   },
   {
    "title": "Samsung revamps 2nm design kit to boost mobile chips",
@@ -145,7 +191,9 @@
     "005930.KS"
    ],
    "seen": "2026-12-28T06:45:00Z",
-   "others": []
+   "others": [],
+   "ja": "サムスン、2ナノの設計キットを刷新 モバイル向け半導体を強化",
+   "imp": 2
   },
   {
    "title": "Japan sets aside nearly JPY2 trillion for AI, chips in fiscal 2027 budget proposal",
@@ -155,7 +203,9 @@
    "topic": "製品・企業",
    "companies": [],
    "seen": "2026-12-28T06:45:00Z",
-   "others": []
+   "others": [],
+   "ja": "日本の2027年度予算案、AIと半導体に2兆円近くを計上",
+   "imp": 3
   },
   {
    "title": "東証、午前終値は６万０００９円 米半導体輸出規制に警戒感",
@@ -165,7 +215,8 @@
    "topic": "規制・政策",
    "companies": [],
    "seen": "2026-12-28T05:15:00Z",
-   "others": []
+   "others": [],
+   "imp": 1
   },
   {
    "title": "東証後場寄り 日経平均は6万円近辺で推移 半導体売りと先物買いの攻防",
@@ -175,7 +226,8 @@
    "topic": "株価・決算",
    "companies": [],
    "seen": "2026-12-28T04:45:00Z",
-   "others": []
+   "others": [],
+   "imp": 1
   },
   {
    "title": "トランプ氏が半導体規制「署名せず」 法案は自然成立か、「中国（台湾！）」とも表記",
@@ -185,7 +237,8 @@
    "topic": "規制・政策",
    "companies": [],
    "seen": "2026-12-28T04:30:00Z",
-   "others": []
+   "others": [],
+   "imp": 1
   },
   {
    "title": "半導体規制法で共和党議員に警告 ホワイトハウス、台湾攻撃招くと:国際",
@@ -198,7 +251,8 @@
    "others": [
     "shikoku-np.co.jp",
     "中日新聞"
-   ]
+   ],
+   "imp": 1
   },
   {
    "title": "Megaspeed charged with conspiring to illegally transfer Nvidia-chip servers",
@@ -210,7 +264,8 @@
     "NVDA"
    ],
    "seen": "2026-12-28T04:15:00Z",
-   "others": []
+   "others": [],
+   "imp": 1
   },
   {
    "title": "Asian stocks, Nasdaq futures slip on chip concerns",
@@ -220,7 +275,8 @@
    "topic": "株価・決算",
    "companies": [],
    "seen": "2026-12-28T04:15:00Z",
-   "others": []
+   "others": [],
+   "imp": 1
   },
   {
    "title": "Trump says he will let China chip curb bill become law without signing it",
@@ -230,7 +286,8 @@
    "topic": "規制・政策",
    "companies": [],
    "seen": "2026-12-28T04:15:00Z",
-   "others": []
+   "others": [],
+   "imp": 1
   },
   {
    "title": "トランプ、先端半導体輸出規制法案「署名しない」が成立は容認...法案は中国との関係を損なうと警告",
@@ -240,7 +297,8 @@
    "topic": "規制・政策",
    "companies": [],
    "seen": "2026-12-28T04:00:00Z",
-   "others": []
+   "others": [],
+   "imp": 2
   },
   {
    "title": "東証前引け 日経平均は続落 半導体の不透明感継続、先物主導で上げる場面も",
@@ -250,7 +308,8 @@
    "topic": "株価・決算",
    "companies": [],
    "seen": "2026-12-28T03:30:00Z",
-   "others": []
+   "others": [],
+   "imp": 1
   },
   {
    "title": "Megaspeed: Singapore becomes first country to charge firm in Nvidia scandal",
@@ -262,7 +321,8 @@
     "NVDA"
    ],
    "seen": "2026-12-28T03:15:00Z",
-   "others": []
+   "others": [],
+   "imp": 1
   },
   {
    "title": "昭島のデータセンター建設差し止め求め 周辺住民が事業者を提訴",
@@ -272,7 +332,8 @@
    "topic": "データセンター・電力",
    "companies": [],
    "seen": "2026-12-28T03:15:00Z",
-   "others": []
+   "others": [],
+   "imp": 2
   },
   {
    "title": "Samsung chip division data leaked after supplier hack",
@@ -284,7 +345,9 @@
     "005930.KS"
    ],
    "seen": "2026-12-28T02:45:00Z",
-   "others": []
+   "others": [],
+   "ja": "サムスンの半導体部門のデータが流出 取引先へのハッキングで",
+   "imp": 2
   },
   {
    "title": "Trump drops pledge to sign chip export bill but lets it become law",
@@ -294,7 +357,8 @@
    "topic": "規制・政策",
    "companies": [],
    "seen": "2026-12-28T02:45:00Z",
-   "others": []
+   "others": [],
+   "imp": 1
   },
   {
    "title": "Weekly news roundup: AI demand fills Taiwan's foundries as Samsung plans 1.4nm challenge to TSMC",
@@ -307,7 +371,8 @@
     "005930.KS"
    ],
    "seen": "2026-12-28T02:45:00Z",
-   "others": []
+   "others": [],
+   "imp": 1
   },
   {
    "title": "Samsung reportedly targets US$435 billion operating profit in 2027 on HBM contracts, rising DRAM prices",
@@ -319,7 +384,9 @@
     "005930.KS"
    ],
    "seen": "2026-12-28T02:45:00Z",
-   "others": []
+   "others": [],
+   "ja": "サムスン、2027年の営業利益4,350億ドルを目標か HBMの契約とDRAMの値上がりで",
+   "imp": 2
   },
   {
    "title": "Google, Amazon put AI ASICs on course to outship GPUs in 2027",
@@ -332,7 +399,9 @@
     "AMZN"
    ],
    "seen": "2026-12-28T02:45:00Z",
-   "others": []
+   "others": [],
+   "ja": "グーグルとアマゾンのAI向けASIC、2027年に出荷数でGPUを上回る見通し",
+   "imp": 2
   },
   {
    "title": "Nvidia expands Singapore office as it shifts to hardware leasing",
@@ -344,7 +413,9 @@
     "NVDA"
    ],
    "seen": "2026-12-28T02:45:00Z",
-   "others": []
+   "others": [],
+   "ja": "エヌビディア、シンガポールの拠点を拡大 機器の貸し出しへの移行に合わせ",
+   "imp": 2
   },
   {
    "title": "Japanese researchers develop TSV-free memory stacking to cut AI chip costs",
@@ -354,7 +425,9 @@
    "topic": "メモリ",
    "companies": [],
    "seen": "2026-12-28T02:45:00Z",
-   "others": []
+   "others": [],
+   "ja": "日本の研究者、TSVを使わないメモリーの積層技術を開発 AI半導体のコスト削減へ",
+   "imp": 2
   },
   {
    "title": "2026 review: TSMC widens foundry lead as 2nm and packaging pace AI chip supply",
@@ -366,7 +439,8 @@
     "TSM"
    ],
    "seen": "2026-12-28T02:45:00Z",
-   "others": []
+   "others": [],
+   "imp": 1
   },
   {
    "title": "Former Nvidia customer Megaspeed International charged over alleged criminal proceeds",
@@ -378,7 +452,8 @@
     "NVDA"
    ],
    "seen": "2026-12-28T02:30:00Z",
-   "others": []
+   "others": [],
+   "imp": 1
   },
   {
    "title": "Trump warns new chip export bans could spur China to invade Taiwan, trigger World War III — says Taiwan 'is China,' demands emergency meeting with Congress",
@@ -388,7 +463,8 @@
    "topic": "規制・政策",
    "companies": [],
    "seen": "2026-12-28T02:15:00Z",
-   "others": []
+   "others": [],
+   "imp": 1
   },
   {
    "title": "東証寄り付き 日経平均は一進一退 一時6万円割れ、半導体の不透明感根強く",
@@ -398,7 +474,8 @@
    "topic": "株価・決算",
    "companies": [],
    "seen": "2026-12-28T01:45:00Z",
-   "others": []
+   "others": [],
+   "imp": 1
   },
   {
    "title": "Trump says he will not veto bill to toughen controls on AI chip exports",
@@ -408,7 +485,8 @@
    "topic": "規制・政策",
    "companies": [],
    "seen": "2026-12-28T01:30:00Z",
-   "others": []
+   "others": [],
+   "imp": 1
   },
   {
    "title": "Huawei's Patent Reveals A Backup Plan To Circumvent The U.S. Trade Ban And Develop 1.4nm-Class Chips Without Needing Immersion Lithography",
@@ -418,7 +496,8 @@
    "topic": "規制・政策",
    "companies": [],
    "seen": "2026-12-28T01:30:00Z",
-   "others": []
+   "others": [],
+   "imp": 1
   },
   {
    "title": "Trump signals he'll allow China chip curbs to become law but won't sign it",
@@ -428,7 +507,8 @@
    "topic": "規制・政策",
    "companies": [],
    "seen": "2026-12-28T00:15:00Z",
-   "others": []
+   "others": [],
+   "imp": 1
   },
   {
    "title": "半導体規制法案、署名せず トランプ氏、中国との関係を優先",
@@ -442,7 +522,8 @@
     "中日新聞",
     "shikoku-np.co.jp",
     "toonippo.co.jp"
-   ]
+   ],
+   "imp": 3
   },
   {
    "title": "Trump warns Republicans that chip export bill would make attack on Taiwan 'inevitable'",
@@ -452,7 +533,8 @@
    "topic": "規制・政策",
    "companies": [],
    "seen": "2026-12-28T00:00:00Z",
-   "others": []
+   "others": [],
+   "imp": 1
   },
   {
    "title": "Intel could score up to $22 billion in China AI chip sales as Nvidia's export freeze pushes tech giants toward an unexpected rival",
@@ -465,7 +547,9 @@
     "INTC"
    ],
    "seen": "2026-12-27T23:45:00Z",
-   "others": []
+   "others": [],
+   "ja": "インテル、中国向けAI半導体で最大220億ドルの売上も エヌビディアの輸出凍結で、大手IT企業が意外な競合に向かう",
+   "imp": 2
   },
   {
    "title": "Trump says he won't sign chip export control bill, but will allow it to become law",
@@ -477,7 +561,9 @@
    "seen": "2026-12-27T23:45:00Z",
    "others": [
     "The Korea Times"
-   ]
+   ],
+   "ja": "トランプ氏、半導体の輸出規制法案に署名しないと表明 法律になることは容認",
+   "imp": 3
   },
   {
    "title": "Trump chips export control Bill becomes law",
@@ -580,48 +666,39 @@
   }
  ],
  "digest": {
-  "updated_at": "2026-12-27T23:02:51Z",
+  "updated_at": "2026-12-28T08:54:20Z",
   "points": [
    {
-    "title": "米国のAI半導体の輸出規制法案、大統領の署名なしで1月1日に成立へ",
-    "body": "トランプ大統領は27日、AI向けなどの先端半導体の輸出規制を強める法案に署名しないと表明しました。拒否はしないため、1月1日に法律になる見通しです。エヌビディアの「Blackwell」の中国への販売を禁じ、製造装置の輸出では同盟国との連携を強める内容で、日本の装置会社にも関わる可能性があります。",
+    "title": "日経平均は続落、7営業日ぶりに6万円割れ。韓国株も2%安",
+    "body": "28日の日経平均は297円77銭安の5万9,947円27銭で終わりました。米国で中国向けのAI半導体の輸出規制を強める法案が成立する見通しになり、アドバンテストや東京エレクトロン、キオクシアなどが売られました。韓国の株価指数も2.05%下がり、SKハイニックスは3.74%安、サムスン電子は2.72%安でした。",
     "companies": [
-     "NVDA",
-     "AMAT",
-     "LRCX",
-     "8035"
+     "6857",
+     "8035",
+     "285A",
+     "SKHY",
+     "005930.KS"
     ],
     "links": [
      {
-      "source": "PBS News",
-      "url": "https://www.pbs.org/newshour/politics/trump-says-he-wont-sign-ai-chips-export-control-bill-but-it-can-become-law-without-him"
+      "source": "財経新聞",
+      "url": "https://www.zaikei.co.jp/article/20261228/884733.html"
+     },
+     {
+      "source": "The Korea Herald",
+      "url": "https://www.koreaherald.com/article/10981915"
      }
     ]
    },
    {
-    "title": "エヌビディア、AI機器を「売る」から「貸す」形へ。自社のAIモデルにも力",
-    "body": "エヌビディアのジェンスン・ファンCEOがポッドキャストで、AI機器を売り切らず、自社で持ったまま貸し出す考えを示しました。機器の行方を廃棄まで長く見守り、継続して入る収入を大きくするねらいです。最先端のAIモデルを作る会社になるとも話していて、顧客のAI企業と競う場面が増えそうです。",
+    "title": "シンガポール、エヌビディア製半導体のサーバー移転で元顧客を起訴",
+    "body": "シンガポールの当局は28日、エヌビディアの顧客だったMegaspeed Internationalを起訴しました。エヌビディアの半導体を載せたサーバー576台、約1億6,184万ドル分を別の会社へ違法に移す共謀に加わった疑いです。この事件で起訴されたのは5人と7社になり、捜査は続いています。",
     "companies": [
      "NVDA"
     ],
     "links": [
      {
-      "source": "Tom's Hardware",
-      "url": "https://www.tomshardware.com/tech-industry/artificial-intelligence/nvidia-plans-to-become-a-frontier-model-company-will-rent-out-ai-hardware-and-monitor-chips-for-decades-jensen-huang-eyes-massive-recurring-revenue-while-rivaling-top-customers"
-     }
-    ]
-   },
-   {
-    "title": "SKハイニックスの米国上場分、韓国の株価より約4割高い状態が続く",
-    "body": "SKハイニックスが米国に上場しているADR（預託証券）は、12月の平均で韓国の株価より約40.8%高く取引されています。11月の43.8%からは少し縮みました。TSMCの差は過去1年の平均で約18%で、それと比べても大きな開きです。",
-    "companies": [
-     "SKHY",
-     "TSM"
-    ],
-    "links": [
-     {
-      "source": "The Korea Times",
-      "url": "https://www.koreatimes.co.kr/economy/20261227/korea-discount-keeps-sk-hynix-adrs-trading-at-premium"
+      "source": "TNGlobal",
+      "url": "https://technode.global/2026/12/28/singapore-charges-megaspeed-over-576-nvidia-chip-servers-worth-162-million-10-words/"
      }
     ]
    }
