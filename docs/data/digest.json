@@ -1,37 +1,53 @@
 {
- "updated_at": "2026-12-28T08:54:20Z",
+ "updated_at": "2026-12-28T21:54:44Z",
  "points": [
   {
-   "title": "日経平均は続落、7営業日ぶりに6万円割れ。韓国株も2%安",
-   "body": "28日の日経平均は297円77銭安の5万9,947円27銭で終わりました。米国で中国向けのAI半導体の輸出規制を強める法案が成立する見通しになり、アドバンテストや東京エレクトロン、キオクシアなどが売られました。韓国の株価指数も2.05%下がり、SKハイニックスは3.74%安、サムスン電子は2.72%安でした。",
+   "title": "米国株は小幅安。半導体株の指数は下げたあと0.8%高で終わる",
+   "body": "28日の米国株は、キューバへの攻撃と半導体の対中規制が重荷になり、S&P500が0.16%安、ナスダックが0.38%安で終わりました。一方、半導体株の代表的な指数は、下げて始まったあと持ち直して0.8%高でした。エヌビディアはほぼ横ばい、マイクロンは1.8%安です。日経平均は28日に6万円を割っていて、東京エレクトロンやアドバンテストなど日本の半導体株にも関わる動きです。",
    "companies": [
-    "6857",
+    "NVDA",
+    "MU",
     "8035",
-    "285A",
+    "6857"
+   ],
+   "links": [
+    {
+     "source": "AP（Yahoo Finance）",
+     "url": "https://finance.yahoo.com/markets/world-indices/articles/major-us-stock-indexes-fared-214251417.html"
+    },
+    {
+     "source": "TheStreet Pro",
+     "url": "https://pro.thestreet.com/stock-market-today/2026-12-28"
+    }
+   ]
+  },
+  {
+   "title": "SKハイニックス、次世代メモリーHBM4Eの量産を開始",
+   "body": "SKハイニックスが、AI半導体に使う高速メモリー「HBM4E」の量産を始めました。8段重ねで容量は32GB、電力の効率は今のHBM4より20%以上よいとしています。3月が目標と報じられたサムスン電子より早い開始です。ただ、納入先は明かしておらず、調査会社からは、まずは顧客が試すための品が中心との見方も出ています。",
+   "companies": [
+    "SKHY",
+    "005930.KS",
+    "NVDA"
+   ],
+   "links": [
+    {
+     "source": "Tom's Hardware",
+     "url": "https://www.tomshardware.com/pc-components/dram/sk-hynix-starts-hbm4e-mass-production-months-ahead-of-samsungs-reported-march-target-32gb-stacks-use-eight-dram-dies-instead-of-12-as-ai-chipmakers-chase-supply"
+    }
+   ]
+  },
+  {
+   "title": "米国防総省、中国のメモリー大手CXMTを「中国軍事企業」のリストから外す",
+   "body": "米国防総省が、中国のDRAM大手CXMTを「中国軍事企業」のリストから外しました。リストに残っていれば、2027年6月から、国防総省と取引する会社はCXMTの部品を使った製品を買えなくなるところでした。政府機関の購入を制限する別の法律は残り、再びリストに載る可能性もあります。競争相手のマイクロンなどに関わる話です。",
+   "companies": [
+    "MU",
     "SKHY",
     "005930.KS"
    ],
    "links": [
     {
-     "source": "財経新聞",
-     "url": "https://www.zaikei.co.jp/article/20261228/884733.html"
-    },
-    {
-     "source": "The Korea Herald",
-     "url": "https://www.koreaherald.com/article/10981915"
-    }
-   ]
-  },
-  {
-   "title": "シンガポール、エヌビディア製半導体のサーバー移転で元顧客を起訴",
-   "body": "シンガポールの当局は28日、エヌビディアの顧客だったMegaspeed Internationalを起訴しました。エヌビディアの半導体を載せたサーバー576台、約1億6,184万ドル分を別の会社へ違法に移す共謀に加わった疑いです。この事件で起訴されたのは5人と7社になり、捜査は続いています。",
-   "companies": [
-    "NVDA"
-   ],
-   "links": [
-    {
-     "source": "TNGlobal",
-     "url": "https://technode.global/2026/12/28/singapore-charges-megaspeed-over-576-nvidia-chip-servers-worth-162-million-10-words/"
+     "source": "Tom's Hardware",
+     "url": "https://www.tomshardware.com/pc-components/dram/us-removes-ban-from-chinas-premiere-memory-chip-maker-to-allow-more-dram-to-flow-to-federal-contractors-cxmt-removed-from-list-of-barred-chinese-military-companies"
     }
    ]
   }
