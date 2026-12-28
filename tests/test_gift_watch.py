@@ -9,7 +9,7 @@ D1, D2 = date(2027, 1, 6), date(2027, 1, 13)
 
 
 def read(lines, news=()):
-    return {"1": {"page": gw.gift_lines(lines), "news": gw.news_lines(news)}}
+    return {"1": {"page": gw.gift_lines(lines), "news": gw.news_lines(news), "match": True}}
 
 
 def test_only_changes_are_reported():
@@ -47,3 +47,11 @@ def test_state_round_trip(tmp_path):
     s = gw.compare({}, read(A), URL, D1)
     gw.save(s, tmp_path / "s.json")
     assert gw.load_state(tmp_path / "s.json") == s
+
+
+def test_match_needs_the_numbers_on_the_site():
+    gift = {"shares": 100, "rows": [[100, "QUOカード 1,000円分"], [500, "QUOカード 3,000円分"]]}
+    assert gw.matches(gift, A) and gw.matches({"shares": 100, "rows": [[100, "割引券 1万円分"]]}, ["100株以上", "10,000円"])
+    assert not gw.matches(gift, A[:3]) and not gw.matches(gift, ["株主優待", "表は画像"])
+    s = gw.compare({}, {"1": {**read(A)["1"], "match": False}}, URL, D1)
+    assert not gw.same_as_before(s, "1", URL["1"], D1)

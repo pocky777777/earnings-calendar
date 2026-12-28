@@ -53,17 +53,32 @@ def news_lines(lines: list[str]) -> list[str]:
     return list(dict.fromkeys(x for x in map(clean, lines) if len(x) < 160 and "優待" in x and CHANGE.search(x)))
 
 
+def numbers(text: str) -> set[int]:
+    text = re.sub(r"(?<=\d),(?=\d{3})", "", clean(text))
+    out = {int(x) for x in re.findall(r"\d+", text) if len(x) < 10}
+    return out | {round(float(a) * (10000 if b == "万" else 1000)) for a, b in re.findall(r"(\d+(?:\.\d+)?)([万千])", text)}
+
+
+def matches(gift: dict, lines: list[str]) -> bool:
+    """サイトに載せている株数がすべて、内容の数字の7割以上がページにあるか。優待の表が画像のページなどは、見張っても変更に気づけないため。"""
+    here = numbers("\n".join(lines))
+    rows = gift.get("rows") or [[gift.get("shares")]]
+    shares = {r[0] for r in rows if isinstance(r[0], int)} | {gift["shares"]}
+    inside = {n for r in rows for x in r[1:] for n in numbers(str(x)) if n >= 10}
+    return shares <= here and len(inside & here) >= 0.7 * len(inside)
+
+
 def read_pdf(url: str) -> list[str]:
     from .matome import pdf_text
     return pdf_text(url).splitlines()
 
 
-def read(c: dict, page: str | None) -> dict:
+def read(c: dict, gift: dict | None) -> dict:
     out: dict = {}
     legacy = bool(c.get("tls_legacy"))
     if legacy:
         fetch._legacy_hosts.add(fetch.urlparse(c["ir_url"]).netloc)
-    for key, url, pick in (("page", page, gift_lines), ("news", c["ir_url"], news_lines)):
+    for key, url, pick in (("page", (gift or {}).get("source"), gift_lines), ("news", c["ir_url"], news_lines)):
         if not url:
             continue
         try:
@@ -75,31 +90,37 @@ def read(c: dict, page: str | None) -> dict:
                 out[key + "_error"] = "robots.txt で禁止"
                 continue
             out[key] = pick(lines)
+            if key == "page":
+                out["match"] = matches(gift, lines)
         except Exception as e:   # 1社の失敗で全体を止めない
             out[key + "_error"] = str(e)[:60]
         time.sleep(2)
     return out
 
 
-def read_all(chosen: list[dict], sources: dict[str, str]) -> dict[str, dict]:
+def read_all(chosen: list[dict], gifts: dict[str, dict]) -> dict[str, dict]:
     got: dict[str, dict] = {}
     lock = threading.Lock()
 
     def one(c: dict) -> None:
-        r = read(c, sources.get(c["id"]))
+        r = read(c, gifts.get(c["id"]))
         with lock:
             got[c["id"]] = r
 
     with ThreadPoolExecutor(16) as pool:
         list(pool.map(one, chosen))
     end = time.monotonic() + RENDER_MINUTES * 60
-    for c in chosen:   # 開けたのに優待の文がないページは、JavaScript で表示しているとみて、もう一度だけ開く
-        r, url = got[c["id"]], sources.get(c["id"])
-        if url and r.get("page") == [] and ".pdf" not in url.lower() and time.monotonic() < end:
+    for c in chosen:   # 開けたのに優待の内容が見えないページは、JavaScript で表示しているとみて、もう一度だけ開く
+        r, gift = got[c["id"]], gifts.get(c["id"])
+        url = (gift or {}).get("source")
+        if url and "page" in r and not (r["page"] and r["match"]) and ".pdf" not in url.lower() and time.monotonic() < end:
             try:
-                r["page"] = gift_lines(html_to_lines(fetch._get_rendered(url)))
+                lines = html_to_lines(fetch._get_rendered(url))
+                if gift_lines(lines) and (matches(gift, lines) or not r["page"]):
+                    r["page"], r["match"] = gift_lines(lines), matches(gift, lines)
             except Exception as e:
                 r["page_error"] = str(e)[:60]
+    fetch.close()
     return got
 
 
@@ -117,9 +138,9 @@ def compare(state: dict, got: dict[str, dict], sources: dict[str, str], today: d
                 gone = sum(m not in marks for m in old["page"])
                 if gone < GONE * len(old["page"]):
                     gone = 0
-            new.update(url=url, page=list(marks), read=day)
+            new.update(url=url, page=list(marks), read=day, match=bool(r.get("match")))
         elif url and old.get("url") == url:   # 今週は読めなかった。前に読めた分を残す
-            new.update({k: old[k] for k in ("url", "page", "read") if k in old})
+            new.update({k: old[k] for k in ("url", "page", "read", "match") if k in old})
         if "news" in r:
             marks = {mark(x): x for x in r["news"]}
             fresh = [x for m, x in marks.items() if m not in old.get("news", [])]
@@ -144,9 +165,9 @@ def waiting(state: dict, yutai: dict) -> dict[str, dict]:
 
 
 def same_as_before(state: dict, cid: str, source: str, today: date) -> bool:
-    """出典のページを機械で最近読めていて、知らせていない変更がない。"""
+    """出典のページを機械で最近読めていて、載せている株数と内容がそのページにある。"""
     p = state.get("pages", {}).get(cid, {})
-    return p.get("url") == source and bool(p.get("read")) and (today - date.fromisoformat(p["read"])).days <= FRESH
+    return p.get("url") == source and bool(p.get("match")) and bool(p.get("read")) and (today - date.fromisoformat(p["read"])).days <= FRESH
 
 
 def load_state(path: Path = STATE) -> dict:
@@ -165,7 +186,8 @@ def main() -> int:
     ap.add_argument("--merge", type=Path)
     a = ap.parse_args()
     companies = [c for c in json.loads(CONFIG.read_text(encoding="utf-8"))["companies"] if c["market"] == "JP"]
-    sources = {k: v["source"] for k, v in json.loads(YUTAI.read_text(encoding="utf-8"))["companies"].items()}
+    gifts = json.loads(YUTAI.read_text(encoding="utf-8"))["companies"]
+    sources = {k: v["source"] for k, v in gifts.items()}
     if a.merge:
         got: dict[str, dict] = {}
         for f in sorted(a.merge.rglob("*.json")):
@@ -175,7 +197,7 @@ def main() -> int:
         save(new)
         fresh = {k: v for k, v in new["alerts"].items() if v["day"] == today.isoformat()}
         ok = sum(bool(got.get(k, {}).get("page")) for k in sources)
-        print(f"# 優待の見張り {today}\n優待のページ {len(sources)}社のうち {ok}社を読めた。IRのトップは {len(companies)}社のうち {sum('news' in r for r in got.values())}社を読めた。変わったところがある会社 {len(fresh)}社")
+        print(f"# 優待の見張り {today}\n優待のページ {len(sources)}社のうち {ok}社を読めた（載せている内容がページにもある会社 {sum(bool(got.get(k, {}).get("match")) for k in sources)}社）。IRのトップは {len(companies)}社のうち {sum('news' in r for r in got.values())}社を読めた。変わったところがある会社 {len(fresh)}社")
         for k, v in fresh.items():
             print(f"- {k}: {' / '.join(v['text']) or '文が多く消えた'}")
         first = {k: r["news"] for k, r in got.items() if r.get("news") and "news" not in state.get("pages", {}).get(k, {})}
@@ -185,7 +207,7 @@ def main() -> int:
                 print(f"- {k}{'' if k in sources else '（未掲載）'}: {' / '.join(x[:90] for x in v[:3])}")
         return 0
     n, of = map(int, a.shard.split("/"))
-    got = read_all(companies[n - 1::of], sources)
+    got = read_all(companies[n - 1::of], gifts)
     a.out.write_text(json.dumps(got, ensure_ascii=False), encoding="utf-8")
     print(f"{len(got)}社を読んだ")
     return 0
