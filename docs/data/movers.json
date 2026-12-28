@@ -1,111 +1,111 @@
 {
- "generated_at": "2026-12-27T22:51:56Z",
+ "generated_at": "2026-12-28T09:49:13Z",
  "last_day": {
-  "jp": "2026-12-25",
+  "jp": "2026-12-28",
   "us": "2026-12-24"
  },
  "top": [
-  "cyber",
-  "quantum",
-  "space"
+  "chip",
+  "space",
+  "quantum"
  ],
  "industries": [
   {
    "id": "chip",
    "name": "半導体・AI",
    "companies": 75,
-   "ret": -0.0237,
-   "diff": -0.0408,
-   "turnover": 0.796,
+   "ret": -0.0291,
+   "diff": -0.0511,
+   "turnover": 0.747,
    "money": false
   },
   {
    "id": "car",
    "name": "自動運転",
    "companies": 83,
-   "ret": 0.043,
-   "diff": 0.0138,
-   "turnover": 0.9271,
+   "ret": 0.0295,
+   "diff": 0.0047,
+   "turnover": 0.9248,
    "money": false
   },
   {
    "id": "robot",
    "name": "フィジカルAI",
    "companies": 94,
-   "ret": 0.0433,
-   "diff": 0.014,
-   "turnover": 1.0239,
+   "ret": 0.0225,
+   "diff": 0.0028,
+   "turnover": 0.9773,
    "money": false
   },
   {
    "id": "bio",
    "name": "創薬",
    "companies": 73,
-   "ret": 0.0149,
-   "diff": -0.0136,
-   "turnover": 0.9105,
+   "ret": 0.019,
+   "diff": -0.0075,
+   "turnover": 0.902,
    "money": false
   },
   {
    "id": "ent",
    "name": "エンタメ",
    "companies": 105,
-   "ret": 0.0301,
-   "diff": 0.0132,
-   "turnover": 0.9115,
+   "ret": 0.0253,
+   "diff": 0.0051,
+   "turnover": 0.9028,
    "money": false
   },
   {
    "id": "space",
    "name": "宇宙・防衛",
    "companies": 101,
-   "ret": 0.0658,
-   "diff": 0.0332,
-   "turnover": 1.16,
+   "ret": 0.047,
+   "diff": 0.0213,
+   "turnover": 1.1433,
    "money": false
   },
   {
    "id": "energy",
    "name": "電力・エネルギー",
    "companies": 154,
-   "ret": 0.0316,
-   "diff": 0.0068,
-   "turnover": 0.9348,
+   "ret": 0.0299,
+   "diff": 0.0029,
+   "turnover": 0.9115,
    "money": false
   },
   {
    "id": "cyber",
    "name": "サイバーセキュリティ",
    "companies": 90,
-   "ret": 0.0682,
-   "diff": 0.0376,
-   "turnover": 1.201,
-   "money": true
+   "ret": 0.0455,
+   "diff": 0.0137,
+   "turnover": 1.1784,
+   "money": false
   },
   {
    "id": "bank",
    "name": "銀行・保険",
-   "companies": 120,
-   "ret": 0.031,
-   "diff": 0.004,
-   "turnover": 0.8158,
+   "companies": 121,
+   "ret": 0.0267,
+   "diff": -0.0004,
+   "turnover": 0.7979,
    "money": false
   },
   {
    "id": "quantum",
    "name": "量子・レアアース",
    "companies": 66,
-   "ret": 0.0514,
-   "diff": 0.0301,
-   "turnover": 1.3006,
+   "ret": 0.0414,
+   "diff": 0.0175,
+   "turnover": 1.3072,
    "money": true
   },
   {
    "id": "retail",
    "name": "小売・外食",
    "companies": 121,
-   "ret": 0.0097,
-   "diff": -0.0098,
+   "ret": 0.0085,
+   "diff": -0.0126,
    "turnover": 0.8124,
    "money": false
   },
@@ -113,71 +113,71 @@
    "id": "trade",
    "name": "商社・海運",
    "companies": 166,
-   "ret": 0.0271,
-   "diff": 0.0051,
-   "turnover": 0.8258,
+   "ret": 0.0206,
+   "diff": -0.0028,
+   "turnover": 0.8086,
    "money": false
   },
   {
    "id": "food",
    "name": "食品・日用品",
    "companies": 150,
-   "ret": 0.0088,
-   "diff": -0.0134,
-   "turnover": 0.8356,
+   "ret": 0.0141,
+   "diff": -0.0108,
+   "turnover": 0.8353,
    "money": false
   },
   {
    "id": "realestate",
    "name": "不動産・建設",
    "companies": 144,
-   "ret": 0.0283,
-   "diff": 0.008,
-   "turnover": 0.8841,
+   "ret": 0.025,
+   "diff": 0.0025,
+   "turnover": 0.8655,
    "money": false
   },
   {
    "id": "rail",
    "name": "鉄道・航空",
    "companies": 112,
-   "ret": 0.0221,
-   "diff": -0.0019,
-   "turnover": 0.8928,
+   "ret": 0.0195,
+   "diff": -0.0038,
+   "turnover": 0.8971,
    "money": false
   },
   {
    "id": "software",
    "name": "IT・ソフトウェア",
-   "companies": 272,
-   "ret": 0.0309,
-   "diff": 0.0091,
-   "turnover": 0.9316,
+   "companies": 274,
+   "ret": 0.0151,
+   "diff": -0.0099,
+   "turnover": 0.9236,
    "money": false
   },
   {
    "id": "chem",
    "name": "素材・化学",
    "companies": 207,
-   "ret": 0.0166,
-   "diff": -0.0073,
-   "turnover": 0.8101,
+   "ret": 0.012,
+   "diff": -0.0102,
+   "turnover": 0.8028,
    "money": false
   },
   {
    "id": "steel",
    "name": "鉄鋼・金属",
    "companies": 157,
-   "ret": 0.0325,
-   "diff": 0.0113,
-   "turnover": 1.0168,
+   "ret": 0.0263,
+   "diff": 0.0043,
+   "turnover": 1.0268,
    "money": false
   },
   {
    "id": "medical",
    "name": "医療機器・医療サービス",
    "companies": 181,
-   "ret": 0.022,
-   "diff": -0.007,
+   "ret": 0.0228,
+   "diff": -0.008,
    "turnover": 0.9249,
    "money": false
   },
@@ -185,19 +185,14 @@
    "id": "water",
    "name": "水インフラ",
    "companies": 151,
-   "ret": 0.0183,
-   "diff": -0.0085,
-   "turnover": 0.9972,
+   "ret": 0.018,
+   "diff": -0.0109,
+   "turnover": 1.0247,
    "money": false
   }
  ],
  "stocks": {
   "up": [
-   {
-    "id": "9366",
-    "change": 0.7069,
-    "day": "2026-12-25"
-   },
    {
     "id": "AGLT",
     "change": 0.2283,
@@ -205,13 +200,18 @@
    },
    {
     "id": "5724",
-    "change": 0.2011,
-    "day": "2026-12-25"
+    "change": 0.2093,
+    "day": "2026-12-28"
    },
    {
-    "id": "4498",
-    "change": 0.1724,
-    "day": "2026-12-25"
+    "id": "4288",
+    "change": 0.1943,
+    "day": "2026-12-28"
+   },
+   {
+    "id": "6521",
+    "change": 0.1796,
+    "day": "2026-12-28"
    },
    {
     "id": "EOSE",
@@ -222,13 +222,13 @@
   "down": [
    {
     "id": "4588",
-    "change": -0.1764,
-    "day": "2026-12-25"
+    "change": -0.1499,
+    "day": "2026-12-28"
    },
    {
-    "id": "2681",
-    "change": -0.1134,
-    "day": "2026-12-25"
+    "id": "2590.HK",
+    "change": -0.0973,
+    "day": "2026-12-28"
    },
    {
     "id": "INVZ",
@@ -236,14 +236,14 @@
     "day": "2026-12-24"
    },
    {
-    "id": "GFUZ",
-    "change": -0.0796,
-    "day": "2026-12-24"
+    "id": "2533.HK",
+    "change": -0.0916,
+    "day": "2026-12-28"
    },
    {
-    "id": "7552",
-    "change": -0.0715,
-    "day": "2026-12-25"
+    "id": "0772.HK",
+    "change": -0.0908,
+    "day": "2026-12-28"
    }
   ]
  }
