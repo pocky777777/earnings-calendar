@@ -100,3 +100,13 @@ def test_overseas_companies_come_before_japanese_ones_already_compared():
     data = {"events": [ev("2026-12-29"), {**ev("2026-12-30"), "company": "U"}], "status": {}}
     order = lambda done: [c["id"] for c, _, _ in todo.plan(cs, data, TODAY, {}, {"X": 90}, {}, compared=done)]
     assert order(True) == ["U", "X"] and order(False) == ["X", "U"]
+
+
+def test_plan_reuses_a_weeks_comparison_without_repeating_finished_companies():
+    from scraper import todo
+    cs = [{**CO, "id": i} for i in ("1", "2", "3", "4")]
+    data = {"events": [{**ev("2027-02-05", "confirmed"), "company": "1"}, {**ev("2027-02-05", "confirmed"), "company": "2"},
+                       {**ev("2027-02-05"), "company": "3"}, {**ev("2026-12-29"), "company": "4"}], "status": {}}
+    codes = {"1": 3, "2": 0, "3": 3, "4": 3}   # 1 は照合のあとに確定した。2 は確かめて正しかった
+    rows = todo.plan(cs, data, TODAY, codes, {"3": 90}, {"2": "2026-12-23"})
+    assert [c["id"] for c, _, _ in rows] == ["4", "3"]   # 発表が近い会社が先

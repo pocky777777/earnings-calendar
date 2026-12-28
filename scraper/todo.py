@@ -95,15 +95,19 @@ def plan(companies: list[dict], data: dict, today: date, codes: dict[str, int], 
     lost = {c["id"] for c in missing(companies, data, today)}
     rows = []
     for cid in soon | lost | (codes.keys() & by_id.keys()):
-        kind, ev = codes.get(cid), nexts.get(cid)
+        kind, ev, last = codes.get(cid), nexts.get(cid), checks.get(cid)
+        ago = (today - date.fromisoformat(last)).days if last else 999
+        # 照合の結果は1週間使い回すので、そのあとに確かめた会社は外す
+        if kind in (0, 1) and ago < 7:
+            continue
+        if kind is not None and kind > 1 and ev and ev["status"] == "confirmed" and not ev.get("approx"):
+            continue
         # 0: 確定の間違い 1: 照合で違い 2: 照合できない海外の会社など、発表が近い 3: 予定がない・記録がない
         # 照合が済んだ日本の会社で違いが出ていなければ、同じ日か公表前なので、海外の会社を先にする
         rank = 0 if kind == 0 else 1 if kind is not None else (2.5 if compared and by_id[cid]["market"] == "JP" else 2) if cid in soon else 3
         why = (KINDS[kind].rstrip("が") if kind is not None else
                "発表が近いが、会社の発表は未確認" if cid in soon else "次の予定がないか、前回の発表の記録がない")
-        last = checks.get(cid)
-        again = bool(last) and (today - date.fromisoformat(last)).days <= AGAIN
-        rows.append(((rank, rank > 0 and again, -scores.get(cid, 0), ev["date"] if ev else "9999", cid), by_id[cid], ev, why))
+        rows.append(((rank, rank > 0 and ago <= AGAIN, cid not in soon, -scores.get(cid, 0), ev["date"] if ev else "9999", cid), by_id[cid], ev, why))
     return [r[1:] for r in sorted(rows, key=lambda r: r[0])]
 
 
