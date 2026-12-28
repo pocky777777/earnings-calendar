@@ -33,7 +33,7 @@ YOUTUBE = "https://www.youtube.com/@hitokuchi_kessan"
 X_URL = "https://x.com/hitokuchikessan"
 ANALYSIS = DOCS / "data" / "analysis.json"   # 決算の解説（毎週月曜に更新。scraper/analysis.py が作る）
 MORE = DOCS / "data" / "analysis_more.json"   # 半導体以外の業種の決算の解説 {業種: {updated, items, sources}}。形は analysis.json と同じ
-ASSET_V = "20261228tc"   # style.css を変えたら上げる（ブラウザの古いキャッシュを使わせないため。docs/index.html も同じ値に）
+ASSET_V = "20261229hs"   # style.css を変えたら上げる（ブラウザの古いキャッシュを使わせないため。docs/index.html も同じ値に）
 # AdSense のコード。全ページの head に入れる（docs/index.html は手書きで同じもの、docs/ads.txt も同じIDに）。
 # my.html だけは入れない。共有リンク（my.html#c=7203,NVDA）に会社のコードが入り、外部に送らないと決めているため
 ADSENSE = '<script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-8999542425749563" crossorigin="anonymous"></script>'
@@ -452,7 +452,8 @@ def page_shell(title: str, description: str, canonical: str, body: str, depth: s
   <meta name="description" content="{esc(description)}">
   <link rel="canonical" href="{esc(canonical)}">
   <link rel="icon" href="{depth}favicon.png" type="image/png">
-  <link rel="apple-touch-icon" href="{depth}favicon.png">
+  <link rel="apple-touch-icon" href="{depth}img/icon-180.png">
+  <link rel="manifest" href="{depth}manifest.webmanifest">
   <meta name="theme-color" content="#12306e">
   <meta property="og:type" content="article">
   <meta property="og:site_name" content="{BRAND}">
@@ -1763,7 +1764,7 @@ def privacy_page() -> str:
     <h1>プライバシーポリシー・免責事項</h1>
     <section class="panel note-body">
       <h2>アクセス解析について</h2>
-      <p>当サイトでは、Googleによるアクセス解析ツール「Googleアナリティクス」を使っています。Googleアナリティクスは、Cookieを使って閲覧の情報を集めます。集めた情報は個人を特定するものではなく、Googleのプライバシーポリシーに基づいて管理されます。Cookieはブラウザの設定で無効にできます。詳しくは<a href="https://policies.google.com/technologies/partner-sites?hl=ja" target="_blank" rel="noopener">Googleのポリシーと規約</a>をご覧ください。</p>
+      <p>当サイトでは、Googleによるアクセス解析ツール「Googleアナリティクス」を使っています。Googleアナリティクスは、Cookieを使って閲覧の情報を集めます。集めた情報は個人を特定するものではなく、Googleのプライバシーポリシーに基づいて管理されます。ホーム画面に追加されたことや、ホーム画面のアイコンから開かれたことも、回数として数えます。Cookieはブラウザの設定で無効にできます。詳しくは<a href="https://policies.google.com/technologies/partner-sites?hl=ja" target="_blank" rel="noopener">Googleのポリシーと規約</a>をご覧ください。</p>
       <h2>文字の書体について</h2>
       <p>当サイトの文字は、Googleの書体配信「Google Fonts」を使って表示しています。ページを開くと、書体を受け取るためにお使いのブラウザがGoogleのサーバーに接続し、IPアドレスなどが送られます。</p>
       <h2>広告について</h2>

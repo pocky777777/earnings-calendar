@@ -130,7 +130,7 @@
 
   function keepPanel() {
     return el("section", { class: "panel my-cal" }, el("h2", {}, "一覧を消さずに残す"),
-      el("p", {}, "登録した会社は、このブラウザの中だけに保存されます。iPhoneのSafariでは、しばらく開かないと消えることがあります。リンクを作ってブックマークしておくと、ほかの端末でも同じ一覧を開けます。"),
+      el("p", {}, "登録した会社は、このブラウザの中だけに保存されます。iPhoneのSafariでは、しばらく開かないと消えることがあります。また、ホーム画面のアイコンから開いたときの一覧は、Safariの一覧とは別になります。リンクを作ってブックマークしておくと、ほかの端末でも同じ一覧を開けます。"),
       el("button", { type: "button", class: "btn", onclick: makeLink }, "この一覧のリンクを作る"),
       el("p", { class: "small", role: "status" }, linkNote));
   }
@@ -141,7 +141,8 @@
     const list = favs.map((id) => byId.get(id)).filter(Boolean);
     if (!list.length) {
       $("my-list").replaceChildren(el("section", { class: "panel my-none" }, el("img", { src: "img/mark/on.webp", alt: "", width: "64", height: "68" }), el("div", {}, el("h2", {}, "まだ会社がありません"),
-        el("p", {}, "上の欄で会社を探して「足す」を押してください。カレンダーや会社ごとのページの「マイ銘柄に登録」からも足せます。"))));
+        el("p", {}, "上の欄で会社を探して「足す」を押してください。カレンダーや会社ごとのページの「マイ銘柄に登録」からも足せます。"),
+        APPLE && navigator.standalone ? el("p", { class: "small" }, "ホーム画面のアイコンから開いたときの一覧は、Safariの一覧とは別です。Safariで登録した会社は、お手数ですがもう一度足してください。") : "")));
       return;
     }
     const key = (c) => nextOf(c)?.day || "9999";

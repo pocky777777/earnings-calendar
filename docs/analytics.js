@@ -48,12 +48,31 @@
     document.head.appendChild(s);
   }
 
+  // ホーム画面のアイコンから開いた回数（home_screen_open）と、追加した瞬間（home_screen_install。Android の Chrome など。iPhone では取れない）
+  function countHomeScreen() {
+    var KEY = "homeOpen", GAP = 30 * 60 * 1000;   // GA4 の1回の訪問と同じく、30分空いたら次の1回と数える
+    window.addEventListener("appinstalled", function () { window.gtag("event", "home_screen_install"); });
+    var app = navigator.standalone === true || (window.matchMedia && matchMedia("(display-mode: standalone)").matches);
+    // from=home は manifest.webmanifest の start_url の印。アイコンからふつうのブラウザで開く設定の人も数える
+    if (!app && !/[?&]from=home(&|$)/.test(location.search)) return;
+    function seen() {
+      var now = Date.now(), last = 0;
+      try { last = +sessionStorage.getItem(KEY) || 0; sessionStorage.setItem(KEY, now); } catch (e) { if (seen.done) return; }
+      if (now - last > GAP) window.gtag("event", "home_screen_open");
+      seen.done = true;
+    }
+    function leave() { try { sessionStorage.setItem(KEY, Date.now()); } catch (e) {} }
+    seen();
+    document.addEventListener("visibilitychange", function () { if (document.visibilityState === "visible") seen(); else leave(); });
+  }
+
   if (/^G-[A-Z0-9]+$/.test(GA_ID)) {
     window.dataLayer = window.dataLayer || [];
     window.gtag = function () { window.dataLayer.push(arguments); };
     window.gtag("js", new Date());
     window.gtag("config", GA_ID);
     load("https://www.googletagmanager.com/gtag/js?id=" + GA_ID);
+    countHomeScreen();
   }
 
   if (/^[a-z0-9-]+$/.test(GOATCOUNTER)) {

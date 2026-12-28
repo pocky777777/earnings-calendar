@@ -1,0 +1,30 @@
+{
+  "id": "/",
+  "name": "ひとくち決算カレンダー",
+  "short_name": "ひとくち決算",
+  "description": "日本株・米国株・海外株の決算発表日を日本時間でまとめた無料カレンダー",
+  "lang": "ja",
+  "start_url": "/?from=home",
+  "scope": "/",
+  "display": "standalone",
+  "background_color": "#ffffff",
+  "theme_color": "#12306e",
+  "icons": [
+    {
+      "src": "/img/icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png"
+    },
+    {
+      "src": "/img/icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png"
+    },
+    {
+      "src": "/img/icon-maskable-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "maskable"
+    }
+  ]
+}
