@@ -203,3 +203,21 @@ def test_near_lists_undecided_companies_close_to_the_date():
     data = {"events": [{"company": c, "date": d, "status": s, "approx": a} for c, d, s, a in rows]}
     assert [c["id"] for c, _ in near(cos, data, today)] == ["F", "A", "D"]
     assert "E" in [c["id"] for c, _ in near(cos, data, today, 15)]
+
+
+def test_last_years_calendar_is_not_read_as_next_year():
+    """2026-12-28 に、年のない前年度の予定表（三洋化成・オープンハウスなど9社）を1年あとの「確定」と出していた。"""
+    from scraper.update import drop_misread, drop_old_year, old_label
+    d = date(2027, 2, 9)
+    assert old_label("2026年３月期第３四半期", d) and old_label("2026年3月期", date(2027, 5, 14))
+    assert old_label("2025年12月期", date(2027, 2, 12))
+    for ok in ("2027年3月期 第3四半期", "2027年3月期", "2026年12月期 第4四半期", "2027年９月期 第１四半期", None, "Q3 FY2027"):
+        assert not old_label(ok, d)
+    co = {"id": "A", "name": "A", "tz": "Asia/Tokyo"}
+    base = {"company": "A", "status": "confirmed", "source": "u"}
+    events = [{**base, "date": "2027-02-09", "label": "2026年3月期 第3四半期"}, {**base, "date": "2027-05-14", "label": None},
+              {**base, "date": "2027-02-05", "label": "2027年3月期 第3四半期", "via": "manual"}]
+    assert [e["date"] for e in drop_old_year(events, co)] == ["2027-02-05"]
+    cands = [Candidate(date=date(2027, 2, 9), label="2026年3月期 第3四半期", context="u", scheduled=True),
+             Candidate(date=date(2027, 5, 14), context="u", scheduled=True)]
+    assert drop_misread([], co, cands, date(2026, 12, 28))[1] == []

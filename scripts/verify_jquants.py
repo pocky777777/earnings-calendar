@@ -160,26 +160,17 @@ def judge(events: list[dict], schedule: dict[tuple[str, str], dict], today: date
     near = lambda d, es: [e for e in es if abs((date.fromisoformat(e["date"]) - d).days) <= QUARTER_DAYS]
     done = [e for e in events if e["status"] == "done"]
     coming = [e for e in events if e["status"] != "done"]
+    kinds = set()   # 違いが2つ以上ある会社は、いちばん大事なものを出す
     for d in days:
         if today - timedelta(days=PAST_DAYS) <= d < today and not any(
                 abs((date.fromisoformat(e["date"]) - d).days) <= 7 for e in done):
-            return "もう発表した見込みだが、サイトに記録がない"
-    for d in days:
-        if not today <= d <= limit:
-            continue
-        mine = near(d, coming)
-        if not mine:
-            return "サイトに予定がないが、日付が決まっている見込み"
-        kind = differs(min(mine, key=lambda e: abs((date.fromisoformat(e["date"]) - d).days)), schedule)
-        if kind:
-            return kind
+            kinds.add(ORDER[1])
+        elif today <= d <= limit:
+            mine = near(d, coming)
+            kinds.add(differs(min(mine, key=lambda e: abs((date.fromisoformat(e["date"]) - d).days)), schedule) if mine else ORDER[2])
     # サイトの予定は近いのに、J-Quants では別の日になっている（ずれて期間の外に出た）会社
-    for e in coming:
-        if today.isoformat() <= e["date"] <= limit.isoformat():
-            kind = differs(e, schedule)
-            if kind:
-                return kind
-    return None
+    kinds |= {differs(e, schedule) for e in coming if today.isoformat() <= e["date"] <= limit.isoformat()}
+    return next((k for k in ORDER if k in kinds), None)
 
 
 def print_codes(api_key: str, days: int) -> int:
@@ -227,6 +218,11 @@ def print_codes(api_key: str, days: int) -> int:
         for cid in found[kind]:
             print(f"{cid} {japan[cid]}: {kind}")
     waiting = sum(1 for cid in japan if not rows.get(jq_code(cid)) and soon(events[cid]))
+    # 「確定」なのに比べられなかった会社は、違いなしと取り違えないように出す
+    unseen = [cid for cid in japan if not rows.get(jq_code(cid)) and any(
+        e["status"] == "confirmed" and today.isoformat() <= e["date"] <= (today + timedelta(days=14)).isoformat() for e in events[cid])]
+    if unseen:
+        print(f"14日以内の「確定」で、照合できなかった会社（{len(unseen)}社）: {'、'.join(unseen)}")
     print(f"日本株 {len(japan)}社を照合。予定日が公表済み {covered}社、うち違い {sum(map(len, found.values()))}社。"
           f"{days}日以内の見込みだが、まだ公表がない {waiting}社。取得エラー {failed}")
     return 0 if rows else 2

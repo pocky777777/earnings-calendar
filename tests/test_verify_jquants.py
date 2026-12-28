@@ -58,6 +58,8 @@ def test_judge_finds_companies_the_site_dates_would_miss():
     assert judge([ev("2027-02-10", "confirmed")], sch("2027-02-10"), today, limit) is None
     assert judge([ev("2027-02-10", "confirmed")], sch("2027-04-01"), today, limit) is None
     assert judge([ev("2027-02-10", "confirmed")], sch("2027-02-12"), today, limit) == ORDER[0]
+    two = {("0331", "2Q"): {"SchDate": "2027-01-20"}, ("0331", "3Q"): {"SchDate": "2027-02-12"}}
+    assert judge([ev("2027-02-10", "confirmed")], two, today, limit) == ORDER[0]      # 違いが2つなら大事なほう
 
 
 def test_the_two_scripts_use_the_same_kinds():

@@ -11,6 +11,7 @@ import argparse
 import json
 import re
 import sys
+import unicodedata
 from datetime import date, datetime, timedelta, timezone
 from functools import lru_cache
 from pathlib import Path
@@ -226,11 +227,45 @@ def plausible(d: date, done: list[date]) -> bool:
     return any(abs((x + timedelta(days=364) - d).days) <= 21 for x in past if x != max(past))
 
 
+QUARTERS = {"一": 1, "二": 2, "三": 3, "四": 4}
+
+
+def old_label(label: str | None, d: date) -> bool:
+    """「2026年3月期 第3四半期」のような行の日付を、1年あとの日付と読んでいないか。
+    年の書いていない前年度の予定表を、これからの予定と取り違えるのを防ぐ。決算は期末から半年以上あとには出ない。"""
+    text = unicodedata.normalize("NFKC", label or "")
+    fy = re.search(r"(20\d\d)年(\d{1,2})月期", text)
+    if not fy:
+        return False
+    q = re.search(r"第([1-4一二三四])四半期", text)
+    n = (QUARTERS.get(q[1]) or int(q[1])) if q else 2 if re.search(r"中間|半期", text) else 4
+    months = int(fy[1]) * 12 + int(fy[2]) - (4 - n) * 3
+    return d.year * 12 + d.month - months > 8
+
+
+def drop_old_year(events: list[dict], company: dict) -> list[dict]:
+    """前の年度の予定表から読んだ「確定」を消す（手で書いた日付は残す）。同じページの、年度の書いていない日付も信じない。"""
+    mine = [e for e in events if e["company"] == company["id"] and e["status"] == "confirmed" and not e.get("via")]
+    old = [e for e in mine if old_label(e.get("label"), date.fromisoformat(e["date"]))]
+    if not old:
+        return events
+    pages = {e.get("source") for e in old}
+    print(f"    [確認] {company['name']}: 前の年度の予定表の日付なので使いません {', '.join(e['date'] for e in old)}")
+    return [e for e in events if not any(e is x for x in old)
+            and not (any(e is x for x in mine) and not e.get("label") and e.get("source") in pages)]
+
+
 def drop_misread(events: list[dict], company: dict, cands: list[Candidate], today: date) -> tuple[list[dict], list[Candidate]]:
     """ありえない日付を、新しく読んだ候補と、前に読んで残っている予定の両方から外す（手で書いた日付とYahooの日付は対象外）。"""
     cid = company["id"]
     done = [date.fromisoformat(e["date"]) for e in events if e["company"] == cid and e["status"] == "done"]
     done += [c.date for c in cands if c.date < today]
+    ahead = [c for c in cands if c.date >= today and c.scheduled]
+    pages = {c.context for c in ahead if old_label(c.label, c.date)}   # 前の年度の予定表
+    stale = {c.date for c in ahead if old_label(c.label, c.date) or (not c.label and c.context in pages)}
+    if stale:
+        print(f"    [確認] {company['name']}: 前の年度の予定表の日付なので使いません {', '.join(map(str, sorted(stale)))}")
+        cands = [c for c in cands if c.date not in stale]
     bad = {c.date for c in cands if c.date >= today and c.scheduled and not plausible(c.date, done)}
     for d in sorted(bad):
         print(f"    [確認] {company['name']}: {d} は前回の決算から近すぎるので使いません")
@@ -380,6 +415,7 @@ def run(dry_run: bool = False, today: date | None = None, offline: bool = False)
                 st["ok"] = None
                 st["message"] += "。会社の発表を週2回確かめています"
             status[cid] = {**st, "checked_at": now}
+        events = drop_old_year(events, company)
         events = estimate(events, company, today)
     fetch.close()
 

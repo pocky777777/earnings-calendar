@@ -27,7 +27,7 @@ from bs4 import BeautifulSoup
 from . import fetch
 from .extract import extract_candidates, html_to_lines
 from .schedule import extract_schedule
-from .update import CONFIG, DATA, JST, business_day_on_or_before
+from .update import CONFIG, DATA, JST, business_day_on_or_before, old_label
 
 SOON = 21          # ふだんの点検で見るのは、この日数以内に発表する会社
 GUESS = 35         # 予想の会社は、実際の発表が予想より早いことがあるので、早めに見始める
@@ -84,7 +84,7 @@ def dates_in(company: dict, url: str, html: str, src: dict, today: date) -> list
     else:
         cands = extract_candidates(lines, company["lang"], today, date_line=before)
     out = [{"date": c.date.isoformat(), "time": c.time, "approx": c.approx, "text": c.context, "url": url}
-           for c in cands if c.date >= today and c.scheduled]
+           for c in cands if c.date >= today and c.scheduled and not old_label(c.label, c.date)]
     for line in lines:
         m = DMY.search(line)
         if m and len(line) < 200 and RESULT.search(line):
