@@ -5,7 +5,7 @@ R=list(csv.reader(io.StringIO(z.read(z.namelist()[0]).decode('cp932','replace'))
 h=R[1];ix=lambda n:next(i for i,x in enumerate(h) if n in x)
 K={k:ix(n) for k,n in dict(list='上場区分',name='提出者名',en='提出者名（英字）',yomi='ヨミ',ind='業種',code='証券コード',end='決算日').items()}
 have={c['id'] for c in json.load(open('companies.json'))['companies']};yu=set(json.load(open('docs/data/yutai.json'))['companies'])
-out=[]
+out=[];import os;os.makedirs('out',exist_ok=True)
 for r in R[2:]:
     c=r[K['code']].strip()
     if len(c)<4 or r[K['list']]!='上場': continue
