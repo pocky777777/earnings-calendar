@@ -1,7 +1,7 @@
 {
  "cursor": {
-  "en": "2026-12-28T22:00:00Z",
-  "ja": "2026-12-28T21:45:00Z"
+  "en": "2026-12-29T00:00:00Z",
+  "ja": "2026-12-28T23:45:00Z"
  },
  "items": [
   {
@@ -2354,7 +2354,37 @@
    "companies": [],
    "seen": "2026-12-28T19:15:00Z",
    "others": []
+  },
+  {
+   "title": "相次いだ不正アクセス事案、漏えい恐れの個人情報は6億件超でも「まだ序の口」と専門家",
+   "url": "https://www.tokyo-np.co.jp:443/article/538038",
+   "source": "東京新聞",
+   "lang": "ja",
+   "topic": "攻撃・被害",
+   "companies": [],
+   "seen": "2026-12-28T22:30:00Z",
+   "others": []
+  },
+  {
+   "title": "地銀など13行の銀行アプリ、再開は1月下旬以降に SBI系への不正アクセスで停止",
+   "url": "https://japan.cnet.com/article/35257113/",
+   "source": "CNET Japan",
+   "lang": "ja",
+   "topic": "攻撃・被害",
+   "companies": [],
+   "seen": "2026-12-28T23:00:00Z",
+   "others": []
+  },
+  {
+   "title": "ベネッセ「進研ゼミ 中学講座」に不正アクセス 会員番号2万2863件、114件は氏名なども流出か",
+   "url": "https://japan.cnet.com/article/35257111/",
+   "source": "CNET Japan",
+   "lang": "ja",
+   "topic": "攻撃・被害",
+   "companies": [],
+   "seen": "2026-12-28T23:00:00Z",
+   "others": []
   }
  ],
- "generated_at": "2026-12-28T21:55:49Z"
+ "generated_at": "2026-12-28T23:55:09Z"
 }

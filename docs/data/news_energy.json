@@ -1,7 +1,7 @@
 {
  "cursor": {
-  "en": "2026-12-28T22:00:00Z",
-  "ja": "2026-12-28T21:45:00Z"
+  "en": "2026-12-29T00:00:00Z",
+  "ja": "2026-12-28T23:45:00Z"
  },
  "items": [
   {
@@ -880,7 +880,39 @@
    "companies": [],
    "seen": "2026-12-28T19:15:00Z",
    "others": []
+  },
+  {
+   "title": "Oil prices settle lower, shaking off US strike on Cuba",
+   "url": "https://www.businesstimes.com.sg/companies-markets/oil-prices-settle-lower-shaking-us-strike-cuba",
+   "source": "The Business Times",
+   "lang": "en",
+   "topic": "石油・ガス",
+   "companies": [],
+   "seen": "2026-12-28T22:45:00Z",
+   "others": []
+  },
+  {
+   "title": "福井県福井市の400戸で停電発生 12月29日午前、北陸電力送配電",
+   "url": "https://www.fukuishimbun.co.jp/articles/-/2784119",
+   "source": "fukuishimbun.co.jp",
+   "lang": "ja",
+   "topic": "製品・企業",
+   "companies": [
+    "9505"
+   ],
+   "seen": "2026-12-28T22:45:00Z",
+   "others": []
+  },
+  {
+   "title": "北朝鮮への原発提供費 クリントン氏が日本に25~30%の負担要請 [外交文書]",
+   "url": "https://www.asahi.com/articles/ASVDG3SMKVDGUTFK02DM.html",
+   "source": "朝日新聞",
+   "lang": "ja",
+   "topic": "原子力・核融合",
+   "companies": [],
+   "seen": "2026-12-28T23:00:00Z",
+   "others": []
   }
  ],
- "generated_at": "2026-12-28T21:55:53Z"
+ "generated_at": "2026-12-28T23:55:14Z"
 }

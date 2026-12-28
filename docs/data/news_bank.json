@@ -1,7 +1,7 @@
 {
  "cursor": {
-  "en": "2026-12-28T22:00:00Z",
-  "ja": "2026-12-28T21:45:00Z"
+  "en": "2026-12-29T00:00:00Z",
+  "ja": "2026-12-28T23:45:00Z"
  },
  "items": [
   {
@@ -990,7 +990,39 @@
    ],
    "seen": "2026-12-28T13:45:00Z",
    "others": []
+  },
+  {
+   "title": "就活からNISA、住宅ローンまで 若者のお金事情を知る人気記事5本",
+   "url": "https://www.nikkei.com/article/DGXZQOUB270JH0X21C26A2000000/",
+   "source": "日本経済新聞",
+   "lang": "ja",
+   "topic": "製品・企業",
+   "companies": [],
+   "seen": "2026-12-28T22:15:00Z",
+   "others": []
+  },
+  {
+   "title": "地銀など13行の銀行アプリ、再開は1月下旬以降に SBI系への不正アクセスで停止",
+   "url": "https://japan.cnet.com/article/35257113/",
+   "source": "CNET Japan",
+   "lang": "ja",
+   "topic": "製品・企業",
+   "companies": [],
+   "seen": "2026-12-28T23:00:00Z",
+   "others": []
+  },
+  {
+   "title": "SBI証券、年始に48時間の全面サービス停止 ログインもできず",
+   "url": "https://japan.cnet.com/article/35257104/",
+   "source": "CNET Japan",
+   "lang": "ja",
+   "topic": "製品・企業",
+   "companies": [
+    "8473"
+   ],
+   "seen": "2026-12-28T23:00:00Z",
+   "others": []
   }
  ],
- "generated_at": "2026-12-28T21:55:55Z"
+ "generated_at": "2026-12-28T23:55:17Z"
 }
