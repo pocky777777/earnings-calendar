@@ -1,7 +1,7 @@
 {
  "cursor": {
-  "en": "2026-12-28T04:45:00Z",
-  "ja": "2026-12-28T04:30:00Z"
+  "en": "2026-12-28T06:45:00Z",
+  "ja": "2026-12-28T06:30:00Z"
  },
  "items": [
   {
@@ -2098,7 +2098,19 @@
    "companies": [],
    "seen": "2026-12-28T03:30:00Z",
    "others": []
+  },
+  {
+   "title": "Samsung, Toss breaches expose cybersecurity risks of outsourcing",
+   "url": "https://www.koreaherald.com/article/10981800",
+   "source": "The Korea Herald",
+   "lang": "en",
+   "topic": "攻撃・被害",
+   "companies": [
+    "005930.KS"
+   ],
+   "seen": "2026-12-28T06:15:00Z",
+   "others": []
   }
  ],
- "generated_at": "2026-12-28T04:42:20Z"
+ "generated_at": "2026-12-28T06:43:32Z"
 }

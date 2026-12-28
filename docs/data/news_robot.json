@@ -1,51 +1,9 @@
 {
  "cursor": {
-  "en": "2026-12-28T04:45:00Z",
-  "ja": "2026-12-28T04:30:00Z"
+  "en": "2026-12-28T06:45:00Z",
+  "ja": "2026-12-28T06:30:00Z"
  },
  "items": [
-  {
-   "title": "LG reportedly turns to AI and humanoid robots as Chinese rivals pressure appliance business",
-   "url": "https://www.digitimes.com/news/a20261221VL209/lg-business-robot-nvidia-lg-electronics.html",
-   "source": "DIGITIMES",
-   "lang": "en",
-   "topic": "人型ロボット",
-   "companies": [],
-   "seen": "2026-12-21T06:15:00Z",
-   "others": []
-  },
-  {
-   "title": "Asus inventory hits record high as it bets on AI servers, physical AI",
-   "url": "https://www.digitimes.com/news/a20261221PD209/asus-inventory-revenue-2027-business.html",
-   "source": "DIGITIMES",
-   "lang": "en",
-   "topic": "製品・企業",
-   "companies": [],
-   "seen": "2026-12-21T06:15:00Z",
-   "others": []
-  },
-  {
-   "title": "Samsung SDI targets humanoid robots with higher-power batteries",
-   "url": "https://www.digitimes.com/news/a20261217VL219/samsung-sdi-2027-samsung-manufacturing-capacity.html",
-   "source": "DIGITIMES",
-   "lang": "en",
-   "topic": "人型ロボット",
-   "companies": [
-    "005930.KS"
-   ],
-   "seen": "2026-12-21T06:15:00Z",
-   "others": []
-  },
-  {
-   "title": "Taiwan robotics alliance pushes common modules as fragmented supply chain slows commercialization",
-   "url": "https://www.digitimes.com/news/a20261221PD202/taiwan-component-commercial-technology-development.html",
-   "source": "DIGITIMES",
-   "lang": "en",
-   "topic": "製品・企業",
-   "companies": [],
-   "seen": "2026-12-21T06:15:00Z",
-   "others": []
-  },
   {
    "title": "国産AIのノエトラ、寺の鐘や歌声を学習した日本語の「音」評価指標を公開 フィジカルAI開発に活用",
    "url": "https://www.nikkei.com/article/DGXZQOUC216R90R21C26A2000000/",
@@ -303,7 +261,19 @@
    "companies": [],
    "seen": "2026-12-27T07:30:00Z",
    "others": []
+  },
+  {
+   "title": "Renesas and Atom to explore chip development for humanoid robots",
+   "url": "https://www.digitimes.com/news/a20261228VL204/renesas-atom-development-startup-mou.html",
+   "source": "DIGITIMES",
+   "lang": "en",
+   "topic": "人型ロボット",
+   "companies": [
+    "6723"
+   ],
+   "seen": "2026-12-28T06:45:00Z",
+   "others": []
   }
  ],
- "generated_at": "2026-12-28T04:42:12Z"
+ "generated_at": "2026-12-28T06:43:22Z"
 }

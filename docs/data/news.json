@@ -1,165 +1,9 @@
 {
  "cursor": {
-  "en": "2026-12-28T04:45:00Z",
-  "ja": "2026-12-28T04:30:00Z"
+  "en": "2026-12-28T06:45:00Z",
+  "ja": "2026-12-28T06:30:00Z"
  },
  "items": [
-  {
-   "title": "Inaccurate to conflate Singapore with Nvidia AI chip smuggling: Minister",
-   "url": "https://www.straitstimes.com/singapore/nvidia-ai-chips-booked-in-spore-shipped-from-us-to-other-countries-shanmugam",
-   "source": "The Straits Times",
-   "lang": "en",
-   "topic": "規制・政策",
-   "companies": [
-    "NVDA"
-   ],
-   "seen": "2026-12-21T05:15:00Z",
-   "others": []
-  },
-  {
-   "title": "S'pore prepared to consider new laws against abuse of advanced chip export controls",
-   "url": "https://www.straitstimes.com/singapore/spore-prepared-to-consider-new-laws-to-protect-its-reputation-amid-megaspeed-saga",
-   "source": "The Straits Times",
-   "lang": "en",
-   "topic": "規制・政策",
-   "companies": [],
-   "seen": "2026-12-21T05:15:00Z",
-   "others": []
-  },
-  {
-   "title": "Samsung forecast to overtake SK hynix in global HBM market in 2027",
-   "url": "https://www.koreatimes.co.kr/business/companies/20261221/samsung-forecast-to-overtake-sk-hynix-in-global-hbm-market-in-2027",
-   "source": "The Korea Times",
-   "lang": "en",
-   "topic": "メモリ",
-   "companies": [
-    "SKHY",
-    "005930.KS"
-   ],
-   "seen": "2026-12-21T06:00:00Z",
-   "others": []
-  },
-  {
-   "title": "デジタルダイナミック、秋田県大仙市にAIデータセンター「秋田大曲AIDC（仮称）」を2028年7月開設",
-   "url": "https://cloud.watch.impress.co.jp/docs/news/2166492.html",
-   "source": "Impress Watch",
-   "lang": "ja",
-   "topic": "データセンター・電力",
-   "companies": [],
-   "seen": "2026-12-21T06:00:00Z",
-   "others": []
-  },
-  {
-   "title": "Qualcomm expects global job cuts to affect 5% of ex-Alphawave staff in data center unit",
-   "url": "https://www.digitimes.com/news/a20261221VL206/qualcomm-data-center-business-staff-acquisition.html",
-   "source": "DIGITIMES",
-   "lang": "en",
-   "topic": "データセンター・電力",
-   "companies": [],
-   "seen": "2026-12-21T06:15:00Z",
-   "others": []
-  },
-  {
-   "title": "India says two chip materials makers have committed to local manufacturing",
-   "url": "https://www.digitimes.com/news/a20261221VL205/materials-manufacturing-government-plant-semicon.html",
-   "source": "DIGITIMES",
-   "lang": "en",
-   "topic": "製造・装置",
-   "companies": [],
-   "seen": "2026-12-21T06:15:00Z",
-   "others": []
-  },
-  {
-   "title": "Tata backs photomask localization, but India may need overseas foundry demand",
-   "url": "https://www.digitimes.com/news/a20261220VL200/india-photomask-manufacturing-localization-production.html",
-   "source": "DIGITIMES",
-   "lang": "en",
-   "topic": "製造・装置",
-   "companies": [],
-   "seen": "2026-12-21T06:15:00Z",
-   "others": []
-  },
-  {
-   "title": "LG Electronics reportedly designing Instagram video chip for Meta in custom silicon push",
-   "url": "https://www.digitimes.com/news/a20261221VL207/meta-lg-electronics-lg-xr-chips.html",
-   "source": "DIGITIMES",
-   "lang": "en",
-   "topic": "製品・企業",
-   "companies": [
-    "META"
-   ],
-   "seen": "2026-12-21T06:15:00Z",
-   "others": []
-  },
-  {
-   "title": "Samsung, SK Hynix face shortage of Japanese chip equipment parts",
-   "url": "https://www.digitimes.com/news/a20261218VL227/samsung-equipment-sk-hynix-production-2026.html",
-   "source": "DIGITIMES",
-   "lang": "en",
-   "topic": "メモリ",
-   "companies": [
-    "SKHY",
-    "005930.KS"
-   ],
-   "seen": "2026-12-21T06:15:00Z",
-   "others": []
-  },
-  {
-   "title": "SpaceX's three potential AI chip paths: Taiwan's ASIC firms eye independent development",
-   "url": "https://www.digitimes.com/news/a20261221PD211/spacex-development-asic-design-tesla.html",
-   "source": "DIGITIMES",
-   "lang": "en",
-   "topic": "製品・企業",
-   "companies": [],
-   "seen": "2026-12-21T06:15:00Z",
-   "others": []
-  },
-  {
-   "title": "Asus chairman defends Jensen Huang, denies Nvidia halted supplies",
-   "url": "https://www.digitimes.com/news/a20261221PD206/asus-nvidia-chairman-jensen-huang-market.html",
-   "source": "DIGITIMES",
-   "lang": "en",
-   "topic": "製品・企業",
-   "companies": [
-    "NVDA"
-   ],
-   "seen": "2026-12-21T06:15:00Z",
-   "others": []
-  },
-  {
-   "title": "Asus inventory hits record high as it bets on AI servers, physical AI",
-   "url": "https://www.digitimes.com/news/a20261221PD209/asus-inventory-revenue-2027-business.html",
-   "source": "DIGITIMES",
-   "lang": "en",
-   "topic": "製品・企業",
-   "companies": [],
-   "seen": "2026-12-21T06:15:00Z",
-   "others": []
-  },
-  {
-   "title": "Commentary: China's rare-earth leverage could complicate TSMC's US expansion under MATCH Act",
-   "url": "https://www.digitimes.com/news/a20261218PD230/semiconductors-equipment-usa-china-rare-earth-asml-tsmc.html",
-   "source": "DIGITIMES",
-   "lang": "en",
-   "topic": "規制・政策",
-   "companies": [
-    "TSM"
-   ],
-   "seen": "2026-12-21T06:15:00Z",
-   "others": []
-  },
-  {
-   "title": "Samsung set to retake DRAM lead as China's CXMT gains ground",
-   "url": "https://www.digitimes.com/news/a20261221VL210/samsung-dram-cxmt-revenue-sk-hynix.html",
-   "source": "DIGITIMES",
-   "lang": "en",
-   "topic": "メモリ",
-   "companies": [
-    "005930.KS"
-   ],
-   "seen": "2026-12-21T06:15:00Z",
-   "others": []
-  },
   {
    "title": "「水が出ない」インドネシアの島 怒りの矛先はAIデータセンターへ",
    "url": "https://www.asahi.com/articles/ASVDL2VGZVDLUHBI00JM.html",
@@ -4564,7 +4408,9 @@
    "topic": "規制・政策",
    "companies": [],
    "seen": "2026-12-27T23:45:00Z",
-   "others": []
+   "others": [
+    "The Korea Times"
+   ]
   },
   {
    "title": "Trump warns Republicans that chip export bill would make attack on Taiwan 'inevitable'",
@@ -4838,8 +4684,155 @@
    "topic": "規制・政策",
    "companies": [],
    "seen": "2026-12-28T04:30:00Z",
+   "others": [
+    "shikoku-np.co.jp",
+    "中日新聞"
+   ]
+  },
+  {
+   "title": "東証後場寄り 日経平均は6万円近辺で推移 半導体売りと先物買いの攻防",
+   "url": "https://www.nikkei.com/article/DGXZQOFL281LQ0Y6A221C2000000/",
+   "source": "日本経済新聞",
+   "lang": "ja",
+   "topic": "株価・決算",
+   "companies": [],
+   "seen": "2026-12-28T04:45:00Z",
+   "others": []
+  },
+  {
+   "title": "東証、午前終値は６万０００９円 米半導体輸出規制に警戒感",
+   "url": "https://www.chunichi.co.jp:443/article/1359250",
+   "source": "中日新聞",
+   "lang": "ja",
+   "topic": "規制・政策",
+   "companies": [],
+   "seen": "2026-12-28T05:15:00Z",
+   "others": []
+  },
+  {
+   "title": "Renesas and Atom to explore chip development for humanoid robots",
+   "url": "https://www.digitimes.com/news/a20261228VL204/renesas-atom-development-startup-mou.html",
+   "source": "DIGITIMES",
+   "lang": "en",
+   "topic": "製品・企業",
+   "companies": [
+    "6723"
+   ],
+   "seen": "2026-12-28T06:45:00Z",
+   "others": []
+  },
+  {
+   "title": "Asian chip stocks slide as Trump clears way for US export curbs",
+   "url": "https://www.digitimes.com/news/a20261228VL214/equipment-taiwan-sk-hynix-tsmc.html",
+   "source": "DIGITIMES",
+   "lang": "en",
+   "topic": "規制・政策",
+   "companies": [],
+   "seen": "2026-12-28T06:45:00Z",
+   "others": []
+  },
+  {
+   "title": "Singapore charges Megaspeed over transfer of Dell, Asus servers with Nvidia chips",
+   "url": "https://www.digitimes.com/news/a20261228VL212/nvidia-asia-chips-asus-digitimes.html",
+   "source": "DIGITIMES",
+   "lang": "en",
+   "topic": "製品・企業",
+   "companies": [
+    "NVDA",
+    "DELL"
+   ],
+   "seen": "2026-12-28T06:45:00Z",
+   "others": []
+  },
+  {
+   "title": "Japan sets aside nearly JPY2 trillion for AI, chips in fiscal 2027 budget proposal",
+   "url": "https://www.digitimes.com/news/a20261228PD210/2027-government-budget-chips-rapidus.html",
+   "source": "DIGITIMES",
+   "lang": "en",
+   "topic": "製品・企業",
+   "companies": [],
+   "seen": "2026-12-28T06:45:00Z",
+   "others": []
+  },
+  {
+   "title": "Why US investors are paying 40% more for SK hynix shares",
+   "url": "https://www.koreaherald.com/article/10981822",
+   "source": "The Korea Herald",
+   "lang": "en",
+   "topic": "株価・決算",
+   "companies": [
+    "SKHY"
+   ],
+   "seen": "2026-12-28T06:45:00Z",
+   "others": []
+  },
+  {
+   "title": "Cerebras sued over AI chip lifespan, depreciation estimates",
+   "url": "https://www.digitimes.com/news/a20261228VL211/cerebras-ipo-hardware-equipment-2026.html",
+   "source": "DIGITIMES",
+   "lang": "en",
+   "topic": "製品・企業",
+   "companies": [
+    "CBRS"
+   ],
+   "seen": "2026-12-28T06:45:00Z",
+   "others": []
+  },
+  {
+   "title": "Trump warns new chip control law could lead to war; Acer founder criticizes US 'winner-take-all' mindset",
+   "url": "https://www.digitimes.com/news/a20261228PD224/war-taiwan-donald-trump-stan-shih-chips.html",
+   "source": "DIGITIMES",
+   "lang": "en",
+   "topic": "規制・政策",
+   "companies": [],
+   "seen": "2026-12-28T06:45:00Z",
+   "others": []
+  },
+  {
+   "title": "DeepSeek leans on Huawei chips ahead of planned US$250 billion IPO",
+   "url": "https://www.digitimes.com/news/a20261228VL209/deepseek-huawei-chips-ipo-training.html",
+   "source": "DIGITIMES",
+   "lang": "en",
+   "topic": "製品・企業",
+   "companies": [],
+   "seen": "2026-12-28T06:45:00Z",
+   "others": []
+  },
+  {
+   "title": "China's new silicon photonics foundry gives itself six months to match global leaders",
+   "url": "https://www.digitimes.com/news/a20261228VL207/photonics-silicon-90nm-materials-manufacturing.html",
+   "source": "DIGITIMES",
+   "lang": "en",
+   "topic": "製造・装置",
+   "companies": [],
+   "seen": "2026-12-28T06:45:00Z",
+   "others": []
+  },
+  {
+   "title": "Samsung revamps 2nm design kit to boost mobile chips",
+   "url": "https://www.digitimes.com/news/a20261228PD211/samsung-design-2nm-mobile-development.html",
+   "source": "DIGITIMES",
+   "lang": "en",
+   "topic": "製品・企業",
+   "companies": [
+    "005930.KS"
+   ],
+   "seen": "2026-12-28T06:45:00Z",
+   "others": []
+  },
+  {
+   "title": "DIGITIMES Insight: Arm's AGI CPU turns Nvidia, Qualcomm from licensees into server chip rivals",
+   "url": "https://www.digitimes.com/news/a20261228PD214/arm-cpu-agi-qualcomm-nvidia.html",
+   "source": "DIGITIMES",
+   "lang": "en",
+   "topic": "製品・企業",
+   "companies": [
+    "NVDA",
+    "QCOM"
+   ],
+   "seen": "2026-12-28T06:45:00Z",
    "others": []
   }
  ],
- "generated_at": "2026-12-28T04:42:02Z"
+ "generated_at": "2026-12-28T06:43:09Z"
 }

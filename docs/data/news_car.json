@@ -1,7 +1,7 @@
 {
  "cursor": {
-  "en": "2026-12-28T04:45:00Z",
-  "ja": "2026-12-28T04:30:00Z"
+  "en": "2026-12-28T06:45:00Z",
+  "ja": "2026-12-28T06:30:00Z"
  },
  "items": [
   {
@@ -198,7 +198,29 @@
    ],
    "seen": "2026-12-28T02:45:00Z",
    "others": []
+  },
+  {
+   "title": "「ハンドルのない車」が日本の道路に？ 国交省が自動運転車のルールを変更",
+   "url": "https://ascii.jp/elem/000/004/464/4464744/",
+   "source": "ASCII.jp",
+   "lang": "ja",
+   "topic": "規制・安全",
+   "companies": [],
+   "seen": "2026-12-28T05:30:00Z",
+   "others": []
+  },
+  {
+   "title": "Tesla's first private Cybercab delivery puts asset-light robotaxi model to the test",
+   "url": "https://www.digitimes.com/news/a20261228PD208/tesla-robotaxi-ceo-elon-musk-austin.html",
+   "source": "DIGITIMES",
+   "lang": "en",
+   "topic": "無人タクシー・バス",
+   "companies": [
+    "TSLA"
+   ],
+   "seen": "2026-12-28T06:45:00Z",
+   "others": []
   }
  ],
- "generated_at": "2026-12-28T04:42:10Z"
+ "generated_at": "2026-12-28T06:43:20Z"
 }
