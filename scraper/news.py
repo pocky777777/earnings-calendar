@@ -372,6 +372,41 @@ WATER_TOPICS = [
     ("淡水化・海外の水", re.compile(r"淡水化|海外|インド|中東|サウジ|desalination|\bIndia\b|Saudi|Middle East|drought|scarcity|shortage", re.I)),
 ]
 
+# 機械・ものづくりのニュース。工作機械と設備の投資、電子部品、自動車メーカーと部品、スポーツ用品の会社の決算と再編を選ぶ。
+# 新車の試乗や商品の紹介、事故は載せない（自動運転・ロボットは別の業種のページ）
+MACHINE_JA = re.compile(r"工作機械|機械受注|産業機械|建設機械|農業機械|設備投資|自動車部品|自動車(?:大手|メーカー|各社|業界|関税|生産|株)|新車販売|電子部品|コネクター|コンデンサ|計測機器|ベアリング|軸受|電動工具|プレス機|機械株|部品メーカー|スポーツ用品|"
+                        r"アマダ|マキタ(?![ぁ-ん])|DMG森精機|ＤＭＧ森精機|オークマ|牧野フライス|ツガミ|芝浦機械|ホシザキ|オーエスジー|横河電機|堀場製作所|アズビル|アンリツ|日置電機|ヒロセ電機|村田製作所|太陽誘電|ミネベア|ニデック|スズキ(?:、|が|の(?:株|純|営業|決算|インド)|株)|マツダ|三菱自(?!衛)|日産自|日産、|SUBARU|ホンダ(?:、|が|の)|トヨタ紡織|豊田合成|トヨタ系|東海理化|テイ・エス|スタンレー電気|小糸製作所|アイシン|デンソー|シマノ(?:、|が|の|株)|アシックス|ミズノ(?:、|が|の|株)|ゴールドウイン|ヨネックス|ハネウェル|エマソン|キャタピラー|フェラーリ|ダイムラー・トラック")
+MACHINE_EN = re.compile(r"\bmachine tools?\b|\bmachinery orders\b|\bindustrial (?:machinery|automation|stocks?|giant|conglomerate)\b|\bauto parts?\b|\bauto suppliers?\b|\bautomakers?\b|\bcarmakers?\b|\bfactory orders\b|\bdurable goods\b|\bcapital goods\b|\bpower tools?\b|\btruck ?makers?\b|\belectronic components?\b|"
+                        r"\bHoneywell\b|\bEmerson Electric\b|\bParker[- ]Hannifin\b|\bIllinois Tool Works\b|\bIngersoll Rand\b|\bStanley Black\b|\bJohnson Controls\b|\bFastenal\b|\bGrainger\b|\bAmphenol\b|\bJabil\b|\bBorgWarner\b|\bAutoliv\b|\bPACCAR\b|\bFerrari (?:shares|profit|earnings|raises|cuts|forecast)|\bHarley-Davidson\b|\bAutoZone\b|\bDeckers\b|\bOn Holding\b|\bAmer Sports\b|\bAsics\b|\bShimano\b|\bMakita\b|\bSuzuki Motor\b|\bMazda\b|\bAtlas Copco\b|\bSandvik\b|\bWhirlpool\b|\bSharkNinja\b", re.I)
+MACHINE_NOISE = re.compile(r"試乗|内装|外観|発売記念|新型.{0,12}(?:登場|公開|発表|デビュー)|特別仕様|限定(?:モデル|カラー|発売)|レビュー|おすすめ|ランキング|中古|カスタム|キャンペーン|プレゼント|コラボ|着こなし|スニーカー|セール(?!ス)|事故|衝突|逮捕|容疑|書類送検|死亡|けが|重傷|横転|火災|盗難|盗ま|試合|優勝|選手|監督|代表|Jリーグ|Ｊリーグ|Fリーグ|F1|Ｆ１|MotoGP|モトGP|レース|ラリー|サーキット|ゴルフ(?:場|ツアー|女子)|駅伝|マラソン大会|部活|野球|サッカー|求人|採用|年収|人事異動|"
+                           r"\breview\b|test drive|first drive|\brecall(?:s|ed)?\b|\bcrash|\bkilled\b|\barrest|\bFormula (?:1|One)\b|\bGrand Prix\b|\bF1\b|\bMotoGP\b|\bNASCAR\b|\bdeals?\b.*\boff\b|\d+% off|\bbest \d|sneaker release|colou?rway|class action|law firm|shareholder alert|market size|\bCAGR\b|\bcoupon|\bgift\b", re.I)
+MACHINE_TOPICS = [
+    ("買収・再編", re.compile(r"買収|TOB|ＴＯＢ|MBO|ＭＢＯ|統合|合併|出資|提携|売却|子会社化|非公開化|分社|\bacqui|\bmerger|takeover|\bbuyout|\bto buy\b|\bstake\b|joint venture|\bspin-?off", re.I)),
+    ("関税・政策", re.compile(r"関税|トランプ|USTR|ＵＳＴＲ|規制|輸出管理|政府|補助|経産省|経済産業省|tariff|Trump|\btrade (?:war|deal|talks)|sanction|government|congress|subsid", re.I)),
+    ("受注・設備投資", re.compile(r"受注|設備投資|工作機械|増産|新工場|投資|\borders?\b|capital (?:spending|goods|expenditure)|\bcapex\b|backlog|factory|new plant", re.I)),
+    ("株価・決算", TOPICS[1][1]),
+    ("自動車・部品", re.compile(r"自動車|新車|スズキ|マツダ|日産|ホンダ|トヨタ|三菱自|SUBARU|部品|automaker|carmaker|\bcars?\b|vehicle|truck|auto ", re.I)),
+    ("電子部品・計測", re.compile(r"電子部品|コネクタ|コンデンサ|計測|センサー|半導体|データセンター|component|connector|sensor|semiconductor|data cent", re.I)),
+    ("スポーツ・暮らし", re.compile(r"アシックス|ミズノ|シマノ|ゴールドウイン|ヨネックス|スポーツ|文具|家具|時計|家電|shoe|sneaker|footwear|sport|appliance|watch", re.I)),
+]
+
+# サービス・教育のニュース。学習塾・人材・フィットネス・葬儀・警備・M&A仲介の会社と、雇用の統計、働き方の法律を選ぶ。事件と求人の案内は載せない
+SERVICE_JA = re.compile(r"学習塾|予備校|進学塾|個別指導|教育(?:サービス|大手|関連株|費)|有効求人倍率|完全失業率|失業率|雇用統計|人手不足|人材(?:派遣|紹介|サービス|大手|会社)|派遣(?:会社|大手|社員|労働)|技能実習|育成就労|同一労働同一賃金|フィットネス|スポーツクラブ|スポーツジム|ブライダル|結婚式場|葬儀(?:大手|会社|社)|葬祭|保育(?:大手|所の運営|事業)|警備(?:大手|会社|業)|ビル管理|M&A仲介|Ｍ＆Ａ仲介|日本版DBS|日本版ＤＢＳ|こども性暴力防止法|"
+                        r"ナガセ(?:、|の|が)|東進ハイスクール|早稲田アカデミー|リソー教育|明光ネットワーク|学研(?:HD|ＨＤ|ホールディングス)|ベネッセ|メイテック|オープンアップ|パソナ|パーソル|リクルート(?:HD|ＨＤ|ホールディングス)|カーブス(?:HD|ＨＤ|ホールディングス|、|の)|ルネサンス(?:、|の株)|chocoZAP|チョコザップ|ＲＩＺＡＰ|RIZAP|ダスキン|セコム|ALSOK|ＡＬＳＯＫ|日本M&A|日本Ｍ＆Ａ|ストライク(?:、|の株)|M&Aキャピタル|Ｍ＆Ａキャピタル|ユー・エス・エス|シンタス|アデコ|ランスタッド|マンパワー(?:グループ|G)")
+SERVICE_EN = re.compile(r"\bstaffing (?:firm|compan|industry|stocks?|agenc)\w*|\btemp(?:orary)? (?:staffing|workers?|agenc\w+|help)\b|\bjobs report\b|\bnonfarm payrolls?\b|\bjobless claims\b|\blabor market\b|\bunemployment rate\b|\bhiring (?:slow|pick|freez|fall|ris)\w*|\buniform rental\b|\bpest control\b|\bgym (?:chain|operator|stocks?)\b|\bfitness (?:chain|operator|stocks?)\b|\bfuneral (?:home operator|compan\w+|operator)\b|\bfor-profit (?:college|education)\b|\bonline education\b|\btutoring (?:firm|compan\w+)\b|\bchild ?care provider\b|"
+                        r"\bCintas\b|\bUniFirst\b|\bRollins\b|\bManpowerGroup\b|\bRobert Half\b|\bKorn Ferry\b|\bAdecco\b|\bRandstad\b|\bUpwork\b|\bPlanet Fitness\b|\bLife Time Group\b|\bVail Resorts\b|\bSix Flags\b|\bH&R Block\b|\bBright Horizons\b|\bAramark\b|\bCompass Group\b|\bSodexo\b|\bRentokil\b|\bSecuritas\b|\bEquifax\b|\bTransUnion\b|\bExperian\b|\bVerisk\b|\bCopart\b|\bCoursera\b|\bTAL Education\b|\bNew Oriental\b|\bDuolingo\b", re.I)
+SERVICE_NOISE = re.compile(r"逮捕|容疑|書類送検|起訴|殺害|死亡|けが|重傷|転落|事件|窃盗|盗撮|詐欺|脅迫|暴行|わいせつ|家族葬で|葬儀で|葬儀に|の葬儀|葬儀・告別式|通夜|弔問|国葬|求人情報|アルバイト募集|採用情報|募集中|参加者募集|体験談|体験会|おすすめ|オススメ|ランキング|口コミ|キャンペーン|プレゼント|コラボ|筋トレ(?:法|メニュー)|ダイエット|合格体験|講座の案内|セミナー(?:開催|を開催)|人事異動|試合|優勝|野球|サッカー|ボウリング|"
+                           r"\barrest|\bkilled\b|\bmurder|\bshooting\b|\bdies\b|\bdied\b|\bobituar|\bworkout\b|\bweight loss\b|\bbest \d|\bcoupon|\d+% off|data breach.*class action|class action|law firm|shareholder alert|market size|\bCAGR\b|\bfootball\b|\bbasketball\b|\bcoach\b", re.I)
+SERVICE_TOPICS = [
+    ("買収・再編", re.compile(r"買収|TOB|ＴＯＢ|MBO|ＭＢＯ|統合|合併|出資|提携|売却|子会社化|非公開化|M&A|Ｍ＆Ａ|\bacqui|\bmerger|takeover|\bbuyout|\bto buy\b|\bstake\b|\bFTC\b|antitrust", re.I)),
+    ("雇用の統計", re.compile(r"有効求人倍率|失業率|雇用統計|payroll|jobs report|jobless|unemployment|labor market", re.I)),
+    ("法律・制度", re.compile(r"法改正|施行|制度|厚労省|厚生労働省|文科省|政府|育成就労|技能実習|同一労働|最低賃金|DBS|ＤＢＳ|無償化|\blaw\b|\brule\b|regulat|government|minimum wage", re.I)),
+    ("株価・決算", TOPICS[1][1]),
+    ("教育・学習塾", re.compile(r"塾|予備校|教育|受験|入試|学研|ナガセ|東進|リソー|早稲田アカデミー|educat|tutor|college|Coursera|Duolingo|TAL|Oriental", re.I)),
+    ("人材・人手不足", re.compile(r"人材|派遣|人手不足|採用|賃上げ|リクルート|パーソル|パソナ|メイテック|staffing|hiring|Manpower|Adecco|Randstad|Robert Half|Upwork|worker", re.I)),
+    ("フィットネス・暮らし", re.compile(r"フィットネス|ジム|スポーツクラブ|カーブス|ブライダル|葬|保育|ダスキン|警備|セコム|ALSOK|清掃|gym|fitness|funeral|resort|uniform|pest|child ?care", re.I)),
+]
+
 # 半導体・AI 以外の業種のニュースのページ。ファイルは、見出しが news_業種.json、今日のポイントが digest_業種.json、
 # 日ごとの記録が data/news_業種/ と 業種-news/ にある（業種の名前は companies.json の industries の id）
 # noise（任意）に当たる見出しは載せない
@@ -511,6 +546,14 @@ INDUSTRY_NEWS = {
         "title": "水道株・水処理・超純水・下水道", "examples": "老朽化・工事、超純水・半導体、水質・PFAS",
         "en_sources": {"smartwatermagazine.com": "Smart Water Magazine", "waterworld.com": "WaterWorld", "wwdmag.com": "Wastewater Digest"},   # この業種だけで読む英語の専門媒体
     },
+    "machine": {
+        "ja": MACHINE_JA, "en": MACHINE_EN, "noise": MACHINE_NOISE, "topics": MACHINE_TOPICS, "about": "工作機械と設備投資、電子部品、自動車メーカーと部品、スポーツ用品や文具の会社の決算と再編、米国の関税",
+        "title": "機械株・自動車部品・電子部品・工作機械", "examples": "受注・設備投資、関税・政策、自動車・部品",
+    },
+    "service": {
+        "ja": SERVICE_JA, "en": SERVICE_EN, "noise": SERVICE_NOISE, "topics": SERVICE_TOPICS, "about": "学習塾、人材、フィットネス、葬儀、警備、M&A仲介の会社の決算と再編、雇用の統計、働き方の法律",
+        "title": "学習塾・人材・フィットネス・M&A仲介", "examples": "雇用の統計、教育・学習塾、人材・人手不足",
+    },
 }
 
 
@@ -534,6 +577,31 @@ def load_config() -> dict:
     return json.loads(CONFIG.read_text(encoding="utf-8"))
 
 
+# 短いカタカナの社名。前後にカタカナが続くとき（「アマダ」と「アマダレ」など）は、別の言葉として扱う
+KATAKANA_WHOLE = frozenset("""
+    アイスコ アイスタイル アイナボ アイモバイル アクシネット アクシージア アグコ アサガミ アサックス アシックス アジアパイル アジュバン アスカネット アステナ
+    アズーム アップワーク アデコ アドヴァン アマダ アミファ アメテック アラマーク アルインコ アルトナー アルピコ アルメディオ アンリツ アヴネット
+    アークランズ アーバネット イトーキ インテージ イントラスト イートアンド ウイルテック ウイルプラス エイチーム エクセディ エコモット エステール エスプール エスペック
+    エディア エニグモ エヌジェイ エフテック エリアリンク エンプラス エータイ オイシックス オプティマス オプテックス オプトラン オンザページ オーイズミ オーウエル
+    オーエスジー オークネット オークマ オークワ オーケーエム オーテック オートゾーン オートリブ オーナンバ カカクコム カネミツ カヤバ カーブス キムラタン
+    キャンドゥ キングジム ギグワークス クックパッド クラウディア クラシコム クラダシ クリナップ クロスプラス クロップス グラコ ケイティケイ ケーユー ゲームカード
+    ココイチ コパート コラントッテ コンヴァノ コーセラ コーセル サイオス サイネックス サイプレス サックスバー サノヤス サンクゼール サンゲツ サンテック
+    サンドビック サンネクスタ サンマルク サンメッセ シキボウ シナネン シノブフーズ シマダヤ シマノ シモジマ シャルレ ショクブン シンタス シーイーシー
+    ジェイック ジェイド ジェイビル ジェイリース ジェコス ジェーソン ジオリーブ ジャノメ ジャパニアス ジャフコ スウォッチ スズキ スナップオン スプリックス
+    スポーツデポ セイヒョー セキュリタス セプテーニ セルシス セレスポ セーフィー ソディック ソデクソ ソラコム ソルクシーズ ソーダニッカ ソーバル タカキュー
+    タカショー タキヒヨー タチエス タムロン ダイセキ ダイナパック ダイニック ダスキン ダブルエー ダントー ツインバード ティアック ティムコ ティラド
+    ティーライフ テクニスコ テンアライド テーオーシー デジタリフト デッカーズ デリカフーズ デンヨー トスネット トランヴィア トリネット トレイダーズ トーカロ ドウシシャ
+    ドリコム ナガホリ ニチコン ニチリョク ニチリン ニチレキ ニッチツ ニーズウェル ネクステージ ノースサンド ノードソン ハネウェル ハルメク ハークスレイ
+    ハーレー バルテス バルニバービ パイロット パッカー ヒーハイスト ビシェイ ビズメイツ ビーウィズ ピエトロ ピックルス ファスナル ファブリカ ファンペップ
+    フェスタリア フェラーリ フェリシモ フォーシーズ フォーティブ フォーバル フジオフード フジプレアム フジマック フリービット フルキャスト フージャース ブックオフ プロクレア
+    プロシップ プロネクサス プロパスト ベイシス ベステラ ベリスク ベルテックス ベルパーク ベルーナ ベースフード ペイクラウド ペットゴー ホシザキ ホシデン
+    ホットランド ボードルア マイクロアド マキタ マツダ マミーマート マルマエ ミダック ミニストップ ミラーノル ムーンバット メイテック メガチップス ヤシマキザイ
+    ヤマウラ ヤマタネ ユタカフーズ ユニカフェ ユニシア ユニソル ユニリタ ユーソナー ヨシックス ヨネックス ヨンキュウ ヨンドシー ライフフーズ ラクーン
+    ラックランド ランサーズ ランシステム ランスタッド リアルゲイト リックス リベルタ リログループ リンクバル ルグラン レントキル ローツェ ローランド ローリンズ
+    ワコム ワコール ワタミ ワンキャリア ワールプール
+""".split())
+
+
 def _alias_regex(alias: str) -> re.Pattern:
     # 英数字の名前は前後が英数字でないときだけ（KLA が OKLAHOMA に当たらないように）
     a = re.escape(alias)
@@ -543,6 +611,8 @@ def _alias_regex(alias: str) -> re.Pattern:
     if alias in ("メタ", "アップル", "ラクス", "メドレー", "プレイド", "オプティム", "アステリア", "タイミー", "クラシル", "ビジョナル", "メンバーズ", "クレスコ", "アイネス", "インソース", "コネクティ", "リコー", "ニコン", "シャープ", "グローリー", "ネイバー", "リクルート", "オービック", "キヤノン", "ロシュ", "シスコ", "ガスト", "カスミ", "ツルハ", "テスコ", "ナイキ", "ニトリ", "ノジマ", "コメリ", "コメダ", "ジンズ", "パルコ", "スタバ", "クボタ"):   # 「メタバース」「ゼロシュガー」「サンフランシスコ」「ニトリル」などに当たらないように
         return re.compile(rf"(?<![ァ-ヶー]){a}(?![ァ-ヶー])")
     if alias in ("デンカ", "カネカ", "クラレ", "クレハ", "グンゼ", "リンデ", "ピレリ", "トクヤマ", "バルカー", "コルテバ"):
+        return re.compile(rf"(?<![ァ-ヶー]){a}(?![ァ-ヶー])")
+    if alias in KATAKANA_WHOLE:
         return re.compile(rf"(?<![ァ-ヶー]){a}(?![ァ-ヶー])")
     if alias == "東電":   # 「日東電工」に当たらないように
         return re.compile(rf"(?<!日){a}")

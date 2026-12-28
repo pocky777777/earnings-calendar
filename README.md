@@ -410,6 +410,10 @@ IT・ソフトウェア（`software.html`、`software-pipeline.html`）には、
 
 水インフラ（`water.html`、`water-pipeline.html`）には、上下水道の法律と国の補助の条件・水道会社の合併・水質（PFAS）の規制・国際会議と展示会の予定を出す。`kind` は policy・merger・ruling・event。合併の審査は州ごとに結果が出るので、終わったら `result` を書き、完了したら買われた会社を一覧から外す。電力と水道を両方持つ欧州の会社もこの業種に入れる（発電が主の会社は電力・エネルギー）。
 
+機械・ものづくり（`machine.html`、`machine-pipeline.html`）には、機械受注統計・工作機械の受注・米国の関税・見本市・分社化の予定を出す。`kind` は stats・policy・event・plan。自動運転の会社は「自動運転」、工場のロボットは「フィジカルAI」、半導体の装置は「半導体・AI」が主な業種で、こちらには `also` で載せる。
+
+サービス・教育（`service.html`、`service-pipeline.html`）には、米国の雇用統計・有効求人倍率・大学入試・働き方と子どもの法律・買収の裁判の予定を出す。`kind` は stats・policy・event・deal。
+
 創薬のカレンダーには、決算のほかに承認申請・審査の期限（PDUFA）・承認・治験の結果・学会・国の審議会も出す。元のデータは `milestones.json` で、手で書く。
 
 - 載せるのは会社か当局が発表した日付・時期だけ。まとめサイトは古い日付が残っていることがあるので使わない。`source` に発表のURLを書く。

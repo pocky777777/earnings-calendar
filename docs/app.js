@@ -126,7 +126,17 @@
     { step: "③ きれいにして測る", cats: ["水処理・超純水", "計測・水の薬品"], grow: 2 },
     { step: "④ 届ける", cats: ["上下水道の運営"], grow: 1 },
   ];
-  const STAGES = { water: WATER_STAGES, chem: CHEM_STAGES, software: SOFTWARE_STAGES, medical: MEDICAL_STAGES, steel: STEEL_STAGES, trade: TRADE_STAGES, realestate: REALESTATE_STAGES, food: FOOD_STAGES, car: CAR_STAGES, robot: ROBOT_STAGES, bio: BIO_STAGES, ent: ENT_STAGES, space: SPACE_STAGES, energy: ENERGY_STAGES, cyber: CYBER_STAGES, quantum: QUANTUM_STAGES, bank: BANK_STAGES, retail: RETAIL_STAGES, rail: RAIL_STAGES }[INDUSTRY] || [
+  const MACHINE_STAGES = [
+    { step: "① 工場の機械をつくる", cats: ["工作機械・産業機械"], grow: 1 },
+    { step: "② 測る・部品をつくる", cats: ["電機・計測機器", "電子部品・電気の商社"], grow: 2 },
+    { step: "③ 製品に仕上げる", cats: ["自動車メーカー・部品", "スポーツ・文具・楽器", "印刷・家具・その他の製品"], grow: 3 },
+  ];
+  const SERVICE_STAGES = [
+    { step: "① 学ぶ・働く", cats: ["学習塾・教育", "人材・派遣"], grow: 2 },
+    { step: "② 暮らしを楽しむ・節目", cats: ["フィットネス・美容・レジャー施設", "ブライダル・葬儀・保育"], grow: 2 },
+    { step: "③ 会社と施設を支える", cats: ["警備・清掃・施設管理", "コンサル・M&A・調査"], grow: 2 },
+  ];
+  const STAGES = { machine: MACHINE_STAGES, service: SERVICE_STAGES, water: WATER_STAGES, chem: CHEM_STAGES, software: SOFTWARE_STAGES, medical: MEDICAL_STAGES, steel: STEEL_STAGES, trade: TRADE_STAGES, realestate: REALESTATE_STAGES, food: FOOD_STAGES, car: CAR_STAGES, robot: ROBOT_STAGES, bio: BIO_STAGES, ent: ENT_STAGES, space: SPACE_STAGES, energy: ENERGY_STAGES, cyber: CYBER_STAGES, quantum: QUANTUM_STAGES, bank: BANK_STAGES, retail: RETAIL_STAGES, rail: RAIL_STAGES }[INDUSTRY] || [
     { step: "① 買う", cats: ["AIの買い手"], grow: 1 },
     { step: "② つなぐ・動かす", cats: ["AIサーバー・ネットワーク", "光・電線", "電力・冷却"], grow: 3 },
     { step: "③ 頭脳と記憶", cats: ["AI半導体", "メモリ・素材"], grow: 2 },
@@ -134,6 +144,66 @@
   ];
   // icon は docs/img/map/ の絵の名前（拡張子なし）
   const CAT_INFO = {
+    "工作機械・産業機械": {
+      short: "工作機械・産業機械", sub: "工場で使う機械",
+      desc: "工場で使う機械の会社。金属を削る工作機械、包装や食品の機械、農業の機械、電動工具など。企業の設備の投資が増えると受注が伸びます。",
+      icon: "mtool",
+    },
+    "電機・計測機器": {
+      short: "電機・計測機器", sub: "測る・動かす",
+      desc: "工場を動かす制御の機器と、ものを測る装置、カメラや音響の機器の会社。自動化と品質の検査の需要で動きます。",
+      icon: "gauge",
+    },
+    "電子部品・電気の商社": {
+      short: "電子部品・商社", sub: "コネクター・コンデンサー",
+      desc: "コネクターやコンデンサーなどの電子部品をつくる会社と、部品を仕入れて売る商社。車とスマホの生産の量が業績を左右します。",
+      icon: "pcb",
+    },
+    "自動車メーカー・部品": {
+      short: "自動車・部品", sub: "車とバイクと部品",
+      desc: "車とバイクをつくる会社と、シートやランプ、エンジンの部品をつくる会社。円安と、米国やインドの販売が利益に響きます。",
+      icon: "piston",
+    },
+    "スポーツ・文具・楽器": {
+      short: "スポーツ・文具・楽器", sub: "靴・ペン・ピアノ",
+      desc: "靴やゴルフ、釣りの道具、ペンやノート、楽器の会社。海外で人気のブランドを持つ会社が多い分野です。",
+      icon: "racket",
+    },
+    "印刷・家具・その他の製品": {
+      short: "印刷・家具・その他", sub: "オフィスと暮らしの道具",
+      desc: "印刷、オフィスの家具、時計、家電など、暮らしと仕事の道具をつくる会社です。",
+      icon: "chair",
+    },
+    "学習塾・教育": {
+      short: "学習塾・教育", sub: "学ぶ",
+      desc: "学習塾と、大人の学び直し、英会話の会社。子どもの数は減る一方で、1人あたりの教育費は増えています。",
+      icon: "gcap",
+    },
+    "人材・派遣": {
+      short: "人材・派遣", sub: "働く",
+      desc: "働く人を企業に紹介したり、派遣したりする会社。人手不足と景気の動きが業績を左右します。",
+      icon: "people",
+    },
+    "フィットネス・美容・レジャー施設": {
+      short: "フィットネス・美容", sub: "体を動かす・整える・遊ぶ",
+      desc: "スポーツクラブ、美容室、温浴施設、スキー場、遊園地の会社。会員の数と天気が業績に響きます。",
+      icon: "dumbbell",
+    },
+    "ブライダル・葬儀・保育": {
+      short: "ブライダル・葬儀・保育", sub: "人生の節目と子育て",
+      desc: "結婚式、葬儀、保育所、写真館など、人生の節目と子育てを支える会社。高齢化で葬儀の件数は増えています。",
+      icon: "ring",
+    },
+    "警備・清掃・施設管理": {
+      short: "警備・清掃・施設管理", sub: "守る・きれいにする",
+      desc: "警備、ビルの清掃、害虫の駆除、給食など、会社と施設を裏側から支える会社。景気に左右されにくい仕事です。",
+      icon: "broom",
+    },
+    "コンサル・M&A・調査": {
+      short: "コンサル・M&A・調査", sub: "会社の相談相手",
+      desc: "経営の相談、会社の売買の仲介、イベント、情報の調査の会社。後継ぎのいない会社が増え、M&Aの需要が続いています。",
+      icon: "brief",
+    },
     "水処理・超純水": {
       short: "水処理・超純水", sub: "浄水場・下水・半導体の水",
       desc: "水をきれいにする設備と薬品の会社。浄水場や下水処理場のほか、半導体の工場で使う、不純物をほとんど含まない超純水の装置もつくります。",
@@ -889,6 +959,8 @@
   const MARKETS = [["all", "すべて"], ["JP", "日本株"], ["US", "米国株"], ["INTL", "海外株"]];
   // 決算以外の予定の呼び方（業種ごと。scraper/milestones.py の WORDS と合わせる）
   const MS_WORDS = {
+    machine: { only: "統計・関税だけ", badge: "統計・関税", legend: "機械受注の統計、工作機械の受注、米国の関税、見本市など、決算以外の予定", group: "統計・関税・見本市など", month: "統計・関税などの予定", count: "統計・関税など" },
+    service: { only: "雇用統計・法律だけ", badge: "統計・法律", legend: "雇用の統計、新しい法律と制度、入試、裁判など、決算以外の予定", group: "雇用の統計・法律など", month: "雇用の統計・法律などの予定", count: "統計・法律など" },
     water: { only: "法律・合併だけ", badge: "法律・合併", legend: "上下水道の法律と国の補助、水道会社の合併、水質の規制、国際会議など、決算以外の予定", group: "法律・合併・会議など", month: "法律・合併などの予定", count: "法律・合併など" },
     chem: { only: "再編・統計だけ", badge: "再編・統計", legend: "エチレン設備の停止、大きな買収と合併、貿易統計、素材の展示会など、決算以外の予定", group: "設備の集約・買収・統計など", month: "再編・統計などの予定", count: "再編・統計など" },
     software: { only: "発表会・買収だけ", badge: "発表会・買収", legend: "CESやWWDCなどの発表会、IT企業の買収、裁判、AIの規制など、決算以外の予定", group: "発表会・買収・規制など", month: "発表会・買収などの予定", count: "発表会・買収など" },
