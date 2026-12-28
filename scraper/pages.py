@@ -33,7 +33,7 @@ YOUTUBE = "https://www.youtube.com/@hitokuchi_kessan"
 X_URL = "https://x.com/hitokuchikessan"
 ANALYSIS = DOCS / "data" / "analysis.json"   # 決算の解説（毎週月曜に更新。scraper/analysis.py が作る）
 MORE = DOCS / "data" / "analysis_more.json"   # 半導体以外の業種の決算の解説 {業種: {updated, items, sources}}。形は analysis.json と同じ
-ASSET_V = "20261229hs"   # style.css を変えたら上げる（ブラウザの古いキャッシュを使わせないため。docs/index.html も同じ値に）
+ASSET_V = "20261229hg"   # style.css を変えたら上げる（ブラウザの古いキャッシュを使わせないため。docs/index.html も同じ値に）
 # AdSense のコード。全ページの head に入れる（docs/index.html は手書きで同じもの、docs/ads.txt も同じIDに）。
 # my.html だけは入れない。共有リンク（my.html#c=7203,NVDA）に会社のコードが入り、外部に送らないと決めているため
 ADSENSE = '<script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-8999542425749563" crossorigin="anonymous"></script>'
@@ -410,6 +410,7 @@ def menu(path: str, industry: str, depth: str) -> str:
     return f"""<nav class="tabs" id="site-menu" aria-label="メニュー">{top}
         <button type="button" class="more-btn" data-opens="more-list" aria-expanded="false" aria-controls="more-list">もっと見る</button>
         <div class="more-list" id="more-list">{more}
+          <a href="{depth}my.html#home" class="home-link">ホーム画面に追加</a>
           <a href="{YOUTUBE}" class="yt-link" target="_blank" rel="noopener">YouTube</a>
           <a href="{X_URL}" target="_blank" rel="noopener">X（旧Twitter）</a>{own_menu(industry, depth, path)}
         </div>
@@ -1602,6 +1603,29 @@ def my_page(n: int) -> str:
     </section>
     <div id="my-link"></div>
     <div id="my-list"><p class="loading">読み込み中…</p></div>
+    <section class="panel my-cal my-home" id="home" aria-labelledby="home-h">
+      <h2 id="home-h">ホーム画面に追加する</h2>
+      <p>スマホのホーム画面にアイコンを置くと、アプリのように1回押すだけで開けます。無料で、登録もいりません。</p>
+      <div data-home="ios">
+        <h3>iPhone（Safari）</h3>
+        <ol>
+          <li>画面の下の「…」を押して「共有」を選びます。共有ボタン（四角から上向きの矢印）が見えているときは、それを押します。</li>
+          <li>「ホーム画面に追加」を選びます。見えないときは、下へ動かすか「もっと見る」を押します。</li>
+          <li>右上の「追加」を押します。</li>
+        </ol>
+        <p class="small">マイ銘柄の一覧は、アイコンから開いた画面とSafariで別々になります。先にアイコンを追加して、アイコンから開いて会社を足すのがおすすめです。</p>
+      </div>
+      <div data-home="android">
+        <h3>Android（Chrome）</h3>
+        <button type="button" class="btn" id="home-add" hidden>ホーム画面に追加</button>
+        <ol>
+          <li>右上の「︙」を押します。</li>
+          <li>「ホーム画面に追加」を選び、画面の案内に沿って進めます。</li>
+        </ol>
+        <p class="small" id="home-msg" role="status"></p>
+      </div>
+      <p class="small muted">XやLINEの中で開いているときは、先にSafariやChromeで開き直してください。</p>
+    </section>
     <noscript><p>この一覧を表示するには、JavaScriptを有効にしてください。</p></noscript>
     <script src="my.js?v={ASSET_V}" defer></script>"""
     page = page_shell(f"マイ銘柄の決算予定｜{BRAND}", "マイ銘柄に登録した会社の決算発表日だけを近い順に並べ、スマホのカレンダーに入れられるページです。",

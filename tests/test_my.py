@@ -54,6 +54,7 @@ def test_my_page_is_in_the_menu_and_not_in_search(tmp_path):
     h = (tmp_path / "my.html").read_text(encoding="utf-8")
     assert 'name="robots" content="noindex"' in h
     assert '<a href="./my.html" aria-current="page">マイ銘柄</a>' in h
+    assert 'id="home"' in h and '<a href="./my.html#home" class="home-link">' in h   # ホーム画面に追加する手順
     assert "my.html" not in (tmp_path / "sitemap.xml").read_text(encoding="utf-8")
     c = (tmp_path / "c" / "NVDA.html").read_text(encoding="utf-8")
     assert 'data-fav="NVDA"' in c and 'href="../my.html"' in c

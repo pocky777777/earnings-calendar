@@ -24,11 +24,11 @@
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Zen+Kaku+Gothic+New:wght@400;700&amp;display=swap">
-  <link rel="stylesheet" href="./style.css?v=20261229hs">
+  <link rel="stylesheet" href="./style.css?v=20261229hg">
   <script src="./analytics.js" defer></script>
-  <script src="./fav.js?v=20261229hs" defer></script>
-  <script src="./site.js?v=20261229hs" defer></script>
-  <script src="./movers.js?v=20261229hs" defer></script>
+  <script src="./fav.js?v=20261229hg" defer></script>
+  <script src="./site.js?v=20261229hg" defer></script>
+  <script src="./movers.js?v=20261229hg" defer></script>
 </head>
 <body>
   <header class="site-header">
@@ -50,6 +50,7 @@
           <a href="./ranking.html">株価の反応</a>
           <a href="./c/">銘柄一覧</a>
           <a href="./#map">業界マップ</a>
+          <a href="./my.html#home" class="home-link">ホーム画面に追加</a>
           <a href="https://www.youtube.com/@hitokuchi_kessan" class="yt-link" target="_blank" rel="noopener">YouTube</a>
           <a href="https://x.com/hitokuchikessan" target="_blank" rel="noopener">X（旧Twitter）</a>
         </div>
@@ -95,7 +96,7 @@
       </div>
       <div class="wrap" id="ind-panel" hidden></div>
     </nav>
-    <script src="./industries.js?v=20261229hs"></script>
+    <script src="./industries.js?v=20261229hg"></script>
   </header>
   <main class="wrap main company-page">
     <h1>マイ銘柄</h1>
@@ -108,8 +109,31 @@
     </section>
     <div id="my-link"></div>
     <div id="my-list"><p class="loading">読み込み中…</p></div>
+    <section class="panel my-cal my-home" id="home" aria-labelledby="home-h">
+      <h2 id="home-h">ホーム画面に追加する</h2>
+      <p>スマホのホーム画面にアイコンを置くと、アプリのように1回押すだけで開けます。無料で、登録もいりません。</p>
+      <div data-home="ios">
+        <h3>iPhone（Safari）</h3>
+        <ol>
+          <li>画面の下の「…」を押して「共有」を選びます。共有ボタン（四角から上向きの矢印）が見えているときは、それを押します。</li>
+          <li>「ホーム画面に追加」を選びます。見えないときは、下へ動かすか「もっと見る」を押します。</li>
+          <li>右上の「追加」を押します。</li>
+        </ol>
+        <p class="small">マイ銘柄の一覧は、アイコンから開いた画面とSafariで別々になります。先にアイコンを追加して、アイコンから開いて会社を足すのがおすすめです。</p>
+      </div>
+      <div data-home="android">
+        <h3>Android（Chrome）</h3>
+        <button type="button" class="btn" id="home-add" hidden>ホーム画面に追加</button>
+        <ol>
+          <li>右上の「︙」を押します。</li>
+          <li>「ホーム画面に追加」を選び、画面の案内に沿って進めます。</li>
+        </ol>
+        <p class="small" id="home-msg" role="status"></p>
+      </div>
+      <p class="small muted">XやLINEの中で開いているときは、先にSafariやChromeで開き直してください。</p>
+    </section>
     <noscript><p>この一覧を表示するには、JavaScriptを有効にしてください。</p></noscript>
-    <script src="my.js?v=20261229hs" defer></script>
+    <script src="my.js?v=20261229hg" defer></script>
   </main>
   <footer class="site-footer">
     <div class="wrap">

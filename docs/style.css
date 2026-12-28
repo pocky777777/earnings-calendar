@@ -1373,3 +1373,10 @@ dialog.dt #detail-body > :not(.dt-head) { margin-left: 20px; margin-right: 20px;
 .my-none h2 { margin: 0 0 4px; font-size: 17px; }
 .my-none p { margin: 0; }
 @media (max-width: 340px) { .soon { padding-left: 8px; padding-right: 8px; } .soon b, .soon span { font-size: 13px; } }
+
+/* ホーム画面に追加（my.html#home）。もうアイコンから開いている人には出さない */
+.my-home { margin-top: 16px; scroll-margin-top: 12px; }
+.my-home h3 { margin: 12px 0 4px; font-size: 15px; }
+.my-home ol { margin: 6px 0; padding-left: 1.5em; line-height: 1.7; }
+.my-home [hidden] { display: none; }
+@media (display-mode: standalone) { .my-home, .tabs a.home-link { display: none; } }

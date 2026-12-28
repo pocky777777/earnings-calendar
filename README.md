@@ -120,6 +120,7 @@ GitHub Actions（毎晩 21:17 JST）
 スマホのホーム画面に追加すると、名前「ひとくち決算」とアイコン（`docs/img/icon-*.png`）で並び、アプリのように開きます。
 
 - **数え方**: `docs/analytics.js` が GA4 に2つのイベントを送ります。`home_screen_open`（アイコンから開いた。30分空いたら次の1回）と `home_screen_install`（追加した瞬間。AndroidのChromeなどだけで、iPhoneでは取れない）。`start_url` の `?from=home` はその印なので外しません。
+- **案内**: 手順はマイ銘柄のページ（`my.html#home`）だけに書き、全ページの「もっと見る」からつなぎます。AndroidのChromeでは、押すと追加の画面が出るボタンも出します（iPhoneはサイトから出せない）。アイコンから開いた人には出しません。
 - **iPhoneの注意**: アイコンから開いたときの保存場所はSafariと別なので、マイ銘柄は引き継がれません（`docs/my.js` に案内あり）。運営者の端末を数えない印（`?notrack=1`）も引き継がれません。
 
 ### 全業種の今日・明日・今週・来週・月ごとの決算（docs/kessan/）

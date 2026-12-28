@@ -26,6 +26,15 @@
   const mdw = (s) => `${md(s)}（${dow(s)}）`;
   const norm = (s) => s.normalize("NFKC").toLowerCase().replace(/[\s（）()・.\-]/g, "");
 
+  // ---------- ホーム画面に追加（iPhoneはサイトから追加の画面を出せないので、手順だけ見せる） ----------
+  const PHONE = /iPhone|iPod/.test(navigator.userAgent) ? "ios" : /Android/.test(navigator.userAgent) ? "android" : "";
+  if (PHONE) for (const d of document.querySelectorAll("[data-home]")) d.hidden = d.dataset.home !== PHONE;
+  let ask = null;
+  const homeAdd = $("home-add");
+  window.addEventListener("beforeinstallprompt", (e) => { e.preventDefault(); ask = e; homeAdd.hidden = false; });
+  window.addEventListener("appinstalled", () => { homeAdd.hidden = true; $("home-msg").textContent = "ホーム画面に追加しました。"; });
+  homeAdd.addEventListener("click", () => { ask?.prompt(); ask = null; homeAdd.hidden = true; });   // 1回しか使えない。やめたときは下の手順から追加できる
+
   let companies;
   try {
     const res = await fetch("data/my.json", { cache: "no-cache" });
@@ -191,4 +200,5 @@
 
   if (!favs.length && linked().length) setFavs(linked());   // 一覧が空なら、リンクの一覧をそのまま使う
   else render();
+  if (location.hash === "#home") $("home").scrollIntoView();   // 一覧が出ると位置がずれるので、合わせ直す
 })();
