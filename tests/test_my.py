@@ -67,6 +67,7 @@ def test_one_name_and_the_mark_on_every_page(tmp_path):
     for p in pages:
         h = p.read_text(encoding="utf-8")
         assert "fav.js?v=" in h and 'class="my-link"' in h, p.name
+        assert re.search(r'class="my-link" href="[^"]*my\.html">マイ銘柄<', h), p.name   # 絵だけだと何のリンクか伝わらない
         assert not re.search("[★☆]|お気に入り", h), p.name
     for f in ("app.js", "my.js", "fav.js"):
         assert not re.search("[★☆]|お気に入り", (docs / f).read_text(encoding="utf-8")), f

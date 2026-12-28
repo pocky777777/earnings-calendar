@@ -440,7 +440,7 @@ def page_shell(title: str, description: str, canonical: str, body: str, depth: s
       <a class="brand" href="{home}"><span class="brand-name">{BRAND_SHORT}</span></a>
       <div class="head-btns">
         <button type="button" data-opens="search" aria-expanded="false" aria-controls="search" class="find-btn">探す</button>
-        <a class="my-link" href="{depth}my.html" aria-label="マイ銘柄"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="5" width="18" height="16" rx="2.5"/><path d="M3 10h18M8 2.5v4M16 2.5v4M8.5 15.2l2.4 2.3 4.4-4.4"/></svg><span class="my-n" hidden></span></a>
+        <a class="my-link" href="{depth}my.html">マイ銘柄<span class="my-n" hidden></span></a>
         <button type="button" data-opens="site-menu" aria-expanded="false" aria-controls="site-menu">メニュー</button>
       </div>
       {menu(path, "" if whole else industry, depth)}
@@ -1456,9 +1456,9 @@ def my_files(data: dict, by_company: dict[str, list[dict]], today: date, docs: P
 
 
 def my_page(n: int) -> str:
-    """マイ銘柄に入れた会社だけの一覧。中身は見る人のブラウザの中で docs/my.js が作る。"""
+    """マイ銘柄に登録した会社だけの一覧。中身は見る人のブラウザの中で docs/my.js が作る。"""
     body = f"""    <h1>マイ銘柄</h1>
-    <p class="lead">マイ銘柄に入れた会社の決算だけを、全業種まとめて近い順に並べます。日付はすべて日本時間です。</p>
+    <p class="lead">マイ銘柄に登録した会社の決算だけを、全業種まとめて近い順に並べます。日付はすべて日本時間です。</p>
     <section class="panel my-add" aria-labelledby="my-add-h">
       <h2 id="my-add-h">会社を足す</h2>
       <input type="search" id="my-search" placeholder="会社名・コード（例：任天堂、7203、NVDA）" aria-label="足す会社を探す" autocomplete="off">
@@ -1469,7 +1469,7 @@ def my_page(n: int) -> str:
     <div id="my-list"><p class="loading">読み込み中…</p></div>
     <noscript><p>この一覧を表示するには、JavaScriptを有効にしてください。</p></noscript>
     <script src="my.js?v={ASSET_V}" defer></script>"""
-    page = page_shell(f"マイ銘柄の決算予定｜{BRAND}", "マイ銘柄に入れた会社の決算発表日だけを近い順に並べ、スマホのカレンダーに入れられるページです。",
+    page = page_shell(f"マイ銘柄の決算予定｜{BRAND}", "マイ銘柄に登録した会社の決算発表日だけを近い順に並べ、スマホのカレンダーに入れられるページです。",
                       f"{SITE}my.html", body, depth="", industry="")
     # 見る人ごとに中身が変わるページなので、検索結果には出さない
     return page.replace("</title>", '</title>\n  <meta name="robots" content="noindex">', 1)
@@ -1631,7 +1631,7 @@ def privacy_page() -> str:
       <h2>広告について</h2>
       <p>当サイトでは、第三者配信の広告サービス（Googleアドセンスなど）を利用することがあります。広告配信事業者は、利用者の興味に合わせた広告を表示するためにCookieを使うことがあります。パーソナライズ広告は<a href="https://adssettings.google.com/" target="_blank" rel="noopener">Googleの広告設定</a>で無効にできます。</p>
       <h2>マイ銘柄について</h2>
-      <p>マイ銘柄に入れた会社の一覧は、お使いのブラウザの中（localStorage）だけに保存され、当サイトに送られることはありません。「マイ銘柄」のページで作るリンクには会社のコードが入りますが、リンクの「#」より後ろにあるため、開いても当サイトには送られません。</p>
+      <p>マイ銘柄に登録した会社の一覧は、お使いのブラウザの中（localStorage）だけに保存され、当サイトに送られることはありません。「マイ銘柄」のページで作るリンクには会社のコードが入りますが、リンクの「#」より後ろにあるため、開いても当サイトには送られません。</p>
       <h2>免責事項</h2>
       <p>当サイトの情報は、できるだけ正確になるよう努めていますが、正確さや完全さを保証するものではありません。決算発表日は会社の都合で変わることがあるので、最終的な確認は各社の発表でお願いします。当サイトの情報は投資の助言や勧誘ではありません。投資の判断はご自身の責任でお願いします。当サイトの情報を使って生じた損害について、責任を負いかねます。</p>
       <h2>著作権・リンクについて</h2>

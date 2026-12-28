@@ -54,7 +54,10 @@
   const paint = (b, on) => {
     b.classList.toggle("on", on);
     b.setAttribute("aria-pressed", String(on));
-    if (b.dataset.name) b.title = on ? "マイ銘柄から外す" : "マイ銘柄に入れる";
+    if (!b.dataset.name) return;
+    b.title = on ? "マイ銘柄から外す" : "マイ銘柄に登録";
+    const [first, second] = on ? ["登録済み", ""] : ["マイ銘柄", "に登録"];   // 一覧の行では2行、詳細では1行に並ぶ
+    b.lastChild.replaceChildren(make("span", "", first), make("span", "", second));
   };
   const paintAll = (id, on) => {
     for (const b of document.querySelectorAll("[data-fav-id]")) if (b.dataset.favId === id) paint(b, on);
@@ -79,7 +82,7 @@
     count();
     if (!calm.matches) for (const c of counters) c.animate([{ transform: "scale(1)" }, { transform: "scale(1.5)" }, { transform: "scale(1)" }], { duration: 320 });
   };
-  // 飛んでいく先（スマホは上の帯のカレンダーの印、パソコンはメニューの「マイ銘柄」）。見えていなければ右上に出す
+  // 飛んでいく先（スマホは上の帯の「マイ銘柄」、パソコンはメニューの「マイ銘柄」）。見えていなければ右上に出す
   const goal = () => [document.querySelector(".my-link"), menuLink].find((n) => {
     const r = n?.getBoundingClientRect();
     return r && r.width && r.bottom > 0;
@@ -116,7 +119,7 @@
     const img = picture(`img/3d/ind/${c.ind}.webp`);
     art.append(img);
     const text = make("p");
-    text.append(make("b", "", c.name), on ? "マイ銘柄に入れました" : "マイ銘柄から外しました");
+    text.append(make("b", "", c.name), on ? "マイ銘柄に登録しました" : "マイ銘柄から外しました");
     box.replaceChildren(art, text);
     if (!on && undo) {
       const b = make("button", "", "戻す");
@@ -161,8 +164,8 @@
     b.type = "button";
     b.dataset.favId = c.id;
     b.dataset.name = c.name;
-    b.setAttribute("aria-label", `${c.name}をマイ銘柄に入れる`);
-    b.append(mark());
+    b.setAttribute("aria-label", `${c.name}をマイ銘柄に登録`);
+    b.append(mark(), make("span", "fav-t"));
     paint(b, load().includes(c.id));
     b.addEventListener("click", (e) => {
       e.stopPropagation();
@@ -188,7 +191,7 @@
   const show = () => {
     const on = load().includes(c.id);
     paint(b, on);
-    label.textContent = on ? "マイ銘柄に入っています" : "マイ銘柄に入れる";
+    label.textContent = on ? "マイ銘柄に登録済み" : "マイ銘柄に登録";
     link.hidden = !on;
   };
   b.addEventListener("click", () => { if (change(c, show)) play(b, b.classList.contains("on")); });

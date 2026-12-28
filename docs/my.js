@@ -96,7 +96,7 @@
         el("div", { class: "my-sub" }, `${c.id} ・ ${MARKET[c.market] || ""} ・ ${c.industry}`),
         plans.map((p) => el("a", { class: "my-plan", href: p.url }, `${p.day ? mdw(p.day) : p.approx} ${p.kind}：${p.title}`)),
         c.ics ? el("a", { class: "btn my-sync", href: subscribeUrl(c), target: APPLE ? null : "_blank", rel: "noopener", "aria-label": `${c.name}の予定をカレンダーに追加` }, "カレンダーに追加") : null),
-      el("button", { type: "button", class: "fav on my-star", "aria-label": `${c.name}をマイ銘柄から外す`, title: "マイ銘柄から外す", onclick: () => setOne(c, false) }, Favs.mark()));
+      el("button", { type: "button", class: "fav on my-star", "aria-label": `${c.name}をマイ銘柄から外す`, title: "マイ銘柄から外す", onclick: () => setOne(c, false) }, Favs.mark(), el("span", { class: "fav-t" }, "外す")));
   }
 
   function recent(list) {

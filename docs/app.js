@@ -1427,6 +1427,7 @@
     box.className = kind;
     $("detail-body").replaceChildren(...parts.filter(Boolean));
     if (!box.open) box.showModal();
+    $("detail-title")?.focus({ preventScroll: true });   // 開いた直後に「閉じる」が枠で囲まれないように
     box.scrollTop = 0;
   }
   // 外側を押すか、上のつまみを下へ引くと閉じる
@@ -1484,7 +1485,7 @@
     }
     const a = analysisOf(ev);
     showDetail("dt",
-      el("div", { class: "dt-head" }, el("p", {}, `${c.id} ・ ${marketLabel(c)}`), el("h3", { id: "detail-title" }, c.name),
+      el("div", { class: "dt-head" }, el("p", {}, `${c.id} ・ ${marketLabel(c)}`), el("h3", { id: "detail-title", tabindex: "-1" }, c.name),
         el("img", { src: `img/3d/ind/${c.industry || "chip"}.webp`, alt: "" })),
       el("div", { class: "dt-when" },
         el("p", {}, el("b", {}, ev.approx || `${mdw(parse(placeDate(ev)))}${t ? ` ${t}${ev.jst_guess ? "頃" : ""}` : ""}`),
@@ -1514,7 +1515,7 @@
     rows.push(["確認した日", fmtDate(m.checked)]);
     showDetail("",
       el("p", { class: "eyebrow" }, cs.map((c) => `${c.id} ・ ${c.name}`).join(" ／ ") || m.kind_name),
-      el("h3", { id: "detail-title" }, m.title, " ", el("span", { class: `badge ${m.state === "plan" ? "b-ms" : "b-done"}` }, m.kind_name)),
+      el("h3", { id: "detail-title", tabindex: "-1" }, m.title, " ", el("span", { class: `badge ${m.state === "plan" ? "b-ms" : "b-done"}` }, m.kind_name)),
       el("dl", {}, rows.flatMap(([k, v]) => [el("dt", {}, k), el("dd", {}, v)])));
   }
 
@@ -1525,7 +1526,7 @@
     const [y, m, d] = a.updated.split("-").map(Number);
     showDetail("wide",
       el("p", { class: "eyebrow" }, `${c.id} ・ ${whenText(ev)}（日本時間）`),
-      el("h3", { id: "detail-title" }, `${a.name}${a.done ? "の決算解説" : "の決算の見どころ"}`),
+      el("h3", { id: "detail-title", tabindex: "-1" }, `${a.name}${a.done ? "の決算解説" : "の決算の見どころ"}`),
       el("div", { class: "analysis" },
         a.verdict ? el("div", { class: "an-boxes" }, box("決算の中身", a.verdict), box("株価の反応", a.reaction)) : null,
         a.result ? [el("h4", {}, "結果のくわしい数字"), el("p", {}, a.result)] : null,
