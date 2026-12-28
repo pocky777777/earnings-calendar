@@ -53,6 +53,15 @@ def news_lines(lines: list[str]) -> list[str]:
     return list(dict.fromkeys(x for x in map(clean, lines) if len(x) < 160 and "優待" in x and CHANGE.search(x)))
 
 
+def old_news(line: str, today: date) -> bool:
+    """90日より前の日付が付いたお知らせ。一覧の出方が変わって、前からあるお知らせが新しく見えることがある。"""
+    m = re.match(r"\D{0,12}(20\d\d)[年./-](\d{1,2})[月./-](\d{1,2})", line)
+    try:
+        return bool(m) and (today - date(*map(int, m.groups()))).days > 90
+    except ValueError:
+        return False
+
+
 def numbers(text: str) -> set[int]:
     text = re.sub(r"(?<=\d),(?=\d{3})", "", clean(text))
     out = {int(x) for x in re.findall(r"\d+", text) if len(x) < 10}
@@ -143,7 +152,7 @@ def compare(state: dict, got: dict[str, dict], sources: dict[str, str], today: d
             new.update({k: old[k] for k in ("url", "page", "read", "match") if k in old})
         if "news" in r:
             marks = {mark(x): x for x in r["news"]}
-            fresh = [x for m, x in marks.items() if m not in old.get("news", [])]
+            fresh = [x for m, x in marks.items() if m not in old.get("news", []) and not old_news(x, today)]
             if "news" in old:
                 found += fresh
             new["news"] = sorted(set(old.get("news", [])) | set(marks))   # 一度見たお知らせは、また出てきても知らせない

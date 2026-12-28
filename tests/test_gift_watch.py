@@ -55,3 +55,9 @@ def test_match_needs_the_numbers_on_the_site():
     assert not gw.matches(gift, A[:3]) and not gw.matches(gift, ["株主優待", "表は画像"])
     s = gw.compare({}, {"1": {**read(A)["1"], "match": False}}, URL, D1)
     assert not gw.same_as_before(s, "1", URL["1"], D1)
+
+
+def test_old_news_is_ignored():
+    s = gw.compare({}, read(A), URL, D1)
+    assert not gw.compare(s, read(A, ["2025/11/14IR情報株主優待制度の一部変更に関するお知らせ"]), URL, D2)["alerts"]
+    assert gw.compare(s, read(A, ["2027年1月12日株主優待制度の廃止に関するお知らせ"]), URL, D2)["alerts"]
