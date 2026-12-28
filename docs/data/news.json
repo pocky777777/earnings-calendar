@@ -1,43 +1,9 @@
 {
  "cursor": {
-  "en": "2026-12-27T23:00:00Z",
-  "ja": "2026-12-27T22:45:00Z"
+  "en": "2026-12-28T01:00:00Z",
+  "ja": "2026-12-28T00:45:00Z"
  },
  "items": [
-  {
-   "title": "AI chip export controls pass US Senate in measure aimed at China",
-   "url": "https://www.businesstimes.com.sg/companies-markets/ai-chip-export-controls-pass-us-senate-measure-aimed-china",
-   "source": "The Business Times",
-   "lang": "en",
-   "topic": "規制・政策",
-   "companies": [],
-   "seen": "2026-12-21T00:15:00Z",
-   "others": []
-  },
-  {
-   "title": "US blacklists Megaspeed's Indonesian unit and 46 others amid Nvidia chip crackdown",
-   "url": "https://www.businesstimes.com.sg/international/global/us-blacklists-megaspeeds-indonesian-unit-and-46-others-amid-nvidia-chip-crackdown",
-   "source": "The Business Times",
-   "lang": "en",
-   "topic": "規制・政策",
-   "companies": [
-    "NVDA"
-   ],
-   "seen": "2026-12-21T00:15:00Z",
-   "others": []
-  },
-  {
-   "title": "US Commerce Secretary Lutnick faces fresh Republican criticism over Nvidia chips",
-   "url": "https://www.businesstimes.com.sg/companies-markets/lutnick-faces-fresh-republican-criticism-over-nvidia-chips",
-   "source": "The Business Times",
-   "lang": "en",
-   "topic": "製品・企業",
-   "companies": [
-    "NVDA"
-   ],
-   "seen": "2026-12-21T00:15:00Z",
-   "others": []
-  },
   {
    "title": "US Senate passes export-control bill amid Nvidia concerns",
    "url": "https://www.theguardian.com/us-news/2026/dec/20/senate-passes-chip-export-control-bill-nvidia",
@@ -4739,7 +4705,63 @@
    "companies": [],
    "seen": "2026-12-27T22:45:00Z",
    "others": []
+  },
+  {
+   "title": "Intel could score up to $22 billion in China AI chip sales as Nvidia's export freeze pushes tech giants toward an unexpected rival",
+   "url": "https://www.techradar.com/pro/intel-jumps-on-new-nvidia-restrictions-to-secure-big-orders-for-its-ai-chips-in-china-two-million-crescent-island-d270-gpus-could-be-worth-usd20-billion",
+   "source": "TechRadar",
+   "lang": "en",
+   "topic": "製品・企業",
+   "companies": [
+    "NVDA",
+    "INTC"
+   ],
+   "seen": "2026-12-27T23:45:00Z",
+   "others": []
+  },
+  {
+   "title": "Trump says he won't sign chip export control bill, but will allow it to become law",
+   "url": "https://www.channelnewsasia.com/world/us-trump-chip-export-control-bill-law-6738721",
+   "source": "CNA",
+   "lang": "en",
+   "topic": "規制・政策",
+   "companies": [],
+   "seen": "2026-12-27T23:45:00Z",
+   "others": []
+  },
+  {
+   "title": "Trump warns Republicans that chip export bill would make attack on Taiwan 'inevitable'",
+   "url": "https://techcrunch.com/2026/12/27/trump-warns-republicans-that-chip-export-bill-would-make-attack-on-taiwan-inevitable/",
+   "source": "TechCrunch",
+   "lang": "en",
+   "topic": "規制・政策",
+   "companies": [],
+   "seen": "2026-12-28T00:00:00Z",
+   "others": []
+  },
+  {
+   "title": "半導体規制法案、署名せず トランプ氏、中国との関係を優先",
+   "url": "https://www.okinawatimes.co.jp/articles/-/1998228",
+   "source": "okinawatimes.co.jp",
+   "lang": "ja",
+   "topic": "規制・政策",
+   "companies": [],
+   "seen": "2026-12-28T00:00:00Z",
+   "others": [
+    "中日新聞",
+    "shikoku-np.co.jp"
+   ]
+  },
+  {
+   "title": "Trump signals he'll allow China chip curbs to become law but won't sign it",
+   "url": "https://www.businesstimes.com.sg/international/trump-signals-hell-allow-china-chip-curbs-become-law-wont-sign-it",
+   "source": "The Business Times",
+   "lang": "en",
+   "topic": "規制・政策",
+   "companies": [],
+   "seen": "2026-12-28T00:15:00Z",
+   "others": []
   }
  ],
- "generated_at": "2026-12-27T23:03:51Z"
+ "generated_at": "2026-12-28T00:59:54Z"
 }
