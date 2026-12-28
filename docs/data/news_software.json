@@ -1,7 +1,7 @@
 {
  "cursor": {
-  "en": "2026-12-28T09:00:00Z",
-  "ja": "2026-12-28T08:45:00Z"
+  "en": "2026-12-28T10:45:00Z",
+  "ja": "2026-12-28T10:30:00Z"
  },
  "items": [
   {
@@ -695,7 +695,39 @@
    "companies": [],
    "seen": "2026-12-28T08:45:00Z",
    "others": []
+  },
+  {
+   "title": "【1/20・参加無料】「ほかの会社って、どうしてる？」お寿司を食べながらIT業界のホンネを語りませんか？",
+   "url": "https://ascii.jp/elem/000/004/464/4464791/",
+   "source": "ASCII.jp",
+   "lang": "ja",
+   "topic": "製品・企業",
+   "companies": [],
+   "seen": "2026-12-28T09:15:00Z",
+   "others": []
+  },
+  {
+   "title": "Google adds cryptographic safeguards to Gemini's Carbon and Neon models",
+   "url": "https://www.digitimes.com/news/a20261228PD220/google-gemini-deepmind-cybersecurity-anthropic.html",
+   "source": "DIGITIMES",
+   "lang": "en",
+   "topic": "AIとソフト",
+   "companies": [
+    "GOOGL"
+   ],
+   "seen": "2026-12-28T10:15:00Z",
+   "others": []
+  },
+  {
+   "title": "生成AIの有料版をプライベートで使う人の割合は？ ドコモ調査",
+   "url": "https://japan.cnet.com/article/35257094/",
+   "source": "CNET Japan",
+   "lang": "ja",
+   "topic": "AIとソフト",
+   "companies": [],
+   "seen": "2026-12-28T10:15:00Z",
+   "others": []
   }
  ],
- "generated_at": "2026-12-28T08:55:45Z"
+ "generated_at": "2026-12-28T10:45:10Z"
 }

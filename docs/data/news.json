@@ -1,141 +1,9 @@
 {
  "cursor": {
-  "en": "2026-12-28T09:00:00Z",
-  "ja": "2026-12-28T08:45:00Z"
+  "en": "2026-12-28T10:45:00Z",
+  "ja": "2026-12-28T10:30:00Z"
  },
  "items": [
-  {
-   "title": "Intel CEO Lip-Bu Tan Says One Customer Has Committed Nearly $2.2 Billion To Crescent Island GPUs, With A Second Hyperscaler Expected To Follow",
-   "url": "https://wccftech.com/intel-ceo-one-customer-has-committed-nearly-2-2-billion-to-crescent-island-gpus/",
-   "source": "Wccftech",
-   "lang": "en",
-   "topic": "製品・企業",
-   "companies": [
-    "INTC"
-   ],
-   "seen": "2026-12-21T09:15:00Z",
-   "others": []
-  },
-  {
-   "title": "US chip export bill tightens controls on Asia",
-   "url": "https://www.straitstimes.com/world/united-states/new-us-chip-export-bill-will-tighten-the-screws-on-south-east-asia",
-   "source": "The Straits Times",
-   "lang": "en",
-   "topic": "規制・政策",
-   "companies": [],
-   "seen": "2026-12-21T10:00:00Z",
-   "others": []
-  },
-  {
-   "title": "Amkor opens Songdo test facility to pair with Gwangju advanced packaging for AI chips",
-   "url": "https://www.digitimes.com/news/a20261221VL212/amkor-packaging-chips-testing-production.html",
-   "source": "DIGITIMES",
-   "lang": "en",
-   "topic": "製造・装置",
-   "companies": [],
-   "seen": "2026-12-21T10:00:00Z",
-   "others": []
-  },
-  {
-   "title": "DIGITIMES Insight: Apple set to lead adoption of TSMC's Angstrom-era processes from 2028",
-   "url": "https://www.digitimes.com/news/a20261218PD210.html",
-   "source": "DIGITIMES",
-   "lang": "en",
-   "topic": "製造・装置",
-   "companies": [
-    "TSM"
-   ],
-   "seen": "2026-12-21T10:00:00Z",
-   "others": []
-  },
-  {
-   "title": "Samsung, SK Hynix chip spending to hit record US$90 billion in 2026",
-   "url": "https://www.digitimes.com/news/a20261221VL219/samsung-sk-hynix-2026-investment-equipment.html",
-   "source": "DIGITIMES",
-   "lang": "en",
-   "topic": "メモリ",
-   "companies": [
-    "SKHY",
-    "005930.KS"
-   ],
-   "seen": "2026-12-21T10:00:00Z",
-   "others": []
-  },
-  {
-   "title": "Singapore appoints inspector to probe Megaspeed as city-state fights to keep US AI chip access",
-   "url": "https://www.digitimes.com/news/a20261221VL211/chips-investigation-semiconductors-nvidia-business.html",
-   "source": "DIGITIMES",
-   "lang": "en",
-   "topic": "製品・企業",
-   "companies": [],
-   "seen": "2026-12-21T10:00:00Z",
-   "others": []
-  },
-  {
-   "title": "US entity list adds 3 Japanese AI firms, including Nvidia-backed Ubitus",
-   "url": "https://www.digitimes.com/news/a20261221PD228/ubitus-entity-list-nvidia-taiwan-chips.html",
-   "source": "DIGITIMES",
-   "lang": "en",
-   "topic": "規制・政策",
-   "companies": [
-    "NVDA"
-   ],
-   "seen": "2026-12-21T10:00:00Z",
-   "others": []
-  },
-  {
-   "title": "Ooredoo reportedly pauses Indonesia data center deal amid US chip curbs",
-   "url": "https://www.digitimes.com/news/a20261221VL217/data-center-telecom-data-chips.html",
-   "source": "DIGITIMES",
-   "lang": "en",
-   "topic": "規制・政策",
-   "companies": [],
-   "seen": "2026-12-21T10:00:00Z",
-   "others": []
-  },
-  {
-   "title": "Samsung, SK Hynix could post US$800 billion combined profit in 2027 profit",
-   "url": "https://www.digitimes.com/news/a20261218VL229/samsung-sk-hynix-dram-operating-profit-2027.html",
-   "source": "DIGITIMES",
-   "lang": "en",
-   "topic": "株価・決算",
-   "companies": [
-    "SKHY",
-    "005930.KS"
-   ],
-   "seen": "2026-12-21T10:00:00Z",
-   "others": []
-  },
-  {
-   "title": "Thailand to restart data center pipeline under new screening rules",
-   "url": "https://www.digitimes.com/news/a20261221VL215/data-center-investment-government-infrastructure-data.html",
-   "source": "DIGITIMES",
-   "lang": "en",
-   "topic": "データセンター・電力",
-   "companies": [],
-   "seen": "2026-12-21T10:00:00Z",
-   "others": []
-  },
-  {
-   "title": "Chinese chip players seek Japan expansion despite risks on both sides",
-   "url": "https://asia.nikkei.com/politics/international-relations/japan-china-tensions/chinese-chip-players-seek-japan-expansion-despite-risks-on-both-sides",
-   "source": "Nikkei Asia",
-   "lang": "en",
-   "topic": "製品・企業",
-   "companies": [],
-   "seen": "2026-12-21T10:15:00Z",
-   "others": []
-  },
-  {
-   "title": "総統府「完全な誤り」 トランプ氏、台湾製半導体を「中国製」と発言",
-   "url": "https://japan.focustaiwan.tw/politics/202612210003",
-   "source": "フォーカス台湾",
-   "lang": "ja",
-   "topic": "規制・政策",
-   "companies": [],
-   "seen": "2026-12-21T10:15:00Z",
-   "others": []
-  },
   {
    "title": "Trump's 'made in China' comments on Taiwanese chips raise questions about US policy",
    "url": "https://www.koreaherald.com/article/10976433",
@@ -4836,7 +4704,30 @@
    ],
    "seen": "2026-12-28T08:30:00Z",
    "others": []
+  },
+  {
+   "title": "Xpeng unveils chip unit Xenith to sell Turing AI chips, targets autonomous heavy-duty transport",
+   "url": "https://www.digitimes.com/news/a20261228VL219/chips-supplier-software-industrial-business.html",
+   "source": "DIGITIMES",
+   "lang": "en",
+   "topic": "製品・企業",
+   "companies": [],
+   "seen": "2026-12-28T10:15:00Z",
+   "others": []
+  },
+  {
+   "title": "SK Hynix eyes AI partners in Taiwan beyond TSMC",
+   "url": "https://www.digitimes.com/news/a20261228VL217/sk-hynix-taiwan-tsmc-hbm-development.html",
+   "source": "DIGITIMES",
+   "lang": "en",
+   "topic": "メモリ",
+   "companies": [
+    "TSM",
+    "SKHY"
+   ],
+   "seen": "2026-12-28T10:15:00Z",
+   "others": []
   }
  ],
- "generated_at": "2026-12-28T08:55:16Z"
+ "generated_at": "2026-12-28T10:44:34Z"
 }
