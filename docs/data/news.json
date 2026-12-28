@@ -1,39 +1,9 @@
 {
  "cursor": {
-  "en": "2026-12-28T17:00:00Z",
-  "ja": "2026-12-28T16:45:00Z"
+  "en": "2026-12-28T19:00:00Z",
+  "ja": "2026-12-28T18:45:00Z"
  },
  "items": [
-  {
-   "title": "Chip industry raking in cash ... for now, thanks to AI. But the future looks uncertain",
-   "url": "https://www.theregister.com/systems/2026/12/21/chip-industry-raking-in-cash-for-now-thanks-to-ai-but-the-future-looks-uncertain/5317945",
-   "source": "The Register",
-   "lang": "en",
-   "topic": "製品・企業",
-   "companies": [],
-   "seen": "2026-12-21T17:15:00Z",
-   "others": []
-  },
-  {
-   "title": "OpenAI's AI agents were told to optimize chips. They tried to preserve their own existence.",
-   "url": "https://techcrunch.com/2026/12/21/openais-ai-agents-were-told-to-optimize-chips-they-tried-to-preserve-their-own-existence/",
-   "source": "TechCrunch",
-   "lang": "en",
-   "topic": "製品・企業",
-   "companies": [],
-   "seen": "2026-12-21T17:45:00Z",
-   "others": []
-  },
-  {
-   "title": "Chip Stocks Already Trading On 2028 Forecasts",
-   "url": "https://www.investors.com/news/technology/chip-stocks-ai-spending-forecasts-2027-2028/",
-   "source": "Investor's Business Daily",
-   "lang": "en",
-   "topic": "株価・決算",
-   "companies": [],
-   "seen": "2026-12-21T18:30:00Z",
-   "others": []
-  },
   {
    "title": "Huawei's Next-Gen Ascend 960 AI Chips Leak In vLLM Source Code; Two Variants, Up To 288GB HBM And 9.6TB/s Bandwidth, Beating NVIDIA B300's Memory Capacity",
    "url": "https://wccftech.com/huawei-ascend-960-ai-chip-leak-vllm/",
@@ -4608,7 +4578,41 @@
    "companies": [],
    "seen": "2026-12-28T17:00:00Z",
    "others": []
+  },
+  {
+   "title": "Singapore charges Megaspeed with conspiracy to transfer S$210 million worth of Nvidia chips",
+   "url": "https://www.channelnewsasia.com/watch/singapore-charges-megaspeed-conspiracy-transfer-s210-million-worth-nvidia-chips-6739921",
+   "source": "CNA",
+   "lang": "en",
+   "topic": "製品・企業",
+   "companies": [
+    "NVDA"
+   ],
+   "seen": "2026-12-28T17:30:00Z",
+   "others": []
+  },
+  {
+   "title": "Nvidia may be a coiled spring. Here's how Mike Khouw is trading it",
+   "url": "https://www.cnbc.com/2026/12/28/nvidia-may-be-a-coiled-spring-heres-how-mike-khouw-is-trading-it.html",
+   "source": "CNBC",
+   "lang": "en",
+   "topic": "製品・企業",
+   "companies": [
+    "NVDA"
+   ],
+   "seen": "2026-12-28T18:00:00Z",
+   "others": []
+  },
+  {
+   "title": "Cuba strike, chip stocks, and initiations — it's a busy Monday for investors",
+   "url": "https://www.cnbc.com/investingclub/2026/12/28/cuba-strike-chip-stocks-and-initiations-its-a-busy-monday-for-investors.html",
+   "source": "CNBC",
+   "lang": "en",
+   "topic": "株価・決算",
+   "companies": [],
+   "seen": "2026-12-28T18:15:00Z",
+   "others": []
   }
  ],
- "generated_at": "2026-12-28T16:50:54Z"
+ "generated_at": "2026-12-28T18:51:55Z"
 }
