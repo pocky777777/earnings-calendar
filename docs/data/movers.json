@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-28T13:43:11Z",
+ "generated_at": "2026-12-28T14:39:58Z",
  "last_day": {
   "jp": "2026-12-28",
   "us": "2026-12-24"
@@ -58,10 +58,10 @@
   {
    "id": "space",
    "name": "宇宙・防衛",
-   "companies": 101,
+   "companies": 102,
    "ret": 0.047,
-   "diff": 0.0213,
-   "turnover": 1.1433,
+   "diff": 0.0212,
+   "turnover": 1.1482,
    "money": false
   },
   {
@@ -139,10 +139,10 @@
   {
    "id": "rail",
    "name": "鉄道・航空",
-   "companies": 127,
-   "ret": 0.0193,
-   "diff": -0.0044,
-   "turnover": 0.9348,
+   "companies": 128,
+   "ret": 0.0194,
+   "diff": -0.0038,
+   "turnover": 0.935,
    "money": false
   },
   {
@@ -207,6 +207,24 @@
    "diff": -0.0093,
    "turnover": 1.0735,
    "money": false
+  },
+  {
+   "id": "telecom",
+   "name": "通信・放送",
+   "companies": 155,
+   "ret": 0.0279,
+   "diff": 0.0002,
+   "turnover": 1.1046,
+   "money": false
+  },
+  {
+   "id": "auto",
+   "name": "自動車・バイク",
+   "companies": 231,
+   "ret": 0.0327,
+   "diff": 0.0068,
+   "turnover": 1.0426,
+   "money": false
   }
  ],
  "stocks": {
@@ -239,6 +257,11 @@
   ],
   "down": [
    {
+    "id": "CABO",
+    "change": -0.6016,
+    "day": "2026-12-24"
+   },
+   {
     "id": "4588",
     "change": -0.1499,
     "day": "2026-12-28"
@@ -257,11 +280,6 @@
     "id": "INVZ",
     "change": -0.0924,
     "day": "2026-12-24"
-   },
-   {
-    "id": "2533.HK",
-    "change": -0.0916,
-    "day": "2026-12-28"
    }
   ]
  }
