@@ -119,6 +119,45 @@
    "revised": false,
    "source": "https://www.andst-hd.co.jp/archives/001/202612/86a9e3b0ac755209c546557126949e267d5740e35648bafa12feaadc9183a3f1.pdf"
   },
+  "3035|2026-12-28": {
+   "period": "2027年8月期 第1四半期",
+   "metrics": [
+    [
+     "売上高",
+     4954.0,
+     5.1
+    ],
+    [
+     "営業利益",
+     145.0,
+     38.7
+    ],
+    [
+     "経常利益",
+     170.0,
+     26.2
+    ]
+   ],
+   "forecast": [
+    [
+     "売上高",
+     20400.0,
+     1.0
+    ],
+    [
+     "営業利益",
+     610.0,
+     9.3
+    ],
+    [
+     "経常利益",
+     670.0,
+     3.3
+    ]
+   ],
+   "revised": false,
+   "source": "https://www.ktk.gr.jp/wp-content/uploads/2026/12/tansin20261228.pdf"
+  },
   "3549|2026-12-28": {
    "period": "2027年5月期 中間期",
    "metrics": [
@@ -196,6 +235,45 @@
    ],
    "revised": false,
    "source": "https://www.jpd.co.jp/docs/2026_12_28-1.pdf"
+  },
+  "9872|2026-12-28": {
+   "period": "2026年11月期 通期",
+   "metrics": [
+    [
+     "売上高",
+     60556.0,
+     2.7
+    ],
+    [
+     "営業利益",
+     832.0,
+     16.6
+    ],
+    [
+     "経常利益",
+     1014.0,
+     11.9
+    ]
+   ],
+   "forecast": [
+    [
+     "売上高",
+     61000.0,
+     0.7
+    ],
+    [
+     "営業利益",
+     790.0,
+     -5.1
+    ],
+    [
+     "経常利益",
+     980.0,
+     -3.4
+    ]
+   ],
+   "revised": false,
+   "source": "https://data.swcms.net/file/kitakei-corp/ja/news/auto_20261228504537/pdfFile.pdf"
   }
  }
 }
