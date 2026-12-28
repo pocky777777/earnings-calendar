@@ -1,4 +1,4 @@
-// マイ銘柄（my.html）。★を付けた会社だけの決算予定を、全業種まとめて近い順に並べる。
+// マイ銘柄（my.html）。登録した会社だけの決算予定を、全業種まとめて近い順に並べる。
 // データは data/my.json（scraper/pages.py の my_files が作る）。
 (async () => {
   "use strict";
@@ -40,8 +40,14 @@
   let linkNote = "";
   const setFavs = (ids) => {
     favs = [...new Set(ids)];
-    if (!Favs.save(favs)) linkNote = "このブラウザでは★を保存できません。下のボタンでリンクを作って残してください。";
+    if (!Favs.save(favs)) linkNote = "このブラウザでは一覧を保存できません。下のボタンでリンクを作って残してください。";
     render();
+    Favs.count();
+  };
+  // 1社の登録・解除。知らせの「戻す」で元に戻せる
+  const setOne = (c, on) => {
+    setFavs(on ? [...favs, c.id] : favs.filter((x) => x !== c.id));
+    Favs.toast(c, on, () => setOne(c, true));
   };
 
   const nextOf = (c) => c.events.find((e) => e.status !== "done" && e.day >= today);
@@ -90,7 +96,7 @@
         el("div", { class: "my-sub" }, `${c.id} ・ ${MARKET[c.market] || ""} ・ ${c.industry}`),
         plans.map((p) => el("a", { class: "my-plan", href: p.url }, `${p.day ? mdw(p.day) : p.approx} ${p.kind}：${p.title}`)),
         c.ics ? el("a", { class: "btn my-sync", href: subscribeUrl(c), target: APPLE ? null : "_blank", rel: "noopener", "aria-label": `${c.name}の予定をカレンダーに追加` }, "カレンダーに追加") : null),
-      el("button", { type: "button", class: "fav on my-star", "aria-label": `${c.name}をマイ銘柄から外す`, title: "マイ銘柄から外す", onclick: () => setFavs(favs.filter((x) => x !== c.id)) }, "★"));
+      el("button", { type: "button", class: "fav on my-star", "aria-label": `${c.name}をマイ銘柄から外す`, title: "マイ銘柄から外す", onclick: () => setOne(c, false) }, Favs.mark()));
   }
 
   function recent(list) {
@@ -123,8 +129,8 @@
   }
 
   function keepPanel() {
-    return el("section", { class: "panel my-cal" }, el("h2", {}, "★を消さずに残す"),
-      el("p", {}, "★はこのブラウザの中だけに保存されます。iPhoneのSafariでは、しばらく開かないと消えることがあります。リンクを作ってブックマークしておくと、ほかの端末でも同じ一覧を開けます。"),
+    return el("section", { class: "panel my-cal" }, el("h2", {}, "一覧を消さずに残す"),
+      el("p", {}, "登録した会社は、このブラウザの中だけに保存されます。iPhoneのSafariでは、しばらく開かないと消えることがあります。リンクを作ってブックマークしておくと、ほかの端末でも同じ一覧を開けます。"),
       el("button", { type: "button", class: "btn", onclick: makeLink }, "この一覧のリンクを作る"),
       el("p", { class: "small", role: "status" }, linkNote));
   }
@@ -135,7 +141,7 @@
     const list = favs.map((id) => byId.get(id)).filter(Boolean);
     if (!list.length) {
       $("my-list").replaceChildren(el("section", { class: "panel my-cal" }, el("h2", {}, "まだ会社がありません"),
-        el("p", {}, "上の欄で会社を探して「☆ 足す」を押してください。カレンダーで開く銘柄の詳細や、会社ごとのページの☆からも足せます。")));
+        el("p", {}, "上の欄で会社を探して「足す」を押してください。カレンダーの会社名の右や、会社ごとのページにあるカレンダーの印からも足せます。")));
       return;
     }
     const key = (c) => nextOf(c)?.day || "9999";
@@ -175,13 +181,13 @@
     $("my-hits").replaceChildren(...hits.slice(0, 8).map((c) => {
       const on = favs.includes(c.id);
       return el("li", {}, el("span", {}, c.name, el("span", { class: "muted small" }, `（${c.id}）${c.industry}`)),
-        el("button", { type: "button", class: "btn", "aria-pressed": String(on), "aria-label": `${c.name}を${on ? "マイ銘柄から外す" : "マイ銘柄に足す"}`, onclick: () => setFavs(on ? favs.filter((x) => x !== c.id) : [...favs, c.id]) }, on ? "★ 入っています" : "☆ 足す"));
+        el("button", { type: "button", class: "btn", "aria-pressed": String(on), "aria-label": `${c.name}を${on ? "マイ銘柄から外す" : "マイ銘柄に足す"}`, onclick: () => setOne(c, !on) }, on ? "✓ 入っています" : "＋ 足す"));
     }));
   }
   input.addEventListener("input", renderHits);
   window.addEventListener("hashchange", render);
   window.addEventListener("pageshow", (e) => { if (e.persisted) { favs = Favs.load(); render(); } });
 
-  if (!favs.length && linked().length) setFavs(linked());   // ★が空なら、リンクの一覧をそのまま使う
+  if (!favs.length && linked().length) setFavs(linked());   // 一覧が空なら、リンクの一覧をそのまま使う
   else render();
 })();
