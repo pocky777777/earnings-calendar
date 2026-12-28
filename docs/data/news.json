@@ -1,39 +1,9 @@
 {
  "cursor": {
-  "en": "2026-12-28T06:45:00Z",
-  "ja": "2026-12-28T06:30:00Z"
+  "en": "2026-12-28T08:00:00Z",
+  "ja": "2026-12-28T07:45:00Z"
  },
  "items": [
-  {
-   "title": "「水が出ない」インドネシアの島 怒りの矛先はAIデータセンターへ",
-   "url": "https://www.asahi.com/articles/ASVDL2VGZVDLUHBI00JM.html",
-   "source": "朝日新聞",
-   "lang": "ja",
-   "topic": "データセンター・電力",
-   "companies": [],
-   "seen": "2026-12-21T07:00:00Z",
-   "others": []
-  },
-  {
-   "title": "How 'first of a kind' UK factory is leading the way on flexible semiconductors",
-   "url": "https://www.theguardian.com/business/2026/dec/21/pragmatic-semiconductor-flexible-chips-durham-tech-wearables",
-   "source": "The Guardian",
-   "lang": "en",
-   "topic": "製品・企業",
-   "companies": [],
-   "seen": "2026-12-21T07:45:00Z",
-   "others": []
-  },
-  {
-   "title": "Markets shrug off US export control legislation on chip sales to China – business live",
-   "url": "https://www.theguardian.com/business/live/2026/dec/21/stock-markets-us-clampdown-chip-exports-china-nvidia-latest-news-updates",
-   "source": "The Guardian",
-   "lang": "en",
-   "topic": "規制・政策",
-   "companies": [],
-   "seen": "2026-12-21T07:45:00Z",
-   "others": []
-  },
   {
    "title": "What to know about the Singapore-based firms hit by fresh US chip restrictions",
    "url": "https://www.channelnewsasia.com/singapore/us-chips-restrictions-singapore-companies-6728841",
@@ -4832,7 +4802,39 @@
    ],
    "seen": "2026-12-28T06:45:00Z",
    "others": []
+  },
+  {
+   "title": "東証大引け 日経平均は続落、6万円割れ 米半導体輸出規制を懸念",
+   "url": "https://www.nikkei.com/article/DGXZQOFL282B30Y6A221C2000000/",
+   "source": "日本経済新聞",
+   "lang": "ja",
+   "topic": "規制・政策",
+   "companies": [],
+   "seen": "2026-12-28T07:15:00Z",
+   "others": []
+  },
+  {
+   "title": "Seoul shares fall over 2% on chip export curb woes",
+   "url": "https://www.koreaherald.com/article/10981915",
+   "source": "The Korea Herald",
+   "lang": "en",
+   "topic": "規制・政策",
+   "companies": [],
+   "seen": "2026-12-28T08:00:00Z",
+   "others": []
+  },
+  {
+   "title": "Singapore charges Megaspeed in case linked to Nvidia AI chip smuggling",
+   "url": "https://www.theguardian.com/technology/2026/dec/28/singapore-charges-megaspeed-case-linked-nvidia-chips-china",
+   "source": "The Guardian",
+   "lang": "en",
+   "topic": "規制・政策",
+   "companies": [
+    "NVDA"
+   ],
+   "seen": "2026-12-28T08:00:00Z",
+   "others": []
   }
  ],
- "generated_at": "2026-12-28T06:43:09Z"
+ "generated_at": "2026-12-28T08:00:43Z"
 }
