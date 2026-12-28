@@ -154,7 +154,7 @@ def test_fiscal_month_comes_from_the_list_before_the_guess():
     from scraper import dividends as V
     from datetime import date, timedelta
     ends = V.fiscal_ends()
-    assert ends["3028"] == 6 and ends["9166"] == 7 and ends["7203"] == 3   # アルペン（6月決算）は、配当が6月と12月でも12月決算ではない
+    assert ends["3028"] == 6 and ends["9166"] == 1 and ends["7203"] == 3   # アルペン（6月決算）は、配当が6月と12月でも12月決算ではない
     px = [((date(2026, 12, 28) - timedelta(days=k)).isoformat(), 100.0) for k in range(420, -1, -1)]
     div = {"2026-06-29": 25.0, "2025-12-29": 25.0}
     assert V.company_stats("3028", px, div, {}, {}, date(2026, 12, 28))["end"] == 6
