@@ -1,7 +1,9 @@
+import glob,os
+for f in glob.glob('probe/ph/*'): os.remove(f)
 import requests,json,io,re,time
 from PIL import Image
-Q=dict(mk_lathe="lathe machine shop",mk_cnc="CNC milling machine",mk_gear="gears machinery",mk_gauge="pressure gauge",mk_meter="multimeter",mk_shoe="running shoes",mk_bike="bicycle gears",mk_racket="tennis racket ball",mk_chair="office chair",mk_pen="fountain pen",mk_print="printing press machine",mk_engine="car engine",mk_auto="car factory assembly line",mk_watch="wristwatch movement",mk_tool="power drill tool",
- sv_class="empty classroom desks",sv_books="textbooks stack",sv_study="pencil notebook study",sv_gym="gym treadmill",sv_dumb="dumbbells",sv_wed="wedding bouquet",sv_ring="wedding rings",sv_clean="cleaning mop bucket",sv_play="kindergarten playground",sv_meet="empty meeting room",sv_hair="hair salon",sv_ski="ski resort lift",sv_sign="signing contract document",sv_hat="construction helmet",sv_flower="funeral flowers")
+Q=dict(mk_gear=["gears","gear wheel"],mk_gauge=["pressure gauge","manometer"],mk_shoe=["sneakers","running shoe"],mk_bike=["bicycle chain","bicycle wheel"],mk_racket=["tennis racket","badminton"],mk_chair=["office chair","office furniture"],mk_pen=["fountain pen","ballpoint pen"],mk_engine=["car engine","automobile engine"],mk_auto=["automobile factory","car assembly line"],mk_tool=["electric drill","power tool"],
+ sv_books=["bookshelf","books"],sv_study=["pencils","notebook pencil"],sv_dumb=["dumbbell","weights gym"],sv_wed=["wedding bouquet","wedding cake"],sv_ring=["wedding ring","engagement ring"],sv_clean=["mop","cleaning bucket"],sv_play=["playground","playground slide"],sv_meet=["conference room","meeting room"],sv_hair=["scissors","barber chair"],sv_sign=["handshake","fountain pen paper"],sv_hat=["hard hat","safety helmet"])
 S=requests.Session()
 def G(u,**k):
     # 混雑の合図（429など）が来たら、言われた秒数だけ待つ
@@ -12,8 +14,8 @@ def G(u,**k):
     time.sleep(1.5); return r
 S.headers['User-Agent']='earnings-calendar-photo/1.0'
 A='https://commons.wikimedia.org/w/api.php'; out={}; n=0
-for k,q in Q.items():
-    try: r=G(A,params=dict(action='query',format='json',generator='search',gsrsearch=f'{q} filetype:bitmap haslicense:unrestricted',gsrnamespace=6,gsrlimit=30,prop='imageinfo',iiprop='url|extmetadata|size',iiurlwidth=640)).json()
+for k,q in [(k+x,q) for k,v in Q.items() for x,q in zip("ab",v)]:
+    try: r=G(A,params=dict(action='query',format='json',generator='search',gsrsearch=f'{q} filetype:bitmap haslicense:unrestricted',gsrnamespace=6,gsrlimit=50,prop='imageinfo',iiprop='url|extmetadata|size',iiurlwidth=640)).json()
     except Exception as e: print(k,e); continue
     c=0
     for p in sorted((r.get('query') or {}).get('pages',{}).values(),key=lambda x:x['index']):
