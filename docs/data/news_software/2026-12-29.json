@@ -11,7 +11,9 @@
     "MSFT"
    ],
    "seen": "2026-12-28T20:00:00Z",
-   "others": []
+   "others": [],
+   "ja": "マイクロソフトのナデラCEO、AIエージェントに「緊急ブレーキ」を求める AIブームが人々を豊かにするかにも疑問",
+   "imp": 2
   },
   {
    "title": "Shopify Stock: Software Company Proves A Fund Favorite",
@@ -23,7 +25,9 @@
     "SHOP"
    ],
    "seen": "2026-12-28T19:15:00Z",
-   "others": []
+   "others": [],
+   "ja": "ショッピファイ株、ファンドに人気のソフトウェア銘柄に",
+   "imp": 1
   },
   {
    "title": "7 Things You Can Do With Your iPhone While It's Locked",
@@ -33,7 +37,9 @@
    "topic": "スマホ・パソコン",
    "companies": [],
    "seen": "2026-12-28T16:30:00Z",
-   "others": []
+   "others": [],
+   "ja": "iPhoneをロックしたままでできる7つのこと",
+   "imp": 1
   },
   {
    "title": "Seagate replaces rare $1,000 Cyberpunk 2077 SSD after YouTube backlash — company throws in bonus 1TB FireCuda 530R, though original data is gone for good",
@@ -45,7 +51,8 @@
     "STX"
    ],
    "seen": "2026-12-28T16:15:00Z",
-   "others": []
+   "others": [],
+   "imp": 1
   },
   {
    "title": "Airbus files 10-year flight plan to herd 100+ SAP systems into the cloud",
@@ -58,7 +65,33 @@
     "AIR.PA"
    ],
    "seen": "2026-12-28T15:30:00Z",
-   "others": []
+   "others": [],
+   "imp": 1
   }
- ]
+ ],
+ "digest": {
+  "updated_at": "2026-12-28T21:54:44Z",
+  "points": [
+   {
+    "title": "カカクコムの買収争いは年越しへ。EQT側が1円上げて1月18日まで延長",
+    "body": "「価格.com」「食べログ」のカカクコムに対する買い付けで、欧州の投資会社EQT側が28日、価格を1株3,750円から3,751円に上げ、締め切りを1月18日に延ばしました。LINEヤフーと米ベインは1株3,850円の案を示していますが、まだ正式な買い付けは始まっていません。大株主のデジタルガレージとKDDIの動きも関わります。",
+    "companies": [
+     "2371",
+     "4689",
+     "4819",
+     "9433"
+    ],
+    "links": [
+     {
+      "source": "Media-IR",
+      "url": "https://media-ir.com/news/?p=193077"
+     },
+     {
+      "source": "The Private Banker",
+      "url": "https://leprivatebanker.com/2026/12/28/eqt-raises-kakaku-com-bid-by-one-yen-to-3751-and-extends-offer-to-jan-18-as-bain-ly-proposal-stays-about-100-yen-higher/"
+     }
+    ]
+   }
+  ]
+ }
 }

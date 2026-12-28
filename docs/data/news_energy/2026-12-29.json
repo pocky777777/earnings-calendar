@@ -9,7 +9,9 @@
    "topic": "石油・ガス",
    "companies": [],
    "seen": "2026-12-28T19:15:00Z",
-   "others": []
+   "others": [],
+   "ja": "トランプ氏がキューバを攻撃 原油価格は今のところ落ち着いた動き",
+   "imp": 2
   },
   {
    "title": "Cooler Master MWE Gold 1000 V4 power supply review: Platinum certified, accurately priced",
@@ -19,7 +21,9 @@
    "topic": "製品・企業",
    "companies": [],
    "seen": "2026-12-28T17:00:00Z",
-   "others": []
+   "others": [],
+   "ja": "Cooler Masterの電源「MWE Gold 1000 V4」レビュー：プラチナ認証で価格も妥当",
+   "imp": 1
   },
   {
    "title": "Energy storage had a big 2026. Its future looks even brighter.",
@@ -29,7 +33,27 @@
    "topic": "再エネ・蓄電池",
    "companies": [],
    "seen": "2026-12-28T15:45:00Z",
-   "others": []
+   "others": [],
+   "ja": "蓄電は2026年に大きく伸びた 今後はさらに明るい見通し",
+   "imp": 1
   }
- ]
+ ],
+ "digest": {
+  "updated_at": "2026-12-28T21:54:44Z",
+  "points": [
+   {
+    "title": "ロシア、LNGを欧州以外へ振り向けへ。EUの禁輸は1月1日から",
+    "body": "ロシアのノバク副首相は28日、液化天然ガス（LNG）の行き先を欧州から別の市場へ移すと述べました。EUがロシア産LNGの輸入を1月1日から禁じるためです。副首相は、EUが失う量を年250億〜300億立方メートルと見ています。パイプラインのガスも2027年9月末までに止まる予定で、LNGの取引の流れが変わりそうです。",
+    "companies": [
+     "1605"
+    ],
+    "links": [
+     {
+      "source": "ロイター（Global Banking & Finance）",
+      "url": "https://www.globalbankingandfinance.com/russia-redirect-lng-supplies-away-europe-eu-ban-looms/"
+     }
+    ]
+   }
+  ]
+ }
 }

@@ -9,7 +9,8 @@
    "topic": "製品・企業",
    "companies": [],
    "seen": "2026-12-28T19:15:00Z",
-   "others": []
+   "others": [],
+   "imp": 1
   },
   {
    "title": "Top torrent site hijacked with Windows malware — Experts warn EZTV almost completely replaced with malicious links",
@@ -19,7 +20,8 @@
    "topic": "攻撃・被害",
    "companies": [],
    "seen": "2026-12-28T17:45:00Z",
-   "others": []
+   "others": [],
+   "imp": 1
   },
   {
    "title": "Springer Nature's websites have been offline for days after a cyberattack",
@@ -29,7 +31,9 @@
    "topic": "攻撃・被害",
    "companies": [],
    "seen": "2026-12-28T16:15:00Z",
-   "others": []
+   "others": [],
+   "ja": "学術出版のシュプリンガー・ネイチャー、サイバー攻撃でサイトが数日間停止",
+   "imp": 2
   },
   {
    "title": "Rogers TV and Internet customers affected by major data breach",
@@ -39,7 +43,9 @@
    "topic": "攻撃・被害",
    "companies": [],
    "seen": "2026-12-28T16:15:00Z",
-   "others": []
+   "others": [],
+   "ja": "カナダのロジャーズ、大規模な情報流出 テレビとネットの顧客に影響",
+   "imp": 2
   },
   {
    "title": "Longer waiting times, worried customers at some Maybank branches after cyberattack",
@@ -49,7 +55,9 @@
    "topic": "攻撃・被害",
    "companies": [],
    "seen": "2026-12-28T16:00:00Z",
-   "others": []
+   "others": [],
+   "ja": "サイバー攻撃を受けたメイバンク、一部の支店で待ち時間が延び顧客に不安",
+   "imp": 2
   },
   {
    "title": "ベネッセ「進研ゼミ中学講座」に不正アクセス デジタルサービス停止 [情報漏洩・個人情報流出の最新ニュース]",
@@ -59,7 +67,8 @@
    "topic": "攻撃・被害",
    "companies": [],
    "seen": "2026-12-28T15:45:00Z",
-   "others": []
+   "others": [],
+   "imp": 2
   },
   {
    "title": "The 20 top cybersecurity, government, legal, and regulatory startups from Disrupt Startup Battlefield",
@@ -69,7 +78,8 @@
    "topic": "国の対策・政策",
    "companies": [],
    "seen": "2026-12-28T15:45:00Z",
-   "others": []
+   "others": [],
+   "imp": 1
   },
   {
    "title": "Hollywood-style cyberattacks became a reality in 2026, thanks to AI",
@@ -79,7 +89,39 @@
    "topic": "AI・量子",
    "companies": [],
    "seen": "2026-12-28T15:30:00Z",
-   "others": []
+   "others": [],
+   "imp": 1
   }
- ]
+ ],
+ "digest": {
+  "updated_at": "2026-12-28T21:54:44Z",
+  "points": [
+   {
+    "title": "政府のファイル共有に不正アクセス。個人情報 約6.1万件が漏れたおそれ",
+    "body": "デジタル庁は28日、政府の共通システム「GSS」のファイル共有サービスが不正アクセスを受け、個人情報 約6.1万件が漏れた可能性があると公表しました。氏名が約4.1万件、住所と電話番号がそれぞれ約1.5万件などです。不正アクセスは7月30日から11月12日まで続き、気づいた日にサービスを止めました。",
+    "companies": [],
+    "links": [
+     {
+      "source": "ビジネス+IT",
+      "url": "https://www.sbbit.jp/article/cont1/189757"
+     }
+    ]
+   },
+   {
+    "title": "ベネッセ、不正アクセスで「進研ゼミ」などのデジタルサービスを停止",
+    "body": "ベネッセは24日、一部の会員サイトで不正アクセスを見つけ、個人向けと学校向けのデジタルサービスを止めました。「こどもちゃれんじ」「進研ゼミ」のほか、学校で使う「ミライシード」なども対象です。1月5日ごろまで止める方針で、受講者には代わりの教材を用意しています。くわしい被害は調査中です。",
+    "companies": [],
+    "links": [
+     {
+      "source": "Impress Watch",
+      "url": "https://www.watch.impress.co.jp/docs/news/2168521.html"
+     },
+     {
+      "source": "piyolog",
+      "url": "https://piyolog.hatenadiary.jp/entry/2026/12/27/011149"
+     }
+    ]
+   }
+  ]
+ }
 }

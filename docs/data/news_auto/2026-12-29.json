@@ -12,7 +12,32 @@
     "DIS"
    ],
    "seen": "2026-12-28T15:45:00Z",
-   "others": []
+   "others": [],
+   "ja": "ディズニーやGMなど、ウルフ・リサーチが選ぶ自社株買いの有力銘柄",
+   "imp": 1
   }
- ]
+ ],
+ "digest": {
+  "updated_at": "2026-12-28T21:54:44Z",
+  "points": [
+   {
+    "title": "米国のカナダ製の車への関税、1月1日に25%から50%へ上がる可能性",
+    "body": "トランプ大統領は、カナダで作った車と部品への関税を、1月1日に今の約25%から50%へ上げると予告しています。23日の時点では正式な命令は出ておらず、交渉で延びる可能性もあります。カナダで組み立てられる車の約4分の3はトヨタとホンダが占めていて、実施されれば両社への影響が大きくなります。",
+    "companies": [
+     "7203",
+     "7267"
+    ],
+    "links": [
+     {
+      "source": "Yahoo Canada",
+      "url": "https://ca.style.yahoo.com/u-tariffs-canadian-cars-parts-180845521.html"
+     },
+     {
+      "source": "Motor1",
+      "url": "https://www.motor1.com/news/806708/toyota-honda-face-trump-canada/"
+     }
+    ]
+   }
+  ]
+ }
 }

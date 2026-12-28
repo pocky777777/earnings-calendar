@@ -1,7 +1,7 @@
 {
  "cursor": {
-  "en": "2026-12-28T21:00:00Z",
-  "ja": "2026-12-28T20:45:00Z"
+  "en": "2026-12-28T22:00:00Z",
+  "ja": "2026-12-28T21:45:00Z"
  },
  "items": [
   {
@@ -1335,7 +1335,19 @@
    "companies": [],
    "seen": "2026-12-28T17:00:00Z",
    "others": []
+  },
+  {
+   "title": "Starlink praised for quick patch of RCE vuln in Dishy terminal",
+   "url": "https://www.theregister.com/security/2026/12/28/starlink-praised-for-quick-patch-of-rce-vuln-in-dishy-terminal/5318495",
+   "source": "The Register",
+   "lang": "en",
+   "topic": "衛星・月・宇宙開発",
+   "companies": [
+    "SPCX"
+   ],
+   "seen": "2026-12-28T21:15:00Z",
+   "others": []
   }
  ],
- "generated_at": "2026-12-28T20:53:38Z"
+ "generated_at": "2026-12-28T21:55:46Z"
 }

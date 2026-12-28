@@ -11,7 +11,9 @@
     "NVDA"
    ],
    "seen": "2026-12-28T20:30:00Z",
-   "others": []
+   "others": [],
+   "ja": "米国の制裁対象のアイルランド犯罪組織、AI半導体の入手でエヌビディア幹部社員に贈賄か 現金10万ドルなどと報道",
+   "imp": 2
   },
   {
    "title": "Donald Trump says he won't sign or veto new AI chip restrictions on China, but it's set to become law anyway — bundled AI legislation will pass in 2027 with veto-proof majority",
@@ -21,7 +23,9 @@
    "topic": "規制・政策",
    "companies": [],
    "seen": "2026-12-28T20:30:00Z",
-   "others": []
+   "others": [],
+   "ja": "トランプ氏、AI半導体の新たな対中規制に署名も拒否もしないと表明 法案は2027年に成立へ",
+   "imp": 3
   },
   {
    "title": "US removes ban from China's premiere memory chip maker to allow more DRAM to flow to federal contractors — CXMT removed from list of barred Chinese military companies",
@@ -31,7 +35,9 @@
    "topic": "規制・政策",
    "companies": [],
    "seen": "2026-12-28T20:30:00Z",
-   "others": []
+   "others": [],
+   "ja": "米国、中国メモリー大手CXMTを「中国軍事企業」のリストから除外 政府の請負業者へのDRAM供給を増やす狙い",
+   "imp": 3
   },
   {
    "title": "The biggest winner of data center backlash is Big Tech",
@@ -41,7 +47,8 @@
    "topic": "データセンター・電力",
    "companies": [],
    "seen": "2026-12-28T20:30:00Z",
-   "others": []
+   "others": [],
+   "imp": 1
   },
   {
    "title": "Micron Stock Drops As Pentagon Lifts Ban On China's CXMT",
@@ -53,7 +60,9 @@
     "MU"
    ],
    "seen": "2026-12-28T19:15:00Z",
-   "others": []
+   "others": [],
+   "ja": "マイクロン株が下落 米国防総省が中国CXMTの禁止を解除",
+   "imp": 2
   },
   {
    "title": "Cuba strike, chip stocks, and initiations — it's a busy Monday for investors",
@@ -63,7 +72,8 @@
    "topic": "株価・決算",
    "companies": [],
    "seen": "2026-12-28T18:15:00Z",
-   "others": []
+   "others": [],
+   "imp": 1
   },
   {
    "title": "Nvidia may be a coiled spring. Here's how Mike Khouw is trading it",
@@ -75,7 +85,8 @@
     "NVDA"
    ],
    "seen": "2026-12-28T18:00:00Z",
-   "others": []
+   "others": [],
+   "imp": 1
   },
   {
    "title": "Singapore charges Megaspeed with conspiracy to transfer S$210 million worth of Nvidia chips",
@@ -87,7 +98,9 @@
     "NVDA"
    ],
    "seen": "2026-12-28T17:30:00Z",
-   "others": []
+   "others": [],
+   "ja": "シンガポール、Megaspeedを起訴 2億1,000万シンガポールドル相当のエヌビディア製半導体を移転した共謀の疑い",
+   "imp": 2
   },
   {
    "title": "Stocks falter on chip woes; attack on Cuba lifts dollar",
@@ -97,7 +110,9 @@
    "topic": "株価・決算",
    "companies": [],
    "seen": "2026-12-28T17:00:00Z",
-   "others": []
+   "others": [],
+   "ja": "半導体への懸念で株価が伸び悩む キューバ攻撃でドルは上昇",
+   "imp": 3
   },
   {
    "title": "Huawei's patent suggests a sanctions-swerving path to 1.4nm-class chip interconnects without EUV — even dry DUV scanners could theoretically do the job, though overlay limits and yields loom large",
@@ -107,7 +122,9 @@
    "topic": "規制・政策",
    "companies": [],
    "seen": "2026-12-28T16:15:00Z",
-   "others": []
+   "others": [],
+   "ja": "ファーウェイの特許、EUVを使わず1.4ナノ級の半導体配線を作る道を示す 重ね合わせの精度と歩留まりが課題",
+   "imp": 2
   },
   {
    "title": "Mexico's AI server exports surpass vehicles for the first time as US shipments surge over 30% — exports to US hit record highs as Mexico doubles down on server assembly",
@@ -117,7 +134,9 @@
    "topic": "製品・企業",
    "companies": [],
    "seen": "2026-12-28T16:15:00Z",
-   "others": []
+   "others": [],
+   "ja": "メキシコのAIサーバー輸出、初めて自動車を上回る 米国向けは30%超増え過去最高に",
+   "imp": 2
   },
   {
    "title": "US data center permits jumped 83% to 2,080 in 2026, tracker says — nearly half were in Virginia, where the busiest county has paused votes on new projects",
@@ -127,7 +146,9 @@
    "topic": "データセンター・電力",
    "companies": [],
    "seen": "2026-12-28T16:15:00Z",
-   "others": []
+   "others": [],
+   "ja": "米国のデータセンター建設許可、2026年は83%増の2,080件 半数近くがバージニア州",
+   "imp": 2
   },
   {
    "title": "Singapore charges former Nvidia customer Megaspeed over $162 million AI server smuggling conspiracy — embattled firm faces fines up to twice the alleged fraud proceeds",
@@ -139,7 +160,9 @@
     "NVDA"
    ],
    "seen": "2026-12-28T16:15:00Z",
-   "others": []
+   "others": [],
+   "ja": "シンガポール、エヌビディアの元顧客Megaspeedを起訴 1億6,200万ドルのAIサーバー密輸の共謀の疑い",
+   "imp": 2
   },
   {
    "title": "SK hynix starts HBM4E mass production months ahead of Samsung's reported March target — 32GB stacks use eight DRAM dies instead of 12 as AI chipmakers chase supply",
@@ -152,7 +175,9 @@
     "005930.KS"
    ],
    "seen": "2026-12-28T16:15:00Z",
-   "others": []
+   "others": [],
+   "ja": "SKハイニックス、HBM4Eの量産を開始 3月目標と報じられたサムスンより数カ月早く",
+   "imp": 3
   },
   {
    "title": "Chip Stocks Fall Amid U.S.-China Trade Tensions",
@@ -162,7 +187,9 @@
    "topic": "株価・決算",
    "companies": [],
    "seen": "2026-12-28T16:00:00Z",
-   "others": []
+   "others": [],
+   "ja": "半導体株が下落 米中の貿易摩擦で",
+   "imp": 2
   },
   {
    "title": "Singapore data centres and Nvidia chips explained",
@@ -174,7 +201,8 @@
     "NVDA"
    ],
    "seen": "2026-12-28T15:30:00Z",
-   "others": []
+   "others": [],
+   "imp": 1
   },
   {
    "title": "Wall Street opens lower as China chip curbs, Cuba strikes weigh",
@@ -184,7 +212,9 @@
    "topic": "規制・政策",
    "companies": [],
    "seen": "2026-12-28T15:30:00Z",
-   "others": []
+   "others": [],
+   "ja": "米国株、下落して始まる 半導体の対中規制とキューバ攻撃が重荷",
+   "imp": 2
   },
   {
    "title": "NVIDIA's Pretraining Researcher George Grigorev Reveals A 2T Parameter Nemotron AI Model Is Currently In Development, Slated To Launch In 2027",
@@ -196,7 +226,64 @@
     "NVDA"
    ],
    "seen": "2026-12-28T15:30:00Z",
-   "others": []
+   "others": [],
+   "ja": "エヌビディアの研究者、2兆パラメーターのAIモデル「Nemotron」を開発中と明かす 2027年に公開予定",
+   "imp": 2
   }
- ]
+ ],
+ "digest": {
+  "updated_at": "2026-12-28T21:54:44Z",
+  "points": [
+   {
+    "title": "米国株は小幅安。半導体株の指数は下げたあと0.8%高で終わる",
+    "body": "28日の米国株は、キューバへの攻撃と半導体の対中規制が重荷になり、S&P500が0.16%安、ナスダックが0.38%安で終わりました。一方、半導体株の代表的な指数は、下げて始まったあと持ち直して0.8%高でした。エヌビディアはほぼ横ばい、マイクロンは1.8%安です。日経平均は28日に6万円を割っていて、東京エレクトロンやアドバンテストなど日本の半導体株にも関わる動きです。",
+    "companies": [
+     "NVDA",
+     "MU",
+     "8035",
+     "6857"
+    ],
+    "links": [
+     {
+      "source": "AP（Yahoo Finance）",
+      "url": "https://finance.yahoo.com/markets/world-indices/articles/major-us-stock-indexes-fared-214251417.html"
+     },
+     {
+      "source": "TheStreet Pro",
+      "url": "https://pro.thestreet.com/stock-market-today/2026-12-28"
+     }
+    ]
+   },
+   {
+    "title": "SKハイニックス、次世代メモリーHBM4Eの量産を開始",
+    "body": "SKハイニックスが、AI半導体に使う高速メモリー「HBM4E」の量産を始めました。8段重ねで容量は32GB、電力の効率は今のHBM4より20%以上よいとしています。3月が目標と報じられたサムスン電子より早い開始です。ただ、納入先は明かしておらず、調査会社からは、まずは顧客が試すための品が中心との見方も出ています。",
+    "companies": [
+     "SKHY",
+     "005930.KS",
+     "NVDA"
+    ],
+    "links": [
+     {
+      "source": "Tom's Hardware",
+      "url": "https://www.tomshardware.com/pc-components/dram/sk-hynix-starts-hbm4e-mass-production-months-ahead-of-samsungs-reported-march-target-32gb-stacks-use-eight-dram-dies-instead-of-12-as-ai-chipmakers-chase-supply"
+     }
+    ]
+   },
+   {
+    "title": "米国防総省、中国のメモリー大手CXMTを「中国軍事企業」のリストから外す",
+    "body": "米国防総省が、中国のDRAM大手CXMTを「中国軍事企業」のリストから外しました。リストに残っていれば、2027年6月から、国防総省と取引する会社はCXMTの部品を使った製品を買えなくなるところでした。政府機関の購入を制限する別の法律は残り、再びリストに載る可能性もあります。競争相手のマイクロンなどに関わる話です。",
+    "companies": [
+     "MU",
+     "SKHY",
+     "005930.KS"
+    ],
+    "links": [
+     {
+      "source": "Tom's Hardware",
+      "url": "https://www.tomshardware.com/pc-components/dram/us-removes-ban-from-chinas-premiere-memory-chip-maker-to-allow-more-dram-to-flow-to-federal-contractors-cxmt-removed-from-list-of-barred-chinese-military-companies"
+     }
+    ]
+   }
+  ]
+ }
 }

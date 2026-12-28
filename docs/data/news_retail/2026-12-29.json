@@ -2,6 +2,30 @@
  "date": "2026-12-29",
  "items": [
   {
+   "title": "「バズる」ダンスで集客競争 中国、消費低迷に苦しむ飲食業界",
+   "url": "https://www.toonippo.co.jp/articles/-/2434166",
+   "source": "toonippo.co.jp",
+   "lang": "ja",
+   "topic": "外食",
+   "companies": [],
+   "seen": "2026-12-28T21:15:00Z",
+   "others": [],
+   "imp": 2
+  },
+  {
+   "title": "セブンイレブンに焼きたて和菓子が登場！注文後に焼く「たい焼き」と団子2種が12月29日から順次発売 - Peachy",
+   "url": "https://news.livedoor.com/article/detail/33165389/",
+   "source": "livedoor.com",
+   "lang": "ja",
+   "topic": "製品・企業",
+   "companies": [
+    "3382"
+   ],
+   "seen": "2026-12-28T21:15:00Z",
+   "others": [],
+   "imp": 2
+  },
+  {
    "title": "AI-powered traffic lights cause gridlock in Montréal suburb during holiday shopping rush — city officials claim traffic volume overwhelmed system undergoing pilot program",
    "url": "https://www.tomshardware.com/tech-industry/artificial-intelligence/ai-powered-traffic-lights-cause-gridlock-in-montreal-suburb-during-holiday-shopping-rush-city-officials-claim-traffic-volume-overwhelmed-system-undergoing-pilot-program",
    "source": "Tom's Hardware",
@@ -9,7 +33,8 @@
    "topic": "売上・消費の統計",
    "companies": [],
    "seen": "2026-12-28T20:30:00Z",
-   "others": []
+   "others": [],
+   "imp": 1
   },
   {
    "title": "The Clever Trick Costco And Other Retailers Use To Sell TVs",
@@ -21,7 +46,8 @@
     "COST"
    ],
    "seen": "2026-12-28T20:00:00Z",
-   "others": []
+   "others": [],
+   "imp": 1
   },
   {
    "title": "100円ローソンのおせち",
@@ -31,7 +57,8 @@
    "topic": "製品・企業",
    "companies": [],
    "seen": "2026-12-28T19:45:00Z",
-   "others": []
+   "others": [],
+   "imp": 1
   },
   {
    "title": "Retail Stocks Jump In Santa Claus Rally Despite Cuba Strike. This Is Why.",
@@ -41,7 +68,9 @@
    "topic": "株価・決算",
    "companies": [],
    "seen": "2026-12-28T19:15:00Z",
-   "others": []
+   "others": [],
+   "ja": "米小売り株が上昇 キューバ攻撃でも年末の「サンタクロース・ラリー」",
+   "imp": 2
   },
   {
    "title": "McDonald's slams man for throwing drink at employee",
@@ -53,7 +82,8 @@
     "MCD"
    ],
    "seen": "2026-12-28T17:00:00Z",
-   "others": []
+   "others": [],
+   "imp": 1
   },
   {
    "title": "Consumer confidence dips amid boom - Taipei Times",
@@ -63,7 +93,9 @@
    "topic": "売上・消費の統計",
    "companies": [],
    "seen": "2026-12-28T17:00:00Z",
-   "others": []
+   "others": [],
+   "ja": "台湾の消費者信頼感、好景気のなかで低下",
+   "imp": 2
   },
   {
    "title": "The 16 top e-commerce, retail, marketing, advertising, entertainment, and media startups from Disrupt Startup Battlefield",
@@ -73,7 +105,26 @@
    "topic": "ネット通販",
    "companies": [],
    "seen": "2026-12-28T16:30:00Z",
-   "others": []
+   "others": [],
+   "imp": 1
   }
- ]
+ ],
+ "digest": {
+  "updated_at": "2026-12-28T21:54:44Z",
+  "points": [
+   {
+    "title": "韓国のユニクロ、売上高が49%増。不買運動の落ち込みから回復",
+    "body": "韓国でユニクロを運営するFRLコリアの2026年8月期は、売上高が49.3%増の2兆100億ウォン、営業利益が71.4%増の4,634億ウォンでした。日本製品の不買運動のあと、2020年8月期には売上高が6,298億ウォンまで落ちていました。5月には韓国で最大の店をソウルの明洞に開いています。",
+    "companies": [
+     "9983"
+    ],
+    "links": [
+     {
+      "source": "The Korea Herald",
+      "url": "https://www.koreaherald.com/article/10982108"
+     }
+    ]
+   }
+  ]
+ }
 }

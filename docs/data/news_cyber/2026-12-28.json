@@ -9,7 +9,8 @@
    "topic": "攻撃・被害",
    "companies": [],
    "seen": "2026-12-28T13:45:00Z",
-   "others": []
+   "others": [],
+   "imp": 2
   },
   {
    "title": "Coinbase confirms attackers hacked its systems on Christmas Day",
@@ -21,7 +22,9 @@
     "COIN"
    ],
    "seen": "2026-12-28T13:00:00Z",
-   "others": []
+   "others": [],
+   "ja": "コインベース、クリスマス当日にシステムへの不正侵入を受けたと認める",
+   "imp": 2
   },
   {
    "title": "国家公務員らの個人情報6万件超漏洩か 政府資料が不正アクセス被害",
@@ -31,7 +34,8 @@
    "topic": "国の対策・政策",
    "companies": [],
    "seen": "2026-12-28T12:15:00Z",
-   "others": []
+   "others": [],
+   "imp": 3
   },
   {
    "title": "Why Proton VPN spent 2026 rewriting its WireGuard engine while NordVPN and Surfshark raced ahead on post-quantum privacy",
@@ -41,7 +45,9 @@
    "topic": "AI・量子",
    "companies": [],
    "seen": "2026-12-28T11:45:00Z",
-   "others": []
+   "others": [],
+   "ja": "Proton VPN、2026年にWireGuardエンジンを書き直した理由 耐量子暗号ではNordVPNとSurfsharkが先行",
+   "imp": 1
   },
   {
    "title": "Korea's financial industry prepares for quantum-computing threat to cybersecurity",
@@ -51,7 +57,9 @@
    "topic": "AI・量子",
    "companies": [],
    "seen": "2026-12-28T11:15:00Z",
-   "others": []
+   "others": [],
+   "ja": "韓国の金融業界、量子コンピューターによるセキュリティの脅威に備える",
+   "imp": 2
   },
   {
    "title": "Chinese banks to raise cybersecurity spending in 2027 as AI hacking fears mount: sources",
@@ -61,7 +69,9 @@
    "topic": "AI・量子",
    "companies": [],
    "seen": "2026-12-28T11:15:00Z",
-   "others": []
+   "others": [],
+   "ja": "中国の銀行、2027年にサイバー対策費を増額へ AIを使った攻撃への不安で 関係者",
+   "imp": 2
   },
   {
    "title": "政府の内部資料や個人情報6万件流出か 政府システムに不正アクセス [情報漏洩・個人情報流出の最新ニュース]",
@@ -71,7 +81,8 @@
    "topic": "国の対策・政策",
    "companies": [],
    "seen": "2026-12-28T10:45:00Z",
-   "others": []
+   "others": [],
+   "imp": 3
   },
   {
    "title": "中学受験塾の浜学園、最大約27万人の個人情報流出 一部は成績や支払い履歴も",
@@ -81,7 +92,8 @@
    "topic": "攻撃・被害",
    "companies": [],
    "seen": "2026-12-28T10:15:00Z",
-   "others": []
+   "others": [],
+   "imp": 2
   },
   {
    "title": "Cybersecurity teams in Singapore clock longer hours amid spate of data breaches",
@@ -91,7 +103,8 @@
    "topic": "攻撃・被害",
    "companies": [],
    "seen": "2026-12-28T10:00:00Z",
-   "others": []
+   "others": [],
+   "imp": 1
   },
   {
    "title": "Hackers breached Samsung Electronics' systems by infiltrating vendor, MP says",

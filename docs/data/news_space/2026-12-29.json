@@ -2,6 +2,20 @@
  "date": "2026-12-29",
  "items": [
   {
+   "title": "Starlink praised for quick patch of RCE vuln in Dishy terminal",
+   "url": "https://www.theregister.com/security/2026/12/28/starlink-praised-for-quick-patch-of-rce-vuln-in-dishy-terminal/5318495",
+   "source": "The Register",
+   "lang": "en",
+   "topic": "衛星・月・宇宙開発",
+   "companies": [
+    "SPCX"
+   ],
+   "seen": "2026-12-28T21:15:00Z",
+   "others": [],
+   "ja": "スターリンク、アンテナ端末の遠隔操作につながる欠陥を素早く修正し評価される",
+   "imp": 2
+  },
+  {
    "title": "Next Formosat-8 satellite heads to US",
    "url": "https://www.taipeitimes.com/News/taiwan/archives/2026/12/29/2003870266",
    "source": "Taipei Times",
@@ -9,7 +23,8 @@
    "topic": "衛星・月・宇宙開発",
    "companies": [],
    "seen": "2026-12-28T17:00:00Z",
-   "others": []
+   "others": [],
+   "imp": 1
   },
   {
    "title": "Taiwan pulls 47 rooftop satellite antennas over China missile fears — stations were within 20 kilometers of about 70 military bases",
@@ -19,7 +34,9 @@
    "topic": "衛星・月・宇宙開発",
    "companies": [],
    "seen": "2026-12-28T16:15:00Z",
-   "others": []
+   "others": [],
+   "ja": "台湾、中国のミサイルへの懸念で屋上の衛星アンテナ47基を撤去 約70の軍事基地から20キロ以内",
+   "imp": 2
   },
   {
    "title": "SpaceX Nears Breakout. Elon Musk Ups Donations To Trump Accounts",
@@ -31,7 +48,9 @@
     "SPCX"
    ],
    "seen": "2026-12-28T16:00:00Z",
-   "others": []
+   "others": [],
+   "ja": "スペースX株、上放れの水準に接近 マスク氏は「トランプ口座」への寄付を増額",
+   "imp": 2
   },
   {
    "title": "Elon Musk's SpaceX Now Tipped To Launch Grok 4.8 On Tuesday With An Artificial Analysis Score Of 60, Crushing Gemini 4 Neon and Claude Sonnet 5.6 After 1.8T Looped Architecture Pivot",
@@ -43,7 +62,9 @@
     "SPCX"
    ],
    "seen": "2026-12-28T15:30:00Z",
-   "others": []
+   "others": [],
+   "ja": "スペースX、「Grok 4.8」を火曜日に公開との観測 AI性能の評価で60点か",
+   "imp": 2
   }
  ]
 }
