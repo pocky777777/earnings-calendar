@@ -1,48 +1,39 @@
 {
-  "updated_at": "2026-12-27T23:02:51Z",
-  "points": [
+ "updated_at": "2026-12-28T08:54:20Z",
+ "points": [
+  {
+   "title": "日経平均は続落、7営業日ぶりに6万円割れ。韓国株も2%安",
+   "body": "28日の日経平均は297円77銭安の5万9,947円27銭で終わりました。米国で中国向けのAI半導体の輸出規制を強める法案が成立する見通しになり、アドバンテストや東京エレクトロン、キオクシアなどが売られました。韓国の株価指数も2.05%下がり、SKハイニックスは3.74%安、サムスン電子は2.72%安でした。",
+   "companies": [
+    "6857",
+    "8035",
+    "285A",
+    "SKHY",
+    "005930.KS"
+   ],
+   "links": [
     {
-      "title": "米国のAI半導体の輸出規制法案、大統領の署名なしで1月1日に成立へ",
-      "body": "トランプ大統領は27日、AI向けなどの先端半導体の輸出規制を強める法案に署名しないと表明しました。拒否はしないため、1月1日に法律になる見通しです。エヌビディアの「Blackwell」の中国への販売を禁じ、製造装置の輸出では同盟国との連携を強める内容で、日本の装置会社にも関わる可能性があります。",
-      "companies": [
-        "NVDA",
-        "AMAT",
-        "LRCX",
-        "8035"
-      ],
-      "links": [
-        {
-          "source": "PBS News",
-          "url": "https://www.pbs.org/newshour/politics/trump-says-he-wont-sign-ai-chips-export-control-bill-but-it-can-become-law-without-him"
-        }
-      ]
+     "source": "財経新聞",
+     "url": "https://www.zaikei.co.jp/article/20261228/884733.html"
     },
     {
-      "title": "エヌビディア、AI機器を「売る」から「貸す」形へ。自社のAIモデルにも力",
-      "body": "エヌビディアのジェンスン・ファンCEOがポッドキャストで、AI機器を売り切らず、自社で持ったまま貸し出す考えを示しました。機器の行方を廃棄まで長く見守り、継続して入る収入を大きくするねらいです。最先端のAIモデルを作る会社になるとも話していて、顧客のAI企業と競う場面が増えそうです。",
-      "companies": [
-        "NVDA"
-      ],
-      "links": [
-        {
-          "source": "Tom's Hardware",
-          "url": "https://www.tomshardware.com/tech-industry/artificial-intelligence/nvidia-plans-to-become-a-frontier-model-company-will-rent-out-ai-hardware-and-monitor-chips-for-decades-jensen-huang-eyes-massive-recurring-revenue-while-rivaling-top-customers"
-        }
-      ]
-    },
-    {
-      "title": "SKハイニックスの米国上場分、韓国の株価より約4割高い状態が続く",
-      "body": "SKハイニックスが米国に上場しているADR（預託証券）は、12月の平均で韓国の株価より約40.8%高く取引されています。11月の43.8%からは少し縮みました。TSMCの差は過去1年の平均で約18%で、それと比べても大きな開きです。",
-      "companies": [
-        "SKHY",
-        "TSM"
-      ],
-      "links": [
-        {
-          "source": "The Korea Times",
-          "url": "https://www.koreatimes.co.kr/economy/20261227/korea-discount-keeps-sk-hynix-adrs-trading-at-premium"
-        }
-      ]
+     "source": "The Korea Herald",
+     "url": "https://www.koreaherald.com/article/10981915"
     }
-  ]
+   ]
+  },
+  {
+   "title": "シンガポール、エヌビディア製半導体のサーバー移転で元顧客を起訴",
+   "body": "シンガポールの当局は28日、エヌビディアの顧客だったMegaspeed Internationalを起訴しました。エヌビディアの半導体を載せたサーバー576台、約1億6,184万ドル分を別の会社へ違法に移す共謀に加わった疑いです。この事件で起訴されたのは5人と7社になり、捜査は続いています。",
+   "companies": [
+    "NVDA"
+   ],
+   "links": [
+    {
+     "source": "TNGlobal",
+     "url": "https://technode.global/2026/12/28/singapore-charges-megaspeed-over-576-nvidia-chip-servers-worth-162-million-10-words/"
+    }
+   ]
+  }
+ ]
 }
