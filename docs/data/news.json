@@ -1,31 +1,9 @@
 {
  "cursor": {
-  "en": "2026-12-28T02:45:00Z",
-  "ja": "2026-12-28T02:30:00Z"
+  "en": "2026-12-28T04:45:00Z",
+  "ja": "2026-12-28T04:30:00Z"
  },
  "items": [
-  {
-   "title": "Singapore to keep building AI capabilities beyond chips amid new US rules: Josephine Teo",
-   "url": "https://www.channelnewsasia.com/singapore/ai-chips-us-rules-josephine-teo-6725176",
-   "source": "CNA",
-   "lang": "en",
-   "topic": "製品・企業",
-   "companies": [],
-   "seen": "2026-12-21T03:00:00Z",
-   "others": []
-  },
-  {
-   "title": "Nvidia customer Megaspeed could face further action in Singapore",
-   "url": "https://www.cnbc.com/2026/12/21/nvidia-megaspeed-action-singapore.html",
-   "source": "CNBC",
-   "lang": "en",
-   "topic": "製品・企業",
-   "companies": [
-    "NVDA"
-   ],
-   "seen": "2026-12-21T03:15:00Z",
-   "others": []
-  },
   {
    "title": "Inaccurate to conflate Singapore with Nvidia AI chip smuggling: Minister",
    "url": "https://www.straitstimes.com/singapore/nvidia-ai-chips-booked-in-spore-shipped-from-us-to-other-countries-shanmugam",
@@ -4767,7 +4745,101 @@
    ],
    "seen": "2026-12-28T02:45:00Z",
    "others": []
+  },
+  {
+   "title": "Megaspeed: Singapore becomes first country to charge firm in Nvidia scandal",
+   "url": "https://www.bbc.co.uk/news/articles/c6wyy9080x2mo",
+   "source": "BBC",
+   "lang": "en",
+   "topic": "製品・企業",
+   "companies": [
+    "NVDA"
+   ],
+   "seen": "2026-12-28T03:15:00Z",
+   "others": []
+  },
+  {
+   "title": "昭島のデータセンター建設差し止め求め 周辺住民が事業者を提訴",
+   "url": "https://mainichi.jp/articles/20261225/k00/00m/310/429000c",
+   "source": "毎日新聞",
+   "lang": "ja",
+   "topic": "データセンター・電力",
+   "companies": [],
+   "seen": "2026-12-28T03:15:00Z",
+   "others": []
+  },
+  {
+   "title": "東証前引け 日経平均は続落 半導体の不透明感継続、先物主導で上げる場面も",
+   "url": "https://www.nikkei.com/article/DGXZQOFL280YN0Y6A221C2000000/",
+   "source": "日本経済新聞",
+   "lang": "ja",
+   "topic": "株価・決算",
+   "companies": [],
+   "seen": "2026-12-28T03:30:00Z",
+   "others": []
+  },
+  {
+   "title": "トランプ、先端半導体輸出規制法案「署名しない」が成立は容認...法案は中国との関係を損なうと警告",
+   "url": "https://www.newsweekjapan.jp/articles/-/344569",
+   "source": "ニューズウィーク日本版",
+   "lang": "ja",
+   "topic": "規制・政策",
+   "companies": [],
+   "seen": "2026-12-28T04:00:00Z",
+   "others": []
+  },
+  {
+   "title": "Megaspeed charged with conspiring to illegally transfer Nvidia-chip servers",
+   "url": "https://www.businesstimes.com.sg/singapore/megaspeed-charged-conspiring-illegally-transfer-nvidia-chip-servers",
+   "source": "The Business Times",
+   "lang": "en",
+   "topic": "製品・企業",
+   "companies": [
+    "NVDA"
+   ],
+   "seen": "2026-12-28T04:15:00Z",
+   "others": []
+  },
+  {
+   "title": "Asian stocks, Nasdaq futures slip on chip concerns",
+   "url": "https://www.businesstimes.com.sg/companies-markets/asian-stocks-nasdaq-futures-slip-chip-concerns",
+   "source": "The Business Times",
+   "lang": "en",
+   "topic": "株価・決算",
+   "companies": [],
+   "seen": "2026-12-28T04:15:00Z",
+   "others": []
+  },
+  {
+   "title": "Trump says he will let China chip curb bill become law without signing it",
+   "url": "https://asia.nikkei.com/politics/international-relations/us-china-tensions/trump-says-he-will-let-china-chip-curb-bill-become-law-without-signing-it",
+   "source": "Nikkei Asia",
+   "lang": "en",
+   "topic": "規制・政策",
+   "companies": [],
+   "seen": "2026-12-28T04:15:00Z",
+   "others": []
+  },
+  {
+   "title": "トランプ氏が半導体規制「署名せず」 法案は自然成立か、「中国（台湾！）」とも表記",
+   "url": "https://www.sankei.com/article/20261228-TV5PWKEYRZOJHNSUDN256773Y4/",
+   "source": "産経新聞",
+   "lang": "ja",
+   "topic": "規制・政策",
+   "companies": [],
+   "seen": "2026-12-28T04:30:00Z",
+   "others": []
+  },
+  {
+   "title": "半導体規制法で共和党議員に警告 ホワイトハウス、台湾攻撃招くと:国際",
+   "url": "https://www.minyu-net.com/newspack/detail/2026122801000576",
+   "source": "福島民友新聞",
+   "lang": "ja",
+   "topic": "規制・政策",
+   "companies": [],
+   "seen": "2026-12-28T04:30:00Z",
+   "others": []
   }
  ],
- "generated_at": "2026-12-28T02:41:23Z"
+ "generated_at": "2026-12-28T04:42:02Z"
 }
