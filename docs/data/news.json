@@ -1,78 +1,9 @@
 {
  "cursor": {
-  "en": "2026-12-28T13:45:00Z",
-  "ja": "2026-12-28T13:30:00Z"
+  "en": "2026-12-28T14:45:00Z",
+  "ja": "2026-12-28T14:30:00Z"
  },
  "items": [
-  {
-   "title": "TSMC Reportedly Leveraging Its SoIC 3D Packaging Expertise To Pursue New Memory Foundry Model That Stacks Custom DRAM & SRAM Directly Onto AI Chips",
-   "url": "https://wccftech.com/tsmc-soic-3d-packaging-memory-foundry-ai-chips/",
-   "source": "Wccftech",
-   "lang": "en",
-   "topic": "メモリ",
-   "companies": [
-    "TSM"
-   ],
-   "seen": "2026-12-21T14:00:00Z",
-   "others": []
-  },
-  {
-   "title": "China's HBM Restrictions Weren't Enough For The U.S. As It Now Targets Its Rival's In-House DRAM Goals With Stricter Controls On TSV & Hybrid Bonding Tools",
-   "url": "https://wccftech.com/us-targets-china-dram-tsv-hybrid-bonding-tools/",
-   "source": "Wccftech",
-   "lang": "en",
-   "topic": "規制・政策",
-   "companies": [],
-   "seen": "2026-12-21T14:00:00Z",
-   "others": []
-  },
-  {
-   "title": "Stocks with big moves premarket Monday: CoreWeave, Anthropic, Nike & more",
-   "url": "https://www.cnbc.com/2026/12/21/stocks-with-big-moves-premarket-monday-coreweave-anthropic-nike-more.html",
-   "source": "CNBC",
-   "lang": "en",
-   "topic": "株価・決算",
-   "companies": [
-    "ANT",
-    "CRWV"
-   ],
-   "seen": "2026-12-21T14:15:00Z",
-   "others": []
-  },
-  {
-   "title": "Monday big Wall Street calls from stocks like Nvidia",
-   "url": "https://www.cnbc.com/2026/12/21/monday-big-wall-street-calls-from-stocks-like-nvidia.html",
-   "source": "CNBC",
-   "lang": "en",
-   "topic": "株価・決算",
-   "companies": [
-    "NVDA"
-   ],
-   "seen": "2026-12-21T14:15:00Z",
-   "others": []
-  },
-  {
-   "title": "I Saw the Wacky Huawei AI Machine Taking on Nvidia. It Just Might (Eventually) Work",
-   "url": "https://www.wired.com/story/huaweis-plan-to-beat-nvidia-atlas-950/",
-   "source": "WIRED",
-   "lang": "en",
-   "topic": "製品・企業",
-   "companies": [
-    "NVDA"
-   ],
-   "seen": "2026-12-21T14:30:00Z",
-   "others": []
-  },
-  {
-   "title": "Why People Hate Data Centers This Time Around",
-   "url": "https://www.wired.com/story/expired-tired-wired-why-people-hate-data-centers/",
-   "source": "WIRED",
-   "lang": "en",
-   "topic": "データセンター・電力",
-   "companies": [],
-   "seen": "2026-12-21T14:30:00Z",
-   "others": []
-  },
   {
    "title": "SB Energy offers Ohio neighbors payments for silence on giant data center",
    "url": "https://asia.nikkei.com/business/softbank/sb-energy-offers-ohio-neighbors-payments-for-silence-on-giant-data-center",
@@ -4634,7 +4565,41 @@
    "companies": [],
    "seen": "2026-12-28T12:00:00Z",
    "others": []
+  },
+  {
+   "title": "米株先物下落、キューバ攻撃と半導体の対中輸出規制でリスク回避",
+   "url": "https://www.newsweekjapan.jp/articles/-/344639",
+   "source": "ニューズウィーク日本版",
+   "lang": "ja",
+   "topic": "規制・政策",
+   "companies": [],
+   "seen": "2026-12-28T13:45:00Z",
+   "others": []
+  },
+  {
+   "title": "Stock Market Today: Dow Falls After Trump's 'Precision Strike' On Cuba; Nvidia Stock Tumbles",
+   "url": "https://www.investors.com:443/market-trend/stock-market-today/dow-jones-sp500-nasdaq-trump-strike-cuba-nvidia-stock-nvda/",
+   "source": "Investor's Business Daily",
+   "lang": "en",
+   "topic": "規制・政策",
+   "companies": [
+    "NVDA"
+   ],
+   "seen": "2026-12-28T14:45:00Z",
+   "others": []
+  },
+  {
+   "title": "S&P 500: 3 Stocks Vault Past Nvidia To Be World's Top Dogs",
+   "url": "https://www.investors.com/etfs-and-funds/sectors/sp-500-stocks-vault-past-nvidia-to-be-worlds-top-dogs/",
+   "source": "Investor's Business Daily",
+   "lang": "en",
+   "topic": "株価・決算",
+   "companies": [
+    "NVDA"
+   ],
+   "seen": "2026-12-28T14:45:00Z",
+   "others": []
   }
  ],
- "generated_at": "2026-12-28T13:39:41Z"
+ "generated_at": "2026-12-28T14:37:07Z"
 }

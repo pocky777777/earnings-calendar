@@ -1,0 +1,117 @@
+{
+ "date": "2026-12-28",
+ "items": [
+  {
+   "title": "Trump could hike tariffs on Canadian vehicles and auto parts Jan. 1",
+   "url": "https://www.cnbc.com/2026/12/28/trump-canada-auto-tariffs-jan-1.html",
+   "source": "CNBC",
+   "lang": "en",
+   "topic": "関税・規制・税金",
+   "companies": [],
+   "seen": "2026-12-28T13:45:00Z",
+   "others": []
+  },
+  {
+   "title": "Korea-Ecuador FTA comes with a catch for carmakers",
+   "url": "https://www.koreaherald.com/article/10981877",
+   "source": "The Korea Herald",
+   "lang": "en",
+   "topic": "メーカー・部品",
+   "companies": [],
+   "seen": "2026-12-28T07:15:00Z",
+   "others": []
+  },
+  {
+   "title": "China's Geely completes 72-satellite network, taking a different route to commercializing space connectivity",
+   "url": "https://www.digitimes.com/news/a20261228VL205/commercial-geely-satellite-communications-market-manufacturing.html",
+   "source": "DIGITIMES",
+   "lang": "en",
+   "topic": "製品・企業",
+   "companies": [
+    "0175.HK"
+   ],
+   "seen": "2026-12-28T06:45:00Z",
+   "others": [],
+   "ja": "中国の吉利、72基の衛星網を完成 衛星通信の商用化で異なる道",
+   "imp": 2
+  },
+  {
+   "title": "Tesla Cybercab design locked in, suppliers eye higher content value than Model 3/Y",
+   "url": "https://www.digitimes.com/news/a20261228PD205/tesla-design-ceo-elon-musk-robotaxi.html",
+   "source": "DIGITIMES",
+   "lang": "en",
+   "topic": "電気自動車・ハイブリッド",
+   "companies": [
+    "TSLA"
+   ],
+   "seen": "2026-12-28T02:45:00Z",
+   "others": [],
+   "ja": "テスラのサイバーキャブ、設計が固まる 部品会社は1台あたりの採用額がモデル3/Yを上回ると期待",
+   "imp": 2
+  },
+  {
+   "title": "中国の自動車大手、衛星72基からなる独自通信網を構築 携帯圏外の車や船をつなぐ",
+   "url": "https://japan.cnet.com/article/35257080/",
+   "source": "CNET Japan",
+   "lang": "ja",
+   "topic": "メーカー・部品",
+   "companies": [],
+   "seen": "2026-12-28T01:00:00Z",
+   "others": []
+  }
+ ],
+ "digest": {
+  "updated_at": "2026-12-28T14:30:00Z",
+  "points": [
+   {
+    "title": "自動車税は「車の重さ」で決まる方式へ。2028年10月から",
+    "body": "2026年12月18日に決まった税制の大綱に、自動車税の見直しが入りました。エンジンの大きさではなく、重さで税額を決めます。2028年10月以降に登録する新しい車が対象です。電気自動車の重量税の上乗せは、先に2028年5月に始まります。",
+    "companies": [
+     "7203",
+     "7267",
+     "7201"
+    ],
+    "links": [
+     {
+      "source": "くるまのニュース",
+      "url": "https://kuruma-news.jp/post/1160131"
+     }
+    ]
+   },
+   {
+    "title": "トヨタ・ホンダ・日産、米国に合わせて約95億ドルを投資",
+    "body": "日本の3社が、米国の工場などに合わせて約95億ドルを投じる計画です。日本からの車には15%の関税がかかっていて、米国でつくる車を増やすと関税の負担が減ります。",
+    "companies": [
+     "7203",
+     "7267",
+     "7201"
+    ],
+    "links": [
+     {
+      "source": "ニュースイッチ",
+      "url": "https://newswitch.jp/p/51095"
+     },
+     {
+      "source": "ジェトロ",
+      "url": "https://www.jetro.go.jp/ext_images/world/us_tariff/pdf/00_20261221.pdf"
+     }
+    ]
+   },
+   {
+    "title": "欧州議会、2035年のエンジン車の禁止をゆるめる案を可決",
+    "body": "欧州議会は12月15日、2035年から新車の排ガスを100%減らす決まりを、95%に下げる案を可決しました。エンジンを積んだ車を、その後も一部売れるようになります。次は加盟国との話し合いで、まだ決まってはいません。",
+    "companies": [
+     "VOW3.DE",
+     "BMW.DE",
+     "RNO.PA"
+    ],
+    "links": [
+     {
+      "source": "electrive",
+      "url": "https://electrive.com/2026/12/15/eu-parliament-to-permit-new-combustion-engine-vehicles-post-2035"
+     }
+    ]
+   }
+  ]
+ }
+}

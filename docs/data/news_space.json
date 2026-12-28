@@ -1,31 +1,9 @@
 {
  "cursor": {
-  "en": "2026-12-28T13:45:00Z",
-  "ja": "2026-12-28T13:30:00Z"
+  "en": "2026-12-28T14:45:00Z",
+  "ja": "2026-12-28T14:30:00Z"
  },
  "items": [
-  {
-   "title": "「スターシップ」で月旅行、もう予約できる？ スペースXが描く個室付き7日間の旅",
-   "url": "https://japan.cnet.com/article/35256741/",
-   "source": "CNET Japan",
-   "lang": "ja",
-   "topic": "ロケット・打ち上げ",
-   "companies": [
-    "SPCX"
-   ],
-   "seen": "2026-12-21T13:45:00Z",
-   "others": []
-  },
-  {
-   "title": "中国副首相、安保3文書改定に言及 関西財界訪中団が何立峰副首相と会談",
-   "url": "https://www.sankei.com/article/20261221-IGKWW7LREJKGJCRQT74H5UMZUQ/",
-   "source": "産経新聞",
-   "lang": "ja",
-   "topic": "防衛費・政策",
-   "companies": [],
-   "seen": "2026-12-21T14:15:00Z",
-   "others": []
-  },
   {
    "title": "Elon Musk and SpaceX donate shares worth billions to 'Trump accounts' for children",
    "url": "https://www.theguardian.com/us-news/2026/dec/21/spacex-elon-musk-trump-accounts-share-donation",
@@ -1291,7 +1269,29 @@
    "companies": [],
    "seen": "2026-12-28T12:45:00Z",
    "others": []
+  },
+  {
+   "title": "New Formosat-8 satellite heading to U.S.; eyes February launch",
+   "url": "https://focustaiwan.tw:443/sci-tech/202612280017",
+   "source": "Focus Taiwan",
+   "lang": "en",
+   "topic": "ロケット・打ち上げ",
+   "companies": [],
+   "seen": "2026-12-28T14:00:00Z",
+   "others": []
+  },
+  {
+   "title": "Trump's U.S. Cuba Strikes Give Modest Lift To Lockheed Martin, Defense Stocks",
+   "url": "https://www.investors.com:443/news/trump-u-s-cuba-strikes-give-modest-lift-to-lockheed-martin-defense-stocks/",
+   "source": "Investor's Business Daily",
+   "lang": "en",
+   "topic": "株価・決算",
+   "companies": [
+    "LMT"
+   ],
+   "seen": "2026-12-28T14:45:00Z",
+   "others": []
   }
  ],
- "generated_at": "2026-12-28T13:40:06Z"
+ "generated_at": "2026-12-28T14:37:29Z"
 }
