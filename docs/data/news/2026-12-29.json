@@ -1,0 +1,114 @@
+{
+ "date": "2026-12-29",
+ "items": [
+  {
+   "title": "Stocks falter on chip woes; attack on Cuba lifts dollar",
+   "url": "https://www.taipeitimes.com/News/biz/archives/2026/12/29/2003870239",
+   "source": "Taipei Times",
+   "lang": "en",
+   "topic": "株価・決算",
+   "companies": [],
+   "seen": "2026-12-28T17:00:00Z",
+   "others": []
+  },
+  {
+   "title": "Huawei's patent suggests a sanctions-swerving path to 1.4nm-class chip interconnects without EUV — even dry DUV scanners could theoretically do the job, though overlay limits and yields loom large",
+   "url": "https://www.tomshardware.com/tech-industry/semiconductors/huaweis-patent-suggests-a-sanctions-swerving-path-to-1-4nm-class-chip-interconnects-without-euv-even-dry-duv-scanners-could-theoretically-do-the-job-though-overlay-limits-and-yields-loom-large",
+   "source": "Tom's Hardware",
+   "lang": "en",
+   "topic": "規制・政策",
+   "companies": [],
+   "seen": "2026-12-28T16:15:00Z",
+   "others": []
+  },
+  {
+   "title": "Mexico's AI server exports surpass vehicles for the first time as US shipments surge over 30% — exports to US hit record highs as Mexico doubles down on server assembly",
+   "url": "https://www.tomshardware.com/tech-industry/manufacturing/mexicos-ai-server-exports-surpass-vehicles-for-the-first-time-as-us-shipments-surge-over-30-percent-exports-to-us-hit-record-highs-as-mexico-doubles-down-on-server-assembly",
+   "source": "Tom's Hardware",
+   "lang": "en",
+   "topic": "製品・企業",
+   "companies": [],
+   "seen": "2026-12-28T16:15:00Z",
+   "others": []
+  },
+  {
+   "title": "US data center permits jumped 83% to 2,080 in 2026, tracker says — nearly half were in Virginia, where the busiest county has paused votes on new projects",
+   "url": "https://www.tomshardware.com/tech-industry/data-centers/us-data-center-permits-jumped-83-percent-to-2-080-in-2026-tracker-says-nearly-half-were-in-virginia-where-the-busiest-county-has-paused-votes-on-new-projects",
+   "source": "Tom's Hardware",
+   "lang": "en",
+   "topic": "データセンター・電力",
+   "companies": [],
+   "seen": "2026-12-28T16:15:00Z",
+   "others": []
+  },
+  {
+   "title": "Singapore charges former Nvidia customer Megaspeed over $162 million AI server smuggling conspiracy — embattled firm faces fines up to twice the alleged fraud proceeds",
+   "url": "https://www.tomshardware.com/tech-industry/big-tech/singapore-charges-former-nvidia-customer-megaspeed-over-usd162-million-ai-server-smuggling-conspiracy-embattled-firm-faces-fines-up-to-twice-the-alleged-fraud-proceeds",
+   "source": "Tom's Hardware",
+   "lang": "en",
+   "topic": "規制・政策",
+   "companies": [
+    "NVDA"
+   ],
+   "seen": "2026-12-28T16:15:00Z",
+   "others": []
+  },
+  {
+   "title": "SK hynix starts HBM4E mass production months ahead of Samsung's reported March target — 32GB stacks use eight DRAM dies instead of 12 as AI chipmakers chase supply",
+   "url": "https://www.tomshardware.com/pc-components/dram/sk-hynix-starts-hbm4e-mass-production-months-ahead-of-samsungs-reported-march-target-32gb-stacks-use-eight-dram-dies-instead-of-12-as-ai-chipmakers-chase-supply",
+   "source": "Tom's Hardware",
+   "lang": "en",
+   "topic": "メモリ",
+   "companies": [
+    "SKHY",
+    "005930.KS"
+   ],
+   "seen": "2026-12-28T16:15:00Z",
+   "others": []
+  },
+  {
+   "title": "Chip Stocks Fall Amid U.S.-China Trade Tensions",
+   "url": "https://www.investors.com/news/technology/chip-stocks-us-china-trade-tensions-export-curbs-cuba-attacks/",
+   "source": "Investor's Business Daily",
+   "lang": "en",
+   "topic": "株価・決算",
+   "companies": [],
+   "seen": "2026-12-28T16:00:00Z",
+   "others": []
+  },
+  {
+   "title": "Singapore data centres and Nvidia chips explained",
+   "url": "https://www.straitstimes.com/tech/why-98-of-nvidia-chips-booked-here-never-land-in-spore-and-what-its-data-centres-do-instead",
+   "source": "The Straits Times",
+   "lang": "en",
+   "topic": "データセンター・電力",
+   "companies": [
+    "NVDA"
+   ],
+   "seen": "2026-12-28T15:30:00Z",
+   "others": []
+  },
+  {
+   "title": "Wall Street opens lower as China chip curbs, Cuba strikes weigh",
+   "url": "https://www.businesstimes.com.sg/companies-markets/capital-markets-currencies/wall-street-opens-lower-china-chip-curbs-cuba-strikes-weigh",
+   "source": "The Business Times",
+   "lang": "en",
+   "topic": "規制・政策",
+   "companies": [],
+   "seen": "2026-12-28T15:30:00Z",
+   "others": []
+  },
+  {
+   "title": "NVIDIA's Pretraining Researcher George Grigorev Reveals A 2T Parameter Nemotron AI Model Is Currently In Development, Slated To Launch In 2027",
+   "url": "https://wccftech.com/nvidia-2t-parameter-nemotron-model-2027-launch/",
+   "source": "Wccftech",
+   "lang": "en",
+   "topic": "製品・企業",
+   "companies": [
+    "NVDA"
+   ],
+   "seen": "2026-12-28T15:30:00Z",
+   "others": []
+  }
+ ]
+}

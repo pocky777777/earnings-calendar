@@ -1,7 +1,7 @@
 {
  "cursor": {
-  "en": "2026-12-28T14:45:00Z",
-  "ja": "2026-12-28T14:30:00Z"
+  "en": "2026-12-28T17:00:00Z",
+  "ja": "2026-12-28T16:45:00Z"
  },
  "items": [
   {
@@ -290,7 +290,19 @@
    "companies": [],
    "seen": "2026-12-28T11:15:00Z",
    "others": []
+  },
+  {
+   "title": "SpaceX Nears Breakout. Elon Musk Ups Donations To Trump Accounts",
+   "url": "https://www.investors.com/news/spacex-elon-musk-trump-accounts-anthropic/",
+   "source": "Investor's Business Daily",
+   "lang": "en",
+   "topic": "関税・政策",
+   "companies": [
+    "SPCX"
+   ],
+   "seen": "2026-12-28T16:00:00Z",
+   "others": []
   }
  ],
- "generated_at": "2026-12-28T14:37:15Z"
+ "generated_at": "2026-12-28T16:51:13Z"
 }
