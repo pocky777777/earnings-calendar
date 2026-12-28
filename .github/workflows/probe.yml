@@ -2,16 +2,7 @@ name: probe-yutai3
 on: { push: { branches: [probe-yutai3], paths: ["scripts/probe_*.py"] } }
 permissions: { contents: write }
 jobs:
-  l:
-    runs-on: ubuntu-latest
-    steps:
-      - uses: actions/checkout@v4
-      - uses: actions/setup-python@v5
-        with: { python-version: "3.12" }
-      - run: pip install -q requests && python -m scripts.probe_list
-      - run: git config user.name bot; git config user.email bot@users.noreply.github.com; git add -f out; git commit -qm list; git push -q origin HEAD:probe-yutai3
   p:
-    needs: l
     runs-on: ubuntu-latest
     timeout-minutes: 175
     strategy: { fail-fast: false, matrix: { n: [0,1,2,3,4,5,6,7,8,9,10,11,12,13,14,15] } }
@@ -22,7 +13,7 @@ jobs:
         with: { python-version: "3.12" }
       - run: pip install -q -r requirements.txt && python -m playwright install --with-deps chromium && sudo apt-get install -yq poppler-utils > /dev/null
       - run: |
-          for k in 0 1 2 3; do timeout 9000 python -m scripts.probe_y3 $(( ${{ matrix.n }} * 4 + k ))/64 & done; wait || true
+          for k in 0 1 2 3; do timeout 9000 python -m scripts.probe_y4 $(( ${{ matrix.n }} * 4 + k ))/64 & done; wait || true
       - run: |
           git config user.name bot; git config user.email bot@users.noreply.github.com
           git add -f out; git commit -qm "out ${{ matrix.n }}" || exit 0
