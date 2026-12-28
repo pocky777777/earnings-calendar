@@ -28381,5 +28381,89 @@
     "url": "https://finance.yahoo.com/"
    }
   ]
+ },
+ "machine": {
+  "updated": "2026-12-28",
+  "items": [],
+  "sources": [
+   {
+    "name": "アマダの4〜9月期（MONOist）",
+    "url": "https://monoist.itmedia.co.jp/mn/articles/2611/13/news066.html"
+   },
+   {
+    "name": "シマノの1〜9月期（業界ダイジェスト）",
+    "url": "https://www.gyokaidigest.com/companies/shimano/report/2026-Q3"
+   },
+   {
+    "name": "スズキの4〜9月期（株探）",
+    "url": "https://s.kabutan.jp/news/k202611100048/"
+   },
+   {
+    "name": "アシックスの1〜9月期（FashionUnited）",
+    "url": "https://fashionunited.com/news/business/asics-posts-strong-revenue-and-profit-growth-in-first-nine-months-of-2026/2026111375739"
+   },
+   {
+    "name": "アシックスの中期計画（FASHIONSNAP）",
+    "url": "https://www.fashionsnap.com/article/2026-11-13/asics-2029-sales-target/"
+   },
+   {
+    "name": "マキタの4〜9月期（株探）",
+    "url": "https://s.kabutan.jp/stocks/6586/finance/"
+   },
+   {
+    "name": "横河電機の4〜9月期（株探）",
+    "url": "https://s.kabutan.jp/stocks/6841/finance/"
+   },
+   {
+    "name": "ハネウェルの7〜9月期（会社の発表）",
+    "url": "https://investingnews.com/honeywell-technologies-reports-third-quarter-results-raises-full-year-2026-outlook/"
+   },
+   {
+    "name": "デッカーズの7〜9月期（会社の発表）",
+    "url": "https://finviz.com/news/406824/deckers-brands-reports-second-quarter-fiscal-year-2027-financial-results"
+   },
+   {
+    "name": "株価の動き（Yahoo Finance）",
+    "url": "https://finance.yahoo.com/"
+   }
+  ]
+ },
+ "service": {
+  "updated": "2026-12-28",
+  "items": [],
+  "sources": [
+   {
+    "name": "カーブスの2026年8月期（ログミーファイナンス）",
+    "url": "https://finance.logmi.jp/articles/386020"
+   },
+   {
+    "name": "マンパワーグループの7〜9月期（会社の発表）",
+    "url": "https://finviz.com/news/402898/manpowergroup-reports-3rd-quarter-2026-results"
+   },
+   {
+    "name": "メイテックの4〜9月期（株探）",
+    "url": "https://s.kabutan.jp/stocks/9744/finance/"
+   },
+   {
+    "name": "日本M&Aセンターの4〜9月期（株探）",
+    "url": "https://s.kabutan.jp/stocks/2127/finance/"
+   },
+   {
+    "name": "ダスキンの4〜9月期（株探）",
+    "url": "https://s.kabutan.jp/stocks/4665/finance/"
+   },
+   {
+    "name": "USSの4〜9月期（株探）",
+    "url": "https://s.kabutan.jp/stocks/4732/finance/"
+   },
+   {
+    "name": "シンタスの9〜11月期（会社の発表）",
+    "url": "https://finviz.com/news/434724/cintas-corporation-announces-fiscal-2027-second-quarter-results"
+   },
+   {
+    "name": "株価の動き（Yahoo Finance）",
+    "url": "https://finance.yahoo.com/"
+   }
+  ]
  }
 }

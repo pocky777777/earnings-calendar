@@ -435,3 +435,47 @@ def test_water_news_rules():
     assert pick("PFASの水質基準、2026年度から義務に 水道事業者の検査")
     assert pick("City issues boil-water notice after water main break", "en") is None
     assert pick("ニトリ、都心の小型店を2倍に") is None
+
+
+def test_machine_news_rules():
+    from scraper.news import Rules, load_config
+    r = Rules(load_config(), "machine")
+    pick = lambda t, lang="ja": r.pick(lang, "nikkei.com" if lang == "ja" else "reuters.com", "https://example.com/a", t)
+    got = pick("工作機械受注、11月は46%増 アマダは予想を引き上げ")
+    assert got["topic"] == "受注・設備投資" and "6113" in got["companies"]
+    assert pick("自動車部品各社、米関税の影響を価格に転嫁")["topic"] == "関税・政策"
+    assert "7936" in pick("アシックス、1〜9月期は37%営業増益 株価は急落")["companies"]
+    assert pick("Honeywell raises full-year profit outlook", "en")["companies"] == ["HON"]
+    assert pick("マツダの新型SUVに試乗 内装を確認") is None
+    assert pick("アシックスのスニーカーおすすめ10選") is None
+    assert pick("Ferrari wins Formula One Grand Prix", "en") is None
+    assert pick("ニトリ、都心の小型店を2倍に") is None
+
+
+def test_service_news_rules():
+    from scraper.news import Rules, load_config
+    r = Rules(load_config(), "service")
+    pick = lambda t, lang="ja": r.pick(lang, "nikkei.com" if lang == "ja" else "reuters.com", "https://example.com/a", t)
+    assert pick("有効求人倍率、11月は1.18倍 前月から横ばい")["topic"] == "雇用の統計"
+    got = pick("早稲田アカデミー、学習塾の生徒が増え最高益")
+    assert "4718" in got["companies"]
+    got = pick("FTC sues to block Cintas acquisition of UniFirst", "en")
+    assert got["topic"] == "買収・再編" and got["companies"] == ["CTAS"]
+    assert pick("ManpowerGroup profit rises as staffing demand improves", "en")["companies"] == ["MAN"]
+    assert pick("学習塾の講師を盗撮の疑いで逮捕") is None
+    assert pick("元首相の葬儀に3000人 ") is None
+    assert pick("ニトリ、都心の小型店を2倍に") is None
+
+
+def test_calendar_data_is_a_light_copy(tmp_path):
+    from scraper.pages import web_files
+    (tmp_path / "data").mkdir()
+    data = {"generated_at": "x", "companies": [{"id": "A", "name": "a", "ir_url": "https://a/", "manual": True}],
+            "events": [{"company": "A", "date": "2026-01-05", "time": None, "status": "done", "source": "https://a/", "checked_at": "y"},
+                       {"company": "A", "date": "2026-04-05", "status": "confirmed", "source": "https://b/"}]}
+    web_files(data, {"A|2026-01-05": {"company": "A", "change": 0.1, "eps": None}}, tmp_path)
+    cal = json.loads((tmp_path / "data" / "cal.json").read_text(encoding="utf-8"))
+    assert cal["companies"] == [{"id": "A", "name": "a", "ir_url": "https://a/"}]
+    assert cal["events"] == [{"company": "A", "date": "2026-01-05", "status": "done"},
+                             {"company": "A", "date": "2026-04-05", "status": "confirmed", "source": "https://b/"}]
+    assert json.loads((tmp_path / "data" / "cal_results.json").read_text(encoding="utf-8"))["results"] == {"A|2026-01-05": {"change": 0.1}}

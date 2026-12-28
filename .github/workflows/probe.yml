@@ -1,0 +1,17 @@
+name: probe-fixend
+on: { push: { branches: [probe-fixend], paths: ["probe/*.py"] } }
+permissions: { contents: write }
+jobs:
+  p:
+    runs-on: ubuntu-latest
+    timeout-minutes: 60
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with: { python-version: "3.12" }
+      - run: pip install -q -r requirements.txt && (which pdftotext || sudo apt-get install -yq poppler-utils)
+      - run: PYTHONPATH=. python probe/fixend.py
+      - run: |
+          git config user.name x; git config user.email x@users.noreply.github.com
+          rm -f probe/cfg.json; git checkout -q -- companies.json docs; git add probe; git commit -qm "fixend" || exit 0
+          for i in 1 2 3 4 5 6 7 8 9 10 11 12; do git pull -q --rebase origin probe-fixend && git push -q origin HEAD:probe-fixend && exit 0; sleep $((RANDOM % 8 + 2)); done
