@@ -8,7 +8,7 @@ n,k=int(sys.argv[1]),int(sys.argv[2])
 cfg=json.loads(Path('companies.json').read_text()); old=set(json.loads(Path('probe/old.json').read_text()))
 tr=[c for c in cfg['companies'] if c['id'] not in old][n::k]; ids={c['id'] for c in tr}
 full=json.loads(Path('docs/data/earnings.json').read_text())
-cf=update.ROOT/'probe/cfg.json'; df=update.ROOT/f'probe/data_{n}.json'
+cf=update.ROOT/f'probe/cfg_{n}.json'; df=update.ROOT/f'probe/data_{n}.json'
 cf.write_text(json.dumps({**cfg,'companies':tr})); df.write_text(json.dumps({'events':[e for e in full['events'] if e['company'] in ids],'status':{}}))
 update.CONFIG=cf; update.DATA=df
 update.run()

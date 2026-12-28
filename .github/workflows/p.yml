@@ -1,5 +1,5 @@
-name: probe-ind24c
-on: { push: { branches: [probe-ind24c], paths: ["probe/*.py"] } }
+name: probe-ind24d
+on: { push: { branches: [probe-ind24d], paths: ["probe/*.py"] } }
 permissions: { contents: write }
 jobs:
   p:
@@ -21,5 +21,5 @@ jobs:
         run: python probe/photo.py
       - run: |
           git config user.name x; git config user.email x@users.noreply.github.com
-          git checkout -q -- companies.json docs; git add probe; git commit -qm "c ${{ matrix.n }}" || exit 0
-          for i in 1 2 3 4 5 6 7 8 9 10; do git pull -q --rebase origin probe-ind24c && git push -q origin HEAD:probe-ind24c && exit 0; sleep $((RANDOM % 8 + 2)); done
+          git checkout -q -- companies.json docs; rm -f probe/cfg_*.json; git add probe; git commit -qm "c ${{ matrix.n }}" || exit 0
+          for i in 1 2 3 4 5 6 7 8 9 10; do git pull -q --rebase origin probe-ind24d && git push -q origin HEAD:probe-ind24d && exit 0; sleep $((RANDOM % 8 + 2)); done
