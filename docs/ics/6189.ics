@@ -1,0 +1,16 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//hitokuchi-kessan//earnings-calendar//JA
+CALSCALE:GREGORIAN
+X-WR-CALNAME:グローバルキッズCOMPANYの決算予定
+X-WR-TIMEZONE:Asia/Tokyo
+REFRESH-INTERVAL;VALUE=DURATION:PT12H
+BEGIN:VEVENT
+UID:sv-dbs@hitokuchi-kessan
+DTSTAMP:20261228T133759Z
+DTSTART;VALUE=DATE:20261225
+DTEND;VALUE=DATE:20261226
+SUMMARY:予算・政策：グローバルキッズCOMPANY 子どもを守る新しい法律［終了］
+URL:https://hitokuchi-kessan.com/service-pipeline.html#sv-dbs
+END:VEVENT
+END:VCALENDAR

@@ -6592,6 +6592,408 @@
    "source_name": "米議会調査局",
    "source": "https://www.everycrsreport.com/files/2026-06-23_R49007_1cb70f69691fce50917aea54370b14a169211ab3.html",
    "checked": "2026-12-26"
+  },
+  {
+   "id": "mk-order2701",
+   "industry": "machine",
+   "companies": [
+    "6954",
+    "6103",
+    "6135",
+    "6101",
+    "6113"
+   ],
+   "kind": "stats",
+   "title": "機械受注統計（11月分）",
+   "short": "機械受注 11月分",
+   "note": "工場や会社が機械を買う注文の合計です。半年ほど先の設備の投資の先回りの数字とされます。",
+   "date": "2027-01-18",
+   "time": "08:50",
+   "tz": "Asia/Tokyo",
+   "source_name": "政府統計の公表予定",
+   "source": "https://www.e-stat.go.jp/release-calendar/detail/00100401/202701180850",
+   "checked": "2026-12-28"
+  },
+  {
+   "id": "mk-order2702",
+   "industry": "machine",
+   "companies": [
+    "6954",
+    "6103",
+    "6135",
+    "6101",
+    "6113"
+   ],
+   "kind": "stats",
+   "title": "機械受注統計（12月分）",
+   "short": "機械受注 12月分",
+   "note": "工場や会社が機械を買う注文の合計です。半年ほど先の設備の投資の先回りの数字とされます。",
+   "date": "2027-02-18",
+   "time": "08:50",
+   "tz": "Asia/Tokyo",
+   "source_name": "政府統計の公表予定",
+   "source": "https://www.e-stat.go.jp/release-calendar/detail/00100401/202702180850",
+   "checked": "2026-12-28"
+  },
+  {
+   "id": "mk-order2703",
+   "industry": "machine",
+   "companies": [
+    "6954",
+    "6103",
+    "6135",
+    "6101",
+    "6113"
+   ],
+   "kind": "stats",
+   "title": "機械受注統計（1月分）",
+   "short": "機械受注 1月分",
+   "note": "工場や会社が機械を買う注文の合計です。半年ほど先の設備の投資の先回りの数字とされます。",
+   "date": "2027-03-18",
+   "time": "08:50",
+   "tz": "Asia/Tokyo",
+   "source_name": "政府統計の公表予定",
+   "source": "https://www.e-stat.go.jp/release-calendar/detail/00100401/202703180850",
+   "checked": "2026-12-28"
+  },
+  {
+   "id": "mk-order2704",
+   "industry": "machine",
+   "companies": [
+    "6954",
+    "6103",
+    "6135",
+    "6101",
+    "6113"
+   ],
+   "kind": "stats",
+   "title": "機械受注統計（2月分）",
+   "short": "機械受注 2月分",
+   "note": "工場や会社が機械を買う注文の合計です。半年ほど先の設備の投資の先回りの数字とされます。",
+   "date": "2027-04-14",
+   "time": "08:50",
+   "tz": "Asia/Tokyo",
+   "source_name": "政府統計の公表予定",
+   "source": "https://www.e-stat.go.jp/release-calendar/detail/00100401/202704140850",
+   "checked": "2026-12-28"
+  },
+  {
+   "id": "mk-tool-jan",
+   "industry": "machine",
+   "companies": [
+    "6954",
+    "6103",
+    "6135",
+    "6101",
+    "6113",
+    "6136"
+   ],
+   "kind": "stats",
+   "title": "工作機械の受注（12月分と2026年の合計、速報）",
+   "short": "工作機械の受注",
+   "note": "2026年は11月までで2兆739億円と、1年の見通しの2兆円を先に超えました。年の合計と、2027年の見通しが注目されます。",
+   "approx": "1月中旬（例年）",
+   "from": "2027-01-08",
+   "to": "2027-01-20",
+   "source_name": "ニュースイッチ",
+   "source": "https://newswitch.jp/p/51053",
+   "checked": "2026-12-28"
+  },
+  {
+   "id": "mk-ustr301",
+   "industry": "machine",
+   "companies": [
+    "6586",
+    "6113",
+    "6301",
+    "7012",
+    "6954"
+   ],
+   "kind": "policy",
+   "title": "米国の「作りすぎ」への関税の案、公聴会",
+   "short": "米国の関税の公聴会",
+   "note": "米国が、工業製品を作りすぎていると見る14の国と地域に関税をかける案です。日本は、ふつうの関税と合わせて15%の案が出ています。自動車など、ほかの関税がかかっている品は除かれます。",
+   "date": "2027-01-25",
+   "tz": "America/New_York",
+   "source_name": "DWT法律事務所",
+   "source": "https://www.dwt.com/insights/2026/12/ustr-proposes-section-301-excess-capacity-tariffs",
+   "checked": "2026-12-28"
+  },
+  {
+   "id": "mk-onitsuka",
+   "industry": "machine",
+   "companies": [
+    "7936"
+   ],
+   "kind": "plan",
+   "title": "アシックス、オニツカタイガーを別の会社に分ける",
+   "short": "オニツカタイガーの分社化",
+   "note": "100%子会社の「OT GROUP」に事業を移します。上場する会社はアシックスのままです。",
+   "date": "2027-01-01",
+   "tz": "Asia/Tokyo",
+   "source_name": "FASHIONSNAP",
+   "source": "https://www.fashionsnap.com/article/2026-06-10/asics-onitsuka-tiger-split-up/",
+   "checked": "2026-12-28"
+  },
+  {
+   "id": "mk-hannover",
+   "industry": "machine",
+   "companies": [
+    "SIE.DE",
+    "ABB",
+    "6954",
+    "6645",
+    "6841"
+   ],
+   "kind": "event",
+   "title": "ハノーバー・メッセ 2027（ドイツ）",
+   "short": "ハノーバー・メッセ",
+   "note": "工場の自動化とエネルギーの、世界で最大級の見本市です。",
+   "date": "2027-04-05",
+   "date_end": "2027-04-08",
+   "tz": "Europe/Berlin",
+   "source_name": "ハノーバー市の観光案内",
+   "source": "https://www.visit-hannover.com/en/Messen-Kongresse/Messestadt-Hannover/Messekalender-Hannover/HANNOVER-MESSE/HANNOVER-MESSE-2027",
+   "checked": "2026-12-28"
+  },
+  {
+   "id": "mk-mect",
+   "industry": "machine",
+   "companies": [
+    "6113",
+    "6103",
+    "6135",
+    "6101",
+    "6136"
+   ],
+   "kind": "event",
+   "title": "工作機械の見本市「MECT2027」（名古屋）",
+   "short": "MECT2027",
+   "note": "2年に1度、名古屋で開かれる工作機械と工場の設備の見本市です。",
+   "date": "2027-10-20",
+   "date_end": "2027-10-23",
+   "tz": "Asia/Tokyo",
+   "source_name": "MECT2027の案内",
+   "source": "https://mect-japan.com/2027/exhibitor/assets/img/application/2027_pamphlet.pdf",
+   "checked": "2026-12-28"
+  },
+  {
+   "id": "mk-jms",
+   "industry": "machine",
+   "companies": [
+    "7269",
+    "7261",
+    "7211",
+    "7203",
+    "7267"
+   ],
+   "kind": "event",
+   "title": "ジャパンモビリティショー2027（東京）",
+   "short": "ジャパンモビリティショー",
+   "note": "国内と海外の自動車メーカーと部品の会社が、新しい車と技術を見せる催しです。",
+   "date": "2027-10-28",
+   "date_end": "2027-11-07",
+   "tz": "Asia/Tokyo",
+   "source_name": "ジャパンモビリティショー",
+   "source": "https://www.japan-mobility-show.com/en",
+   "checked": "2026-12-28"
+  },
+  {
+   "id": "sv-us2701",
+   "industry": "service",
+   "companies": [
+    "MAN",
+    "RHI",
+    "2181",
+    "6098"
+   ],
+   "kind": "stats",
+   "title": "米国の雇用統計（12月分）",
+   "short": "米雇用統計 12月分",
+   "note": "米国で働く人の増え方と失業率が分かります。派遣で働く人の数も出るので、人材会社の景気の目安になります。",
+   "date": "2027-01-08",
+   "time": "08:30",
+   "tz": "America/New_York",
+   "source_name": "米労働統計局",
+   "source": "https://www.bls.gov/schedule/news_release/empsit.htm?id=4127",
+   "checked": "2026-12-28"
+  },
+  {
+   "id": "sv-us2702",
+   "industry": "service",
+   "companies": [
+    "MAN",
+    "RHI",
+    "2181",
+    "6098"
+   ],
+   "kind": "stats",
+   "title": "米国の雇用統計（1月分）",
+   "short": "米雇用統計 1月分",
+   "note": "米国で働く人の増え方と失業率が分かります。派遣で働く人の数も出るので、人材会社の景気の目安になります。",
+   "date": "2027-02-05",
+   "time": "08:30",
+   "tz": "America/New_York",
+   "source_name": "米労働統計局",
+   "source": "https://www.bls.gov/schedule/news_release/empsit.htm?id=4127",
+   "checked": "2026-12-28"
+  },
+  {
+   "id": "sv-us2703",
+   "industry": "service",
+   "companies": [
+    "MAN",
+    "RHI",
+    "2181",
+    "6098"
+   ],
+   "kind": "stats",
+   "title": "米国の雇用統計（2月分）",
+   "short": "米雇用統計 2月分",
+   "note": "米国で働く人の増え方と失業率が分かります。派遣で働く人の数も出るので、人材会社の景気の目安になります。",
+   "date": "2027-03-05",
+   "time": "08:30",
+   "tz": "America/New_York",
+   "source_name": "米労働統計局",
+   "source": "https://www.bls.gov/schedule/news_release/empsit.htm?id=4127",
+   "checked": "2026-12-28"
+  },
+  {
+   "id": "sv-us2704",
+   "industry": "service",
+   "companies": [
+    "MAN",
+    "RHI",
+    "2181",
+    "6098"
+   ],
+   "kind": "stats",
+   "title": "米国の雇用統計（3月分）",
+   "short": "米雇用統計 3月分",
+   "note": "米国で働く人の増え方と失業率が分かります。派遣で働く人の数も出るので、人材会社の景気の目安になります。",
+   "date": "2027-04-02",
+   "time": "08:30",
+   "tz": "America/New_York",
+   "source_name": "米労働統計局",
+   "source": "https://www.bls.gov/schedule/news_release/empsit.htm?id=4127",
+   "checked": "2026-12-28"
+  },
+  {
+   "id": "sv-jobs-jp",
+   "industry": "service",
+   "companies": [
+    "2181",
+    "6098",
+    "2154",
+    "9744"
+   ],
+   "kind": "stats",
+   "title": "有効求人倍率と失業率（12月分）",
+   "short": "有効求人倍率 12月分",
+   "note": "仕事を探す人1人に、いくつ求人があるかの数字です。人材会社の仕事の量と関係があります。",
+   "date": "2027-01-29",
+   "time": "08:30",
+   "tz": "Asia/Tokyo",
+   "source_name": "政府統計の公表予定",
+   "source": "https://www.e-stat.go.jp/release-calendar/detail/00450222/202701290830",
+   "checked": "2026-12-28"
+  },
+  {
+   "id": "sv-kyotsu",
+   "industry": "service",
+   "companies": [
+    "9733",
+    "4718",
+    "4714",
+    "2179"
+   ],
+   "kind": "event",
+   "title": "大学入学共通テスト（1月16日・17日）",
+   "short": "大学入学共通テスト",
+   "note": "約50万人が受ける大学の入試です。学習塾は、受験が終わる2〜3月に合格の実績と次の生徒の数が分かります。",
+   "date": "2027-01-16",
+   "date_end": "2027-01-17",
+   "tz": "Asia/Tokyo",
+   "source_name": "リセマム",
+   "source": "https://resemom.jp/article/2026/05/20/86119.html",
+   "checked": "2026-12-28"
+  },
+  {
+   "id": "sv-ma-exam",
+   "industry": "service",
+   "companies": [
+    "2127",
+    "6196",
+    "6080",
+    "4792"
+   ],
+   "kind": "event",
+   "title": "中小企業のM&Aの新しい資格、初めての試験",
+   "short": "M&Aの資格試験",
+   "note": "会社の売買を手伝う人の、知識と倫理を確かめる試験です。トラブルが問題になり、国の主導で始まります。",
+   "date": "2027-01-28",
+   "date_end": "2027-01-30",
+   "tz": "Asia/Tokyo",
+   "source_name": "TAC",
+   "source": "https://www.tac-school.co.jp/kouza_manda/manda_sk_idx.html",
+   "checked": "2026-12-28"
+  },
+  {
+   "id": "sv-dbs",
+   "industry": "service",
+   "companies": [
+    "4718",
+    "9733",
+    "4714",
+    "2749",
+    "6189"
+   ],
+   "kind": "policy",
+   "title": "子どもと関わる仕事の人の性犯罪歴を確かめる法律が施行",
+   "short": "子どもを守る新しい法律",
+   "note": "「日本版DBS」と呼ばれます。学校や保育所には確認の義務があり、学習塾などは国の認定を受けた会社が行います。塾を選ぶ目安になる可能性があります。",
+   "date": "2026-12-25",
+   "tz": "Asia/Tokyo",
+   "result": "施行された。学習塾などの認定は、会社が国に申請して受ける",
+   "source_name": "柏市",
+   "source": "https://www.city.kashiwa.lg.jp/kodomoseisaku/koseibouhou.html",
+   "checked": "2026-12-28"
+  },
+  {
+   "id": "sv-ikusei",
+   "industry": "service",
+   "companies": [
+    "6070",
+    "2429",
+    "9332",
+    "2154"
+   ],
+   "kind": "policy",
+   "title": "技能実習に代わる「育成就労」の制度が始まる",
+   "short": "育成就労が始まる",
+   "note": "外国人が働きながら技能を身につける新しい制度です。条件を満たせば働く会社を変えられるようになります。製造や介護の人手と、人材会社の仕事に関わります。",
+   "date": "2027-04-01",
+   "tz": "Asia/Tokyo",
+   "source_name": "契約ウォッチ",
+   "source": "https://keiyaku-watch.jp/media/hourei/202704-nyukanhouginou/",
+   "checked": "2026-12-28"
+  },
+  {
+   "id": "sv-ctas-unf",
+   "industry": "service",
+   "companies": [
+    "CTAS"
+   ],
+   "kind": "deal",
+   "title": "シンタスとユニファーストの合併を止める裁判（米国）",
+   "short": "シンタスの買収の裁判",
+   "note": "制服の貸し出しの米国の1位と、最大の競争相手の合併です。米連邦取引委員会（FTC）が12月3日に、55億ドルの買収を止めるよう訴えました。シンタスは争う考えです。",
+   "approx": "2027年中（日程は未発表）",
+   "from": "2027-01-04",
+   "to": "2027-12-31",
+   "source_name": "米連邦取引委員会",
+   "source": "https://www.ftc.gov/node/339755",
+   "checked": "2026-12-28"
   }
  ]
 }

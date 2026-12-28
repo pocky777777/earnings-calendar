@@ -19,6 +19,7 @@ from __future__ import annotations
 import json
 import sys
 from calendar import monthrange
+from functools import cache
 from datetime import date, datetime, timedelta, timezone
 from pathlib import Path
 from statistics import median
@@ -166,6 +167,13 @@ def guess_when(div: dict[str, float]) -> list[str]:
         else:
             out.append(f"{ex.month}-{next((d for d in (10, 15, 20, 25) if d >= settle.day), 25)}")
     return sorted(set(out), key=lambda w: int(w.partition("-")[0]))
+
+
+@cache
+def fiscal_ends() -> dict[str, int]:
+    """会社ごとの決算の月（fiscal_end.json）。EDINET（金融庁）の提出者の一覧から作った。"""
+    d = load_plain(ROOT / "fiscal_end.json").get("months", {})
+    return {cid: int(m) for m, ids in d.items() for cid in ids.split()}
 
 
 def guess_end(when: list[str]) -> int:
@@ -358,7 +366,7 @@ def company_stats(cid: str, px: list, div: dict, hand: dict, auto: dict, today: 
     if not recent and cid not in hand:
         return None
     x = hand.get(cid, {})
-    end = int(x.get("end") or auto.get(cid, {}).get("end") or guess_end(guess_when(div)))
+    end = int(x.get("end") or auto.get(cid, {}).get("end") or fiscal_ends().get(cid) or guess_end(guess_when(div)))
     return stats(px, div, end, today, x.get("since", 0))
 
 

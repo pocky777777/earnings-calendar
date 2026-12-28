@@ -1,0 +1,56 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//hitokuchi-kessan//earnings-calendar//JA
+CALSCALE:GREGORIAN
+X-WR-CALNAME:ロバート・ハーフの決算予定
+X-WR-TIMEZONE:Asia/Tokyo
+REFRESH-INTERVAL;VALUE=DURATION:PT12H
+BEGIN:VEVENT
+UID:RHI-2026-10-22@hitokuchi-kessan
+DTSTAMP:20261228T133759Z
+DTSTART;VALUE=DATE:20261023
+DTEND;VALUE=DATE:20261024
+SUMMARY:ロバート・ハーフ（RHI）決算 5:00頃［発表済み］
+URL:https://hitokuchi-kessan.com/c/RHI.html
+END:VEVENT
+BEGIN:VEVENT
+UID:RHI-2027-01-28@hitokuchi-kessan
+DTSTAMP:20261228T133759Z
+DTSTART;VALUE=DATE:20270129
+DTEND;VALUE=DATE:20270130
+SUMMARY:ロバート・ハーフ（RHI）決算 6:00頃［予想］
+URL:https://hitokuchi-kessan.com/c/RHI.html
+END:VEVENT
+BEGIN:VEVENT
+UID:sv-us2701@hitokuchi-kessan
+DTSTAMP:20261228T133759Z
+DTSTART;VALUE=DATE:20270108
+DTEND;VALUE=DATE:20270109
+SUMMARY:経済の統計：ロバート・ハーフ 米雇用統計 12月分
+URL:https://hitokuchi-kessan.com/service-pipeline.html#sv-us2701
+END:VEVENT
+BEGIN:VEVENT
+UID:sv-us2702@hitokuchi-kessan
+DTSTAMP:20261228T133759Z
+DTSTART;VALUE=DATE:20270205
+DTEND;VALUE=DATE:20270206
+SUMMARY:経済の統計：ロバート・ハーフ 米雇用統計 1月分
+URL:https://hitokuchi-kessan.com/service-pipeline.html#sv-us2702
+END:VEVENT
+BEGIN:VEVENT
+UID:sv-us2703@hitokuchi-kessan
+DTSTAMP:20261228T133759Z
+DTSTART;VALUE=DATE:20270305
+DTEND;VALUE=DATE:20270306
+SUMMARY:経済の統計：ロバート・ハーフ 米雇用統計 2月分
+URL:https://hitokuchi-kessan.com/service-pipeline.html#sv-us2703
+END:VEVENT
+BEGIN:VEVENT
+UID:sv-us2704@hitokuchi-kessan
+DTSTAMP:20261228T133759Z
+DTSTART;VALUE=DATE:20270402
+DTEND;VALUE=DATE:20270403
+SUMMARY:経済の統計：ロバート・ハーフ 米雇用統計 3月分
+URL:https://hitokuchi-kessan.com/service-pipeline.html#sv-us2704
+END:VEVENT
+END:VCALENDAR

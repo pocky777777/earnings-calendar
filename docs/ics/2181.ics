@@ -7,7 +7,7 @@ X-WR-TIMEZONE:Asia/Tokyo
 REFRESH-INTERVAL;VALUE=DURATION:PT12H
 BEGIN:VEVENT
 UID:2181-2026-11-11@hitokuchi-kessan
-DTSTAMP:20261226T121051Z
+DTSTAMP:20261228T133759Z
 DTSTART;VALUE=DATE:20261111
 DTEND;VALUE=DATE:20261112
 SUMMARY:パーソルホールディングス（2181）決算［発表済み］
@@ -15,10 +15,50 @@ URL:https://hitokuchi-kessan.com/c/2181.html
 END:VEVENT
 BEGIN:VEVENT
 UID:2181-2027-02-10@hitokuchi-kessan
-DTSTAMP:20261226T121051Z
+DTSTAMP:20261228T133759Z
 DTSTART;VALUE=DATE:20270210
 DTEND;VALUE=DATE:20270211
 SUMMARY:パーソルホールディングス（2181）決算 15:30
 URL:https://hitokuchi-kessan.com/c/2181.html
+END:VEVENT
+BEGIN:VEVENT
+UID:sv-us2701@hitokuchi-kessan
+DTSTAMP:20261228T133759Z
+DTSTART;VALUE=DATE:20270108
+DTEND;VALUE=DATE:20270109
+SUMMARY:経済の統計：パーソルホールディングス 米雇用統計 12月分
+URL:https://hitokuchi-kessan.com/service-pipeline.html#sv-us2701
+END:VEVENT
+BEGIN:VEVENT
+UID:sv-jobs-jp@hitokuchi-kessan
+DTSTAMP:20261228T133759Z
+DTSTART;VALUE=DATE:20270129
+DTEND;VALUE=DATE:20270130
+SUMMARY:経済の統計：パーソルホールディングス 有効求人倍率 12月分
+URL:https://hitokuchi-kessan.com/service-pipeline.html#sv-jobs-jp
+END:VEVENT
+BEGIN:VEVENT
+UID:sv-us2702@hitokuchi-kessan
+DTSTAMP:20261228T133759Z
+DTSTART;VALUE=DATE:20270205
+DTEND;VALUE=DATE:20270206
+SUMMARY:経済の統計：パーソルホールディングス 米雇用統計 1月分
+URL:https://hitokuchi-kessan.com/service-pipeline.html#sv-us2702
+END:VEVENT
+BEGIN:VEVENT
+UID:sv-us2703@hitokuchi-kessan
+DTSTAMP:20261228T133759Z
+DTSTART;VALUE=DATE:20270305
+DTEND;VALUE=DATE:20270306
+SUMMARY:経済の統計：パーソルホールディングス 米雇用統計 2月分
+URL:https://hitokuchi-kessan.com/service-pipeline.html#sv-us2703
+END:VEVENT
+BEGIN:VEVENT
+UID:sv-us2704@hitokuchi-kessan
+DTSTAMP:20261228T133759Z
+DTSTART;VALUE=DATE:20270402
+DTEND;VALUE=DATE:20270403
+SUMMARY:経済の統計：パーソルホールディングス 米雇用統計 3月分
+URL:https://hitokuchi-kessan.com/service-pipeline.html#sv-us2704
 END:VEVENT
 END:VCALENDAR

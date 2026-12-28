@@ -1,0 +1,64 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//hitokuchi-kessan//earnings-calendar//JA
+CALSCALE:GREGORIAN
+X-WR-CALNAME:ツガミの決算予定
+X-WR-TIMEZONE:Asia/Tokyo
+REFRESH-INTERVAL;VALUE=DURATION:PT12H
+BEGIN:VEVENT
+UID:6101-2026-11-12@hitokuchi-kessan
+DTSTAMP:20261228T133759Z
+DTSTART;VALUE=DATE:20261112
+DTEND;VALUE=DATE:20261113
+SUMMARY:ツガミ（6101）決算［発表済み］
+URL:https://hitokuchi-kessan.com/c/6101.html
+END:VEVENT
+BEGIN:VEVENT
+UID:6101-2027-01-29@hitokuchi-kessan
+DTSTAMP:20261228T133759Z
+DTSTART;VALUE=DATE:20270129
+DTEND;VALUE=DATE:20270130
+SUMMARY:ツガミ（6101）決算
+URL:https://hitokuchi-kessan.com/c/6101.html
+END:VEVENT
+BEGIN:VEVENT
+UID:mk-order2701@hitokuchi-kessan
+DTSTAMP:20261228T133759Z
+DTSTART;VALUE=DATE:20270118
+DTEND;VALUE=DATE:20270119
+SUMMARY:経済の統計：ツガミ 機械受注 11月分
+URL:https://hitokuchi-kessan.com/machine-pipeline.html#mk-order2701
+END:VEVENT
+BEGIN:VEVENT
+UID:mk-order2702@hitokuchi-kessan
+DTSTAMP:20261228T133759Z
+DTSTART;VALUE=DATE:20270218
+DTEND;VALUE=DATE:20270219
+SUMMARY:経済の統計：ツガミ 機械受注 12月分
+URL:https://hitokuchi-kessan.com/machine-pipeline.html#mk-order2702
+END:VEVENT
+BEGIN:VEVENT
+UID:mk-order2703@hitokuchi-kessan
+DTSTAMP:20261228T133759Z
+DTSTART;VALUE=DATE:20270318
+DTEND;VALUE=DATE:20270319
+SUMMARY:経済の統計：ツガミ 機械受注 1月分
+URL:https://hitokuchi-kessan.com/machine-pipeline.html#mk-order2703
+END:VEVENT
+BEGIN:VEVENT
+UID:mk-order2704@hitokuchi-kessan
+DTSTAMP:20261228T133759Z
+DTSTART;VALUE=DATE:20270414
+DTEND;VALUE=DATE:20270415
+SUMMARY:経済の統計：ツガミ 機械受注 2月分
+URL:https://hitokuchi-kessan.com/machine-pipeline.html#mk-order2704
+END:VEVENT
+BEGIN:VEVENT
+UID:mk-mect@hitokuchi-kessan
+DTSTAMP:20261228T133759Z
+DTSTART;VALUE=DATE:20271020
+DTEND;VALUE=DATE:20271024
+SUMMARY:催し・見本市：ツガミ MECT2027
+URL:https://hitokuchi-kessan.com/machine-pipeline.html#mk-mect
+END:VEVENT
+END:VCALENDAR

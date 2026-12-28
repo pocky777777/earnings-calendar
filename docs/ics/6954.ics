@@ -7,7 +7,7 @@ X-WR-TIMEZONE:Asia/Tokyo
 REFRESH-INTERVAL;VALUE=DURATION:PT12H
 BEGIN:VEVENT
 UID:6954-2026-10-23@hitokuchi-kessan
-DTSTAMP:20261223T093215Z
+DTSTAMP:20261228T133759Z
 DTSTART;VALUE=DATE:20261023
 DTEND;VALUE=DATE:20261024
 SUMMARY:ファナック（6954）決算［発表済み］
@@ -15,10 +15,58 @@ URL:https://hitokuchi-kessan.com/c/6954.html
 END:VEVENT
 BEGIN:VEVENT
 UID:6954-2027-01-25@hitokuchi-kessan
-DTSTAMP:20261223T093215Z
+DTSTAMP:20261228T133759Z
 DTSTART;VALUE=DATE:20270125
 DTEND;VALUE=DATE:20270126
 SUMMARY:ファナック（6954）決算［予想］
 URL:https://hitokuchi-kessan.com/c/6954.html
+END:VEVENT
+BEGIN:VEVENT
+UID:mk-order2701@hitokuchi-kessan
+DTSTAMP:20261228T133759Z
+DTSTART;VALUE=DATE:20270118
+DTEND;VALUE=DATE:20270119
+SUMMARY:経済の統計：ファナック 機械受注 11月分
+URL:https://hitokuchi-kessan.com/machine-pipeline.html#mk-order2701
+END:VEVENT
+BEGIN:VEVENT
+UID:mk-ustr301@hitokuchi-kessan
+DTSTAMP:20261228T133759Z
+DTSTART;VALUE=DATE:20270126
+DTEND;VALUE=DATE:20270127
+SUMMARY:予算・政策：ファナック 米国の関税の公聴会
+URL:https://hitokuchi-kessan.com/machine-pipeline.html#mk-ustr301
+END:VEVENT
+BEGIN:VEVENT
+UID:mk-order2702@hitokuchi-kessan
+DTSTAMP:20261228T133759Z
+DTSTART;VALUE=DATE:20270218
+DTEND;VALUE=DATE:20270219
+SUMMARY:経済の統計：ファナック 機械受注 12月分
+URL:https://hitokuchi-kessan.com/machine-pipeline.html#mk-order2702
+END:VEVENT
+BEGIN:VEVENT
+UID:mk-order2703@hitokuchi-kessan
+DTSTAMP:20261228T133759Z
+DTSTART;VALUE=DATE:20270318
+DTEND;VALUE=DATE:20270319
+SUMMARY:経済の統計：ファナック 機械受注 1月分
+URL:https://hitokuchi-kessan.com/machine-pipeline.html#mk-order2703
+END:VEVENT
+BEGIN:VEVENT
+UID:mk-hannover@hitokuchi-kessan
+DTSTAMP:20261228T133759Z
+DTSTART;VALUE=DATE:20270405
+DTEND;VALUE=DATE:20270409
+SUMMARY:催し・見本市：ファナック ハノーバー・メッセ
+URL:https://hitokuchi-kessan.com/machine-pipeline.html#mk-hannover
+END:VEVENT
+BEGIN:VEVENT
+UID:mk-order2704@hitokuchi-kessan
+DTSTAMP:20261228T133759Z
+DTSTART;VALUE=DATE:20270414
+DTEND;VALUE=DATE:20270415
+SUMMARY:経済の統計：ファナック 機械受注 2月分
+URL:https://hitokuchi-kessan.com/machine-pipeline.html#mk-order2704
 END:VEVENT
 END:VCALENDAR

@@ -1,0 +1,40 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//hitokuchi-kessan//earnings-calendar//JA
+CALSCALE:GREGORIAN
+X-WR-CALNAME:オープンアップグループの決算予定
+X-WR-TIMEZONE:Asia/Tokyo
+REFRESH-INTERVAL;VALUE=DURATION:PT12H
+BEGIN:VEVENT
+UID:2154-2026-11-06@hitokuchi-kessan
+DTSTAMP:20261228T133759Z
+DTSTART;VALUE=DATE:20261106
+DTEND;VALUE=DATE:20261107
+SUMMARY:オープンアップグループ（2154）決算 15:00頃［発表済み］
+URL:https://hitokuchi-kessan.com/c/2154.html
+END:VEVENT
+BEGIN:VEVENT
+UID:2154-2027-02-05@hitokuchi-kessan
+DTSTAMP:20261228T133759Z
+DTSTART;VALUE=DATE:20270205
+DTEND;VALUE=DATE:20270206
+SUMMARY:オープンアップグループ（2154）決算 15:00頃［予想］
+URL:https://hitokuchi-kessan.com/c/2154.html
+END:VEVENT
+BEGIN:VEVENT
+UID:sv-jobs-jp@hitokuchi-kessan
+DTSTAMP:20261228T133759Z
+DTSTART;VALUE=DATE:20270129
+DTEND;VALUE=DATE:20270130
+SUMMARY:経済の統計：オープンアップグループ 有効求人倍率 12月分
+URL:https://hitokuchi-kessan.com/service-pipeline.html#sv-jobs-jp
+END:VEVENT
+BEGIN:VEVENT
+UID:sv-ikusei@hitokuchi-kessan
+DTSTAMP:20261228T133759Z
+DTSTART;VALUE=DATE:20270401
+DTEND;VALUE=DATE:20270402
+SUMMARY:予算・政策：オープンアップグループ 育成就労が始まる
+URL:https://hitokuchi-kessan.com/service-pipeline.html#sv-ikusei
+END:VEVENT
+END:VCALENDAR
