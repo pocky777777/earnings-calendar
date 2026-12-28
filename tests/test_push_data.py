@@ -1,5 +1,6 @@
 """自動更新の途中で会社が足されても、その会社の過去の決算日が消えないこと。"""
 import importlib.util
+import json
 
 from scraper.pages import ROOT
 
@@ -23,3 +24,20 @@ def test_backfilled_history_added_meanwhile_is_kept():
     mine = ({"companies": [{"id": "A"}], "events": [{"company": "A", "date": "2026-11-02"}]}, {"results": {}})
     main = ({"companies": [{"id": "A"}], "events": [old]}, {"results": {}})
     assert merge_data.merge(*mine, *main)[0]["events"] == [old, {"company": "A", "date": "2026-11-02"}]
+
+
+def test_tables_keep_companies_added_while_running(tmp_path):
+    keep, root = tmp_path / "keep", tmp_path / "root"
+    (root / "docs" / "data").mkdir(parents=True)
+    keep.mkdir()
+    write = lambda p, d: p.write_text(json.dumps(d), encoding="utf-8")
+    read = lambda name: json.loads((keep / name).read_text(encoding="utf-8"))
+    write(keep / "dividends_auto.json", {"B": 2})
+    write(root / "docs" / "data" / "dividends_auto.json", {"A": 9, "B": 1, "C": 3})   # A は取り直しで外れた会社、C はあとから足した会社
+    for name, folder in (("dividend_stats.json", root / "docs" / "data"), ("attention.json", root)):
+        write(keep / name, {"generated_at": "new", "companies": {"B": 2}})
+        write(folder / name, {"generated_at": "old", "companies": {"A": 9, "B": 1, "C": 3}})
+    merge_data.merge_tables(keep, {"A", "B"}, root)
+    assert read("dividends_auto.json") == {"B": 2, "C": 3}
+    for name in ("dividend_stats.json", "attention.json"):
+        assert read(name) == {"generated_at": "new", "companies": {"C": 3, "B": 2}}
