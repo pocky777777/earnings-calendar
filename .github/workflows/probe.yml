@@ -1,19 +1,15 @@
-name: probe-tan5
-on: { push: { branches: [probe-tan5], paths: ["probe/*.py"] } }
+name: probe-glob
+on: { push: { branches: [probe-glob], paths: ["probe/run_g.py"] } }
 permissions: { contents: write }
 jobs:
   p:
     runs-on: ubuntu-latest
-    timeout-minutes: 90
-    strategy: { fail-fast: false, matrix: { n: [0,1,2,3,4,5,6,7,8,9,10,11,12,13,14,15] } }
+    timeout-minutes: 30
     steps:
       - uses: actions/checkout@v4
       - uses: actions/setup-python@v5
         with: { python-version: "3.12" }
-      - run: pip install -q -r requirements.txt && python -m playwright install --with-deps chromium
-      - run: |
-          for j in 0 1 2 3 4; do PYTHONPATH=. timeout 4500 python probe/probe_tan.py $(( ${{ matrix.n }} * 5 + j )) 80 & done; wait || true
+      - run: pip install -q -r requirements.txt && PYTHONPATH=. python probe/run_g.py
       - run: |
           git config user.name x; git config user.email x@users.noreply.github.com
-          git add probe; git commit -qm "tan ${{ matrix.n }}" || exit 0
-          for i in 1 2 3 4 5 6 7 8 9 10 11 12; do git pull -q --rebase origin probe-tan5 && git push -q origin HEAD:probe-tan5 && exit 0; sleep $((RANDOM % 8 + 2)); done
+          git add probe; git commit -qm out; git push
