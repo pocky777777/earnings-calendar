@@ -1,13 +1,13 @@
 {
- "generated_at": "2026-12-28T15:04:44Z",
+ "generated_at": "2026-12-28T16:28:52Z",
  "last_day": {
   "jp": "2026-12-25",
   "us": "2026-12-24"
  },
  "top": [
   "cyber",
-  "space",
-  "quantum"
+  "quantum",
+  "space"
  ],
  "industries": [
   {
@@ -16,25 +16,25 @@
    "companies": 115,
    "ret": -0.0196,
    "diff": -0.0364,
-   "turnover": 0.7722,
+   "turnover": 0.7818,
    "money": false
   },
   {
    "id": "car",
    "name": "自動運転",
    "companies": 83,
-   "ret": 0.0395,
+   "ret": 0.043,
    "diff": 0.0138,
-   "turnover": 0.9248,
+   "turnover": 0.9271,
    "money": false
   },
   {
    "id": "robot",
    "name": "フィジカルAI",
    "companies": 94,
-   "ret": 0.037,
-   "diff": 0.0088,
-   "turnover": 1.0072,
+   "ret": 0.0433,
+   "diff": 0.014,
+   "turnover": 1.0239,
    "money": false
   },
   {
@@ -50,26 +50,26 @@
    "id": "ent",
    "name": "エンタメ",
    "companies": 133,
-   "ret": 0.0246,
-   "diff": 0.0073,
+   "ret": 0.0268,
+   "diff": 0.0097,
    "turnover": 0.9296,
    "money": false
   },
   {
    "id": "space",
    "name": "宇宙・防衛",
-   "companies": 101,
-   "ret": 0.0658,
-   "diff": 0.0338,
-   "turnover": 1.16,
+   "companies": 102,
+   "ret": 0.0654,
+   "diff": 0.0335,
+   "turnover": 1.1628,
    "money": false
   },
   {
    "id": "energy",
    "name": "電力・エネルギー",
    "companies": 183,
-   "ret": 0.0301,
-   "diff": 0.0056,
+   "ret": 0.0307,
+   "diff": 0.006,
    "turnover": 0.9503,
    "money": false
   },
@@ -87,7 +87,7 @@
    "name": "銀行・保険",
    "companies": 217,
    "ret": 0.0261,
-   "diff": 0.0028,
+   "diff": 0.0027,
    "turnover": 0.8307,
    "money": false
   },
@@ -104,7 +104,7 @@
    "id": "retail",
    "name": "小売・外食",
    "companies": 336,
-   "ret": 0.006,
+   "ret": 0.0064,
    "diff": -0.0121,
    "turnover": 1.0027,
    "money": false
@@ -113,9 +113,9 @@
    "id": "trade",
    "name": "商社・海運",
    "companies": 215,
-   "ret": 0.025,
-   "diff": 0.0053,
-   "turnover": 0.866,
+   "ret": 0.0258,
+   "diff": 0.0052,
+   "turnover": 0.8687,
    "money": false
   },
   {
@@ -133,16 +133,16 @@
    "companies": 298,
    "ret": 0.0264,
    "diff": 0.0076,
-   "turnover": 1.0085,
+   "turnover": 1.0099,
    "money": false
   },
   {
    "id": "rail",
    "name": "鉄道・航空",
-   "companies": 127,
-   "ret": 0.0197,
-   "diff": -0.0015,
-   "turnover": 0.9348,
+   "companies": 128,
+   "ret": 0.02,
+   "diff": -0.0019,
+   "turnover": 0.9374,
    "money": false
   },
   {
@@ -150,7 +150,7 @@
    "name": "IT・ソフトウェア",
    "companies": 442,
    "ret": 0.029,
-   "diff": 0.0065,
+   "diff": 0.0072,
    "turnover": 1.0035,
    "money": false
   },
@@ -158,17 +158,17 @@
    "id": "chem",
    "name": "素材・化学",
    "companies": 261,
-   "ret": 0.0159,
+   "ret": 0.0163,
    "diff": -0.0062,
-   "turnover": 0.8411,
+   "turnover": 0.8444,
    "money": false
   },
   {
    "id": "steel",
    "name": "鉄鋼・金属",
    "companies": 164,
-   "ret": 0.0325,
-   "diff": 0.0108,
+   "ret": 0.0321,
+   "diff": 0.0098,
    "turnover": 1.0164,
    "money": false
   },
@@ -176,7 +176,7 @@
    "id": "medical",
    "name": "医療機器・医療サービス",
    "companies": 212,
-   "ret": 0.0194,
+   "ret": 0.0199,
    "diff": -0.0074,
    "turnover": 0.9662,
    "money": false
@@ -185,8 +185,8 @@
    "id": "water",
    "name": "水インフラ",
    "companies": 159,
-   "ret": 0.0182,
-   "diff": -0.0076,
+   "ret": 0.018,
+   "diff": -0.0083,
    "turnover": 0.9831,
    "money": false
   },
@@ -206,6 +206,24 @@
    "ret": 0.0174,
    "diff": -0.0026,
    "turnover": 1.0342,
+   "money": false
+  },
+  {
+   "id": "telecom",
+   "name": "通信・放送",
+   "companies": 155,
+   "ret": 0.0326,
+   "diff": 0.0044,
+   "turnover": 1.1085,
+   "money": false
+  },
+  {
+   "id": "auto",
+   "name": "自動車・バイク",
+   "companies": 231,
+   "ret": 0.0409,
+   "diff": 0.0161,
+   "turnover": 1.0561,
    "money": false
   }
  ],
@@ -239,6 +257,11 @@
   ],
   "down": [
    {
+    "id": "CABO",
+    "change": -0.6016,
+    "day": "2026-12-24"
+   },
+   {
     "id": "4588",
     "change": -0.1764,
     "day": "2026-12-25"
@@ -252,11 +275,6 @@
     "id": "6145",
     "change": -0.1039,
     "day": "2026-12-25"
-   },
-   {
-    "id": "2590.HK",
-    "change": -0.0973,
-    "day": "2026-12-28"
    },
    {
     "id": "INVZ",
