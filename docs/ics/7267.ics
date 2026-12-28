@@ -7,7 +7,7 @@ X-WR-TIMEZONE:Asia/Tokyo
 REFRESH-INTERVAL;VALUE=DURATION:PT12H
 BEGIN:VEVENT
 UID:7267-2026-11-10@hitokuchi-kessan
-DTSTAMP:20261228T133759Z
+DTSTAMP:20261228T143556Z
 DTSTART;VALUE=DATE:20261110
 DTEND;VALUE=DATE:20261111
 SUMMARY:ホンダ（7267）決算［発表済み］
@@ -15,18 +15,66 @@ URL:https://hitokuchi-kessan.com/c/7267.html
 END:VEVENT
 BEGIN:VEVENT
 UID:7267-2027-02-09@hitokuchi-kessan
-DTSTAMP:20261228T133759Z
+DTSTAMP:20261228T143556Z
 DTSTART;VALUE=DATE:20270209
 DTEND;VALUE=DATE:20270210
 SUMMARY:ホンダ（7267）決算［予想］
 URL:https://hitokuchi-kessan.com/c/7267.html
 END:VEVENT
 BEGIN:VEVENT
+UID:au-tas@hitokuchi-kessan
+DTSTAMP:20261228T143556Z
+DTSTART;VALUE=DATE:20270115
+DTEND;VALUE=DATE:20270118
+SUMMARY:催し・見本市：ホンダ 東京オートサロン
+URL:https://hitokuchi-kessan.com/auto-pipeline.html#au-tas
+END:VEVENT
+BEGIN:VEVENT
+UID:au-mc-osaka@hitokuchi-kessan
+DTSTAMP:20261228T143556Z
+DTSTART;VALUE=DATE:20270320
+DTEND;VALUE=DATE:20270323
+SUMMARY:催し・見本市：ホンダ 大阪モーターサイクルショー
+URL:https://hitokuchi-kessan.com/auto-pipeline.html#au-mc-osaka
+END:VEVENT
+BEGIN:VEVENT
+UID:au-mc-tokyo@hitokuchi-kessan
+DTSTAMP:20261228T143556Z
+DTSTART;VALUE=DATE:20270326
+DTEND;VALUE=DATE:20270329
+SUMMARY:催し・見本市：ホンダ 東京モーターサイクルショー
+URL:https://hitokuchi-kessan.com/auto-pipeline.html#au-mc-tokyo
+END:VEVENT
+BEGIN:VEVENT
+UID:au-shanghai@hitokuchi-kessan
+DTSTAMP:20261228T143556Z
+DTSTART;VALUE=DATE:20270423
+DTEND;VALUE=DATE:20270503
+SUMMARY:催し・見本市：ホンダ 上海モーターショー
+URL:https://hitokuchi-kessan.com/auto-pipeline.html#au-shanghai
+END:VEVENT
+BEGIN:VEVENT
 UID:mk-jms@hitokuchi-kessan
-DTSTAMP:20261228T133759Z
+DTSTAMP:20261228T143556Z
 DTSTART;VALUE=DATE:20271028
 DTEND;VALUE=DATE:20271108
 SUMMARY:催し・見本市：ホンダ ジャパンモビリティショー
-URL:https://hitokuchi-kessan.com/machine-pipeline.html#mk-jms
+URL:https://hitokuchi-kessan.com/auto-pipeline.html#mk-jms
+END:VEVENT
+BEGIN:VEVENT
+UID:au-ev-tax@hitokuchi-kessan
+DTSTAMP:20261228T143556Z
+DTSTART;VALUE=DATE:20280501
+DTEND;VALUE=DATE:20280502
+SUMMARY:予算・政策：ホンダ EVの重量税の上乗せ
+URL:https://hitokuchi-kessan.com/auto-pipeline.html#au-ev-tax
+END:VEVENT
+BEGIN:VEVENT
+UID:au-car-tax@hitokuchi-kessan
+DTSTAMP:20261228T143556Z
+DTSTART;VALUE=DATE:20281001
+DTEND;VALUE=DATE:20281002
+SUMMARY:予算・政策：ホンダ 自動車税の改正
+URL:https://hitokuchi-kessan.com/auto-pipeline.html#au-car-tax
 END:VEVENT
 END:VCALENDAR

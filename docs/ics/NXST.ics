@@ -1,0 +1,40 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//hitokuchi-kessan//earnings-calendar//JA
+CALSCALE:GREGORIAN
+X-WR-CALNAME:ネクスター・メディアの決算予定
+X-WR-TIMEZONE:Asia/Tokyo
+REFRESH-INTERVAL;VALUE=DURATION:PT12H
+BEGIN:VEVENT
+UID:NXST-2026-11-05@hitokuchi-kessan
+DTSTAMP:20261228T143556Z
+DTSTART;VALUE=DATE:20261105
+DTEND;VALUE=DATE:20261106
+SUMMARY:ネクスター・メディア（NXST）決算 21:00頃［発表済み］
+URL:https://hitokuchi-kessan.com/c/NXST.html
+END:VEVENT
+BEGIN:VEVENT
+UID:NXST-2027-02-25@hitokuchi-kessan
+DTSTAMP:20261228T143556Z
+DTSTART;VALUE=DATE:20270225
+DTEND;VALUE=DATE:20270226
+SUMMARY:ネクスター・メディア（NXST）決算 21:00頃［予想］
+URL:https://hitokuchi-kessan.com/c/NXST.html
+END:VEVENT
+BEGIN:VEVENT
+UID:tc-nab@hitokuchi-kessan
+DTSTAMP:20261228T143556Z
+DTSTART;VALUE=DATE:20270405
+DTEND;VALUE=DATE:20270409
+SUMMARY:催し・見本市：ネクスター・メディア NAB Show
+URL:https://hitokuchi-kessan.com/telecom-pipeline.html#tc-nab
+END:VEVENT
+BEGIN:VEVENT
+UID:tc-nexstar@hitokuchi-kessan
+DTSTAMP:20261228T143556Z
+DTSTART;VALUE=DATE:20270707
+DTEND;VALUE=DATE:20270708
+SUMMARY:買収・裁判：ネクスター・メディア ネクスターの裁判
+URL:https://hitokuchi-kessan.com/telecom-pipeline.html#tc-nexstar
+END:VEVENT
+END:VCALENDAR

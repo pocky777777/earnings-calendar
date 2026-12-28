@@ -7,7 +7,7 @@ X-WR-TIMEZONE:Asia/Tokyo
 REFRESH-INTERVAL;VALUE=DURATION:PT12H
 BEGIN:VEVENT
 UID:7203-2026-11-05@hitokuchi-kessan
-DTSTAMP:20261228T133759Z
+DTSTAMP:20261228T143556Z
 DTSTART;VALUE=DATE:20261105
 DTEND;VALUE=DATE:20261106
 SUMMARY:トヨタ自動車（7203）決算 14:00頃［発表済み］
@@ -15,18 +15,58 @@ URL:https://hitokuchi-kessan.com/c/7203.html
 END:VEVENT
 BEGIN:VEVENT
 UID:7203-2027-02-05@hitokuchi-kessan
-DTSTAMP:20261228T133759Z
+DTSTAMP:20261228T143556Z
 DTSTART;VALUE=DATE:20270205
 DTEND;VALUE=DATE:20270206
 SUMMARY:トヨタ自動車（7203）決算 14:00頃［予想］
 URL:https://hitokuchi-kessan.com/c/7203.html
 END:VEVENT
 BEGIN:VEVENT
+UID:au-tas@hitokuchi-kessan
+DTSTAMP:20261228T143556Z
+DTSTART;VALUE=DATE:20270115
+DTEND;VALUE=DATE:20270118
+SUMMARY:催し・見本市：トヨタ自動車 東京オートサロン
+URL:https://hitokuchi-kessan.com/auto-pipeline.html#au-tas
+END:VEVENT
+BEGIN:VEVENT
+UID:au-detroit@hitokuchi-kessan
+DTSTAMP:20261228T143556Z
+DTSTART;VALUE=DATE:20270116
+DTEND;VALUE=DATE:20270125
+SUMMARY:催し・見本市：トヨタ自動車 デトロイトモーターショー
+URL:https://hitokuchi-kessan.com/auto-pipeline.html#au-detroit
+END:VEVENT
+BEGIN:VEVENT
+UID:au-shanghai@hitokuchi-kessan
+DTSTAMP:20261228T143556Z
+DTSTART;VALUE=DATE:20270423
+DTEND;VALUE=DATE:20270503
+SUMMARY:催し・見本市：トヨタ自動車 上海モーターショー
+URL:https://hitokuchi-kessan.com/auto-pipeline.html#au-shanghai
+END:VEVENT
+BEGIN:VEVENT
 UID:mk-jms@hitokuchi-kessan
-DTSTAMP:20261228T133759Z
+DTSTAMP:20261228T143556Z
 DTSTART;VALUE=DATE:20271028
 DTEND;VALUE=DATE:20271108
 SUMMARY:催し・見本市：トヨタ自動車 ジャパンモビリティショー
-URL:https://hitokuchi-kessan.com/machine-pipeline.html#mk-jms
+URL:https://hitokuchi-kessan.com/auto-pipeline.html#mk-jms
+END:VEVENT
+BEGIN:VEVENT
+UID:au-ev-tax@hitokuchi-kessan
+DTSTAMP:20261228T143556Z
+DTSTART;VALUE=DATE:20280501
+DTEND;VALUE=DATE:20280502
+SUMMARY:予算・政策：トヨタ自動車 EVの重量税の上乗せ
+URL:https://hitokuchi-kessan.com/auto-pipeline.html#au-ev-tax
+END:VEVENT
+BEGIN:VEVENT
+UID:au-car-tax@hitokuchi-kessan
+DTSTAMP:20261228T143556Z
+DTSTART;VALUE=DATE:20281001
+DTEND;VALUE=DATE:20281002
+SUMMARY:予算・政策：トヨタ自動車 自動車税の改正
+URL:https://hitokuchi-kessan.com/auto-pipeline.html#au-car-tax
 END:VEVENT
 END:VCALENDAR

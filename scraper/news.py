@@ -407,6 +407,42 @@ SERVICE_TOPICS = [
     ("フィットネス・暮らし", re.compile(r"フィットネス|ジム|スポーツクラブ|カーブス|ブライダル|葬|保育|ダスキン|警備|セコム|ALSOK|清掃|gym|fitness|funeral|resort|uniform|pest|child ?care", re.I)),
 ]
 
+# 通信・放送のニュース。携帯と光回線の料金・契約、電波の割り当て、通信の設備、テレビ局の決算と再編を選ぶ。
+# スマホの機種や番組・出演者の話、プロ野球の球団は載せない
+TELECOM_JA = re.compile(r"携帯(?:大手|料金|各社|キャリア|事業|電話(?:大手|料金|会社))|通信(?:大手|料金|各社|会社|障害|事業|株|インフラ|網)|格安スマホ|格安SIM|基地局|光回線|光ファイバー|光通信|海底ケーブル|周波数|電波(?:オークション|の割り当て|割り当て|法|利用料)|プラチナバンド|5G|５Ｇ|6G|６Ｇ|IOWN|ＩＯＷＮ|衛星通信|スマホ直接通信|スターリンク|放送(?:局|法|大手|事業)|テレビ局|民放|在京キー局|"
+                        r"NTT|ＮＴＴ|ドコモ|KDDI|ＫＤＤＩ|ソフトバンク(?!グループ|Ｇ|G|ホークス)|楽天モバイル|フジ・メディア|フジHD|フジテレビ|日本テレビHD|日テレHD|TBSHD|TBSホールディングス|テレビ朝日HD|テレビ東京HD|AT&T|ＡＴ＆Ｔ|ベライゾン|Tモバイル|ノキア|エリクソン|シエナ(?:、|が|の|株)|ルメンタム|エクイニクス|アメリカン・タワー|ボーダフォン|ドイツテレコム|チャイナモバイル|中国移動")
+TELECOM_EN = re.compile(r"\btelecom(?:s|munications)?\b|\bwireless (?:carriers?|spectrum|service|subscribers?|customers?)\b|\bspectrum (?:auction|sale|deal|licen[cs]es?)\b|\bC-band\b|\bbroadband\b|\bfiber (?:network|internet|business|expansion|deal)\b|\bcable (?:operator|company|giant)\b|\bcell towers?\b|\btower (?:operator|company|REIT)\b|\bsubsea cables?\b|\bbroadcasters?\b|\blocal TV stations?\b|\bTV station owner|\b[56]G\b|"
+                        r"\bAT&T\b|\bVerizon\b|\bT-Mobile\b|\bCharter Communications\b|\bComcast\b|\bLumen Technologies\b|\bAmerican Tower\b|\bCrown Castle\b|\bEquinix\b|\bDigital Realty\b|\bCiena\b|\bLumentum\b|\bNokia\b|\bEricsson\b|\bMotorola Solutions\b|\bNexstar\b|\bTegna\b|\bSinclair\b|\bVodafone\b|\bDeutsche Telekom\b|\bTelefonica\b|\bBT Group\b|\bSK Telecom\b|\bGlobalstar\b|\bEchoStar\b|\bFCC\b", re.I)
+TELECOM_NOISE = re.compile(r"ホークス|プロ野球|球団|先発|本塁打|移籍|リーグワン|ラグビー|バレー|新ドラマ|主演|出演|俳優|女優|アナ(?:ウンサー)?(?:が|の|、)|タレント|番組表|見逃し配信|紅白|視聴者プレゼント|機種変更|新機種|ケース|レビュー|おすすめ|ランキング|使ってみた|比較してみた|キャンペーン|クーポン|ポイント還元|お得|無料で|殺害|逮捕|容疑|詐欺|書類送検|死亡|人事異動|求人|フィッシング|迷惑メール|NTTコノキュー|美術館|展覧会|駅伝|"
+                           r"\breview\b|\bbest \d|\bdeals?\b.*\b(?:iphone|galaxy|pixel|phone)|\bfree (?:iphone|phone|galaxy)|\bhow to\b|\bcoupon|\d+% off|\bAT&T (?:Stadium|Park|Pebble)|\bT-Mobile (?:Arena|Center|Park)|\bVerizon Center\b|\bJerome Powell\b|class action|law firm|shareholder alert|market size|\bCAGR\b|\barrest|\bkilled\b|\bshooting\b|\bfootball\b|\bNFL\b", re.I)
+TELECOM_TOPICS = [
+    ("買収・再編", re.compile(r"買収|TOB|ＴＯＢ|MBO|ＭＢＯ|統合|合併|出資|提携|売却|子会社化|非公開化|\bacqui|\bmerger|takeover|\bbuyout|\bto buy\b|\bstake\b|joint venture|antitrust|spin-?off", re.I)),
+    ("電波・規制", re.compile(r"周波数|電波|総務省|再免許|放送法|規制|政府|オークション|spectrum|auction|\bFCC\b|regulat|government|C-band", re.I)),
+    ("料金・契約", re.compile(r"料金|値上げ|値下げ|プラン|契約|格安|解約|subscriber|price (?:hike|increase)|customers?\b|\bplans?\b", re.I)),
+    ("株価・決算", TOPICS[1][1]),
+    ("データセンター・光", re.compile(r"データセンター|光通信|光ファイバー|海底ケーブル|AI|IOWN|ＩＯＷＮ|data cent|fiber|optical|subsea|network", re.I)),
+    ("テレビ・放送", re.compile(r"テレビ|放送|民放|広告|フジ|broadcast|\bTV\b|Nexstar|Sinclair|Tegna", re.I)),
+    ("基地局・衛星", re.compile(r"基地局|5G|５Ｇ|6G|６Ｇ|衛星|スターリンク|障害|ノキア|エリクソン|satellite|tower|Nokia|Ericsson|outage", re.I)),
+]
+
+# 自動車・バイクのニュース。メーカーと部品、タイヤ、中古車の会社の決算と再編、販売台数、関税と環境の決まりを選ぶ。
+# 試乗や新型の紹介、事故とレースは載せない（自動運転は「自動運転」のページ）
+AUTO_JA = re.compile(r"自動車(?:大手|メーカー|各社|業界|関税|生産|株|部品|販売|税|産業|輸出|重量税)|新車販売|中古車(?:販売|大手|価格|相場|市場|輸出)|国内販売台数|世界販売|世界生産|二輪(?:車|事業|大手)|バイク(?:大手|メーカー|事業)|EV(?:販売|大手|事業|戦略|シフト|投資|補助)|ＥＶ(?:販売|大手|事業|戦略|投資|補助)|電気自動車|ハイブリッド車|HV(?:販売|の販売|が好調)|車載電池|タイヤ(?:大手|メーカー|各社)|部品メーカー|カー用品|レンタカー|整備士|"
+                     r"トヨタ(?!スタジアム|紡織杯)|ホンダ(?:、|が|の|と)|日産(?:自|、|が|の|と)|マツダ|SUBARU|スバル(?:、|が|の)|三菱自(?!衛)|スズキ(?:、|が|の(?:株|純|営業|決算|インド)|株)|ダイハツ|ヤマハ発|カワサキモータース|いすゞ|日野自|三菱ふそう|アーチオン|ブリヂストン|住友ゴム|横浜ゴム|デンソー|アイシン|小糸製作所|豊田合成|東海理化|テイ・エス|スタンレー電気|ジヤトコ|マレリ|ネクステージ|IDOM|ＩＤＯＭ|ガリバー|オートバックス|イエローハット|ビッグモーター|WECARS|テスラ|BYD|ＢＹＤ|フォルクスワーゲン|ＶＷ|BMW|ＢＭＷ|メルセデス|ポルシェ|フェラーリ|ステランティス|ルノー|フォード|ゼネラル・モーターズ|GM、|米GM|現代自動車|マルチ・スズキ|カーバナ|ハーレー")
+AUTO_EN = re.compile(r"\bautomakers?\b|\bcarmakers?\b|\bauto (?:parts?|suppliers?|sales|tariffs?|industry|dealers?|stocks?|loans?)\b|\bcar (?:sales|prices|makers?|dealers?|tariffs?|rental)\b|\bused[- ]cars?\b|\bvehicle (?:sales|deliveries|production)\b|\bEV (?:sales|makers?|demand|tax credit|market|plans?|startup)\b|\belectric vehicles?\b|\bhybrids?\b.*\b(?:sales|demand|cars?|vehicles?)\b|\bmotorcycles?\b|\btruck ?makers?\b|\btire ?makers?\b|"
+                     r"\bToyota\b|\bHonda\b|\bNissan\b|\bMazda\b|\bSubaru\b|\bSuzuki Motor\b|\bMitsubishi Motors\b|\bYamaha Motor\b|\bBridgestone\b|\bGoodyear\b|\bFord Motor\b|\bFord(?:'s)? (?:shares|profit|earnings|raises|cuts|recalls|to|CEO|sales)\b|\bGeneral Motors\b|\bGM(?:'s)? (?:shares|profit|earnings|raises|cuts|to|CEO|sales)\b|\bStellantis\b|\bVolkswagen\b|\bBMW\b|\bMercedes(?:-Benz)?\b|\bPorsche\b|\bRenault\b|\bVolvo Cars\b|\bFerrari\b|\bAston Martin\b|\bBYD\b|\bGeely\b|\bHyundai Motor\b|\bKia\b|\bTesla\b|\bCarvana\b|\bCarMax\b|\bAutoNation\b|\bAutoZone\b|\bO'Reilly Auto\w*|\bAdvance Auto\b|\bHertz\b|\bAvis\b|\bHarley-Davidson\b|\bPaccar\b|\bBorgWarner\b|\bVisteon\b|\bValeo\b|\bContinental AG\b|\bMaruti Suzuki\b|\bTata Motors\b|\bMahindra\b", re.I)
+AUTO_NOISE = re.compile(r"試乗|内装を|外観|発売記念|新型.{0,12}(?:登場|公開|デビュー)|特別仕様|限定(?:モデル|カラー|発売)|レビュー|おすすめ|オススメ|ランキング|カスタム(?:車|カー)|キャンペーン|プレゼント|コラボ|ミニカー|プラモ|トミカ|事故|衝突|逮捕|容疑|書類送検|死亡|けが|重傷|横転|炎上|火災|盗難|盗ま|ひき逃げ|試合|優勝|選手|監督|Jリーグ|Ｊリーグ|F1|Ｆ１|MotoGP|モトGP|WRC|ル・マン|レース|ラリー|サーキット|駅伝|部活|野球|サッカー|ラグビー|求人|年収|人事異動|旧車|名車|懐かし|"
+                        r"\breview\b|test drive|first drive|\brecall(?:s|ed|ing)?\b|\bcrash|\bkilled\b|\barrest|\bFormula (?:1|One)\b|\bGrand Prix\b|\bF1\b|\bMotoGP\b|\bNASCAR\b|\bIndyCar\b|\bLe Mans\b|\d+% off|\bbest \d|\bcoupon|class action|law firm|shareholder alert|market size|\bCAGR\b|robotaxi|\bHonda Center\b|\bToyota Center\b|\bMercedes-Benz (?:Stadium|Superdome)\b", re.I)
+AUTO_TOPICS = [
+    ("買収・再編", re.compile(r"買収|TOB|ＴＯＢ|MBO|ＭＢＯ|統合|合併|出資|提携|売却|子会社化|非公開化|分社|\bacqui|\bmerger|takeover|\bbuyout|\bto buy\b|\bstake\b|joint venture|\bspin-?off|partnership", re.I)),
+    ("関税・規制・税金", re.compile(r"関税|トランプ|USTR|規制|政府|補助|減税|税制|自動車税|重量税|環境省|国交省|経産省|tariff|Trump|\btrade (?:war|deal|talks)|sanction|government|congress|regulat|emission|tax credit", re.I)),
+    ("販売・生産の台数", re.compile(r"販売台数|新車販売|世界販売|世界生産|国内販売|増産|減産|生産(?:台数|停止|再開)|工場|\bsales\b|deliver|production|factory|plant", re.I)),
+    ("株価・決算", TOPICS[1][1]),
+    ("電気自動車・ハイブリッド", re.compile(r"EV|ＥＶ|電気自動車|ハイブリッド|HV|電池|electric|hybrid|batter|Tesla|BYD", re.I)),
+    ("中古車・用品・タイヤ", re.compile(r"中古車|ネクステージ|IDOM|ガリバー|オートバックス|イエローハット|タイヤ|カー用品|レンタカー|used[- ]car|Carvana|CarMax|AutoZone|dealer|tire|Hertz|Avis", re.I)),
+    ("メーカー・部品", re.compile(r"自動車|二輪|バイク|部品|トヨタ|ホンダ|日産|マツダ|SUBARU|スズキ|automaker|carmaker|vehicle|motorcycle|truck|auto ", re.I)),
+]
+
 # 半導体・AI 以外の業種のニュースのページ。ファイルは、見出しが news_業種.json、今日のポイントが digest_業種.json、
 # 日ごとの記録が data/news_業種/ と 業種-news/ にある（業種の名前は companies.json の industries の id）
 # noise（任意）に当たる見出しは載せない
@@ -554,6 +590,14 @@ INDUSTRY_NEWS = {
         "ja": SERVICE_JA, "en": SERVICE_EN, "noise": SERVICE_NOISE, "topics": SERVICE_TOPICS, "about": "学習塾、人材、フィットネス、葬儀、警備、M&A仲介の会社の決算と再編、雇用の統計、働き方の法律",
         "title": "学習塾・人材・フィットネス・M&A仲介", "examples": "雇用の統計、教育・学習塾、人材・人手不足",
     },
+    "telecom": {
+        "ja": TELECOM_JA, "en": TELECOM_EN, "noise": TELECOM_NOISE, "topics": TELECOM_TOPICS, "about": "携帯と光回線の料金と契約、電波の割り当て、鉄塔・データセンター・通信機器、テレビ局の会社の決算と再編",
+        "title": "通信株・携帯料金・電波・テレビ局", "examples": "料金・契約、電波・規制、テレビ・放送",
+    },
+    "auto": {
+        "ja": AUTO_JA, "en": AUTO_EN, "noise": AUTO_NOISE, "topics": AUTO_TOPICS, "about": "自動車とバイクのメーカー、部品、タイヤ、中古車の会社の決算と再編、販売台数、米国の関税、税金と環境の決まり",
+        "title": "自動車株・バイク・部品・中古車", "examples": "販売・生産の台数、関税・規制・税金、電気自動車・ハイブリッド",
+    },
 }
 
 
@@ -599,7 +643,18 @@ KATAKANA_WHOLE = frozenset("""
     ヤマウラ ヤマタネ ユタカフーズ ユニカフェ ユニシア ユニソル ユニリタ ユーソナー ヨシックス ヨネックス ヨンキュウ ヨンドシー ライフフーズ ラクーン
     ラックランド ランサーズ ランシステム ランスタッド リアルゲイト リックス リベルタ リログループ リンクバル ルグラン レントキル ローツェ ローランド ローリンズ
     ワコム ワコール ワタミ ワンキャリア ワールプール
+    ウィネベーゴ エクイニクス カーバナ カーマックス カーメイト シングテル ジーエムビー ジーリー スイスコム セルネックス テルストラ テレノール テレフォニカ トレイトン
+    ネットギア ビンファスト ピアッジオ ファルテック フォルビア ブレンボ ベライゾン ボーダフォン ポルシェ ポールスター マヒンドラ ミリコム ユニバンス ルノー
+    ルメンタム
 """.split())
+
+
+# 見出しでよく使う短い社名と、うしろに続いたら別の会社や球団になる言葉
+NOT_FOLLOWED = {
+    "トヨタ": "紡織|系|不動産|ホーム|生協|モビリティ|スタジアム|ヴェルブリッツ|[ァ-ヶー]", "日産": "化学|証券|東京|車体|[0-9０-９一二三四五六七八九十]|スタジアム",
+    "ソフトバンク": "グループ|Ｇ|G|ホークス|・|テクノロジー|[ァ-ヶー]", "ＮＴＴ": "データ|都市開発|[ァ-ヶー]", "NTT": "データ|都市開発|[A-Za-z0-9ァ-ヶー]", "ドコモ": "[ァ-ヶー]",
+    "フォード": "[ァ-ヶー]", "オートバックス": "[ァ-ヶー]", "三菱自": "衛", "シエナ": "[ァ-ヶー]",
+}
 
 
 def _alias_regex(alias: str) -> re.Pattern:
@@ -614,6 +669,8 @@ def _alias_regex(alias: str) -> re.Pattern:
         return re.compile(rf"(?<![ァ-ヶー]){a}(?![ァ-ヶー])")
     if alias in KATAKANA_WHOLE:
         return re.compile(rf"(?<![ァ-ヶー]){a}(?![ァ-ヶー])")
+    if alias in NOT_FOLLOWED:
+        return re.compile(rf"(?<![A-Za-z0-9ァ-ヶー]){a}(?!{NOT_FOLLOWED[alias]})")
     if alias == "東電":   # 「日東電工」に当たらないように
         return re.compile(rf"(?<!日){a}")
     if alias.startswith("イオン"):   # 「タイオン」（ダウンの会社）などに当たらないように

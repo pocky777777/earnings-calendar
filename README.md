@@ -416,6 +416,10 @@ IT・ソフトウェア（`software.html`、`software-pipeline.html`）には、
 
 サービス・教育（`service.html`、`service-pipeline.html`）には、米国の雇用統計・有効求人倍率・大学入試・働き方と子どもの法律・買収の裁判の予定を出す。`kind` は stats・policy・event・deal。
 
+通信・放送（`telecom.html`、`telecom-pipeline.html`）には、電波のオークションと再免許・見本市・買収の裁判の予定を出す。`kind` は event・policy・deal。通信の会社は、人工衛星だけなら「宇宙・防衛」、光の部品だけなら「半導体・AI」が主な業種で、こちらには `also` で載せる。
+
+自動車・バイク（`auto.html`、`auto-pipeline.html`）には、自動車ショー・新車の販売の統計・税金と環境の決まりの予定を出す。`kind` は event・stats・policy・plan。トヨタ・ホンダ・テスラなど自動運転も手がける会社は「自動運転」が主な業種で、こちらには `also` で載せる。「機械・ものづくり」の「自動車メーカー・部品」には `also` で残してある。
+
 創薬のカレンダーには、決算のほかに承認申請・審査の期限（PDUFA）・承認・治験の結果・学会・国の審議会も出す。元のデータは `milestones.json` で、手で書く。
 
 - 載せるのは会社か当局が発表した日付・時期だけ。まとめサイトは古い日付が残っていることがあるので使わない。`source` に発表のURLを書く。

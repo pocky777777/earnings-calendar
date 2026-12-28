@@ -1078,6 +1078,8 @@ a.btn-analysis, a.btn-analysis:hover { color: #fff; }
 [data-pic="robot"]::before { background-image: url(img/3d/ind/robot.webp); }
 [data-pic="software"]::before { background-image: url(img/3d/ind/software.webp); }
 [data-pic="space"]::before { background-image: url(img/3d/ind/space.webp); }
+[data-pic="telecom"]::before { background-image: url(img/3d/ind/telecom.webp); }
+[data-pic="auto"]::before { background-image: url(img/3d/ind/auto.webp); }
 [data-pic="machine"]::before { background-image: url(img/3d/ind/machine.webp); }
 [data-pic="service"]::before { background-image: url(img/3d/ind/service.webp); }
 [data-pic="water"]::before { background-image: url(img/3d/ind/water.webp); }

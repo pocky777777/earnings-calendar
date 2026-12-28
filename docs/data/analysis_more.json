@@ -29656,5 +29656,1586 @@
     "url": "https://finance.yahoo.com/"
    }
   ]
+ },
+ "telecom": {
+  "updated": "2026-12-28",
+  "items": [
+   {
+    "id": "tc_t3",
+    "date": "2026-10-21",
+    "name": "AT&T（7〜9月期）",
+    "when": "米国10/21（水）の朝に発表 → 同じ日に反応",
+    "kind": "earnings",
+    "companies": [
+     "T"
+    ],
+    "done": true,
+    "watch": [
+     "光回線の新しい契約",
+     "1年の見通し"
+    ],
+    "impact": [
+     {
+      "names": [
+       {
+        "name": "AT&T",
+        "id": "T"
+       },
+       {
+        "name": "ベライゾン・コミュニケーションズ",
+        "id": "VZ"
+       },
+       {
+        "name": "TモバイルUS",
+        "id": "TMUS"
+       },
+       {
+        "name": "コムキャスト",
+        "id": "CMCSA"
+       },
+       {
+        "name": "チャーター・コミュニケーションズ",
+        "id": "CHTR"
+       }
+      ],
+      "reason": "米国の携帯とケーブルテレビの会社"
+     },
+     {
+      "names": [
+       {
+        "name": "アメリカン・タワー",
+        "id": "AMT"
+       },
+       {
+        "name": "クラウン・キャッスル",
+        "id": "CCI"
+       },
+       {
+        "name": "SBAコミュニケーションズ",
+        "id": "SBAC"
+       }
+      ],
+      "reason": "電波の鉄塔を貸す会社"
+     }
+    ],
+    "verdict": {
+     "grade": "good",
+     "label": "増収増益で、見通しを引き上げ",
+     "text": "売上は5.3%増の323億ドル。調整後の1株利益は0.65ドルで、前の年の0.54ドルから増えた"
+    },
+    "reaction": {
+     "grade": "bad",
+     "label": "下げた",
+     "text": "その日は−6.5%"
+    },
+    "result": "光回線の契約は44万2,000件、携帯の月払いの契約は37万9,000件増えた。2026年の調整後の1株利益の見通しを2.40ドルの近くに上げた。"
+   },
+   {
+    "id": "tc_vz3",
+    "date": "2026-10-26",
+    "name": "ベライゾン（7〜9月期）",
+    "when": "米国10/26（月）の朝に発表 → 同じ日に反応",
+    "kind": "earnings",
+    "companies": [
+     "VZ"
+    ],
+    "done": true,
+    "watch": [
+     "携帯の月払いの契約の増え方",
+     "値下げの競争"
+    ],
+    "impact": [
+     {
+      "names": [
+       {
+        "name": "AT&T",
+        "id": "T"
+       },
+       {
+        "name": "ベライゾン・コミュニケーションズ",
+        "id": "VZ"
+       },
+       {
+        "name": "TモバイルUS",
+        "id": "TMUS"
+       },
+       {
+        "name": "コムキャスト",
+        "id": "CMCSA"
+       },
+       {
+        "name": "チャーター・コミュニケーションズ",
+        "id": "CHTR"
+       }
+      ],
+      "reason": "米国の携帯とケーブルテレビの会社"
+     },
+     {
+      "names": [
+       {
+        "name": "アメリカン・タワー",
+        "id": "AMT"
+       },
+       {
+        "name": "クラウン・キャッスル",
+        "id": "CCI"
+       },
+       {
+        "name": "SBAコミュニケーションズ",
+        "id": "SBAC"
+       }
+      ],
+      "reason": "電波の鉄塔を貸す会社"
+     }
+    ],
+    "verdict": {
+     "grade": "good",
+     "label": "契約が大きく増え、見通しを引き上げ",
+     "text": "調整後の1株利益は8.3%増の1.31ドル。売上は1.5%増の343億ドル"
+    },
+    "reaction": {
+     "grade": "bad",
+     "label": "下げた",
+     "text": "その日は−3.5%"
+    },
+    "result": "携帯の月払いの契約が40万6,000件増えた。1年の1株利益の伸びの見通しを6〜7%から7.0〜7.5%に上げた。"
+   },
+   {
+    "id": "tc_tm3",
+    "date": "2026-10-28",
+    "name": "TモバイルUS（7〜9月期）",
+    "when": "米国10/28（水）に発表 → 10/29に反応",
+    "kind": "earnings",
+    "companies": [
+     "TMUS"
+    ],
+    "done": true,
+    "watch": [
+     "契約の数の伸びの鈍り",
+     "1年の見通し"
+    ],
+    "impact": [
+     {
+      "names": [
+       {
+        "name": "ドイツテレコム",
+        "id": "DTE.DE"
+       }
+      ],
+      "reason": "親会社のドイツの会社"
+     },
+     {
+      "names": [
+       {
+        "name": "AT&T",
+        "id": "T"
+       },
+       {
+        "name": "ベライゾン・コミュニケーションズ",
+        "id": "VZ"
+       },
+       {
+        "name": "TモバイルUS",
+        "id": "TMUS"
+       },
+       {
+        "name": "コムキャスト",
+        "id": "CMCSA"
+       },
+       {
+        "name": "チャーター・コミュニケーションズ",
+        "id": "CHTR"
+       }
+      ],
+      "reason": "米国の携帯とケーブルテレビの会社"
+     }
+    ],
+    "verdict": {
+     "grade": "mixed",
+     "label": "大きな増益だが、契約の伸びは鈍った",
+     "text": "売上は7.4%増の235億8,000万ドル。純利益は27.3%増の34億6,000万ドル"
+    },
+    "reaction": {
+     "grade": "mixed",
+     "label": "ほぼ横ばい",
+     "text": "翌日は−0.5%"
+    },
+    "result": "月払いの契約者（世帯など）は27万4,000件増え、前の年の39万6,000件より少なかった。1年の利益の見通しは引き上げた。"
+   },
+   {
+    "id": "tc_eq3",
+    "date": "2026-10-28",
+    "name": "エクイニクス（7〜9月期）",
+    "when": "米国10/28（水）の引け後に発表 → 10/29に反応",
+    "kind": "earnings",
+    "companies": [
+     "EQIX"
+    ],
+    "done": true,
+    "watch": [
+     "AI向けのデータセンターの契約",
+     "1年の見通し"
+    ],
+    "impact": [
+     {
+      "names": [
+       {
+        "name": "デジタル・リアルティ",
+        "id": "DLR"
+       },
+       {
+        "name": "クラウン・キャッスル",
+        "id": "CCI"
+       },
+       {
+        "name": "アメリカン・タワー",
+        "id": "AMT"
+       }
+      ],
+      "reason": "設備を貸す海外の会社"
+     },
+     {
+      "names": [
+       {
+        "name": "さくらインターネット",
+        "id": "3778"
+       },
+       {
+        "name": "ブロードバンドタワー",
+        "id": "3776"
+       },
+       {
+        "name": "NTT",
+        "id": "9432"
+       }
+      ],
+      "reason": "日本のデータセンターの会社"
+     }
+    ],
+    "verdict": {
+     "grade": "good",
+     "label": "新しい契約が過去最高で、見通しを引き上げ",
+     "text": "売上は11%増の25億7,100万ドル。配当の元になる1株あたりのAFFOは18%増の11.64ドル"
+    },
+    "reaction": {
+     "grade": "good",
+     "label": "小幅に上げた",
+     "text": "翌日は+2.9%"
+    },
+    "result": "新しい契約は35%増の5億3,300万ドル。2026年の売上の見通しを103億2,500万〜103億6,500万ドルに上げた。"
+   },
+   {
+    "id": "tc_ntt2",
+    "date": "2026-11-04",
+    "name": "NTT（4〜9月期）",
+    "when": "11/4（水）に発表 → 翌日までに反応",
+    "kind": "earnings",
+    "companies": [
+     "9432"
+    ],
+    "done": true,
+    "watch": [
+     "ドコモの利益の立て直し",
+     "データセンターの売却の影響"
+    ],
+    "impact": [
+     {
+      "names": [
+       {
+        "name": "NTT",
+        "id": "9432"
+       },
+       {
+        "name": "KDDI",
+        "id": "9433"
+       },
+       {
+        "name": "ソフトバンク",
+        "id": "9434"
+       },
+       {
+        "name": "楽天グループ",
+        "id": "4755"
+       }
+      ],
+      "reason": "日本の携帯の会社"
+     },
+     {
+      "names": [
+       {
+        "name": "エクシオグループ",
+        "id": "1951"
+       },
+       {
+        "name": "コムシスホールディングス",
+        "id": "1721"
+       },
+       {
+        "name": "ミライト・ワン",
+        "id": "1417"
+       }
+      ],
+      "reason": "通信の工事の会社"
+     }
+    ],
+    "verdict": {
+     "grade": "mixed",
+     "label": "増収だが、前の年の反動で減益",
+     "text": "営業収益は8.7%増の7兆3,622億円。営業利益は12.2%減の8,301億円"
+    },
+    "reaction": {
+     "grade": "bad",
+     "label": "下げた",
+     "text": "2日で−5.5%"
+    },
+    "result": "前の年にデータセンターを売った利益がなくなった影響が大きい。ドコモの営業利益は1.5%増の4,821億円。通期の営業利益の予想は1兆7,100億円から1兆7,300億円に上げた。"
+   },
+   {
+    "id": "tc_kd2",
+    "date": "2026-11-06",
+    "name": "KDDI（4〜9月期）",
+    "when": "11/6（金）に発表 → 次の取引日までに反応",
+    "kind": "earnings",
+    "companies": [
+     "9433"
+    ],
+    "done": true,
+    "watch": [
+     "値上げのあとの契約の数",
+     "金融やデータセンターの伸び"
+    ],
+    "impact": [
+     {
+      "names": [
+       {
+        "name": "NTT",
+        "id": "9432"
+       },
+       {
+        "name": "KDDI",
+        "id": "9433"
+       },
+       {
+        "name": "ソフトバンク",
+        "id": "9434"
+       },
+       {
+        "name": "楽天グループ",
+        "id": "4755"
+       }
+      ],
+      "reason": "日本の携帯の会社"
+     },
+     {
+      "names": [],
+      "reason": "関わりのある会社"
+     }
+    ],
+    "verdict": {
+     "grade": "good",
+     "label": "増収で、2ケタの増益",
+     "text": "調整後の営業利益は13.9%増の6,331億円。売上は4.7%増の3兆528億円"
+    },
+    "reaction": {
+     "grade": "mixed",
+     "label": "ほぼ横ばい",
+     "text": "翌日は−0.5%"
+    },
+    "result": "携帯の売上の伸びと費用の見直しが利益を押し上げた。金融と、企業向けのデータセンターなどの事業も伸びた。"
+   },
+   {
+    "id": "tc_sb2",
+    "date": "2026-11-10",
+    "name": "ソフトバンク（4〜9月期）",
+    "when": "11/10（火）に発表 → 翌日までに反応",
+    "kind": "earnings",
+    "companies": [
+     "9434"
+    ],
+    "done": true,
+    "watch": [
+     "7月の値上げの効果",
+     "PayPayの利益"
+    ],
+    "impact": [
+     {
+      "names": [
+       {
+        "name": "NTT",
+        "id": "9432"
+       },
+       {
+        "name": "KDDI",
+        "id": "9433"
+       },
+       {
+        "name": "ソフトバンク",
+        "id": "9434"
+       },
+       {
+        "name": "楽天グループ",
+        "id": "4755"
+       }
+      ],
+      "reason": "日本の携帯の会社"
+     },
+     {
+      "names": [
+       {
+        "name": "LINEヤフー",
+        "id": "4689"
+       }
+      ],
+      "reason": "子会社の会社"
+     },
+     {
+      "names": [
+       {
+        "name": "ソフトバンクG",
+        "id": "9984"
+       }
+      ],
+      "reason": "親会社"
+     }
+    ],
+    "verdict": {
+     "grade": "good",
+     "label": "増収増益で、通期も引き上げ",
+     "text": "売上は11.7%増の3兆7,987億円。営業利益は2.1%増の6,421億円"
+    },
+    "reaction": {
+     "grade": "bad",
+     "label": "小幅に下げた",
+     "text": "翌日は−1.9%"
+    },
+    "result": "通期の予想を、営業利益1兆1,600億円、純利益6,100億円に引き上げた。"
+   },
+   {
+    "id": "tc_cien4",
+    "date": "2026-12-10",
+    "name": "シエナ（8〜10月期）",
+    "when": "米国12/10（木）の朝に発表 → 同じ日に反応",
+    "kind": "earnings",
+    "companies": [
+     "CIEN"
+    ],
+    "done": true,
+    "watch": [
+     "AIのデータセンターをつなぐ機器の注文",
+     "利益の率"
+    ],
+    "impact": [
+     {
+      "names": [
+       {
+        "name": "ルメンタム",
+        "id": "LITE"
+       },
+       {
+        "name": "コヒレント",
+        "id": "COHR"
+       },
+       {
+        "name": "フジクラ",
+        "id": "5803"
+       },
+       {
+        "name": "古河電工",
+        "id": "5801"
+       }
+      ],
+      "reason": "光の部品と光ファイバーの会社"
+     },
+     {
+      "names": [
+       {
+        "name": "ノキア",
+        "id": "NOK"
+       },
+       {
+        "name": "シスコシステムズ",
+        "id": "CSCO"
+       },
+       {
+        "name": "アリスタ",
+        "id": "ANET"
+       }
+      ],
+      "reason": "通信機器の会社"
+     }
+    ],
+    "verdict": {
+     "grade": "mixed",
+     "label": "売上は33%増だが、利益は予想に届かず",
+     "text": "売上は18億ドルで33%増。調整後の1株利益は1.89ドルで、市場の予想の2.08ドルを下回った"
+    },
+    "reaction": {
+     "grade": "bad",
+     "label": "大きく下げた",
+     "text": "その日は−11.6%"
+    },
+    "result": "在庫の値下がりの費用1億2,800万ドルが響いた。2027年10月期の売上は約86億ドルと、33%の伸びを見込む。"
+   },
+   {
+    "id": "tc_t4",
+    "date": "2027-01-27",
+    "name": "AT&T（10〜12月期）",
+    "when": "1月下旬の見込み（米国の朝）",
+    "kind": "earnings",
+    "companies": [
+     "T"
+    ],
+    "done": false,
+    "watch": [
+     "2027年の見通し",
+     "光回線の契約の数"
+    ],
+    "impact": [
+     {
+      "names": [
+       {
+        "name": "AT&T",
+        "id": "T"
+       },
+       {
+        "name": "ベライゾン・コミュニケーションズ",
+        "id": "VZ"
+       },
+       {
+        "name": "TモバイルUS",
+        "id": "TMUS"
+       },
+       {
+        "name": "コムキャスト",
+        "id": "CMCSA"
+       },
+       {
+        "name": "チャーター・コミュニケーションズ",
+        "id": "CHTR"
+       }
+      ],
+      "reason": "米国の携帯とケーブルテレビの会社"
+     },
+     {
+      "names": [
+       {
+        "name": "アメリカン・タワー",
+        "id": "AMT"
+       },
+       {
+        "name": "クラウン・キャッスル",
+        "id": "CCI"
+       },
+       {
+        "name": "SBAコミュニケーションズ",
+        "id": "SBAC"
+       }
+      ],
+      "reason": "電波の鉄塔を貸す会社"
+     }
+    ]
+   },
+   {
+    "id": "tc_tm4",
+    "date": "2027-01-28",
+    "name": "TモバイルUS（10〜12月期）",
+    "when": "1月下旬の見込み",
+    "kind": "earnings",
+    "companies": [
+     "TMUS"
+    ],
+    "done": false,
+    "watch": [
+     "契約の数の伸び",
+     "電波の競りに使うお金"
+    ],
+    "impact": [
+     {
+      "names": [
+       {
+        "name": "ドイツテレコム",
+        "id": "DTE.DE"
+       }
+      ],
+      "reason": "親会社のドイツの会社"
+     },
+     {
+      "names": [
+       {
+        "name": "AT&T",
+        "id": "T"
+       },
+       {
+        "name": "ベライゾン・コミュニケーションズ",
+        "id": "VZ"
+       },
+       {
+        "name": "TモバイルUS",
+        "id": "TMUS"
+       },
+       {
+        "name": "コムキャスト",
+        "id": "CMCSA"
+       },
+       {
+        "name": "チャーター・コミュニケーションズ",
+        "id": "CHTR"
+       }
+      ],
+      "reason": "米国の携帯とケーブルテレビの会社"
+     }
+    ]
+   },
+   {
+    "id": "tc_vz4",
+    "date": "2027-01-29",
+    "name": "ベライゾン（10〜12月期）",
+    "when": "1月下旬の見込み（米国の朝）",
+    "kind": "earnings",
+    "companies": [
+     "VZ"
+    ],
+    "done": false,
+    "watch": [
+     "2027年の見通し",
+     "年末の契約の競争"
+    ],
+    "impact": [
+     {
+      "names": [
+       {
+        "name": "AT&T",
+        "id": "T"
+       },
+       {
+        "name": "ベライゾン・コミュニケーションズ",
+        "id": "VZ"
+       },
+       {
+        "name": "TモバイルUS",
+        "id": "TMUS"
+       },
+       {
+        "name": "コムキャスト",
+        "id": "CMCSA"
+       },
+       {
+        "name": "チャーター・コミュニケーションズ",
+        "id": "CHTR"
+       }
+      ],
+      "reason": "米国の携帯とケーブルテレビの会社"
+     }
+    ]
+   },
+   {
+    "id": "tc_ntt3",
+    "date": "2027-02-04",
+    "name": "NTT（4〜12月期）",
+    "when": "2月上旬の見込み",
+    "kind": "earnings",
+    "companies": [
+     "9432"
+    ],
+    "done": false,
+    "watch": [
+     "ドコモの値上げのあとの契約の数",
+     "通期の営業利益1兆7,300億円への進み具合"
+    ],
+    "impact": [
+     {
+      "names": [
+       {
+        "name": "NTT",
+        "id": "9432"
+       },
+       {
+        "name": "KDDI",
+        "id": "9433"
+       },
+       {
+        "name": "ソフトバンク",
+        "id": "9434"
+       },
+       {
+        "name": "楽天グループ",
+        "id": "4755"
+       }
+      ],
+      "reason": "日本の携帯の会社"
+     }
+    ]
+   },
+   {
+    "id": "tc_kd3",
+    "date": "2027-02-05",
+    "name": "KDDI（4〜12月期）",
+    "when": "2月上旬の見込み",
+    "kind": "earnings",
+    "companies": [
+     "9433"
+    ],
+    "done": false,
+    "watch": [
+     "契約の数と、1件あたりの売上",
+     "金融の事業の伸び"
+    ],
+    "impact": [
+     {
+      "names": [
+       {
+        "name": "NTT",
+        "id": "9432"
+       },
+       {
+        "name": "KDDI",
+        "id": "9433"
+       },
+       {
+        "name": "ソフトバンク",
+        "id": "9434"
+       },
+       {
+        "name": "楽天グループ",
+        "id": "4755"
+       }
+      ],
+      "reason": "日本の携帯の会社"
+     }
+    ]
+   },
+   {
+    "id": "tc_sb3",
+    "date": "2027-02-05",
+    "name": "ソフトバンク（4〜12月期）",
+    "when": "2月上旬の見込み",
+    "kind": "earnings",
+    "companies": [
+     "9434"
+    ],
+    "done": false,
+    "watch": [
+     "7月の値上げの効果",
+     "AIのデータセンターへの投資"
+    ],
+    "impact": [
+     {
+      "names": [
+       {
+        "name": "NTT",
+        "id": "9432"
+       },
+       {
+        "name": "KDDI",
+        "id": "9433"
+       },
+       {
+        "name": "ソフトバンク",
+        "id": "9434"
+       },
+       {
+        "name": "楽天グループ",
+        "id": "4755"
+       }
+      ],
+      "reason": "日本の携帯の会社"
+     },
+     {
+      "names": [
+       {
+        "name": "ソフトバンクG",
+        "id": "9984"
+       }
+      ],
+      "reason": "親会社"
+     }
+    ]
+   },
+   {
+    "id": "tc_eq4",
+    "date": "2027-02-10",
+    "name": "エクイニクス（10〜12月期）",
+    "when": "2月上旬の見込み（米国の引け後）",
+    "kind": "earnings",
+    "companies": [
+     "EQIX"
+    ],
+    "done": false,
+    "watch": [
+     "2027年の見通し",
+     "AI向けの新しい契約"
+    ],
+    "impact": [
+     {
+      "names": [
+       {
+        "name": "デジタル・リアルティ",
+        "id": "DLR"
+       },
+       {
+        "name": "アメリカン・タワー",
+        "id": "AMT"
+       }
+      ],
+      "reason": "設備を貸す海外の会社"
+     }
+    ]
+   },
+   {
+    "id": "tc_cien1",
+    "date": "2027-03-04",
+    "name": "シエナ（11〜1月期）",
+    "when": "3月上旬の見込み（米国の朝）",
+    "kind": "earnings",
+    "companies": [
+     "CIEN"
+    ],
+    "done": false,
+    "watch": [
+     "利益の率が戻るか",
+     "データセンター向けの注文"
+    ],
+    "impact": [
+     {
+      "names": [
+       {
+        "name": "ルメンタム",
+        "id": "LITE"
+       },
+       {
+        "name": "コヒレント",
+        "id": "COHR"
+       },
+       {
+        "name": "フジクラ",
+        "id": "5803"
+       },
+       {
+        "name": "古河電工",
+        "id": "5801"
+       }
+      ],
+      "reason": "光の部品と光ファイバーの会社"
+     }
+    ]
+   }
+  ],
+  "sources": [
+   {
+    "name": "AT&Tの7〜9月期（会社の発表）",
+    "url": "https://finviz.com/news/405039/att-delivers-strong-third-quarter-2026-results-with-its-best-consolidated-service-revenue-growth-in-more-than-four-years"
+   },
+   {
+    "name": "ベライゾンの7〜9月期（会社の発表）",
+    "url": "https://finviz.com/news/407554/verizon-delivers-another-record-breaking-quarter-with-3q-2026-results-driven-by-strong-postpaid-phone-and-account-additions"
+   },
+   {
+    "name": "TモバイルUSの7〜9月期",
+    "url": "https://finviz.com/news/411750/t-mobile-reports-27-rise-in-q3-net-income-to-346-billion-and-raises-2026-outlook"
+   },
+   {
+    "name": "エクイニクスの7〜9月期（会社の発表）",
+    "url": "https://finviz.com/news/410507/equinix-reports-third-quarter-results-and-raises-2026-guidance"
+   },
+   {
+    "name": "NTTの4〜9月期（businessnetwork.jp）",
+    "url": "https://businessnetwork.jp/article/38355/"
+   },
+   {
+    "name": "KDDIの4〜9月期（businessnetwork.jp）",
+    "url": "https://businessnetwork.jp/article/38439/"
+   },
+   {
+    "name": "ソフトバンクの4〜9月期（ケータイ Watch）",
+    "url": "https://k-tai.watch.impress.co.jp/docs/news/2154963.html"
+   },
+   {
+    "name": "シエナの8〜10月期（Stock Analysis）",
+    "url": "https://stockanalysis.com/news/ciena-q4-fy2026-earnings-raises-outlook/"
+   },
+   {
+    "name": "株価の動き（Yahoo Finance）",
+    "url": "https://finance.yahoo.com/"
+   }
+  ]
+ },
+ "auto": {
+  "updated": "2026-12-28",
+  "items": [
+   {
+    "id": "au_f3",
+    "date": "2026-10-28",
+    "name": "フォード（7〜9月期）",
+    "when": "米国10/28（水）に発表 → 10/29に反応",
+    "kind": "earnings",
+    "companies": [
+     "F"
+    ],
+    "done": true,
+    "watch": [
+     "関税と部品の費用",
+     "1年の利益の見通し"
+    ],
+    "impact": [
+     {
+      "names": [
+       {
+        "name": "GM（ゼネラル・モーターズ）",
+        "id": "GM"
+       },
+       {
+        "name": "ステランティス",
+        "id": "STLA"
+       }
+      ],
+      "reason": "米国の自動車メーカー"
+     },
+     {
+      "names": [
+       {
+        "name": "リア",
+        "id": "LEA"
+       },
+       {
+        "name": "ボルグワーナー",
+        "id": "BWA"
+       },
+       {
+        "name": "マグナ",
+        "id": "MGA"
+       }
+      ],
+      "reason": "部品の会社"
+     }
+    ],
+    "verdict": {
+     "grade": "mixed",
+     "label": "本業は増益だが、純利益は減った",
+     "text": "調整後の営業利益は3%増の27億ドル。純利益は16%減の20億4,000万ドル"
+    },
+    "reaction": {
+     "grade": "good",
+     "label": "上げた",
+     "text": "翌日は+3.4%"
+    },
+    "result": "売上は2%減の495億ドル。電気自動車の部門は10億5,000万ドルの赤字だった。2026年の調整後の営業利益の見通しを、100億〜110億ドルから105億〜110億ドルに上げた。"
+   },
+   {
+    "id": "au_cv3",
+    "date": "2026-10-28",
+    "name": "カーバナ（7〜9月期）",
+    "when": "米国10/28（水）の引け後に発表 → 10/29に反応",
+    "kind": "earnings",
+    "companies": [
+     "CVNA"
+    ],
+    "done": true,
+    "watch": [
+     "中古車の販売の台数",
+     "1台あたりの利益"
+    ],
+    "impact": [
+     {
+      "names": [
+       {
+        "name": "カーマックス",
+        "id": "KMX"
+       },
+       {
+        "name": "オートネーション",
+        "id": "AN"
+       }
+      ],
+      "reason": "車の販売の米国の会社"
+     },
+     {
+      "names": [
+       {
+        "name": "ネクステージ",
+        "id": "3186"
+       },
+       {
+        "name": "IDOM",
+        "id": "7599"
+       }
+      ],
+      "reason": "中古車の日本の会社"
+     }
+    ],
+    "verdict": {
+     "grade": "good",
+     "label": "台数も売上も過去最高",
+     "text": "販売は39%増の21万7,385台。売上は42%増の80億4,000万ドル"
+    },
+    "reaction": {
+     "grade": "good",
+     "label": "大きく上げた",
+     "text": "翌日は+15.7%"
+    },
+    "result": "純利益は4億8,300万ドル。中古車をネットで売る会社で、買ってから家まで届ける仕組みを持つ。"
+   },
+   {
+    "id": "au_ym3",
+    "date": "2026-11-06",
+    "name": "ヤマハ発動機（1〜9月期）",
+    "when": "11/6（金）に発表 → 次の取引日までに反応",
+    "kind": "earnings",
+    "companies": [
+     "7272"
+    ],
+    "done": true,
+    "watch": [
+     "インドと東南アジアのバイク",
+     "赤字の事業の見直し"
+    ],
+    "impact": [
+     {
+      "names": [
+       {
+        "name": "ホンダ",
+        "id": "7267"
+       },
+       {
+        "name": "スズキ",
+        "id": "7269"
+       },
+       {
+        "name": "川崎重工業",
+        "id": "7012"
+       }
+      ],
+      "reason": "バイクの日本の会社"
+     },
+     {
+      "names": [
+       {
+        "name": "ヒーロー・モトコープ",
+        "id": "HEROMOTOCO.NS"
+       },
+       {
+        "name": "バジャージ・オート",
+        "id": "BAJAJ-AUTO.NS"
+       }
+      ],
+      "reason": "インドのバイクの会社"
+     }
+    ],
+    "verdict": {
+     "grade": "good",
+     "label": "1〜9月期の売上と利益が過去最高",
+     "text": "営業利益は2.1倍の2,352億円。売上は16.0%増の2兆2,152億円"
+    },
+    "reaction": {
+     "grade": "bad",
+     "label": "下げた",
+     "text": "2日で−4.3%"
+    },
+    "result": "インドと東南アジアのバイクが好調。通期の営業利益2,600億円の予想は変えず、年間の配当は10円増やして60円にする。"
+   },
+   {
+    "id": "au_mz2",
+    "date": "2026-11-09",
+    "name": "マツダ（4〜9月期）",
+    "when": "11/9（月）に発表 → 翌日までに反応",
+    "kind": "earnings",
+    "companies": [
+     "7261"
+    ],
+    "done": true,
+    "watch": [
+     "米国の関税の負担",
+     "新しいCX-5の売れ行き"
+    ],
+    "impact": [
+     {
+      "names": [
+       {
+        "name": "トヨタ自動車",
+        "id": "7203"
+       },
+       {
+        "name": "ホンダ",
+        "id": "7267"
+       },
+       {
+        "name": "日産自動車",
+        "id": "7201"
+       },
+       {
+        "name": "スズキ",
+        "id": "7269"
+       }
+      ],
+      "reason": "日本の自動車メーカー"
+     },
+     {
+      "names": [
+       {
+        "name": "豊田合成",
+        "id": "7282"
+       },
+       {
+        "name": "エクセディ",
+        "id": "7278"
+       }
+      ],
+      "reason": "部品の会社"
+     }
+    ],
+    "verdict": {
+     "grade": "good",
+     "label": "前の年の赤字から黒字に",
+     "text": "営業利益は591億円の黒字。前の年は539億円の赤字だった。売上は20%増の2兆6,881億円"
+    },
+    "reaction": {
+     "grade": "good",
+     "label": "上げた",
+     "text": "翌日は+4.3%"
+    },
+    "result": "純利益は442億円。通期の予想は変えなかった。"
+   },
+   {
+    "id": "au_sbr2",
+    "date": "2026-11-10",
+    "name": "SUBARU（4〜9月期）",
+    "when": "11/10（火）に発表 → 翌日までに反応",
+    "kind": "earnings",
+    "companies": [
+     "7270"
+    ],
+    "done": true,
+    "watch": [
+     "米国の販売の台数",
+     "円安の効果"
+    ],
+    "impact": [
+     {
+      "names": [
+       {
+        "name": "トヨタ自動車",
+        "id": "7203"
+       },
+       {
+        "name": "ホンダ",
+        "id": "7267"
+       },
+       {
+        "name": "日産自動車",
+        "id": "7201"
+       },
+       {
+        "name": "スズキ",
+        "id": "7269"
+       }
+      ],
+      "reason": "日本の自動車メーカー"
+     },
+     {
+      "names": [
+       {
+        "name": "テイ・エス テック",
+        "id": "7313"
+       },
+       {
+        "name": "武蔵精密工業",
+        "id": "7220"
+       }
+      ],
+      "reason": "部品の会社"
+     }
+    ],
+    "verdict": {
+     "grade": "good",
+     "label": "販売は減っても、2ケタの増益",
+     "text": "営業利益は12.9%増の1,160億円。売上は5.4%増の2兆5,134億円"
+    },
+    "reaction": {
+     "grade": "bad",
+     "label": "小幅に下げた",
+     "text": "2日で−1.9%"
+    },
+    "result": "世界の販売は6.1%減の44万4,000台。円安と、修理の保証の費用が減ったことが利益を支えた。通期の営業利益1,500億円の予想は変えず、77%まで進んだ。"
+   },
+   {
+    "id": "au_azo1",
+    "date": "2026-12-08",
+    "name": "オートゾーン（9〜11月期）",
+    "when": "米国12/8（火）の朝に発表 → 同じ日に反応",
+    "kind": "earnings",
+    "companies": [
+     "AZO"
+    ],
+    "done": true,
+    "watch": [
+     "店の売上の伸び",
+     "関税と在庫の費用"
+    ],
+    "impact": [
+     {
+      "names": [
+       {
+        "name": "オライリー・オートモーティブ",
+        "id": "ORLY"
+       },
+       {
+        "name": "アドバンス・オート・パーツ",
+        "id": "AAP"
+       },
+       {
+        "name": "ジェニュイン・パーツ",
+        "id": "GPC"
+       }
+      ],
+      "reason": "交換の部品を売る会社"
+     },
+     {
+      "names": [
+       {
+        "name": "オートバックスセブン",
+        "id": "9832"
+       },
+       {
+        "name": "イエローハット",
+        "id": "9882"
+       }
+      ],
+      "reason": "カー用品の日本の会社"
+     }
+    ],
+    "verdict": {
+     "grade": "good",
+     "label": "増収増益",
+     "text": "1株利益は37.51ドルで、前の年の31.04ドルから21%増。売上は7.2%増の49億6,000万ドル"
+    },
+    "reaction": {
+     "grade": "bad",
+     "label": "下げた",
+     "text": "その日は−6.7%"
+    },
+    "result": "前からある店の売上は、米国で3.5%、全体で4.1%伸びた。新しい店を50店増やし、8,081店になった。"
+   },
+   {
+    "id": "au_kmx3",
+    "date": "2026-12-17",
+    "name": "カーマックス（9〜11月期）",
+    "when": "米国12/17（木）の朝に発表 → 同じ日に反応",
+    "kind": "earnings",
+    "companies": [
+     "KMX"
+    ],
+    "done": true,
+    "watch": [
+     "中古車の販売の台数",
+     "立て直しの進み具合"
+    ],
+    "impact": [
+     {
+      "names": [
+       {
+        "name": "カーバナ",
+        "id": "CVNA"
+       },
+       {
+        "name": "オートネーション",
+        "id": "AN"
+       }
+      ],
+      "reason": "車の販売の米国の会社"
+     },
+     {
+      "names": [
+       {
+        "name": "オートネーション",
+        "id": "AN"
+       },
+       {
+        "name": "リシア・モーターズ",
+        "id": "LAD"
+       },
+       {
+        "name": "グループ1オートモーティブ",
+        "id": "GPI"
+       }
+      ],
+      "reason": "車の販売店の会社"
+     }
+    ],
+    "verdict": {
+     "grade": "good",
+     "label": "販売が戻り、増収増益",
+     "text": "中古車の販売は14.4%増の19万3,935台。売上は15.3%増の66億8,000万ドル"
+    },
+    "reaction": {
+     "grade": "good",
+     "label": "大きく上げた",
+     "text": "その日は+13.9%"
+    },
+    "result": "1株利益は0.58ドルで、前の年の0.43ドルから増えた。"
+   },
+   {
+    "id": "au_nx4",
+    "date": "2027-01-05",
+    "name": "ネクステージ（2026年11月期）",
+    "when": "1月上旬の見込み",
+    "kind": "earnings",
+    "companies": [
+     "3186"
+    ],
+    "done": false,
+    "watch": [
+     "2027年11月期の予想",
+     "中古車の値段"
+    ],
+    "impact": [
+     {
+      "names": [
+       {
+        "name": "IDOM",
+        "id": "7599"
+       },
+       {
+        "name": "ケーユーHD",
+        "id": "9856"
+       },
+       {
+        "name": "ユー・エス・エス",
+        "id": "4732"
+       }
+      ],
+      "reason": "中古車の日本の会社"
+     }
+    ]
+   },
+   {
+    "id": "au_sbr3",
+    "date": "2027-02-05",
+    "name": "SUBARU（4〜12月期）",
+    "when": "2月上旬の見込み",
+    "kind": "earnings",
+    "companies": [
+     "7270"
+    ],
+    "done": false,
+    "watch": [
+     "米国の在庫と販売",
+     "通期の予想を上げるか"
+    ],
+    "impact": [
+     {
+      "names": [
+       {
+        "name": "トヨタ自動車",
+        "id": "7203"
+       },
+       {
+        "name": "ホンダ",
+        "id": "7267"
+       },
+       {
+        "name": "日産自動車",
+        "id": "7201"
+       },
+       {
+        "name": "スズキ",
+        "id": "7269"
+       }
+      ],
+      "reason": "日本の自動車メーカー"
+     }
+    ]
+   },
+   {
+    "id": "au_f4",
+    "date": "2027-02-09",
+    "name": "フォード（10〜12月期）",
+    "when": "2月上旬の見込み（米国の引け後）",
+    "kind": "earnings",
+    "companies": [
+     "F"
+    ],
+    "done": false,
+    "watch": [
+     "2027年の利益の見通し",
+     "電気自動車の赤字"
+    ],
+    "impact": [
+     {
+      "names": [
+       {
+        "name": "GM（ゼネラル・モーターズ）",
+        "id": "GM"
+       },
+       {
+        "name": "ステランティス",
+        "id": "STLA"
+       }
+      ],
+      "reason": "米国の自動車メーカー"
+     }
+    ]
+   },
+   {
+    "id": "au_mz3",
+    "date": "2027-02-09",
+    "name": "マツダ（4〜12月期）",
+    "when": "2月上旬の見込み",
+    "kind": "earnings",
+    "companies": [
+     "7261"
+    ],
+    "done": false,
+    "watch": [
+     "米国の販売と奨励金",
+     "通期の予想"
+    ],
+    "impact": [
+     {
+      "names": [
+       {
+        "name": "トヨタ自動車",
+        "id": "7203"
+       },
+       {
+        "name": "ホンダ",
+        "id": "7267"
+       },
+       {
+        "name": "日産自動車",
+        "id": "7201"
+       },
+       {
+        "name": "スズキ",
+        "id": "7269"
+       }
+      ],
+      "reason": "日本の自動車メーカー"
+     }
+    ]
+   },
+   {
+    "id": "au_ym4",
+    "date": "2027-02-12",
+    "name": "ヤマハ発動機（2026年12月期）",
+    "when": "2月中旬の見込み",
+    "kind": "earnings",
+    "companies": [
+     "7272"
+    ],
+    "done": false,
+    "watch": [
+     "2027年の予想",
+     "インドのバイク"
+    ],
+    "impact": [
+     {
+      "names": [
+       {
+        "name": "ホンダ",
+        "id": "7267"
+       },
+       {
+        "name": "スズキ",
+        "id": "7269"
+       }
+      ],
+      "reason": "バイクの日本の会社"
+     }
+    ]
+   },
+   {
+    "id": "au_cv4",
+    "date": "2027-02-17",
+    "name": "カーバナ（10〜12月期）",
+    "when": "2月中旬の見込み（米国の引け後）",
+    "kind": "earnings",
+    "companies": [
+     "CVNA"
+    ],
+    "done": false,
+    "watch": [
+     "販売の台数の伸び",
+     "2027年の見通し"
+    ],
+    "impact": [
+     {
+      "names": [
+       {
+        "name": "カーマックス",
+        "id": "KMX"
+       }
+      ],
+      "reason": "中古車の米国の会社"
+     }
+    ]
+   },
+   {
+    "id": "au_azo2",
+    "date": "2027-03-02",
+    "name": "オートゾーン（12〜2月期）",
+    "when": "3月上旬の見込み（米国の朝）",
+    "kind": "earnings",
+    "companies": [
+     "AZO"
+    ],
+    "done": false,
+    "watch": [
+     "冬の寒さと部品の売れ行き",
+     "新しい店の数"
+    ],
+    "impact": [
+     {
+      "names": [
+       {
+        "name": "オライリー・オートモーティブ",
+        "id": "ORLY"
+       },
+       {
+        "name": "アドバンス・オート・パーツ",
+        "id": "AAP"
+       },
+       {
+        "name": "ジェニュイン・パーツ",
+        "id": "GPC"
+       }
+      ],
+      "reason": "交換の部品を売る会社"
+     }
+    ]
+   }
+  ],
+  "sources": [
+   {
+    "name": "フォードの7〜9月期（DBusiness）",
+    "url": "https://www.dbusiness.com/daily-news/ford-reports-49-5b-in-q3-revenue-down-2-from-2025/"
+   },
+   {
+    "name": "カーバナの7〜9月期（会社の発表）",
+    "url": "https://finviz.com/news/410551/carvana-announces-record-third-quarter-2026-results"
+   },
+   {
+    "name": "ヤマハ発動機の1〜9月期（会社の発表）",
+    "url": "https://digitalpr.jp/r/147719"
+   },
+   {
+    "name": "マツダの4〜9月期（MONOist）",
+    "url": "https://monoist.itmedia.co.jp/mn/articles/2611/10/news039.html"
+   },
+   {
+    "name": "SUBARUの4〜9月期（MONOist）",
+    "url": "https://monoist.itmedia.co.jp/mn/spv/2611/10/news076.html"
+   },
+   {
+    "name": "オートゾーンの9〜11月期（会社の発表）",
+    "url": "https://www.sec.gov/Archives/edgar/data/0000866787/000117184326007951/exh_991.htm"
+   },
+   {
+    "name": "カーマックスの9〜11月期（会社の発表）",
+    "url": "https://finviz.com/news/434526/carmax-reports-third-quarter-fiscal-2027-results"
+   },
+   {
+    "name": "株価の動き（Yahoo Finance）",
+    "url": "https://finance.yahoo.com/"
+   }
+  ]
  }
 }

@@ -479,3 +479,33 @@ def test_calendar_data_is_a_light_copy(tmp_path):
     assert cal["events"] == [{"company": "A", "date": "2026-01-05", "status": "done"},
                              {"company": "A", "date": "2026-04-05", "status": "confirmed", "source": "https://b/"}]
     assert json.loads((tmp_path / "data" / "cal_results.json").read_text(encoding="utf-8"))["results"] == {"A|2026-01-05": {"change": 0.1}}
+
+
+def test_telecom_news_rules():
+    from scraper.news import Rules, load_config
+    r = Rules(load_config(), "telecom")
+    pick = lambda t, lang="ja": r.pick(lang, "nikkei.com" if lang == "ja" else "reuters.com", "https://example.com/a", t)
+    got = pick("ドコモ、携帯料金を12月に値上げ 全56プラン")
+    assert got["topic"] == "料金・契約"
+    assert "9433" in pick("KDDI、4〜9月期は14%営業増益")["companies"]
+    assert pick("AT&T raises profit forecast as fiber customers grow", "en")["companies"] == ["T"]
+    assert pick("FCC sets April date for upper C-band spectrum auction", "en")["topic"] == "電波・規制"
+    assert pick("ソフトバンクホークス、開幕戦に勝利") is None
+    assert pick("フジテレビの新ドラマに人気俳優が主演") is None
+    assert pick("Best 10 T-Mobile phone deals this week", "en") is None
+    assert pick("ニトリ、都心の小型店を2倍に") is None
+
+
+def test_auto_news_rules():
+    from scraper.news import Rules, load_config
+    r = Rules(load_config(), "auto")
+    pick = lambda t, lang="ja": r.pick(lang, "nikkei.com" if lang == "ja" else "reuters.com", "https://example.com/a", t)
+    got = pick("マツダ、4〜9月期は591億円の営業黒字 米国の関税の影響が一巡")
+    assert "7261" in got["companies"] and got["topic"] == "関税・規制・税金"
+    assert pick("11月の国内新車販売、3カ月連続で増加")["topic"] == "販売・生産の台数"
+    assert pick("Carvana shares jump after record used-car sales", "en")["companies"] == ["CVNA"]
+    assert "7203" in pick("トヨタ、通期の営業利益の予想を3.9兆円に上方修正")["companies"]
+    assert pick("マツダの新型SUVに試乗 内装を確認") is None
+    assert pick("トヨタ、F1の新チームと契約") is None
+    assert pick("Ferrari wins Formula One Grand Prix", "en") is None
+    assert pick("ニトリ、都心の小型店を2倍に") is None

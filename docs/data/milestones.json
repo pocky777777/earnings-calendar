@@ -2131,6 +2131,28 @@
    "state": "plan"
   },
   {
+   "id": "tc-gsat",
+   "industry": "telecom",
+   "companies": [
+    "GSAT",
+    "AMZN"
+   ],
+   "kind": "deal",
+   "title": "アマゾンによるグローバルスターの買収の完了",
+   "short": "グローバルスターの買収",
+   "note": "衛星通信のグローバルスターを、1株90ドルで買う計画です。スマホと衛星を直接つなぐサービスに使います。当局の承認が条件です。",
+   "approx": "2027年中（会社の見込み）",
+   "from": "2027-01-04",
+   "to": "2027-12-31",
+   "source_name": "アマゾン",
+   "source": "https://press.aboutamazon.com/2026/4/amazon-to-acquire-globalstar-and-expand-amazon-leo-satellite-network",
+   "checked": "2026-12-28",
+   "kind_name": "買収・裁判",
+   "start": "2027-01-04",
+   "end": "2027-12-31",
+   "state": "plan"
+  },
+  {
    "id": "rt-uq2701",
    "industry": "retail",
    "companies": [
@@ -2151,6 +2173,30 @@
    "start": "2027-01-05",
    "until": "2027-01-05",
    "end": "2027-01-05",
+   "state": "plan"
+  },
+  {
+   "id": "au-sales-jan",
+   "industry": "auto",
+   "companies": [
+    "7203",
+    "7267",
+    "7269",
+    "7261"
+   ],
+   "kind": "stats",
+   "title": "国内の新車販売台数（12月分と2026年の合計）",
+   "short": "新車販売 12月分",
+   "note": "11月は35万6,247台で3.6%減と、2か月続けて前の年を下回りました。12月分と一緒に、2026年の1年間に売れた数も分かります。",
+   "approx": "1月上旬（例年）",
+   "from": "2027-01-05",
+   "to": "2027-01-08",
+   "source_name": "ニュースイッチ",
+   "source": "https://newswitch.jp/p/50978",
+   "checked": "2026-12-28",
+   "kind_name": "経済の統計",
+   "start": "2027-01-05",
+   "end": "2027-01-08",
    "state": "plan"
   },
   {
@@ -2372,6 +2418,30 @@
    "source": "https://www.ces.tech/About-CES/Dates-and-Hours.aspx",
    "checked": "2026-12-26",
    "kind_name": "催し・見本市",
+   "day": "2027-01-07",
+   "start": "2027-01-07",
+   "until": "2027-01-07",
+   "end": "2027-01-07",
+   "state": "plan"
+  },
+  {
+   "id": "tc-cband-apply",
+   "industry": "telecom",
+   "companies": [
+    "T",
+    "VZ",
+    "TMUS"
+   ],
+   "kind": "policy",
+   "title": "米国の電波オークション（上部Cバンド）、参加の申し込みの受け付け開始",
+   "short": "電波オークションの申し込み",
+   "note": "4月に始まる電波の競りに参加する会社の申し込みです。あとで参加する会社の名前が公表されます。",
+   "date": "2027-01-06",
+   "tz": "America/New_York",
+   "source_name": "Fierce Network",
+   "source": "https://www.fierce-network.com/wireless/upper-c-band-auction-gets-april-27-start-date",
+   "checked": "2026-12-28",
+   "kind_name": "予算・政策",
    "day": "2027-01-07",
    "start": "2027-01-07",
    "until": "2027-01-07",
@@ -2868,6 +2938,33 @@
    "state": "plan"
   },
   {
+   "id": "au-tas",
+   "industry": "auto",
+   "companies": [
+    "7203",
+    "7270",
+    "7267",
+    "7261",
+    "9832"
+   ],
+   "kind": "event",
+   "title": "東京オートサロン2027（幕張メッセ）",
+   "short": "東京オートサロン",
+   "note": "改造した車とカー用品の、国内で最大級の催しです。メーカーも限定の車や部品を発表します。",
+   "date": "2027-01-15",
+   "date_end": "2027-01-17",
+   "tz": "Asia/Tokyo",
+   "source_name": "千葉市",
+   "source": "https://www.city.chiba.jp/keizainosei/keizai/kanko/tokyoautosalon2027.html",
+   "checked": "2026-12-28",
+   "kind_name": "催し・見本市",
+   "day": "2027-01-15",
+   "start": "2027-01-15",
+   "until": "2027-01-17",
+   "end": "2027-01-17",
+   "state": "plan"
+  },
+  {
    "id": "sv-kyotsu",
    "industry": "service",
    "companies": [
@@ -2891,6 +2988,32 @@
    "start": "2027-01-16",
    "until": "2027-01-17",
    "end": "2027-01-17",
+   "state": "plan"
+  },
+  {
+   "id": "au-detroit",
+   "industry": "auto",
+   "companies": [
+    "GM",
+    "F",
+    "STLA",
+    "7203"
+   ],
+   "kind": "event",
+   "title": "デトロイトモーターショー（一般公開）",
+   "short": "デトロイトモーターショー",
+   "note": "米国の自動車の本場で開かれる催しです。一般の公開は1月16日から24日までです。",
+   "date": "2027-01-16",
+   "date_end": "2027-01-24",
+   "tz": "America/New_York",
+   "source_name": "FOX 2 Detroit",
+   "source": "https://www.fox2detroit.com/news/detroit-auto-show-2027-tickets-now-sale-what-know",
+   "checked": "2026-12-28",
+   "kind_name": "催し・見本市",
+   "day": "2027-01-16",
+   "start": "2027-01-16",
+   "until": "2027-01-24",
+   "end": "2027-01-24",
    "state": "plan"
   },
   {
@@ -3699,6 +3822,29 @@
    "start": "2027-02-01",
    "until": "2027-02-01",
    "end": "2027-02-01",
+   "state": "plan"
+  },
+  {
+   "id": "au-nissan-plan",
+   "industry": "auto",
+   "companies": [
+    "7201",
+    "7211",
+    "7222"
+   ],
+   "kind": "plan",
+   "title": "日産、新しい事業計画を発表",
+   "short": "日産の新しい計画",
+   "note": "いまの立て直しの計画のあとに、何で成長するかを示します。ホンダなど、ほかの会社との協力の話にも注目が集まります。",
+   "approx": "2027年2月（会社の予定）",
+   "from": "2027-02-01",
+   "to": "2027-02-26",
+   "source_name": "nippon.com",
+   "source": "https://www.nippon.com/ja/articles/-/57272",
+   "checked": "2026-12-28",
+   "kind_name": "会社の予定",
+   "start": "2027-02-01",
+   "end": "2027-02-26",
    "state": "plan"
   },
   {
@@ -4700,31 +4846,6 @@
    "state": "plan"
   },
   {
-   "id": "sw-mwc",
-   "industry": "software",
-   "companies": [
-    "NOK",
-    "ERIC-B.ST",
-    "0992.HK",
-    "1810.HK"
-   ],
-   "kind": "event",
-   "title": "世界最大級の携帯電話・通信の見本市「MWC バルセロナ」",
-   "short": "MWCバルセロナ",
-   "note": "3月4日まで。スマホの新しい機種と、通信の設備、AIの使い方が発表されます。",
-   "date": "2027-03-01",
-   "tz": "Europe/Madrid",
-   "source_name": "Quectel（出展する会社）",
-   "source": "https://www.quectel.com/events/mwc-barcelona-2027/",
-   "checked": "2026-12-26",
-   "kind_name": "催し・見本市",
-   "day": "2027-03-01",
-   "start": "2027-03-01",
-   "until": "2027-03-01",
-   "end": "2027-03-01",
-   "state": "plan"
-  },
-  {
    "id": "en-gdc",
    "industry": "ent",
    "companies": [
@@ -4741,6 +4862,33 @@
    "source_name": "モスコーニ・センター",
    "source": "https://moscone.com/events/gdc-festival-gaming-2027",
    "checked": "2026-12-23",
+   "kind_name": "催し・見本市",
+   "day": "2027-03-01",
+   "start": "2027-03-01",
+   "until": "2027-03-04",
+   "end": "2027-03-04",
+   "state": "plan"
+  },
+  {
+   "id": "tc-mwc",
+   "industry": "telecom",
+   "companies": [
+    "ERIC-B.ST",
+    "NOK",
+    "005930.KS",
+    "9432",
+    "DTE.DE"
+   ],
+   "kind": "event",
+   "title": "携帯の見本市「MWC バルセロナ 2027」",
+   "short": "MWCバルセロナ",
+   "note": "世界最大の携帯と通信の見本市です。新しいスマホのほか、6GやAIを使った通信の設備が発表されます。",
+   "date": "2027-03-01",
+   "date_end": "2027-03-04",
+   "tz": "Europe/Madrid",
+   "source_name": "GSMA",
+   "source": "https://www.gsma.com/about-us/regions/europe/gsma_events/mwc27-barcelona/",
+   "checked": "2026-12-28",
    "kind_name": "催し・見本市",
    "day": "2027-03-01",
    "start": "2027-03-01",
@@ -5692,6 +5840,32 @@
    "state": "plan"
   },
   {
+   "id": "au-mc-osaka",
+   "industry": "auto",
+   "companies": [
+    "7272",
+    "7267",
+    "7269",
+    "7012"
+   ],
+   "kind": "event",
+   "title": "大阪モーターサイクルショー2027",
+   "short": "大阪モーターサイクルショー",
+   "note": "春のバイクのシーズンの前に、各社の新しいバイクが並ぶ催しです。会場はインテックス大阪です。",
+   "date": "2027-03-20",
+   "date_end": "2027-03-22",
+   "tz": "Asia/Tokyo",
+   "source_name": "レスポンス",
+   "source": "https://response.jp/article/2026/12/24/420670.html",
+   "checked": "2026-12-28",
+   "kind_name": "催し・見本市",
+   "day": "2027-03-20",
+   "start": "2027-03-20",
+   "until": "2027-03-22",
+   "end": "2027-03-22",
+   "state": "plan"
+  },
+  {
    "id": "re-tax",
    "industry": "realestate",
    "companies": [
@@ -5786,6 +5960,32 @@
    "state": "plan"
   },
   {
+   "id": "au-mc-tokyo",
+   "industry": "auto",
+   "companies": [
+    "7272",
+    "7267",
+    "7269",
+    "7012"
+   ],
+   "kind": "event",
+   "title": "東京モーターサイクルショー2027",
+   "short": "東京モーターサイクルショー",
+   "note": "国内で最大級のバイクの催しです。会場は東京ビッグサイトです。",
+   "date": "2027-03-26",
+   "date_end": "2027-03-28",
+   "tz": "Asia/Tokyo",
+   "source_name": "レスポンス",
+   "source": "https://response.jp/article/2026/12/24/420670.html",
+   "checked": "2026-12-28",
+   "kind_name": "催し・見本市",
+   "day": "2027-03-26",
+   "start": "2027-03-26",
+   "until": "2027-03-28",
+   "end": "2027-03-28",
+   "state": "plan"
+  },
+  {
    "id": "en-animejapan",
    "industry": "ent",
    "companies": [],
@@ -5804,6 +6004,33 @@
    "start": "2027-03-27",
    "until": "2027-03-30",
    "end": "2027-03-30",
+   "state": "plan"
+  },
+  {
+   "id": "au-beijing",
+   "industry": "auto",
+   "companies": [
+    "1211.HK",
+    "0175.HK",
+    "2333.HK",
+    "9863.HK",
+    "VOW3.DE"
+   ],
+   "kind": "event",
+   "title": "北京モーターショー 2027",
+   "short": "北京モーターショー",
+   "note": "世界で最も車が売れる中国の大きな催しです。中国の会社の新しい電気自動車が集まります。",
+   "date": "2027-03-27",
+   "date_end": "2027-04-05",
+   "tz": "Asia/Shanghai",
+   "source_name": "CnEVPost",
+   "source": "https://cnevpost.com/2026/09/24/next-beijing-auto-show-mar-27-apr-5-2027",
+   "checked": "2026-12-28",
+   "kind_name": "催し・見本市",
+   "day": "2027-03-27",
+   "start": "2027-03-27",
+   "until": "2027-04-05",
+   "end": "2027-04-05",
    "state": "plan"
   },
   {
@@ -6413,6 +6640,31 @@
    "state": "plan"
   },
   {
+   "id": "tc-nab",
+   "industry": "telecom",
+   "companies": [
+    "NXST",
+    "SBGI",
+    "6758"
+   ],
+   "kind": "event",
+   "title": "放送の見本市「NAB Show」（ラスベガス）",
+   "short": "NAB Show",
+   "note": "テレビとラジオ、映像の機器の世界的な見本市です。展示は4月4日から7日までです。",
+   "date": "2027-04-04",
+   "date_end": "2027-04-07",
+   "tz": "America/Los_Angeles",
+   "source_name": "NAB Show",
+   "source": "https://www.nabshow.com/las-vegas/exhibits/",
+   "checked": "2026-12-28",
+   "kind_name": "催し・見本市",
+   "day": "2027-04-05",
+   "start": "2027-04-05",
+   "until": "2027-04-08",
+   "end": "2027-04-08",
+   "state": "plan"
+  },
+  {
    "id": "rt-ka2704",
    "industry": "retail",
    "companies": [
@@ -6825,6 +7077,33 @@
    "state": "plan"
   },
   {
+   "id": "au-shanghai",
+   "industry": "auto",
+   "companies": [
+    "1211.HK",
+    "600104.SS",
+    "0175.HK",
+    "7203",
+    "7267"
+   ],
+   "kind": "event",
+   "title": "上海モーターショー 2027",
+   "short": "上海モーターショー",
+   "note": "中国の最大級の自動車の催しです。日本や欧州のメーカーが、中国向けの車を発表する場にもなります。",
+   "date": "2027-04-23",
+   "date_end": "2027-05-02",
+   "tz": "Asia/Shanghai",
+   "source_name": "CnEVPost",
+   "source": "https://cnevpost.com/2026/09/08/2027-shanghai-auto-show-apr-23-may-2/",
+   "checked": "2026-12-28",
+   "kind_name": "催し・見本市",
+   "day": "2027-04-23",
+   "start": "2027-04-23",
+   "until": "2027-05-02",
+   "end": "2027-05-02",
+   "state": "plan"
+  },
+  {
    "id": "bk-boj2704",
    "industry": "bank",
    "companies": [
@@ -6868,6 +7147,32 @@
    "source": "https://www.tatlerasia.com/lifestyle/entertainment/bts-world-tour-arirang-2027-asia-australia",
    "checked": "2026-12-23",
    "kind_name": "催し・見本市",
+   "day": "2027-04-28",
+   "start": "2027-04-28",
+   "until": "2027-04-28",
+   "end": "2027-04-28",
+   "state": "plan"
+  },
+  {
+   "id": "tc-cband",
+   "industry": "telecom",
+   "companies": [
+    "T",
+    "VZ",
+    "TMUS",
+    "AMT",
+    "CCI"
+   ],
+   "kind": "policy",
+   "title": "米国の電波オークション（上部Cバンド）が始まる",
+   "short": "米国の電波オークション",
+   "note": "5Gと6Gに向く160メガヘルツ分の電波の競りです。前のCバンドの競りでは大手の借金が大きく増えたので、いくら払うかが注目されます。法律で7月4日までに終える決まりです。",
+   "date": "2027-04-27",
+   "tz": "America/New_York",
+   "source_name": "Fierce Network",
+   "source": "https://www.fierce-network.com/wireless/upper-c-band-auction-gets-april-27-start-date",
+   "checked": "2026-12-28",
+   "kind_name": "予算・政策",
    "day": "2027-04-28",
    "start": "2027-04-28",
    "until": "2027-04-28",
@@ -8124,6 +8429,28 @@
    "state": "plan"
   },
   {
+   "id": "tc-nexstar",
+   "industry": "telecom",
+   "companies": [
+    "NXST"
+   ],
+   "kind": "deal",
+   "title": "ネクスターとテグナの独占禁止法の裁判（米国）",
+   "short": "ネクスターの裁判",
+   "note": "テレビ局の大手ネクスターは、62億ドルでテグナを買い終えました。ただ、裁判所が2社の統合を止めていて、この裁判で統合を認めるかを争います。",
+   "date": "2027-07-06",
+   "tz": "America/Los_Angeles",
+   "source_name": "NewscastStudio",
+   "source": "https://www.newscaststudio.com/2026/12/16/nexstar-tegna-integrations-upheld/",
+   "checked": "2026-12-28",
+   "kind_name": "買収・裁判",
+   "day": "2027-07-07",
+   "start": "2027-07-07",
+   "until": "2027-07-07",
+   "end": "2027-07-07",
+   "state": "plan"
+  },
+  {
    "id": "en-superman",
    "industry": "ent",
    "companies": [
@@ -8506,6 +8833,55 @@
    "state": "plan"
   },
   {
+   "id": "tc-relicense",
+   "industry": "telecom",
+   "companies": [
+    "9432",
+    "9433",
+    "9434",
+    "4755"
+   ],
+   "kind": "policy",
+   "title": "携帯電話の電波の免許、いっせいに更新",
+   "short": "携帯の電波の再免許",
+   "note": "携帯4社などの電波の免許が、まとめて切り替わる時期です。電波を有効に使っているかが問われます。",
+   "approx": "2027年10月",
+   "from": "2027-10-01",
+   "to": "2027-10-31",
+   "source_name": "businessnetwork.jp",
+   "source": "https://businessnetwork.jp/article/39058",
+   "checked": "2026-12-28",
+   "kind_name": "予算・政策",
+   "start": "2027-10-01",
+   "end": "2027-10-31",
+   "state": "plan"
+  },
+  {
+   "id": "tc-wrc27",
+   "industry": "telecom",
+   "companies": [
+    "9432",
+    "9433",
+    "ERIC-B.ST",
+    "NOK",
+    "ASTS"
+   ],
+   "kind": "policy",
+   "title": "電波の世界会議「WRC-27」",
+   "short": "電波の世界会議",
+   "note": "電波の使いみちを世界で決める、数年に1度の会議です。6Gの候補の電波や、スマホと衛星をつなぐ電波が話し合われます。",
+   "approx": "2027年秋",
+   "from": "2027-10-01",
+   "to": "2027-11-30",
+   "source_name": "businessnetwork.jp",
+   "source": "https://businessnetwork.jp/article/39058",
+   "checked": "2026-12-28",
+   "kind_name": "予算・政策",
+   "start": "2027-10-01",
+   "end": "2027-11-30",
+   "state": "plan"
+  },
+  {
    "id": "qr-tmcstart",
    "industry": "quantum",
    "companies": [
@@ -8623,7 +8999,7 @@
   },
   {
    "id": "mk-jms",
-   "industry": "machine",
+   "industry": "auto",
    "companies": [
     "7269",
     "7261",
@@ -8941,6 +9317,56 @@
    "kind_name": "開発の節目",
    "start": "2028-04-01",
    "end": "2028-06-30",
+   "state": "plan"
+  },
+  {
+   "id": "au-ev-tax",
+   "industry": "auto",
+   "companies": [
+    "7203",
+    "7201",
+    "7267",
+    "TSLA"
+   ],
+   "kind": "policy",
+   "title": "電気自動車の自動車重量税の上乗せが始まる",
+   "short": "EVの重量税の上乗せ",
+   "note": "ガソリンの税金を払わない電気自動車に、重さに応じた負担を求めるものです。2026年12月の税制の大綱で決まりました。",
+   "date": "2028-05-01",
+   "tz": "Asia/Tokyo",
+   "source_name": "くるまのニュース",
+   "source": "https://kuruma-news.jp/post/1160131",
+   "checked": "2026-12-28",
+   "kind_name": "予算・政策",
+   "day": "2028-05-01",
+   "start": "2028-05-01",
+   "until": "2028-05-01",
+   "end": "2028-05-01",
+   "state": "plan"
+  },
+  {
+   "id": "au-car-tax",
+   "industry": "auto",
+   "companies": [
+    "7203",
+    "7269",
+    "7201",
+    "7267"
+   ],
+   "kind": "policy",
+   "title": "自動車税が、車の重さで決まる方式に変わる",
+   "short": "自動車税の改正",
+   "note": "いまはエンジンの大きさで決まる自動車税を、重さで決める方式に変えます。10月以降に登録する新しい車が対象です。",
+   "date": "2028-10-01",
+   "tz": "Asia/Tokyo",
+   "source_name": "くるまのニュース",
+   "source": "https://kuruma-news.jp/post/1160131",
+   "checked": "2026-12-28",
+   "kind_name": "予算・政策",
+   "day": "2028-10-01",
+   "start": "2028-10-01",
+   "until": "2028-10-01",
+   "end": "2028-10-01",
    "state": "plan"
   },
   {

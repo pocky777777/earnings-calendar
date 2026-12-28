@@ -7,7 +7,7 @@ X-WR-TIMEZONE:Asia/Tokyo
 REFRESH-INTERVAL;VALUE=DURATION:PT12H
 BEGIN:VEVENT
 UID:7269-2026-11-10@hitokuchi-kessan
-DTSTAMP:20261228T133759Z
+DTSTAMP:20261228T143556Z
 DTSTART;VALUE=DATE:20261110
 DTEND;VALUE=DATE:20261111
 SUMMARY:スズキ（7269）決算［発表済み］
@@ -15,18 +15,42 @@ URL:https://hitokuchi-kessan.com/c/7269.html
 END:VEVENT
 BEGIN:VEVENT
 UID:7269-2027-02-08@hitokuchi-kessan
-DTSTAMP:20261228T133759Z
+DTSTAMP:20261228T143556Z
 DTSTART;VALUE=DATE:20270208
 DTEND;VALUE=DATE:20270209
 SUMMARY:スズキ（7269）決算
 URL:https://hitokuchi-kessan.com/c/7269.html
 END:VEVENT
 BEGIN:VEVENT
+UID:au-mc-osaka@hitokuchi-kessan
+DTSTAMP:20261228T143556Z
+DTSTART;VALUE=DATE:20270320
+DTEND;VALUE=DATE:20270323
+SUMMARY:催し・見本市：スズキ 大阪モーターサイクルショー
+URL:https://hitokuchi-kessan.com/auto-pipeline.html#au-mc-osaka
+END:VEVENT
+BEGIN:VEVENT
+UID:au-mc-tokyo@hitokuchi-kessan
+DTSTAMP:20261228T143556Z
+DTSTART;VALUE=DATE:20270326
+DTEND;VALUE=DATE:20270329
+SUMMARY:催し・見本市：スズキ 東京モーターサイクルショー
+URL:https://hitokuchi-kessan.com/auto-pipeline.html#au-mc-tokyo
+END:VEVENT
+BEGIN:VEVENT
 UID:mk-jms@hitokuchi-kessan
-DTSTAMP:20261228T133759Z
+DTSTAMP:20261228T143556Z
 DTSTART;VALUE=DATE:20271028
 DTEND;VALUE=DATE:20271108
 SUMMARY:催し・見本市：スズキ ジャパンモビリティショー
-URL:https://hitokuchi-kessan.com/machine-pipeline.html#mk-jms
+URL:https://hitokuchi-kessan.com/auto-pipeline.html#mk-jms
+END:VEVENT
+BEGIN:VEVENT
+UID:au-car-tax@hitokuchi-kessan
+DTSTAMP:20261228T143556Z
+DTSTART;VALUE=DATE:20281001
+DTEND;VALUE=DATE:20281002
+SUMMARY:予算・政策：スズキ 自動車税の改正
+URL:https://hitokuchi-kessan.com/auto-pipeline.html#au-car-tax
 END:VEVENT
 END:VCALENDAR

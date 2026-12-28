@@ -136,7 +136,17 @@
     { step: "② 暮らしを楽しむ・節目", cats: ["フィットネス・美容・レジャー施設", "ブライダル・葬儀・保育"], grow: 2 },
     { step: "③ 会社と施設を支える", cats: ["警備・清掃・施設管理", "コンサル・M&A・調査"], grow: 2 },
   ];
-  const STAGES = { machine: MACHINE_STAGES, service: SERVICE_STAGES, water: WATER_STAGES, chem: CHEM_STAGES, software: SOFTWARE_STAGES, medical: MEDICAL_STAGES, steel: STEEL_STAGES, trade: TRADE_STAGES, realestate: REALESTATE_STAGES, food: FOOD_STAGES, car: CAR_STAGES, robot: ROBOT_STAGES, bio: BIO_STAGES, ent: ENT_STAGES, space: SPACE_STAGES, energy: ENERGY_STAGES, cyber: CYBER_STAGES, quantum: QUANTUM_STAGES, bank: BANK_STAGES, retail: RETAIL_STAGES, rail: RAIL_STAGES }[INDUSTRY] || [
+  const TELECOM_STAGES = [
+    { step: "① つくる・工事する", cats: ["通信機器・工事"], grow: 1 },
+    { step: "② 設備を貸す・空からつなぐ", cats: ["鉄塔・データセンター・衛星"], grow: 1 },
+    { step: "③ 携帯・ネット・番組を届ける", cats: ["国内の携帯・通信", "米国の携帯・ケーブルテレビ", "世界の携帯・通信", "テレビ・ラジオ局"], grow: 4 },
+  ];
+  const AUTO_STAGES = [
+    { step: "① 部品をつくる", cats: ["エンジン・足まわりの部品", "内装・ランプ・電装の部品"], grow: 2 },
+    { step: "② 車とバイクをつくる", cats: ["自動車メーカー", "トラック・バイク・特装車"], grow: 2 },
+    { step: "③ 売る・直す・乗り換える", cats: ["タイヤ・カー用品", "中古車・販売店・レンタカー"], grow: 2 },
+  ];
+  const STAGES = { telecom: TELECOM_STAGES, auto: AUTO_STAGES, machine: MACHINE_STAGES, service: SERVICE_STAGES, water: WATER_STAGES, chem: CHEM_STAGES, software: SOFTWARE_STAGES, medical: MEDICAL_STAGES, steel: STEEL_STAGES, trade: TRADE_STAGES, realestate: REALESTATE_STAGES, food: FOOD_STAGES, car: CAR_STAGES, robot: ROBOT_STAGES, bio: BIO_STAGES, ent: ENT_STAGES, space: SPACE_STAGES, energy: ENERGY_STAGES, cyber: CYBER_STAGES, quantum: QUANTUM_STAGES, bank: BANK_STAGES, retail: RETAIL_STAGES, rail: RAIL_STAGES }[INDUSTRY] || [
     { step: "① 買う", cats: ["AIの買い手"], grow: 1 },
     { step: "② つなぐ・動かす", cats: ["AIサーバー・ネットワーク", "光・電線", "電力・冷却"], grow: 3 },
     { step: "③ 頭脳と記憶", cats: ["AI半導体", "メモリ・素材"], grow: 2 },
@@ -144,6 +154,66 @@
   ];
   // icon は docs/img/map/ の絵の名前（拡張子なし）
   const CAT_INFO = {
+    "国内の携帯・通信": {
+      short: "国内の携帯・通信", sub: "ドコモ・au・ソフトバンク",
+      desc: "ドコモを持つNTT、KDDI、ソフトバンクと、回線を借りて安く売る会社、マンションのネットの会社。料金の値上げと契約の数が業績を左右します。",
+      icon: "cell",
+    },
+    "米国の携帯・ケーブルテレビ": {
+      short: "米国の携帯・ケーブル", sub: "携帯の3強と光回線",
+      desc: "米国の携帯の3強と、ケーブルテレビ、光回線の会社。毎月払う契約の人が何人増えたかで、決算の日に株価が動きます。",
+      icon: "router",
+    },
+    "世界の携帯・通信": {
+      short: "世界の携帯・通信", sub: "欧州・アジア・中南米",
+      desc: "欧州、アジア、中南米などの通信の会社。毎月の料金が入る安定した仕事で、配当の高い会社が多い分野です。",
+      icon: "globe",
+    },
+    "鉄塔・データセンター・衛星": {
+      short: "鉄塔・データセンター・衛星", sub: "設備を貸す・空からつなぐ",
+      desc: "電波の鉄塔やデータセンターを貸す会社と、衛星で通信をつなぐ会社。長い契約の家賃が入る一方、金利の動きに株価が反応します。",
+      icon: "mast",
+    },
+    "通信機器・工事": {
+      short: "通信機器・工事", sub: "基地局・光の部品・工事",
+      desc: "基地局、光の部品、ルーターをつくる会社と、通信の工事の会社。AIのデータセンターをつなぐ光の機器の注文が増えています。",
+      icon: "dish",
+    },
+    "テレビ・ラジオ局": {
+      short: "テレビ・ラジオ局", sub: "番組と広告",
+      desc: "テレビとラジオの局、番組をつくる機器の会社。広告が売上の柱で、選挙や大きなスポーツの大会の年に増えます。",
+      icon: "tvset",
+    },
+    "自動車メーカー": {
+      short: "自動車メーカー", sub: "乗用車",
+      desc: "乗用車をつくる会社。円安と円高、米国の関税、中国での販売、電気自動車への投資が利益に響きます。",
+      icon: "coupe",
+    },
+    "トラック・バイク・特装車": {
+      short: "トラック・バイク", sub: "トラック・二輪・特装車",
+      desc: "トラック、バイク、キャンピングカー、消防車などの会社。トラックは荷物の量、バイクはインドと東南アジアの販売で動きます。",
+      icon: "moto",
+    },
+    "エンジン・足まわりの部品": {
+      short: "エンジン・足まわり", sub: "走る・止まるの部品",
+      desc: "エンジン、変速機、ブレーキ、サスペンションの部品の会社。取引先の自動車メーカーの生産の台数が、そのまま売上に響きます。",
+      icon: "brake",
+    },
+    "内装・ランプ・電装の部品": {
+      short: "内装・ランプ・電装", sub: "ハンドル・ランプ・シート",
+      desc: "シート、ランプ、ハンドル、エアバッグ、配線など、車の内と外の部品の会社。新しい車種に採用されると、数年続けて売上になります。",
+      icon: "swheel",
+    },
+    "タイヤ・カー用品": {
+      short: "タイヤ・カー用品", sub: "交換の部品と用品の店",
+      desc: "タイヤと、交換の部品やカー用品の店の会社。長く乗る人が増えると、修理と交換の部品がよく売れます。",
+      icon: "tyre",
+    },
+    "中古車・販売店・レンタカー": {
+      short: "中古車・販売店", sub: "売る・貸す・競りにかける",
+      desc: "新車と中古車を売る店、オークション、レンタカー、駐車場の会社。中古車の値段と、車を買うローンの金利で動きます。",
+      icon: "saletag",
+    },
     "工作機械・産業機械": {
       short: "工作機械・産業機械", sub: "工場で使う機械",
       desc: "工場で使う機械の会社。金属を削る工作機械、包装や食品の機械、農業の機械、電動工具など。企業の設備の投資が増えると受注が伸びます。",
@@ -959,6 +1029,8 @@
   const MARKETS = [["all", "すべて"], ["JP", "日本株"], ["US", "米国株"], ["INTL", "海外株"]];
   // 決算以外の予定の呼び方（業種ごと。scraper/milestones.py の WORDS と合わせる）
   const MS_WORDS = {
+    telecom: { only: "電波・見本市だけ", badge: "電波・催し", legend: "電波のオークションと免許、見本市、買収の裁判など、決算以外の予定", group: "電波・見本市・買収など", month: "電波・見本市などの予定", count: "電波・見本市など" },
+    auto: { only: "自動車ショー・統計だけ", badge: "ショー・統計", legend: "自動車ショー、新車の販売の統計、税金と環境の決まりなど、決算以外の予定", group: "自動車ショー・統計・規制など", month: "自動車ショー・統計などの予定", count: "自動車ショー・統計など" },
     machine: { only: "統計・関税だけ", badge: "統計・関税", legend: "機械受注の統計、工作機械の受注、米国の関税、見本市など、決算以外の予定", group: "統計・関税・見本市など", month: "統計・関税などの予定", count: "統計・関税など" },
     service: { only: "雇用統計・法律だけ", badge: "統計・法律", legend: "雇用の統計、新しい法律と制度、入試、裁判など、決算以外の予定", group: "雇用の統計・法律など", month: "雇用の統計・法律などの予定", count: "統計・法律など" },
     water: { only: "法律・合併だけ", badge: "法律・合併", legend: "上下水道の法律と国の補助、水道会社の合併、水質の規制、国際会議など、決算以外の予定", group: "法律・合併・会議など", month: "法律・合併などの予定", count: "法律・合併など" },
