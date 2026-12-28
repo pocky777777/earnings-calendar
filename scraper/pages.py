@@ -18,7 +18,7 @@ from pathlib import Path
 from urllib.parse import quote
 from zoneinfo import ZoneInfo
 
-from scraper import guide_art, habit
+from scraper import guide_art, habit, notes
 from scraper import milestones as ms   # 決算以外の予定（承認申請・審査の期限・治験の結果・学会）
 
 ROOT = Path(__file__).resolve().parent.parent
@@ -506,7 +506,8 @@ def recent_results(code: str, events: list[dict], results: dict, today: date) ->
 
 def company_page(c: dict, events: list[dict], peers: list[tuple[dict, dict | None]], today: date, generated: str,
                  results: dict | None = None, analysis: dict | None = None, image: str | None = None,
-                 flash: dict | None = None, plans: list[dict] = (), guide: dict | None = None, stage: dict | None = None, matome_html: str = "", peer_results: list[list[dict]] = (), dividend_html: str = "") -> str:
+                 flash: dict | None = None, plans: list[dict] = (), guide: dict | None = None, stage: dict | None = None, matome_html: str = "", peer_results: list[list[dict]] = (), dividend_html: str = "",
+                 own_note: dict | None = None) -> str:
     results = results or {}
     industry = c.get("industry", "chip")   # その会社が主に載っている業種
     home = "../" + INDUSTRY_NAV[industry]["home"]
@@ -636,6 +637,9 @@ def company_page(c: dict, events: list[dict], peers: list[tuple[dict, dict | Non
                         f"日本時間の{tt}です。" + ("米国の取引時間の後の発表なので、日本では朝になります。" if c["market"] == "US" and tt[:2].rstrip(":").isdigit() and int(tt.split(":")[0]) < 9 else "")))
     if recent:
         faq.append((f"{name}の株価は決算のあとどう動きますか？", summary))
+    if own_note:   # 会社ごとの解説（company_notes.json）
+        faq += [tuple(x) for x in own_note["faq"]]
+    note_html = notes.section(name, own_note, max((e["date"] for e in past), default=None), res.get(own_note["after"]) if own_note else None)
     faq_html = "".join(f"<dt>{esc(q)}</dt><dd>{esc(a)}</dd>" for q, a in faq)
     faq_block = f"""
       <section class="panel" aria-labelledby="faq-h">
@@ -663,7 +667,7 @@ def company_page(c: dict, events: list[dict], peers: list[tuple[dict, dict | Non
     <p class="answer">{esc(answer)}</p>
     <p class="lead">{esc(c["name_en"])} ・ {market} ・ {esc(c["category"])}{"（業界をけん引する会社）" if c.get("role") == "leader" else ""}</p>
     <div class="company-grid flat co">
-      <div class="company-main">{matome_html}{past_html}{habit.section(name, c["category"], recent, peer_results)}{company_plans(c, plans, industry, guide, stage)}
+      <div class="company-main">{matome_html}{note_html}{past_html}{habit.section(name, c["category"], recent, peer_results)}{company_plans(c, plans, industry, guide, stage)}
 {company_analysis(c, analysis, flash)}
 {faq_block}
       </div>
@@ -1844,7 +1848,7 @@ def industry_page(index: str, ind: dict, n: int, image: str | None = None) -> st
 
 
 def build(data: dict, today: date, out: Path = OUT, docs: Path = DOCS, results: dict | None = None,
-          analysis: dict | None = None, more: dict | None = None, plans: list[dict] = (), guides: list[dict] = (), stages: dict | None = None) -> list[Path]:
+          analysis: dict | None = None, more: dict | None = None, plans: list[dict] = (), guides: list[dict] = (), stages: dict | None = None, company_notes: list[dict] = ()) -> list[Path]:
     out.mkdir(parents=True, exist_ok=True)
     gen_at = data.get("generated_at")
     if gen_at:
@@ -1871,6 +1875,7 @@ def build(data: dict, today: date, out: Path = OUT, docs: Path = DOCS, results: 
     members = {i: only(data, i) for i in INDUSTRY_NAV}   # 業種ごとの会社（両方に載る会社は両方に入る）
     everything = all_analysis(analysis, more)
     guide_of = {g["id"]: g for g in guides}
+    note_of = {n["id"]: n for n in company_notes}
     recents = {c["id"]: recent_results(c["id"], by_company.get(c["id"], []), results or {}, today) for c in data["companies"]}
     for c in data["companies"]:
         peers = [(p, nexts[p["id"]]) for p in members[c.get("industry", "chip")]["companies"] if p["category"] == c["category"] and p["id"] != c["id"]]
@@ -1878,7 +1883,7 @@ def build(data: dict, today: date, out: Path = OUT, docs: Path = DOCS, results: 
         path = out / f"{c['id']}.html"
         path.write_text(company_page(c, by_company.get(c["id"], []), peers, today, generated, results, everything,
                                      share_image(out, c["id"], company_card(c, nexts[c["id"]])), latest_flash.get(c["id"]), plans, guide_of.get(c["id"]), (stages or {}).get(c["id"]), matome.section(c, summaries),
-                                     [recents[p["id"]] for p, _ in peers], right_of.get(c["id"], "")), encoding="utf-8")
+                                     [recents[p["id"]] for p, _ in peers], right_of.get(c["id"], ""), note_of.get(c["id"])), encoding="utf-8")
         written.append(path)
         ids.append(c["id"])
     (out / "index.html").write_text(index_page(members["chip"], nexts, generated), encoding="utf-8")
@@ -1982,7 +1987,7 @@ def main() -> int:
     items = guides.load()
     stages = guides.stage_data(items, guides.load_others())
     (DOCS / "data" / "drug_stages.json").write_text(json.dumps({**guide_art.pictures(), "items": stages}, ensure_ascii=False) + "\n", encoding="utf-8")
-    written = build(data, today, results=results, analysis=analysis, plans=plans, guides=items, stages=stages,
+    written = build(data, today, results=results, analysis=analysis, plans=plans, guides=items, stages=stages, company_notes=notes.load(),
                     more=json.loads(MORE.read_text(encoding="utf-8")) if MORE.exists() else None)
     print(f"会社ごとのページを書き出しました: {len(written)} ファイル")
     return 0
