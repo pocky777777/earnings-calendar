@@ -491,6 +491,8 @@ def test_telecom_news_rules():
     assert pick("AT&T raises profit forecast as fiber customers grow", "en")["companies"] == ["T"]
     assert pick("FCC sets April date for upper C-band spectrum auction", "en")["topic"] == "電波・規制"
     assert pick("ソフトバンクホークス、開幕戦に勝利") is None
+    assert pick("ソフトバンク・今宮健太 来年は信念を貫き通す レギュラー奪還へ（スポニチ）") is None
+    assert pick("ソフトバンク、通期の純利益の予想を引き上げ")["companies"] == ["9434"]
     assert pick("フジテレビの新ドラマに人気俳優が主演") is None
     assert pick("Best 10 T-Mobile phone deals this week", "en") is None
     assert pick("ニトリ、都心の小型店を2倍に") is None
