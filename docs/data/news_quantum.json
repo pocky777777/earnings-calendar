@@ -1,7 +1,7 @@
 {
  "cursor": {
-  "en": "2026-12-28T10:45:00Z",
-  "ja": "2026-12-28T10:30:00Z"
+  "en": "2026-12-28T12:45:00Z",
+  "ja": "2026-12-28T12:30:00Z"
  },
  "items": [
   {
@@ -516,7 +516,17 @@
    "companies": [],
    "seen": "2026-12-28T04:15:00Z",
    "others": []
+  },
+  {
+   "title": "Why Proton VPN spent 2026 rewriting its WireGuard engine while NordVPN and Surfshark raced ahead on post-quantum privacy",
+   "url": "https://www.techradar.com/vpn/vpn-services/why-proton-vpn-spent-2026-rewriting-its-wireguard-engine-while-nordvpn-and-surfshark-raced-ahead-on-post-quantum-privacy",
+   "source": "TechRadar",
+   "lang": "en",
+   "topic": "耐量子暗号",
+   "companies": [],
+   "seen": "2026-12-28T11:45:00Z",
+   "others": []
   }
  ],
- "generated_at": "2026-12-28T10:44:55Z"
+ "generated_at": "2026-12-28T12:49:30Z"
 }
