@@ -15,7 +15,7 @@ def G(u,**k):
 S.headers['User-Agent']='earnings-calendar-photo/1.0'
 A='https://commons.wikimedia.org/w/api.php'; out={}; n=0
 for k,q in [(k+x,q) for k,v in Q.items() for x,q in zip("ab",v)]:
-    try: r=G(A,params=dict(action='query',format='json',generator='search',gsrsearch=f'{q} filetype:bitmap haslicense:unrestricted',gsrnamespace=6,gsrlimit=50,prop='imageinfo',iiprop='url|extmetadata|size',iiurlwidth=640)).json()
+    try: r=G(A,params=dict(action='query',format='json',generator='search',gsrsearch=f'{q} filetype:bitmap incategory:CC-Zero',gsrnamespace=6,gsrlimit=50,prop='imageinfo',iiprop='url|extmetadata|size',iiurlwidth=640)).json()
     except Exception as e: print(k,e); continue
     c=0
     for p in sorted((r.get('query') or {}).get('pages',{}).values(),key=lambda x:x['index']):
