@@ -1,0 +1,64 @@
+name: 優待の見張り
+
+# 優待を載せている会社の出典のページと、日本の全社のIRのトップを毎週読み、前の週と違うところだけを gift_pages.json に残す（scraper/gift_watch.py）。
+# サイトの内容は書き換えない。見つかった会社は、週1回の定期タスクが会社の発表で確かめてから直す。
+on:
+  schedule:
+    - cron: "23 16 * * 2"   # 毎週水曜の未明（日本時間）
+  workflow_dispatch: {}
+
+permissions:
+  contents: write
+
+concurrency:
+  group: gift-watch
+
+jobs:
+  read:
+    runs-on: ubuntu-latest
+    timeout-minutes: 90
+    strategy:
+      fail-fast: false
+      matrix:
+        part: [1, 2, 3, 4, 5, 6, 7, 8]
+    steps:
+      - uses: actions/checkout@v4
+        with: { ref: main }
+      - uses: actions/setup-python@v5
+        with: { python-version: "3.12" }
+      - run: pip install -r requirements.txt
+      - run: which pdftotext || sudo apt-get install -yq poppler-utils poppler-data
+      - name: JavaScriptで表示するページ用のブラウザを入れる
+        run: python -m playwright install --with-deps chromium
+      - name: 会社のページを読む
+        run: python -m scraper.gift_watch --shard ${{ matrix.part }}/8 --out ${{ matrix.part }}.json
+      - uses: actions/upload-artifact@v4
+        with: { name: "part-${{ matrix.part }}", path: "${{ matrix.part }}.json", retention-days: 3 }
+
+  merge:
+    needs: read
+    if: ${{ !cancelled() }}
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with: { ref: main }
+      - uses: actions/setup-python@v5
+        with: { python-version: "3.12" }
+      - run: pip install -r requirements.txt
+      - uses: actions/download-artifact@v4
+        with: { path: "${{ runner.temp }}/parts" }
+      - name: 前の週と比べて記録する
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          for i in 1 2 3 4 5; do
+            git fetch -q origin main && git reset -q --hard origin/main
+            python -m scraper.gift_watch --merge "$RUNNER_TEMP/parts" > "$RUNNER_TEMP/report.md"
+            git add gift_pages.json
+            git diff --cached --quiet && break
+            git commit -q -m "優待の見張り $(TZ=Asia/Tokyo date +%Y-%m-%d)"
+            git push origin HEAD:main && break
+            sleep 5
+          done
+          cat "$RUNNER_TEMP/report.md" | tee -a "$GITHUB_STEP_SUMMARY"
+          git fetch -q origin main && git diff --quiet HEAD origin/main -- gift_pages.json

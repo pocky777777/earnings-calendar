@@ -159,3 +159,8 @@ def test_every_industry_has_its_own_next_card_picture():
     for i in INDUSTRY_NAV:
         assert f'[data-pic="{i}"]::before {{ background-image: url(img/3d/ind/{i}.webp); }}' in css
         assert (DOCS / "img" / "3d" / "ind" / f"{i}.webp").exists()
+
+
+def test_prep_lists_the_materials():
+    out = "\n".join(pk.prep(pk.load(pk.PICKS, {}), pk.load(DATA, {}), pk.load(pk.MOVERS, {}), pk.ms.prepare(pk.ms.load(), BASE), BASE))
+    assert f"次の取引日 {pk.next_trading_day(BASE)}" in out and "## 半年" in out and "## 決算以外の予定" in out and len(out) < 30_000

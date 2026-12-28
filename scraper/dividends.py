@@ -12,7 +12,8 @@
     python -m scraper.dividends --check    手で書いた分の形を点検する
     python -m scraper.dividends --todo     額を確かめ直す会社を並べる
     python -m scraper.dividends --drops    利回りが5%以上の会社と、株価の下げで利回りが高く見える会社を並べる（--new を付けると、理由を調べる番の会社だけ）
-    python -m scraper.dividends --gifts    次の権利の日が近く、優待を確かめ直す番の会社を並べる
+    python -m scraper.dividends --gifts [--limit 40]    優待を確かめる会社を、大事な順に並べる（ページが変わった会社、権利の日が近い会社）
+    python -m scraper.dividends --gifts-seen 1234 5678  お知らせを見たが、優待を載せない・直さないと決めた会社を記録する
 """
 from __future__ import annotations
 
@@ -48,6 +49,7 @@ HIGH = 0.05         # 利回りがこれ以上の会社には、高い理由を�
 DROP_YIELD = 0.035  # 利回りがこれ以上で、
 DROP_HIGH = -0.25   # 株価がこの1年の高値からこれ以上下がり、
 GIFT_DAYS = 100     # 優待は、次の権利付き最終日までの、この日数のあいだに1回確かめ直す
+GIFT_YEAR = 330     # 出典のページが前の週と同じでも、この日数がたったら Claude が読み直す
 WARN_DAYS = 60      # 株価が下がった理由は、この日数が過ぎたら調べ直す（四半期の決算で変わるため）
 DROP_YEAR = -0.10   # 1年前と比べてもこれ以上下がっていれば「株価の下げに注意」と出す
 
@@ -376,13 +378,16 @@ def warn_due(cid: str, warn: dict, seen: dict, today: date) -> bool:
     return not day or (today - date.fromisoformat(day)).days > WARN_DAYS
 
 
-def gifts_due(yutai: dict, items: dict, today: date) -> list[tuple[date, str]]:
-    """優待を確かめ直す番の会社。権利の日が近い順。"""
+def gifts_due(yutai: dict, items: dict, today: date, pages: dict | None = None) -> list[tuple[date, str]]:
+    """優待を確かめ直す番の会社。権利の日が近い順。
+    pages（gift_pages.json）があれば、出典のページが確かめたときと同じだと機械で分かる会社は、1年に1回だけにする。"""
+    from scraper.gift_watch import same_as_before
     out = []
     for cid, g in yutai.items():
         if cid in items:
             last = next_right(items[cid]["when"], today)[1]
-            if (last - today).days <= GIFT_DAYS and (last - date.fromisoformat(g["checked"])).days > GIFT_DAYS:
+            same = pages and same_as_before(pages, cid, g["source"], today) and (today - date.fromisoformat(g["checked"])).days <= GIFT_YEAR
+            if not same and (last - today).days <= GIFT_DAYS and (last - date.fromisoformat(g["checked"])).days > GIFT_DAYS:
                 out.append((last, cid))
     return sorted(out)
 
@@ -417,10 +422,28 @@ def main(argv: list[str]) -> int:
                 print(f"{cid} {conf[cid]['name']}  会社の予想が未確認（確かめたら companies に書き、hold にあれば外す。予想を出していない会社は noplan に書く）")
         return 0
     today = datetime.now(timezone(timedelta(hours=9))).date()
+    if "--gifts-seen" in argv:
+        from scraper import gift_watch as gw
+        ids, state = argv[argv.index("--gifts-seen") + 1:], gw.load_state()
+        if unknown := [x for x in ids if x not in conf]:
+            raise SystemExit(f"companies.json にない会社です: {'、'.join(unknown)}")
+        gw.save({**state, "seen": {**state.get("seen", {}), **{x: today.isoformat() for x in ids}}})
+        return 0
     if "--gifts" in argv:
-        yutai = load(YUTAI)
-        for last, cid in gifts_due(yutai, merge(items, load_plain(AUTO), load_plain(STATS)["companies"]), today):
-            print(f"{cid} {conf[cid]['name']}  権利付き最終日 {last}  確かめた日 {yutai[cid]['checked']}  {yutai[cid]['source']}")
+        from scraper import gift_watch as gw
+        yutai, state = load(YUTAI), gw.load_state()
+        limit = int(argv[argv.index("--limit") + 1]) if "--limit" in argv else 10_000
+        changed = gw.waiting(state, yutai)
+        due = [(last, cid) for last, cid in gifts_due(yutai, merge(items, load_plain(AUTO), load_plain(STATS)["companies"]), today, state) if cid not in changed]
+        # 優待を載せている会社の変更を先に、次に新しく優待を始めたかもしれない会社、最後に権利の日が近い会社
+        rows = [f"{cid} {conf[cid]['name']}  {'ページが変わった' if cid in yutai else '優待のお知らせ（まだ載せていない会社）'} {changed[cid]['day']}: "
+                f"{' / '.join(changed[cid]['text']) or '前にあった文が多く消えた'}  {yutai[cid]['source'] if cid in yutai else conf[cid]['ir_url']}"
+                for cid in sorted(changed, key=lambda x: (x not in yutai, changed[x]["day"], x))]
+        rows += [f"{cid} {conf[cid]['name']}  権利付き最終日 {last}  確かめた日 {yutai[cid]['checked']}  {yutai[cid]['source']}" for last, cid in due]
+        print("\n".join(rows[:limit]))
+        same = sum(gw.same_as_before(state, cid, g["source"], today) for cid, g in yutai.items())
+        print(f"（変わった会社 {len(changed)}、権利の日が近い会社 {len(due)}、今回は回らない会社 {max(0, len(rows) - limit)}。"
+              f"機械の見張り: {state.get('read_at', 'まだ')}、優待{len(yutai)}社のうち{same}社を読めている）")
         return 0
     if "--drops" in argv:   # 株価の下げで利回りが高く見えている会社。理由を確かめて dividend_warn.json に書く
         stats, warn, seen = load_plain(STATS)["companies"], load(WARN), load_plain(WARN).get("seen", {})

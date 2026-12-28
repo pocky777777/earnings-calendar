@@ -7,6 +7,7 @@
 使い方:
     python -m scraper.picks --check   # 形を点検する
     python -m scraper.picks           # 点検してページを作る
+    python -m scraper.picks --prep    # 原稿を書く前に見る材料を、まとめて短く出す
 """
 from __future__ import annotations
 
@@ -455,9 +456,46 @@ def build(data: dict, today: date, out: Path, docs: Path, plans: list[dict], now
     return ["picks.html"]
 
 
+def prep(picks: dict, data: dict, movers: dict, items: list[dict], today: date) -> list[str]:
+    """定期タスクが原稿を書く前に見る材料。データを1つずつ開かなくてすむように、要る欄だけを並べる。"""
+    name = {c["id"]: c["name"] for c in data["companies"]}
+    who = lambda i: f"{i} {name.get(i, '')}"
+    nxt, soon = next_trading_day(today), (today + timedelta(days=7)).isoformat()
+    out = [f"今日 {today}、次の取引日 {nxt}、原稿の先頭 {picks['days'][0]['date']}（更新 {picks['updated_at']}）"]
+    out += ["", "## 最近取り上げた会社"] + [f"{d['date']}: " + "、".join(f"{who(s['company'])}「{s['title']}」" for s in d["stocks"]) for d in picks["days"][:4]]
+    for key, label in (("week", "1週間"), ("half", "半年"), ("long", "長期")):
+        out += ["", f"## {label}（見直した日 {picks[key]['checked']}）"] + [f"{who(s['company'])}「{s['title']}」{s['point']}" for s in picks[key]["stocks"]]
+    out += ["", "## 今日のポイント（業種ごと、48時間以内）"]
+    for f in sorted((p.DOCS / "data").glob("digest*.json")):
+        d = load(f, {})
+        if d.get("points") and datetime.now(timezone.utc) - _t(d["updated_at"]) < timedelta(hours=NEWS_HOURS):
+            out += [f"[{f.stem.removeprefix('digest').strip('_') or 'chip'} {d['updated_at'][5:16]}]"]
+            out += [f"- {x['title']}（{'・'.join(x.get('companies', []))}）{' '.join(k['url'] for k in x.get('links', [])[:2])}" for x in d["points"]]
+    out += ["", "## 1日で大きく動いた会社"] + [f"{who(x['id'])} {x['change']:+.1%}（{x['day']}）" for k in ("up", "down") for x in movers.get("stocks", {}).get(k, [])]
+    out += ["", "## 決算（今日から7日。★＝よく検索される会社）"]
+    rows: dict[str, list[str]] = {}
+    for e in sorted(data["events"], key=lambda e: e["date"]):
+        day = (e.get("jst") or e["date"])[:10]
+        if today.isoformat() <= day <= soon:
+            kind = {"done": "発表済み", "confirmed": "確定"}.get(e["status"], "予想")
+            rows.setdefault(f"{day} {kind}", []).append(("★" if e["company"] in FAMOUS else "") + who(e["company"]))
+    for k, v in sorted(rows.items()):   # 決算が集中する日は、よく検索される会社だけを名前で出す
+        big = [x for x in v if x.startswith("★")]
+        out.append(f"{k} {len(v)}社: " + "、".join(v if len(v) <= 25 else big) + ("" if len(v) <= 25 else "（★だけ。ほかは docs/data/earnings.json）"))
+    out += ["", "## 決算以外の予定（7日以内）"] + [f"{x['start']}{'〜' + x['end'] if x['end'] != x['start'] else ''} {x['title']}（{'・'.join(x['companies'][:5])}）"
+                                              for x in items if x["state"] != "done" and x["start"] <= soon and x["end"] >= today.isoformat() and (len(x.get("date") or "") == 10)]
+    flash = sorted((p.DOCS / "data" / "flash").glob("*.json"), key=lambda f: f.stem[-10:], reverse=True)
+    out += ["", "## 決算速報（5日以内）"] + [f.stem for f in flash if f.stem[-10:] >= (today - timedelta(days=5)).isoformat()]
+    out += ["", "## 使える絵", " ".join(sorted(f.stem for f in ART.glob("*.webp")))]
+    return out
+
+
 def main(argv: list[str]) -> int:
     today = datetime.now(p.JST).date()
     cfg = json.loads((p.ROOT / "companies.json").read_text(encoding="utf-8"))
+    if "--prep" in argv:
+        print("\n".join(prep(load(PICKS, {}), load(p.DATA, {}), load(MOVERS, {}), ms.prepare(ms.load(), today), today)))
+        return 0
     if bad := problems(load(PICKS, {}), {c["id"] for c in cfg["companies"]}, today):
         print("\n".join(bad))
         return 1

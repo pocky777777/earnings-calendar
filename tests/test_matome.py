@@ -65,3 +65,29 @@ def test_source_is_shown_with_the_summary():
     assert 'href="https://example.com/tanshin.pdf"' in m.source_link(d) and "決算短信（PDF）" in m.source_link(d)
     html = m.section({"id": "1", "name": "会社"}, {"1|2026-12-24": d})
     assert "引用元：" in html and 'href="https://example.com/tanshin.pdf"' in html
+
+
+def test_todo_is_capped_by_company(monkeypatch):
+    t = {date(2027, 2, 12): {"numbers": ["1 甲 u", "2 乙 u", "3 丙 u"], "comment": [], "deep": ["1 甲 u"]},
+         date(2027, 2, 11): {"numbers": ["4 丁 u"], "comment": [], "deep": []}}
+    monkeypatch.setattr(m, "todo", lambda d: t[d])
+    out = "\n".join(m.show_todo(date(2027, 2, 12), 2, back=1))
+    assert out.count("1 甲") == 2 and "2 乙" in out and "3 丙" not in out and "4 丁" not in out
+    assert "数字がない] 3社（うち今回は2社）" in out and "4 丁" in "\n".join(m.show_todo(date(2027, 2, 12), 4, back=1))
+
+
+def test_collect_keeps_what_was_read(monkeypatch, tmp_path):
+    monkeypatch.setattr(m, "SRC", tmp_path)
+    monkeypatch.setattr(m, "AUTO", tmp_path / "auto.json")
+    monkeypatch.setattr(m, "load", lambda: {})
+    monkeypatch.setattr(m, "todays", lambda d: [{"id": "1", "name": "甲"}, {"id": "2", "name": "乙"}] if d == DAY else [])
+    monkeypatch.setattr(m, "_read_one", _fake_read)
+    m.collect(DAY, minutes=0.05)   # 乙は時間内に終わらない
+    assert list(json.loads((tmp_path / "auto.json").read_text())["items"]) == ["1|2026-12-24"]
+
+
+def _fake_read(c, day):
+    import time
+    if c["id"] == "2":
+        time.sleep(30)
+    return {"day": str(day)}, "", "https://a"

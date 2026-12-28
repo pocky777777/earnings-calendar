@@ -12,7 +12,8 @@
 
 使い方:
     python -m scraper.matome                今日（日本時間）発表の会社の短信を読む
-    python -m scraper.matome --todo         今日の会社のうち、数字がない会社と、ひとことやまとめがいる会社を並べる
+    python -m scraper.matome --todo         今日の会社のうち、数字がない会社と、ひとことやまとめがいる会社を、注目度の高い順に並べる
+                                            （--limit 100 で上限、--back 7 で前の7日分の残りも、今日の分のあとに並べる）
     python -m scraper.matome --check        手で書いた分の形を点検する
     （--date 2026-12-24 で日を選べる）
 """
@@ -25,6 +26,7 @@ import subprocess
 import sys
 import tempfile
 import unicodedata
+from concurrent.futures import ProcessPoolExecutor, as_completed
 from datetime import date, datetime, timedelta, timezone
 from html.parser import HTMLParser
 from pathlib import Path
@@ -34,6 +36,7 @@ ROOT = Path(__file__).resolve().parent.parent
 SRC = ROOT / "docs" / "data" / "matome"
 AUTO = SRC / "auto.json"
 JST = timezone(timedelta(hours=9))
+MINUTES = 25           # 短信を読むのにかける時間の上限（分）。読めた分だけ載せ、残りは次の回に回す
 MAX_PAGES = 5          # 短信を探して開くページの数（1社）
 SALES = "売上高|営業収益|売上収益|経常収益|完成工事高"
 PROFITS = ("営業利益", "経常利益", "税引前利益")
@@ -261,7 +264,7 @@ def todo(day: date) -> dict:
     path = ROOT / "attention.json"
     level = json.loads(path.read_text(encoding="utf-8"))["companies"] if path.exists() else {}
     out: dict = {"numbers": [], "comment": [], "deep": []}
-    for c in todays(day):
+    for c in sorted(todays(day), key=lambda c: -level.get(c["id"], {}).get("score", 0)):
         x, lv = items.get(f"{c['id']}|{day}", {}), level.get(c["id"], {}).get("level", "auto")
         who = f"{c['id']} {c['name']} {c['ir_url']}"
         if not x:
@@ -273,29 +276,69 @@ def todo(day: date) -> dict:
     return out
 
 
-def collect(day: date) -> int:
-    from scraper import fetch as F
+def show_todo(day: date, limit: int, back: int = 0) -> list[str]:
+    """上限は会社の数で数える。くわしいまとめ→ひとこと→数字だけの会社の順に、今日の分から埋める。"""
+    out, left = [], limit
+    for n in range(back + 1):
+        d = day - timedelta(days=n)
+        t, used = todo(d), set()
+        lines = []
+        for k, name in (("deep", "くわしいまとめがいる"), ("comment", "ひとことがいる"), ("numbers", "数字がない")):
+            rows = []
+            for who in t[k]:
+                cid = who.split()[0]
+                if cid in used or left > 0:
+                    left -= cid not in used
+                    used.add(cid)
+                    rows.append(who)
+            lines += [f"[{name}] {len(t[k])}社" + (f"（うち今回は{len(rows)}社）" if len(rows) < len(t[k]) else ""), *(f"  {x}" for x in rows)]
+        if n == 0 or any(t.values()):
+            out += [f"## {d}", *lines]
+    return out
+
+
+def _read_one(c: dict, day: date) -> tuple[dict | None, str, str | None]:
+    try:
+        url = find_pdf(c)
+        d = parse(pdf_text(url), day) if url else None
+        return d, "短信が見つかりません" if not url else "まだ今日の短信ではないか、数字を確かめられません", url
+    except Exception as e:   # 1社の失敗で止めない
+        return None, str(e)[:100], None
+
+
+def collect(day: date, minutes: float = MINUTES) -> int:
+    """今日と、前の営業日の残り（夜おそくに短信が載る会社）を読む。会社ごとに別のサイトなので並べて読む。
+    決算が集中する日は400社を超えるので、1社ずつだと matome.yml の制限時間を過ぎ、読めた分まで失われる。"""
     auto = json.loads(AUTO.read_text(encoding="utf-8")) if AUTO.exists() else {"items": {}}
     have, got = load(), 0
-    for c in todays(day):
-        k = f"{c['id']}|{day}"
-        if k in have:
-            continue
-        try:
-            url = find_pdf(c)
-            d = parse(pdf_text(url), day) if url else None
-            why = "短信が見つかりません" if not url else "まだ今日の短信ではないか、数字を確かめられません"
-        except Exception as e:   # 1社の失敗で止めない
-            d, why = None, str(e)[:100]
-        if d:
-            auto["items"][k] = {**d, "source": url}
-            got += 1
-        else:
-            print(f"{c['id']} {c['name']}: {why}")
-    F.close()
+    before = day - timedelta(days=3 if day.weekday() == 0 else 1)
+    jobs = [(c, d) for d in (day, before) for c in todays(d) if f"{c['id']}|{d}" not in have]
+    ex = ProcessPoolExecutor(8)
+    runs = {ex.submit(_read_one, c, d): (c, d) for c, d in jobs}
+    done = 0
+    try:
+        for f in as_completed(runs, timeout=minutes * 60):
+            c, d = runs[f]
+            done += 1
+            try:
+                x, why, url = f.result()
+            except Exception as e:
+                x, why, url = None, str(e)[:100], None
+            if x:
+                auto["items"][f"{c['id']}|{d}"] = {**x, "source": url}
+                got += 1
+            else:
+                print(f"{c['id']} {c['name']}: {why}")
+    except TimeoutError:
+        print(f"時間の上限になりました。残り {len(jobs) - done}社は次の回に読みます")
+    workers = list((ex._processes or {}).values())
+    ex.shutdown(wait=False, cancel_futures=True)
+    for p in workers:   # 読みかけのまま止まっているものを待たない
+        p.terminate()
     SRC.mkdir(parents=True, exist_ok=True)
+    auto["items"] = dict(sorted(auto["items"].items(), key=lambda x: x[0].split("|")[::-1]))
     AUTO.write_text(json.dumps(auto, ensure_ascii=False, indent=1) + "\n", encoding="utf-8")
-    print(f"新しくまとめた会社: {got}")
+    print(f"新しくまとめた会社: {got}（調べた会社 {done}/{len(jobs)}）")
     return 0
 
 
@@ -338,6 +381,8 @@ def main(argv: list[str] | None = None) -> int:
     ap = argparse.ArgumentParser()
     ap.add_argument("--date", type=date.fromisoformat, default=datetime.now(JST).date())
     ap.add_argument("--todo", action="store_true")
+    ap.add_argument("--limit", type=int, default=10_000)
+    ap.add_argument("--back", type=int, default=0)
     ap.add_argument("--check", action="store_true")
     a = ap.parse_args(argv)
     if a.check:
@@ -346,8 +391,7 @@ def main(argv: list[str] | None = None) -> int:
         print("\n".join(bad) or "問題ありません")
         return bool(bad)
     if a.todo:
-        for k, v in todo(a.date).items():
-            print(f"[{ {'numbers': '数字がない', 'comment': 'ひとことがいる', 'deep': 'くわしいまとめがいる'}[k] }] {len(v)}社", *v, sep="\n  ")
+        print("\n".join(show_todo(a.date, a.limit, a.back)))
         return 0
     return collect(a.date)
 
