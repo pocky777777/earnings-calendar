@@ -10,7 +10,9 @@
     python scripts/verify_jquants.py
 
 定期点検での食い違い探し（このファイルだけで動く。結果をファイルに残さない）:
-    python verify_jquants.py --codes --env-file .env [--days 21]
+    python verify_jquants.py --codes --env-file .env [--days 45]
+- 予定日ごとに全社分をまとめて取るので、会社が何千社でも数分で終わり、日本株は全社が毎回照合される
+  （サイトの予想が遠い会社や、サイトに次の予定がない会社も漏れない）。
 - 公開サイトの決算日を読み、J-Quants と違う会社のコードと種類だけを出す。J-Quants の日付は出さない。
 - サイトに載せる日付は、必ず会社の発表で確かめたものにする。確かめられなければ、サイトの日付は変えない。
 """
@@ -32,26 +34,34 @@ ROOT = Path(__file__).resolve().parent.parent
 DATA = ROOT / "docs" / "data" / "earnings.json"
 REPORT = ROOT / "verify_report.md"
 API = "https://api.jquants.com/v2/fins/earnings-date"
+PAST_DAYS = 14   # この日数前までに発表したはずの会社も見る
 QUARTER_DAYS = 45   # 定期点検では、大きくずれた予想も拾うため広めに見る
 NEAR_DAYS = 20   # 同じ四半期の決算とみなす日数の幅
 
 
-def fetch_earnings_dates(code: str, api_key: str) -> list[dict]:
-    """1銘柄の決算発表予定日の公表履歴（変更・未定を含む）をすべて取る。"""
+def fetch_rows(params: dict, api_key: str) -> list[dict]:
+    """条件に合う公表履歴をすべて取る。混んでいる（429）ときは待ってやり直す。"""
     rows, key = [], None
     while True:
-        params = {"code": code}
-        if key:
-            params["pagination_key"] = key
-        r = requests.get(API, headers={"x-api-key": api_key}, params=params, timeout=30)
+        query = {**params, **({"pagination_key": key} if key else {})}
+        for wait in (20, 60, 0):
+            r = requests.get(API, headers={"x-api-key": api_key}, params=query, timeout=30)
+            if r.status_code != 429 or not wait:
+                break
+            time.sleep(wait)
         if r.status_code != 200:
-            raise RuntimeError(f"{code}: HTTP {r.status_code} {r.text[:200]}")
+            raise RuntimeError(f"{'・'.join(params)}: HTTP {r.status_code} {r.text[:200]}")
         body = r.json()
         rows += body.get("data", [])
         key = body.get("pagination_key")
         if not key:
             return rows
         time.sleep(1)
+
+
+def fetch_earnings_dates(code: str, api_key: str) -> list[dict]:
+    """1銘柄の決算発表予定日の公表履歴（変更・未定を含む）をすべて取る。"""
+    return fetch_rows({"code": code}, api_key)
 
 
 def latest_schedule(rows: list[dict]) -> dict[tuple[str, str], dict]:
@@ -139,37 +149,93 @@ def differs(event: dict, schedule: dict[tuple[str, str], dict]) -> str | None:
     return "確定の日付が違う" if event["status"] == "confirmed" else "予想の日付が違う"
 
 
+ORDER = ("確定の日付が違う", "もう発表した見込みだが、サイトに記録がない", "サイトに予定がないが、日付が決まっている見込み",
+         "予想の日付が違う", "時期だけの表示だが、日付が決まっている見込み")
+
+
+def judge(events: list[dict], schedule: dict[tuple[str, str], dict], today: date, limit: date) -> str | None:
+    """1社の予定全体を J-Quants と見比べ、違いの種類を返す。J-Quants の日付は返さない。
+    events はその会社のサイトの予定（発表済みも含む）。"""
+    days = sorted(date.fromisoformat(r["SchDate"]) for r in schedule.values() if r.get("SchDate"))
+    near = lambda d, es: [e for e in es if abs((date.fromisoformat(e["date"]) - d).days) <= QUARTER_DAYS]
+    done = [e for e in events if e["status"] == "done"]
+    coming = [e for e in events if e["status"] != "done"]
+    for d in days:
+        if today - timedelta(days=PAST_DAYS) <= d < today and not any(
+                abs((date.fromisoformat(e["date"]) - d).days) <= 7 for e in done):
+            return "もう発表した見込みだが、サイトに記録がない"
+    for d in days:
+        if not today <= d <= limit:
+            continue
+        mine = near(d, coming)
+        if not mine:
+            return "サイトに予定がないが、日付が決まっている見込み"
+        kind = differs(min(mine, key=lambda e: abs((date.fromisoformat(e["date"]) - d).days)), schedule)
+        if kind:
+            return kind
+    # サイトの予定は近いのに、J-Quants では別の日になっている（ずれて期間の外に出た）会社
+    for e in coming:
+        if today.isoformat() <= e["date"] <= limit.isoformat():
+            kind = differs(e, schedule)
+            if kind:
+                return kind
+    return None
+
+
 def print_codes(api_key: str, days: int) -> int:
     today = datetime.now(ZoneInfo("Asia/Tokyo")).date()
     data = requests.get(SITE, timeout=60).json()
-    limit = (today + timedelta(days=days)).isoformat()
+    limit = today + timedelta(days=days)
     japan = {c["id"]: c["name"] for c in data["companies"] if c["market"] == "JP"}
-    nexts: dict[str, dict] = {}
-    for e in sorted(data["events"], key=lambda e: e["date"]):
-        if e["status"] != "done" and e["company"] in japan and e["date"] <= limit:
-            nexts.setdefault(e["company"], e)
-    checked, failed = 0, 0
-    for cid, e in nexts.items():
+    events: dict[str, list[dict]] = defaultdict(list)
+    for e in data["events"]:
+        if e["company"] in japan:
+            events[e["company"]].append(e)
+    rows: dict[str, list[dict]] = defaultdict(list)
+    failed = 0
+    for n in range(-PAST_DAYS, days + 1):   # 予定日ごとに、全社分をまとめて取る
+        d = today + timedelta(days=n)
+        if d.weekday() >= 5:
+            continue
         try:
-            kind = differs(e, latest_schedule(fetch_earnings_dates(jq_code(cid), api_key)))
-            checked += 1
-            if kind:
-                print(f"{cid} {japan[cid]}: {kind}")
-        except Exception as err:  # noqa: BLE001  1社の失敗で全体を止めない
+            for r in fetch_rows({"scheduled_date": d.isoformat()}, api_key):
+                rows[r.get("Code", "")].append(r)
+        except Exception as err:  # noqa: BLE001  1日の失敗で全体を止めない
             failed += 1
-            if failed == 1:
-                print(f"取得エラー: {str(err)[:40]}", file=sys.stderr)
-            if failed >= 5 and not checked:   # 契約の対象外やキーの間違い
-                break
+            print(f"取得エラー: {str(err)[:40]}", file=sys.stderr)
+            if failed >= 5 and not rows:   # 契約の対象外やキーの間違い
+                return 2
         time.sleep(1)
-    print(f"確かめた会社 {checked}、取得エラー {failed}、対象 {len(nexts)}")
-    return 0 if checked else 2
+    found: dict[str, list[str]] = defaultdict(list)
+    covered = 0
+    soon = lambda es: any(e["status"] != "done" and today.isoformat() <= e["date"] <= limit.isoformat() for e in es)
+    for cid in japan:
+        mine = rows.get(jq_code(cid), [])
+        covered += bool(mine)
+        if not mine or not judge(events[cid], latest_schedule(mine), today, limit):
+            continue   # 予定日がまだ公表されていないか、サイトと同じ
+        try:   # 日程が変わった会社は古い公表が混ざるので、違うと出た会社だけ、その会社の履歴で確かめ直す
+            kind = judge(events[cid], latest_schedule(fetch_earnings_dates(jq_code(cid), api_key)), today, limit)
+        except Exception as err:  # noqa: BLE001
+            failed += 1
+            print(f"取得エラー: {str(err)[:40]}", file=sys.stderr)
+            continue
+        time.sleep(1)
+        if kind:
+            found[kind].append(cid)
+    for kind in ORDER:
+        for cid in found[kind]:
+            print(f"{cid} {japan[cid]}: {kind}")
+    waiting = sum(1 for cid in japan if not rows.get(jq_code(cid)) and soon(events[cid]))
+    print(f"日本株 {len(japan)}社を照合。予定日が公表済み {covered}社、うち違い {sum(map(len, found.values()))}社。"
+          f"{days}日以内の見込みだが、まだ公表がない {waiting}社。取得エラー {failed}")
+    return 0 if rows else 2
 
 
 def main() -> int:
     ap = argparse.ArgumentParser()
     ap.add_argument("--codes", action="store_true", help="食い違う会社のコードと種類だけを出す")
-    ap.add_argument("--days", type=int, default=21)
+    ap.add_argument("--days", type=int, default=45)
     ap.add_argument("--env-file")
     args = ap.parse_args()
     if args.codes:

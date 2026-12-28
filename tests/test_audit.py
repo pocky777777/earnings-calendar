@@ -48,3 +48,55 @@ def test_reads_day_first_dates_and_follows_calendar_links():
     assert [f["date"] for f in audit.dates_in({**CO, "lang": "en"}, "u", html, {}, TODAY)][-1] == "2027-02-09"
     page = '<a href="/ir/calendar/">IRカレンダー</a><a href="/a.pdf">決算発表予定日</a><a href="/news/1">決算発表予定日のお知らせ</a>'
     assert audit.links(page, "https://example.com/ir/") == ["https://example.com/ir/calendar/", "https://example.com/news/1"]
+
+
+def test_companies_without_a_next_date_are_not_left_out():
+    from scraper.todo import missing
+    cs = [CO, {**CO, "id": "Y"}, {**CO, "id": "Z"}]
+    events = [ev("2025-12-15", "done"), ev("2027-03-15"),                                  # 去年は12月に発表、今年の記録がない
+              {**ev("2025-12-15", "done"), "company": "Y"}, {**ev("2026-12-14", "done"), "company": "Y"},
+              {**ev("2027-03-15"), "company": "Y"}]                                          # 今年も発表済み。Z は予定なし
+    lost = {c["id"] for c in missing(cs, {"events": events}, TODAY)}
+    assert lost == {"X", "Z"}
+    assert [c["id"] for c in audit.select(cs, audit.next_events(events), TODAY, False, lost)] == ["X", "Z"]
+
+
+def test_guessed_dates_are_checked_earlier_than_confirmed_ones():
+    cs = [CO, {**CO, "id": "Y"}]
+    nexts = {"X": ev("2027-01-25"), "Y": ev("2027-01-25", "confirmed")}
+    assert [c["id"] for c in audit.select(cs, nexts, TODAY, False)] == ["X"]
+
+
+def test_shards_cover_everyone_once_and_unread_companies_are_reported():
+    cs = [{**CO, "id": str(i)} for i in range(19)]
+    got = [c["id"] for i in range(1, 9) for c in audit.part(cs, f"{i}/8")]
+    assert sorted(got) == sorted(c["id"] for c in cs)
+    text = audit.report([CO], {"events": [ev("2027-01-10")], "status": {}}, {}, TODAY)
+    assert "読み終わらなかった会社（1件）" in text
+
+
+def test_plan_puts_mismatches_first_and_unchecked_before_checked():
+    from scraper import todo
+    cs = [{**CO, "id": i} for i in ("1", "2", "3", "4", "5")]
+    data = {"events": [{**ev("2026-12-29"), "company": i} for i in ("1", "2", "3")]
+            + [{**ev("2027-02-10"), "company": "4"}, {**ev("2026-12-29", "confirmed"), "company": "5"}], "status": {}}
+    codes = todo.read_codes("4 会社: 予想の日付が違う\n5 会: 社: 確定の日付が違う\n確かめた会社 3")
+    assert codes == {"4": 3, "5": 0}
+    rows = todo.plan(cs, data, TODAY, codes, {"3": 90, "2": 50, "1": 10}, {"3": "2026-12-20"})
+    assert [c["id"] for c, _, _ in rows] == ["5", "4", "2", "1", "3"]
+
+
+def test_checked_record_drops_old_entries(tmp_path):
+    from scraper import todo
+    p = tmp_path / "c.json"
+    todo.write_checked(["X"], {"X", "Y"}, date(2026, 10, 1), p)
+    todo.write_checked(["Y"], {"X", "Y"}, TODAY, p)
+    assert "X" not in p.read_text() and "2026-12-24" in p.read_text()
+
+
+def test_overseas_companies_come_before_japanese_ones_already_compared():
+    from scraper import todo
+    cs = [CO, {**CO, "id": "U", "market": "US"}]
+    data = {"events": [ev("2026-12-29"), {**ev("2026-12-30"), "company": "U"}], "status": {}}
+    order = lambda done: [c["id"] for c, _, _ in todo.plan(cs, data, TODAY, {}, {"X": 90}, {}, compared=done)]
+    assert order(True) == ["U", "X"] and order(False) == ["X", "U"]

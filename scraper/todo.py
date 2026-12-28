@@ -2,7 +2,10 @@
 予想の日が近い会社は、毎週の点検（audit.py）がまとめて確かめるので、ここには社数だけを出す。
 
 使い方: python -m scraper.todo
-        python -m scraper.todo --near [日数]   発表が近いのに日付が決まっていない会社（毎週の点検で Claude が会社の発表を調べる相手）
+        python -m scraper.todo --near [日数]   発表が近いのに日付が決まっていない会社
+        python -m scraper.todo --plan [--codes 照合の結果.txt] [--limit 60]
+            毎週の点検で Claude が会社の発表を調べる相手を、大事な順に件数の上限まで並べる。上限で回らなかった会社の数も出す
+        python -m scraper.todo --checked 1234 5678   調べたが見つからなかった会社を記録する（次の回は、まだ調べていない会社を先にする）
 """
 from __future__ import annotations
 
@@ -10,9 +13,10 @@ import json
 import re
 import sys
 from datetime import date, datetime, timedelta
+from pathlib import Path
 
 from . import yahoo
-from .update import CONFIG, DATA, JST
+from .update import CONFIG, DATA, JST, ROOT
 
 SOON = 21     # 予想の日付がこの日数以内なのに確定していない会社は、もう発表されている見込みが高い
 STALE = 5     # この日数、自動取得に成功していない会社は、取得元が壊れている見込み
@@ -37,6 +41,83 @@ def near(companies: list[dict], data: dict, today: date, days: int = NEAR) -> li
         if date.fromisoformat(e["date"]) - timedelta(days=early) <= today + timedelta(days=days):
             out.append((by_id[cid], e))
     return out
+
+
+CHECKS = ROOT / "date_checks.json"   # 会社のコード → 最後に会社の発表を探した日（見つからなかった会社だけ）
+AGAIN = 21    # この日数以内に調べた会社は、まだ調べていない会社のあとに回す
+PASSED = 30   # 前年の発表からこの日数ほど過ぎても、今年の発表の記録がない会社を出す
+
+
+def missing(companies: list[dict], data: dict, today: date) -> list[dict]:
+    """予定の日を数えるだけでは漏れる会社。次の予定がない会社と、前年の同じころに発表したのに今年の記録も予定もない会社
+    （予想の日が静かに過ぎると、次の四半期の予想に進んでしまうため）。"""
+    done: dict[str, list[date]] = {}
+    coming: dict[str, list[date]] = {}
+    for e in data["events"]:
+        (done if e["status"] == "done" else coming).setdefault(e["company"], []).append(date.fromisoformat(e["date"]))
+    out = []
+    for c in companies:
+        mine, ahead = done.get(c["id"], []), coming.get(c["id"], [])
+        passed = False
+        for d in mine:
+            due = d + timedelta(days=364)
+            if today - timedelta(days=PASSED) <= due < today - timedelta(days=2):
+                passed = passed or not any(x != d and abs((x - due).days) <= PASSED for x in mine + ahead)
+        if not ahead or passed:
+            out.append(c)
+    return out
+
+
+KINDS = ("確定の日付が違う", "もう発表した見込みだが", "サイトに予定がないが", "予想の日付が違う", "時期だけの表示だが")
+
+
+def read_codes(text: str) -> dict[str, int]:
+    """scripts/verify_jquants.py --codes の出力から、会社のコード → 種類の順番（0がいちばん大事）。"""
+    out = {}
+    for line in text.splitlines():
+        head, _, kind = line.rpartition(": ")
+        rank = next((i for i, k in enumerate(KINDS) if kind.strip().startswith(k)), None)
+        if head and rank is not None:
+            out[head.strip("- ").split()[0]] = rank
+    return out
+
+
+def plan(companies: list[dict], data: dict, today: date, codes: dict[str, int], scores: dict[str, float],
+         checks: dict[str, str], days: int = NEAR, compared: bool = False) -> list[tuple[dict, dict | None, str]]:
+    """会社の発表を調べる相手を、大事な順に。(会社, 次の予定, 理由)
+    compared は、日本の会社の照合が済んでいるとき。"""
+    by_id = {c["id"]: c for c in companies}
+    nexts: dict[str, dict] = {}
+    for e in sorted(data["events"], key=lambda e: e["date"]):
+        if e["status"] != "done":
+            nexts.setdefault(e["company"], e)
+    soon = {c["id"] for c, _ in near(companies, data, today, days)}
+    lost = {c["id"] for c in missing(companies, data, today)}
+    rows = []
+    for cid in soon | lost | (codes.keys() & by_id.keys()):
+        kind, ev = codes.get(cid), nexts.get(cid)
+        # 0: 確定の間違い 1: 照合で違い 2: 照合できない海外の会社など、発表が近い 3: 予定がない・記録がない
+        # 照合が済んだ日本の会社で違いが出ていなければ、同じ日か公表前なので、海外の会社を先にする
+        rank = 0 if kind == 0 else 1 if kind is not None else (2.5 if compared and by_id[cid]["market"] == "JP" else 2) if cid in soon else 3
+        why = (KINDS[kind].rstrip("が") if kind is not None else
+               "発表が近いが、会社の発表は未確認" if cid in soon else "次の予定がないか、前回の発表の記録がない")
+        last = checks.get(cid)
+        again = bool(last) and (today - date.fromisoformat(last)).days <= AGAIN
+        rows.append(((rank, rank > 0 and again, -scores.get(cid, 0), ev["date"] if ev else "9999", cid), by_id[cid], ev, why))
+    return [r[1:] for r in sorted(rows, key=lambda r: r[0])]
+
+
+def write_checked(ids: list[str], known: set[str], today: date, path: Path = CHECKS) -> None:
+    unknown = [i for i in ids if i not in known]
+    if unknown:
+        raise SystemExit(f"companies.json にない会社です: {'、'.join(unknown)}")
+    old = json.loads(path.read_text(encoding="utf-8")) if path.exists() else {}
+    keep = {k: v for k, v in old.items() if k in known and (today - date.fromisoformat(v)).days <= AGAIN * 2}
+    path.write_text(json.dumps(dict(sorted({**keep, **{i: today.isoformat() for i in ids}}.items())), indent=1) + "\n", encoding="utf-8")
+
+
+def _arg(name: str) -> str | None:
+    return sys.argv[sys.argv.index(name) + 1] if name in sys.argv else None
 
 
 def todo(companies: list[dict], data: dict, today: date) -> dict[str, list[str]]:
@@ -66,6 +147,24 @@ def main() -> None:
     companies = json.loads(CONFIG.read_text(encoding="utf-8"))["companies"]
     data = json.loads(DATA.read_text(encoding="utf-8"))
     today = datetime.now(JST).date()
+    if "--checked" in sys.argv:
+        write_checked(sys.argv[sys.argv.index("--checked") + 1:], {c["id"] for c in companies}, today)
+        return
+    if "--plan" in sys.argv:
+        path = _arg("--codes")
+        codes = read_codes(Path(path).read_text(encoding="utf-8")) if path else {}
+        attention = json.loads((ROOT / "attention.json").read_text(encoding="utf-8"))["companies"]
+        checks = json.loads(CHECKS.read_text(encoding="utf-8")) if CHECKS.exists() else {}
+        rows = plan(companies, data, today, codes, {k: v["score"] for k, v in attention.items()}, checks, compared=bool(path))
+        limit = int(_arg("--limit") or 60)
+        print(f"調べる相手 {len(rows)}社のうち、大事な順に{min(limit, len(rows))}社")
+        for c, e, why in rows[:limit]:
+            print(f"- {c['id']} {c['name']} {(e.get('approx') or e['date']) if e else '未定'}（{why}）{c['ir_url']}")
+        left: dict[str, int] = {}
+        for _, _, why in rows[limit:]:
+            left[why] = left.get(why, 0) + 1
+        print("上限で今回は回らない会社: " + ("、".join(f"{k} {v}社" for k, v in left.items()) or "なし"))
+        return
     if "--near" in sys.argv:
         rest = sys.argv[sys.argv.index("--near") + 1:]
         days = int(rest[0]) if rest else NEAR

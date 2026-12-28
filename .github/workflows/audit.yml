@@ -1,10 +1,11 @@
 name: 決算日の点検
 
 # 会社のIRページをまとめて読み、サイトの決算日と食い違うものだけを一覧に出す（scraper/audit.py）。
-# データは更新しない。一覧は実行画面の Summary と、「点検する」の記録に出る。
+# データは更新しない。一覧は実行画面の Summary と、「まとめる」の記録に出る。
+# 会社が多いので8つに分けて読み、最後にまとめる。
 on:
   schedule:
-    - cron: "23 13 * * 5"          # 毎週金曜の夜（日本時間）。これから3週間に発表する会社
+    - cron: "23 13 * * 5"          # 毎週金曜の夜（日本時間）。これから3週間に発表する会社、5週間以内の予想の会社、次の予定がない会社
     - cron: "41 3 14 1,4,7,10 *"   # 決算が増える前の1・4・7・10月14日。全社
   workflow_dispatch:
     inputs:
@@ -19,10 +20,17 @@ permissions:
 concurrency:
   group: audit
 
+env:
+  EVERYONE: ${{ (inputs.all || github.event.schedule == '41 3 14 1,4,7,10 *') && '--all' || '' }}
+
 jobs:
-  audit:
+  read:
     runs-on: ubuntu-latest
     timeout-minutes: 150
+    strategy:
+      fail-fast: false
+      matrix:
+        part: [1, 2, 3, 4, 5, 6, 7, 8]
     steps:
       - uses: actions/checkout@v4
         with: { ref: main }
@@ -31,11 +39,25 @@ jobs:
       - run: pip install -r requirements.txt
       - name: JavaScriptで表示するIRページ用のブラウザを入れる
         run: python -m playwright install --with-deps chromium
-      - name: 点検する
-        env:
-          EVERYONE: ${{ inputs.all || github.event.schedule == '41 3 14 1,4,7,10 *' }}
+      - name: 会社のページを読む
+        run: python -m scraper.audit $EVERYONE --shard ${{ matrix.part }}/8 --out ${{ matrix.part }}.json
+      - uses: actions/upload-artifact@v4
+        with: { name: "part-${{ matrix.part }}", path: "${{ matrix.part }}.json", retention-days: 3 }
+
+  audit:
+    needs: read
+    if: ${{ !cancelled() }}
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with: { ref: main }
+      - uses: actions/setup-python@v5
+        with: { python-version: "3.12" }
+      - run: pip install -r requirements.txt
+      - uses: actions/download-artifact@v4
+        with: { path: parts }
+      - name: まとめる
         run: |
-          if [ "$EVERYONE" = "true" ]; then set -- --all; else set --; fi
-          python -m scraper.audit "$@" > report.md
+          python -m scraper.audit $EVERYONE --merge parts > report.md
           cat report.md
           cat report.md >> "$GITHUB_STEP_SUMMARY"

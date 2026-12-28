@@ -6,6 +6,8 @@
 
 使い方: python -m scraper.audit          これから3週間に発表する会社
         python -m scraper.audit --all    全社
+        python -m scraper.audit --shard 2/8 --out 2.json   対象を8つに分けた2つ目だけを読んで保存（Actions で並べて動かす）
+        python -m scraper.audit --merge フォルダ            分けて読んだ結果をまとめて一覧にする
 """
 from __future__ import annotations
 
@@ -17,6 +19,7 @@ import threading
 import time
 from concurrent.futures import ThreadPoolExecutor
 from datetime import date, datetime, timedelta
+from pathlib import Path
 from urllib.parse import urljoin, urlparse
 
 from bs4 import BeautifulSoup
@@ -27,6 +30,7 @@ from .schedule import extract_schedule
 from .update import CONFIG, DATA, JST, business_day_on_or_before
 
 SOON = 21          # ふだんの点検で見るのは、この日数以内に発表する会社
+GUESS = 35         # 予想の会社は、実際の発表が予想より早いことがあるので、早めに見始める
 SAME = 45          # この日数以内の日付は、同じ決算とみなす
 PAGES = 8          # 1社で開くページの上限
 WAIT = 2.5         # 同じ会社のページを続けて開くときの間（秒）
@@ -50,11 +54,13 @@ def next_events(events: list[dict]) -> dict[str, dict]:
     return out
 
 
-def select(companies: list[dict], nexts: dict[str, dict], today: date, everyone: bool) -> list[dict]:
+def select(companies: list[dict], nexts: dict[str, dict], today: date, everyone: bool, lost: set[str] = frozenset()) -> list[dict]:
+    """点検する会社。lost は次の予定がない会社など（todo.missing）。日付だけで選ぶと、この会社たちはずっと漏れる。"""
     if everyone:
         return companies
-    limit = (today + timedelta(days=SOON)).isoformat()
-    return [c for c in companies if c["id"] in nexts and nexts[c["id"]]["date"] <= limit]
+    limit = {k: (today + timedelta(days=n)).isoformat() for k, n in (("fixed", SOON), ("guess", GUESS))}
+    return [c for c in companies if c["id"] in lost or c["id"] in nexts and nexts[c["id"]]["date"]
+            <= limit["fixed" if nexts[c["id"]]["status"] == "confirmed" and not nexts[c["id"]].get("approx") else "guess"]]
 
 
 def links(html: str, base: str) -> list[str]:
@@ -182,27 +188,25 @@ def report(companies: list[dict], data: dict, pages: dict[str, dict], today: dat
             rows[kind].append(f"{c['id']} {c['name']}: いま {ev['date'] if ev else '未定'} → "
                               f"{f['approx'] or f['date']}{' ' + f['time'] if f['time'] else ''} 「{text}」 {f['url']}")
         elif ev and ev["status"] == "estimated" and ev["date"] <= limit:
-            unread.append(f"{c['id']} {c['name']} {ev['date']}{'（Yahoo）' if ev.get('via') == 'yahoo' else ''} {c['ir_url']}")
+            unread.append(c["id"])
     by_id = {c["id"]: c for c in companies}
     rows["会社の日付と Yahoo の確定日が違う"] = [
         f"{c['id']} {c['name']}: いま {nexts[c['id']]['date'] if c['id'] in nexts else '未定'}、Yahoo {data['status'][c['id']]['yahoo_differs']}"
         for c in companies if data["status"].get(c["id"], {}).get("yahoo_differs")]
     rows["おかしな予定"] = odd(data["events"], by_id, today)
-    rows[f"{SOON}日以内の予想で、会社の発表を機械で確かめられなかった"] = unread
+    cut = [c["id"] for c in companies if c["id"] not in pages or "時間切れ" in pages[c["id"]]["errors"]]
+    if cut:   # 読み残しを「違いなし」と取り違えないように、はっきり出す
+        rows["読み終わらなかった会社"] = ["、".join(cut)]
     known = [nexts[c["id"]] for c in companies if c["id"] in nexts]
     fixed = sum(e["status"] == "confirmed" for e in known)
     head = (f"# 決算日の点検 {today}（{len(companies)}社）\n"
             f"確定 {fixed}（うち時期だけ {sum(e['status'] == 'confirmed' and bool(e.get('approx')) for e in known)}）、"
             f"予想 {len(known) - fixed}、未定 {len(companies) - len(known)}")
-    return "\n\n".join([head] + [f"## {k}（{len(v)}件）\n" + ("\n".join(f"- {r}" for r in v) or "- なし") for k, v in rows.items()])
+    return "\n\n".join([head] + [f"## {k}（{len(v)}件）\n" + ("\n".join(f"- {r}" for r in v) or "- なし") for k, v in rows.items()]
+                       + [f"## {SOON}日以内の予想で、会社の発表を機械で確かめられなかった（{len(unread)}社。調べる順番は scraper.todo --plan）\n{'、'.join(unread) or 'なし'}"])
 
 
-def main(everyone: bool) -> int:
-    today = datetime.now(JST).date()
-    companies = json.loads(CONFIG.read_text(encoding="utf-8"))["companies"]
-    data = json.loads(DATA.read_text(encoding="utf-8"))
-    chosen = select(companies, next_events(data["events"]), today, everyone)
-    print(f"{len(chosen)}社のページを読みます", file=sys.stderr)
+def read_pages(chosen: list[dict], today: date) -> dict[str, dict]:
     pages: dict[str, dict] = {}
     lock = threading.Lock()
 
@@ -222,19 +226,52 @@ def main(everyone: bool) -> int:
         if not url:
             continue
         if time.monotonic() > end:
-            print("時間切れのため、残りの会社は表示して読むのを省きました", file=sys.stderr)
-            break
+            pages[c["id"]]["errors"].append("時間切れ")
+            continue
         try:
             src = next((s for s in c.get("sources", []) if s["url"] == url), {})
             pages[c["id"]]["found"] += dates_in(c, url, fetch.get(url, render=True), src, today)
         except Exception as e:
             pages[c["id"]]["errors"].append(str(e)[:60])
     fetch.close()
-    print(report(chosen, data, pages, today))
+    return pages
+
+
+def part(chosen: list[dict], shard: str) -> list[dict]:
+    """"2/8" なら8つに分けた2つ目。並び順に1社ずつ配る。"""
+    i, n = map(int, shard.split("/"))
+    return chosen[i - 1::n]
+
+
+def main(everyone: bool, shard: str | None = None, out: str | None = None, merge: str | None = None) -> int:
+    from .todo import missing
+    today = datetime.now(JST).date()
+    companies = json.loads(CONFIG.read_text(encoding="utf-8"))["companies"]
+    data = json.loads(DATA.read_text(encoding="utf-8"))
+    lost = {c["id"] for c in missing(companies, data, today)}
+    chosen = select(companies, next_events(data["events"]), today, everyone, lost)
+    if merge:   # 分けた1つが失敗しても、その会社は「読み終わらなかった会社」に出る
+        pages: dict[str, dict] = {}
+        for f in sorted(Path(merge).rglob("*.json")):
+            pages |= json.loads(f.read_text(encoding="utf-8"))
+        print(report(chosen, data, pages, today))
+        return 0
+    if shard:
+        chosen = part(chosen, shard)
+    print(f"{len(chosen)}社のページを読みます", file=sys.stderr)
+    pages = read_pages(chosen, today)
+    if out:
+        Path(out).write_text(json.dumps(pages, ensure_ascii=False), encoding="utf-8")
+    else:
+        print(report(chosen, data, pages, today))
     return 0
 
 
 if __name__ == "__main__":
     ap = argparse.ArgumentParser()
-    ap.add_argument("--all", action="store_true", help="全社を点検する（ふだんは、これから3週間に発表する会社だけ）")
-    raise SystemExit(main(ap.parse_args().all))
+    ap.add_argument("--all", action="store_true", help="全社を点検する（ふだんは、近く発表する会社と、次の予定がない会社）")
+    ap.add_argument("--shard")
+    ap.add_argument("--out")
+    ap.add_argument("--merge")
+    a = ap.parse_args()
+    raise SystemExit(main(a.all, a.shard, a.out, a.merge))
