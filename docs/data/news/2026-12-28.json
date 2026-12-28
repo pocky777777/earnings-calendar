@@ -2,6 +2,152 @@
  "date": "2026-12-28",
  "items": [
   {
+   "title": "Samsung chip division data leaked after supplier hack",
+   "url": "https://www.digitimes.com/news/a20261228VL202/samsung-data-supplier-investigation-business.html",
+   "source": "DIGITIMES",
+   "lang": "en",
+   "topic": "製品・企業",
+   "companies": [
+    "005930.KS"
+   ],
+   "seen": "2026-12-28T02:45:00Z",
+   "others": []
+  },
+  {
+   "title": "Trump drops pledge to sign chip export bill but lets it become law",
+   "url": "https://www.digitimes.com/news/a20261228VL201/sales-chips-president-donald-trump.html",
+   "source": "DIGITIMES",
+   "lang": "en",
+   "topic": "規制・政策",
+   "companies": [],
+   "seen": "2026-12-28T02:45:00Z",
+   "others": []
+  },
+  {
+   "title": "Weekly news roundup: AI demand fills Taiwan's foundries as Samsung plans 1.4nm challenge to TSMC",
+   "url": "https://www.digitimes.com/news/a20261228VL200/2026-tsmc-infrastructure-demand-2027.html",
+   "source": "DIGITIMES",
+   "lang": "en",
+   "topic": "製造・装置",
+   "companies": [
+    "TSM",
+    "005930.KS"
+   ],
+   "seen": "2026-12-28T02:45:00Z",
+   "others": []
+  },
+  {
+   "title": "Samsung reportedly targets US$435 billion operating profit in 2027 on HBM contracts, rising DRAM prices",
+   "url": "https://www.digitimes.com/news/a20261228PD204/samsung-2027-operating-profit-hbm-dram.html",
+   "source": "DIGITIMES",
+   "lang": "en",
+   "topic": "株価・決算",
+   "companies": [
+    "005930.KS"
+   ],
+   "seen": "2026-12-28T02:45:00Z",
+   "others": []
+  },
+  {
+   "title": "Google, Amazon put AI ASICs on course to outship GPUs in 2027",
+   "url": "https://www.digitimes.com/news/a20261228PD203/google-2027-chips-amazon-hbm.html",
+   "source": "DIGITIMES",
+   "lang": "en",
+   "topic": "製品・企業",
+   "companies": [
+    "GOOGL",
+    "AMZN"
+   ],
+   "seen": "2026-12-28T02:45:00Z",
+   "others": []
+  },
+  {
+   "title": "Nvidia expands Singapore office as it shifts to hardware leasing",
+   "url": "https://www.digitimes.com/news/a20261228PD200/nvidia-hardware-sales-equipment-government.html",
+   "source": "DIGITIMES",
+   "lang": "en",
+   "topic": "製品・企業",
+   "companies": [
+    "NVDA"
+   ],
+   "seen": "2026-12-28T02:45:00Z",
+   "others": []
+  },
+  {
+   "title": "Japanese researchers develop TSV-free memory stacking to cut AI chip costs",
+   "url": "https://www.digitimes.com/news/a20261224VL220/ai-chip-hbm-dram-technology-capacity.html",
+   "source": "DIGITIMES",
+   "lang": "en",
+   "topic": "メモリ",
+   "companies": [],
+   "seen": "2026-12-28T02:45:00Z",
+   "others": []
+  },
+  {
+   "title": "2026 review: TSMC widens foundry lead as 2nm and packaging pace AI chip supply",
+   "url": "https://www.digitimes.com/news/a20261223VL223/tsmc-2026-packaging-2nm-ai-chip.html",
+   "source": "DIGITIMES",
+   "lang": "en",
+   "topic": "製造・装置",
+   "companies": [
+    "TSM"
+   ],
+   "seen": "2026-12-28T02:45:00Z",
+   "others": []
+  },
+  {
+   "title": "Former Nvidia customer Megaspeed International charged over alleged criminal proceeds",
+   "url": "https://www.channelnewsasia.com/singapore/nvidia-megaspeed-charged-alleged-criminal-proceeds-6738441",
+   "source": "CNA",
+   "lang": "en",
+   "topic": "製品・企業",
+   "companies": [
+    "NVDA"
+   ],
+   "seen": "2026-12-28T02:30:00Z",
+   "others": []
+  },
+  {
+   "title": "Trump warns new chip export bans could spur China to invade Taiwan, trigger World War III — says Taiwan 'is China,' demands emergency meeting with Congress",
+   "url": "https://www.tomshardware.com/tech-industry/semiconductors/trump-warns-new-chip-export-restrictions-could-spur-china-to-invade-taiwan-trigger-world-war-iii-says-taiwan-is-china-demands-emergency-meeting-with-congress",
+   "source": "Tom's Hardware",
+   "lang": "en",
+   "topic": "規制・政策",
+   "companies": [],
+   "seen": "2026-12-28T02:15:00Z",
+   "others": []
+  },
+  {
+   "title": "東証寄り付き 日経平均は一進一退 一時6万円割れ、半導体の不透明感根強く",
+   "url": "https://www.nikkei.com/article/DGXZQOFL2809W0Y6A221C2000000/",
+   "source": "日本経済新聞",
+   "lang": "ja",
+   "topic": "株価・決算",
+   "companies": [],
+   "seen": "2026-12-28T01:45:00Z",
+   "others": []
+  },
+  {
+   "title": "Trump says he will not veto bill to toughen controls on AI chip exports",
+   "url": "https://www.theguardian.com/us-news/2026/dec/27/trump-chip-export-sales-china-legislation",
+   "source": "The Guardian",
+   "lang": "en",
+   "topic": "規制・政策",
+   "companies": [],
+   "seen": "2026-12-28T01:30:00Z",
+   "others": []
+  },
+  {
+   "title": "Huawei's Patent Reveals A Backup Plan To Circumvent The U.S. Trade Ban And Develop 1.4nm-Class Chips Without Needing Immersion Lithography",
+   "url": "https://wccftech.com/huawei-1-4nm-sasp-patent-dry-arf/",
+   "source": "Wccftech",
+   "lang": "en",
+   "topic": "規制・政策",
+   "companies": [],
+   "seen": "2026-12-28T01:30:00Z",
+   "others": []
+  },
+  {
    "title": "Trump signals he'll allow China chip curbs to become law but won't sign it",
    "url": "https://www.businesstimes.com.sg/international/trump-signals-hell-allow-china-chip-curbs-become-law-wont-sign-it",
    "source": "The Business Times",
@@ -21,7 +167,8 @@
    "seen": "2026-12-28T00:00:00Z",
    "others": [
     "中日新聞",
-    "shikoku-np.co.jp"
+    "shikoku-np.co.jp",
+    "toonippo.co.jp"
    ]
   },
   {

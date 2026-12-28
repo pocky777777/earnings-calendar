@@ -1,7 +1,7 @@
 {
  "cursor": {
-  "en": "2026-12-28T01:00:00Z",
-  "ja": "2026-12-28T00:45:00Z"
+  "en": "2026-12-28T02:45:00Z",
+  "ja": "2026-12-28T02:30:00Z"
  },
  "items": [
   {
@@ -537,7 +537,54 @@
    ],
    "seen": "2026-12-28T01:00:00Z",
    "others": []
+  },
+  {
+   "title": "AIを賢くするだけで社会は良くなるのか 「答えはNo」とマイクロソフトCEO",
+   "url": "https://japan.cnet.com/article/35257081/",
+   "source": "CNET Japan",
+   "lang": "ja",
+   "topic": "AIとソフト",
+   "companies": [
+    "MSFT"
+   ],
+   "seen": "2026-12-28T01:00:00Z",
+   "others": []
+  },
+  {
+   "title": "業務SaaSのMCP活用最前線 Salesforce、Slack、kintoneから会計・ERPまで (1/2)",
+   "url": "https://ascii.jp/elem/000/004/464/4464613/",
+   "source": "ASCII.jp",
+   "lang": "ja",
+   "topic": "ソフト・クラウド",
+   "companies": [
+    "CRM"
+   ],
+   "seen": "2026-12-28T01:15:00Z",
+   "others": []
+  },
+  {
+   "title": "Google, Amazon put AI ASICs on course to outship GPUs in 2027",
+   "url": "https://www.digitimes.com/news/a20261228PD203/google-2027-chips-amazon-hbm.html",
+   "source": "DIGITIMES",
+   "lang": "en",
+   "topic": "AIとソフト",
+   "companies": [
+    "GOOGL",
+    "AMZN"
+   ],
+   "seen": "2026-12-28T02:45:00Z",
+   "others": []
+  },
+  {
+   "title": "iPhone Duo's honeymoon is over, but rival foldables may not benefit",
+   "url": "https://www.digitimes.com/news/a20261228PD201/iphone-duo-apple-foldable-samsung-sales.html",
+   "source": "DIGITIMES",
+   "lang": "en",
+   "topic": "スマホ・パソコン",
+   "companies": [],
+   "seen": "2026-12-28T02:45:00Z",
+   "others": []
   }
  ],
- "generated_at": "2026-12-28T01:00:46Z"
+ "generated_at": "2026-12-28T02:41:56Z"
 }
