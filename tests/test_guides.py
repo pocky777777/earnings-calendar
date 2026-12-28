@@ -74,6 +74,7 @@ def test_every_drug_maker_has_a_stage_picture():
     for s in guide_art.STAGES:
         html = guide_art.strip(s)
         assert html.count("<li") == 6 and html.count('class="now"') == 1 and f"今は{s}" in html
+        assert html.count('class="st st-') == 6 and "<svg" not in html   # 段階の絵は、ほかと同じ立体の絵
 
 
 def test_stage_is_shown_on_company_page():

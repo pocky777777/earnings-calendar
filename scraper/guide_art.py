@@ -1,4 +1,4 @@
-"""薬の解説ページのイラスト。すべてこのファイルの図形だけで描く（外の画像は使わない）。
+"""薬の解説ページのイラスト。このファイルの図形で描く。発売までの段階の絵だけは、ほかのページと同じ立体の絵（docs/img/stage.webp）。
 
 drug_guides.json の art に [絵の名前, 説明] を3つ書くと、「作る → 入れる → 働く」の流れの図になる。
 stage には今の段階（STAGES の名前）を書く。chart は治験の数字の横棒グラフ。
@@ -91,8 +91,13 @@ def flow(art: list[list[str]]) -> str:
         f'<li><span class="art-pic">{icon(n)}</span><span class="art-cap"><b>{k}</b>{escape(t)}</span></li>' for k, (n, t) in enumerate(art, 1)) + "</ol>"
 
 
+def stage_icon(name: str) -> str:
+    """段階の立体の絵。1枚に6つ並べた docs/img/stage.webp から、style.css の .st-<名前> が切り出す。大きさも style.css で決める。"""
+    return f'<i class="st st-{name}" aria-hidden="true"></i>'
+
+
 def road() -> str:
-    return '<ol class="art-road">' + "".join(f'<li><span class="art-pic">{icon(n, 64)}</span><b>{t}</b><span>{x}</span></li>' for n, t, x in ROAD) + "</ol>"
+    return '<ol class="art-road">' + "".join(f'<li><span class="art-pic">{stage_icon(n)}</span><b>{t}</b><span>{x}</span></li>' for n, t, x in ROAD) + "</ol>"
 
 
 def position(stage: str) -> int:
@@ -106,13 +111,13 @@ def strip(stage: str, big: bool = False) -> str:
     names = ["研究", "第1相", "第2相", "第3相", "申請", stage if stage in ("承認", "発売") else "発売"]
     lis = "".join(
         f'<li class="{"past" if k < now else "now" if k == now else "next"}"{" aria-current=" + chr(34) + "step" + chr(34) if k == now else ""}>'
-        f'<span class="road-pic">{icon(ROAD[k][0], 56 if big else 40)}</span><span>{n}</span></li>' for k, n in enumerate(names))
+        f'<span class="road-pic">{stage_icon(ROAD[k][0])}</span><span>{n}</span></li>' for k, n in enumerate(names))
     return f'<ol class="road-strip{" big" if big else ""}" aria-label="発売までの流れ。今は{escape(names[now])}">{lis}</ol>'
 
 
 def pictures() -> dict:
     """docs/app.js が使う絵（docs/data/drug_stages.json に入れる）。"""
-    return {"road": road(), "strips": {s: strip(s) for s in STAGES}, "icons": {s: icon(ROAD[position(s)][0], 18) for s in STAGES}}
+    return {"road": road(), "strips": {s: strip(s) for s in STAGES}, "icons": {s: stage_icon(ROAD[position(s)][0]) for s in STAGES}}
 
 
 def steps(stage: str, note: str = "") -> str:
