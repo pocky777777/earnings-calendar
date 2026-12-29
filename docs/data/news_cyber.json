@@ -1,29 +1,9 @@
 {
  "cursor": {
-  "en": "2026-12-29T12:45:00Z",
-  "ja": "2026-12-29T12:30:00Z"
+  "en": "2026-12-29T15:00:00Z",
+  "ja": "2026-12-29T14:45:00Z"
  },
  "items": [
-  {
-   "title": "「NHK ONE」へ不正アクセス、1871件の個人情報漏洩 メールアドレスや電話番号",
-   "url": "https://www.sankei.com/article/20261222-IS3WFJMCV5NDFKY3GFURBNSO6A/",
-   "source": "産経新聞",
-   "lang": "ja",
-   "topic": "攻撃・被害",
-   "companies": [],
-   "seen": "2026-12-22T13:00:00Z",
-   "others": []
-  },
-  {
-   "title": "Cow hoof trimmer with millions of global online viewers hit by hackers",
-   "url": "https://www.bbc.co.uk/news/articles/ckq664yz9d35o",
-   "source": "BBC",
-   "lang": "en",
-   "topic": "攻撃・被害",
-   "companies": [],
-   "seen": "2026-12-22T13:45:00Z",
-   "others": []
-  },
   {
    "title": "Cybersecurity Stocks: AI Arms Hackers As Companies Face Bigger Bills",
    "url": "https://www.investors.com/news/technology/cybersecurity-stocks-artificial-intelligence-corporate-spending/",
@@ -2288,7 +2268,67 @@
    ],
    "seen": "2026-12-29T12:30:00Z",
    "others": []
+  },
+  {
+   "title": "激増する「AI型サイバー攻撃」に苦悩する銀行業界…情報漏洩の対策予算は「青天井」",
+   "url": "https://www.newsweekjapan.jp/articles/-/344706",
+   "source": "ニューズウィーク日本版",
+   "lang": "ja",
+   "topic": "国の対策・政策",
+   "companies": [],
+   "seen": "2026-12-29T12:45:00Z",
+   "others": []
+  },
+  {
+   "title": "Action for AIDS Singapore receives ransom demand over alleged data breach",
+   "url": "https://www.channelnewsasia.com/singapore/action-aids-singapore-receives-ransom-demand-over-alleged-data-breach-6741216",
+   "source": "CNA",
+   "lang": "en",
+   "topic": "攻撃・被害",
+   "companies": [],
+   "seen": "2026-12-29T13:00:00Z",
+   "others": []
+  },
+  {
+   "title": "About 494,000 Singapore Pools users' data compromised in cybersecurity incident",
+   "url": "https://www.channelnewsasia.com/singapore/singapore-pools-cybersecurity-data-leak-6741356",
+   "source": "CNA",
+   "lang": "en",
+   "topic": "製品・企業",
+   "companies": [],
+   "seen": "2026-12-29T13:00:00Z",
+   "others": []
+  },
+  {
+   "title": "'Very unusual': Maybank cyberattack reveals risks beyond typical banking scams, say experts",
+   "url": "https://www.channelnewsasia.com/singapore/maybank-cyberattack-risks-beyond-typical-scams-experts-6741351",
+   "source": "CNA",
+   "lang": "en",
+   "topic": "攻撃・被害",
+   "companies": [],
+   "seen": "2026-12-29T13:30:00Z",
+   "others": []
+  },
+  {
+   "title": "Singapore Pools, Endowus among others hit by cyberattacks this week",
+   "url": "https://www.businesstimes.com.sg/singapore/singapore-pools-endowus-among-others-hit-cyberattacks-week",
+   "source": "The Business Times",
+   "lang": "en",
+   "topic": "攻撃・被害",
+   "companies": [],
+   "seen": "2026-12-29T14:15:00Z",
+   "others": []
+  },
+  {
+   "title": "From Maybank to Singapore Pools: What you need to know about the cyberattacks this week",
+   "url": "https://www.businesstimes.com.sg/singapore/maybank-singapore-pools-what-you-need-know-about-cyberattacks-week",
+   "source": "The Business Times",
+   "lang": "en",
+   "topic": "攻撃・被害",
+   "companies": [],
+   "seen": "2026-12-29T14:15:00Z",
+   "others": []
   }
  ],
- "generated_at": "2026-12-29T12:49:05Z"
+ "generated_at": "2026-12-29T14:50:33Z"
 }

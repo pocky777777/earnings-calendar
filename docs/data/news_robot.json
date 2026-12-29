@@ -1,23 +1,9 @@
 {
  "cursor": {
-  "en": "2026-12-29T12:45:00Z",
-  "ja": "2026-12-29T12:30:00Z"
+  "en": "2026-12-29T14:45:00Z",
+  "ja": "2026-12-29T14:45:00Z"
  },
  "items": [
-  {
-   "title": "Hon Hai, Kawasaki to establish AI robotics venture in Taiwan",
-   "url": "https://focustaiwan.tw/sci-tech/202612220021",
-   "source": "Focus Taiwan",
-   "lang": "en",
-   "topic": "製品・企業",
-   "companies": [
-    "2317.TW"
-   ],
-   "seen": "2026-12-22T13:30:00Z",
-   "others": [
-    "Taipei Times"
-   ]
-  },
   {
    "title": "Figure AI has 400 robots loading dishwashers and none of them are doing it well...yet",
    "url": "https://www.techradar.com/science/robotics/figure-ai-has-400-robots-loading-dishwashers-and-none-of-them-are-doing-it-well-yet",
@@ -258,7 +244,19 @@
    "companies": [],
    "seen": "2026-12-29T12:45:00Z",
    "others": []
+  },
+  {
+   "title": "Samsung's first humanoid robot could stand 5 feet 9 inches tall and weigh 165 pounds.",
+   "url": "https://www.theverge.com/tech/1063181/samsungs-first-humanoid-robot-could-stand-5-feet-9-inches-tall-and-weigh-165-pounds",
+   "source": "The Verge",
+   "lang": "en",
+   "topic": "人型ロボット",
+   "companies": [
+    "005930.KS"
+   ],
+   "seen": "2026-12-29T14:45:00Z",
+   "others": []
   }
  ],
- "generated_at": "2026-12-29T12:48:51Z"
+ "generated_at": "2026-12-29T14:50:14Z"
 }

@@ -1,7 +1,7 @@
 {
  "cursor": {
-  "en": "2026-12-29T12:45:00Z",
-  "ja": "2026-12-29T12:30:00Z"
+  "en": "2026-12-29T15:00:00Z",
+  "ja": "2026-12-29T14:45:00Z"
  },
  "items": [
   {
@@ -937,7 +937,43 @@
    ],
    "seen": "2026-12-29T12:45:00Z",
    "others": []
+  },
+  {
+   "title": "Google Finally Pledges To Stop Gemini Breaking Widely Used Cryptography",
+   "url": "https://www.engadget.com/2358596/google-finally-pledges-to-stop-gemini-breaking-widely-used-cryptography/",
+   "source": "Engadget",
+   "lang": "en",
+   "topic": "AIとソフト",
+   "companies": [
+    "GOOGL"
+   ],
+   "seen": "2026-12-29T14:30:00Z",
+   "others": []
+  },
+  {
+   "title": "Google adds Gemini guardrails to protect cryptography.",
+   "url": "https://www.theverge.com/tech/1063177/google-adds-gemini-guardrails-to-protect-cryptography",
+   "source": "The Verge",
+   "lang": "en",
+   "topic": "AIとソフト",
+   "companies": [
+    "GOOGL"
+   ],
+   "seen": "2026-12-29T14:45:00Z",
+   "others": []
+  },
+  {
+   "title": "Apple could bring the Camera Control button to the cheaper iPhone 18E.",
+   "url": "https://www.theverge.com/tech/1063197/apple-could-bring-the-camera-control-button-to-the-cheaper-iphone-18e",
+   "source": "The Verge",
+   "lang": "en",
+   "topic": "スマホ・パソコン",
+   "companies": [
+    "AAPL"
+   ],
+   "seen": "2026-12-29T14:45:00Z",
+   "others": []
   }
  ],
- "generated_at": "2026-12-29T12:49:31Z"
+ "generated_at": "2026-12-29T14:51:12Z"
 }
