@@ -1541,7 +1541,7 @@
   ]
  },
  "robot": {
-  "updated": "2026-12-23",
+  "updated": "2026-12-30",
   "items": [
    {
     "id": "rb_ysk2",
@@ -2803,7 +2803,7 @@
     "id": "rb_isrg4",
     "date": "2027-01-22",
     "name": "インテュイティブ・サージカル（10〜12月期）",
-    "when": "米国 1/21（木）引け後ごろ（例年1月下旬） → 日本は1/22に反応",
+    "when": "米国 1/21（木）引け後ごろ（会社発表） → 日本は1/22に反応",
     "kind": "earnings",
     "companies": [
      "ISRG"
@@ -3577,6 +3577,10 @@
    {
     "name": "Yahoo Finance（株価と市場予想）",
     "url": "https://finance.yahoo.com/"
+   },
+   {
+    "name": "インテュイティブ・サージカル 決算説明会の予定",
+    "url": "https://investor.intuitivesurgical.com/events/event-details/q4-2026-intuitive-earnings-conference-call-0"
    }
   ]
  },
@@ -14328,7 +14332,7 @@
   ]
  },
  "quantum": {
-  "updated": "2026-12-24",
+  "updated": "2026-12-30",
   "items": [
    {
     "id": "qr_toy2_ter",
@@ -15288,9 +15292,9 @@
    },
    {
     "id": "qr_ter3",
-    "date": "2027-01-13",
+    "date": "2027-01-15",
     "name": "テラスカイ（9〜11月期）",
-    "when": "1/13（水）ごろの見込み（会社の発表はまだ）",
+    "when": "1/14（木）15:30（会社発表） → 1/15に反応",
     "kind": "earnings",
     "companies": [
      "3915"
@@ -15799,6 +15803,10 @@
    {
     "name": "IQMの2027年の決算日",
     "url": "https://globenewswire.com/news-release/2026/12/22/3426270/0/en/iqm-quantum-computers-plc-s-financial-calendar-for-2027.html"
+   },
+   {
+    "name": "テラスカイ IR情報",
+    "url": "https://www.terrasky.co.jp/ir/"
    }
   ]
  },
