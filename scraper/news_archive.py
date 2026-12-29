@@ -99,15 +99,21 @@ def day_page(day: dict, comp: dict[str, str], older: date | None, newer: date | 
     body = f"""    <nav class="crumbs small"><a href="../{nav["home"]}">カレンダー</a> › <a href="../{pre}news.html">{news}</a> › {d.month}月{d.day}日</nav>
     <h1>{ymd}（{DOW[d.weekday()]}）の{news}</h1>
     <p class="lead">この日に国内外の媒体が伝えた、{about}に関する主な見出し{len(items)}本です。会社名を押すと決算発表日のページが開きます。最新のニュースは<a href="../{pre}news.html">{news}</a>で見られます。</p>
-    <div class="company-main flat">{pager}{digest_panel(day.get("digest", {}), comp, "この日のポイント", "../")}
-      <section class="panel" aria-labelledby="sum-h">
+    {pager}
+    <div class="news-page">
+      <div class="news-main">{digest_panel(day.get("digest", {}), comp, "この日のポイント", "../")}{filters_html(topic_order(industry))}{section("big-h", "重要なニュース", big)}{section("rest-h", "そのほかのニュース" if big else "この日のニュース", rest)}
+      </div>
+      <aside class="news-side" aria-label="この日のまとめ">
+      <section class="panel news-sum" aria-labelledby="sum-h">
         <div class="panel-head"><h2 id="sum-h">この日のまとめ</h2><span class="muted small">{len(items)}本</span></div>
         <div class="next-body"><p>{esc(t_txt)}</p>{f'<p class="news-cos"><span class="muted small">よく出た会社</span>{co_html}</p>' if co_html else ""}</div>
-      </section>{filters_html(topic_order(industry))}{section("big-h", "重要なニュース", big)}{section("rest-h", "そのほかのニュース" if big else "この日のニュース", rest)}
-      {pager}
+      </section>
+      </aside>
+      <div class="news-notes">{pager}
 {notes_html(industry)}
+      </div>
     </div>
-    <script src="../news.js?v=4" defer></script>"""
+    <script src="../news.js?v=5" defer></script>"""
     return page_shell(title, desc, f"{SITE}{pre}news/{d}.html", body, industry=industry)
 
 
@@ -131,7 +137,7 @@ def index_page(days: list[dict], industry: str = "chip") -> str:
     body = f"""    <nav class="crumbs small"><a href="../{nav["home"]}">カレンダー</a> › <a href="../{pre}news.html">{news}</a> › 日付の一覧</nav>
     <h1>{news}の過去の記録</h1>
     <p class="lead">{about}のニュースを、日ごとに残しています。その日が終わると1ページ増えます。</p>
-    <div class="company-main flat">{html}
+    <div class="news-page one">{html}
     </div>"""
     return page_shell(f"{news}の過去の記録（日付の一覧）｜{BRAND}",
                       f"{about}のニュースを日ごとにまとめた記録です。{examples}などの出来事を、日付からさかのぼって確認できます。",

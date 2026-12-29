@@ -121,7 +121,7 @@ def test_page_escapes_and_links():
     h = news_page(store, [{"id": "NVDA", "name": "エヌビディア"}])
     assert "&lt;script&gt;半導体" in h and "<script>半導体" not in h
     assert 'href="c/NVDA.html"' in h and "ほか1媒体" in h
-    assert "2026年12月22日（火）" in h and ">12:00<" in h   # 日本時間
+    assert "12月22日<small>火曜日</small>" in h and ">12:00<" in h   # 日本時間
     assert "gdeltproject.org" in h   # 出典の表示は利用の条件
 
 

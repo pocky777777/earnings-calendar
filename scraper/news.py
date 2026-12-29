@@ -23,7 +23,7 @@ from pathlib import Path
 from urllib.parse import urlparse
 
 from scraper import news_images
-from scraper.pages import BRAND, DOCS, INDUSTRY_NAV, JST, ROOT, SITE, esc, jp_date, page_shell
+from scraper.pages import BRAND, DOCS, DOW, INDUSTRY_NAV, JST, ROOT, SITE, esc, page_shell
 
 CONFIG = ROOT / "news_config.json"
 COMPANIES = ROOT / "companies.json"
@@ -899,7 +899,7 @@ def digest_panel(digest: dict, comp: dict[str, str], heading: str, root: str = "
         lis += (f'<li><h3>{esc(p["title"])}</h3><div data-fold="続きを読む"><p>{esc(p["body"])}</p>'
                 f'<div class="news-meta"><span>元の記事：{links}</span>{chips}</div></div></li>')
     return f"""
-      <section class="panel" aria-labelledby="digest-h">
+      <section class="panel news-points" aria-labelledby="digest-h">
         <div class="panel-head"><h2 id="digest-h">{esc(heading)}</h2><span class="muted small">{t.month}月{t.day}日 {_hm(t)} 時点</span></div>
         <ol class="digest">{lis}</ol>
       </section>"""
@@ -916,8 +916,8 @@ def news_li(i: dict, comp: dict[str, str], ja: str | None, imp: int, image: str 
     """見出し1本。root はサイトのトップまでの道のり（日ごとのページでは "../"）。"""
     t = _t(i["seen"]).astimezone(JST)
     chips = "".join(f'<a class="news-co" href="{root}c/{esc(c)}.html">{esc(comp[c])}</a>' for c in i["companies"] if c in comp)
-    others = f'<span class="muted small" title="{esc("、".join(i["others"]))}">ほか{len(i["others"])}媒体</span>' if i["others"] else ""
-    lang = '<span class="badge b-est">英語</span>' if i["lang"] == "en" else ""
+    others = f'<span title="{esc("、".join(i["others"]))}">ほか{len(i["others"])}媒体</span>' if i["others"] else ""
+    lang = "<span>英語</span>" if i["lang"] == "en" else ""
     ja = ja if i["lang"] == "en" else None
     attr = ' lang="en"' if i["lang"] == "en" and not ja else ""
     orig = f'<div class="news-orig" lang="en">{esc(i["title"])}</div>' if ja else ""
@@ -927,15 +927,15 @@ def news_li(i: dict, comp: dict[str, str], ja: str | None, imp: int, image: str 
            if image else "")
     return (f'<li data-topic="{esc(i["topic"])}" data-lang="{i["lang"]}" data-imp="{imp}">'
             f'{pic}'
-            f'<div class="news-text"><a class="news-title"{attr} href="{esc(i["url"])}" target="_blank" rel="noopener">{esc(ja or i["title"])}</a>{orig}'
-            f'<div class="news-meta">{imp_html}<time datetime="{esc(i["seen"])}">{_hm(t)}</time><span>{esc(i["source"])}</span>{others}{lang}'
-            f'<span class="badge b-done">{esc(i["topic"])}</span>{chips}</div></div></li>')
+            f'<div class="news-text"><div class="news-kick">{imp_html}<span>{esc(i["topic"])}</span></div><a class="news-title"{attr} href="{esc(i["url"])}" target="_blank" rel="noopener">{esc(ja or i["title"])}</a>{orig}'
+            f'<div class="news-meta"><span>{esc(i["source"])}</span><time datetime="{esc(i["seen"])}">{_hm(t)}</time>{lang}{others}</div>'
+            + (f'<div class="news-cos">{chips}</div>' if chips else "") + "</div></li>")
 
 
 def filters_html(order: list[str] = TOPIC_ORDER) -> str:
     buttons = "".join(f'<button type="button" data-topic="{esc(t)}" aria-pressed="false">{esc(t)}</button>' for t in order)
     return f"""
-      <div class="filters panel" id="news-filters" hidden>
+      <div class="filters" id="news-filters" hidden>
         <div class="filter-group" role="group" aria-label="重要度"><span class="filter-label">重要度</span><button type="button" data-imp="0" aria-pressed="true">すべて</button><button type="button" data-imp="3" aria-pressed="false">重要だけ</button></div>
         <div class="filter-group" role="group" aria-label="話題"><span class="filter-label">話題</span><button type="button" data-topic="" aria-pressed="true">すべて</button>{buttons}</div>
         <div class="filter-group" role="group" aria-label="言語"><span class="filter-label">言語</span><button type="button" data-lang="" aria-pressed="true">すべて</button><button type="button" data-lang="ja" aria-pressed="false">日本語</button><button type="button" data-lang="en" aria-pressed="false">英語</button></div>
@@ -974,7 +974,7 @@ def news_page(store: dict, companies: list[dict], digest: dict | None = None, tr
     co_html = "".join(f'<a class="news-co" href="c/{esc(c)}.html">{esc(comp[c])} {n}本</a>' for c, n in cos)
     big_html = f'<h3 class="wk-day">複数の媒体が伝えたニュース</h3><ul class="news-list">{"".join(li(i) for i in big)}</ul>' if big else ""
     summary = f"""
-      <section class="panel" aria-labelledby="sum-h">
+      <section class="panel news-sum" aria-labelledby="sum-h">
         <div class="panel-head"><h2 id="sum-h">この24時間のまとめ</h2><span class="muted small">{len(recent)}本</span></div>
         <div class="next-body"><p>{esc(t_txt)}</p>{f'<p class="news-cos"><span class="muted small">よく出た会社</span>{co_html}</p>' if co_html else ""}</div>{big_html}
       </section>"""
@@ -984,7 +984,7 @@ def news_page(store: dict, companies: list[dict], digest: dict | None = None, tr
         days.setdefault(_t(i["seen"]).astimezone(JST).date(), []).append(i)
     day_html = "".join(f"""
       <section class="panel news-day" aria-labelledby="d-{d}">
-        <div class="panel-head"><h2 id="d-{d}">{jp_date(d)}</h2><span class="muted small"><span class="news-count">{len(v)}</span>本{f'・<a href="{pre}news/{d}.html">この日のページ</a>' if d in archived else ""}</span></div>
+        <div class="panel-head"><h2 id="d-{d}">{d.month}月{d.day}日<small>{DOW[d.weekday()]}曜日</small></h2><span class="muted small"><span class="news-count">{len(v)}</span>本{f'・<a href="{pre}news/{d}.html">この日のページ</a>' if d in archived else ""}</span></div>
         <ul class="news-list">{"".join(li(i) for i in v)}</ul>
       </section>""" for d, v in days.items()) or '<section class="panel"><p class="next-body muted">まだニュースがありません。</p></section>'
 
@@ -1005,11 +1005,19 @@ def news_page(store: dict, companies: list[dict], digest: dict | None = None, tr
                 f"{own['examples']}などの話題ごとに絞り込め、関連する会社の決算発表日も確認できます。")
     body = f"""    <nav class="crumbs small"><a href="./{nav["home"]}">カレンダー</a> › {name}</nav>
     <h1>{name}</h1>
-    <p class="lead">国内外の媒体から、{lead}に関する大事な見出しを選んで載せています。「今日のポイント」と海外ニュースの日本語訳の更新は、平日は朝7時ごろと夕方18時ごろ、土日祝は夕方18時ごろです。最終更新は{when}（日本時間）、このページには新しいものから7日分を載せ、それより前は<a href="{pre}news/">日ごとのページ</a>に残します。会社名を押すと決算発表日のページが開きます。</p>
-    <div class="company-main flat">{digest_html(digest or {}, comp, _t(store["generated_at"]))}{summary}{filters_html(order)}{day_html}{archive_html}
+    <p class="lead">国内外の媒体から、{lead}に関する大事な見出しを選んで載せています。</p>
+    <p class="news-when">最終更新 <time datetime="{esc(store["generated_at"])}">{when}</time></p>
+    <div class="news-page">
+      <div class="news-main">{digest_html(digest or {}, comp, _t(store["generated_at"]))}{filters_html(order)}{day_html}
+      </div>
+      <aside class="news-side" aria-label="まとめと過去のニュース">{summary}{archive_html}
+      </aside>
+      <div class="news-notes">
+      <p class="note">「今日のポイント」と海外ニュースの日本語訳の更新は、平日は朝7時ごろと夕方18時ごろ、土日祝は夕方18時ごろです（日本時間）。このページには新しいものから7日分を載せ、それより前は<a href="{pre}news/">日ごとのページ</a>に残します。会社名を押すと決算発表日のページが開きます。</p>
 {notes_html(industry)}
+      </div>
     </div>
-    <script src="news.js?v=4" defer></script>"""
+    <script src="news.js?v=5" defer></script>"""
     return page_shell(title, desc, f"{SITE}{pre}news.html", body, depth="", industry=industry)
 
 

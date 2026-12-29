@@ -471,9 +471,6 @@ dialog dd { margin: 0; }
 .flat .note summary { cursor: pointer; padding: 6px 0; }
 .flat .faq { padding: 0; }
 .flat .peer-list li { padding: 10px 0; }
-.flat :is(.news-list, .digest) > li { padding-left: 0; padding-right: 0; }
-.flat .news-index li { padding-left: 0; padding-right: 0; }
-.flat .filters.panel { padding: 0; }
 .sec-lead { margin: 12px 0 8px; line-height: 1.8; }
 .sr-only { position: absolute; width: 1px; height: 1px; overflow: hidden; clip-path: inset(50%); white-space: nowrap; }
 
@@ -1009,15 +1006,13 @@ a.btn-analysis, a.btn-analysis:hover { color: #fff; }
   .fold-btn:not([hidden]) { display: flex; align-items: center; min-height: 44px; padding: 0; border: 0; background: none; color: var(--navy); font-weight: 700; text-decoration: underline; text-underline-offset: 3px; }
   .fold-btn[aria-expanded]::after { content: ""; width: 7px; height: 7px; margin: -4px 0 0 10px; border: solid currentColor; border-width: 0 2px 2px 0; transform: rotate(45deg); }
   .fold-btn[aria-expanded="true"]::after { margin-top: 4px; transform: rotate(225deg); }
-  .fold:not(.open), .flat .news-list > li.folded { display: none; }
+  .fold:not(.open), .news-page .news-list > li.folded:not([hidden]) { display: none; }
   /* 解説の一覧は、結論の2つだけを横に並べ、理由は開いたときに出す */
   .an-page .an-boxes { grid-template-columns: 1fr 1fr; }
   .an-page .analysis:has(.fold:not(.open)) .an-box p { display: none; }
   .an-page .an-card { padding-bottom: 0; }
   #news-filters:not(.open) .filter-group:nth-of-type(n + 2) { display: none; }
-  .flat .news-orig { display: none; }
-  .flat .news-list[class] > li { padding: 10px 0; }
-  .digest li { padding: 10px 0; }
+  .news-orig { display: none; }
   .an-page .an-own { display: none; }   /* 解説が短くなったので、同じ並びの目次は出さない */
   /* 会社のページは、次の決算 → ★ → 過去の決算 → ほか */
   .co { flex-direction: column; flex-wrap: nowrap; align-items: stretch; margin-top: 12px; }
@@ -1396,8 +1391,9 @@ h1, h2, h3 { text-wrap: balance; word-break: auto-phrase; }
 [data-more="r"] { mask-image: linear-gradient(to left, transparent, #000 36px); }
 [data-more="l"] { mask-image: linear-gradient(to right, transparent, #000 36px); }
 [data-more="lr"] { mask-image: linear-gradient(to right, transparent, #000 36px calc(100% - 36px), transparent); }
-/* 囲みは線でなく、うっすらした影で浮かせる */
+/* 囲みは線でなく、うっすらした影で浮かせる。枠を使わない .flat のページでは、文字が影の端に付いてしまうので付けない */
 .panel { border-color: transparent; box-shadow: 0 0 0 1px rgba(20, 32, 58, .05), 0 3px 12px rgba(20, 32, 58, .1); }
+.flat .panel { box-shadow: none; }
 /* 終わったことをボタンの中に出している間 */
 .btn.did { background: var(--navy); color: #fff; font-weight: 700; }
 #calendar, #chart, #day-rows { overflow-x: clip; }
@@ -1472,4 +1468,85 @@ h1, h2, h3 { text-wrap: balance; word-break: auto-phrase; }
   .my-month .cal-rest { min-height: 32px; padding: 0; font-size: 13px; text-align: center; }
   .my-month .cal-open { margin: 0 -10px; padding: 8px 10px 12px; }
   .my-row { grid-template-columns: 84px minmax(0, 1fr) auto; gap: 8px; }
+}
+
+/* ---------- ニュースのページ（news.py・news_archive.py。2026-12-30に作り直し） ---------- */
+.news-when { margin: -8px 0 20px; font-size: 13px; color: var(--muted); }
+.news-page { display: grid; grid-template-columns: minmax(0, 1fr) 320px; gap: 32px; align-items: start; }
+.news-page.one { grid-template-columns: minmax(0, 1fr); gap: 20px; }
+.news-main, .news-side { display: grid; grid-template-columns: minmax(0, 1fr); gap: 24px; }
+.news-notes { grid-column: 1 / -1; padding-top: 8px; border-top: 1px solid var(--line); }
+.news-notes .note { padding: 8px 0 0; }
+.news-notes .note summary { cursor: pointer; padding: 10px 0; }
+.news-page .panel { border: 0; border-radius: 12px; }
+.news-page .panel-head { padding: 18px 20px 0; border-bottom: 0; }
+.news-page .panel-head h2 { font-size: 20px; line-height: 1.4; }
+.news-page .panel-head h2 small { margin-left: 8px; font-size: 13px; font-weight: 400; color: var(--muted); }
+.news-page .next-body { padding: 8px 20px 18px; }
+.news-page .next-body p { margin: 0; }
+.news-page .next-body .news-cos { margin-top: 12px; }
+.news-pager { margin: 0 0 20px; }
+.news-notes .news-pager { margin: 8px 0 4px; }
+.news-pager a { display: inline-flex; align-items: center; min-height: 44px; }
+/* 今日のポイント。「次の決算」と同じ紺の枠 */
+.news-page .news-points { background: var(--navy); color: #fff; box-shadow: none; }
+.news-points .muted { color: #c9d4ee; }
+.news-page .digest { padding: 6px 20px 12px; }
+.news-page .digest li { position: relative; padding: 16px 0 16px 44px; border-bottom: 1px solid rgba(255, 255, 255, .18); }
+.news-page .digest li:last-child { border-bottom: 0; }
+.news-page .digest h3 { margin: 0; font-size: 17px; color: #fff; }
+.news-page .digest h3::before { content: counter(d); position: absolute; left: 0; top: 15px; display: grid; place-items: center; width: 28px; height: 28px; border-radius: 50%; background: #fff; color: var(--navy); font-size: 15px; line-height: 1; }
+.news-page .digest p { margin-top: 6px; color: #e8edf9; }
+.news-points .news-meta { margin-top: 10px; color: #c9d4ee; }
+.news-points .news-meta a:not(.news-co) { color: #fff; }
+.news-points .news-co { background: none; border-color: rgba(255, 255, 255, .5); color: #fff; }
+.news-points .news-co:hover { background: #fff; border-color: #fff; color: var(--navy); }
+.news-page .news-points .fold-btn { color: #fff; font-size: 14px; }
+/* 絞り込み */
+#news-filters { display: grid; gap: 8px; padding: 0; }
+#news-filters .filter-group button { min-height: 44px; padding: 0 16px; border-color: transparent; border-radius: 22px; background: var(--soft); color: var(--navy); }
+#news-filters .filter-group button[aria-pressed="true"] { background: var(--navy); color: #fff; font-weight: 700; }
+@media (min-width: 641px) {
+  #news-filters .filter-group { position: relative; padding-left: 64px; }
+  #news-filters .filter-label { position: absolute; left: 0; top: 12px; }
+}
+/* 見出しの一覧 */
+.news-page .news-list { padding: 6px 20px 8px; }
+.news-page .news-list li { padding: 18px 0; }
+.news-page .news-list li:not([hidden]) { display: flex; flex-direction: row-reverse; gap: 16px; }
+.news-page .news-img { margin-top: 2px; }
+.news-page .news-img img, .news-page .news-list li[data-imp="3"] .news-img img { width: 120px; height: 80px; border: 0; border-radius: 8px; }
+.news-kick { display: flex; align-items: center; gap: 8px; margin-bottom: 4px; font-size: 13px; font-weight: 700; line-height: 1.5; color: var(--muted); }
+.news-page .news-title { display: block; font-size: 17px; line-height: 1.55; color: var(--ink); }
+.news-page .news-title:hover { color: var(--blue); }
+.news-page .news-title:visited { color: #5a4a8a; }
+.news-list .news-meta { gap: 2px 12px; margin-top: 6px; }
+.news-meta time { font-family: inherit; font-variant-numeric: tabular-nums; }
+.news-list .news-cos { margin-top: 8px; }
+.news-page .news-co { padding: 3px 12px; border-color: transparent; background: var(--soft); }
+.news-page .news-points .news-co { padding: 3px 12px; border-color: rgba(255, 255, 255, .5); background: none; }
+.news-page .news-index { padding: 4px 20px 8px; }
+.news-page .news-index li { padding: 14px 0; }
+/* 横のまとめ */
+.news-side h3.wk-day { margin: 0; padding: 12px 20px 0; border: 0; background: none; font-size: 14px; }
+.news-side .news-img, .news-side .news-orig, .news-side .news-list .news-cos { display: none; }
+.news-side .news-list li { padding: 12px 0; }
+.news-page .news-side .news-title { font-size: 15px; }
+@media (max-width: 960px) {
+  .news-page { grid-template-columns: minmax(0, 1fr); gap: 24px; }
+}
+@media (max-width: 640px) {
+  .news-when { margin-bottom: 16px; }
+  .news-page .panel-head { padding: 16px 16px 0; }
+  .news-page .next-body { padding: 8px 16px 16px; }
+  .news-page .digest, .news-page .news-list, .news-page .news-index { padding-left: 16px; padding-right: 16px; }
+  .news-page .digest li { padding: 14px 0 6px 40px; }
+  .news-page .digest li:has(.fold.open) { padding-bottom: 14px; }
+  .news-page .digest h3 { font-size: 16px; }
+  .news-page .digest h3::before { top: 12px; }
+  .news-page .news-list li { padding: 16px 0; }
+  .news-page .news-list li:not([hidden]) { gap: 12px; }
+  .news-page .news-title { font-size: 16px; }
+  .news-page .news-img img, .news-page .news-list li[data-imp="3"] .news-img img { width: 84px; height: 84px; }
+  .news-day > .fold-btn:not([hidden]) { width: calc(100% - 32px); margin: 0 16px 16px; justify-content: center; border-radius: 8px; background: var(--soft); text-decoration: none; }
 }
