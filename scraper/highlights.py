@@ -144,7 +144,7 @@ def main(out: Path) -> int:
     def top_earnings(a: date, b: date) -> str:
         es = {}
         for e in data["events"]:
-            s = att.get(e["company"], {}).get("score", 0) + (FAMOUS_BONUS if e["company"] in famous else 0)
+            s = att.get(e["company"], {}).get("score", 0) + (2 * FAMOUS_BONUS if e["company"] in famous else 0)   # 決算は、よく検索される会社を強めに先に出す
             if not e.get("approx") and max(a, today) <= pg.place(e) <= b and s >= TOP_EARNINGS:
                 es[e["company"]] = (pg.place(e), -s, e)
         if not es:
