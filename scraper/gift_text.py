@@ -9,13 +9,14 @@ KEY = re.compile(r"優待|贈呈|進呈|基準日|継続|保有|株以上|円分
 n, of = map(int, sys.argv[1].split("/"))
 co = {c["id"]: c for c in json.loads(CONFIG.read_text())["companies"]}
 gifts = json.loads(YUTAI.read_text())["companies"]
-mine = sorted(gifts)[n - 1::of]
+done = set(json.loads(open('scraper/gift_done.json').read()))
+mine = [x for x in sorted(gifts) if x not in done][n - 1::of]
 def pick(lines):
     lines = [re.sub(r"\s+", " ", unicodedata.normalize("NFKC", x)).strip() for x in lines]
     lines = [x for x in lines if x]
     keep = set()
     for i, x in enumerate(lines):
-        if KEY.search(x): keep.update(range(max(0, i - 3), i + 9))
+        if KEY.search(x): keep.update(range(max(0, i - 3), min(len(lines), i + 9)))
     out = []; total = 0
     for i in sorted(keep):
         x = lines[i][:500]
