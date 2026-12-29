@@ -23,11 +23,13 @@ from scraper import dividends as dv
 from scraper import dividends_auto, matome
 
 ROOT = Path(__file__).resolve().parent.parent
-PAGES = 7          # 1社で開くページの数（ふつう・ブラウザそれぞれ）
-SECONDS = 150      # 1社にかける時間の上限
+PAGES = 9          # 1社で開くページの数（ふつう・ブラウザそれぞれ）
+SECONDS = 170      # 1社にかける時間の上限
 DIV_LINK = re.compile(r"配当|株主還元|利益還元")
+STOCK_LINK = re.compile(r"株式情報|株式・|株主・|株主の|投資家|株主情報|^\s*IR\s*$|IR情報|IRトップ|よくある|FAQ|ハイライト|財務情報|業績予想|業績見通し")
 DIV_PDF = re.compile(r"配当予想|配当の?予想|増配|減配|剰余金の配当")
 HOPE = re.compile(r"予想|予定|計画|見通し|見込")
+YEAR = re.compile(r"(?:2027年\s*\|?\s*(?:[1-9]|1[01])月期|2026年\s*\|?\s*(?:12月期|度)|2027/)[^\n]*\d")
 SKIP = {"script", "style", "noscript", "svg"}
 BREAK = {"tr", "p", "li", "div", "h1", "h2", "h3", "h4", "br", "dt", "dd", "table"}
 
@@ -61,7 +63,7 @@ class _Text(HTMLParser):
             self.cur = []
 
 
-def around(lines: list[str], size: int = 900) -> str:
+def around(lines: list[str], size: int = 1500) -> str:
     """「配当」と「予想」が近くに出る行と、その前後だけを残す。"""
     ls = [unicodedata.normalize("NFKC", x) for x in lines]
     near = lambda k: "\n".join(ls[max(0, k - 12):k + 13])
@@ -107,10 +109,10 @@ def search(c: dict, render: bool, until: float) -> dict:
                 kind = "pdf" if "短信" in t or "短信" in r[-30:] else "notice" if DIV_PDF.search(t) else None
                 if kind and h not in out[kind]:
                     out[kind].append(h)
-        go = [(0 if DIV_LINK.search(t) else 1, h) for h, t, _ in ls
-              if ".pdf" not in h.lower() and host(h) == host(u) and (DIV_LINK.search(t) or matome.NEXT_PAGE.search(t))]
-        want = [h for k, h in sorted(go, key=lambda x: x[0]) if k == 0][:2] + [h for k, h in go if k == 1][:4]
-        queue = [h for h in dict.fromkeys(want) if h not in seen] + queue
+        rank = lambda t: next((k for k, r in enumerate((DIV_LINK, matome.NEXT_PAGE, STOCK_LINK)) if r.search(t)), None)
+        go = [(rank(t), h.partition("#")[0]) for h, t, _ in ls if ".pdf" not in h.lower() and host(h) == host(u)]
+        pick = lambda k, n: list(dict.fromkeys(h for r, h in go if r == k and h not in seen))[:n]
+        queue = list(dict.fromkeys(pick(0, 2) + pick(1, 3) + queue + pick(2, 4)))
     return out
 
 
@@ -136,8 +138,8 @@ def read(c: dict) -> tuple[str, dict]:
                 except Exception:
                     pass
             if f["text"]:
-                got.setdefault("text", f["text"][:3])
-            if "plan" in got or "table" in got or time.monotonic() > until:
+                got.setdefault("text", f["text"][:4])
+            if "plan" in got or "table" in got or any(YEAR.search(x) for _, x in got.get("text", [])) or time.monotonic() > until:
                 break
     except Exception as e:   # 1社の失敗で全体を止めない
         got["err"] = str(e)[:80]

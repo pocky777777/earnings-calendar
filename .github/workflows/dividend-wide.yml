@@ -32,7 +32,7 @@ jobs:
     strategy:
       fail-fast: false
       matrix:
-        part: [1, 2, 3, 4, 5, 6, 7, 8]
+        part: [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12]
     steps:
       - uses: actions/checkout@v4
         with: { ref: main }
@@ -44,7 +44,7 @@ jobs:
         run: python -m playwright install --with-deps chromium
       - name: 会社の短信と配当のページを読む
         timeout-minutes: 150
-        run: python -m scraper.dividends_wide --shard ${{ matrix.part }}/8 --only "$ONLY" --out ${{ matrix.part }}.json
+        run: python -m scraper.dividends_wide --shard ${{ matrix.part }}/12 --only "$ONLY" --out ${{ matrix.part }}.json
       - if: ${{ always() }}
         uses: actions/upload-artifact@v4
         with: { name: "part-${{ matrix.part }}", path: "${{ matrix.part }}.json", retention-days: 3 }
