@@ -1,148 +1,9 @@
 {
  "cursor": {
-  "en": "2026-12-29T14:45:00Z",
-  "ja": "2026-12-29T14:30:00Z"
+  "en": "2026-12-29T17:00:00Z",
+  "ja": "2026-12-29T16:45:00Z"
  },
  "items": [
-  {
-   "title": "Chip Stocks Fall As Congress Approves Tougher China Export Rules",
-   "url": "https://www.investors.com/news/technology/chip-stocks-fall-congress-approves-tougher-china-export-rules/",
-   "source": "Investor's Business Daily",
-   "lang": "en",
-   "topic": "規制・政策",
-   "companies": [],
-   "seen": "2026-12-22T15:30:00Z",
-   "others": []
-  },
-  {
-   "title": "Stock Market Today: Nasdaq Slides On New AI Export Controls; Nvidia, AMD, Anthropic Sell Off",
-   "url": "https://www.investors.com/market-trend/stock-market-today/dow-jones-sp500-nasdaq-ai-chip-export-controls-nvidia-amd-anthropic/",
-   "source": "Investor's Business Daily",
-   "lang": "en",
-   "topic": "規制・政策",
-   "companies": [
-    "NVDA",
-    "AMD",
-    "ANT"
-   ],
-   "seen": "2026-12-22T15:30:00Z",
-   "others": []
-  },
-  {
-   "title": "ＥＵ、米半導体規制に対抗示唆 オランダ首相も批判：時事ドットコム",
-   "url": "https://www.jiji.com/jc/article?k=2026122201116&g=pol",
-   "source": "時事通信",
-   "lang": "ja",
-   "topic": "規制・政策",
-   "companies": [],
-   "seen": "2026-12-22T15:45:00Z",
-   "others": []
-  },
-  {
-   "title": "NYダウ一進一退で始まる 半導体輸出規制、NVIDIAが一時5%安",
-   "url": "https://www.nikkei.com/article/DGXZQOFL22C6T0S6A221C2000000/",
-   "source": "日本経済新聞",
-   "lang": "ja",
-   "topic": "規制・政策",
-   "companies": [
-    "NVDA"
-   ],
-   "seen": "2026-12-22T16:00:00Z",
-   "others": []
-  },
-  {
-   "title": "PARTNER CONTENT: Memory-centric design helps AI data centers work smarter, not harder",
-   "url": "https://www.theregister.com/storage/2026/12/22/partner-content-memory-centric-design-helps-ai-data-centers-work-smarter-not-harder/5317244",
-   "source": "The Register",
-   "lang": "en",
-   "topic": "メモリ",
-   "companies": [],
-   "seen": "2026-12-22T16:30:00Z",
-   "others": []
-  },
-  {
-   "title": "Amazon goes nuclear with deal for 12 small modular reactors for AI data centers — up to 960 MW project is Amazon's third nuclear deal toward its 5 GW goal",
-   "url": "https://www.tomshardware.com/tech-industry/data-centers/amazon-goes-nuclear-with-deal-for-12-small-modular-reactors-for-ai-data-centers-up-to-960-mw-project-is-amazons-third-nuclear-deal-toward-its-5-gw-goal",
-   "source": "Tom's Hardware",
-   "lang": "en",
-   "topic": "データセンター・電力",
-   "companies": [
-    "AMZN"
-   ],
-   "seen": "2026-12-22T16:45:00Z",
-   "others": []
-  },
-  {
-   "title": "Phison brings NSA-grade post-quantum cryptography to consumer E28 and E37T PCIe 5.0 SSD controllers — PCIe 6.0 X3 enterprise chip gets it out of the gate",
-   "url": "https://www.tomshardware.com/pc-components/ssds/phison-adds-post-quantum-cryptography-to-its-mainstream-e28-and-e37t-pcie-5-0-ssd-controllers-now-in-mass-production-pcie-6-0-x3-enterprise-controller-gets-it-from-the-start",
-   "source": "Tom's Hardware",
-   "lang": "en",
-   "topic": "製品・企業",
-   "companies": [],
-   "seen": "2026-12-22T16:45:00Z",
-   "others": []
-  },
-  {
-   "title": "ASML and EU condemn new US bans on chipmaking equipment for China — warn servicing curbs could worsen chip shortages and put IP at risk",
-   "url": "https://www.tomshardware.com/tech-industry/semiconductors/asml-and-eu-condemn-new-us-bans-on-chipmaking-equipment-for-china-warn-servicing-curbs-could-worsen-chip-shortages-and-put-ip-at-risk",
-   "source": "Tom's Hardware",
-   "lang": "en",
-   "topic": "規制・政策",
-   "companies": [
-    "ASML"
-   ],
-   "seen": "2026-12-22T16:45:00Z",
-   "others": []
-  },
-  {
-   "title": "Custom AI chips projected to outsell AI GPUs for the first time in 2027, report claims — Nvidia and Google to consume 71.9% of global HBM memory demand",
-   "url": "https://www.tomshardware.com/tech-industry/artificial-intelligence/google-tpus-will-close-in-on-nvidias-hbm-share-for-ai-accelerators-next-year-report-claims-the-two-companies-will-consume-71-9-percent-of-global-hbm-supply-in-2027",
-   "source": "Tom's Hardware",
-   "lang": "en",
-   "topic": "メモリ",
-   "companies": [
-    "NVDA",
-    "GOOGL"
-   ],
-   "seen": "2026-12-22T16:45:00Z",
-   "others": []
-  },
-  {
-   "title": "Intel reportedly lands up to $22 billion in Crescent Island AI GPU commitments from Chinese cloud giants — Alibaba, ByteDance, and Tencent said to want over two million accelerators",
-   "url": "https://www.tomshardware.com/tech-industry/artificial-intelligence/intel-reportedly-lands-up-to-usd22-billion-in-crescent-island-ai-gpu-commitments-from-chinese-cloud-giants-alibaba-bytedance-and-tencent-said-to-want-over-two-million-accelerators",
-   "source": "Tom's Hardware",
-   "lang": "en",
-   "topic": "製品・企業",
-   "companies": [
-    "BABA",
-    "0700.HK",
-    "INTC"
-   ],
-   "seen": "2026-12-22T16:45:00Z",
-   "others": []
-  },
-  {
-   "title": "Samsung taps Cubixel for HBM inspection tools",
-   "url": "https://www.digitimes.com/news/a20261222VL229/samsung-inspection-hbm-equipment-production.html",
-   "source": "DIGITIMES",
-   "lang": "en",
-   "topic": "メモリ",
-   "companies": [
-    "005930.KS"
-   ],
-   "seen": "2026-12-22T16:45:00Z",
-   "others": []
-  },
-  {
-   "title": "MiniMax partners with four China-based EDA firms after M4 completes 55nm AI accelerator design",
-   "url": "https://www.digitimes.com/news/a20261222PD237/design-minimax-eda-accelerator-55nm.html",
-   "source": "DIGITIMES",
-   "lang": "en",
-   "topic": "製品・企業",
-   "companies": [],
-   "seen": "2026-12-22T16:45:00Z",
-   "others": []
-  },
   {
    "title": "Reactions to new US chip curbs mixed",
    "url": "https://www.taipeitimes.com/News/front/archives/2026/12/23/2003869942",
@@ -4051,7 +3912,106 @@
    "companies": [],
    "seen": "2026-12-29T12:15:00Z",
    "others": []
+  },
+  {
+   "title": "Researchers stand 48 DRAM dies on edge, aim to put 336GB of memory directly atop a GPU — rivals HBM4E without TSVs, targets 84GB and 3.1 TB/s per stack at less than half the energy",
+   "url": "https://www.tomshardware.com/pc-components/dram/researchers-stand-48-dram-dies-on-edge-aim-to-put-336gb-of-memory-directly-atop-a-gpu-rivals-hbm4e-without-tsvs-targets-84gb-and-3-1-tb-s-per-stack-at-less-than-half-the-energy",
+   "source": "Tom's Hardware",
+   "lang": "en",
+   "topic": "メモリ",
+   "companies": [],
+   "seen": "2026-12-29T15:30:00Z",
+   "others": []
+  },
+  {
+   "title": "Kioxia Exceria G3 4TB SSD Review — PCIe 5.0 Speed, QLC Limits",
+   "url": "https://www.tomshardware.com/pc-components/ssds/kioxia-exceria-g3-4tb-ssd-review",
+   "source": "Tom's Hardware",
+   "lang": "en",
+   "topic": "メモリ",
+   "companies": [
+    "285A"
+   ],
+   "seen": "2026-12-29T15:30:00Z",
+   "others": []
+  },
+  {
+   "title": "Big Tech offers up to $295,000 a year salaries for community managers to win over residents near data centers — Anthropic, OpenAI, and Meta ramp up local outreach amid over 500 bans and moratoriums",
+   "url": "https://www.tomshardware.com/tech-industry/data-centers/big-tech-offers-up-to-usd295-000-a-year-salaries-for-community-managers-to-win-over-residents-near-data-centers-anthropic-openai-and-meta-ramp-up-local-outreach-amid-over-500-bans-and-moratoriums",
+   "source": "Tom's Hardware",
+   "lang": "en",
+   "topic": "データセンター・電力",
+   "companies": [
+    "META",
+    "ANT"
+   ],
+   "seen": "2026-12-29T15:30:00Z",
+   "others": []
+  },
+  {
+   "title": "After AMD And NVIDIA, Intel's Optional Telemetry Software Is Reportedly Writing 11.5 GB Of Data To SSDs Every Day",
+   "url": "https://wccftech.com/after-amd-and-nvidia-intels-optional-telemetry-software-is-reportedly-writing-11-5-gb-of-data-to-ssds-every-day/",
+   "source": "Wccftech",
+   "lang": "en",
+   "topic": "製品・企業",
+   "companies": [
+    "NVDA",
+    "AMD",
+    "INTC"
+   ],
+   "seen": "2026-12-29T15:30:00Z",
+   "others": []
+  },
+  {
+   "title": "Blackstone's real estate co-chief explains how to make data centers a safe bet",
+   "url": "https://www.cnbc.com/2026/12/29/blackstones-global-co-head-of-real-estate-on-what-hes-buying-now.html",
+   "source": "CNBC",
+   "lang": "en",
+   "topic": "データセンター・電力",
+   "companies": [
+    "BX"
+   ],
+   "seen": "2026-12-29T15:45:00Z",
+   "others": []
+  },
+  {
+   "title": "Stock Market Today: Dow Falls As Treasury Yields Jump; Micron, Nvidia, SpaceX Drop",
+   "url": "https://www.investors.com/market-trend/stock-market-today/dow-jones-sp500-nasdaq-treasury-yields-micron-nvidia-spacex/",
+   "source": "Investor's Business Daily",
+   "lang": "en",
+   "topic": "株価・決算",
+   "companies": [
+    "NVDA",
+    "MU",
+    "SPCX"
+   ],
+   "seen": "2026-12-29T15:45:00Z",
+   "others": []
+  },
+  {
+   "title": "Nvidia's biggest startup bets since 2023, from AI labs to robots",
+   "url": "https://techcrunch.com/2026/12/29/nvidias-ai-empire-a-look-at-its-top-startup-investments/",
+   "source": "TechCrunch",
+   "lang": "en",
+   "topic": "製品・企業",
+   "companies": [
+    "NVDA"
+   ],
+   "seen": "2026-12-29T16:30:00Z",
+   "others": []
+  },
+  {
+   "title": "Soaring PC hardware prices fuel workplace GPU, RAM, and SSD hardware theft in South Korea — $128,000 SK hynix RAM heist, stolen battery-plant SSDs, and warehouse GPU theft detailed",
+   "url": "https://www.tomshardware.com/pc-components/ram/soaring-pc-hardware-prices-fuel-workplace-gpu-ram-and-ssd-hardware-theft-in-south-korea-usd128-000-sk-hynix-ram-heist-stolen-battery-plant-ssds-and-warehouse-gpu-theft-detailed",
+   "source": "Tom's Hardware",
+   "lang": "en",
+   "topic": "メモリ",
+   "companies": [
+    "SKHY"
+   ],
+   "seen": "2026-12-29T17:00:00Z",
+   "others": []
   }
  ],
- "generated_at": "2026-12-29T14:49:53Z"
+ "generated_at": "2026-12-29T16:50:46Z"
 }

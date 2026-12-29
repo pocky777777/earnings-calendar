@@ -1,7 +1,7 @@
 {
  "cursor": {
-  "en": "2026-12-29T15:00:00Z",
-  "ja": "2026-12-29T14:45:00Z"
+  "en": "2026-12-29T17:00:00Z",
+  "ja": "2026-12-29T16:45:00Z"
  },
  "items": [
   {
@@ -66,7 +66,19 @@
    "companies": [],
    "seen": "2026-12-28T14:30:00Z",
    "others": []
+  },
+  {
+   "title": "Aluminum price hits 18-month low as squeeze fades, surplus looms",
+   "url": "https://www.mining.com/web/aluminum-price-hits-18-month-low-as-squeeze-fades-surplus-looms/",
+   "source": "MINING.COM",
+   "lang": "en",
+   "topic": "鋼材の値段",
+   "companies": [
+    "558A"
+   ],
+   "seen": "2026-12-29T17:00:00Z",
+   "others": []
   }
  ],
- "generated_at": "2026-12-29T14:51:17Z"
+ "generated_at": "2026-12-29T16:51:55Z"
 }

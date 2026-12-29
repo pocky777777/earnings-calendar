@@ -1,7 +1,7 @@
 {
  "cursor": {
-  "en": "2026-12-29T15:00:00Z",
-  "ja": "2026-12-29T14:45:00Z"
+  "en": "2026-12-29T17:00:00Z",
+  "ja": "2026-12-29T16:45:00Z"
  },
  "items": [
   {
@@ -973,7 +973,19 @@
    ],
    "seen": "2026-12-29T14:45:00Z",
    "others": []
+  },
+  {
+   "title": "Google says hackers stole code linked to Gemini AI models over Christmas",
+   "url": "https://www.theguardian.com/technology/2026/dec/29/google-says-hackers-stole-code-linked-to-gemini-ai-models-over-christmas",
+   "source": "The Guardian",
+   "lang": "en",
+   "topic": "AIとソフト",
+   "companies": [
+    "GOOGL"
+   ],
+   "seen": "2026-12-29T16:15:00Z",
+   "others": []
   }
  ],
- "generated_at": "2026-12-29T14:51:12Z"
+ "generated_at": "2026-12-29T16:51:52Z"
 }
