@@ -2,12 +2,15 @@ name: probe-dates
 on: { push: { branches: [probe-dates-1229] } }
 permissions: { contents: read }
 jobs:
-  near:
+  deep:
     runs-on: ubuntu-latest
-    timeout-minutes: 15
+    timeout-minutes: 60
+    strategy: { fail-fast: false, matrix: { part: [1,2,3,4,5,6,7,8,9,10,11,12,13,14,15,16,17,18] } }
     steps:
       - uses: actions/checkout@v4
       - uses: actions/setup-python@v5
         with: { python-version: "3.12" }
-      - run: pip install -r requirements.txt
-      - run: python -m scripts.probe_near
+      - run: pip install -r requirements.txt pillow playwright
+      - run: playwright install --with-deps chromium
+      - run: sudo apt-get install -yq tesseract-ocr tesseract-ocr-jpn poppler-utils fonts-ipafont-gothic
+      - run: python -m scripts.probe_deep ${{ matrix.part }}/18
