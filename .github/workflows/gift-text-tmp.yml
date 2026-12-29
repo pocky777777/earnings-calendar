@@ -1,0 +1,21 @@
+name: 優待の文を読む（一時）
+on:
+  push:
+    branches: [check-gifts-tmp]
+permissions:
+  contents: read
+jobs:
+  read:
+    runs-on: ubuntu-latest
+    timeout-minutes: 70
+    strategy:
+      fail-fast: false
+      matrix: { part: [1, 2, 3, 4, 5, 6, 7, 8] }
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with: { python-version: "3.12" }
+      - run: pip install -r requirements.txt
+      - run: which pdftotext || sudo apt-get install -yq poppler-utils poppler-data
+      - run: python -m playwright install --with-deps chromium
+      - run: python -m scraper.gift_text ${{ matrix.part }}/8
