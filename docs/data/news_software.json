@@ -1,7 +1,7 @@
 {
  "cursor": {
-  "en": "2026-12-29T02:30:00Z",
-  "ja": "2026-12-29T02:15:00Z"
+  "en": "2026-12-29T05:00:00Z",
+  "ja": "2026-12-29T04:45:00Z"
  },
  "items": [
   {
@@ -856,7 +856,19 @@
    "companies": [],
    "seen": "2026-12-29T01:45:00Z",
    "others": []
+  },
+  {
+   "title": "Anthropic's AI agents raise fresh questions about human oversight",
+   "url": "https://www.digitimes.com/news/a20261229PD201/anthropic-monitor-openai.html",
+   "source": "DIGITIMES",
+   "lang": "en",
+   "topic": "AIとソフト",
+   "companies": [
+    "ANT"
+   ],
+   "seen": "2026-12-29T02:45:00Z",
+   "others": []
   }
  ],
- "generated_at": "2026-12-29T02:22:24Z"
+ "generated_at": "2026-12-29T04:58:40Z"
 }

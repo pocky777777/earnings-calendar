@@ -2,6 +2,116 @@
  "date": "2026-12-29",
  "items": [
   {
+   "title": "午前の日経平均は反発、半導体株など上昇 キューバ攻撃の影響限定との声",
+   "url": "https://www.newsweekjapan.jp/articles/-/344677",
+   "source": "ニューズウィーク日本版",
+   "lang": "ja",
+   "topic": "株価・決算",
+   "companies": [],
+   "seen": "2026-12-29T04:00:00Z",
+   "others": []
+  },
+  {
+   "title": "東証前引け 日経平均は反発 米キューバ攻撃も半導体に買い",
+   "url": "https://www.nikkei.com/article/DGXZQOFL2900J0Z21C26A2000000/",
+   "source": "日本経済新聞",
+   "lang": "ja",
+   "topic": "株価・決算",
+   "companies": [],
+   "seen": "2026-12-29T03:15:00Z",
+   "others": []
+  },
+  {
+   "title": "CXMT wins a Pentagon reprieve, but US chip tool curbs threaten its DRAM expansion",
+   "url": "https://www.digitimes.com/news/a20261229VL203/cxmt-dram-chips-military-hesai.html",
+   "source": "DIGITIMES",
+   "lang": "en",
+   "topic": "規制・政策",
+   "companies": [],
+   "seen": "2026-12-29T02:45:00Z",
+   "others": []
+  },
+  {
+   "title": "Lam Research's Indian silicon parts plant wins special economic zone status",
+   "url": "https://www.digitimes.com/news/a20261229VL200/lam-research-silicon-plant-equipment-karnataka.html",
+   "source": "DIGITIMES",
+   "lang": "en",
+   "topic": "製品・企業",
+   "companies": [
+    "LRCX"
+   ],
+   "seen": "2026-12-29T02:45:00Z",
+   "others": []
+  },
+  {
+   "title": "Taiwan seeks microgrid and power research to support AI data centers",
+   "url": "https://www.digitimes.com/news/a20261229PD206/data-taiwan-nstc-electricity-development.html",
+   "source": "DIGITIMES",
+   "lang": "en",
+   "topic": "データセンター・電力",
+   "companies": [],
+   "seen": "2026-12-29T02:45:00Z",
+   "others": []
+  },
+  {
+   "title": "Nvidia's share of HBM demand set to fall below 50% in 2027",
+   "url": "https://www.digitimes.com/news/a20261228VL224/hbm-nvidia-2027-demand-samsung.html",
+   "source": "DIGITIMES",
+   "lang": "en",
+   "topic": "株価・決算",
+   "companies": [
+    "NVDA"
+   ],
+   "seen": "2026-12-29T02:45:00Z",
+   "others": []
+  },
+  {
+   "title": "Tencent seeks AI chip deal with Enflame through 2028",
+   "url": "https://www.digitimes.com/news/a20261228VL220/tencent-2028-2027-nvidia-chips.html",
+   "source": "DIGITIMES",
+   "lang": "en",
+   "topic": "製品・企業",
+   "companies": [
+    "0700.HK"
+   ],
+   "seen": "2026-12-29T02:45:00Z",
+   "others": []
+  },
+  {
+   "title": "Analysis: China needs its own ASML, US chip curbs won't wait",
+   "url": "https://www.digitimes.com/news/a20261228VL213/donald-trump-asml-taiwan-equipment-beijing.html",
+   "source": "DIGITIMES",
+   "lang": "en",
+   "topic": "規制・政策",
+   "companies": [
+    "ASML"
+   ],
+   "seen": "2026-12-29T02:45:00Z",
+   "others": []
+  },
+  {
+   "title": "Taiwanese IPC makers eye continued growth in 2027 on semiconductors, defense and physical AI",
+   "url": "https://www.digitimes.com/news/a20261228PD222/ipc-growth-2027-revenue-expansion.html",
+   "source": "DIGITIMES",
+   "lang": "en",
+   "topic": "製品・企業",
+   "companies": [],
+   "seen": "2026-12-29T02:45:00Z",
+   "others": []
+  },
+  {
+   "title": "2026 review: China's AI supernodes can take on Nvidia — if Huawei can find enough memory",
+   "url": "https://www.digitimes.com/news/a20261222VL223/huawei-nvidia-chips-2026-chipmakers.html",
+   "source": "DIGITIMES",
+   "lang": "en",
+   "topic": "メモリ",
+   "companies": [
+    "NVDA"
+   ],
+   "seen": "2026-12-29T02:45:00Z",
+   "others": []
+  },
+  {
    "title": "AWS has a new way to hike prices, and GPUs may just be the beginning",
    "url": "https://www.theregister.com/columnists/2026/12/29/aws-has-a-new-way-to-hike-prices-and-gpus-may-just-be-the-beginning/5318535",
    "source": "The Register",

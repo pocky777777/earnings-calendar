@@ -1,69 +1,9 @@
 {
  "cursor": {
-  "en": "2026-12-29T02:30:00Z",
-  "ja": "2026-12-29T02:15:00Z"
+  "en": "2026-12-29T05:00:00Z",
+  "ja": "2026-12-29T04:45:00Z"
  },
  "items": [
-  {
-   "title": "サイバー防御強化へ有識者会議",
-   "url": "https://www.iwate-np.co.jp/article/kyodo/2026/12/22/1666990",
-   "source": "岩手日報",
-   "lang": "ja",
-   "topic": "製品・企業",
-   "companies": [],
-   "seen": "2026-12-22T03:00:00Z",
-   "others": []
-  },
-  {
-   "title": "カロリー管理アプリのYazioに不正アクセス、2650万人超に影響か 体重・身長・食事目標も流出",
-   "url": "https://japan.cnet.com/article/35256766/",
-   "source": "CNET Japan",
-   "lang": "ja",
-   "topic": "攻撃・被害",
-   "companies": [],
-   "seen": "2026-12-22T03:45:00Z",
-   "others": []
-  },
-  {
-   "title": "三井住友信託銀行、約377万件の顧客情報漏えいのおそれ 850件はキャッシュカードの暗証番号も",
-   "url": "https://ascii.jp/elem/000/004/463/4463115/",
-   "source": "ASCII.jp",
-   "lang": "ja",
-   "topic": "攻撃・被害",
-   "companies": [],
-   "seen": "2026-12-22T04:00:00Z",
-   "others": []
-  },
-  {
-   "title": "「不正アクセス受けた」企業13.2％ 2年で4ポイントの急増 対策は「ソフト導入」",
-   "url": "https://www.sankei.com/article/20261222-KMVGXZFGMREV7EOYPB3C6JUGIA/",
-   "source": "産経新聞",
-   "lang": "ja",
-   "topic": "攻撃・被害",
-   "companies": [],
-   "seen": "2026-12-22T04:15:00Z",
-   "others": []
-  },
-  {
-   "title": "Australia's Albanese vows to protect supply chains amid wave of cyberattacks",
-   "url": "https://www.channelnewsasia.com/world/australia-albanese-vows-protect-supply-chains-amid-cyberattacks-6731011",
-   "source": "CNA",
-   "lang": "en",
-   "topic": "攻撃・被害",
-   "companies": [],
-   "seen": "2026-12-22T04:45:00Z",
-   "others": []
-  },
-  {
-   "title": "Honlynn invests in Cloud Intelligent Operation, partners with CyCraft to expand AI cybersecurity footprint",
-   "url": "https://www.digitimes.com/news/a20261221PD220/cybersecurity-demand-technology-cloud-market.html",
-   "source": "DIGITIMES",
-   "lang": "en",
-   "topic": "買収・提携",
-   "companies": [],
-   "seen": "2026-12-22T04:45:00Z",
-   "others": []
-  },
   {
    "title": "'Protect yourself online' Albanese warns after Australia records 70% rise in cyber-attacks",
    "url": "https://www.theguardian.com/technology/2026/dec/22/australia-cyber-attacks-national-cabinet-protect-yourself-online-albanese-warns",
@@ -2409,7 +2349,92 @@
    "companies": [],
    "seen": "2026-12-29T01:00:00Z",
    "others": []
+  },
+  {
+   "title": "Taiwan networking suppliers target 2027 upgrade opportunities as PQC reshapes cybersecurity",
+   "url": "https://www.digitimes.com/news/a20261229PD208/cybersecurity-taiwan-equipment-data-2027.html",
+   "source": "DIGITIMES",
+   "lang": "en",
+   "topic": "製品・企業",
+   "companies": [],
+   "seen": "2026-12-29T02:45:00Z",
+   "others": []
+  },
+  {
+   "title": "Scammers to exploit trust in AI tools in 2027, Trend Micro unit warns",
+   "url": "https://www.digitimes.com/news/a20261229PD202/trend-micro-cybersecurity-taiwan-business-2027.html",
+   "source": "DIGITIMES",
+   "lang": "en",
+   "topic": "AI・量子",
+   "companies": [
+    "4704"
+   ],
+   "seen": "2026-12-29T02:45:00Z",
+   "others": []
+  },
+  {
+   "title": "年末年始、サイバー攻撃対策でサービス停止相次ぐ 政府も「不要不急のシステム」の一時停止を提案",
+   "url": "https://japan.cnet.com/article/35257119/",
+   "source": "CNET Japan",
+   "lang": "ja",
+   "topic": "国の対策・政策",
+   "companies": [],
+   "seen": "2026-12-29T03:15:00Z",
+   "others": []
+  },
+  {
+   "title": "Okta Stock, Rubrik, 11 Other Names Enter IBD Watchlists",
+   "url": "https://www.investors.com/research/okta-stock-rubrik-ibd-stock-watchlist-ibd-50/",
+   "source": "Investor's Business Daily",
+   "lang": "en",
+   "topic": "株価・決算",
+   "companies": [
+    "OKTA",
+    "RBRK"
+   ],
+   "seen": "2026-12-29T03:30:00Z",
+   "others": []
+  },
+  {
+   "title": "Global banks focusing tech resources on cyber defences as AI fuels hacking threats",
+   "url": "https://www.channelnewsasia.com/business/global-banks-cyber-defences-ai-cyberattacks-6739586",
+   "source": "CNA",
+   "lang": "en",
+   "topic": "AI・量子",
+   "companies": [],
+   "seen": "2026-12-29T04:00:00Z",
+   "others": []
+  },
+  {
+   "title": "iPhoneの脆弱性修正が1年で倍増 AI時代に「あとでアップデート」は危険か",
+   "url": "https://ascii.jp/elem/000/004/465/4465006/",
+   "source": "ASCII.jp",
+   "lang": "ja",
+   "topic": "AI・量子",
+   "companies": [],
+   "seen": "2026-12-29T04:00:00Z",
+   "others": []
+  },
+  {
+   "title": "Endowus data breach exposes customer information",
+   "url": "https://www.straitstimes.com/singapore/endowus-hit-by-data-breach-after-security-incident-involving-third-party-vendor",
+   "source": "The Straits Times",
+   "lang": "en",
+   "topic": "攻撃・被害",
+   "companies": [],
+   "seen": "2026-12-29T05:00:00Z",
+   "others": []
+  },
+  {
+   "title": "Maybank breach raises cyberdefence questions for banks",
+   "url": "https://www.straitstimes.com/business/maybank-breach-raises-bigger-questions-about-singapore-banks-cyberdefences",
+   "source": "The Straits Times",
+   "lang": "en",
+   "topic": "攻撃・被害",
+   "companies": [],
+   "seen": "2026-12-29T05:00:00Z",
+   "others": []
   }
  ],
- "generated_at": "2026-12-29T02:22:12Z"
+ "generated_at": "2026-12-29T04:58:02Z"
 }

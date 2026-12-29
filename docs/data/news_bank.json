@@ -1,55 +1,9 @@
 {
  "cursor": {
-  "en": "2026-12-29T02:30:00Z",
-  "ja": "2026-12-29T02:15:00Z"
+  "en": "2026-12-29T05:00:00Z",
+  "ja": "2026-12-29T04:45:00Z"
  },
  "items": [
-  {
-   "title": "Q3 Singapore property sentiment weakens on jobs, interest rates and costs",
-   "url": "https://www.businesstimes.com.sg/property/singapore-property-players-flag-worries-over-job-losses-interest-rates-construction-costs-q3",
-   "source": "The Business Times",
-   "lang": "en",
-   "topic": "金利・中央銀行",
-   "companies": [],
-   "seen": "2026-12-22T03:15:00Z",
-   "others": []
-  },
-  {
-   "title": "古いiPhoneでは銀行アプリが使えない時代に 三井住友銀行、8機種が対象外に",
-   "url": "https://ascii.jp/elem/000/004/463/4463035/",
-   "source": "ASCII.jp",
-   "lang": "ja",
-   "topic": "製品・企業",
-   "companies": [
-    "8316"
-   ],
-   "seen": "2026-12-22T04:00:00Z",
-   "others": []
-  },
-  {
-   "title": "三井住友信託銀行、約377万件の顧客情報漏えいのおそれ 850件はキャッシュカードの暗証番号も",
-   "url": "https://ascii.jp/elem/000/004/463/4463115/",
-   "source": "ASCII.jp",
-   "lang": "ja",
-   "topic": "カード・決済",
-   "companies": [
-    "8309"
-   ],
-   "seen": "2026-12-22T04:00:00Z",
-   "others": []
-  },
-  {
-   "title": "PayPay、iPhone版アプリの推奨環境を「iOS 18以上の最新バージョン」に",
-   "url": "https://japan.cnet.com/article/35256775/",
-   "source": "CNET Japan",
-   "lang": "ja",
-   "topic": "カード・決済",
-   "companies": [
-    "PAYP"
-   ],
-   "seen": "2026-12-22T04:45:00Z",
-   "others": []
-  },
   {
    "title": "Sumitomo Mitsui boosts trading business to reduce reliance on rate hikes",
    "url": "https://www.businesstimes.com.sg/companies-markets/banking-finance/sumitomo-mitsui-boosts-trading-business-reduce-reliance-rate-hikes",
@@ -1052,7 +1006,17 @@
    "companies": [],
    "seen": "2026-12-29T01:00:00Z",
    "others": []
+  },
+  {
+   "title": "「丸刈り抗議」韓国中央銀行の移転方針に 李在明政権・与党の急速改革反対に学生らも集結",
+   "url": "https://www.sankei.com/article/20261229-DEW4SWAHS5KWJHUHIV7RA2GGLQ/",
+   "source": "産経新聞",
+   "lang": "ja",
+   "topic": "製品・企業",
+   "companies": [],
+   "seen": "2026-12-29T04:45:00Z",
+   "others": []
   }
  ],
- "generated_at": "2026-12-29T02:22:16Z"
+ "generated_at": "2026-12-29T04:58:16Z"
 }

@@ -2,6 +2,91 @@
  "date": "2026-12-29",
  "items": [
   {
+   "title": "Endowus data breach exposes customer information",
+   "url": "https://www.straitstimes.com/singapore/endowus-hit-by-data-breach-after-security-incident-involving-third-party-vendor",
+   "source": "The Straits Times",
+   "lang": "en",
+   "topic": "攻撃・被害",
+   "companies": [],
+   "seen": "2026-12-29T05:00:00Z",
+   "others": []
+  },
+  {
+   "title": "Maybank breach raises cyberdefence questions for banks",
+   "url": "https://www.straitstimes.com/business/maybank-breach-raises-bigger-questions-about-singapore-banks-cyberdefences",
+   "source": "The Straits Times",
+   "lang": "en",
+   "topic": "攻撃・被害",
+   "companies": [],
+   "seen": "2026-12-29T05:00:00Z",
+   "others": []
+  },
+  {
+   "title": "Global banks focusing tech resources on cyber defences as AI fuels hacking threats",
+   "url": "https://www.channelnewsasia.com/business/global-banks-cyber-defences-ai-cyberattacks-6739586",
+   "source": "CNA",
+   "lang": "en",
+   "topic": "AI・量子",
+   "companies": [],
+   "seen": "2026-12-29T04:00:00Z",
+   "others": []
+  },
+  {
+   "title": "iPhoneの脆弱性修正が1年で倍増 AI時代に「あとでアップデート」は危険か",
+   "url": "https://ascii.jp/elem/000/004/465/4465006/",
+   "source": "ASCII.jp",
+   "lang": "ja",
+   "topic": "AI・量子",
+   "companies": [],
+   "seen": "2026-12-29T04:00:00Z",
+   "others": []
+  },
+  {
+   "title": "Okta Stock, Rubrik, 11 Other Names Enter IBD Watchlists",
+   "url": "https://www.investors.com/research/okta-stock-rubrik-ibd-stock-watchlist-ibd-50/",
+   "source": "Investor's Business Daily",
+   "lang": "en",
+   "topic": "株価・決算",
+   "companies": [
+    "OKTA",
+    "RBRK"
+   ],
+   "seen": "2026-12-29T03:30:00Z",
+   "others": []
+  },
+  {
+   "title": "年末年始、サイバー攻撃対策でサービス停止相次ぐ 政府も「不要不急のシステム」の一時停止を提案",
+   "url": "https://japan.cnet.com/article/35257119/",
+   "source": "CNET Japan",
+   "lang": "ja",
+   "topic": "国の対策・政策",
+   "companies": [],
+   "seen": "2026-12-29T03:15:00Z",
+   "others": []
+  },
+  {
+   "title": "Taiwan networking suppliers target 2027 upgrade opportunities as PQC reshapes cybersecurity",
+   "url": "https://www.digitimes.com/news/a20261229PD208/cybersecurity-taiwan-equipment-data-2027.html",
+   "source": "DIGITIMES",
+   "lang": "en",
+   "topic": "製品・企業",
+   "companies": [],
+   "seen": "2026-12-29T02:45:00Z",
+   "others": []
+  },
+  {
+   "title": "Scammers to exploit trust in AI tools in 2027, Trend Micro unit warns",
+   "url": "https://www.digitimes.com/news/a20261229PD202/trend-micro-cybersecurity-taiwan-business-2027.html",
+   "source": "DIGITIMES",
+   "lang": "en",
+   "topic": "AI・量子",
+   "companies": [
+    "4704"
+   ],
+   "seen": "2026-12-29T02:45:00Z",
+   "others": []
+  },
+  {
    "title": "DNSソフトの脆弱性がかつてない件数に DNSSECはポスト量子暗号の導入も視野に 2026年のドメイン名ニュース (1/2)",
    "url": "https://ascii.jp/elem/000/004/464/4464792/",
    "source": "ASCII.jp",

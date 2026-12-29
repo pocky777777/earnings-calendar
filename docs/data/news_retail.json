@@ -1,32 +1,9 @@
 {
  "cursor": {
-  "en": "2026-12-29T02:30:00Z",
-  "ja": "2026-12-29T02:15:00Z"
+  "en": "2026-12-29T05:00:00Z",
+  "ja": "2026-12-29T04:45:00Z"
  },
  "items": [
-  {
-   "title": "「税」のカタチ：消費減税は「壮大な社会実験」 明太子の老舗社長が望む税制とは",
-   "url": "https://mainichi.jp/articles/20261221/k00/00m/020/084000c",
-   "source": "毎日新聞",
-   "lang": "ja",
-   "topic": "消費税・政策",
-   "companies": [],
-   "seen": "2026-12-22T03:45:00Z",
-   "others": []
-  },
-  {
-   "title": "メルカリ出品、Metaの「Muse」にお任せ可能に",
-   "url": "https://japan.cnet.com/article/35256772/",
-   "source": "CNET Japan",
-   "lang": "ja",
-   "topic": "ネット通販",
-   "companies": [
-    "META",
-    "4385"
-   ],
-   "seen": "2026-12-22T04:45:00Z",
-   "others": []
-  },
   {
    "title": "「箱で買いたい！」ローソン×ゴディバ、チロルチョコにじゃがチョコ、ラテも同時発売「これ絶対おいしいじゃん！」：紀伊民報AGARA",
    "url": "https://www.agara.co.jp/article/730122",
@@ -1009,7 +986,9 @@
     "9983"
    ],
    "seen": "2026-12-28T10:15:00Z",
-   "others": []
+   "others": [
+    "The Straits Times"
+   ]
   },
   {
    "title": "ファミマのポムポムプリン2026最新動向！歴代アイテム一覧から売り切れ回避の入荷時間まで",
@@ -1117,7 +1096,8 @@
    "seen": "2026-12-28T21:15:00Z",
    "others": [
     "shikoku-np.co.jp",
-    "中日新聞"
+    "中日新聞",
+    "47NEWS"
    ]
   },
   {
@@ -1153,7 +1133,27 @@
    "companies": [],
    "seen": "2026-12-29T01:15:00Z",
    "others": []
+  },
+  {
+   "title": "Thailand raises barriers to cheap imports in e-commerce shake-up",
+   "url": "https://asia.nikkei.com/business/retail/thailand-raises-barriers-to-cheap-imports-in-e-commerce-shake-up",
+   "source": "Nikkei Asia",
+   "lang": "en",
+   "topic": "ネット通販",
+   "companies": [],
+   "seen": "2026-12-29T03:00:00Z",
+   "others": []
+  },
+  {
+   "title": "【ファミマ】シリーズ累計1.4億食突破「たべる牧場」人気パフェアイスが今年も登場！クッキー増量「たべる牧場パフェ クッキー＆クリーム」発売（12/29から）",
+   "url": "https://netaful.jp/neta-eat/0220846.html",
+   "source": "netaful.jp",
+   "lang": "ja",
+   "topic": "製品・企業",
+   "companies": [],
+   "seen": "2026-12-29T04:00:00Z",
+   "others": []
   }
  ],
- "generated_at": "2026-12-29T02:22:18Z"
+ "generated_at": "2026-12-29T04:58:21Z"
 }

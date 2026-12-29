@@ -1,19 +1,9 @@
 {
  "cursor": {
-  "en": "2026-12-29T02:30:00Z",
-  "ja": "2026-12-29T02:15:00Z"
+  "en": "2026-12-29T05:00:00Z",
+  "ja": "2026-12-29T04:45:00Z"
  },
  "items": [
-  {
-   "title": "India unveils 10-qubit quantum processor as Andhra Pradesh starts quantum hardware exports",
-   "url": "https://www.digitimes.com/news/a20261222VL202/quantum-processor-hardware-exports-supplier.html",
-   "source": "DIGITIMES",
-   "lang": "en",
-   "topic": "輸出規制・政策",
-   "companies": [],
-   "seen": "2026-12-22T04:45:00Z",
-   "others": []
-  },
   {
    "title": "耐量子暗号への移行をサポートする高性能ハードウェアセキュリティモジュール「FortiHSM」",
    "url": "https://ascii.jp/elem/000/004/462/4462620/",
@@ -548,5 +538,5 @@
    "others": []
   }
  ],
- "generated_at": "2026-12-29T02:22:13Z"
+ "generated_at": "2026-12-29T04:58:07Z"
 }
