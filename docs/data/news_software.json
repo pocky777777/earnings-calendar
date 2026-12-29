@@ -1,7 +1,7 @@
 {
  "cursor": {
-  "en": "2026-12-29T22:00:00Z",
-  "ja": "2026-12-29T21:45:00Z"
+  "en": "2026-12-30T00:00:00Z",
+  "ja": "2026-12-29T23:45:00Z"
  },
  "items": [
   {
@@ -998,7 +998,8 @@
    "seen": "2026-12-29T17:15:00Z",
    "others": [
     "CNBC",
-    "Engadget"
+    "Engadget",
+    "CNA"
    ]
   },
   {
@@ -1142,7 +1143,31 @@
    ],
    "seen": "2026-12-29T21:15:00Z",
    "others": []
+  },
+  {
+   "title": "Google Gemini AI code stolen in data breach",
+   "url": "https://www.businesstimes.com.sg/companies-markets/google-system-breached-hacker-who-stole-gemini-ai-code",
+   "source": "The Business Times",
+   "lang": "en",
+   "topic": "AIとソフト",
+   "companies": [
+    "GOOGL"
+   ],
+   "seen": "2026-12-29T23:00:00Z",
+   "others": []
+  },
+  {
+   "title": "What Apple's iCloud Link Checks Could Mean For Your Security",
+   "url": "https://www.engadget.com/2352889/what-apple-icloud-link-checks-mean/",
+   "source": "Engadget",
+   "lang": "en",
+   "topic": "スマホ・パソコン",
+   "companies": [
+    "AAPL"
+   ],
+   "seen": "2026-12-29T23:45:00Z",
+   "others": []
   }
  ],
- "generated_at": "2026-12-29T21:55:46Z"
+ "generated_at": "2026-12-29T23:55:10Z"
 }

@@ -1,21 +1,9 @@
 {
  "cursor": {
-  "en": "2026-12-29T22:00:00Z",
-  "ja": "2026-12-29T21:45:00Z"
+  "en": "2026-12-30T00:00:00Z",
+  "ja": "2026-12-29T23:45:00Z"
  },
  "items": [
-  {
-   "title": "SpaceX's Starship fully caught upon Earth re-entry for first time: 'It could not have been more perfect'",
-   "url": "https://www.theguardian.com/science/2026/dec/22/spacex-starship-full-capture",
-   "source": "The Guardian",
-   "lang": "en",
-   "topic": "ロケット・打ち上げ",
-   "companies": [
-    "SPCX"
-   ],
-   "seen": "2026-12-22T22:00:00Z",
-   "others": []
-  },
   {
    "title": "スペースＸ、軌道ロケット完全回収に初成功 「スターシップ」がテキサス着陸",
    "url": "https://www.newsweekjapan.jp/articles/-/344203",
@@ -1181,7 +1169,44 @@
    "companies": [],
    "seen": "2026-12-29T21:30:00Z",
    "others": []
+  },
+  {
+   "title": "Dow Jones Futures: S&P 500 Tests Key Support; SpaceX, Amazon, Meta Near Buy Points",
+   "url": "https://www.investors.com:443/market-trend/stock-market-today/dow-jones-futures-sp500-spacex-amazon-meta-buy-points/",
+   "source": "Investor's Business Daily",
+   "lang": "en",
+   "topic": "製品・企業",
+   "companies": [
+    "META",
+    "AMZN",
+    "SPCX"
+   ],
+   "seen": "2026-12-29T22:30:00Z",
+   "others": []
+  },
+  {
+   "title": "Dow Jones Tech Titan Apple Stock, Elon Musk-Led SpaceX Approach New Buy Points",
+   "url": "https://www.investors.com/stock-lists/stocks-near-a-buy-zone/dow-jones-apple-stock-aapl-elon-musk-spacex-spcx/",
+   "source": "Investor's Business Daily",
+   "lang": "en",
+   "topic": "株価・決算",
+   "companies": [
+    "AAPL",
+    "SPCX"
+   ],
+   "seen": "2026-12-29T22:30:00Z",
+   "others": []
+  },
+  {
+   "title": "「防衛増税」、身構える経済界 財源確保、法人税突出を警戒―経団連会長「国民的熟議を」：時事ドットコム",
+   "url": "https://www.jiji.com/jc/article?k=2026122900568&g=eco",
+   "source": "時事通信",
+   "lang": "ja",
+   "topic": "防衛費・政策",
+   "companies": [],
+   "seen": "2026-12-29T23:15:00Z",
+   "others": []
   }
  ],
- "generated_at": "2026-12-29T21:55:25Z"
+ "generated_at": "2026-12-29T23:54:36Z"
 }

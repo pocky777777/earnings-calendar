@@ -1,19 +1,9 @@
 {
  "cursor": {
-  "en": "2026-12-29T22:00:00Z",
-  "ja": "2026-12-29T21:45:00Z"
+  "en": "2026-12-30T00:00:00Z",
+  "ja": "2026-12-29T23:45:00Z"
  },
  "items": [
-  {
-   "title": "Energy costs: Share Energy to increase electricity prices by 21%",
-   "url": "https://www.bbc.co.uk/news/articles/cxm224ey379lo",
-   "source": "BBC",
-   "lang": "en",
-   "topic": "株価・決算",
-   "companies": [],
-   "seen": "2026-12-22T22:15:00Z",
-   "others": []
-  },
   {
    "title": "金融・不動産、インフラ投資拡大 続くＡＩ需要、ＤＣや蓄電池照準：時事ドットコム",
    "url": "https://www.jiji.com/jc/article?k=2026122200844&g=eco",
@@ -801,7 +791,9 @@
    "seen": "2026-12-29T20:30:00Z",
    "others": [
     "秋田魁新報",
-    "福島民友新聞"
+    "福島民友新聞",
+    "toonippo.co.jp",
+    "山形新聞"
    ]
   },
   {
@@ -813,7 +805,27 @@
    "companies": [],
    "seen": "2026-12-29T21:30:00Z",
    "others": []
+  },
+  {
+   "title": "韓国国会、ホルムズ海峡付近への海軍活動拡大を承認 イラン反発",
+   "url": "https://www.newsweekjapan.jp/articles/-/344708",
+   "source": "ニューズウィーク日本版",
+   "lang": "ja",
+   "topic": "石油・ガス",
+   "companies": [],
+   "seen": "2026-12-29T22:30:00Z",
+   "others": []
+  },
+  {
+   "title": "Oil prices dip despite Gulf tanker attacks",
+   "url": "https://www.businesstimes.com.sg/companies-markets/energy-commodities/oil-prices-dip-despite-gulf-tanker-attacks",
+   "source": "The Business Times",
+   "lang": "en",
+   "topic": "石油・ガス",
+   "companies": [],
+   "seen": "2026-12-29T23:00:00Z",
+   "others": []
   }
  ],
- "generated_at": "2026-12-29T21:55:32Z"
+ "generated_at": "2026-12-29T23:54:48Z"
 }

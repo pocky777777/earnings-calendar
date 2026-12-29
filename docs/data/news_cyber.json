@@ -1,62 +1,9 @@
 {
  "cursor": {
-  "en": "2026-12-29T22:00:00Z",
-  "ja": "2026-12-29T21:45:00Z"
+  "en": "2026-12-30T00:00:00Z",
+  "ja": "2026-12-29T23:45:00Z"
  },
  "items": [
-  {
-   "title": "相次ぐ情報漏えい…乗っ取りと侵入、両面の備えは 物理セキュリティーキーが品薄、自宅の防犯にも関心",
-   "url": "https://www.tokyo-np.co.jp:443/article/536590",
-   "source": "東京新聞",
-   "lang": "ja",
-   "topic": "攻撃・被害",
-   "companies": [],
-   "seen": "2026-12-22T22:30:00Z",
-   "others": []
-  },
-  {
-   "title": "ユナイテッドアローズ、約542万人分の個人情報流出 カード番号の一部や購入履歴も",
-   "url": "https://japan.cnet.com/article/35256815/",
-   "source": "CNET Japan",
-   "lang": "ja",
-   "topic": "攻撃・被害",
-   "companies": [],
-   "seen": "2026-12-22T23:30:00Z",
-   "others": []
-  },
-  {
-   "title": "WordPressの定番プラグイン「Yoast SEO」に脆弱性 非公開記事を読まれる恐れ",
-   "url": "https://japan.cnet.com/article/35256811/",
-   "source": "CNET Japan",
-   "lang": "ja",
-   "topic": "弱点・対策",
-   "companies": [],
-   "seen": "2026-12-22T23:30:00Z",
-   "others": []
-  },
-  {
-   "title": "受発注システム「MOS」に不正アクセス 一部に金銭要求メール",
-   "url": "https://japan.cnet.com/article/35256806/",
-   "source": "CNET Japan",
-   "lang": "ja",
-   "topic": "攻撃・被害",
-   "companies": [],
-   "seen": "2026-12-22T23:30:00Z",
-   "others": []
-  },
-  {
-   "title": "在宅ワーク中にキーボードを連打する1歳の\"ハッカー\"、ダミーを仕掛けたら…まさかの結果に「発想力すごい…！」",
-   "url": "https://www.the-miyanichi.co.jp/oricon/1365032.html",
-   "source": "the-miyanichi.co.jp",
-   "lang": "ja",
-   "topic": "攻撃・被害",
-   "companies": [],
-   "seen": "2026-12-22T23:45:00Z",
-   "others": [
-    "agara.co.jp",
-    "千葉日報"
-   ]
-  },
   {
    "title": "アップル、標的型攻撃で悪用された脆弱性の修正パッチを公開",
    "url": "https://japan.zdnet.com/article/35256830/",
@@ -2302,7 +2249,8 @@
    ],
    "seen": "2026-12-29T17:15:00Z",
    "others": [
-    "Engadget"
+    "Engadget",
+    "CNA"
    ]
   },
   {
@@ -2338,7 +2286,97 @@
    ],
    "seen": "2026-12-29T20:30:00Z",
    "others": []
+  },
+  {
+   "title": "Anthropic turns off cybersecurity test after AI scanned users' desktops",
+   "url": "https://www.theguardian.com/technology/2026/dec/29/anthropic-fraud-prevention-test-ai-users-data-scan",
+   "source": "The Guardian",
+   "lang": "en",
+   "topic": "AI・量子",
+   "companies": [
+    "ANT"
+   ],
+   "seen": "2026-12-29T22:15:00Z",
+   "others": []
+  },
+  {
+   "title": "Cyber attacks are a question of 'when, not if', expert warns",
+   "url": "https://www.bbc.co.uk/news/articles/crx277q3d048o",
+   "source": "BBC",
+   "lang": "en",
+   "topic": "攻撃・被害",
+   "companies": [],
+   "seen": "2026-12-29T22:15:00Z",
+   "others": []
+  },
+  {
+   "title": "Nature's research papers are back online after a cyberattack and days-long outage.",
+   "url": "https://www.theverge.com/tech/1063366/natures-research-papers-are-back-online-after-a-cyberattack-and-days-long-outage",
+   "source": "The Verge",
+   "lang": "en",
+   "topic": "攻撃・被害",
+   "companies": [],
+   "seen": "2026-12-29T22:30:00Z",
+   "others": []
+  },
+  {
+   "title": "YOU, Stock Of The Day, Is A Sleeper Cybersecurity Play Offering Early Entry",
+   "url": "https://www.investors.com:443/research/ibd-stock-of-the-day/you-stock-buy-point-accelerating-growth-cybersecurity-play/",
+   "source": "Investor's Business Daily",
+   "lang": "en",
+   "topic": "株価・決算",
+   "companies": [],
+   "seen": "2026-12-29T22:30:00Z",
+   "others": []
+  },
+  {
+   "title": "Rubrik Stock: Tops Buy Zone Over 10 Consecutive Days Of Gains",
+   "url": "https://www.investors.com/research/cybersecurity-stock-rubrik-clears-buy-zone-amid-ai-fears/",
+   "source": "Investor's Business Daily",
+   "lang": "en",
+   "topic": "株価・決算",
+   "companies": [
+    "RBRK"
+   ],
+   "seen": "2026-12-29T22:30:00Z",
+   "others": []
+  },
+  {
+   "title": "Googleに不正アクセス、AI「Gemini 4」2モデルのコードが流出",
+   "url": "https://japan.cnet.com/article/35257137/",
+   "source": "CNET Japan",
+   "lang": "ja",
+   "topic": "AI・量子",
+   "companies": [
+    "GOOGL"
+   ],
+   "seen": "2026-12-29T22:30:00Z",
+   "others": []
+  },
+  {
+   "title": "Google Gemini AI code stolen in data breach",
+   "url": "https://www.businesstimes.com.sg/companies-markets/google-system-breached-hacker-who-stole-gemini-ai-code",
+   "source": "The Business Times",
+   "lang": "en",
+   "topic": "AI・量子",
+   "companies": [
+    "GOOGL"
+   ],
+   "seen": "2026-12-29T23:00:00Z",
+   "others": []
+  },
+  {
+   "title": "Fortinet blocks 5.3 million cyberthreats against Singapore's financial sector",
+   "url": "https://www.businesstimes.com.sg/singapore/5-3-million-cyberthreats-targeting-singapores-financial-sector-blocked-30-days-fortinet",
+   "source": "The Business Times",
+   "lang": "en",
+   "topic": "製品・企業",
+   "companies": [
+    "FTNT"
+   ],
+   "seen": "2026-12-29T23:30:00Z",
+   "others": []
   }
  ],
- "generated_at": "2026-12-29T21:55:28Z"
+ "generated_at": "2026-12-29T23:54:40Z"
 }

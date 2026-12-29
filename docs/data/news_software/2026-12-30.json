@@ -2,6 +2,30 @@
  "date": "2026-12-30",
  "items": [
   {
+   "title": "What Apple's iCloud Link Checks Could Mean For Your Security",
+   "url": "https://www.engadget.com/2352889/what-apple-icloud-link-checks-mean/",
+   "source": "Engadget",
+   "lang": "en",
+   "topic": "スマホ・パソコン",
+   "companies": [
+    "AAPL"
+   ],
+   "seen": "2026-12-29T23:45:00Z",
+   "others": []
+  },
+  {
+   "title": "Google Gemini AI code stolen in data breach",
+   "url": "https://www.businesstimes.com.sg/companies-markets/google-system-breached-hacker-who-stole-gemini-ai-code",
+   "source": "The Business Times",
+   "lang": "en",
+   "topic": "AIとソフト",
+   "companies": [
+    "GOOGL"
+   ],
+   "seen": "2026-12-29T23:00:00Z",
+   "others": []
+  },
+  {
    "title": "Ivanti forced to take down ITSM cloud environments after Microsoft flags attackers using ARTEX hacks",
    "url": "https://www.techradar.com/pro/security/ivanti-forced-to-take-down-itsm-cloud-environments-after-microsoft-flags-attackers-using-artex-hacks",
    "source": "TechRadar",
@@ -171,7 +195,8 @@
    "seen": "2026-12-29T17:15:00Z",
    "others": [
     "CNBC",
-    "Engadget"
+    "Engadget",
+    "CNA"
    ],
    "ja": "グーグル、情報流出でAI「Gemini」の2つのモデルのコードをハッカーに盗まれたと発表",
    "imp": 3

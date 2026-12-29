@@ -2,6 +2,96 @@
  "date": "2026-12-30",
  "items": [
   {
+   "title": "Fortinet blocks 5.3 million cyberthreats against Singapore's financial sector",
+   "url": "https://www.businesstimes.com.sg/singapore/5-3-million-cyberthreats-targeting-singapores-financial-sector-blocked-30-days-fortinet",
+   "source": "The Business Times",
+   "lang": "en",
+   "topic": "製品・企業",
+   "companies": [
+    "FTNT"
+   ],
+   "seen": "2026-12-29T23:30:00Z",
+   "others": []
+  },
+  {
+   "title": "Google Gemini AI code stolen in data breach",
+   "url": "https://www.businesstimes.com.sg/companies-markets/google-system-breached-hacker-who-stole-gemini-ai-code",
+   "source": "The Business Times",
+   "lang": "en",
+   "topic": "AI・量子",
+   "companies": [
+    "GOOGL"
+   ],
+   "seen": "2026-12-29T23:00:00Z",
+   "others": []
+  },
+  {
+   "title": "Nature's research papers are back online after a cyberattack and days-long outage.",
+   "url": "https://www.theverge.com/tech/1063366/natures-research-papers-are-back-online-after-a-cyberattack-and-days-long-outage",
+   "source": "The Verge",
+   "lang": "en",
+   "topic": "攻撃・被害",
+   "companies": [],
+   "seen": "2026-12-29T22:30:00Z",
+   "others": []
+  },
+  {
+   "title": "YOU, Stock Of The Day, Is A Sleeper Cybersecurity Play Offering Early Entry",
+   "url": "https://www.investors.com:443/research/ibd-stock-of-the-day/you-stock-buy-point-accelerating-growth-cybersecurity-play/",
+   "source": "Investor's Business Daily",
+   "lang": "en",
+   "topic": "株価・決算",
+   "companies": [],
+   "seen": "2026-12-29T22:30:00Z",
+   "others": []
+  },
+  {
+   "title": "Rubrik Stock: Tops Buy Zone Over 10 Consecutive Days Of Gains",
+   "url": "https://www.investors.com/research/cybersecurity-stock-rubrik-clears-buy-zone-amid-ai-fears/",
+   "source": "Investor's Business Daily",
+   "lang": "en",
+   "topic": "株価・決算",
+   "companies": [
+    "RBRK"
+   ],
+   "seen": "2026-12-29T22:30:00Z",
+   "others": []
+  },
+  {
+   "title": "Googleに不正アクセス、AI「Gemini 4」2モデルのコードが流出",
+   "url": "https://japan.cnet.com/article/35257137/",
+   "source": "CNET Japan",
+   "lang": "ja",
+   "topic": "AI・量子",
+   "companies": [
+    "GOOGL"
+   ],
+   "seen": "2026-12-29T22:30:00Z",
+   "others": []
+  },
+  {
+   "title": "Anthropic turns off cybersecurity test after AI scanned users' desktops",
+   "url": "https://www.theguardian.com/technology/2026/dec/29/anthropic-fraud-prevention-test-ai-users-data-scan",
+   "source": "The Guardian",
+   "lang": "en",
+   "topic": "AI・量子",
+   "companies": [
+    "ANT"
+   ],
+   "seen": "2026-12-29T22:15:00Z",
+   "others": []
+  },
+  {
+   "title": "Cyber attacks are a question of 'when, not if', expert warns",
+   "url": "https://www.bbc.co.uk/news/articles/crx277q3d048o",
+   "source": "BBC",
+   "lang": "en",
+   "topic": "攻撃・被害",
+   "companies": [],
+   "seen": "2026-12-29T22:15:00Z",
+   "others": []
+  },
+  {
    "title": "Microsoft Support Technician Allegedly Used Unofficial Hacking Group's PowerShell Script To Crack Customer's Genuine Windows 11 Pro Copy",
    "url": "https://wccftech.com/microsoft-support-uses-massgrave-script-activate-windows-11-pro/",
    "source": "Wccftech",
@@ -49,7 +139,8 @@
    ],
    "seen": "2026-12-29T17:15:00Z",
    "others": [
-    "Engadget"
+    "Engadget",
+    "CNA"
    ],
    "ja": "グーグル、情報流出でAI「Gemini」の2つのモデルのコードをハッカーに盗まれたと発表",
    "imp": 3
