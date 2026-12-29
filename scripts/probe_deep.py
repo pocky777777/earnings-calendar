@@ -6,7 +6,7 @@ from scraper import fetch, audit
 i, n = map(int, sys.argv[1].split("/"))
 cs = json.load(open("companies.json"))["companies"]; d = json.load(open("docs/data/earnings.json"))
 nx = audit.next_events(d["events"])
-mine = [c for c in cs if c["market"] == "JP" and (c["id"] not in nx or nx[c["id"]]["status"] == "estimated" or nx[c["id"]].get("approx"))][i-1::n]
+mine = [c for c in cs if c["market"] == "JP" and (c["id"] not in nx or nx[c["id"]]["status"] == "estimated" or nx[c["id"]].get("approx"))and c["id"] in set(json.load(open("few.json")))][i-1::n]
 CAL = re.compile(r"カレンダー|スケジュール|IR ?予定|年間予定|calend[ae]r|schedule|ir_?event|/events?\b", re.I)
 IR = re.compile(r"\bIR\b|投資家|株主|investor|/ir(/|\.|$|_)|/investors?(/|\.|$)", re.I)
 NEWS = re.compile(r"IR ?(ニュース|情報|ライブラリ)|ir/?(news|library)|決算|短信|説明会|library|financ", re.I)
@@ -39,7 +39,7 @@ async def one(ctx, c):
     q = [(0, s["url"]) for s in c.get("sources", []) if "yahoo" not in s["url"]] + [(0.5, base), (3, root + "/")]
     seen, err, found, pdf, img = set(), [], [], {}, {}; pages = 0
     pg = await ctx.new_page(); t0 = time.monotonic()
-    while q and pages < 13 and time.monotonic() - t0 < 150:
+    while q and pages < 16 and time.monotonic() - t0 < 150:
         q.sort(key=lambda t: t[0]); pr, u = q.pop(0)
         if u in seen: continue
         seen.add(u)
@@ -71,7 +71,8 @@ async def one(ctx, c):
             if ".pdf" in v.lower():
                 if PDFOK.search(nz(t)) or CAL.search(v): pdf.setdefault(v, (0 if CAL.search(t+v) else 1 if re.search("説明|補足|present|setsumei", t+v, re.I) else 2, len(pdf)))
                 continue
-            if FILE.search(v) or (site(v) not in own and not FEED.search(v)): continue
+            if FILE.search(v) or (site(v) not in own and not FEED.search(v) and not (IR.search(t) and len(own) < 5)): continue
+            if site(v) not in own and not FEED.search(v): own.add(site(v))
             r = 1 if CAL.search(t) or CAL.search(pa) else 1.5 if IR.search(t) and len(pa) < 14 else 1.8 if NEWS.search(t) and IR.search(v) else 2 + min(len(pa), 60)/100 if IR.search(t) or IR.search(pa) else None
             if r and not any(v == x for _, x in q): q.append((r, v))
         if any(DY.search(s) and re.search("発表|公表|開示", s) for _, s in found): break
