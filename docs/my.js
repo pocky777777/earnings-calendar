@@ -34,11 +34,13 @@
   window.addEventListener("appinstalled", () => { homeAdd.hidden = true; $("home-msg").textContent = "ホーム画面に追加しました。"; });
   homeAdd.addEventListener("click", () => { ask?.prompt(); ask = null; homeAdd.hidden = true; });   // 1回しか使えない。やめたときは下の手順から追加できる
 
-  let companies;
+  let companies, holidays;
   try {
     const res = await fetch("data/my.json", { cache: "no-cache" });
     if (!res.ok) throw new Error(res.status);
-    companies = (await res.json()).companies;
+    const data = await res.json();
+    companies = data.companies;
+    holidays = new Set(data.holidays);
   } catch {
     $("my-list").replaceChildren(el("p", {}, "データを読み込めませんでした。時間をおいて開き直してください。"));
     return;
@@ -118,6 +120,89 @@
       el("button", { type: "button", class: "fav on my-star", "aria-label": `${c.name}をマイ銘柄から外す`, title: "マイ銘柄から外す", onclick: () => setOne(c, false) }, Favs.mark(), el("span", { class: "fav-t" }, "外す")));
   }
 
+  // ---------- マイカレンダー（8週間。形はカレンダー本体の月間と同じ） ----------
+  const WEEKS = 8;
+  const add = (s, n) => new Date(utc(s) + n * 864e5).toISOString().slice(0, 10);
+  const firstDay = add(today, -new Date(utc(today)).getUTCDay());
+  let calStart = firstDay, calOpen = null;
+
+  // 日ごとの予定。同じ催しに何社も関わるときは1件にまとめる
+  function calendarDays(list) {
+    const days = new Map();
+    const put = (day, x) => days.set(day, [...(days.get(day) || []), x]);
+    for (const c of list) for (const e of c.events) if (!e.approx) put(e.day, { type: e.status === "done" ? "done" : e.status === "confirmed" ? "firm" : "est", c, e, name: c.name });
+    for (const c of list) for (const r of c.rights || []) put(r.day, { type: "right", c, r, name: c.name });
+    const plans = new Map();
+    for (const c of list) for (const p of c.plans) if (p.day && p.kind !== "経済の統計") {   // 統計は会社の予定ではないので、カレンダーには出さない
+      if (plans.has(p.url)) plans.get(p.url).who.push(c.name);
+      else plans.set(p.url, { type: "ms", p, who: [c.name], name: p.title });
+    }
+    for (const x of plans.values()) put(x.p.day, x);
+    return days;
+  }
+  const KIND = { firm: "決算", est: "決算（予想）", done: "決算（発表済み）", right: "権利落ち日", ms: "予定" };
+
+  function dayLine(x) {
+    const line = (time, href, name, note, state) => el("li", { class: "ev" }, el("a", { class: "ev-row my-row", href },
+      el("span", { class: `ev-time ${time[1]}` }, time[0]), el("span", { class: "ev-name" }, name, note ? el("span", { class: "ev-note" }, note) : null), state));
+    if (x.type === "ms") return line([badge(x.p.kind, "b-ms"), ""], x.p.url, x.name, [x.who.join("、"), x.p.until > x.p.day ? `${mdw(x.p.until)}まで` : ""].filter(Boolean).join(" ・ "));
+    if (x.type === "right") return line([badge("権利落ち", "b-right"), ""], x.r.url, x.name,
+      `${x.r.what}の権利は${mdw(x.r.last)}までに${x.r.last < today ? "買った人が対象です" : "買うともらえます"}`);
+    const e = x.e;
+    const page = `c/${encodeURIComponent(x.c.id)}.html`;
+    return e.status === "done" ? line(["決算", ""], page, x.name, "", badge(...(VERDICT[e.eps] || ["発表済み", "b-done"])))
+      : line(e.time ? [`${e.time}${e.guess ? "頃" : ""}`, ""] : ["時刻未定", "none"], page, x.name, `決算 ・ ${x.c.industry}`, stateBadge(e));
+  }
+
+  function myCalendar(list) {
+    const days = calendarDays(list);
+    const keys = [...days.keys()].sort();
+    const end = add(calStart, WEEKS * 7 - 1);
+    const redraw = (focus) => { $("my-month").replaceWith(myCalendar(list)); (document.querySelector(focus) || $("my-now")).focus({ preventScroll: true }); };
+    const toggle = (day) => {
+      calOpen = calOpen === day ? null : day;
+      redraw(`#my-month [data-date="${day}"]`);
+      $("my-open")?.scrollIntoView({ block: "nearest" });
+    };
+    const go = (to, focus) => { calStart = to; calOpen = null; redraw(focus); };
+    const cell = (day, first) => {
+      const xs = days.get(day) || [];
+      const n = +day.slice(8);
+      const cls = ["cal-cell", dow(day) === "日" || holidays.has(day) ? "sun" : dow(day) === "土" ? "sat" : "", day === today && "today", xs.length && "has", calOpen === day && "open"].filter(Boolean).join(" ");
+      const num = el("span", { class: "cal-num" }, first || n === 1 ? md(day) : n);
+      if (!xs.length) return el("div", { class: cls }, el("div", { class: "cal-date" }, num));
+      const show = xs.length > 4 ? xs.slice(0, 3) : xs;
+      return el("div", { class: cls },
+        el("button", { type: "button", class: "cal-date", "data-date": day, "aria-expanded": String(calOpen === day), "aria-label": `${mdw(day)} ${xs.map((x) => `${x.name} ${KIND[x.type]}`).join("、")}`, onclick: () => toggle(day) }, num),
+        // 名前は日付のボタンの読み上げに入っているので、キーボードと読み上げでは二重にしない
+        el("div", { class: "cal-names", "aria-hidden": "true" }, show.map((x) => el("button", { type: "button", tabindex: "-1", class: `cal-name ${x.type}`, title: `${x.name}（${KIND[x.type]}）`, onclick: () => toggle(day) },
+          x.type === "right" ? el("i", {}, "権利 ") : null, x.name.replace(/（.*）$/, "") || x.name)),
+          xs.length > show.length ? el("button", { type: "button", tabindex: "-1", class: "cal-rest", onclick: () => toggle(day) }, `ほか${xs.length - show.length}件`) : null));
+    };
+    const rows = [el("div", { class: "cal-head", "aria-hidden": "true" }, DOW.map((d, i) => el("div", { class: i === 0 ? "sun" : i === 6 ? "sat" : "" }, d)))];
+    for (let w = 0; w < WEEKS; w++) {
+      const week = [...Array(7)].map((_, k) => add(calStart, w * 7 + k));
+      rows.push(el("div", { class: `cal-week ${week.some((d) => days.has(d)) ? "" : "quiet"}` }, week.map((d, k) => cell(d, k === 0))));
+      if (week.includes(calOpen) && days.has(calOpen)) rows.push(el("section", { class: "cal-open", id: "my-open", "aria-label": `${mdw(calOpen)}の予定` },
+        el("div", { class: "cal-open-head" }, el("h3", {}, mdw(calOpen)), el("button", { type: "button", class: "text-btn", onclick: () => toggle(calOpen) }, "閉じる")),
+        el("ul", { class: "ev-list" }, days.get(calOpen).map(dayLine))));
+    }
+    const shown = keys.some((d) => d >= calStart && d <= end);
+    const later = keys.find((d) => d > end);
+    const waiting = list.filter((c) => { const e = nextOf(c); return !e || e.approx; });
+    const move = (id, text, label, to, ok) => el("button", { type: "button", class: "btn", id, "aria-label": label, disabled: !ok, onclick: () => go(to, `#${id}:enabled`) }, text);
+    return el("section", { class: "panel my-month", id: "my-month", "aria-labelledby": "my-month-h" },
+      el("div", { class: "toolbar" }, el("h2", { id: "my-month-h" }, "マイカレンダー"),
+        el("div", { class: "go" }, move("my-prev", "←", "前の4週間", add(calStart, -28), calStart >= firstDay),
+          el("button", { type: "button", class: "btn", id: "my-now", onclick: () => go(firstDay, "#my-now") }, "今日"),
+          move("my-next", "→", "次の4週間", add(calStart, 28), Boolean(later)))),
+      el("p", { class: "small muted", role: "status" }, `${md(calStart)}から${md(end)}まで${shown ? "" : "、予定はありません"}`,
+        !shown && later ? el("button", { type: "button", class: "text-btn", onclick: () => go(add(later, -new Date(utc(later)).getUTCDay()), "#my-now") }, `次の予定（${mdw(later)}）を見る`) : null),
+      el("div", { class: "calendar" }, rows),
+      el("p", { class: "cal-key" }, [["firm", "決算（会社が発表した日）"], ["", "決算（予想）"], ["done", "発表済み"], ["right", "権利落ち日"], ["ms", "そのほかの予定"]].map(([k, t]) => el("span", {}, el("i", { class: k }), t))),
+      waiting.length ? el("p", { class: "small muted my-wait" }, `次の決算日がまだ出ていない会社：${waiting.map((c) => c.name + (nextOf(c)?.approx ? `（${nextOf(c).approx}）` : "")).join("、")}`) : null);
+  }
+
   function recent(list) {
     const rows = list.flatMap((c) => c.events.filter((e) => e.status === "done").map((e) => [c, e])).sort((a, b) => b[1].day.localeCompare(a[1].day));
     if (!rows.length) return null;
@@ -174,6 +259,7 @@
     const groups = new Map();
     for (const c of list) groups.set(groupOf(c), [...(groups.get(groupOf(c)) || []), c]);
     $("my-list").replaceChildren(
+      myCalendar(list),
       ...[...groups].map(([name, cs]) => el("section", { class: "panel" },
         el("div", { class: "panel-head" }, el("h2", {}, name), el("span", { class: "muted small" }, `${cs.length}社`)),
         el("ul", { class: "my-cards" }, cs.map(card)))),

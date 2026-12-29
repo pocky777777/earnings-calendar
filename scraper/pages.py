@@ -33,7 +33,7 @@ YOUTUBE = "https://www.youtube.com/@hitokuchi_kessan"
 X_URL = "https://x.com/hitokuchikessan"
 ANALYSIS = DOCS / "data" / "analysis.json"   # 決算の解説（毎週月曜に更新。scraper/analysis.py が作る）
 MORE = DOCS / "data" / "analysis_more.json"   # 半導体以外の業種の決算の解説 {業種: {updated, items, sources}}。形は analysis.json と同じ
-ASSET_V = "20261229ip2"   # style.css を変えたら上げる（ブラウザの古いキャッシュを使わせないため。docs/index.html も同じ値に）
+ASSET_V = "20261229my"   # style.css を変えたら上げる（ブラウザの古いキャッシュを使わせないため。docs/index.html も同じ値に）
 # AdSense のコード。全ページの head に入れる（docs/index.html は手書きで同じもの、docs/ads.txt も同じIDに）。
 # my.html だけは入れない。共有リンク（my.html#c=7203,NVDA）に会社のコードが入り、外部に送らないと決めているため
 ADSENSE = '<script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-8999542425749563" crossorigin="anonymous"></script>'
@@ -1544,10 +1544,11 @@ def web_files(data: dict, results: dict, docs: Path) -> None:
         (docs / "data" / name).write_text(json.dumps(d, ensure_ascii=False, separators=(",", ":")) + "\n", encoding="utf-8")
 
 
-def my_files(data: dict, by_company: dict[str, list[dict]], today: date, docs: Path, results: dict, plans: list[dict]) -> None:
+def my_files(data: dict, by_company: dict[str, list[dict]], today: date, docs: Path, results: dict, plans: list[dict], rights: dict[str, list[dict]] | None = None) -> None:
     """マイ銘柄のページ（docs/my.js）が読む軽いデータと、会社ごとに購読できる予定表（docs/ics/<コード>.ics）。
 
     サーバーがないので「選んだ会社だけの予定表」は作れない。代わりに1社1つの予定表を置き、入れたい会社の分だけ購読してもらう。
+    rights: 会社ごとの権利落ち日（my_rights）。マイカレンダーに出す。
     """
     names = {i["id"]: i["name"] for i in data.get("industries") or []}
     search_file(data, docs)
@@ -1577,6 +1578,7 @@ def my_files(data: dict, by_company: dict[str, list[dict]], today: date, docs: P
                        for e in sorted(near, key=place)],
             "plans": [{"title": x.get("short") or x["title"], "kind": x["kind_name"], "day": x.get("day"), "until": x.get("until") or x["end"], "approx": x.get("approx"),
                        "url": f"{section_url('pipeline.html', x['industry'])}#{x['id']}"} for x in own if x["state"] == "plan"],
+            **({"rights": rights[c["id"]]} if (rights or {}).get(c["id"]) else {}),
         })
     for old in folder.glob("*.ics"):
         if old.stem not in {c["id"] for c in companies}:
@@ -1588,13 +1590,28 @@ def my_files(data: dict, by_company: dict[str, list[dict]], today: date, docs: P
     soon = [today + timedelta(days=i) for i in range(1, 61)]
     shut = [d.isoformat() for d in soon if d.weekday() < 5 and business_day_on_or_before(d, "Asia/Tokyo") != d]
     (docs / "data" / "closed.json").write_text(json.dumps(shut) + "\n", encoding="utf-8")   # 東京市場が休みの平日。「翌営業日」の社数に使う
-    (docs / "data" / "my.json").write_text(json.dumps({"companies": companies}, ensure_ascii=False, separators=(",", ":")) + "\n", encoding="utf-8")
+    (docs / "data" / "my.json").write_text(json.dumps({"companies": companies, "holidays": holidays_near(today)}, ensure_ascii=False, separators=(",", ":")) + "\n", encoding="utf-8")
+
+
+def holidays_near(today: date) -> list[str]:
+    """マイカレンダーで赤くする日本の祝日（去年から再来年まで）。"""
+    import holidays
+    return [d.isoformat() for d in sorted(holidays.Japan(years=range(today.year - 1, today.year + 3)))]
+
+
+def my_rights(r, own: bool, today: date) -> list[dict]:
+    """マイカレンダーに出す権利落ち日。30日前からの分（過ぎたばかりの日も残す）と、これから約1年の分。"""
+    from scraper.dividend_company import upcoming
+    days = {d["record"]: d for since in (today - timedelta(days=30), today) for d in upcoming(r, since)}
+    url = f"dividend/{r.c['id']}.html" if own else f"c/{r.c['id']}.html"
+    return [{"day": d["ex"].isoformat(), "last": d["last"].isoformat(), "record": d["record"].isoformat(), "what": "・".join(d["what"]), "url": url}
+            for _, d in sorted(days.items())]
 
 
 def my_page(n: int) -> str:
     """マイ銘柄に登録した会社だけの一覧。中身は見る人のブラウザの中で docs/my.js が作る。"""
     body = f"""    <h1>マイ銘柄</h1>
-    <p class="lead">マイ銘柄に登録した会社の決算だけを、全業種まとめて近い順に並べます。日付はすべて日本時間です。</p>
+    <p class="lead">マイ銘柄に登録した会社の決算だけを、全業種まとめてカレンダーと近い順の一覧にします。日付はすべて日本時間です。</p>
     <section class="panel my-add" aria-labelledby="my-add-h">
       <h2 id="my-add-h">会社を足す</h2>
       <input type="search" id="my-search" placeholder="会社名・コード（例：任天堂、7203、NVDA）" aria-label="足す会社を探す" autocomplete="off">
@@ -2073,7 +2090,7 @@ def build(data: dict, today: date, out: Path = OUT, docs: Path = DOCS, results: 
         if old.stem not in ids and not old.stem.endswith(("week", "home", "month", "today", "tomorrow")):
             old.unlink()
     # トップ直下のページは半導体・AI。ほかの業種は名前の前に car- などを付けたページに分ける
-    my_files(data, by_company, today, docs, results or {}, list(plans))
+    my_files(data, by_company, today, docs, results or {}, list(plans), {r.c["id"]: my_rights(r, r.c["id"] in right_ids, today) for r in rights})
     (docs / "my.html").write_text(my_page(len(data["companies"])), encoding="utf-8")
     written.append(docs / "my.html")
     chip = members["chip"]
