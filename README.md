@@ -196,6 +196,14 @@ GitHub Actions（毎晩 21:17 JST）
 - 「選んだ銘柄のその後」は `scraper/picks_log.py` が1日2回の更新の最後（`scripts/push_data.sh`）に `docs/data/picks_log.json` へ書きます。選んだ時刻（銘柄ごとの `at`。`python -m scraper.picks` が、これからの取引日の銘柄にだけ自動で付けるので手で書かない）より後に始まる最初の取引日の終値を、前の取引日の終値と比べます。一度残した銘柄と値動きは、原稿を直しても消えません。良い結果だけを残さないためなので、`picks_log.json` は手で直しません。
 - 売り買いを勧める言葉（「買い時」「おすすめ」など）は点検で止まります。
 
+### 注目の予定（docs/events.html）
+
+決算以外の予定を、全業種から週ごとにまとめるページです。`scraper/highlights.py` が毎日の更新で作り直します。予定は手で選ばず、`milestones.json`（各業種の予定）と `monthly.json`（毎月の売上の発表日）から決まりで選びます。
+
+- 大きなカード: 市場全体が動く予定（`MACRO`）と、いちばん関わる会社（`companies` の先頭）の注目度が `BIG` 以上の予定。有名な会社は `FAMOUS_BONUS` を足します。3週目より先は、大きな予定だけを見せて残りはたたみます。
+- 同じ日の同じ予定（雇用統計など）が2つの業種にあるときは、1つにまとめます。
+- 毎月の売上は、会社が日を出していれば `dates`、出していなければ `about`（「1月上旬」などの目安）に書きます。ニトリと良品計画は次の1回分しか出さないので毎月足します。足りなくなると `python -m scraper.milestones --todo` に出ます。点検は `python -m scraper.highlights`。
+
 ### 権利落ち日カレンダー（docs/dividend.html）
 
 載せている日本の会社のうち配当を出している全社について、次の権利付き最終日・利回り・配当の推移・優待・過去の権利落ち日前後の値動きを並べ、絞り込めるページです。計算は `scraper/dividends.py`、ページは `scraper/dividend_page.py`、絞り込みと利回りの表示の切り替えは `docs/dividend.js`。会社を `companies.json` に足せば、次の更新で自動で入ります。
