@@ -1380,3 +1380,20 @@ dialog.dt #detail-body > :not(.dt-head) { margin-left: 20px; margin-right: 20px;
 .my-home ol { margin: 6px 0; padding-left: 1.5em; line-height: 1.7; }
 .my-home [hidden] { display: none; }
 @media (display-mode: standalone) { .my-home, .tabs a.home-link { display: none; } }
+
+/* ---------- 細かい使いやすさ（2026-12-29）。決まりは README「細かい使いやすさの決まり」 ---------- */
+/* 押したら少しへこむ */
+.pillars a, .industries a, .ind-all, .ind-pin, .switch a, .filter-group button, .text-btn, .fav, .soon, .cal-date, .sr-list a, .sr-jump button, .head-btns > *, .own-pages a { transition: transform 120ms ease-out; }
+:is(.pillars a, .industries a, .ind-all, .ind-pin, .switch a, .filter-group button, .text-btn, .fav, .soon, .cal-date, .sr-list a, .sr-jump button, .head-btns > *, .own-pages a):active { transform: scale(.97); }
+/* 見出しと説明の最後の行に、1〜2文字だけを残さない */
+h1, h2, h3 { text-wrap: balance; word-break: auto-phrase; }
+.main p { text-wrap: pretty; }
+/* 横に動かせる並びは、続きがある側の端をぼかす（site.js が data-more を付ける） */
+[data-more="r"] { mask-image: linear-gradient(to left, transparent, #000 36px); }
+[data-more="l"] { mask-image: linear-gradient(to right, transparent, #000 36px); }
+[data-more="lr"] { mask-image: linear-gradient(to right, transparent, #000 36px calc(100% - 36px), transparent); }
+/* 囲みは線でなく、うっすらした影で浮かせる */
+.panel { border-color: transparent; box-shadow: 0 0 0 1px rgba(20, 32, 58, .05), 0 3px 12px rgba(20, 32, 58, .1); }
+/* 終わったことをボタンの中に出している間 */
+.btn.did { background: var(--navy); color: #fff; font-weight: 700; }
+#calendar, #chart, #day-rows { overflow-x: clip; }

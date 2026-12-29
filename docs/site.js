@@ -105,6 +105,42 @@
   showHash();
   window.addEventListener("hashchange", showHash);
 
+  // ---------- 横に動かせる並びと表。続きがある側の端だけをぼかす（style.css の data-more） ----------
+  for (const n of document.querySelectorAll(".ind-strip, .scroll-x")) {
+    const mark = () => {
+      const rest = n.scrollWidth - n.clientWidth - n.scrollLeft;
+      n.dataset.more = `${n.scrollLeft > 4 ? "l" : ""}${rest > 4 ? "r" : ""}`;
+    };
+    n.addEventListener("scroll", mark, { passive: true });
+    new ResizeObserver(mark).observe(n);
+    mark();
+  }
+
+  // ---------- 会社の検索で打った言葉の読み取り（上の検索と、マイ銘柄の「会社を足す」で使う） ----------
+  // ひらがな・カタカナ、全角・半角、大文字・小文字、「ニッポン」と「ニホン」、「キャノン」と「キヤノン」の違いを無くして比べる
+  const BIG = { ァ: "ア", ィ: "イ", ゥ: "ウ", ェ: "エ", ォ: "オ", ッ: "ツ", ャ: "ヤ", ュ: "ユ", ョ: "ヨ", ヮ: "ワ" };
+  const plain = (s) => s.normalize("NFKC").toLowerCase().replace(/[ぁ-ゖ]/g, (c) => String.fromCharCode(c.charCodeAt(0) + 0x60))
+    .replace(/([ァ-ヶー])[\-‐‑–—―−]/g, "$1ー").replace(/[()「」\s・.,$\-‐‑–—―−]/g, "").replace(/[ァィゥェォッャュョヮ]/g, (c) => BIG[c]).replace(/ニツポン/g, "ニホン");
+  // 打った言葉を、探す言葉の組にする。前の組で1社も見つからないときだけ、次の組を試す（組の中はすべて合うこと）
+  const readings = (text) => {
+    // 「株式会社」「(株)」と、コードの後ろの市場の印（7203.T、NVDA.US）は外す
+    const bare = text.normalize("NFKC").replace(/株式会社|有限会社|\((株|有)\)/g, " ").replace(/([0-9a-z]{1,5})[.\-](t|jp|tyo|us|o|n)(?![0-9a-z])/gi, "$1");
+    const words = bare.split(/[\s()「」,、\/]+/).map(plain).filter(Boolean);
+    return [[plain(text)], [plain(bare)], words].filter((ws) => ws.length && ws.every(Boolean));
+  };
+  // 近い順: コードか名前がぴったり → 先頭が同じ → 途中に含む
+  const near = (keys, q) => (keys.includes(q) ? 0 : keys.some((k) => k.startsWith(q)) ? 1 : keys.some((k) => k.includes(q)) ? 2 : 9);
+  const find = (rows, text) => {   // rows: [{ keys: [コード, 名前, …] }]
+    for (const words of readings(text)) {
+      const hit = rows.map((r) => [Math.max(...words.map((w) => near(r.keys, w))), r]).filter(([n]) => n < 9);
+      if (hit.length) return hit.sort((a, b) => a[0] - b[0]).map(([, r]) => r);
+    }
+    return [];
+  };
+  // 日本語に変える前の「とy」のような途中の字は、まだ読まない
+  const typed = (value, composing) => (composing ? value.normalize("NFKC").replace(/([ぁ-ヶー一-龠])[a-z]+$/i, "$1") : value);
+  window.CompanyFinder = { plain, find, typed, WAIT: 700 };
+
   // ---------- 会社の検索 ----------
   // 全業種の会社を社名の読みの50音順に並べ、業種で絞り込める。データは data/search.json（scraper/pages.py が作る）で、初めて開いたときに読む
   const form = $("search");
@@ -117,9 +153,6 @@
     if (text != null) n.textContent = text;
     return n;
   };
-  // ひらがな・カタカナ、全角・半角、大文字・小文字、「ニッポン」と「ニホン」の違いを無くして比べる
-  const plain = (s) => s.normalize("NFKC").toLowerCase().replace(/[ぁ-ゖ]/g, (c) => String.fromCharCode(c.charCodeAt(0) + 0x60))
-    .replace(/[()\s・.\-]/g, "").replace(/ニッポン/g, "ニホン");
   const SMALL = "ァィゥェォッャュョヮ", LARGE = "アイウエオツヤユヨワ";
   const ROWS = ["アイウエオ", "カキクケコ", "サシスセソ", "タチツテト", "ナニヌネノ", "ハヒフヘホ", "マミムメモ", "ヤユヨ", "ラリルレロ", "ワヲン"];
   const hira = (c) => String.fromCharCode(c.charCodeAt(0) - 0x60);
@@ -141,12 +174,12 @@
       if (/^[A-Za-z]/.test(name)) label.append(el("small", "", kana));   // 英字の社名は、並んでいる場所が分かるよう読みを添える
       a.append(label, el("span", "sr-code", id));
       li.append(a);
-      return { li, id: plain(id), name: plain(name), kana: plain(kana), en: plain(en), sort: kana, head: headOf(kana), inds: inds.map((i) => d.industries[i].id) };
+      return { li, keys: [id, name, kana, en].map(plain), sort: kana, head: headOf(kana), inds: inds.map((i) => d.industries[i].id) };
     }).sort((a, b) => order.compare(a.sort, b.sort));
 
     const select = el("select");
     select.setAttribute("aria-label", "業種で絞り込む");
-    select.append(new Option(`すべての業種（${rows.length}社）`, ""), ...d.industries.map((i) =>
+    select.append(new Option(`すべての業種（${rows.length.toLocaleString("ja-JP")}社）`, ""), ...d.industries.map((i) =>
       new Option(`${i.name}（${rows.filter((r) => r.inds.includes(i.id)).length}社）`, i.id)));
     const go = el("a", "sr-go");
     const jump = el("div", "sr-jump");
@@ -170,16 +203,19 @@
       return [row, b];
     });
 
-    // 打った言葉に近い順: コードか名前がぴったり → 先頭が同じ → 途中に含む
-    const rank = (r, q) => {
-      const keys = [r.id, r.name, r.kana, r.en];
-      return keys.includes(q) ? 0 : keys.some((k) => k.startsWith(q)) ? 1 : keys.some((k) => k.includes(q)) ? 2 : 9;
-    };
-    const show = () => {
-      const q = plain(input.value);
+    let wait;
+    // typing: 打っている途中。1社も合わなくても、手が止まるまでは前の一覧のまま待つ
+    const show = (typing = false, composing = false) => {
+      clearTimeout(wait);
+      const text = typed(input.value, composing);
+      const q = plain(text);
       const ind = d.industries.find((i) => i.id === select.value);
       const inside = ind ? rows.filter((r) => r.inds.includes(ind.id)) : rows;
-      const hit = q ? inside.map((r) => [rank(r, q), r]).filter(([n]) => n < 9).sort((a, b) => a[0] - b[0]).map(([, r]) => r) : inside;
+      const hit = q ? find(inside, text) : inside;
+      if (typing && !hit.length) {
+        wait = setTimeout(() => show(), window.CompanyFinder.WAIT);
+        return;
+      }
       go.hidden = !ind;
       if (ind) {
         go.href = new URL(ind.home, base);
@@ -210,7 +246,7 @@
       none.hidden = Boolean(hit.length);
       all.hidden = Boolean(hit.length) || !ind;
     };
-    select.addEventListener("change", show);
+    select.addEventListener("change", () => show());
     all.addEventListener("click", () => { select.value = ""; show(); input.focus(); });
     box.replaceChildren(select, go, jump, none, all, list);
     show();
@@ -230,7 +266,7 @@
     if (on) load();
   };
   input.addEventListener("focus", () => openSearch(true));
-  input.addEventListener("input", () => { openSearch(true); view?.show(); });
+  input.addEventListener("input", (e) => { openSearch(true); view?.show(true, e.isComposing); });
   document.addEventListener("click", (e) => { if (!form.contains(e.target) && !e.target.closest(".find-btn")) openSearch(false); });
   document.addEventListener("focusin", (e) => { if (!form.contains(e.target) && !e.target.closest(".find-btn")) openSearch(false); });
   document.querySelector(".find-btn")?.addEventListener("click", (e) => openSearch(e.currentTarget.getAttribute("aria-expanded") === "true"));
