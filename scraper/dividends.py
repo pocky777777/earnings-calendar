@@ -346,6 +346,23 @@ def stale(x: dict, events: list[dict]) -> bool:
     return bool(x.get("checked")) and any(e["status"] == "done" and e["date"] > x["checked"] for e in events)
 
 
+def late_dividends(div: dict[str, float], split: dict[str, float], was: dict | None, today: date) -> dict[str, float]:
+    """Yahoo が株価だけを直し、過去の配当をまだ分割前の額で返しているときに、配当も割る。
+    分割は配当の額だけを見ても分からないので、前の回に計算した同じ年度の合計（なければ直近1年の合計）と比べる。"""
+    if not was or not div:
+        return div
+    for d, n in split.items():
+        mine, theirs = dict(yearly(div, was["end"], today)), dict(map(tuple, was["years"]))
+        same = [y for y in theirs if theirs[y] and mine.get(y)]
+        r = mine[same[-1]] / theirs[same[-1]] if same else sum(latest_year(div).values()) / was["year"] if was.get("year") else None
+        if r is None or n < 1.5:
+            continue
+        done = factor(was.get("splits", []), "", d) / factor(was.get("splits", []), "", (date.fromisoformat(d) - timedelta(days=SAME)).isoformat())
+        if r * n / done > n ** 0.5:   # 分割前の額のまま。直っていれば、この値はほぼ1になる
+            div = {k: round(v / n, 4) if k <= d else v for k, v in div.items()}
+    return div
+
+
 def keep_splits(split: dict[str, float], was: list) -> dict[str, float]:
     """前の回に見つけた分割のうち、Yahoo の記録にないものを残す（株価だけ直って、分割の記録が載らないことがあるため）。"""
     return {**{d: n for d, n in was if not any(abs((date.fromisoformat(d) - date.fromisoformat(k)).days) <= SAME for k in split)}, **split}
@@ -374,9 +391,11 @@ def fetch(companies: dict, today: date, now: datetime | None = None) -> dict:
                 h = d[jp[cid]]
                 px = [(str(a.date()), round(float(v), 2)) for a, v in h["Close"].dropna().items() if str(a.date()) >= since]
                 div = {str(a.date()): round(float(v), 4) for a, v in h["Dividends"].dropna().items() if v > 0}
-                split = {str(a.date()): float(v) for a, v in h["Stock Splits"].dropna().items() if v > 0}
+                split = {str(a.date()): float(v) for a, v in h["Stock Splits"].dropna().items() if 0.01 <= v <= 100}   # 桁の違う倍率は Yahoo の間違い
                 recent = (today - timedelta(days=SPLIT_DAYS)).isoformat()
+                listed = split
                 px, div, split = adjust(drop_spikes(px), div, split, recent)
+                div = late_dividends(div, {d: n for d, n in listed.items() if d >= recent and split.get(d) == n}, old.get(cid), today)
                 div = fix_split(div, split)
                 # 取引時間中の値は終値ではないので使わない（分割は、その日の値も見て先に直してある）
                 px = [(d, round(v, 2)) for d, v in px if settled(date.fromisoformat(d), jp[cid], now)]

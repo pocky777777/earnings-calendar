@@ -61,3 +61,14 @@ def test_movers_do_not_count_a_split_as_a_fall():
     rows = {date.fromisoformat(d): (v, 1000.0) for d, v in PX}
     out = after_split(rows)
     assert abs(out[date(2026, 12, 29)][0] / out[date(2026, 12, 28)][0] - 1) < 0.03 and out[date(2026, 12, 28)][1] == 1000.0
+
+
+def test_dividends_that_yahoo_has_not_adjusted_yet():
+    raw, done = {"2025-09-29": 90.0, "2026-03-30": 90.0, "2026-09-29": 90.0}, {"2025-09-29": 30.0, "2026-03-30": 30.0, "2026-09-29": 30.0}
+    before = {"end": 3, "years": [[2026, 180.0]], "year": 180.0}
+    after = {"end": 3, "years": [[2026, 60.0]], "year": 60.0, "splits": [[EX, 3.0]]}
+    for was in (before, after):
+        for div in (raw, done):   # 株価だけ直った日も、配当まで直った日も、同じ額になる
+            assert dv.late_dividends(div, {EX: 3.0}, was, date(2026, 12, 30)) == done
+    assert dv.late_dividends(raw, {EX: 3.0}, {"end": 3, "years": [], "year": 180.0}, date(2026, 12, 30)) == done
+    assert dv.late_dividends(raw, {}, after, date(2026, 12, 30)) == raw
