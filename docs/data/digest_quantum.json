@@ -1,31 +1,21 @@
 {
-  "updated_at": "2026-12-27T08:53:43Z",
+  "updated_at": "2026-12-29T08:54:49Z",
   "points": [
     {
-      "title": "中国、レアアースの割り当て違反に操業停止と最大10倍の罰金",
-      "body": "中国の工業情報化省は、レアアースの生産枠や流通記録の決まりに違反した会社への罰則を全国でそろえ、23日から適用しました。枠を3割超えると、違法に得た利益の8〜10倍の罰金と操業停止です。これまでは地方ごとの判断に任せる部分が大きく、枠の外で出回る分が減る可能性があります。",
+      "title": "中国から日本へのレアアース磁石の輸出、11月は前の年より54%減",
+      "body": "中国の税関の統計で、11月の日本向けのレアアース磁石の輸出は約141トンでした。前の月より34.5%、前の年の同じ月より53.8%少ない量です。一方、米国向けは前の月より20.3%増えました。日本向けの減り方が目立ち、磁石を使う自動車や電子部品の会社の調達に関わります。",
       "companies": [
-        "600111.SS",
-        "MP",
-        "LYC.AX"
+        "4063",
+        "6762"
       ],
       "links": [
         {
-          "source": "Tom's Hardware",
-          "url": "https://www.tomshardware.com/tech-industry/semiconductors/china-threatens-shutdowns-and-10x-fines-for-rare-earth-quota-violators-as-it-girds-for-retaliation-against-us-chip-curbs-miit-standardizes-penalties-nationwide-to-curb-off-channel-supply"
-        }
-      ]
-    },
-    {
-      "title": "マイクロソフト、量子計算機に強い暗号への切り替えを2年前倒し",
-      "body": "マイクロソフトは、重要な製品やサービスを量子計算機でも破られにくい暗号に切り替える目標を、2029年から2027年12月に早めました。AIが今の暗号の弱点を見つけるおそれが新しく加わったことを理由に挙げています。",
-      "companies": [
-        "MSFT"
-      ],
-      "links": [
+          "source": "SCMP",
+          "url": "https://www.scmp.com/economy/article/3378827/chinas-rare-earth-exports-diverge-amid-icy-japan-relations-talks-us-eu"
+        },
         {
-          "source": "TechRadar",
-          "url": "https://www.techradar.com/pro/security/this-new-ai-risk-solidifies-the-need-to-move-to-pqc-more-quickly-microsoft-says-stronger-cryptography-could-be-the-key-to-staying-safe-from-ai-boosted-cyberattacks"
+          "source": "Asia Daily",
+          "url": "https://asiadaily.org/news/23641/"
         }
       ]
     }

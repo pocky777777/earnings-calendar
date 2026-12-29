@@ -1,18 +1,20 @@
 {
- "updated_at": "2026-12-28T21:54:44Z",
- "points": [
-  {
-   "title": "ロシア、LNGを欧州以外へ振り向けへ。EUの禁輸は1月1日から",
-   "body": "ロシアのノバク副首相は28日、液化天然ガス（LNG）の行き先を欧州から別の市場へ移すと述べました。EUがロシア産LNGの輸入を1月1日から禁じるためです。副首相は、EUが失う量を年250億〜300億立方メートルと見ています。パイプラインのガスも2027年9月末までに止まる予定で、LNGの取引の流れが変わりそうです。",
-   "companies": [
-    "1605"
-   ],
-   "links": [
+  "updated_at": "2026-12-29T08:54:49Z",
+  "points": [
     {
-     "source": "ロイター（Global Banking & Finance）",
-     "url": "https://www.globalbankingandfinance.com/russia-redirect-lng-supplies-away-europe-eu-ban-looms/"
+      "title": "原油は小幅安。キューバ攻撃より、ホルムズ海峡とイランに注目",
+      "body": "米国時間28日の北海ブレント原油は0.7%安の1バレル90.15ドルで終わりました。キューバは大きな産油国ではなく、攻撃の影響は長引かないとの見方が出ています。一方、イランは制裁の解除と米国の海上封鎖の終わりがなければ交渉しないとしています。ホルムズ海峡の近くでは、機雷に触れたタンカー4隻が燃えました。",
+      "companies": [
+        "1605",
+        "5020",
+        "5019"
+      ],
+      "links": [
+        {
+          "source": "ロイター（AsiaOne）",
+          "url": "https://www.asiaone.com/money/oil-prices-settle-lower-shaking-us-strike-cuba"
+        }
+      ]
     }
-   ]
-  }
- ]
+  ]
 }

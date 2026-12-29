@@ -1,55 +1,52 @@
 {
- "updated_at": "2026-12-28T21:54:44Z",
- "points": [
-  {
-   "title": "米国株は小幅安。半導体株の指数は下げたあと0.8%高で終わる",
-   "body": "28日の米国株は、キューバへの攻撃と半導体の対中規制が重荷になり、S&P500が0.16%安、ナスダックが0.38%安で終わりました。一方、半導体株の代表的な指数は、下げて始まったあと持ち直して0.8%高でした。エヌビディアはほぼ横ばい、マイクロンは1.8%安です。日経平均は28日に6万円を割っていて、東京エレクトロンやアドバンテストなど日本の半導体株にも関わる動きです。",
-   "companies": [
-    "NVDA",
-    "MU",
-    "8035",
-    "6857"
-   ],
-   "links": [
+  "updated_at": "2026-12-29T08:54:49Z",
+  "points": [
     {
-     "source": "AP（Yahoo Finance）",
-     "url": "https://finance.yahoo.com/markets/world-indices/articles/major-us-stock-indexes-fared-214251417.html"
+      "title": "日経平均は808円高の6万755円。半導体株に買い、6万円台を回復",
+      "body": "29日の日経平均は3営業日ぶりに大きく上がり、その日の高値で終わりました。米国市場で半導体株が買い戻された流れを受け、アドバンテストや東京エレクトロンが上げました。中国メディアが、TSMCが2027年に先端半導体の価格を約5〜10%上げる計画だと報じたことも材料になりました。",
+      "companies": [
+        "6857",
+        "8035",
+        "6762",
+        "TSM"
+      ],
+      "links": [
+        {
+          "source": "財経新聞",
+          "url": "https://www.zaikei.co.jp/article/20261229/884932.html"
+        }
+      ]
     },
     {
-     "source": "TheStreet Pro",
-     "url": "https://pro.thestreet.com/stock-market-today/2026-12-28"
-    }
-   ]
-  },
-  {
-   "title": "SKハイニックス、次世代メモリーHBM4Eの量産を開始",
-   "body": "SKハイニックスが、AI半導体に使う高速メモリー「HBM4E」の量産を始めました。8段重ねで容量は32GB、電力の効率は今のHBM4より20%以上よいとしています。3月が目標と報じられたサムスン電子より早い開始です。ただ、納入先は明かしておらず、調査会社からは、まずは顧客が試すための品が中心との見方も出ています。",
-   "companies": [
-    "SKHY",
-    "005930.KS",
-    "NVDA"
-   ],
-   "links": [
+      "title": "HBMの買い手、エヌビディアの割合が2027年に43%へ下がる見通し",
+      "body": "調査会社オムディアの予測で、AI向けメモリーHBMの需要に占めるエヌビディアの割合は、2026年の57%から2027年は43%に下がります。グーグルやAMDなどが買う量を増やすためです。別の調査会社カウンターポイントは、出荷量で2027年にサムスン電子が40%となり、37%のSKハイニックスを抜くとみています。",
+      "companies": [
+        "NVDA",
+        "005930.KS",
+        "SKHY",
+        "MU"
+      ],
+      "links": [
+        {
+          "source": "Korea JoongAng Daily",
+          "url": "https://www.koreajoongangdaily.com/business/samsung-eyes-hbm-crown-as-nvidias-dominance-wanes/13040940"
+        }
+      ]
+    },
     {
-     "source": "Tom's Hardware",
-     "url": "https://www.tomshardware.com/pc-components/dram/sk-hynix-starts-hbm4e-mass-production-months-ahead-of-samsungs-reported-march-target-32gb-stacks-use-eight-dram-dies-instead-of-12-as-ai-chipmakers-chase-supply"
+      "title": "米国の対中半導体規制の法案、日本とオランダの製造装置にも影響か",
+      "body": "トランプ氏が署名せずに成立させるとした法案の中身を、ロイターが解説しました。AI半導体の行き先の追跡を企業に求めるほか、先端の製造装置を中国に売ることや保守を制限するよう、日本やオランダなどの同盟国に働きかける内容です。1月1日までに大統領が動かなければ、そのまま法律になります。",
+      "companies": [
+        "8035",
+        "ASML",
+        "NVDA"
+      ],
+      "links": [
+        {
+          "source": "ロイター（Investing.com）",
+          "url": "https://www.investing.com/news/stock-market-news/explainerheres-whats-in-the-china-chip-curbs-bill-trump-will-let-become-law-5104868"
+        }
+      ]
     }
-   ]
-  },
-  {
-   "title": "米国防総省、中国のメモリー大手CXMTを「中国軍事企業」のリストから外す",
-   "body": "米国防総省が、中国のDRAM大手CXMTを「中国軍事企業」のリストから外しました。リストに残っていれば、2027年6月から、国防総省と取引する会社はCXMTの部品を使った製品を買えなくなるところでした。政府機関の購入を制限する別の法律は残り、再びリストに載る可能性もあります。競争相手のマイクロンなどに関わる話です。",
-   "companies": [
-    "MU",
-    "SKHY",
-    "005930.KS"
-   ],
-   "links": [
-    {
-     "source": "Tom's Hardware",
-     "url": "https://www.tomshardware.com/pc-components/dram/us-removes-ban-from-chinas-premiere-memory-chip-maker-to-allow-more-dram-to-flow-to-federal-contractors-cxmt-removed-from-list-of-barred-chinese-military-companies"
-    }
-   ]
-  }
- ]
+  ]
 }
