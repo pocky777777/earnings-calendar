@@ -120,3 +120,14 @@ def test_goes_from_the_top_page_to_the_investor_page():
 def test_does_not_follow_links_to_another_company():
     page = '<a href="https://other.co.jp/ir/calendar/">IRカレンダー</a><a href="https://ir.example.com/calendar/">IRカレンダー</a>'
     assert audit.links(page, "https://www.example.com/ir/") == ["https://ir.example.com/calendar/"]
+
+
+def test_quiet_companies_are_skipped_unless_a_mistake_is_suspected(tmp_path):
+    from scraper import todo
+    f = tmp_path / "q.json"
+    f.write_text('{"companies": ["1", "2", "3", "4"]}', encoding="utf-8")
+    got = todo.quiet({"1": {"level": "auto"}, "2": {"level": "deep"}, "3": {"level": "auto", "famous": 15.0}}, f)
+    assert got == {"1", "4"}   # 注目度の高い会社と有名な会社は外さない
+    cs = [{"id": i, "market": "JP", "tz": "Asia/Tokyo"} for i in ("1", "4")]
+    data = {"events": [{"company": i, "date": TODAY.isoformat(), "status": "estimated"} for i in ("1", "4")]}
+    assert [c["id"] for c, _, _ in todo.plan(cs, data, TODAY, {"4": 0}, {}, {}, skip=got)] == ["4"]

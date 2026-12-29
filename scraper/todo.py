@@ -44,6 +44,7 @@ def near(companies: list[dict], data: dict, today: date, days: int = NEAR) -> li
 
 
 CHECKS = ROOT / "date_checks.json"   # 会社のコード → 最後に会社の発表を探した日（見つからなかった会社だけ）
+QUIET = ROOT / "quiet_companies.json"   # 決算の日付を事前に知らせていないと見られる会社
 AGAIN = 21    # この日数以内に調べた会社は、まだ調べていない会社のあとに回す
 PASSED = 30   # 前年の発表からこの日数ほど過ぎても、今年の発表の記録がない会社を出す
 
@@ -83,9 +84,9 @@ def read_codes(text: str) -> dict[str, int]:
 
 
 def plan(companies: list[dict], data: dict, today: date, codes: dict[str, int], scores: dict[str, float],
-         checks: dict[str, str], days: int = NEAR, compared: bool = False) -> list[tuple[dict, dict | None, str]]:
+         checks: dict[str, str], days: int = NEAR, compared: bool = False, skip: set[str] = frozenset()) -> list[tuple[dict, dict | None, str]]:
     """会社の発表を調べる相手を、大事な順に。(会社, 次の予定, 理由)
-    compared は、日本の会社の照合が済んでいるとき。"""
+    compared は、日本の会社の照合が済んでいるとき。skip は、間違いの疑い（確定の日付が違う・もう発表した見込み）がなければ調べない会社。"""
     by_id = {c["id"]: c for c in companies}
     nexts: dict[str, dict] = {}
     for e in sorted(data["events"], key=lambda e: e["date"]):
@@ -96,6 +97,8 @@ def plan(companies: list[dict], data: dict, today: date, codes: dict[str, int], 
     rows = []
     for cid in soon | lost | (codes.keys() & by_id.keys()):
         kind, ev, last = codes.get(cid), nexts.get(cid), checks.get(cid)
+        if cid in skip and kind not in (0, 1):
+            continue
         ago = (today - date.fromisoformat(last)).days if last else 999
         # 照合の結果は1週間使い回すので、そのあとに確かめた会社は外す
         if kind in (0, 1) and ago < 7:
@@ -109,6 +112,13 @@ def plan(companies: list[dict], data: dict, today: date, codes: dict[str, int], 
                "発表が近いが、会社の発表は未確認" if cid in soon else "次の予定がないか、前回の発表の記録がない")
         rows.append(((rank, rank > 0 and ago <= AGAIN, cid not in soon, -scores.get(cid, 0), ev["date"] if ev else "9999", cid), by_id[cid], ev, why))
     return [r[1:] for r in sorted(rows, key=lambda r: r[0])]
+
+
+def quiet(attention: dict[str, dict], path: Path = QUIET) -> set[str]:
+    """個別に調べない会社。過去の予定表にも日付がない会社を調べても見つからないため（2026-12-30 yuho が選んだ）。
+    よく見られる会社（注目度が高い、有名）は、直前に発表することもあるので外さない。"""
+    ids = json.loads(path.read_text(encoding="utf-8"))["companies"] if path.exists() else []
+    return {i for i in ids if attention.get(i, {}).get("level", "auto") == "auto" and not attention.get(i, {}).get("famous")}
 
 
 def write_checked(ids: list[str], known: set[str], today: date, path: Path = CHECKS) -> None:
@@ -159,7 +169,8 @@ def main() -> None:
         codes = read_codes(Path(path).read_text(encoding="utf-8")) if path else {}
         attention = json.loads((ROOT / "attention.json").read_text(encoding="utf-8"))["companies"]
         checks = json.loads(CHECKS.read_text(encoding="utf-8")) if CHECKS.exists() else {}
-        rows = plan(companies, data, today, codes, {k: v["score"] for k, v in attention.items()}, checks, compared=bool(path))
+        skip = quiet(attention)
+        rows = plan(companies, data, today, codes, {k: v["score"] for k, v in attention.items()}, checks, compared=bool(path), skip=skip)
         limit = int(_arg("--limit") or 60)
         print(f"調べる相手 {len(rows)}社のうち、大事な順に{min(limit, len(rows))}社")
         for c, e, why in rows[:limit]:
@@ -168,6 +179,7 @@ def main() -> None:
         for _, _, why in rows[limit:]:
             left[why] = left.get(why, 0) + 1
         print("上限で今回は回らない会社: " + ("、".join(f"{k} {v}社" for k, v in left.items()) or "なし"))
+        print(f"事前に日付を知らせない見込みで、個別には調べない会社: {len(skip)}社（自動の読み取りは続く）")
         return
     if "--near" in sys.argv:
         rest = sys.argv[sys.argv.index("--near") + 1:]
