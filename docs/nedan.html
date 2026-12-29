@@ -1,0 +1,139 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>株価の目安で銘柄を探す｜弱気・普通・強気の日本株2,054社｜ひとくち決算カレンダー</title>
+  <meta name="description" content="1株利益とふだんのPERから、弱気・普通・強気の3つの株価の目安を計算。日本株2,054社を中心に、いまの株価の位置や業績で絞り込めます。">
+  <link rel="canonical" href="https://hitokuchi-kessan.com/nedan.html">
+  <link rel="icon" href="./favicon.png" type="image/png">
+  <link rel="apple-touch-icon" href="./img/icon-180.png">
+  <link rel="manifest" href="./manifest.webmanifest">
+  <meta name="theme-color" content="#12306e">
+  <meta property="og:type" content="article">
+  <meta property="og:site_name" content="ひとくち決算カレンダー">
+  <meta property="og:title" content="株価の目安で銘柄を探す｜弱気・普通・強気の日本株2,054社｜ひとくち決算カレンダー">
+  <meta property="og:description" content="1株利益とふだんのPERから、弱気・普通・強気の3つの株価の目安を計算。日本株2,054社を中心に、いまの株価の位置や業績で絞り込めます。">
+  <meta property="og:url" content="https://hitokuchi-kessan.com/nedan.html">
+  <meta property="og:image" content="https://hitokuchi-kessan.com/og.png?v=3">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:locale" content="ja_JP">
+  <meta name="twitter:card" content="summary_large_image">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Zen+Kaku+Gothic+New:wght@400;700&amp;display=swap">
+  <link rel="stylesheet" href="./style.css?v=20261230nedan">
+  <script src="./analytics.js" defer></script>
+  <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-8999542425749563" crossorigin="anonymous"></script>
+  <script src="./fav.js?v=20261230nedan" defer></script>
+  <script src="./site.js?v=20261230nedan" defer></script>
+  <script src="./movers.js?v=20261230nedan" defer></script>
+</head>
+<body>
+  <header class="site-header">
+    <div class="wrap header-row">
+      <a class="brand" href="./"><span class="brand-name">ひとくち決算</span></a>
+      <div class="head-btns">
+        <button type="button" data-opens="search" aria-expanded="false" aria-controls="search" class="find-btn">探す</button>
+        <a class="my-link" href="./my.html">マイ銘柄<span class="my-n" hidden></span></a>
+        <button type="button" data-opens="site-menu" aria-expanded="false" aria-controls="site-menu">メニュー</button>
+      </div>
+      <nav class="tabs" id="site-menu" aria-label="メニュー">
+        <a href="./kessan/today.html">今日・明日の決算</a>
+        <a href="./picks.html">注目銘柄</a>
+        <a href="./nedan.html" aria-current="page">株価の目安</a>
+        <a href="./events.html">注目の予定</a>
+        <a href="./ipo.html">上場予定</a>
+        <a href="./my.html">マイ銘柄</a>
+        <a href="./news.html">ニュース</a>
+        <button type="button" class="more-btn" data-opens="more-list" aria-expanded="false" aria-controls="more-list">もっと見る</button>
+        <div class="more-list" id="more-list">
+          <a href="./analysis.html">決算の解説</a>
+          <a href="./ranking.html">株価の反応</a>
+          <a href="./c/">銘柄一覧</a>
+          <a href="./#map">業界マップ</a>
+          <a href="./my.html#home" class="home-link">ホーム画面に追加</a>
+          <a href="https://www.youtube.com/@hitokuchi_kessan" class="yt-link" target="_blank" rel="noopener">YouTube</a>
+          <a href="https://x.com/hitokuchikessan" target="_blank" rel="noopener">X（旧Twitter）</a>
+        </div>
+      </nav>
+      <form class="search" id="search" role="search">
+        <input type="search" id="search-input" placeholder="会社名・コードで探す…" aria-label="会社を探す" autocomplete="off">
+        <div class="search-panel" id="search-panel" hidden></div>
+      </form>
+    </div>
+    <nav class="wrap pillars" aria-label="カレンダーの切り替え">
+      <a href="./#month"><img src="./img/3d/tab-earnings.webp" alt="" width="84" height="56"><b>決算<i>カレンダー</i></b><small data-next="earnings">発表日がわかる</small></a>
+      <a href="./dividend.html"><img src="./img/3d/tab-rights.webp" alt="" width="84" height="56"><b>権利落ち日<i>カレンダー</i></b><small data-next="rights">権利の日がわかる</small></a>
+    </nav>
+    <nav class="industries" aria-label="業種の切り替え">
+      <div class="wrap ind-row">
+        <div class="ind-strip">
+          <a href="./" data-industry-link="chip"><img src="./img/icon/chip.webp" alt="" width="20" height="20">半導体・AI</a>
+          <a href="./car.html" data-industry-link="car"><img src="./img/icon/car.webp" alt="" width="20" height="20">自動運転</a>
+          <a href="./robot.html" data-industry-link="robot"><img src="./img/icon/robot.webp" alt="" width="20" height="20">フィジカルAI</a>
+          <a href="./bio.html" data-industry-link="bio"><img src="./img/icon/bio.webp" alt="" width="20" height="20">創薬</a>
+          <a href="./ent.html" data-industry-link="ent"><img src="./img/icon/ent.webp" alt="" width="20" height="20">エンタメ</a>
+          <a href="./space.html" data-industry-link="space"><img src="./img/icon/space.webp" alt="" width="20" height="20">宇宙・防衛</a>
+          <a href="./energy.html" data-industry-link="energy"><img src="./img/icon/energy.webp" alt="" width="20" height="20">電力・エネルギー</a>
+          <a href="./cyber.html" data-industry-link="cyber"><img src="./img/icon/cyber.webp" alt="" width="20" height="20">サイバーセキュリティ</a>
+          <a href="./bank.html" data-industry-link="bank"><img src="./img/icon/bank.webp" alt="" width="20" height="20">銀行・保険</a>
+          <a href="./quantum.html" data-industry-link="quantum"><img src="./img/icon/quantum.webp" alt="" width="20" height="20">量子・レアアース</a>
+          <a href="./retail.html" data-industry-link="retail"><img src="./img/icon/retail.webp" alt="" width="20" height="20">小売・外食</a>
+          <a href="./trade.html" data-industry-link="trade"><img src="./img/icon/trade.webp" alt="" width="20" height="20">商社・海運</a>
+          <a href="./food.html" data-industry-link="food"><img src="./img/icon/food.webp" alt="" width="20" height="20">食品・日用品</a>
+          <a href="./realestate.html" data-industry-link="realestate"><img src="./img/icon/realestate.webp" alt="" width="20" height="20">不動産・建設</a>
+          <a href="./rail.html" data-industry-link="rail"><img src="./img/icon/rail.webp" alt="" width="20" height="20">鉄道・航空</a>
+          <a href="./software.html" data-industry-link="software"><img src="./img/icon/software.webp" alt="" width="20" height="20">IT・ソフトウェア</a>
+          <a href="./chem.html" data-industry-link="chem"><img src="./img/icon/chem.webp" alt="" width="20" height="20">素材・化学</a>
+          <a href="./steel.html" data-industry-link="steel"><img src="./img/icon/steel.webp" alt="" width="20" height="20">鉄鋼・金属</a>
+          <a href="./medical.html" data-industry-link="medical"><img src="./img/icon/medical.webp" alt="" width="20" height="20">医療機器・医療サービス</a>
+          <a href="./water.html" data-industry-link="water"><img src="./img/icon/water.webp" alt="" width="20" height="20">水インフラ</a>
+          <a href="./machine.html" data-industry-link="machine"><img src="./img/icon/machine.webp" alt="" width="20" height="20">機械・ものづくり</a>
+          <a href="./service.html" data-industry-link="service"><img src="./img/icon/service.webp" alt="" width="20" height="20">サービス・教育</a>
+          <a href="./telecom.html" data-industry-link="telecom"><img src="./img/icon/telecom.webp" alt="" width="20" height="20">通信・放送</a>
+          <a href="./auto.html" data-industry-link="auto"><img src="./img/icon/auto.webp" alt="" width="20" height="20">自動車・バイク</a>
+        </div>
+        <button type="button" class="ind-all" aria-expanded="false" aria-controls="ind-panel">全業種</button>
+      </div>
+      <div class="wrap" id="ind-panel" hidden></div>
+    </nav>
+    <script src="./industries.js?v=20261230nedan"></script>
+  </header>
+  <main class="wrap main company-page">
+    <h1>株価の目安で銘柄を探す</h1>
+    <p class="answer">1株利益と、その会社のふだんのPERから、弱気・普通・強気の3つの株価を計算しました。</p>
+    <p class="lead">日本株2,054社と、米国株・海外株884社を計算しました。いまの株価の位置と業績で絞り込めます。株価は12/29時点です。</p>
+    <div class="dv-tools">
+      <div class="nd-pick"><h2>目的から選ぶ</h2><ul class="nd-goals"><li><button type="button" data-z="" data-f="soon neps" aria-pressed="false"><b>次の決算に期待がかかる会社</b><small>決算が近く、増益の予想</small></button></li><li><button type="button" data-z="under low" data-f="streak roe" aria-pressed="false"><b>利益が伸びて、PERは低め</b><small>3年続けて増益でROEも10%以上なのに、いまの株価は普通の目安より下</small></button></li><li><button type="button" data-z="" data-f="div streak" aria-pressed="false"><b>増配と増益が続く会社</b><small>3年以上の連続増配で、利益も3年続けて増加</small></button></li><li><button type="button" data-z="under low" data-f="gift" aria-pressed="false"><b>優待があって、PERは低め</b><small>株主優待があり、いまの株価は普通の目安より下</small></button></li></ul></div>
+      <div class="nd-pick"><h2>いまの株価の位置</h2><div class="dv-chips" role="group" aria-label="いまの株価の位置"><button type="button" class="chip dv-chip" data-zone="under" aria-pressed="false">弱気の目安より下</button><button type="button" class="chip dv-chip" data-zone="low" aria-pressed="false">弱気と普通のあいだ</button><button type="button" class="chip dv-chip" data-zone="high" aria-pressed="false">普通と強気のあいだ</button><button type="button" class="chip dv-chip" data-zone="over" aria-pressed="false">強気の目安より上</button></div></div>
+      <details class="nd-pick nd-more"><summary>業績・配当などの条件を重ねる</summary><div class="dv-chips" role="group" aria-label="業績・配当などの条件"><button type="button" class="chip dv-chip" data-tag="soon" aria-pressed="false">2週間以内に決算</button><button type="button" class="chip dv-chip" data-tag="rev" aria-pressed="false">いまの売上が増えている</button><button type="button" class="chip dv-chip" data-tag="nrev" aria-pressed="false">次の3か月は増収の予想</button><button type="button" class="chip dv-chip" data-tag="neps" aria-pressed="false">次の3か月は増益の予想</button><button type="button" class="chip dv-chip" data-tag="streak" aria-pressed="false">3年続けて増益</button><button type="button" class="chip dv-chip" data-tag="roe" aria-pressed="false">ROE 10%以上</button><button type="button" class="chip dv-chip" data-tag="div" aria-pressed="false">3年以上の連続増配</button><button type="button" class="chip dv-chip" data-tag="gift" aria-pressed="false">株主優待あり</button><button type="button" class="chip dv-chip" data-tag="top" aria-pressed="false">1年の高値に近い</button></div></details>
+      <p class="dv-state"><span id="nd-count" role="status">2,054社</span>
+        <label><span class="sr-only">市場</span><select id="nd-market"><option value="JP" selected>日本株</option><option value="">すべての市場</option><option value="US">米国株</option><option value="INTL">海外株</option></select></label>
+        <label><span class="sr-only">業種</span><select id="nd-ind"><option value="">すべての業種</option><option value="chip">半導体・AI</option><option value="car">自動運転</option><option value="robot">フィジカルAI</option><option value="bio">創薬</option><option value="ent">エンタメ</option><option value="space">宇宙・防衛</option><option value="energy">電力・エネルギー</option><option value="cyber">サイバーセキュリティ</option><option value="bank">銀行・保険</option><option value="quantum">量子・レアアース</option><option value="retail">小売・外食</option><option value="trade">商社・海運</option><option value="food">食品・日用品</option><option value="realestate">不動産・建設</option><option value="rail">鉄道・航空</option><option value="software">IT・ソフトウェア</option><option value="chem">素材・化学</option><option value="steel">鉄鋼・金属</option><option value="medical">医療機器・医療サービス</option><option value="water">水インフラ</option><option value="machine">機械・ものづくり</option><option value="service">サービス・教育</option><option value="telecom">通信・放送</option><option value="auto">自動車・バイク</option></select></label>
+        <label><span class="sr-only">並び順</span><select id="nd-sort"><option value="score">注目度の高い順</option><option value="gap">普通の目安がいまの株価より高い順</option><option value="gapdown">普通の目安がいまの株価より低い順</option><option value="per">PERの低い順</option><option value="rev">いまの売上の伸びが大きい順</option></select></label></p></div>
+    <div class="nd-cols" aria-hidden="true"><span>会社</span><span>いまの株価</span><span>弱気・普通・強気</span><span>普通の目安との差</span><span>売上（前の年と比べて）</span></div>
+    <ul class="nd-list" id="nd-list"></ul>
+    <p id="nd-none" class="lead" hidden>条件に合う会社がありません。絞り込みを減らしてみてください。</p>
+    <button type="button" class="dv-all" id="nd-more" hidden>続きを見る</button>
+    <noscript><p>この一覧を見るには JavaScript が必要です。</p></noscript>
+    <div class="company-main flat"><section class="panel" aria-labelledby="how-h"><div class="panel-head"><h2 id="how-h">計算のしかたと注意</h2></div>
+      <dl class="faq"><dt>目安の株価</dt><dd>これから1年の1株利益（アナリストの予想の平均）に、その会社のふだんのPERをかけた数字です。予想がない会社は直近1年の実績で計算し、「実績で計算」と書いています。</dd>
+      <dt>弱気・普通・強気</dt><dd>「普通」は、この会社の過去のPERを低い順に並べた真ん中の値、「弱気」は下から4分の1、「強気」は上から4分の1の値を使って計算した株価です。1株利益はどれも同じで、変えているのはPERだけです。過去のPERから決められない会社は、同じ分野の会社のいまのPERを同じように並べて使います。PERは、株価が1株利益の何年分かを表す数字です。過去のPERが当てはまらないとき（利益が急に変わる、金利や業界の見られ方が変わるなど）は、目安から大きく外れます。これからの株価を約束するものでも、売り買いをすすめるものでもありません。投資の判断はご自身でお願いします。</dd>
+      <dt>条件の意味</dt><dd>「3年続けて増益」は、直近4年度の純利益が毎年増えた会社です。「ROE」は、直近1年の1株利益を1株あたりの純資産で割った数字です。「予想が上がった」は、今の年度の1株利益の予想の平均が3か月前より1%以上高い会社、「1年の高値に近い」は、この1年の高値から5%以内の会社です。決算の日付は予想のことがあります。</dd>
+      <dt>載っていない会社</dt><dd>赤字の会社、利益が大きく変わる会社、過去のPERの幅が広すぎる会社、株式分割の直後の会社などは、計算しても目安にならないため載せていません（1,065社）。理由は会社のページに書いています。</dd></dl>
+      <p class="note">株価・業績・予想は Yahoo Finance のデータによります。</p></section></div>
+    <script src="nedan.js?v=20261230nedan" defer></script>
+  </main>
+  <footer class="site-footer">
+    <div class="wrap">
+      <p>日付は各社のIRページから毎日自動で取得しています。会社が日付を出しているか確かめられないときは、Yahoo Finance の決算予定日などをもとに「予想」として出します。<b>会社が発表日をホームページなどで公開していない場合や、公開を確かめられない場合、「予想」の日付は確実なものではなく、実際の発表日と違うことがあります。</b>報道の記事で確かめた日付は「報道」と表示します。正確な日付は、証券会社のアプリや、東京証券取引所の「決算発表予定日」の一覧でも確かめられます。確定した日付も会社の都合で変わることがあるので、最終確認は出典でお願いします。投資の助言ではありません。</p>
+      <p><a href="https://www.youtube.com/@hitokuchi_kessan" target="_blank" rel="noopener">YouTube「ひとくち決算」</a>で、決算から見る値動きを短い動画で解説しています。<a href="https://x.com/hitokuchikessan" target="_blank" rel="noopener">X</a>でも発信しています。</p>
+      <p>決算の中身と日本株への影響は<a href="./analysis.html">決算の解説ページ</a>にまとめています。</p>
+      <p>全業種の決算予定：<a href="./kessan/today.html">今日の決算</a> ・ <a href="./kessan/tomorrow.html">明日の決算</a> ・ <a href="./kessan/">今週の決算</a> ・ <a href="./kessan/next-week.html">来週の決算</a> ・ <a href="./kessan/2026-12.html">今月の決算</a></p>
+      <p class="footer-links"><a href="./about.html">運営者情報・お問い合わせ</a> ・ <a href="./privacy.html">プライバシーポリシー・免責事項</a></p>
+    </div>
+  </footer>
+</body>
+</html>

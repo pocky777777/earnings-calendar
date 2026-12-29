@@ -121,7 +121,8 @@ def history(d: dict, results: dict, move: float | None) -> tuple[str, str]:
     return cols, text
 
 
-def flash_page(d: dict, company: dict, names: dict[str, str], results: dict) -> str:
+def flash_page(d: dict, company: dict, names: dict[str, str], results: dict, guide: dict | None = None) -> str:
+    from scraper import nedan   # nedan.py も pages.py の部品を使うので、ここで読む
     esc, site = P.esc, P.SITE
     settled = results.get(f"{d['company']}|{d['date']}", {}).get("change")
     after = d.get("after")
@@ -195,6 +196,7 @@ def flash_page(d: dict, company: dict, names: dict[str, str], results: dict) -> 
 {grow}
 <div class="gb"><section class="g"><h2>良かった点</h2><ul>{points(d["good"])}</ul></section><section class="w"><h2>気になる点</h2><ul>{points(d["watch"])}</ul></section></div>
 {japan}
+{nedan.flash_block(company, guide)}
 <section class="op"><h2>ひとことの見方</h2><p>{esc(d["view"])}</p></section>
 <section class="panel more">{terms}<details><summary>出典と注意</summary><p>{sources}{" ・ " + esc(d["source_note"]) if d.get("source_note") else ""} ・ 過去の市場予想と値動きは Yahoo Finance のデータから計算。</p>
 <p>◎○△×は、上の3つの数字のうち、市場予想を上回った数で決めています（3つ＝◎、2つ＝○、1つ＝△、0＝×）。株を買う・売るの評価ではありません。</p>
@@ -206,7 +208,7 @@ def flash_page(d: dict, company: dict, names: dict[str, str], results: dict) -> 
     return page.replace("</head>", f'  <link rel="stylesheet" href="../flash.css?v={P.ASSET_V}">\n</head>', 1)
 
 
-def build(data: dict, results: dict, docs: Path) -> list[dict]:
+def build(data: dict, results: dict, docs: Path, vals: dict | None = None) -> list[dict]:
     """速報のページと、カレンダーが読む一覧（docs/data/flash.json）を書き出す。新しい順の原稿を返す。"""
     companies = {c["id"]: c for c in data["companies"]}
     items = [d for d in load(docs / "data" / "flash") if d["company"] in companies]
@@ -216,7 +218,7 @@ def build(data: dict, results: dict, docs: Path) -> list[dict]:
     out = docs / "flash"
     out.mkdir(exist_ok=True)
     for d in items:
-        (out / f"{key(d)}.html").write_text(flash_page(d, companies[d["company"]], names, results), encoding="utf-8")
+        (out / f"{key(d)}.html").write_text(flash_page(d, companies[d["company"]], names, results, (vals or {}).get(d["company"])), encoding="utf-8")
     keep = {key(d) for d in items}
     for old in out.glob("*.html"):
         if old.stem not in keep:
