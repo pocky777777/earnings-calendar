@@ -47,6 +47,11 @@ def link(url: str, name: str) -> str:
     return f'<a href="{esc(url)}" target="_blank" rel="noopener">{esc(name)}</a>'
 
 
+def page_url(c: dict) -> str:
+    """会社のページ。まだ作っていない会社は出典へ"""
+    return f'ipo/{c["id"]}.html' if "answer" in c else c["source"][1]
+
+
 def plans(c: dict) -> list[tuple[date, str, bool]]:
     """カレンダーに置く日: (日付, 何の日, 上場の日か)。"""
     s = c["schedule"]
@@ -63,7 +68,7 @@ def chips_by_day(data: dict, fixed: list[dict], known: set[str]) -> dict[date, l
     out: dict[date, list] = {}
     for c in fixed:
         for d, what, main in plans(c):
-            out.setdefault(d, []).append((0 if main else 1, "日本", "main" if main else "", c["name"], what, f'ipo/{c["id"]}.html'))
+            out.setdefault(d, []).append((0 if main else 1, "日本", "main" if main else "", c["name"], what, page_url(c)))
     for e in data["events"]:
         look = {"list": "main", "apply": "", "lock": "lock"}[e["kind"]]
         url = f'{pg.SITE}c/{e["code"]}.html' if e["code"] in known else e["source"][1]
@@ -107,7 +112,7 @@ def list_page(data: dict, names: dict[str, str], today: date) -> tuple[str, str,
           <div class="ip-now">{badge(c)}<b>{esc(c["when"])}</b>{more}</div></li>"""
     def chip(c: dict) -> str:
         sure = c["status"] == "decided"
-        to = f'ipo/{c["id"]}.html' if "answer" in c else f'#c-{c["id"]}'
+        to = page_url(c) if sure or "answer" in c else f'#c-{c["id"]}'
         when = f'{short(day(c["date"]))} 上場' if sure else c["when"]
         return (f'<a class="ip-chip {"ip-main" if sure else "ip-guess"}" data-c="{area(c["country"])}" href="{to}"><img src="./img/icon/{c["industry"]}.webp" alt="" width="32" height="32"><b>{esc(c["name"])}</b>'
                 f'<span>{"" if c["country"] == "日本" else c["country"] + " ・ "}{esc(when)}</span></a>')
@@ -248,7 +253,7 @@ def industry_calendar(data: dict, today: date) -> dict[str, dict]:
                 "kind": "ipo", "kind_name": "上場", "title": f'{c["name"]}が{c["market"]}に上場', "short": f'上場 {c["name"]}',
                 "date": d, "day": d, "until": d, "start": d, "end": d, "state": "plan" if day(d) >= today else "done",
                 "note": c["what"], "rows": [["公開価格の決定", short(day(s["price"]))], ["申し込みの期間", span(*s["book"])]],
-                "source": c["facts"][0][4], "source_name": c["facts"][0][3], "checked": data["checked"], "href": f'ipo/{c["id"]}.html'})
+                "source": c["source"][1], "source_name": c["source"][0], "checked": data["checked"], "href": page_url(c) if "answer" in c else ""})
         watch = [{"name": c["name"], "href": f'ipo/{c["id"]}.html' if "answer" in c else f'ipo.html#c-{c["id"]}'}
                  for c in own if c["status"] != "decided"][:2]
         if items or watch:
@@ -286,7 +291,10 @@ def problems(ids: set[str]) -> list[str]:
     for c in data["companies"]:
         if c["status"] not in STATUS:
             out.append(f'{c["id"]}: 印（status）が違う')
-        if c["status"] == "decided":
+        need = ["name", "country", "industry", "what", "source"] + (["code", "market", "date", "schedule"] if c["status"] == "decided" else ["when", "season", "short"])
+        if miss := [k for k in need if not c.get(k) and "answer" not in c]:
+            out.append(f'{c["id"]}: 足りない項目 {miss}')
+        elif c["status"] == "decided":
             s = c["schedule"]
             order = [s["range"], *s["book"], s["price"], *s["buy"], c["date"]]
             if order != sorted(order):

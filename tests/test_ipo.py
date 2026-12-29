@@ -30,3 +30,15 @@ def test_calendar_separates_fixed_dates_from_reports():
 def test_todo_asks_again_after_a_week():
     d = date.fromisoformat(ipo.load()["checked"])
     assert ipo.todo(d) == [] and len(ipo.todo(date(2030, 1, 1))) >= 2
+
+
+def test_new_company_without_its_own_page(tmp_path, monkeypatch):
+    data = ipo.load()
+    data["companies"].append({"id": "new", "name": "新しい会社", "code": "999A", "country": "日本", "market": "東証グロース", "status": "decided", "date": "2027-02-10", "industry": "bank", "what": "例",
+                              "source": ["会社の発表", "https://example.com/new"], "schedule": {"range": "2027-01-20", "book": ["2027-01-21", "2027-01-27"], "price": "2027-01-28", "buy": ["2027-01-29", "2027-02-03"]}})
+    monkeypatch.setattr(ipo, "load", lambda: data)
+    assert ipo.problems({c["id"] for c in site()["companies"]}) == []
+    (tmp_path / "data").mkdir()
+    ipo.build(site(), date(2026, 12, 29), tmp_path)
+    html = (tmp_path / "ipo.html").read_text(encoding="utf-8")
+    assert "ipo/new.html" not in html and "https://example.com/new" in html

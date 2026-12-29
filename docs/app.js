@@ -1682,7 +1682,7 @@
       el("h3", { id: "detail-title", tabindex: "-1" }, m.title, " ", el("span", { class: `badge ${m.state === "plan" ? "b-ms" : "b-done"}` }, m.kind_name)),
       el("dl", {}, rows.flatMap(([k, v]) => [el("dt", {}, k), el("dd", {}, v)])),
       m.kind === "ipo" ? el("div", { class: "an-actions" },
-        el("a", { class: "btn", href: m.href }, "この上場をくわしく見る"),
+        m.href ? el("a", { class: "btn", href: m.href }, "この上場をくわしく見る") : "",
         el("a", { class: "btn", href: "ipo.html" }, "ほかの上場予定を見る")) : null);
   }
 
