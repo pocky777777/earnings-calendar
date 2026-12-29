@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-28T23:10:17Z",
+ "generated_at": "2026-12-29T00:44:31Z",
  "last_day": {
   "jp": "2026-12-28",
   "us": "2026-12-28"
@@ -130,10 +130,10 @@
   {
    "id": "realestate",
    "name": "不動産・建設",
-   "companies": 298,
-   "ret": 0.0238,
+   "companies": 299,
+   "ret": 0.0237,
    "diff": 0.0185,
-   "turnover": 1.011,
+   "turnover": 1.0109,
    "money": false
   },
   {
@@ -148,10 +148,10 @@
   {
    "id": "software",
    "name": "IT・ソフトウェア",
-   "companies": 442,
+   "companies": 444,
    "ret": 0.0091,
    "diff": 0.0026,
-   "turnover": 0.9134,
+   "turnover": 0.9138,
    "money": false
   },
   {
