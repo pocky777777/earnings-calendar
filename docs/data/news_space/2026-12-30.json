@@ -2,6 +2,30 @@
  "date": "2026-12-30",
  "items": [
   {
+   "title": "BBC News - 18:00 Poundstretcher, lung cancer, NASA",
+   "url": "https://www.bbc.co.uk/sounds/play/curation/m001bm45/p0pwkd14",
+   "source": "BBC",
+   "lang": "en",
+   "topic": "衛星・月・宇宙開発",
+   "companies": [],
+   "seen": "2026-12-29T18:45:00Z",
+   "others": []
+  },
+  {
+   "title": "Cyber stocks up on Alphabet AI breach; next moves on Anthropic, SpaceX",
+   "url": "https://www.cnbc.com/investingclub/2026/12/29/cyber-stocks-up-on-alphabet-ai-breach-next-moves-on-anthropic-spacex.html",
+   "source": "CNBC",
+   "lang": "en",
+   "topic": "株価・決算",
+   "companies": [
+    "GOOGL",
+    "ANT",
+    "SPCX"
+   ],
+   "seen": "2026-12-29T17:30:00Z",
+   "others": []
+  },
+  {
    "title": "'Space is not an environment in which we can afford to have robots learning through trial and error': Saturn Dynamics CEO tells us why Europe will win the space race with robots, not rockets",
    "url": "https://www.techradar.com/pro/space-is-not-an-environment-in-which-we-can-afford-to-have-robots-learning-through-trial-and-error-saturn-dynamics-ceo-tells-us-why-europe-will-win-the-space-race-with-robots-not-rockets",
    "source": "TechRadar",

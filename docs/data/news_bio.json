@@ -1,7 +1,7 @@
 {
  "cursor": {
-  "en": "2026-12-29T17:00:00Z",
-  "ja": "2026-12-29T16:45:00Z"
+  "en": "2026-12-29T18:45:00Z",
+  "ja": "2026-12-29T18:30:00Z"
  },
  "items": [
   {
@@ -235,7 +235,19 @@
    "companies": [],
    "seen": "2026-12-29T06:45:00Z",
    "others": []
+  },
+  {
+   "title": "Moderna wins U.S. appeal in Arbutus patent settlement",
+   "url": "https://www.cnbc.com/2026/12/29/moderna-wins-us-appeal-in-arbutus-patent-settlement.html",
+   "source": "CNBC",
+   "lang": "en",
+   "topic": "製品・企業",
+   "companies": [
+    "MRNA"
+   ],
+   "seen": "2026-12-29T17:30:00Z",
+   "others": []
   }
  ],
- "generated_at": "2026-12-29T16:51:12Z"
+ "generated_at": "2026-12-29T18:47:55Z"
 }

@@ -2,6 +2,40 @@
  "date": "2026-12-30",
  "items": [
   {
+   "title": "Google says a hacker stole code from its AI testing environment.",
+   "url": "https://www.theverge.com/tech/1063227/google-says-a-hacker-stole-code-from-its-ai-testing-environment",
+   "source": "The Verge",
+   "lang": "en",
+   "topic": "AI・量子",
+   "companies": [
+    "GOOGL"
+   ],
+   "seen": "2026-12-29T18:30:00Z",
+   "others": []
+  },
+  {
+   "title": "Singapore Pools, Endowus among latest to be hit by cyberattacks",
+   "url": "https://www.businesstimes.com.sg/singapore/singapore-pools-endowus-among-latest-be-hit-cyberattacks",
+   "source": "The Business Times",
+   "lang": "en",
+   "topic": "攻撃・被害",
+   "companies": [],
+   "seen": "2026-12-29T18:30:00Z",
+   "others": []
+  },
+  {
+   "title": "Google says hacker stole code of two Gemini AI models in data breach",
+   "url": "https://asia.nikkei.com/business/technology/artificial-intelligence/google-says-hacker-stole-code-of-two-gemini-ai-models-in-data-breach",
+   "source": "Nikkei Asia",
+   "lang": "en",
+   "topic": "AI・量子",
+   "companies": [
+    "GOOGL"
+   ],
+   "seen": "2026-12-29T17:15:00Z",
+   "others": []
+  },
+  {
    "title": "This new security tool shows users exactly how cybercriminals could use their own information against them",
    "url": "https://www.techradar.com/pro/security/this-new-security-tool-shows-users-exactly-how-cybercriminals-could-use-their-own-information-against-them",
    "source": "TechRadar",

@@ -1,19 +1,9 @@
 {
  "cursor": {
-  "en": "2026-12-29T17:00:00Z",
-  "ja": "2026-12-29T16:45:00Z"
+  "en": "2026-12-29T18:45:00Z",
+  "ja": "2026-12-29T18:30:00Z"
  },
  "items": [
-  {
-   "title": "NASA could be a tight partnership - Taipei Times",
-   "url": "https://www.taipeitimes.com/News/editorials/archives/2026/12/23/2003869936",
-   "source": "Taipei Times",
-   "lang": "en",
-   "topic": "衛星・月・宇宙開発",
-   "companies": [],
-   "seen": "2026-12-22T17:15:00Z",
-   "others": []
-  },
   {
    "title": "Elon Musk's SpaceX live: SpaceX completes capture of upper part of starship",
    "url": "https://www.bbc.co.uk/news/live/c6y9948vyq7xt",
@@ -1193,7 +1183,31 @@
    ],
    "seen": "2026-12-29T15:45:00Z",
    "others": []
+  },
+  {
+   "title": "Cyber stocks up on Alphabet AI breach; next moves on Anthropic, SpaceX",
+   "url": "https://www.cnbc.com/investingclub/2026/12/29/cyber-stocks-up-on-alphabet-ai-breach-next-moves-on-anthropic-spacex.html",
+   "source": "CNBC",
+   "lang": "en",
+   "topic": "株価・決算",
+   "companies": [
+    "GOOGL",
+    "ANT",
+    "SPCX"
+   ],
+   "seen": "2026-12-29T17:30:00Z",
+   "others": []
+  },
+  {
+   "title": "BBC News - 18:00 Poundstretcher, lung cancer, NASA",
+   "url": "https://www.bbc.co.uk/sounds/play/curation/m001bm45/p0pwkd14",
+   "source": "BBC",
+   "lang": "en",
+   "topic": "衛星・月・宇宙開発",
+   "companies": [],
+   "seen": "2026-12-29T18:45:00Z",
+   "others": []
   }
  ],
- "generated_at": "2026-12-29T16:51:20Z"
+ "generated_at": "2026-12-29T18:48:00Z"
 }

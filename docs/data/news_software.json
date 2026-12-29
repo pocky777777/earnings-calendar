@@ -1,7 +1,7 @@
 {
  "cursor": {
-  "en": "2026-12-29T17:00:00Z",
-  "ja": "2026-12-29T16:45:00Z"
+  "en": "2026-12-29T18:45:00Z",
+  "ja": "2026-12-29T18:30:00Z"
  },
  "items": [
   {
@@ -985,7 +985,83 @@
    ],
    "seen": "2026-12-29T16:15:00Z",
    "others": []
+  },
+  {
+   "title": "Google says hacker stole code of two Gemini AI models in data breach",
+   "url": "https://asia.nikkei.com/business/technology/artificial-intelligence/google-says-hacker-stole-code-of-two-gemini-ai-models-in-data-breach",
+   "source": "Nikkei Asia",
+   "lang": "en",
+   "topic": "AIとソフト",
+   "companies": [
+    "GOOGL"
+   ],
+   "seen": "2026-12-29T17:15:00Z",
+   "others": [
+    "CNBC"
+   ]
+  },
+  {
+   "title": "Cyber stocks up on Alphabet AI breach; next moves on Anthropic, SpaceX",
+   "url": "https://www.cnbc.com/investingclub/2026/12/29/cyber-stocks-up-on-alphabet-ai-breach-next-moves-on-anthropic-spacex.html",
+   "source": "CNBC",
+   "lang": "en",
+   "topic": "株価・決算",
+   "companies": [
+    "GOOGL",
+    "ANT",
+    "SPCX"
+   ],
+   "seen": "2026-12-29T17:30:00Z",
+   "others": []
+  },
+  {
+   "title": "'That was enough for it to accept us as admins': Amazon's Health AI agent was able to be hijacked with simple prompts to possibly expose patient data",
+   "url": "https://www.techradar.com/pro/security/that-was-enough-for-it-to-accept-us-as-admins-amazons-health-ai-agent-was-able-to-be-hijacked-with-simple-prompts-to-possibly-expose-patient-data",
+   "source": "TechRadar",
+   "lang": "en",
+   "topic": "AIとソフト",
+   "companies": [
+    "AMZN"
+   ],
+   "seen": "2026-12-29T17:30:00Z",
+   "others": []
+  },
+  {
+   "title": "Google Stock: Alphabet Says Attacker Stole Gemini AI Code",
+   "url": "https://www.investors.com:443/news/technology/google-stock-cyberattack-gemini-code-stolen/",
+   "source": "Investor's Business Daily",
+   "lang": "en",
+   "topic": "株価・決算",
+   "companies": [
+    "GOOGL"
+   ],
+   "seen": "2026-12-29T17:45:00Z",
+   "others": []
+  },
+  {
+   "title": "Schneider's wall mount that powers Apple's HomeView over ethernet launches mid-January.",
+   "url": "https://www.theverge.com/tech/1063230/schneider-electric-apple-homeview-wall-mount-power-over-ethernet",
+   "source": "The Verge",
+   "lang": "en",
+   "topic": "スマホ・パソコン",
+   "companies": [
+    "AAPL"
+   ],
+   "seen": "2026-12-29T18:30:00Z",
+   "others": []
+  },
+  {
+   "title": "Google says a hacker stole code from its AI testing environment.",
+   "url": "https://www.theverge.com/tech/1063227/google-says-a-hacker-stole-code-from-its-ai-testing-environment",
+   "source": "The Verge",
+   "lang": "en",
+   "topic": "AIとソフト",
+   "companies": [
+    "GOOGL"
+   ],
+   "seen": "2026-12-29T18:30:00Z",
+   "others": []
   }
  ],
- "generated_at": "2026-12-29T16:51:52Z"
+ "generated_at": "2026-12-29T18:48:21Z"
 }

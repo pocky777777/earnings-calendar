@@ -1,7 +1,7 @@
 {
  "cursor": {
-  "en": "2026-12-29T17:00:00Z",
-  "ja": "2026-12-29T16:45:00Z"
+  "en": "2026-12-29T18:45:00Z",
+  "ja": "2026-12-29T18:30:00Z"
  },
  "items": [
   {
@@ -536,7 +536,19 @@
    "companies": [],
    "seen": "2026-12-29T10:45:00Z",
    "others": []
+  },
+  {
+   "title": "AI Data Center Firm Axiom Will Join S&P 500; Quantum Stock IonQ Finally Gets Into Another Index",
+   "url": "https://www.investors.com:443/news/sp-500-index-axiom-solutions-flex-stock-ionq/",
+   "source": "Investor's Business Daily",
+   "lang": "en",
+   "topic": "株価・決算",
+   "companies": [
+    "IONQ"
+   ],
+   "seen": "2026-12-29T17:45:00Z",
+   "others": []
   }
  ],
- "generated_at": "2026-12-29T16:51:27Z"
+ "generated_at": "2026-12-29T18:48:05Z"
 }

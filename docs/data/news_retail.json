@@ -1,21 +1,9 @@
 {
  "cursor": {
-  "en": "2026-12-29T17:00:00Z",
-  "ja": "2026-12-29T16:45:00Z"
+  "en": "2026-12-29T18:45:00Z",
+  "ja": "2026-12-29T18:30:00Z"
  },
  "items": [
-  {
-   "title": "Dreame gets a lifeline from JD.com.",
-   "url": "https://www.theverge.com/tech/1060906/dreame-gets-a-lifeline-from-jd-com",
-   "source": "The Verge",
-   "lang": "en",
-   "topic": "ネット通販",
-   "companies": [
-    "JD"
-   ],
-   "seen": "2026-12-22T17:30:00Z",
-   "others": []
-  },
   {
    "title": "Festive 1p supermarket veg sale causes farmer fury",
    "url": "https://www.bbc.co.uk/sounds/play/curation/m001bm45/p0pvplpk",
@@ -1160,7 +1148,29 @@
    "companies": [],
    "seen": "2026-12-29T16:15:00Z",
    "others": []
+  },
+  {
+   "title": "【人口30万人なのにファミマがない！？】有名チェーン店の「出店している最小の都市」と「出店していない最大の都市」をそれぞれ調査",
+   "url": "https://news.livedoor.com/article/detail/33183590/",
+   "source": "livedoor.com",
+   "lang": "ja",
+   "topic": "値上げ・店",
+   "companies": [],
+   "seen": "2026-12-29T17:15:00Z",
+   "others": []
+  },
+  {
+   "title": "Starbucks Stock Rose 28% In 2026. Its Next Plan Is Pizza-Inspired",
+   "url": "https://www.investors.com:443/news/starbucks-stock-gains-2026-but-2027-will-be-pizza-inspired/",
+   "source": "Investor's Business Daily",
+   "lang": "en",
+   "topic": "株価・決算",
+   "companies": [
+    "SBUX"
+   ],
+   "seen": "2026-12-29T17:45:00Z",
+   "others": []
   }
  ],
- "generated_at": "2026-12-29T16:51:38Z"
+ "generated_at": "2026-12-29T18:48:12Z"
 }

@@ -1,39 +1,9 @@
 {
  "cursor": {
-  "en": "2026-12-29T17:00:00Z",
-  "ja": "2026-12-29T16:45:00Z"
+  "en": "2026-12-29T18:45:00Z",
+  "ja": "2026-12-29T18:30:00Z"
  },
  "items": [
-  {
-   "title": "「NHK ONE」に不正アクセス、1871アカウントから個人情報漏えい 視聴した番組のURLも",
-   "url": "https://japan.cnet.com/article/35256814/",
-   "source": "CNET Japan",
-   "lang": "ja",
-   "topic": "攻撃・被害",
-   "companies": [],
-   "seen": "2026-12-22T17:15:00Z",
-   "others": []
-  },
-  {
-   "title": "UOB Kay Hian says around 10,000 more clients affected in Nov 30 data breach",
-   "url": "https://www.businesstimes.com.sg/companies-markets/uob-kay-hian-says-around-10000-more-clients-affected-nov-30-data-breach",
-   "source": "The Business Times",
-   "lang": "en",
-   "topic": "攻撃・被害",
-   "companies": [],
-   "seen": "2026-12-22T17:30:00Z",
-   "others": []
-  },
-  {
-   "title": "LastPass warns users a dangerous new phishing attack is now targeting master passwords",
-   "url": "https://www.techradar.com/pro/security/lastpass-warns-users-a-dangerous-new-phishing-attack-is-now-targeting-master-passwords",
-   "source": "TechRadar",
-   "lang": "en",
-   "topic": "攻撃・被害",
-   "companies": [],
-   "seen": "2026-12-22T18:15:00Z",
-   "others": []
-  },
   {
    "title": "HMRC denies concealing 8.5 million taxpayer data breach",
    "url": "https://www.straitstimes.com/world/europe/uk-tax-authorities-deny-concealing-data-breach-affecting-8-5-million-taxpayers",
@@ -2340,7 +2310,41 @@
    "companies": [],
    "seen": "2026-12-29T16:45:00Z",
    "others": []
+  },
+  {
+   "title": "Google says hacker stole code of two Gemini AI models in data breach",
+   "url": "https://asia.nikkei.com/business/technology/artificial-intelligence/google-says-hacker-stole-code-of-two-gemini-ai-models-in-data-breach",
+   "source": "Nikkei Asia",
+   "lang": "en",
+   "topic": "AI・量子",
+   "companies": [
+    "GOOGL"
+   ],
+   "seen": "2026-12-29T17:15:00Z",
+   "others": []
+  },
+  {
+   "title": "Singapore Pools, Endowus among latest to be hit by cyberattacks",
+   "url": "https://www.businesstimes.com.sg/singapore/singapore-pools-endowus-among-latest-be-hit-cyberattacks",
+   "source": "The Business Times",
+   "lang": "en",
+   "topic": "攻撃・被害",
+   "companies": [],
+   "seen": "2026-12-29T18:30:00Z",
+   "others": []
+  },
+  {
+   "title": "Google says a hacker stole code from its AI testing environment.",
+   "url": "https://www.theverge.com/tech/1063227/google-says-a-hacker-stole-code-from-its-ai-testing-environment",
+   "source": "The Verge",
+   "lang": "en",
+   "topic": "AI・量子",
+   "companies": [
+    "GOOGL"
+   ],
+   "seen": "2026-12-29T18:30:00Z",
+   "others": []
   }
  ],
- "generated_at": "2026-12-29T16:51:23Z"
+ "generated_at": "2026-12-29T18:48:03Z"
 }
