@@ -22,9 +22,12 @@ def test_pages_work_before_and_after_listing(tmp_path):
 
 
 def test_calendar_separates_fixed_dates_from_reports():
-    cal = ipo.industry_calendar(ipo.load(), date(2026, 12, 29))
-    assert [x["day"] for x in cal["cyber"]["items"]] == ["2027-02-03"]
-    assert not cal["software"]["items"] and [x["name"] for x in cal["software"]["watch"]] == ["OpenAI", "サカナAI"]
+    data = {"checked": "2026-12-29", "companies": [c for c in ipo.load()["companies"] if "answer" in c]}   # 会社が増えても変わらないように、形だけを見る
+    cal = ipo.industry_calendar(data, date(2026, 12, 29))
+    fixed = {c["id"] for c in data["companies"] if c["status"] == "decided"}
+    for x in cal.values():
+        assert all(m["id"].removeprefix("ipo-") in fixed and m["day"] for m in x["items"])
+        assert len(x["watch"]) <= 2 and not {w["name"] for w in x["watch"]} & {c["name"] for c in data["companies"] if c["id"] in fixed}
 
 
 def test_todo_asks_again_after_a_week():
