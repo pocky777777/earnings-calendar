@@ -115,3 +115,8 @@ def test_plan_reuses_a_weeks_comparison_without_repeating_finished_companies():
 def test_goes_from_the_top_page_to_the_investor_page():
     page = '<a href="/company/">会社情報</a><a href="/ir/library/x.html">株主通信</a><a href="/ir/">IR情報</a>'
     assert audit.links(page, "https://example.com/")[0] == "https://example.com/ir/"
+
+
+def test_does_not_follow_links_to_another_company():
+    page = '<a href="https://other.co.jp/ir/calendar/">IRカレンダー</a><a href="https://ir.example.com/calendar/">IRカレンダー</a>'
+    assert audit.links(page, "https://www.example.com/ir/") == ["https://ir.example.com/calendar/"]

@@ -66,11 +66,19 @@ def select(companies: list[dict], nexts: dict[str, dict], today: date, everyone:
             <= limit["fixed" if nexts[c["id"]]["status"] == "confirmed" and not nexts[c["id"]].get("approx") else "guess"]]
 
 
+def _site(url: str) -> str:
+    """ir.example.co.jp と www.example.co.jp を同じ会社とみなすための名前。"""
+    parts = urlparse(url).netloc.split(":")[0].split(".")
+    return ".".join(parts[-3:] if len(parts) > 2 and len(parts[-1]) == 2 and len(parts[-2]) <= 3 else parts[-2:])
+
+
 def links(html: str, base: str) -> list[str]:
     calendar, notice, investor = [], [], []
     for a in BeautifulSoup(html, "html.parser").find_all("a", href=True):
         url, text = urljoin(base, a["href"]).split("#")[0], a.get_text(" ", strip=True)
         if not url.startswith("http") or url.lower().endswith((".pdf", ".ics", ".zip")):
+            continue
+        if _site(url) != _site(base):   # 別の会社のページの予定を拾わない
             continue
         path = urlparse(url).path
         group = (calendar if CALENDAR.search(text) or CALENDAR.search(path) else notice if NOTICE.search(text)
