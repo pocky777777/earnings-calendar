@@ -947,7 +947,7 @@
   const showEarnings = () => state.show !== "milestones";
   const milestoneVisible = (m) => state.show !== "earnings" && (m.companies.length
     ? m.companies.some((id) => companyVisible(state.companies[id]))
-    : state.market === "all" && !state.categories.size && !state.favOnly);
+    : (state.market === "all" || state.market === m.market) && !state.categories.size && !state.favOnly);
   const milestonesByDay = () => {
     const by = {};
     for (const m of state.milestones) {
@@ -1426,7 +1426,15 @@
     $("key-ms").hidden = !state.milestones.length;
     renderNext(nextEarnings(by));
     renderResults();
+    renderIpoLine();
     renderMonthMilestones(start, end);
+  }
+
+  // 日程が決まっていない、上場が注目される会社。カレンダーのすぐ下に1行だけ（当てはまる会社がある業種だけ）
+  function renderIpoLine() {
+    if (!state.ipo.length || $("ipo-line")) return;
+    document.querySelector("#view-month .cal-key").after(el("p", { id: "ipo-line" }, "注目の上場：",
+      state.ipo.flatMap((c, i) => [i ? "、" : "", el("a", { href: c.href }, c.name)]), " ", el("a", { href: "ipo.html", class: "ipo-all" }, "ほかの予定")));
   }
 
   // 出ている8週間にかかる申請・承認・治験などの予定（日付が決まっていないものも）
@@ -1666,12 +1674,16 @@
     rows.push(["内容", m.note]);
     if (m.kind === "review" && m.state === "plan") rows.push(["見方", "審査の期限は、当局が承認するかどうかを決める目標の日です。早まることも延びることもあります"]);
     if (cs.length) rows.push(["会社", el("span", {}, cs.flatMap((c, i) => [i ? "・" : "", el("a", { href: `c/${encodeURIComponent(c.id)}.html` }, c.name)]))]);
+    rows.push(...(m.rows || []));
     rows.push(["出典", el("a", { href: m.source, target: "_blank", rel: "noopener" }, m.source_name)]);
     rows.push(["確認した日", fmtDate(m.checked)]);
     showDetail("",
       el("p", { class: "eyebrow" }, cs.map((c) => `${c.id} ・ ${c.name}`).join(" ／ ") || m.kind_name),
       el("h3", { id: "detail-title", tabindex: "-1" }, m.title, " ", el("span", { class: `badge ${m.state === "plan" ? "b-ms" : "b-done"}` }, m.kind_name)),
-      el("dl", {}, rows.flatMap(([k, v]) => [el("dt", {}, k), el("dd", {}, v)])));
+      el("dl", {}, rows.flatMap(([k, v]) => [el("dt", {}, k), el("dd", {}, v)])),
+      m.kind === "ipo" ? el("div", { class: "an-actions" },
+        el("a", { class: "btn", href: m.href }, "この上場をくわしく見る"),
+        el("a", { class: "btn", href: "ipo.html" }, "ほかの上場予定を見る")) : null);
   }
 
   // 決算の解説を、同じダイアログの中に出す
@@ -1831,6 +1843,14 @@
     } catch { return []; }
   }
 
+  // 上場予定（scraper/ipo.py が作る）。日程が決まった会社は決算以外の予定に混ぜ、決まっていない会社は1行で出す
+  async function loadIpo() {
+    try {
+      const res = await fetch("data/ipo_cal.json", { cache: "no-cache" });
+      return (res.ok && (await res.json())[INDUSTRY]) || {};
+    } catch { return {}; }
+  }
+
   async function loadFlash() {
     if (window.__FLASH_DATA__) return window.__FLASH_DATA__;
     try {
@@ -1883,7 +1903,9 @@
   async function main() {
     startLoading();
     try {
-      [state.data, state.results, state.analysis, state.flash, state.milestones, state.stages, state.famous, state.closed] = await Promise.all([load(), loadResults(), loadAnalysis(), loadFlash(), loadMilestones(), loadStages(), loadFamous(), loadClosed()]);
+      [state.data, state.results, state.analysis, state.flash, state.milestones, state.stages, state.famous, state.closed, state.ipo] = await Promise.all([load(), loadResults(), loadAnalysis(), loadFlash(), loadMilestones(), loadStages(), loadFamous(), loadClosed(), loadIpo()]);
+      state.milestones = [...state.milestones, ...(state.ipo.items || [])].sort((a, b) => a.start.localeCompare(b.start));
+      state.ipo = state.ipo.watch || [];
     } catch (e) {
       clearTimeout(loading.timer);
       $("view-month").hidden = true;

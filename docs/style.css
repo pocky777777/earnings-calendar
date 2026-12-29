@@ -223,6 +223,9 @@ button.cal-date:hover .cal-num { text-decoration: underline; }
 /* 業種のトップの見出し（何のカレンダーかを1行で） */
 .topic { margin: 0 0 8px; font-size: 14px; font-weight: 500; color: var(--muted); }
 .scope { margin: 4px 0 0; font-size: 14px; color: var(--muted); }
+#ipo-line { margin: 8px 0 0; font-size: 15px; line-height: 1.6; }
+#ipo-line a { display: inline-block; padding: 9px 0; font-weight: 700; }
+#ipo-line .ipo-all { margin-left: 12px; font-weight: 400; white-space: nowrap; }
 #month-milestones { margin-top: 20px; padding-top: 20px; border-top: 1px solid var(--line); }
 #month-milestones h2 { font-size: 20px; }
 #month-milestones h3 { margin: 16px 0 4px; font-size: 14px; color: var(--muted); }

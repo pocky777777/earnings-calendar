@@ -214,6 +214,34 @@ document.querySelectorAll('.ip-year [href^="#c-"]').forEach(a => a.addEventListe
 }"""
 
 
+CAL_INDUSTRIES = ("cyber", "software")   # 上場予定を出す業種のカレンダー（いまは試作の2つ）
+
+
+def industry_calendar(data: dict, today: date) -> dict[str, dict]:
+    """業種の決算カレンダーに出す上場予定（docs/data/ipo_cal.json）。
+    日程が決まった会社は、決算以外の予定（milestones.json）と同じ形。決まっていない会社は、注目の順に2社の名前だけ"""
+    out = {}
+    for ind in CAL_INDUSTRIES:
+        own = [c for c in data["companies"] if c["industry"] == ind]
+        items = []
+        for c in own:
+            if c["status"] != "decided":
+                continue
+            d = c["date"]
+            s = c["schedule"]
+            items.append({
+                "id": "ipo-" + c["id"], "industry": ind, "companies": [], "market": "JP" if c["country"] == "日本" else "US" if c["country"] == "米国" else "INTL",
+                "kind": "ipo", "kind_name": "上場", "title": f'{c["name"]}が{c["market"]}に上場', "short": f'上場 {c["name"]}',
+                "date": d, "day": d, "until": d, "start": d, "end": d, "state": "plan" if day(d) >= today else "done",
+                "note": c["what"], "rows": [["公開価格の決定", short(day(s["price"]))], ["申し込みの期間", span(*s["book"])]],
+                "source": c["facts"][0][4], "source_name": c["facts"][0][3], "checked": data["checked"], "href": f'ipo/{c["id"]}.html'})
+        watch = [{"name": c["name"], "href": f'ipo/{c["id"]}.html' if "answer" in c else f'ipo.html#c-{c["id"]}'}
+                 for c in own if c["status"] != "decided"][:2]
+        if items or watch:
+            out[ind] = {"items": items, "watch": watch}
+    return out
+
+
 def build(today: date) -> dict[str, tuple[str, str, str]]:
     data = json.loads((ROOT / "ipo.json").read_text(encoding="utf-8"))
     site = json.loads((ROOT / "docs/data/earnings.json").read_text(encoding="utf-8"))
@@ -340,6 +368,9 @@ def main(out: Path) -> int:
         page = pg.page_shell(title, desc, pg.SITE + path, body, depth="../" if "/" in path else "./", industry="")
         (out / path).write_text(page.replace("</head>", f"<style>{CSS}</style>\n</head>", 1), encoding="utf-8")
         print(path, title)
+    data = json.loads((ROOT / "ipo.json").read_text(encoding="utf-8"))
+    (out / "data").mkdir(exist_ok=True)
+    (out / "data/ipo_cal.json").write_text(json.dumps(industry_calendar(data, today), ensure_ascii=False, indent=1) + "\n", encoding="utf-8")
     return 0
 
 
