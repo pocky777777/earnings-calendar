@@ -1,131 +1,9 @@
 {
  "cursor": {
-  "en": "2026-12-29T09:00:00Z",
-  "ja": "2026-12-29T08:45:00Z"
+  "en": "2026-12-29T10:45:00Z",
+  "ja": "2026-12-29T10:30:00Z"
  },
  "items": [
-  {
-   "title": "Intel wins major China AI chip commitments as Nvidia falters",
-   "url": "https://www.businesstimes.com.sg/international/intel-wins-major-china-ai-chip-commitments-nvidia-falters",
-   "source": "The Business Times",
-   "lang": "en",
-   "topic": "製品・企業",
-   "companies": [
-    "NVDA",
-    "INTC"
-   ],
-   "seen": "2026-12-22T09:15:00Z",
-   "others": [
-    "Taipei Times"
-   ]
-  },
-  {
-   "title": "Malaysia's safe-bet status under threat from political strains, US chip curbs",
-   "url": "https://www.businesstimes.com.sg/international/malaysias-safe-bet-status-under-threat-political-strains-us-chip-curbs",
-   "source": "The Business Times",
-   "lang": "en",
-   "topic": "規制・政策",
-   "companies": [],
-   "seen": "2026-12-22T09:15:00Z",
-   "others": []
-  },
-  {
-   "title": "China slams US 'frenzy' of chip curbs, vows countermeasures",
-   "url": "https://www.businesstimes.com.sg/international/china-slams-us-frenzy-chip-curbs-vows-countermeasures",
-   "source": "The Business Times",
-   "lang": "en",
-   "topic": "規制・政策",
-   "companies": [],
-   "seen": "2026-12-22T09:15:00Z",
-   "others": []
-  },
-  {
-   "title": "LPDIMM Memory Integrates LPDDR5 DRAM on Pluggable SODIMM Sticks, Brings 20% Lower Cost & 60% Power Reduction While Offering Similar or Better Performance",
-   "url": "https://wccftech.com/lpdimm-memory-lpddr5-dram-pluggable-sodimm-sticks-lower-cost-better-performance/",
-   "source": "Wccftech",
-   "lang": "en",
-   "topic": "メモリ",
-   "companies": [],
-   "seen": "2026-12-22T09:15:00Z",
-   "others": []
-  },
-  {
-   "title": "「国際ルール無視し悪質」 中国が米の先端半導体輸出規制強化法案に反発、対抗措置を示唆",
-   "url": "https://www.sankei.com/article/20261222-CZTXRSRTPVMFHFIK6TOKOMPMVU/",
-   "source": "産経新聞",
-   "lang": "ja",
-   "topic": "規制・政策",
-   "companies": [],
-   "seen": "2026-12-22T09:45:00Z",
-   "others": []
-  },
-  {
-   "title": "次世代半導体向け材料を共同研究 山口大学と産総研などが連携協定",
-   "url": "https://www.nikkei.com/article/DGXZQOCC226PX0S6A221C2000000/",
-   "source": "日本経済新聞",
-   "lang": "ja",
-   "topic": "製品・企業",
-   "companies": [],
-   "seen": "2026-12-22T09:45:00Z",
-   "others": []
-  },
-  {
-   "title": "China threatens countermeasures over US chip export bill",
-   "url": "https://www.straitstimes.com/asia/east-asia/china-calls-new-us-chip-export-restrictions-egregious",
-   "source": "The Straits Times",
-   "lang": "en",
-   "topic": "規制・政策",
-   "companies": [],
-   "seen": "2026-12-22T10:15:00Z",
-   "others": [
-    "CNA"
-   ]
-  },
-  {
-   "title": "Samsung, SK hynix face tougher fight to sustain China operations",
-   "url": "https://www.koreatimes.co.kr/business/tech-science/20261222/samsung-sk-hynix-face-tougher-fight-to-sustain-china-operations",
-   "source": "The Korea Times",
-   "lang": "en",
-   "topic": "メモリ",
-   "companies": [
-    "SKHY",
-    "005930.KS"
-   ],
-   "seen": "2026-12-22T10:30:00Z",
-   "others": []
-  },
-  {
-   "title": "Korea targets 3% potential growth with push into AI, semiconductors",
-   "url": "https://www.koreatimes.co.kr/economy/20261222/korea-targets-3-potential-growth-with-push-into-ai-semiconductors",
-   "source": "The Korea Times",
-   "lang": "en",
-   "topic": "製品・企業",
-   "companies": [],
-   "seen": "2026-12-22T10:30:00Z",
-   "others": []
-  },
-  {
-   "title": "Taiwan firms to comply with new US chip export rules, ministry says",
-   "url": "https://www.taipeitimes.com/News/front/archives/2026/12/22/2003869924",
-   "source": "Taipei Times",
-   "lang": "en",
-   "topic": "規制・政策",
-   "companies": [],
-   "seen": "2026-12-22T10:30:00Z",
-   "others": [
-    "Focus Taiwan"
-   ]
-  },
-  {
-   "title": "US chip crackdown tests China trade truce ahead of Jan. 10 deadline",
-   "url": "https://asia.nikkei.com/politics/international-relations/us-china-tensions/us-chip-crackdown-tests-china-trade-truce-ahead-of-jan.-10-deadline",
-   "source": "Nikkei Asia",
-   "lang": "en",
-   "topic": "製品・企業",
-   "companies": [],
-   "seen": "2026-12-22T10:45:00Z",
-   "others": []
-  },
   {
    "title": "BBIX、地域分散クラウド「OCF」の拠点に「ケーブルメディアワイワイ・旭化成ネットワークス 延岡データセンター」を追加",
    "url": "https://cloud.watch.impress.co.jp/docs/news/2166820.html",
@@ -4236,7 +4114,132 @@
    "companies": [],
    "seen": "2026-12-29T08:30:00Z",
    "others": []
+  },
+  {
+   "title": "Nvidia to launch 2T-parameter Nemotron model in 2027",
+   "url": "https://www.digitimes.com/news/a20261229PD224/2027-launch-flagship-efficiency.html",
+   "source": "DIGITIMES",
+   "lang": "en",
+   "topic": "製品・企業",
+   "companies": [
+    "NVDA"
+   ],
+   "seen": "2026-12-29T10:15:00Z",
+   "others": []
+  },
+  {
+   "title": "Shanghai's 10-trillion-parameter AI dream runs into China's chip crunch",
+   "url": "https://www.digitimes.com/news/a20261229VL217/shanghai-2028-training-chips-2025.html",
+   "source": "DIGITIMES",
+   "lang": "en",
+   "topic": "製品・企業",
+   "companies": [],
+   "seen": "2026-12-29T10:15:00Z",
+   "others": []
+  },
+  {
+   "title": "Chinese state buyers snap up US soybeans despite concerns about AI chip bill",
+   "url": "https://www.businesstimes.com.sg/international/chinese-state-buyers-snap-us-soybeans-despite-concerns-about-ai-chip-bill",
+   "source": "The Business Times",
+   "lang": "en",
+   "topic": "規制・政策",
+   "companies": [],
+   "seen": "2026-12-29T10:15:00Z",
+   "others": []
+  },
+  {
+   "title": "Moore Threads unveils S6000 GPU and 100,000-GPU cluster design, with new products yet to bring in revenue",
+   "url": "https://www.digitimes.com/news/a20261229VL218/moore-threads-design-gpu-revenue-training.html",
+   "source": "DIGITIMES",
+   "lang": "en",
+   "topic": "株価・決算",
+   "companies": [],
+   "seen": "2026-12-29T10:15:00Z",
+   "others": []
+  },
+  {
+   "title": "Samsung Electro-Mechanics reportedly passes Broadcom's glass substrate test",
+   "url": "https://www.digitimes.com/news/a20261229VL214/semco-broadcom-glass-substrate-production.html",
+   "source": "DIGITIMES",
+   "lang": "en",
+   "topic": "製品・企業",
+   "companies": [
+    "AVGO",
+    "005930.KS"
+   ],
+   "seen": "2026-12-29T10:15:00Z",
+   "others": []
+  },
+  {
+   "title": "Taiwan IC designers face limited exposure to new US chip controls, but China's response poses risks",
+   "url": "https://www.digitimes.com/news/a20261229PD218/donald-trump-ic-taiwan-2026-equipment.html",
+   "source": "DIGITIMES",
+   "lang": "en",
+   "topic": "製品・企業",
+   "companies": [],
+   "seen": "2026-12-29T10:15:00Z",
+   "others": []
+  },
+  {
+   "title": "China's potential rare earth retaliation threatens Korea's chip industry",
+   "url": "https://www.koreatimes.co.kr/business/companies/20261229/chinas-potential-rare-earth-retaliation-threatens-koreas-chip-industry",
+   "source": "The Korea Times",
+   "lang": "en",
+   "topic": "製品・企業",
+   "companies": [],
+   "seen": "2026-12-29T10:45:00Z",
+   "others": []
+  },
+  {
+   "title": "Elon Musk Pushes Back On $250B \"Red Carpet\" Rumors, Says SpaceX Pays Standard NVIDIA Rates Even While Co-Developing 'Starmind' Versions Of Vera Rubin Hardware",
+   "url": "https://wccftech.com/elon-musk-spacex-nvidia-standard-rates-starmind-vera-rubin/",
+   "source": "Wccftech",
+   "lang": "en",
+   "topic": "製品・企業",
+   "companies": [
+    "NVDA",
+    "SPCX"
+   ],
+   "seen": "2026-12-29T10:45:00Z",
+   "others": []
+  },
+  {
+   "title": "Intel's Future \"Coral Rapids\" & \"Iron Rapids\" CPUs Could Feature 3D-Stacked DRAM Directly On The Logic Die As SK Hynix Eyes \"sHBM\" Partnership",
+   "url": "https://wccftech.com/sk-hynix-intel-shbm-3d-stacked-dram-coral-rapids-cpus/",
+   "source": "Wccftech",
+   "lang": "en",
+   "topic": "メモリ",
+   "companies": [
+    "SKHY",
+    "INTC"
+   ],
+   "seen": "2026-12-29T10:45:00Z",
+   "others": []
+  },
+  {
+   "title": "Intel's Xe5 GPU Architecture Will Reportedly Power \"Explorer Island\" Chips On 18A-P Around 2028, Leapfrogging Crescent Island's Xe3P By Two Generations",
+   "url": "https://wccftech.com/intel-xe5-gpu-architecture-next-gen-explorer-island-family-18a-p-process/",
+   "source": "Wccftech",
+   "lang": "en",
+   "topic": "製品・企業",
+   "companies": [
+    "INTC"
+   ],
+   "seen": "2026-12-29T10:45:00Z",
+   "others": []
+  },
+  {
+   "title": "Moore Threads' 256-GPU MTT C256 Super-Node, Built on the New MTT S6000, Posts 6% Higher Training Performance Than NVIDIA's Blackwell NVL72 in Kimi K3.1 Pro",
+   "url": "https://wccftech.com/moore-threads-mtt-c256-super-node-mtt-s6000-gpu-faster-vs-nvidia-blackwell-kimi-k3/",
+   "source": "Wccftech",
+   "lang": "en",
+   "topic": "製品・企業",
+   "companies": [
+    "NVDA"
+   ],
+   "seen": "2026-12-29T10:45:00Z",
+   "others": []
   }
  ],
- "generated_at": "2026-12-29T09:04:57Z"
+ "generated_at": "2026-12-29T10:47:21Z"
 }

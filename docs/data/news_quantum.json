@@ -1,19 +1,9 @@
 {
  "cursor": {
-  "en": "2026-12-29T09:00:00Z",
-  "ja": "2026-12-29T09:00:00Z"
+  "en": "2026-12-29T10:45:00Z",
+  "ja": "2026-12-29T10:30:00Z"
  },
  "items": [
-  {
-   "title": "耐量子暗号への移行をサポートする高性能ハードウェアセキュリティモジュール「FortiHSM」",
-   "url": "https://ascii.jp/elem/000/004/462/4462620/",
-   "source": "ASCII.jp",
-   "lang": "ja",
-   "topic": "耐量子暗号",
-   "companies": [],
-   "seen": "2026-12-22T09:30:00Z",
-   "others": []
-  },
   {
    "title": "Phison brings NSA-grade post-quantum cryptography to consumer E28 and E37T PCIe 5.0 SSD controllers — PCIe 6.0 X3 enterprise chip gets it out of the gate",
    "url": "https://www.tomshardware.com/pc-components/ssds/phison-adds-post-quantum-cryptography-to-its-mainstream-e28-and-e37t-pcie-5-0-ssd-controllers-now-in-mass-production-pcie-6-0-x3-enterprise-controller-gets-it-from-the-start",
@@ -546,7 +536,17 @@
    "companies": [],
    "seen": "2026-12-29T05:45:00Z",
    "others": []
+  },
+  {
+   "title": "China's potential rare earth retaliation threatens Korea's chip industry",
+   "url": "https://www.koreatimes.co.kr/business/companies/20261229/chinas-potential-rare-earth-retaliation-threatens-koreas-chip-industry",
+   "source": "The Korea Times",
+   "lang": "en",
+   "topic": "レアアース・鉱物",
+   "companies": [],
+   "seen": "2026-12-29T10:45:00Z",
+   "others": []
   }
  ],
- "generated_at": "2026-12-29T09:05:13Z"
+ "generated_at": "2026-12-29T10:48:08Z"
 }

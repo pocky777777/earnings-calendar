@@ -1,93 +1,9 @@
 {
  "cursor": {
-  "en": "2026-12-29T09:00:00Z",
-  "ja": "2026-12-29T08:45:00Z"
+  "en": "2026-12-29T10:45:00Z",
+  "ja": "2026-12-29T10:30:00Z"
  },
  "items": [
-  {
-   "title": "US Postal Service tackles cyber incident in wake of hacking group claims",
-   "url": "https://www.channelnewsasia.com/business/us-postal-service-cyber-incident-hacking-group-claims-6730846",
-   "source": "CNA",
-   "lang": "en",
-   "topic": "攻撃・被害",
-   "companies": [],
-   "seen": "2026-12-22T09:30:00Z",
-   "others": []
-  },
-  {
-   "title": "耐量子暗号への移行をサポートする高性能ハードウェアセキュリティモジュール「FortiHSM」",
-   "url": "https://ascii.jp/elem/000/004/462/4462620/",
-   "source": "ASCII.jp",
-   "lang": "ja",
-   "topic": "AI・量子",
-   "companies": [],
-   "seen": "2026-12-22T09:30:00Z",
-   "others": []
-  },
-  {
-   "title": "HMRC failed to tell 8.5m taxpayers that hackers stole their data",
-   "url": "https://www.theguardian.com/politics/2026/dec/22/hmrc-taxpayers-hack-stole-data-tax-office",
-   "source": "The Guardian",
-   "lang": "en",
-   "topic": "攻撃・被害",
-   "companies": [],
-   "seen": "2026-12-22T09:45:00Z",
-   "others": []
-  },
-  {
-   "title": "マイナポータルの電子申請に不正アクセス、原因は調査中！ サンタの煙突と何の関係が？ \"入れるか\"だけ見ていたら間違い",
-   "url": "https://j-town.net/provider/biznews365/91514b462f6e26c58b427042e9700ed7/",
-   "source": "j-town.net",
-   "lang": "ja",
-   "topic": "攻撃・被害",
-   "companies": [],
-   "seen": "2026-12-22T09:45:00Z",
-   "others": []
-  },
-  {
-   "title": "多要素認証導入済みの被害組織、その97％で認証突破。ランサムウェア攻撃が突きつける厳しい現実",
-   "url": "https://japan.zdnet.com/paper/20013085/30008748/",
-   "source": "zdnet.com",
-   "lang": "ja",
-   "topic": "攻撃・被害",
-   "companies": [],
-   "seen": "2026-12-22T10:15:00Z",
-   "others": []
-  },
-  {
-   "title": "シーメンスとベリサーブ、製造業のサイバーセキュリティ強化で協業拡大",
-   "url": "https://japan.zdnet.com/article/35256794/",
-   "source": "zdnet.com",
-   "lang": "ja",
-   "topic": "製品・企業",
-   "companies": [
-    "SIE.DE"
-   ],
-   "seen": "2026-12-22T10:15:00Z",
-   "others": []
-  },
-  {
-   "title": "KDDIアイレット、AIでウェブアプリケーションの脆弱性を診断--攻撃者視点の検証を短期間・低コストで",
-   "url": "https://japan.zdnet.com/article/35256779/",
-   "source": "zdnet.com",
-   "lang": "ja",
-   "topic": "AI・量子",
-   "companies": [
-    "9433"
-   ],
-   "seen": "2026-12-22T10:15:00Z",
-   "others": []
-  },
-  {
-   "title": "スターバックス、会員サービスに不正アクセス データ93万件読み取り",
-   "url": "https://www.nikkei.com/article/DGXZQOUC228220S6A221C2000000/",
-   "source": "日本経済新聞",
-   "lang": "ja",
-   "topic": "攻撃・被害",
-   "companies": [],
-   "seen": "2026-12-22T10:45:00Z",
-   "others": []
-  },
   {
    "title": "『NHK ONE』不正アクセスを確認 パスワードが不正に再設定…1871件の個人情報が漏えい",
    "url": "https://www.the-miyanichi.co.jp/oricon/1364600.html",
@@ -2321,7 +2237,9 @@
    "topic": "AI・量子",
    "companies": [],
    "seen": "2026-12-29T04:00:00Z",
-   "others": []
+   "others": [
+    "The Business Times"
+   ]
   },
   {
    "title": "iPhoneの脆弱性修正が1年で倍増 AI時代に「あとでアップデート」は危険か",
@@ -2382,7 +2300,37 @@
    "companies": [],
    "seen": "2026-12-29T07:30:00Z",
    "others": []
+  },
+  {
+   "title": "大分空港の土産物店の通販サイトで情報流出か 運営委託先に不正アクセス、８月にも同様の事案",
+   "url": "https://www.oita-press.co.jp/1010000000/2026/12/29/JDC2026122900044",
+   "source": "大分合同新聞",
+   "lang": "ja",
+   "topic": "攻撃・被害",
+   "companies": [],
+   "seen": "2026-12-29T09:00:00Z",
+   "others": []
+  },
+  {
+   "title": "メールサービス登録者延べ2万6324人分の個人情報流出 県立人と自然の博物館",
+   "url": "https://www.kobe-np.co.jp/news/society/202612/0021184416.shtml",
+   "source": "kobe-np.co.jp",
+   "lang": "ja",
+   "topic": "攻撃・被害",
+   "companies": [],
+   "seen": "2026-12-29T09:15:00Z",
+   "others": []
+  },
+  {
+   "title": "Nearly 400,000 immigration records feared leaked in Korea cyberattacks",
+   "url": "https://www.koreaherald.com/article/10983400",
+   "source": "The Korea Herald",
+   "lang": "en",
+   "topic": "攻撃・被害",
+   "companies": [],
+   "seen": "2026-12-29T10:30:00Z",
+   "others": []
   }
  ],
- "generated_at": "2026-12-29T09:05:11Z"
+ "generated_at": "2026-12-29T10:48:03Z"
 }

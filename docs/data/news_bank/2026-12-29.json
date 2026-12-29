@@ -2,6 +2,26 @@
  "date": "2026-12-29",
  "items": [
   {
+   "title": "Treasury yields rise as investors await Fed Minutes",
+   "url": "https://www.cnbc.com/2026/12/29/treasury-yields-holiday-week.html",
+   "source": "CNBC",
+   "lang": "en",
+   "topic": "金利・中央銀行",
+   "companies": [],
+   "seen": "2026-12-29T10:45:00Z",
+   "others": []
+  },
+  {
+   "title": "外為17時 円相場、横ばい圏 162円台後半 実需の売りや米利上げ観測は重荷",
+   "url": "https://www.nikkei.com/article/DGXZQOFL291RN0Z21C26A2000000/",
+   "source": "日本経済新聞",
+   "lang": "ja",
+   "topic": "金利・中央銀行",
+   "companies": [],
+   "seen": "2026-12-29T10:00:00Z",
+   "others": []
+  },
+  {
    "title": "トランプ大統領、ＦＲＢ非難激化",
    "url": "https://www.chugoku-np.co.jp/articles/-/947130",
    "source": "chugoku-np.co.jp",
@@ -20,7 +40,10 @@
    "topic": "金利・中央銀行",
    "companies": [],
    "seen": "2026-12-29T07:15:00Z",
-   "others": [],
+   "others": [
+    "中日新聞",
+    "shikoku-np.co.jp"
+   ],
    "imp": 2
   },
   {

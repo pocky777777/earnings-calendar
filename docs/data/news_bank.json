@@ -1,32 +1,9 @@
 {
  "cursor": {
-  "en": "2026-12-29T09:00:00Z",
-  "ja": "2026-12-29T09:00:00Z"
+  "en": "2026-12-29T10:45:00Z",
+  "ja": "2026-12-29T10:30:00Z"
  },
  "items": [
-  {
-   "title": "メガバンクや決済アプリでOS・アプリ更新の呼びかけ相次ぐ、iOS 18未満終了やAndroid旧版の停止も",
-   "url": "https://k-tai.watch.impress.co.jp/docs/news/2166936.html",
-   "source": "Impress Watch",
-   "lang": "ja",
-   "topic": "カード・決済",
-   "companies": [],
-   "seen": "2026-12-22T10:45:00Z",
-   "others": []
-  },
-  {
-   "title": "三菱UFJとみずほ銀行、古いiOSのスマホ取引制限 不正リスクに対応",
-   "url": "https://www.nikkei.com/article/DGXZQOUB2270V0S6A221C2000000/",
-   "source": "日本経済新聞",
-   "lang": "ja",
-   "topic": "製品・企業",
-   "companies": [
-    "8306",
-    "8411"
-   ],
-   "seen": "2026-12-22T10:45:00Z",
-   "others": []
-  },
   {
    "title": "iPhoneの遠隔操作で不正送金の恐れ ゆうちょ銀とPayPay銀も「最新iOS」への更新呼びかけ",
    "url": "https://japan.cnet.com/article/35256801/",
@@ -973,7 +950,10 @@
    "topic": "金利・中央銀行",
    "companies": [],
    "seen": "2026-12-29T07:15:00Z",
-   "others": []
+   "others": [
+    "中日新聞",
+    "shikoku-np.co.jp"
+   ]
   },
   {
    "title": "トランプ大統領、ＦＲＢ非難激化",
@@ -984,7 +964,27 @@
    "companies": [],
    "seen": "2026-12-29T07:30:00Z",
    "others": []
+  },
+  {
+   "title": "外為17時 円相場、横ばい圏 162円台後半 実需の売りや米利上げ観測は重荷",
+   "url": "https://www.nikkei.com/article/DGXZQOFL291RN0Z21C26A2000000/",
+   "source": "日本経済新聞",
+   "lang": "ja",
+   "topic": "金利・中央銀行",
+   "companies": [],
+   "seen": "2026-12-29T10:00:00Z",
+   "others": []
+  },
+  {
+   "title": "Treasury yields rise as investors await Fed Minutes",
+   "url": "https://www.cnbc.com/2026/12/29/treasury-yields-holiday-week.html",
+   "source": "CNBC",
+   "lang": "en",
+   "topic": "金利・中央銀行",
+   "companies": [],
+   "seen": "2026-12-29T10:45:00Z",
+   "others": []
   }
  ],
- "generated_at": "2026-12-29T09:05:17Z"
+ "generated_at": "2026-12-29T10:48:17Z"
 }

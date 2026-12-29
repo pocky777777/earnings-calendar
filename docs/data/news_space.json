@@ -1,19 +1,9 @@
 {
  "cursor": {
-  "en": "2026-12-29T09:00:00Z",
-  "ja": "2026-12-29T08:45:00Z"
+  "en": "2026-12-29T10:45:00Z",
+  "ja": "2026-12-29T10:30:00Z"
  },
  "items": [
-  {
-   "title": "Japan to launch satellite to monitor Chinese, Russian 'killer satellites'",
-   "url": "https://asia.nikkei.com/politics/defense/japan-to-launch-satellite-to-monitor-chinese-russian-killer-satellites",
-   "source": "Nikkei Asia",
-   "lang": "en",
-   "topic": "ロケット・打ち上げ",
-   "companies": [],
-   "seen": "2026-12-22T10:45:00Z",
-   "others": []
-  },
   {
    "title": "9年度予算案、150兆円超で最終調整…概算要求を大幅超過 防衛費や成長戦略が押し上げ",
    "url": "https://www.sankei.com/article/20261222-SVSFA6VUCFL5HBDFXWPHBYZZ2M/",
@@ -1147,7 +1137,60 @@
    "companies": [],
    "seen": "2026-12-29T07:00:00Z",
    "others": []
+  },
+  {
+   "title": "経済プラス：スペースX、アンソロピック…米巨大IPOで存在増す日本投資家",
+   "url": "https://mainichi.jp/articles/20261229/k00/00m/020/055000c",
+   "source": "毎日新聞",
+   "lang": "ja",
+   "topic": "製品・企業",
+   "companies": [
+    "ANT",
+    "SPCX"
+   ],
+   "seen": "2026-12-29T09:15:00Z",
+   "others": []
+  },
+  {
+   "title": "防衛費財源の所得増税１月開始 納付額は当面変わらず",
+   "url": "https://www.minyu-net.com/newspack/detail/2026122901000713",
+   "source": "福島民友新聞",
+   "lang": "ja",
+   "topic": "防衛費・政策",
+   "companies": [],
+   "seen": "2026-12-29T09:15:00Z",
+   "others": [
+    "toonippo.co.jp",
+    "山形新聞",
+    "北國新聞",
+    "秋田魁新報",
+    "南日本新聞",
+    "shikoku-np.co.jp"
+   ]
+  },
+  {
+   "title": "Rapidtek moves into core satellite systems with multibeam communications payload development",
+   "url": "https://www.digitimes.com/news/a20261229PD230/rapidtek-satellites--leo-communications-commercial-taiwan.html",
+   "source": "DIGITIMES",
+   "lang": "en",
+   "topic": "衛星・月・宇宙開発",
+   "companies": [],
+   "seen": "2026-12-29T10:15:00Z",
+   "others": []
+  },
+  {
+   "title": "Elon Musk Pushes Back On $250B \"Red Carpet\" Rumors, Says SpaceX Pays Standard NVIDIA Rates Even While Co-Developing 'Starmind' Versions Of Vera Rubin Hardware",
+   "url": "https://wccftech.com/elon-musk-spacex-nvidia-standard-rates-starmind-vera-rubin/",
+   "source": "Wccftech",
+   "lang": "en",
+   "topic": "製品・企業",
+   "companies": [
+    "NVDA",
+    "SPCX"
+   ],
+   "seen": "2026-12-29T10:45:00Z",
+   "others": []
   }
  ],
- "generated_at": "2026-12-29T09:05:10Z"
+ "generated_at": "2026-12-29T10:47:59Z"
 }
