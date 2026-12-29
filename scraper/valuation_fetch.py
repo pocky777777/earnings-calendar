@@ -50,6 +50,14 @@ def estimate(df) -> dict:
     return {str(i): {k: num(v) for k, v in row.items() if num(v) is not None} for i, row in df.iterrows()}
 
 
+def reported(t) -> dict:
+    """発表日ごとの、アナリストの予想と同じ数え方の1株利益（米国の会社は、決算書の1株利益と数え方が違う）。"""
+    df = t.get_earnings_dates(limit=28)
+    if df is None or df.empty:
+        return {}
+    return {d.date().isoformat(): num(v) for d, v in df["Reported EPS"].items() if num(v) is not None}
+
+
 def one(symbol: str) -> dict:
     import yfinance as yf
     t = yf.Ticker(symbol)
@@ -59,7 +67,7 @@ def one(symbol: str) -> dict:
     out["px"] = [[d.date().isoformat(), num(v)] for d, v in h["Close"].items() if num(v)]
     out["splits"] = {d.date().isoformat(): num(v) for d, v in h["Stock Splits"].items() if num(v)}
     for key, get in (("eps", lambda: estimate(t.earnings_estimate)), ("rev", lambda: estimate(t.revenue_estimate)),
-                     ("year", lambda: table(t.income_stmt)), ("quarter", lambda: table(t.quarterly_income_stmt))):
+                     ("said", lambda: reported(t)), ("year", lambda: table(t.income_stmt)), ("quarter", lambda: table(t.quarterly_income_stmt))):
         try:
             out[key] = get()
         except Exception as e:   # 予想がない会社では失敗することがある
