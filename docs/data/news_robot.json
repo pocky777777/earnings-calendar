@@ -1,22 +1,9 @@
 {
  "cursor": {
-  "en": "2026-12-29T11:00:00Z",
-  "ja": "2026-12-29T10:45:00Z"
+  "en": "2026-12-29T12:45:00Z",
+  "ja": "2026-12-29T12:30:00Z"
  },
  "items": [
-  {
-   "title": "川崎重工と鴻海、フィジカルAIで合弁設立へ 工場や病院に導入",
-   "url": "https://www.nikkei.com/article/DGXZQOGM229000S6A221C2000000/",
-   "source": "日本経済新聞",
-   "lang": "ja",
-   "topic": "工場・物流",
-   "companies": [
-    "2317.TW",
-    "7012"
-   ],
-   "seen": "2026-12-22T11:00:00Z",
-   "others": []
-  },
   {
    "title": "Hon Hai, Kawasaki to establish AI robotics venture in Taiwan",
    "url": "https://focustaiwan.tw/sci-tech/202612220021",
@@ -261,7 +248,17 @@
     "shikoku-np.co.jp",
     "秋田魁新報"
    ]
+  },
+  {
+   "title": "CES 2027 To Showcase Physical AI, From Robotaxis To AI Wearables",
+   "url": "https://www.investors.com/news/technology/ces-2027-physical-ai-robotaxis-ai-wearables/",
+   "source": "Investor's Business Daily",
+   "lang": "en",
+   "topic": "製品・企業",
+   "companies": [],
+   "seen": "2026-12-29T12:45:00Z",
+   "others": []
   }
  ],
- "generated_at": "2026-12-29T10:50:19Z"
+ "generated_at": "2026-12-29T12:48:51Z"
 }

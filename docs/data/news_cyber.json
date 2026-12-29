@@ -1,63 +1,9 @@
 {
  "cursor": {
-  "en": "2026-12-29T11:00:00Z",
-  "ja": "2026-12-29T10:45:00Z"
+  "en": "2026-12-29T12:45:00Z",
+  "ja": "2026-12-29T12:30:00Z"
  },
  "items": [
-  {
-   "title": "『NHK ONE』不正アクセスを確認 パスワードが不正に再設定…1871件の個人情報が漏えい",
-   "url": "https://www.the-miyanichi.co.jp/oricon/1364600.html",
-   "source": "the-miyanichi.co.jp",
-   "lang": "ja",
-   "topic": "攻撃・被害",
-   "companies": [],
-   "seen": "2026-12-22T11:15:00Z",
-   "others": [
-    "南日本新聞",
-    "千葉日報",
-    "agara.co.jp"
-   ]
-  },
-  {
-   "title": "読む政治：能動的サイバー防御「国内通信」監視へ、急ピッチで進んだ議論",
-   "url": "https://mainichi.jp/articles/20261222/k00/00m/010/323000c",
-   "source": "毎日新聞",
-   "lang": "ja",
-   "topic": "国の対策・政策",
-   "companies": [],
-   "seen": "2026-12-22T11:30:00Z",
-   "others": []
-  },
-  {
-   "title": "Eurostar confirms pre-Christmas data breach, admits some passenger data stolen",
-   "url": "https://www.techradar.com/pro/security/eurostar-confirms-pre-christmas-data-breach-admits-some-passenger-data-stolen",
-   "source": "TechRadar",
-   "lang": "en",
-   "topic": "攻撃・被害",
-   "companies": [],
-   "seen": "2026-12-22T11:45:00Z",
-   "others": []
-  },
-  {
-   "title": "French global investment firm Ardian suffers cyberattack, Korean individuals may be affected",
-   "url": "https://www.koreaherald.com/article/10977698",
-   "source": "The Korea Herald",
-   "lang": "en",
-   "topic": "攻撃・被害",
-   "companies": [],
-   "seen": "2026-12-22T11:45:00Z",
-   "others": []
-  },
-  {
-   "title": "Hyundai Card vice chairman apologizes for data breach, vows security overhaul",
-   "url": "https://www.koreaherald.com/article/10977707",
-   "source": "The Korea Herald",
-   "lang": "en",
-   "topic": "攻撃・被害",
-   "companies": [],
-   "seen": "2026-12-22T12:15:00Z",
-   "others": []
-  },
   {
    "title": "「NHK ONE」へ不正アクセス、1871件の個人情報漏洩 メールアドレスや電話番号",
    "url": "https://www.sankei.com/article/20261222-IS3WFJMCV5NDFKY3GFURBNSO6A/",
@@ -2330,7 +2276,19 @@
    "companies": [],
    "seen": "2026-12-29T10:30:00Z",
    "others": []
+  },
+  {
+   "title": "東京電力パワーグリッド、電気の新増設のWeb受付を停止 不正アクセスの疑い",
+   "url": "https://japan.cnet.com/article/35257127/",
+   "source": "CNET Japan",
+   "lang": "ja",
+   "topic": "攻撃・被害",
+   "companies": [
+    "9501"
+   ],
+   "seen": "2026-12-29T12:30:00Z",
+   "others": []
   }
  ],
- "generated_at": "2026-12-29T10:50:23Z"
+ "generated_at": "2026-12-29T12:49:05Z"
 }

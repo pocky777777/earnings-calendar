@@ -1,29 +1,9 @@
 {
  "cursor": {
-  "en": "2026-12-29T11:00:00Z",
-  "ja": "2026-12-29T10:45:00Z"
+  "en": "2026-12-29T12:45:00Z",
+  "ja": "2026-12-29T12:30:00Z"
  },
  "items": [
-  {
-   "title": "9年度予算案、150兆円超で最終調整…概算要求を大幅超過 防衛費や成長戦略が押し上げ",
-   "url": "https://www.sankei.com/article/20261222-SVSFA6VUCFL5HBDFXWPHBYZZ2M/",
-   "source": "産経新聞",
-   "lang": "ja",
-   "topic": "防衛費・政策",
-   "companies": [],
-   "seen": "2026-12-22T12:30:00Z",
-   "others": []
-  },
-  {
-   "title": "２月に宇宙監視衛星打ち上げ 防衛省、Ｈ３ロケットで",
-   "url": "https://www.chunichi.co.jp:443/article/1356835",
-   "source": "中日新聞",
-   "lang": "ja",
-   "topic": "ロケット・打ち上げ",
-   "companies": [],
-   "seen": "2026-12-22T12:45:00Z",
-   "others": []
-  },
   {
    "title": "SpaceX aims to cap Starship flight with unprecedented rocket recovery",
    "url": "https://www.channelnewsasia.com/world/spacex-aims-cap-starship-flight-unprecedented-rocket-recovery-6731921",
@@ -1165,7 +1145,8 @@
     "北國新聞",
     "秋田魁新報",
     "南日本新聞",
-    "shikoku-np.co.jp"
+    "shikoku-np.co.jp",
+    "中日新聞"
    ]
   },
   {
@@ -1202,7 +1183,17 @@
    ],
    "seen": "2026-12-29T10:45:00Z",
    "others": []
+  },
+  {
+   "title": "Presidential New Year's ceremony to showcase defense industry talent",
+   "url": "https://www.taipeitimes.com/News/taiwan/archives/2026/12/29/2003870293",
+   "source": "Taipei Times",
+   "lang": "en",
+   "topic": "製品・企業",
+   "companies": [],
+   "seen": "2026-12-29T11:30:00Z",
+   "others": []
   }
  ],
- "generated_at": "2026-12-29T10:50:22Z"
+ "generated_at": "2026-12-29T12:49:01Z"
 }

@@ -1,160 +1,9 @@
 {
  "cursor": {
-  "en": "2026-12-29T11:00:00Z",
-  "ja": "2026-12-29T10:45:00Z"
+  "en": "2026-12-29T12:45:00Z",
+  "ja": "2026-12-29T12:30:00Z"
  },
  "items": [
-  {
-   "title": "BBIX、地域分散クラウド「OCF」の拠点に「ケーブルメディアワイワイ・旭化成ネットワークス 延岡データセンター」を追加",
-   "url": "https://cloud.watch.impress.co.jp/docs/news/2166820.html",
-   "source": "Impress Watch",
-   "lang": "ja",
-   "topic": "データセンター・電力",
-   "companies": [],
-   "seen": "2026-12-22T11:00:00Z",
-   "others": []
-  },
-  {
-   "title": "経済プラス：日蘭を「狙い撃ち」に 米国の半導体輸出規制強化、「着火剤」は",
-   "url": "https://mainichi.jp/articles/20261222/k00/00m/020/302000c",
-   "source": "毎日新聞",
-   "lang": "ja",
-   "topic": "規制・政策",
-   "companies": [],
-   "seen": "2026-12-22T11:30:00Z",
-   "others": []
-  },
-  {
-   "title": "AI export curbs hit global chip stocks, spark diplomatic pushback",
-   "url": "https://www.cnbc.com/2026/12/22/briefing-room-chip-stocks-export-curbs.html",
-   "source": "CNBC",
-   "lang": "en",
-   "topic": "規制・政策",
-   "companies": [],
-   "seen": "2026-12-22T12:00:00Z",
-   "others": []
-  },
-  {
-   "title": "Congress unanimously passes three-bill China AI chip crackdown — package targets ASML chipmaking tools, adds smuggling safeguards, and curbs Trump's license power",
-   "url": "https://www.tomshardware.com/tech-industry/artificial-intelligence/congress-unanimously-passes-three-bill-china-ai-chip-crackdown-package-targets-asml-chipmaking-tools-adds-smuggling-safeguards-and-curbs-trumps-license-power",
-   "source": "Tom's Hardware",
-   "lang": "en",
-   "topic": "規制・政策",
-   "companies": [
-    "ASML"
-   ],
-   "seen": "2026-12-22T12:00:00Z",
-   "others": []
-  },
-  {
-   "title": "Trump administration 'places profits over national interests', says Democrat after House votes to limit AI chip exports – US politics live",
-   "url": "https://www.theguardian.com/us-news/live/2026/dec/22/ai-chip-export-controls-china-trump-eisenkot-meeting-israel-red-cross-latest-news-updates",
-   "source": "The Guardian",
-   "lang": "en",
-   "topic": "規制・政策",
-   "companies": [],
-   "seen": "2026-12-22T12:15:00Z",
-   "others": []
-  },
-  {
-   "title": "Taiex ends down as U.S. House passes chip export control bill",
-   "url": "https://focustaiwan.tw:443/business/202612220015",
-   "source": "Focus Taiwan",
-   "lang": "en",
-   "topic": "規制・政策",
-   "companies": [],
-   "seen": "2026-12-22T12:15:00Z",
-   "others": []
-  },
-  {
-   "title": "US Congress passes chip export control bill; Taiwan says foundries will comply",
-   "url": "https://www.digitimes.com/news/a20261222PD235/moea-taiwan-chips-design-ai-chip.html",
-   "source": "DIGITIMES",
-   "lang": "en",
-   "topic": "規制・政策",
-   "companies": [],
-   "seen": "2026-12-22T12:30:00Z",
-   "others": []
-  },
-  {
-   "title": "DIGITIMES Insight: Nvidia high-end cloud GPU forecast down by 500,000 units under BIS rules, financing strain",
-   "url": "https://www.digitimes.com/news/a20261218PD217/digitimes-nvidia-gpu-forecast-high-end.html",
-   "source": "DIGITIMES",
-   "lang": "en",
-   "topic": "製品・企業",
-   "companies": [
-    "NVDA"
-   ],
-   "seen": "2026-12-22T12:30:00Z",
-   "others": []
-  },
-  {
-   "title": "ASML to continue expansion plans despite new US Bill on China sales",
-   "url": "https://www.businesstimes.com.sg/international/asml-continue-expansion-plans-despite-new-us-bill-china-sales",
-   "source": "The Business Times",
-   "lang": "en",
-   "topic": "規制・政策",
-   "companies": [
-    "ASML"
-   ],
-   "seen": "2026-12-22T12:30:00Z",
-   "others": []
-  },
-  {
-   "title": "Samsung, SK Hynix face US export license deadline for China fabs",
-   "url": "https://www.digitimes.com/news/a20261222VL226/sk-hynix-samsung-nand-equipment-plant.html",
-   "source": "DIGITIMES",
-   "lang": "en",
-   "topic": "メモリ",
-   "companies": [
-    "SKHY",
-    "005930.KS"
-   ],
-   "seen": "2026-12-22T12:30:00Z",
-   "others": []
-  },
-  {
-   "title": "EU and the Netherlands push back on new US chip restrictions in latest trade dispute",
-   "url": "https://www.businesstimes.com.sg/international/eu-and-netherlands-push-back-new-us-chip-restrictions-latest-trade-dispute",
-   "source": "The Business Times",
-   "lang": "en",
-   "topic": "規制・政策",
-   "companies": [],
-   "seen": "2026-12-22T12:30:00Z",
-   "others": []
-  },
-  {
-   "title": "Samsung announces the chip that'll power some Galaxy S27 phones.",
-   "url": "https://www.theverge.com/gadgets/1060814/samsung-announces-the-chip-thatll-power-some-galaxy-s27-phones",
-   "source": "The Verge",
-   "lang": "en",
-   "topic": "製品・企業",
-   "companies": [
-    "005930.KS"
-   ],
-   "seen": "2026-12-22T12:45:00Z",
-   "others": []
-  },
-  {
-   "title": "米半導体輸出規制を批判 「不必要で賢明ではない」―オランダ首相：時事ドットコム",
-   "url": "https://www.jiji.com/jc/article?k=2026122201116&g=int",
-   "source": "時事通信",
-   "lang": "ja",
-   "topic": "規制・政策",
-   "companies": [],
-   "seen": "2026-12-22T12:45:00Z",
-   "others": []
-  },
-  {
-   "title": "経済プラス：インパクト大の米国半導体輸出規制、日欧メーカーへの影響は？",
-   "url": "https://mainichi.jp/articles/20261222/k00/00m/020/370000c",
-   "source": "毎日新聞",
-   "lang": "ja",
-   "topic": "規制・政策",
-   "companies": [],
-   "seen": "2026-12-22T12:45:00Z",
-   "others": []
-  },
   {
    "title": "Stocks making the biggest moves premarket Tuesday: Nvidia, AMD, Qualcomm, FMC, Amrize",
    "url": "https://www.cnbc.com/2026/12/22/stocks-making-the-biggest-moves-premarket-tuesday-nvidia-amd-qualcomm-fmc-amrize.html",
@@ -4239,7 +4088,17 @@
    ],
    "seen": "2026-12-29T10:45:00Z",
    "others": []
+  },
+  {
+   "title": "China's Moore Threads unveil new chips for AI model training",
+   "url": "https://asia.nikkei.com/business/china-tech/china-s-moore-threads-unveil-new-chips-for-ai-model-training",
+   "source": "Nikkei Asia",
+   "lang": "en",
+   "topic": "製品・企業",
+   "companies": [],
+   "seen": "2026-12-29T12:15:00Z",
+   "others": []
   }
  ],
- "generated_at": "2026-12-29T10:50:13Z"
+ "generated_at": "2026-12-29T12:48:34Z"
 }

@@ -1,7 +1,7 @@
 {
  "cursor": {
-  "en": "2026-12-29T11:00:00Z",
-  "ja": "2026-12-29T10:45:00Z"
+  "en": "2026-12-29T12:45:00Z",
+  "ja": "2026-12-29T12:30:00Z"
  },
  "items": [
   {
@@ -910,7 +910,34 @@
    ],
    "seen": "2026-12-29T11:00:00Z",
    "others": []
+  },
+  {
+   "title": "Microsoft Teams boosts security by letting admins block custom file extensions",
+   "url": "https://www.techradar.com/pro/microsoft-teams-boosts-security-by-letting-admins-block-custom-file-extensions",
+   "source": "TechRadar",
+   "lang": "en",
+   "topic": "製品・企業",
+   "companies": [
+    "MSFT"
+   ],
+   "seen": "2026-12-29T11:30:00Z",
+   "others": []
+  },
+  {
+   "title": "2027 stock picks: Amazon, Meta, Navan and Shopify",
+   "url": "https://www.cnbc.com/2026/12/29/2027-stock-picks-amazon-meta-navan-and-shopify.html",
+   "source": "CNBC",
+   "lang": "en",
+   "topic": "株価・決算",
+   "companies": [
+    "SHOP",
+    "NAVN",
+    "META",
+    "AMZN"
+   ],
+   "seen": "2026-12-29T12:45:00Z",
+   "others": []
   }
  ],
- "generated_at": "2026-12-29T10:50:31Z"
+ "generated_at": "2026-12-29T12:49:31Z"
 }
