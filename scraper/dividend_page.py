@@ -53,7 +53,7 @@ class Row:
         price = self.s.get("price")
         self.rate = self.annual / price if self.annual and price else None
         self.total = None   # 配当＋優待
-        if gift and gift.get("value") and self.rate:
+        if gift and gift.get("value") and self.rate and not dv.split_since(self.s, gift.get("checked", "9999")):
             n = gift["shares"]
             self.total = (self.annual * n + gift["value"]) / (price * n)
         # 会社の今期の予想を、終わった年度の実績と比べる（株式分割は調整ずみ）

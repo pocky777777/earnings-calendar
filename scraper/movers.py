@@ -23,6 +23,7 @@ from datetime import date, datetime, timedelta, timezone
 from statistics import median
 
 from scraper.results import CONFIG, ROOT, quote_symbol, settled
+from scraper.splits import adjust
 
 OUT = ROOT / "docs" / "data" / "movers.json"
 
@@ -137,6 +138,13 @@ def run(config: dict, bars: dict[str, Bars], now: datetime) -> dict | None:
     }
 
 
+def after_split(rows: Bars) -> Bars:
+    """Yahoo の過去の株価に株式分割がまだ反映されていない日本の会社を、分割後の株価にそろえる。売買代金は変わらない。"""
+    px = [(d.isoformat(), v) for d, (v, _) in sorted(rows.items())]
+    fixed, _, new = adjust(px, {}, {}, px[0][0])
+    return {date.fromisoformat(d): (v, rows[date.fromisoformat(d)][1]) for d, v in fixed} if new else rows
+
+
 def fetch_bars(symbols: list[str], period: str = "3mo", adjust: bool = True) -> dict[str, Bars]:
     import yfinance as yf
     out: dict[str, Bars] = {}
@@ -149,7 +157,7 @@ def fetch_bars(symbols: list[str], period: str = "3mo", adjust: bool = True) -> 
             rows = {ts.date(): (float(c), float(c) * float(v)) for ts, c, v in zip(df.index, df[s]["Close"], df[s]["Volume"])
                     if not math.isnan(c) and not math.isnan(v)}
             if rows:
-                out[s] = rows
+                out[s] = after_split(rows) if suffix_of(s) in (".T", ".F") else rows
     return out
 
 

@@ -25,6 +25,7 @@ from datetime import date, datetime, timedelta, timezone
 from pathlib import Path
 from statistics import median
 
+from scraper.splits import SAME, adjust, drop_spikes, factor
 from scraper.update import business_day_on_or_before
 
 ROOT = Path(__file__).resolve().parent.parent
@@ -34,6 +35,7 @@ AUTO = ROOT / "docs" / "data" / "dividends_auto.json"   # 短信から機械で�
 YUTAI = ROOT / "docs" / "data" / "yutai.json"           # 株主優待。会社の発表を見て手で書く
 WARN = ROOT / "docs" / "data" / "dividend_warn.json"    # 株価が下がった理由を確かめた会社。手で書く
 TZ = "Asia/Tokyo"
+SPLIT_DAYS = 400    # 株式分割の記録を残す日数。この間に確かめた額は、分割後の1株に自動で直す
 
 SIDE = 5            # 「前後の値動き」で見る、権利落ち日の前と後の営業日の数
 TIMES = 8           # 何回前までの権利落ち日を見るか
@@ -145,7 +147,7 @@ def fix_split(div: dict[str, float], split: dict[str, float]) -> dict[str, float
     out = dict(div)
     for d, n in split.items():
         old = [v for k, v in div.items() if k < d][-3:]
-        if n >= 3 and d in out and old and out[d] > max(old) * n * 0.6:
+        if n >= 2 and d in out and old and out[d] > max(old) * max(n * 0.6, 1.5):
             out[d] = round(out[d] / n, 4)
     return out
 
@@ -243,9 +245,24 @@ def close(a: float, b: float) -> bool:
     return abs(a - b) <= max(0.02, b * 0.01)
 
 
+def per_share(x: dict, day: str, s: dict) -> dict:
+    """day に確かめた配当の額を、いまの株価と同じ「分割後の1株」にそろえる。day より後に権利が落ちた分割の分だけ割る。"""
+    n = factor(s.get("splits", []), day)
+    if n == 1:
+        return x
+    cut = lambda v: v if v is None else round(v / n, 2)
+    return {**x, **{k: cut(x[k]) for k in ("mid", "last", "total", "before", "year") if k in x},
+            **({"pay": {k: cut(v) for k, v in x["pay"].items()}} if x.get("pay") else {}), "per": n}
+
+
+def mixed(a: dict) -> bool:
+    """分割前の短信で、中間は分割前、期末だけ分割後の額になっていそうか。"""
+    return bool(a.get("per", 1) > 1 and a["mid"] and a["last"] is not None and a["last"] < a["mid"] * 0.7)
+
+
 def usable(a: dict, s: dict) -> bool:
     before = dict((y, v) for y, v in s.get("years", [])).get(a["fy"] - 1, 0)
-    return (a["total"] > 0 and (date.fromisoformat(s["price_day"]) - date.fromisoformat(a["day"])).days <= AUTO_DAYS
+    return (a["total"] > 0 and not mixed(a) and (date.fromisoformat(s["price_day"]) - date.fromisoformat(a["day"])).days <= AUTO_DAYS
             and (close(before, a["before"]) or bool(a["mid"]) and close(s.get("paid", 0), a["mid"]))
             and a["total"] <= max(before, 1) * SPECIAL)
 
@@ -256,10 +273,12 @@ def merge(hand: dict, auto: dict, stats: dict, hold: list[str] | tuple = (), nop
     短信の分は、書いてある前の年度の配当か、もう権利が落ちた中間配当が、Yahoo Finance の額と合ったときだけ使う
     （前の年度の額は、株式分割があると合わないことがある）。古い短信と、特別配当などで前の年度から大きく増えた分は使わない。
     hold は、直近1年の実績だと利回りが高く出すぎる会社（中間配当を始めた年など）。会社の予想を確かめるまで「確認中」と出す。
+    額は、確かめた日のあとに株式分割があれば、分割後の1株にそろえる（per_share）。
     書いていなくても、実績の利回りが PROOF 以上なら同じ扱いにする。noplan は、会社が配当の予想を出していないと確かめた会社。"""
     out = {}
     for cid, s in stats.items():
         x, a = hand.get(cid), auto.get(cid)
+        x, a = x and per_share(x, x["checked"], s), a and per_share(a, a["day"], s)
         if a and not usable(a, s):
             a = None
         if a and (not x or a["day"] > x["checked"]):
@@ -327,9 +346,16 @@ def stale(x: dict, events: list[dict]) -> bool:
     return bool(x.get("checked")) and any(e["status"] == "done" and e["date"] > x["checked"] for e in events)
 
 
-def fetch(companies: dict, today: date) -> dict:
+def keep_splits(split: dict[str, float], was: list) -> dict[str, float]:
+    """前の回に見つけた分割のうち、Yahoo の記録にないものを残す（株価だけ直って、分割の記録が載らないことがあるため）。"""
+    return {**{d: n for d, n in was if not any(abs((date.fromisoformat(d) - date.fromisoformat(k)).days) <= SAME for k in split)}, **split}
+
+
+def fetch(companies: dict, today: date, now: datetime | None = None) -> dict:
     """日本の会社の株価と過去の配当を、まとめて取って計算する。"""
     import yfinance as yf
+    from scraper.results import settled
+    now = now or datetime.now(timezone.utc)
     hand, auto = load(), load_plain(AUTO)
     old = load_plain(STATS).get("companies", {})
     jp = {i: c.get("quote") or f"{i}.T" for i, c in companies.items() if c["market"] == "JP"}
@@ -348,10 +374,18 @@ def fetch(companies: dict, today: date) -> dict:
                 h = d[jp[cid]]
                 px = [(str(a.date()), round(float(v), 2)) for a, v in h["Close"].dropna().items() if str(a.date()) >= since]
                 div = {str(a.date()): round(float(v), 4) for a, v in h["Dividends"].dropna().items() if v > 0}
-                div = fix_split(div, {str(a.date()): float(v) for a, v in h["Stock Splits"].dropna().items() if v > 0})
+                split = {str(a.date()): float(v) for a, v in h["Stock Splits"].dropna().items() if v > 0}
+                recent = (today - timedelta(days=SPLIT_DAYS)).isoformat()
+                px, div, split = adjust(drop_spikes(px), div, split, recent)
+                div = fix_split(div, split)
+                # 取引時間中の値は終値ではないので使わない（分割は、その日の値も見て先に直してある）
+                px = [(d, round(v, 2)) for d, v in px if settled(date.fromisoformat(d), jp[cid], now)]
                 if len(px) < 30 or (today - date.fromisoformat(px[-1][0])).days > 12:
                     raise ValueError("株価が古いか、足りません")
                 out[cid] = company_stats(cid, px, div, hand, auto, today)
+                split = keep_splits(split, old.get(cid, {}).get("splits", []))
+                if out[cid] and (late := sorted([d, n] for d, n in split.items() if d >= recent)):
+                    out[cid]["splits"] = late
             except Exception:   # 1社の失敗で全体を止めない。前回の結果を残す
                 failed.append(cid)
                 if cid in old:
@@ -392,6 +426,11 @@ def gifts_due(yutai: dict, items: dict, today: date, pages: dict | None = None) 
     return sorted(out)
 
 
+def split_since(s: dict | None, day: str) -> bool:
+    """day のあとに株式分割の権利が落ちたか。優待の株数は会社ごとに直し方が違うので、確かめ直すまで優待込みの利回りを出さない。"""
+    return factor((s or {}).get("splits", []), day) != 1
+
+
 def load_hold(path: Path = SRC) -> tuple[list[str], list[str]]:
     d = load_plain(path)
     return d.get("hold", []), d.get("noplan", [])
@@ -417,6 +456,9 @@ def main(argv: list[str]) -> int:
             if stale(x, [e for e in events if e["company"] == cid]):
                 print(f"{cid} {conf[cid]['name']}  確かめた日 {x['checked']}  {x['source']}")
         stats = load_plain(STATS).get("companies", {})
+        for cid, g in load(YUTAI).items():
+            if split_since(stats.get(cid), g["checked"]):
+                print(f"{cid} {conf[cid]['name']}  確かめたあとに株式分割。優待の株数が分割後の数か確かめて、checked を直す  {g['source']}")
         for cid, x in merge(items, auto, stats, *load_hold()).items():
             if x.get("hold"):
                 print(f"{cid} {conf[cid]['name']}  会社の予想が未確認（確かめたら companies に書き、hold にあれば外す。予想を出していない会社は noplan に書く）")

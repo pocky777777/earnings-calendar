@@ -24,6 +24,8 @@ from datetime import date, datetime, time as dtime, timedelta, timezone
 from pathlib import Path
 from zoneinfo import ZoneInfo
 
+from scraper.splits import adjust
+
 ROOT = Path(__file__).resolve().parent.parent
 CONFIG = ROOT / "companies.json"
 DATA = ROOT / "docs" / "data" / "earnings.json"
@@ -150,7 +152,10 @@ def fetch_closes(symbol: str) -> dict[date, float]:
     df = yf.Ticker(symbol).history(period="3y", interval="1d", auto_adjust=True)
     if df is None or df.empty:
         return {}
-    return {ts.date(): float(v) for ts, v in df["Close"].dropna().items()}
+    px = [(str(ts.date()), float(v)) for ts, v in df["Close"].dropna().items()]
+    if symbol.endswith((".T", ".F")) and px:   # 株式分割がまだ反映されていない過去の株価をそろえる
+        px = adjust(px, {}, {}, (date.today() - timedelta(days=400)).isoformat())[0]
+    return {date.fromisoformat(d): v for d, v in px}
 
 
 def fetch_eps(symbol: str) -> list[dict] | None:
