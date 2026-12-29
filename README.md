@@ -128,7 +128,7 @@ GitHub Actions（毎晩 21:17 JST）
 
 ### ホーム画面への追加（docs/manifest.webmanifest）
 
-スマホのホーム画面に追加すると、名前「ひとくち決算」とアイコン（`docs/img/icon-*.png`）で並び、アプリのように開きます。
+スマホのホーム画面に追加すると、名前「ひとくち決算」とアイコン（`docs/img/icon-*.png`）で並び、アプリのように開きます。アイコンと、検索結果やタブに出る `docs/favicon.png` は、YouTube・Xと同じオレンジ地の決算書です（ページの中の絵は紺の地のまま）。Googleが覚え直せるように、`favicon.png` の名前と場所は変えません。
 
 - **数え方**: `docs/analytics.js` が GA4 に2つのイベントを送ります。`home_screen_open`（アイコンから開いた。30分空いたら次の1回）と `home_screen_install`（追加した瞬間。AndroidのChromeなどだけで、iPhoneでは取れない）。`start_url` の `?from=home` はその印なので外しません。
 - **案内**: 手順はマイ銘柄のページ（`my.html#home`）だけに書き、全ページの「もっと見る」からつなぎます。AndroidのChromeでは、押すと追加の画面が出るボタンも出します（iPhoneはサイトから出せない）。アイコンから開いた人には出しません。
