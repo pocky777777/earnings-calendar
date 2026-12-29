@@ -1453,7 +1453,7 @@
     box.replaceChildren(
       el("div", { class: "section-head" },
         el("h2", { id: "ms-title" }, `この${CAL_WEEKS}週間の${MS_WORDS.month}`),
-        el("a", { href: `${INDUSTRY}-pipeline.html` }, "すべての予定を見る")),
+        document.body.hasAttribute("data-milestones") ? el("a", { href: `${INDUSTRY}-pipeline.html` }, "すべての予定を見る") : ""),
       ...(list.length ? [
         dated.length ? [el("h3", {}, "日付が出ているもの"), el("ul", { class: "ev-list" }, dated.map((m) => milestoneLine(m, { withDay: true })))] : [],
         rough.length ? [el("h3", {}, "時期だけ出ているもの（カレンダーの日付には入りません）"), el("ul", { class: "ev-list" }, rough.map((m) => milestoneLine(m)))] : [],

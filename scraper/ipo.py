@@ -1,12 +1,11 @@
 """上場予定カレンダー（ipo.json から、一覧と会社ごとのページを作る）。
 
 「決定」と「報道」を混ぜないため、会社ごとに STATUS の4つの印のどれかを必ず付ける。
-使い方: python -m scraper.ipo 出力先フォルダ   # 試作。公開ページにはまだ入れていない
+毎日の更新で pages.py から作り直す。点検は python -m scraper.ipo（日付の間違いと、確かめ直す会社が出る）。
 """
 from __future__ import annotations
 
 import json
-import sys
 from datetime import date, datetime, timedelta
 from pathlib import Path
 
@@ -124,24 +123,22 @@ def list_page(data: dict, names: dict[str, str], today: date) -> tuple[str, str,
 
     days = chips_by_day(data, fixed, set(names))
     monday = today - timedelta(days=today.weekday())
-    start = min(d for d in days if d >= today)
-    start -= timedelta(days=start.weekday())
-    last = max(days)
-    end = last + timedelta(days=4 - last.weekday())
-    first = min(days) - timedelta(days=min(days).weekday())
-    past = sum(1 for d, xs in days.items() for x in xs if d < monday and x[2] == "main")
-    sources = "、".join(dict.fromkeys([link("https://www.jpx.co.jp/listing/stocks/new/index.html", "日本取引所グループ")] + [link(e["source"][1], e["source"][0]) for e in data["events"] if day(e["date"]) >= monday]))
+    ahead = [d for d in days if d >= today]
+    table = ""
+    if ahead:
+        start, last = max(monday, min(ahead) - timedelta(days=min(ahead).weekday())), max(ahead)
+        sources = "、".join(dict.fromkeys(link(u, n) for n, u in [c["source"] for c in fixed] + [e["source"] for e in data["events"] if day(e["date"]) >= today]))
+        table = f"""
+    <section aria-labelledby="ip-d"><h2 class="ip-h" id="ip-d">決まっている日程</h2>
+      <ul class="ip-key" aria-label="色の意味"><li><i class="ip-main"></i>上場する日</li><li><i></i>申し込みや価格の決定</li><li><i class="ip-lock"></i>売却制限の解除（上場前からの株主が売れるようになる日）</li></ul>
+      {calendar(days, start, last + timedelta(days=4 - last.weekday()), data["closed"], today)}
+      <p class="small muted">出典：{sources}</p></section>"""
     body = f"""    <h1>上場予定カレンダー</h1>
     <p class="lead">上場とは、会社の株をだれでも売り買いできるようにすること。次に上場する会社がわかります。</p>
     <div class="ip-filter" role="group" aria-label="国でしぼり込む"><button type="button" data-f="" aria-pressed="true">すべて</button><button type="button" data-f="jp" aria-pressed="false">日本</button><button type="button" data-f="world" aria-pressed="false">海外</button></div>
     <section aria-labelledby="ip-y"><h2 class="ip-h" id="ip-y">2027年の見通し</h2>
       <ul class="ip-key" aria-label="色の意味"><li><i class="ip-main"></i>日程が決まった会社</li><li><i class="ip-guess"></i>会社の発言や報道による目安</li></ul>
-      <div class="ip-year">{year}</div></section>
-    <section aria-labelledby="ip-d"><h2 class="ip-h" id="ip-d">決まっている日程</h2>
-      <ul class="ip-key" aria-label="色の意味"><li><i class="ip-main"></i>上場する日</li><li><i></i>申し込みや価格の決定</li><li><i class="ip-lock"></i>売却制限の解除（上場前からの株主が売れるようになる日）</li></ul>
-      {calendar(days, start, end, data["closed"], today)}
-      <details class="ip-before"><summary>12月に上場した日本の{past}社を見る</summary>{calendar(days, first, monday - timedelta(days=1), {}, today)}</details>
-      <p class="small muted">出典：{sources}</p></section>
+      <div class="ip-year">{year}</div></section>{table}
     <section aria-labelledby="ip-w"><h2 class="ip-h" id="ip-w">注目の会社の今の状況</h2>
       <ul class="ip-legend" aria-label="印の意味">{legend}</ul>{outlook}</section>
     <p class="small muted">{pg.jp_date(day(data["checked"]))}に確かめた内容です。日程は変わることがあります。投資の助言ではありません。</p>
@@ -166,12 +163,12 @@ def company_page(c: dict, data: dict, names: dict, inds: dict, events: dict, tod
     flow_html = "".join(f'<li class="ip-{k}">{pic("ipo_" + icon)}<div>{f"<em>{mark[k]}</em>" if mark[k] else ""}<b>{esc(t)}</b><span class="ip-what">{esc(what)}</span><span class="ip-when">{esc(w)}</span></div></li>' for k, icon, t, what, w in flow)
 
     pace = ""
-    if c.get("pace"):
+    if c.get("pace") and today < date(2027, 3, 1):   # 2月末に公開されなければ、目安が合わなくなるので出さない
         rows, ns = "", []
         for p in data["pace"]:
             a, b = day(p["open"]), day(p["listed"])
             ns.append((b - a).days)
-            rows += (f'<li><b class="ip-name">{esc(names[p["company"]])}</b><span>{pg.md(a)}</span><span class="ip-bar"><b>{ns[-1]}日</b></span><span>{pg.md(b)}</span>'
+            rows += (f'<li><b class="ip-name">{esc(names.get(p["company"], p["company"]))}</b><span>{pg.md(a)}</span><span class="ip-bar"><b>{ns[-1]}日</b></span><span>{pg.md(b)}</span>'
                      f'<span class="ip-up"><small>初日の株価</small>{esc(p["move"])}</span></li>')
         guess = date(2027, 2, 28) + timedelta(days=max(ns))
         rows += f'<li class="ip-maybe"><b class="ip-name">{esc(c["name"])}</b><span>2月末？</span><span class="ip-bar"><b>同じ速さなら</b></span><span>{guess.month}月下旬？</span><span class="ip-up"></span></li>'
@@ -185,6 +182,8 @@ def company_page(c: dict, data: dict, names: dict, inds: dict, events: dict, tod
             f'<li>{pic("ipo_price" if i == "price" else i, 64)}<div><span>{esc(t)}</span><b>{esc(v)}</b><small>{esc(n)}</small></div></li>' for i, t, v, n in c["nums"]) + "</ul></div></section>"
     rel = src_rel = ""
     for i, what, src, url, (big, unit) in c["related"]:
+        if i not in names:
+            continue
         e = pg.next_event(events.get(i, []), today)
         when = f'<small>次の決算 <i>{pg.md(pg.place(e))}{"" if e["status"] == "confirmed" else "予想"}</i></small>' if e else ""
         rel += f'<li><a href="{pg.SITE}c/{i}.html"><img src="../img/icon/{inds.get(i, "chip")}.webp" alt="" width="44" height="44" loading="lazy"><span><b>{esc(names[i])}</b><span class="ip-val"><strong>{esc(big)}</strong>{esc(unit)}</span>{when}</span></a></li>'
@@ -194,15 +193,19 @@ def company_page(c: dict, data: dict, names: dict, inds: dict, events: dict, tod
         table = f'<h3>上場の内容</h3><dl class="ip-dl">{table}</dl><p class="small muted">出典：{"、".join(link(u, n) for n, u in c["sources"])}</p>'
     if c.get("pace"):
         table = '<h3>前の2社の公開価格と初日の終値</h3><dl class="ip-dl">' + "".join(
-            f'<div><dt>{esc(names[p["company"]])}</dt><dd>{esc(p["price"])} → {esc(p["close"])}（{esc(p["move"])}）<span class="small">（{link(p["source"][1], p["source"][0])}）</span></dd></div>' for p in data["pace"]) + "</dl>"
+            f'<div><dt>{esc(names.get(p["company"], p["company"]))}</dt><dd>{esc(p["price"])} → {esc(p["close"])}（{esc(p["move"])}）<span class="small">（{link(p["source"][1], p["source"][0])}）</span></dd></div>' for p in data["pace"]) + "</dl>"
     facts = "".join(f'<div><dt>{esc(d)}</dt><dd><span class="ip-kind">{esc(k)}</span>{esc(t)}<span class="small">（{link(u, n)}）</span></dd></div>' for d, k, t, n, u in c["facts"])
     faq = "".join(f"<dt>{esc(q)}</dt><dd>{esc(a)}</dd>" for q, a in c["faq"])
     note = f'<p class="small muted">{esc(c["steps_note"])}</p>' if c.get("steps_note") else ""
     d = day(c["date"]) if decided else None
+    past = d and d < today
+    kicker = ("上場した日" if past else "上場日") if d else c["kicker"]
+    sub = f'{c["market"]}に上場しました。' if past else c.get("sub") or f'{c["market"]}に上場します。'
     big = f'<small>{d.year}年</small>{d.month}月{d.day}日<small>（{pg.DOW[d.weekday()]}）</small>' if d else esc(c["big"])
     body = f"""    <nav class="crumbs small" aria-label="現在地"><a href="../ipo.html">上場予定カレンダー</a> › {esc(c["name"])}</nav>
+    <h1>{esc(full)}の上場はいつ？</h1>
     <section class="ip-hero"><img src="../img/art/{c["art"]}.webp" alt="" width="640" height="400">
-      <div><h1>{esc(full)}の上場はいつ？</h1><p class="ip-big">{big}</p><p class="ip-sub">{esc(c["sub"])}</p>
+      <div><p class="ip-kick">{kicker}</p><p class="ip-big">{big}</p><p class="ip-sub">{esc(sub)}</p>
       <p class="ip-top">{badge(c)}<span class="small muted">{esc(c["what"])}{f'（{c["code"]}）' if c.get("code") else ""}</span></p></div></section>
     <section class="panel"><div class="panel-head"><h2>上場までの{len(flow)}つのステップ</h2></div><div class="next-body"><ol class="ip-steps">{flow_html}</ol></div></section>{pace}{nums}
     <section class="panel"><div class="panel-head"><h2>{esc(c["related_title"])}</h2></div><div class="next-body"><ul class="ip-cos">{rel}</ul></div></section>
@@ -228,14 +231,11 @@ document.querySelectorAll('.ip-year [href^="#c-"]').forEach(a => a.addEventListe
 }"""
 
 
-CAL_INDUSTRIES = ("cyber", "software")   # 上場予定を出す業種のカレンダー（いまは試作の2つ）
-
-
 def industry_calendar(data: dict, today: date) -> dict[str, dict]:
     """業種の決算カレンダーに出す上場予定（docs/data/ipo_cal.json）。
     日程が決まった会社は、決算以外の予定（milestones.json）と同じ形。決まっていない会社は、注目の順に2社の名前だけ"""
     out = {}
-    for ind in CAL_INDUSTRIES:
+    for ind in dict.fromkeys(c["industry"] for c in data["companies"]):
         own = [c for c in data["companies"] if c["industry"] == ind]
         items = []
         for c in own:
@@ -256,9 +256,13 @@ def industry_calendar(data: dict, today: date) -> dict[str, dict]:
     return out
 
 
-def build(today: date) -> dict[str, tuple[str, str, str]]:
-    data = json.loads((ROOT / "ipo.json").read_text(encoding="utf-8"))
-    site = json.loads((ROOT / "docs/data/earnings.json").read_text(encoding="utf-8"))
+def load() -> dict:
+    return json.loads((ROOT / "ipo.json").read_text(encoding="utf-8"))
+
+
+def build(site: dict, today: date, docs: Path) -> list[str]:
+    """一覧・会社ごとのページ・業種のカレンダーに混ぜるデータを書き出し、ページの場所を返す"""
+    data = load()
     names = {c["id"]: c["name"].split("（")[0] for c in site["companies"]}
     inds = {c["id"]: c.get("industry", "chip") for c in site["companies"]}
     events: dict[str, list] = {}
@@ -268,6 +272,39 @@ def build(today: date) -> dict[str, tuple[str, str, str]]:
     for c in data["companies"]:
         if "answer" in c:
             out[f'ipo/{c["id"]}.html'] = company_page(c, data, names, inds, events, today)
+    (docs / "ipo").mkdir(exist_ok=True)
+    for path, (title, desc, body) in out.items():
+        page = pg.page_shell(f"{title}｜{pg.BRAND}", desc, pg.SITE + path, body, depth="../" if "/" in path else "", industry="")
+        (docs / path).write_text(page.replace("</head>", f"<style>{CSS}</style>\n</head>", 1), encoding="utf-8")
+    (docs / "data" / "ipo_cal.json").write_text(json.dumps(industry_calendar(data, today), ensure_ascii=False, indent=1) + "\n", encoding="utf-8")
+    return list(out)
+
+
+def problems(ids: set[str]) -> list[str]:
+    out = []
+    data = load()
+    for c in data["companies"]:
+        if c["status"] not in STATUS:
+            out.append(f'{c["id"]}: 印（status）が違う')
+        if c["status"] == "decided":
+            s = c["schedule"]
+            order = [s["range"], *s["book"], s["price"], *s["buy"], c["date"]]
+            if order != sorted(order):
+                out.append(f'{c["id"]}: 日程の順番が合わない')
+        if any("www.jpx.co.jp" in str(x) for x in c.values()):
+            out.append(f'{c["id"]}: 東証のサイトの情報は規約で載せられない。会社の発表か報道を出典にする')
+        out += [f'{c["id"]}: 載せていない会社 {r[0]}' for r in c.get("related", ()) if r[0] not in ids]
+        if "answer" in c and not (ROOT / "docs/img/art" / f'{c["art"]}.webp').exists():
+            out.append(f'{c["id"]}: 絵がない')
+    return out
+
+
+def todo(today: date) -> list[str]:
+    """人が確かめる番のもの（milestones --todo にも出る）"""
+    data = load()
+    out = [f'上場した: {c["name"]} {c["date"]}（ipo.json の状況を直し、companies.json に足す）' for c in data["companies"] if c["status"] == "decided" and day(c["date"]) < today]
+    if (today - day(data["checked"])).days >= 7:
+        out.append(f'上場予定を確かめ直す（前回 {data["checked"]}）: OpenAI とサカナAIの状況、新しく上場が決まった会社、決まっている会社の日程の変更。直したら ipo.json の checked を今日にする')
     return out
 
 
@@ -310,8 +347,6 @@ CSS = """
 .ip-key { display: flex; flex-wrap: wrap; gap: 4px 20px; margin: 0; padding: 0; list-style: none; font-size: 14px; color: var(--muted); }
 .ip-key i { display: inline-block; box-sizing: border-box; width: 16px; height: 16px; margin-right: 6px; vertical-align: -3px; border-radius: 4px; background: var(--soft); }
 .ip-key i.ip-main { background: var(--navy); }
-.ip-before { margin-top: 12px; }
-.ip-before summary { min-height: 44px; padding: 10px 0; color: var(--blue); cursor: pointer; }
 .ip-rest { display: block; margin: 0 2px; font-size: 13px; color: var(--muted); }
 .ip-today { background: #f3f6fd; box-shadow: inset 0 0 0 2px var(--blue); }
 .ip-chip span { display: block; }
@@ -329,11 +364,12 @@ CSS = """
 .ip-main { background: var(--navy); color: #fff; }
 .ip-lock, .ip-key i.ip-lock { background: #fff; box-shadow: inset 0 0 0 1px #8593b3; }
 .company-page .panel { margin-top: 16px; }
-.ip-hero { display: grid; grid-template-columns: 400px minmax(0, 1fr); align-items: center; gap: 32px; margin: 8px 0 20px; }
-.ip-hero img { display: block; width: 100%; height: auto; border-radius: 14px; }
-.ip-hero h1 { margin: 0; font-size: 22px; }
-.ip-big { margin: 6px 0; font-size: 42px; font-weight: 700; line-height: 1.25; color: var(--navy); }
-.ip-big small { font-size: 22px; }
+.ip-hero { display: grid; grid-template-columns: minmax(0, 1fr) 240px; align-items: center; gap: 24px; margin: 12px 0 20px; padding: 20px 24px; border-radius: 14px; background: var(--soft); }
+.ip-hero img { order: 1; display: block; width: 100%; height: auto; border-radius: 14px; }
+.ip-hero .ip-said { background: #fff; }
+.ip-kick { margin: 0; font-size: 16px; font-weight: 700; }
+.ip-big { margin: 2px 0 6px; font-size: 72px; font-weight: 700; line-height: 1.2; color: var(--navy); }
+.ip-big small { font-size: 32px; }
 .ip-sub { margin: 0 0 12px; font-size: 18px; }
 .ip-steps { display: flex; gap: 14px; margin: 6px 0; padding: 0; list-style: none; }
 .ip-steps li { position: relative; flex: 1 1 0; padding: 16px 10px 14px; border: 2px solid var(--line-2); border-radius: 12px; text-align: center; }
@@ -376,8 +412,8 @@ CSS = """
   .ip-sp { display: inline; }
   .ip-cell { min-height: 0; padding: 10px; border-left: 0 !important; }
   .ip-chip { padding: 10px; font-size: 14px; } .ip-chip b, .ip-chip span { display: inline; } .ip-chip b { margin-right: 8px; }
-  .ip-hero { grid-template-columns: minmax(0, 1fr); gap: 14px; } 
-  .ip-hero h1 { font-size: 19px; } .ip-big { font-size: 32px; } .ip-sub { font-size: 16px; }
+  .ip-hero { grid-template-columns: minmax(0, 1fr) 104px; gap: 8px 12px; padding: 16px; } .ip-hero > div { display: contents; } .ip-hero p { grid-column: 1 / -1; } .ip-hero .ip-kick { grid-column: 1; align-self: center; } .ip-hero img { order: 0; grid-area: 1 / 2; }
+  .ip-big { margin: 0; font-size: 38px; } .ip-big small { font-size: 21px; } .ip-sub { font-size: 16px; }
   .ip-steps { display: block; } .ip-steps li { display: flex; align-items: center; gap: 14px; margin-bottom: 16px; padding: 12px; text-align: left; }
   .ip-steps img { width: 76px; height: 76px; } .ip-steps b { margin: 0; } .ip-steps em { left: auto; right: 12px; transform: none; }
   .ip-steps li:not(:last-child)::after { top: auto; right: auto; bottom: -13px; left: 43px; border: 7px solid transparent; border-top-color: #8593b3; border-bottom: 0; }
@@ -390,18 +426,11 @@ CSS = """
 """
 
 
-def main(out: Path) -> int:
-    today = datetime.now(pg.JST).date()
-    (out / "ipo").mkdir(parents=True, exist_ok=True)
-    for path, (title, desc, body) in build(today).items():
-        page = pg.page_shell(title, desc, pg.SITE + path, body, depth="../" if "/" in path else "./", industry="")
-        (out / path).write_text(page.replace("</head>", f"<style>{CSS}</style>\n</head>", 1), encoding="utf-8")
-        print(path, title)
-    data = json.loads((ROOT / "ipo.json").read_text(encoding="utf-8"))
-    (out / "data").mkdir(exist_ok=True)
-    (out / "data/ipo_cal.json").write_text(json.dumps(industry_calendar(data, today), ensure_ascii=False, indent=1) + "\n", encoding="utf-8")
-    return 0
+def main() -> int:
+    bad = problems({c["id"] for c in json.loads((ROOT / "companies.json").read_text(encoding="utf-8"))["companies"]})
+    print("\n".join(bad or todo(datetime.now(pg.JST).date()) or ["OK"]))
+    return 1 if bad else 0
 
 
 if __name__ == "__main__":
-    raise SystemExit(main(Path(sys.argv[1])))
+    raise SystemExit(main())

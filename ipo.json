@@ -51,20 +51,20 @@
    "facts": [
     [
      "2026年12月24日",
-     "取引所の発表",
-     "東証が上場を承認しました。",
-     "日本取引所グループ",
-     "https://www.jpx.co.jp/listing/stocks/new/index.html"
+     "会社の発表",
+     "東証グロースへの上場が承認されたと発表しました。",
+     "GMOイエラエ",
+     "https://gmo-cybersecurity.com/news/20261224/"
     ]
    ],
    "sources": [
     [
-     "日本取引所グループの会社概要",
-     "https://www.jpx.co.jp/listing/stocks/new/e89ag20000003f79-att/02GMOCybersecuritybyIerae-Outline.pdf"
+     "GMOイエラエの発表",
+     "https://gmo-cybersecurity.com/news/20261224/"
     ],
     [
-     "トレーダーズ・ウェブ",
-     "https://www.traders.co.jp/ipo/719A"
+     "THE BRIDGE",
+     "https://thebridge.jp/2026/12/gmo-ierae-tse-growth-ipo-approved"
     ]
    ],
    "related_lead": "今の親会社です。",
@@ -87,7 +87,6 @@
     ]
    ],
    "art": "ipo_ierae",
-   "sub": "東証グロースに上場する予定です。",
    "related_title": "今の親会社",
    "nums": [
     [
@@ -108,6 +107,10 @@
      "約9億7,000万円",
      "2026年の会社予想"
     ]
+   ],
+   "source": [
+    "GMOイエラエ",
+    "https://gmo-cybersecurity.com/news/20261224/"
    ]
   },
   {
@@ -159,35 +162,42 @@
    "facts": [
     [
      "2026年12月25日",
-     "取引所の発表",
-     "東証が上場を承認しました。",
-     "日本取引所グループ",
-     "https://www.jpx.co.jp/listing/stocks/new/index.html"
+     "上場の承認",
+     "東証スタンダードへの上場が承認されました。",
+     "IPO METHOD（上場の書類のまとめ）",
+     "https://ipo-method.com/ipo-support/13965/"
+    ],
+    [
+     "2023年1月",
+     "上場をやめる",
+     "インテグラルの買い付けを受けて、上場をやめました。",
+     "IPO METHOD（上場の書類のまとめ）",
+     "https://ipo-method.com/ipo-support/13965/"
     ]
    ],
    "sources": [
     [
-     "日本取引所グループの会社概要",
-     "https://www.jpx.co.jp/listing/stocks/new/e89ag20000003jl7-att/02DAIOHS-Outline.pdf"
+     "IPO METHOD（上場の書類のまとめ）",
+     "https://ipo-method.com/ipo-support/13965/"
     ],
     [
-     "IPO株情報（価格帯・株主）",
-     "https://ipokabu.net/ipo/720A"
+     "やさしいIPO株のはじめ方",
+     "https://www.ipokiso.com/company/2027/daiohs.html"
     ],
     [
-     "Money Magazine（業績）",
-     "https://money-magazine.org/daiohs-ipo-720a/"
+     "IPO MECHANIC",
+     "https://ipomechanic.com/daiohs/"
     ]
    ],
    "related_lead": "今の大株主に関わる会社です。",
    "related": [
     [
      "5842",
-     "運営するファンドが約36%を持ち、大部分を売り出す予定",
-     "IPO株情報",
-     "https://ipokabu.net/ipo/720A",
+     "グループで約68.7%を持ち、大部分を売り出す予定",
+     "IPO METHOD（上場の書類のまとめ）",
+     "https://ipo-method.com/ipo-support/13965/",
      [
-      "約36%",
+      "約69%",
       "を持ち、大部分を売る予定"
      ]
     ]
@@ -199,7 +209,7 @@
     ]
    ],
    "art": "ipo_daiohs",
-   "sub": "東証スタンダードに、4年ぶりに戻ってくる予定です。",
+   "sub": "4年ぶりに、東証に戻ってきます。",
    "related_title": "今の大株主に関わる会社",
    "nums": [
     [
@@ -220,6 +230,10 @@
      "約48億円",
      "2026年3月期"
     ]
+   ],
+   "source": [
+    "IPO METHOD（上場の書類のまとめ）",
+    "https://ipo-method.com/ipo-support/13965/"
    ]
   },
   {
@@ -305,19 +319,19 @@
     ],
     [
      "AMZN",
-     "500億ドルを出資（2026年9月まで）",
-     "penchan.co のまとめ",
-     "https://penchan.co/en/market/ai/openai/investors-and-partners/",
+     "2026年2月にOpenAIが発表。500億ドルのうち350億ドルは、条件を満たしたときに出す約束",
+     "TechCrunch",
+     "https://techcrunch.com/2026/02/27/openai-raises-110b-in-one-of-the-largest-private-funding-rounds-in-history/",
      [
-      "500億ドル",
+      "最大500億ドル",
       "を出資"
      ]
     ],
     [
      "NVDA",
-     "300億ドルを出資（2026年2月にOpenAIが発表）",
-     "penchan.co のまとめ",
-     "https://penchan.co/en/market/ai/openai/investors-and-partners/",
+     "2026年2月にOpenAIが発表",
+     "TechCrunch",
+     "https://techcrunch.com/2026/02/27/openai-raises-110b-in-one-of-the-largest-private-funding-rounds-in-history/",
      [
       "300億ドル",
       "を出資"
@@ -336,9 +350,10 @@
    ],
    "season": "q2",
    "art": "ipo_openai",
-   "big": "まだ決まっていません",
-   "sub": "早ければ2027年の春、という報道があります。",
-   "related_title": "OpenAIに出資した会社"
+   "big": "早ければ2027年春",
+   "sub": "会社は、まだ日を決めていません。",
+   "related_title": "OpenAIに出資した会社",
+   "kicker": "上場の時期（報道による予想）"
   },
   {
    "id": "sakana-ai",
@@ -520,9 +535,10 @@
    ],
    "season": "h2",
    "art": "ipo_sakana",
-   "big": "まだ決まっていません",
-   "sub": "社長が「準備中」と明かしました。早ければ2027年、という報道があります。",
-   "related_title": "サカナAIに出資した会社"
+   "big": "早ければ2027年秋",
+   "sub": "社長が「準備中」と明かしました。会社は、まだ日を決めていません。",
+   "related_title": "サカナAIに出資した会社",
+   "kicker": "上場の時期（報道による予想）"
   },
   {
    "id": "kabupeace",
@@ -846,182 +862,14 @@
  ],
  "events": [
   {
-   "date": "2026-12-03",
-   "country": "日本",
-   "name": "M&Aロイヤルアドバイザリー",
-   "what": "上場 220円",
-   "kind": "list",
-   "source": [
-    "日本取引所グループ",
-    "https://www.jpx.co.jp/listing/stocks/new/index.html"
-   ],
-   "code": "669A"
-  },
-  {
-   "date": "2026-12-07",
-   "country": "日本",
-   "name": "Ginza",
-   "what": "上場（プロ向け市場）",
-   "kind": "list",
-   "source": [
-    "日本取引所グループ",
-    "https://www.jpx.co.jp/equities/products/tpm/issues/index.html"
-   ],
-   "code": "672A"
-  },
-  {
-   "date": "2026-12-08",
-   "country": "米国",
-   "name": "スペースX",
-   "what": "売却制限の解除",
-   "kind": "lock",
-   "source": [
-    "orbiteconomics.com",
-    "https://orbiteconomics.com/spacex-lockup-schedule/"
-   ],
-   "code": "SPCX"
-  },
-  {
-   "date": "2026-12-09",
-   "country": "日本",
-   "name": "NOTA",
-   "what": "上場 1,430円",
-   "kind": "list",
-   "source": [
-    "日本取引所グループ",
-    "https://www.jpx.co.jp/listing/stocks/new/index.html"
-   ],
-   "code": "673A"
-  },
-  {
-   "date": "2026-12-11",
-   "country": "日本",
-   "name": "Beyont",
-   "what": "上場 2,050円",
-   "kind": "list",
-   "source": [
-    "日本取引所グループ",
-    "https://www.jpx.co.jp/listing/stocks/new/index.html"
-   ],
-   "code": "674A"
-  },
-  {
-   "date": "2026-12-15",
-   "country": "日本",
-   "name": "スマートニュース",
-   "what": "上場 1,400円",
-   "kind": "list",
-   "source": [
-    "日本取引所グループ",
-    "https://www.jpx.co.jp/listing/stocks/new/index.html"
-   ],
-   "code": "676A"
-  },
-  {
-   "date": "2026-12-15",
-   "country": "米国",
-   "name": "アンソロピック",
-   "what": "売却制限の解除（最大3億300万株）",
-   "kind": "lock",
-   "source": [
-    "hyperbook.trade（目論見書のまとめ）",
-    "https://hyperbook.trade/anthropic-lockup"
-   ],
-   "code": "ANT"
-  },
-  {
-   "date": "2026-12-17",
-   "country": "日本",
-   "name": "FOLIOホールディングス",
-   "what": "上場 780円",
-   "kind": "list",
-   "source": [
-    "日本取引所グループ",
-    "https://www.jpx.co.jp/listing/stocks/new/index.html"
-   ],
-   "code": "677A"
-  },
-  {
-   "date": "2026-12-18",
-   "country": "日本",
-   "name": "IGホールディングス",
-   "what": "上場 3,470円",
-   "kind": "list",
-   "source": [
-    "日本取引所グループ",
-    "https://www.jpx.co.jp/listing/stocks/new/index.html"
-   ],
-   "code": "686A"
-  },
-  {
-   "date": "2026-12-18",
-   "country": "日本",
-   "name": "コネクティ",
-   "what": "上場 1,620円",
-   "kind": "list",
-   "source": [
-    "日本取引所グループ",
-    "https://www.jpx.co.jp/listing/stocks/new/index.html"
-   ],
-   "code": "688A"
-  },
-  {
-   "date": "2026-12-18",
-   "country": "日本",
-   "name": "GROWTH VERSE",
-   "what": "上場 1,890円",
-   "kind": "list",
-   "source": [
-    "日本取引所グループ",
-    "https://www.jpx.co.jp/listing/stocks/new/index.html"
-   ],
-   "code": "710A"
-  },
-  {
-   "date": "2026-12-18",
-   "country": "日本",
-   "name": "ランドピア",
-   "what": "上場（プロ向け市場）",
-   "kind": "list",
-   "source": [
-    "日本取引所グループ",
-    "https://www.jpx.co.jp/equities/products/tpm/issues/index.html"
-   ],
-   "code": "716A"
-  },
-  {
-   "date": "2026-12-22",
-   "country": "日本",
-   "name": "ユニテックフーズ",
-   "what": "上場 1,250円",
-   "kind": "list",
-   "source": [
-    "日本取引所グループ",
-    "https://www.jpx.co.jp/listing/stocks/new/index.html"
-   ],
-   "code": "711A"
-  },
-  {
-   "date": "2026-12-24",
-   "country": "日本",
-   "name": "MACオフィス",
-   "what": "上場（プロ向け市場）",
-   "kind": "list",
-   "source": [
-    "日本取引所グループ",
-    "https://www.jpx.co.jp/equities/products/tpm/issues/index.html"
-   ],
-   "code": "713A"
-  },
-  {
    "date": "2027-01-05",
    "country": "米国",
    "name": "アンソロピック",
    "what": "売却制限の解除（最大3億300万株）",
    "kind": "lock",
    "source": [
-    "hyperbook.trade（目論見書のまとめ）",
-    "https://hyperbook.trade/anthropic-lockup"
+    "FinanceFeeds（目論見書のまとめ）",
+    "https://financefeeds.com/anthropic-ipo-lock-up-insider-selling-dates/"
    ],
    "code": "ANT"
   },
@@ -1032,8 +880,8 @@
    "what": "売却制限の解除（最大3億5,300万株）",
    "kind": "lock",
    "source": [
-    "hyperbook.trade（目論見書のまとめ）",
-    "https://hyperbook.trade/anthropic-lockup"
+    "FinanceFeeds（目論見書のまとめ）",
+    "https://financefeeds.com/anthropic-ipo-lock-up-insider-selling-dates/"
    ],
    "code": "ANT"
   },
@@ -1044,8 +892,8 @@
    "what": "売却制限の解除（最大3億5,300万株）",
    "kind": "lock",
    "source": [
-    "hyperbook.trade（目論見書のまとめ）",
-    "https://hyperbook.trade/anthropic-lockup"
+    "FinanceFeeds（目論見書のまとめ）",
+    "https://financefeeds.com/anthropic-ipo-lock-up-insider-selling-dates/"
    ],
    "code": "ANT"
   }

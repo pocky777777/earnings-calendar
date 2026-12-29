@@ -1,0 +1,167 @@
+{
+ "cyber": {
+  "items": [
+   {
+    "id": "ipo-gmo-ierae",
+    "industry": "cyber",
+    "companies": [],
+    "market": "JP",
+    "kind": "ipo",
+    "kind_name": "上場",
+    "title": "GMOイエラエが東証グロースに上場",
+    "short": "上場 GMOイエラエ",
+    "date": "2027-02-03",
+    "day": "2027-02-03",
+    "until": "2027-02-03",
+    "start": "2027-02-03",
+    "end": "2027-02-03",
+    "state": "plan",
+    "note": "会社のシステムに弱いところがないかを、攻撃する側の目で調べる会社",
+    "rows": [
+     [
+      "公開価格の決定",
+      "1/26（火）"
+     ],
+     [
+      "申し込みの期間",
+      "1/19（火）〜1/25（月）"
+     ]
+    ],
+    "source": "https://gmo-cybersecurity.com/news/20261224/",
+    "source_name": "GMOイエラエ",
+    "checked": "2026-12-29",
+    "href": "ipo/gmo-ierae.html"
+   }
+  ],
+  "watch": []
+ },
+ "service": {
+  "items": [
+   {
+    "id": "ipo-daiohs",
+    "industry": "service",
+    "companies": [],
+    "market": "JP",
+    "kind": "ipo",
+    "kind_name": "上場",
+    "title": "ダイオーズが東証スタンダードに上場",
+    "short": "上場 ダイオーズ",
+    "date": "2027-02-02",
+    "day": "2027-02-02",
+    "until": "2027-02-02",
+    "start": "2027-02-02",
+    "end": "2027-02-02",
+    "state": "plan",
+    "note": "オフィス向けのコーヒーや水の宅配をしている会社",
+    "rows": [
+     [
+      "公開価格の決定",
+      "1/25（月）"
+     ],
+     [
+      "申し込みの期間",
+      "1/18（月）〜1/22（金）"
+     ]
+    ],
+    "source": "https://ipo-method.com/ipo-support/13965/",
+    "source_name": "IPO METHOD（上場の書類のまとめ）",
+    "checked": "2026-12-29",
+    "href": "ipo/daiohs.html"
+   }
+  ],
+  "watch": [
+   {
+    "name": "カブ＆ピース",
+    "href": "ipo.html#c-kabupeace"
+   }
+  ]
+ },
+ "software": {
+  "items": [],
+  "watch": [
+   {
+    "name": "OpenAI",
+    "href": "ipo/openai.html"
+   },
+   {
+    "name": "サカナAI",
+    "href": "ipo/sakana-ai.html"
+   }
+  ]
+ },
+ "chem": {
+  "items": [],
+  "watch": [
+   {
+    "name": "BASFの農業部門",
+    "href": "ipo.html#c-basf-agri"
+   },
+   {
+    "name": "UBE三菱セメント",
+    "href": "ipo.html#c-mu-cc"
+   }
+  ]
+ },
+ "chip": {
+  "items": [],
+  "watch": [
+   {
+    "name": "長江存儲（YMTC）",
+    "href": "ipo.html#c-ymtc"
+   },
+   {
+    "name": "Preferred Networks",
+    "href": "ipo.html#c-pfn"
+   }
+  ]
+ },
+ "retail": {
+  "items": [],
+  "watch": [
+   {
+    "name": "インスパイア・ブランズ",
+    "href": "ipo.html#c-inspire"
+   },
+   {
+    "name": "スノーピーク",
+    "href": "ipo.html#c-snowpeak"
+   }
+  ]
+ },
+ "trade": {
+  "items": [],
+  "watch": [
+   {
+    "name": "ロジスティード",
+    "href": "ipo.html#c-logisteed"
+   }
+  ]
+ },
+ "energy": {
+  "items": [],
+  "watch": [
+   {
+    "name": "SBエナジー",
+    "href": "ipo.html#c-sbenergy"
+   }
+  ]
+ },
+ "bank": {
+  "items": [],
+  "watch": [
+   {
+    "name": "レボリュート",
+    "href": "ipo.html#c-revolut"
+   }
+  ]
+ },
+ "space": {
+  "items": [],
+  "watch": [
+   {
+    "name": "KNDS",
+    "href": "ipo.html#c-knds"
+   }
+  ]
+ }
+}

@@ -173,8 +173,8 @@ def main(argv: list[str]) -> int:
                 print(f"出典を見直す: {x['id']} {when(x)} {x['title']} {x['source']}")
             elif x["state"] == "plan" and date.fromisoformat(x["start"]) - today <= timedelta(days=7) and x["kind"] not in ("meeting", "event"):
                 print(f"もうすぐ（早まることがある）: {x['id']} {when(x)} {x['title']} {x['source']}")
-        from scraper import highlights   # highlights.py もこのファイルを使うので、ここで読む
-        print("\n".join(highlights.todo(today)))
+        from scraper import highlights, ipo   # highlights.py もこのファイルを使うので、ここで読む
+        print("\n".join(highlights.todo(today) + ipo.todo(today)))
         return 0
     print(f"OK: {len(items)}件")
     return 0

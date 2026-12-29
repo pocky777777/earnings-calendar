@@ -128,7 +128,7 @@ def test_index_has_the_parts_app_js_uses():
 
     from scraper.pages import ASSET_V, DOCS
     index, app = ((DOCS / f).read_text(encoding="utf-8") for f in ("index.html", "app.js"))
-    made = {"month-milestones", "stage-guide", "ms-title", "detail-title", "cal-open"}   # app.js が自分で作るもの
+    made = {"month-milestones", "stage-guide", "ms-title", "detail-title", "cal-open", "ipo-line"}   # app.js が自分で作るもの
     for name in set(re.findall(r'\$\("([a-z-]+)"\)', app)) - made:
         assert f'id="{name}"' in index, name
     assert set(re.findall(r"\.(?:js|css)\?v=(\w+)\"", index)) == {ASSET_V}
