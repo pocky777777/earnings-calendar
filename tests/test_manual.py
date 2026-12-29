@@ -25,6 +25,21 @@ def test_load_and_merge_manual_date(tmp_path):
     assert [e["status"] for e in estimate(events, AVGO, TODAY)] == ["confirmed"]
 
 
+def test_press_dates_are_never_confirmed_and_give_way_to_the_company(tmp_path):
+    """報道で確かめた日付は「確定」にせず、予想より優先し、会社の発表があればそちらを残す。"""
+    from scraper.update import apply_press, load_press
+    f = tmp_path / "manual_dates.json"
+    f.write_text(json.dumps({"dates": [{"company": "AVGO", "date": "2027-03-04", "press": "通信社", "source": "https://example.com/n"}]}), encoding="utf-8")
+    assert load_manual(f) == {}
+    rows = load_press(f)["AVGO"]
+    guess = {"company": "AVGO", "date": "2027-03-10", "status": "estimated", "tz": AVGO["tz"]}
+    got = apply_press([guess], AVGO, rows, TODAY, NOW)
+    assert [(e["date"], e["status"], e["press"]) for e in got] == [("2027-03-04", "estimated", "通信社")]
+    assert apply_press(got, AVGO, [], TODAY, NOW) == []          # 行を消せば、サイトからも消える
+    firm = {**guess, "date": "2027-03-11", "status": "confirmed"}
+    assert apply_press([firm], AVGO, rows, TODAY, NOW) == [firm]
+
+
 def test_missing_file_is_empty(tmp_path):
     assert load_manual(tmp_path / "none.json") == {}
 

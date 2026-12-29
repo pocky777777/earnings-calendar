@@ -355,6 +355,8 @@ def load_manual(path: Path = MANUAL) -> dict[str, list[Candidate]]:
         return {}
     out: dict[str, list[Candidate]] = {}
     for row in json.loads(path.read_text(encoding="utf-8")).get("dates", []):
+        if row.get("press"):
+            continue   # 報道で確かめた日付は「確定」にしない（load_press）
         out.setdefault(row["company"], []).append(Candidate(
             date=date.fromisoformat(row["date"]),
             time=row.get("time"),
@@ -367,6 +369,33 @@ def load_manual(path: Path = MANUAL) -> dict[str, list[Candidate]]:
     return out
 
 
+def load_press(path: Path = MANUAL) -> dict[str, list[dict]]:
+    """manual_dates.json のうち、報道の記事で確かめた日付（"press": 媒体の名前 がある行）。"""
+    out: dict[str, list[dict]] = {}
+    for row in json.loads(path.read_text(encoding="utf-8")).get("dates", []) if path.exists() else []:
+        if row.get("press"):
+            out.setdefault(row["company"], []).append(row)
+    return out
+
+
+def apply_press(events: list[dict], company: dict, rows: list[dict], today: date, now: str) -> list[dict]:
+    """報道で確かめた日付を入れる。会社の発表が見つかれば必ずそちらを使い、Yahoo や前年からの予想よりは優先する。"""
+    cid = company["id"]
+    events = [e for e in events if not (e["company"] == cid and e.get("via") == "press" and e["status"] != "done")]
+    for row in rows:
+        d = date.fromisoformat(row["date"])
+        near = [e for e in events if e["company"] == cid and _days(e, d) <= QUARTER]
+        if any(e["status"] != "estimated" for e in near):
+            continue   # 会社の発表で分かっている（または発表済みの）決算
+        events = [e for e in events if e not in near]
+        ev = {"company": cid, "date": row["date"], "time": row.get("time"), "tz": row.get("tz") or company["tz"],
+              "label": row.get("label"), "status": "estimated" if d >= today else "done", "approx": None,
+              "source": row["source"], "checked_at": now, "via": "press", "press": row["press"]}
+        set_jst(ev, company)
+        events.append(ev)
+    return events
+
+
 def run(dry_run: bool = False, today: date | None = None, offline: bool = False) -> int:
     today = today or datetime.now(JST).date()
     now = datetime.now(timezone.utc).strftime("%Y-%m-%dT%H:%M:%SZ")
@@ -374,7 +403,7 @@ def run(dry_run: bool = False, today: date | None = None, offline: bool = False)
     data = json.loads(DATA.read_text(encoding="utf-8")) if DATA.exists() else {"events": [], "status": {}}
     events, status = data.get("events", []), data.get("status", {})
 
-    manual = load_manual()
+    manual, press = load_manual(), load_press()
     failures = 0
     quotes = {} if offline else yahoo.fetch_all(config["companies"])
     for company in config["companies"]:
@@ -424,6 +453,7 @@ def run(dry_run: bool = False, today: date | None = None, offline: bool = False)
             status[cid] = {**st, "checked_at": now}
         events = drop_old_year(events, company)
         events = estimate(events, company, today)
+        events = apply_press(events, company, press.get(cid, []), today, now)
     fetch.close()
 
     # 設定から外した会社のデータは残さない

@@ -914,11 +914,12 @@
     return ev.status === "done" ? ["発表済み", "b-done"]
       : ev.approx ? [approxShort(ev), "b-approx"]
       : ev.status === "confirmed" ? ["確定", "b-conf"]
-      : ["予想", "b-est"];
+      : [ev.press ? "報道" : "予想", "b-est"];
   };
   const badge = (ev) => { const [t, c] = badgeOf(ev); return el("span", { class: `badge ${c}` }, t); };
   const statusText = (ev) => {
     if (ev.status === "confirmed" && ev.approx) return `${ev.approx}（会社発表・日付は未定）`;
+    if (ev.status === "estimated" && ev.press) return `報道による（${ev.press}。会社の発表は未確認）`;
     return { confirmed: "確定（会社発表）", estimated: "予想（会社の発表は未確認）", done: "発表済み" }[ev.status];
   };
   const whenText = (ev) => {
@@ -996,7 +997,7 @@
   function eventTitle(ev) {
     const c = state.companies[ev.company];
     const t = timeOf(ev);
-    return `${c.name}（${c.id}）決算${t ? " " + t + (ev.jst_guess ? "頃" : "") : ""}${ev.status === "estimated" ? "［予想］" : ""}`;
+    return `${c.name}（${c.id}）決算${t ? " " + t + (ev.jst_guess ? "頃" : "") : ""}${ev.status === "estimated" ? (ev.press ? "［報道による］" : "［予想］") : ""}`;
   }
   function googleCalendarUrl(ev) {
     const d = placeDate(ev);
@@ -1130,6 +1131,7 @@
         el("div", { class: "legend-items" },
           el("span", {}, el("span", { class: "badge b-conf" }, "確定"), "会社が発表した日付"),
           el("span", {}, el("span", { class: "badge b-est" }, "予想"), "会社の発表を確かめられていない目安の日付。実際の発表日と違うことがあります"),
+          el("span", {}, el("span", { class: "badge b-est" }, "報道"), "報道の記事で確かめた日付（会社の発表は未確認）"),
           el("span", {}, el("span", { class: "badge b-approx" }, "下旬"), "時期のみ発表。日付は目安の位置に置いています"),
           el("span", {}, el("b", {}, "6:00頃"), "会社は時刻を出していないため、例年の発表時刻から"),
           el("span", {}, el("span", { class: "badge b-up" }, "好決算"), el("span", { class: "badge b-down" }, "予想未達"), "1株利益が市場予想を上回った／下回った（月間では社名の前に「好」「未」）"),
@@ -1629,7 +1631,7 @@
     if (ev.basis) rows.push(["推定の根拠", ev.basis]);
     rows.push(["カテゴリ", `${c.category}・${c.role === "leader" ? "けん引役" : "関連株"}`]);
     rows.push(["出典", el("a", { href: ev.source || c.ir_url, target: "_blank", rel: "noopener" },
-      ev.status === "estimated" ? "IRページで確認する" : "出典を開く")]);
+      ev.status === "estimated" ? (ev.press ? "報道の記事を見る" : "IRページで確認する") : "出典を開く")]);
     const google = { href: googleCalendarUrl(ev), target: "_blank", rel: "noopener" };
     const ics = () => downloadIcs([ev], `earnings-${ev.company}-${placeDate(ev)}.ics`);
     const plan = !done && !ev.approx;
@@ -1652,9 +1654,9 @@
         el("img", { src: `img/3d/ind/${c.industry || "chip"}.webp`, alt: "" })),
       el("div", { class: "dt-when" },
         el("p", {}, el("b", {}, ev.approx || `${mdw(parse(placeDate(ev)))}${t ? ` ${t}${ev.jst_guess ? "頃" : ""}` : ""}`),
-          el("span", {}, ev.approx ? "日付はまだ発表されていません" : done ? "発表済み（日本時間）" : `${ev.status === "confirmed" ? "会社が発表した日" : "予想（会社の発表は未確認）"}・日本時間`)),
+          el("span", {}, ev.approx ? "日付はまだ発表されていません" : done ? "発表済み（日本時間）" : `${ev.status === "confirmed" ? "会社が発表した日" : ev.press ? "報道による（会社の発表は未確認）" : "予想（会社の発表は未確認）"}・日本時間`)),
         favButton(c)),
-      ev.status === "estimated" ? el("p", { class: "dt-est" }, "会社の発表を確かめられていないため、この日付は確実ではありません。実際の発表日と違うことがあります。") : null,
+      ev.status === "estimated" ? el("p", { class: "dt-est" }, `会社の発表を確かめられていないため、この日付は確実ではありません。正確な日付は、証券会社のアプリや、${c.market === "JP" ? "東京証券取引所の「決算発表予定日」の一覧" : "会社の発表"}で確かめてください。`) : null,
       result.length ? list(result) : null,
       stageBlock(c, { long: true }),
       el("div", { class: "dt-acts" },

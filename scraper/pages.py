@@ -33,7 +33,7 @@ YOUTUBE = "https://www.youtube.com/@hitokuchi_kessan"
 X_URL = "https://x.com/hitokuchikessan"
 ANALYSIS = DOCS / "data" / "analysis.json"   # 決算の解説（毎週月曜に更新。scraper/analysis.py が作る）
 MORE = DOCS / "data" / "analysis_more.json"   # 半導体以外の業種の決算の解説 {業種: {updated, items, sources}}。形は analysis.json と同じ
-ASSET_V = "20261229note"   # style.css を変えたら上げる（ブラウザの古いキャッシュを使わせないため。docs/index.html も同じ値に）
+ASSET_V = "20261229press"   # style.css を変えたら上げる（ブラウザの古いキャッシュを使わせないため。docs/index.html も同じ値に）
 # AdSense のコード。全ページの head に入れる（docs/index.html は手書きで同じもの、docs/ads.txt も同じIDに）。
 # my.html だけは入れない。共有リンク（my.html#c=7203,NVDA）に会社のコードが入り、外部に送らないと決めているため
 ADSENSE = '<script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-8999542425749563" crossorigin="anonymous"></script>'
@@ -181,6 +181,21 @@ STATUS = {
 }
 
 
+def status_name(ev: dict) -> str:
+    """「確定」「予想」「発表済み」。報道の記事で確かめた日付は、会社の発表と区別して「報道による」と出す。"""
+    return "報道による" if ev["status"] == "estimated" and ev.get("press") else STATUS[ev["status"]][0]
+
+
+def status_note(ev: dict, market: str) -> str:
+    """次の決算の日付についての説明。会社の発表で確かめていない日付には、見る人が自分で確かめる方法を添える。"""
+    if ev["status"] != "estimated":
+        return STATUS[ev["status"]][2]
+    how = "正確な日付は、証券会社のアプリや、東京証券取引所の「決算発表予定日」の一覧で確かめてください。" if market == "JP" else "正確な日付は、証券会社のアプリや会社の発表で確かめてください。"
+    if ev.get("press"):
+        return f"{ev['press']}の報道による日付です。会社の発表ではまだ確かめられていないため、実際の発表日と違うことがあります。" + how
+    return STATUS["estimated"][2] + how
+
+
 def esc(s: object) -> str:
     return html.escape(str(s), quote=True)
 
@@ -220,7 +235,7 @@ def when_text(ev: dict, company: dict) -> str:
 def badge(ev: dict) -> str:
     if ev.get("approx") and ev["status"] != "done":
         return '<span class="badge b-approx">時期のみ</span>'
-    label, cls, _ = STATUS[ev["status"]]
+    label, cls = "報道" if ev.get("press") and ev["status"] == "estimated" else STATUS[ev["status"]][0], STATUS[ev["status"]][1]
     return f'<span class="badge {cls}">{label}</span>'
 
 
@@ -496,7 +511,7 @@ def page_shell(title: str, description: str, canonical: str, body: str, depth: s
   </main>
   <footer class="site-footer">
     <div class="wrap">
-      <p>日付は各社のIRページから毎日自動で取得しています。会社が日付を出しているか確かめられないときは、Yahoo Finance の決算予定日などをもとに「予想」として出します。<b>会社が発表日をホームページなどで公開していない場合や、公開を確かめられない場合、「予想」の日付は確実なものではなく、実際の発表日と違うことがあります。</b>確定した日付も会社の都合で変わることがあるので、最終確認は出典でお願いします。投資の助言ではありません。</p>
+      <p>日付は各社のIRページから毎日自動で取得しています。会社が日付を出しているか確かめられないときは、Yahoo Finance の決算予定日などをもとに「予想」として出します。<b>会社が発表日をホームページなどで公開していない場合や、公開を確かめられない場合、「予想」の日付は確実なものではなく、実際の発表日と違うことがあります。</b>報道の記事で確かめた日付は「報道」と表示します。正確な日付は、証券会社のアプリや、東京証券取引所の「決算発表予定日」の一覧でも確かめられます。確定した日付も会社の都合で変わることがあるので、最終確認は出典でお願いします。投資の助言ではありません。</p>
       <p><a href="{YOUTUBE}" target="_blank" rel="noopener">YouTube「ひとくち決算」</a>で、決算から見る値動きを短い動画で解説しています。<a href="{X_URL}" target="_blank" rel="noopener">X</a>でも発信しています。</p>
       <p>決算の中身と日本株への影響は<a href="{depth}{section_url("analysis.html", industry)}">決算の解説ページ</a>にまとめています。</p>
 {f"      <p>{nav['name']}のページ：{own}</p>" + chr(10) if own else ""}      <p>全業種の決算予定：<a href="{depth}kessan/today.html">今日の決算</a> ・ <a href="{depth}kessan/tomorrow.html">明日の決算</a> ・ <a href="{depth}kessan/">今週の決算</a> ・ <a href="{depth}kessan/next-week.html">来週の決算</a> ・ <a href="{depth}kessan/{datetime.now(JST):%Y-%m}.html">今月の決算</a></p>
@@ -517,7 +532,7 @@ def report_link(c: dict, nxt: dict | None) -> str:
     else:
         t = jst_time(nxt)
         zone = "" if c["market"] == "JP" else "・日本時間" if nxt.get("jst") else "・現地の日付"
-        shown = f"{jp_date(place(nxt))}{' ' + t if t else ''}（{STATUS[nxt['status']][0]}{zone}）"
+        shown = f"{jp_date(place(nxt))}{' ' + t if t else ''}（{status_name(nxt)}{zone}）"
     subject = f"日付の間違い：{c['name']}（{c['id']}）"
     lines = [f"会社：{c['name']}（{c['id']}）", f"いま載っている次の決算発表日：{shown}", f"ページ：{SITE}c/{c['id']}.html", "",
              "正しい日付：", "確かめられるページのURL（あれば）：", ""]
@@ -564,7 +579,7 @@ def company_page(c: dict, events: list[dict], peers: list[tuple[dict, dict | Non
     alias = f"{en}・{code}" if us and en and en != name else code
     if nxt:
         head_date = nxt.get("approx") or jp_date(place(nxt)).split("（")[0]
-        state = "時期のみ発表" if nxt.get("approx") else STATUS[nxt["status"]][0]
+        state = "時期のみ発表" if nxt.get("approx") else status_name(nxt)
         t = jst_time(nxt) if not nxt.get("approx") else ""
         if us:
             # 日付は日本時間（時刻が出ていなければいつもの発表時刻から出した日本の日付。place() を参照）
@@ -601,11 +616,12 @@ def company_page(c: dict, events: list[dict], peers: list[tuple[dict, dict | Non
 
     # 次回の決算（紺のカード）。「あと何日」は見る日で変わるので docs/site.js が入れる
     if nxt:
-        note = STATUS[nxt["status"]][2]
+        note = status_note(nxt, c["market"])
         if nxt.get("approx"):
             note = "会社が時期だけを発表しています。日付が決まると自動で置き換わります。"
         basis = f'<p class="small">推定の根拠：{esc(nxt["basis"])}</p>' if nxt.get("basis") else ""
-        src_label = ("Yahoo Finance で確認する" if nxt["status"] == "estimated" and nxt.get("via") == "yahoo" else
+        src_label = ("報道の記事を見る" if nxt["status"] == "estimated" and nxt.get("press") else
+                     "Yahoo Finance で確認する" if nxt["status"] == "estimated" and nxt.get("via") == "yahoo" else
                      "IRページで確認する" if nxt["status"] == "estimated" else
                      "出典（会社の発表）")
         left = "" if nxt.get("approx") else f' <span data-days-to="{place(nxt)}"></span>'
@@ -616,7 +632,7 @@ def company_page(c: dict, events: list[dict], peers: list[tuple[dict, dict | Non
           <h2 id="next-h">次の決算発表{left}</h2>
           <p class="next-date">{big}</p>
           {f"<p>{rest.strip()}</p>" if rest.strip() else ""}
-          <p><b>{"時期のみ" if nxt.get("approx") else STATUS[nxt["status"]][0]}</b>{"・" + esc(nxt["label"]) if nxt.get("label") else ""}</p>
+          <p><b>{"時期のみ" if nxt.get("approx") else status_name(nxt)}</b>{"・" + esc(nxt["label"]) if nxt.get("label") else ""}</p>
           <p class="small">{esc(note)}</p>
           {basis}
           <p><a href="{esc(nxt.get("source") or c["ir_url"])}" target="_blank" rel="noopener">{src_label}</a></p>
@@ -664,7 +680,7 @@ def company_page(c: dict, events: list[dict], peers: list[tuple[dict, dict | Non
     if nxt:
         nd = nxt.get("approx") or jp_date(place(nxt))
         faq.append((f"{name}の次の決算発表日はいつですか？",
-                    f"{nd}の予定です（{'時期のみ発表' if nxt.get('approx') else STATUS[nxt['status']][0]}）。{'会社の発表をまだ確かめられていないため、' + ('Yahoo Finance の決算予定日' if nxt.get('via') == 'yahoo' else '前年同期の発表日') + 'をもとにした目安です。' if nxt['status'] == 'estimated' else ''}"))
+                    f"{nd}の予定です（{'時期のみ発表' if nxt.get('approx') else status_name(nxt)}）。{'会社の発表ではまだ確かめられていません。' if nxt.get('press') else '会社の発表をまだ確かめられていないため、' + ('Yahoo Finance の決算予定日' if nxt.get('via') == 'yahoo' else '前年同期の発表日') + 'をもとにした目安です。' if nxt['status'] == 'estimated' else ''}"))
         tt = jst_time(nxt) if not nxt.get("approx") else ""
         if tt:
             faq.append((f"{name}の決算発表は何時ですか？",
@@ -1495,7 +1511,7 @@ def calendar_ics(data: dict, today: date, label: str = "AI半導体・データ�
         c = comp[e["company"]]
         d = place(e)
         t = (e.get("jst") or "")[11:16]
-        state = {"confirmed": "", "estimated": "［予想］", "done": "［発表済み］"}[e["status"]]
+        state = {"confirmed": "", "estimated": "［報道による］" if e.get("press") else "［予想］", "done": "［発表済み］"}[e["status"]]
         summary = f"{c['name']}（{c['id']}）決算{(' ' + t.lstrip('0') + ('頃' if e.get('jst_guess') else '')) if t else ''}{state}"
         summary = summary.replace("\\", "\\\\").replace(";", "\\;").replace(",", "\\,")
         lines += ["BEGIN:VEVENT", f"UID:{c['id']}-{e['date']}@hitokuchi-kessan", f"DTSTAMP:{stamp}",
@@ -1525,7 +1541,7 @@ def search_file(data: dict, docs: Path) -> None:
     (docs / "data" / "search.json").write_text(json.dumps(out, ensure_ascii=False, separators=(",", ":")) + "\n", encoding="utf-8")
 
 
-WEB_EVENT = ("company", "date", "time", "label", "status", "source", "jst", "approx", "jst_guess")
+WEB_EVENT = ("company", "date", "time", "label", "status", "source", "jst", "approx", "jst_guess", "press")
 WEB_COMPANY = ("id", "name", "name_en", "market", "role", "category", "industry", "also", "about", "ir_url")
 WEB_RESULT = ("change", "base_date", "react_date", "eps", "eps_actual", "eps_estimate")
 
@@ -1713,7 +1729,7 @@ def company_card(c: dict, nxt: dict | None) -> dict:
         badge_text, lines = "時期のみ", [f"{place(nxt).year}年{nxt['approx']}"]
     else:
         t = jst_time(nxt)
-        badge_text, lines = STATUS[nxt["status"]][0], [jp_date(place(nxt))]
+        badge_text, lines = status_name(nxt), [jp_date(place(nxt))]
         if t:
             lines.append(f"日本時間 {t}")
         elif c["market"] != "JP":
