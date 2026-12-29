@@ -254,8 +254,9 @@ CSS = """
   .ip-cell { min-height: 0; padding: 10px; border-left: 0 !important; }
   .ip-chip { padding: 10px; font-size: 14px; } .ip-chip b { display: inline; margin-right: 8px; }
   .ip-table th, .ip-table td { padding-right: 10px; }
-  .ip-scroll tr { display: grid; grid-template-columns: 1.4fr 1.2fr 1.2fr 1.2fr; border-bottom: 1px solid var(--line-2); }
+  .ip-scroll tr { display: grid; grid-template-columns: 110px 74px 66px minmax(0, 1fr); border-bottom: 1px solid var(--line-2); }
   .ip-scroll th, .ip-scroll td { border: 0; padding-right: 0; }
+  .ip-scroll th { font-size: 13px; }
   .ip-scroll th:last-child { display: none; }
   .ip-scroll td:last-child { grid-column: 1 / -1; padding-top: 0; font-size: 14px; }
   .ip-scroll td:last-child::before { content: "公開価格 → 初日の終値　"; color: var(--muted); display: block; }
