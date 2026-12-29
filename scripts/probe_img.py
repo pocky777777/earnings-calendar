@@ -8,6 +8,9 @@ i, n = map(int, sys.argv[1].split("/"))
 T = list(json.load(open("targets.json")).items())[i-1::n]
 SKIP = re.compile(r"logo|icon|btn|button|banner|bnr|arrow|header|footer|sns|\.svg|data:", re.I)
 def one(it):
+    try: return _one(it)
+    except Exception as e: return it[0], []
+def _one(it):
     cid, urls = it; out = []
     for u in urls:
         try:
@@ -30,7 +33,7 @@ def one(it):
             if k > 4: break
             f = min(3, 2600/im.width); im = im.resize((int(im.width*f), int(im.height*f)))
             p = f"/tmp/{cid}_{k}.png"; im.save(p)
-            t = subprocess.run(["tesseract", p, "-", "-l", "jpn+eng", "--psm", "11"], capture_output=True, text=True, timeout=120).stdout
+            t = subprocess.run(["tesseract", p, "-", "-l", "jpn+eng", "--psm", "11"], capture_output=True, text=True, timeout=60, env={**__import__("os").environ,"OMP_THREAD_LIMIT":"1"}).stdout
             t = unicodedata.normalize("NFKC", t); t = re.sub(r"(?<=[^\x00-\x7f]) (?=[^\x00-\x7f])", "", re.sub(r"\s+", " ", t))
             if re.search(r"決算|四半期", t) and re.search(r"月", t): out.append([v, t[:900]])
         if out: break
