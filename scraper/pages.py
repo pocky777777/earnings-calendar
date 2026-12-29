@@ -33,7 +33,7 @@ YOUTUBE = "https://www.youtube.com/@hitokuchi_kessan"
 X_URL = "https://x.com/hitokuchikessan"
 ANALYSIS = DOCS / "data" / "analysis.json"   # 決算の解説（毎週月曜に更新。scraper/analysis.py が作る）
 MORE = DOCS / "data" / "analysis_more.json"   # 半導体以外の業種の決算の解説 {業種: {updated, items, sources}}。形は analysis.json と同じ
-ASSET_V = "20261229my"   # style.css を変えたら上げる（ブラウザの古いキャッシュを使わせないため。docs/index.html も同じ値に）
+ASSET_V = "20261229note"   # style.css を変えたら上げる（ブラウザの古いキャッシュを使わせないため。docs/index.html も同じ値に）
 # AdSense のコード。全ページの head に入れる（docs/index.html は手書きで同じもの、docs/ads.txt も同じIDに）。
 # my.html だけは入れない。共有リンク（my.html#c=7203,NVDA）に会社のコードが入り、外部に送らないと決めているため
 ADSENSE = '<script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-8999542425749563" crossorigin="anonymous"></script>'
@@ -176,7 +176,7 @@ MARKET_NAME = {"JP": "日本株", "US": "米国株", "INTL": "海外株"}
 
 STATUS = {
     "confirmed": ("確定", "b-conf", "会社が発表した日付です。"),
-    "estimated": ("予想", "b-est", "会社の発表をまだ確かめられていないため、過去の発表日や Yahoo Finance の予定日をもとにした目安です。会社の発表を確かめると置き換わります。"),
+    "estimated": ("予想", "b-est", "会社の発表をまだ確かめられていないため、過去の発表日や Yahoo Finance の予定日をもとにした目安です。確実な日付ではなく、実際の発表日と違うことがあります。会社の発表を確かめると置き換わります。"),
     "done": ("発表済み", "b-done", ""),
 }
 
@@ -496,7 +496,7 @@ def page_shell(title: str, description: str, canonical: str, body: str, depth: s
   </main>
   <footer class="site-footer">
     <div class="wrap">
-      <p>日付は各社のIRページから毎日自動で取得しています。会社が日付を出しているか確かめられないときは、Yahoo Finance の決算予定日などをもとに「予想」として出します。会社の都合で変わることがあるので、最終確認は出典でお願いします。投資の助言ではありません。</p>
+      <p>日付は各社のIRページから毎日自動で取得しています。会社が日付を出しているか確かめられないときは、Yahoo Finance の決算予定日などをもとに「予想」として出します。<b>会社が発表日をホームページなどで公開していない場合や、公開を確かめられない場合、「予想」の日付は確実なものではなく、実際の発表日と違うことがあります。</b>確定した日付も会社の都合で変わることがあるので、最終確認は出典でお願いします。投資の助言ではありません。</p>
       <p><a href="{YOUTUBE}" target="_blank" rel="noopener">YouTube「ひとくち決算」</a>で、決算から見る値動きを短い動画で解説しています。<a href="{X_URL}" target="_blank" rel="noopener">X</a>でも発信しています。</p>
       <p>決算の中身と日本株への影響は<a href="{depth}{section_url("analysis.html", industry)}">決算の解説ページ</a>にまとめています。</p>
 {f"      <p>{nav['name']}のページ：{own}</p>" + chr(10) if own else ""}      <p>全業種の決算予定：<a href="{depth}kessan/today.html">今日の決算</a> ・ <a href="{depth}kessan/tomorrow.html">明日の決算</a> ・ <a href="{depth}kessan/">今週の決算</a> ・ <a href="{depth}kessan/next-week.html">来週の決算</a> ・ <a href="{depth}kessan/{datetime.now(JST):%Y-%m}.html">今月の決算</a></p>
@@ -1771,7 +1771,7 @@ def sitemap(company_ids: list[str], lastmod: str, extra: tuple[str, ...] = (), n
 
 CONTACT_URL = "https://github.com/pocky777777/earnings-calendar/issues"
 CONTACT_MAIL = "hitokuchi.kessan@gmail.com"   # 2026-12-23 yuhoが決めたサイト・チャンネル用の窓口
-POLICY_DATE = "2026年12月23日"
+POLICY_DATE = "2026年12月29日"
 
 
 def about_page() -> str:
@@ -1813,7 +1813,7 @@ def privacy_page() -> str:
       <h2>マイ銘柄について</h2>
       <p>マイ銘柄に登録した会社の一覧は、お使いのブラウザの中（localStorage）だけに保存され、当サイトに送られることはありません。「マイ銘柄」のページで作るリンクには会社のコードが入りますが、リンクの「#」より後ろにあるため、開いても当サイトには送られません。</p>
       <h2>免責事項</h2>
-      <p>当サイトの情報は、できるだけ正確になるよう努めていますが、正確さや完全さを保証するものではありません。決算発表日は会社の都合で変わることがあるので、最終的な確認は各社の発表でお願いします。当サイトの情報は投資の助言や勧誘ではありません。投資の判断はご自身の責任でお願いします。当サイトの情報を使って生じた損害について、責任を負いかねます。</p>
+      <p>当サイトの情報は、できるだけ正確になるよう努めていますが、正確さや完全さを保証するものではありません。会社が発表日をホームページなどで公開していない場合や、公開を確かめられない場合、「予想」の日付は確実なものではなく、実際の発表日と違うことがあります。「確定」の日付も会社の都合で変わることがあるので、最終的な確認は各社の発表でお願いします。当サイトの情報は投資の助言や勧誘ではありません。投資の判断はご自身の責任でお願いします。当サイトの情報を使って生じた損害について、責任を負いかねます。</p>
       <h2>著作権・リンクについて</h2>
       <p>当サイトの文章や画像の無断転載はご遠慮ください。リンクはご自由にどうぞ。各社の名称・ロゴは各社の商標です。</p>
       <h2>改定</h2>
