@@ -1,7 +1,7 @@
 {
  "cursor": {
-  "en": "2026-12-29T05:00:00Z",
-  "ja": "2026-12-29T04:45:00Z"
+  "en": "2026-12-29T07:45:00Z",
+  "ja": "2026-12-29T07:30:00Z"
  },
  "items": [
   {
@@ -526,7 +526,39 @@
    "companies": [],
    "seen": "2026-12-29T01:15:00Z",
    "others": []
+  },
+  {
+   "title": "Hong Kong home prices ease for a second month in November",
+   "url": "https://www.businesstimes.com.sg/property/hong-kong-home-prices-ease-second-month-november",
+   "source": "The Business Times",
+   "lang": "en",
+   "topic": "地価・住宅市場",
+   "companies": [],
+   "seen": "2026-12-29T05:45:00Z",
+   "others": []
+  },
+  {
+   "title": "ＴＯＴＯ、携帯ウォシュレットを３０年ぶりフルモデルチェンジ…手のひらサイズに",
+   "url": "https://www.yomiuri.co.jp/yomidr/article/20261229-GYT1T00142/",
+   "source": "読売新聞",
+   "lang": "ja",
+   "topic": "製品・企業",
+   "companies": [
+    "5332"
+   ],
+   "seen": "2026-12-29T07:00:00Z",
+   "others": []
+  },
+  {
+   "title": "China Vanke shares hit record low on $1.9bn debt restructuring plan",
+   "url": "https://asia.nikkei.com/business/markets/china-debt-crunch/china-vanke-shares-hit-record-low-on-1.9bn-debt-restructuring-plan",
+   "source": "Nikkei Asia",
+   "lang": "en",
+   "topic": "株価・決算",
+   "companies": [],
+   "seen": "2026-12-29T07:30:00Z",
+   "others": []
   }
  ],
- "generated_at": "2026-12-29T04:58:26Z"
+ "generated_at": "2026-12-29T07:47:04Z"
 }

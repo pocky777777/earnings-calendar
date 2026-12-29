@@ -1,7 +1,7 @@
 {
  "cursor": {
-  "en": "2026-12-29T05:00:00Z",
-  "ja": "2026-12-29T04:45:00Z"
+  "en": "2026-12-29T07:45:00Z",
+  "ja": "2026-12-29T07:30:00Z"
  },
  "items": [
   {
@@ -50,7 +50,20 @@
    ],
    "seen": "2026-12-26T19:00:00Z",
    "others": []
+  },
+  {
+   "title": "Sumitomo Chemical to acquire Toray's South Korean battery separator subsidiary",
+   "url": "https://www.digitimes.com/news/a20261229VL210/sumitomo-chemical-battery-storage-system-business-revenue.html",
+   "source": "DIGITIMES",
+   "lang": "en",
+   "topic": "買収・再編",
+   "companies": [
+    "3402",
+    "4005"
+   ],
+   "seen": "2026-12-29T06:45:00Z",
+   "others": []
   }
  ],
- "generated_at": "2026-12-29T04:57:24Z"
+ "generated_at": "2026-12-29T07:46:22Z"
 }

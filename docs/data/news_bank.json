@@ -1,29 +1,9 @@
 {
  "cursor": {
-  "en": "2026-12-29T05:00:00Z",
-  "ja": "2026-12-29T04:45:00Z"
+  "en": "2026-12-29T07:45:00Z",
+  "ja": "2026-12-29T07:30:00Z"
  },
  "items": [
-  {
-   "title": "Sumitomo Mitsui boosts trading business to reduce reliance on rate hikes",
-   "url": "https://www.businesstimes.com.sg/companies-markets/banking-finance/sumitomo-mitsui-boosts-trading-business-reduce-reliance-rate-hikes",
-   "source": "The Business Times",
-   "lang": "en",
-   "topic": "金利・中央銀行",
-   "companies": [],
-   "seen": "2026-12-22T05:30:00Z",
-   "others": []
-  },
-  {
-   "title": "SAS保険業界予測：2027年、保険業界にとって大きな試練の年に：紀伊民報AGARA",
-   "url": "https://www.agara.co.jp/article/730037",
-   "source": "agara.co.jp",
-   "lang": "ja",
-   "topic": "保険",
-   "companies": [],
-   "seen": "2026-12-22T06:30:00Z",
-   "others": []
-  },
   {
    "title": "UK borrows less than expected in November as debt interest rates fall",
    "url": "https://www.theguardian.com/business/2026/dec/22/uk-government-borrowing-november-debt-interest-rates-ons",
@@ -1016,7 +996,27 @@
    "companies": [],
    "seen": "2026-12-29T04:45:00Z",
    "others": []
+  },
+  {
+   "title": "トランプ大統領、ＦＲＢ非難激化 高金利で「米国の最大の敵」",
+   "url": "https://www.toonippo.co.jp/articles/-/2434401",
+   "source": "toonippo.co.jp",
+   "lang": "ja",
+   "topic": "金利・中央銀行",
+   "companies": [],
+   "seen": "2026-12-29T07:15:00Z",
+   "others": []
+  },
+  {
+   "title": "トランプ大統領、ＦＲＢ非難激化",
+   "url": "https://www.chugoku-np.co.jp/articles/-/947130",
+   "source": "chugoku-np.co.jp",
+   "lang": "ja",
+   "topic": "金利・中央銀行",
+   "companies": [],
+   "seen": "2026-12-29T07:30:00Z",
+   "others": []
   }
  ],
- "generated_at": "2026-12-29T04:58:16Z"
+ "generated_at": "2026-12-29T07:46:58Z"
 }
