@@ -30,7 +30,7 @@
     const a = Math.min(lo, 0) - 0.05, w = Math.max(hi, 0) + 0.05 - a, at = (v) => `${(((v - a) / w) * 100).toFixed(1)}%`;
     return `<span class="nd-scale mini" aria-hidden="true"><i class="nd-band" style="left:${at(lo)};right:${(100 - ((hi - a) / w) * 100).toFixed(1)}%"></i><i class="nd-mid" style="left:${at(mid)}"></i><b class="nd-now" style="left:${at(0)}"></b></span>`;
   };
-  const row = (r) => `<li><a href="c/${encodeURIComponent(r[ID])}.html#nedan-h"><b>${esc(r[NAME])}</b><small>${esc(r[ID])}${r[HOW] & 1 ? "" : "・実績で計算"}${r[HOW] & 2 ? "・同じ分野のPER" : ""}${when(r)}</small></a>
+  const row = (r) => `<li><a href="c/${encodeURIComponent(r[ID])}.html#nedan-h"><b>${esc(r[NAME])}</b><small>${esc(r[ID])}${r[HOW] & 1 ? "" : "・実績で計算"}${r[HOW] & 2 ? "・同じ分野のPER" : ""}${when(r)}</small>${r[HOW] & 12 ? `<em class="nd-warn">⚠ ${r[HOW] & 4 ? "利益が急増" : "利益が急に戻る予想"}</em>` : ""}</a>
     <span class="nd-p"><i>いまの株価</i>${esc(r[PRICE])}<small>PER ${r[PER]}倍</small></span>
     <span class="nd-r">${scale(r[GAPS])}<small>${r[PRICES].map(esc).join("・")}</small></span>
     <span class="nd-g"><i>普通の目安との差</i>${move(r[GAPS][1])}</span>

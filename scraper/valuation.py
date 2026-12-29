@@ -7,6 +7,7 @@
 - 「これから1年」は、いまの年度と次の年度の予想を、残りの日数で混ぜたもの。過去の週も同じ混ぜ方にそろえる。
 - 予想がない会社は、直近1年の実績の1株利益と、実績でのふだんのPERで計算し、画面に「実績で計算」と書く。
 - ふだんのPERが決められない会社は、同じ市場・同じ分野の6社以上のいまのPERで計算し、そう書く（by_peers）。
+- 予想で利益が急に増える会社（surge）と、赤字などから戻る会社（back）は、計算したうえで注意の印を付ける。
 - あてにならない計算は載せず、理由（WHY）を残す。赤字、記録が短い、利益の数え方が予想と過去で合わない、分割の直後など。
 - 売り買いを勧める言葉（買い・売り・割安・お買い得など）は使わない。
 
@@ -28,7 +29,8 @@ MIN_SHARE = 0.6       # 調べた週のうち、黒字でPERが出せる週の�
 MAX_SPREAD = 3.0      # 強気のPERが弱気のPERの何倍を超えたら「ふだん」が決まらないとみなすか
 MAX_GAP = 2.5         # 普通の株価が、いまの株価の何倍（または何分の1）を超えたら載せないか
 MAX_JUMP = {"ahead": 4.0, "past": 2.0}   # 計算に使う1株利益が、前の年度の実績の何倍（または何分の1）を超えたら載せないか
-MIN_PER = 3           # いまのPERがこれより低いと、一時的な利益が入っていることが多いので載せない
+SURGE = 2.0           # これから1年の1株利益が、過去の真ん中の何倍以上なら「利益が急増」の注意を付けるか
+MIN_PER = 3           # 予想がない会社で、いまのPERがこれより低いと、一時的な利益が入っていることが多いので載せない
 MAX_PER = 150         # いまのPERがこれを超えたら載せない
 SAME_BASE = 0.2       # 前の年度の1株利益が、予想側と過去側でこれより違えば、数え方が違うとみなす
 SPLIT_DAYS = 40       # 分割からこの日数は、予想が新しい1株に直っていないことがある
@@ -44,7 +46,7 @@ WHY = {
     "short": "黒字の年の記録が短く、ふだんのPERが決められないため",
     "wide": "過去のPERの幅が広すぎて、ふだんのPERが決められないため",
     "base": "予想と過去の実績で、1株利益の数え方が合わないため",
-    "jump": "利益が前の年度から大きく変わる見込みで、過去のPERが当てはまらないため",
+    "jump": "利益が前の年度から大きく変わっていて、過去のPERが当てはまらないため",
     "far": "計算した株価がいまの株価から大きく離れ、目安にならないため",
     "split": "株式分割の直後で、1株利益の予想がまだ直っていないことがあるため",
     "none": "株価か1株利益のデータが取れないため",
@@ -191,7 +193,7 @@ def price_guide(raw: dict, today: date) -> dict:
             return {**head, "why": "none"}
         full = {**eps, now: est0["avg"], nxt: est1["avg"]}
         get = lambda d: ahead_eps(d, full)
-        weeks = [(d, v) for d, v in px if d <= end]
+        weeks = px   # 決算の終わった年度より後の週も、いまの予想で割って入れる（最近の見られ方の変化を落とさない）
         mine = get(today) if today <= now else est1["avg"]
         n = int(est0.get("numberOfAnalysts") or 0)
     else:
@@ -207,9 +209,10 @@ def price_guide(raw: dict, today: date) -> dict:
         return {**head, "why": "loss"}
     if price / mine > MAX_PER:
         return {**head, "why": "high"}
-    if eps[end] <= 0 or not 1 / MAX_JUMP[basis] <= mine / eps[end] <= MAX_JUMP[basis]:
+    up = basis == "ahead" and mine > eps[end]   # 予想で利益が急に増える会社や、赤字から戻る会社は、注意の印を付けて出す
+    if not up and (eps[end] <= 0 or not 1 / MAX_JUMP[basis] <= mine / eps[end] <= MAX_JUMP[basis]):
         return {**head, "why": "jump"}
-    if price / mine < MIN_PER:
+    if price / mine < MIN_PER and basis == "past":
         return {**head, "why": "low"}
     head.update(basis=basis, eps=round(mine, 4), per=round(price / mine, 1), last_eps=round(eps[end], 4), end=end.isoformat())
     if n:
@@ -219,6 +222,11 @@ def price_guide(raw: dict, today: date) -> dict:
     pers = [v / e for v, e in all_weeks if e > 0]
     if len(pers) < MIN_WEEKS or len(pers) < MIN_SHARE * len(all_weeks):
         return {**head, "why": "short"}
+    usual = quantile([e for d, _ in weeks if d <= end and (e := get(d)) is not None and e > 0] or [mine], 0.5)
+    if mine >= SURGE * usual:
+        head["surge"] = round(mine / usual, 1)
+    elif basis == "ahead" and mine > MAX_JUMP[basis] * max(eps[end], 0):
+        head["back"] = 1   # 前の年度が赤字か、ごくわずかな利益だった
     q = [quantile(pers, x) for x in (0.25, 0.5, 0.75)]
     if q[2] / q[0] > MAX_SPREAD:
         return {**head, "why": "wide"}

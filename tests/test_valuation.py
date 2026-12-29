@@ -41,7 +41,7 @@ def test_reasons_for_not_calculating():
     assert why(est=(-10, -5)) == "loss"
     assert why(eps=(-5, -5, -5, 100)) == "short"
     assert why(per=(5, 10, 40)) == "wide"
-    assert why(est=(500, 600)) == "jump"
+    assert why(est=(10, 10)) == "jump"
     assert why(splits={"2026-12-28": 2.0}) == "split"
     assert why(px=[["2026-10-01", 1000.0]]) == "none"
     r = raw(symbol="X")
@@ -113,3 +113,24 @@ def test_traits_for_searching():
     assert set(nedan.tags({**t, "price": 1150}, 5, True)) == {"up", "streak", "roe", "div", "gift", "top"}
     r["year"]["2025-03-31"]["ni"] = -3
     assert v.traits(r)["streak"] == 0
+
+
+def test_fast_growing_company_gets_prices_with_a_warning():
+    g = v.build({"a": raw(est=(220, 220), per=(18, 20, 22))}, TODAY)["a"]
+    assert "prices" in g and g["surge"] >= 2
+    c = {"id": "a", "name": "見本"}
+    assert "注意：利益が急増" in nedan.section(c, g) and "注意：利益が急増" in nedan.flash_block(c, g)
+    g = v.build({"a": raw(eps=(100, 100, 100, -5))}, TODAY)["a"]
+    assert "prices" in g and "surge" not in g and "急に戻る" in nedan.care(g)
+    assert nedan.care(v.build({"a": raw()}, TODAY)["a"]) == ""
+
+
+def test_recent_weeks_are_part_of_the_usual_per():
+    r = raw(per=(10,))
+    r["px"] = [[d, 2000.0 if d > "2026-03-31" else p] for d, p in r["px"]]
+    assert v.price_guide(r, TODAY)["pers"][1] == 10 and v.price_guide(r, TODAY)["weeks"] > 180
+
+
+def test_page_tells_the_result_of_checking():
+    html = nedan.page([ROW], 2, "2026-12-28")
+    assert nedan.TESTED in html and "株価の予想ではありません" in html

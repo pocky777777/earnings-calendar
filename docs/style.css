@@ -1600,3 +1600,6 @@ h1, h2, h3 { text-wrap: balance; word-break: auto-phrase; }
 }
 .sk .nd > :not(.panel-head) { margin-left: 16px; margin-right: 16px; }
 .sk .nd > :last-child { margin-bottom: 16px; }
+.nd-care { margin: 12px 0; padding: 10px 14px; border-left: 4px solid #c2570c; background: #fff4e8; color: #5b2b06; border-radius: 6px; font-size: .92rem; line-height: 1.7; }
+.nd-care b { display: block; }
+.nd-warn { display: block; margin-top: 2px; font-style: normal; font-size: .78rem; font-weight: 700; color: #b04a06; }

@@ -107,6 +107,18 @@ def per_text(g: dict) -> str:
     return f"ふだんのPERは、過去の約{g['weeks'] / 52:.0f}年分の週ごとの株価から計算しています。"
 
 
+def care(g: dict) -> str:
+    """利益が急に変わる会社に付ける注意の印。"""
+    if g.get("surge"):
+        last = f"（前の年度の実績の約{g['eps'] / g['last_eps']:.2g}倍）" if g["basis"] == "ahead" and g.get("last_eps", 0) > 0 and g["eps"] / g["last_eps"] >= 1.2 else ""
+        head, why = "利益が急増", f"{'これから1年の1株利益の予想' if g['basis'] == 'ahead' else '直近1年の1株利益'}は、過去の真ん中の水準の約{g['surge']:g}倍{last}です。この利益が続くかどうかの見方しだいで、株価は目安より下にも上にも大きく振れやすくなります。"
+    elif g.get("back"):
+        head, why = "利益が急に戻る予想", "前の年度は赤字か、ごくわずかな利益でした。予想どおりに戻るかどうかで、株価は目安より下にも上にも大きく振れやすくなります。"
+    else:
+        return ""
+    return f'<p class="nd-care"><b><span aria-hidden="true">⚠</span> 注意：{head}</b>{why}</p>'
+
+
 def answer(name: str, g: dict) -> str:
     lo, mid, hi = (about(x, g["cur"]) for x in g["prices"])
     return f"{name}の株価の目安は、弱気で{lo}、普通で{mid}、強気で{hi}です。いまの株価{money(g['price'], g['cur'])}は{ZONES[g['zone']]}で、{(MEAN_PEER if g.get('peers') else MEAN)[g['zone']]}"
@@ -144,10 +156,15 @@ def business(g: dict, cur: str) -> str:
     return f'<div class="nd-biz">{rows}</div>' if rows else ""
 
 
+# 過去のデータで試した結果（2026-12-30に計算。条件は README「株価の目安」）。計算のしかたを変えたら、試し直して書きかえる
+TESTED = ("2025年12月末の時点で日本株 約2,070社を同じ考え方で計算し、1年後の株価と比べました。弱気から強気の間に入ったのは30%です。"
+          "「普通」と1年後の株価の差は、真ん中の会社で24%でした。「株価は変わらない」と考えた場合の13%より大きく、1年後の株価を当てる力はほとんどありません。"
+          "当時のアナリストの予想が手元にないため、この確認は実績の1株利益で行いました。予想を使う計算は確かめられていません。")
+
 HELP = ("「普通」は、この会社の過去のPERを低い順に並べた真ん中の値、「弱気」は下から4分の1、「強気」は上から4分の1の値を使って計算した株価です。"
         "1株利益はどれも同じで、変えているのはPERだけです。過去のPERから決められない会社は、同じ分野の会社のいまのPERを同じように並べて使います。PERは、株価が1株利益の何年分かを表す数字です。"
         "過去のPERが当てはまらないとき（利益が急に変わる、金利や業界の見られ方が変わるなど）は、目安から大きく外れます。"
-        "これからの株価を約束するものでも、売り買いをすすめるものでもありません。投資の判断はご自身でお願いします。")
+        "株価の予想ではなく、過去のPERに当てはめるといくらになるかを見る数字です。これからの株価を約束するものでも、売り買いをすすめるものでもありません。投資の判断はご自身でお願いします。")
 
 
 def section(c: dict, g: dict | None) -> str:
@@ -158,7 +175,7 @@ def section(c: dict, g: dict | None) -> str:
     fin = g.get("fin") or cur
     if "prices" in g:
         d = date.fromisoformat(g["day"])
-        main = f"""<p class="sec-lead">{p.esc(answer(name, g))}</p>{scale(g)}{cards(g)}
+        main = f"""<p class="sec-lead">{p.esc(answer(name, g))}</p>{care(g)}{scale(g)}{cards(g)}
         <p class="nd-formula"><span>計算のしかた（普通）</span>{basis_text(g)} <b>{money(g["eps"], cur)}</b> × {"同じ分野のPER" if g.get("peers") else "ふだんのPER"} <b>{g["pers"][1]}倍</b> ＝ <b>約{about(g["prices"][1], cur)}</b></p>
         <p class="small muted">いまの株価は{d.month}/{d.day}時点の{money(g["price"], cur)}、いまのPERは{g["per"]}倍。{per_text(g)}</p>"""
     else:
@@ -166,7 +183,7 @@ def section(c: dict, g: dict | None) -> str:
     return f"""
       <section class="panel nd" aria-labelledby="nedan-h">
         <div class="panel-head"><h2 id="nedan-h">{p.esc(name)}の業績と株価の目安</h2></div>{main}{business(g, fin)}
-        <details class="note"><summary>数字の見方と注意</summary><p>{HELP}株価・業績・予想は Yahoo Finance のデータによります。</p></details>
+        <details class="note"><summary>数字の見方と注意</summary><p>{HELP}</p><p>{TESTED}</p><p>株価・業績・予想は Yahoo Finance のデータによります。</p></details>
         <p class="small"><a href="../{FILE}">株価の目安で、ほかの会社を探す</a></p>
       </section>"""
 
@@ -177,7 +194,7 @@ def flash_block(c: dict, g: dict | None) -> str:
         return ""
     d = date.fromisoformat(g["day"])
     return (f'<section class="panel nd"><div class="panel-head"><h2>株価の目安</h2><span class="muted small">{d.month}/{d.day}の株価で計算</span></div>'
-            f'<p class="sec-lead">{p.esc(answer(c["name"], g))}</p>{scale(g)}{cards(g)}'
+            f'<p class="sec-lead">{p.esc(answer(c["name"], g))}</p>{care(g)}{scale(g)}{cards(g)}'
             f'<p class="small muted">{basis_text(g)}に、{"同じ分野の会社のPER" if g.get("peers") else "過去のPER"}をかけた計算です。売り買いをすすめるものではありません。<a href="../c/{p.esc(c["id"])}.html#nedan-h">計算のしかたを見る</a></p></section>')
 
 
@@ -212,7 +229,7 @@ def rows(data: dict, vals: dict[str, dict], score: dict[str, dict], nexts: dict 
         grow = round(n["eps"] / old - 1, 3) if "eps" in n and old and old > 0 else None
         out.append([c["id"], c["name"], c["market"], inds, money(g["price"], g["cur"]), [about(x, g["cur"]) for x in g["prices"]],
                     [round(x, 3) for x in gaps(g)], g["per"], g["zone"], round(g.get("last", {}).get("rev_yoy"), 3) if g.get("last", {}).get("rev_yoy") is not None else None,
-                    round(n["rev_yoy"], 3) if n.get("rev_yoy") is not None else None, grow, int(g["basis"] == "ahead") + 2 * bool(g.get("peers")), score.get(c["id"], {}).get("score", 0),
+                    round(n["rev_yoy"], 3) if n.get("rev_yoy") is not None else None, grow, int(g["basis"] == "ahead") + 2 * bool(g.get("peers")) + 4 * bool(g.get("surge")) + 8 * bool(g.get("back")), score.get(c["id"], {}).get("score", 0),
                     " ".join(tags(g, (ups or {}).get(c["id"], 0), c["id"] in gifts)), p.place(e).isoformat() if (e := (nexts or {}).get(c["id"])) and not e.get("approx") else ""])
     out.sort(key=lambda r: (-r[13], r[0]))
     return out
@@ -229,7 +246,7 @@ def page(rs: list[list], total: int, day: str) -> str:
     d = date.fromisoformat(day)
     body = f"""    <h1>株価の目安で銘柄を探す</h1>
     <p class="answer">1株利益と、その会社のふだんのPERから、弱気・普通・強気の3つの株価を計算しました。</p>
-    <p class="lead">日本株{jp:,}社と、米国株・海外株{len(rs) - jp:,}社を計算しました。いまの株価の位置と業績で絞り込めます。株価は{d.month}/{d.day}時点です。</p>
+    <p class="lead">日本株{jp:,}社と、米国株・海外株{len(rs) - jp:,}社を計算しました。株価の予想ではありません。いまの株価の位置と業績で絞り込めます。株価は{d.month}/{d.day}時点です。</p>
     <div class="dv-tools">
       <div class="nd-pick"><h2>目的から選ぶ</h2><ul class="nd-goals">{goals}</ul></div>
       <div class="nd-pick"><h2>いまの株価の位置</h2><div class="dv-chips" role="group" aria-label="いまの株価の位置">{zones}</div></div>
@@ -246,8 +263,10 @@ def page(rs: list[list], total: int, day: str) -> str:
     <div class="company-main flat"><section class="panel" aria-labelledby="how-h"><div class="panel-head"><h2 id="how-h">計算のしかたと注意</h2></div>
       <dl class="faq"><dt>目安の株価</dt><dd>これから1年の1株利益（アナリストの予想の平均）に、その会社のふだんのPERをかけた数字です。予想がない会社は直近1年の実績で計算し、「実績で計算」と書いています。</dd>
       <dt>弱気・普通・強気</dt><dd>{HELP}</dd>
+      <dt>どれくらい当たるのか</dt><dd>{TESTED}</dd>
+      <dt>⚠の印</dt><dd>これから1年の利益が過去の真ん中の2倍以上になる会社（利益が急増）と、赤字やごくわずかな利益から戻る予想の会社に付けています。利益が続くかどうかの見方しだいで、株価が目安より下にも上にも大きく振れやすい会社です。</dd>
       <dt>条件の意味</dt><dd>「3年続けて増益」は、直近4年度の純利益が毎年増えた会社です。「ROE」は、直近1年の1株利益を1株あたりの純資産で割った数字です。「予想が上がった」は、今の年度の1株利益の予想の平均が3か月前より1%以上高い会社、「1年の高値に近い」は、この1年の高値から5%以内の会社です。決算の日付は予想のことがあります。</dd>
-      <dt>載っていない会社</dt><dd>赤字の会社、利益が大きく変わる会社、過去のPERの幅が広すぎる会社、株式分割の直後の会社などは、計算しても目安にならないため載せていません（{total - len(rs):,}社）。理由は会社のページに書いています。</dd></dl>
+      <dt>載っていない会社</dt><dd>赤字が続く見込みの会社、予想がなく利益が大きく変わった会社、予想と決算書で1株利益の数え方が違う会社、過去のPERの幅が広すぎる会社、株式分割の直後の会社などは、計算しても目安にならないため載せていません（{total - len(rs):,}社）。理由は会社のページに書いています。</dd></dl>
       <p class="note">株価・業績・予想は Yahoo Finance のデータによります。</p></section></div>
     <script src="nedan.js?v={p.ASSET_V}" defer></script>"""
     return p.page_shell(f"株価の目安で銘柄を探す｜弱気・普通・強気の日本株{jp:,}社｜{p.BRAND}",
