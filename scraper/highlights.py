@@ -6,12 +6,13 @@
   ふつう     … 会社が主役の予定で MID 以上、国の統計や政策
   たたむ     … 残り
 
-使い方: python -m scraper.highlights out.html   # 試作。公開ページにはまだ入れていない
+docs/events.html は scraper/pages.py が毎日作り直す。絞り込みは docs/highlights.js、見た目は docs/style.css の「注目の予定」。
+使い方: python -m scraper.highlights   # monthly.json の点検と、次の発表日を足す会社の一覧
 """
 from __future__ import annotations
 
 import json
-import sys
+import re
 from datetime import date, datetime, timedelta
 from pathlib import Path
 
@@ -19,6 +20,7 @@ from scraper import milestones as ms
 from scraper import pages as pg
 
 ROOT = Path(__file__).resolve().parent.parent
+FILE = "events.html"
 WEEKS = 9
 BIG, MID = 70, 55
 TOP_EARNINGS = 70
@@ -56,10 +58,38 @@ def monthly(path: Path = ROOT / "monthly.json") -> tuple[list[dict], dict[str, s
     return out, already
 
 
-def collect(today: date) -> list[dict]:
-    ms.KINDS.setdefault("monthly", ("月の売上", "15:30"))
+def problems(ids: set[str], path: Path = ROOT / "monthly.json") -> list[str]:
+    """monthly.json の書き方の点検。"""
+    out = []
+    for i in json.loads(path.read_text(encoding="utf-8"))["items"]:
+        k = i.get("company", "?")
+        if k not in ids:
+            out.append(f"{k}: companies.json に無い会社")
+        if not i.get("what") or not i.get("point"):
+            out.append(f"{k}: what と point が要ります")
+        if i.get("from_milestones"):
+            continue
+        if not re.match(r"https?://", i.get("source", "")) or not i.get("source_name") or not i.get("checked"):
+            out.append(f"{k}: 出典の名前とURL、checked が要ります")
+        for month, d in [*i.get("dates", {}).items(), *((m, a[1]) for m, a in i.get("about", {}).items())]:
+            if not 0 <= (date.fromisoformat(d) - date.fromisoformat(month + "-01")).days <= 62:
+                out.append(f"{k}: {month}月分の発表日 {d} が離れすぎています")
+    return out
+
+
+def todo(today: date, path: Path = ROOT / "monthly.json") -> list[str]:
+    """次の発表日が入っていない会社（毎月足す）。"""
+    out = []
+    for i in json.loads(path.read_text(encoding="utf-8"))["items"]:
+        days = [*i.get("dates", {}).values(), *(a[2] for a in i.get("about", {}).values())]
+        if not i.get("from_milestones") and max(days, default="") < today.isoformat():
+            out.append(f"月の売上の次の発表日を足す（monthly.json）: {i['company']} {i['source_name']} {i['source']}")
+    return out
+
+
+def collect(plans: list[dict], today: date) -> list[dict]:
     extra, already = monthly()
-    items = ms.prepare(ms.load() + extra, today)
+    items = sorted([*plans, *ms.prepare(extra, today)], key=lambda x: (x["start"], x["end"], x["id"]))
     att = json.loads((ROOT / "attention.json").read_text(encoding="utf-8"))["companies"]
     famous = set(json.loads((ROOT / "docs/data/famous.json").read_text(encoding="utf-8")))
     out, seen = [], {}
@@ -85,22 +115,18 @@ def collect(today: date) -> list[dict]:
             y = seen[key]
             y["companies"] = list(dict.fromkeys(y["companies"] + x["companies"]))
             y["size"] = min(y["size"], x["size"], key=("big", "mid", "small").index)
-            print(f"まとめた: {y['title']} ← {x['title']}", file=sys.stderr)
             continue
         seen[key] = x
         out.append(x)
     return out
 
 
-def main(out: Path) -> int:
-    now = datetime.now(pg.JST)
-    today = now.date()
-    data = json.loads((ROOT / "docs/data/earnings.json").read_text(encoding="utf-8"))
+def page(data: dict, plans: list[dict], today: date) -> str:
     att = json.loads((ROOT / "attention.json").read_text(encoding="utf-8"))["companies"]
     names = {c["id"]: c["name"].split("（")[0] for c in data["companies"]}
     ind_name = {i["id"]: i["name"] for i in data["industries"]}
     famous = set(json.loads((ROOT / "docs/data/famous.json").read_text(encoding="utf-8")))
-    items = collect(today)
+    items = collect(plans, today)
     monday = today - timedelta(days=today.weekday())
     esc, md = pg.esc, pg.md
 
@@ -120,7 +146,7 @@ def main(out: Path) -> int:
         return "今日" if n == 0 else "明日" if n == 1 else f"あと{n}日" if n > 0 else "開催中"
 
     def who(x: dict, n: int) -> str:
-        return "・".join(f'<a href="{pg.SITE}c/{esc(i)}.html">{esc(names[i])}</a>' for i in x["companies"][:n] if i in names)
+        return "・".join(f'<a href="c/{esc(i)}.html">{esc(names[i])}</a>' for i in x["companies"][:n] if i in names)
 
     def src(x: dict) -> str:
         return f'<a href="{esc(x["source"])}" target="_blank" rel="noopener">出典（{esc(x["source_name"])}）</a>'
@@ -130,7 +156,7 @@ def main(out: Path) -> int:
         lead = who(x, 1) if own and names.get(x["companies"][0], "") not in x["title"] else ""   # 題名に会社名があれば重ねない
         related = "" if own else f'<p class="hl-who">関わる会社：{who(x, 3)}</p>' if x["companies"] else ""
         est = '<span class="badge b-est">目安</span>' if not x.get("day") else f'<span class="hl-left">{left(x)}</span>'
-        return (f'<li class="hl-big" data-g="{x["group"]}"><img src="{pg.SITE}img/icon/{x["industry"]}.webp" alt="" width="56" height="56">'
+        return (f'<li class="hl-big" data-g="{x["group"]}"><img src="img/icon/{x["industry"]}.webp" alt="" width="56" height="56">'
                 f'<div><p class="hl-date"><b>{esc(when(x))}</b>{est}</p>'
                 f'<h3>{f"<span>{lead}</span>" if lead else ""}{esc(x["title"])}</h3>'
                 f'<p>{esc(x["note"])}</p>{related}<p class="small muted">{esc(x["kind_name"])} ・ {src(x)}</p></div></li>')
@@ -150,7 +176,7 @@ def main(out: Path) -> int:
         if not es:
             return ""
         pick = sorted(sorted(es.values(), key=lambda t: t[1])[:5], key=lambda t: t[:2])
-        chips = "".join(f'<li><a href="{pg.SITE}c/{esc(e["company"])}.html"><b>{md(d)}</b> {esc(names[e["company"]])}</a>'
+        chips = "".join(f'<li><a href="c/{esc(e["company"])}.html"><b>{md(d)}</b> {esc(names[e["company"]])}</a>'
                         f'{"" if e["status"] == "confirmed" else "<span class=small>予想</span>"}</li>' for d, _, e in pick)
         return f'<div class="hl-earn"><h3>注目度の高い会社の決算</h3><ul>{chips}</ul></div>'
 
@@ -174,78 +200,35 @@ def main(out: Path) -> int:
       {f'<ul class="hl-rows">{"".join(map(row, mids))}</ul>' if mids else ""}
       {f'<details class="hl-more"><summary>ほかの予定 {len(small)}件</summary><ul class="hl-rows">{"".join(map(row, small))}</ul></details>' if small else ""}
     </section>''')
-        print(w, span, len(bs), len(mids), len(small), [f"{when(x)} {x['title'][:16]}" for x in bs], file=sys.stderr)
 
     last = monday + timedelta(weeks=WEEKS)
     far = [x for x in items if x["size"] == "big" and x["start"] >= last.isoformat() and x["start"] < (today + timedelta(days=370)).isoformat() and x["kind"] not in ("stats", "monthly")]
     far_html = "".join(row(x) for x in far)
-    first = next(x for x in items if x["size"] == "big" and x.get("day") and x["day"] >= today.isoformat())
+    first = next((x for x in items if x["size"] == "big" and x.get("day") and x["day"] >= today.isoformat()), None)
+    soon = f'\n    <p class="hl-next">次の大きな予定は、<b>{esc(when(first))}</b>の「{esc(first["title"].replace("「", "『").replace("」", "』"))}」です。</p>' if first else ""
     chips = '<button type="button" data-f="" aria-pressed="true">すべて</button>' + "".join(f'<button type="button" data-f="{g}" aria-pressed="false">{n}</button>' for g, n, _ in GROUPS)
-    body = f"""    <h1>注目の予定</h1>
-    <p class="lead">決算のほかに株価が動きやすい予定を、全業種からまとめました。注目度の高い会社と、市場全体が動く予定を大きく出しています。日付は日本時間です。</p>
-    <p class="hl-next">次の大きな予定は、<b>{esc(when(first))}</b>の「{esc(first["title"])}」です。</p>
+    body = f"""    <nav class="crumbs small"><a href="./">カレンダー</a> › 注目の予定</nav>
+    <h1>注目の予定</h1>
+    <p class="lead">決算のほかに株価が動きやすい予定を、全業種からまとめました。注目度の高い会社と、市場全体が動く予定を大きく出しています。日付は日本時間です。</p>{soon}
     <div class="hl-filter" role="group" aria-label="予定の種類">{chips}</div>{"".join(secs)}
     <section class="hl-week" aria-labelledby="far"><h2 id="far">その先の大きな予定</h2><ul class="hl-rows">{far_html}</ul></section>
     <p class="note">「目安」は、会社が日を出していないので、これまでの発表日から見込んだ時期です。予定は変わることがあります。投資の助言ではありません。</p>"""
-    html = pg.page_shell("注目の予定｜ひとくち決算カレンダー", "決算のほかに株価が動きやすい予定を、全業種から週ごとにまとめました。", pg.SITE + "events.html", body, depth="", industry="")
-    out.write_text(html.replace("</head>", f"<style>{CSS}</style></head>").replace("</body>", f"<script>{JS}</script></body>"), encoding="utf-8")
-    return 0
+    title = f"注目の予定｜月の売上・経済指標・新作の発売・ロケットの打ち上げはいつ？｜{pg.BRAND}"
+    desc = "決算のほかに株価が動きやすい予定を、全業種から週ごとにまとめています。ユニクロや無印良品、TSMCの月の売上、米国の雇用統計、FOMC、日銀の会合、ゲームの発売、新薬の審査、ロケットの打ち上げなど。"
+    return pg.page_shell(title, desc, pg.SITE + FILE, body + f'\n    <script src="highlights.js?v={pg.ASSET_V}" defer></script>', depth="", industry="")
 
 
-CSS = """
-.hl-next { margin: 12px 0 0; padding: 12px 16px; background: var(--soft); border-radius: 8px; }
-.hl-filter { position: sticky; top: 0; z-index: 5; display: flex; gap: 8px; margin: 16px 0 0; padding: 8px 0; overflow-x: auto; background: var(--bg); scrollbar-width: none; }
-.hl-filter button { flex: none; min-height: 44px; padding: 0 16px; border: 1px solid var(--line); border-radius: 22px; background: var(--surface); color: var(--ink); }
-.hl-filter button[aria-pressed="true"] { background: var(--navy); border-color: var(--navy); color: #fff; font-weight: 700; }
-.hl-week { margin-top: 28px; }
-.hl-week > h2 { font-size: 22px; padding-bottom: 8px; border-bottom: 2px solid var(--navy); }
-.hl-week > h2 span { margin-left: 8px; font-size: 16px; font-weight: 400; color: var(--muted); }
-.hl-week ul { list-style: none; margin: 0; padding: 0; }
-.hl-bigs { display: grid; grid-template-columns: repeat(auto-fill, minmax(min(100%, 340px), 1fr)); gap: 12px; margin-top: 14px !important; }
-.hl-big { display: flex; gap: 14px; padding: 16px; border: 1px solid var(--line); border-radius: 8px; }
-.hl-big > img { flex: none; border-radius: 10px; }
-.hl-big > div { min-width: 0; }
-.hl-big p { margin: 0; }
-.hl-date { display: flex; flex-wrap: wrap; align-items: center; gap: 0 10px; color: var(--violet); }
-.hl-date b { font-size: 20px; }
-.hl-left { font-size: 14px; }
-.hl-big h3 { margin: 2px 0 6px; font-size: 18px; line-height: 1.45; }
-.hl-big h3 span { display: block; }
-.hl-who { font-size: 14px; }
-.hl-earn { display: flex; flex-wrap: wrap; align-items: center; gap: 4px 16px; margin-top: 12px; padding: 8px 16px; background: var(--sub); border-radius: 8px; }
-.hl-earn h3 { margin: 0; font-size: 14px; color: var(--navy); }
-.hl-earn ul { display: flex; flex-wrap: wrap; gap: 0 18px; }
-.hl-earn a { display: inline-flex; align-items: center; gap: 6px; min-height: 44px; }
-.hl-earn li > span { margin-left: 4px; color: var(--muted); }
-.hl-rows { margin-top: 6px !important; }
-.hl-rows li { display: grid; grid-template-columns: 150px minmax(0, 1fr); border-bottom: 1px solid var(--line-2); }
-.hl-day { margin: 0; padding: 10px 0; font-weight: 700; color: var(--violet); }
-.hl-rows summary, .hl-more > summary { min-height: 44px; padding: 10px 0; cursor: pointer; }
-.hl-rows summary span { margin-left: 10px; }
-.hl-rows details p { margin: 0 0 12px; }
-.hl-more > summary { color: var(--blue); }
-@media (max-width: 640px) {
-  .hl-rows li { grid-template-columns: 1fr; }
-  .hl-day { padding: 10px 0 0; }
-  .hl-rows summary { padding-top: 2px; }
-  .hl-rows summary span { margin-left: 6px; }
-  .hl-big > img { width: 44px; height: 44px; }
-}
-"""
-JS = """{
-const bs = [...document.querySelectorAll('.hl-filter button')];
-const show = f => {
-  bs.forEach(b => b.setAttribute('aria-pressed', b.dataset.f === f));
-  document.querySelectorAll('.hl-week').forEach(w => {
-    let n = 0;
-    w.querySelectorAll('[data-g]').forEach(x => { x.hidden = !!f && x.dataset.g !== f; if (!x.hidden) n++; });
-    w.querySelectorAll('.hl-more').forEach(m => { m.hidden = !m.querySelector('[data-g]:not([hidden])'); m.open = !!f; m.querySelector('summary').hidden = !!f; });
-    w.querySelectorAll('.hl-earn').forEach(e => { e.hidden = !!f; });
-    w.hidden = !n;   // 選んだ種類がない週は出さない
-  });
-};
-bs.forEach(b => b.addEventListener('click', () => show(b.dataset.f)));
-}"""
+def build(data: dict, plans: list[dict], today: date, docs: Path) -> str:
+    (docs / FILE).write_text(page(data, plans, today), encoding="utf-8")
+    return FILE
+
+
+def main() -> int:
+    ids = {c["id"] for c in json.loads((ROOT / "companies.json").read_text(encoding="utf-8"))["companies"]}
+    bad = problems(ids)
+    print("\n".join(bad or todo(datetime.now(pg.JST).date()) or ["OK"]))
+    return 1 if bad else 0
+
 
 if __name__ == "__main__":
-    raise SystemExit(main(Path(sys.argv[1])))
+    raise SystemExit(main())

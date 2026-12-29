@@ -6,7 +6,7 @@
     {"company": "9983", "what": "国内ユニクロの売上", "from_milestones": "国内ユニクロの売上", "point": "冬物の売れ行きが分かり、次の日の株価が動きやすい発表です。"},
     {"company": "9843", "what": "国内の売上", "point": "既存店の売上と客数が、前の年と比べて出ます。", "source_name": "ニトリホールディングス", "source": "https://www.nitorihd.co.jp/ir/performance/sales.html", "checked": "2026-12-29",
      "dates": {"2026-12": "2027-01-05"}},
-    {"company": "7453", "what": "無印良品の国内の売上", "point": "ユニクロ、ニトリと同じ日に重なります。8日後の1月13日は決算の予定日です。", "source_name": "良品計画", "source": "https://www.ryohin-keikaku.jp/ir/monthly", "checked": "2026-12-29",
+    {"company": "7453", "what": "無印良品の国内の売上", "point": "ユニクロやニトリと近い日に発表が重なります。国内の既存店の売上が、前の年と比べて出ます。", "source_name": "良品計画", "source": "https://www.ryohin-keikaku.jp/ir/monthly", "checked": "2026-12-29",
      "dates": {"2026-12": "2027-01-05"}},
     {"company": "8227", "what": "月の売上", "point": "21日から翌月20日までを1か月として、ほかの会社より早く発表します。", "source_name": "しまむら", "source": "https://www.shimamura.gr.jp/ir/calendar/", "checked": "2026-12-29",
      "dates": {"2027-01": "2027-01-25", "2027-02": "2027-02-24"}},

@@ -33,7 +33,7 @@ YOUTUBE = "https://www.youtube.com/@hitokuchi_kessan"
 X_URL = "https://x.com/hitokuchikessan"
 ANALYSIS = DOCS / "data" / "analysis.json"   # 決算の解説（毎週月曜に更新。scraper/analysis.py が作る）
 MORE = DOCS / "data" / "analysis_more.json"   # 半導体以外の業種の決算の解説 {業種: {updated, items, sources}}。形は analysis.json と同じ
-ASSET_V = "20261229ui"   # style.css を変えたら上げる（ブラウザの古いキャッシュを使わせないため。docs/index.html も同じ値に）
+ASSET_V = "20261229ev"   # style.css を変えたら上げる（ブラウザの古いキャッシュを使わせないため。docs/index.html も同じ値に）
 # AdSense のコード。全ページの head に入れる（docs/index.html は手書きで同じもの、docs/ads.txt も同じIDに）。
 # my.html だけは入れない。共有リンク（my.html#c=7203,NVDA）に会社のコードが入り、外部に送らないと決めているため
 ADSENSE = '<script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-8999542425749563" crossorigin="anonymous"></script>'
@@ -321,7 +321,7 @@ INDUSTRY_NAV = {
 }
 # メニュー。どのページ・どの業種でも同じ項目を同じ順に出す（docs/index.html も同じ並び。tests/test_industries.py が見る）。
 # 業種によってあったりなかったりするページ（決算以外の予定・薬の解説）と、カレンダーと重なる週のページは、ここに入れない
-MENU = [("kessan/today.html", "今日・明日の決算"), ("picks.html", "注目銘柄"), ("my.html", "マイ銘柄"), ("news.html", "ニュース")]
+MENU = [("kessan/today.html", "今日・明日の決算"), ("picks.html", "注目銘柄"), ("events.html", "注目の予定"), ("my.html", "マイ銘柄"), ("news.html", "ニュース")]
 MENU_MORE = [("analysis.html", "決算の解説"), ("ranking.html", "株価の反応"), ("c/", "銘柄一覧"), ("#map", "業界マップ")]
 SECTIONS = ("analysis.html", "news.html", "week.html", "ranking.html", "pipeline.html", "guide.html")
 
@@ -401,7 +401,7 @@ def menu(path: str, industry: str, depth: str) -> str:
         if link.startswith("#"):
             url = INDUSTRY_NAV[ind]["home"] + link
         else:
-            url = link if link in ("kessan/today.html", "picks.html", "dividend.html", "my.html") else section_url(link, ind)
+            url = link if link in ("kessan/today.html", "picks.html", "events.html", "dividend.html", "my.html") else section_url(link, ind)
         cur = "" if here != link else ' aria-current="page"' if path == url else ' aria-current="true"'
         return f'<a href="{depth}{url}"{cur}>{name}</a>'
 
@@ -2136,6 +2136,10 @@ def build(data: dict, today: date, out: Path = OUT, docs: Path = DOCS, results: 
     if picks.build(data, today, out, docs, list(plans)):
         pages.append("picks.html")
         written.append(docs / "picks.html")
+    from scraper import highlights   # 同じ理由で、ここで読む
+    if data.get("industries"):
+        pages.append(highlights.build(data, list(plans), today, docs))   # 注目の予定
+        written.append(docs / highlights.FILE)
     days = Counter(r.last.isoformat() for r in rights if r.last >= today)
     (docs / "data" / "next.json").write_text(json.dumps(next_days(data, sorted(days.items()), today)) + "\n", encoding="utf-8")
     if dividend_page.build(rights, price_day, docs, right_ids):   # 権利落ち日カレンダー

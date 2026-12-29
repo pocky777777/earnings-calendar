@@ -45,6 +45,7 @@ KINDS = {   # 種類: (表示名, いつもの現地の時刻)。審査の期限
     "stats": ("経済の統計", "08:30"),
     "merger": ("統合・合併", "12:00"),
     "plan": ("会社の予定", "12:00"),      # 商社・海運の、株式分割や航路の変更
+    "monthly": ("月の売上", "15:30"),   # monthly.json の、毎月の売上の発表（scraper/highlights.py）
     "output": ("生産量の発表", "08:30"),   # 鉱山の会社
 }
 NO_COMPANY = ("meeting", "event", "panel", "policy", "council", "auction", "central", "stats")   # 会社を書かなくてよい種類
@@ -172,6 +173,8 @@ def main(argv: list[str]) -> int:
                 print(f"出典を見直す: {x['id']} {when(x)} {x['title']} {x['source']}")
             elif x["state"] == "plan" and date.fromisoformat(x["start"]) - today <= timedelta(days=7) and x["kind"] not in ("meeting", "event"):
                 print(f"もうすぐ（早まることがある）: {x['id']} {when(x)} {x['title']} {x['source']}")
+        from scraper import highlights   # highlights.py もこのファイルを使うので、ここで読む
+        print("\n".join(highlights.todo(today)))
         return 0
     print(f"OK: {len(items)}件")
     return 0
