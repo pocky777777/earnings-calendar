@@ -1,7 +1,7 @@
 name: 配当の予想をまとめて読む
 
 # 会社の配当の予想がまだ確かめられていない会社の短信と「配当」のページを読む（scraper/dividends_wide.py）。
-# データは更新しない。読めた額と表の文字は、実行画面の Artifacts に出る。手動で実行する。
+# サイトのデータは更新しない。読めた額と表の文字は、dividend-wide の枝の wide.json に出る。手動で実行する。
 on:
   workflow_dispatch:
     inputs:
@@ -9,9 +9,14 @@ on:
         description: 会社のコード（空白で区切る。空なら、まだ予想がない全社）
         type: string
         default: ""
+      from:
+        description: 前の実行の番号（書くと、読み直さずにその結果だけをまとめる）
+        type: string
+        default: ""
 
 permissions:
   contents: read
+  actions: read
 
 concurrency:
   group: dividend-wide
@@ -21,8 +26,9 @@ env:
 
 jobs:
   read:
+    if: ${{ inputs.from == '' }}
     runs-on: ubuntu-latest
-    timeout-minutes: 120
+    timeout-minutes: 170
     strategy:
       fail-fast: false
       matrix:
@@ -37,7 +43,34 @@ jobs:
       - name: JavaScriptで表示するIRページ用のブラウザを入れる
         run: python -m playwright install --with-deps chromium
       - name: 会社の短信と配当のページを読む
+        timeout-minutes: 150
         run: python -m scraper.dividends_wide --shard ${{ matrix.part }}/8 --only "$ONLY" --out ${{ matrix.part }}.json
-      - if: ${{ !cancelled() }}
+      - if: ${{ always() }}
         uses: actions/upload-artifact@v4
         with: { name: "part-${{ matrix.part }}", path: "${{ matrix.part }}.json", retention-days: 3 }
+
+  collect:
+    needs: read
+    if: ${{ always() }}
+    runs-on: ubuntu-latest
+    permissions:
+      contents: write
+      actions: read
+    steps:
+      - uses: actions/download-artifact@v4
+        with:
+          path: parts
+          merge-multiple: true
+          run-id: ${{ inputs.from || github.run_id }}
+          github-token: ${{ github.token }}
+      - name: 1つにまとめて、別の枝に置く
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          mkdir out && jq -c -s add parts/*.json > out/wide.json
+          cd out && git init -q -b dividend-wide
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add wide.json && git commit -qm "配当のまとめ読みの結果"
+          gh auth setup-git
+          git push -f "https://github.com/$GITHUB_REPOSITORY.git" dividend-wide
