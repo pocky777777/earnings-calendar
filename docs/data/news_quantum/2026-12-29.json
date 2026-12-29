@@ -9,7 +9,9 @@
    "topic": "レアアース・鉱物",
    "companies": [],
    "seen": "2026-12-29T05:45:00Z",
-   "others": []
+   "others": [],
+   "ja": "マレーシア、レアアースの契約は獲得 次に必要なのは供給網",
+   "imp": 1
   },
   {
    "title": "DNSソフトの脆弱性がかつてない件数に DNSSECはポスト量子暗号の導入も視野に 2026年のドメイン名ニュース (1/2)",
@@ -19,7 +21,8 @@
    "topic": "耐量子暗号",
    "companies": [],
    "seen": "2026-12-29T01:00:00Z",
-   "others": []
+   "others": [],
+   "imp": 1
   },
   {
    "title": "China's rare-earth exports to Japan drop 45% nearly 1 year after new curbs",
@@ -29,7 +32,32 @@
    "topic": "輸出規制・政策",
    "companies": [],
    "seen": "2026-12-28T22:45:00Z",
-   "others": []
+   "others": [],
+   "ja": "中国の日本向けレアアース輸出が45%減 新たな規制から約1年",
+   "imp": 3
   }
- ]
+ ],
+ "digest": {
+  "updated_at": "2026-12-29T08:54:49Z",
+  "points": [
+   {
+    "title": "中国から日本へのレアアース磁石の輸出、11月は前の年より54%減",
+    "body": "中国の税関の統計で、11月の日本向けのレアアース磁石の輸出は約141トンでした。前の月より34.5%、前の年の同じ月より53.8%少ない量です。一方、米国向けは前の月より20.3%増えました。日本向けの減り方が目立ち、磁石を使う自動車や電子部品の会社の調達に関わります。",
+    "companies": [
+     "4063",
+     "6762"
+    ],
+    "links": [
+     {
+      "source": "SCMP",
+      "url": "https://www.scmp.com/economy/article/3378827/chinas-rare-earth-exports-diverge-amid-icy-japan-relations-talks-us-eu"
+     },
+     {
+      "source": "Asia Daily",
+      "url": "https://asiadaily.org/news/23641/"
+     }
+    ]
+   }
+  ]
+ }
 }

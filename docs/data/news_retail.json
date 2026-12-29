@@ -1,19 +1,9 @@
 {
  "cursor": {
-  "en": "2026-12-29T08:00:00Z",
-  "ja": "2026-12-29T07:45:00Z"
+  "en": "2026-12-29T09:00:00Z",
+  "ja": "2026-12-29T09:00:00Z"
  },
  "items": [
-  {
-   "title": "「箱で買いたい！」ローソン×ゴディバ、チロルチョコにじゃがチョコ、ラテも同時発売「これ絶対おいしいじゃん！」：紀伊民報AGARA",
-   "url": "https://www.agara.co.jp/article/730122",
-   "source": "agara.co.jp",
-   "lang": "ja",
-   "topic": "製品・企業",
-   "companies": [],
-   "seen": "2026-12-22T08:30:00Z",
-   "others": []
-  },
   {
    "title": "庶民は身構える年の暮れ 円安に歯止めなし、消費減税に効果なし",
    "url": "https://www.nikkan-gendai.com/articles/view/news/397277",
@@ -1177,7 +1167,19 @@
    ],
    "seen": "2026-12-29T07:45:00Z",
    "others": []
+  },
+  {
+   "title": "Man referred to prosecutors after throwing drink at McDonald's worker",
+   "url": "https://focustaiwan.tw:443/society/202612290015",
+   "source": "Focus Taiwan",
+   "lang": "en",
+   "topic": "外食",
+   "companies": [
+    "MCD"
+   ],
+   "seen": "2026-12-29T09:00:00Z",
+   "others": []
   }
  ],
- "generated_at": "2026-12-29T07:56:01Z"
+ "generated_at": "2026-12-29T09:05:19Z"
 }

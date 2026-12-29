@@ -1,39 +1,9 @@
 {
  "cursor": {
-  "en": "2026-12-29T08:00:00Z",
-  "ja": "2026-12-29T07:45:00Z"
+  "en": "2026-12-29T09:00:00Z",
+  "ja": "2026-12-29T08:45:00Z"
  },
  "items": [
-  {
-   "title": "サイバー攻撃対策、大規模の通信会社に要請へ 総務省が法令整備",
-   "url": "https://www.nikkei.com/article/DGXZQOUA212CB0R21C26A2000000/",
-   "source": "日本経済新聞",
-   "lang": "ja",
-   "topic": "国の対策・政策",
-   "companies": [],
-   "seen": "2026-12-22T08:00:00Z",
-   "others": []
-  },
-  {
-   "title": "カインズに不正アクセス、会員情報が最大約176万件流出か 非会員の購入履歴も",
-   "url": "https://japan.cnet.com/article/35256776/",
-   "source": "CNET Japan",
-   "lang": "ja",
-   "topic": "攻撃・被害",
-   "companies": [],
-   "seen": "2026-12-22T08:15:00Z",
-   "others": []
-  },
-  {
-   "title": "マイナポータル、不正アクセスで引っ越しやパスポートの手続きが停止に--「外部との通信を遮断」とデジタル相",
-   "url": "https://japan.cnet.com/article/35256781/",
-   "source": "CNET Japan",
-   "lang": "ja",
-   "topic": "攻撃・被害",
-   "companies": [],
-   "seen": "2026-12-22T08:15:00Z",
-   "others": []
-  },
   {
    "title": "US Postal Service tackles cyber incident in wake of hacking group claims",
    "url": "https://www.channelnewsasia.com/business/us-postal-service-cyber-incident-hacking-group-claims-6730846",
@@ -2414,5 +2384,5 @@
    "others": []
   }
  ],
- "generated_at": "2026-12-29T07:55:57Z"
+ "generated_at": "2026-12-29T09:05:11Z"
 }

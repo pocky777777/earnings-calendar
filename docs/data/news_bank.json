@@ -1,41 +1,9 @@
 {
  "cursor": {
-  "en": "2026-12-29T08:00:00Z",
-  "ja": "2026-12-29T07:45:00Z"
+  "en": "2026-12-29T09:00:00Z",
+  "ja": "2026-12-29T09:00:00Z"
  },
  "items": [
-  {
-   "title": "UK borrows less than expected in November as debt interest rates fall",
-   "url": "https://www.theguardian.com/business/2026/dec/22/uk-government-borrowing-november-debt-interest-rates-ons",
-   "source": "The Guardian",
-   "lang": "en",
-   "topic": "金利・中央銀行",
-   "companies": [],
-   "seen": "2026-12-22T08:15:00Z",
-   "others": []
-  },
-  {
-   "title": "U.S. Treasury yields: Investors look ahead to key inflation gauge",
-   "url": "https://www.cnbc.com/2026/12/22/us-treasury-yields-investors-key-inflation-gauge.html",
-   "source": "CNBC",
-   "lang": "en",
-   "topic": "金利・中央銀行",
-   "companies": [],
-   "seen": "2026-12-22T09:00:00Z",
-   "others": []
-  },
-  {
-   "title": "広告見ただけで不正プログラム感染のおそれ 三菱UFJ銀も「iOS更新」を呼び掛け",
-   "url": "https://www.sankei.com/article/20261222-FLEOGRRT5ZOXRLC2EDYZWYIYHM/",
-   "source": "産経新聞",
-   "lang": "ja",
-   "topic": "製品・企業",
-   "companies": [
-    "8306"
-   ],
-   "seen": "2026-12-22T09:00:00Z",
-   "others": []
-  },
   {
    "title": "メガバンクや決済アプリでOS・アプリ更新の呼びかけ相次ぐ、iOS 18未満終了やAndroid旧版の停止も",
    "url": "https://k-tai.watch.impress.co.jp/docs/news/2166936.html",
@@ -1018,5 +986,5 @@
    "others": []
   }
  ],
- "generated_at": "2026-12-29T07:56:00Z"
+ "generated_at": "2026-12-29T09:05:17Z"
 }

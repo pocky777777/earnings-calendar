@@ -9,7 +9,9 @@
    "topic": "株価・決算",
    "companies": [],
    "seen": "2026-12-29T07:30:00Z",
-   "others": []
+   "others": [],
+   "ja": "中国万科の株価が過去最安値 19億ドルの債務再編計画で",
+   "imp": 2
   },
   {
    "title": "ＴＯＴＯ、携帯ウォシュレットを３０年ぶりフルモデルチェンジ…手のひらサイズに",
@@ -21,7 +23,8 @@
     "5332"
    ],
    "seen": "2026-12-29T07:00:00Z",
-   "others": []
+   "others": [],
+   "imp": 2
   },
   {
    "title": "Hong Kong home prices ease for a second month in November",
@@ -31,7 +34,9 @@
    "topic": "地価・住宅市場",
    "companies": [],
    "seen": "2026-12-29T05:45:00Z",
-   "others": []
+   "others": [],
+   "ja": "香港の住宅価格、11月は2カ月連続で小幅に下落",
+   "imp": 2
   },
   {
    "title": "2026年不動産市場の推移、2027年の展望…専門家に聞く",
@@ -41,7 +46,8 @@
    "topic": "製品・企業",
    "companies": [],
    "seen": "2026-12-29T01:15:00Z",
-   "others": []
+   "others": [],
+   "imp": 1
   },
   {
    "title": "就活からNISA、住宅ローンまで 若者のお金事情を知る人気記事5本",
@@ -51,7 +57,8 @@
    "topic": "金利・住宅ローン",
    "companies": [],
    "seen": "2026-12-28T22:15:00Z",
-   "others": []
+   "others": [],
+   "imp": 1
   },
   {
    "title": "The housing market is still struggling, but prices keep rising. Here's why",
@@ -80,5 +87,21 @@
    "ja": "サムスンの32型4Kモニター「ViewFinity S7」、Amazonで90ドル引きの199.99ドルに",
    "imp": 1
   }
- ]
+ ],
+ "digest": {
+  "updated_at": "2026-12-29T08:54:49Z",
+  "points": [
+   {
+    "title": "中国の不動産大手、万科が約19億ドルの債券の再編を検討",
+    "body": "中国万科は28日、国内で発行した債券13本、合わせて130.3億元（約19億ドル）の返し方を見直すことを検討していると発表しました。深センの株価は5.3%下がり、2006年以来の安値です。28日が期限だった37億元の債券は、1年の延長が否決され、30営業日の猶予だけが認められました。",
+    "companies": [],
+    "links": [
+     {
+      "source": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/real-estate/articles/china-vanke-plans-restructuring-1-030737040.html"
+     }
+    ]
+   }
+  ]
+ }
 }
