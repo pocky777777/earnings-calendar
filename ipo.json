@@ -1,119 +1,1108 @@
 {
-  "about": "上場予定カレンダーの材料。日付・発言・数字は source を実際に読んで確かめたものだけを書く。status は decided（取引所が日程を発表）・filed（会社が申請を公表）・said（会社の人が上場に触れた）・report（報道だけ）。checked は確かめた日。",
-  "checked": "2026-12-29",
-  "companies": [
-    {
-      "id": "openai", "name": "OpenAI", "kana": "オープンエーアイ", "country": "米国", "status": "filed", "when": "未定（春の案と報道）", "industry": "software",
-      "what": "ChatGPT を作っているAIの会社",
-      "short": "6月に非公開で申請。早ければ2月下旬に書類を公開し、春に上場する案と報じられています。",
-      "answer": "上場日は決まっていません。報道では、早ければ2027年2月下旬に書類を公開し、春に上場する案が話し合われています。",
-      "steps": [
-        ["done", "非公開で申請", "2026年6月8日に会社が公表"],
-        ["next", "書類（S-1）を公開", "報道では、早ければ2027年2月下旬"],
-        ["todo", "値段の範囲を発表", "未定"],
-        ["todo", "上場", "報道では、春の案"]
-      ],
-      "steps_note": "書類が公開されると、売上や損益、大株主などがくわしく分かります。",
-      "facts": [
-        ["2026年12月16日", "報道", "The Information が、早ければ2月下旬の書類公開と春の上場を幹部が話し合っていると報道。市場の状況で変わる可能性があります。", "Yahoo Finance", "https://finance.yahoo.com/technology/article/openai-targeting-spring-ipo-date-report-180520455.html"],
-        ["2026年6月8日", "会社の発表", "非公開で申請したと公表。時期は決めておらず、しばらく先になるかもしれないと説明しました。", "OpenAI", "https://openai.com/index/openai-submits-confidential-s-1/"]
-      ],
-      "pace": true,
-      "related_lead": "OpenAIに出資している上場会社です。",
-      "related": [
-        ["9984", "約13%を保有（2026年10月1日時点）", "ソフトバンクグループ", "https://group.softbank/news/press/20261001"],
-        ["MSFT", "約24%を保有（2026年7〜9月期の報告書）", "マイクロソフトの四半期報告書", "https://fortune.com/company-assets/1861/quartr/quarterly-report-10-q-b83fadbee72a3cff0f585b9443c0657c-2026-10-28-20-08-50.pdf"],
-        ["AMZN", "500億ドルを出資（2026年9月まで）", "penchan.co のまとめ", "https://penchan.co/en/market/ai/openai/investors-and-partners/"],
-        ["NVDA", "300億ドルを出資（2026年2月にOpenAIが発表）", "penchan.co のまとめ", "https://penchan.co/en/market/ai/openai/investors-and-partners/"]
-      ],
-      "faq": [
-        ["OpenAIの上場はいつですか？", "決まっていません。早ければ2027年2月下旬に書類を公開し、春に上場する案が報じられています（2026年12月29日時点）。"],
-        ["OpenAIはもう申請したのですか？", "はい。2026年6月8日に、非公開で申請したと会社が公表しました。中身はまだ公開されていません。"]
-      ]
-    },
-    {
-      "id": "sakana-ai", "name": "サカナAI", "kana": "Sakana AI", "country": "日本", "status": "said", "when": "早ければ2027年", "industry": "software",
-      "what": "東京にある、生成AIの開発会社",
-      "short": "社長が11月末に、上場の準備を進めていると明らかにしました。正式な決定はまだです。",
-      "answer": "上場日は決まっていません。社長は2026年11月末のNHKの取材で、上場の準備を進めていることを明らかにしました。早ければ2027年と報じられています。",
-      "steps": [
-        ["done", "準備していると社長が発言", "2026年11月30日のNHKの報道"],
-        ["next", "上場の承認", "未定"],
-        ["todo", "公開価格の決定", "未定"],
-        ["todo", "上場", "報道では、早ければ2027年秋"]
-      ],
-      "steps_note": "東証に上場する場合の流れです。日本と米国の両方が検討されていると報じられていて、市場は決まっていません。",
-      "facts": [
-        ["2026年11月30日", "社長の発言", "伊藤錬社長がNHKの取材に、上場に向けた準備を進めていることを明らかにしました。NHKは「早ければ来年の上場目指す」と伝えています。", "NHK", "https://news.web.nhk/newsweb/na/nd-20261129de83362"],
-        ["2026年11月9日", "会社のコメント", "上場を正式に決定した事実はないとコメントしました。", "共同通信（熊本日日新聞）", "https://kumanichi.com/articles/2055910"],
-        ["2026年11月9日", "報道", "日本と米国での上場を検討していて、早ければ2027年秋の可能性があると共同通信が報道しました。", "共同通信（熊本日日新聞）", "https://kumanichi.com/articles/2055910"]
-      ],
-      "related_lead": "出資したと発表・報道された上場会社です。それぞれの持ち分は公表されていません。",
-      "related": [
-        ["8306", "2024年と2025年に出資", "サカナAI", "https://sakana.ai/series-b/"],
-        ["6503", "2025年に出資", "サカナAI", "https://sakana.ai/series-b/"],
-        ["8595", "2024年と2025年に出資", "サカナAI", "https://sakana.ai/series-b/"],
-        ["GOOGL", "2025年の増資でグーグルが出資", "サカナAI", "https://sakana.ai/series-b/"],
-        ["NVDA", "2024年に出資", "BRIDGE", "https://thebridge.jp/2024/09/sakana-ai-series-a2-round-funding"],
-        ["6701", "2024年に出資", "BRIDGE", "https://thebridge.jp/2024/09/sakana-ai-series-a2-round-funding"],
-        ["9433", "2024年に出資", "BRIDGE", "https://thebridge.jp/2024/09/sakana-ai-series-a2-round-funding"],
-        ["6702", "2024年に出資", "BRIDGE", "https://thebridge.jp/2024/09/sakana-ai-series-a2-round-funding"],
-        ["8411", "2024年に出資", "BRIDGE", "https://thebridge.jp/2024/09/sakana-ai-series-a2-round-funding"],
-        ["8473", "2024年にSBIグループが出資", "BRIDGE", "https://thebridge.jp/2024/09/sakana-ai-series-a2-round-funding"]
-      ],
-      "faq": [
-        ["サカナAIの上場はいつですか？", "決まっていません。早ければ2027年と報じられています（2026年12月29日時点）。"],
-        ["サカナAIは上場を否定したのですか？", "2026年11月9日に「正式に決定した事実はない」とコメントしました。その後の11月末に、社長が準備を進めていることを明らかにしています。"]
-      ]
-    },
-    {
-      "id": "gmo-ierae", "name": "GMOイエラエ", "full": "GMOサイバーセキュリティ byイエラエ", "code": "719A", "country": "日本", "market": "東証グロース", "status": "decided", "date": "2027-02-03", "industry": "cyber",
-      "what": "会社のシステムに弱いところがないかを、攻撃する側の目で調べる会社",
-      "answer": "2027年2月3日（水）に、東証グロースに上場する予定です。",
-      "schedule": {"range": "2027-01-18", "book": ["2027-01-19", "2027-01-25"], "price": "2027-01-26", "buy": ["2027-01-27", "2027-02-01"]},
-      "table": [["想定価格", "2,390円（100株で23万9,000円）"], ["売り出す株", "新しく出す株 60万株、今の株主が売る株 222万6,300株（ほかに追加の売り出しが最大42万3,900株）"], ["主幹事", "大和証券"], ["2026年12月期の会社予想", "売上高 69億100万円、営業利益 9億7,000万円"], ["2026年1〜9月の実績", "売上高 48億3,400万円、営業利益 7億4,300万円"]],
-      "facts": [["2026年12月24日", "取引所の発表", "東証が上場を承認しました。", "日本取引所グループ", "https://www.jpx.co.jp/listing/stocks/new/index.html"]],
-      "sources": [["日本取引所グループの会社概要", "https://www.jpx.co.jp/listing/stocks/new/e89ag20000003f79-att/02GMOCybersecuritybyIerae-Outline.pdf"], ["トレーダーズ・ウェブ", "https://www.traders.co.jp/ipo/719A"]],
-      "related_lead": "今の親会社です。",
-      "related": [["9449", "議決権は66.6%から49.9%に下がり、連結子会社から外れる予定", "ITmedia NEWS", "https://www.itmedia.co.jp/news/article/2612/25/2000004398/"]],
-      "faq": [["申し込みの期間はいつですか？", "ブックビルディング（購入の希望を出す期間）は、2027年1月19日から25日までです。締め切りの時刻は証券会社によって違います。"]]
-    },
-    {
-      "id": "daiohs", "name": "ダイオーズ", "full": "ダイオーズ", "code": "720A", "country": "日本", "market": "東証スタンダード", "status": "decided", "date": "2027-02-02", "industry": "service",
-      "what": "オフィス向けのコーヒーや水の宅配をしている会社",
-      "answer": "2027年2月2日（火）に、東証スタンダードに上場する予定です。2023年に一度上場をやめていて、4年ぶりの再上場です。",
-      "schedule": {"range": "2027-01-18", "book": ["2027-01-18", "2027-01-22"], "price": "2027-01-25", "buy": ["2027-01-26", "2027-01-29"]},
-      "table": [["想定の価格帯", "840〜920円（100株で8万4,000円〜9万2,000円）"], ["売り出す株", "今の株主が売る株 3,494万7,800株（ほかに追加の売り出しが最大524万2,100株）。新しく出す株はないので、上場で会社に入るお金はありません"], ["主幹事", "大和証券、みずほ証券"], ["2026年3月期の実績", "売上高 541億8,800万円、営業利益 47億8,000万円"], ["2026年4〜9月の実績", "売上高 302億3,100万円、営業利益 31億6,300万円"]],
-      "facts": [["2026年12月25日", "取引所の発表", "東証が上場を承認しました。", "日本取引所グループ", "https://www.jpx.co.jp/listing/stocks/new/index.html"]],
-      "sources": [["日本取引所グループの会社概要", "https://www.jpx.co.jp/listing/stocks/new/e89ag20000003jl7-att/02DAIOHS-Outline.pdf"], ["IPO株情報（価格帯・株主）", "https://ipokabu.net/ipo/720A"], ["Money Magazine（業績）", "https://money-magazine.org/daiohs-ipo-720a/"]],
-      "related_lead": "今の大株主に関わる会社です。",
-      "related": [["5842", "運営するファンドが約36%を持ち、大部分を売り出す予定", "IPO株情報", "https://ipokabu.net/ipo/720A"]],
-      "faq": [["申し込みの期間はいつですか？", "ブックビルディング（購入の希望を出す期間）は、2027年1月18日から22日までです。締め切りの時刻は証券会社によって違います。"]]
-    },
-    {
-      "id": "canva", "name": "Canva", "country": "オーストラリア", "status": "said", "when": "2027年の見込み", "industry": "software", "what": "デザインをブラウザで作れるサービス",
-      "short": "共同創業者が2026年4月に、2027年に上場する見込みだと話しました。日程は出ていません。", "source": ["サクソバンクのまとめ", "https://www.home.saxo/learn/guides/ipo/ipos-in-2027-companies-to-watch-and-their-listing-plans"]
-    },
-    {
-      "id": "smarthr", "name": "SmartHR", "country": "日本", "status": "report", "when": "2027年以降", "industry": "software", "what": "人事・労務のソフト",
-      "short": "東証への上場を2027年以降に延ばしたと、2026年7月にブルームバーグが報じました。", "source": ["Private Equity Wire", "https://privateequitywire.com/news/kkr-backed-smarthr-pushes-tokyo-ipo-to-2027"]
-    },
-    {
-      "id": "databricks", "name": "Databricks", "country": "米国", "status": "said", "when": "未定", "industry": "software", "what": "会社のデータをまとめてAIに使うサービス",
-      "short": "社長は2026年12月に、今は上場しないでいる理由を話しました。急ぐ様子はありません。", "source": ["Inc.", "https://www.inc.com/moses-jeanfrancois/databricks-now-worth-236-billion-dollars/91456814"]
-    },
-    {
-      "id": "pfn", "name": "Preferred Networks", "country": "日本", "status": "said", "when": "黒字になったあと", "industry": "chip", "what": "AIと、AI用の半導体を作る会社",
-      "short": "社長は2026年9月に、数年のうちに上場を考える必要があると話しました。3年以内の黒字化が目安です。", "source": ["Communications Today（ブルームバーグの記事）", "https://www.communicationstoday.co.in/japans-preferred-networks-seeks-ipo-to-keep-up-in-ai-chip-race/"]
-    }
+ "about": "上場予定カレンダーの材料。日付・発言・数字は source を実際に読んで確かめたものだけを書く。status は decided（取引所が日程を発表）・filed（会社が申請を公表）・said（会社の人が上場に触れた）・report（報道だけ）。checked は確かめた日。",
+ "checked": "2026-12-29",
+ "companies": [
+  {
+   "id": "openai",
+   "name": "OpenAI",
+   "kana": "オープンエーアイ",
+   "country": "米国",
+   "status": "filed",
+   "when": "未定（春の案と報道）",
+   "industry": "software",
+   "what": "ChatGPT を作っているAIの会社",
+   "short": "6月に非公開で申請。早ければ2月下旬に書類を公開し、春に上場する案と報じられています。",
+   "answer": "上場日は決まっていません。報道では、早ければ2027年2月下旬に書類を公開し、春に上場する案が話し合われています。",
+   "steps": [
+    [
+     "done",
+     "非公開で申請",
+     "2026年6月8日に会社が公表"
+    ],
+    [
+     "next",
+     "書類（S-1）を公開",
+     "報道では、早ければ2027年2月下旬"
+    ],
+    [
+     "todo",
+     "値段の範囲を発表",
+     "未定"
+    ],
+    [
+     "todo",
+     "上場",
+     "報道では、春の案"
+    ]
+   ],
+   "steps_note": "書類が公開されると、売上や損益、大株主などがくわしく分かります。",
+   "facts": [
+    [
+     "2026年12月16日",
+     "報道",
+     "The Information が、早ければ2月下旬の書類公開と春の上場を幹部が話し合っていると報道。市場の状況で変わる可能性があります。",
+     "Yahoo Finance",
+     "https://finance.yahoo.com/technology/article/openai-targeting-spring-ipo-date-report-180520455.html"
+    ],
+    [
+     "2026年6月8日",
+     "会社の発表",
+     "非公開で申請したと公表。時期は決めておらず、しばらく先になるかもしれないと説明しました。",
+     "OpenAI",
+     "https://openai.com/index/openai-submits-confidential-s-1/"
+    ]
+   ],
+   "pace": true,
+   "related_lead": "OpenAIに出資している上場会社です。",
+   "related": [
+    [
+     "9984",
+     "約13%を保有（2026年10月1日時点）",
+     "ソフトバンクグループ",
+     "https://group.softbank/news/press/20261001"
+    ],
+    [
+     "MSFT",
+     "約24%を保有（2026年7〜9月期の報告書）",
+     "マイクロソフトの四半期報告書",
+     "https://fortune.com/company-assets/1861/quartr/quarterly-report-10-q-b83fadbee72a3cff0f585b9443c0657c-2026-10-28-20-08-50.pdf"
+    ],
+    [
+     "AMZN",
+     "500億ドルを出資（2026年9月まで）",
+     "penchan.co のまとめ",
+     "https://penchan.co/en/market/ai/openai/investors-and-partners/"
+    ],
+    [
+     "NVDA",
+     "300億ドルを出資（2026年2月にOpenAIが発表）",
+     "penchan.co のまとめ",
+     "https://penchan.co/en/market/ai/openai/investors-and-partners/"
+    ]
+   ],
+   "faq": [
+    [
+     "OpenAIの上場はいつですか？",
+     "決まっていません。早ければ2027年2月下旬に書類を公開し、春に上場する案が報じられています（2026年12月29日時点）。"
+    ],
+    [
+     "OpenAIはもう申請したのですか？",
+     "はい。2026年6月8日に、非公開で申請したと会社が公表しました。中身はまだ公開されていません。"
+    ]
+   ],
+   "season": "q2"
+  },
+  {
+   "id": "sakana-ai",
+   "name": "サカナAI",
+   "kana": "Sakana AI",
+   "country": "日本",
+   "status": "said",
+   "when": "早ければ2027年",
+   "industry": "software",
+   "what": "東京にある、生成AIの開発会社",
+   "short": "社長が11月末に、上場の準備を進めていると明らかにしました。正式な決定はまだです。",
+   "answer": "上場日は決まっていません。社長は2026年11月末のNHKの取材で、上場の準備を進めていることを明らかにしました。早ければ2027年と報じられています。",
+   "steps": [
+    [
+     "done",
+     "準備していると社長が発言",
+     "2026年11月30日のNHKの報道"
+    ],
+    [
+     "next",
+     "上場の承認",
+     "未定"
+    ],
+    [
+     "todo",
+     "公開価格の決定",
+     "未定"
+    ],
+    [
+     "todo",
+     "上場",
+     "報道では、早ければ2027年秋"
+    ]
+   ],
+   "steps_note": "東証に上場する場合の流れです。日本と米国の両方が検討されていると報じられていて、市場は決まっていません。",
+   "facts": [
+    [
+     "2026年11月30日",
+     "社長の発言",
+     "伊藤錬社長がNHKの取材に、上場に向けた準備を進めていることを明らかにしました。NHKは「早ければ来年の上場目指す」と伝えています。",
+     "NHK",
+     "https://news.web.nhk/newsweb/na/nd-20261129de83362"
+    ],
+    [
+     "2026年11月9日",
+     "会社のコメント",
+     "上場を正式に決定した事実はないとコメントしました。",
+     "共同通信（熊本日日新聞）",
+     "https://kumanichi.com/articles/2055910"
+    ],
+    [
+     "2026年11月9日",
+     "報道",
+     "日本と米国での上場を検討していて、早ければ2027年秋の可能性があると共同通信が報道しました。",
+     "共同通信（熊本日日新聞）",
+     "https://kumanichi.com/articles/2055910"
+    ]
+   ],
+   "related_lead": "出資したと発表・報道された上場会社です。それぞれの持ち分は公表されていません。",
+   "related": [
+    [
+     "8306",
+     "2024年と2025年に出資",
+     "サカナAI",
+     "https://sakana.ai/series-b/"
+    ],
+    [
+     "6503",
+     "2025年に出資",
+     "サカナAI",
+     "https://sakana.ai/series-b/"
+    ],
+    [
+     "8595",
+     "2024年と2025年に出資",
+     "サカナAI",
+     "https://sakana.ai/series-b/"
+    ],
+    [
+     "GOOGL",
+     "2025年の増資でグーグルが出資",
+     "サカナAI",
+     "https://sakana.ai/series-b/"
+    ],
+    [
+     "NVDA",
+     "2024年に出資",
+     "BRIDGE",
+     "https://thebridge.jp/2024/09/sakana-ai-series-a2-round-funding"
+    ],
+    [
+     "6701",
+     "2024年に出資",
+     "BRIDGE",
+     "https://thebridge.jp/2024/09/sakana-ai-series-a2-round-funding"
+    ],
+    [
+     "9433",
+     "2024年に出資",
+     "BRIDGE",
+     "https://thebridge.jp/2024/09/sakana-ai-series-a2-round-funding"
+    ],
+    [
+     "6702",
+     "2024年に出資",
+     "BRIDGE",
+     "https://thebridge.jp/2024/09/sakana-ai-series-a2-round-funding"
+    ],
+    [
+     "8411",
+     "2024年に出資",
+     "BRIDGE",
+     "https://thebridge.jp/2024/09/sakana-ai-series-a2-round-funding"
+    ],
+    [
+     "8473",
+     "2024年にSBIグループが出資",
+     "BRIDGE",
+     "https://thebridge.jp/2024/09/sakana-ai-series-a2-round-funding"
+    ]
+   ],
+   "faq": [
+    [
+     "サカナAIの上場はいつですか？",
+     "決まっていません。早ければ2027年と報じられています（2026年12月29日時点）。"
+    ],
+    [
+     "サカナAIは上場を否定したのですか？",
+     "2026年11月9日に「正式に決定した事実はない」とコメントしました。その後の11月末に、社長が準備を進めていることを明らかにしています。"
+    ]
+   ],
+   "season": "h2"
+  },
+  {
+   "id": "gmo-ierae",
+   "name": "GMOイエラエ",
+   "full": "GMOサイバーセキュリティ byイエラエ",
+   "code": "719A",
+   "country": "日本",
+   "market": "東証グロース",
+   "status": "decided",
+   "date": "2027-02-03",
+   "industry": "cyber",
+   "what": "会社のシステムに弱いところがないかを、攻撃する側の目で調べる会社",
+   "answer": "2027年2月3日（水）に、東証グロースに上場する予定です。",
+   "schedule": {
+    "range": "2027-01-18",
+    "book": [
+     "2027-01-19",
+     "2027-01-25"
+    ],
+    "price": "2027-01-26",
+    "buy": [
+     "2027-01-27",
+     "2027-02-01"
+    ]
+   },
+   "table": [
+    [
+     "想定価格",
+     "2,390円（100株で23万9,000円）"
+    ],
+    [
+     "売り出す株",
+     "新しく出す株 60万株、今の株主が売る株 222万6,300株（ほかに追加の売り出しが最大42万3,900株）"
+    ],
+    [
+     "主幹事",
+     "大和証券"
+    ],
+    [
+     "2026年12月期の会社予想",
+     "売上高 69億100万円、営業利益 9億7,000万円"
+    ],
+    [
+     "2026年1〜9月の実績",
+     "売上高 48億3,400万円、営業利益 7億4,300万円"
+    ]
+   ],
+   "facts": [
+    [
+     "2026年12月24日",
+     "取引所の発表",
+     "東証が上場を承認しました。",
+     "日本取引所グループ",
+     "https://www.jpx.co.jp/listing/stocks/new/index.html"
+    ]
+   ],
+   "sources": [
+    [
+     "日本取引所グループの会社概要",
+     "https://www.jpx.co.jp/listing/stocks/new/e89ag20000003f79-att/02GMOCybersecuritybyIerae-Outline.pdf"
+    ],
+    [
+     "トレーダーズ・ウェブ",
+     "https://www.traders.co.jp/ipo/719A"
+    ]
+   ],
+   "related_lead": "今の親会社です。",
+   "related": [
+    [
+     "9449",
+     "議決権は66.6%から49.9%に下がり、連結子会社から外れる予定",
+     "ITmedia NEWS",
+     "https://www.itmedia.co.jp/news/article/2612/25/2000004398/"
+    ]
+   ],
+   "faq": [
+    [
+     "申し込みの期間はいつですか？",
+     "ブックビルディング（購入の希望を出す期間）は、2027年1月19日から25日までです。締め切りの時刻は証券会社によって違います。"
+    ]
+   ]
+  },
+  {
+   "id": "daiohs",
+   "name": "ダイオーズ",
+   "full": "ダイオーズ",
+   "code": "720A",
+   "country": "日本",
+   "market": "東証スタンダード",
+   "status": "decided",
+   "date": "2027-02-02",
+   "industry": "service",
+   "what": "オフィス向けのコーヒーや水の宅配をしている会社",
+   "answer": "2027年2月2日（火）に、東証スタンダードに上場する予定です。2023年に一度上場をやめていて、4年ぶりの再上場です。",
+   "schedule": {
+    "range": "2027-01-18",
+    "book": [
+     "2027-01-18",
+     "2027-01-22"
+    ],
+    "price": "2027-01-25",
+    "buy": [
+     "2027-01-26",
+     "2027-01-29"
+    ]
+   },
+   "table": [
+    [
+     "想定の価格帯",
+     "840〜920円（100株で8万4,000円〜9万2,000円）"
+    ],
+    [
+     "売り出す株",
+     "今の株主が売る株 3,494万7,800株（ほかに追加の売り出しが最大524万2,100株）。新しく出す株はないので、上場で会社に入るお金はありません"
+    ],
+    [
+     "主幹事",
+     "大和証券、みずほ証券"
+    ],
+    [
+     "2026年3月期の実績",
+     "売上高 541億8,800万円、営業利益 47億8,000万円"
+    ],
+    [
+     "2026年4〜9月の実績",
+     "売上高 302億3,100万円、営業利益 31億6,300万円"
+    ]
+   ],
+   "facts": [
+    [
+     "2026年12月25日",
+     "取引所の発表",
+     "東証が上場を承認しました。",
+     "日本取引所グループ",
+     "https://www.jpx.co.jp/listing/stocks/new/index.html"
+    ]
+   ],
+   "sources": [
+    [
+     "日本取引所グループの会社概要",
+     "https://www.jpx.co.jp/listing/stocks/new/e89ag20000003jl7-att/02DAIOHS-Outline.pdf"
+    ],
+    [
+     "IPO株情報（価格帯・株主）",
+     "https://ipokabu.net/ipo/720A"
+    ],
+    [
+     "Money Magazine（業績）",
+     "https://money-magazine.org/daiohs-ipo-720a/"
+    ]
+   ],
+   "related_lead": "今の大株主に関わる会社です。",
+   "related": [
+    [
+     "5842",
+     "運営するファンドが約36%を持ち、大部分を売り出す予定",
+     "IPO株情報",
+     "https://ipokabu.net/ipo/720A"
+    ]
+   ],
+   "faq": [
+    [
+     "申し込みの期間はいつですか？",
+     "ブックビルディング（購入の希望を出す期間）は、2027年1月18日から22日までです。締め切りの時刻は証券会社によって違います。"
+    ]
+   ]
+  },
+  {
+   "id": "canva",
+   "name": "Canva",
+   "country": "オーストラリア",
+   "status": "said",
+   "when": "2027年の見込み",
+   "industry": "software",
+   "what": "デザインをブラウザで作れるサービス",
+   "short": "共同創業者が2026年4月に、2027年に上場する見込みだと話しました。日程は出ていません。",
+   "source": [
+    "サクソバンクのまとめ",
+    "https://www.home.saxo/learn/guides/ipo/ipos-in-2027-companies-to-watch-and-their-listing-plans"
+   ],
+   "season": "open"
+  },
+  {
+   "id": "smarthr",
+   "name": "SmartHR",
+   "country": "日本",
+   "status": "report",
+   "when": "2027年以降",
+   "industry": "software",
+   "what": "人事・労務のソフト",
+   "short": "東証への上場を2027年以降に延ばしたと、2026年7月にブルームバーグが報じました。",
+   "source": [
+    "Private Equity Wire",
+    "https://privateequitywire.com/news/kkr-backed-smarthr-pushes-tokyo-ipo-to-2027"
+   ],
+   "season": "open"
+  },
+  {
+   "id": "databricks",
+   "name": "Databricks",
+   "country": "米国",
+   "status": "said",
+   "when": "未定",
+   "industry": "software",
+   "what": "会社のデータをまとめてAIに使うサービス",
+   "short": "社長は2026年12月に、今は上場しないでいる理由を話しました。急ぐ様子はありません。",
+   "source": [
+    "Inc.",
+    "https://www.inc.com/moses-jeanfrancois/databricks-now-worth-236-billion-dollars/91456814"
+   ],
+   "season": "open"
+  },
+  {
+   "id": "pfn",
+   "name": "Preferred Networks",
+   "country": "日本",
+   "status": "said",
+   "when": "黒字になったあと",
+   "industry": "chip",
+   "what": "AIと、AI用の半導体を作る会社",
+   "short": "社長は2026年9月に、数年のうちに上場を考える必要があると話しました。3年以内の黒字化が目安です。",
+   "source": [
+    "Communications Today（ブルームバーグの記事）",
+    "https://www.communicationstoday.co.in/japans-preferred-networks-seeks-ipo-to-keep-up-in-ai-chip-race/"
+   ],
+   "season": "open"
+  },
+  {
+   "id": "barrick",
+   "name": "アメリカン・バリック・ゴールド",
+   "country": "米国",
+   "status": "filed",
+   "when": "早ければ年初",
+   "season": "q1",
+   "industry": "steel",
+   "what": "金の鉱山会社。バリックの北米事業",
+   "short": "2026年11月に申請書類を公開しました。調達額は最大60億ドルほどと見られています。",
+   "source": [
+    "Miningmx",
+    "http://www.miningmx.com/2026-11-11-barrick-files-for-new-york-ipo-of-north-american-business/"
+   ],
+   "rel": [
+    "B"
+   ]
+  },
+  {
+   "id": "inspire",
+   "name": "インスパイア・ブランズ",
+   "country": "米国",
+   "status": "filed",
+   "when": "年初と報道",
+   "season": "q1",
+   "industry": "retail",
+   "what": "ダンキンやバスキン・ロビンスの運営会社",
+   "short": "2026年5月に、非公開で申請したと公表しました。",
+   "source": [
+    "Kiplinger",
+    "https://www.kiplinger.com/investing/stocks/upcoming-ipos"
+   ],
+   "rel": []
+  },
+  {
+   "id": "razorpay",
+   "name": "レーザーペイ",
+   "country": "インド",
+   "status": "filed",
+   "when": "早ければ2月",
+   "season": "q1",
+   "industry": "bank",
+   "what": "お店向けのオンライン決済",
+   "short": "2026年12月に、新しい申請書類を出しました。約6億ドルの規模です。",
+   "source": [
+    "IndiaIPO",
+    "https://www.indiaipo.in/news/detail/indias-2027-ipo-queue-five-big-names-investors-will-be-watching"
+   ],
+   "rel": []
+  },
+  {
+   "id": "phonepe",
+   "name": "フォンペ",
+   "country": "インド",
+   "status": "filed",
+   "when": "2〜3月と報道",
+   "season": "q1",
+   "industry": "bank",
+   "what": "スマホ決済。ウォルマートの傘下",
+   "short": "2026年3月に一度止めた計画を、再開したと報じられています。",
+   "source": [
+    "IndiaIPO",
+    "https://www.indiaipo.in/news/detail/indias-2027-ipo-queue-five-big-names-investors-will-be-watching"
+   ],
+   "rel": [
+    "WMT"
+   ]
+  },
+  {
+   "id": "kabupeace",
+   "name": "カブ＆ピース",
+   "country": "日本",
+   "status": "said",
+   "when": "春ごろ",
+   "season": "q2",
+   "industry": "service",
+   "what": "使うと株がもらえるサービス。前澤友作さんが社長",
+   "short": "2026年10月の決算説明の動画で、目標を2027年春ごろに延ばしました。",
+   "source": [
+    "やさしいIPO株のはじめ方",
+    "https://www.ipokiso.com/company/future/0_kabu-peace.html"
+   ],
+   "rel": []
+  },
+  {
+   "id": "kraken",
+   "name": "クラーケン",
+   "country": "米国",
+   "status": "filed",
+   "when": "早くても4〜6月",
+   "season": "q2",
+   "industry": "bank",
+   "what": "暗号資産の取引所。会社名はペイワード",
+   "short": "2025年11月に非公開で申請しました。上場は延期になったと報じられています。",
+   "source": [
+    "Finance Magnates",
+    "https://www.financemagnates.com/cryptocurrency/kraken-parent-pushes-ipo-to-q2-2027-at-earliest/"
+   ],
+   "rel": []
+  },
+  {
+   "id": "musinsa",
+   "name": "ムシンサ",
+   "country": "韓国",
+   "status": "filed",
+   "when": "上半期の可能性",
+   "season": "q2",
+   "industry": "retail",
+   "what": "韓国最大級のファッション通販",
+   "short": "取引所に審査を申請しました。結果は2027年の早い時期に出る見込みと報じられています。",
+   "source": [
+    "インベスト朝鮮",
+    "https://www.investchosun.com/site/data/html_dir/2026/12/28/2026122880134.html"
+   ],
+   "rel": []
+  },
+  {
+   "id": "goodai",
+   "name": "クダイグローバル",
+   "country": "韓国",
+   "status": "filed",
+   "when": "上半期の可能性",
+   "season": "q2",
+   "industry": "food",
+   "what": "韓国コスメの会社",
+   "short": "取引所に審査を申請しました。企業価値は最大10兆ウォンほどと報じられています。",
+   "source": [
+    "インベスト朝鮮",
+    "https://www.investchosun.com/site/data/html_dir/2026/12/28/2026122880134.html"
+   ],
+   "rel": []
+  },
+  {
+   "id": "sono",
+   "name": "ソノインターナショナル",
+   "country": "韓国",
+   "status": "filed",
+   "when": "上半期の可能性",
+   "season": "q2",
+   "industry": "service",
+   "what": "韓国のリゾート・ホテル",
+   "short": "2026年6月に取引所に審査を申請しました。",
+   "source": [
+    "インベスト朝鮮",
+    "https://www.investchosun.com/site/data/html_dir/2026/12/28/2026122880134.html"
+   ],
+   "rel": []
+  },
+  {
+   "id": "logisteed",
+   "name": "ロジスティード",
+   "country": "日本",
+   "status": "said",
+   "when": "2027年度",
+   "season": "h2",
+   "industry": "trade",
+   "what": "物流の会社。もとの日立物流",
+   "short": "社長は2026年9月の説明会で、2027年度の再上場をめざすと話しました。",
+   "source": [
+    "LOGI-BIZ online",
+    "https://online.logi-biz.com/150778/"
+   ],
+   "rel": [
+    "KKR"
+   ]
+  },
+  {
+   "id": "snowpeak",
+   "name": "スノーピーク",
+   "country": "日本",
+   "status": "said",
+   "when": "年末〜2028年3月",
+   "season": "h2",
+   "industry": "retail",
+   "what": "キャンプ用品",
+   "short": "社長（当時）が会見で、2027年末から2028年3月の間に再上場させる考えを示しました。",
+   "source": [
+    "新潟日報",
+    "https://www.niigata-nippo.co.jp/articles/-/699627"
+   ],
+   "rel": []
+  },
+  {
+   "id": "mu-cc",
+   "name": "UBE三菱セメント",
+   "country": "日本",
+   "status": "filed",
+   "when": "未定",
+   "season": "open",
+   "industry": "chem",
+   "what": "国内大手のセメント会社",
+   "short": "2026年7月に、東証に上場を申請しました。",
+   "source": [
+    "UBEの決算資料",
+    "https://www2.jpx.co.jp/disc/42080/140120260807515242.pdf"
+   ],
+   "rel": [
+    "4208",
+    "5711"
+   ]
+  },
+  {
+   "id": "sbenergy",
+   "name": "SBエナジー",
+   "country": "米国",
+   "status": "filed",
+   "when": "未定（保留と報道）",
+   "season": "open",
+   "industry": "energy",
+   "what": "ソフトバンクGのもとで、AI向けの電力とデータセンターを手がける会社",
+   "short": "2026年9月に申請書類を公開しました。12月25日に、上場を保留にしたと報じられました。",
+   "source": [
+    "CEOWORLD",
+    "https://ceoworld.biz/2026/12/26/masayoshi-sons-ohio-plan-faces-a-test-as-sb-energy-ipo-waits/"
+   ],
+   "rel": [
+    "9984"
+   ]
+  },
+  {
+   "id": "oura",
+   "name": "オーラ",
+   "country": "フィンランド",
+   "status": "filed",
+   "when": "未定",
+   "season": "open",
+   "industry": "medical",
+   "what": "指輪の形の健康計測",
+   "short": "2026年9月に予定していた上場を延期しました。",
+   "source": [
+    "TipRanks",
+    "https://tipranks.com/news/the-fly/opening-day-ten-ipos-to-watch-in-2027-thefly-news"
+   ],
+   "rel": []
+  },
+  {
+   "id": "strava",
+   "name": "ストラバ",
+   "country": "米国",
+   "status": "filed",
+   "when": "未定",
+   "season": "open",
+   "industry": "service",
+   "what": "ランニングや自転車の記録アプリ",
+   "short": "非公開で申請したと認めています。",
+   "source": [
+    "TipRanks",
+    "https://tipranks.com/news/the-fly/opening-day-ten-ipos-to-watch-in-2027-thefly-news"
+   ],
+   "rel": []
+  },
+  {
+   "id": "discord",
+   "name": "ディスコード",
+   "country": "米国",
+   "status": "report",
+   "when": "未定",
+   "season": "open",
+   "industry": "software",
+   "what": "ゲーム仲間などと話すチャットアプリ",
+   "short": "非公開で申請したと報じられています。",
+   "source": [
+    "TipRanks",
+    "https://tipranks.com/news/the-fly/opening-day-ten-ipos-to-watch-in-2027-thefly-news"
+   ],
+   "rel": []
+  }
+ ],
+ "pace": [
+  {
+   "company": "SPCX",
+   "open": "2026-05-20",
+   "listed": "2026-06-12",
+   "price": "135ドル",
+   "close": "161ドル",
+   "move": "+19%",
+   "source": [
+    "Wikipedia",
+    "https://en.wikipedia.org/wiki/Initial_public_offering_of_SpaceX"
+   ]
+  },
+  {
+   "company": "ANT",
+   "open": "2026-10-26",
+   "listed": "2026-11-19",
+   "price": "83ドル",
+   "close": "97.17ドル",
+   "move": "+17%",
+   "source": [
+    "Admiral Markets",
+    "https://admiralmarkets.com/analytics/traders-blog/anthropic-stock-ant-first-day-trading"
+   ]
+  }
+ ],
+ "events": [
+  {
+   "date": "2026-12-03",
+   "country": "日本",
+   "name": "M&Aロイヤルアドバイザリー",
+   "what": "上場 220円",
+   "kind": "list",
+   "source": [
+    "日本取引所グループ",
+    "https://www.jpx.co.jp/listing/stocks/new/index.html"
+   ],
+   "code": "669A"
+  },
+  {
+   "date": "2026-12-07",
+   "country": "日本",
+   "name": "Ginza",
+   "what": "上場（プロ向け市場）",
+   "kind": "list",
+   "source": [
+    "日本取引所グループ",
+    "https://www.jpx.co.jp/equities/products/tpm/issues/index.html"
+   ],
+   "code": "672A"
+  },
+  {
+   "date": "2026-12-08",
+   "country": "米国",
+   "name": "スペースX",
+   "what": "売却制限の解除",
+   "kind": "lock",
+   "source": [
+    "orbiteconomics.com",
+    "https://orbiteconomics.com/spacex-lockup-schedule/"
+   ],
+   "code": "SPCX"
+  },
+  {
+   "date": "2026-12-09",
+   "country": "日本",
+   "name": "NOTA",
+   "what": "上場 1,430円",
+   "kind": "list",
+   "source": [
+    "日本取引所グループ",
+    "https://www.jpx.co.jp/listing/stocks/new/index.html"
+   ],
+   "code": "673A"
+  },
+  {
+   "date": "2026-12-11",
+   "country": "日本",
+   "name": "Beyont",
+   "what": "上場 2,050円",
+   "kind": "list",
+   "source": [
+    "日本取引所グループ",
+    "https://www.jpx.co.jp/listing/stocks/new/index.html"
+   ],
+   "code": "674A"
+  },
+  {
+   "date": "2026-12-15",
+   "country": "日本",
+   "name": "スマートニュース",
+   "what": "上場 1,400円",
+   "kind": "list",
+   "source": [
+    "日本取引所グループ",
+    "https://www.jpx.co.jp/listing/stocks/new/index.html"
+   ],
+   "code": "676A"
+  },
+  {
+   "date": "2026-12-15",
+   "country": "米国",
+   "name": "アンソロピック",
+   "what": "売却制限の解除（最大3億300万株）",
+   "kind": "lock",
+   "source": [
+    "hyperbook.trade（目論見書のまとめ）",
+    "https://hyperbook.trade/anthropic-lockup"
+   ],
+   "code": "ANT"
+  },
+  {
+   "date": "2026-12-17",
+   "country": "日本",
+   "name": "FOLIOホールディングス",
+   "what": "上場 780円",
+   "kind": "list",
+   "source": [
+    "日本取引所グループ",
+    "https://www.jpx.co.jp/listing/stocks/new/index.html"
+   ],
+   "code": "677A"
+  },
+  {
+   "date": "2026-12-18",
+   "country": "日本",
+   "name": "IGホールディングス",
+   "what": "上場 3,470円",
+   "kind": "list",
+   "source": [
+    "日本取引所グループ",
+    "https://www.jpx.co.jp/listing/stocks/new/index.html"
+   ],
+   "code": "686A"
+  },
+  {
+   "date": "2026-12-18",
+   "country": "日本",
+   "name": "コネクティ",
+   "what": "上場 1,620円",
+   "kind": "list",
+   "source": [
+    "日本取引所グループ",
+    "https://www.jpx.co.jp/listing/stocks/new/index.html"
+   ],
+   "code": "688A"
+  },
+  {
+   "date": "2026-12-18",
+   "country": "日本",
+   "name": "GROWTH VERSE",
+   "what": "上場 1,890円",
+   "kind": "list",
+   "source": [
+    "日本取引所グループ",
+    "https://www.jpx.co.jp/listing/stocks/new/index.html"
+   ],
+   "code": "710A"
+  },
+  {
+   "date": "2026-12-18",
+   "country": "日本",
+   "name": "ランドピア",
+   "what": "上場（プロ向け市場）",
+   "kind": "list",
+   "source": [
+    "日本取引所グループ",
+    "https://www.jpx.co.jp/equities/products/tpm/issues/index.html"
+   ],
+   "code": "716A"
+  },
+  {
+   "date": "2026-12-22",
+   "country": "日本",
+   "name": "ユニテックフーズ",
+   "what": "上場 1,250円",
+   "kind": "list",
+   "source": [
+    "日本取引所グループ",
+    "https://www.jpx.co.jp/listing/stocks/new/index.html"
+   ],
+   "code": "711A"
+  },
+  {
+   "date": "2026-12-24",
+   "country": "日本",
+   "name": "MACオフィス",
+   "what": "上場（プロ向け市場）",
+   "kind": "list",
+   "source": [
+    "日本取引所グループ",
+    "https://www.jpx.co.jp/equities/products/tpm/issues/index.html"
+   ],
+   "code": "713A"
+  },
+  {
+   "date": "2026-12-29",
+   "country": "香港",
+   "name": "昆侖新材",
+   "what": "上場",
+   "kind": "list",
+   "source": [
+    "AASTOCKS",
+    "https://www.aastocks.com/tc/stocks/market/ipo/mainpage.aspx"
+   ],
+   "code": ""
+  },
+  {
+   "date": "2026-12-29",
+   "country": "香港",
+   "name": "瑤芯微",
+   "what": "上場",
+   "kind": "list",
+   "source": [
+    "AASTOCKS",
+    "https://www.aastocks.com/tc/stocks/market/ipo/mainpage.aspx"
+   ],
+   "code": ""
+  },
+  {
+   "date": "2027-01-04",
+   "country": "インド",
+   "name": "オスワル・ケーブルズ",
+   "what": "上場",
+   "kind": "list",
+   "source": [
+    "IPO Guru",
+    "https://www.ipoguru.in/ipos-this-week"
+   ],
+   "code": ""
+  },
+  {
+   "date": "2027-01-04",
+   "country": "インド",
+   "name": "シュリラム・フード",
+   "what": "上場",
+   "kind": "list",
+   "source": [
+    "IPO Guru",
+    "https://www.ipoguru.in/ipos-this-week"
+   ],
+   "code": ""
+  },
+  {
+   "date": "2027-01-04",
+   "country": "インド",
+   "name": "トランスライン",
+   "what": "上場",
+   "kind": "list",
+   "source": [
+    "IPO Guru",
+    "https://www.ipoguru.in/ipos-this-week"
+   ],
+   "code": ""
+  },
+  {
+   "date": "2027-01-05",
+   "country": "米国",
+   "name": "アンソロピック",
+   "what": "売却制限の解除（最大3億300万株）",
+   "kind": "lock",
+   "source": [
+    "hyperbook.trade（目論見書のまとめ）",
+    "https://hyperbook.trade/anthropic-lockup"
+   ],
+   "code": "ANT"
+  },
+  {
+   "date": "2027-01-13",
+   "country": "韓国",
+   "name": "JNTG",
+   "what": "申し込み（14日まで）",
+   "kind": "apply",
+   "source": [
+    "イートゥデイ",
+    "https://www.etoday.co.kr/news/view/2665147"
+   ],
+   "code": ""
+  },
+  {
+   "date": "2027-01-18",
+   "country": "韓国",
+   "name": "テソク光学",
+   "what": "申し込み（19日まで）",
+   "kind": "apply",
+   "source": [
+    "イートゥデイ",
+    "https://www.etoday.co.kr/news/view/2665147"
+   ],
+   "code": ""
+  },
+  {
+   "date": "2027-01-19",
+   "country": "米国",
+   "name": "アンソロピック",
+   "what": "売却制限の解除（最大3億5,300万株）",
+   "kind": "lock",
+   "source": [
+    "hyperbook.trade（目論見書のまとめ）",
+    "https://hyperbook.trade/anthropic-lockup"
+   ],
+   "code": "ANT"
+  },
+  {
+   "date": "2027-01-19",
+   "country": "韓国",
+   "name": "E9ペイ",
+   "what": "申し込み（20日まで）",
+   "kind": "apply",
+   "source": [
+    "イートゥデイ",
+    "https://www.etoday.co.kr/news/view/2665147"
+   ],
+   "code": ""
+  },
+  {
+   "date": "2027-01-21",
+   "country": "韓国",
+   "name": "CISケミカル",
+   "what": "申し込み（22日まで）",
+   "kind": "apply",
+   "source": [
+    "イートゥデイ",
+    "https://www.etoday.co.kr/news/view/2665147"
+   ],
+   "code": ""
+  },
+  {
+   "date": "2027-01-25",
+   "country": "韓国",
+   "name": "ポムハンメカテック",
+   "what": "申し込み（26日まで）",
+   "kind": "apply",
+   "source": [
+    "イートゥデイ",
+    "https://www.etoday.co.kr/news/view/2665147"
+   ],
+   "code": ""
+  },
+  {
+   "date": "2027-01-26",
+   "country": "韓国",
+   "name": "PGT",
+   "what": "申し込み（27日まで）",
+   "kind": "apply",
+   "source": [
+    "イートゥデイ",
+    "https://www.etoday.co.kr/news/view/2665147"
+   ],
+   "code": ""
+  },
+  {
+   "date": "2027-02-02",
+   "country": "米国",
+   "name": "アンソロピック",
+   "what": "売却制限の解除（最大3億5,300万株）",
+   "kind": "lock",
+   "source": [
+    "hyperbook.trade（目論見書のまとめ）",
+    "https://hyperbook.trade/anthropic-lockup"
+   ],
+   "code": "ANT"
+  }
+ ],
+ "closed": {
+  "2026-12-31": "東証は休み",
+  "2027-01-01": "東証・米国は休み",
+  "2027-01-11": "東証は休み"
+ },
+ "seasons": [
+  [
+   "q1",
+   "1〜3月"
   ],
-  "pace": [
-    {"company": "SPCX", "open": "2026-05-20", "listed": "2026-06-12", "price": "135ドル", "close": "161ドル", "move": "+19%", "source": ["Wikipedia", "https://en.wikipedia.org/wiki/Initial_public_offering_of_SpaceX"]},
-    {"company": "ANT", "open": "2026-10-26", "listed": "2026-11-19", "price": "83ドル", "close": "97.17ドル", "move": "+17%", "source": ["Admiral Markets", "https://admiralmarkets.com/analytics/traders-blog/anthropic-stock-ant-first-day-trading"]}
+  [
+   "q2",
+   "春〜6月ごろ"
   ],
-  "recent": [
-    ["2026-12-22", "ユニテックフーズ", "711A", "1,250円"], ["2026-12-18", "IGホールディングス", "686A", "3,470円"], ["2026-12-18", "コネクティ", "688A", "1,620円"],
-    ["2026-12-18", "GROWTH VERSE", "710A", "1,890円"], ["2026-12-17", "FOLIOホールディングス", "677A", "780円"], ["2026-12-15", "スマートニュース", "676A", "1,400円"],
-    ["2026-12-11", "Beyont", "674A", "2,050円"], ["2026-12-09", "NOTA", "673A", "1,430円"], ["2026-12-03", "M&Aロイヤルアドバイザリー", "669A", "220円"]
+  [
+   "h2",
+   "秋〜年度末"
+  ],
+  [
+   "open",
+   "時期は未定"
   ]
+ ]
 }
