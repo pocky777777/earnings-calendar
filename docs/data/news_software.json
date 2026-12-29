@@ -1,7 +1,7 @@
 {
  "cursor": {
-  "en": "2026-12-29T21:00:00Z",
-  "ja": "2026-12-29T20:45:00Z"
+  "en": "2026-12-29T22:00:00Z",
+  "ja": "2026-12-29T21:45:00Z"
  },
  "items": [
   {
@@ -1130,7 +1130,19 @@
    ],
    "seen": "2026-12-29T20:30:00Z",
    "others": []
+  },
+  {
+   "title": "Ivanti forced to take down ITSM cloud environments after Microsoft flags attackers using ARTEX hacks",
+   "url": "https://www.techradar.com/pro/security/ivanti-forced-to-take-down-itsm-cloud-environments-after-microsoft-flags-attackers-using-artex-hacks",
+   "source": "TechRadar",
+   "lang": "en",
+   "topic": "ソフト・クラウド",
+   "companies": [
+    "MSFT"
+   ],
+   "seen": "2026-12-29T21:15:00Z",
+   "others": []
   }
  ],
- "generated_at": "2026-12-29T20:53:55Z"
+ "generated_at": "2026-12-29T21:55:46Z"
 }

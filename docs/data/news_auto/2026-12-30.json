@@ -2,6 +2,20 @@
  "date": "2026-12-30",
  "items": [
   {
+   "title": "BYD takes drivers off-road to stand out in China's crowded car market",
+   "url": "https://asia.nikkei.com/spotlight/electric-cars-in-china/byd-takes-drivers-off-road-to-stand-out-in-china-s-crowded-car-market",
+   "source": "Nikkei Asia",
+   "lang": "en",
+   "topic": "電気自動車・ハイブリッド",
+   "companies": [
+    "1211.HK"
+   ],
+   "seen": "2026-12-29T21:45:00Z",
+   "others": [],
+   "ja": "BYD、混み合う中国の車市場で目立つため、悪路の走行体験を提供",
+   "imp": 1
+  },
+  {
    "title": "I'm an EV expert, and these are the surprising reasons why Rivian R2 might be a better pick than Tesla",
    "url": "https://www.techradar.com/vehicle-tech/hybrid-electric-vehicles/im-an-ev-expert-and-these-are-the-surprising-reasons-why-rivian-r2-might-be-a-better-pick-than-tesla",
    "source": "TechRadar",
@@ -12,7 +26,8 @@
     "RIVN"
    ],
    "seen": "2026-12-29T20:15:00Z",
-   "others": []
+   "others": [],
+   "imp": 1
   },
   {
    "title": "I'm buying Ferrari stock for a competitive edge few companies can match",
@@ -24,7 +39,8 @@
     "RACE"
    ],
    "seen": "2026-12-29T20:00:00Z",
-   "others": []
+   "others": [],
+   "imp": 1
   },
   {
    "title": "米当局、テスラ車調査拡大 ドアハンドル巡り370万台",
@@ -36,7 +52,8 @@
     "TSLA"
    ],
    "seen": "2026-12-29T17:30:00Z",
-   "others": []
+   "others": [],
+   "imp": 3
   },
   {
    "title": "China Revives EV Subsidies In Boost Tesla, BYD And Their Rivals",
@@ -49,7 +66,42 @@
     "1211.HK"
    ],
    "seen": "2026-12-29T16:00:00Z",
-   "others": []
+   "others": [],
+   "ja": "中国、EVの補助金を復活 テスラやBYDなどに追い風",
+   "imp": 3
   }
- ]
+ ],
+ "digest": {
+  "updated_at": "2026-12-29T21:54:19Z",
+  "points": [
+   {
+    "title": "中国、2027年にEVの購入補助を復活。1台あたり最大1万3,000元",
+    "body": "中国の国家発展改革委員会は29日、2027年に電気自動車やハイブリッド車の新車を買う人への補助を復活させると発表しました。価格の6%まで、1台1万3,000元が上限です。今の車を下取りに出すと最大1万5,000元、廃車にすると最大2万元になります。BYDやテスラなど、中国でEVを売る会社に関わる動きです。",
+    "companies": [
+     "1211.HK",
+     "TSLA",
+     "XPEV"
+    ],
+    "links": [
+     {
+      "source": "Transport Topics",
+      "url": "https://www.ttnews.com/articles/china-subsidize-new-ev"
+     }
+    ]
+   },
+   {
+    "title": "米当局、テスラのドアの調査を約370万台に拡大",
+    "body": "米国の運輸当局NHTSAは、テスラの電動ドアハンドルの調査の対象を、約17万4,000台から約370万台へ広げました。モデルS・3・X・Yとサイバートラックが入ります。12ボルトの電池が切れると外からドアを開けられなくなるおそれがあり、苦情34件のうち29件は人が閉じ込められたものでした。今のところ米国でのリコールは決まっていません。",
+    "companies": [
+     "TSLA"
+    ],
+    "links": [
+     {
+      "source": "アルジャジーラ",
+      "url": "https://www.aljazeera.com/economy/2026/12/29/us-expands-tesla-door-handle-probe-to-almost-all-vehicles-in-the-country"
+     }
+    ]
+   }
+  ]
+ }
 }

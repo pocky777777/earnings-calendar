@@ -2,6 +2,20 @@
  "date": "2026-12-30",
  "items": [
   {
+   "title": "Ivanti forced to take down ITSM cloud environments after Microsoft flags attackers using ARTEX hacks",
+   "url": "https://www.techradar.com/pro/security/ivanti-forced-to-take-down-itsm-cloud-environments-after-microsoft-flags-attackers-using-artex-hacks",
+   "source": "TechRadar",
+   "lang": "en",
+   "topic": "ソフト・クラウド",
+   "companies": [
+    "MSFT"
+   ],
+   "seen": "2026-12-29T21:15:00Z",
+   "others": [],
+   "ja": "Ivanti、ITSMのクラウド環境を停止 マイクロソフトがARTEXを使う攻撃者を指摘",
+   "imp": 2
+  },
+  {
    "title": "Microsoft Support Technician Allegedly Used Unofficial Hacking Group's PowerShell Script To Crack Customer's Genuine Windows 11 Pro Copy",
    "url": "https://wccftech.com/microsoft-support-uses-massgrave-script-activate-windows-11-pro/",
    "source": "Wccftech",
@@ -11,7 +25,8 @@
     "MSFT"
    ],
    "seen": "2026-12-29T20:30:00Z",
-   "others": []
+   "others": [],
+   "imp": 1
   },
   {
    "title": "'I sometimes catch myself wondering whether any of this will actually leave people better off': Microsoft CEO Satya Nadella admits he has major concerns about AI in the future",
@@ -23,7 +38,8 @@
     "MSFT"
    ],
    "seen": "2026-12-29T20:15:00Z",
-   "others": []
+   "others": [],
+   "imp": 1
   },
   {
    "title": "The RAM crisis could make last year's flagship phones the best-value buys in 2027 — here's why the iPhone 17 Pro, Pixel 10, and more are still worth considering",
@@ -33,7 +49,8 @@
    "topic": "スマホ・パソコン",
    "companies": [],
    "seen": "2026-12-29T20:15:00Z",
-   "others": []
+   "others": [],
+   "imp": 1
   },
   {
    "title": "iPhone - Engadget",
@@ -43,7 +60,8 @@
    "topic": "スマホ・パソコン",
    "companies": [],
    "seen": "2026-12-29T20:00:00Z",
-   "others": []
+   "others": [],
+   "imp": 1
   },
   {
    "title": "Here's The Real Reason Why Apple CarPlay Cuts Out In Some Areas",
@@ -55,7 +73,8 @@
     "AAPL"
    ],
    "seen": "2026-12-29T19:15:00Z",
-   "others": []
+   "others": [],
+   "imp": 1
   },
   {
    "title": "The Best AirTag Alternative That Still Uses Apple's Find My Network",
@@ -67,7 +86,8 @@
     "AAPL"
    ],
    "seen": "2026-12-29T19:15:00Z",
-   "others": []
+   "others": [],
+   "imp": 1
   },
   {
    "title": "Schneider's wall mount that powers Apple's HomeView over ethernet launches mid-January.",
@@ -79,7 +99,8 @@
     "AAPL"
    ],
    "seen": "2026-12-29T18:30:00Z",
-   "others": []
+   "others": [],
+   "imp": 1
   },
   {
    "title": "Google says a hacker stole code from its AI testing environment.",
@@ -91,7 +112,8 @@
     "GOOGL"
    ],
    "seen": "2026-12-29T18:30:00Z",
-   "others": []
+   "others": [],
+   "imp": 1
   },
   {
    "title": "Google Stock: Alphabet Says Attacker Stole Gemini AI Code",
@@ -103,7 +125,9 @@
     "GOOGL"
    ],
    "seen": "2026-12-29T17:45:00Z",
-   "others": []
+   "others": [],
+   "ja": "アルファベット、攻撃者にGeminiのAIコードを盗まれたと発表 グーグル株の動き",
+   "imp": 2
   },
   {
    "title": "'That was enough for it to accept us as admins': Amazon's Health AI agent was able to be hijacked with simple prompts to possibly expose patient data",
@@ -115,7 +139,9 @@
     "AMZN"
    ],
    "seen": "2026-12-29T17:30:00Z",
-   "others": []
+   "others": [],
+   "ja": "アマゾンの健康向けAIエージェント、簡単な指示で乗っ取り可能だった 患者のデータが漏れるおそれも",
+   "imp": 2
   },
   {
    "title": "Cyber stocks up on Alphabet AI breach; next moves on Anthropic, SpaceX",
@@ -129,7 +155,9 @@
     "SPCX"
    ],
    "seen": "2026-12-29T17:30:00Z",
-   "others": []
+   "others": [],
+   "ja": "アルファベットのAI情報の流出でサイバー関連株が上昇 アンソロピックとスペースXの次の動きも",
+   "imp": 2
   },
   {
    "title": "Google says hacker stole code of two Gemini AI models in data breach",
@@ -144,7 +172,9 @@
    "others": [
     "CNBC",
     "Engadget"
-   ]
+   ],
+   "ja": "グーグル、情報流出でAI「Gemini」の2つのモデルのコードをハッカーに盗まれたと発表",
+   "imp": 3
   },
   {
    "title": "Google says hackers stole code linked to Gemini AI models over Christmas",
@@ -156,7 +186,27 @@
     "GOOGL"
    ],
    "seen": "2026-12-29T16:15:00Z",
-   "others": []
+   "others": [],
+   "ja": "グーグル、クリスマスの時期にAI「Gemini」に関わるコードがハッカーに盗まれたと発表",
+   "imp": 3
   }
- ]
+ ],
+ "digest": {
+  "updated_at": "2026-12-29T21:54:19Z",
+  "points": [
+   {
+    "title": "グーグル、未公開のAI「Gemini 4」2モデルのコードを盗まれたと発表",
+    "body": "グーグルは米国時間29日、公開前のAI「Gemini 4」の2つのモデルのソフトのコードが盗まれたと発表しました。侵入は24〜25日で、従業員の認証情報に関わる弱点が使われたとしています。利用者や顧客のデータ、学習データへの不正な接続の形跡はないと説明しています。親会社アルファベットの株は一時2%近く下げました。",
+    "companies": [
+     "GOOGL"
+    ],
+    "links": [
+     {
+      "source": "Investing.com（ロイター）",
+      "url": "https://www.investing.com/news/stock-market-news/google-says-attacker-stole-code-of-two-gemini-ai-models-in-testing-environment-breach-5106129"
+     }
+    ]
+   }
+  ]
+ }
 }

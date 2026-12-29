@@ -1,21 +1,9 @@
 {
  "cursor": {
-  "en": "2026-12-29T21:00:00Z",
-  "ja": "2026-12-29T20:45:00Z"
+  "en": "2026-12-29T22:00:00Z",
+  "ja": "2026-12-29T21:45:00Z"
  },
  "items": [
-  {
-   "title": "Intel warns AI may threaten encryption sooner than quantum computing as PQC urgency grows",
-   "url": "https://www.digitimes.com/news/a20261222PD234/intel-quantum-quantum-computing-security-cybersecurity.html",
-   "source": "DIGITIMES",
-   "lang": "en",
-   "topic": "耐量子暗号",
-   "companies": [
-    "INTC"
-   ],
-   "seen": "2026-12-22T21:15:00Z",
-   "others": []
-  },
   {
    "title": "China holds rare earth card as US chip bill heads to Trump; Southeast Asia seeks balance",
    "url": "https://www.digitimes.com/news/a20261223PD202/beijing-asia-exports-chips-donald-trump.html",
@@ -530,5 +518,5 @@
    "others": []
   }
  ],
- "generated_at": "2026-12-29T20:53:29Z"
+ "generated_at": "2026-12-29T21:55:30Z"
 }

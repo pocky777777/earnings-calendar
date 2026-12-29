@@ -1,76 +1,9 @@
 {
  "cursor": {
-  "en": "2026-12-29T21:00:00Z",
-  "ja": "2026-12-29T20:45:00Z"
+  "en": "2026-12-29T22:00:00Z",
+  "ja": "2026-12-29T21:45:00Z"
  },
  "items": [
-  {
-   "title": "米エヌビディアを１段階格下げ Ｓ＆Ｐ、内部統制に不備",
-   "url": "https://373news.com/news/national/detail/2026122301000035/",
-   "source": "南日本新聞",
-   "lang": "ja",
-   "topic": "製品・企業",
-   "companies": [
-    "NVDA"
-   ],
-   "seen": "2026-12-22T21:00:00Z",
-   "others": [
-    "中日新聞",
-    "福島民友新聞",
-    "shikoku-np.co.jp",
-    "秋田魁新報",
-    "toonippo.co.jp",
-    "北國新聞",
-    "山形新聞"
-   ]
-  },
-  {
-   "title": "Congressional Christmas crackdown on Chinese chip sales may as well have been an empty box",
-   "url": "https://www.theregister.com/public-sector/2026/12/22/congressional-christmas-crackdown-on-chinese-chip-sales-may-as-well-have-been-an-empty-box/5318211",
-   "source": "The Register",
-   "lang": "en",
-   "topic": "規制・政策",
-   "companies": [],
-   "seen": "2026-12-22T21:15:00Z",
-   "others": []
-  },
-  {
-   "title": "This Nvidia ETF is up about 40% in the quarter. Think twice before you hop in",
-   "url": "https://www.cnbc.com/2026/12/22/nvidia-inverse-etf-performance-and-risks.html",
-   "source": "CNBC",
-   "lang": "en",
-   "topic": "株価・決算",
-   "companies": [
-    "NVDA"
-   ],
-   "seen": "2026-12-22T21:15:00Z",
-   "others": []
-  },
-  {
-   "title": "Another setback for Nvidia — plus, what to make of Meta's latest move in AI",
-   "url": "https://www.cnbc.com/investingclub/2026/12/22/another-setback-for-nvidia-plus-what-to-make-of-metas-latest-move-in-ai.html",
-   "source": "CNBC",
-   "lang": "en",
-   "topic": "製品・企業",
-   "companies": [
-    "NVDA",
-    "META"
-   ],
-   "seen": "2026-12-22T21:15:00Z",
-   "others": []
-  },
-  {
-   "title": "Intel'd Lip-Bu Tan reveals US$2.2B AI GPU commitment",
-   "url": "https://www.digitimes.com/news/a20261222PD227/intel-ceo-market-production-nvidia.html",
-   "source": "DIGITIMES",
-   "lang": "en",
-   "topic": "製品・企業",
-   "companies": [
-    "INTC"
-   ],
-   "seen": "2026-12-22T21:15:00Z",
-   "others": []
-  },
   {
    "title": "【松坂桃李×井上和】 『イビデン』新TVCM2種類・12/30(水)全国放映スタート！ 井上「(ライブ)会場や配信で応援してくださる皆さんの存在が大きな支え」",
    "url": "https://www.j-cast.com/news/provider/biznews365/bb3effdadd98e9941aeb21352e228041",
@@ -3940,7 +3873,31 @@
    "companies": [],
    "seen": "2026-12-29T20:45:00Z",
    "others": []
+  },
+  {
+   "title": "U.S. intelligence found Nvidia chips inside Iranian drones attacking American bases, and investigators traced the leak to a surprising route",
+   "url": "https://www.techradar.com/pro/nvidia-chips-found-in-iranian-drones-that-attacked-us-soldiers-thought-to-have-travelled-there-from-asia",
+   "source": "TechRadar",
+   "lang": "en",
+   "topic": "製品・企業",
+   "companies": [
+    "NVDA"
+   ],
+   "seen": "2026-12-29T21:45:00Z",
+   "others": []
+  },
+  {
+   "title": "Elon Musk denies that SpaceXSI gets discounts from Nvidia on AI hardware — 'We're paying the same price as everyone else', says CEO, but doesn't address other possible perks",
+   "url": "https://www.tomshardware.com/tech-industry/data-centers/elon-musk-denies-that-spacexsi-gets-discounts-from-nvidia-on-ai-hardware-were-paying-the-same-price-as-everyone-else-says-ceo-but-doesnt-address-other-possible-perks",
+   "source": "Tom's Hardware",
+   "lang": "en",
+   "topic": "製品・企業",
+   "companies": [
+    "NVDA"
+   ],
+   "seen": "2026-12-29T22:00:00Z",
+   "others": []
   }
  ],
- "generated_at": "2026-12-29T20:52:50Z"
+ "generated_at": "2026-12-29T21:55:06Z"
 }

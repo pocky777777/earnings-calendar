@@ -1,19 +1,9 @@
 {
  "cursor": {
-  "en": "2026-12-29T21:00:00Z",
-  "ja": "2026-12-29T20:45:00Z"
+  "en": "2026-12-29T22:00:00Z",
+  "ja": "2026-12-29T21:45:00Z"
  },
  "items": [
-  {
-   "title": "NY商品、原油上昇 中東懸念が根強く 金は続落",
-   "url": "https://www.nikkei.com/article/DGXZQOFL22CTA0S6A221C2000000/",
-   "source": "日本経済新聞",
-   "lang": "ja",
-   "topic": "石油・ガス",
-   "companies": [],
-   "seen": "2026-12-22T21:30:00Z",
-   "others": []
-  },
   {
    "title": "Energy costs: Share Energy to increase electricity prices by 21%",
    "url": "https://www.bbc.co.uk/news/articles/cxm224ey379lo",
@@ -810,9 +800,20 @@
    "companies": [],
    "seen": "2026-12-29T20:30:00Z",
    "others": [
-    "秋田魁新報"
+    "秋田魁新報",
+    "福島民友新聞"
    ]
+  },
+  {
+   "title": "NY商品、原油続落 需給緩和の思惑根強く 金は続落",
+   "url": "https://www.nikkei.com/article/DGXZQOFL293M60Z21C26A2000000/",
+   "source": "日本経済新聞",
+   "lang": "ja",
+   "topic": "石油・ガス",
+   "companies": [],
+   "seen": "2026-12-29T21:30:00Z",
+   "others": []
   }
  ],
- "generated_at": "2026-12-29T20:53:32Z"
+ "generated_at": "2026-12-29T21:55:32Z"
 }

@@ -11,7 +11,9 @@
     "BRK-B"
    ],
    "seen": "2026-12-29T16:00:00Z",
-   "others": []
+   "others": [],
+   "ja": "バークシャー・ハサウェイ株、2週間の上昇で節目の突破に近づく",
+   "imp": 2
   },
   {
    "title": "Stock Market Today: Dow Falls As Treasury Yields Jump; Micron, Nvidia, SpaceX Drop",
@@ -25,7 +27,9 @@
     "SPCX"
    ],
    "seen": "2026-12-29T15:45:00Z",
-   "others": []
+   "others": [],
+   "ja": "米国株、国債利回りの急上昇でダウが下落 マイクロン、エヌビディア、スペースXも下げる",
+   "imp": 3
   },
   {
    "title": "Blackstone's real estate co-chief explains how to make data centers a safe bet",
@@ -37,7 +41,33 @@
     "BX"
    ],
    "seen": "2026-12-29T15:45:00Z",
-   "others": []
+   "others": [],
+   "ja": "ブラックストーンの不動産部門の共同トップ、データセンターを安全な投資にする方法を説明",
+   "imp": 1
   }
- ]
+ ],
+ "digest": {
+  "updated_at": "2026-12-29T21:54:19Z",
+  "points": [
+   {
+    "title": "米国の10年物国債の利回りが5.06%に上昇。1月の利上げを見込む声",
+    "body": "米国時間29日、10年物の米国債の利回りは前の日の5.03%から5.06%へ上がり、12月初め以来の高さになりました。取引の途中の時点で、市場は1月にFRBが利上げする確率を82%とみていました。金利の上昇は銀行の利ざやには追い風ですが、持っている債券の値下がりにもつながります。",
+    "companies": [
+     "8306",
+     "8316",
+     "8411"
+    ],
+    "links": [
+     {
+      "source": "Rock FM（取引終了のまとめ）",
+      "url": "https://www.rockfmtriangle.com/2026/12/29/the-closing-bellstocks-close-lower-on-wall-street-as-another-pullback-in-big-tech-shares-weighs-on-market/"
+     },
+     {
+      "source": "Yahoo Finance（米国）",
+      "url": "https://finance.yahoo.com/markets/live/stock-market-today-tuesday-december-29-dow-sp-500-nasdaq-123917494.html"
+     }
+    ]
+   }
+  ]
+ }
 }

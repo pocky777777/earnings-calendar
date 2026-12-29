@@ -2,6 +2,34 @@
  "date": "2026-12-30",
  "items": [
   {
+   "title": "Elon Musk denies that SpaceXSI gets discounts from Nvidia on AI hardware — 'We're paying the same price as everyone else', says CEO, but doesn't address other possible perks",
+   "url": "https://www.tomshardware.com/tech-industry/data-centers/elon-musk-denies-that-spacexsi-gets-discounts-from-nvidia-on-ai-hardware-were-paying-the-same-price-as-everyone-else-says-ceo-but-doesnt-address-other-possible-perks",
+   "source": "Tom's Hardware",
+   "lang": "en",
+   "topic": "製品・企業",
+   "companies": [
+    "NVDA"
+   ],
+   "seen": "2026-12-29T22:00:00Z",
+   "others": [],
+   "ja": "マスク氏、SpaceXSIがエヌビディアからAI機器の割引を受けているとの見方を否定 「ほかと同じ価格を払っている」 ほかの優遇の有無には触れず",
+   "imp": 2
+  },
+  {
+   "title": "U.S. intelligence found Nvidia chips inside Iranian drones attacking American bases, and investigators traced the leak to a surprising route",
+   "url": "https://www.techradar.com/pro/nvidia-chips-found-in-iranian-drones-that-attacked-us-soldiers-thought-to-have-travelled-there-from-asia",
+   "source": "TechRadar",
+   "lang": "en",
+   "topic": "製品・企業",
+   "companies": [
+    "NVDA"
+   ],
+   "seen": "2026-12-29T21:45:00Z",
+   "others": [],
+   "ja": "米軍基地を攻撃したイランの無人機からエヌビディアの半導体 米情報機関が確認、意外な流出経路をたどる",
+   "imp": 2
+  },
+  {
    "title": "半導体の心臓部を支配するシリコンウエハー最新ランキング！日本勢2強の寡占構造と今後の成長予測",
    "url": "https://agrinet.ro/variety/shirikonuehaasekaishiea-38345/",
    "source": "agrinet.ro",
@@ -9,7 +37,8 @@
    "topic": "製品・企業",
    "companies": [],
    "seen": "2026-12-29T20:45:00Z",
-   "others": []
+   "others": [],
+   "imp": 1
   },
   {
    "title": "A 33x Efficiency Gain Without NVIDIA's CUDA Chokehold: A New 'GPNPU' Hybrid AI Chip Cuts Memory Traffic By 99.6% Using OpenCL",
@@ -21,7 +50,8 @@
     "NVDA"
    ],
    "seen": "2026-12-29T20:30:00Z",
-   "others": []
+   "others": [],
+   "imp": 1
   },
   {
    "title": "What new memory price forecasts mean for Micron — plus, Starbucks experiments",
@@ -34,7 +64,9 @@
     "SBUX"
    ],
    "seen": "2026-12-29T20:00:00Z",
-   "others": []
+   "others": [],
+   "ja": "メモリー価格の新しい予測がマイクロンに意味すること スターバックスの試みも",
+   "imp": 2
   },
   {
    "title": "AI Data Center Firm Axiom Will Join S&P 500; Quantum Stock IonQ Finally Gets Into Another Index",
@@ -46,7 +78,9 @@
     "IONQ"
    ],
    "seen": "2026-12-29T17:45:00Z",
-   "others": []
+   "others": [],
+   "ja": "AIデータセンターのAxiom、S&P500に採用へ 量子のIonQも別の指数に採用",
+   "imp": 2
   },
   {
    "title": "Soaring PC hardware prices fuel workplace GPU, RAM, and SSD hardware theft in South Korea — $128,000 SK hynix RAM heist, stolen battery-plant SSDs, and warehouse GPU theft detailed",
@@ -58,7 +92,8 @@
     "SKHY"
    ],
    "seen": "2026-12-29T17:00:00Z",
-   "others": []
+   "others": [],
+   "imp": 1
   },
   {
    "title": "Nvidia's biggest startup bets since 2023, from AI labs to robots",
@@ -70,7 +105,9 @@
     "NVDA"
    ],
    "seen": "2026-12-29T16:30:00Z",
-   "others": []
+   "others": [],
+   "ja": "エヌビディアの2023年以降の大型スタートアップ投資 AI研究所からロボットまで",
+   "imp": 2
   },
   {
    "title": "Stock Market Today: Dow Falls As Treasury Yields Jump; Micron, Nvidia, SpaceX Drop",
@@ -84,7 +121,9 @@
     "SPCX"
    ],
    "seen": "2026-12-29T15:45:00Z",
-   "others": []
+   "others": [],
+   "ja": "米国株、国債利回りの急上昇でダウが下落 マイクロン、エヌビディア、スペースXも下げる",
+   "imp": 3
   },
   {
    "title": "Blackstone's real estate co-chief explains how to make data centers a safe bet",
@@ -96,7 +135,9 @@
     "BX"
    ],
    "seen": "2026-12-29T15:45:00Z",
-   "others": []
+   "others": [],
+   "ja": "ブラックストーンの不動産部門の共同トップ、データセンターを安全な投資にする方法を説明",
+   "imp": 1
   },
   {
    "title": "Big Tech offers up to $295,000 a year salaries for community managers to win over residents near data centers — Anthropic, OpenAI, and Meta ramp up local outreach amid over 500 bans and moratoriums",
@@ -109,7 +150,9 @@
     "ANT"
    ],
    "seen": "2026-12-29T15:30:00Z",
-   "others": []
+   "others": [],
+   "ja": "巨大IT各社、データセンター周辺の住民対応の担当者に最高で年29万5,000ドルを提示 500件を超える禁止や一時停止のなか、アンソロピック、OpenAI、メタが地域への働きかけを強化",
+   "imp": 2
   },
   {
    "title": "Kioxia Exceria G3 4TB SSD Review — PCIe 5.0 Speed, QLC Limits",
@@ -121,7 +164,8 @@
     "285A"
    ],
    "seen": "2026-12-29T15:30:00Z",
-   "others": []
+   "others": [],
+   "imp": 1
   },
   {
    "title": "Researchers stand 48 DRAM dies on edge, aim to put 336GB of memory directly atop a GPU — rivals HBM4E without TSVs, targets 84GB and 3.1 TB/s per stack at less than half the energy",
@@ -131,7 +175,8 @@
    "topic": "メモリ",
    "companies": [],
    "seen": "2026-12-29T15:30:00Z",
-   "others": []
+   "others": [],
+   "imp": 1
   },
   {
    "title": "After AMD And NVIDIA, Intel's Optional Telemetry Software Is Reportedly Writing 11.5 GB Of Data To SSDs Every Day",
@@ -145,7 +190,40 @@
     "INTC"
    ],
    "seen": "2026-12-29T15:30:00Z",
-   "others": []
+   "others": [],
+   "imp": 1
   }
- ]
+ ],
+ "digest": {
+  "updated_at": "2026-12-29T21:54:19Z",
+  "points": [
+   {
+    "title": "米国株は3指数そろって下落。半導体株がまた売られる",
+    "body": "米国時間29日の株式市場は、S&P500が0.3%安、ナスダックが0.6%安、ダウが0.1%安で終わりました。エヌビディアは1.2%安で、マイクロンも午後の時点で4.5%下げていました。中国への先端半導体の販売をさらに制限する法律が1月1日に控えていることと、金利の上昇が重荷になりました。",
+    "companies": [
+     "NVDA",
+     "MU"
+    ],
+    "links": [
+     {
+      "source": "Rock FM（取引終了のまとめ）",
+      "url": "https://www.rockfmtriangle.com/2026/12/29/the-closing-bellstocks-close-lower-on-wall-street-as-another-pullback-in-big-tech-shares-weighs-on-market/"
+     }
+    ]
+   },
+   {
+    "title": "グーグル、未公開のAI「Gemini 4」2モデルのコードを盗まれたと発表",
+    "body": "グーグルは米国時間29日、公開前のAI「Gemini 4」の2つのモデルのソフトのコードが盗まれたと発表しました。侵入は24〜25日で、従業員の認証情報に関わる弱点が使われたとしています。利用者や顧客のデータ、学習データへの不正な接続の形跡はないと説明しています。親会社アルファベットの株は一時2%近く下げました。",
+    "companies": [
+     "GOOGL"
+    ],
+    "links": [
+     {
+      "source": "Investing.com（ロイター）",
+      "url": "https://www.investing.com/news/stock-market-news/google-says-attacker-stole-code-of-two-gemini-ai-models-in-testing-environment-breach-5106129"
+     }
+    ]
+   }
+  ]
+ }
 }

@@ -2,6 +2,17 @@
  "date": "2026-12-30",
  "items": [
   {
+   "title": "天文学者も圧倒、NASA新宇宙望遠鏡の初画像 1枚に星3億個も",
+   "url": "https://www.nikkei.com/article/DGXZQOSG190WQ0Z11C26A2000000/",
+   "source": "日本経済新聞",
+   "lang": "ja",
+   "topic": "衛星・月・宇宙開発",
+   "companies": [],
+   "seen": "2026-12-29T21:30:00Z",
+   "others": [],
+   "imp": 1
+  },
+  {
    "title": "SpaceX made Future Ventures' investors a lot of money. Now they want more.",
    "url": "https://techcrunch.com/2026/12/29/spacex-made-future-ventures-investors-a-lot-of-money-now-they-want-more/",
    "source": "TechCrunch",
@@ -11,7 +22,8 @@
     "SPCX"
    ],
    "seen": "2026-12-29T20:15:00Z",
-   "others": []
+   "others": [],
+   "imp": 1
   },
   {
    "title": "BBC News - 18:00 Poundstretcher, lung cancer, NASA",
@@ -21,7 +33,8 @@
    "topic": "衛星・月・宇宙開発",
    "companies": [],
    "seen": "2026-12-29T18:45:00Z",
-   "others": []
+   "others": [],
+   "imp": 1
   },
   {
    "title": "Cyber stocks up on Alphabet AI breach; next moves on Anthropic, SpaceX",
@@ -35,7 +48,9 @@
     "SPCX"
    ],
    "seen": "2026-12-29T17:30:00Z",
-   "others": []
+   "others": [],
+   "ja": "アルファベットのAI情報の流出でサイバー関連株が上昇 アンソロピックとスペースXの次の動きも",
+   "imp": 2
   },
   {
    "title": "'Space is not an environment in which we can afford to have robots learning through trial and error': Saturn Dynamics CEO tells us why Europe will win the space race with robots, not rockets",
@@ -45,7 +60,8 @@
    "topic": "ロケット・打ち上げ",
    "companies": [],
    "seen": "2026-12-29T15:45:00Z",
-   "others": []
+   "others": [],
+   "imp": 1
   },
   {
    "title": "Stock Market Today: Dow Falls As Treasury Yields Jump; Micron, Nvidia, SpaceX Drop",
@@ -59,7 +75,29 @@
     "SPCX"
    ],
    "seen": "2026-12-29T15:45:00Z",
-   "others": []
+   "others": [],
+   "ja": "米国株、国債利回りの急上昇でダウが下落 マイクロン、エヌビディア、スペースXも下げる",
+   "imp": 3
   }
- ]
+ ],
+ "digest": {
+  "updated_at": "2026-12-29T21:54:19Z",
+  "points": [
+   {
+    "title": "防衛費のための所得税の上乗せ、1月1日に開始。納付額は当面同じ",
+    "body": "防衛力を強めるお金をまかなうため、2027年1月1日から所得税額に1%が上乗せされます。復興特別所得税の率を同時に1%分下げるので、納める額は当面変わりません。ただし復興特別所得税の期間が延びるため、将来の負担は増える見通しです。2027年度の税収は3,270億円増えると見込まれています。",
+    "companies": [
+     "7011",
+     "7012",
+     "7013"
+    ],
+    "links": [
+     {
+      "source": "東奥日報（共同）",
+      "url": "https://www.toonippo.co.jp/articles/-/2434462"
+     }
+    ]
+   }
+  ]
+ }
 }

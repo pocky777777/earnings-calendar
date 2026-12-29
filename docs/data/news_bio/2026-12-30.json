@@ -2,6 +2,17 @@
  "date": "2026-12-30",
  "items": [
   {
+   "title": "採血1回で多くのがん検査、膵臓がんに新薬候補 新たな技術進む",
+   "url": "https://www.nikkei.com/article/DGXZQOSG251LU0V21C26A2000000/",
+   "source": "日本経済新聞",
+   "lang": "ja",
+   "topic": "製品・企業",
+   "companies": [],
+   "seen": "2026-12-29T21:30:00Z",
+   "others": [],
+   "imp": 2
+  },
+  {
    "title": "Moderna wins U.S. appeal in Arbutus patent settlement",
    "url": "https://www.cnbc.com/2026/12/29/moderna-wins-us-appeal-in-arbutus-patent-settlement.html",
    "source": "CNBC",
@@ -11,7 +22,27 @@
     "MRNA"
    ],
    "seen": "2026-12-29T17:30:00Z",
-   "others": []
+   "others": [],
+   "ja": "モデルナ、アルビュータスとの特許の和解をめぐる米国の控訴審で勝訴",
+   "imp": 2
   }
- ]
+ ],
+ "digest": {
+  "updated_at": "2026-12-29T21:54:19Z",
+  "points": [
+   {
+    "title": "モデルナ、ワクチン特許の控訴審で勝訴。13億ドルの追加払いを回避",
+    "body": "米国の連邦巡回控訴裁判所は、モデルナが新型コロナワクチンの特許をめぐって13億ドルを追加で払う必要はないと判断しました。政府から仕事を受けた会社を守る法律が当てはまるためです。モデルナは3月に、相手のアルビュータスなどへ9億5,000万ドルを払うことで和解していました。モデルナの株は一時7.5%上がりました。",
+    "companies": [
+     "MRNA"
+    ],
+    "links": [
+     {
+      "source": "Investing.com（ロイター）",
+      "url": "https://www.investing.com/news/stock-market-news/moderna-wins-us-appeal-avoids-13-billion-payment-in-arbutus-patent-settlement-5106243"
+     }
+    ]
+   }
+  ]
+ }
 }
