@@ -1,217 +1,9 @@
 {
  "cursor": {
-  "en": "2026-12-29T00:00:00Z",
-  "ja": "2026-12-28T23:45:00Z"
+  "en": "2026-12-29T02:00:00Z",
+  "ja": "2026-12-29T01:45:00Z"
  },
  "items": [
-  {
-   "title": "Congress Just Took the AI Chip War Against China Into Its Own Hands",
-   "url": "https://www.wired.com/story/congress-just-took-the-ai-chip-war-against-china-into-its-own-hands/",
-   "source": "WIRED",
-   "lang": "en",
-   "topic": "規制・政策",
-   "companies": [],
-   "seen": "2026-12-22T00:15:00Z",
-   "others": []
-  },
-  {
-   "title": "US Bill to limit chip access for China's AI giants",
-   "url": "https://www.straitstimes.com/world/united-states/how-a-new-us-bill-aims-to-limit-chip-access-for-chinas-ai-giants",
-   "source": "The Straits Times",
-   "lang": "en",
-   "topic": "規制・政策",
-   "companies": [],
-   "seen": "2026-12-22T00:15:00Z",
-   "others": []
-  },
-  {
-   "title": "US lawmakers pass chip export restrictions aimed at China",
-   "url": "https://www.channelnewsasia.com/world/us-china-chip-export-restrictions-lawmakers-6730781",
-   "source": "CNA",
-   "lang": "en",
-   "topic": "規制・政策",
-   "companies": [],
-   "seen": "2026-12-22T00:15:00Z",
-   "others": []
-  },
-  {
-   "title": "Could a US$90 billion trade deficit backfire? Trump may push Samsung, SK Hynix to build DRAM fabs in the US",
-   "url": "https://www.digitimes.com/news/a20261221PD226/samsung-sk-hynix-dram-trade-deficit-production.html",
-   "source": "DIGITIMES",
-   "lang": "en",
-   "topic": "規制・政策",
-   "companies": [
-    "SKHY",
-    "005930.KS"
-   ],
-   "seen": "2026-12-22T00:30:00Z",
-   "others": []
-  },
-  {
-   "title": "Quanta Computer AI server executive Mike Yang announces sudden retirement in internal letter",
-   "url": "https://www.digitimes.com/news/a20261221PD238/quanta-president-chairman-business.html",
-   "source": "DIGITIMES",
-   "lang": "en",
-   "topic": "製品・企業",
-   "companies": [],
-   "seen": "2026-12-22T00:30:00Z",
-   "others": []
-  },
-  {
-   "title": "Washington moves to curb foreign access to AI chips. What it means for Nvidia and the U.S.-China trade truce.",
-   "url": "https://www.marketwatch.com/story/washingtons-on-track-to-curb-foreign-access-to-ai-chips-what-it-means-for-nvidia-and-the-u-s-china-trade-truce-a449ba26?g=27aae2f1-75be-44d8-8324-8203af88d09a&mod=mw_rss_bulletins",
-   "source": "MarketWatch",
-   "lang": "en",
-   "topic": "規制・政策",
-   "companies": [
-    "NVDA"
-   ],
-   "seen": "2026-12-22T00:30:00Z",
-   "others": []
-  },
-  {
-   "title": "BIS export controls expected to delay Taiwan AI server shipments through 1Q27",
-   "url": "https://www.digitimes.com/news/a20261221PD218/revenue-taiwan-server-shipments-2026-asrock.html",
-   "source": "DIGITIMES",
-   "lang": "en",
-   "topic": "規制・政策",
-   "companies": [],
-   "seen": "2026-12-22T00:30:00Z",
-   "others": []
-  },
-  {
-   "title": "Beyond chips: China's AI race shifts to the power grid",
-   "url": "https://www.digitimes.com/news/a20261221PD217/data-infrastructure-electricity-data-center-power-supply.html",
-   "source": "DIGITIMES",
-   "lang": "en",
-   "topic": "データセンター・電力",
-   "companies": [],
-   "seen": "2026-12-22T00:30:00Z",
-   "others": []
-  },
-  {
-   "title": "排熱・騒音問題で都市部では厄介者のデータセンター 地方で「あえて」の誘致が進む理由",
-   "url": "https://www.sankei.com/article/20261222-SUNO4VEE7VKYFABFICTOS7DACE/",
-   "source": "産経新聞",
-   "lang": "ja",
-   "topic": "データセンター・電力",
-   "companies": [],
-   "seen": "2026-12-22T00:30:00Z",
-   "others": []
-  },
-  {
-   "title": "US House approves broad chips export-control legislation, sends bill to Trump",
-   "url": "https://www.koreatimes.co.kr/world/20261222/us-house-approves-broad-chips-export-control-legislation-sends-bill-to-trump",
-   "source": "The Korea Times",
-   "lang": "en",
-   "topic": "規制・政策",
-   "companies": [],
-   "seen": "2026-12-22T00:45:00Z",
-   "others": [
-    "The Business Times"
-   ]
-  },
-  {
-   "title": "Nvidia scandal propels Congress to crack down on chip exports",
-   "url": "https://www.theverge.com/policy/1060680/congress-chip-export-controls-nvidia",
-   "source": "The Verge",
-   "lang": "en",
-   "topic": "規制・政策",
-   "companies": [
-    "NVDA"
-   ],
-   "seen": "2026-12-22T00:45:00Z",
-   "others": []
-  },
-  {
-   "title": "US Congress passes sweeping controls on chip exports to China",
-   "url": "https://asia.nikkei.com/politics/international-relations/us-congress-passes-sweeping-controls-on-chip-exports-to-china",
-   "source": "Nikkei Asia",
-   "lang": "en",
-   "topic": "規制・政策",
-   "companies": [],
-   "seen": "2026-12-22T01:00:00Z",
-   "others": []
-  },
-  {
-   "title": "米議会、半導体法案が通過 対中輸出防止へ規制強化",
-   "url": "https://373news.com/news/national/detail/2026122201000218/",
-   "source": "南日本新聞",
-   "lang": "ja",
-   "topic": "規制・政策",
-   "companies": [],
-   "seen": "2026-12-22T01:00:00Z",
-   "others": [
-    "北國新聞",
-    "中日新聞",
-    "福島民友新聞",
-    "秋田魁新報",
-    "山形新聞",
-    "shikoku-np.co.jp"
-   ]
-  },
-  {
-   "title": "日経平均株価が反落 半導体関連株に売り先行",
-   "url": "https://www.nikkei.com/article/DGXZQOFL220JU0S6A221C2000000/",
-   "source": "日本経済新聞",
-   "lang": "ja",
-   "topic": "株価・決算",
-   "companies": [],
-   "seen": "2026-12-22T01:00:00Z",
-   "others": []
-  },
-  {
-   "title": "東証寄り付き 日経平均は反落で始まる 半導体関連株に売り",
-   "url": "https://www.nikkei.com/article/DGXZQOFL220J00S6A221C2000000/",
-   "source": "日本経済新聞",
-   "lang": "ja",
-   "topic": "株価・決算",
-   "companies": [],
-   "seen": "2026-12-22T01:15:00Z",
-   "others": []
-  },
-  {
-   "title": "【週刊データセンターWatch】デルタ電子とロームが協業、800VDC技術の仕様・要件整理を共同実施",
-   "url": "https://cloud.watch.impress.co.jp/docs/wdc/2166672.html",
-   "source": "Impress Watch",
-   "lang": "ja",
-   "topic": "データセンター・電力",
-   "companies": [],
-   "seen": "2026-12-22T01:15:00Z",
-   "others": []
-  },
-  {
-   "title": "Nvidia just dropped a guide on how to pronounce its name — while users ask why CEO Jensen Huang answered 'I don't know' 260 times to lawmakers",
-   "url": "https://www.techradar.com/pro/ever-wondered-how-to-pronounce-nvidia-its-just-released-a-handy-guide-just-in-case-you-need-to-tell-your-family-about-jensen-huang-this-christmas",
-   "source": "TechRadar",
-   "lang": "en",
-   "topic": "規制・政策",
-   "companies": [
-    "NVDA"
-   ],
-   "seen": "2026-12-22T01:30:00Z",
-   "others": []
-  },
-  {
-   "title": "A new AI memory design adds tiny compute units right inside HBM — stopping wasted energy from shuttling data back and forth to GPUs",
-   "url": "https://www.techradar.com/pro/next-gen-hbm-memory-could-do-its-own-ai-math-to-take-the-load-off-gpus-cutting-power-draw-and-heat-ahead-of-a-possible-2030-launch",
-   "source": "TechRadar",
-   "lang": "en",
-   "topic": "メモリ",
-   "companies": [],
-   "seen": "2026-12-22T01:45:00Z",
-   "others": []
-  },
-  {
-   "title": "先端半導体の輸出規制強化法案が通過 米議会、対中密輸防止 日本企業にも同調迫る",
-   "url": "https://www.sankei.com/article/20261222-NL3FMS4DNFNNJFKZ4233A2FRNQ/",
-   "source": "産経新聞",
-   "lang": "ja",
-   "topic": "規制・政策",
-   "companies": [],
-   "seen": "2026-12-22T01:45:00Z",
-   "others": []
-  },
   {
    "title": "公示地価上昇率全国1位は北海道・千歳 ラピダス効果で街が急変",
    "url": "https://mainichi.jp/articles/20261221/k00/00m/310/121000c",
@@ -4576,7 +4368,59 @@
    "companies": [],
    "seen": "2026-12-28T20:30:00Z",
    "others": []
+  },
+  {
+   "title": "How China can hit back at US over new AI chip curbs",
+   "url": "https://www.businesstimes.com.sg/international/how-china-can-hit-back-us-over-new-ai-chip-curbs",
+   "source": "The Business Times",
+   "lang": "en",
+   "topic": "規制・政策",
+   "companies": [],
+   "seen": "2026-12-29T00:45:00Z",
+   "others": []
+  },
+  {
+   "title": "Seoul shares open higher despite chip curbs, Cuba strikes",
+   "url": "https://www.koreaherald.com/article/10982449",
+   "source": "The Korea Herald",
+   "lang": "en",
+   "topic": "規制・政策",
+   "companies": [],
+   "seen": "2026-12-29T01:30:00Z",
+   "others": []
+  },
+  {
+   "title": "S. Korea's chip boom set to extend into 2027, but challenges remain",
+   "url": "https://www.koreaherald.com/article/10982447",
+   "source": "The Korea Herald",
+   "lang": "en",
+   "topic": "製品・企業",
+   "companies": [],
+   "seen": "2026-12-29T01:30:00Z",
+   "others": []
+  },
+  {
+   "title": "AWS has a new way to hike prices, and GPUs may just be the beginning",
+   "url": "https://www.theregister.com/columnists/2026/12/29/aws-has-a-new-way-to-hike-prices-and-gpus-may-just-be-the-beginning/5318535",
+   "source": "The Register",
+   "lang": "en",
+   "topic": "製品・企業",
+   "companies": [
+    "AMZN"
+   ],
+   "seen": "2026-12-29T01:45:00Z",
+   "others": []
+  },
+  {
+   "title": "東証寄り付き 日経平均は反発 500円高 半導体株に買い先行",
+   "url": "https://www.nikkei.com/article/DGXZQOFL2900F0Z21C26A2000000/",
+   "source": "日本経済新聞",
+   "lang": "ja",
+   "topic": "株価・決算",
+   "companies": [],
+   "seen": "2026-12-29T01:45:00Z",
+   "others": []
   }
  ],
- "generated_at": "2026-12-28T23:54:46Z"
+ "generated_at": "2026-12-29T01:56:02Z"
 }

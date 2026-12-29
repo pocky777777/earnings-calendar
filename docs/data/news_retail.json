@@ -1,7 +1,7 @@
 {
  "cursor": {
-  "en": "2026-12-29T00:00:00Z",
-  "ja": "2026-12-28T23:45:00Z"
+  "en": "2026-12-29T02:00:00Z",
+  "ja": "2026-12-29T01:45:00Z"
  },
  "items": [
   {
@@ -1116,9 +1116,44 @@
    "companies": [],
    "seen": "2026-12-28T21:15:00Z",
    "others": [
-    "shikoku-np.co.jp"
+    "shikoku-np.co.jp",
+    "中日新聞"
    ]
+  },
+  {
+   "title": "ビッグマックは同じでも運営は別--マクドナルドが「Tanium Atlas」で乗り越えた100万台運用の壁",
+   "url": "https://japan.zdnet.com/article/35256948/",
+   "source": "zdnet.com",
+   "lang": "ja",
+   "topic": "外食",
+   "companies": [
+    "2702"
+   ],
+   "seen": "2026-12-29T00:15:00Z",
+   "others": []
+  },
+  {
+   "title": "マクドナルドより早く誕生した「ドムドムハンバーガー」…全国約400店から29店に激減、今度は「スガキヤ」の傘下に",
+   "url": "https://www.nikkan-gendai.com/articles/view/money/397580",
+   "source": "nikkan-gendai.com",
+   "lang": "ja",
+   "topic": "外食",
+   "companies": [
+    "2702"
+   ],
+   "seen": "2026-12-29T01:15:00Z",
+   "others": []
+  },
+  {
+   "title": "新年早々「平均10％増」の駆け込み値上げラッシュ…消費減税効果は1カ月で消滅危機！",
+   "url": "https://www.nikkan-gendai.com/articles/view/money/397604",
+   "source": "nikkan-gendai.com",
+   "lang": "ja",
+   "topic": "消費税・政策",
+   "companies": [],
+   "seen": "2026-12-29T01:15:00Z",
+   "others": []
   }
  ],
- "generated_at": "2026-12-28T23:55:19Z"
+ "generated_at": "2026-12-29T01:57:06Z"
 }
