@@ -1,7 +1,7 @@
 {
  "cursor": {
-  "en": "2026-12-29T10:45:00Z",
-  "ja": "2026-12-29T10:30:00Z"
+  "en": "2026-12-29T11:00:00Z",
+  "ja": "2026-12-29T10:45:00Z"
  },
  "items": [
   {
@@ -898,7 +898,19 @@
    "companies": [],
    "seen": "2026-12-29T07:30:00Z",
    "others": []
+  },
+  {
+   "title": "Google pranksters trick tourists into visiting 'puddle' in Manchester",
+   "url": "https://www.theguardian.com/uk-news/2026/dec/29/google-pranksters-trick-tourists-levenshulme-waterfall-puddle-manchester",
+   "source": "The Guardian",
+   "lang": "en",
+   "topic": "製品・企業",
+   "companies": [
+    "GOOGL"
+   ],
+   "seen": "2026-12-29T11:00:00Z",
+   "others": []
   }
  ],
- "generated_at": "2026-12-29T10:48:39Z"
+ "generated_at": "2026-12-29T10:50:31Z"
 }
