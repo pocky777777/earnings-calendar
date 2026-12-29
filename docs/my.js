@@ -24,7 +24,6 @@
   const dow = (s) => DOW[new Date(utc(s)).getUTCDay()];
   const md = (s) => `${+s.slice(5, 7)}/${+s.slice(8, 10)}`;
   const mdw = (s) => `${md(s)}（${dow(s)}）`;
-  const norm = (s) => s.normalize("NFKC").toLowerCase().replace(/[\s（）()・.\-]/g, "");
 
   // ---------- ホーム画面に追加（iPhoneはサイトから追加の画面を出せないので、手順だけ見せる） ----------
   const PHONE = /iPhone|iPod/.test(navigator.userAgent) ? "ios" : /Android/.test(navigator.userAgent) ? "android" : "";
@@ -44,9 +43,19 @@
     $("my-list").replaceChildren(el("p", {}, "データを読み込めませんでした。時間をおいて開き直してください。"));
     return;
   }
+  for (const c of companies) c.keys = [c.id, c.name, c.en].map(CompanyFinder.plain);
   const byId = new Map(companies.map((c) => [c.id, c]));
   let favs = Favs.load();
   let linkNote = "";
+  // 押したボタンの中に、終わったことを2.5秒だけ出す（画面の下の文や知らせを探さなくてよいように）
+  const did = {};
+  const done = (key, text) => {
+    clearTimeout(did[key]?.timer);
+    did[key] = { text, timer: setTimeout(() => { delete did[key]; render(); }, 2500) };
+    render();
+    document.querySelector(`[data-key="${key}"]`)?.focus({ preventScroll: true });   // 作り直したボタンに合わせ直す
+  };
+  const doButton = (key, text, onclick) => el("button", { type: "button", class: `btn${did[key] ? " did" : ""}`, "data-key": key, onclick }, did[key]?.text || text);
   const setFavs = (ids) => {
     favs = [...new Set(ids)];
     if (!Favs.save(favs)) linkNote = "このブラウザでは一覧を保存できません。下のボタンでリンクを作って残してください。";
@@ -87,6 +96,7 @@
     a.click();
     a.remove();
     setTimeout(() => URL.revokeObjectURL(url), 60000);
+    done("all", "✓ ファイルを作りました");
   }
 
   // ---------- 一覧 ----------
@@ -122,7 +132,9 @@
     history.replaceState(null, "", shareUrl());
     try {
       await navigator.clipboard.writeText(shareUrl());
-      linkNote = "リンクをコピーしました。いまのこのページをブックマークしても、同じ一覧を開けます。";
+      linkNote = "いまのこのページをブックマークしても、同じ一覧を開けます。";
+      done("link", "✓ リンクをコピーしました");
+      return;
     } catch {
       linkNote = "このページのURLを、いまの一覧を開けるリンクに変えました。ブックマークするか、URLをコピーしてください。";
     }
@@ -134,13 +146,13 @@
     return el("section", { class: "panel my-cal" }, el("h2", {}, "スマホのカレンダーに入れる"),
       el("p", {}, el("b", {}, "日付の変更も自動で反映したいとき："), `会社ごとの「カレンダーに追加」を押します。${APPLE ? "「カレンダー」アプリに、その会社の予定が登録されます。" : "Googleカレンダーが開きます（スマホではうまく開かないことがあり、パソコンが確実です）。"}`),
       el("p", {}, el("b", {}, "一度にまとめて入れたいとき："), "いま出ている予定を1つのファイルで入れます。あとで日付が変わっても、入れた予定は変わりません。"),
-      n ? el("button", { type: "button", class: "btn", onclick: () => downloadAll(list) }, `${n}件をまとめて入れる`) : el("p", { class: "muted small" }, "日付の決まった予定は、まだありません。"));
+      n ? doButton("all", `${n}件をまとめて入れる`, () => downloadAll(list)) : el("p", { class: "muted small" }, "日付の決まった予定は、まだありません。"));
   }
 
   function keepPanel() {
     return el("section", { class: "panel my-cal" }, el("h2", {}, "一覧を消さずに残す"),
       el("p", {}, "登録した会社は、このブラウザの中だけに保存されます。iPhoneのSafariでは、しばらく開かないと消えることがあります。また、ホーム画面のアイコンから開いたときの一覧は、Safariの一覧とは別になります。リンクを作ってブックマークしておくと、ほかの端末でも同じ一覧を開けます。"),
-      el("button", { type: "button", class: "btn", onclick: makeLink }, "この一覧のリンクを作る"),
+      doButton("link", "この一覧のリンクを作る", makeLink),
       el("p", { class: "small", role: "status" }, linkNote));
   }
 
@@ -183,10 +195,23 @@
   // ---------- 会社を探して足す ----------
   const input = $("my-search");
   const total = $("my-search-msg").textContent;
-  function renderHits() {
-    const q = norm(input.value);
-    const rank = (c) => { const [id, name, en] = [c.id, c.name, c.en].map(norm); return id === q || name === q ? 0 : id.startsWith(q) || name.startsWith(q) ? 1 : name.includes(q) || en.includes(q) ? 2 : 9; };
-    const hits = q ? companies.map((c) => [rank(c), c]).filter(([r]) => r < 9).sort((a, b) => a[0] - b[0]).map(([, c]) => c) : [];
+  // 読み（にんてんどう → 任天堂）は、欄を押したときに上の検索と同じデータから足す。読めなくても名前とコードでは探せる
+  let kana;
+  const readKana = () => (kana ||= fetch("data/search.json", { cache: "no-cache" }).then((r) => r.json()).then((d) => {
+    for (const [id, , , yomi] of d.companies) byId.get(id)?.keys.push(CompanyFinder.plain(yomi));
+    if (input.value) renderHits();
+  }).catch(() => { kana = null; }));
+  let wait;
+  // typing: 打っている途中。1社も合わなくても、手が止まるまでは前の結果のまま待つ
+  function renderHits(typing = false, composing = false) {
+    clearTimeout(wait);
+    const text = CompanyFinder.typed(input.value, composing);
+    const q = CompanyFinder.plain(text);
+    const hits = q ? CompanyFinder.find(companies, text) : [];
+    if (typing && q && !hits.length) {
+      wait = setTimeout(() => renderHits(), CompanyFinder.WAIT);
+      return;
+    }
     $("my-search-msg").textContent = !q ? total : !hits.length ? "見つかりませんでした。別の書き方やコードで試してください。" : hits.length > 8 ? `${hits.length}社のうち8社を表示しています。` : "";
     $("my-hits").replaceChildren(...hits.slice(0, 8).map((c) => {
       const on = favs.includes(c.id);
@@ -194,7 +219,8 @@
         el("button", { type: "button", class: "btn", "aria-pressed": String(on), "aria-label": `${c.name}を${on ? "マイ銘柄から外す" : "マイ銘柄に足す"}`, onclick: () => setOne(c, !on) }, on ? "✓ 入っています" : "＋ 足す"));
     }));
   }
-  input.addEventListener("input", renderHits);
+  input.addEventListener("focus", readKana);
+  input.addEventListener("input", (e) => { readKana(); renderHits(true, e.isComposing); });
   window.addEventListener("hashchange", render);
   window.addEventListener("pageshow", (e) => { if (e.persisted) { favs = Favs.load(); render(); } });
 

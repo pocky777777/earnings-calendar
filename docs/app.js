@@ -1453,18 +1453,28 @@
   }
 
   // ← 今日 →。月間は4週間ずつ、週間は1週間ずつ動く
+  // 先へ進むと右から、前へ戻ると左から入る。動き出しは速く、終わりはゆっくり
+  function slide(box, step) {
+    if (!step || window.matchMedia("(prefers-reduced-motion: reduce)").matches) return;
+    for (const n of box.children) {
+      if (n.classList.contains("cal-head")) continue;   // 曜日は動かさない
+      n.animate([{ transform: `translateX(${step * 56}px)`, opacity: 0 }, { transform: "none", opacity: 1 }], { duration: 320, easing: "cubic-bezier(.2, .8, .2, 1)" });
+    }
+  }
   function go(step) {
     const today = todayJST();
     if (state.view === "month") {
       state.calStart = step ? addDays(state.calStart, step * 28) : sundayOf(today);
       state.selDay = null;
       renderMonth();
+      slide($("calendar"), step);
       return;
     }
     const mon = mondayOf(state.listStart);
     state.listStart = !step ? today : step < 0 && ymd(mon) !== ymd(state.listStart) ? mon : addDays(mon, step * 7);
     state.listDays = LIST_DAYS;
     renderWeek();
+    for (const id of ["chart", "day-rows"]) slide($(id), step);
   }
 
   // ---------- 業界マップ ----------
