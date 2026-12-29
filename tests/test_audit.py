@@ -110,3 +110,8 @@ def test_plan_reuses_a_weeks_comparison_without_repeating_finished_companies():
     codes = {"1": 3, "2": 0, "3": 3, "4": 3}   # 1 は照合のあとに確定した。2 は確かめて正しかった
     rows = todo.plan(cs, data, TODAY, codes, {"3": 90}, {"2": "2026-12-23"})
     assert [c["id"] for c, _, _ in rows] == ["4", "3"]   # 発表が近い会社が先
+
+
+def test_goes_from_the_top_page_to_the_investor_page():
+    page = '<a href="/company/">会社情報</a><a href="/ir/library/x.html">株主通信</a><a href="/ir/">IR情報</a>'
+    assert audit.links(page, "https://example.com/")[0] == "https://example.com/ir/"

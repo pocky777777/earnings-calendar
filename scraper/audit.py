@@ -32,7 +32,7 @@ from .update import CONFIG, DATA, JST, business_day_on_or_before, old_label
 SOON = 21          # ふだんの点検で見るのは、この日数以内に発表する会社
 GUESS = 35         # 予想の会社は、実際の発表が予想より早いことがあるので、早めに見始める
 SAME = 45          # この日数以内の日付は、同じ決算とみなす
-PAGES = 8          # 1社で開くページの上限
+PAGES = 9          # 1社で開くページの上限
 WAIT = 2.5         # 同じ会社のページを続けて開くときの間（秒）
 RENDER_MINUTES = 60
 SHOWN = 90         # 一覧に出す元の文の長さ
@@ -40,6 +40,9 @@ SHOWN = 90         # 一覧に出す元の文の長さ
 CALENDAR = re.compile(r"カレンダー|スケジュール|予定|calendar|schedule|calender", re.I)
 NOTICE = re.compile(r"決算発表(?:予定)?日|to (?:report|announce|release|host).*(?:results|earnings)|"
                     r"(?:results|earnings).*(?:date|conference call)", re.I)
+# ir_url が会社のトップページのとき、IRのページへ進むため
+INVESTOR = re.compile(r"\bIR\b|投資家|株主|investor", re.I)
+INVESTOR_PATH = re.compile(r"/(?:ir|investors?|investor-relations|kabunushi)(?:/|\.|$)", re.I)
 MONTH = {m: i for i, m in enumerate("jan feb mar apr may jun jul aug sep oct nov dec".split(), 1)}
 # ふだんの読み取りでは拾えない「9 February 2027 FY 2026 results」のような行のため
 DMY = re.compile(r"(?<!\d)(\d{1,2})(?:st|nd|rd|th)?\s+(Jan|Feb|Mar|Apr|May|Jun|Jul|Aug|Sep|Oct|Nov|Dec)[a-z]*\.?,?\s+(20\d{2})", re.I)
@@ -64,15 +67,18 @@ def select(companies: list[dict], nexts: dict[str, dict], today: date, everyone:
 
 
 def links(html: str, base: str) -> list[str]:
-    calendar, notice = [], []
+    calendar, notice, investor = [], [], []
     for a in BeautifulSoup(html, "html.parser").find_all("a", href=True):
         url, text = urljoin(base, a["href"]).split("#")[0], a.get_text(" ", strip=True)
         if not url.startswith("http") or url.lower().endswith((".pdf", ".ics", ".zip")):
             continue
-        group = calendar if CALENDAR.search(text) or CALENDAR.search(urlparse(url).path) else notice if NOTICE.search(text) else None
-        if group is not None and url not in group:
+        path = urlparse(url).path
+        group = (calendar if CALENDAR.search(text) or CALENDAR.search(path) else notice if NOTICE.search(text)
+                 else investor if INVESTOR.search(text) or INVESTOR_PATH.search(path) else None)
+        if group is not None and url not in group and url != base:
             group.append(url)
-    return calendar[:3] + notice[:2]
+    # 会社のトップページからは、短いアドレス（IRの入口）を先に開く
+    return calendar[:3] + notice[:2] + ([] if calendar else sorted(investor, key=len)[:2])
 
 
 def dates_in(company: dict, url: str, html: str, src: dict, today: date) -> list[dict]:
@@ -98,7 +104,7 @@ def dates_in(company: dict, url: str, html: str, src: dict, today: date) -> list
 
 
 def read_plain(company: dict, today: date) -> dict:
-    """予定表のリンクを2段までたどって読む。断っているサイト（403など）には回り込まない。"""
+    """予定表のリンクを3段までたどって読む。断っているサイト（403など）には回り込まない。"""
     todo = [(s["url"], s, 0) for s in company.get("sources", [])] + [(company["ir_url"], {}, 0)]
     found, errors, opened = [], [], []
     seen: set[str] = set()
@@ -119,7 +125,7 @@ def read_plain(company: dict, today: date) -> dict:
             time.sleep(WAIT)
         opened.append(url)
         found += dates_in(company, url, html, src, today)
-        if depth < 2:
+        if depth < 3:
             todo += [(u, {}, depth + 1) for u in links(html, url) if u not in seen]
     return {"found": found, "errors": errors, "opened": opened}
 
