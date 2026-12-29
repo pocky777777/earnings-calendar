@@ -2,14 +2,14 @@ name: probe-dates
 on: { push: { branches: [probe-dates-1229] } }
 permissions: { contents: read }
 jobs:
-  probe:
+  img:
     runs-on: ubuntu-latest
-    timeout-minutes: 170
+    timeout-minutes: 60
     strategy: { fail-fast: false, matrix: { part: [1,2,3,4,5,6,7,8,9,10,11,12] } }
     steps:
       - uses: actions/checkout@v4
       - uses: actions/setup-python@v5
         with: { python-version: "3.12" }
-      - run: pip install -r requirements.txt
-      - run: python -m playwright install --with-deps chromium
-      - run: python -m scripts.probe_dates ${{ matrix.part }}/12
+      - run: pip install -r requirements.txt pillow
+      - run: sudo apt-get update -q && sudo apt-get install -yq tesseract-ocr tesseract-ocr-jpn
+      - run: python -m scripts.probe_img ${{ matrix.part }}/12
