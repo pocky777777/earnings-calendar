@@ -1,19 +1,9 @@
 {
  "cursor": {
-  "en": "2026-12-29T18:45:00Z",
-  "ja": "2026-12-29T18:30:00Z"
+  "en": "2026-12-29T21:00:00Z",
+  "ja": "2026-12-29T20:45:00Z"
  },
  "items": [
-  {
-   "title": "HMRC denies concealing 8.5 million taxpayer data breach",
-   "url": "https://www.straitstimes.com/world/europe/uk-tax-authorities-deny-concealing-data-breach-affecting-8-5-million-taxpayers",
-   "source": "The Straits Times",
-   "lang": "en",
-   "topic": "攻撃・被害",
-   "companies": [],
-   "seen": "2026-12-22T19:30:00Z",
-   "others": []
-  },
   {
    "title": "US unseals indictment unmasking two allegedly key ShinyHunters hackers",
    "url": "https://arstechnica.com/tech-policy/2026/12/us-unseals-indictment-unmasking-two-allegedly-key-shinyhunters-hackers/",
@@ -2321,7 +2311,9 @@
     "GOOGL"
    ],
    "seen": "2026-12-29T17:15:00Z",
-   "others": []
+   "others": [
+    "Engadget"
+   ]
   },
   {
    "title": "Singapore Pools, Endowus among latest to be hit by cyberattacks",
@@ -2344,7 +2336,19 @@
    ],
    "seen": "2026-12-29T18:30:00Z",
    "others": []
+  },
+  {
+   "title": "Microsoft Support Technician Allegedly Used Unofficial Hacking Group's PowerShell Script To Crack Customer's Genuine Windows 11 Pro Copy",
+   "url": "https://wccftech.com/microsoft-support-uses-massgrave-script-activate-windows-11-pro/",
+   "source": "Wccftech",
+   "lang": "en",
+   "topic": "攻撃・被害",
+   "companies": [
+    "MSFT"
+   ],
+   "seen": "2026-12-29T20:30:00Z",
+   "others": []
   }
  ],
- "generated_at": "2026-12-29T18:48:03Z"
+ "generated_at": "2026-12-29T20:53:25Z"
 }

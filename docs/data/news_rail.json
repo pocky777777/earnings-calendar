@@ -1,21 +1,9 @@
 {
  "cursor": {
-  "en": "2026-12-29T18:45:00Z",
-  "ja": "2026-12-29T18:30:00Z"
+  "en": "2026-12-29T21:00:00Z",
+  "ja": "2026-12-29T20:45:00Z"
  },
  "items": [
-  {
-   "title": "旅行会社がなぜ「スナック」？ KNT-CT、小諸市で「観光以上、移住未満」のファンづくり",
-   "url": "https://j-town.net/provider/biznews365/e394ef3f761e75c13d396c1388e10689/",
-   "source": "j-town.net",
-   "lang": "ja",
-   "topic": "訪日客・旅行",
-   "companies": [
-    "9726"
-   ],
-   "seen": "2026-12-22T19:30:00Z",
-   "others": []
-  },
   {
    "title": "Unusual helpers: Helicopter tree trimmers and railway robots with chainsaws",
    "url": "https://arstechnica.com/gadgets/2026/12/unusual-helpers-helicopter-tree-trimmers-and-railway-robots-with-chainsaws/",
@@ -819,7 +807,9 @@
    "topic": "鉄道・再開発",
    "companies": [],
    "seen": "2026-12-29T07:30:00Z",
-   "others": []
+   "others": [
+    "The Korea Times"
+   ]
   },
   {
    "title": "Shanghai's weekend getaway appeal drives record tourism",
@@ -840,7 +830,17 @@
    "companies": [],
    "seen": "2026-12-29T11:30:00Z",
    "others": []
+  },
+  {
+   "title": "Tourism agency seeks eased visa rules",
+   "url": "https://www.taipeitimes.com/News/taiwan/archives/2026/12/30/2003870326",
+   "source": "Taipei Times",
+   "lang": "en",
+   "topic": "訪日客・旅行",
+   "companies": [],
+   "seen": "2026-12-29T19:30:00Z",
+   "others": []
   }
  ],
- "generated_at": "2026-12-29T18:48:19Z"
+ "generated_at": "2026-12-29T20:53:51Z"
 }

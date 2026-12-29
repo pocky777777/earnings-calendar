@@ -1,7 +1,7 @@
 {
  "cursor": {
-  "en": "2026-12-29T18:45:00Z",
-  "ja": "2026-12-29T18:30:00Z"
+  "en": "2026-12-29T21:00:00Z",
+  "ja": "2026-12-29T20:45:00Z"
  },
  "items": [
   {
@@ -164,7 +164,32 @@
    ],
    "seen": "2026-12-29T17:30:00Z",
    "others": []
+  },
+  {
+   "title": "I'm buying Ferrari stock for a competitive edge few companies can match",
+   "url": "https://www.cnbc.com/2026/12/29/sarat-sethi-buying-ferrari-stock-for-a-competitive-edge-few-companies-can-match.html",
+   "source": "CNBC",
+   "lang": "en",
+   "topic": "株価・決算",
+   "companies": [
+    "RACE"
+   ],
+   "seen": "2026-12-29T20:00:00Z",
+   "others": []
+  },
+  {
+   "title": "I'm an EV expert, and these are the surprising reasons why Rivian R2 might be a better pick than Tesla",
+   "url": "https://www.techradar.com/vehicle-tech/hybrid-electric-vehicles/im-an-ev-expert-and-these-are-the-surprising-reasons-why-rivian-r2-might-be-a-better-pick-than-tesla",
+   "source": "TechRadar",
+   "lang": "en",
+   "topic": "電気自動車・ハイブリッド",
+   "companies": [
+    "TSLA",
+    "RIVN"
+   ],
+   "seen": "2026-12-29T20:15:00Z",
+   "others": []
   }
  ],
- "generated_at": "2026-12-29T18:48:35Z"
+ "generated_at": "2026-12-29T20:54:18Z"
 }

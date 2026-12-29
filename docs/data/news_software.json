@@ -1,7 +1,7 @@
 {
  "cursor": {
-  "en": "2026-12-29T18:45:00Z",
-  "ja": "2026-12-29T18:30:00Z"
+  "en": "2026-12-29T21:00:00Z",
+  "ja": "2026-12-29T20:45:00Z"
  },
  "items": [
   {
@@ -997,7 +997,8 @@
    ],
    "seen": "2026-12-29T17:15:00Z",
    "others": [
-    "CNBC"
+    "CNBC",
+    "Engadget"
    ]
   },
   {
@@ -1061,7 +1062,75 @@
    ],
    "seen": "2026-12-29T18:30:00Z",
    "others": []
+  },
+  {
+   "title": "The Best AirTag Alternative That Still Uses Apple's Find My Network",
+   "url": "https://www.engadget.com/2354675/best-airtag-alternatives-uses-apple-find-my-network/",
+   "source": "Engadget",
+   "lang": "en",
+   "topic": "AIとソフト",
+   "companies": [
+    "AAPL"
+   ],
+   "seen": "2026-12-29T19:15:00Z",
+   "others": []
+  },
+  {
+   "title": "Here's The Real Reason Why Apple CarPlay Cuts Out In Some Areas",
+   "url": "https://www.engadget.com/2354861/why-apple-carplay-disconnects-in-some-areas/",
+   "source": "Engadget",
+   "lang": "en",
+   "topic": "スマホ・パソコン",
+   "companies": [
+    "AAPL"
+   ],
+   "seen": "2026-12-29T19:15:00Z",
+   "others": []
+  },
+  {
+   "title": "iPhone - Engadget",
+   "url": "https://www.engadget.com/category/iphone/",
+   "source": "Engadget",
+   "lang": "en",
+   "topic": "スマホ・パソコン",
+   "companies": [],
+   "seen": "2026-12-29T20:00:00Z",
+   "others": []
+  },
+  {
+   "title": "The RAM crisis could make last year's flagship phones the best-value buys in 2027 — here's why the iPhone 17 Pro, Pixel 10, and more are still worth considering",
+   "url": "https://www.techradar.com/phones/the-ram-crisis-could-make-last-years-flagship-phones-the-best-value-buys-in-2027-heres-why-the-iphone-17-pro-pixel-10-and-more-are-still-worth-considering",
+   "source": "TechRadar",
+   "lang": "en",
+   "topic": "スマホ・パソコン",
+   "companies": [],
+   "seen": "2026-12-29T20:15:00Z",
+   "others": []
+  },
+  {
+   "title": "'I sometimes catch myself wondering whether any of this will actually leave people better off': Microsoft CEO Satya Nadella admits he has major concerns about AI in the future",
+   "url": "https://www.techradar.com/pro/i-sometimes-catch-myself-wondering-whether-any-of-this-will-actually-leave-people-better-off-microsoft-ceo-satya-nadella-admits-he-has-major-concerns-about-ai-in-the-future",
+   "source": "TechRadar",
+   "lang": "en",
+   "topic": "AIとソフト",
+   "companies": [
+    "MSFT"
+   ],
+   "seen": "2026-12-29T20:15:00Z",
+   "others": []
+  },
+  {
+   "title": "Microsoft Support Technician Allegedly Used Unofficial Hacking Group's PowerShell Script To Crack Customer's Genuine Windows 11 Pro Copy",
+   "url": "https://wccftech.com/microsoft-support-uses-massgrave-script-activate-windows-11-pro/",
+   "source": "Wccftech",
+   "lang": "en",
+   "topic": "製品・企業",
+   "companies": [
+    "MSFT"
+   ],
+   "seen": "2026-12-29T20:30:00Z",
+   "others": []
   }
  ],
- "generated_at": "2026-12-29T18:48:21Z"
+ "generated_at": "2026-12-29T20:53:55Z"
 }

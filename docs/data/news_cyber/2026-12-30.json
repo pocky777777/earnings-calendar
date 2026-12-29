@@ -2,6 +2,18 @@
  "date": "2026-12-30",
  "items": [
   {
+   "title": "Microsoft Support Technician Allegedly Used Unofficial Hacking Group's PowerShell Script To Crack Customer's Genuine Windows 11 Pro Copy",
+   "url": "https://wccftech.com/microsoft-support-uses-massgrave-script-activate-windows-11-pro/",
+   "source": "Wccftech",
+   "lang": "en",
+   "topic": "攻撃・被害",
+   "companies": [
+    "MSFT"
+   ],
+   "seen": "2026-12-29T20:30:00Z",
+   "others": []
+  },
+  {
    "title": "Google says a hacker stole code from its AI testing environment.",
    "url": "https://www.theverge.com/tech/1063227/google-says-a-hacker-stole-code-from-its-ai-testing-environment",
    "source": "The Verge",
@@ -33,7 +45,9 @@
     "GOOGL"
    ],
    "seen": "2026-12-29T17:15:00Z",
-   "others": []
+   "others": [
+    "Engadget"
+   ]
   },
   {
    "title": "This new security tool shows users exactly how cybercriminals could use their own information against them",

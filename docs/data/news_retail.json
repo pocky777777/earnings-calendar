@@ -1,19 +1,9 @@
 {
  "cursor": {
-  "en": "2026-12-29T18:45:00Z",
-  "ja": "2026-12-29T18:30:00Z"
+  "en": "2026-12-29T21:00:00Z",
+  "ja": "2026-12-29T20:45:00Z"
  },
  "items": [
-  {
-   "title": "Festive 1p supermarket veg sale causes farmer fury",
-   "url": "https://www.bbc.co.uk/sounds/play/curation/m001bm45/p0pvplpk",
-   "source": "BBC",
-   "lang": "en",
-   "topic": "製品・企業",
-   "companies": [],
-   "seen": "2026-12-22T20:30:00Z",
-   "others": []
-  },
   {
    "title": "Starbucks is once again betting on its social media buzz to draw consumers in",
    "url": "https://www.cnbc.com/investingclub/2026/12/22/starbucks-viral-drinks-app-turnaround.html",
@@ -1170,7 +1160,20 @@
    ],
    "seen": "2026-12-29T17:45:00Z",
    "others": []
+  },
+  {
+   "title": "What new memory price forecasts mean for Micron — plus, Starbucks experiments",
+   "url": "https://www.cnbc.com/investingclub/2026/12/29/what-new-memory-price-forecasts-mean-for-micron-plus-starbucks-experiments.html",
+   "source": "CNBC",
+   "lang": "en",
+   "topic": "外食",
+   "companies": [
+    "MU",
+    "SBUX"
+   ],
+   "seen": "2026-12-29T20:00:00Z",
+   "others": []
   }
  ],
- "generated_at": "2026-12-29T18:48:12Z"
+ "generated_at": "2026-12-29T20:53:40Z"
 }
