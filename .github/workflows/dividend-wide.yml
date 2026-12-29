@@ -1,0 +1,43 @@
+name: 配当の予想をまとめて読む
+
+# 会社の配当の予想がまだ確かめられていない会社の短信と「配当」のページを読む（scraper/dividends_wide.py）。
+# データは更新しない。読めた額と表の文字は、実行画面の Artifacts に出る。手動で実行する。
+on:
+  workflow_dispatch:
+    inputs:
+      only:
+        description: 会社のコード（空白で区切る。空なら、まだ予想がない全社）
+        type: string
+        default: ""
+
+permissions:
+  contents: read
+
+concurrency:
+  group: dividend-wide
+
+env:
+  ONLY: ${{ inputs.only }}
+
+jobs:
+  read:
+    runs-on: ubuntu-latest
+    timeout-minutes: 120
+    strategy:
+      fail-fast: false
+      matrix:
+        part: [1, 2, 3, 4, 5, 6, 7, 8]
+    steps:
+      - uses: actions/checkout@v4
+        with: { ref: main }
+      - uses: actions/setup-python@v5
+        with: { python-version: "3.12" }
+      - run: pip install -r requirements.txt
+      - run: which pdftotext || sudo apt-get install -yq poppler-utils
+      - name: JavaScriptで表示するIRページ用のブラウザを入れる
+        run: python -m playwright install --with-deps chromium
+      - name: 会社の短信と配当のページを読む
+        run: python -m scraper.dividends_wide --shard ${{ matrix.part }}/8 --only "$ONLY" --out ${{ matrix.part }}.json
+      - if: ${{ !cancelled() }}
+        uses: actions/upload-artifact@v4
+        with: { name: "part-${{ matrix.part }}", path: "${{ matrix.part }}.json", retention-days: 3 }

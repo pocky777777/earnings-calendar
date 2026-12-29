@@ -158,3 +158,14 @@ def test_fiscal_month_comes_from_the_list_before_the_guess():
     px = [((date(2026, 12, 28) - timedelta(days=k)).isoformat(), 100.0) for k in range(420, -1, -1)]
     div = {"2026-06-29": 25.0, "2025-12-29": 25.0}
     assert V.company_stats("3028", px, div, {}, {}, date(2026, 12, 28))["end"] == 6
+
+
+def test_wide_keeps_only_dividend_plan_lines():
+    from scraper import dividends_wide as w
+    t = w._Text()
+    t.feed("<p>会社の紹介</p><h2>配当の推移</h2><table><tr><td>2026年3月期</td><td>30円</td></tr>"
+           "<tr><td>2027年3月期（予想）</td><td>20円</td><td>40円</td></tr></table><script>予想1</script>")
+    t.flush()
+    assert "2027年3月期(予想) | 20円 | 40円" in w.around(t.lines)
+    assert "予想1" not in w.around(t.lines)
+    assert w.around(["売上高の予想", "100"]) == ""

@@ -1,0 +1,176 @@
+"""配当の予想がまだ確かめられていない会社について、短信と会社の「配当」のページをまとめて読む（手動。GitHub Actions の dividend-wide.yml）。
+
+dividends_auto が読めなかった会社が相手なので、開くページを増やし、JavaScriptで出るページはブラウザで開く。
+サイトのデータは書きかえない。読めた額と、読めなかった表の文字を1つのファイルに出し、人が確かめてから
+docs/data/dividends_auto.json か dividends.json に入れる。
+
+使い方:
+    python -m scraper.dividends_wide --shard 1/8 --out 1.json
+"""
+from __future__ import annotations
+
+import argparse
+import json
+import re
+import time
+import unicodedata
+from concurrent.futures import ProcessPoolExecutor
+from html.parser import HTMLParser
+from pathlib import Path
+from urllib.parse import urljoin, urlparse
+
+from scraper import dividends as dv
+from scraper import dividends_auto, matome
+
+ROOT = Path(__file__).resolve().parent.parent
+PAGES = 7          # 1社で開くページの数（ふつう・ブラウザそれぞれ）
+SECONDS = 150      # 1社にかける時間の上限
+DIV_LINK = re.compile(r"配当|株主還元|利益還元")
+DIV_PDF = re.compile(r"配当予想|配当の?予想|増配|減配|剰余金の配当")
+HOPE = re.compile(r"予想|予定|計画|見通し|見込")
+SKIP = {"script", "style", "noscript", "svg"}
+BREAK = {"tr", "p", "li", "div", "h1", "h2", "h3", "h4", "br", "dt", "dd", "table"}
+
+
+class _Text(HTMLParser):
+    """表の1行を1行の文字にする。"""
+    def __init__(self):
+        super().__init__()
+        self.lines, self.cur, self.skip = [], [], 0
+
+    def handle_starttag(self, tag, attrs):
+        if tag in SKIP:
+            self.skip += 1
+        elif tag in BREAK:
+            self.flush()
+
+    def handle_endtag(self, tag):
+        if tag in SKIP:
+            self.skip = max(0, self.skip - 1)
+        elif tag in BREAK:
+            self.flush()
+
+    def handle_data(self, d):
+        d = " ".join(d.split())
+        if d and not self.skip:
+            self.cur.append(d)
+
+    def flush(self):
+        if self.cur:
+            self.lines.append(" | ".join(self.cur))
+            self.cur = []
+
+
+def around(lines: list[str], size: int = 900) -> str:
+    """「配当」と「予想」が近くに出る行と、その前後だけを残す。"""
+    ls = [unicodedata.normalize("NFKC", x) for x in lines]
+    near = lambda k: "\n".join(ls[max(0, k - 12):k + 13])
+    keep: set[int] = set()
+    for i, x in enumerate(ls):
+        if HOPE.search(x) and re.search(r"\d", "\n".join(ls[i:i + 6])) and "配当" in near(i):
+            keep |= set(range(max(0, i - 4), min(len(ls), i + 6)))
+    return "\n".join(ls[k][:200] for k in sorted(keep))[:size]
+
+
+def table(text: str) -> str:
+    """短信の表紙の「配当の状況」の表の文字。"""
+    ls = [unicodedata.normalize("NFKC", x) for x in text.splitlines() if x.strip()]
+    i = next((k for k, x in enumerate(ls) if re.search(r"配\s*当\s*の\s*状\s*況", x)), None)
+    head = next((x.strip() for x in ls[:15] if dividends_auto.DAY.search(x)), "")
+    return (head + "\n" + "\n".join(re.sub(r"\s{2,}", "  ", x)[:160] for x in ls[i:i + 16])) if i is not None else ""
+
+
+def search(c: dict, render: bool, until: float) -> dict:
+    """{pdf: [短信], notice: [配当のお知らせ], text: [[URL, 配当のページの文字]]}"""
+    from scraper import fetch as F
+    host = lambda u: ".".join(urlparse(u).netloc.split(".")[-3:])
+    first = list(dict.fromkeys([c["ir_url"]] + [s["url"] for s in c.get("sources", [])]))
+    queue, seen, out = first, set(), {"pdf": [], "notice": [], "text": []}
+    while queue and len(seen) < PAGES and time.monotonic() < until:
+        u = queue.pop(0)
+        if u in seen:
+            continue
+        seen.add(u)
+        try:
+            page = F.get(u, render=render, tls_legacy=bool(c.get("tls_legacy")))
+        except Exception:   # 1ページの失敗で会社ごとあきらめない
+            continue
+        links, words = matome._Links(), _Text()
+        links.feed(page)
+        words.feed(page)
+        words.flush()
+        if t := around(words.lines):
+            out["text"].append([u, t])
+        ls = [(urljoin(u, h), t, r) for h, t, r in links.out if h and not h.startswith(("#", "mailto", "javascript", "tel"))]
+        for h, t, r in ls:
+            if ".pdf" in h.lower() and not matome.NOT_TANSHIN.search(t) and not matome.ENGLISH_FILE.search(h):
+                kind = "pdf" if "短信" in t or "短信" in r[-30:] else "notice" if DIV_PDF.search(t) else None
+                if kind and h not in out[kind]:
+                    out[kind].append(h)
+        go = [(0 if DIV_LINK.search(t) else 1, h) for h, t, _ in ls
+              if ".pdf" not in h.lower() and host(h) == host(u) and (DIV_LINK.search(t) or matome.NEXT_PAGE.search(t))]
+        want = [h for k, h in sorted(go, key=lambda x: x[0]) if k == 0][:2] + [h for k, h in go if k == 1][:4]
+        queue = [h for h in dict.fromkeys(want) if h not in seen] + queue
+    return out
+
+
+def read(c: dict) -> tuple[str, dict]:
+    until, got = time.monotonic() + SECONDS, {}
+    try:
+        for render in (False, True):
+            f = search(c, render, until)
+            for u in f["pdf"][:2]:
+                try:
+                    t = matome.pdf_text(u)
+                except Exception as e:
+                    got.setdefault("err", str(e)[:80])
+                    continue
+                if p := dividends_auto.parse(t):
+                    if p["day"] > got.get("plan", {}).get("day", ""):
+                        got["plan"] = {**p, "source": u}
+                elif (x := table(t)) and "table" not in got:
+                    got["table"] = [u, x]
+            for u in f["notice"][:1]:
+                try:
+                    got.setdefault("notice", [u, re.sub(r"[ \t]{2,}", "  ", unicodedata.normalize("NFKC", matome.pdf_text(u)))[:1500]])
+                except Exception:
+                    pass
+            if f["text"]:
+                got.setdefault("text", f["text"][:3])
+            if "plan" in got or "table" in got or time.monotonic() > until:
+                break
+    except Exception as e:   # 1社の失敗で全体を止めない
+        got["err"] = str(e)[:80]
+    return c["id"], got
+
+
+def left() -> list[str]:
+    """会社の予想がまだない会社。"""
+    data = ROOT / "docs" / "data"
+    hold, noplan = dv.load_hold(data / dv.SRC.name)
+    items = dv.merge(dv.load(data / dv.SRC.name), dv.load_plain(data / dv.AUTO.name),
+                     dv.load_plain(data / dv.STATS.name)["companies"], hold, noplan)
+    return [cid for cid, x in items.items() if not x.get("year") and cid not in noplan]
+
+
+def main(argv: list[str] | None = None) -> int:
+    ap = argparse.ArgumentParser()
+    ap.add_argument("--shard", default="1/1")
+    ap.add_argument("--only", default="", help="会社のコード（空白で区切る）")
+    ap.add_argument("--out", type=Path, required=True)
+    a = ap.parse_args(argv)
+    comp = {c["id"]: c for c in json.loads((ROOT / "companies.json").read_text(encoding="utf-8"))["companies"]}
+    n, of = map(int, a.shard.split("/"))
+    ids = (a.only.split() or left())[n - 1::of]
+    out = {}
+    with ProcessPoolExecutor(5) as ex:
+        for cid, got in ex.map(read, [comp[i] for i in ids if i in comp]):
+            out[cid] = got
+            a.out.write_text(json.dumps(out, ensure_ascii=False), encoding="utf-8")
+    print(f"{len(ids)}社: 額が読めた {sum('plan' in x for x in out.values())}、表だけ {sum('plan' not in x and 'table' in x for x in out.values())}、"
+          f"ページだけ {sum('plan' not in x and 'table' not in x and ('text' in x or 'notice' in x) for x in out.values())}")
+    return 0
+
+
+if __name__ == "__main__":
+    raise SystemExit(main())
