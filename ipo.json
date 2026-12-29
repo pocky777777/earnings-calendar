@@ -73,13 +73,40 @@
      "9449",
      "議決権は66.6%から49.9%に下がり、連結子会社から外れる予定",
      "ITmedia NEWS",
-     "https://www.itmedia.co.jp/news/article/2612/25/2000004398/"
+     "https://www.itmedia.co.jp/news/article/2612/25/2000004398/",
+     [
+      "66.6% → 49.9%",
+      "上場で減る持ち分"
+     ]
     ]
    ],
    "faq": [
     [
      "申し込みの期間はいつですか？",
      "ブックビルディング（購入の希望を出す期間）は、2027年1月19日から25日までです。締め切りの時刻は証券会社によって違います。"
+    ]
+   ],
+   "art": "ipo_ierae",
+   "sub": "東証グロースに上場する予定です。",
+   "related_title": "今の親会社",
+   "nums": [
+    [
+     "price",
+     "100株の目安",
+     "約23万9,000円",
+     "想定価格 2,390円"
+    ],
+    [
+     "chart",
+     "1年の売上",
+     "約69億円",
+     "2026年の会社予想"
+    ],
+    [
+     "coins",
+     "本業の利益（1年）",
+     "約9億7,000万円",
+     "2026年の会社予想"
     ]
    ]
   },
@@ -158,13 +185,40 @@
      "5842",
      "運営するファンドが約36%を持ち、大部分を売り出す予定",
      "IPO株情報",
-     "https://ipokabu.net/ipo/720A"
+     "https://ipokabu.net/ipo/720A",
+     [
+      "約36%",
+      "を持ち、大部分を売る予定"
+     ]
     ]
    ],
    "faq": [
     [
      "申し込みの期間はいつですか？",
      "ブックビルディング（購入の希望を出す期間）は、2027年1月18日から22日までです。締め切りの時刻は証券会社によって違います。"
+    ]
+   ],
+   "art": "ipo_daiohs",
+   "sub": "東証スタンダードに、4年ぶりに戻ってくる予定です。",
+   "related_title": "今の大株主に関わる会社",
+   "nums": [
+    [
+     "price",
+     "100株の目安",
+     "8万4,000〜9万2,000円",
+     "1株 840〜920円"
+    ],
+    [
+     "chart",
+     "1年の売上",
+     "約542億円",
+     "2026年3月期"
+    ],
+    [
+     "coins",
+     "本業の利益（1年）",
+     "約48億円",
+     "2026年3月期"
     ]
    ]
   },
@@ -182,23 +236,31 @@
    "steps": [
     [
      "done",
-     "非公開で申請",
-     "2026年6月8日に会社が公表"
+     "secret",
+     "申請した",
+     "まず中身を見せずに申し込む",
+     "2026年6月8日"
     ],
     [
      "next",
-     "書類（S-1）を公開",
-     "報道では、早ければ2027年2月下旬"
+     "open",
+     "会社の中身を公開",
+     "売上や利益がわかる",
+     "早ければ2月下旬（報道）"
     ],
     [
      "todo",
-     "値段の範囲を発表",
+     "price",
+     "株の値段を決める",
+     "いくらで売り出すか",
      "未定"
     ],
     [
      "todo",
+     "bell",
      "上場",
-     "報道では、春の案"
+     "だれでも株を買える",
+     "春の案（報道）"
     ]
    ],
    "steps_note": "書類が公開されると、売上や損益、大株主などがくわしく分かります。",
@@ -222,28 +284,44 @@
    "related_lead": "OpenAIに出資している上場会社です。",
    "related": [
     [
-     "9984",
-     "約13%を保有（2026年10月1日時点）",
-     "ソフトバンクグループ",
-     "https://group.softbank/news/press/20261001"
-    ],
-    [
      "MSFT",
      "約24%を保有（2026年7〜9月期の報告書）",
      "マイクロソフトの四半期報告書",
-     "https://fortune.com/company-assets/1861/quartr/quarterly-report-10-q-b83fadbee72a3cff0f585b9443c0657c-2026-10-28-20-08-50.pdf"
+     "https://fortune.com/company-assets/1861/quartr/quarterly-report-10-q-b83fadbee72a3cff0f585b9443c0657c-2026-10-28-20-08-50.pdf",
+     [
+      "約24%",
+      "を保有"
+     ]
+    ],
+    [
+     "9984",
+     "約13%を保有（2026年10月1日時点）",
+     "ソフトバンクグループ",
+     "https://group.softbank/news/press/20261001",
+     [
+      "約13%",
+      "を保有"
+     ]
     ],
     [
      "AMZN",
      "500億ドルを出資（2026年9月まで）",
      "penchan.co のまとめ",
-     "https://penchan.co/en/market/ai/openai/investors-and-partners/"
+     "https://penchan.co/en/market/ai/openai/investors-and-partners/",
+     [
+      "500億ドル",
+      "を出資"
+     ]
     ],
     [
      "NVDA",
      "300億ドルを出資（2026年2月にOpenAIが発表）",
      "penchan.co のまとめ",
-     "https://penchan.co/en/market/ai/openai/investors-and-partners/"
+     "https://penchan.co/en/market/ai/openai/investors-and-partners/",
+     [
+      "300億ドル",
+      "を出資"
+     ]
     ]
    ],
    "faq": [
@@ -256,7 +334,11 @@
      "はい。2026年6月8日に、非公開で申請したと会社が公表しました。中身はまだ公開されていません。"
     ]
    ],
-   "season": "q2"
+   "season": "q2",
+   "art": "ipo_openai",
+   "big": "まだ決まっていません",
+   "sub": "早ければ2027年の春、という報道があります。",
+   "related_title": "OpenAIに出資した会社"
   },
   {
    "id": "sakana-ai",
@@ -272,23 +354,31 @@
    "steps": [
     [
      "done",
-     "準備していると社長が発言",
-     "2026年11月30日のNHKの報道"
+     "apply",
+     "準備中と公表",
+     "社長が取材に答えた",
+     "2026年11月30日"
     ],
     [
      "next",
-     "上場の承認",
+     "open",
+     "取引所が認める",
+     "上場の日が決まる",
      "未定"
     ],
     [
      "todo",
-     "公開価格の決定",
+     "price",
+     "株の値段を決める",
+     "いくらで売り出すか",
      "未定"
     ],
     [
      "todo",
+     "bell",
      "上場",
-     "報道では、早ければ2027年秋"
+     "だれでも株を買える",
+     "早ければ2027年秋（報道）"
     ]
    ],
    "steps_note": "東証に上場する場合の流れです。日本と米国の両方が検討されていると報じられていて、市場は決まっていません。",
@@ -321,61 +411,101 @@
      "8306",
      "2024年と2025年に出資",
      "サカナAI",
-     "https://sakana.ai/series-b/"
+     "https://sakana.ai/series-b/",
+     [
+      "2024・2025年",
+      "に出資"
+     ]
     ],
     [
      "6503",
      "2025年に出資",
      "サカナAI",
-     "https://sakana.ai/series-b/"
+     "https://sakana.ai/series-b/",
+     [
+      "2025年",
+      "に出資"
+     ]
     ],
     [
      "8595",
      "2024年と2025年に出資",
      "サカナAI",
-     "https://sakana.ai/series-b/"
+     "https://sakana.ai/series-b/",
+     [
+      "2024・2025年",
+      "に出資"
+     ]
     ],
     [
      "GOOGL",
      "2025年の増資でグーグルが出資",
      "サカナAI",
-     "https://sakana.ai/series-b/"
+     "https://sakana.ai/series-b/",
+     [
+      "2025年",
+      "に出資"
+     ]
     ],
     [
      "NVDA",
      "2024年に出資",
      "BRIDGE",
-     "https://thebridge.jp/2024/09/sakana-ai-series-a2-round-funding"
+     "https://thebridge.jp/2024/09/sakana-ai-series-a2-round-funding",
+     [
+      "2024年",
+      "に出資"
+     ]
     ],
     [
      "6701",
      "2024年に出資",
      "BRIDGE",
-     "https://thebridge.jp/2024/09/sakana-ai-series-a2-round-funding"
+     "https://thebridge.jp/2024/09/sakana-ai-series-a2-round-funding",
+     [
+      "2024年",
+      "に出資"
+     ]
     ],
     [
      "9433",
      "2024年に出資",
      "BRIDGE",
-     "https://thebridge.jp/2024/09/sakana-ai-series-a2-round-funding"
+     "https://thebridge.jp/2024/09/sakana-ai-series-a2-round-funding",
+     [
+      "2024年",
+      "に出資"
+     ]
     ],
     [
      "6702",
      "2024年に出資",
      "BRIDGE",
-     "https://thebridge.jp/2024/09/sakana-ai-series-a2-round-funding"
+     "https://thebridge.jp/2024/09/sakana-ai-series-a2-round-funding",
+     [
+      "2024年",
+      "に出資"
+     ]
     ],
     [
      "8411",
      "2024年に出資",
      "BRIDGE",
-     "https://thebridge.jp/2024/09/sakana-ai-series-a2-round-funding"
+     "https://thebridge.jp/2024/09/sakana-ai-series-a2-round-funding",
+     [
+      "2024年",
+      "に出資"
+     ]
     ],
     [
      "8473",
      "2024年にSBIグループが出資",
      "BRIDGE",
-     "https://thebridge.jp/2024/09/sakana-ai-series-a2-round-funding"
+     "https://thebridge.jp/2024/09/sakana-ai-series-a2-round-funding",
+     [
+      "2024年",
+      "に出資"
+     ]
     ]
    ],
    "faq": [
@@ -388,7 +518,11 @@
      "2026年11月9日に「正式に決定した事実はない」とコメントしました。その後の11月末に、社長が準備を進めていることを明らかにしています。"
     ]
    ],
-   "season": "h2"
+   "season": "h2",
+   "art": "ipo_sakana",
+   "big": "まだ決まっていません",
+   "sub": "社長が「準備中」と明かしました。早ければ2027年、という報道があります。",
+   "related_title": "サカナAIに出資した会社"
   },
   {
    "id": "kabupeace",

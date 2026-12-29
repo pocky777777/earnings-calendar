@@ -99,16 +99,18 @@ def list_page(data: dict, names: dict[str, str], today: date) -> tuple[str, str,
         page = "answer" in c
         name = f'<a href="ipo/{c["id"]}.html">{esc(c["name"])}</a>' if page else esc(c["name"])
         rel = "、".join(f'<a href="{pg.SITE}c/{i}.html">{esc(names[i])}</a>' for i in c.get("rel", ()) if i in names)
-        tail = f' <a class="ip-more" href="ipo/{c["id"]}.html">上場はいつ？くわしく見る</a>' if page else f' <span class="small">出典：{link(c["source"][1], c["source"][0])}</span>'
+        more = f'<a class="ip-more" href="ipo/{c["id"]}.html">絵で見る：上場はいつ？</a>' if page else (
+            f'<details><summary>くわしく ▾</summary><p>{esc(c["short"])} <span class="small">出典：{link(c["source"][1], c["source"][0])}</span></p>'
+            + (f'<p class="small">関わる上場会社：{rel}</p>' if rel else "") + "</details>")
         return f"""
         <li id="c-{c["id"]}" data-c="{area(c["country"])}"><img src="./img/icon/{c["industry"]}.webp" alt="" width="40" height="40">
           <div class="ip-who"><b>{name}</b><span class="small muted">{esc(c["country"])} ・ {esc(c["what"])}</span></div>
-          <div>{badge(c)} <b>{esc(c["when"])}</b><p>{esc(c["short"])}{tail}</p>{f'<p class="small">関わる上場会社：{rel}</p>' if rel else ""}</div></li>"""
+          <div class="ip-now">{badge(c)}<b>{esc(c["when"])}</b>{more}</div></li>"""
     def chip(c: dict) -> str:
         sure = c["status"] == "decided"
-        to = f'ipo/{c["id"]}.html' if sure else f'#c-{c["id"]}'
+        to = f'ipo/{c["id"]}.html' if "answer" in c else f'#c-{c["id"]}'
         when = f'{short(day(c["date"]))} 上場' if sure else c["when"]
-        return (f'<a class="ip-chip {"ip-main" if sure else "ip-guess"}" data-c="{area(c["country"])}" href="{to}"><b>{esc(c["name"])}</b>'
+        return (f'<a class="ip-chip {"ip-main" if sure else "ip-guess"}" data-c="{area(c["country"])}" href="{to}"><img src="./img/icon/{c["industry"]}.webp" alt="" width="32" height="32"><b>{esc(c["name"])}</b>'
                 f'<span>{"" if c["country"] == "日本" else c["country"] + " ・ "}{esc(when)}</span></a>')
 
     def season(d: date) -> str:
@@ -130,7 +132,7 @@ def list_page(data: dict, names: dict[str, str], today: date) -> tuple[str, str,
     past = sum(1 for d, xs in days.items() for x in xs if d < monday and x[2] == "main")
     sources = "、".join(dict.fromkeys([link("https://www.jpx.co.jp/listing/stocks/new/index.html", "日本取引所グループ")] + [link(e["source"][1], e["source"][0]) for e in data["events"] if day(e["date"]) >= monday]))
     body = f"""    <h1>上場予定カレンダー</h1>
-    <p class="lead">これから株式を上場する会社の日程と、上場が注目されている会社の今の状況がわかります。</p>
+    <p class="lead">上場とは、会社の株をだれでも売り買いできるようにすること。次に上場する会社がわかります。</p>
     <div class="ip-filter" role="group" aria-label="国でしぼり込む"><button type="button" data-f="" aria-pressed="true">すべて</button><button type="button" data-f="jp" aria-pressed="false">日本</button><button type="button" data-f="world" aria-pressed="false">海外</button></div>
     <section aria-labelledby="ip-y"><h2 class="ip-h" id="ip-y">2027年の見通し</h2>
       <ul class="ip-key" aria-label="色の意味"><li><i class="ip-main"></i>日程が決まった会社</li><li><i class="ip-guess"></i>会社の発言や報道による目安</li></ul>
@@ -141,62 +143,74 @@ def list_page(data: dict, names: dict[str, str], today: date) -> tuple[str, str,
       <details class="ip-before"><summary>12月に上場した日本の{past}社を見る</summary>{calendar(days, first, monday - timedelta(days=1), {}, today)}</details>
       <p class="small muted">出典：{sources}</p></section>
     <section aria-labelledby="ip-w"><h2 class="ip-h" id="ip-w">注目の会社の今の状況</h2>
-      <p class="muted">まだ日程が決まっていない{len(watch)}社です。時期は、会社の発言や報道による目安です。</p>
       <ul class="ip-legend" aria-label="印の意味">{legend}</ul>{outlook}</section>
     <p class="small muted">{pg.jp_date(day(data["checked"]))}に確かめた内容です。日程は変わることがあります。投資の助言ではありません。</p>
     <script>{JS}</script>"""
     return ("上場予定カレンダー｜OpenAI・サカナAI・東証の新規上場", "OpenAIやサカナAIなど上場が注目される会社の今の状況と、日本と海外の新規上場の日程をまとめています。", body)
 
 
-def company_page(c: dict, data: dict, names: dict, events: dict, today: date) -> tuple[str, str, str]:
+def company_page(c: dict, data: dict, names: dict, inds: dict, events: dict, today: date) -> tuple[str, str, str]:
+    """はじめての人向けに、絵と短い言葉を先に出す。くわしい文章と出典は、いちばん下の「くわしい情報と出典」にたたむ"""
     full = c.get("full", c["name"])
-    if c["status"] == "decided":
+    pic = lambda name, size=96: f'<img src="../img/map/{name}.webp" alt="" width="{size}" height="{size}" loading="lazy">'
+    decided = c["status"] == "decided"
+    if decided:
         s = c["schedule"]
-        steps = [(day(s["range"]), day(s["range"]), "仮条件（値段の範囲）の発表"), (*map(day, s["book"]), "申し込み（ブックビルディング）"),
-                 (day(s["price"]), day(s["price"]), "公開価格の決定"), (*map(day, s["buy"]), "当選した人などの購入"), (day(c["date"]), day(c["date"]), "上場")]
-        nxt = next((i for i, (_, b, _) in enumerate(steps) if b >= today), len(steps))
-        flow = [("done" if i < nxt else "next" if i == nxt else "todo", t, short(a) if a == b else f"{short(a)}〜{short(b)}") for i, (a, b, t) in enumerate(steps)]
+        steps = [(s["range"], s["range"], "open", "値段の範囲が出る", "いくらぐらいか"), (*s["book"], "apply", "申し込む", "買いたい人が手をあげる"),
+                 (s["price"], s["price"], "price", "値段が決まる", "1株の売り出し価格"), (*s["buy"], "buy", "買う", "当選した人がお金を払う"), (c["date"], c["date"], "bell", "上場", "だれでも売り買いできる")]
+        nxt = next((i for i, x in enumerate(steps) if day(x[1]) >= today), len(steps))
+        flow = [("done" if i < nxt else "next" if i == nxt else "todo", icon, t, what, short(day(a)) if a == b else span(a, b)) for i, (a, b, icon, t, what) in enumerate(steps)]
     else:
         flow = c["steps"]
-    mark = {"done": "済み", "next": "次", "todo": ""}
-    flow_html = "".join(f'<li class="ip-{k}"><b>{esc(t)}</b><span>{esc(w)}</span>{f"<em>{mark[k]}</em>" if mark[k] else ""}</li>' for k, t, w in flow)
-    note = f'<p class="small muted">{esc(c["steps_note"])}</p>' if c.get("steps_note") else ""
+    mark = {"done": "済み", "next": "次はここ", "todo": ""}
+    flow_html = "".join(f'<li class="ip-{k}">{pic("ipo_" + icon)}<div>{f"<em>{mark[k]}</em>" if mark[k] else ""}<b>{esc(t)}</b><span class="ip-what">{esc(what)}</span><span class="ip-when">{esc(w)}</span></div></li>' for k, icon, t, what, w in flow)
 
     pace = ""
     if c.get("pace"):
-        trs, ns = "", []
+        rows, ns = "", []
         for p in data["pace"]:
             a, b = day(p["open"]), day(p["listed"])
             ns.append((b - a).days)
-            trs += (f'<tr><td><a href="{pg.SITE}c/{p["company"]}.html">{esc(names[p["company"]])}</a></td><td>{pg.md(a)}</td><td>{pg.md(b)}</td><td><b>{ns[-1]}日</b></td>'
-                    f'<td>{p["price"]} → {p["close"]}（{p["move"]}）<span class="small">{link(p["source"][1], "出典")}</span></td></tr>')
+            rows += (f'<li><b class="ip-name">{esc(names[p["company"]])}</b><span>{pg.md(a)}</span><span class="ip-bar"><b>{ns[-1]}日</b></span><span>{pg.md(b)}</span>'
+                     f'<span class="ip-up"><small>初日の株価</small>{esc(p["move"])}</span></li>')
         guess = date(2027, 2, 28) + timedelta(days=max(ns))
+        rows += f'<li class="ip-maybe"><b class="ip-name">{esc(c["name"])}</b><span>2月末？</span><span class="ip-bar"><b>同じ速さなら</b></span><span>{guess.month}月下旬？</span><span class="ip-up"></span></li>'
         pace = f"""
-    <section class="panel"><div class="panel-head"><h2>2026年に上場した2社は、書類の公開から約3週間半で上場</h2></div><div class="next-body">
-      <p>もし2月末に書類が公開され、同じ速さで進むと、上場は{guess.month}月下旬ごろになります。当サイトの計算で、会社の予定ではありません。</p>
-      <div class="ip-scroll"><table class="ip-table"><thead><tr><th>会社</th><th>書類の公開</th><th>上場</th><th>かかった日数</th><th>公開価格 → 初日の終値</th></tr></thead><tbody>{trs}</tbody></table></div></div></section>"""
-    table = ""
-    if c.get("table"):
-        table = (f'\n    <section class="panel"><div class="panel-head"><h2>上場のくわしい内容</h2></div><div class="next-body"><dl class="ip-dl">'
-                 + "".join(f"<div><dt>{esc(k)}</dt><dd>{esc(v)}</dd></div>" for k, v in c["table"])
-                 + f'</dl><p class="small muted">出典：{"、".join(link(u, n) for n, u in c["sources"])}</p></div></section>')
-    rel = ""
-    for i, what, src, url in c["related"]:
+    <section class="panel"><div class="panel-head"><h2>中身の公開から上場まで、どれくらい？</h2></div><div class="next-body">
+      <div class="ip-ends" aria-hidden="true">{pic("ipo_open", 48)}<i></i>{pic("ipo_bell", 48)}</div>
+      <ul class="ip-pace">{rows}</ul><p class="small muted">点線は当サイトの計算で、会社の予定ではありません。</p></div></section>"""
+    nums = ""
+    if c.get("nums"):
+        nums = '\n    <section class="panel"><div class="panel-head"><h2>どんな会社？ 数字で見る</h2></div><div class="next-body"><ul class="ip-nums">' + "".join(
+            f'<li>{pic("ipo_price" if i == "price" else i, 64)}<div><span>{esc(t)}</span><b>{esc(v)}</b><small>{esc(n)}</small></div></li>' for i, t, v, n in c["nums"]) + "</ul></div></section>"
+    rel = src_rel = ""
+    for i, what, src, url, (big, unit) in c["related"]:
         e = pg.next_event(events.get(i, []), today)
-        when = f'次の決算 {short(pg.place(e))}{"" if e["status"] == "confirmed" else "予想"}' if e else ""
-        rel += f'<li><a href="{pg.SITE}c/{i}.html"><b>{esc(names[i])}</b></a><span>{esc(what)} <span class="small">{link(url, "出典")}</span></span><span class="small muted">{when}</span></li>'
-    facts = "".join(f'<li><b>{esc(d)}</b><span><span class="ip-kind">{esc(k)}</span>{esc(t)} <span class="small">出典：{link(u, n)}</span></span></li>' for d, k, t, n, u in c["facts"])
+        when = f'<small>次の決算 <i>{pg.md(pg.place(e))}{"" if e["status"] == "confirmed" else "予想"}</i></small>' if e else ""
+        rel += f'<li><a href="{pg.SITE}c/{i}.html"><img src="../img/icon/{inds.get(i, "chip")}.webp" alt="" width="44" height="44" loading="lazy"><span><b>{esc(names[i])}</b><span class="ip-val"><strong>{esc(big)}</strong>{esc(unit)}</span>{when}</span></a></li>'
+        src_rel += f'<div><dt>{esc(names[i])}</dt><dd>{esc(what)}<span class="small">（{link(url, src)}）</span></dd></div>'
+    table = "".join(f"<div><dt>{esc(k)}</dt><dd>{esc(v)}</dd></div>" for k, v in c.get("table", ()))
+    if table:
+        table = f'<h3>上場の内容</h3><dl class="ip-dl">{table}</dl><p class="small muted">出典：{"、".join(link(u, n) for n, u in c["sources"])}</p>'
+    if c.get("pace"):
+        table = '<h3>前の2社の公開価格と初日の終値</h3><dl class="ip-dl">' + "".join(
+            f'<div><dt>{esc(names[p["company"]])}</dt><dd>{esc(p["price"])} → {esc(p["close"])}（{esc(p["move"])}）<span class="small">（{link(p["source"][1], p["source"][0])}）</span></dd></div>' for p in data["pace"]) + "</dl>"
+    facts = "".join(f'<div><dt>{esc(d)}</dt><dd><span class="ip-kind">{esc(k)}</span>{esc(t)}<span class="small">（{link(u, n)}）</span></dd></div>' for d, k, t, n, u in c["facts"])
     faq = "".join(f"<dt>{esc(q)}</dt><dd>{esc(a)}</dd>" for q, a in c["faq"])
+    note = f'<p class="small muted">{esc(c["steps_note"])}</p>' if c.get("steps_note") else ""
+    d = day(c["date"]) if decided else None
+    big = f'<small>{d.year}年</small>{d.month}月{d.day}日<small>（{pg.DOW[d.weekday()]}）</small>' if d else esc(c["big"])
     body = f"""    <nav class="crumbs small" aria-label="現在地"><a href="../ipo.html">上場予定カレンダー</a> › {esc(c["name"])}</nav>
-    <h1>{esc(full)}の上場はいつ？</h1>
-    <p class="lead">{esc(c["what"])}{f'（{c["code"]}・{c["market"]}）' if c.get("code") else ""}</p>
-    <section class="panel"><div class="next-body"><p class="ip-top">{badge(c)}<span class="small muted">{pg.jp_date(day(data["checked"]))}時点</span></p>
-      <p class="answer">{esc(c["answer"])}</p>
-      <ol class="ip-flow">{flow_html}</ol>{note}</div></section>{pace}{table}
-    <section class="panel"><div class="panel-head"><h2>関わりのある上場会社</h2></div><div class="next-body"><p>{esc(c["related_lead"])}</p><ul class="ip-rel">{rel}</ul></div></section>
-    <section class="panel"><div class="panel-head"><h2>これまでの動き</h2></div><div class="next-body"><ul class="ip-facts">{facts}</ul></div></section>
-    <section class="panel"><div class="panel-head"><h2>よくある質問</h2></div><dl class="faq">{faq}</dl></section>
-    <p class="small muted">日程は変わることがあります。投資の助言ではありません。</p>"""
+    <section class="ip-hero"><img src="../img/art/{c["art"]}.webp" alt="" width="640" height="400">
+      <div><h1>{esc(full)}の上場はいつ？</h1><p class="ip-big">{big}</p><p class="ip-sub">{esc(c["sub"])}</p>
+      <p class="ip-top">{badge(c)}<span class="small muted">{esc(c["what"])}{f'（{c["code"]}）' if c.get("code") else ""}</span></p></div></section>
+    <section class="panel"><div class="panel-head"><h2>上場までの{len(flow)}つのステップ</h2></div><div class="next-body"><ol class="ip-steps">{flow_html}</ol></div></section>{pace}{nums}
+    <section class="panel"><div class="panel-head"><h2>{esc(c["related_title"])}</h2></div><div class="next-body"><ul class="ip-cos">{rel}</ul></div></section>
+    <details class="panel ip-deep"><summary>くわしい情報と出典</summary><div class="next-body">
+      <h3>これまでの動き</h3><dl class="ip-dl">{facts}</dl>{note}{table}
+      <h3>関わりのある上場会社</h3><p class="small muted">{esc(c["related_lead"])}</p><dl class="ip-dl">{src_rel}</dl>
+      <h3>よくある質問</h3><dl class="faq">{faq}</dl></div></details>
+    <p class="small muted">{pg.jp_date(day(data["checked"]))}時点。日程は変わることがあります。投資の助言ではありません。</p>"""
     return f"{full}の上場はいつ？日程と今の状況", c["answer"], body
 
 
@@ -210,7 +224,7 @@ bs.forEach(b => b.addEventListener('click', () => {
   document.querySelectorAll('.ip-col').forEach(x => x.classList.toggle('ip-zero', !x.querySelector('.ip-chip:not([hidden])')));
   document.querySelectorAll('.ip-season').forEach(x => { x.hidden = !x.querySelector('[data-c]:not([hidden])'); });
 }));
-document.querySelectorAll('.ip-year [href^="#c-"]').forEach(a => a.addEventListener('click', e => { e.preventDefault(); document.querySelector(a.getAttribute('href')).scrollIntoView({ block: 'center' }); }));
+document.querySelectorAll('.ip-year [href^="#c-"]').forEach(a => a.addEventListener('click', e => { e.preventDefault(); const li = document.querySelector(a.getAttribute('href')); li.querySelector('details').open = true; li.scrollIntoView({ block: 'center' }); }));
 }"""
 
 
@@ -246,27 +260,32 @@ def build(today: date) -> dict[str, tuple[str, str, str]]:
     data = json.loads((ROOT / "ipo.json").read_text(encoding="utf-8"))
     site = json.loads((ROOT / "docs/data/earnings.json").read_text(encoding="utf-8"))
     names = {c["id"]: c["name"].split("（")[0] for c in site["companies"]}
+    inds = {c["id"]: c.get("industry", "chip") for c in site["companies"]}
     events: dict[str, list] = {}
     for e in site["events"]:
         events.setdefault(e["company"], []).append(e)
     out = {"ipo.html": list_page(data, names, today)}
     for c in data["companies"]:
         if "answer" in c:
-            out[f'ipo/{c["id"]}.html'] = company_page(c, data, names, events, today)
+            out[f'ipo/{c["id"]}.html'] = company_page(c, data, names, inds, events, today)
     return out
 
 
 CSS = """
 .ip-h { margin: 28px 0 12px; font-size: 22px; color: var(--navy); }
 .ip-h + p { margin: -6px 0 12px; }
-.ip-rows, .ip-legend, .ip-cal, .ip-flow, .ip-rel, .ip-facts { list-style: none; margin: 0; padding: 0; }
+.ip-rows, .ip-legend, .ip-cal { list-style: none; margin: 0; padding: 0; }
 .ip-filed { color: var(--navy); font-weight: 700; box-shadow: inset 0 0 0 2px var(--navy); }
 .ip-said { color: var(--navy); font-weight: 700; background: var(--soft); }
 .ip-top { display: flex; flex-wrap: wrap; align-items: center; gap: 4px 10px; }
 .ip-more { color: var(--blue); font-weight: 700; }
 .ip-season { margin-top: 24px; }
 .ip-season h3 { margin: 0; padding-bottom: 6px; border-bottom: 2px solid var(--navy); font-size: 18px; color: var(--navy); }
-.ip-rows li { display: grid; grid-template-columns: 40px minmax(0, 2fr) minmax(0, 3fr); gap: 4px 16px; padding: 12px 0; border-bottom: 1px solid var(--line-2); }
+.ip-rows { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 0 32px; }
+.ip-rows li { display: grid; grid-template-columns: 48px minmax(0, 1fr); align-content: start; gap: 2px 14px; padding: 14px 0; border-bottom: 1px solid var(--line-2); }
+.ip-rows li > img { grid-row: span 2; width: 48px; height: 48px; }
+.ip-now > .badge { margin-right: 8px; } .ip-now summary, .ip-now .ip-more { display: inline-block; padding: 9px 0; color: var(--blue); font-size: 14px; cursor: pointer; } .ip-now .ip-more { display: block; }
+.ip-year .ip-chip { display: grid; grid-template-columns: 32px minmax(0, 1fr); gap: 0 10px; } .ip-year .ip-chip img { grid-row: span 2; border-radius: 7px; } .ip-chip[hidden] { display: none !important; }
 .ip-rows img { border-radius: 8px; }
 .ip-rows p { margin: 2px 0 0; }
 .ip-rows p > .small { display: inline-block; }
@@ -309,35 +328,47 @@ CSS = """
 .ip-chip:hover { text-decoration: underline; }
 .ip-main { background: var(--navy); color: #fff; }
 .ip-lock, .ip-key i.ip-lock { background: #fff; box-shadow: inset 0 0 0 1px #8593b3; }
-.ip-table { width: 100%; border-collapse: collapse; }
-.ip-table th { font-size: 14px; font-weight: 400; color: var(--muted); text-align: left; white-space: nowrap; }
-.ip-table th, .ip-table td { padding: 9px 14px 9px 0; border-bottom: 1px solid var(--line-2); font-variant-numeric: tabular-nums; }
-.ip-table td .small { margin-left: 8px; }
-.ip-scroll { overflow-x: auto; }
-.ip-scroll td { white-space: nowrap; }
 .company-page .panel { margin-top: 16px; }
-.ip-table td:first-child { white-space: nowrap; }
-.ip-flow { display: flex; gap: 0; margin: 18px 0 8px !important; }
-.ip-flow li { position: relative; flex: 1 1 0; padding: 24px 14px 0 0; }
-.ip-flow li::before { content: ""; position: absolute; top: 1px; left: 0; z-index: 1; box-sizing: border-box; width: 16px; height: 16px; border: 3px solid var(--line); border-radius: 50%; background: #fff; }
-.ip-flow li:not(:last-child)::after { content: ""; position: absolute; top: 8px; left: 16px; right: 0; height: 2px; background: var(--line); }
-.ip-flow .ip-done::before { background: var(--navy); border-color: var(--navy); }
-.ip-flow .ip-done::after { background: var(--navy) !important; }
-.ip-flow .ip-next::before { border-color: var(--navy); }
-.ip-flow b, .ip-flow span { display: block; line-height: 1.5; }
-.ip-flow span { font-size: 14px; color: var(--ink-2); }
-.ip-flow em { font-style: normal; font-size: 13px; font-weight: 700; color: var(--navy); }
+.ip-hero { display: grid; grid-template-columns: 400px minmax(0, 1fr); align-items: center; gap: 32px; margin: 8px 0 20px; }
+.ip-hero img { display: block; width: 100%; height: auto; border-radius: 14px; }
+.ip-hero h1 { margin: 0; font-size: 22px; }
+.ip-big { margin: 6px 0; font-size: 42px; font-weight: 700; line-height: 1.25; color: var(--navy); }
+.ip-big small { font-size: 22px; }
+.ip-sub { margin: 0 0 12px; font-size: 18px; }
+.ip-steps { display: flex; gap: 14px; margin: 6px 0; padding: 0; list-style: none; }
+.ip-steps li { position: relative; flex: 1 1 0; padding: 16px 10px 14px; border: 2px solid var(--line-2); border-radius: 12px; text-align: center; }
+.ip-steps li:not(:last-child)::after { content: ""; position: absolute; top: 56px; right: -14px; border: 7px solid transparent; border-left-color: #8593b3; border-right: 0; }
+.ip-steps img { border-radius: 14px; }
+.ip-steps b, .ip-steps span { display: block; line-height: 1.5; }
+.ip-steps b { margin-top: 8px; font-size: 17px; }
+.ip-what { font-size: 14px; color: var(--muted); }
+.ip-when { margin-top: 4px; font-weight: 700; font-size: 15px; color: var(--navy); }
+.ip-steps em { position: absolute; top: -13px; left: 50%; transform: translateX(-50%); padding: 1px 12px; border-radius: 12px; background: var(--soft); color: var(--navy); font-style: normal; font-size: 13px; font-weight: 700; white-space: nowrap; }
+.ip-steps .ip-next { border-color: #f0701a; } .ip-next em { background: #b04a06; color: #fff; }
+.ip-pace, .ip-nums, .ip-cos { list-style: none; margin: 0; padding: 0; }
+.ip-ends { display: grid; grid-template-columns: 210px 1fr 210px; align-items: center; } .ip-ends img { border-radius: 10px; } .ip-ends img:first-child { justify-self: end; margin-right: 22px; } .ip-ends img:last-child { margin-left: 22px; }
+.ip-pace li { display: grid; grid-template-columns: 120px 90px minmax(0, 1fr) 90px 120px; align-items: center; gap: 0 10px; padding: 8px 0; text-align: center; }
+.ip-name { text-align: left; }
+.ip-bar { padding: 6px; border-radius: 17px; background: var(--navy); color: #fff; font-size: 17px; }
+.ip-maybe .ip-bar { padding: 4px; border: 2px dashed #8593b3; background: none; color: var(--navy); font-size: 15px; }
+.ip-up { font-weight: 700; font-size: 18px; color: var(--up, #c62828); } .ip-up small { display: block; font-size: 13px; font-weight: 400; color: var(--muted); }
+.ip-nums { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 12px; }
+.ip-nums li { display: flex; align-items: center; gap: 14px; } .ip-nums img { border-radius: 12px; }
+.ip-nums span, .ip-nums b, .ip-nums small { display: block; } .ip-nums span { font-size: 14px; } .ip-nums b { font-size: 21px; line-height: 1.35; color: var(--navy); } .ip-nums small { font-size: 13px; color: var(--muted); }
+.ip-cos { display: grid; grid-template-columns: repeat(auto-fill, minmax(250px, 1fr)); gap: 12px; }
+.ip-cos a { display: flex; align-items: center; gap: 12px; height: 100%; padding: 12px; border: 1px solid var(--line); border-radius: 12px; color: var(--ink); text-decoration: none; } .ip-cos a:hover { background: var(--sub); }
+.ip-cos img { flex: none; border-radius: 10px; }
+.ip-cos b, .ip-cos small, .ip-val { display: block; } .ip-cos small i { font-style: normal; white-space: nowrap; } .ip-cos b { color: var(--blue); } .ip-cos small { font-size: 13px; color: var(--muted); }
+.ip-val { font-size: 14px; } .ip-val strong { margin-right: 3px; font-size: 20px; color: var(--navy); }
+.ip-deep summary { min-height: 52px; padding: 14px 18px; color: var(--blue); font-weight: 700; cursor: pointer; }
+.ip-deep h3 { margin: 18px 0 4px; font-size: 17px; color: var(--navy); }
 .ip-dl { margin: 0 0 10px; }
 .ip-dl div { display: grid; grid-template-columns: 210px minmax(0, 1fr); gap: 2px 16px; padding: 9px 0; border-bottom: 1px solid var(--line-2); }
 .ip-dl dt { color: var(--muted); } .ip-dl dd { margin: 0; }
-.ip-rel li { display: grid; grid-template-columns: 230px minmax(0, 1fr) 170px; align-items: center; gap: 0 16px; min-height: 44px; padding: 4px 0; border-top: 1px solid var(--line-2); }
-.ip-rel li > a { display: flex; align-items: center; min-height: 44px; }
-.ip-facts li { display: grid; grid-template-columns: 150px minmax(0, 1fr); gap: 2px 16px; padding: 10px 0; }
-.ip-facts li + li { border-top: 1px solid var(--line-2); }
 .ip-kind { margin-right: 10px; font-weight: 700; color: var(--navy); }
 @media (max-width: 640px) {
-    .ip-dl div, .ip-facts li { grid-template-columns: minmax(0, 1fr); }
-  .ip-rows li { grid-template-columns: 40px minmax(0, 1fr); gap: 4px 12px; } .ip-rows li > :last-child { grid-column: 2; }
+  .ip-dl div { grid-template-columns: minmax(0, 1fr); }
+  .ip-rows { grid-template-columns: minmax(0, 1fr); }
   .ip-year, .ip-col:last-child { grid-template-columns: minmax(0, 1fr); }
   .ip-col .ip-chip b, .ip-col .ip-chip span { display: inline; }
   .ip-cal { display: block; }
@@ -345,18 +376,16 @@ CSS = """
   .ip-sp { display: inline; }
   .ip-cell { min-height: 0; padding: 10px; border-left: 0 !important; }
   .ip-chip { padding: 10px; font-size: 14px; } .ip-chip b, .ip-chip span { display: inline; } .ip-chip b { margin-right: 8px; }
-  .ip-table th, .ip-table td { padding-right: 10px; }
-  .ip-scroll tr { display: grid; grid-template-columns: 110px 74px 66px minmax(0, 1fr); border-bottom: 1px solid var(--line-2); }
-  .ip-scroll th, .ip-scroll td { border: 0; padding-right: 0; }
-  .ip-scroll th { font-size: 13px; }
-  .ip-scroll th:last-child { display: none; }
-  .ip-scroll td:last-child { grid-column: 1 / -1; padding-top: 0; font-size: 14px; }
-  .ip-scroll td:last-child::before { content: "公開価格 → 初日の終値　"; color: var(--muted); display: block; }
-  .ip-flow { display: block; }
-  .ip-flow li { padding: 0 0 16px 30px; }
-  .ip-flow li::before { top: 4px; }
-  .ip-flow li:not(:last-child)::after { top: 20px; bottom: -4px; left: 7px; right: auto; width: 2px; height: auto; }
-  .ip-rel li { grid-template-columns: minmax(0, 1fr); padding: 4px 0 10px; }
+  .ip-hero { grid-template-columns: minmax(0, 1fr); gap: 14px; } 
+  .ip-hero h1 { font-size: 19px; } .ip-big { font-size: 32px; } .ip-sub { font-size: 16px; }
+  .ip-steps { display: block; } .ip-steps li { display: flex; align-items: center; gap: 14px; margin-bottom: 16px; padding: 12px; text-align: left; }
+  .ip-steps img { width: 76px; height: 76px; } .ip-steps b { margin: 0; } .ip-steps em { left: auto; right: 12px; transform: none; }
+  .ip-steps li:not(:last-child)::after { top: auto; right: auto; bottom: -13px; left: 43px; border: 7px solid transparent; border-top-color: #8593b3; border-bottom: 0; }
+  .ip-ends { display: none; }
+  .ip-pace li { grid-template-columns: 62px minmax(0, 1fr) 74px; gap: 4px 8px; padding: 12px 0; font-size: 14px; border-bottom: 1px solid var(--line-2); }
+  .ip-name { grid-column: 1 / 3; } .ip-up { grid-area: 1 / 3; font-size: 15px; } .ip-up small { font-size: 13px; }
+  .ip-nums { grid-template-columns: minmax(0, 1fr); } .ip-cos { grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 8px; }
+  .ip-cos a { display: block; padding: 10px; } .ip-cos img { width: 36px; height: 36px; margin-bottom: 4px; } .ip-val strong { font-size: 18px; }
 }
 """
 
