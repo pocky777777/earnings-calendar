@@ -72,3 +72,11 @@ def test_dividends_that_yahoo_has_not_adjusted_yet():
             assert dv.late_dividends(div, {EX: 3.0}, was, date(2026, 12, 30)) == done
     assert dv.late_dividends(raw, {EX: 3.0}, {"end": 3, "years": [], "year": 180.0}, date(2026, 12, 30)) == done
     assert dv.late_dividends(raw, {}, after, date(2026, 12, 30)) == raw
+
+
+def test_late_dividends_undoes_a_second_division():
+    was = {"end": 11, "years": [[2025, 20.0], [2026, 22.0]], "year": 22.0, "splits": [["2026-11-27", 5.0]]}
+    right = {"2025-11-27": 20.0, "2026-11-27": 22.0}
+    twice = {"2025-11-27": 4.0, "2026-11-27": 4.4}
+    for raw in (right, twice):
+        assert dv.late_dividends(raw, {"2026-11-27": 5.0}, was, date(2026, 12, 30)) == right

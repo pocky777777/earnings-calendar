@@ -348,6 +348,7 @@ def stale(x: dict, events: list[dict]) -> bool:
 
 def late_dividends(div: dict[str, float], split: dict[str, float], was: dict | None, today: date) -> dict[str, float]:
     """Yahoo が株価だけを直し、過去の配当をまだ分割前の額で返しているときに、配当も割る。
+    逆に、もう直してある配当を Yahoo がもう一度割って返すこともあるので、そのときは戻す（2026-12-29に4社で起きた）。
     分割は配当の額だけを見ても分からないので、前の回に計算した同じ年度の合計（なければ直近1年の合計）と比べる。"""
     if not was or not div:
         return div
@@ -360,6 +361,8 @@ def late_dividends(div: dict[str, float], split: dict[str, float], was: dict | N
         done = factor(was.get("splits", []), "", d) / factor(was.get("splits", []), "", (date.fromisoformat(d) - timedelta(days=SAME)).isoformat())
         if r * n / done > n ** 0.5:   # 分割前の額のまま。直っていれば、この値はほぼ1になる
             div = {k: round(v / n, 4) if k <= d else v for k, v in div.items()}
+        elif done > 1 and r * n / done < n ** -0.5:   # 前の回でそろえた分割で、もう一度割られている
+            div = {k: round(v * n, 4) if k <= d else v for k, v in div.items()}
     return div
 
 
