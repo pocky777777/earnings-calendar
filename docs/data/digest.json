@@ -1,52 +1,32 @@
 {
-  "updated_at": "2026-12-29T08:54:49Z",
-  "points": [
+ "updated_at": "2026-12-29T21:54:19Z",
+ "points": [
+  {
+   "title": "米国株は3指数そろって下落。半導体株がまた売られる",
+   "body": "米国時間29日の株式市場は、S&P500が0.3%安、ナスダックが0.6%安、ダウが0.1%安で終わりました。エヌビディアは1.2%安で、マイクロンも午後の時点で4.5%下げていました。中国への先端半導体の販売をさらに制限する法律が1月1日に控えていることと、金利の上昇が重荷になりました。",
+   "companies": [
+    "NVDA",
+    "MU"
+   ],
+   "links": [
     {
-      "title": "日経平均は808円高の6万755円。半導体株に買い、6万円台を回復",
-      "body": "29日の日経平均は3営業日ぶりに大きく上がり、その日の高値で終わりました。米国市場で半導体株が買い戻された流れを受け、アドバンテストや東京エレクトロンが上げました。中国メディアが、TSMCが2027年に先端半導体の価格を約5〜10%上げる計画だと報じたことも材料になりました。",
-      "companies": [
-        "6857",
-        "8035",
-        "6762",
-        "TSM"
-      ],
-      "links": [
-        {
-          "source": "財経新聞",
-          "url": "https://www.zaikei.co.jp/article/20261229/884932.html"
-        }
-      ]
-    },
-    {
-      "title": "HBMの買い手、エヌビディアの割合が2027年に43%へ下がる見通し",
-      "body": "調査会社オムディアの予測で、AI向けメモリーHBMの需要に占めるエヌビディアの割合は、2026年の57%から2027年は43%に下がります。グーグルやAMDなどが買う量を増やすためです。別の調査会社カウンターポイントは、出荷量で2027年にサムスン電子が40%となり、37%のSKハイニックスを抜くとみています。",
-      "companies": [
-        "NVDA",
-        "005930.KS",
-        "SKHY",
-        "MU"
-      ],
-      "links": [
-        {
-          "source": "Korea JoongAng Daily",
-          "url": "https://www.koreajoongangdaily.com/business/samsung-eyes-hbm-crown-as-nvidias-dominance-wanes/13040940"
-        }
-      ]
-    },
-    {
-      "title": "米国の対中半導体規制の法案、日本とオランダの製造装置にも影響か",
-      "body": "トランプ氏が署名せずに成立させるとした法案の中身を、ロイターが解説しました。AI半導体の行き先の追跡を企業に求めるほか、先端の製造装置を中国に売ることや保守を制限するよう、日本やオランダなどの同盟国に働きかける内容です。1月1日までに大統領が動かなければ、そのまま法律になります。",
-      "companies": [
-        "8035",
-        "ASML",
-        "NVDA"
-      ],
-      "links": [
-        {
-          "source": "ロイター（Investing.com）",
-          "url": "https://www.investing.com/news/stock-market-news/explainerheres-whats-in-the-china-chip-curbs-bill-trump-will-let-become-law-5104868"
-        }
-      ]
+     "source": "Rock FM（取引終了のまとめ）",
+     "url": "https://www.rockfmtriangle.com/2026/12/29/the-closing-bellstocks-close-lower-on-wall-street-as-another-pullback-in-big-tech-shares-weighs-on-market/"
     }
-  ]
+   ]
+  },
+  {
+   "title": "グーグル、未公開のAI「Gemini 4」2モデルのコードを盗まれたと発表",
+   "body": "グーグルは米国時間29日、公開前のAI「Gemini 4」の2つのモデルのソフトのコードが盗まれたと発表しました。侵入は24〜25日で、従業員の認証情報に関わる弱点が使われたとしています。利用者や顧客のデータ、学習データへの不正な接続の形跡はないと説明しています。親会社アルファベットの株は一時2%近く下げました。",
+   "companies": [
+    "GOOGL"
+   ],
+   "links": [
+    {
+     "source": "Investing.com（ロイター）",
+     "url": "https://www.investing.com/news/stock-market-news/google-says-attacker-stole-code-of-two-gemini-ai-models-in-testing-environment-breach-5106129"
+    }
+   ]
+  }
+ ]
 }

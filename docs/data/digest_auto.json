@@ -1,21 +1,31 @@
 {
- "updated_at": "2026-12-28T21:54:44Z",
+ "updated_at": "2026-12-29T21:54:19Z",
  "points": [
   {
-   "title": "米国のカナダ製の車への関税、1月1日に25%から50%へ上がる可能性",
-   "body": "トランプ大統領は、カナダで作った車と部品への関税を、1月1日に今の約25%から50%へ上げると予告しています。23日の時点では正式な命令は出ておらず、交渉で延びる可能性もあります。カナダで組み立てられる車の約4分の3はトヨタとホンダが占めていて、実施されれば両社への影響が大きくなります。",
+   "title": "中国、2027年にEVの購入補助を復活。1台あたり最大1万3,000元",
+   "body": "中国の国家発展改革委員会は29日、2027年に電気自動車やハイブリッド車の新車を買う人への補助を復活させると発表しました。価格の6%まで、1台1万3,000元が上限です。今の車を下取りに出すと最大1万5,000元、廃車にすると最大2万元になります。BYDやテスラなど、中国でEVを売る会社に関わる動きです。",
    "companies": [
-    "7203",
-    "7267"
+    "1211.HK",
+    "TSLA",
+    "XPEV"
    ],
    "links": [
     {
-     "source": "Yahoo Canada",
-     "url": "https://ca.style.yahoo.com/u-tariffs-canadian-cars-parts-180845521.html"
-    },
+     "source": "Transport Topics",
+     "url": "https://www.ttnews.com/articles/china-subsidize-new-ev"
+    }
+   ]
+  },
+  {
+   "title": "米当局、テスラのドアの調査を約370万台に拡大",
+   "body": "米国の運輸当局NHTSAは、テスラの電動ドアハンドルの調査の対象を、約17万4,000台から約370万台へ広げました。モデルS・3・X・Yとサイバートラックが入ります。12ボルトの電池が切れると外からドアを開けられなくなるおそれがあり、苦情34件のうち29件は人が閉じ込められたものでした。今のところ米国でのリコールは決まっていません。",
+   "companies": [
+    "TSLA"
+   ],
+   "links": [
     {
-     "source": "Motor1",
-     "url": "https://www.motor1.com/news/806708/toyota-honda-face-trump-canada/"
+     "source": "アルジャジーラ",
+     "url": "https://www.aljazeera.com/economy/2026/12/29/us-expands-tesla-door-handle-probe-to-almost-all-vehicles-in-the-country"
     }
    ]
   }

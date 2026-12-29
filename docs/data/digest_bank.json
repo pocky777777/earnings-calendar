@@ -1,19 +1,24 @@
 {
-  "updated_at": "2026-12-29T08:54:49Z",
-  "points": [
+ "updated_at": "2026-12-29T21:54:19Z",
+ "points": [
+  {
+   "title": "米国の10年物国債の利回りが5.06%に上昇。1月の利上げを見込む声",
+   "body": "米国時間29日、10年物の米国債の利回りは前の日の5.03%から5.06%へ上がり、12月初め以来の高さになりました。取引の途中の時点で、市場は1月にFRBが利上げする確率を82%とみていました。金利の上昇は銀行の利ざやには追い風ですが、持っている債券の値下がりにもつながります。",
+   "companies": [
+    "8306",
+    "8316",
+    "8411"
+   ],
+   "links": [
     {
-      "title": "SBI新生銀行などのアプリ、再開は2027年1月下旬以降の見込み",
-      "body": "SBI新生銀行は、12月18日から止めているスマホアプリの再開が2027年1月下旬以降になるとの見通しを示しました。ほかの会社が提供するアプリの基盤などが不正アクセスを受けたためで、同じ基盤を使う提携先13行のアプリも止まっています。SBI新生銀行では、ブラウザで使うネットバンキングは利用できます。",
-      "companies": [
-        "8303",
-        "8473"
-      ],
-      "links": [
-        {
-          "source": "Impress Watch",
-          "url": "https://www.watch.impress.co.jp/docs/news/2168679.html"
-        }
-      ]
+     "source": "Rock FM（取引終了のまとめ）",
+     "url": "https://www.rockfmtriangle.com/2026/12/29/the-closing-bellstocks-close-lower-on-wall-street-as-another-pullback-in-big-tech-shares-weighs-on-market/"
+    },
+    {
+     "source": "Yahoo Finance（米国）",
+     "url": "https://finance.yahoo.com/markets/live/stock-market-today-tuesday-december-29-dow-sp-500-nasdaq-123917494.html"
     }
-  ]
+   ]
+  }
+ ]
 }
