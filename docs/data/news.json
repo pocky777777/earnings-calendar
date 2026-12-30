@@ -1,44 +1,9 @@
 {
  "cursor": {
-  "en": "2026-12-30T20:00:00Z",
-  "ja": "2026-12-30T19:45:00Z"
+  "en": "2026-12-30T22:00:00Z",
+  "ja": "2026-12-30T21:45:00Z"
  },
  "items": [
-  {
-   "title": "Nvidia appoints interim crisis team for the next time something goes Huang",
-   "url": "https://www.theregister.com/systems/2026/12/23/nvidia-appoints-interim-crisis-team-for-the-next-time-something-goes-huang/5318310",
-   "source": "The Register",
-   "lang": "en",
-   "topic": "製品・企業",
-   "companies": [
-    "NVDA"
-   ],
-   "seen": "2026-12-23T20:45:00Z",
-   "others": []
-  },
-  {
-   "title": "[Editorial] Korea's chip dilemma - The Korea Herald",
-   "url": "https://www.koreaherald.com/article/10978910",
-   "source": "The Korea Herald",
-   "lang": "en",
-   "topic": "製品・企業",
-   "companies": [],
-   "seen": "2026-12-23T21:00:00Z",
-   "others": []
-  },
-  {
-   "title": "SpaceX Stock Pops Amid Double-Catch Milestone: Nvidia Report",
-   "url": "https://www.investors.com:443/research/ibd-stock-of-the-day/spacex-stock-up-5-percent-dec-23-nvidia-interdependence-musk-huang/",
-   "source": "Investor's Business Daily",
-   "lang": "en",
-   "topic": "株価・決算",
-   "companies": [
-    "NVDA",
-    "SPCX"
-   ],
-   "seen": "2026-12-23T22:00:00Z",
-   "others": []
-  },
   {
    "title": "US: Wall Street ends higher on Nvidia but trade choppy as inflation data spurs caution",
    "url": "https://www.businesstimes.com.sg/companies-markets/us-wall-street-ends-higher-nvidia-trade-choppy-inflation-data-spurs-caution",
@@ -3168,7 +3133,19 @@
    "companies": [],
    "seen": "2026-12-30T19:45:00Z",
    "others": []
+  },
+  {
+   "title": "PlayStation 6 Chip Reportedly Hits B0 Revision in AMD's RDNA 5 Drivers, the Major Step That Usually Follows the First Physical Version",
+   "url": "https://wccftech.com/playstation-6-chip-b0-revision-major-step/",
+   "source": "Wccftech",
+   "lang": "en",
+   "topic": "製品・企業",
+   "companies": [
+    "AMD"
+   ],
+   "seen": "2026-12-30T20:30:00Z",
+   "others": []
   }
  ],
- "generated_at": "2026-12-30T20:03:51Z"
+ "generated_at": "2026-12-30T22:01:42Z"
 }
