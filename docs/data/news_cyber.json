@@ -1,53 +1,9 @@
 {
  "cursor": {
-  "en": "2026-12-30T04:45:00Z",
-  "ja": "2026-12-30T04:30:00Z"
+  "en": "2026-12-30T07:00:00Z",
+  "ja": "2026-12-30T06:45:00Z"
  },
  "items": [
-  {
-   "title": "CapitaStar rewards app back up after data breach; some unauthorised voucher redemptions made",
-   "url": "https://www.straitstimes.com/singapore/capitastar-rewards-app-back-up-after-data-breach-some-unauthorised-voucher-redemptions-made",
-   "source": "The Straits Times",
-   "lang": "en",
-   "topic": "攻撃・被害",
-   "companies": [],
-   "seen": "2026-12-23T05:15:00Z",
-   "others": []
-  },
-  {
-   "title": "SB C＆Sとシスコ、協業覚書を締結--AI導入に伴うセキュリティ対策や技術検証を強化",
-   "url": "https://japan.zdnet.com/article/35256857/",
-   "source": "zdnet.com",
-   "lang": "ja",
-   "topic": "AI・量子",
-   "companies": [
-    "CSCO"
-   ],
-   "seen": "2026-12-23T05:30:00Z",
-   "others": []
-  },
-  {
-   "title": "GSX、オムロン デジタルと協業し製造業のDX推進とサイバーセキュリティ対策の支援を強化",
-   "url": "https://cloud.watch.impress.co.jp/docs/news/2167014.html",
-   "source": "Impress Watch",
-   "lang": "ja",
-   "topic": "弱点・対策",
-   "companies": [
-    "6645"
-   ],
-   "seen": "2026-12-23T05:30:00Z",
-   "others": []
-  },
-  {
-   "title": "Singapore raises cyber threat alert level to 'heightened state', urges companies to take immediate action",
-   "url": "https://www.channelnewsasia.com/singapore/singapore-raises-cyber-threat-level-heightened-alert-6733416",
-   "source": "CNA",
-   "lang": "en",
-   "topic": "製品・企業",
-   "companies": [],
-   "seen": "2026-12-23T06:30:00Z",
-   "others": []
-  },
   {
    "title": "Singapore raises cyber threat alert amid intensifying AI attacks",
    "url": "https://www.businesstimes.com.sg/singapore/singapore-raises-cyber-threat-alert-heightened-level-amid-intensifying-threats",
@@ -2411,7 +2367,47 @@
    "companies": [],
    "seen": "2026-12-30T04:00:00Z",
    "others": []
+  },
+  {
+   "title": "トキウム、請求書アップロードサイトに不正アクセス 企業名など漏洩",
+   "url": "https://www.nikkei.com/article/DGXZQOUC300RO0Q6A231C2000000/",
+   "source": "日本経済新聞",
+   "lang": "ja",
+   "topic": "攻撃・被害",
+   "companies": [],
+   "seen": "2026-12-30T04:45:00Z",
+   "others": []
+  },
+  {
+   "title": "みらい安野党首 サイバー攻撃に便乗する詐欺に警鐘…無言電話に「はい、もしもし」で声が盗まれる？（スポニチ）",
+   "url": "https://mainichi.jp/articles/20261230/spp/sp0/006/150000c",
+   "source": "毎日新聞",
+   "lang": "ja",
+   "topic": "攻撃・被害",
+   "companies": [],
+   "seen": "2026-12-30T05:15:00Z",
+   "others": []
+  },
+  {
+   "title": "Korea's immigration data breach: How to protect yourself",
+   "url": "https://www.koreaherald.com/article/10984314",
+   "source": "The Korea Herald",
+   "lang": "en",
+   "topic": "攻撃・被害",
+   "companies": [],
+   "seen": "2026-12-30T06:30:00Z",
+   "others": []
+  },
+  {
+   "title": "Techman Robot steps up cybersecurity as chip, defense customers seek certifications",
+   "url": "https://www.digitimes.com/news/a20261230PD231/cybersecurity-techman-certification-management-security.html",
+   "source": "DIGITIMES",
+   "lang": "en",
+   "topic": "製品・企業",
+   "companies": [],
+   "seen": "2026-12-30T06:45:00Z",
+   "others": []
   }
  ],
- "generated_at": "2026-12-30T04:39:09Z"
+ "generated_at": "2026-12-30T06:58:01Z"
 }

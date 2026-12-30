@@ -1,51 +1,9 @@
 {
  "cursor": {
-  "en": "2026-12-30T04:45:00Z",
-  "ja": "2026-12-30T04:30:00Z"
+  "en": "2026-12-30T07:00:00Z",
+  "ja": "2026-12-30T06:45:00Z"
  },
  "items": [
-  {
-   "title": "SpaceX scores its first double catch of Starship in Elon Musk's drive for full rocket reusability",
-   "url": "https://www.koreatimes.co.kr/world/20261223/spacex-scores-its-first-double-catch-of-starship-in-elon-musks-drive-for-full-rocket-reusability",
-   "source": "The Korea Times",
-   "lang": "en",
-   "topic": "ロケット・打ち上げ",
-   "companies": [
-    "SPCX"
-   ],
-   "seen": "2026-12-23T05:00:00Z",
-   "others": []
-  },
-  {
-   "title": "旧海軍潜水艦機関長の父の思いに区切り 河野克俊・元統合幕僚長が真珠湾攻撃慰霊に初参列",
-   "url": "https://www.sankei.com/article/20261223-4252WMZURZIBPGIQ5NZ4KJLAS4/",
-   "source": "産経新聞",
-   "lang": "ja",
-   "topic": "装備・受注",
-   "companies": [],
-   "seen": "2026-12-23T06:00:00Z",
-   "others": []
-  },
-  {
-   "title": "安保3文書改定 産は弾薬調達が最優先と訴え 防衛力強化を危惧する朝毎東 社説検証",
-   "url": "https://www.sankei.com/article/20261223-7IVUU6V7EBOAHGFYBBGT2OBT6A/",
-   "source": "産経新聞",
-   "lang": "ja",
-   "topic": "防衛費・政策",
-   "companies": [],
-   "seen": "2026-12-23T06:00:00Z",
-   "others": []
-  },
-  {
-   "title": "「成り行きで戦争参加も」 安保3文書に欠ける戦略、元陸将の危機感 [高市政権の安保見直し][安全保障関連3文書]",
-   "url": "https://www.asahi.com/articles/ASVDP1JSZVDPUHBI01DM.html",
-   "source": "朝日新聞",
-   "lang": "ja",
-   "topic": "防衛費・政策",
-   "companies": [],
-   "seen": "2026-12-23T06:15:00Z",
-   "others": []
-  },
   {
    "title": "「系外惑星の直接撮影」へ前進 NASAローマン望遠鏡、主星の光を1000万分の1に減らすことに成功",
    "url": "https://japan.cnet.com/article/35256874/",
@@ -1135,7 +1093,51 @@
    "companies": [],
    "seen": "2026-12-30T04:30:00Z",
    "others": []
+  },
+  {
+   "title": "青山剛昌のイラスト、国際宇宙ステーション（ISS）「きぼう」に到着 『YAIBA』第2期の企画",
+   "url": "https://www.hokkoku.co.jp/articles/-/2336676",
+   "source": "北國新聞",
+   "lang": "ja",
+   "topic": "衛星・月・宇宙開発",
+   "companies": [],
+   "seen": "2026-12-30T05:15:00Z",
+   "others": [
+    "agara.co.jp"
+   ]
+  },
+  {
+   "title": "「空扉」の意味と魅力を解説梅澤美波がセンター！JAXAロケのMVと楽曲誕生の背景",
+   "url": "https://agrinet.ro/variety/soratobira-noimitomiryokuwokaisetsuumesawaminamigasentaa-jax-35047/",
+   "source": "agrinet.ro",
+   "lang": "ja",
+   "topic": "衛星・月・宇宙開発",
+   "companies": [],
+   "seen": "2026-12-30T05:45:00Z",
+   "others": []
+  },
+  {
+   "title": "Luca Parmitano says Artemis III mission next step in moon landing",
+   "url": "https://www.bbc.com/news/articles/c95yy5vpmmnlo",
+   "source": "BBC",
+   "lang": "en",
+   "topic": "衛星・月・宇宙開発",
+   "companies": [],
+   "seen": "2026-12-30T06:30:00Z",
+   "others": []
+  },
+  {
+   "title": "SpaceX seeks FCC approval for 605-satellite moon network, extending Starlink's reach to lunar missions",
+   "url": "https://www.digitimes.com/news/a20261230VL206/spacex-starlink-fcc-communications-launch.html",
+   "source": "DIGITIMES",
+   "lang": "en",
+   "topic": "衛星・月・宇宙開発",
+   "companies": [
+    "SPCX"
+   ],
+   "seen": "2026-12-30T06:45:00Z",
+   "others": []
   }
  ],
- "generated_at": "2026-12-30T04:39:07Z"
+ "generated_at": "2026-12-30T06:57:57Z"
 }

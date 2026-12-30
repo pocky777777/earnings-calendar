@@ -1,7 +1,7 @@
 {
  "cursor": {
-  "en": "2026-12-30T04:45:00Z",
-  "ja": "2026-12-30T04:30:00Z"
+  "en": "2026-12-30T07:00:00Z",
+  "ja": "2026-12-30T06:45:00Z"
  },
  "items": [
   {
@@ -175,7 +175,19 @@
    "companies": [],
    "seen": "2026-12-29T13:30:00Z",
    "others": []
+  },
+  {
+   "title": "Hyundai takes Level 4 autonomous driving push to Silicon Valley with Nvidia, in-house AI",
+   "url": "https://www.digitimes.com/news/a20261230PD219/hyundai-autonomous-driving-nvidia-development-silicon-valley.html",
+   "source": "DIGITIMES",
+   "lang": "en",
+   "topic": "車・運転支援",
+   "companies": [
+    "NVDA"
+   ],
+   "seen": "2026-12-30T06:45:00Z",
+   "others": []
   }
  ],
- "generated_at": "2026-12-30T04:39:03Z"
+ "generated_at": "2026-12-30T06:57:39Z"
 }

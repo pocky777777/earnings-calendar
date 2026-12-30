@@ -1,31 +1,9 @@
 {
  "cursor": {
-  "en": "2026-12-30T04:45:00Z",
-  "ja": "2026-12-30T04:30:00Z"
+  "en": "2026-12-30T07:00:00Z",
+  "ja": "2026-12-30T06:45:00Z"
  },
  "items": [
-  {
-   "title": "北海道―本州の海底送電網、整備費5.7兆円に膨張 従来の約3倍",
-   "url": "https://www.nikkei.com/article/DGXZQOUC230TT0T21C26A2000000/",
-   "source": "日本経済新聞",
-   "lang": "ja",
-   "topic": "送電網・設備",
-   "companies": [],
-   "seen": "2026-12-23T04:45:00Z",
-   "others": []
-  },
-  {
-   "title": "原発再稼働でも東電なぜ営業赤字？いつ黒字になるか聞いてみた",
-   "url": "https://mainichi.jp/premier/business/articles/20261222/biz/00m/020/011000c",
-   "source": "毎日新聞",
-   "lang": "ja",
-   "topic": "原子力・核融合",
-   "companies": [
-    "9501"
-   ],
-   "seen": "2026-12-23T05:15:00Z",
-   "others": []
-  },
   {
    "title": "四国で蓄電池の戦略産業クラスター形成 政府が計画策定",
    "url": "https://www.nikkei.com/article/DGXZQOCC22BCH0S6A221C2000000/",
@@ -814,7 +792,37 @@
    "companies": [],
    "seen": "2026-12-30T02:30:00Z",
    "others": []
+  },
+  {
+   "title": "金正恩氏、ＡＩ産業に意欲 電力不足が課題",
+   "url": "https://www.chunichi.co.jp:443/article/1359965",
+   "source": "中日新聞",
+   "lang": "ja",
+   "topic": "データセンターと電力",
+   "companies": [],
+   "seen": "2026-12-30T05:15:00Z",
+   "others": []
+  },
+  {
+   "title": "China's AI data center energy storage firms face long payback periods at home, ecosystem barriers abroad",
+   "url": "https://www.digitimes.com/news/a20261230PD224/data-center-aidc-electricity-price.html",
+   "source": "DIGITIMES",
+   "lang": "en",
+   "topic": "データセンターと電力",
+   "companies": [],
+   "seen": "2026-12-30T06:45:00Z",
+   "others": []
+  },
+  {
+   "title": "SK On puts EV battery expansion on hold as energy storage reshapes investment priorities",
+   "url": "https://www.digitimes.com/news/a20261229VL215/investment-expansion-ev-battery-2026-manufacturing.html",
+   "source": "DIGITIMES",
+   "lang": "en",
+   "topic": "再エネ・蓄電池",
+   "companies": [],
+   "seen": "2026-12-30T06:45:00Z",
+   "others": []
   }
  ],
- "generated_at": "2026-12-30T04:39:12Z"
+ "generated_at": "2026-12-30T06:58:10Z"
 }
