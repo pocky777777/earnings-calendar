@@ -6,9 +6,9 @@ on:
   workflow_dispatch:
     inputs:
       tool:
-        description: 読むもの（dividends_wide＝配当の予想、evidence_wide＝注意・高い理由の文の、会社の発表）
+        description: 読むもの（dividends_wide＝配当の予想、dividends_links＝短信のリンク探し、evidence_wide＝注意・高い理由の文の、会社の発表）
         type: choice
-        options: [dividends_wide, evidence_wide]
+        options: [dividends_wide, dividends_links, evidence_wide]
         default: dividends_wide
       only:
         description: 会社のコード（空白で区切る。空なら、まだ予想がない全社）
