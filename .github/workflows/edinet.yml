@@ -7,12 +7,13 @@ on:
     inputs:
       only: { description: "会社のコード（空なら全社）", default: "" }
       days: { description: "何日前の提出から見るか（空なら前回の続き）", default: "" }
+      show: { description: "書類の番号（中の要素を記録に出すだけ。調べもの用）", default: "" }
 
 permissions:
   contents: write
 
 concurrency:
-  group: edinet
+  group: edinet${{ inputs.show }}
 
 jobs:
   read:
@@ -28,7 +29,8 @@ jobs:
           EDINET_API_KEY: ${{ secrets.EDINET_API_KEY }}
           ONLY: ${{ inputs.only }}
           DAYS: ${{ inputs.days }}
-        run: python -m scraper.edinet --only "$ONLY" --days "${DAYS:-0}"
+          SHOW: ${{ inputs.show }}
+        run: python -m scraper.edinet --only "$ONLY" --days "${DAYS:-0}" --show "$SHOW"
       - run: |
           [ -f edinet.json ] || exit 0
           cp edinet.json "$RUNNER_TEMP/"

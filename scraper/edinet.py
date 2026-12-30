@@ -60,6 +60,17 @@ def table(blob: bytes) -> list[tuple[str, str, str]]:
     return rows
 
 
+def show(blob: bytes) -> None:
+    """書類にどんな要素があるかを見る（項目を足すときの調べもの用）。数字の行だけを出し、文章や人の名前は出さない。"""
+    with zipfile.ZipFile(io.BytesIO(blob)) as z:
+        for name in z.namelist():
+            if re.search(r"(^|/)jpcrp[^/]*\.csv$", name):
+                for x in csv.DictReader(io.StringIO(z.read(name).decode("utf-16")), delimiter="\t"):
+                    key, ctx = x.get("要素ID") or "", x.get("コンテキストID") or ""
+                    if number(x.get("値") or "") is not None and re.search(r"SummaryOfBusinessResults|SharePrice|jp[a-z]+_cor:(Operating(Income|Profit)|NumberOfIssued|NumberOfShares|TotalNumberOfIssued)", key) and ctx.count("_") <= 1:
+                        print(key, ctx, x["値"], sep="\t")
+
+
 def series(rows: list[tuple[str, str, str]]) -> dict[str, dict[str, float]]:
     """項目 → {期間の名前: 値}。連結の数字を先に使い、連結がない会社は単体の数字を使う。"""
     seen: dict[tuple[str, bool], dict[str, float]] = {}
@@ -143,11 +154,17 @@ def main() -> int:
     ap = argparse.ArgumentParser()
     ap.add_argument("--days", type=int, default=0, help="何日前の提出から見るか。書かなければ、前回の続きから")
     ap.add_argument("--only", default="")
+    ap.add_argument("--show", default="", help="書類の番号。中の数字の要素を並べるだけで、保存しない")
     ap.add_argument("--minutes", type=float, default=150, help="この時間がたったら、そこまでを保存して終わる")
     a = ap.parse_args()
     key = os.environ.get("EDINET_API_KEY", "").strip()
     if not key:
         print("EDINET_API_KEY がないので、何もしません")
+        return 0
+    if a.show:
+        for doc in a.show.split():
+            print("##", doc)
+            show(Client(key).document(doc))
         return 0
     stop = time.monotonic() + a.minutes * 60
     data = json.loads(OUT.read_text(encoding="utf-8")) if OUT.exists() else {"read_until": "", "companies": {}}
