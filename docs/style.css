@@ -1324,7 +1324,8 @@ dialog.dt .close { color: #fff; }
 dialog.dt #detail-body > :not(.dt-head) { margin-left: 20px; margin-right: 20px; }
 .dt-when { display: flex; align-items: center; justify-content: space-between; gap: 12px; margin-top: 16px; margin-bottom: 14px; }
 .dt-when p { margin: 0; }
-.dt-report { margin: 0 0 14px; font-size: 14px; }
+.dt-report { margin: 0 0 14px; font-size: 14px; line-height: 1.6; }
+.dt-report p { margin: 0 0 4px; }
 .dt-est { margin: 0 0 14px; padding: 10px 12px; border-radius: 10px; background: var(--soft); font-size: 14px; line-height: 1.6; }
 .dt-when { flex-wrap: wrap; }
 .dt-when .fav { flex-direction: row; gap: 8px; width: auto; min-height: 48px; padding: 4px 14px 4px 7px; border-radius: 10px; box-shadow: inset 0 0 0 1.5px var(--navy); }

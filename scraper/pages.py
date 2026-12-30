@@ -33,7 +33,7 @@ YOUTUBE = "https://www.youtube.com/@hitokuchi_kessan"
 X_URL = "https://x.com/hitokuchikessan"
 ANALYSIS = DOCS / "data" / "analysis.json"   # 決算の解説（毎週月曜に更新。scraper/analysis.py が作る）
 MORE = DOCS / "data" / "analysis_more.json"   # 半導体以外の業種の決算の解説 {業種: {updated, items, sources}}。形は analysis.json と同じ
-ASSET_V = "20261230report"   # style.css を変えたら上げる（ブラウザの古いキャッシュを使わせないため。docs/index.html も同じ値に）
+ASSET_V = "20261230ask"   # style.css を変えたら上げる（ブラウザの古いキャッシュを使わせないため。docs/index.html も同じ値に）
 # AdSense のコード。全ページの head に入れる（docs/index.html は手書きで同じもの、docs/ads.txt も同じIDに）。
 # my.html だけは入れない。共有リンク（my.html#c=7203,NVDA）に会社のコードが入り、外部に送らないと決めているため
 ADSENSE = '<script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-8999542425749563" crossorigin="anonymous"></script>'
@@ -523,6 +523,10 @@ def page_shell(title: str, description: str, canonical: str, body: str, depth: s
 """
 
 
+# フォームの近くに置くお願いの文（2026-12-30 yuhoの依頼）。app.js の REPORT_ASK と同じ文
+REPORT_ASK = "会社がまだ発表していない場合や、各種サービスの利用規約により、正確な日付を載せられない会社があります。正しい日付をご存じでしたら、お知らせください。"
+
+
 def report_url(c: dict) -> str:
     """日付の間違いを知らせるフォーム。会社名（コード）は入れておく。app.js の REPORT_FORM と同じ形。"""
     return f"{REPORT_FORM}{quote(f'{c["name"]}（{c["id"]}）', safe='')}"
@@ -531,9 +535,11 @@ def report_url(c: dict) -> str:
 def report_link(c: dict, nxt: dict | None) -> str:
     """次の決算日のすぐ下に出す、日付を知らせるリンク。確かめられていない日付では、正しい日付をたずねる。"""
     sure = nxt and nxt["status"] == "confirmed" and not nxt.get("approx")
-    text = "日付の間違いを知らせる" if sure else "正しい日付を知っていますか？"
-    return (f'<p><a href="{esc(report_url(c))}" target="_blank" rel="noopener">{text}</a>'
-            '<span class="small muted">（お名前やメールアドレスは要りません）</span></p>')
+    link = lambda text: f'<a href="{esc(report_url(c))}" target="_blank" rel="noopener">{text}</a>'
+    note = '<span class="small muted">（お名前やメールアドレスは要りません）</span>'
+    if sure:
+        return f'<p>{link("日付の間違いを知らせる")}{note}</p>'
+    return f'<p class="small report-ask">{REPORT_ASK}</p><p>{link("正しい日付を知らせる")}{note}</p>'
 
 
 def past_events(events: list[dict], today: date) -> list[dict]:

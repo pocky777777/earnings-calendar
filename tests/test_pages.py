@@ -171,9 +171,10 @@ def test_report_link_opens_the_form_with_the_company_filled_in():
     link = lambda nxt: pages.report_link(c, nxt)
     url = html.unescape(re.search(r'href="([^"]+)"', link(None)).group(1))
     assert parse_qs(urlsplit(url).query)["entry.1873405061"] == ["A&B（285A）"]
-    assert "正しい日付を知っていますか" in link(None) and "正しい日付を知っていますか" in link({"status": "estimated"})
-    assert "正しい日付を知っていますか" in link({"status": "confirmed", "approx": "2月中旬"})
+    assert "正しい日付を知らせる" in link(None) and "正しい日付を知らせる" in link({"status": "estimated"})
+    assert "正しい日付を知らせる" in link({"status": "confirmed", "approx": "2月中旬"})
     assert "日付の間違いを知らせる" in link({"status": "confirmed"})
     js = (pages.ROOT / "docs" / "app.js").read_text(encoding="utf-8")
+    assert pages.REPORT_ASK in link(None) and pages.REPORT_ASK not in link({"status": "confirmed"}) and pages.REPORT_ASK in js
     assert f'REPORT_FORM = "{pages.REPORT_FORM}"' in js   # 画面とページで同じフォームを開く
 
