@@ -1447,8 +1447,8 @@
     "url": "https://jioinc.jp/investleaders/analysis_7203/"
    },
    {
-    "name": "みんかぶ（トヨタなど自動車株）",
-    "url": "https://minkabu.jp/news/4652143"
+    "name": "JPJJ（トヨタの決算）",
+    "url": "https://jpjj.jp/articles/toyota-fy2027-interim-results/"
    },
    {
     "name": "Car Watch（ホンダ）",
@@ -3588,8 +3588,8 @@
   "updated": "2026-12-23",
   "sources": [
    {
-    "name": "武田薬品の決算（株探）",
-    "url": "https://s.kabutan.jp/news/k202610290099/"
+    "name": "武田薬品の決算（会社の発表）",
+    "url": "https://assets-dam.takeda.com/image/upload/v1793241256/Global/Investor/Financial-Results/FY2026/Q2/qr2026_q2_er_jp.pdf"
    },
    {
     "name": "中外製薬の決算（Investing.com）",
@@ -5613,14 +5613,14 @@
     "verdict": {
      "grade": "good",
      "label": "上方修正",
-     "text": "半年の利益が会社の予想を約3割上回り、通期の見通しも上げた"
+     "text": "半年の利益が会社の予想を上回り、通期の見通しも上げた"
     },
     "reaction": {
      "grade": "good",
      "label": "大幅高",
      "text": "発表当日に +10.9%"
     },
-    "result": "売上は1,120億円（21.8%増）、営業利益は187億円（25.0%増）。会社の予想150億円を大きく上回った。通期の営業利益の見通しを331億円から367億円に上げた。"
+    "result": "売上は1,120億円（21.8%増）、営業利益は187億円（25.0%増）。会社の予想を上回った分を足して、通期の営業利益の見通しを約330億円から367億円に上げた。"
    },
    {
     "id": "en_krafton3",
@@ -6770,8 +6770,8 @@
     "url": "https://www.moguravr.com/anycolor-2027-q2-financial-results/"
    },
    {
-    "name": "株探（ラウンドワン）",
-    "url": "https://s.kabutan.jp/news/k202611110005/"
+    "name": "ラウンドワンの決算短信（会社の発表）",
+    "url": "https://www.round1-group.co.jp/docs/pdf/2026/20261111_tanshin.pdf"
    },
    {
     "name": "LIMO（オリエンタルランド）",
@@ -14302,8 +14302,8 @@
     "url": "https://www.sbbit.jp/article/fj/189124"
    },
    {
-    "name": "クレディセゾンの株価（minkabu）",
-    "url": "https://s.minkabu.jp/news/4665795"
+    "name": "クレディセゾンの上方修正と株価（財経新聞）",
+    "url": "https://www.zaikei.co.jp/article/20261116/877762.html"
    },
    {
     "name": "米銀の7〜9月期（HeyGoTrade）",
@@ -14604,14 +14604,14 @@
     "verdict": {
      "grade": "good",
      "label": "上半期の経常利益は2.1倍",
-     "text": "7〜9月だけでは前の年の3.2倍"
+     "text": "5億6,900万円で、前の年は2億7,300万円だった"
     },
     "reaction": {
      "grade": "good",
      "label": "上昇",
      "text": "11/2に +3.0%"
     },
-    "result": "上半期の経常利益は前の年の2.1倍、7〜9月は3.2倍になった。"
+    "result": "上半期の経常利益は前の年の2.1倍になった。"
    },
    {
     "id": "qr_iqm3",
@@ -14933,7 +14933,7 @@
     "verdict": {
      "grade": "good",
      "label": "年間の純利益を上方修正",
-     "text": "579億円から644億円へ"
+     "text": "3億7,000万ドルから4億1,000万ドル（約645億円）へ"
     },
     "reaction": {
      "grade": "good",
@@ -15789,12 +15789,12 @@
     "url": "https://finance.logmi.jp/articles/385873"
    },
    {
-    "name": "三井海洋開発の上方修正（株探）",
-    "url": "https://s.kabutan.jp/news/k202611100024/"
+    "name": "三井海洋開発の上方修正（media-ir）",
+    "url": "https://www.media-ir.com/news/?p=187788"
    },
    {
-    "name": "エヌエフホールディングスの決算（株探）",
-    "url": "https://kabutan.jp/news/?b=k202610300124"
+    "name": "エヌエフホールディングスの決算短信（会社の発表）",
+    "url": "https://nfhd.co.jp/jp/ir/library/financial_rep/20261029-t2.pdf"
    },
    {
     "name": "双日の決算（Quartr）",
@@ -20706,24 +20706,24 @@
     "url": "https://pdf.irpocket.com/C1803/xoA3/DnNg/B4Lc/q09A.pdf"
    },
    {
-    "name": "大成建設の上期決算（株探）",
-    "url": "https://s.kabutan.jp/news/k202611110026/"
+    "name": "大成建設の予想の修正（会社の発表）",
+    "url": "https://ssl4.eir-parts.net/doc/1801/tdnet/2910574/00.pdf"
    },
    {
-    "name": "鹿島の上期決算（株探）",
-    "url": "https://s.kabutan.jp/news/k202611110012/"
+    "name": "鹿島の決算短信（会社の発表）",
+    "url": "https://contents.xj-storage.jp/xcontents/AS01150/257642f0/cecc/4f02/9512/38f05220bd06/140120261109569346.pdf"
    },
    {
-    "name": "大林組の上期決算（株探）",
-    "url": "https://finance.yahoo.co.jp/news/detail/ff2358d82ad818d665aa0c8f17196aaa15325753"
+    "name": "大林組の決算短信（会社の発表）",
+    "url": "https://data.swcms.net/file/obayashi-ir/dam/jcr:7bc893dd-365e-4168-89c9-44e8ff044343/140120261112575838.pdf"
    },
    {
     "name": "ゼネコン4社の予想の上方修正（ニュースイッチ）",
     "url": "https://newswitch.jp/p/50835"
    },
    {
-    "name": "大和ハウス工業の上期決算（株探）",
-    "url": "https://s.kabutan.jp/news/k202611110144/"
+    "name": "大和ハウス工業の決算短信（会社の発表）",
+    "url": "https://www.daiwahouse.co.jp/about/release/house/pdf/release_20261111.pdf"
    },
    {
     "name": "積水ハウスの3四半期決算（株のブログ）",
@@ -21366,7 +21366,7 @@
     "verdict": {
      "grade": "good",
      "label": "一転して増益の予想に",
-     "text": "通期の経常利益の予想を、減益から2%の増益に引き上げ、最高益に"
+     "text": "通期の経常利益の予想を、減益の390億円から、2%増益の460億円に引き上げ"
     },
     "reaction": {
      "grade": "good",
@@ -21892,8 +21892,8 @@
     "url": "https://www.freightwaves.com/news/maersk-raises-profit-outlook-as-earnings-surge-but-shares-slide-on-expectations-miss"
    },
    {
-    "name": "三井E&Sの予想の引き上げ（株探）",
-    "url": "https://kabutan.jp/news/?b=k202611100072"
+    "name": "三井E&Sの決算短信（会社の発表）",
+    "url": "https://www.mes.co.jp/assets/uploads/financial-results_2027-2q-results.pdf"
    },
    {
     "name": "株価の動き（Yahoo Finance）",
@@ -23064,8 +23064,8 @@
     "url": "https://finance.limo.media/articles/1178?page=1"
    },
    {
-    "name": "JR東海の4〜9月期（株探）",
-    "url": "https://s.kabutan.jp/news/k202610280032/"
+    "name": "JR東海の4〜9月期（トラベルビジョン）",
+    "url": "https://travelvision.jp/news/detail/news-124932"
    },
    {
     "name": "ANAの4〜9月期（Aviation Wire）",
@@ -23908,12 +23908,12 @@
     "url": "https://finimize.com/content/jfe-cuts-profit-outlook-after-chiba-steelworks-storm-damage"
    },
    {
-    "name": "神戸製鋼の予想の引き上げ（株探）",
-    "url": "https://s.kabutan.jp/news/k202611100028/"
+    "name": "神戸製鋼の決算短信（会社の発表）",
+    "url": "https://www.kobelco.co.jp/ir/results/pdf/261110_kessan.pdf"
    },
    {
-    "name": "UACJの予想の引き上げ（株探）",
-    "url": "https://s.kabutan.jp/news/k202611100057/"
+    "name": "UACJの決算短信（会社の発表）",
+    "url": "https://ssl4.eir-parts.net/doc/5741/tdnet/2909070/00.pdf"
    },
    {
     "name": "ニューコアの10〜12月の見通し（PR Newswire）",
@@ -24227,7 +24227,7 @@
     ],
     "verdict": {
      "grade": "bad",
-     "label": "一転して減益",
+     "label": "減益",
      "text": "純利益は前の年より12%減った"
     },
     "reaction": {
@@ -24780,8 +24780,8 @@
     "url": "https://finance.yahoo.com/healthcare/articles/boston-scientific-corp-bsx-q3-130331954.html"
    },
    {
-    "name": "エムスリーの4〜9月期（株探）",
-    "url": "https://kabutan.jp/news/marketnews/?b=k202611040063"
+    "name": "エムスリーの決算短信の一覧（会社の発表）",
+    "url": "https://corporate.m3.com/ir/library/financial-statements/"
    },
    {
     "name": "エムスリーの不正アクセス（財経新聞）",
@@ -25093,7 +25093,7 @@
      "label": "急落",
      "text": "翌取引日は−12.0%"
     },
-    "result": "前の年は、Windows 10のサポートの終わりを前にした買い替えで売上がふくらんでいた。その反動が出た。"
+    "result": "前の年は、パソコンの買い替えがいちばん多い時期だった。その反動で、パソコンの売れた台数が大きく減った。"
    },
    {
     "id": "sw_aapl4",
@@ -26299,20 +26299,20 @@
     "url": "https://coincentral.com/synopsys-snps-stock-rises-7-as-first-quarter-outlook-tops-estimates/"
    },
    {
-    "name": "リクルートの決算（株探）",
-    "url": "https://s.kabutan.jp/news/k202611110123/"
+    "name": "リクルートの決算（media-ir）",
+    "url": "https://www.media-ir.com/news/?p=187982"
    },
    {
     "name": "TISの決算（Quartr）",
     "url": "https://quartr.com/events/tis-inc-3626-q2-2027_F1GVJ9Sl"
    },
    {
-    "name": "大塚商会の決算（みんかぶ）",
-    "url": "https://s.minkabu.jp/news/4648213"
+    "name": "大塚商会の決算と株価（財経新聞）",
+    "url": "https://www.zaikei.co.jp/article/20261102/875827.html"
    },
    {
-    "name": "ベイカレントの決算（みんかぶ）",
-    "url": "https://minkabu.jp/news/4636804"
+    "name": "ベイカレントの決算（ビジネス+IT）",
+    "url": "https://www.sbbit.jp/article/cont1/187551"
    },
    {
     "name": "キヤノンの決算（業界ダイジェスト）",
@@ -27581,16 +27581,16 @@
     "url": "https://edinetdb.jp/company/E00877/earnings/FY2027-Q2"
    },
    {
-    "name": "三井化学の決算（株探）",
-    "url": "https://s.kabutan.jp/news/k202611110029/"
+    "name": "三井化学の予想の修正（会社の発表）",
+    "url": "https://jp.mitsuichemicals.com/content/dam/mitsuichemicals/sites/mci/documents/release/2026/kessan_261111_2.pdf"
    },
    {
     "name": "住友化学の決算（優分析）",
     "url": "https://uanalyze.com.tw/articles/7606658180"
    },
    {
-    "name": "クラレの決算（株探）",
-    "url": "https://s.kabutan.jp/news/k202611110030/"
+    "name": "クラレの1〜9月期（ゴムタイムス）",
+    "url": "https://www.gomutimes.co.jp/?p=218870"
    },
    {
     "name": "日東電工の決算（業界ダイジェスト）",
@@ -27789,7 +27789,7 @@
     "verdict": {
      "grade": "good",
      "label": "通期の予想を引き上げ、最高益へ",
-     "text": "通期の経常利益の予想を19%引き上げ、配当も10円増やす"
+     "text": "通期の営業利益の予想を150億円から175億円に引き上げ、配当も10円増やす"
     },
     "reaction": {
      "grade": "good",
@@ -27884,14 +27884,14 @@
     "verdict": {
      "grade": "bad",
      "label": "増収だが、利益は会社の予想に届かず",
-     "text": "売上946億円で14.3%増。経常利益は155億円で10.3%減り、会社の予想を11%下回った"
+     "text": "売上946億円で14.3%増。営業利益は152億円で12.3%減り、会社の予想の175億円に届かなかった"
     },
     "reaction": {
      "grade": "bad",
      "label": "急落",
      "text": "翌日は−19.6%"
     },
-    "result": "通期の経常利益400億円の予想は変えなかった。10月〜翌年3月に利益を大きく伸ばす必要がある。"
+    "result": "通期の営業利益400億円の予想は変えなかった。10月〜翌年3月に利益を大きく伸ばす必要がある。"
    },
    {
     "id": "wt_kur2",
@@ -28402,16 +28402,16 @@
     "url": "https://japanir.jp/company/company-6370/ir/6370-20261105-02_wp_financial_summary/"
    },
    {
-    "name": "オルガノの4〜9月期（株探）",
-    "url": "https://s.kabutan.jp/news/k202611040073/"
+    "name": "オルガノの決算短信（会社の発表）",
+    "url": "https://pdf.irpocket.com/C6368/xoA3/f6yw/ngnA/o6O5.pdf"
    },
    {
     "name": "野村マイクロの4〜9月期（EDINET DB）",
     "url": "https://edinetdb.jp/company/E01735/earnings/FY2027-Q2"
    },
    {
-    "name": "メタウォーターの予想の引き上げ（株探）",
-    "url": "https://kabutan.jp/news/marketnews/?b=k202610290088"
+    "name": "メタウォーターの予想の引き上げと株価（財経新聞）",
+    "url": "https://www.zaikei.co.jp/article/20261030/875663.html"
    },
    {
     "name": "日水コンの7〜9月期（ログミーファイナンス）",
@@ -28748,7 +28748,7 @@
      "label": "小幅に下げた",
      "text": "翌日は−2.7%"
     },
-    "result": "通期の純利益の予想4,200億円は変えなかったが、税引き前の利益は7,200億円から6,900億円に下げた。7〜9月だけの純利益は22.8%減った。"
+    "result": "通期の純利益の予想4,200億円は変えなかったが、税引き前の利益は7,200億円から6,900億円に下げた。"
    },
    {
     "id": "mk_ama2",
@@ -29123,8 +29123,8 @@
     "url": "https://www.gyokaidigest.com/companies/shimano/report/2026-Q3"
    },
    {
-    "name": "スズキの4〜9月期（株探）",
-    "url": "https://s.kabutan.jp/news/k202611100048/"
+    "name": "スズキの決算短信（会社の発表）",
+    "url": "https://www.suzuki.co.jp/ir/library/financialaffairs/pdf/2027_2q/financialaffairs.pdf"
    },
    {
     "name": "アシックスの1〜9月期（FashionUnited）",
@@ -29135,12 +29135,12 @@
     "url": "https://www.fashionsnap.com/article/2026-11-13/asics-2029-sales-target/"
    },
    {
-    "name": "マキタの4〜9月期（株探）",
-    "url": "https://s.kabutan.jp/stocks/6586/finance/"
+    "name": "マキタの決算短信（会社の発表）",
+    "url": "https://www.makita.co.jp/ir/upload_file/m005-m005_02/6586_20261019552943_P01_.pdf"
    },
    {
-    "name": "横河電機の4〜9月期（株探）",
-    "url": "https://s.kabutan.jp/stocks/6841/finance/"
+    "name": "横河電機の4〜9月期（オートメーション新聞）",
+    "url": "https://www.automation-news.jp/2026/11/110553/"
    },
    {
     "name": "ハネウェルの7〜9月期（会社の発表）",
@@ -29693,20 +29693,20 @@
     "url": "https://finviz.com/news/402898/manpowergroup-reports-3rd-quarter-2026-results"
    },
    {
-    "name": "メイテックの4〜9月期（株探）",
-    "url": "https://s.kabutan.jp/stocks/9744/finance/"
+    "name": "メイテックの決算短信（会社の発表）",
+    "url": "https://www.meitecgroup-holdings.com/ja/ir/ir_news/auto_20261028558173/pdfFile.pdf"
    },
    {
-    "name": "日本M&Aセンターの4〜9月期（株探）",
-    "url": "https://s.kabutan.jp/stocks/2127/finance/"
+    "name": "日本M&Aセンターの決算短信（会社の発表）",
+    "url": "https://www.nihon-ma.co.jp/ir/pdf/261030_tanshin.pdf"
    },
    {
-    "name": "ダスキンの4〜9月期（株探）",
-    "url": "https://s.kabutan.jp/stocks/4665/finance/"
+    "name": "ダスキンの決算短信（会社の発表）",
+    "url": "https://www.duskin.co.jp/resources/pdf/ir/library/result/pdf/duskin_2027_2q.pdf"
    },
    {
-    "name": "USSの4〜9月期（株探）",
-    "url": "https://s.kabutan.jp/stocks/4732/finance/"
+    "name": "USSの決算短信（会社の発表）",
+    "url": "https://www.ussnet.co.jp/ir/item/2027_2q.pdf"
    },
    {
     "name": "シンタスの9〜11月期（会社の発表）",

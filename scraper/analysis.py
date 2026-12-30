@@ -14,6 +14,8 @@ import re
 import sys
 from pathlib import Path
 
+from scraper import blocked
+
 ROOT = Path(__file__).resolve().parent.parent
 COMPANIES = ROOT / "companies.json"
 OUT = ROOT / "docs" / "data" / "analysis.json"
@@ -22,6 +24,19 @@ OUT = ROOT / "docs" / "data" / "analysis.json"
 ALIAS = {
     "Meta": "META", "Arm": "ARM", "鴻海": "2317.TW", "Besi": "BESI", "KOKUSAI": "6525",
     "ソフトバンクグループ": "9984", "MS": "MSFT",
+}
+# 原稿の出典のうち、規約で使わないと決めた所（scraper/blocked.py）の記事の替わり。ここにないものは載せない
+SWAP = {
+    "k202610280046": ("アドバンテスト 上方修正（JPJJ）",
+                      "https://jpjj.jp/articles/advantest-fy2026-h1-results-forecast-raise/"),
+    "n202610290558": ("アドバンテスト 大幅続伸（財経新聞）",
+                      "https://www.zaikei.co.jp/article/20261029/875395.html"),
+    "k202610300239": ("東京エレクトロンの決算短信（会社の発表）",
+                      "https://www.tel.co.jp/ir/irta3a00000006g5-att/fy27q2tanshin-j.pdf"),
+    "k202610300302": ("キオクシア 決算と株価（東京報道新聞）",
+                      "https://tokyonewsmedia.com/archives/29855"),
+    "n202611020250": ("キオクシア 急落（財経新聞）",
+                      "https://www.zaikei.co.jp/article/20261102/875883.html"),
 }
 GRADES = {"good", "mixed", "bad"}
 
@@ -33,6 +48,12 @@ def literal(src: str, name: str, close: str):
     if not m:
         raise ValueError(f"原稿に const {name} が見つかりません")
     return json5.loads(m.group(1))
+
+
+def swap(source: list) -> tuple[str, str]:
+    """使わない出典の記事なら、替わりの [名前, URL] にする。"""
+    name, url = source
+    return SWAP.get(url.rsplit("=", 1)[-1], (name, url)) if blocked.on(url) else (name, url)
 
 
 def company_id(name: str, companies: list[dict]) -> str | None:
@@ -82,7 +103,8 @@ def convert(src: str, companies: list[dict]) -> dict:
     if len({i["id"] for i in items}) != len(items):
         raise ValueError("id が重なっています")
     return {"updated": updated.group(1), "items": items,
-            "sources": [{"name": n, "url": u} for n, u in sources if u.startswith("https://")]}
+            "sources": [{"name": n, "url": u} for n, u in map(swap, sources)
+                        if u.startswith("https://") and not blocked.on(u)]}
 
 
 def main() -> int:
