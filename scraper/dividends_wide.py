@@ -34,6 +34,7 @@ DECK = re.compile(r"決算説明|決算補足|補足説明|補足資料|説明�
 OLD = re.compile(r"20(?:0\d|1\d|2[0-5])年|平成|英語|English|動画|書き起こし|コーポレート・?ガバナンス|有価証券|統合報告", re.I)
 HOPE = re.compile(r"予想|予定|計画|見通し|見込")
 YEAR = re.compile(r"(?:2027年\s*\|?\s*(?:[1-9]|1[01])月期|2026年\s*\|?\s*(?:12月期|度)|2027/)[^\n]*\d")
+_pools: list[ProcessPoolExecutor] = []
 SKIP = {"script", "style", "noscript", "svg"}
 BREAK = {"tr", "p", "li", "div", "h1", "h2", "h3", "h4", "br", "dt", "dd", "table"}
 
@@ -170,6 +171,29 @@ def left() -> list[str]:
     return [cid for cid, x in items.items() if not x.get("year") and cid not in noplan]
 
 
+def run(work, rows: list[dict], path: Path) -> dict:
+    """rows の会社を並べて読む。終わった会社から path に書き、WHOLE 秒で打ち切る。"""
+    out, end, ex = {}, time.monotonic() + WHOLE, ProcessPoolExecutor(5)
+    _pools.append(ex)
+    todo = {ex.submit(work, c) for c in rows}
+    while todo and time.monotonic() < end:
+        done, todo = wait(todo, timeout=30, return_when=FIRST_COMPLETED)
+        for f in done:
+            if not f.exception():
+                cid, out[cid] = f.result()
+        path.write_text(json.dumps(out, ensure_ascii=False), encoding="utf-8")
+    return out
+
+
+def finish(cut: bool) -> None:
+    """時間切れのとき、固まったブラウザを待たずに終える。"""
+    if cut:
+        for ex in _pools:
+            for p in list((ex._processes or {}).values()):
+                p.kill()
+        os._exit(0)
+
+
 def main(argv: list[str] | None = None) -> int:
     ap = argparse.ArgumentParser()
     ap.add_argument("--shard", default="1/1")
@@ -179,21 +203,10 @@ def main(argv: list[str] | None = None) -> int:
     comp = {c["id"]: c for c in json.loads((ROOT / "companies.json").read_text(encoding="utf-8"))["companies"]}
     n, of = map(int, a.shard.split("/"))
     ids = (a.only.split() or left())[n - 1::of]
-    out = {}
-    end, ex = time.monotonic() + WHOLE, ProcessPoolExecutor(5)
-    todo = {ex.submit(read, comp[i]) for i in ids if i in comp}
-    while todo and time.monotonic() < end:
-        done, todo = wait(todo, timeout=30, return_when=FIRST_COMPLETED)
-        for f in done:
-            if not f.exception():
-                cid, out[cid] = f.result()
-        a.out.write_text(json.dumps(out, ensure_ascii=False), encoding="utf-8")
+    out = run(read, [comp[i] for i in ids if i in comp], a.out)
     print(f"{len(ids)}社: 額が読めた {sum('plan' in x for x in out.values())}、表だけ {sum('plan' not in x and 'table' in x for x in out.values())}、"
-          f"ページだけ {sum('plan' not in x and 'table' not in x and ('text' in x or 'notice' in x) for x in out.values())}、時間切れ {len(todo)}", flush=True)
-    if todo:   # 固まったブラウザを待たない
-        for p in ex._processes.values():
-            p.kill()
-        os._exit(0)
+          f"ページだけ {sum('plan' not in x and 'table' not in x and ('text' in x or 'notice' in x) for x in out.values())}、時間切れ {len(ids) - len(out)}", flush=True)
+    finish(len(out) < len(ids))
     return 0
 
 

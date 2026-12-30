@@ -1,10 +1,15 @@
 name: 配当の予想をまとめて読む
 
 # 会社の配当の予想がまだ確かめられていない会社の短信と「配当」のページを読む（scraper/dividends_wide.py）。
-# サイトのデータは更新しない。読めた額と表の文字は、dividend-wide の枝の wide.json に出る。手動で実行する。
+# サイトのデータは更新しない。読めた額と表の文字は、dividend-wide（evidence-wide）の枝の wide.json に出る。手動で実行する。
 on:
   workflow_dispatch:
     inputs:
+      tool:
+        description: 読むもの（dividends_wide＝配当の予想、evidence_wide＝注意・高い理由の文の、会社の発表）
+        type: choice
+        options: [dividends_wide, evidence_wide]
+        default: dividends_wide
       only:
         description: 会社のコード（空白で区切る。空なら、まだ予想がない全社）
         type: string
@@ -19,10 +24,12 @@ permissions:
   actions: read
 
 concurrency:
-  group: dividend-wide
+  group: ${{ inputs.tool }}
 
 env:
   ONLY: ${{ inputs.only }}
+  TOOL: ${{ inputs.tool }}
+  BRANCH: ${{ inputs.tool == 'evidence_wide' && 'evidence-wide' || 'dividend-wide' }}
 
 jobs:
   read:
@@ -44,7 +51,7 @@ jobs:
         run: python -m playwright install --with-deps chromium
       - name: 会社の短信と配当のページを読む
         timeout-minutes: 150
-        run: python -m scraper.dividends_wide --shard ${{ matrix.part }}/12 --only "$ONLY" --out ${{ matrix.part }}.json
+        run: python -m scraper.$TOOL --shard ${{ matrix.part }}/12 --only "$ONLY" --out ${{ matrix.part }}.json
       - if: ${{ always() }}
         uses: actions/upload-artifact@v4
         with: { name: "part-${{ matrix.part }}", path: "${{ matrix.part }}.json", retention-days: 3 }
@@ -68,9 +75,9 @@ jobs:
           GH_TOKEN: ${{ github.token }}
         run: |
           mkdir out && jq -c -s add parts/*.json > out/wide.json
-          cd out && git init -q -b dividend-wide
+          cd out && git init -q -b "$BRANCH"
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
           git add wide.json && git commit -qm "配当のまとめ読みの結果"
           gh auth setup-git
-          git push -f "https://github.com/$GITHUB_REPOSITORY.git" dividend-wide
+          git push -f "https://github.com/$GITHUB_REPOSITORY.git" "$BRANCH"
