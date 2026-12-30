@@ -3,7 +3,7 @@
 
 使い方: python -m scraper.todo
         python -m scraper.todo --near [日数]   発表が近いのに日付が決まっていない会社
-        python -m scraper.todo --plan [--codes 照合の結果.txt] [--limit 60]
+        python -m scraper.todo --plan [--limit 60]
             毎週の点検で Claude が会社の発表を調べる相手を、大事な順に件数の上限まで並べる。上限で回らなかった会社の数も出す
         python -m scraper.todo --checked 1234 5678   調べたが見つからなかった会社を記録する（次の回は、まだ調べていない会社を先にする）
 """
@@ -69,24 +69,10 @@ def missing(companies: list[dict], data: dict, today: date) -> list[dict]:
     return out
 
 
-KINDS = ("確定の日付が違う", "もう発表した見込みだが", "サイトに予定がないが", "予想の日付が違う", "時期だけの表示だが")
-
-
-def read_codes(text: str) -> dict[str, int]:
-    """scripts/verify_jquants.py --codes の出力から、会社のコード → 種類の順番（0がいちばん大事）。"""
-    out = {}
-    for line in text.splitlines():
-        head, _, kind = line.rpartition(": ")
-        rank = next((i for i, k in enumerate(KINDS) if kind.strip().startswith(k)), None)
-        if head and rank is not None:
-            out[head.strip("- ").split()[0]] = rank
-    return out
-
-
-def plan(companies: list[dict], data: dict, today: date, codes: dict[str, int], scores: dict[str, float],
-         checks: dict[str, str], days: int = NEAR, compared: bool = False, skip: set[str] = frozenset()) -> list[tuple[dict, dict | None, str]]:
-    """会社の発表を調べる相手を、大事な順に。(会社, 次の予定, 理由)
-    compared は、日本の会社の照合が済んでいるとき。skip は、間違いの疑い（確定の日付が違う・もう発表した見込み）がなければ調べない会社。"""
+def plan(companies: list[dict], data: dict, today: date, scores: dict[str, float],
+         checks: dict[str, str], days: int = NEAR, skip: set[str] = frozenset()) -> list[tuple[dict, dict | None, str]]:
+    """会社の発表を調べる相手を、大事な順に。(会社, 次の予定, 理由) skip は調べない会社。
+    発表が近い会社 → 次の予定がない会社や、前回の発表の記録がない会社。同じ段の中では、まだ調べていない会社、注目度の高い会社が先。"""
     by_id = {c["id"]: c for c in companies}
     nexts: dict[str, dict] = {}
     for e in sorted(data["events"], key=lambda e: e["date"]):
@@ -95,22 +81,11 @@ def plan(companies: list[dict], data: dict, today: date, codes: dict[str, int], 
     soon = {c["id"] for c, _ in near(companies, data, today, days)}
     lost = {c["id"] for c in missing(companies, data, today)}
     rows = []
-    for cid in soon | lost | (codes.keys() & by_id.keys()):
-        kind, ev, last = codes.get(cid), nexts.get(cid), checks.get(cid)
-        if cid in skip and kind not in (0, 1):
-            continue
+    for cid in (soon | lost) - set(skip):
+        ev, last = nexts.get(cid), checks.get(cid)
         ago = (today - date.fromisoformat(last)).days if last else 999
-        # 照合の結果は1週間使い回すので、そのあとに確かめた会社は外す
-        if kind in (0, 1) and ago < 7:
-            continue
-        if kind is not None and kind > 1 and ev and ev["status"] == "confirmed" and not ev.get("approx"):
-            continue
-        # 0: 確定の間違い 1: 照合で違い 2: 照合できない海外の会社など、発表が近い 3: 予定がない・記録がない
-        # 照合が済んだ日本の会社で違いが出ていなければ、同じ日か公表前なので、海外の会社を先にする
-        rank = 0 if kind == 0 else 1 if kind is not None else (2.5 if compared and by_id[cid]["market"] == "JP" else 2) if cid in soon else 3
-        why = (KINDS[kind].rstrip("が") if kind is not None else
-               "発表が近いが、会社の発表は未確認" if cid in soon else "次の予定がないか、前回の発表の記録がない")
-        rows.append(((rank, rank > 0 and ago <= AGAIN, cid not in soon, -scores.get(cid, 0), ev["date"] if ev else "9999", cid), by_id[cid], ev, why))
+        why = "発表が近いが、会社の発表は未確認" if cid in soon else "次の予定がないか、前回の発表の記録がない"
+        rows.append(((cid not in soon, ago <= AGAIN, -scores.get(cid, 0), ev["date"] if ev else "9999", cid), by_id[cid], ev, why))
     return [r[1:] for r in sorted(rows, key=lambda r: r[0])]
 
 
@@ -165,12 +140,10 @@ def main() -> None:
         write_checked(sys.argv[sys.argv.index("--checked") + 1:], {c["id"] for c in companies}, today)
         return
     if "--plan" in sys.argv:
-        path = _arg("--codes")
-        codes = read_codes(Path(path).read_text(encoding="utf-8")) if path else {}
         attention = json.loads((ROOT / "attention.json").read_text(encoding="utf-8"))["companies"]
         checks = json.loads(CHECKS.read_text(encoding="utf-8")) if CHECKS.exists() else {}
         skip = quiet(attention)
-        rows = plan(companies, data, today, codes, {k: v["score"] for k, v in attention.items()}, checks, compared=bool(path), skip=skip)
+        rows = plan(companies, data, today, {k: v["score"] for k, v in attention.items()}, checks, skip=skip)
         limit = int(_arg("--limit") or 60)
         print(f"調べる相手 {len(rows)}社のうち、大事な順に{min(limit, len(rows))}社")
         for c, e, why in rows[:limit]:

@@ -33,7 +33,7 @@ YOUTUBE = "https://www.youtube.com/@hitokuchi_kessan"
 X_URL = "https://x.com/hitokuchikessan"
 ANALYSIS = DOCS / "data" / "analysis.json"   # 決算の解説（毎週月曜に更新。scraper/analysis.py が作る）
 MORE = DOCS / "data" / "analysis_more.json"   # 半導体以外の業種の決算の解説 {業種: {updated, items, sources}}。形は analysis.json と同じ
-ASSET_V = "20261230irnews1"   # style.css を変えたら上げる（ブラウザの古いキャッシュを使わせないため。docs/index.html も同じ値に）
+ASSET_V = "20261230report"   # style.css を変えたら上げる（ブラウザの古いキャッシュを使わせないため。docs/index.html も同じ値に）
 # AdSense のコード。全ページの head に入れる（docs/index.html は手書きで同じもの、docs/ads.txt も同じIDに）。
 # my.html だけは入れない。共有リンク（my.html#c=7203,NVDA）に会社のコードが入り、外部に送らないと決めているため
 ADSENSE = '<script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-8999542425749563" crossorigin="anonymous"></script>'
@@ -523,23 +523,17 @@ def page_shell(title: str, description: str, canonical: str, body: str, depth: s
 """
 
 
+def report_url(c: dict) -> str:
+    """日付の間違いを知らせるフォーム。会社名（コード）は入れておく。app.js の REPORT_FORM と同じ形。"""
+    return f"{REPORT_FORM}{quote(f'{c["name"]}（{c["id"]}）', safe='')}"
+
+
 def report_link(c: dict, nxt: dict | None) -> str:
-    """「日付の間違いを知らせる」リンク。会社名・いま載せている日付・ページのURLを入れたメールの画面を開く。"""
-    if not nxt:
-        shown = "まだ分かっていません"
-    elif nxt.get("approx"):
-        shown = f"{nxt['approx']}（時期のみ）"
-    else:
-        t = jst_time(nxt)
-        zone = "" if c["market"] == "JP" else "・日本時間" if nxt.get("jst") else "・現地の日付"
-        shown = f"{jp_date(place(nxt))}{' ' + t if t else ''}（{status_name(nxt)}{zone}）"
-    subject = f"日付の間違い：{c['name']}（{c['id']}）"
-    lines = [f"会社：{c['name']}（{c['id']}）", f"いま載っている次の決算発表日：{shown}", f"ページ：{SITE}c/{c['id']}.html", "",
-             "正しい日付：", "確かめられるページのURL（あれば）：", ""]
-    body = "\r\n".join(lines)   # メールの本文の改行は CRLF と決まっている
-    href = f"mailto:{CONTACT_MAIL}?subject={quote(subject, safe='')}&body={quote(body, safe='')}"
-    return (f'<p><a href="{esc(href)}">日付の間違いを知らせる</a></p>'
-            '<p class="small">メールが開かないときは<a href="../about.html">お問い合わせ先</a>へ。</p>')
+    """次の決算日のすぐ下に出す、日付を知らせるリンク。確かめられていない日付では、正しい日付をたずねる。"""
+    sure = nxt and nxt["status"] == "confirmed" and not nxt.get("approx")
+    text = "日付の間違いを知らせる" if sure else "正しい日付を知っていますか？"
+    return (f'<p><a href="{esc(report_url(c))}" target="_blank" rel="noopener">{text}</a>'
+            '<span class="small muted">（お名前やメールアドレスは要りません）</span></p>')
 
 
 def past_events(events: list[dict], today: date) -> list[dict]:
@@ -1787,8 +1781,10 @@ def sitemap(company_ids: list[str], lastmod: str, extra: tuple[str, ...] = (), n
 
 
 CONTACT_URL = "https://github.com/pocky777777/earnings-calendar/issues"
+# サイト用のGoogleアカウントで作った入力フォーム（2026-12-30）。末尾に会社名（コード）を付けると、最初の欄に入る
+REPORT_FORM = "https://docs.google.com/forms/d/e/1FAIpQLSee21_ZZMJakWIecpdhFNKC6D8EWU0NJPmXXCcba2Y6vFDRrw/viewform?usp=pp_url&entry.1873405061="
 CONTACT_MAIL = "hitokuchi.kessan@gmail.com"   # 2026-12-23 yuhoが決めたサイト・チャンネル用の窓口
-POLICY_DATE = "2026年12月29日"
+POLICY_DATE = "2026年12月30日"
 
 
 def about_page() -> str:
@@ -1810,7 +1806,7 @@ def about_page() -> str:
       <h2>データの出どころ</h2>
       <p>決算発表日は各社のIR（投資家向け）ページを第一の出典にしています。「確定」は会社の発表で確かめた日付です。確かめられていないものは、Yahoo Finance の決算予定日や前年の同じ時期の発表日から出した「予想」で、何をもとにしたかを各ページに書いています。</p>
       <h2>お問い合わせ</h2>
-      <p>日付の誤り、載せてほしい会社、そのほかのご連絡は、メール（<a href="mailto:{CONTACT_MAIL}">{CONTACT_MAIL}</a>）でお願いします。<a href="{CONTACT_URL}" target="_blank" rel="noopener">GitHubのお問い合わせ欄（Issues）</a>や<a href="{YOUTUBE}" target="_blank" rel="noopener">YouTubeチャンネル</a>のコメントでも受け付けています。</p>
+      <p>決算日の誤りは、<a href="{REPORT_FORM.split("?")[0]}" target="_blank" rel="noopener">日付を知らせるフォーム</a>（お名前やメールアドレスは要りません）からお知らせください。会社の発表を確かめてから直します。載せてほしい会社、そのほかのご連絡は、メール（<a href="mailto:{CONTACT_MAIL}">{CONTACT_MAIL}</a>）でお願いします。<a href="{CONTACT_URL}" target="_blank" rel="noopener">GitHubのお問い合わせ欄（Issues）</a>や<a href="{YOUTUBE}" target="_blank" rel="noopener">YouTubeチャンネル</a>のコメントでも受け付けています。</p>
       <p class="small muted"><a href="privacy.html">プライバシーポリシー・免責事項</a></p>
     </section>"""
     return page_shell(f"運営者情報・お問い合わせ｜{BRAND}", f"{BRAND}の運営者情報、データの出どころ、お問い合わせ先です。",
@@ -1825,6 +1821,8 @@ def privacy_page() -> str:
       <p>当サイトでは、Googleによるアクセス解析ツール「Googleアナリティクス」を使っています。Googleアナリティクスは、Cookieを使って閲覧の情報を集めます。集めた情報は個人を特定するものではなく、Googleのプライバシーポリシーに基づいて管理されます。ホーム画面に追加されたことや、ホーム画面のアイコンから開かれたことも、回数として数えます。Cookieはブラウザの設定で無効にできます。詳しくは<a href="https://policies.google.com/technologies/partner-sites?hl=ja" target="_blank" rel="noopener">Googleのポリシーと規約</a>をご覧ください。</p>
       <p>この端末の閲覧を数えないようにもできます（ホーム画面のアイコンから開いているときは、アイコンの画面で押してください。Safariなどのブラウザとは設定が別です）。</p>
       <p><a class="btn" href="privacy.html?notrack=1" rel="nofollow">この端末の閲覧を数えない</a> <a class="btn" href="privacy.html?notrack=0" rel="nofollow">また数える</a></p>
+      <h2>日付を知らせるフォームについて</h2>
+      <p>決算日の誤りを知らせるフォームは、Googleの「Googleフォーム」を使っています。お名前やメールアドレスはお聞きしていません。送っていただいた内容は、決算日を確かめて直すためだけに使い、Googleのサービスに保存されます。</p>
       <h2>文字の書体について</h2>
       <p>当サイトの文字は、Googleの書体配信「Google Fonts」を使って表示しています。ページを開くと、書体を受け取るためにお使いのブラウザがGoogleのサーバーに接続し、IPアドレスなどが送られます。</p>
       <h2>広告について</h2>

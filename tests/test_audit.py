@@ -75,15 +75,13 @@ def test_shards_cover_everyone_once_and_unread_companies_are_reported():
     assert "読み終わらなかった会社（1件）" in text
 
 
-def test_plan_puts_mismatches_first_and_unchecked_before_checked():
+def test_plan_puts_near_companies_first_and_unchecked_before_checked():
     from scraper import todo
     cs = [{**CO, "id": i} for i in ("1", "2", "3", "4", "5")]
     data = {"events": [{**ev("2026-12-29"), "company": i} for i in ("1", "2", "3")]
-            + [{**ev("2027-02-10"), "company": "4"}, {**ev("2026-12-29", "confirmed"), "company": "5"}], "status": {}}
-    codes = todo.read_codes("4 会社: 予想の日付が違う\n5 会: 社: 確定の日付が違う\n確かめた会社 3")
-    assert codes == {"4": 3, "5": 0}
-    rows = todo.plan(cs, data, TODAY, codes, {"3": 90, "2": 50, "1": 10}, {"3": "2026-12-20"})
-    assert [c["id"] for c, _, _ in rows] == ["5", "4", "2", "1", "3"]
+            + [{**ev("2027-02-10"), "company": "4"}], "status": {}}
+    rows = todo.plan(cs, data, TODAY, {"3": 90, "2": 50, "1": 10}, {"3": "2026-12-20"})
+    assert [c["id"] for c, _, _ in rows] == ["2", "1", "3", "5"]   # 4 はまだ遠い。5 は次の予定がない
 
 
 def test_checked_record_drops_old_entries(tmp_path):
@@ -92,24 +90,6 @@ def test_checked_record_drops_old_entries(tmp_path):
     todo.write_checked(["X"], {"X", "Y"}, date(2026, 10, 1), p)
     todo.write_checked(["Y"], {"X", "Y"}, TODAY, p)
     assert "X" not in p.read_text() and "2026-12-24" in p.read_text()
-
-
-def test_overseas_companies_come_before_japanese_ones_already_compared():
-    from scraper import todo
-    cs = [CO, {**CO, "id": "U", "market": "US"}]
-    data = {"events": [ev("2026-12-29"), {**ev("2026-12-30"), "company": "U"}], "status": {}}
-    order = lambda done: [c["id"] for c, _, _ in todo.plan(cs, data, TODAY, {}, {"X": 90}, {}, compared=done)]
-    assert order(True) == ["U", "X"] and order(False) == ["X", "U"]
-
-
-def test_plan_reuses_a_weeks_comparison_without_repeating_finished_companies():
-    from scraper import todo
-    cs = [{**CO, "id": i} for i in ("1", "2", "3", "4")]
-    data = {"events": [{**ev("2027-02-05", "confirmed"), "company": "1"}, {**ev("2027-02-05", "confirmed"), "company": "2"},
-                       {**ev("2027-02-05"), "company": "3"}, {**ev("2026-12-29"), "company": "4"}], "status": {}}
-    codes = {"1": 3, "2": 0, "3": 3, "4": 3}   # 1 は照合のあとに確定した。2 は確かめて正しかった
-    rows = todo.plan(cs, data, TODAY, codes, {"3": 90}, {"2": "2026-12-23"})
-    assert [c["id"] for c, _, _ in rows] == ["4", "3"]   # 発表が近い会社が先
 
 
 def test_goes_from_the_top_page_to_the_investor_page():
@@ -122,12 +102,12 @@ def test_does_not_follow_links_to_another_company():
     assert audit.links(page, "https://www.example.com/ir/") == ["https://ir.example.com/calendar/"]
 
 
-def test_quiet_companies_are_skipped_unless_a_mistake_is_suspected(tmp_path):
+def test_quiet_companies_are_skipped(tmp_path):
     from scraper import todo
     f = tmp_path / "q.json"
     f.write_text('{"companies": ["1", "2", "3", "4"]}', encoding="utf-8")
     got = todo.quiet({"1": {"level": "auto"}, "2": {"level": "deep"}, "3": {"level": "auto", "famous": 15.0}}, f)
     assert got == {"1", "4"}   # 注目度の高い会社と有名な会社は外さない
-    cs = [{"id": i, "market": "JP", "tz": "Asia/Tokyo"} for i in ("1", "4")]
-    data = {"events": [{"company": i, "date": TODAY.isoformat(), "status": "estimated"} for i in ("1", "4")]}
-    assert [c["id"] for c, _, _ in todo.plan(cs, data, TODAY, {"4": 0}, {}, {}, skip=got)] == ["4"]
+    cs = [{"id": i, "market": "JP", "tz": "Asia/Tokyo"} for i in ("1", "2", "4")]
+    data = {"events": [{"company": i, "date": TODAY.isoformat(), "status": "estimated"} for i in ("1", "2", "4")]}
+    assert [c["id"] for c, _, _ in todo.plan(cs, data, TODAY, {}, {}, skip=got)] == ["2"]

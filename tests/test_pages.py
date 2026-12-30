@@ -162,22 +162,18 @@ def test_adsense_code_is_on_every_page_but_my():
     assert f"client=ca-{publisher}\"" in ADSENSE
 
 
-def test_report_link_opens_mail_with_company_date_and_url():
+def test_report_link_opens_the_form_with_the_company_filled_in():
     import html
     import re
     from urllib.parse import parse_qs, urlsplit
 
-    def mail(c, nxt):
-        u = urlsplit(html.unescape(re.search(r'href="(mailto:[^"]+)"', pages.report_link(c, nxt)).group(1)))
-        q = parse_qs(u.query)
-        return u.path, q["subject"][0], q["body"][0]
+    c = {"id": "285A", "name": "A&B", "market": "JP"}
+    link = lambda nxt: pages.report_link(c, nxt)
+    url = html.unescape(re.search(r'href="([^"]+)"', link(None)).group(1))
+    assert parse_qs(urlsplit(url).query)["entry.1873405061"] == ["A&B（285A）"]
+    assert "正しい日付を知っていますか" in link(None) and "正しい日付を知っていますか" in link({"status": "estimated"})
+    assert "正しい日付を知っていますか" in link({"status": "confirmed", "approx": "2月中旬"})
+    assert "日付の間違いを知らせる" in link({"status": "confirmed"})
+    js = (pages.ROOT / "docs" / "app.js").read_text(encoding="utf-8")
+    assert f'REPORT_FORM = "{pages.REPORT_FORM}"' in js   # 画面とページで同じフォームを開く
 
-    jp = {"id": "285A", "name": "A&B", "market": "JP"}
-    to, subject, body = mail(jp, {"date": "2027-02-12", "jst": "2027-02-12T15:30", "status": "estimated"})
-    assert to == pages.CONTACT_MAIL
-    assert subject == "日付の間違い：A&B（285A）"
-    assert "2027年2月12日（金） 15:30（予想）" in body and f"{pages.SITE}c/285A.html" in body
-    us = {"id": "MU", "name": "マイクロン", "market": "US"}
-    assert "・日本時間）" in mail(us, {"date": "2027-03-24", "jst": "2027-03-25T05:00", "status": "confirmed"})[2]
-    assert "2月中旬（時期のみ）" in mail(jp, {"date": "2027-02-15", "approx": "2月中旬", "status": "estimated"})[2]
-    assert "まだ分かっていません" in mail(jp, None)[2]

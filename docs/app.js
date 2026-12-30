@@ -8,6 +8,8 @@
   const INDUSTRY = document.body.dataset.industry || "chip";
   const STORE_KEY = "earnings-calendar-filters-v2" + (INDUSTRY === "chip" ? "" : "-" + INDUSTRY);
   const OPEN_KEY = "earnings-calendar-filters-open";   // 絞り込みを開いたままにするか
+  // 日付を知らせるフォーム。末尾に会社名（コード）を付けると最初の欄に入る（scraper/pages.py の REPORT_FORM と同じ）
+  const REPORT_FORM = "https://docs.google.com/forms/d/e/1FAIpQLSee21_ZZMJakWIecpdhFNKC6D8EWU0NJPmXXCcba2Y6vFDRrw/viewform?usp=pp_url&entry.1873405061=";
   const VIEWS = ["week", "month", "map"];
   const FIXED_HOLIDAYS = ["01-01", "02-11", "02-23", "04-29", "05-03", "05-04", "05-05", "08-11", "11-03", "11-23"];
   const CAL_WEEKS = 8;      // 月間に並べる週の数
@@ -1657,6 +1659,7 @@
           el("span", {}, ev.approx ? "日付はまだ発表されていません" : done ? "発表済み（日本時間）" : `${ev.status === "confirmed" ? "会社が発表した日" : ev.press ? "報道による（会社の発表は未確認）" : "予想（会社の発表は未確認）"}・日本時間`)),
         favButton(c)),
       ev.status === "estimated" ? el("p", { class: "dt-est" }, `会社の発表を確かめられていないため、この日付は確実ではありません。正確な日付は、証券会社のアプリや、${c.market === "JP" ? "東京証券取引所の「決算発表予定日」の一覧" : "会社の発表"}で確かめてください。`) : null,
+      done ? null : el("p", { class: "dt-report" }, el("a", { href: REPORT_FORM + encodeURIComponent(`${c.name}（${c.id}）`), target: "_blank", rel: "noopener" }, ev.status === "confirmed" && !ev.approx ? "日付の間違いを知らせる" : "正しい日付を知っていますか？")),
       result.length ? list(result) : null,
       stageBlock(c, { long: true }),
       el("div", { class: "dt-acts" },
