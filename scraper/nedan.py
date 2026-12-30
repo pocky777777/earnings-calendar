@@ -5,12 +5,13 @@
 from __future__ import annotations
 
 import json
+import math
 from collections import Counter
 from datetime import date
 from pathlib import Path
 
 from scraper import pages as p
-from scraper.valuation import WHY
+from scraper.valuation import HISTORY, WHY
 
 FILE = "nedan.html"
 DATA = "valuation.json"
@@ -24,7 +25,12 @@ MEAN = {"under": "過去のほとんどの時期より低いPERです。", "low"
 
 def load(docs: Path) -> dict[str, dict]:
     path = docs / "data" / DATA
-    return json.loads(path.read_text(encoding="utf-8"))["companies"] if path.exists() else {}
+    vals = json.loads(path.read_text(encoding="utf-8"))["companies"] if path.exists() else {}
+    past = docs / "data" / HISTORY
+    for i, xs in (json.loads(past.read_text(encoding="utf-8")) if past.exists() else {}).items():
+        if i in vals:
+            vals[i]["hist"] = xs
+    return vals
 
 
 def money(v: float, cur: str) -> str:
@@ -76,25 +82,93 @@ def quarter(iso: str) -> str:
     return f"{d.year}年{a}〜{d.month}月" if a < d.month else f"{d.year - 1}年{a}月〜{d.year}年{d.month}月"
 
 
-def scale(g: dict) -> str:
-    """弱気〜強気の帯の上に、いまの株価の位置を出す。"""
-    lo, mid, hi = map(rough, g["prices"])
-    pad = max(hi - lo, abs(g["price"] - mid), mid * 0.02) * 0.35
-    a, b = min(lo, g["price"]) - pad, max(hi, g["price"]) + pad
-    at = lambda v: f"{(v - a) / (b - a) * 100:.1f}%"
-    return (f'<div class="nd-scale" aria-hidden="true"><i class="nd-band" style="left:{at(lo)};right:{100 - (hi - a) / (b - a) * 100:.1f}%"></i>'
-            f'<i class="nd-mid" style="left:{at(mid)}"></i><b class="nd-now" style="left:{at(g["price"])}"><span>いま</span></b></div>')
+def unit(g: dict) -> str:
+    return "PSR" if g.get("sales") else "PER"
 
 
-def cards(g: dict) -> str:
-    out = ""
-    for name, v, per, gap in zip(NAMES, g["prices"], g["pers"], gaps(g)):
-        out += (f'<li{" class=mid" if name == "普通" else ""}><span>{name}</span><strong>{about(v, g["cur"])}</strong>'
-                f'<small>PER {per}倍</small><small>いまの株価から <b class="{way(gap)}">{sign(gap)}</b></small></li>')
-    return f'<ul class="nd-cards">{out}</ul>'
+def times(v: float, g: dict) -> str:
+    return f"{v:g}倍" if g.get("sales") else f"{v:.1f}倍"
+
+
+def spread(ys: list[float], gap: float, lo: float, hi: float) -> list[float]:
+    """上から順の位置を、重ならないように gap 以上あける。"""
+    ys = [min(max(y, lo), hi) for y in ys]
+    for _ in range(40):
+        for k in range(len(ys) - 1):
+            lack = gap - (ys[k + 1] - ys[k])
+            if lack > 0.01:
+                ys[k], ys[k + 1] = ys[k] - lack / 2, ys[k + 1] + lack / 2
+        if ys[0] < lo:
+            ys = [y + lo - ys[0] if k == 0 else y for k, y in enumerate(ys)]
+        if ys[-1] > hi:
+            ys[-1] = hi
+    return ys
+
+
+def ticks(lo: float, hi: float) -> list[float]:
+    """目盛りにする、きりのよい株価（2〜4本）。"""
+    step = 10 ** math.floor(math.log10((hi - lo) / 2))
+    step = next(step * k for k in (5, 2, 1) if (hi - lo) / (step * k) >= 2)
+    return [k * step for k in range(math.ceil(lo / step), math.floor(hi / step) + 1) if k > 0]
+
+
+NOW_X = 70   # グラフの左から何%のところを「いま」にするか
+
+
+def chart(g: dict) -> str:
+    """直近1年の株価の線から、弱気・普通・強気の3つの目安へ扇のように広がる図。"""
+    past = [*g.get("hist", []), g["price"]]
+    marks = [rough(v) for v in g["prices"]]
+    lo, hi = min(past + marks), max(past + marks)
+    room = max(hi - lo, hi * 0.02) * 0.09
+    lo, hi = max(0, lo - room), hi + room
+    y = lambda v: round((hi - v) / (hi - lo) * 100, 2)
+    step = NOW_X / max(1, len(past) - 1)
+    line = " ".join(f"{round(k * step, 2)},{y(v)}" for k, v in enumerate(past))
+    now, (a, b, c) = y(g["price"]), map(y, marks)
+    lab = spread([c, b, a], 19, 9, 91)
+    fan = "".join(f'<polyline class="nd-l{k}" points="{NOW_X},{now} 93,{v}"/><polyline class="nd-j" points="93,{v} 100,{at}"/>' for k, v, at in zip("cba", (c, b, a), lab))
+    grid = "".join(f'<line x1="0" x2="93" y1="{y(t)}" y2="{y(t)}"/>' for t in ticks(lo, hi))
+    left = [y(v) for k, v in enumerate(past) if k * step <= 17]   # 目盛りの字を置く左端の、株価の線の高さ
+    free = lambda a, b: b < min(left) - 1 or a > max(left) + 1 or not any(min(u, v) - 1 < b and max(u, v) + 1 > a for u, v in zip(left, left[1:] or left))
+    nums = ""
+    for t in ticks(lo, hi):   # 線と重ならないほう（目盛りの上か下）に書く。どちらも重なるなら書かない
+        at = next((s for s, a, b in (("-105%", y(t) - 7, y(t)), ("8%", y(t), y(t) + 7)) if a > 0 and b < 100 and free(a, b)), None)
+        if at:
+            nums += f'<i style="top:{y(t)}%;transform:translateY({at})">{t:,.10g}</i>'
+    dots = "".join(f'<i class="nd-d{k}" style="top:{v}%"></i>' for k, v in zip("cba", (c, b, a)))
+    names = "".join(f'<li class="nd-t{k}" style="top:{at:.1f}%"><span>{n}</span><b>{about(v, g["cur"])}</b><small>{sign(gap)}</small></li>'
+                    for k, n, v, gap, at in zip("cba", NAMES[::-1], g["prices"][::-1], gaps(g)[::-1], lab))
+    alt = f"直近1年の株価と、弱気・普通・強気の目安。いま{money(g['price'], g['cur'])}、" + "、".join(f"{n}{about(v, g['cur'])}" for n, v in zip(NAMES, g["prices"]))
+    return f"""<div class="nd-chart"><div class="nd-plot" role="img" aria-label="{p.esc(alt)}">
+      <svg viewBox="0 0 100 100" preserveAspectRatio="none" aria-hidden="true"><g class="nd-grid">{grid}</g>
+      <polygon class="nd-area" points="0,100 {line} {NOW_X},100"/><polygon class="nd-up" points="{NOW_X},{now} 93,{c} 93,{b}"/><polygon class="nd-dn" points="{NOW_X},{now} 93,{b} 93,{a}"/>
+      <line class="nd-at" x1="{NOW_X}" x2="{NOW_X}" y1="0" y2="100"/>{fan}<polyline class="nd-line" points="{line}"/></svg>
+      <div class="nd-nums" aria-hidden="true">{nums}</div>{dots}<b class="nd-here" style="left:{NOW_X}%;top:{now}%"></b></div>
+      <ul class="nd-to">{names}</ul>
+      <p class="nd-x" aria-hidden="true"><span>{"1年前" if len(past) > 50 else "上場のころ"}</span><span style="left:{NOW_X}%">いま</span><span>目安</span></p></div>"""
+
+
+def card(g: dict) -> str:
+    """紺の枠。普通の目安を大きく出し、下にグラフを置く。"""
+    gap = gaps(g)[1]
+    return f"""<div class="nd-card"><div class="nd-top"><p><span>普通の目安</span><strong>{about(g["prices"][1], g["cur"])}</strong></p>
+      <p><span>いまの株価 {money(g["price"], g["cur"])}</span><b>普通の目安まで {sign(gap)}</b></p><em>{ZONES[g["zone"]]}</em></div>{chart(g)}</div>"""
+
+
+def ladder(g: dict) -> str:
+    """強気から弱気まで、いまの株価もまぜて高い順に並べた表。"""
+    now = g["psr"] if g.get("sales") else g["per"]
+    rows = [(rough(v), n, times(m, g), about(v, g["cur"]), sign(gap), k) for n, v, m, gap, k in zip(NAMES, g["prices"], g["pers"], gaps(g), "abc")]
+    rows.append((g["price"], "いま", times(now, g), money(g["price"], g["cur"]), "—", "now"))
+    rows.sort(key=lambda r: -r[0])
+    body = "".join(f'<tr class="nd-r{k}"><th scope="row">{n}</th><td>{m}</td><td><b>{v}</b></td><td>{x}</td></tr>' for _, n, m, v, x, k in rows)
+    return f'<table class="nd-ladder"><thead><tr><th></th><td>{unit(g)}</td><td>株価</td><td>いまとの差</td></tr></thead><tbody>{body}</tbody></table>'
 
 
 def basis_text(g: dict) -> str:
+    if g.get("sales"):
+        return "1株あたりの1年の売上（" + ("これから1年の予想" if g["sahead"] else "直近1年の実績") + "）"
     if g["basis"] == "past":
         return "直近1年の1株利益（実績。アナリストの予想がないため）"
     n = g.get("n", 0)
@@ -103,8 +177,26 @@ def basis_text(g: dict) -> str:
 
 def per_text(g: dict) -> str:
     if g.get("peers"):
-        return f"この会社は過去のPERの幅が広いか記録が短いため、同じ分野の{g['peers']}社のいまのPERを使っています。"
-    return f"ふだんのPERは、過去の約{g['weeks'] / 52:.0f}年分の週ごとの株価から計算しています。"
+        return f"ふだんのPERは、同じ分野の{g['peers']}社のいまのPERから計算しています。"
+    n = g["weeks"] / 52
+    return f"ふだんの{unit(g)}は、過去の約{n:.0f}年分の週ごとの株価から計算しています。" if n > 1.1 else f"ふだんの{unit(g)}は、直近1年の週ごとの株価から計算しています。"
+
+
+def reason(g: dict) -> str:
+    """いつもと違う計算をした会社の、その理由。"""
+    how, last = g.get("how"), "そこで、利益の代わりに売上を使い、株価が1株あたりの売上の何倍か（PSR）で計算しました。" if g.get("sales") else "そこで、直近1年のPERだけで計算しました。"
+    far = f"いまのPERは{g.get('per')}倍で、過去の真ん中の{g.get('usual')}倍から大きく離れています。市場の見方が、過去と変わった可能性があります。"
+    first = {"loss": "利益が赤字で、PERが使えません。", "high": "利益がごくわずかで、PERが150倍を超えています。", "low": "いまのPERが3倍より低く、一時的な利益が入っている可能性があります。",
+             "jump": "利益が前の年度から大きく変わり、一時的な増減が入っている可能性があります。", "short": "黒字の期間が短く、過去のPERが足りません。",
+             "wide": "過去のPERの幅が広すぎて、ふだんの値が決まりません。", "base": "利益の予想と決算書の数字が合いません。", "far": far if g.get("usual") else ""}
+    out = first[how] + last if how else ""
+    if g.get("peers"):
+        out = (far if g.get("usual") else "過去のPERの幅が広いか記録が短く、ふだんの値が決まりません。") + "そこで、同じ分野の会社のPERで計算しました。"
+    if g.get("said"):
+        out += "予想と決算書で1株利益の数え方が違うため、アナリストの予想と同じ数え方の利益だけを使っています。"
+    if g.get("split"):
+        out += "株式の分割か併合から日が浅いため、1株の数字をいまの株数に直して計算しています。"
+    return f'<p class="nd-why"><b>この会社の計算について</b>{out}</p>' if out else ""
 
 
 def care(g: dict) -> str:
@@ -114,6 +206,8 @@ def care(g: dict) -> str:
         head, why = "利益が急増", f"{'これから1年の1株利益の予想' if g['basis'] == 'ahead' else '直近1年の1株利益'}は、過去の真ん中の水準の約{g['surge']:g}倍{last}です。この利益が続くかどうかの見方しだいで、株価は目安より下にも上にも大きく振れやすくなります。"
     elif g.get("back"):
         head, why = "利益が急に戻る予想", "前の年度は赤字か、ごくわずかな利益でした。予想どおりに戻るかどうかで、株価は目安より下にも上にも大きく振れやすくなります。"
+    elif g.get("how") == "loss":
+        head, why = "赤字", "いつ黒字になるかの見方しだいで、株価は目安より下にも上にも大きく振れやすくなります。"
     else:
         return ""
     return f'<p class="nd-care"><b><span aria-hidden="true">⚠</span> 注意：{head}</b>{why}</p>'
@@ -121,7 +215,8 @@ def care(g: dict) -> str:
 
 def answer(name: str, g: dict) -> str:
     lo, mid, hi = (about(x, g["cur"]) for x in g["prices"])
-    return f"{name}の株価の目安は、弱気で{lo}、普通で{mid}、強気で{hi}です。いまの株価{money(g['price'], g['cur'])}は{ZONES[g['zone']]}で、{(MEAN_PEER if g.get('peers') else MEAN)[g['zone']]}"
+    mean = (MEAN_PEER if g.get("peers") else MEAN)[g["zone"]].replace("PER", unit(g))
+    return f"{name}の株価の目安は、弱気で{lo}、普通で{mid}、強気で{hi}です。いまの株価{money(g['price'], g['cur'])}は{ZONES[g['zone']]}で、{mean}"
 
 
 def business(g: dict, cur: str) -> str:
@@ -157,12 +252,12 @@ def business(g: dict, cur: str) -> str:
 
 
 # 過去のデータで試した結果（2026-12-30に計算。条件は README「株価の目安」）。計算のしかたを変えたら、試し直して書きかえる
-TESTED = ("2025年12月末の時点で日本株 約2,070社を同じ考え方で計算し、1年後の株価と比べました。弱気から強気の間に入ったのは30%です。"
-          "「普通」と1年後の株価の差は、真ん中の会社で24%でした。「株価は変わらない」と考えた場合の13%より大きく、1年後の株価を当てる力はほとんどありません。"
-          "当時のアナリストの予想が手元にないため、この確認は実績の1株利益で行いました。予想を使う計算は確かめられていません。")
+TESTED = ("2025年12月末の時点で日本株 約2,550社を同じ考え方で計算し、1年後の株価と比べました。弱気から強気の間に入ったのは32%です。"
+          "「普通」と1年後の株価の差は、真ん中の会社で24%でした。「株価は変わらない」と考えた場合の14%より大きく、1年後の株価を当てる力はほとんどありません。"
+          "当時のアナリストの予想が手元にないため、この確認は実績の利益と売上で行いました。予想を使う計算は確かめられていません。")
 
 HELP = ("「普通」は、この会社の過去のPERを低い順に並べた真ん中の値、「弱気」は下から4分の1、「強気」は上から4分の1の値を使って計算した株価です。"
-        "1株利益はどれも同じで、変えているのはPERだけです。過去のPERから決められない会社は、同じ分野の会社のいまのPERを同じように並べて使います。PERは、株価が1株利益の何年分かを表す数字です。"
+        "1株利益はどれも同じで、変えているのはPERだけです。過去のPERから決められない会社は、同じ分野の会社のPERか直近1年のPERを、赤字の会社などは売上（PSR）を、同じように並べて使います。PERは、株価が1株利益の何年分かを表す数字です。"
         "過去のPERが当てはまらないとき（利益が急に変わる、金利や業界の見られ方が変わるなど）は、目安から大きく外れます。"
         "株価の予想ではなく、過去のPERに当てはめるといくらになるかを見る数字です。これからの株価を約束するものでも、売り買いをすすめるものでもありません。投資の判断はご自身でお願いします。")
 
@@ -175,9 +270,10 @@ def section(c: dict, g: dict | None) -> str:
     fin = g.get("fin") or cur
     if "prices" in g:
         d = date.fromisoformat(g["day"])
-        main = f"""<p class="sec-lead">{p.esc(answer(name, g))}</p>{care(g)}{scale(g)}{cards(g)}
-        <p class="nd-formula"><span>計算のしかた（普通）</span>{basis_text(g)} <b>{money(g["eps"], cur)}</b> × {"同じ分野のPER" if g.get("peers") else "ふだんのPER"} <b>{g["pers"][1]}倍</b> ＝ <b>約{about(g["prices"][1], cur)}</b></p>
-        <p class="small muted">いまの株価は{d.month}/{d.day}時点の{money(g["price"], cur)}、いまのPERは{g["per"]}倍。{per_text(g)}</p>"""
+        main = f"""{card(g)}<p class="nd-lead">{p.esc(answer(name, g))}</p>{care(g)}{reason(g)}
+        <h3 class="nd-h3">計算の中身</h3>{ladder(g)}
+        <p class="nd-formula">{basis_text(g)} <b>{money(g.get("sales") or g["eps"], cur)}</b> × {"同じ分野のPER" if g.get("peers") else "ふだんの" + unit(g)} <b>{times(g["pers"][1], g)}</b> ＝ 普通の目安 <b>約{about(g["prices"][1], cur)}</b></p>
+        <p class="small muted">株価は{d.month}/{d.day}時点。{per_text(g)}</p>"""
     else:
         main = f'<p class="sec-lead">{p.esc(name)}の株価の目安は、計算していません。{WHY[g["why"]]}です。</p>'
     return f"""
@@ -194,18 +290,18 @@ def flash_block(c: dict, g: dict | None) -> str:
         return ""
     d = date.fromisoformat(g["day"])
     return (f'<section class="panel nd"><div class="panel-head"><h2>株価の目安</h2><span class="muted small">{d.month}/{d.day}の株価で計算</span></div>'
-            f'<p class="sec-lead">{p.esc(answer(c["name"], g))}</p>{care(g)}{scale(g)}{cards(g)}'
-            f'<p class="small muted">{basis_text(g)}に、{"同じ分野の会社のPER" if g.get("peers") else "過去のPER"}をかけた計算です。売り買いをすすめるものではありません。<a href="../c/{p.esc(c["id"])}.html#nedan-h">計算のしかたを見る</a></p></section>')
+            f'{card(g)}<p class="nd-lead">{p.esc(answer(c["name"], g))}</p>{care(g)}'
+            f'<p class="small muted">{basis_text(g)}に、{"同じ分野の会社のPER" if g.get("peers") else "過去の" + unit(g)}をかけた計算です。売り買いをすすめるものではありません。<a href="../c/{p.esc(c["id"])}.html#nedan-h">計算のしかたを見る</a></p></section>')
 
 
 TAGS = (("soon", "2週間以内に決算"), ("rev", "いまの売上が増えている"), ("nrev", "次の3か月は増収の予想"), ("neps", "次の3か月は増益の予想"),
         ("up", "予想が3か月前より上がった"), ("streak", "3年続けて増益"), ("roe", "ROE 10%以上"), ("div", "3年以上の連続増配"), ("gift", "株主優待あり"), ("top", "1年の高値に近い"))
 # 目的から選ぶ。（題名, 説明, 位置, 条件）
 GOALS = (("次の決算に期待がかかる会社", "決算が近く、増益の予想", "", "soon neps"),
-         ("利益が伸びて、PERは低め", "3年続けて増益でROEも10%以上なのに、いまの株価は普通の目安より下", "under low", "streak roe"),
+         ("利益が伸びて、株価は目安より下", "3年続けて増益でROEも10%以上なのに、いまの株価は普通の目安より下", "under low", "streak roe"),
          ("予想が上がっている会社", "アナリストが1株利益の予想を引き上げた", "", "up neps"),
          ("増配と増益が続く会社", "3年以上の連続増配で、利益も3年続けて増加", "", "div streak"),
-         ("優待があって、PERは低め", "株主優待があり、いまの株価は普通の目安より下", "under low", "gift"))
+         ("優待があって、株価は目安より下", "株主優待があり、いまの株価は普通の目安より下", "under low", "gift"))
 
 
 def tags(g: dict, up: int, gift: bool) -> list[str]:
@@ -228,8 +324,8 @@ def rows(data: dict, vals: dict[str, dict], score: dict[str, dict], nexts: dict 
         old = n.get("eps_old")
         grow = round(n["eps"] / old - 1, 3) if "eps" in n and old and old > 0 else None
         out.append([c["id"], c["name"], c["market"], inds, money(g["price"], g["cur"]), [about(x, g["cur"]) for x in g["prices"]],
-                    [round(x, 3) for x in gaps(g)], g["per"], g["zone"], round(g.get("last", {}).get("rev_yoy"), 3) if g.get("last", {}).get("rev_yoy") is not None else None,
-                    round(n["rev_yoy"], 3) if n.get("rev_yoy") is not None else None, grow, int(g["basis"] == "ahead") + 2 * bool(g.get("peers")) + 4 * bool(g.get("surge")) + 8 * bool(g.get("back")), score.get(c["id"], {}).get("score", 0),
+                    [round(x, 3) for x in gaps(g)], g["psr"] if g.get("sales") else g["per"], g["zone"], round(g.get("last", {}).get("rev_yoy"), 3) if g.get("last", {}).get("rev_yoy") is not None else None,
+                    round(n["rev_yoy"], 3) if n.get("rev_yoy") is not None else None, grow, int(bool(g["sahead"]) if g.get("sales") else g["basis"] == "ahead") + 2 * bool(g.get("peers")) + 4 * bool(g.get("surge")) + 8 * bool(g.get("back")) + 16 * (g.get("how") == "loss") + 32 * bool(g.get("sales")), score.get(c["id"], {}).get("score", 0),
                     " ".join(tags(g, (ups or {}).get(c["id"], 0), c["id"] in gifts)), p.place(e).isoformat() if (e := (nexts or {}).get(c["id"])) and not e.get("approx") else ""])
     out.sort(key=lambda r: (-r[13], r[0]))
     return out
@@ -264,9 +360,10 @@ def page(rs: list[list], total: int, day: str) -> str:
       <dl class="faq"><dt>目安の株価</dt><dd>これから1年の1株利益（アナリストの予想の平均）に、その会社のふだんのPERをかけた数字です。予想がない会社は直近1年の実績で計算し、「実績で計算」と書いています。</dd>
       <dt>弱気・普通・強気</dt><dd>{HELP}</dd>
       <dt>どれくらい当たるのか</dt><dd>{TESTED}</dd>
-      <dt>⚠の印</dt><dd>これから1年の利益が過去の真ん中の2倍以上になる会社（利益が急増）と、赤字やごくわずかな利益から戻る予想の会社に付けています。利益が続くかどうかの見方しだいで、株価が目安より下にも上にも大きく振れやすい会社です。</dd>
+      <dt>⚠の印</dt><dd>これから1年の利益が過去の真ん中の2倍以上になる会社（利益が急増）と、赤字やごくわずかな利益から戻る予想の会社、赤字の会社に付けています。利益が続くかどうかの見方しだいで、株価が目安より下にも上にも大きく振れやすい会社です。</dd>
       <dt>条件の意味</dt><dd>「3年続けて増益」は、直近4年度の純利益が毎年増えた会社です。「ROE」は、直近1年の1株利益を1株あたりの純資産で割った数字です。「予想が上がった」は、今の年度の1株利益の予想の平均が3か月前より1%以上高い会社、「1年の高値に近い」は、この1年の高値から5%以内の会社です。決算の日付は予想のことがあります。</dd>
-      <dt>載っていない会社</dt><dd>赤字が続く見込みの会社、予想がなく利益が大きく変わった会社、予想と決算書で1株利益の数え方が違う会社、過去のPERの幅が広すぎる会社、株式分割の直後の会社などは、計算しても目安にならないため載せていません（{total - len(rs):,}社）。理由は会社のページに書いています。</dd></dl>
+      <dt>「売上で計算」の印</dt><dd>赤字の会社や、利益がごくわずかな会社、一時的な利益が入っていそうな会社です。PERが使えないため、1株あたりの売上に、その会社のふだんのPSR（株価が1株あたりの売上の何倍か）をかけています。</dd>
+      <dt>載っていない会社</dt><dd>上場から日が浅くデータが足りない会社や、どの計算でもいまの株価から大きく離れる会社などです（{total - len(rs):,}社）。理由は会社のページに書いています。</dd></dl>
       <p class="note">株価・業績・予想は Yahoo Finance のデータによります。</p></section></div>
     <script src="nedan.js?v={p.ASSET_V}" defer></script>"""
     return p.page_shell(f"株価の目安で銘柄を探す｜弱気・普通・強気の日本株{jp:,}社｜{p.BRAND}",

@@ -22,7 +22,7 @@
   const has = (r, t) => (t === "soon" ? r[NEXT] >= from && r[NEXT] <= until : r[TAGS].split(" ").includes(t));
   const when = (r) => (r[NEXT] >= from ? `・決算 ${+r[NEXT].slice(5, 7)}/${+r[NEXT].slice(8)}` : "");
   const low = (v) => (v === null ? -Infinity : v);
-  const SORT = { gap: (a, b) => b[GAPS][1] - a[GAPS][1], gapdown: (a, b) => a[GAPS][1] - b[GAPS][1], per: (a, b) => a[PER] - b[PER], rev: (a, b) => low(b[REV]) - low(a[REV]) };
+  const SORT = { gap: (a, b) => b[GAPS][1] - a[GAPS][1], gapdown: (a, b) => a[GAPS][1] - b[GAPS][1], per: (a, b) => (a[HOW] & 32 || 0) - (b[HOW] & 32 || 0) || a[PER] - b[PER], rev: (a, b) => low(b[REV]) - low(a[REV]) };
   let show = STEP;
 
   // 弱気〜強気の帯と、いまの株価の位置（いまの株価を0としたときの差で描く）
@@ -30,9 +30,9 @@
     const a = Math.min(lo, 0) - 0.05, w = Math.max(hi, 0) + 0.05 - a, at = (v) => `${(((v - a) / w) * 100).toFixed(1)}%`;
     return `<span class="nd-scale mini" aria-hidden="true"><i class="nd-band" style="left:${at(lo)};right:${(100 - ((hi - a) / w) * 100).toFixed(1)}%"></i><i class="nd-mid" style="left:${at(mid)}"></i><b class="nd-now" style="left:${at(0)}"></b></span>`;
   };
-  const row = (r) => `<li><a href="c/${encodeURIComponent(r[ID])}.html#nedan-h"><b>${esc(r[NAME])}</b><small>${esc(r[ID])}${r[HOW] & 1 ? "" : "・実績で計算"}${r[HOW] & 2 ? "・同じ分野のPER" : ""}${when(r)}</small>${r[HOW] & 12 ? `<em class="nd-warn">⚠ ${r[HOW] & 4 ? "利益が急増" : "利益が急に戻る予想"}</em>` : ""}</a>
-    <span class="nd-p"><i>いまの株価</i>${esc(r[PRICE])}<small>PER ${r[PER]}倍</small></span>
-    <span class="nd-r">${scale(r[GAPS])}<small>${r[PRICES].map(esc).join("・")}</small></span>
+  const row = (r) => `<li><a href="c/${encodeURIComponent(r[ID])}.html#nedan-h"><b>${esc(r[NAME])}</b><small>${esc(r[ID])}${r[HOW] & 32 ? "・売上で計算" : r[HOW] & 1 ? "" : "・実績で計算"}${r[HOW] & 2 ? "・同じ分野のPER" : ""}${when(r)}</small>${r[HOW] & 28 ? `<em class="nd-warn">⚠ ${r[HOW] & 4 ? "利益が急増" : r[HOW] & 8 ? "利益が急に戻る予想" : "赤字"}</em>` : ""}</a>
+    <span class="nd-p"><i>いまの株価</i>${esc(r[PRICE])}<small>${r[HOW] & 32 ? "PSR" : "PER"} ${r[PER]}倍</small></span>
+    <span class="nd-r">${scale(r[GAPS])}<small class="nd-three">${r[PRICES].map((x, k) => `<span><i>${["弱気", "普通", "強気"][k]}</i>${esc(x)}</span>`).join("")}</small></span>
     <span class="nd-g"><i>普通の目安との差</i>${move(r[GAPS][1])}</span>
     <span class="nd-v"><i>売上</i>${move(r[REV])}<small>次の3か月 ${r[NREV] === null ? "—" : pct(r[NREV])}</small></span></li>`;
 

@@ -1549,17 +1549,10 @@ h1, h2, h3 { text-wrap: balance; word-break: auto-phrase; }
 /* 株価の目安（会社ページ・決算速報・nedan.html） */
 .nd-scale { position: relative; height: 58px; margin: 6px 0 14px; }
 .nd-scale::before { content: ""; position: absolute; left: 0; right: 0; bottom: 10px; height: 10px; border-radius: 5px; background: var(--soft); }
-.nd-band { position: absolute; bottom: 10px; height: 10px; background: #9db4e0; }
+.nd-band { position: absolute; bottom: 10px; height: 10px; background: linear-gradient(90deg, #8fb3ec, #c9d3ea 50%, #efaea6); }
 .nd-mid { position: absolute; bottom: 5px; width: 3px; height: 20px; margin-left: -1px; background: var(--navy); }
 .nd-now { position: absolute; bottom: 4px; width: 22px; height: 22px; margin-left: -11px; border: 4px solid #fff; border-radius: 50%; background: var(--orange); box-shadow: 0 0 0 1px var(--orange); }
 .nd-now span { position: absolute; bottom: 22px; left: 50%; transform: translateX(-50%); font-size: 13px; white-space: nowrap; color: var(--orange); }
-.nd-cards { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); margin: 0 0 14px; padding: 0; list-style: none; border-block: 1px solid var(--line); }
-.nd-cards li { padding: 12px 14px; }
-.nd-cards li + li { border-left: 1px solid var(--line); }
-.nd-cards .mid { background: var(--sub); }
-.nd-cards span { font-size: 14px; color: var(--ink-2); }
-.nd-cards strong { display: block; font-size: 24px; line-height: 1.35; color: var(--navy); font-variant-numeric: tabular-nums; }
-.nd-cards small { display: block; font-size: 13px; color: var(--muted); }
 .nd :is(b.up, .up), .nd-list .up { color: var(--red); }
 .nd :is(b.down, .down), .nd-list .down { color: var(--blue); }
 .nd-formula { margin: 0 0 8px; line-height: 1.8; }
@@ -1590,9 +1583,7 @@ h1, h2, h3 { text-wrap: balance; word-break: auto-phrase; }
 .nd-scale.mini .nd-now { width: 16px; height: 16px; margin-left: -8px; bottom: 7px; border-width: 3px; }
 #nd-more { margin: 16px 0; }
 @media (max-width: 640px) {
-  .nd-cards li { padding: 10px 8px; }
-  .nd-cards strong { font-size: 18px; }
-  .nd-biz { grid-template-columns: minmax(0, 1fr); gap: 18px; }
+    .nd-biz { grid-template-columns: minmax(0, 1fr); gap: 18px; }
   .nd-cols { display: none; }
   .nd-list li { grid-template-columns: 1fr 1fr 1fr; gap: 6px 12px; align-items: start; padding: 14px 0; }
   .nd-list :is(a, .nd-r) { grid-column: 1 / -1; }
@@ -1600,6 +1591,80 @@ h1, h2, h3 { text-wrap: balance; word-break: auto-phrase; }
 }
 .sk .nd > :not(.panel-head) { margin-left: 16px; margin-right: 16px; }
 .sk .nd > :last-child { margin-bottom: 16px; }
-.nd-care { margin: 12px 0; padding: 10px 14px; border-left: 4px solid #c2570c; background: #fff4e8; color: #5b2b06; border-radius: 6px; font-size: .92rem; line-height: 1.7; }
-.nd-care b { display: block; }
-.nd-warn { display: block; margin-top: 2px; font-style: normal; font-size: .78rem; font-weight: 700; color: #b04a06; }
+.nd-care, .nd-why { margin: 0 0 12px; padding: 12px 14px; border-radius: 8px; font-size: 14px; line-height: 1.75; }
+.nd-care { background: var(--orange-soft); color: #5b2b06; }
+.nd-why { background: var(--sub); color: var(--ink-2); }
+.nd-care b, .nd-why b { display: block; }
+.nd-warn { display: block; margin-top: 2px; font-style: normal; font-size: 13px; font-weight: 700; color: #b04a06; }
+/* 株価の目安の紺の枠とグラフ。直近1年の線 → いま → 弱気・普通・強気へ広がる扇 */
+.nd-card { margin: 14px 0 16px; padding: 18px 20px 14px; border-radius: 14px; background: radial-gradient(120% 90% at 88% 0, #24509f 0, rgba(36, 80, 159, 0) 60%), linear-gradient(160deg, #17397f, #0c2254); color: #fff; }
+.nd-top { display: flex; flex-wrap: wrap; align-items: flex-end; gap: 4px 24px; }
+.nd-top p { margin: 0; }
+.nd-top span { display: block; font-size: 14px; color: #c9d7f5; }
+.nd-top strong { display: block; font-size: 38px; line-height: 1.2; letter-spacing: -.01em; font-variant-numeric: tabular-nums; }
+.nd-top b { font-size: 16px; font-variant-numeric: tabular-nums; }
+.nd-top em { margin-left: auto; padding: 5px 14px; border-radius: 99px; background: rgba(255, 255, 255, .14); font-size: 14px; font-style: normal; }
+.nd-chart { position: relative; display: grid; grid-template-columns: minmax(0, 1fr) 128px; margin-top: 14px; }
+.nd-plot { position: relative; height: 280px; }
+.nd-plot svg { position: absolute; inset: 0; width: 100%; height: 100%; overflow: visible; }
+.nd-plot :is(line, polyline) { fill: none; vector-effect: non-scaling-stroke; stroke-linejoin: round; stroke-linecap: round; }
+.nd-grid line { stroke: rgba(255, 255, 255, .13); }
+.nd-line { stroke: #fff; stroke-width: 2.5; }
+.nd-area { fill: rgba(160, 190, 255, .13); }
+.nd-up { fill: rgba(255, 140, 125, .3); }
+.nd-dn { fill: rgba(120, 175, 255, .3); }
+.nd-at { stroke: rgba(255, 255, 255, .45); stroke-dasharray: 2 5; }
+.nd-lc { stroke: #ff9d90; stroke-width: 2; stroke-dasharray: 6 5; }
+.nd-lb { stroke: #fff; stroke-width: 2.5; stroke-dasharray: 6 5; }
+.nd-la { stroke: #8fc0ff; stroke-width: 2; stroke-dasharray: 6 5; }
+.nd-j { stroke: rgba(255, 255, 255, .35); }
+.nd-nums i { position: absolute; left: 0; font-size: 13px; line-height: 1; font-style: normal; color: #b9c9ec; font-variant-numeric: tabular-nums; text-shadow: 0 0 4px #14337a, 0 0 4px #14337a; }
+.nd-plot > i { position: absolute; left: 93%; width: 10px; height: 10px; margin: -5px 0 0 -5px; border-radius: 50%; }
+.nd-dc { background: #ff9d90; }
+.nd-db { background: #fff; }
+.nd-da { background: #8fc0ff; }
+.nd-here { position: absolute; width: 18px; height: 18px; margin: -9px 0 0 -9px; border: 4px solid #fff; border-radius: 50%; background: #f08a2c; box-shadow: 0 0 0 5px rgba(240, 138, 44, .3); }
+.nd-to { position: relative; margin: 0; padding: 0; list-style: none; }
+.nd-to li { position: absolute; left: 8px; right: 0; transform: translateY(-50%); line-height: 1.25; font-variant-numeric: tabular-nums; }
+.nd-to :is(span, small) { font-size: 13px; }
+.nd-to small { margin-left: 0; color: #dbe5fb; }
+.nd-to b { display: block; font-size: 18px; white-space: nowrap; }
+.nd-to li { display: grid; grid-template-columns: auto 1fr; column-gap: 6px; }
+.nd-to b { grid-column: 1 / -1; order: 1; }
+.nd-tc span { color: #ffb3a8; }
+.nd-ta span { color: #a9cfff; }
+.nd-tb b { font-size: 21px; }
+.nd-x { position: relative; height: 20px; margin: 6px 0 0; font-size: 13px; color: #c9d7f5; }
+.nd-x span { position: absolute; left: 0; white-space: nowrap; }
+.nd-x span:nth-child(2) { transform: translateX(-50%); color: #ffc489; font-weight: 700; }
+.nd-x span:last-child { left: 93%; transform: translateX(-50%); }
+.nd-lead { margin: 0 0 12px; line-height: 1.8; }
+.nd-h3 { margin: 20px 0 4px; font-size: 16px; }
+.nd-ladder { width: 100%; margin: 0 0 10px; border-collapse: collapse; font-variant-numeric: tabular-nums; }
+.nd-ladder :is(th, td) { padding: 10px 8px; border-bottom: 1px solid var(--line-2); text-align: right; font-weight: 400; }
+.nd-ladder th { text-align: left; white-space: nowrap; }
+.nd-ladder thead td { padding: 4px 8px; font-size: 13px; color: var(--muted); }
+.nd-ladder b { font-size: 17px; color: var(--navy); }
+.nd-ladder tbody th::before { content: ""; display: inline-block; width: 10px; height: 10px; margin-right: 8px; border-radius: 50%; background: var(--navy); }
+.nd-ladder .nd-rc th::before { background: #dd6a5c; }
+.nd-ladder .nd-ra th::before { background: #5b97e6; }
+.nd-ladder .nd-rnow :is(th, td) { background: var(--orange-soft); }
+.nd-ladder .nd-rnow th::before { background: #e07a1f; }
+.nd-ladder .nd-rnow b { color: var(--orange); }
+.nd-list .nd-three { display: grid; grid-template-columns: repeat(3, 1fr); color: var(--ink); }
+.nd-list .nd-three i:not([class]) { display: block; }
+.nd-three span:nth-child(2) { text-align: center; font-weight: 700; }
+.nd-three span:nth-child(3) { text-align: right; }
+@media (max-width: 640px) {
+  .nd-card { padding: 16px 14px 12px; }
+  .nd-top em { margin: 6px 0 0; }
+  .nd-top strong { font-size: 34px; }
+  .nd-chart { grid-template-columns: minmax(0, 1fr) 92px; }
+  .nd-plot { height: 250px; }
+  .nd-to b { font-size: 16px; }
+  .nd-tb b { font-size: 18px; }
+}
+@media (prefers-reduced-motion: no-preference) {
+  .nd-up, .nd-dn { animation: nd-in .6s ease-out both; }
+  @keyframes nd-in { from { opacity: 0; } }
+}

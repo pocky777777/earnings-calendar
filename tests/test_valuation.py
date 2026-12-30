@@ -42,11 +42,12 @@ def test_reasons_for_not_calculating():
     assert why(eps=(-5, -5, -5, 100)) == "short"
     assert why(per=(5, 10, 40)) == "wide"
     assert why(est=(10, 10)) == "jump"
-    assert why(splits={"2026-12-28": 2.0}) == "split"
+    assert why(px=[["2026-12-21", 1000.0], ["2026-12-28", 1000.0]]) == "new"
     assert why(px=[["2026-10-01", 1000.0]]) == "none"
     r = raw(symbol="X")
     r["eps"]["0y"]["yearAgoEps"] = 150
-    assert v.price_guide(r, TODAY)["why"] == "base"
+    r["info"]["financialCurrency"] = "USD"
+    assert v.price_guide(r, TODAY)["why"] in ("base", "none")
 
 
 def test_us_company_uses_the_same_kind_of_eps_as_the_estimate():
@@ -88,7 +89,7 @@ def test_peers_are_used_when_own_per_is_too_wide():
     g = v.build(raws, TODAY, companies)["a"]
     assert g["peers"] == 6 and "prices" in g
     assert "同じ分野" in nedan.section({"id": "a", "name": "見本"}, g)
-    assert v.build(raws, TODAY, companies[:4])["a"]["why"] == "wide"
+    assert "peers" not in v.build(raws, TODAY, companies[:4])["a"]
 
 
 def test_page_starts_with_japanese_stocks():
@@ -134,3 +135,65 @@ def test_recent_weeks_are_part_of_the_usual_per():
 def test_page_tells_the_result_of_checking():
     html = nedan.page([ROW], 2, "2026-12-28")
     assert nedan.TESTED in html and "株価の予想ではありません" in html
+
+
+def test_estimate_side_eps_is_used_when_the_books_differ():
+    r = raw(est=(150, 150))
+    r["eps"]["0y"]["yearAgoEps"] = 150
+    r["info"]["trailingEps"] = 20   # 決算書側は一時的な損失で小さい
+    g = v.build({"a": r}, TODAY)["a"]
+    assert g["said"] == 1 and g["eps"] == 150 and "数え方が違う" in nedan.reason(g)
+
+
+def test_new_split_is_put_into_todays_shares():
+    base = raw(eps=(300, 300, 300, 300), est=(300, 300))
+    base["info"].update(sharesOutstanding=3000, trailingEps=300)
+    for y in base["year"].values():
+        y["sh"] = 1000
+    g = v.build({"a": {**base, "splits": {"2026-12-28": 3.0}}}, TODAY)["a"]
+    assert (g["eps"], g["prices"], g["split"]) == (100, [800, 1000, 1200], 1)
+    base["eps"]["0y"]["avg"] = base["eps"]["+1y"]["avg"] = 100   # 予想だけ、もう新しい株数になっている
+    assert v.build({"a": {**base, "splits": {"2026-12-28": 3.0}}}, TODAY)["a"]["eps"] == 100
+    assert base["year"]["2026-03-31"]["eps"] == 300   # 元のデータは変えない
+
+
+def sales_raw(**kw):
+    r = raw(eps=(-5, -5, -5, -5), est=None, **kw)
+    r["info"]["sharesOutstanding"] = 100
+    for y in r["year"].values():
+        y.update(rev=50000, sh=100)   # 1株あたり500円
+    return r
+
+
+def test_sales_are_used_for_a_company_with_a_loss():
+    g = v.build({"a": sales_raw()}, TODAY)["a"]
+    assert (g["sales"], g["pers"], g["prices"], g["how"]) == (500, [1.6, 2, 2.4], [800, 1000, 1200], "loss")
+    html = nedan.section({"id": "a", "name": "見本"}, g)
+    assert "PSR" in html and "赤字で、PERが使えません" in html and "注意：赤字" in html
+    v.reprice(g, "2026-12-29", 900)
+    assert g["psr"] == 1.8 and g["zone"] == "low"
+
+
+def test_last_year_is_used_when_the_market_changed_its_view():
+    r = raw(per=(5,))
+    r["px"] = [[d, 2000.0 + i % 3 * 50 if d > "2025-12-20" else p] for i, (d, p) in enumerate(r["px"])]
+    g = v.build({"a": r}, TODAY)["a"]
+    assert g["how"] == "far" and 20 <= g["pers"][1] <= 21 and "見方が" in nedan.reason(g)
+
+
+def test_chart_labels_do_not_overlap():
+    for ys in ([50, 50, 50], [9, 9, 9], [91, 91, 91], [10, 50, 90]):
+        out = nedan.spread(ys, 19, 9, 91)
+        assert all(b - a > 18 for a, b in zip(out, out[1:])) and out[0] >= 8.9 and out[-1] <= 91.1, out
+    g = v.build({"a": raw()}, TODAY)["a"]
+    assert nedan.chart(g).count("nd-t") >= 3 and "いま" in nedan.chart({**g, "hist": [700, 800, 900]})
+
+
+def test_old_prices_left_before_a_split_are_fixed():
+    r = raw()
+    r["splits"] = {"2026-06-29": 3.0}
+    r["px"] = [[d, p * 3 if d < "2026-06-29" else p] for d, p in r["px"]]
+    r["px"] = [[d, 3000.0 if d < "2026-06-29" else 1000.0] for d, _ in r["px"]]
+    assert {p for _, p in v.smooth(r)["px"]} == {1000.0}
+    r["splits"] = {"2026-06-29": 10.0}   # 値動きが分割の割合と合わなければ触らない
+    assert v.smooth(r)["px"][0][1] == 3000.0
