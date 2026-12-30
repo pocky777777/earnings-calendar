@@ -1,7 +1,7 @@
 {
  "cursor": {
-  "en": "2026-12-30T18:00:00Z",
-  "ja": "2026-12-30T17:45:00Z"
+  "en": "2026-12-30T20:00:00Z",
+  "ja": "2026-12-30T19:45:00Z"
  },
  "items": [
   {
@@ -334,7 +334,20 @@
    ],
    "seen": "2026-12-30T17:00:00Z",
    "others": []
+  },
+  {
+   "title": "Taiwan Mobile, Itochu sign MOU for partnership",
+   "url": "https://www.taipeitimes.com/News/biz/archives/2026/12/31/2003870359",
+   "source": "Taipei Times",
+   "lang": "en",
+   "topic": "商社の投資",
+   "companies": [
+    "8001",
+    "3045.TW"
+   ],
+   "seen": "2026-12-30T20:00:00Z",
+   "others": []
   }
  ],
- "generated_at": "2026-12-30T18:03:00Z"
+ "generated_at": "2026-12-30T20:04:05Z"
 }

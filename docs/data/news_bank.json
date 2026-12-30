@@ -1,19 +1,9 @@
 {
  "cursor": {
-  "en": "2026-12-30T18:00:00Z",
-  "ja": "2026-12-30T17:45:00Z"
+  "en": "2026-12-30T20:00:00Z",
+  "ja": "2026-12-30T19:45:00Z"
  },
  "items": [
-  {
-   "title": "米ＦＲＢ、来年初めに追加利上げ2回との観測強まる コアＰＣＥ加速",
-   "url": "https://www.newsweekjapan.jp/articles/-/344320",
-   "source": "ニューズウィーク日本版",
-   "lang": "ja",
-   "topic": "金利・中央銀行",
-   "companies": [],
-   "seen": "2026-12-23T18:30:00Z",
-   "others": []
-  },
   {
    "title": "Goldman Sachs' once-hot stock has cooled off. What could drive a rebound in 2027",
    "url": "https://www.cnbc.com/investingclub/2026/12/23/goldman-sachs-once-hot-stock-has-cooled-off-what-could-drive-a-rebound-in-2027.html",
@@ -843,7 +833,17 @@
    "companies": [],
    "seen": "2026-12-30T14:45:00Z",
    "others": []
+  },
+  {
+   "title": "Fed officials see more rate hikes ahead, with some open to bigger moves, minutes show",
+   "url": "https://www.cnbc.com/2026/12/30/fed-officials-see-more-rate-hikes-ahead-with-some-open-to-bigger-moves-minutes-show.html",
+   "source": "CNBC",
+   "lang": "en",
+   "topic": "金利・中央銀行",
+   "companies": [],
+   "seen": "2026-12-30T19:30:00Z",
+   "others": []
   }
  ],
- "generated_at": "2026-12-30T18:03:46Z"
+ "generated_at": "2026-12-30T20:04:48Z"
 }

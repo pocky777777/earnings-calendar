@@ -1,53 +1,9 @@
 {
  "cursor": {
-  "en": "2026-12-30T18:00:00Z",
-  "ja": "2026-12-30T17:45:00Z"
+  "en": "2026-12-30T20:00:00Z",
+  "ja": "2026-12-30T19:45:00Z"
  },
  "items": [
-  {
-   "title": "Finishing work for Christmas? Just make sure you don't fall for one of these last-minute phishing scams",
-   "url": "https://www.techradar.com/pro/security/finishing-work-for-christmas-just-make-sure-you-dont-fall-for-one-of-these-last-minute-phishing-scams",
-   "source": "TechRadar",
-   "lang": "en",
-   "topic": "製品・企業",
-   "companies": [],
-   "seen": "2026-12-23T18:15:00Z",
-   "others": []
-  },
-  {
-   "title": "Will cyberattacks make cash king once again?",
-   "url": "https://www.koreatimes.co.kr/world/20261224/will-cyberattacks-make-cash-king-once-again",
-   "source": "The Korea Times",
-   "lang": "en",
-   "topic": "攻撃・被害",
-   "companies": [],
-   "seen": "2026-12-23T18:30:00Z",
-   "others": []
-  },
-  {
-   "title": "Palo Alto Networks to acquire Terra Security to tackle AI security threats",
-   "url": "https://techcrunch.com/2026/12/23/palo-alto-networks-to-acquire-terra-security-to-tackle-ai-security-threats/",
-   "source": "TechCrunch",
-   "lang": "en",
-   "topic": "買収・提携",
-   "companies": [
-    "PANW"
-   ],
-   "seen": "2026-12-23T18:45:00Z",
-   "others": []
-  },
-  {
-   "title": "Cloudflare reports 3,000% jump in cyberattack response calls in December as AI hacking takes off",
-   "url": "https://techcrunch.com/2026/12/23/cloudflare-reports-3000-jump-in-cyberattack-response-calls-in-december-as-ai-hacking-takes-off/",
-   "source": "TechCrunch",
-   "lang": "en",
-   "topic": "AI・量子",
-   "companies": [
-    "NET"
-   ],
-   "seen": "2026-12-23T18:45:00Z",
-   "others": []
-  },
   {
    "title": "GMO「お名前.com」で再び不正アクセス 認証情報流出の恐れ、一部パスワードを無効化",
    "url": "https://japan.cnet.com/article/35256909/",
@@ -2268,7 +2224,29 @@
    "companies": [],
    "seen": "2026-12-30T17:45:00Z",
    "others": []
+  },
+  {
+   "title": "Hackers access Google AI models - Taipei Times",
+   "url": "https://www.taipeitimes.com/News/biz/archives/2026/12/31/2003870355",
+   "source": "Taipei Times",
+   "lang": "en",
+   "topic": "AI・量子",
+   "companies": [
+    "GOOGL"
+   ],
+   "seen": "2026-12-30T19:00:00Z",
+   "others": []
+  },
+  {
+   "title": "The worst hacks, breaches, and cyberattacks of 2026",
+   "url": "https://techcrunch.com/2026/12/30/the-worst-hacks-breaches-and-cyberattacks-of-2026/",
+   "source": "TechCrunch",
+   "lang": "en",
+   "topic": "攻撃・被害",
+   "companies": [],
+   "seen": "2026-12-30T19:45:00Z",
+   "others": []
   }
  ],
- "generated_at": "2026-12-30T18:03:31Z"
+ "generated_at": "2026-12-30T20:04:34Z"
 }

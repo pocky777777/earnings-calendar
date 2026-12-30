@@ -1,45 +1,9 @@
 {
  "cursor": {
-  "en": "2026-12-30T18:00:00Z",
-  "ja": "2026-12-30T17:45:00Z"
+  "en": "2026-12-30T20:00:00Z",
+  "ja": "2026-12-30T19:45:00Z"
  },
  "items": [
-  {
-   "title": "SpaceX nails first double catch of Starship",
-   "url": "https://www.taipeitimes.com/News/world/archives/2026/12/24/2003870037",
-   "source": "Taipei Times",
-   "lang": "en",
-   "topic": "ロケット・打ち上げ",
-   "companies": [
-    "SPCX"
-   ],
-   "seen": "2026-12-23T18:30:00Z",
-   "others": []
-  },
-  {
-   "title": "SpaceX cites unauthorized Starlink drone use in Ukraine",
-   "url": "https://www.cnbc.com/2026/12/23/spacex-starlink-ukraine-drone-use.html",
-   "source": "CNBC",
-   "lang": "en",
-   "topic": "衛星・月・宇宙開発",
-   "companies": [
-    "SPCX"
-   ],
-   "seen": "2026-12-23T19:15:00Z",
-   "others": []
-  },
-  {
-   "title": "SpaceX just made a historic double catch. Here's what analysts are saying",
-   "url": "https://www.cnbc.com/2026/12/23/spacex-historic-double-catch-analyst-reaction.html",
-   "source": "CNBC",
-   "lang": "en",
-   "topic": "製品・企業",
-   "companies": [
-    "SPCX"
-   ],
-   "seen": "2026-12-23T19:15:00Z",
-   "others": []
-  },
   {
    "title": "SpaceX says it slowed Starlink in Ukraine over unauthorized drone use",
    "url": "https://www.theguardian.com/science/2026/dec/23/spacex-starlink-ukraine-drone-use",
@@ -1046,7 +1010,32 @@
    "companies": [],
    "seen": "2026-12-30T17:00:00Z",
    "others": []
+  },
+  {
+   "title": "SpaceX unveils plans to sling satellites at the the Moon",
+   "url": "https://www.theregister.com/science/2026/12/30/spacex-unveils-plans-to-sling-satellites-at-the-the-moon/5318627",
+   "source": "The Register",
+   "lang": "en",
+   "topic": "衛星・月・宇宙開発",
+   "companies": [
+    "SPCX"
+   ],
+   "seen": "2026-12-30T19:15:00Z",
+   "others": []
+  },
+  {
+   "title": "SpaceX Reportedly Used Anthropic's AI Models To Train Grok",
+   "url": "https://www.engadget.com/2360256/spacex-reportedly-used-anthropics-ai-models-to-train-grok/",
+   "source": "Engadget",
+   "lang": "en",
+   "topic": "無人機・防衛テック",
+   "companies": [
+    "ANT",
+    "SPCX"
+   ],
+   "seen": "2026-12-30T19:45:00Z",
+   "others": []
   }
  ],
- "generated_at": "2026-12-30T18:03:25Z"
+ "generated_at": "2026-12-30T20:04:29Z"
 }

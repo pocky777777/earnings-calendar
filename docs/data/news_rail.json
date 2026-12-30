@@ -1,7 +1,7 @@
 {
  "cursor": {
-  "en": "2026-12-30T18:00:00Z",
-  "ja": "2026-12-30T17:45:00Z"
+  "en": "2026-12-30T20:00:00Z",
+  "ja": "2026-12-30T20:00:00Z"
  },
  "items": [
   {
@@ -748,7 +748,29 @@
    "companies": [],
    "seen": "2026-12-30T14:00:00Z",
    "others": []
+  },
+  {
+   "title": "International transit-tourism expansion plan unveiled",
+   "url": "https://www.taipeitimes.com/News/taiwan/archives/2026/12/31/2003870392",
+   "source": "Taipei Times",
+   "lang": "en",
+   "topic": "訪日客・旅行",
+   "companies": [],
+   "seen": "2026-12-30T19:00:00Z",
+   "others": []
+  },
+  {
+   "title": "Time for China Airlines to change - Taipei Times",
+   "url": "https://www.taipeitimes.com/News/editorials/archives/2026/12/31/2003870364",
+   "source": "Taipei Times",
+   "lang": "en",
+   "topic": "航空",
+   "companies": [
+    "2610.TW"
+   ],
+   "seen": "2026-12-30T19:00:00Z",
+   "others": []
   }
  ],
- "generated_at": "2026-12-30T18:04:06Z"
+ "generated_at": "2026-12-30T20:05:08Z"
 }

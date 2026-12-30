@@ -1,88 +1,9 @@
 {
  "cursor": {
-  "en": "2026-12-30T18:00:00Z",
-  "ja": "2026-12-30T17:45:00Z"
+  "en": "2026-12-30T20:00:00Z",
+  "ja": "2026-12-30T19:45:00Z"
  },
  "items": [
-  {
-   "title": "US chip curbs' impact on Taiwan limited: Stan Shih",
-   "url": "https://www.taipeitimes.com/News/biz/archives/2026/12/24/2003869988",
-   "source": "Taipei Times",
-   "lang": "en",
-   "topic": "規制・政策",
-   "companies": [],
-   "seen": "2026-12-23T18:30:00Z",
-   "others": []
-  },
-  {
-   "title": "Chip crunch expected to worsen in 2027 as Trump warns of \"large-scale trade war\"",
-   "url": "https://arstechnica.com/tech-policy/2026/12/chip-crunch-expected-to-worsen-in-2027-as-trump-warns-of-large-scale-trade-war/",
-   "source": "Ars Technica",
-   "lang": "en",
-   "topic": "規制・政策",
-   "companies": [],
-   "seen": "2026-12-23T18:30:00Z",
-   "others": []
-  },
-  {
-   "title": "Carnegie Mellon's FlashCUA Turns Qwen4-35B Into A Real-Time Computer-Use Agent On A Single NVIDIA B300, Up To 2x Faster Than OpenAI's Skydive",
-   "url": "https://wccftech.com/cmu-flashcua-qwen4-35b-real-time-computer-use-agent-openai-skydive/",
-   "source": "Wccftech",
-   "lang": "en",
-   "topic": "製品・企業",
-   "companies": [
-    "NVDA"
-   ],
-   "seen": "2026-12-23T19:00:00Z",
-   "others": []
-  },
-  {
-   "title": "Nvidia and CoreWeave 'too cheap to ignore' says Altimeter's Gerstner",
-   "url": "https://www.cnbc.com/2026/12/23/nvidia-and-coreweave-too-cheap-to-ignore-says-altimeters-gerstner.html",
-   "source": "CNBC",
-   "lang": "en",
-   "topic": "製品・企業",
-   "companies": [
-    "NVDA",
-    "CRWV"
-   ],
-   "seen": "2026-12-23T19:15:00Z",
-   "others": []
-  },
-  {
-   "title": "China weighs broader rare earth export curbs in showdown over US chip bill, sources say",
-   "url": "https://www.taipeitimes.com/News/biz/archives/2026/12/24/2003869994",
-   "source": "Taipei Times",
-   "lang": "en",
-   "topic": "規制・政策",
-   "companies": [],
-   "seen": "2026-12-23T19:30:00Z",
-   "others": []
-  },
-  {
-   "title": "S&P downgrades Nvidia rating over Huang scandal",
-   "url": "https://www.taipeitimes.com/News/biz/archives/2026/12/24/2003869991",
-   "source": "Taipei Times",
-   "lang": "en",
-   "topic": "製品・企業",
-   "companies": [
-    "NVDA"
-   ],
-   "seen": "2026-12-23T19:30:00Z",
-   "others": []
-  },
-  {
-   "title": "Why the S&P 500 and Nvidia could be headed for new lows",
-   "url": "https://www.cnbc.com/2026/12/23/why-the-sp-500-and-nvidia-could-be-headed-for-new-lows.html",
-   "source": "CNBC",
-   "lang": "en",
-   "topic": "製品・企業",
-   "companies": [
-    "NVDA"
-   ],
-   "seen": "2026-12-23T19:45:00Z",
-   "others": []
-  },
   {
    "title": "Nvidia appoints interim crisis team for the next time something goes Huang",
    "url": "https://www.theregister.com/systems/2026/12/23/nvidia-appoints-interim-crisis-team-for-the-next-time-something-goes-huang/5318310",
@@ -3131,7 +3052,9 @@
     "NVDA"
    ],
    "seen": "2026-12-30T13:45:00Z",
-   "others": []
+   "others": [
+    "Taipei Times"
+   ]
   },
   {
    "title": "TSMC to lead high-end compute chip packaging in 2027; ASE and Amkor expand capacity",
@@ -3223,7 +3146,29 @@
    "companies": [],
    "seen": "2026-12-30T18:00:00Z",
    "others": []
+  },
+  {
+   "title": "TSMC shares slightly up as holidays draw in",
+   "url": "https://www.taipeitimes.com/News/biz/archives/2026/12/31/2003870357",
+   "source": "Taipei Times",
+   "lang": "en",
+   "topic": "株価・決算",
+   "companies": [
+    "TSM"
+   ],
+   "seen": "2026-12-30T19:00:00Z",
+   "others": []
+  },
+  {
+   "title": "Big tech giants are offering huge salaries on 'community manager' jobs in areas with new data centers — up to $295,000 on offer as companies look to win over local residents",
+   "url": "https://www.techradar.com/pro/big-tech-giants-are-offering-huge-salaries-on-community-manager-jobs-in-areas-with-new-data-centers-up-to-usd295-000-on-offer-as-companies-look-to-win-over-local-residents",
+   "source": "TechRadar",
+   "lang": "en",
+   "topic": "データセンター・電力",
+   "companies": [],
+   "seen": "2026-12-30T19:45:00Z",
+   "others": []
   }
  ],
- "generated_at": "2026-12-30T18:02:44Z"
+ "generated_at": "2026-12-30T20:03:51Z"
 }
