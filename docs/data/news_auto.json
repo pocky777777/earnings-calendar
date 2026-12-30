@@ -1,7 +1,7 @@
 {
  "cursor": {
-  "en": "2026-12-30T00:30:00Z",
-  "ja": "2026-12-30T00:15:00Z"
+  "en": "2026-12-30T03:00:00Z",
+  "ja": "2026-12-30T02:45:00Z"
  },
  "items": [
   {
@@ -213,7 +213,30 @@
    ],
    "seen": "2026-12-30T00:00:00Z",
    "others": []
+  },
+  {
+   "title": "Japan automakers set to sell more cars in India than China for 1st time",
+   "url": "https://asia.nikkei.com/business/automobiles/japan-automakers-set-to-sell-more-cars-in-india-than-china-for-1st-time",
+   "source": "Nikkei Asia",
+   "lang": "en",
+   "topic": "メーカー・部品",
+   "companies": [],
+   "seen": "2026-12-30T02:30:00Z",
+   "others": []
+  },
+  {
+   "title": "BYD plans up to HK$780 million investment in Horizon Robotics",
+   "url": "https://www.digitimes.com/news/a20261228PD226/horizon-robotics-byd-investment-2026-supply-chain.html",
+   "source": "DIGITIMES",
+   "lang": "en",
+   "topic": "電気自動車・ハイブリッド",
+   "companies": [
+    "1211.HK",
+    "9660.HK"
+   ],
+   "seen": "2026-12-30T02:45:00Z",
+   "others": []
   }
  ],
- "generated_at": "2026-12-30T00:33:21Z"
+ "generated_at": "2026-12-30T02:57:27Z"
 }

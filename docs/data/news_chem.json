@@ -1,7 +1,7 @@
 {
  "cursor": {
-  "en": "2026-12-30T00:30:00Z",
-  "ja": "2026-12-30T00:15:00Z"
+  "en": "2026-12-30T03:00:00Z",
+  "ja": "2026-12-30T02:45:00Z"
  },
  "items": [
   {
@@ -83,7 +83,19 @@
    "companies": [],
    "seen": "2026-12-29T15:00:00Z",
    "others": []
+  },
+  {
+   "title": "Qnity targets high-performance products with new Hsinchu site, to open in 2H28",
+   "url": "https://www.digitimes.com/news/a20261230PD211/investment-manufacturing-taiwan-hsinchu-science-park-chips.html",
+   "source": "DIGITIMES",
+   "lang": "en",
+   "topic": "製品・企業",
+   "companies": [
+    "Q"
+   ],
+   "seen": "2026-12-30T02:45:00Z",
+   "others": []
   }
  ],
- "generated_at": "2026-12-30T00:32:53Z"
+ "generated_at": "2026-12-30T02:55:46Z"
 }

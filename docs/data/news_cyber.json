@@ -1,39 +1,9 @@
 {
  "cursor": {
-  "en": "2026-12-30T00:30:00Z",
-  "ja": "2026-12-30T00:15:00Z"
+  "en": "2026-12-30T03:00:00Z",
+  "ja": "2026-12-30T02:45:00Z"
  },
  "items": [
-  {
-   "title": "アップル、標的型攻撃で悪用された脆弱性の修正パッチを公開",
-   "url": "https://japan.zdnet.com/article/35256830/",
-   "source": "zdnet.com",
-   "lang": "ja",
-   "topic": "攻撃・被害",
-   "companies": [],
-   "seen": "2026-12-23T01:00:00Z",
-   "others": []
-  },
-  {
-   "title": "紀藤正樹弁護士 マイナポータルに不正アクセス判明に「もはや国はデジタル依存の状態を是正すべき」 - スポニチ Sponichi Annex 社会",
-   "url": "https://www.sponichi.co.jp/society/news/2026/12/23/kiji/20261223s00042000065000c.html",
-   "source": "sponichi.co.jp",
-   "lang": "ja",
-   "topic": "攻撃・被害",
-   "companies": [],
-   "seen": "2026-12-23T02:30:00Z",
-   "others": []
-  },
-  {
-   "title": "Several government bodies shut down online services over Christmas break amid Australia's cyber-attack crisis",
-   "url": "https://www.theguardian.com/australia-news/2026/dec/23/several-government-bodies-shut-down-online-services-over-christmas-break-amid-australias-cyber-attack-crisis",
-   "source": "The Guardian",
-   "lang": "en",
-   "topic": "国の対策・政策",
-   "companies": [],
-   "seen": "2026-12-23T02:45:00Z",
-   "others": []
-  },
   {
    "title": "iPhoneの脆弱性、「極めて高度な攻撃」に悪用された可能性--アップルが公表 iOS 27.3.1で修正",
    "url": "https://japan.cnet.com/article/35256833/",
@@ -2388,7 +2358,37 @@
    ],
    "seen": "2026-12-30T00:00:00Z",
    "others": []
+  },
+  {
+   "title": "DeepSeek's latest open-weight AI tops hacking benchmark with a 23-cent break-in — but 13 frontier models refused to attack",
+   "url": "https://www.techradar.com/pro/deepseeks-latest-open-weight-ai-tops-hacking-benchmark-with-a-23-cent-break-in-but-13-frontier-models-refused-to-attack",
+   "source": "TechRadar",
+   "lang": "en",
+   "topic": "AI・量子",
+   "companies": [],
+   "seen": "2026-12-30T02:15:00Z",
+   "others": []
+  },
+  {
+   "title": "TrendAI puts preemptive defense at center of 2027 plan as AI speeds up cyberattacks",
+   "url": "https://www.digitimes.com/news/a20261230PD210/cybersecurity-cost-economy-trend-micro-security.html",
+   "source": "DIGITIMES",
+   "lang": "en",
+   "topic": "AI・量子",
+   "companies": [],
+   "seen": "2026-12-30T02:45:00Z",
+   "others": []
+  },
+  {
+   "title": "Zyxel affiliate Zyell ships data diodes with post-quantum cryptography",
+   "url": "https://www.digitimes.com/news/a20261230PD207/vpn-technology-cybersecurity-zyxel-subsidiary.html",
+   "source": "DIGITIMES",
+   "lang": "en",
+   "topic": "AI・量子",
+   "companies": [],
+   "seen": "2026-12-30T02:45:00Z",
+   "others": []
   }
  ],
- "generated_at": "2026-12-30T00:33:03Z"
+ "generated_at": "2026-12-30T02:56:23Z"
 }

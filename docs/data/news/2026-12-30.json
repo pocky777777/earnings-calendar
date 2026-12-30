@@ -2,6 +2,137 @@
  "date": "2026-12-30",
  "items": [
   {
+   "title": "OpenAI weighs selling AI chips as quarterly cash burn hits US$13.5 billion",
+   "url": "https://www.digitimes.com/news/a20261229VL224/openai-chips-sales-revenue-broadcom.html",
+   "source": "DIGITIMES",
+   "lang": "en",
+   "topic": "製品・企業",
+   "companies": [],
+   "seen": "2026-12-30T02:45:00Z",
+   "others": []
+  },
+  {
+   "title": "US data center boom boosts DRAM outlook",
+   "url": "https://www.digitimes.com/news/a20261229VL219/data-center-dram-outlook-2026-2027.html",
+   "source": "DIGITIMES",
+   "lang": "en",
+   "topic": "メモリ",
+   "companies": [],
+   "seen": "2026-12-30T02:45:00Z",
+   "others": []
+  },
+  {
+   "title": "Samsung orders chip tools for China plant as US license deadline looms",
+   "url": "https://www.digitimes.com/news/a20261229VL213/samsung-plant-equipment-sk-hynix-2025.html",
+   "source": "DIGITIMES",
+   "lang": "en",
+   "topic": "製品・企業",
+   "companies": [
+    "005930.KS"
+   ],
+   "seen": "2026-12-30T02:45:00Z",
+   "others": []
+  },
+  {
+   "title": "Chip security goes beyond PQC as EU CRA tests Taiwan IC design firms",
+   "url": "https://www.digitimes.com/news/a20261229PD221/security-ic-design-2026-taiwan-hardware.html",
+   "source": "DIGITIMES",
+   "lang": "en",
+   "topic": "製品・企業",
+   "companies": [],
+   "seen": "2026-12-30T02:45:00Z",
+   "others": []
+  },
+  {
+   "title": "South Korea's FADU bags US$35.3 million eSSD controller deal amid AI data center boom, eyes deeper presence in US hyperscaler supply chains",
+   "url": "https://www.digitimes.com/news/a20261229PD216/data-center-ic-design-data-revenue-sandisk.html",
+   "source": "DIGITIMES",
+   "lang": "en",
+   "topic": "データセンター・電力",
+   "companies": [],
+   "seen": "2026-12-30T02:45:00Z",
+   "others": []
+  },
+  {
+   "title": "South Korea's chip exports seen rising 30% in 2027 on AI boom",
+   "url": "https://www.digitimes.com/news/a20261229PD210/exports-2027-market-investment-2026.html",
+   "source": "DIGITIMES",
+   "lang": "en",
+   "topic": "製品・企業",
+   "companies": [],
+   "seen": "2026-12-30T02:45:00Z",
+   "others": []
+  },
+  {
+   "title": "SMIC-linked fund backs a Chinese lithography start-up taking the long road to ASML's turf",
+   "url": "https://www.digitimes.com/news/a20261228VL218/shanghai-asml-smic.html",
+   "source": "DIGITIMES",
+   "lang": "en",
+   "topic": "製造・装置",
+   "companies": [
+    "ASML",
+    "0981.HK"
+   ],
+   "seen": "2026-12-30T02:45:00Z",
+   "others": []
+  },
+  {
+   "title": "2026 review: AI boom drives multiyear memory deals for Samsung, SK Hynix and Micron",
+   "url": "https://www.digitimes.com/news/a20261222VL219/samsung-micron-sk-hynix-2026-dram.html",
+   "source": "DIGITIMES",
+   "lang": "en",
+   "topic": "メモリ",
+   "companies": [
+    "MU",
+    "SKHY",
+    "005930.KS"
+   ],
+   "seen": "2026-12-30T02:45:00Z",
+   "others": []
+  },
+  {
+   "title": "2026 review: Custom AI chips could outship Nvidia GPUs in 2027, but outearning them is harder",
+   "url": "https://www.digitimes.com/news/a20261222VL218/nvidia-2027-chips-2026-revenue.html",
+   "source": "DIGITIMES",
+   "lang": "en",
+   "topic": "製品・企業",
+   "companies": [
+    "NVDA"
+   ],
+   "seen": "2026-12-30T02:45:00Z",
+   "others": []
+  },
+  {
+   "title": "東証寄り付き 日経平均は反落 AI半導体が重荷",
+   "url": "https://www.nikkei.com/article/DGXZQOFL3008T0Q6A231C2000000/",
+   "source": "日本経済新聞",
+   "lang": "ja",
+   "topic": "株価・決算",
+   "companies": [],
+   "seen": "2026-12-30T02:00:00Z",
+   "others": []
+  },
+  {
+   "title": "日経平均株価、反落で始まる AI半導体関連株に売り",
+   "url": "https://www.nikkei.com/article/DGXZQOFL3006F0Q6A231C2000000/",
+   "source": "日本経済新聞",
+   "lang": "ja",
+   "topic": "株価・決算",
+   "companies": [],
+   "seen": "2026-12-30T01:45:00Z",
+   "others": []
+  },
+  {
+   "title": "半導体工場の宿泊需要を狙うスーパーホテル 広島は地酒無料…熊本・北海道への出店戦略",
+   "url": "https://www.sankei.com/article/20261228-D46JGNQDGVIMXLLNUX5PJGWKDI/",
+   "source": "産経新聞",
+   "lang": "ja",
+   "topic": "製造・装置",
+   "companies": [],
+   "seen": "2026-12-30T00:45:00Z",
+   "others": []
+  },
+  {
    "title": "Nvidia's AI financing web and who pays for the boom",
    "url": "https://www.businesstimes.com.sg/wealth/wealth-investing/jensen-huangs-gift-world-and-who-actually-pays-it",
    "source": "The Business Times",

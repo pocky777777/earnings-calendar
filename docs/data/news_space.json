@@ -1,76 +1,9 @@
 {
  "cursor": {
-  "en": "2026-12-30T00:30:00Z",
-  "ja": "2026-12-30T00:15:00Z"
+  "en": "2026-12-30T03:00:00Z",
+  "ja": "2026-12-30T02:45:00Z"
  },
  "items": [
-  {
-   "title": "佐賀など九州にロケット産業集積 政府が地域未来戦略に選定、2040年度までに投資380億円 食・観光資源つなぐ投資も",
-   "url": "https://www.saga-s.co.jp/articles/-/1856169",
-   "source": "saga-s.co.jp",
-   "lang": "ja",
-   "topic": "ロケット・打ち上げ",
-   "companies": [],
-   "seen": "2026-12-23T00:45:00Z",
-   "others": []
-  },
-  {
-   "title": "Japan lifts five-year defense budget 1.5 times to JPY66 trillion, betting on AI, drones",
-   "url": "https://www.digitimes.com/news/a20261222PD205/security-government-2027-policy.html",
-   "source": "DIGITIMES",
-   "lang": "en",
-   "topic": "防衛費・政策",
-   "companies": [],
-   "seen": "2026-12-23T02:00:00Z",
-   "others": []
-  },
-  {
-   "title": "NASA schedules emergency spacewalks for space station due to thermal issue",
-   "url": "https://arstechnica.com/space/2026/12/nasa-schedules-emergency-spacewalks-for-space-station-due-to-thermal-issue/",
-   "source": "Ars Technica",
-   "lang": "en",
-   "topic": "衛星・月・宇宙開発",
-   "companies": [],
-   "seen": "2026-12-23T02:30:00Z",
-   "others": []
-  },
-  {
-   "title": "SpaceX is reportedly working on its own AI chip with Broadcom — but Elon Musk says it's 'not true', at least for now",
-   "url": "https://www.techradar.com/pro/spacex-is-reportedly-working-on-its-own-ai-chip-with-broadcom-but-elon-musk-says-its-not-true-at-least-for-now",
-   "source": "TechRadar",
-   "lang": "en",
-   "topic": "無人機・防衛テック",
-   "companies": [
-    "AVGO",
-    "SPCX"
-   ],
-   "seen": "2026-12-23T02:30:00Z",
-   "others": []
-  },
-  {
-   "title": "SpaceX just seized the \"holy grail\" of rocketry on the mudflats of South Texas",
-   "url": "https://arstechnica.com/space/2026/12/spacex-just-seized-the-holy-grail-of-rocketry-on-the-mudflats-of-south-texas/",
-   "source": "Ars Technica",
-   "lang": "en",
-   "topic": "製品・企業",
-   "companies": [
-    "SPCX"
-   ],
-   "seen": "2026-12-23T02:30:00Z",
-   "others": []
-  },
-  {
-   "title": "SpaceX Recovers Its Entire Starship Launch Vehicle For The First Time",
-   "url": "https://www.engadget.com/2354936/spacex-recovers-starship-launch-vehicle-first-time/",
-   "source": "Engadget",
-   "lang": "en",
-   "topic": "ロケット・打ち上げ",
-   "companies": [
-    "SPCX"
-   ],
-   "seen": "2026-12-23T02:45:00Z",
-   "others": []
-  },
   {
    "title": "SpaceX、「スターシップ」の全段回収に初成功 再び宇宙へ飛ばし「完全再使用」を実証へ",
    "url": "https://japan.cnet.com/article/35256831/",
@@ -1182,7 +1115,17 @@
    "companies": [],
    "seen": "2026-12-29T23:15:00Z",
    "others": []
+  },
+  {
+   "title": "Taiwan networking firms take edge AI, Wi-Fi 8 and satellite gear to CES 2027",
+   "url": "https://www.digitimes.com/news/a20261230PD203/ces-2027-edge-automotive-sercomm.html",
+   "source": "DIGITIMES",
+   "lang": "en",
+   "topic": "衛星・月・宇宙開発",
+   "companies": [],
+   "seen": "2026-12-30T02:45:00Z",
+   "others": []
   }
  ],
- "generated_at": "2026-12-30T00:33:01Z"
+ "generated_at": "2026-12-30T02:56:18Z"
 }

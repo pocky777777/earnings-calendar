@@ -1,31 +1,9 @@
 {
  "cursor": {
-  "en": "2026-12-30T00:30:00Z",
-  "ja": "2026-12-30T00:15:00Z"
+  "en": "2026-12-30T03:00:00Z",
+  "ja": "2026-12-30T02:45:00Z"
  },
  "items": [
-  {
-   "title": "日銀「政策金利を早く中立水準に」 10月議事要旨",
-   "url": "https://www.nikkei.com/article/DGXZQOUB22BFZ0S6A221C2000000/",
-   "source": "日本経済新聞",
-   "lang": "ja",
-   "topic": "金利・中央銀行",
-   "companies": [],
-   "seen": "2026-12-23T02:30:00Z",
-   "others": []
-  },
-  {
-   "title": "政策金利「早く」中立に 日銀委員、１０月会合要旨",
-   "url": "https://www.okinawatimes.co.jp/articles/-/1994783",
-   "source": "okinawatimes.co.jp",
-   "lang": "ja",
-   "topic": "金利・中央銀行",
-   "companies": [],
-   "seen": "2026-12-23T02:45:00Z",
-   "others": [
-    "shikoku-np.co.jp"
-   ]
-  },
   {
    "title": "相続資産、家族に何割ずつ残すか生前に指定 三菱UFJ銀行が「エムットそうぞく」開始",
    "url": "https://japan.cnet.com/article/35256812/",
@@ -1033,7 +1011,31 @@
    ],
    "seen": "2026-12-29T23:30:00Z",
    "others": []
+  },
+  {
+   "title": "百五銀行が人事異動発表",
+   "url": "https://www.isenp.co.jp/2026/12/30/158307/%E7%99%BE%E4%BA%94%E9%8A%80%E8%A1%8C%E3%81%8C%E4%BA%BA%E4%BA%8B%E7%95%B0%E5%8B%95%E7%99%BA%E8%A1%A8/",
+   "source": "isenp.co.jp",
+   "lang": "ja",
+   "topic": "製品・企業",
+   "companies": [
+    "8368"
+   ],
+   "seen": "2026-12-30T02:30:00Z",
+   "others": []
+  },
+  {
+   "title": "意識するポイント経済圏、10代はPayPay・20代以降は楽天がトップ――MMD研究所調べ",
+   "url": "https://k-tai.watch.impress.co.jp/docs/news/2167772.html",
+   "source": "Impress Watch",
+   "lang": "ja",
+   "topic": "カード・決済",
+   "companies": [
+    "PAYP"
+   ],
+   "seen": "2026-12-30T02:30:00Z",
+   "others": []
   }
  ],
- "generated_at": "2026-12-30T00:33:08Z"
+ "generated_at": "2026-12-30T02:56:37Z"
 }
