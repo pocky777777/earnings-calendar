@@ -11,7 +11,8 @@
     "1802"
    ],
    "seen": "2026-12-30T08:45:00Z",
-   "others": []
+   "others": [],
+   "imp": 2
   },
   {
    "title": "NTUC Health hit by cybersecurity incident, 4,000 profiles potentially exposed",
@@ -21,7 +22,8 @@
    "topic": "製品・企業",
    "companies": [],
    "seen": "2026-12-30T08:30:00Z",
-   "others": []
+   "others": [],
+   "imp": 1
   },
   {
    "title": "Singapore banks may lower transaction limits, suspend some online services amid rising cyber threats: ABS",
@@ -31,7 +33,9 @@
    "topic": "製品・企業",
    "companies": [],
    "seen": "2026-12-30T08:15:00Z",
-   "others": []
+   "others": [],
+   "ja": "シンガポールの銀行、サイバーの脅威の高まりで取引限度額の引き下げや一部オンラインサービスの停止も 銀行協会",
+   "imp": 2
   },
   {
    "title": "Malaysia's banks face mounting cyberthreats as businesses feel the strain",
@@ -41,7 +45,8 @@
    "topic": "製品・企業",
    "companies": [],
    "seen": "2026-12-30T08:00:00Z",
-   "others": []
+   "others": [],
+   "imp": 1
   },
   {
    "title": "Singapore banks to take additional precautions, compensate losses amid wave of cyberattacks: ABS",
@@ -51,7 +56,9 @@
    "topic": "攻撃・被害",
    "companies": [],
    "seen": "2026-12-30T08:00:00Z",
-   "others": []
+   "others": [],
+   "ja": "シンガポールの銀行、相次ぐサイバー攻撃を受けて追加の対策と損失の補償へ 銀行協会",
+   "imp": 2
   },
   {
    "title": "India asks banks to simulate cyberattacks as AI-powered threats mount, sources say",
@@ -61,7 +68,9 @@
    "topic": "AI・量子",
    "companies": [],
    "seen": "2026-12-30T08:00:00Z",
-   "others": []
+   "others": [],
+   "ja": "インド、銀行にサイバー攻撃の模擬訓練を要請 AIを使った脅威の高まりで 関係者",
+   "imp": 2
   },
   {
    "title": "Techman Robot steps up cybersecurity as chip, defense customers seek certifications",
@@ -71,7 +80,8 @@
    "topic": "製品・企業",
    "companies": [],
    "seen": "2026-12-30T06:45:00Z",
-   "others": []
+   "others": [],
+   "imp": 1
   },
   {
    "title": "Korea's immigration data breach: How to protect yourself",
@@ -81,7 +91,8 @@
    "topic": "攻撃・被害",
    "companies": [],
    "seen": "2026-12-30T06:30:00Z",
-   "others": []
+   "others": [],
+   "imp": 1
   },
   {
    "title": "みらい安野党首 サイバー攻撃に便乗する詐欺に警鐘…無言電話に「はい、もしもし」で声が盗まれる？（スポニチ）",
@@ -91,7 +102,8 @@
    "topic": "攻撃・被害",
    "companies": [],
    "seen": "2026-12-30T05:15:00Z",
-   "others": []
+   "others": [],
+   "imp": 1
   },
   {
    "title": "止まらぬ個人情報漏えい/今年だけで延べ１０億件 利活用優先から転換を/共産党政策委調査",
@@ -101,7 +113,8 @@
    "topic": "攻撃・被害",
    "companies": [],
    "seen": "2026-12-30T04:00:00Z",
-   "others": []
+   "others": [],
+   "imp": 1
   },
   {
    "title": "What hackers can do with stolen data and how to protect yourself",
@@ -111,7 +124,8 @@
    "topic": "攻撃・被害",
    "companies": [],
    "seen": "2026-12-30T03:45:00Z",
-   "others": []
+   "others": [],
+   "imp": 1
   },
   {
    "title": "Cisco Systems Stock, Palo Alto Networks Among IBD's Large-Cap Leaders",
@@ -124,7 +138,8 @@
     "CSCO"
    ],
    "seen": "2026-12-30T03:30:00Z",
-   "others": []
+   "others": [],
+   "imp": 1
   },
   {
    "title": "TrendAI puts preemptive defense at center of 2027 plan as AI speeds up cyberattacks",
@@ -134,7 +149,8 @@
    "topic": "AI・量子",
    "companies": [],
    "seen": "2026-12-30T02:45:00Z",
-   "others": []
+   "others": [],
+   "imp": 1
   },
   {
    "title": "Zyxel affiliate Zyell ships data diodes with post-quantum cryptography",
@@ -144,7 +160,9 @@
    "topic": "AI・量子",
    "companies": [],
    "seen": "2026-12-30T02:45:00Z",
-   "others": []
+   "others": [],
+   "ja": "Zyxel系のZyell、耐量子暗号を備えたデータダイオードを出荷",
+   "imp": 1
   },
   {
    "title": "DeepSeek's latest open-weight AI tops hacking benchmark with a 23-cent break-in — but 13 frontier models refused to attack",
@@ -154,7 +172,9 @@
    "topic": "AI・量子",
    "companies": [],
    "seen": "2026-12-30T02:15:00Z",
-   "others": []
+   "others": [],
+   "ja": "ディープシークの最新の公開AI、ハッキングの性能試験で首位 23セントで侵入に成功 最先端の13モデルは攻撃を拒否",
+   "imp": 2
   },
   {
    "title": "Starlinkのアンテナ端末、触れずに乗っ取れる脆弱性 報告当日に修正",
@@ -166,7 +186,8 @@
     "SPCX"
    ],
    "seen": "2026-12-30T00:00:00Z",
-   "others": []
+   "others": [],
+   "imp": 2
   },
   {
    "title": "Fortinet blocks 5.3 million cyberthreats against Singapore's financial sector",
@@ -178,7 +199,8 @@
     "FTNT"
    ],
    "seen": "2026-12-29T23:30:00Z",
-   "others": []
+   "others": [],
+   "imp": 1
   },
   {
    "title": "Google Gemini AI code stolen in data breach",
@@ -190,7 +212,9 @@
     "GOOGL"
    ],
    "seen": "2026-12-29T23:00:00Z",
-   "others": []
+   "others": [],
+   "ja": "グーグルのAI「Gemini」のコード、不正アクセスで盗まれる",
+   "imp": 3
   },
   {
    "title": "Nature's research papers are back online after a cyberattack and days-long outage.",
@@ -200,7 +224,8 @@
    "topic": "攻撃・被害",
    "companies": [],
    "seen": "2026-12-29T22:30:00Z",
-   "others": []
+   "others": [],
+   "imp": 1
   },
   {
    "title": "YOU, Stock Of The Day, Is A Sleeper Cybersecurity Play Offering Early Entry",
@@ -210,7 +235,8 @@
    "topic": "株価・決算",
    "companies": [],
    "seen": "2026-12-29T22:30:00Z",
-   "others": []
+   "others": [],
+   "imp": 1
   },
   {
    "title": "Rubrik Stock: Tops Buy Zone Over 10 Consecutive Days Of Gains",
@@ -222,7 +248,8 @@
     "RBRK"
    ],
    "seen": "2026-12-29T22:30:00Z",
-   "others": []
+   "others": [],
+   "imp": 1
   },
   {
    "title": "Googleに不正アクセス、AI「Gemini 4」2モデルのコードが流出",
@@ -234,7 +261,8 @@
     "GOOGL"
    ],
    "seen": "2026-12-29T22:30:00Z",
-   "others": []
+   "others": [],
+   "imp": 3
   },
   {
    "title": "Anthropic turns off cybersecurity test after AI scanned users' desktops",
@@ -246,7 +274,9 @@
     "ANT"
    ],
    "seen": "2026-12-29T22:15:00Z",
-   "others": []
+   "others": [],
+   "ja": "アンソロピック、AIが利用者のデスクトップを調べたことを受けてサイバー対策のテストを停止",
+   "imp": 2
   },
   {
    "title": "Cyber attacks are a question of 'when, not if', expert warns",
@@ -256,7 +286,8 @@
    "topic": "攻撃・被害",
    "companies": [],
    "seen": "2026-12-29T22:15:00Z",
-   "others": []
+   "others": [],
+   "imp": 1
   },
   {
    "title": "Microsoft Support Technician Allegedly Used Unofficial Hacking Group's PowerShell Script To Crack Customer's Genuine Windows 11 Pro Copy",
@@ -356,31 +387,18 @@
   }
  ],
  "digest": {
-  "updated_at": "2026-12-29T21:54:19Z",
+  "updated_at": "2026-12-30T08:54:00Z",
   "points": [
    {
-    "title": "グーグル、未公開のAI「Gemini 4」2モデルのコードを盗まれたと発表",
-    "body": "グーグルは米国時間29日、公開前のAI「Gemini 4」の2つのモデルのソフトのコードが盗まれたと発表しました。侵入は24〜25日で、従業員の認証情報に関わる弱点が使われたとしています。利用者や顧客のデータ、学習データへの不正な接続の形跡はないと説明しています。親会社アルファベットの株は一時2%近く下げました。",
+    "title": "大林組、委託先への不正アクセスで発注者の氏名などが漏えい",
+    "body": "大林組は28日、システム開発の委託先マルティスープが管理する開発サーバーが不正アクセスを受け、工事の発注者の氏名や施工場所の住所、職員と退職者の氏名などが漏れたと発表しました。2013年ごろと2021年ごろに委託先へ渡した情報です。件数は示しておらず、漏れた内容と対象の人を確認しています。",
     "companies": [
-     "GOOGL"
+     "1802"
     ],
     "links": [
      {
-      "source": "Investing.com（ロイター）",
-      "url": "https://www.investing.com/news/stock-market-news/google-says-attacker-stole-code-of-two-gemini-ai-models-in-testing-environment-breach-5106129"
-     }
-    ]
-   },
-   {
-    "title": "トレジャー・ファクトリー、通販2サイトの決済画面が改ざん",
-    "body": "リユース店のトレジャー・ファクトリーは、不正アクセスで自社の2つの通販サイトの決済画面が一部書きかえられたと発表しました。クレジットカード番号などの顧客の情報、約1,900件が漏れたおそれがあります。",
-    "companies": [
-     "3093"
-    ],
-    "links": [
-     {
-      "source": "NHK",
-      "url": "https://news.web.nhk/newsweb/na/nd-20261229de99311"
+      "source": "大林組の発表",
+      "url": "https://www.obayashi.co.jp/news/detail/news20261228_3.html"
      }
     ]
    }

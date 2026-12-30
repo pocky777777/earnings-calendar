@@ -9,7 +9,8 @@
    "topic": "データセンターと電力",
    "companies": [],
    "seen": "2026-12-30T06:45:00Z",
-   "others": []
+   "others": [],
+   "imp": 1
   },
   {
    "title": "SK On puts EV battery expansion on hold as energy storage reshapes investment priorities",
@@ -19,7 +20,9 @@
    "topic": "再エネ・蓄電池",
    "companies": [],
    "seen": "2026-12-30T06:45:00Z",
-   "others": []
+   "others": [],
+   "ja": "SKオン、EV電池の増産を保留 蓄電システムの拡大で投資の優先順位が変化",
+   "imp": 2
   },
   {
    "title": "金正恩氏、ＡＩ産業に意欲 電力不足が課題",
@@ -29,7 +32,8 @@
    "topic": "データセンターと電力",
    "companies": [],
    "seen": "2026-12-30T05:15:00Z",
-   "others": []
+   "others": [],
+   "imp": 1
   },
   {
    "title": "＜一年を振り返って２０２６＞尾鷲市、大型製材工場の誘致計画白紙 火力発電所跡地活用が混迷",
@@ -39,7 +43,8 @@
    "topic": "製品・企業",
    "companies": [],
    "seen": "2026-12-30T02:30:00Z",
-   "others": []
+   "others": [],
+   "imp": 1
   },
   {
    "title": "原発事故で上部が吹き飛んだ1号機、がれき撤去の現状を記者が見た 福島第1 カバーの覆いの中での難作業",
@@ -49,7 +54,8 @@
    "topic": "原子力・核融合",
    "companies": [],
    "seen": "2026-12-30T00:15:00Z",
-   "others": []
+   "others": [],
+   "imp": 1
   },
   {
    "title": "キューバ攻撃に安保理で批判相次ぐ 米、原発などが「危険に」と主張",
@@ -59,7 +65,8 @@
    "topic": "原子力・核融合",
    "companies": [],
    "seen": "2026-12-30T00:00:00Z",
-   "others": []
+   "others": [],
+   "imp": 2
   },
   {
    "title": "Oil prices dip despite Gulf tanker attacks",
@@ -69,7 +76,9 @@
    "topic": "石油・ガス",
    "companies": [],
    "seen": "2026-12-29T23:00:00Z",
-   "others": []
+   "others": [],
+   "ja": "原油が小幅安 湾岸でのタンカー攻撃にもかかわらず",
+   "imp": 3
   },
   {
    "title": "韓国国会、ホルムズ海峡付近への海軍活動拡大を承認 イラン反発",
@@ -79,7 +88,8 @@
    "topic": "石油・ガス",
    "companies": [],
    "seen": "2026-12-29T22:30:00Z",
-   "others": []
+   "others": [],
+   "imp": 2
   },
   {
    "title": "【独自】原発３０キロ、全半壊１万４千件 能登地震、屋内退避に課題",
@@ -110,5 +120,25 @@
    "ja": "原子力の新興企業が小型モジュール炉を大型化する理由",
    "imp": 2
   }
- ]
+ ],
+ "digest": {
+  "updated_at": "2026-12-30T08:54:00Z",
+  "points": [
+   {
+    "title": "原油は小幅安。湾岸でタンカーへの攻撃が続く",
+    "body": "米国時間29日の北海ブレント原油は0.87%安の1バレル89.37ドル、米国のWTI原油は1.20%安の78.93ドルで終わりました。28日にホルムズ海峡でタンカーが攻撃を受け、29日にはイラク沖でもタンカーの近くで爆発がありました。一時は1%を超えて上げましたが、年末で取引が少ないなか下げに転じました。",
+    "companies": [
+     "1605",
+     "5020",
+     "5019"
+    ],
+    "links": [
+     {
+      "source": "SRN News（ロイター）",
+      "url": "https://srnnews.com/oil-edges-up-as-hormuz-attacks-stoke-supply-concern/"
+     }
+    ]
+   }
+  ]
+ }
 }

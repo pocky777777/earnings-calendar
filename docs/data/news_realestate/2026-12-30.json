@@ -11,7 +11,8 @@
     "1802"
    ],
    "seen": "2026-12-30T08:45:00Z",
-   "others": []
+   "others": [],
+   "imp": 2
   },
   {
    "title": "China Vanke mulls plan to restructure US$1.9 billion of onshore bonds",
@@ -21,7 +22,27 @@
    "topic": "製品・企業",
    "companies": [],
    "seen": "2026-12-30T08:00:00Z",
-   "others": []
+   "others": [],
+   "ja": "中国の万科、19億ドル相当の国内債券の再編案を検討",
+   "imp": 2
   }
- ]
+ ],
+ "digest": {
+  "updated_at": "2026-12-30T08:54:00Z",
+  "points": [
+   {
+    "title": "大林組、委託先への不正アクセスで発注者の氏名などが漏えい",
+    "body": "大林組は28日、システム開発の委託先マルティスープが管理する開発サーバーが不正アクセスを受け、工事の発注者の氏名や施工場所の住所、職員と退職者の氏名などが漏れたと発表しました。2013年ごろと2021年ごろに委託先へ渡した情報です。件数は示しておらず、漏れた内容と対象の人を確認しています。",
+    "companies": [
+     "1802"
+    ],
+    "links": [
+     {
+      "source": "大林組の発表",
+      "url": "https://www.obayashi.co.jp/news/detail/news20261228_3.html"
+     }
+    ]
+   }
+  ]
+ }
 }

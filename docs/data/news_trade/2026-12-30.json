@@ -12,7 +12,9 @@
     "3045.TW"
    ],
    "seen": "2026-12-30T08:00:00Z",
-   "others": []
+   "others": [],
+   "ja": "台湾モバイル（台湾大哥大）、伊藤忠と国境をまたぐICTサービスで提携",
+   "imp": 2
   },
   {
    "title": "Flotilla of new ships to tip freight rates in shippers' favour, analysts say",
@@ -22,7 +24,9 @@
    "topic": "運賃・海運",
    "companies": [],
    "seen": "2026-12-30T03:45:00Z",
-   "others": []
+   "others": [],
+   "ja": "新造船の大量の投入で、運賃は荷主に有利な方向へ アナリストの見方",
+   "imp": 2
   },
   {
    "title": "South Korean parliament approves expanded naval mission near Hormuz, draws Iranian ire",
@@ -32,7 +36,9 @@
    "topic": "海の通り道・中東",
    "companies": [],
    "seen": "2026-12-30T02:15:00Z",
-   "others": []
+   "others": [],
+   "ja": "韓国国会、ホルムズ海峡付近での海軍の任務拡大を承認 イランが反発",
+   "imp": 2
   },
   {
    "title": "Oil prices dip despite Gulf tanker attacks",
@@ -42,7 +48,9 @@
    "topic": "運賃・海運",
    "companies": [],
    "seen": "2026-12-29T23:00:00Z",
-   "others": []
+   "others": [],
+   "ja": "原油が小幅安 湾岸でのタンカー攻撃にもかかわらず",
+   "imp": 3
   },
   {
    "title": "韓国国会、ホルムズ海峡付近への海軍活動拡大を承認 イラン反発",
@@ -52,7 +60,28 @@
    "topic": "海の通り道・中東",
    "companies": [],
    "seen": "2026-12-29T22:30:00Z",
-   "others": []
+   "others": [],
+   "imp": 2
   }
- ]
+ ],
+ "digest": {
+  "updated_at": "2026-12-30T08:54:00Z",
+  "points": [
+   {
+    "title": "ホルムズ海峡などでタンカーへの攻撃。船の安全に引き続き注意",
+    "body": "英国の海事機関によると、28日にホルムズ海峡のオマーン沖でタンカーが攻撃を受け、29日にはイラク沖でもタンカーの近くで飛んできた物が爆発しました。米軍は、機雷を置こうとした疑いのあるイランの水上無人機を壊したと発表しています。中東と行き来する船を持つ海運会社の運航に関わる動きです。",
+    "companies": [
+     "9101",
+     "9104",
+     "9107"
+    ],
+    "links": [
+     {
+      "source": "SRN News（ロイター）",
+      "url": "https://srnnews.com/oil-edges-up-as-hormuz-attacks-stoke-supply-concern/"
+     }
+    ]
+   }
+  ]
+ }
 }

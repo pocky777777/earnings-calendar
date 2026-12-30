@@ -9,7 +9,8 @@
    "topic": "AIとソフト",
    "companies": [],
    "seen": "2026-12-30T08:30:00Z",
-   "others": []
+   "others": [],
+   "imp": 1
   },
   {
    "title": "South Korea blocks Naver's takeover of top crypto exchange",
@@ -19,7 +20,9 @@
    "topic": "買収・再編",
    "companies": [],
    "seen": "2026-12-30T08:00:00Z",
-   "others": []
+   "others": [],
+   "ja": "韓国、ネイバーによる暗号資産取引所の最大手の買収を認めず",
+   "imp": 2
   },
   {
    "title": "Naver-Dunamu merger blocked over stablecoin monopoly fears",
@@ -29,7 +32,9 @@
    "topic": "買収・再編",
    "companies": [],
    "seen": "2026-12-30T07:15:00Z",
-   "others": []
+   "others": [],
+   "ja": "ネイバーとドゥナムの統合、ステーブルコインの独占への懸念で認められず",
+   "imp": 2
   },
   {
    "title": "Oracle lines up to $15.7 billion to buy OpenAI chips, report says",
@@ -41,7 +46,9 @@
     "ORCL"
    ],
    "seen": "2026-12-30T07:00:00Z",
-   "others": []
+   "others": [],
+   "ja": "オラクル、OpenAIの半導体の購入に最大157億ドルを確保との報道",
+   "imp": 3
   },
   {
    "title": "Broadcom reportedly agrees to lend Oracle up to US$15.7 billion for OpenAI chips",
@@ -54,7 +61,9 @@
     "ORCL"
    ],
    "seen": "2026-12-30T06:45:00Z",
-   "others": []
+   "others": [],
+   "ja": "ブロードコム、OpenAIの半導体のためオラクルに最大157億ドルを貸すことで合意との報道",
+   "imp": 3
   },
   {
    "title": "Apple clears Samsung Display's M17 OLED materials for 20th-anniversary iPhone",
@@ -67,7 +76,9 @@
     "005930.KS"
    ],
    "seen": "2026-12-30T06:45:00Z",
-   "others": []
+   "others": [],
+   "ja": "アップル、20周年のiPhone向けにサムスンディスプレイの有機EL材料「M17」を承認",
+   "imp": 2
   },
   {
    "title": "China pulls the subsidy safety net from shrinking smartphone market",
@@ -77,7 +88,9 @@
    "topic": "スマホ・パソコン",
    "companies": [],
    "seen": "2026-12-30T06:45:00Z",
-   "others": []
+   "others": [],
+   "ja": "中国、縮むスマホ市場への補助金の支えを打ち切り",
+   "imp": 2
   },
   {
    "title": "Korea opens door to AI agents, blockchain in finance as mega crypto deal blocked",
@@ -87,7 +100,9 @@
    "topic": "AIとソフト",
    "companies": [],
    "seen": "2026-12-30T06:00:00Z",
-   "others": []
+   "others": [],
+   "ja": "韓国、金融でのAIエージェントとブロックチェーンの活用に道 暗号資産の大型統合は認めず",
+   "imp": 2
   },
   {
    "title": "Naver, Kakao slip as AI redraws Korea's tech hierarchy",
@@ -97,7 +112,8 @@
    "topic": "AIとソフト",
    "companies": [],
    "seen": "2026-12-30T06:00:00Z",
-   "others": []
+   "others": [],
+   "imp": 1
   },
   {
    "title": "Antitrust agency blocks Naver Financial-Dunamu merger",
@@ -107,7 +123,9 @@
    "topic": "買収・再編",
    "companies": [],
    "seen": "2026-12-30T05:45:00Z",
-   "others": []
+   "others": [],
+   "ja": "韓国の独禁当局、ネイバーフィナンシャルとドゥナムの統合を阻止",
+   "imp": 2
   },
   {
    "title": "Watchdog rejects Naver Financial-Dunamu merger over competition concerns",
@@ -117,7 +135,9 @@
    "topic": "買収・再編",
    "companies": [],
    "seen": "2026-12-30T04:45:00Z",
-   "others": []
+   "others": [],
+   "ja": "韓国の公正取引委員会、ネイバーフィナンシャルとドゥナムの統合を認めず 競争への懸念",
+   "imp": 2
   },
   {
    "title": "Google says cutting-edge AI code stolen in Christmas hack",
@@ -129,7 +149,9 @@
     "GOOGL"
    ],
    "seen": "2026-12-30T02:30:00Z",
-   "others": []
+   "others": [],
+   "ja": "グーグル、最先端のAIのコードがクリスマスのハッキングで盗まれたと発表",
+   "imp": 3
   },
   {
    "title": "A 36-year-old Apple Mac survived two years of rain, snow, and blistering heat outdoors, and it's heading back to the roof for an even bigger test",
@@ -141,7 +163,8 @@
     "AAPL"
    ],
    "seen": "2026-12-30T02:15:00Z",
-   "others": []
+   "others": [],
+   "imp": 1
   },
   {
    "title": "Google cries thief as attacker steals code from two AI models",
@@ -153,7 +176,8 @@
     "GOOGL"
    ],
    "seen": "2026-12-30T00:45:00Z",
-   "others": []
+   "others": [],
+   "imp": 1
   },
   {
    "title": "\"日本一の天然アップルぱい\"葵りんご \"パツパツ\"ショット披露に「胸の高まりの方はおさまらないよ～」 - スポニチ Sponichi Annex 芸能",
@@ -165,7 +189,8 @@
     "AAPL"
    ],
    "seen": "2026-12-30T00:45:00Z",
-   "others": []
+   "others": [],
+   "imp": 1
   },
   {
    "title": "生成ＡＩジェミニのコード盗難 グーグルのシステムに攻撃",
@@ -177,7 +202,8 @@
     "GOOGL"
    ],
    "seen": "2026-12-30T00:00:00Z",
-   "others": []
+   "others": [],
+   "imp": 3
   },
   {
    "title": "What Apple's iCloud Link Checks Could Mean For Your Security",
@@ -189,7 +215,8 @@
     "AAPL"
    ],
    "seen": "2026-12-29T23:45:00Z",
-   "others": []
+   "others": [],
+   "imp": 1
   },
   {
    "title": "Google Gemini AI code stolen in data breach",
@@ -201,7 +228,9 @@
     "GOOGL"
    ],
    "seen": "2026-12-29T23:00:00Z",
-   "others": []
+   "others": [],
+   "ja": "グーグルのAI「Gemini」のコード、不正アクセスで盗まれる",
+   "imp": 3
   },
   {
    "title": "Ivanti forced to take down ITSM cloud environments after Microsoft flags attackers using ARTEX hacks",
@@ -377,18 +406,18 @@
   }
  ],
  "digest": {
-  "updated_at": "2026-12-29T21:54:19Z",
+  "updated_at": "2026-12-30T08:54:00Z",
   "points": [
    {
-    "title": "グーグル、未公開のAI「Gemini 4」2モデルのコードを盗まれたと発表",
-    "body": "グーグルは米国時間29日、公開前のAI「Gemini 4」の2つのモデルのソフトのコードが盗まれたと発表しました。侵入は24〜25日で、従業員の認証情報に関わる弱点が使われたとしています。利用者や顧客のデータ、学習データへの不正な接続の形跡はないと説明しています。親会社アルファベットの株は一時2%近く下げました。",
+    "title": "韓国の公取委、ネイバー系と暗号資産大手ドゥナムの統合を認めず",
+    "body": "韓国の公正取引委員会は30日、ネイバーフィナンシャルが、取引所アップビットを運営するドゥナムを完全子会社にする計画を認めないと決めました。株式の交換による約20兆ウォンの統合でした。ウォン建てのステーブルコインの市場を独占するおそれがあるとしています。両社は決定の内容を検討するとしています。",
     "companies": [
-     "GOOGL"
+     "035420.KS"
     ],
     "links": [
      {
-      "source": "Investing.com（ロイター）",
-      "url": "https://www.investing.com/news/stock-market-news/google-says-attacker-stole-code-of-two-gemini-ai-models-in-testing-environment-breach-5106129"
+      "source": "The Korea Herald",
+      "url": "https://www.koreaherald.com/article/10984366"
      }
     ]
    }

@@ -9,7 +9,9 @@
    "topic": "輸出規制・政策",
    "companies": [],
    "seen": "2026-12-30T06:45:00Z",
-   "others": []
+   "others": [],
+   "ja": "中国、重要鉱物で米国に圧力をかける可能性 規制対象のレアアースの日本向け輸出は45%減",
+   "imp": 3
   },
   {
    "title": "Zyxel affiliate Zyell ships data diodes with post-quantum cryptography",
@@ -19,7 +21,9 @@
    "topic": "耐量子暗号",
    "companies": [],
    "seen": "2026-12-30T02:45:00Z",
-   "others": []
+   "others": [],
+   "ja": "Zyxel系のZyell、耐量子暗号を備えたデータダイオードを出荷",
+   "imp": 1
   },
   {
    "title": "AI Data Center Firm Axiom Will Join S&P 500; Quantum Stock IonQ Finally Gets Into Another Index",
@@ -35,5 +39,24 @@
    "ja": "AIデータセンターのAxiom、S&P500に採用へ 量子のIonQも別の指数に採用",
    "imp": 2
   }
- ]
+ ],
+ "digest": {
+  "updated_at": "2026-12-30T08:54:00Z",
+  "points": [
+   {
+    "title": "中国から日本へのレアアース輸出、1〜11月は前の年より45%減",
+    "body": "中国から日本へのレアアース7品目の輸出が、1〜11月に前の年の同じ時期より45%減ったと、日本経済新聞の分析をもとに伝えられました。中国は1月6日から、軍事にも使える品目の日本向けの輸出を規制しています。イットリウムは98%減りました。磁石や電子部品を作る会社の調達に関わります。",
+    "companies": [
+     "4063",
+     "6762"
+    ],
+    "links": [
+     {
+      "source": "Shanghai Metals Market",
+      "url": "https://news.metal.com/newscontent/7GKYZ36SK6F2TGMJ352GL622PFCHDUXN62E73KI-china-rare-earth-exports-to-japan-fall-45-yoy-supply-unstable"
+     }
+    ]
+   }
+  ]
+ }
 }

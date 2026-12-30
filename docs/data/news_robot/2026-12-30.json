@@ -9,7 +9,9 @@
    "topic": "製品・企業",
    "companies": [],
    "seen": "2026-12-30T06:45:00Z",
-   "others": []
+   "others": [],
+   "ja": "ASUS、内部調査を受けてフィジカルAIとマザーボードの責任者を降格",
+   "imp": 2
   },
   {
    "title": "Kawasaki Heavy president calls humanoid race for mass production",
@@ -21,7 +23,9 @@
     "7012"
    ],
    "seen": "2026-12-30T02:45:00Z",
-   "others": []
+   "others": [],
+   "ja": "川崎重工の社長、人型ロボットを量産の現場に入れる競争に言及",
+   "imp": 2
   },
   {
    "title": "China's export controls put humanoid robots' brains on a leash",
@@ -31,7 +35,9 @@
    "topic": "人型ロボット",
    "companies": [],
    "seen": "2026-12-30T02:45:00Z",
-   "others": []
+   "others": [],
+   "ja": "中国の輸出規制、人型ロボットの「頭脳」に制約",
+   "imp": 2
   },
   {
    "title": "BYD plans up to HK$780 million investment in Horizon Robotics",
@@ -44,7 +50,9 @@
     "9660.HK"
    ],
    "seen": "2026-12-30T02:45:00Z",
-   "others": []
+   "others": [],
+   "ja": "BYD、ホライズン・ロボティクスに最大7億8,000万香港ドルの出資を計画",
+   "imp": 2
   },
   {
    "title": "フィジカルAI、企業はどう備える AI白書が1月12日に会員セミナー [PR]",
@@ -54,7 +62,8 @@
    "topic": "製品・企業",
    "companies": [],
    "seen": "2026-12-29T23:00:00Z",
-   "others": []
+   "others": [],
+   "imp": 1
   },
   {
    "title": "XPeng CEO says humanoid robots could become more profitable than its cars",
@@ -70,5 +79,37 @@
    "ja": "シャオペンのCEO、人型ロボットは車より利益が出る可能性と発言",
    "imp": 2
   }
- ]
+ ],
+ "digest": {
+  "updated_at": "2026-12-30T08:54:00Z",
+  "points": [
+   {
+    "title": "川崎重工の社長、量産の現場に人型ロボットを入れる競争に疑問",
+    "body": "川崎重工業の橋本康彦社長は、量産の工程で人型ロボットを追い求めるのは、商売として理にかなわないとの考えを示しました。英紙フィナンシャル・タイムズが27日に伝えました。大規模な生産ラインでは、専用の設備を上回るのは難しいとみています。船体を登って溶接や塗装をする四足のロボットなど、人型以外を優先します。",
+    "companies": [
+     "7012"
+    ],
+    "links": [
+     {
+      "source": "BigGo ファイナンス",
+      "url": "https://finance.biggo.jp/news/91bf7c25-777c-4d4e-ba93-2b1d214fa124"
+     }
+    ]
+   },
+   {
+    "title": "BYD、ホライズン・ロボティクスに最大7億8,000万香港ドルを出資へ",
+    "body": "BYDは、自動運転向け半導体のホライズン・ロボティクスの新しい株を約3億9,000万香港ドルで引き受けます。後から株を買える権利もすべて使うと、合計は約7億8,000万香港ドルです。運転支援や車載半導体、ロボット向けのAIで5年間協力する枠組みにも25日に署名しました。株の発行には、ホライズンの株主総会の承認が必要です。",
+    "companies": [
+     "1211.HK",
+     "9660.HK"
+    ],
+    "links": [
+     {
+      "source": "CnEVPost",
+      "url": "https://cnevpost.com/2026/12/27/byd-increase-stake-horizon-robotics-deepening-smart-driving-ties/"
+     }
+    ]
+   }
+  ]
+ }
 }
