@@ -1,44 +1,9 @@
 {
  "cursor": {
-  "en": "2026-12-30T16:00:00Z",
-  "ja": "2026-12-30T15:45:00Z"
+  "en": "2026-12-30T18:00:00Z",
+  "ja": "2026-12-30T17:45:00Z"
  },
  "items": [
-  {
-   "title": "SpaceX ticks full recovery off its Starship list",
-   "url": "https://www.theregister.com/offbeat/2026/12/23/spacex-ticks-full-recovery-off-its-starship-list/5318272",
-   "source": "The Register",
-   "lang": "en",
-   "topic": "ロケット・打ち上げ",
-   "companies": [
-    "SPCX"
-   ],
-   "seen": "2026-12-23T16:30:00Z",
-   "others": []
-  },
-  {
-   "title": "Starship's triumph in Texas this week is a victory for NASA, too",
-   "url": "https://arstechnica.com/space/2026/12/starships-triumph-in-texas-this-week-is-a-victory-for-nasa-too/",
-   "source": "Ars Technica",
-   "lang": "en",
-   "topic": "ロケット・打ち上げ",
-   "companies": [],
-   "seen": "2026-12-23T16:45:00Z",
-   "others": []
-  },
-  {
-   "title": "SpaceX Stock: Elon Musk Will Fuel Most Of Nvidia's Growth In 2027",
-   "url": "https://www.investors.com:443/news/technology/spacex-stock-elon-musk-fuel-most-of-nvidia-growth-in-2027/",
-   "source": "Investor's Business Daily",
-   "lang": "en",
-   "topic": "株価・決算",
-   "companies": [
-    "NVDA",
-    "SPCX"
-   ],
-   "seen": "2026-12-23T17:30:00Z",
-   "others": []
-  },
   {
    "title": "SpaceX nails first double catch of Starship",
    "url": "https://www.taipeitimes.com/News/world/archives/2026/12/24/2003870037",
@@ -1071,7 +1036,17 @@
    "companies": [],
    "seen": "2026-12-30T15:15:00Z",
    "others": []
+  },
+  {
+   "title": "T‑Mobile opened its satellite service to customers affected by winter storm outages.",
+   "url": "https://www.theverge.com/tech/1063502/t-mobile-starlink-t-satellite-service-eastern-us-winter-storms",
+   "source": "The Verge",
+   "lang": "en",
+   "topic": "衛星・月・宇宙開発",
+   "companies": [],
+   "seen": "2026-12-30T17:00:00Z",
+   "others": []
   }
  ],
- "generated_at": "2026-12-30T16:01:28Z"
+ "generated_at": "2026-12-30T18:03:25Z"
 }

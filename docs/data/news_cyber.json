@@ -1,29 +1,9 @@
 {
  "cursor": {
-  "en": "2026-12-30T16:00:00Z",
-  "ja": "2026-12-30T15:45:00Z"
+  "en": "2026-12-30T18:00:00Z",
+  "ja": "2026-12-30T17:45:00Z"
  },
  "items": [
-  {
-   "title": "Guitar Center Black Friday data breach sees more than 4.3 million customers have info stolen",
-   "url": "https://www.techradar.com/pro/security/guitar-center-black-friday-data-breach-sees-more-than-4-3-million-customers-have-info-stolen",
-   "source": "TechRadar",
-   "lang": "en",
-   "topic": "攻撃・被害",
-   "companies": [],
-   "seen": "2026-12-23T17:00:00Z",
-   "others": []
-  },
-  {
-   "title": "ケンタッキー、アプリ会員の個人情報流出か 最大約1745万人分を調査",
-   "url": "https://japan.cnet.com/article/35256900/",
-   "source": "CNET Japan",
-   "lang": "ja",
-   "topic": "攻撃・被害",
-   "companies": [],
-   "seen": "2026-12-23T17:15:00Z",
-   "others": []
-  },
   {
    "title": "Finishing work for Christmas? Just make sure you don't fall for one of these last-minute phishing scams",
    "url": "https://www.techradar.com/pro/security/finishing-work-for-christmas-just-make-sure-you-dont-fall-for-one-of-these-last-minute-phishing-scams",
@@ -2258,7 +2238,37 @@
    "companies": [],
    "seen": "2026-12-30T15:30:00Z",
    "others": []
+  },
+  {
+   "title": "Two SPF e-services hit by cybersecurity incident; personal information of more than 200 people accessed",
+   "url": "https://www.channelnewsasia.com/singapore/spf-e-services-cybersecurity-incident-personal-information-6743491",
+   "source": "CNA",
+   "lang": "en",
+   "topic": "製品・企業",
+   "companies": [],
+   "seen": "2026-12-30T17:00:00Z",
+   "others": []
+  },
+  {
+   "title": "Thousands of iPhones infected with devious new malware able to hide server addresses in logo images",
+   "url": "https://www.techradar.com/pro/security/thousands-of-iphones-infected-with-devious-new-malware-able-to-hide-server-addresses-in-logo-images",
+   "source": "TechRadar",
+   "lang": "en",
+   "topic": "攻撃・被害",
+   "companies": [],
+   "seen": "2026-12-30T17:00:00Z",
+   "others": []
+  },
+  {
+   "title": "Security Stocks Up After Cyberattacks On Banks",
+   "url": "https://www.investors.com/news/technology/security-stocks-bank-cyberattacks/",
+   "source": "Investor's Business Daily",
+   "lang": "en",
+   "topic": "株価・決算",
+   "companies": [],
+   "seen": "2026-12-30T17:45:00Z",
+   "others": []
   }
  ],
- "generated_at": "2026-12-30T16:01:30Z"
+ "generated_at": "2026-12-30T18:03:31Z"
 }

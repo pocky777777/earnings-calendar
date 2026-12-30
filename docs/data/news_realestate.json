@@ -1,19 +1,9 @@
 {
  "cursor": {
-  "en": "2026-12-30T16:00:00Z",
-  "ja": "2026-12-30T15:45:00Z"
+  "en": "2026-12-30T18:00:00Z",
+  "ja": "2026-12-30T17:45:00Z"
  },
  "items": [
-  {
-   "title": "U.S. new home sales drop to more than four-year low in November",
-   "url": "https://www.cnbc.com/2026/12/23/us-new-home-sales-drop-to-more-than-four-year-low-in-november.html",
-   "source": "CNBC",
-   "lang": "en",
-   "topic": "地価・住宅市場",
-   "companies": [],
-   "seen": "2026-12-23T17:00:00Z",
-   "others": []
-  },
   {
    "title": "米新築住宅販売、11月は11.1％減の56.2万戸 4年超ぶり低水準",
    "url": "https://www.newsweekjapan.jp/articles/-/344319",
@@ -346,7 +336,17 @@
    ],
    "seen": "2026-12-30T09:45:00Z",
    "others": []
+  },
+  {
+   "title": "2027 commercial real estate outlook for investors",
+   "url": "https://www.cnbc.com/2026/12/30/2027-commercial-real-estate-outlook-for-investors.html",
+   "source": "CNBC",
+   "lang": "en",
+   "topic": "株価・決算",
+   "companies": [],
+   "seen": "2026-12-30T16:15:00Z",
+   "others": []
   }
  ],
- "generated_at": "2026-12-30T16:01:41Z"
+ "generated_at": "2026-12-30T18:03:56Z"
 }
