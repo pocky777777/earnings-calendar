@@ -67,7 +67,7 @@ def show(blob: bytes) -> None:
             if re.search(r"(^|/)jpcrp[^/]*\.csv$", name):
                 for x in csv.DictReader(io.StringIO(z.read(name).decode("utf-16")), delimiter="\t"):
                     key, ctx = x.get("要素ID") or "", x.get("コンテキストID") or ""
-                    if number(x.get("値") or "") is not None and re.search(r"SummaryOfBusinessResults|SharePrice|jp[a-z]+_cor:(Operating(Income|Profit)|NumberOfIssued|NumberOfShares|TotalNumberOfIssued)", key) and ctx.count("_") <= 1:
+                    if number(x.get("値") or "") is not None and re.search(r"SummaryOfBusinessResults|(?i:Share[Pp]rice|highest|lowest|revenue|sales)|jp[a-z]+_cor:(Operating(Income|Profit)|NumberOfIssued|NumberOfShares|TotalNumberOfIssued)", key) and ("_" not in ctx or ctx.endswith("_NonConsolidatedMember") and ctx.count("_") == 1):
                         print(key, ctx, x["値"], sep="\t")
 
 
