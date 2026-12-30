@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-29T23:16:10Z",
+ "generated_at": "2026-12-30T04:53:45Z",
  "last_day": {
   "jp": "2026-12-29",
   "us": "2026-12-29"
@@ -15,7 +15,7 @@
    "name": "半導体・AI",
    "companies": 115,
    "ret": 0.0089,
-   "diff": -0.0023,
+   "diff": -0.0032,
    "turnover": 0.6185,
    "money": false
   },
@@ -24,8 +24,8 @@
    "name": "自動運転",
    "companies": 83,
    "ret": -0.0058,
-   "diff": -0.0154,
-   "turnover": 0.7671,
+   "diff": -0.0155,
+   "turnover": 0.7672,
    "money": false
   },
   {
@@ -33,17 +33,17 @@
    "name": "フィジカルAI",
    "companies": 94,
    "ret": 0.0144,
-   "diff": 0.0024,
-   "turnover": 0.8057,
+   "diff": 0.0008,
+   "turnover": 0.7909,
    "money": false
   },
   {
    "id": "bio",
    "name": "創薬",
    "companies": 92,
-   "ret": 0.0142,
+   "ret": 0.0143,
    "diff": 0.0039,
-   "turnover": 0.6923,
+   "turnover": 0.6938,
    "money": false
   },
   {
@@ -52,7 +52,7 @@
    "companies": 133,
    "ret": 0.0111,
    "diff": 0.0015,
-   "turnover": 0.8053,
+   "turnover": 0.807,
    "money": false
   },
   {
@@ -61,7 +61,7 @@
    "companies": 102,
    "ret": 0.0172,
    "diff": 0.0084,
-   "turnover": 0.8223,
+   "turnover": 0.8226,
    "money": false
   },
   {
@@ -70,7 +70,7 @@
    "companies": 183,
    "ret": 0.022,
    "diff": 0.0093,
-   "turnover": 0.7525,
+   "turnover": 0.7516,
    "money": false
   },
   {
@@ -114,7 +114,7 @@
    "name": "商社・海運",
    "companies": 215,
    "ret": 0.0252,
-   "diff": 0.0144,
+   "diff": 0.0141,
    "turnover": 0.8206,
    "money": false
   },
@@ -124,16 +124,16 @@
    "companies": 238,
    "ret": 0.0123,
    "diff": -0.0011,
-   "turnover": 0.9138,
+   "turnover": 0.9111,
    "money": false
   },
   {
    "id": "realestate",
    "name": "不動産・建設",
-   "companies": 299,
-   "ret": 0.023,
+   "companies": 298,
+   "ret": 0.0234,
    "diff": 0.011,
-   "turnover": 0.9673,
+   "turnover": 0.9697,
    "money": false
   },
   {
@@ -141,17 +141,17 @@
    "name": "鉄道・航空",
    "companies": 128,
    "ret": 0.0109,
-   "diff": -0.0029,
+   "diff": -0.0033,
    "turnover": 0.7582,
    "money": false
   },
   {
    "id": "software",
    "name": "IT・ソフトウェア",
-   "companies": 444,
+   "companies": 442,
    "ret": 0.0181,
-   "diff": 0.0063,
-   "turnover": 0.9138,
+   "diff": 0.0061,
+   "turnover": 0.9116,
    "money": false
   },
   {
@@ -168,7 +168,7 @@
    "name": "鉄鋼・金属",
    "companies": 164,
    "ret": 0.0288,
-   "diff": 0.0162,
+   "diff": 0.0161,
    "turnover": 0.9048,
    "money": false
   },
@@ -178,7 +178,7 @@
    "companies": 212,
    "ret": 0.0104,
    "diff": -0.002,
-   "turnover": 0.7209,
+   "turnover": 0.7246,
    "money": false
   },
   {
@@ -186,7 +186,7 @@
    "name": "水インフラ",
    "companies": 159,
    "ret": 0.0177,
-   "diff": 0.0058,
+   "diff": 0.0056,
    "turnover": 0.8214,
    "money": false
   },
@@ -196,7 +196,7 @@
    "companies": 389,
    "ret": 0.0221,
    "diff": 0.0095,
-   "turnover": 0.8492,
+   "turnover": 0.8509,
    "money": false
   },
   {
@@ -212,8 +212,8 @@
    "id": "telecom",
    "name": "通信・放送",
    "companies": 155,
-   "ret": 0.0121,
-   "diff": -0.0014,
+   "ret": 0.0122,
+   "diff": -0.0015,
    "turnover": 0.7647,
    "money": false
   },
@@ -223,7 +223,7 @@
    "companies": 231,
    "ret": 0.0266,
    "diff": 0.0132,
-   "turnover": 0.9094,
+   "turnover": 0.9129,
    "money": false
   }
  ],
@@ -258,7 +258,7 @@
   "down": [
    {
     "id": "CCOI",
-    "change": -0.305,
+    "change": -0.3038,
     "day": "2026-12-29"
    },
    {
