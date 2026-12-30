@@ -1020,7 +1020,7 @@ def news_page(store: dict, companies: list[dict], digest: dict | None = None, tr
       <aside class="news-side" aria-label="まとめと過去のニュース">{summary}{archive_html}
       </aside>
       <div class="news-notes">
-      <p class="note">「今日のポイント」と海外ニュースの日本語訳の更新は、平日は朝7時ごろと夕方18時ごろ、土日祝は夕方18時ごろです（日本時間）。このページには新しいものから7日分を載せ、それより前は<a href="{pre}news/">日ごとのページ</a>に残します。会社名を押すと決算発表日のページが開きます。</p>
+      <p class="note">「今日のポイント」と海外ニュースの日本語訳の更新は、日曜から金曜の夕方18時ごろです（日本時間。土曜はお休みで、日曜にまとめて更新します）。このページには新しいものから7日分を載せ、それより前は<a href="{pre}news/">日ごとのページ</a>に残します。会社名を押すと決算発表日のページが開きます。</p>
 {notes_html(industry)}
       </div>
     </div>

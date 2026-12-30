@@ -1,6 +1,6 @@
 """注目銘柄のページ（docs/picks.html）。次の取引日・1週間・半年・長期の注目銘柄を、全業種からまとめる。
 
-文章は docs/data/picks.json に定期タスクが毎日19時ごろ書く。次の決算日・決算以外の予定・大きく動いた会社・
+文章は docs/data/picks.json に定期タスクが日曜〜金曜の19時ごろ書く。次の決算日・決算以外の予定・大きく動いた会社・
 業種ごとのニュースは、すでにあるデータから自動で足すので、picks.json には書かない。
 ページは scraper/pages.py の build() からも作るので、日付や予定が変わると1日2回の更新で反映される。
 
@@ -29,7 +29,7 @@ ART = p.DOCS / "img" / "art"     # 絵。原稿の art に、拡張子を除い�
 ICON = p.DOCS / "img" / "icon"   # 業種の印。名前は業種の id
 INDUSTRY_ART = {"telecom": "telecom", "auto": "auto", "machine": "machine", "service": "service", "water": "water", "chem": "chem", "software": "software", "medical": "hospital", "steel": "steel", "rail": "train", "trade": "ship", "realestate": "crane", "food": "food", "retail": "market", "chip": "chip", "car": "robotaxi", "robot": "robot", "bio": "lab", "ent": "controller", "space": "satellite", "energy": "grid", "cyber": "cyber", "quantum": "quantum", "bank": "bank"}
 KEEP_DAYS = 8       # 先頭の日と、「これまでに取り上げた銘柄」に出す7日分
-STALE_CHECK = {"week": 3, "half": 14, "long": 14}    # 1週間・半年・長期の銘柄は、これより長く見直していなければ --check が知らせる
+STALE_CHECK = {"week": 3, "half": 21, "long": 21}    # 1週間・半年・長期の銘柄は、これより長く見直していなければ --check が知らせる
 PAST_OPEN, PAST_MAX = 5, 60   # これまでの回を、開いたまま出す数と、たたんで出す分も合わせた数
 COUNT_FROM = 10     # 値動きの記録がこれより少ないあいだは、上がった数・下がった数を出さない
 NEWS_HOURS = 48     # 業種ごとのニュースは、これより古いものを出さない
@@ -409,7 +409,7 @@ class Page:
         t = _t(self.picks["updated_at"]).astimezone(p.JST)
         title = f"{word}（{sl(day)}）の注目銘柄｜1週間・半年・長期で注目の日本株・米国株｜{p.BRAND}"
         desc = (f"{md(day)}（{p.DOW[day.weekday()]}）の注目銘柄は{'、'.join(names)}。何が起きたかと、このあと見るところを短くまとめました。"
-                "1週間・半年・長期で注目の銘柄は、決算や新薬の承認などの日程と、心配な点も一緒に載せています。毎日19時ごろに更新します。")
+                "1週間・半年・長期で注目の銘柄は、決算や新薬の承認などの日程と、心配な点も一緒に載せています。日曜から金曜の19時ごろに更新します。")
         url = f"{p.SITE}picks.html"
         ld = [{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [
             {"@type": "ListItem", "position": 1, "name": "カレンダー", "item": p.SITE},
@@ -421,12 +421,12 @@ class Page:
         body = f"""    <nav class="crumbs small"><a href="./">カレンダー</a> › 注目銘柄</nav>
     <h1>{self.word()}（{sl(day, True)}）の注目銘柄</h1>
     <p class="pk-lead-in">大きなニュースや、これからの節目がある銘柄を、全業種からまとめています。</p>
-    <p class="pk-note small muted"><b>{t.year}年{t.month}月{t.day}日 {t.hour}:{t:%M} 更新</b>（日本時間、毎日19時ごろ）。値上がりの予想や、売り買いのすすめではありません。</p>
+    <p class="pk-note small muted"><b>{t.year}年{t.month}月{t.day}日 {t.hour}:{t:%M} 更新</b>（日本時間、日曜から金曜の19時ごろ）。値上がりの予想や、売り買いのすすめではありません。</p>
     <nav class="pk-nav" data-spy aria-label="このページの中"><div>{tabs}</div></nav>
     <div class="pk-page">{self.day_html()}{self.after_html()}{self.term_html("week", self.week_plan_html())}{self.term_html("half", self.plan_html())}{self.term_html("long")}{self.news_html()}
       <div class="pk-two pk-end">{self.movers_html()}{self.past_html()}
         <section class="panel" aria-labelledby="how-h"><div class="panel-head"><h2 id="how-h">選び方</h2></div>
-          <div class="next-body"><p>毎日19時ごろに、次の取引日に向けて選び直します。その日の夕方までの発表や報道から、業績や事業に関わるものがあった会社を選び、下がった会社も載せます。夜中の米国株の動きは入っていません。</p>
+          <div class="next-body"><p>日曜から金曜の19時ごろに、次の取引日に向けて選び直します。その日の夕方までの発表や報道から、業績や事業に関わるものがあった会社を選び、下がった会社も載せます。夜中の米国株の動きは入っていません。</p>
           <p>上がると見込んだ銘柄の一覧ではないので、「その後」には下がった銘柄も並びます。選んだ銘柄と値動きは、あとから消したり書き換えたりしません。株価は Yahoo Finance のデータによります。</p>
           <p>1週間の銘柄は、更新した日から7日の間に、決算や政策の決定などの予定がある会社から選んでいます。</p>
           <p>半年の銘柄は、更新した日から6か月の間に、決算、承認、発売、打ち上げなど、時期の分かる節目がある会社から選んでいます。</p>

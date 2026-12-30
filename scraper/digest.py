@@ -1,7 +1,7 @@
 """「今日のポイント」（半導体は docs/data/digest.json、ほかの業種は digest_car.json など）、見出しの日本語訳（docs/data/news_ja.json）、
 重要度（docs/data/news_importance.json）の下ごしらえと点検。
 
-どのファイルも定期タスクが平日は1日2回、土日祝は1回書く。先に重要度を付け、ページに載る見出し（news.shown）だけを訳す。ページにするのは scraper/news.py。
+どのファイルも定期タスクが日曜〜金曜の夕方に1回書く。先に重要度を付け、ページに載る見出し（news.shown）だけを訳す。ページにするのは scraper/news.py。
 ニュースの見出し（news.json）は GitHub Actions が2時間ごとに書くので、ぶつからないようファイルを分けている。
 
 使い方:
@@ -23,6 +23,7 @@ from scraper.news import COMPANIES, IMP_NAME, IMPORTANCE, INDUSTRY_NEWS, TRANS, 
 from scraper.pages import INDUSTRY_NAV
 
 JA = re.compile(r"[ぁ-んァ-ヶ一-龠]")
+ROWS = 6   # --translate で、業種ごとに見せる見出しの数（使用量を抑えるため）
 
 
 def key(url: str) -> str:
@@ -96,15 +97,19 @@ def main(argv: list[str]) -> int:
         return 1 if bad else 0
     if "--translate" in argv:
         now = datetime.now(timezone.utc)
+        hours = 48 if (now + timedelta(hours=9)).weekday() == 6 else 24   # 土曜は更新がないので、日曜は2日分を見る
         print("## 訳していない見出し")
         for i in untranslated:
             print(key(i["url"]), i["title"])
         for k in industries:   # 「今日のポイント」は業種ごとに、その業種の見出しから書く
-            print(f"## 直近24時間の中以上の見出し：{INDUSTRY_NAV[k]['name']}（ポイントは {digest_path(k).name}）")
-            for i in sorted(visible[k], key=lambda i: i["seen"], reverse=True):
-                imp = importance.get(i["url"], 0)
-                if imp >= 2 and now - _t(i["seen"]) <= timedelta(hours=24):
-                    print(f"{'【重要】' if imp == 3 else ''}{trans.get(i['url'], i['title'])}（{i['source']}、ほか{len(i['others'])}媒体）{i['url']}")
+            print(f"## 直近{hours}時間の中以上の見出し：{INDUSTRY_NAV[k]['name']}（ポイントは {digest_path(k).name}）")
+            rows = [i for i in visible[k] if importance.get(i["url"], 0) >= 2 and now - _t(i["seen"]) <= timedelta(hours=hours)]
+            rows.sort(key=lambda i: (importance[i["url"]], len(i["others"]), i["seen"]), reverse=True)
+            if len(rows) > ROWS:
+                print(f"（{len(rows)}本のうち、重要度と伝えた媒体の数が多い順に{ROWS}本）")
+            for i in rows[:ROWS]:
+                imp = importance[i["url"]]
+                print(f"{'【重要】' if imp == 3 else ''}{trans.get(i['url'], i['title'])}（{i['source']}、ほか{len(i['others'])}媒体）{i['url']}")
         return 0
     urls = {i["url"] for i in items}
     trans = {u: t for u, t in trans.items() if u in urls}
