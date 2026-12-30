@@ -1,7 +1,7 @@
 {
  "cursor": {
-  "en": "2026-12-30T08:00:00Z",
-  "ja": "2026-12-30T07:45:00Z"
+  "en": "2026-12-30T09:00:00Z",
+  "ja": "2026-12-30T08:45:00Z"
  },
  "items": [
   {
@@ -2174,7 +2174,39 @@
    "companies": [],
    "seen": "2026-12-30T08:00:00Z",
    "others": []
+  },
+  {
+   "title": "Singapore banks may lower transaction limits, suspend some online services amid rising cyber threats: ABS",
+   "url": "https://www.channelnewsasia.com/singapore/banks-cybersecurity-maybank-abs-6739296",
+   "source": "CNA",
+   "lang": "en",
+   "topic": "製品・企業",
+   "companies": [],
+   "seen": "2026-12-30T08:15:00Z",
+   "others": []
+  },
+  {
+   "title": "NTUC Health hit by cybersecurity incident, 4,000 profiles potentially exposed",
+   "url": "https://www.businesstimes.com.sg/singapore/ntuc-health-hit-cybersecurity-incident-4000-profiles-potentially-exposed",
+   "source": "The Business Times",
+   "lang": "en",
+   "topic": "製品・企業",
+   "companies": [],
+   "seen": "2026-12-30T08:30:00Z",
+   "others": []
+  },
+  {
+   "title": "大林組で個人情報漏えい 工事発注者の氏名や施工場所の住所など",
+   "url": "https://japan.cnet.com/article/35257128/",
+   "source": "CNET Japan",
+   "lang": "ja",
+   "topic": "攻撃・被害",
+   "companies": [
+    "1802"
+   ],
+   "seen": "2026-12-30T08:45:00Z",
+   "others": []
   }
  ],
- "generated_at": "2026-12-30T07:55:05Z"
+ "generated_at": "2026-12-30T08:51:43Z"
 }
