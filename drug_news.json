@@ -2,6 +2,25 @@
  "_説明": "創薬の会社の重要な発表。書き方は README「会社の重要な発表（創薬）」",
  "items": [
   {
+   "company": "219A",
+   "day": "2026-12-28",
+   "level": 2,
+   "kind": "申請・承認",
+   "tone": "up",
+   "title": "心臓病の薬の審査を早める国の事前相談が始まる",
+   "body": "心臓の筋肉の細胞を使う「remumiocel」について、国の審査機関PMDAとの「先駆け総合評価相談」が始まりました。まず、動物などでの試験の結果と品質を見てもらいます。申請の前から評価を進め、承認の審査にかかる期間を短くするための制度です。",
+   "links": [
+    {
+     "source": "TipRanks",
+     "url": "https://www.tipranks.com/news/company-announcements/heartseed-initiates-sakigake-consultation-for-remumiocel"
+    },
+    {
+     "source": "会社の発表（PDF）",
+     "url": "https://ssl4.eir-parts.net/doc/219A/tdnet/2934828/00.pdf"
+    }
+   ]
+  },
+  {
    "company": "4588",
    "day": "2026-12-25",
    "level": 3,
@@ -22,6 +41,44 @@
     {
      "source": "会社の発表（PDF）",
      "url": "https://ssl4.eir-parts.net/doc/4588/tdnet/2934304/00.pdf"
+    }
+   ]
+  },
+  {
+   "company": "4565",
+   "day": "2026-12-24",
+   "level": 2,
+   "kind": "申請・承認",
+   "tone": "up",
+   "title": "筋ジストロフィーの薬が希少疾病用の医薬品に指定",
+   "body": "デュシェンヌ型筋ジストロフィーの薬vamoroloneが、厚生労働省から希少疾病用医薬品に指定されました。国内で追加の治験は必要ないと当局に確認していて、2027年に承認を申請し、2028年の発売をめざしています。指定は承認ではありません。",
+   "links": [
+    {
+     "source": "GlobeNewswire",
+     "url": "https://www.globenewswire.com/news-release/2026/12/24/3427218/0/en/nxera-pharma-announces-orphan-drug-designation-in-japan-for-duchenne-muscular-dystrophy-treatment-vamorolone.html"
+    },
+    {
+     "source": "会社の発表（PDF）",
+     "url": "https://ssl4.eir-parts.net/doc/4565/tdnet/2933502/00.pdf"
+    }
+   ]
+  },
+  {
+   "company": "4884",
+   "day": "2026-12-24",
+   "level": 2,
+   "kind": "治験",
+   "tone": "up",
+   "title": "脊髄損傷の薬の追加の治験で、1人目を登録",
+   "body": "けがをして間もない脊髄損傷の薬（HGF）について、追加の第3相の治験で1人目の患者を登録しました。目標は10人で、登録は2028年6月まで、1人ごとの観察期間は6か月の予定です。",
+   "links": [
+    {
+     "source": "静かに流れる日常から",
+     "url": "https://chichimal.com/entry/2026/12/26/234112"
+    },
+    {
+     "source": "会社の発表（PDF）",
+     "url": "https://ssl4.eir-parts.net/doc/4884/tdnet/2933369/00.pdf"
     }
    ]
   },
@@ -101,6 +158,44 @@
     {
      "source": "media-ir",
      "url": "https://www.media-ir.com/news/?p=192196"
+    }
+   ]
+  },
+  {
+   "company": "4587",
+   "day": "2026-12-17",
+   "level": 2,
+   "kind": "提携",
+   "tone": "up",
+   "title": "米イーライリリーとの提携を拡大、一時金は約105億円",
+   "body": "薬の候補を探す技術「PDPS」を使ってもらう契約を広げ、追加の技術やノウハウも提供します。契約の一時金は6,500万ドル（約105億円）です。2026年12月期の業績予想にはすでに入っていて、予想は変えていません。製品が生まれれば、開発の進み具合に応じたお金や売上の一部も受け取ります。",
+   "links": [
+    {
+     "source": "会社の発表",
+     "url": "https://www.peptidream.com/ir/blog/000686.html"
+    },
+    {
+     "source": "財経新聞",
+     "url": "https://www.zaikei.co.jp/article/20261218/883099.html"
+    },
+    {
+     "source": "media-ir",
+     "url": "https://www.media-ir.com/news/?p=191729"
+    }
+   ]
+  },
+  {
+   "company": "190A",
+   "day": "2026-12-17",
+   "level": 2,
+   "kind": "資金",
+   "tone": "up",
+   "title": "白血病の薬の治験に、最大15億円の補助金が決まる",
+   "body": "急性骨髄性白血病などの薬「CTX-712」の第1/2相の治験に、AMEDの補助金の交付が決まりました。上限は15億円で、対象になる費用の半分が出ます。期間は2030年2月28日までです。業績に入る時期と金額は、会社が確認しています。",
+   "links": [
+    {
+     "source": "会社の発表（PDF）",
+     "url": "https://www.chordiatherapeutics.com/ja/ir/news/auto_20261217598295/pdfFile.pdf"
     }
    ]
   },
