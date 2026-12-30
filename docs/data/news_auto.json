@@ -1,7 +1,7 @@
 {
  "cursor": {
-  "en": "2026-12-30T09:00:00Z",
-  "ja": "2026-12-30T08:45:00Z"
+  "en": "2026-12-30T11:00:00Z",
+  "ja": "2026-12-30T10:45:00Z"
  },
  "items": [
   {
@@ -224,7 +224,21 @@
    "companies": [],
    "seen": "2026-12-30T06:30:00Z",
    "others": []
+  },
+  {
+   "title": "Samsung SDI to buy Stellantis' stake in US battery venture for W1tr",
+   "url": "https://www.koreaherald.com/article/10984583",
+   "source": "The Korea Herald",
+   "lang": "en",
+   "topic": "買収・再編",
+   "companies": [
+    "005930.KS",
+    "006400.KS",
+    "STLA"
+   ],
+   "seen": "2026-12-30T10:00:00Z",
+   "others": []
   }
  ],
- "generated_at": "2026-12-30T09:00:21Z"
+ "generated_at": "2026-12-30T11:00:42Z"
 }

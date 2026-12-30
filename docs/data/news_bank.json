@@ -1,21 +1,9 @@
 {
  "cursor": {
-  "en": "2026-12-30T09:00:00Z",
-  "ja": "2026-12-30T08:45:00Z"
+  "en": "2026-12-30T11:00:00Z",
+  "ja": "2026-12-30T10:45:00Z"
  },
  "items": [
-  {
-   "title": "「復興に全力を」 肥後銀行、頭取交代へ 高本芳郎副頭取が昇格",
-   "url": "https://mainichi.jp/articles/20261223/k00/00m/310/233000c",
-   "source": "毎日新聞",
-   "lang": "ja",
-   "topic": "製品・企業",
-   "companies": [
-    "7180"
-   ],
-   "seen": "2026-12-23T09:15:00Z",
-   "others": []
-  },
   {
    "title": "Treasury yields are little changed ahead of PCE inflation data",
    "url": "https://www.cnbc.com/2026/12/23/treasury-yields-bonds-fed.html",
@@ -877,7 +865,29 @@
    "companies": [],
    "seen": "2026-12-30T07:15:00Z",
    "others": []
+  },
+  {
+   "title": "住宅ローン固定型、３行金利下げ 来年１月、りそな変動引き上げ",
+   "url": "https://www.chunichi.co.jp:443/article/1360090",
+   "source": "中日新聞",
+   "lang": "ja",
+   "topic": "金利・中央銀行",
+   "companies": [
+    "8308"
+   ],
+   "seen": "2026-12-30T09:45:00Z",
+   "others": []
+  },
+  {
+   "title": "福証売買代金、４年連続増 大納会、日銀の金融政策で",
+   "url": "https://www.chunichi.co.jp:443/article/1360100",
+   "source": "中日新聞",
+   "lang": "ja",
+   "topic": "金利・中央銀行",
+   "companies": [],
+   "seen": "2026-12-30T09:45:00Z",
+   "others": []
   }
  ],
- "generated_at": "2026-12-30T09:00:15Z"
+ "generated_at": "2026-12-30T11:00:09Z"
 }

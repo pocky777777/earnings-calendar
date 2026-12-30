@@ -1,93 +1,9 @@
 {
  "cursor": {
-  "en": "2026-12-30T09:00:00Z",
-  "ja": "2026-12-30T08:45:00Z"
+  "en": "2026-12-30T11:00:00Z",
+  "ja": "2026-12-30T10:45:00Z"
  },
  "items": [
-  {
-   "title": "NVIDIA App Bug Seemingly Re-Indexes Thousands Of Screenshots At Startup, Causing High CPU Usage And Increased SSD Writes For 40 Minutes",
-   "url": "https://wccftech.com/nvidia-overlay-screenshot-bug-triggers-full-gallery-reindex/",
-   "source": "Wccftech",
-   "lang": "en",
-   "topic": "製品・企業",
-   "companies": [
-    "NVDA"
-   ],
-   "seen": "2026-12-23T09:15:00Z",
-   "others": []
-  },
-  {
-   "title": "KOSPI shrugs off Wall Street slump as Korean chip stocks stabilize",
-   "url": "https://www.koreatimes.co.kr/economy/20261223/kospi-shrugs-off-wall-street-slump-as-korean-chip-stocks-stabilize",
-   "source": "The Korea Times",
-   "lang": "en",
-   "topic": "株価・決算",
-   "companies": [],
-   "seen": "2026-12-23T09:45:00Z",
-   "others": []
-  },
-  {
-   "title": "Korea's per capita GDP poised to hit $50,000 in 2027 amid chip boom",
-   "url": "https://www.koreatimes.co.kr/economy/20261223/koreas-per-capita-gdp-poised-to-hit-50000-in-2027-amid-chip-boom",
-   "source": "The Korea Times",
-   "lang": "en",
-   "topic": "製品・企業",
-   "companies": [],
-   "seen": "2026-12-23T09:45:00Z",
-   "others": []
-  },
-  {
-   "title": "中国、レアアース規制強化検討 米半導体規制に報復",
-   "url": "https://www.newsweekjapan.jp/articles/-/344296",
-   "source": "ニューズウィーク日本版",
-   "lang": "ja",
-   "topic": "規制・政策",
-   "companies": [],
-   "seen": "2026-12-23T09:45:00Z",
-   "others": []
-  },
-  {
-   "title": "「記憶にございません」300連発……ハニトラ騒動のエヌビディアCEOが15時間の尋問で語ったこと【パックンの風刺画解説】",
-   "url": "https://www.newsweekjapan.jp/articles/-/344113",
-   "source": "ニューズウィーク日本版",
-   "lang": "ja",
-   "topic": "製品・企業",
-   "companies": [
-    "NVDA"
-   ],
-   "seen": "2026-12-23T09:45:00Z",
-   "others": []
-  },
-  {
-   "title": "台湾株、米半導体規制への懸念で大幅安 ＴＳＭＣ3.7％安",
-   "url": "https://www.newsweekjapan.jp/articles/-/344299",
-   "source": "ニューズウィーク日本版",
-   "lang": "ja",
-   "topic": "規制・政策",
-   "companies": [],
-   "seen": "2026-12-23T09:45:00Z",
-   "others": []
-  },
-  {
-   "title": "US chip curbs undercut trade truce, daring China to hit back",
-   "url": "https://www.businesstimes.com.sg/international/us-chip-curbs-undercut-trade-truce-daring-china-hit-back",
-   "source": "The Business Times",
-   "lang": "en",
-   "topic": "規制・政策",
-   "companies": [],
-   "seen": "2026-12-23T10:30:00Z",
-   "others": []
-  },
-  {
-   "title": "China reportedly considering rare earth export ban after US curbs on AI chips",
-   "url": "https://www.theguardian.com/world/2026/dec/23/china-rare-earth-exports-us-curbs-ai-chips",
-   "source": "The Guardian",
-   "lang": "en",
-   "topic": "規制・政策",
-   "companies": [],
-   "seen": "2026-12-23T10:45:00Z",
-   "others": []
-  },
   {
    "title": "Why new US chip controls will be all but impossible to enforce",
    "url": "https://www.bbc.co.uk/news/articles/cm200p74pq3eo",
@@ -3404,7 +3320,82 @@
    "companies": [],
    "seen": "2026-12-30T07:45:00Z",
    "others": []
+  },
+  {
+   "title": "China blames Taiwan for betraying its own interests over US chip Bill",
+   "url": "https://www.channelnewsasia.com/east-asia/china-blames-taiwan-over-us-semiconductor-chip-bill-6742456",
+   "source": "CNA",
+   "lang": "en",
+   "topic": "規制・政策",
+   "companies": [],
+   "seen": "2026-12-30T09:30:00Z",
+   "others": []
+  },
+  {
+   "title": "Hanmi Semiconductor readies hybrid bonder for next-gen HBM",
+   "url": "https://www.digitimes.com/news/a20261230VL211/hanmi-hbm-hybrid-bonding-equipment-development-testing.html",
+   "source": "DIGITIMES",
+   "lang": "en",
+   "topic": "メモリ",
+   "companies": [],
+   "seen": "2026-12-30T10:15:00Z",
+   "others": []
+  },
+  {
+   "title": "Jochu bets on AI server racks to drive 2027 growth",
+   "url": "https://www.digitimes.com/news/a20261229PD231/2027-growth-component-revenue-production.html",
+   "source": "DIGITIMES",
+   "lang": "en",
+   "topic": "製品・企業",
+   "companies": [],
+   "seen": "2026-12-30T10:15:00Z",
+   "others": []
+  },
+  {
+   "title": "Google could match Nvidia's AI chip output in 2027",
+   "url": "https://www.digitimes.com/news/a20261230VL216/google-nvidia-2027-ai-chip-production.html",
+   "source": "DIGITIMES",
+   "lang": "en",
+   "topic": "製品・企業",
+   "companies": [
+    "NVDA",
+    "GOOGL"
+   ],
+   "seen": "2026-12-30T10:15:00Z",
+   "others": []
+  },
+  {
+   "title": "Chip boom widens regional economic growth gap in Korea",
+   "url": "https://www.koreatimes.co.kr/economy/others/20261230/chip-boom-widens-regional-economic-growth-gap-in-korea",
+   "source": "The Korea Times",
+   "lang": "en",
+   "topic": "製品・企業",
+   "companies": [],
+   "seen": "2026-12-30T10:30:00Z",
+   "others": []
+  },
+  {
+   "title": "Korea to distribute 33,000 GPUs next year to support AI development",
+   "url": "https://www.koreatimes.co.kr/economy/20261230/korea-to-distribute-33000-gpus-next-year-to-support-ai-development",
+   "source": "The Korea Times",
+   "lang": "en",
+   "topic": "製品・企業",
+   "companies": [],
+   "seen": "2026-12-30T10:30:00Z",
+   "others": []
+  },
+  {
+   "title": "NVIDIA Patents AI-Controlled Swiveling Coolant Nozzles To Snipe Hotspots That Liquid Baths Miss, Preventing Server Meltdowns",
+   "url": "https://wccftech.com/nvidia-patents-ai-controlled-swiveling-coolant-nozzles-to-snipe-hotspots-that-liquid-baths-miss-preventing-server-meltdowns/",
+   "source": "Wccftech",
+   "lang": "en",
+   "topic": "製品・企業",
+   "companies": [
+    "NVDA"
+   ],
+   "seen": "2026-12-30T10:45:00Z",
+   "others": []
   }
  ],
- "generated_at": "2026-12-30T09:00:07Z"
+ "generated_at": "2026-12-30T10:59:30Z"
 }

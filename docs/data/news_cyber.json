@@ -1,39 +1,9 @@
 {
  "cursor": {
-  "en": "2026-12-30T09:00:00Z",
-  "ja": "2026-12-30T08:45:00Z"
+  "en": "2026-12-30T11:00:00Z",
+  "ja": "2026-12-30T10:45:00Z"
  },
  "items": [
-  {
-   "title": "顧客情報漏えいの楽天証券を提訴 強盗・詐欺の標的になると弁護士",
-   "url": "https://www.toonippo.co.jp/articles/-/2430658",
-   "source": "toonippo.co.jp",
-   "lang": "ja",
-   "topic": "攻撃・被害",
-   "companies": [],
-   "seen": "2026-12-23T09:15:00Z",
-   "others": []
-  },
-  {
-   "title": "Stockpile food, keep cash: Authorities abroad urge public to brace for AI cyberattacks",
-   "url": "https://www.straitstimes.com/singapore/stockpile-food-keep-cash-authorities-abroad-urge-public-to-brace-for-ai-cyberattacks",
-   "source": "The Straits Times",
-   "lang": "en",
-   "topic": "AI・量子",
-   "companies": [],
-   "seen": "2026-12-23T10:15:00Z",
-   "others": []
-  },
-  {
-   "title": "ケンタッキー、不正アクセスで最大1745万人分の会員情報流出の可能性：紀伊民報AGARA",
-   "url": "https://www.agara.co.jp/article/730845",
-   "source": "agara.co.jp",
-   "lang": "ja",
-   "topic": "攻撃・被害",
-   "companies": [],
-   "seen": "2026-12-23T10:45:00Z",
-   "others": []
-  },
   {
    "title": "AIの乗っ取り、暴走…27年サイバー攻撃予測 既に兆候も",
    "url": "https://mainichi.jp/articles/20261223/k00/00m/040/313000c",
@@ -2123,7 +2093,9 @@
    "topic": "攻撃・被害",
    "companies": [],
    "seen": "2026-12-30T05:15:00Z",
-   "others": []
+   "others": [
+    "sponichi.co.jp"
+   ]
   },
   {
    "title": "Korea's immigration data breach: How to protect yourself",
@@ -2193,7 +2165,9 @@
    "topic": "製品・企業",
    "companies": [],
    "seen": "2026-12-30T08:30:00Z",
-   "others": []
+   "others": [
+    "CNA"
+   ]
   },
   {
    "title": "大林組で個人情報漏えい 工事発注者の氏名や施工場所の住所など",
@@ -2206,7 +2180,47 @@
    ],
    "seen": "2026-12-30T08:45:00Z",
    "others": []
+  },
+  {
+   "title": "みらい安野党首 サイバー攻撃から資産を守る方法を解説 前田敦子「お金はどうしたらいいんですか？」 - スポニチ Sponichi Annex 芸能",
+   "url": "https://www.sponichi.co.jp/entertainment/news/2026/12/30/kiji/20261230s00041000123000c.html",
+   "source": "sponichi.co.jp",
+   "lang": "ja",
+   "topic": "攻撃・被害",
+   "companies": [],
+   "seen": "2026-12-30T09:00:00Z",
+   "others": []
+  },
+  {
+   "title": "The AI encryption scare, explained: what post-quantum VPNs and AI-powered censors mean for your subscription in 2027",
+   "url": "https://www.techradar.com/vpn/vpn-privacy-security/the-ai-encryption-scare-explained-what-post-quantum-vpns-and-ai-powered-censors-mean-for-your-subscription-in-2027",
+   "source": "TechRadar",
+   "lang": "en",
+   "topic": "AI・量子",
+   "companies": [],
+   "seen": "2026-12-30T10:30:00Z",
+   "others": []
+  },
+  {
+   "title": "NHG Health data breach: Healthier SG information of 246,000 people, including screening results, also accessed",
+   "url": "https://www.channelnewsasia.com/singapore/nhg-health-cybersecurity-incident-data-breach-6742701",
+   "source": "CNA",
+   "lang": "en",
+   "topic": "攻撃・被害",
+   "companies": [],
+   "seen": "2026-12-30T10:45:00Z",
+   "others": []
+  },
+  {
+   "title": "Justice Ministry to overhaul immigration websites after data breach",
+   "url": "https://www.koreaherald.com/article/10984632",
+   "source": "The Korea Herald",
+   "lang": "en",
+   "topic": "攻撃・被害",
+   "companies": [],
+   "seen": "2026-12-30T11:00:00Z",
+   "others": []
   }
  ],
- "generated_at": "2026-12-30T09:00:13Z"
+ "generated_at": "2026-12-30T10:59:59Z"
 }

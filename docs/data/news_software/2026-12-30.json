@@ -2,6 +2,75 @@
  "date": "2026-12-30",
  "items": [
   {
+   "title": "グーグルＡＩのコード盗難／従業員認証悪用で侵入",
+   "url": "http://www.shikoku-np.co.jp/national/main/article.aspx?id=20261230000091",
+   "source": "shikoku-np.co.jp",
+   "lang": "ja",
+   "topic": "AIとソフト",
+   "companies": [
+    "GOOGL"
+   ],
+   "seen": "2026-12-30T10:45:00Z",
+   "others": []
+  },
+  {
+   "title": "Antitrust blow to Naver-Dunamu deal sends chills through Korea's crypto industry",
+   "url": "https://www.koreatimes.co.kr/economy/cryptocurrency/20261230/antitrust-blow-to-naver-dunamu-deal-sends-chills-through-koreas-crypto-industry",
+   "source": "The Korea Times",
+   "lang": "en",
+   "topic": "規制・裁判",
+   "companies": [],
+   "seen": "2026-12-30T10:30:00Z",
+   "others": []
+  },
+  {
+   "title": "Samsung starts charging for external programs' smart home access amid rise of AI agents",
+   "url": "https://www.koreatimes.co.kr/business/companies/20261230/samsung-starts-charging-for-external-programs-smart-home-access-amid-rise-of-ai-agents",
+   "source": "The Korea Times",
+   "lang": "en",
+   "topic": "AIとソフト",
+   "companies": [
+    "005930.KS"
+   ],
+   "seen": "2026-12-30T10:30:00Z",
+   "others": []
+  },
+  {
+   "title": "Google could match Nvidia's AI chip output in 2027",
+   "url": "https://www.digitimes.com/news/a20261230VL216/google-nvidia-2027-ai-chip-production.html",
+   "source": "DIGITIMES",
+   "lang": "en",
+   "topic": "AIとソフト",
+   "companies": [
+    "NVDA",
+    "GOOGL"
+   ],
+   "seen": "2026-12-30T10:15:00Z",
+   "others": []
+  },
+  {
+   "title": "Smartphone market in deep freeze, but refurbished phones set to keep growing in 2027",
+   "url": "https://www.digitimes.com/news/a20261230PD223/refurbished-shipments-2027-market-2026.html",
+   "source": "DIGITIMES",
+   "lang": "en",
+   "topic": "スマホ・パソコン",
+   "companies": [],
+   "seen": "2026-12-30T10:15:00Z",
+   "others": []
+  },
+  {
+   "title": "「Windows 11」の1年を振り返る--マイクロソフトが改善した点と残った不満",
+   "url": "https://japan.zdnet.com/article/35257153/",
+   "source": "zdnet.com",
+   "lang": "ja",
+   "topic": "ソフト・クラウド",
+   "companies": [
+    "MSFT"
+   ],
+   "seen": "2026-12-30T09:45:00Z",
+   "others": []
+  },
+  {
    "title": "AI agents could be tasked with running disinformation drives, experts warn",
    "url": "https://www.theguardian.com/technology/2026/dec/30/ai-agents-artificial-intelligence-automated-disinformation",
    "source": "The Guardian",
