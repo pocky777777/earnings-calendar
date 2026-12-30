@@ -1,43 +1,9 @@
 {
  "cursor": {
-  "en": "2026-12-30T03:00:00Z",
-  "ja": "2026-12-30T02:45:00Z"
+  "en": "2026-12-30T04:30:00Z",
+  "ja": "2026-12-30T04:15:00Z"
  },
  "items": [
-  {
-   "title": "相続資産、家族に何割ずつ残すか生前に指定 三菱UFJ銀行が「エムットそうぞく」開始",
-   "url": "https://japan.cnet.com/article/35256812/",
-   "source": "CNET Japan",
-   "lang": "ja",
-   "topic": "製品・企業",
-   "companies": [
-    "8306"
-   ],
-   "seen": "2026-12-23T03:00:00Z",
-   "others": []
-  },
-  {
-   "title": "広告を見ただけでiPhoneが感染？ 三菱UFJ銀行などが注意喚起、海外では実際に感染事例も",
-   "url": "https://ascii.jp/elem/000/004/463/4463399/",
-   "source": "ASCII.jp",
-   "lang": "ja",
-   "topic": "製品・企業",
-   "companies": [
-    "8306"
-   ],
-   "seen": "2026-12-23T03:15:00Z",
-   "others": []
-  },
-  {
-   "title": "外為12時 円相場、下落 161円台後半 米利上げ継続観測で 下値は堅い",
-   "url": "https://www.nikkei.com/article/DGXZQOFL232SB0T21C26A2000000/",
-   "source": "日本経済新聞",
-   "lang": "ja",
-   "topic": "金利・中央銀行",
-   "companies": [],
-   "seen": "2026-12-23T04:00:00Z",
-   "others": []
-  },
   {
    "title": "損保ジャパンとクオステラ、細胞培養時の追加負担を補償するサービス",
    "url": "https://www.nikkei.com/article/DGXZQOFD235K70T21C26A2000000/",
@@ -1035,7 +1001,19 @@
    ],
    "seen": "2026-12-30T02:30:00Z",
    "others": []
+  },
+  {
+   "title": "Stock Market Extends Losses As Treasury Yields Rise; SpaceX Eyes Buy Point",
+   "url": "https://www.investors.com/market-trend/the-big-picture/stock-market-treasury-yields-spacex-spcx-stock/",
+   "source": "Investor's Business Daily",
+   "lang": "en",
+   "topic": "金利・中央銀行",
+   "companies": [
+    "SPCX"
+   ],
+   "seen": "2026-12-30T03:30:00Z",
+   "others": []
   }
  ],
- "generated_at": "2026-12-30T02:56:37Z"
+ "generated_at": "2026-12-30T04:32:54Z"
 }

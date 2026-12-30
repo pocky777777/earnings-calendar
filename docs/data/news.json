@@ -1,49 +1,9 @@
 {
  "cursor": {
-  "en": "2026-12-30T03:00:00Z",
-  "ja": "2026-12-30T02:45:00Z"
+  "en": "2026-12-30T04:30:00Z",
+  "ja": "2026-12-30T04:15:00Z"
  },
  "items": [
-  {
-   "title": "半導体法案の署名明言せず／トランプ氏、規制強化懸念",
-   "url": "http://www.shikoku-np.co.jp/national/economy/article.aspx?id=20261223000139",
-   "source": "shikoku-np.co.jp",
-   "lang": "ja",
-   "topic": "規制・政策",
-   "companies": [],
-   "seen": "2026-12-23T03:00:00Z",
-   "others": []
-  },
-  {
-   "title": "Stock Market Slides On Prospect Of Tighter AI Chip-Export Controls; Shopify, Visa Near Entries",
-   "url": "https://www.investors.com/market-trend/the-big-picture/stock-market-ai-chip-export-controls-nasdaq-dow/",
-   "source": "Investor's Business Daily",
-   "lang": "en",
-   "topic": "規制・政策",
-   "companies": [],
-   "seen": "2026-12-23T03:15:00Z",
-   "others": []
-  },
-  {
-   "title": "東証前引け 日経平均は続落 671円安、AI・半導体に売り",
-   "url": "https://www.nikkei.com/article/DGXZQOFL2323P0T21C26A2000000/",
-   "source": "日本経済新聞",
-   "lang": "ja",
-   "topic": "株価・決算",
-   "companies": [],
-   "seen": "2026-12-23T03:15:00Z",
-   "others": []
-  },
-  {
-   "title": "浜岡原発の審査凍結、データセンター立地に影 電源余力みえにくく",
-   "url": "https://www.nikkei.com/article/DGXZQOUA21ADW0R21C26A2000000/",
-   "source": "日本経済新聞",
-   "lang": "ja",
-   "topic": "データセンター・電力",
-   "companies": [],
-   "seen": "2026-12-23T04:00:00Z",
-   "others": []
-  },
   {
    "title": "イラン無人機に米企業の半導体 エヌビディア製、攻撃利用",
    "url": "https://www.chunichi.co.jp:443/article/1357145",
@@ -2145,7 +2105,9 @@
    "topic": "データセンター・電力",
    "companies": [],
    "seen": "2026-12-27T13:15:00Z",
-   "others": []
+   "others": [
+    "The Business Times"
+   ]
   },
   {
    "title": "Santa Claus rally hopes collide with chip export concerns. How we're positioning our portfolio",
@@ -3725,7 +3687,17 @@
    ],
    "seen": "2026-12-30T02:45:00Z",
    "others": []
+  },
+  {
+   "title": "東証前引け 日経平均は続伸 出遅れ銘柄に物色、AI半導体は重荷",
+   "url": "https://www.nikkei.com/article/DGXZQOFL300MC0Q6A231C2000000/",
+   "source": "日本経済新聞",
+   "lang": "ja",
+   "topic": "株価・決算",
+   "companies": [],
+   "seen": "2026-12-30T03:15:00Z",
+   "others": []
   }
  ],
- "generated_at": "2026-12-30T02:55:41Z"
+ "generated_at": "2026-12-30T04:32:17Z"
 }

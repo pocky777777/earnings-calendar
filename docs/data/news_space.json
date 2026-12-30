@@ -1,21 +1,9 @@
 {
  "cursor": {
-  "en": "2026-12-30T03:00:00Z",
-  "ja": "2026-12-30T02:45:00Z"
+  "en": "2026-12-30T04:30:00Z",
+  "ja": "2026-12-30T04:15:00Z"
  },
  "items": [
-  {
-   "title": "SpaceX、「スターシップ」の全段回収に初成功 再び宇宙へ飛ばし「完全再使用」を実証へ",
-   "url": "https://japan.cnet.com/article/35256831/",
-   "source": "CNET Japan",
-   "lang": "ja",
-   "topic": "ロケット・打ち上げ",
-   "companies": [
-    "SPCX"
-   ],
-   "seen": "2026-12-23T03:00:00Z",
-   "others": []
-  },
   {
    "title": "SpaceX scores its first double catch of Starship in Elon Musk's drive for full rocket reusability",
    "url": "https://www.koreatimes.co.kr/world/20261223/spacex-scores-its-first-double-catch-of-starship-in-elon-musks-drive-for-full-rocket-reusability",
@@ -1125,7 +1113,29 @@
    "companies": [],
    "seen": "2026-12-30T02:45:00Z",
    "others": []
+  },
+  {
+   "title": "Stock Market Extends Losses As Treasury Yields Rise; SpaceX Eyes Buy Point",
+   "url": "https://www.investors.com/market-trend/the-big-picture/stock-market-treasury-yields-spacex-spcx-stock/",
+   "source": "Investor's Business Daily",
+   "lang": "en",
+   "topic": "株価・決算",
+   "companies": [
+    "SPCX"
+   ],
+   "seen": "2026-12-30T03:30:00Z",
+   "others": []
+  },
+  {
+   "title": "Two Arizona Air National Guard fighter jets collide on Tucson tarmac",
+   "url": "https://www.channelnewsasia.com/world/two-arizona-air-national-guard-fighter-jets-collide-tucson-tarmac-6742146",
+   "source": "CNA",
+   "lang": "en",
+   "topic": "装備・受注",
+   "companies": [],
+   "seen": "2026-12-30T04:30:00Z",
+   "others": []
   }
  ],
- "generated_at": "2026-12-30T02:56:18Z"
+ "generated_at": "2026-12-30T04:32:42Z"
 }

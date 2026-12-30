@@ -1,19 +1,9 @@
 {
  "cursor": {
-  "en": "2026-12-30T03:00:00Z",
-  "ja": "2026-12-30T02:45:00Z"
+  "en": "2026-12-30T04:30:00Z",
+  "ja": "2026-12-30T04:15:00Z"
  },
  "items": [
-  {
-   "title": "iPhoneの脆弱性、「極めて高度な攻撃」に悪用された可能性--アップルが公表 iOS 27.3.1で修正",
-   "url": "https://japan.cnet.com/article/35256833/",
-   "source": "CNET Japan",
-   "lang": "ja",
-   "topic": "攻撃・被害",
-   "companies": [],
-   "seen": "2026-12-23T03:00:00Z",
-   "others": []
-  },
   {
    "title": "CapitaStar rewards app back up after data breach; some unauthorised voucher redemptions made",
    "url": "https://www.straitstimes.com/singapore/capitastar-rewards-app-back-up-after-data-breach-some-unauthorised-voucher-redemptions-made",
@@ -2388,7 +2378,40 @@
    "companies": [],
    "seen": "2026-12-30T02:45:00Z",
    "others": []
+  },
+  {
+   "title": "Cisco Systems Stock, Palo Alto Networks Among IBD's Large-Cap Leaders",
+   "url": "https://www.investors.com/research/cisco-systems-stock-palo-alto-networks-ibd-large-cap-leaders/",
+   "source": "Investor's Business Daily",
+   "lang": "en",
+   "topic": "株価・決算",
+   "companies": [
+    "PANW",
+    "CSCO"
+   ],
+   "seen": "2026-12-30T03:30:00Z",
+   "others": []
+  },
+  {
+   "title": "What hackers can do with stolen data and how to protect yourself",
+   "url": "https://www.businesstimes.com.sg/singapore/what-can-hackers-do-my-stolen-data-and-what-can-i-do-protect-myself",
+   "source": "The Business Times",
+   "lang": "en",
+   "topic": "攻撃・被害",
+   "companies": [],
+   "seen": "2026-12-30T03:45:00Z",
+   "others": []
+  },
+  {
+   "title": "止まらぬ個人情報漏えい/今年だけで延べ１０億件 利活用優先から転換を/共産党政策委調査",
+   "url": "https://www.jcp.or.jp/akahata/aik26/2026-12-30/2026123001_07_0.php",
+   "source": "jcp.or.jp",
+   "lang": "ja",
+   "topic": "攻撃・被害",
+   "companies": [],
+   "seen": "2026-12-30T04:00:00Z",
+   "others": []
   }
  ],
- "generated_at": "2026-12-30T02:56:23Z"
+ "generated_at": "2026-12-30T04:32:45Z"
 }
