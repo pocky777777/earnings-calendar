@@ -50,3 +50,15 @@ def test_error_message_does_not_show_the_key(monkeypatch, capsys):
     except RuntimeError as err:
         assert "himitsu" not in str(err)
     assert "himitsu" not in capsys.readouterr().err
+
+
+def test_sales_with_the_companys_own_name_and_operating_income():
+    own = "jpcrp030000-asr_E02144-000:"
+    got = e.read(blob([(key("BasicEarningsLossPerShareIFRS"), "CurrentYearDuration", "295.25"),
+                       (own + "OperatingRevenuesIFRSKeyFinancialData", "Prior1YearDuration", "480"), (own + "OperatingRevenuesIFRSKeyFinancialData", "CurrentYearDuration", "506"),
+                       (own + "SalesOfProductsIFRS", "CurrentYearDuration", "458"), (own + "ProceedsFromSalesOfFixedAssetsInvCFIFRS", "CurrentYearDuration", "9999"),
+                       (key("NetSales"), "CurrentYearDuration_NonConsolidatedMember", "182"),
+                       ("jpigp_cor:OperatingProfitLossIFRS", "CurrentYearDuration", "37"), ("jpigp_cor:OperatingProfitLossIFRS", "CurrentYearDuration_ReportableSegmentsMember", "99"),
+                       ("jpcrp_cor:TotalShareholderReturn", "CurrentYearInstant_NonConsolidatedMember", "2.022")]))
+    assert got["rev"] == {"Prior1YearDuration": 480.0, "CurrentYearDuration": 506.0}
+    assert got["op"] == {"CurrentYearDuration": 37.0} and got["tsr"] == {"CurrentYearInstant": 2.022}

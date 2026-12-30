@@ -18,6 +18,7 @@ import re
 import sys
 import time
 import zipfile
+from concurrent.futures import ThreadPoolExecutor
 from datetime import date, timedelta
 from pathlib import Path
 
@@ -25,16 +26,21 @@ ROOT = Path(__file__).resolve().parent.parent
 OUT = ROOT / "edinet.json"
 API = "https://api.edinet-fsa.go.jp/api/v2"
 KINDS = {"120": "year", "130": "year", "160": "half", "170": "half"}   # 有価証券報告書・半期報告書と、その訂正
-PAUSE = 1.0   # 続けて読むときに空ける秒数
+PAUSE = 0.7   # 続けて読むときに空ける秒数
+WORKERS = 3   # 同時に読む書類の数。増やしすぎない
 # 項目 → 要素IDの頭（会計基準で終わりが変わる）。上から順に、数字がそろうものを使う
 ITEMS = {
     "eps": ["BasicEarningsLossPerShare"],
     "per": ["PriceEarningsRatio"],
     "rev": ["Revenue", "Revenues", "NetSalesAndOperatingRevenue", "OperatingRevenue1", "NetSales", "GrossOperatingRevenue", "OperatingRevenue2", "OrdinaryIncome"],
     "ni": ["ProfitLossAttributableToOwnersOfParent", "NetIncomeLossAttributableToOwnersOfParent", "NetIncomeLoss"],
-    "bps": ["NetAssetsPerShare", "EquityAttributableToOwnersOfParentPerShare"],
+    "bps": ["NetAssetsPerShare", "EquityToAssetRatio"],   # IFRSの1株あたり純資産は、要素の名前が EquityToAssetRatioIFRS になっている
 }
 NAME = re.compile(r"^jpcrp_cor:(\w+?)(IFRS|USGAAP|JMIS)?SummaryOfBusinessResults$")
+# 上の表にない売上（トヨタなどは、会社が自分で作った要素を使う）と、営業利益・株主総利回り
+SALES = re.compile(r":(?!Cost|Proceeds|Cash)(NetSales|Sales\w*Revenues?|(Operating|Insurance|Total\w*)?Revenues?\w?)(IFRS|USGAAP|JMIS)?(KeyFinancialData)?$")
+OP = re.compile(r":Operating(Income|IncomeLoss|ProfitLoss|Profit)(IFRS|USGAAP|JMIS)?(KeyFinancialData)?$")
+TSR = "jpcrp_cor:TotalShareholderReturn"
 
 
 def number(s: str) -> float | None:
@@ -55,7 +61,7 @@ def table(blob: bytes) -> list[tuple[str, str, str]]:
             r = csv.DictReader(io.StringIO(z.read(name).decode("utf-16")), delimiter="\t")
             for x in r:
                 key = x.get("要素ID") or ""
-                if NAME.match(key) or key.startswith("jpdei_cor:CurrentFiscalYearEndDate"):
+                if NAME.match(key) or SALES.search(key) or OP.search(key) or key.startswith(TSR) or key.startswith("jpdei_cor:CurrentFiscalYearEndDate"):
                     rows.append((key, x.get("コンテキストID") or "", x.get("値") or ""))
     return rows
 
@@ -67,7 +73,7 @@ def show(blob: bytes) -> None:
             if re.search(r"(^|/)jpcrp[^/]*\.csv$", name):
                 for x in csv.DictReader(io.StringIO(z.read(name).decode("utf-16")), delimiter="\t"):
                     key, ctx = x.get("要素ID") or "", x.get("コンテキストID") or ""
-                    if number(x.get("値") or "") is not None and re.search(r"SummaryOfBusinessResults|(?i:Share[Pp]rice|highest|lowest|revenue|sales)|jp[a-z]+_cor:(Operating(Income|Profit)|NumberOfIssued|NumberOfShares|TotalNumberOfIssued)", key) and ("_" not in ctx or ctx.endswith("_NonConsolidatedMember") and ctx.count("_") == 1):
+                    if len(x.get("値") or "") < 40 and re.search(r"SummaryOfBusinessResults|(?i:shareprice|stockprice|marketprice|shareholderreturn|highest|lowest|revenue|sales)|jp[a-z]+_cor:(Operating(Income|Profit)|NumberOfIssued|NumberOfShares|TotalNumberOfIssued)", key) and ("_" not in ctx or ctx.endswith("_NonConsolidatedMember") and ctx.count("_") == 1):
                         print(key, ctx, x["値"], sep="\t")
 
 
@@ -76,19 +82,28 @@ def series(rows: list[tuple[str, str, str]]) -> dict[str, dict[str, float]]:
     seen: dict[tuple[str, bool], dict[str, float]] = {}
     for key, ctx, v in rows:
         m, n = NAME.match(key), number(v)
-        if not m or n is None:
+        name = m[1] if m else "tsr" if key.startswith(TSR) else "op" if OP.search(key) else "sales:" + key if SALES.search(key) else None
+        if not name or n is None:
             continue
         alone = ctx.endswith("_NonConsolidatedMember")
         when = ctx.removesuffix("_NonConsolidatedMember")
         if "_" in when:   # 株の種類や事業ごとの内訳
             continue
-        seen.setdefault((m[1], alone), {}).setdefault(when, n)
+        seen.setdefault((name, alone), {}).setdefault(when, n)
     out = {}
     group = not any((k, False) in seen for k in ("BasicEarningsLossPerShare", *ITEMS["rev"]))   # 連結の数字がまったくない会社
     for item, names in ITEMS.items():
         best = max((seen.get((n, group), {}) for n in names), key=len, default={})
         if best:
             out[item] = best
+    if "rev" not in out:   # 年度の数が多いもの、同じなら金額の大きいもの（内訳でなく合計）
+        best = max((v for (n, a), v in seen.items() if a == group and n.startswith("sales:")), key=lambda v: (len(v), max(v.values())), default={})
+        if best:
+            out["rev"] = best
+    if ("op", group) in seen:
+        out["op"] = seen["op", group]
+    if tsr := seen.get(("tsr", True)) or seen.get(("tsr", False)):
+        out["tsr"] = tsr
     return out
 
 
@@ -179,24 +194,35 @@ def main() -> int:
         day = start + timedelta(days=n)
         if day.weekday() < 5:
             found += api.filings(day)
-    todo = {k: f for k, f in newest(found, ids).items() if data["companies"].get(k[0], {}).get(k[1], {}).get("doc") != f["docID"]
-            and f["periodEnd"] >= data["companies"].get(k[0], {}).get(k[1], {}).get("end", "")}
-    done = bad = 0
-    for (cid, kind), f in sorted(todo.items()):
+    have = data["companies"]
+    new = newest(found, ids)
+    ended = {i: max(new.get((i, "year"), {}).get("periodEnd", ""), have.get(i, {}).get("year", {}).get("end", "")) for i in ids}
+    todo = {k: f for k, f in new.items() if have.get(k[0], {}).get(k[1], {}).get("doc") != f["docID"] and f["periodEnd"] >= have.get(k[0], {}).get(k[1], {}).get("end", "")
+            and (k[1] == "year" or f["periodEnd"] > ended[k[0]])}   # 年度が終わったあとの半期報告書はいらない
+
+    def work(item):
         if time.monotonic() > stop:
-            break
+            return None
         try:
-            got = read(api.document(f["docID"]))
+            return item, read(api.document(item[1]["docID"]))
         except Exception as e:
-            bad += 1
-            print(f"  {cid}: {type(e).__name__} {str(e)[:100]}", file=sys.stderr)
-            continue
-        done += 1
-        if got.get("eps") or got.get("rev"):
-            data["companies"].setdefault(cid, {})[kind] = {"end": f["periodEnd"], "doc": f["docID"], **got}
-        else:
-            bad += 1
-            print(f"  {cid}: 数字が見つからない {f['docID']}", file=sys.stderr)
+            return item, f"{type(e).__name__} {str(e)[:100]}"
+
+    done = bad = 0
+    with ThreadPoolExecutor(WORKERS) as pool:
+        for x in pool.map(work, sorted(todo.items())):
+            if not x:
+                continue
+            ((cid, kind), f), got = x
+            if isinstance(got, str) or not (got.get("eps") or got.get("rev")):
+                bad += 1
+                print(f"  {cid}: {got if isinstance(got, str) else '数字が見つからない'} {f['docID']}", file=sys.stderr)
+                continue
+            done += 1
+            have.setdefault(cid, {})[kind] = {"end": f["periodEnd"], "doc": f["docID"], **got}
+    for v in have.values():   # 新しい年度の有価証券報告書が出たら、前の半期は消す
+        if "half" in v and v["half"]["end"] <= v.get("year", {}).get("end", ""):
+            del v["half"]
     if done + bad >= len(todo) and not a.only:   # 途中で止まったら、次も同じ日から見る
         data["read_until"] = today.isoformat()
     save(data)
