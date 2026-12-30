@@ -1,10 +1,11 @@
 {
   "_説明": "AI半導体ニュース（scraper/news.py）の設定。媒体を足す・外すときはここだけを直す。",
   "ja_exclude_domains": {
-    "itmedia.co.jp": "利用規約で営利目的のリンクを断っているため"
+    "itmedia.co.jp": "利用規約で営利目的のリンクを断っているため",
+    "nikkei.com": "無断の翻訳公開と、許可のない営利目的のリンクを断っているため（日本経済新聞・Nikkei Asia など。2026-12-30）"
   },
   "ja_names": {
-    "nikkei.com": "日本経済新聞", "asahi.com": "朝日新聞", "mainichi.jp": "毎日新聞", "yomiuri.co.jp": "読売新聞",
+    "asahi.com": "朝日新聞", "mainichi.jp": "毎日新聞", "yomiuri.co.jp": "読売新聞",
     "sankei.com": "産経新聞", "tokyo-np.co.jp": "東京新聞", "chunichi.co.jp": "中日新聞", "kyodo.co.jp": "共同通信",
     "47news.jp": "47NEWS", "jiji.com": "時事通信", "nhk.or.jp": "NHK", "impress.co.jp": "Impress Watch", "cnet.com": "CNET Japan",
     "ascii.jp": "ASCII.jp", "newsweekjapan.jp": "ニューズウィーク日本版", "reuters.com": "ロイター", "bloomberg.co.jp": "ブルームバーグ",
@@ -16,7 +17,7 @@
   },
   "en_sources": {
     "reuters.com": "Reuters", "bloomberg.com": "Bloomberg", "cnbc.com": "CNBC", "ft.com": "Financial Times", "wsj.com": "WSJ",
-    "marketwatch.com": "MarketWatch", "investors.com": "Investor's Business Daily", "nikkei.com": "Nikkei Asia",
+    "marketwatch.com": "MarketWatch", "investors.com": "Investor's Business Daily",
     "digitimes.com": "DIGITIMES", "trendforce.com": "TrendForce", "tomshardware.com": "Tom's Hardware", "theregister.com": "The Register",
     "eetimes.com": "EE Times", "semiengineering.com": "Semiconductor Engineering", "servethehome.com": "ServeTheHome",
     "hpcwire.com": "HPCwire", "datacenterdynamics.com": "DCD", "techcrunch.com": "TechCrunch", "arstechnica.com": "Ars Technica",

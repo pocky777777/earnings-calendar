@@ -162,6 +162,9 @@ def update(store: dict, companies: list[dict], digest: dict, trans: dict, import
     comp = {c["id"]: c["name"] for c in companies}
     dates = [date.fromisoformat(x["date"]) for x in days]
     out.mkdir(exist_ok=True)
+    for old in out.glob("????-??-??.html"):   # 載せる見出しがなくなった日（規約で媒体を外したときなど）のページは残さない
+        if old.stem not in {str(d) for d in dates}:
+            old.unlink()
     for n, x in enumerate(days):
         html = day_page(x, comp, dates[n + 1] if n + 1 < len(days) else None, dates[n - 1] if n else None, industry)
         (out / f"{x['date']}.html").write_text(html, encoding="utf-8")

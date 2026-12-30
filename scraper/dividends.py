@@ -25,6 +25,7 @@ from datetime import date, datetime, timedelta, timezone
 from pathlib import Path
 from statistics import median
 
+from scraper import blocked
 from scraper.splits import SAME, adjust, drop_spikes, factor
 from scraper.update import business_day_on_or_before
 
@@ -304,6 +305,8 @@ def check(items: dict, companies: dict) -> list[str]:
         for k in ("when", "end", "source", "checked"):
             if not x.get(k):
                 bad.append(f"{cid}: {k} がありません")
+        if blocked.on(x.get("source")):
+            bad.append(f"{cid}: 株探などの額は規約で使えません。会社の短信や配当のページで確かめます")
         if not str(x.get("source", "")).startswith("https://"):
             bad.append(f"{cid}: source は https:// で始まるURLにします")
         try:

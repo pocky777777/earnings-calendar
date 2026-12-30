@@ -83,17 +83,6 @@
    "imp": 1
   },
   {
-   "title": "Joshin、個人情報の漏洩のべ38万件 不正アクセス最終調査で",
-   "url": "https://www.nikkei.com/article/DGXZQOUF246ME0U6A221C2000000/",
-   "source": "日本経済新聞",
-   "lang": "ja",
-   "topic": "攻撃・被害",
-   "companies": [],
-   "seen": "2026-12-24T10:00:00Z",
-   "others": [],
-   "imp": 2
-  },
-  {
    "title": "電子チケットの「LivePocket」、委託先への不正アクセスで約1040万件のメアドが漏えいの恐れ",
    "url": "https://k-tai.watch.impress.co.jp/docs/news/2167805.html",
    "source": "Impress Watch",
@@ -103,17 +92,6 @@
    "seen": "2026-12-24T10:00:00Z",
    "others": [],
    "imp": 2
-  },
-  {
-   "title": "耐量子計算機暗号とは 量子計算機でも解読困難な暗号技術",
-   "url": "https://www.nikkei.com/article/DGXZQOSG2476N0U6A221C2000000/",
-   "source": "日本経済新聞",
-   "lang": "ja",
-   "topic": "AI・量子",
-   "companies": [],
-   "seen": "2026-12-24T09:30:00Z",
-   "others": [],
-   "imp": 1
   },
   {
    "title": "アクリート、Forward Edge-AI Japan、ゲットワークスの3社、コンテナ型データセンターに耐量子暗号（PQC）ソリューション「Isidore Quantum(R)」を導入",
@@ -145,19 +123,6 @@
    "topic": "株価・決算",
    "companies": [],
    "seen": "2026-12-24T09:15:00Z",
-   "others": [],
-   "imp": 2
-  },
-  {
-   "title": "大丸松坂屋に不正アクセス 外商顧客ら最大57万件の個人情報が漏洩か",
-   "url": "https://www.nikkei.com/article/DGXZQOUC247HU0U6A221C2000000/",
-   "source": "日本経済新聞",
-   "lang": "ja",
-   "topic": "攻撃・被害",
-   "companies": [
-    "3086"
-   ],
-   "seen": "2026-12-24T08:15:00Z",
    "others": [],
    "imp": 2
   },
@@ -399,20 +364,6 @@
    "imp": 1
   },
   {
-   "title": "CrowdStrike sees Japan as key market amid AI cyberattacks surge: CEO",
-   "url": "https://asia.nikkei.com/editor-s-picks/interview/crowdstrike-sees-japan-as-key-market-amid-ai-cyberattacks-surge-ceo",
-   "source": "Nikkei Asia",
-   "lang": "en",
-   "topic": "AI・量子",
-   "companies": [
-    "CRWD"
-   ],
-   "seen": "2026-12-24T01:00:00Z",
-   "others": [],
-   "ja": "クラウドストライクのCEO、AIを使ったサイバー攻撃の急増で日本を重要市場と位置づけ",
-   "imp": 2
-  },
-  {
    "title": "サイバー犯罪者の追跡における実際の捜査、ボランティアの専門知識、そしてAIの役割",
    "url": "https://ascii.jp/elem/000/004/462/4462623/",
    "source": "ASCII.jp",
@@ -466,17 +417,6 @@
    "seen": "2026-12-23T23:30:00Z",
    "others": [],
    "imp": 2
-  },
-  {
-   "title": "2027年、サイバー攻撃さらに激しく 被害後の「復旧力」が企業を守る",
-   "url": "https://www.nikkei.com/article/DGXZQOCD2265V0S6A221C2000000/",
-   "source": "日本経済新聞",
-   "lang": "ja",
-   "topic": "攻撃・被害",
-   "companies": [],
-   "seen": "2026-12-23T20:45:00Z",
-   "others": [],
-   "imp": 1
   },
   {
    "title": "Palo Alto Networks to acquire Terra Security to tackle AI security threats",
@@ -592,10 +532,6 @@
      "6701"
     ],
     "links": [
-     {
-      "source": "日本経済新聞",
-      "url": "https://www.nikkei.com/article/DGXZQOUA214FU0R21C26A2000000/"
-     },
      {
       "source": "秋田魁新報（共同通信）",
       "url": "https://www.sakigake.jp/news/article/20261222CO0030/"

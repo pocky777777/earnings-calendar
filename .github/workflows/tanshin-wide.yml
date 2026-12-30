@@ -1,0 +1,76 @@
+name: 会社の短信をまとめて読む
+
+# 会社の短信から、過去の発表日と今期の配当の予想を集める（scraper/tanshin_wide.py）。
+# サイトのデータは更新しない。結果は tanshin-wide の枝の tanshin.json に出る。手動で実行する。
+on:
+  workflow_dispatch:
+    inputs:
+      only:
+        description: 会社のコード（空白で区切る。表紙の文字も残す会社は、うしろに * を付ける）
+        type: string
+        default: ""
+      from:
+        description: 前の実行の番号（書くと、読み直さずにその結果だけをまとめる）
+        type: string
+        default: ""
+
+permissions:
+  contents: read
+  actions: read
+
+concurrency:
+  group: tanshin-wide
+
+env:
+  ONLY: ${{ inputs.only }}
+
+jobs:
+  read:
+    if: ${{ inputs.from == '' }}
+    runs-on: ubuntu-latest
+    timeout-minutes: 170
+    strategy:
+      fail-fast: false
+      matrix:
+        part: [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12]
+    steps:
+      - uses: actions/checkout@v4
+        with: { ref: main }
+      - uses: actions/setup-python@v5
+        with: { python-version: "3.12" }
+      - run: pip install -r requirements.txt
+      - run: which pdftotext || sudo apt-get install -yq poppler-utils
+      - name: JavaScriptで表示するIRページ用のブラウザを入れる
+        run: python -m playwright install --with-deps chromium
+      - name: 会社の短信を読む
+        timeout-minutes: 150
+        run: python -m scraper.tanshin_wide --shard ${{ matrix.part }}/12 --only "$ONLY" --out ${{ matrix.part }}.json
+      - if: ${{ always() }}
+        uses: actions/upload-artifact@v4
+        with: { name: "part-${{ matrix.part }}", path: "${{ matrix.part }}.json", retention-days: 3 }
+
+  collect:
+    needs: read
+    if: ${{ always() }}
+    runs-on: ubuntu-latest
+    permissions:
+      contents: write
+      actions: read
+    steps:
+      - uses: actions/download-artifact@v4
+        with:
+          path: parts
+          merge-multiple: true
+          run-id: ${{ inputs.from || github.run_id }}
+          github-token: ${{ github.token }}
+      - name: 1つにまとめて、別の枝に置く
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          mkdir out && jq -c -s add parts/*.json > out/tanshin.json
+          cd out && git init -q -b tanshin-wide
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add tanshin.json && git commit -qm "短信のまとめ読みの結果"
+          gh auth setup-git
+          git push -f "https://github.com/$GITHUB_REPOSITORY.git" tanshin-wide

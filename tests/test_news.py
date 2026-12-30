@@ -10,11 +10,11 @@ RULES = Rules(load_config())
 SEEN = datetime(2026, 12, 22, 3, 0, tzinfo=timezone.utc)
 
 
-def pick(title, domain="nikkei.com", lang="ja", url="https://example.com/a"):
+def pick(title, domain="asahi.com", lang="ja", url="https://example.com/a"):
     return RULES.pick(lang, domain, url, title)
 
 
-def row(title, domain="nikkei.com", url="https://example.com/a", lang="srclc:jpn;eng:GT-JPN 1.0", extra=""):
+def row(title, domain="asahi.com", url="https://example.com/a", lang="srclc:jpn;eng:GT-JPN 1.0", extra=""):
     c = [""] * 27
     c[3], c[4], c[25], c[26] = domain, url, lang, f"<PAGE_TITLE>{title}</PAGE_TITLE>{extra}"
     return "\t".join(c) + "\n"

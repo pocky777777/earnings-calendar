@@ -692,14 +692,19 @@ class Rules:
             found.remove("6146")
         return found
 
+    def excluded(self, url: str) -> bool:
+        """規約で載せないと決めた媒体か（言語は問わない）。"""
+        host = urlparse(url).hostname or ""
+        return any(host == k or host.endswith("." + k) for k in self.cfg["ja_exclude_domains"])
+
     def source(self, lang: str, domain: str) -> str | None:
         """載せてよい媒体なら表示名、載せないなら None。"""
         def lookup(table: dict) -> str | None:
             return next((v for k, v in table.items() if domain == k or domain.endswith("." + k)), None)
-        if lang == "en":   # 英語は数が多く質もばらつくので、決めた媒体だけ
-            return lookup(self.cfg["en_sources"])
         if lookup(self.cfg["ja_exclude_domains"]):
             return None
+        if lang == "en":   # 英語は数が多く質もばらつくので、決めた媒体だけ
+            return lookup(self.cfg["en_sources"])
         return lookup(self.cfg["ja_names"]) or domain
 
     def pick(self, lang: str, domain: str, url: str, title: str) -> dict | None:
@@ -1040,7 +1045,7 @@ def refresh(path: Path, rules: Rules, fetch: bool) -> dict | None:
             print(f"[NG] {lang}: {e}")
     if not ok:
         return None
-    store["items"] = [i for i in merge(store["items"], new) if now - _t(i["seen"]) <= KEEP]
+    store["items"] = [i for i in merge(store["items"], new) if now - _t(i["seen"]) <= KEEP and not rules.excluded(i["url"])]
     store["generated_at"] = now.strftime("%Y-%m-%dT%H:%M:%SZ")
     path.write_text(json.dumps(store, ensure_ascii=False, indent=1) + "\n", encoding="utf-8")
     return store

@@ -17,7 +17,7 @@ from functools import lru_cache
 from pathlib import Path
 from zoneinfo import ZoneInfo
 
-from . import fetch, yahoo
+from . import blocked, fetch, yahoo
 from .extract import Candidate, extract_candidates, find_follow_links, html_to_lines
 from .schedule import extract_schedule
 
@@ -355,6 +355,8 @@ def load_manual(path: Path = MANUAL) -> dict[str, list[Candidate]]:
         return {}
     out: dict[str, list[Candidate]] = {}
     for row in json.loads(path.read_text(encoding="utf-8")).get("dates", []):
+        if blocked.on(row.get("source")):
+            continue   # 規約で使わないと決めた出どころ（scraper/blocked.py）
         if row.get("press"):
             continue   # 報道で確かめた日付は「確定」にしない（load_press）
         out.setdefault(row["company"], []).append(Candidate(
@@ -373,7 +375,7 @@ def load_press(path: Path = MANUAL) -> dict[str, list[dict]]:
     """manual_dates.json のうち、報道の記事で確かめた日付（"press": 媒体の名前 がある行）。"""
     out: dict[str, list[dict]] = {}
     for row in json.loads(path.read_text(encoding="utf-8")).get("dates", []) if path.exists() else []:
-        if row.get("press"):
+        if row.get("press") and not blocked.on(row.get("source")):
             out.setdefault(row["company"], []).append(row)
     return out
 
@@ -403,6 +405,7 @@ def run(dry_run: bool = False, today: date | None = None, offline: bool = False)
     data = json.loads(DATA.read_text(encoding="utf-8")) if DATA.exists() else {"events": [], "status": {}}
     events, status = data.get("events", []), data.get("status", {})
 
+    events = [e for e in events if not blocked.on(e.get("source"))]   # 前のデータに残っている分も消す
     manual, press = load_manual(), load_press()
     failures = 0
     quotes = {} if offline else yahoo.fetch_all(config["companies"])

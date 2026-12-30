@@ -126,7 +126,7 @@ def test_every_header_has_the_list_of_all_industries():
 def test_car_news_rules():
     from scraper.news import Rules, load_config
     r = Rules(load_config(), "car")
-    pick = lambda t, lang="ja": r.pick(lang, "nikkei.com" if lang == "ja" else "reuters.com", "https://example.com/a", t)
+    pick = lambda t, lang="ja": r.pick(lang, "asahi.com" if lang == "ja" else "reuters.com", "https://example.com/a", t)
     got = pick("ウェイモ、東京で無人タクシーの試験を拡大へ")
     assert got and got["topic"] == "無人タクシー・バス"
     assert pick("トヨタ自動車、新型SUVを来春に発売すると発表") is None
@@ -136,7 +136,7 @@ def test_car_news_rules():
 def test_robot_news_rules():
     from scraper.news import Rules, load_config
     r = Rules(load_config(), "robot")
-    pick = lambda t, lang="ja": r.pick(lang, "nikkei.com" if lang == "ja" else "reuters.com", "https://example.com/a", t)
+    pick = lambda t, lang="ja": r.pick(lang, "asahi.com" if lang == "ja" else "reuters.com", "https://example.com/a", t)
     got = pick("川崎重工と鴻海、フィジカルAIで合弁設立へ 工場や病院に導入")
     assert got and got["topic"] == "工場・物流" and "7012" in got["companies"]
     assert pick("ロボット掃除機がセールで半額、人気の5機種") is None
@@ -154,7 +154,7 @@ def test_companies_without_estimate_stay_undecided():
 def test_bio_news_rules():
     from scraper.news import Rules, load_config
     r = Rules(load_config(), "bio")
-    pick = lambda t, lang="ja": r.pick(lang, "nikkei.com" if lang == "ja" else "reuters.com", "https://example.com/a", t)
+    pick = lambda t, lang="ja": r.pick(lang, "asahi.com" if lang == "ja" else "reuters.com", "https://example.com/a", t)
     assert pick("中外製薬の肺がん治療薬、厚労省が承認")["topic"] == "承認・審査"
     assert pick("FDA approves Gilead's cell therapy for multiple myeloma", "en")["companies"] == ["GILD"]
     assert pick("覚醒剤所持の疑いで会社員を逮捕、薬物の入手先を調べる") is None
@@ -164,7 +164,7 @@ def test_bio_news_rules():
 def test_ent_news_rules():
     from scraper.news import Rules, load_config
     r = Rules(load_config(), "ent")
-    pick = lambda t, lang="ja": r.pick(lang, "nikkei.com" if lang == "ja" else "reuters.com", "https://example.com/a", t)
+    pick = lambda t, lang="ja": r.pick(lang, "asahi.com" if lang == "ja" else "reuters.com", "https://example.com/a", t)
     got = pick("任天堂、スイッチ2の販売が計画を上回る")
     assert got and got["topic"] == "ゲーム" and got["companies"] == ["7974"]
     assert pick("Netflix raises prices as streaming competition grows", "en")["companies"] == ["NFLX"]
@@ -175,7 +175,7 @@ def test_ent_news_rules():
 def test_space_news_rules():
     from scraper.news import Rules, load_config
     r = Rules(load_config(), "space")
-    pick = lambda t, lang="ja": r.pick(lang, "nikkei.com" if lang == "ja" else "reuters.com", "https://example.com/a", t)
+    pick = lambda t, lang="ja": r.pick(lang, "asahi.com" if lang == "ja" else "reuters.com", "https://example.com/a", t)
     got = pick("H3ロケット12号機、2月27日に打ち上げ 三菱重工")
     assert got and got["topic"] == "ロケット・打ち上げ" and "7011" in got["companies"]
     assert pick("防衛費、5年で66兆円に 政府が閣議決定")["topic"] == "防衛費・政策"
@@ -187,7 +187,7 @@ def test_space_news_rules():
 def test_energy_news_rules():
     from scraper.news import Rules, load_config
     r = Rules(load_config(), "energy")
-    pick = lambda t, lang="ja": r.pick(lang, "nikkei.com" if lang == "ja" else "reuters.com", "https://example.com/a", t)
+    pick = lambda t, lang="ja": r.pick(lang, "asahi.com" if lang == "ja" else "reuters.com", "https://example.com/a", t)
     got = pick("東京電力、柏崎刈羽原発の7号機の準備を急ぐ")
     assert got and got["topic"] == "原子力・核融合" and "9501" in got["companies"]
     assert pick("Vistra signs power purchase deal for Texas data center", "en")["topic"] == "データセンターと電力"
@@ -198,7 +198,7 @@ def test_energy_news_rules():
 def test_cyber_news_rules():
     from scraper.news import Rules, load_config
     r = Rules(load_config(), "cyber")
-    pick = lambda t, lang="ja": r.pick(lang, "nikkei.com" if lang == "ja" else "reuters.com", "https://example.com/a", t)
+    pick = lambda t, lang="ja": r.pick(lang, "asahi.com" if lang == "ja" else "reuters.com", "https://example.com/a", t)
     got = pick("サイバートラスト、耐量子暗号の証明書を金融機関に提供")
     assert got and got["topic"] == "AI・量子" and "4498" in got["companies"]
     assert pick("病院にランサムウェア攻撃、電子カルテが停止")["topic"] == "攻撃・被害"
@@ -211,7 +211,7 @@ def test_cyber_news_rules():
 def test_quantum_news_rules():
     from scraper.news import Rules, load_config
     r = Rules(load_config(), "quantum")
-    pick = lambda t, lang="ja": r.pick(lang, "nikkei.com" if lang == "ja" else "reuters.com", "https://example.com/a", t)
+    pick = lambda t, lang="ja": r.pick(lang, "asahi.com" if lang == "ja" else "reuters.com", "https://example.com/a", t)
     got = pick("東洋エンジニアリング、南鳥島のレアアース泥の採鉱装置を受注")
     assert got and got["topic"] == "レアアース・鉱物" and "6330" in got["companies"]
     assert pick("中国、レアアースの輸出規制を延長")["topic"] == "輸出規制・政策"
@@ -257,7 +257,7 @@ def test_analysis_from_other_industry_links_to_its_page():
 def test_bank_news_rules():
     from scraper.news import Rules, load_config
     r = Rules(load_config(), "bank")
-    pick = lambda t, lang="ja": r.pick(lang, "nikkei.com" if lang == "ja" else "reuters.com", "https://example.com/a", t)
+    pick = lambda t, lang="ja": r.pick(lang, "asahi.com" if lang == "ja" else "reuters.com", "https://example.com/a", t)
     got = pick("三菱UFJ、中小企業向けの預金サービスを強化")
     assert got and "8306" in got["companies"]
     assert pick("日銀、政策金利を1.5%に引き上げ")["topic"] == "金利・中央銀行"
@@ -273,7 +273,7 @@ def test_bank_news_rules():
 def test_trade_news_rules():
     from scraper.news import Rules, load_config
     r = Rules(load_config(), "trade")
-    pick = lambda t, lang="ja": r.pick(lang, "nikkei.com" if lang == "ja" else "reuters.com", "https://example.com/a", t)
+    pick = lambda t, lang="ja": r.pick(lang, "asahi.com" if lang == "ja" else "reuters.com", "https://example.com/a", t)
     got = pick("三菱商事、1兆円の自社株買いを発表")
     assert got and "8058" in got["companies"]
     assert pick("上組、サンリツをTOBで完全子会社化へ")["topic"] == "買収・再編"
@@ -289,7 +289,7 @@ def test_trade_news_rules():
 def test_medical_news_rules():
     from scraper.news import Rules, load_config
     r = Rules(load_config(), "medical")
-    pick = lambda t, lang="ja": r.pick(lang, "nikkei.com" if lang == "ja" else "reuters.com", "https://example.com/a", t)
+    pick = lambda t, lang="ja": r.pick(lang, "asahi.com" if lang == "ja" else "reuters.com", "https://example.com/a", t)
     got = pick("テルモ、通期の純利益予想を下方修正")
     assert got and "4543" in got["companies"]
     assert pick("介護報酬、2027年度に3.71%引き上げ")["topic"] == "介護・診療報酬"
@@ -303,7 +303,7 @@ def test_medical_news_rules():
 def test_retail_news_rules():
     from scraper.news import Rules, load_config
     r = Rules(load_config(), "retail")
-    pick = lambda t, lang="ja": r.pick(lang, "nikkei.com" if lang == "ja" else "reuters.com", "https://example.com/a", t)
+    pick = lambda t, lang="ja": r.pick(lang, "asahi.com" if lang == "ja" else "reuters.com", "https://example.com/a", t)
     got = pick("ニトリ、都心の小型店を2倍に")
     assert got and "9843" in got["companies"]
     assert pick("食品の消費税1%、レジの改修急ぐスーパー")
@@ -318,7 +318,7 @@ def test_retail_news_rules():
 def test_food_news_rules():
     from scraper.news import Rules, load_config
     r = Rules(load_config(), "food")
-    pick = lambda t, lang="ja": r.pick(lang, "nikkei.com" if lang == "ja" else "reuters.com", "https://example.com/a", t)
+    pick = lambda t, lang="ja": r.pick(lang, "asahi.com" if lang == "ja" else "reuters.com", "https://example.com/a", t)
     assert pick("ＪＴ、通期純利益を6620億円に上方修正")["companies"] == ["2914"]
     assert pick("カカオ価格が下落、菓子メーカーの利益に追い風")
     assert "KO" in pick("Coca-Cola raises outlook after profit beats estimates", "en")["companies"]
@@ -336,7 +336,7 @@ def test_realestate_news_rules():
     r = Rules(load_config(), "realestate")
     assert r.companies("キュウソネコカミ、カワクボタクロウが脱退") == []   # 人の名前
     assert r.companies("クボタ、農機の新製品を発表") == ["6326"]
-    pick = lambda t, lang="ja": r.pick(lang, "nikkei.com" if lang == "ja" else "reuters.com", "https://example.com/a", t)
+    pick = lambda t, lang="ja": r.pick(lang, "asahi.com" if lang == "ja" else "reuters.com", "https://example.com/a", t)
     got = pick("三井不動産、日本橋の再開発ビルを着工")
     assert got and "8801" in got["companies"]
     assert pick("大手ゼネコン4社、通期の利益予想を上方修正")
@@ -349,7 +349,7 @@ def test_realestate_news_rules():
 def test_rail_news_rules():
     from scraper.news import Rules, load_config
     r = Rules(load_config(), "rail")
-    pick = lambda t, lang="ja": r.pick(lang, "nikkei.com" if lang == "ja" else "reuters.com", "https://example.com/a", t)
+    pick = lambda t, lang="ja": r.pick(lang, "asahi.com" if lang == "ja" else "reuters.com", "https://example.com/a", t)
     got = pick("JR西日本、運賃を平均10%値上げへ 28年3月に")
     assert got and got["topic"] == "運賃・燃料" and "9021" in got["companies"]
     assert pick("JAL、4〜9月期の純利益42%減 燃料高が響く")["companies"] == ["9201"]
@@ -364,7 +364,7 @@ def test_rail_news_rules():
 def test_steel_news_rules():
     from scraper.news import Rules, load_config
     r = Rules(load_config(), "steel")
-    pick = lambda t, lang="ja": r.pick(lang, "nikkei.com" if lang == "ja" else "reuters.com", "https://example.com/a", t)
+    pick = lambda t, lang="ja": r.pick(lang, "asahi.com" if lang == "ja" else "reuters.com", "https://example.com/a", t)
     got = pick("日本製鉄、薄板を5000円値上げへ 1月から")
     assert got and got["topic"] == "鋼材の値段" and "5401" in got["companies"]
     assert pick("日軽金HDと神戸製鋼、アルミ押し出し事業を統合")["topic"] == "買収・再編"
@@ -380,7 +380,7 @@ def test_steel_news_rules():
 def test_software_news_rules():
     from scraper.news import Rules, load_config
     r = Rules(load_config(), "software")
-    pick = lambda t, lang="ja": r.pick(lang, "nikkei.com" if lang == "ja" else "reuters.com", "https://example.com/a", t)
+    pick = lambda t, lang="ja": r.pick(lang, "asahi.com" if lang == "ja" else "reuters.com", "https://example.com/a", t)
     got = pick("リクルート、27年3月期の純利益予想を引き上げ")
     assert got and got["companies"] == ["6098"]
     assert pick("アップル、裁判所の判決を不服として上告")["topic"] == "規制・裁判"
@@ -396,7 +396,7 @@ def test_software_news_rules():
 def test_chem_news_rules():
     from scraper.news import Rules, load_config
     r = Rules(load_config(), "chem")
-    pick = lambda t, lang="ja": r.pick(lang, "nikkei.com" if lang == "ja" else "reuters.com", "https://example.com/a", t)
+    pick = lambda t, lang="ja": r.pick(lang, "asahi.com" if lang == "ja" else "reuters.com", "https://example.com/a", t)
     got = pick("三井化学、JSRを1.8兆円で買収 半導体材料を強化")
     assert got and got["topic"] == "買収・再編" and "4183" in got["companies"]
     assert pick("ナフサ高で化学各社が値上げ、包装材にも波及")["topic"] == "原料・値上げ"
@@ -412,7 +412,7 @@ def test_chem_news_rules():
 def test_energy_news_picks_biofuel():
     from scraper.news import Rules, load_config
     r = Rules(load_config(), "energy")
-    pick = lambda t, lang="ja": r.pick(lang, "nikkei.com" if lang == "ja" else "reuters.com", "https://example.com/a", t)
+    pick = lambda t, lang="ja": r.pick(lang, "asahi.com" if lang == "ja" else "reuters.com", "https://example.com/a", t)
     assert pick("バイオエタノール混合ガソリン、沖縄で先行導入へ")["topic"] == "バイオ燃料"
     got = pick("Valero profit beats as renewable diesel margins improve", "en")
     assert got["topic"] == "バイオ燃料" and got["companies"] == ["VLO"]
@@ -422,7 +422,7 @@ def test_energy_news_picks_biofuel():
 def test_water_news_rules():
     from scraper.news import Rules, load_config
     r = Rules(load_config(), "water")
-    pick = lambda t, lang="ja": r.pick(lang, "nikkei.com" if lang == "ja" else "reuters.com", "https://example.com/a", t)
+    pick = lambda t, lang="ja": r.pick(lang, "asahi.com" if lang == "ja" else "reuters.com", "https://example.com/a", t)
     got = pick("栗田工業、通期の純利益予想を下方修正 米国の案件で損失")
     assert got and "6370" in got["companies"]
     assert pick("下水道管の点検を強化、改正下水道法が施行")
@@ -440,7 +440,7 @@ def test_water_news_rules():
 def test_machine_news_rules():
     from scraper.news import Rules, load_config
     r = Rules(load_config(), "machine")
-    pick = lambda t, lang="ja": r.pick(lang, "nikkei.com" if lang == "ja" else "reuters.com", "https://example.com/a", t)
+    pick = lambda t, lang="ja": r.pick(lang, "asahi.com" if lang == "ja" else "reuters.com", "https://example.com/a", t)
     got = pick("工作機械受注、11月は46%増 アマダは予想を引き上げ")
     assert got["topic"] == "受注・設備投資" and "6113" in got["companies"]
     assert pick("自動車部品各社、米関税の影響を価格に転嫁")["topic"] == "関税・政策"
@@ -455,7 +455,7 @@ def test_machine_news_rules():
 def test_service_news_rules():
     from scraper.news import Rules, load_config
     r = Rules(load_config(), "service")
-    pick = lambda t, lang="ja": r.pick(lang, "nikkei.com" if lang == "ja" else "reuters.com", "https://example.com/a", t)
+    pick = lambda t, lang="ja": r.pick(lang, "asahi.com" if lang == "ja" else "reuters.com", "https://example.com/a", t)
     assert pick("有効求人倍率、11月は1.18倍 前月から横ばい")["topic"] == "雇用の統計"
     got = pick("早稲田アカデミー、学習塾の生徒が増え最高益")
     assert "4718" in got["companies"]
@@ -484,7 +484,7 @@ def test_calendar_data_is_a_light_copy(tmp_path):
 def test_telecom_news_rules():
     from scraper.news import Rules, load_config
     r = Rules(load_config(), "telecom")
-    pick = lambda t, lang="ja": r.pick(lang, "nikkei.com" if lang == "ja" else "reuters.com", "https://example.com/a", t)
+    pick = lambda t, lang="ja": r.pick(lang, "asahi.com" if lang == "ja" else "reuters.com", "https://example.com/a", t)
     got = pick("ドコモ、携帯料金を12月に値上げ 全56プラン")
     assert got["topic"] == "料金・契約"
     assert "9433" in pick("KDDI、4〜9月期は14%営業増益")["companies"]
@@ -501,7 +501,7 @@ def test_telecom_news_rules():
 def test_auto_news_rules():
     from scraper.news import Rules, load_config
     r = Rules(load_config(), "auto")
-    pick = lambda t, lang="ja": r.pick(lang, "nikkei.com" if lang == "ja" else "reuters.com", "https://example.com/a", t)
+    pick = lambda t, lang="ja": r.pick(lang, "asahi.com" if lang == "ja" else "reuters.com", "https://example.com/a", t)
     got = pick("マツダ、4〜9月期は591億円の営業黒字 米国の関税の影響が一巡")
     assert "7261" in got["companies"] and got["topic"] == "関税・規制・税金"
     assert pick("11月の国内新車販売、3カ月連続で増加")["topic"] == "販売・生産の台数"

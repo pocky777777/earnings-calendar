@@ -32,16 +32,6 @@
    "others": []
   },
   {
-   "title": "トキウム、請求書アップロードサイトに不正アクセス 企業名など漏洩",
-   "url": "https://www.nikkei.com/article/DGXZQOUC300RO0Q6A231C2000000/",
-   "source": "日本経済新聞",
-   "lang": "ja",
-   "topic": "攻撃・被害",
-   "companies": [],
-   "seen": "2026-12-30T04:45:00Z",
-   "others": []
-  },
-  {
    "title": "止まらぬ個人情報漏えい/今年だけで延べ１０億件 利活用優先から転換を/共産党政策委調査",
    "url": "https://www.jcp.or.jp/akahata/aik26/2026-12-30/2026123001_07_0.php",
    "source": "jcp.or.jp",
@@ -244,23 +234,6 @@
    "imp": 1
   },
   {
-   "title": "Google says hacker stole code of two Gemini AI models in data breach",
-   "url": "https://asia.nikkei.com/business/technology/artificial-intelligence/google-says-hacker-stole-code-of-two-gemini-ai-models-in-data-breach",
-   "source": "Nikkei Asia",
-   "lang": "en",
-   "topic": "AI・量子",
-   "companies": [
-    "GOOGL"
-   ],
-   "seen": "2026-12-29T17:15:00Z",
-   "others": [
-    "Engadget",
-    "CNA"
-   ],
-   "ja": "グーグル、情報流出でAI「Gemini」の2つのモデルのコードをハッカーに盗まれたと発表",
-   "imp": 3
-  },
-  {
    "title": "This new security tool shows users exactly how cybercriminals could use their own information against them",
    "url": "https://www.techradar.com/pro/security/this-new-security-tool-shows-users-exactly-how-cybercriminals-could-use-their-own-information-against-them",
    "source": "TechRadar",
@@ -284,17 +257,6 @@
    "others": [],
    "ja": "グーグル、クリスマスの時期にAI「Gemini」に関わるコードがハッカーに盗まれたと発表",
    "imp": 3
-  },
-  {
-   "title": "トレジャーファクトリー、クレカ含む顧客情報漏洩か 不正アクセスで決済画面改ざん",
-   "url": "https://www.nikkei.com/article/DGXZQOUC293GA0Z21C26A2000000/",
-   "source": "日本経済新聞",
-   "lang": "ja",
-   "topic": "攻撃・被害",
-   "companies": [],
-   "seen": "2026-12-29T16:15:00Z",
-   "others": [],
-   "imp": 2
   },
   {
    "title": "Citrix confirms hackers hit its Endpoint Management service, stole sensitive data, including credentials and API keys",
