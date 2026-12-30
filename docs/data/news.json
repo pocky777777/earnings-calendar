@@ -1,19 +1,9 @@
 {
  "cursor": {
-  "en": "2026-12-30T15:00:00Z",
-  "ja": "2026-12-30T14:45:00Z"
+  "en": "2026-12-30T16:00:00Z",
+  "ja": "2026-12-30T15:45:00Z"
  },
  "items": [
-  {
-   "title": "Trump warns AI chip export curbs could spark 'large-scale trade war and worse'",
-   "url": "https://www.channelnewsasia.com/watch/trump-warns-ai-chip-export-curbs-could-spark-large-scale-trade-war-and-worse-6734496",
-   "source": "CNA",
-   "lang": "en",
-   "topic": "規制・政策",
-   "companies": [],
-   "seen": "2026-12-23T16:00:00Z",
-   "others": []
-  },
   {
    "title": "Chip Stocks: Trump Signals Opposition To AI Chips Bill",
    "url": "https://www.investors.com/news/technology/chip-stocks-trump-opposition-ai-chips-export-bill/",
@@ -3284,7 +3274,51 @@
    ],
    "seen": "2026-12-30T15:00:00Z",
    "others": []
+  },
+  {
+   "title": "Broadcom's upcoming AI chip packages to consume 3,000W — AI XPUs pack 6,000 mm² of stacked silicon and 12 HBM stacks, Frore's multistage LiquidJet coldplates step in to cool extreme hotspots",
+   "url": "https://www.tomshardware.com/pc-components/liquid-cooling/broadcoms-upcoming-ai-chip-packages-to-consume-3-000w-ai-xpus-pack-6-000-mm2-of-stacked-silicon-and-12-hbm-stacks-frores-multistage-liquidjet-coldplates-step-in-to-cool-extreme-hotspots",
+   "source": "Tom's Hardware",
+   "lang": "en",
+   "topic": "メモリ",
+   "companies": [
+    "AVGO"
+   ],
+   "seen": "2026-12-30T15:15:00Z",
+   "others": []
+  },
+  {
+   "title": "Residents sue Vantage Data Centers under federal racketeering laws over noisy onsite gas turbines — 59-page complaint alleges firm hid 40+ diesel generators and eight gas turbines",
+   "url": "https://www.tomshardware.com/tech-industry/data-centers/residents-of-virginia-suburb-sue-vantage-data-centers-for-noisy-gas-turbines-plaintiffs-invoke-federal-rico-laws-claim-pattern-of-deception",
+   "source": "Tom's Hardware",
+   "lang": "en",
+   "topic": "データセンター・電力",
+   "companies": [],
+   "seen": "2026-12-30T15:15:00Z",
+   "others": []
+  },
+  {
+   "title": "China's Innosilicon demos shipping DRAM-on-Logic chip with 32 TB/s of bandwidth, matches 16 stacks of HBM4 — mystery client and application kept under wraps",
+   "url": "https://www.tomshardware.com/pc-components/dram/chinas-innosilicon-demos-shipping-dram-on-logic-chip-with-32-tb-s-of-bandwidth-matches-16-stacks-of-hbm4-mystery-client-and-application-kept-under-wraps",
+   "source": "Tom's Hardware",
+   "lang": "en",
+   "topic": "メモリ",
+   "companies": [],
+   "seen": "2026-12-30T15:15:00Z",
+   "others": []
+  },
+  {
+   "title": "TSMC Displays What Foundry Domination Looks Like; Research Firm Predicts That For Every $10 Added To Global Sales, $9 Will Go To The Taiwanese Giant In Q4 2026",
+   "url": "https://wccftech.com/tsmc-captures-90-percent-q4-2026-foundry-growth/",
+   "source": "Wccftech",
+   "lang": "en",
+   "topic": "製造・装置",
+   "companies": [
+    "TSM"
+   ],
+   "seen": "2026-12-30T15:30:00Z",
+   "others": []
   }
  ],
- "generated_at": "2026-12-30T15:01:15Z"
+ "generated_at": "2026-12-30T16:01:12Z"
 }

@@ -1,7 +1,7 @@
 {
  "cursor": {
-  "en": "2026-12-30T15:00:00Z",
-  "ja": "2026-12-30T14:45:00Z"
+  "en": "2026-12-30T16:00:00Z",
+  "ja": "2026-12-30T15:45:00Z"
  },
  "items": [
   {
@@ -238,7 +238,19 @@
    ],
    "seen": "2026-12-30T10:00:00Z",
    "others": []
+  },
+  {
+   "title": "Tesla Set To Snap Two-Year Delivery Slump; Shares Inch Up",
+   "url": "https://www.investors.com/news/tesla-deliveries-electric-vehicles-evs-elon-musk-spacex/",
+   "source": "Investor's Business Daily",
+   "lang": "en",
+   "topic": "販売・生産の台数",
+   "companies": [
+    "TSLA"
+   ],
+   "seen": "2026-12-30T15:15:00Z",
+   "others": []
   }
  ],
- "generated_at": "2026-12-30T15:03:18Z"
+ "generated_at": "2026-12-30T16:02:00Z"
 }

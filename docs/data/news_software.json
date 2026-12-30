@@ -1,7 +1,7 @@
 {
  "cursor": {
-  "en": "2026-12-30T15:00:00Z",
-  "ja": "2026-12-30T14:45:00Z"
+  "en": "2026-12-30T16:00:00Z",
+  "ja": "2026-12-30T15:45:00Z"
  },
  "items": [
   {
@@ -1340,7 +1340,8 @@
    "seen": "2026-12-30T10:45:00Z",
    "others": [
     "福島民友新聞",
-    "山形新聞"
+    "山形新聞",
+    "北國新聞"
    ]
   },
   {
@@ -1458,7 +1459,19 @@
    ],
    "seen": "2026-12-30T15:00:00Z",
    "others": []
+  },
+  {
+   "title": "From Apple Watches to smart rings, wearables in 2027 are becoming AI voice recorders — and I'm not sure who's asking for this",
+   "url": "https://www.techradar.com/health-fitness/fitness-trackers/from-apple-watches-to-smart-rings-wearables-in-2027-are-becoming-ai-voice-recorders-and-im-not-sure-whos-asking-for-this",
+   "source": "TechRadar",
+   "lang": "en",
+   "topic": "AIとソフト",
+   "companies": [
+    "AAPL"
+   ],
+   "seen": "2026-12-30T15:45:00Z",
+   "others": []
   }
  ],
- "generated_at": "2026-12-30T15:02:46Z"
+ "generated_at": "2026-12-30T16:01:47Z"
 }

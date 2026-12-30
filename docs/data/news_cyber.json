@@ -1,19 +1,9 @@
 {
  "cursor": {
-  "en": "2026-12-30T15:00:00Z",
-  "ja": "2026-12-30T14:45:00Z"
+  "en": "2026-12-30T16:00:00Z",
+  "ja": "2026-12-30T15:45:00Z"
  },
  "items": [
-  {
-   "title": "インプレス、「Watch+」「インプレスID」の会員情報も漏洩の可能性 不正アクセスで",
-   "url": "https://k-tai.watch.impress.co.jp/docs/news/2167443.html",
-   "source": "Impress Watch",
-   "lang": "ja",
-   "topic": "攻撃・被害",
-   "companies": [],
-   "seen": "2026-12-23T15:15:00Z",
-   "others": []
-  },
   {
    "title": "Guitar Center Black Friday data breach sees more than 4.3 million customers have info stolen",
    "url": "https://www.techradar.com/pro/security/guitar-center-black-friday-data-breach-sees-more-than-4-3-million-customers-have-info-stolen",
@@ -2248,7 +2238,27 @@
    "companies": [],
    "seen": "2026-12-30T14:30:00Z",
    "others": []
+  },
+  {
+   "title": "Bank cybersecurity: Banks may impose extra security checks, temporarily disrupt online services",
+   "url": "https://www.channelnewsasia.com/watch/bank-cybersecurity-banks-may-impose-extra-security-checks-temporarily-disrupt-online-services-6743361",
+   "source": "CNA",
+   "lang": "en",
+   "topic": "製品・企業",
+   "companies": [],
+   "seen": "2026-12-30T15:30:00Z",
+   "others": []
+  },
+  {
+   "title": "Maybank cyberattack arose from weaknesses specific to bank app's authentication process: MAS, CSA",
+   "url": "https://www.businesstimes.com.sg/companies-markets/banking-finance/maybank-cyberattack-arose-weaknesses-specific-bank-apps-authentication-process-mas-csa",
+   "source": "The Business Times",
+   "lang": "en",
+   "topic": "攻撃・被害",
+   "companies": [],
+   "seen": "2026-12-30T15:30:00Z",
+   "others": []
   }
  ],
- "generated_at": "2026-12-30T15:02:03Z"
+ "generated_at": "2026-12-30T16:01:30Z"
 }
