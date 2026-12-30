@@ -1,7 +1,7 @@
 {
  "cursor": {
-  "en": "2026-12-30T13:00:00Z",
-  "ja": "2026-12-30T12:45:00Z"
+  "en": "2026-12-30T15:00:00Z",
+  "ja": "2026-12-30T14:45:00Z"
  },
  "items": [
   {
@@ -1037,7 +1037,31 @@
    "companies": [],
    "seen": "2026-12-30T12:30:00Z",
    "others": []
+  },
+  {
+   "title": "トランプ、キューバ攻撃理由は「イデオロギー」と示唆…米当局者が語った軍用ドローン技術の実力",
+   "url": "https://www.newsweekjapan.jp/articles/-/344781",
+   "source": "ニューズウィーク日本版",
+   "lang": "ja",
+   "topic": "無人機・防衛テック",
+   "companies": [],
+   "seen": "2026-12-30T13:15:00Z",
+   "others": []
+  },
+  {
+   "title": "Stock Market Today: Dow Wavers Ahead Of Fed Minutes; Amazon, Meta, SpaceX Near Buy Points",
+   "url": "https://www.investors.com/market-trend/stock-market-today/dow-jones-sp500-nasdaq-fed-minutes-amazon-meta-spacex/",
+   "source": "Investor's Business Daily",
+   "lang": "en",
+   "topic": "株価・決算",
+   "companies": [
+    "META",
+    "AMZN",
+    "SPCX"
+   ],
+   "seen": "2026-12-30T15:00:00Z",
+   "others": []
   }
  ],
- "generated_at": "2026-12-30T13:01:11Z"
+ "generated_at": "2026-12-30T15:01:58Z"
 }

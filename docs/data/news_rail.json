@@ -1,33 +1,9 @@
 {
  "cursor": {
-  "en": "2026-12-30T13:00:00Z",
-  "ja": "2026-12-30T12:45:00Z"
+  "en": "2026-12-30T15:00:00Z",
+  "ja": "2026-12-30T14:45:00Z"
  },
  "items": [
-  {
-   "title": "ＪＲ西、運賃1割値上げへ 28年3月実施、全般的値上げは民営化後初 災害やエネルギー価格上昇受け",
-   "url": "https://www.kobe-np.co.jp/news/economy/202612/0021166479.shtml",
-   "source": "kobe-np.co.jp",
-   "lang": "ja",
-   "topic": "運賃・燃料",
-   "companies": [
-    "9021"
-   ],
-   "seen": "2026-12-23T13:30:00Z",
-   "others": []
-  },
-  {
-   "title": "JR西日本，2028年3月予定の運賃・料金改定を国土交通大臣に申請 〜平均改定率10.4％，京阪神エリアの電車特定区間に加算運賃を設定へ〜",
-   "url": "https://railf.jp/news/2026/12/23/192000.html",
-   "source": "railf.jp",
-   "lang": "ja",
-   "topic": "運賃・燃料",
-   "companies": [
-    "9021"
-   ],
-   "seen": "2026-12-23T14:15:00Z",
-   "others": []
-  },
   {
    "title": "JR九州が法定協移行を提案 指宿枕崎線在り方会議 存廃議論の可能性も",
    "url": "http://373news.com/news/local/detail/244813/",
@@ -762,7 +738,17 @@
    ],
    "seen": "2026-12-30T08:45:00Z",
    "others": []
+  },
+  {
+   "title": "インド新幹線、車両改造を検討 日本が譲渡、欧州式信号に対応へ",
+   "url": "https://www.chunichi.co.jp:443/article/1360167",
+   "source": "中日新聞",
+   "lang": "ja",
+   "topic": "鉄道・再開発",
+   "companies": [],
+   "seen": "2026-12-30T14:00:00Z",
+   "others": []
   }
  ],
- "generated_at": "2026-12-30T13:01:54Z"
+ "generated_at": "2026-12-30T15:02:40Z"
 }

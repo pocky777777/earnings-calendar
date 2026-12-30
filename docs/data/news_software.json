@@ -1,7 +1,7 @@
 {
  "cursor": {
-  "en": "2026-12-30T13:00:00Z",
-  "ja": "2026-12-30T12:45:00Z"
+  "en": "2026-12-30T15:00:00Z",
+  "ja": "2026-12-30T14:45:00Z"
  },
  "items": [
   {
@@ -1339,7 +1339,8 @@
    ],
    "seen": "2026-12-30T10:45:00Z",
    "others": [
-    "福島民友新聞"
+    "福島民友新聞",
+    "山形新聞"
    ]
   },
   {
@@ -1435,7 +1436,29 @@
    ],
    "seen": "2026-12-30T13:00:00Z",
    "others": []
+  },
+  {
+   "title": "【レコ大】CORTIS、メンバー全員が日本語コメント 安住アナは韓国語で応える",
+   "url": "https://www.the-miyanichi.co.jp/oricon/1383896.html",
+   "source": "the-miyanichi.co.jp",
+   "lang": "ja",
+   "topic": "製品・企業",
+   "companies": [],
+   "seen": "2026-12-30T14:00:00Z",
+   "others": []
+  },
+  {
+   "title": "'My jaw physically dropped': fake 5-star Google Maps reviews have been tricking UK tourists into visiting a Manchester 'puddle'",
+   "url": "https://www.techradar.com/computing/websites-apps/my-jaw-physically-dropped-fake-5-star-google-maps-reviews-have-been-tricking-uk-tourists-into-visiting-a-manchester-puddle",
+   "source": "TechRadar",
+   "lang": "en",
+   "topic": "製品・企業",
+   "companies": [
+    "GOOGL"
+   ],
+   "seen": "2026-12-30T15:00:00Z",
+   "others": []
   }
  ],
- "generated_at": "2026-12-30T13:01:59Z"
+ "generated_at": "2026-12-30T15:02:46Z"
 }

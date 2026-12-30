@@ -1,63 +1,9 @@
 {
  "cursor": {
-  "en": "2026-12-30T13:00:00Z",
-  "ja": "2026-12-30T12:45:00Z"
+  "en": "2026-12-30T15:00:00Z",
+  "ja": "2026-12-30T14:45:00Z"
  },
  "items": [
-  {
-   "title": "China mulls tightening rare-earth exports as US adds new chip curbs: sources",
-   "url": "https://www.businesstimes.com.sg/international/china-mulls-tightening-rare-earth-exports-us-adds-new-chip-curbs-sources",
-   "source": "The Business Times",
-   "lang": "en",
-   "topic": "規制・政策",
-   "companies": [],
-   "seen": "2026-12-23T14:15:00Z",
-   "others": []
-  },
-  {
-   "title": "Japan chip firms hit by US export controls bill",
-   "url": "https://www.straitstimes.com/asia/east-asia/why-japans-chip-industry-heavyweights-are-reeling-from-proposed-us-curbs",
-   "source": "The Straits Times",
-   "lang": "en",
-   "topic": "規制・政策",
-   "companies": [],
-   "seen": "2026-12-23T15:00:00Z",
-   "others": []
-  },
-  {
-   "title": "US chip blacklist widens to second-tier firms",
-   "url": "https://www.straitstimes.com/asia/us-chip-blacklist-widens-to-second-tier-firms-testing-asias-data-centre-hubs",
-   "source": "The Straits Times",
-   "lang": "en",
-   "topic": "規制・政策",
-   "companies": [],
-   "seen": "2026-12-23T15:00:00Z",
-   "others": []
-  },
-  {
-   "title": "Stocks making the biggest moves Wednesday: Rare earth miners, AI chipmakers, Anthropic & more",
-   "url": "https://www.cnbc.com/2026/12/23/stocks-making-the-biggest-moves-wednesday-rare-earth-miners-ai-chipmakers-anthropic-more.html",
-   "source": "CNBC",
-   "lang": "en",
-   "topic": "株価・決算",
-   "companies": [
-    "ANT"
-   ],
-   "seen": "2026-12-23T15:00:00Z",
-   "others": []
-  },
-  {
-   "title": "Cancelled Nvidia orders spark glut in secondhand AI chip market",
-   "url": "https://www.theguardian.com/technology/2026/dec/23/cancelled-nvidia-orders-spark-glut-in-secondhand-ai-chip-market",
-   "source": "The Guardian",
-   "lang": "en",
-   "topic": "製品・企業",
-   "companies": [
-    "NVDA"
-   ],
-   "seen": "2026-12-23T15:00:00Z",
-   "others": []
-  },
   {
    "title": "Trump warns AI chip export curbs could spark 'large-scale trade war and worse'",
    "url": "https://www.channelnewsasia.com/watch/trump-warns-ai-chip-export-curbs-could-spark-large-scale-trade-war-and-worse-6734496",
@@ -3289,7 +3235,56 @@
    ],
    "seen": "2026-12-30T12:45:00Z",
    "others": []
+  },
+  {
+   "title": "Nvidia funded an explosion of AI companies — now it might leave them hanging",
+   "url": "https://www.theverge.com/ai-artificial-intelligence/1063028/nvidia-neocloud-coreweave-financing",
+   "source": "The Verge",
+   "lang": "en",
+   "topic": "製品・企業",
+   "companies": [
+    "NVDA"
+   ],
+   "seen": "2026-12-30T13:15:00Z",
+   "others": []
+  },
+  {
+   "title": "Nvidia secures approval for NT$1.5 billion office development",
+   "url": "https://focustaiwan.tw/business/202612300021",
+   "source": "Focus Taiwan",
+   "lang": "en",
+   "topic": "製品・企業",
+   "companies": [
+    "NVDA"
+   ],
+   "seen": "2026-12-30T13:45:00Z",
+   "others": []
+  },
+  {
+   "title": "TSMC to lead high-end compute chip packaging in 2027; ASE and Amkor expand capacity",
+   "url": "https://www.digitimes.com/reports/item.php?id=20261230RS400",
+   "source": "DIGITIMES",
+   "lang": "en",
+   "topic": "製造・装置",
+   "companies": [
+    "TSM"
+   ],
+   "seen": "2026-12-30T14:00:00Z",
+   "others": []
+  },
+  {
+   "title": "SK Hynix plans to spend US$7 billion on ASML chipmaking gear",
+   "url": "https://www.businesstimes.com.sg/companies-markets/telcos-media-tech/sk-hynix-plans-spend-us7-billion-asml-chipmaking-gear",
+   "source": "The Business Times",
+   "lang": "en",
+   "topic": "メモリ",
+   "companies": [
+    "ASML",
+    "SKHY"
+   ],
+   "seen": "2026-12-30T15:00:00Z",
+   "others": []
   }
  ],
- "generated_at": "2026-12-30T13:00:29Z"
+ "generated_at": "2026-12-30T15:01:15Z"
 }
