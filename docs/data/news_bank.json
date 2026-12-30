@@ -1,39 +1,9 @@
 {
  "cursor": {
-  "en": "2026-12-30T11:00:00Z",
-  "ja": "2026-12-30T10:45:00Z"
+  "en": "2026-12-30T13:00:00Z",
+  "ja": "2026-12-30T12:45:00Z"
  },
  "items": [
-  {
-   "title": "Treasury yields are little changed ahead of PCE inflation data",
-   "url": "https://www.cnbc.com/2026/12/23/treasury-yields-bonds-fed.html",
-   "source": "CNBC",
-   "lang": "en",
-   "topic": "金利・中央銀行",
-   "companies": [],
-   "seen": "2026-12-23T12:00:00Z",
-   "others": []
-  },
-  {
-   "title": "楽天証券の情報漏洩、被害者が賠償求めて提訴 「重大な過失」と主張 [情報漏洩・個人情報流出の最新ニュース]",
-   "url": "https://www.asahi.com/articles/ASVDR2WDDVDRUTIL00CM.html",
-   "source": "朝日新聞",
-   "lang": "ja",
-   "topic": "製品・企業",
-   "companies": [],
-   "seen": "2026-12-23T12:00:00Z",
-   "others": []
-  },
-  {
-   "title": "マネーフォワード、ドコモSMTBネット銀行との連携を1月末まで停止 口座を削除しないよう呼びかけ",
-   "url": "https://japan.cnet.com/article/35256882/",
-   "source": "CNET Japan",
-   "lang": "ja",
-   "topic": "製品・企業",
-   "companies": [],
-   "seen": "2026-12-23T12:30:00Z",
-   "others": []
-  },
   {
    "title": "三菱UFJ銀行、iOS 18未満のiPhoneで振り込みなど順次停止 1月めどにアプリも利用不可に",
    "url": "https://japan.cnet.com/article/35256894/",
@@ -887,7 +857,17 @@
    "companies": [],
    "seen": "2026-12-30T09:45:00Z",
    "others": []
+  },
+  {
+   "title": "Federal Reserve minutes to detail debate over inflation, longer-term economic changes",
+   "url": "https://www.businesstimes.com.sg/companies-markets/banking-finance/federal-reserve-minutes-detail-debate-over-inflation-longer-term-economic-changes",
+   "source": "The Business Times",
+   "lang": "en",
+   "topic": "金利・中央銀行",
+   "companies": [],
+   "seen": "2026-12-30T12:15:00Z",
+   "others": []
   }
  ],
- "generated_at": "2026-12-30T11:00:09Z"
+ "generated_at": "2026-12-30T13:01:33Z"
 }

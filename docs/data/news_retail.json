@@ -1,61 +1,9 @@
 {
  "cursor": {
-  "en": "2026-12-30T11:00:00Z",
-  "ja": "2026-12-30T10:45:00Z"
+  "en": "2026-12-30T13:00:00Z",
+  "ja": "2026-12-30T12:45:00Z"
  },
  "items": [
-  {
-   "title": "JD.com's Dreame rescue is a bet on the robot vacuum maker's global reach",
-   "url": "https://www.digitimes.com/news/a20261223VL210/robot-e-commerce-business.html",
-   "source": "DIGITIMES",
-   "lang": "en",
-   "topic": "ネット通販",
-   "companies": [
-    "JD"
-   ],
-   "seen": "2026-12-23T11:30:00Z",
-   "others": []
-  },
-  {
-   "title": "国会閉幕、消費減税は逆転可決／政府提出の全２１法案成立",
-   "url": "http://www.shikoku-np.co.jp/national/main/article.aspx?id=20261223000764",
-   "source": "shikoku-np.co.jp",
-   "lang": "ja",
-   "topic": "消費税・政策",
-   "companies": [],
-   "seen": "2026-12-23T12:15:00Z",
-   "others": [
-    "南日本新聞",
-    "秋田魁新報",
-    "中日新聞",
-    "北國新聞",
-    "山形新聞"
-   ]
-  },
-  {
-   "title": "スタバに不正アクセス、延べ約93万件のデータ読み取られる 氏名流出の恐れも",
-   "url": "https://japan.cnet.com/article/35256887/",
-   "source": "CNET Japan",
-   "lang": "ja",
-   "topic": "外食",
-   "companies": [
-    "SBUX"
-   ],
-   "seen": "2026-12-23T12:30:00Z",
-   "others": []
-  },
-  {
-   "title": "台湾セブン-イレブン、店内で「鍋料理」提供の試み その場で調理 食材の購入も促す",
-   "url": "https://japan.focustaiwan.tw/economy/202612230006",
-   "source": "フォーカス台湾",
-   "lang": "ja",
-   "topic": "製品・企業",
-   "companies": [
-    "3382"
-   ],
-   "seen": "2026-12-23T13:00:00Z",
-   "others": []
-  },
   {
    "title": "US consumer spending picks up, core PCE inflation rises 0.2%",
    "url": "https://www.businesstimes.com.sg/international/us-consumer-spending-picks-core-pce-inflation-rises-0-2",
@@ -994,7 +942,17 @@
    "companies": [],
    "seen": "2026-12-30T06:15:00Z",
    "others": []
+  },
+  {
+   "title": "Barra faces empty supermarket shelves into the new year as ferries cancelled",
+   "url": "https://www.bbc.co.uk/news/articles/ckp88y0j2e47o",
+   "source": "BBC",
+   "lang": "en",
+   "topic": "製品・企業",
+   "companies": [],
+   "seen": "2026-12-30T12:00:00Z",
+   "others": []
   }
  ],
- "generated_at": "2026-12-30T11:00:12Z"
+ "generated_at": "2026-12-30T13:01:38Z"
 }

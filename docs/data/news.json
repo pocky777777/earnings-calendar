@@ -1,127 +1,9 @@
 {
  "cursor": {
-  "en": "2026-12-30T11:00:00Z",
-  "ja": "2026-12-30T10:45:00Z"
+  "en": "2026-12-30T13:00:00Z",
+  "ja": "2026-12-30T12:45:00Z"
  },
  "items": [
-  {
-   "title": "Why new US chip controls will be all but impossible to enforce",
-   "url": "https://www.bbc.co.uk/news/articles/cm200p74pq3eo",
-   "source": "BBC",
-   "lang": "en",
-   "topic": "製品・企業",
-   "companies": [],
-   "seen": "2026-12-23T11:00:00Z",
-   "others": []
-  },
-  {
-   "title": "US Department of Defense widens trusted chip network as six firms vie for US$500 million contract",
-   "url": "https://www.digitimes.com/news/a20261223PD225/production-chips-intel-skywater-military.html",
-   "source": "DIGITIMES",
-   "lang": "en",
-   "topic": "製品・企業",
-   "companies": [],
-   "seen": "2026-12-23T11:30:00Z",
-   "others": []
-  },
-  {
-   "title": "Taiwan chip tester KYEC cuts 2027 capex by over 20%, but spares its HPC expansion",
-   "url": "https://www.digitimes.com/news/a20261223PD237/king-yuan-testing-capex-hpc-taiwan-2027.html",
-   "source": "DIGITIMES",
-   "lang": "en",
-   "topic": "製品・企業",
-   "companies": [],
-   "seen": "2026-12-23T11:30:00Z",
-   "others": []
-  },
-  {
-   "title": "Samsung targets HBM lead, foundry profit in 2027",
-   "url": "https://www.digitimes.com/news/a20261223VL216/samsung-hbm-2027-shipments-production.html",
-   "source": "DIGITIMES",
-   "lang": "en",
-   "topic": "株価・決算",
-   "companies": [
-    "005930.KS"
-   ],
-   "seen": "2026-12-23T11:30:00Z",
-   "others": []
-  },
-  {
-   "title": "Korean chip toolmakers face US curbs as Chinese rivals gain ground",
-   "url": "https://www.digitimes.com/news/a20261223VL222/south-korea-equipment-exports-revenue-2026.html",
-   "source": "DIGITIMES",
-   "lang": "en",
-   "topic": "規制・政策",
-   "companies": [],
-   "seen": "2026-12-23T11:30:00Z",
-   "others": []
-  },
-  {
-   "title": "Taiex drops nearly 1,400 points after Nvidia credit downgrade",
-   "url": "https://focustaiwan.tw/business/202612230016",
-   "source": "Focus Taiwan",
-   "lang": "en",
-   "topic": "製品・企業",
-   "companies": [
-    "NVDA"
-   ],
-   "seen": "2026-12-23T11:45:00Z",
-   "others": []
-  },
-  {
-   "title": "Trump weighs chip export bill as report of China retaliation lifts rare earth stocks",
-   "url": "https://www.cnbc.com/2026/12/23/briefing-room-nvidia-credit-trump-chip-bill.html",
-   "source": "CNBC",
-   "lang": "en",
-   "topic": "規制・政策",
-   "companies": [],
-   "seen": "2026-12-23T12:00:00Z",
-   "others": []
-  },
-  {
-   "title": "Dow Jones Stocks: Nvidia, Salesforce Lead Top Picks For 2027",
-   "url": "https://www.investors.com:443/news/dow-jones-stocks-nvidia-salesforce-lead-2027-picks/",
-   "source": "Investor's Business Daily",
-   "lang": "en",
-   "topic": "株価・決算",
-   "companies": [
-    "NVDA"
-   ],
-   "seen": "2026-12-23T12:30:00Z",
-   "others": []
-  },
-  {
-   "title": "大分県、半導体関連で「地域産業クラスター計画」策定 36年までに官民1750億円の設備投資見込む",
-   "url": "https://www.oita-press.co.jp/1010000000/2026/12/23/JDC2026122302748",
-   "source": "大分合同新聞",
-   "lang": "ja",
-   "topic": "製品・企業",
-   "companies": [],
-   "seen": "2026-12-23T12:30:00Z",
-   "others": []
-  },
-  {
-   "title": "Trump reportedly warns AI chip export curbs risk major trade war",
-   "url": "https://www.cnbc.com/2026/12/23/trump-ai-chip-exports-china-trade-war.html",
-   "source": "CNBC",
-   "lang": "en",
-   "topic": "規制・政策",
-   "companies": [],
-   "seen": "2026-12-23T12:45:00Z",
-   "others": []
-  },
-  {
-   "title": "TSMC to issue NT$6.9 billion in green bonds",
-   "url": "https://focustaiwan.tw/business/202612230022",
-   "source": "Focus Taiwan",
-   "lang": "en",
-   "topic": "製造・装置",
-   "companies": [
-    "TSM"
-   ],
-   "seen": "2026-12-23T13:00:00Z",
-   "others": []
-  },
   {
    "title": "China mulls tightening rare-earth exports as US adds new chip curbs: sources",
    "url": "https://www.businesstimes.com.sg/international/china-mulls-tightening-rare-earth-exports-us-adds-new-chip-curbs-sources",
@@ -3395,7 +3277,19 @@
    ],
    "seen": "2026-12-30T10:45:00Z",
    "others": []
+  },
+  {
+   "title": "Taiwan shares end up as TSMC recoups losses but turnover thin",
+   "url": "https://focustaiwan.tw:443/business/202612300014",
+   "source": "Focus Taiwan",
+   "lang": "en",
+   "topic": "株価・決算",
+   "companies": [
+    "TSM"
+   ],
+   "seen": "2026-12-30T12:45:00Z",
+   "others": []
   }
  ],
- "generated_at": "2026-12-30T10:59:30Z"
+ "generated_at": "2026-12-30T13:00:29Z"
 }

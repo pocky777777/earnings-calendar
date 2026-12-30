@@ -1,21 +1,9 @@
 {
  "cursor": {
-  "en": "2026-12-30T11:00:00Z",
-  "ja": "2026-12-30T10:45:00Z"
+  "en": "2026-12-30T13:00:00Z",
+  "ja": "2026-12-30T12:45:00Z"
  },
  "items": [
-  {
-   "title": "中部電力に「追加検査」実施決める 浜岡原発巡るデータ不正を受け原子力規制委 再稼働審査は当面見合わせ",
-   "url": "https://www.tokyo-np.co.jp:443/article/536869",
-   "source": "東京新聞",
-   "lang": "ja",
-   "topic": "原子力・核融合",
-   "companies": [
-    "9502"
-   ],
-   "seen": "2026-12-23T12:00:00Z",
-   "others": []
-  },
   {
    "title": "Oil price falls after Trump says no immediate plans for strikes on Iran",
    "url": "https://www.theguardian.com/business/2026/dec/23/oil-price-falls-trump-no-plans-strikes-on-iran",
@@ -632,7 +620,17 @@
    "companies": [],
    "seen": "2026-12-30T06:45:00Z",
    "others": []
+  },
+  {
+   "title": "Don't ignore your solar panels this winter — experts reveal why checking your system now helps spot hidden faults ahead of January's energy price rise",
+   "url": "https://www.techradar.com/energy/energy-saving/dont-ignore-your-solar-panels-this-winter-experts-reveal-why-checking-your-system-now-helps-spot-hidden-faults-ahead-of-januarys-energy-price-rise",
+   "source": "TechRadar",
+   "lang": "en",
+   "topic": "再エネ・蓄電池",
+   "companies": [],
+   "seen": "2026-12-30T12:15:00Z",
+   "others": []
   }
  ],
- "generated_at": "2026-12-30T11:00:06Z"
+ "generated_at": "2026-12-30T13:01:27Z"
 }

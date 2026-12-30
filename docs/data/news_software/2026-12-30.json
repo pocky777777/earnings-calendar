@@ -2,6 +2,100 @@
  "date": "2026-12-30",
  "items": [
   {
+   "title": "New York on the Potomac: Big Apple politicians will have outsize role in DC",
+   "url": "https://www.theguardian.com/us-news/2026/dec/30/new-york-schumer-jeffries-trump-washington",
+   "source": "The Guardian",
+   "lang": "en",
+   "topic": "スマホ・パソコン",
+   "companies": [
+    "AAPL"
+   ],
+   "seen": "2026-12-30T13:00:00Z",
+   "others": []
+  },
+  {
+   "title": "I ditched ChatGPT and Google for Proton and Lumo AI in 2026 — here's why I won't be going back",
+   "url": "https://www.techradar.com/computing/email-messaging/i-ditched-google-and-chatgpt-for-proton-and-lumo-ai-in-2026-heres-why-i-wont-go-back",
+   "source": "TechRadar",
+   "lang": "en",
+   "topic": "AIとソフト",
+   "companies": [
+    "GOOGL"
+   ],
+   "seen": "2026-12-30T12:45:00Z",
+   "others": []
+  },
+  {
+   "title": "This Google Earth Alternative for the Mac Is Totally Free to Use",
+   "url": "https://www.wired.com/story/kugelblitz-google-earth-alternative-for-the-mac-is-totally-free-to-use/",
+   "source": "WIRED",
+   "lang": "en",
+   "topic": "製品・企業",
+   "companies": [
+    "GOOGL"
+   ],
+   "seen": "2026-12-30T12:30:00Z",
+   "others": []
+  },
+  {
+   "title": "AI Agents Are Destroying Online Privacy in Entirely New Ways",
+   "url": "https://www.wired.com/story/expired-tired-wired-ai-agents-privacy/",
+   "source": "WIRED",
+   "lang": "en",
+   "topic": "AIとソフト",
+   "companies": [],
+   "seen": "2026-12-30T12:30:00Z",
+   "others": []
+  },
+  {
+   "title": "Google says hackers stole code from two key Gemini models over Christmas — but it says there is 'no signs of model tampering' and user and customer data remains safe",
+   "url": "https://www.techradar.com/pro/security/google-says-hackers-stole-code-from-two-key-gemini-models-over-christmas-but-it-says-there-is-no-signs-of-model-tampering-and-user-and-customer-data-remains-safe",
+   "source": "TechRadar",
+   "lang": "en",
+   "topic": "AIとソフト",
+   "companies": [
+    "GOOGL"
+   ],
+   "seen": "2026-12-30T12:15:00Z",
+   "others": []
+  },
+  {
+   "title": "Google pulls yet another Pixel AI feature that it hyped at launch",
+   "url": "https://www.theverge.com/tech/1063485/google-pixel-ai-removes-camera-coach-feature",
+   "source": "The Verge",
+   "lang": "en",
+   "topic": "AIとソフト",
+   "companies": [
+    "GOOGL"
+   ],
+   "seen": "2026-12-30T12:00:00Z",
+   "others": []
+  },
+  {
+   "title": "Hackers steal 'copies of code' for Google's Gemini 4 Hydrogen and Carbon models — company files SEC Form 8K warning of a 'material cybersecurity incident'",
+   "url": "https://www.tomshardware.com/tech-industry/cyber-security/google-reports-that-hackers-got-their-hands-on-copies-of-code-related-to-its-latest-gemini-4-models-company-stops-short-of-saying-that-crucial-model-weights-were-stolen",
+   "source": "Tom's Hardware",
+   "lang": "en",
+   "topic": "AIとソフト",
+   "companies": [
+    "GOOGL"
+   ],
+   "seen": "2026-12-30T11:30:00Z",
+   "others": []
+  },
+  {
+   "title": "パナ３連覇か、富士通奪還か １月３日にライスボウル―アメフト：時事ドットコム",
+   "url": "https://www.jiji.com/jc/article?k=2026123000702&g=spo",
+   "source": "時事通信",
+   "lang": "ja",
+   "topic": "システム開発・IT投資",
+   "companies": [
+    "6702"
+   ],
+   "seen": "2026-12-30T11:15:00Z",
+   "others": []
+  },
+  {
    "title": "グーグルＡＩのコード盗難／従業員認証悪用で侵入",
    "url": "http://www.shikoku-np.co.jp/national/main/article.aspx?id=20261230000091",
    "source": "shikoku-np.co.jp",
@@ -11,7 +105,9 @@
     "GOOGL"
    ],
    "seen": "2026-12-30T10:45:00Z",
-   "others": []
+   "others": [
+    "福島民友新聞"
+   ]
   },
   {
    "title": "Antitrust blow to Naver-Dunamu deal sends chills through Korea's crypto industry",

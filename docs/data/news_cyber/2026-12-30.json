@@ -2,6 +2,82 @@
  "date": "2026-12-30",
  "items": [
   {
+   "title": "Ministry launches lookup service after MyData data breach",
+   "url": "https://focustaiwan.tw/society/202612300015",
+   "source": "Focus Taiwan",
+   "lang": "en",
+   "topic": "攻撃・被害",
+   "companies": [],
+   "seen": "2026-12-30T12:45:00Z",
+   "others": []
+  },
+  {
+   "title": "Google says hackers stole code from two key Gemini models over Christmas — but it says there is 'no signs of model tampering' and user and customer data remains safe",
+   "url": "https://www.techradar.com/pro/security/google-says-hackers-stole-code-from-two-key-gemini-models-over-christmas-but-it-says-there-is-no-signs-of-model-tampering-and-user-and-customer-data-remains-safe",
+   "source": "TechRadar",
+   "lang": "en",
+   "topic": "攻撃・被害",
+   "companies": [
+    "GOOGL"
+   ],
+   "seen": "2026-12-30T12:15:00Z",
+   "others": []
+  },
+  {
+   "title": "Google、テスト環境へのサイバー攻撃でGemini 4の一部コードが持ち出される",
+   "url": "https://k-tai.watch.impress.co.jp/docs/news/2168772.html",
+   "source": "Impress Watch",
+   "lang": "ja",
+   "topic": "攻撃・被害",
+   "companies": [
+    "GOOGL"
+   ],
+   "seen": "2026-12-30T12:15:00Z",
+   "others": []
+  },
+  {
+   "title": "Singapore banks may lower transaction limits, will compensate customers for cyberattack-related losses: ABS",
+   "url": "https://www.businesstimes.com.sg/companies-markets/banking-finance/singapore-banks-may-lower-transaction-limits-will-compensate-customers-cyberattack-related-losses",
+   "source": "The Business Times",
+   "lang": "en",
+   "topic": "攻撃・被害",
+   "companies": [],
+   "seen": "2026-12-30T11:45:00Z",
+   "others": []
+  },
+  {
+   "title": "Chinese banks tighten payment controls after AI-powered cyberattacks",
+   "url": "https://www.businesstimes.com.sg/companies-markets/banking-finance/chinese-banks-tighten-payment-controls-after-ai-powered-cyberattacks",
+   "source": "The Business Times",
+   "lang": "en",
+   "topic": "AI・量子",
+   "companies": [],
+   "seen": "2026-12-30T11:45:00Z",
+   "others": []
+  },
+  {
+   "title": "Hackers steal 'copies of code' for Google's Gemini 4 Hydrogen and Carbon models — company files SEC Form 8K warning of a 'material cybersecurity incident'",
+   "url": "https://www.tomshardware.com/tech-industry/cyber-security/google-reports-that-hackers-got-their-hands-on-copies-of-code-related-to-its-latest-gemini-4-models-company-stops-short-of-saying-that-crucial-model-weights-were-stolen",
+   "source": "Tom's Hardware",
+   "lang": "en",
+   "topic": "攻撃・被害",
+   "companies": [
+    "GOOGL"
+   ],
+   "seen": "2026-12-30T11:30:00Z",
+   "others": []
+  },
+  {
+   "title": "Some Endowus customers wary of scams, rethink investments after data breach",
+   "url": "https://www.channelnewsasia.com/singapore/endowus-data-breach-customers-third-party-vendors-6742566",
+   "source": "CNA",
+   "lang": "en",
+   "topic": "攻撃・被害",
+   "companies": [],
+   "seen": "2026-12-30T11:15:00Z",
+   "others": []
+  },
+  {
    "title": "Justice Ministry to overhaul immigration websites after data breach",
    "url": "https://www.koreaherald.com/article/10984632",
    "source": "The Korea Herald",
@@ -19,7 +95,9 @@
    "topic": "攻撃・被害",
    "companies": [],
    "seen": "2026-12-30T10:45:00Z",
-   "others": []
+   "others": [
+    "The Business Times"
+   ]
   },
   {
    "title": "The AI encryption scare, explained: what post-quantum VPNs and AI-powered censors mean for your subscription in 2027",
