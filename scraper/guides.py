@@ -16,6 +16,7 @@ from datetime import date, datetime, timedelta
 from pathlib import Path
 
 from scraper import guide_art as art
+from scraper import drug_news
 from scraper.pages import BRAND, INDUSTRY_NAV, JST, SITE, badge, esc, jp_date, page_shell, place, section_url
 
 SOURCE = Path(__file__).resolve().parent.parent / "drug_guides.json"
@@ -176,7 +177,7 @@ def guide_page(g: dict, items: list[dict], names: dict[str, str], nxt: dict | No
     <p class="lead">{esc(g["lead"])}</p>
     <p class="muted small">{_checked(g)}時点の情報です。</p>
     <div class="company-grid guide">
-      <div class="company-main">{_panel("sum", "3つのポイント", _points(g) + '<h3 class="ms-sub">今どこまで進んでいる？</h3>' + art.steps(g["stage"], g["stage_note"]))}
+      <div class="company-main">{drug_news.company_panel(drug_news.load(), g["id"], datetime.now(JST).date())}{_panel("sum", "3つのポイント", _points(g) + '<h3 class="ms-sub">今どこまで進んでいる？</h3>' + art.steps(g["stage"], g["stage_note"]))}
 {_panel("when", f"{name}の治験・承認はいつ？", when)}
 {_panel("about", f"{drug}はどんな薬？", art.flow(g["art"]) + _short(g["about"]) + f'<dl class="guide-facts">{facts}</dl>')}
 {_panel("effect", f"{drug}の効果は？", effect)}

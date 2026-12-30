@@ -4,6 +4,9 @@ name: 日付が変わったらページを作り直す
 # データは取り直さないので数分で終わる。時刻を見て動かすのは scraper/clock.py。手動でも動かせる。
 on:
   workflow_dispatch: {}
+  push:   # 重要な発表・薬の解説が届いたら、会社のページにもすぐ反映する
+    branches: [main]
+    paths: ["drug_news.json", "drug_guides.json"]
 
 permissions:
   contents: write

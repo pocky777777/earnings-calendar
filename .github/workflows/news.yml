@@ -8,7 +8,7 @@ on:
   workflow_dispatch: {}
   push:   # 今日のポイント・日本語訳・重要度が届いたら、すぐページに反映する
     branches: [main]
-    paths: ["docs/data/digest*.json", "docs/data/news_ja.json", "docs/data/news_importance.json"]
+    paths: ["docs/data/digest*.json", "docs/data/news_ja.json", "docs/data/news_importance.json", "drug_news.json"]
 
 permissions:
   contents: write
@@ -45,3 +45,24 @@ jobs:
         run: python -m scraper.clock
         env:
           GITHUB_TOKEN: ${{ github.token }}
+
+  bio-ir:   # 創薬の会社のお知らせの見出しを集める（サイトには出さず、定期タスクが確かめる）
+    if: github.event_name != 'push'
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+        with: { ref: main }
+      - uses: actions/setup-python@v5
+        with: { python-version: "3.12" }
+      - run: pip install -r requirements.txt
+      - run: python -m playwright install --with-deps chromium
+      - run: python -m scraper.bio_ir
+      - name: 新しい見出しがあればコミット
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add bio_ir.json
+          git diff --cached --quiet || git commit -m "創薬の会社のお知らせの見出しを更新"
+          for i in 1 2 3 4 5; do git pull --rebase && git push && exit 0; sleep 5; done
+          exit 1

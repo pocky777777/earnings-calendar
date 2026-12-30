@@ -993,6 +993,8 @@ def news_page(store: dict, companies: list[dict], digest: dict | None = None, tr
         <div class="panel-head"><h2 id="arc-h">過去のニュース</h2><a class="small" href="{pre}news/">日付の一覧</a></div>
         <p class="next-body news-cos">{"".join(f'<a class="news-co" href="{pre}news/{d}.html">{d.month}月{d.day}日</a>' for d in archived[:14])}</p>
       </section>""" if archived else ""
+    from scraper import drug_news   # 創薬だけ、会社の重要な発表をいちばん上に出す
+    announced = drug_news.news_panel(drug_news.load(), comp, gen.date()) if industry == "bio" else ""
     when = f"{gen.year}年{gen.month}月{gen.day}日 {_hm(gen)}"
     title = f"AI半導体ニュースまとめ（{gen.month}月{gen.day}日更新）｜エヌビディア・TSMC・メモリ・データセンター｜{BRAND}"
     desc = ("AI半導体とデータセンターのニュースの見出しを、国内外の媒体から2時間ごとに自動で集めています。毎日の「今日のポイント」と英語の見出しの日本語訳つき。"
@@ -1008,7 +1010,7 @@ def news_page(store: dict, companies: list[dict], digest: dict | None = None, tr
     <p class="lead">国内外の媒体から、{lead}に関する大事な見出しを選んで載せています。</p>
     <p class="news-when">最終更新 <time datetime="{esc(store["generated_at"])}">{when}</time></p>
     <div class="news-page">
-      <div class="news-main">{digest_html(digest or {}, comp, _t(store["generated_at"]))}{filters_html(order)}{day_html}
+      <div class="news-main">{announced}{digest_html(digest or {}, comp, _t(store["generated_at"]))}{filters_html(order)}{day_html}
       </div>
       <aside class="news-side" aria-label="まとめと過去のニュース">{summary}{archive_html}
       </aside>

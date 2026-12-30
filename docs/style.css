@@ -1648,3 +1648,34 @@ h1, h2, h3 { text-wrap: balance; word-break: auto-phrase; }
   .nd-top strong { font-size: 34px; }
   .nd-to b { font-size: 18px; }
 }
+
+/* 創薬の会社の重要な発表（scraper/drug_news.py）。前進は赤、遅れ・悪化は青の線（値動きの色と同じ） */
+.dn-list { list-style: none; margin: 0; padding: 0; }
+.dn { margin-top: 14px; padding: 2px 0 2px 16px; border-left: 4px solid var(--line); }
+.dn[data-tone="up"] { border-color: var(--red); }
+.dn[data-tone="down"] { border-color: var(--blue); }
+.dn-top { display: flex; flex-wrap: wrap; align-items: center; gap: 4px 10px; margin: 0; font-size: 14px; color: var(--muted); }
+.dn[data-tone="up"] .dn-top b { color: var(--red); }
+.dn[data-tone="down"] .dn-top b { color: var(--blue); }
+.dn-co { display: inline-flex; align-items: center; gap: 8px; min-height: 44px; font-size: 16px; font-weight: 700; color: var(--navy); }
+.dn-co span { font-size: 13px; font-weight: 400; color: var(--muted); }
+.dn h3 { margin: 4px 0 0; font-size: 17px; line-height: 1.5; text-wrap: pretty; }
+.dn-co + h3 { margin-top: 0; }
+.dn-big h3 { font-size: 21px; line-height: 1.45; }
+.dn .dn-body { margin: 6px 0 0; line-height: 1.8; }
+.dn .dn-stock { margin: 10px 0 0; padding: 8px 12px; border-radius: 6px; background: var(--sub); font-weight: 700; }
+.dn-stock b { margin-right: 10px; font-weight: 400; font-size: 14px; color: var(--muted); }
+.dn .dn-src { margin: 8px 0 0; font-size: 13px; color: var(--muted); }
+.dn-more summary { min-height: 44px; padding: 12px 0 0; color: var(--navy); font-weight: 700; cursor: pointer; }
+.dn-top-of-page { margin: 20px 0 28px; }
+.guide .dn-panel { padding-bottom: 16px; }
+.guide .dn-panel > :not(.panel-head) { margin-left: 16px; margin-right: 16px; }
+.news-page .dn-panel { border-top: 4px solid var(--navy); }
+.news-page .dn-panel > * { margin-left: 20px; margin-right: 20px; }
+.news-page .dn-panel > .panel-head { margin: 0; }
+.news-page .dn-panel .note { margin-top: 12px; margin-bottom: 16px; padding: 0; }
+@media (max-width: 640px) {
+  .dn { padding-left: 12px; }
+  .dn-big h3 { font-size: 19px; }
+  .news-page .dn-panel > * { margin-left: 16px; margin-right: 16px; }
+}

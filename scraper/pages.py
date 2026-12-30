@@ -33,7 +33,7 @@ YOUTUBE = "https://www.youtube.com/@hitokuchi_kessan"
 X_URL = "https://x.com/hitokuchikessan"
 ANALYSIS = DOCS / "data" / "analysis.json"   # 決算の解説（毎週月曜に更新。scraper/analysis.py が作る）
 MORE = DOCS / "data" / "analysis_more.json"   # 半導体以外の業種の決算の解説 {業種: {updated, items, sources}}。形は analysis.json と同じ
-ASSET_V = "20261230edinet1"   # style.css を変えたら上げる（ブラウザの古いキャッシュを使わせないため。docs/index.html も同じ値に）
+ASSET_V = "20261230irnews1"   # style.css を変えたら上げる（ブラウザの古いキャッシュを使わせないため。docs/index.html も同じ値に）
 # AdSense のコード。全ページの head に入れる（docs/index.html は手書きで同じもの、docs/ads.txt も同じIDに）。
 # my.html だけは入れない。共有リンク（my.html#c=7203,NVDA）に会社のコードが入り、外部に送らないと決めているため
 ADSENSE = '<script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-8999542425749563" crossorigin="anonymous"></script>'
@@ -556,7 +556,7 @@ def recent_results(code: str, events: list[dict], results: dict, today: date) ->
 def company_page(c: dict, events: list[dict], peers: list[tuple[dict, dict | None]], today: date, generated: str,
                  results: dict | None = None, analysis: dict | None = None, image: str | None = None,
                  flash: dict | None = None, plans: list[dict] = (), guide: dict | None = None, stage: dict | None = None, matome_html: str = "", peer_results: list[list[dict]] = (), dividend_html: str = "",
-                 own_note: dict | None = None, nedan_html: str = "") -> str:
+                 own_note: dict | None = None, nedan_html: str = "", drug_news_html: str = "") -> str:
     results = results or {}
     industry = c.get("industry", "chip")   # その会社が主に載っている業種
     home = "../" + INDUSTRY_NAV[industry]["home"]
@@ -716,6 +716,7 @@ def company_page(c: dict, events: list[dict], peers: list[tuple[dict, dict | Non
     <h1>{esc(name)}（{esc(code)}）の{topic}はいつ？</h1>
     <p class="answer">{esc(answer)}</p>
     <p class="lead">{esc(c["name_en"])} ・ {market} ・ {esc(c["category"])}{"（業界をけん引する会社）" if c.get("role") == "leader" else ""}</p>
+    {f'<div class="flat dn-top-of-page">{drug_news_html}</div>' if drug_news_html else ""}
     <div class="company-grid flat co">
       <div class="company-main">{matome_html}{nedan_html}{note_html}{past_html}{habit.section(name, c["category"], recent, peer_results)}{company_plans(c, plans, industry, guide, stage)}
 {company_analysis(c, analysis, flash)}
@@ -2074,7 +2075,8 @@ def build(data: dict, today: date, out: Path = OUT, docs: Path = DOCS, results: 
     nexts = {c["id"]: next_event(by_company.get(c["id"], []), today) for c in data["companies"]}
 
     from scraper import flash, matome   # flash.py もこのファイルの部品を使うので、ここで読む
-    from scraper import nedan   # 同じ理由で、ここで読む
+    from scraper import drug_news, nedan   # 同じ理由で、ここで読む
+    announced = drug_news.load()   # 創薬の会社の重要な発表
     vals = nedan.load(docs)
     summaries = matome.load(docs / "data" / "matome")
     flashes = flash.build(data, results or {}, docs, vals)
@@ -2097,7 +2099,7 @@ def build(data: dict, today: date, out: Path = OUT, docs: Path = DOCS, results: 
         path = out / f"{c['id']}.html"
         path.write_text(company_page(c, by_company.get(c["id"], []), peers, today, generated, results, everything,
                                      share_image(out, c["id"], company_card(c, nexts[c["id"]])), latest_flash.get(c["id"]), plans, guide_of.get(c["id"]), (stages or {}).get(c["id"]), matome.section(c, summaries),
-                                     [recents[p["id"]] for p, _ in peers], right_of.get(c["id"], ""), note_of.get(c["id"]), nedan.section(c, vals.get(c["id"]))), encoding="utf-8")
+                                     [recents[p["id"]] for p, _ in peers], right_of.get(c["id"], ""), note_of.get(c["id"]), nedan.section(c, vals.get(c["id"])), drug_news.company_panel(announced, c["id"], today)), encoding="utf-8")
         written.append(path)
         ids.append(c["id"])
     (out / "index.html").write_text(index_page(members["chip"], nexts, generated), encoding="utf-8")
