@@ -1,23 +1,19 @@
 {
-  "updated_at": "2026-12-29T08:54:49Z",
-  "points": [
+ "updated_at": "2026-12-30T08:54:00Z",
+ "points": [
+  {
+   "title": "中国から日本へのレアアース輸出、1〜11月は前の年より45%減",
+   "body": "中国から日本へのレアアース7品目の輸出が、1〜11月に前の年の同じ時期より45%減ったと、日本経済新聞の分析をもとに伝えられました。中国は1月6日から、軍事にも使える品目の日本向けの輸出を規制しています。イットリウムは98%減りました。磁石や電子部品を作る会社の調達に関わります。",
+   "companies": [
+    "4063",
+    "6762"
+   ],
+   "links": [
     {
-      "title": "中国から日本へのレアアース磁石の輸出、11月は前の年より54%減",
-      "body": "中国の税関の統計で、11月の日本向けのレアアース磁石の輸出は約141トンでした。前の月より34.5%、前の年の同じ月より53.8%少ない量です。一方、米国向けは前の月より20.3%増えました。日本向けの減り方が目立ち、磁石を使う自動車や電子部品の会社の調達に関わります。",
-      "companies": [
-        "4063",
-        "6762"
-      ],
-      "links": [
-        {
-          "source": "SCMP",
-          "url": "https://www.scmp.com/economy/article/3378827/chinas-rare-earth-exports-diverge-amid-icy-japan-relations-talks-us-eu"
-        },
-        {
-          "source": "Asia Daily",
-          "url": "https://asiadaily.org/news/23641/"
-        }
-      ]
+     "source": "Shanghai Metals Market",
+     "url": "https://news.metal.com/newscontent/7GKYZ36SK6F2TGMJ352GL622PFCHDUXN62E73KI-china-rare-earth-exports-to-japan-fall-45-yoy-supply-unstable"
     }
-  ]
+   ]
+  }
+ ]
 }

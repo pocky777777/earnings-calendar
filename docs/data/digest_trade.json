@@ -1,20 +1,20 @@
 {
-  "updated_at": "2026-12-27T08:53:43Z",
-  "points": [
+ "updated_at": "2026-12-30T08:54:00Z",
+ "points": [
+  {
+   "title": "ホルムズ海峡などでタンカーへの攻撃。船の安全に引き続き注意",
+   "body": "英国の海事機関によると、28日にホルムズ海峡のオマーン沖でタンカーが攻撃を受け、29日にはイラク沖でもタンカーの近くで飛んできた物が爆発しました。米軍は、機雷を置こうとした疑いのあるイランの水上無人機を壊したと発表しています。中東と行き来する船を持つ海運会社の運航に関わる動きです。",
+   "companies": [
+    "9101",
+    "9104",
+    "9107"
+   ],
+   "links": [
     {
-      "title": "韓国の造船大手3社、高値の受注残が2027年の支えに",
-      "body": "韓国の格付け会社KISは、造船大手3社について、高い価格で受けた注文が2027年の業績を支えるとみています。3社の1〜9月の営業利益は合計7兆ウォンで、昨年1年間の5.9兆ウォンを超えました。一方、中国の造船能力の拡大や、2027年の世界の発注の減少はリスクに挙げています。",
-      "companies": [
-        "329180.KS",
-        "010140.KS",
-        "042660.KS"
-      ],
-      "links": [
-        {
-          "source": "The Korea Times",
-          "url": "https://www.koreatimes.co.kr/economy/marketinsight/20261227/korean-shipbuilders-high-value-orders-to-offset-risks-in-2027-kis"
-        }
-      ]
+     "source": "SRN News（ロイター）",
+     "url": "https://srnnews.com/oil-edges-up-as-hormuz-attacks-stoke-supply-concern/"
     }
-  ]
+   ]
+  }
+ ]
 }
