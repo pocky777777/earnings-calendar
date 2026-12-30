@@ -1,59 +1,9 @@
 {
  "cursor": {
-  "en": "2026-12-30T07:00:00Z",
-  "ja": "2026-12-30T06:45:00Z"
+  "en": "2026-12-30T08:00:00Z",
+  "ja": "2026-12-30T07:45:00Z"
  },
  "items": [
-  {
-   "title": "Singapore raises cyber threat alert amid intensifying AI attacks",
-   "url": "https://www.businesstimes.com.sg/singapore/singapore-raises-cyber-threat-alert-heightened-level-amid-intensifying-threats",
-   "source": "The Business Times",
-   "lang": "en",
-   "topic": "AI・量子",
-   "companies": [],
-   "seen": "2026-12-23T07:00:00Z",
-   "others": []
-  },
-  {
-   "title": "止まらぬサイバー攻撃,真相・ニュースの現場から：AI攻防戦は守る側が不利？ サイバー攻撃、カギは「安全対策」",
-   "url": "https://mainichi.jp/articles/20261222/k00/00m/040/126000c",
-   "source": "毎日新聞",
-   "lang": "ja",
-   "topic": "AI・量子",
-   "companies": [],
-   "seen": "2026-12-23T07:30:00Z",
-   "others": []
-  },
-  {
-   "title": "How does Woolworths reward us for enduring two cyber-attacks? By offering to take more of our data",
-   "url": "https://www.theguardian.com/commentisfree/2026/dec/23/how-does-woolworths-reward-us-for-enduring-two-cyber-attacks-by-offering-to-take-more-of-our-data",
-   "source": "The Guardian",
-   "lang": "en",
-   "topic": "攻撃・被害",
-   "companies": [],
-   "seen": "2026-12-23T07:45:00Z",
-   "others": []
-  },
-  {
-   "title": "はてなブログ、不正アクセス受け全ブログで発行済みの下書き共有URLを無効化",
-   "url": "https://japan.cnet.com/article/35256869/",
-   "source": "CNET Japan",
-   "lang": "ja",
-   "topic": "攻撃・被害",
-   "companies": [],
-   "seen": "2026-12-23T07:45:00Z",
-   "others": []
-  },
-  {
-   "title": "「えきねっと」で再び情報漏えい 別の攻撃手法で",
-   "url": "https://ascii.jp/elem/000/004/463/4463675/",
-   "source": "ASCII.jp",
-   "lang": "ja",
-   "topic": "攻撃・被害",
-   "companies": [],
-   "seen": "2026-12-23T07:45:00Z",
-   "others": []
-  },
   {
    "title": "顧客情報漏えいの楽天証券を提訴 強盗・詐欺の標的になると弁護士",
    "url": "https://www.toonippo.co.jp/articles/-/2430658",
@@ -2194,7 +2144,37 @@
    "companies": [],
    "seen": "2026-12-30T06:45:00Z",
    "others": []
+  },
+  {
+   "title": "India asks banks to simulate cyberattacks as AI-powered threats mount, sources say",
+   "url": "https://www.businesstimes.com.sg/companies-markets/banking-finance/india-asks-banks-simulate-cyberattacks-ai-powered-threats-mount-sources-say",
+   "source": "The Business Times",
+   "lang": "en",
+   "topic": "AI・量子",
+   "companies": [],
+   "seen": "2026-12-30T08:00:00Z",
+   "others": []
+  },
+  {
+   "title": "Singapore banks to take additional precautions, compensate losses amid wave of cyberattacks: ABS",
+   "url": "https://www.businesstimes.com.sg/companies-markets/singapore-banks-take-additional-precautions-compensate-losses-amid-wave-cyberattacks-abs",
+   "source": "The Business Times",
+   "lang": "en",
+   "topic": "攻撃・被害",
+   "companies": [],
+   "seen": "2026-12-30T08:00:00Z",
+   "others": []
+  },
+  {
+   "title": "Malaysia's banks face mounting cyberthreats as businesses feel the strain",
+   "url": "https://www.businesstimes.com.sg/international/asean/malaysias-banks-disrupt-services-defend-against-mounting-cyberthreats",
+   "source": "The Business Times",
+   "lang": "en",
+   "topic": "製品・企業",
+   "companies": [],
+   "seen": "2026-12-30T08:00:00Z",
+   "others": []
   }
  ],
- "generated_at": "2026-12-30T06:58:01Z"
+ "generated_at": "2026-12-30T07:52:19Z"
 }

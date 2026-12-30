@@ -1,7 +1,7 @@
 {
  "cursor": {
-  "en": "2026-12-30T07:00:00Z",
-  "ja": "2026-12-30T06:45:00Z"
+  "en": "2026-12-30T08:00:00Z",
+  "ja": "2026-12-30T07:45:00Z"
  },
  "items": [
   {
@@ -289,7 +289,20 @@
    "companies": [],
    "seen": "2026-12-30T03:45:00Z",
    "others": []
+  },
+  {
+   "title": "Taiwan Mobile partners with Itochu on cross-border ICT services",
+   "url": "https://focustaiwan.tw/business/202612300010",
+   "source": "Focus Taiwan",
+   "lang": "en",
+   "topic": "商社の投資",
+   "companies": [
+    "8001",
+    "3045.TW"
+   ],
+   "seen": "2026-12-30T08:00:00Z",
+   "others": []
   }
  ],
- "generated_at": "2026-12-30T06:57:34Z"
+ "generated_at": "2026-12-30T07:52:08Z"
 }
