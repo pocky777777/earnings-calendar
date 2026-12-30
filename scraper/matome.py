@@ -96,7 +96,7 @@ def find_pdf(c: dict) -> str | None:
     return None
 
 
-def pdf_text(url: str) -> str:
+def pdf_text(url: str, pages: int = 2) -> str:
     from scraper import fetch as F
     if not F._allowed(url):
         raise F.FetchError(f"robots.txt で禁止されているため取得しません: {url}")
@@ -107,7 +107,7 @@ def pdf_text(url: str) -> str:
     with tempfile.NamedTemporaryFile(suffix=".pdf") as f:
         f.write(r.content)
         f.flush()
-        return subprocess.run(["pdftotext", "-layout", "-l", "2", f.name, "-"], capture_output=True, text=True, check=True, timeout=60).stdout
+        return subprocess.run(["pdftotext", "-layout", "-l", str(pages), f.name, "-"], capture_output=True, text=True, check=True, timeout=60).stdout
 
 
 def _nums(s: str) -> list[float | None]:
