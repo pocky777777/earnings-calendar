@@ -1,0 +1,45 @@
+name: 決算書類の数字（EDINET）
+
+# 有価証券報告書・半期報告書から、1株利益・PER・売上を集める（scraper/edinet.py）。株価の目安のもと。
+# キーは Settings → Secrets の EDINET_API_KEY。ないときは何もしない。
+on:
+  workflow_dispatch:
+    inputs:
+      only: { description: "会社のコード（空なら全社）", default: "" }
+      days: { description: "何日前の提出から見るか（空なら前回の続き）", default: "" }
+
+permissions:
+  contents: write
+
+concurrency:
+  group: edinet
+
+jobs:
+  read:
+    runs-on: ubuntu-latest
+    timeout-minutes: 200
+    steps:
+      - uses: actions/checkout@v4
+        with: { ref: main }
+      - uses: actions/setup-python@v5
+        with: { python-version: "3.12" }
+      - run: pip install -r requirements.txt
+      - env:
+          EDINET_API_KEY: ${{ secrets.EDINET_API_KEY }}
+          ONLY: ${{ inputs.only }}
+          DAYS: ${{ inputs.days }}
+        run: python -m scraper.edinet --only "$ONLY" --days "${DAYS:-0}"
+      - run: |
+          [ -f edinet.json ] || exit 0
+          cp edinet.json "$RUNNER_TEMP/"
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          for i in 1 2 3 4 5; do
+            git fetch -q origin main && git reset -q --hard origin/main
+            cp "$RUNNER_TEMP/edinet.json" . && git add edinet.json
+            git diff --cached --quiet && exit 0
+            git commit -q -m "決算書類の数字を更新 $(date -u +%Y-%m-%d)"
+            git push origin HEAD:main && exit 0
+            sleep 5
+          done
+          exit 1
