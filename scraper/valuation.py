@@ -1,27 +1,19 @@
-"""株価の目安（弱気・普通・強気）を、1株利益と「ふだんのPER」のかけ算で出す。
+"""株価の目安（弱気・普通・強気）を、会社が国に出した決算書類の数字だけで計算する。日本株だけ。
 
-  目安の株価 ＝ これから1年の1株利益（アナリスト予想の平均） × その会社のふだんのPER
+  目安の株価 ＝ 直近1年の1株利益（実績） × その会社のふだんのPER
 
-- ふだんのPER: 過去の週ごとに「その週の株価 ÷ そこから1年の1株利益」を出し、並べたときの下から25%・真ん中・75%を、
-  弱気・普通・強気に使う。1株利益は3つとも同じにし、変えるのはPERだけ（読む人が電卓で確かめられるように）。
-- 「これから1年」は、いまの年度と次の年度の予想を、残りの日数で混ぜたもの。過去の週も同じ混ぜ方にそろえる。
-- 予想がない会社は、直近1年の実績の1株利益と、実績でのふだんのPERで計算し、画面に「実績で計算」と書く。
-- ふだんのPERが決められない会社は、同じ市場・同じ分野の6社以上のいまのPERで計算し、そう書く（by_peers）。
-- それでも決められない会社は second() で、直近1年のPER（市場の見方が変わった会社）か、1株あたりの売上 × ふだんのPSR
-  （赤字・利益がごくわずか・一時的な利益の会社）で計算し、そうした理由を画面に書く。
-- 株式分割の直後は、決算書や予想の1株の数字が分割の前のままのことがある。株数と比べて unsplit() で直す。
-- 予想と決算書で1株利益の数え方が違う会社は、予想側の数え方（前の年度の実績・今年度・次の年度）だけで計算する。
-- 予想で利益が急に増える会社（surge）と、赤字などから戻る会社（back）は、計算したうえで注意の印を付ける。
-- あてにならない計算は載せず、理由（WHY）を残す。赤字、記録が短い、利益の数え方が予想と過去で合わない、分割の直後など。
+- ふだんのPER: 有価証券報告書に会社が書いている、過去5年度の年度末のPER（株価収益率）。低い順に並べた下から25%・真ん中・75%を、
+  弱気・普通・強気に使う。1株利益は3つとも同じ（読む人が電卓で確かめられるように）。
+- 直近1年の1株利益 ＝ 前の年度 − 前の年度の上半期 ＋ 今の年度の上半期。3つとも、同じ半期報告書に載っている数字なので、分割の前と後は混ざらない。
+  半期報告書がまだない会社は、前の年度の1株利益。
+- PERで決められない会社は、同じ分野の会社のいまのPER、自分の過去のPSR（株価が1株あたりの売上の何倍か）、同じ分野のPSRの順に試し、理由を書く。
+- アナリストの予想も、過去の株価の移り変わりも使わない（2026-12-30 運営者の決定）。Yahoo Finance から取るのは、いまの株価と分割の記録だけ。
 - 売り買いを勧める言葉（買い・売り・割安・お買い得など）は使わない。
 
-使い方:
-    python -m scraper.valuation 生データ.json.gz docs/data/valuation.json   … 週1回の全社の計算（.github/workflows/valuation.yml）
-    python -m scraper.valuation --daily   … 毎日の株価と、発表したばかりの会社（update.yml）
+使い方: python -m scraper.valuation   … edinet.json（scraper/edinet.py）といまの株価から docs/data/valuation.json を作り直す。毎日の更新で動く
 """
 from __future__ import annotations
 
-import gzip
 import json
 import math
 import sys
@@ -29,37 +21,26 @@ from datetime import date, timedelta
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parent.parent
-MIN_WEEKS = 78        # ふだんのPERを決めるのに要る週の数（約1年半）
-MIN_SHARE = 0.6       # 調べた週のうち、黒字でPERが出せる週の割合
-MAX_SPREAD = 3.0      # 強気のPERが弱気のPERの何倍を超えたら「ふだん」が決まらないとみなすか
-MAX_GAP = 2.5         # 普通の株価が、いまの株価の何倍（または何分の1）を超えたら載せないか
-MAX_JUMP = {"ahead": 4.0, "past": 2.0}   # 計算に使う1株利益が、前の年度の実績の何倍（または何分の1）を超えたら載せないか
-SURGE = 2.0           # これから1年の1株利益が、過去の真ん中の何倍以上なら「利益が急増」の注意を付けるか
-MIN_PER = 3           # 予想がない会社で、いまのPERがこれより低いと、一時的な利益が入っていることが多いので載せない
-MAX_PER = 150         # いまのPERがこれを超えたら載せない
-NEW_WEEKS = 52        # 株価の記録がこれより短い会社は、上場から日が浅いとみて計算しない
-YEAR = 52             # 直近1年の週の数
-OK_YEAR = 40          # 直近1年のうち、倍率が出せる週がこれだけあれば使う
-MAX_YEAR_SPREAD = 4.0 # 直近1年の倍率で計算するときの、強気÷弱気の上限
-SAME_BASE = 0.2       # 前の年度の1株利益が、予想側と過去側でこれより違えば、数え方が違うとみなす
-SPLIT_DAYS = 40       # 分割からこの日数は、予想が新しい1株に直っていないことがある
-NEAR_TRAIL = 1.7      # 日本株で前の年度の実績が合わないとき、予想が直近1年の実績のこの倍率の中なら、同じ数え方とみなす
-DAILY_MAX = 450       # 毎日の更新で業績を取り直す会社の数の上限（残りは週1回の全社の更新で直る）
-MIN_PEERS = 6         # 同じ分野のPERを使うのに要る会社の数
-LAG = 50              # 決算日から、その年度の実績が知られるまでの日数
-STALE = 14            # 株価がこの日数より古ければ載せない
+YEARS = ("Prior4Year", "Prior3Year", "Prior2Year", "Prior1Year", "CurrentYear")
+MIN_YEARS = 3       # ふだんのPER・PSRを決めるのに要る年度の数
+MAX_SPREAD = 3.0    # 強気の倍率が弱気の何倍を超えたら「ふだん」が決まらないとみなすか
+MIN_SIDE = 0.1      # 弱気・強気を、普通から少なくともどれだけ離すか
+MAX_GAP = 2.5       # 普通の株価が、いまの株価の何倍（または何分の1）を超えたら載せないか
+MAX_PER = 150       # いまのPERがこれを超えたら、PERでは計算しない
+MIN_PER = 3         # いまのPERがこれより低いと、一時的な利益が入っていることが多いので、PERでは計算しない
+SURGE = 2.0         # 直近1年の純利益が、過去5年度の真ん中の何倍以上なら「利益が急増」の注意を付けるか
+MIN_PEERS = 6       # 同じ分野の倍率を使うのに要る会社の数
+STALE = 14          # 株価がこの日数より古ければ載せない
+OLD = 560           # いちばん新しい決算がこの日数より古い会社は、計算しない
 WHY = {
     "loss": "利益が赤字で、売上からも決められないため",
     "high": "いまの株価が1年分の利益の150倍を超えていて、PERでは測りにくいため",
     "low": "いまの株価が1年分の利益の3倍に届かず、一時的な利益が入っていることがあるため",
-    "short": "黒字の年の記録が短く、ふだんのPERが決められないため",
+    "short": "PERが書かれている年度が足りず、ふだんのPERが決められないため",
     "wide": "過去のPERの幅が広すぎて、ふだんのPERが決められないため",
-    "base": "予想と過去の実績で、1株利益の数え方が合わないため",
-    "jump": "利益が前の年度から大きく変わっていて、過去のPERが当てはまらないため",
     "far": "過去のPERや売上から計算した株価が、どれもいまの株価から大きく離れるため",
-    "split": "株式分割か併合があったばかりで、1株の数字を取り直しているため",
-    "new": "上場から日が浅く、過去の株価のデータが足りないため",
-    "none": "株価か1株利益のデータが取れないため",
+    "split": "株式分割か併合があったばかりで、1株の数字を確かめているため",
+    "none": "決算書類か株価のデータが取れないため",
 }
 
 
@@ -70,444 +51,262 @@ def quantile(xs: list[float], q: float) -> float:
     return xs[i] + (xs[min(i + 1, len(xs) - 1)] - xs[i]) * (k - i)
 
 
-def back(d: date, years: int = 1) -> date:
-    """決算日を年でずらす（月末はそのまま月末に）。"""
-    last = (d + timedelta(days=1)).day == 1
-    if last:
-        n = date(d.year - years, d.month, 1) + timedelta(days=31)
-        return n.replace(day=1) - timedelta(days=1)
-    return d - timedelta(days=round(365.25 * years))
+def cut(xs: list[float]) -> list[float]:
+    """弱気・普通・強気の倍率。自分の過去（5年度まで）は、低いほう2つの平均・真ん中・高いほう2つの平均。会社が多い同じ分野は、下から25%・真ん中・75%。
 
-
-def year_eps(raw: dict) -> dict[date, float]:
-    """年度の終わりの日 → その年度の1株利益。
-
-    米国などの会社は、アナリストの予想と決算書で1株利益の数え方が違うことがある。決算書の値と、発表された四半期の値の合計のうち、
-    予想側の「前の年度の実績」に近いほうを使う。日本株は決算書だけを使う。
+    3つがほとんど同じになる会社があるので、弱気と強気は、普通から少なくとも MIN_SIDE は離す。
     """
-    ends = sorted(date.fromisoformat(k) for k in raw.get("year", {}))
-    book = {}
-    for d in ends:
-        v = raw["year"][d.isoformat()]
-        if v.get("eps", v.get("beps")) is not None:
-            book[d] = v.get("eps", v.get("beps"))
-    if raw["symbol"].endswith((".T", ".F")):
-        return book
-    if raw["info"].get("currency") != raw["info"].get("financialCurrency"):
-        book = {}
-    said = sorted((date.fromisoformat(k), v) for k, v in raw.get("said", {}).items())
-    told = {}
-    for end in ends:
-        four = [v for d, v in said if end - timedelta(days=265) < d <= end + timedelta(days=90)]
-        if len(four) == 4:
-            told[end] = sum(four)
-    old = raw.get("eps", {}).get("0y", {}).get("yearAgoEps")
-    if old is not None and len(told) >= 2 and ends[-1] not in told and max(told) == ends[-2]:
-        told[ends[-1]] = old   # 最後の四半期の記録だけが遅れている
-    ok = [x for x in (told, book) if len(x) >= 2 and max(x) == ends[-1]]
+    xs = sorted(xs)
+    n = 1 if len(xs) < 4 else 2
+    lo, mid, hi = (quantile(xs, x) for x in (0.25, 0.5, 0.75)) if len(xs) > len(YEARS) else (sum(xs[:n]) / n, quantile(xs, 0.5), sum(xs[-n:]) / n)
+    return [min(lo, mid * (1 - MIN_SIDE)), mid, max(hi, mid * (1 + MIN_SIDE))]
+
+
+def half_end(fy: str) -> date:
+    """年度の終わりの日 → その年度の上半期の終わりの日。"""
+    d = date.fromisoformat(fy)
+    y, m = (d.year, d.month - 6) if d.month > 6 else (d.year - 1, d.month + 6)
+    if (d + timedelta(days=1)).day > 1:   # 20日締めなど
+        return date(y, m, d.day)
+    return (date(y, m, 1) + timedelta(days=31)).replace(day=1) - timedelta(days=1)
+
+
+def rolling(doc: dict, item: str) -> float | None:
+    """直近1年の数字を、半期報告書だけから出す（前の年度 − 前の上半期 ＋ 今の上半期）。"""
+    x = doc.get("half", {}).get(item, {})
+    parts = [x.get(k) for k in ("Prior1YearDuration", "Prior1InterimDuration", "InterimDuration")]
+    return parts[0] - parts[1] + parts[2] if None not in parts else None
+
+
+def mixed(half: dict) -> float | None:
+    """半期報告書の3つの期間で株数（純利益 ÷ 1株利益）がけた違いのとき（書類の1株利益の書き間違いなど）、いちばん新しい期間の株数。"""
+    ns = [half["ni"][k] / e for k in ("InterimDuration", "Prior1InterimDuration", "Prior1YearDuration")
+          if abs(e := half.get("eps", {}).get(k) or 0) >= 1 and half.get("ni", {}).get(k) and half["ni"][k] * e > 0]
+    return ns[0] if len(ns) > 1 and max(ns) / min(ns) > 5 else None
+
+
+def shares(doc: dict) -> float | None:
+    """計算に使う1株の数字と同じ数え方の株数（純利益 ÷ 1株利益）。1株利益がいちばん大きい期間を使う（丸めの影響が小さい）。"""
+    h, y = doc.get("half", {}), doc.get("year", {})
+    use = h if rolling(doc, "eps") is not None else y
+    if use is h and (n := mixed(h)):
+        return n
+    ok = [k for k in ("InterimDuration", "Prior1YearDuration", "CurrentYearDuration") if use.get("eps", {}).get(k) and use.get("ni", {}).get(k)
+          and (use is h or k == "CurrentYearDuration")]
     if not ok:
-        return {}
-    return min(ok, key=lambda x: abs(x[ends[-1]] - old)) if old is not None else ok[-1]
-
-
-def ahead_eps(day: date, eps: dict[date, float]) -> float | None:
-    """day から1年間の1株利益。day の入る年度と次の年度を、残りの日数で混ぜる。"""
-    now = next((e for e in sorted(eps) if e >= day), None)
-    if now is None or (now - day).days > 370:
         return None
-    nxt = next((e for e in sorted(eps) if 330 < (e - now).days < 400), None)
-    left = min(1.0, (now - day).days / 365)
-    if nxt is None:
-        return None
-    return eps[now] * left + eps[nxt] * (1 - left)
+    k = max(ok, key=lambda k: abs(use["eps"][k]))
+    n = use["ni"][k] / use["eps"][k]
+    return n if n > 0 and abs(use["eps"][k]) >= 0.2 else None
 
 
-def past_eps(day: date, eps: dict[date, float]) -> float | None:
-    """day に知られている、いちばん新しい年度の1株利益。"""
-    known = [e for e in eps if 0 <= (day - e).days - LAG <= 400]
-    return eps[max(known)] if known else None
+def psrs(doc: dict) -> list[float]:
+    """過去の年度末のPSR。黒字の年度は PER×純利益÷売上。赤字の年度はPERがないので、株主総利回りの動きを使って隣の年度から出す。"""
+    y = doc.get("year", {})
+    per, ni, rev, eps, tsr = (y.get(k, {}) for k in ("per", "ni", "rev", "eps", "tsr"))
+    out, base = {}, None
+    for k in YEARS:
+        d = k + "Duration"
+        if per.get(d, 0) > 0 and ni.get(d, 0) > 0 and rev.get(d, 0) > 0:
+            out[k] = per[d] * ni[d] / rev[d]
+            base = k
+    if not base or len(out) == len(YEARS):
+        return list(out.values())
+    each = lambda k: rev[k + "Duration"] / (ni[k + "Duration"] / eps[k + "Duration"])   # 1株あたりの売上
+    for k in YEARS:
+        d, t = k + "Duration", k + "Instant"
+        if k in out or not all((ni.get(d), eps.get(d), rev.get(d, 0) > 0, tsr.get(t), tsr.get(base + "Instant"), eps.get(base + "Duration"))):
+            continue
+        ratio = each(base) / each(k)
+        if ratio > 0 and 1 / 3 < ratio < 3:   # 分割の前と後が混ざっているかもしれない年度は使わない
+            out[k] = out[base] * tsr[t] / tsr[base + "Instant"] * ratio
+    return list(out.values())
 
 
 def growth(new, old):
     return round(new / old - 1, 4) if new is not None and old and old > 0 else None
 
 
-def business(raw: dict) -> dict:
-    """直近の四半期の業績（前の年の同じ四半期と比べる）と、いまの四半期の予想。"""
-    out: dict = {}
-    qs = {date.fromisoformat(k): v for k, v in raw.get("quarter", {}).items()}
-    if qs:
-        end = max(qs)
-        old = next((v for d, v in qs.items() if 350 <= (end - d).days <= 380), {})
-        now = qs[end]
-        last = {"end": end.isoformat()}
-        for k in ("rev", "op", "ni"):
-            if now.get(k) is not None:
-                last[k] = now[k]
-                if old.get(k) is not None:
-                    last[k + "_old"] = old[k]
-                    if growth(now[k], old[k]) is not None:
-                        last[k + "_yoy"] = growth(now[k], old[k])
-        if len(last) > 1:
-            out["last"] = last
-    e, r = raw.get("eps", {}).get("0q", {}), raw.get("rev", {}).get("0q", {})
-    nxt = {}
-    if e.get("avg") is not None:
-        nxt.update({"eps": e["avg"], "low": e.get("low"), "high": e.get("high"), "n": int(e.get("numberOfAnalysts") or 0), "eps_old": e.get("yearAgoEps")})
-    if r.get("avg") is not None:
-        nxt["rev"] = r["avg"]
-        # 前の年の売上は、予想側の値が決算書と合わないことがあるので、決算書の値と比べる
-        same = next((v.get("rev") for d, v in qs.items() if qs and 260 <= (max(qs) - d).days <= 290), None)
-        if same:
-            nxt["rev_old"] = same
-            nxt["rev_yoy"] = growth(r["avg"], same)
-    if nxt:
-        out["next"] = {k: v for k, v in nxt.items() if v is not None}
-        if qs:
-            out["next"]["end"] = quarter_after(max(qs)).isoformat()
+def business(doc: dict) -> dict:
+    """いちばん新しい決算書類の業績（前の年の同じ時期と比べる）。"""
+    y, h = doc.get("year", {}), doc.get("half", {})
+    use, now, old = (h, "InterimDuration", "Prior1InterimDuration") if "InterimDuration" in {**h.get("ni", {}), **h.get("rev", {})} else (y, "CurrentYearDuration", "Prior1YearDuration")
+    fy = use.get("fy") or use.get("end")
+    if not fy:
+        return {}
+    last = {"end": (half_end(fy) if use is h else date.fromisoformat(fy)).isoformat(), "span": "half" if use is h else "year"}
+    for k in ("rev", "op", "ni"):
+        a, b = use.get(k, {}).get(now), use.get(k, {}).get(old)
+        if a is not None:
+            last[k] = a
+            if b is not None:
+                last[k + "_old"] = b
+                if growth(a, b) is not None:
+                    last[k + "_yoy"] = growth(a, b)
+    return {"last": last} if len(last) > 2 else {}
+
+
+def traits(doc: dict, eps: float | None) -> dict:
+    """銘柄を探すときの条件に使う数字。"""
+    out, y = {}, doc.get("year", {})
+    ni = [y.get("ni", {}).get(k + "Duration") for k in YEARS]
+    n = 0
+    for old, new in reversed(list(zip(ni, ni[1:]))):
+        if old is None or new is None or not 0 < old < new:
+            break
+        n += 1
+    out["streak"] = n
+    bps, e = y.get("bps", {}).get("CurrentYearInstant"), y.get("eps", {}).get("CurrentYearDuration")
+    if bps and e and bps > 0:
+        out["roe"] = round(e / bps, 3)
     return out
 
 
-def quarter_after(d: date) -> date:
-    m = d.month + 3
-    y, m = d.year + (m - 1) // 12, (m - 1) % 12 + 1
-    if (d + timedelta(days=1)).day == 1:   # 月末
-        return (date(y, m, 1) + timedelta(days=31)).replace(day=1) - timedelta(days=1)
-    return d + timedelta(days=91)
-
-
-def nearest(vs: list[float], ref: float | None, by: float) -> float:
-    """vs をまとめて by で割るべきなら by、そのままでよければ 1（分割の前の1株で書かれた数字を見分ける。ref に近いほう）。"""
-    vs = [v for v in vs if ref and v * ref > 0]
-    return min((1, by), key=lambda k: sum(abs(math.log(v / k / ref)) for v in vs)) if vs else 1
-
-
-def unsplit(raw: dict, today: date) -> dict:
-    """分割・併合から日が浅い会社の、1株の数字を、いまの1株にそろえる。"""
-    new = {d: f for d, f in raw.get("splits", {}).items() if (today - date.fromisoformat(d)).days < SPLIT_DAYS and 0.01 <= f <= 100 and f != 1}
-    if not new or not raw.get("year"):
-        return raw
-    by = math.prod(new.values())
-    raw = {**raw, "info": dict(raw["info"]), "year": {k: dict(v) for k, v in raw["year"].items()}, "eps": {k: dict(v) for k, v in raw.get("eps", {}).items()}}
-    last = raw["year"][max(raw["year"])]
-    now, sh = raw["info"].get("sharesOutstanding"), last.get("sh")
-    if now and sh and abs(math.log(sh * by / now)) < abs(math.log(sh / now)):
-        for v in raw["year"].values():
-            for k in ("eps", "beps"):
-                if v.get(k) is not None:
-                    v[k] /= by
-            if v.get("sh"):
-                v["sh"] *= by
-    ref = last.get("eps", last.get("beps"))
-    q = [v.get("ni") for _, v in sorted(raw.get("quarter", {}).items())[-4:]]
-    trail = raw["info"].get("trailingEps")
-    if now and len(q) == 4 and None not in q:   # 四半期の純利益の合計 ÷ いまの株数なら、分割の前後で迷わない
-        trail = sum(q) / now
-    elif trail is not None:
-        trail /= nearest([trail], ref, by)
-    if trail is not None:
-        raw["info"]["trailingEps"] = trail
-    mean = math.sqrt(ref * trail) if ref and trail and ref > 0 and trail > 0 else ref
-    e0, e1 = raw["eps"].get("0y", {}), raw["eps"].get("+1y", {})
-    if e0.get("yearAgoEps") is not None:
-        e0["yearAgoEps"] /= nearest([e0["yearAgoEps"]], ref, by)
-    k = nearest([e["avg"] for e in (e0, e1) if "avg" in e], mean, by)
-    for e in (e0, e1):
-        if "avg" in e:
-            e["avg"] /= k
-    return raw
-
-
-def smooth(raw: dict) -> dict:
-    """分割・併合の前の株価が、前の1株のまま残っている会社を直す（データ元で直っていないことがある）。"""
-    px = raw.get("px", [])
-    for d, f in sorted(raw.get("splits", {}).items(), reverse=True):
-        before, after = [v for w, v in px if w < d][-1:], [v for w, v in px if w >= d][:1]
-        if 0.01 <= f <= 100 and abs(math.log(f)) > 0.33 and before and after and abs(math.log(before[0] / after[0] / f)) < 0.2:
-            px = [[w, v / f if w < d else v] for w, v in px]
-    return {**raw, "px": px}
-
-
-def price_guide(raw: dict, today: date) -> dict:
-    """{'price', 'eps', 'per', 'pers', 'prices', 'basis'} か {'price', 'why'}。"""
-    px = [(date.fromisoformat(d), v) for d, v in raw.get("px", [])]
-    if not px or (today - px[-1][0]).days > STALE or any(not 0.01 <= f <= 100 for f in raw.get("splits", {}).values()):
-        return {"why": "none"}
-    price = px[-1][1]
-    head = {"price": price, "cur": raw["info"].get("currency")}
-    if len(px) < NEW_WEEKS:
-        return {**head, "why": "new"}
-    same_cur = raw["info"].get("currency") == raw["info"].get("financialCurrency")
-    eps = year_eps(raw)
-    est0, est1 = (raw.get("eps", {}).get(k, {}) for k in ("0y", "+1y"))
-    if not eps:
-        return {**head, "why": "none" if same_cur else "base"}
-    if any((today - date.fromisoformat(d)).days < SPLIT_DAYS for d in raw.get("splits", {})):
-        head["split"] = 1
-    end, need = max(eps), MIN_WEEKS
-    if est0.get("avg") is not None and est1.get("avg") is not None:
-        basis = "ahead"
-        old = est0.get("yearAgoEps")
-        if today > back(end, -1) + timedelta(days=45) and old is not None:   # 年度が終わり、決算書のデータだけがまだ古い
-            end = back(end, -1)
-            eps = {**eps, end: old}
-        if old is None or abs(old - eps[end]) > SAME_BASE * max(abs(old), abs(eps[end])):
-            trail = raw["info"].get("trailingEps")   # 日本株は予想も実績も決算書の純利益。予想側の「前の年度」だけが古いことがある
-            if not raw["symbol"].endswith((".T", ".F")) or not trail or trail <= 0 or not 1 / NEAR_TRAIL <= est0["avg"] / trail <= NEAR_TRAIL:
-                if old is None or not same_cur:
-                    return {**head, "why": "base"}
-                eps, need = {end: old}, NEW_WEEKS   # 予想側の数え方だけで計算する。記録は1年半ほどになる
-                head["said"] = 1
-        now, nxt = back(end, -1), back(end, -2)
-        if today > now + timedelta(days=100):
-            return {**head, "why": "none"}
-        full = {**eps, now: est0["avg"], nxt: est1["avg"]}
-        get = lambda d: ahead_eps(d, full)
-        mine = get(today) if today <= now else est1["avg"]
-        n = int(est0.get("numberOfAnalysts") or 0)
-    else:
-        basis, n = "past", 0
-        get = lambda d: past_eps(d, eps)
-        mine = raw["info"].get("trailingEps")
-    if mine is None:
-        return {**head, "why": "none"}
-    if mine <= 0:
-        return {**head, "why": "loss"}
-    if price / mine > MAX_PER:
-        return {**head, "why": "high"}
-    up = basis == "ahead" and mine > eps[end]   # 予想で利益が急に増える会社や、赤字から戻る会社は、注意の印を付けて出す
-    if not up and (eps[end] <= 0 or not 1 / MAX_JUMP[basis] <= mine / eps[end] <= MAX_JUMP[basis]):
-        return {**head, "why": "jump"}
-    if price / mine < MIN_PER and basis == "past":
-        return {**head, "why": "low"}
-    head.update(basis=basis, eps=round(mine, 4), per=round(price / mine, 1), last_eps=round(eps[end], 4), end=end.isoformat())
-    if n:
-        head["n"] = n
-    all_weeks = [(d, v, e) for d, v in px if (e := get(d)) is not None]   # 今日までの週を全部使う（最近の見られ方の変化を落とさない）
-    pers = [v / e for _, v, e in all_weeks if e > 0]
-    head["year"] = [round(v / e, 2) for _, v, e in all_weeks[-YEAR:] if e > 0]   # 直近1年のPER（second で使い、保存はしない）
-    usual = quantile([e for d, _, e in all_weeks if d <= end and e > 0] or [mine], 0.5)
-    if mine >= SURGE * usual:
-        head["surge"] = round(mine / usual, 1)
-    elif basis == "ahead" and mine > MAX_JUMP[basis] * max(eps[end], 0):
-        head["back"] = 1   # 前の年度が赤字か、ごくわずかな利益だった
-    if len(pers) < need or len(pers) < MIN_SHARE * len(all_weeks):
-        return {**head, "why": "short"}
-    q = [quantile(pers, x) for x in (0.25, 0.5, 0.75)]
-    if q[2] / q[0] > MAX_SPREAD:
-        return {**head, "why": "wide"}
-    if not near(q[1] * mine, price):
-        return {**head, "why": "far", "usual": round(q[1], 1)}
-    return {**head, **three(q, mine), "weeks": len(pers)}
+def start(doc: dict, quote: dict | None, today: date) -> dict:
+    """倍率を決める前の数字。{'price', 'eps', 'per', 'psr' …} か、計算できない理由。"""
+    y = doc.get("year", {})
+    if not quote or not y.get("eps") or (today - date.fromisoformat(y["end"])).days > OLD:
+        return {"why": "none", **({"price": quote["price"], "day": quote["day"]} if quote else {}), "cur": "JPY"}
+    g = {"price": quote["price"], "cur": "JPY", "day": quote["day"]}
+    eps, rev, sh = rolling(doc, "eps"), rolling(doc, "rev"), shares(doc)
+    g["span"] = "half" if eps is not None else "year"
+    if eps is not None and mixed(doc["half"]) and rolling(doc, "ni") is not None:
+        eps = rolling(doc, "ni") / mixed(doc["half"])
+    if eps is None:
+        eps, rev = y["eps"].get("CurrentYearDuration"), y.get("rev", {}).get("CurrentYearDuration")
+    # 書類が出たあとの分割・併合。1株の数字をいまの株数に直す
+    use = doc["half"] if g["span"] == "half" else y
+    end = half_end(use["fy"]) if g["span"] == "half" and use.get("fy") else date.fromisoformat(use.get("fy") or use["end"])
+    filed = date.fromisoformat(use["filed"]) if use.get("filed") else end + timedelta(days=45 if g["span"] == "half" else 90)
+    by, h = 1, doc.get("half", {})
+    later = h["ni"]["InterimDuration"] / h["eps"]["InterimDuration"] if g["span"] == "year" and h.get("ni", {}).get("InterimDuration") and h.get("eps", {}).get("InterimDuration") else None
+    for d, f in quote.get("splits", {}).items():
+        d = date.fromisoformat(d)
+        if d > end and 0.01 <= f <= 100:   # 決算日から提出までの分割は、書類の数字に入っているのがふつう。あとの書類の株数で分かるときは、それで決める
+            if d > filed or (later and sh and later > 0 and abs(math.log(later / sh / f)) < 0.2):
+                by *= f
+    if by != 1:
+        g["split"] = 1
+        eps, sh = eps / by if eps is not None else None, sh * by if sh else None
+    if eps is None:
+        return {**g, "why": "none"}
+    if quote.get("odd"):
+        return {**g, "why": "split"}
+    g["eps"] = round(eps, 4)
+    if eps > 0:
+        g["per"] = round(g["price"] / eps, 1)
+    if rev and rev > 0 and sh:
+        g["sps"] = rev / sh
+        g["ps"] = g["price"] / g["sps"]
+    ni = [v for k in YEARS if (v := y.get("ni", {}).get(k + "Duration")) is not None]
+    now = rolling(doc, "ni") if g["span"] == "half" else ni[-1] if ni else None
+    usual = quantile(ni, 0.5) if len(ni) >= MIN_YEARS else None
+    if now and now > 0 and usual and usual > 0 and now >= SURGE * usual:
+        g["surge"] = round(now / usual, 1)
+    elif now and now > 0 and ni and ni[-1] <= 0:
+        g["back"] = 1
+    return g
 
 
 def near(guide: float, price: float) -> bool:
     return 1 / MAX_GAP <= guide / price <= MAX_GAP
 
 
-def sales(raw: dict, today: date) -> tuple[float, bool, list[float]] | None:
-    """(1株あたりの売上, 予想かどうか, 過去の週ごとのPSR)。PSR ＝ 株価 ÷ 1株あたりの1年の売上。"""
-    info, shares = raw["info"], raw["info"].get("sharesOutstanding")
-    if info.get("currency") != info.get("financialCurrency") or not shares:
-        return None
-    past = raw.get("year", {}).get(max(raw.get("year", {}), default=""), {}).get("sh")
-    if past and any(abs(math.log(shares / past / k)) < 0.04 for n in (2, 3, 4, 5, 10) for k in (n, 1 / n)):
-        shares = past   # 分割の記録がないのに、発行済みの株数だけが分割の前か後の数になっている
-    each = {}
-    for k, v in raw.get("year", {}).items():
-        sh = v.get("sh") or (v["ni"] / v["eps"] if v.get("ni") and v.get("eps") else None)
-        if (v.get("rev") or 0) > 0 and sh and sh > 0:
-            each[date.fromisoformat(k)] = v["rev"] / sh
-    if not each:
-        return None
-    end = max(each)
-    est = [raw.get("rev", {}).get(k, {}).get("avg") for k in ("0y", "+1y")]
-    last = raw["year"][end.isoformat()]["rev"]
-    if all(est) and 0.4 <= est[0] / last <= 4 and today <= back(end, -1):
-        full = {**each, back(end, -1): est[0] / shares, back(end, -2): est[1] / shares}
-        get, ahead = lambda d: ahead_eps(d, full), True
-        mine = get(today)
-    else:
-        get, ahead = lambda d: past_eps(d, each), False
-        q = sorted(raw.get("quarter", {}).items())[-4:]
-        rev = [v.get("rev") for _, v in q]
-        whole = len(q) == 4 and all(rev) and 260 <= (date.fromisoformat(q[-1][0]) - date.fromisoformat(q[0][0])).days <= 290
-        mine = sum(rev) / shares if whole else get(today)
-    if not mine or mine <= 0:
-        return None
-    return mine, ahead, [v / e for d, v in raw["px"] if (e := get(date.fromisoformat(d))) and e > 0]
+def price_it(g: dict, q: list[float], sales: bool = False) -> None:
+    """倍率3つから、株価3つを入れる。"""
+    q = [float(f"{x:.3g}") if sales else round(x, 1) for x in q]
+    base = g["sps"] if sales else g["eps"]
+    g.update(pers=q, prices=[round(x * base, 4) for x in q])
+    if sales:
+        g.update(sales=round(base, 4), psr=float(f"{g['ps']:.3g}"))
+        for k in ("surge", "back"):
+            g.pop(k, None)
 
 
-def second(raw: dict, g: dict, today: date) -> None:
-    """ふだんのPERで計算できなかった会社を、別のやり方で計算する。理由は how に残し、画面に書く。"""
-    why, price = g.get("why"), g.get("price")
-    if why in (None, "none", "new", "split") or not price:
-        return
-    cut = lambda xs: [quantile(xs, x) for x in (0.25, 0.5, 0.75)]
-    year = g.get("year", [])
-    if g.get("eps") and len(year) >= OK_YEAR:   # 市場の見方が変わった会社は、直近1年のPERを使う
-        q = cut(year)
-        if q[2] / q[0] <= MAX_SPREAD and near(q[1] * g["eps"], price):
-            del g["why"]
-            g.update(three(q, g["eps"]), how=why, weeks=len(year))
-            return
-    x = sales(raw, today)
-    if not x:
-        return
-    mine, ahead, all_ = x
-    for part, most in ((all_, MAX_SPREAD), (all_[-2 * YEAR:], MAX_SPREAD), (all_[-YEAR:], MAX_YEAR_SPREAD)):
-        if len(part) < OK_YEAR:
+def usable(q: list[float], base: float, price: float) -> bool:
+    return q[0] > 0 and q[2] / q[0] <= MAX_SPREAD and near(q[1] * base, price)
+
+
+def build(docs: dict[str, dict], quotes: dict[str, dict], companies: list[dict], today: date) -> dict[str, dict]:
+    out = {c["id"]: start(docs.get(c["id"], {}), quotes.get(c["id"]), today) for c in companies}
+    kind = {c["id"]: c["category"] for c in companies}
+    groups: dict[str, dict[str, list]] = {}
+    for i, g in out.items():
+        for k in ("per", "ps"):
+            if g.get(k) and (k == "ps" or MIN_PER <= g[k] <= MAX_PER):
+                groups.setdefault(kind[i], {}).setdefault(k, []).append((i, g[k]))
+    for i, g in out.items():
+        if g.get("why"):
             continue
-        q = cut(part)
-        if q[2] / q[0] <= most and near(q[1] * mine, price):
-            del g["why"]
-            psr = [float(f"{v:.3g}") for v in q]
-            g.update(sales=round(mine, 4), sahead=int(ahead), psr=float(f"{price / mine:.3g}"), pers=psr, prices=[round(v * mine, 4) for v in psr], how=why, weeks=len(part))
-            for k in ("surge", "back", "said"):
-                g.pop(k, None)
-            return
+        doc, price, eps = docs[i], g["price"], g["eps"]
+        pers = [v for k in YEARS if (v := doc["year"].get("per", {}).get(k + "Duration", 0)) > 0]
+        why = "loss" if eps <= 0 else "high" if price / eps > MAX_PER else "low" if price / eps < MIN_PER else "short" if len(pers) < MIN_YEARS else None
+        if not why:
+            q = cut(pers)
+            why = "wide" if q[2] / q[0] > MAX_SPREAD else None if near(q[1] * eps, price) else "far"
+            if why == "far":
+                g["usual"] = round(q[1], 1)
+        peers = lambda k: [v for j, v in groups.get(kind[i], {}).get(k, []) if j != i]
+        if not why:
+            price_it(g, q)
+            g["years"] = len(pers)
+        elif why in ("short", "wide", "far") and len(p := peers("per")) >= MIN_PEERS and usable(cut(p), eps, price):
+            price_it(g, cut(p))
+            g.update(how=why, peers=len(p))
+        elif g.get("sps") and len(p := psrs(doc)) >= MIN_YEARS and usable(cut(p), g["sps"], price):
+            price_it(g, cut(p), sales=True)
+            g.update(how=why, years=len(p))
+        elif g.get("sps") and len(p := peers("ps")) >= MIN_PEERS and usable(cut(p), g["sps"], price):
+            price_it(g, cut(p), sales=True)
+            g.update(how=why, peers=len(p))
+        else:
+            g["why"] = why
+        g.update(traits(doc, eps))
+    for i, g in out.items():
+        g.update(business(docs.get(i, {})))
+        for k in ("sps", "ps"):
+            g.pop(k, None)
+        if "prices" in g:
+            g["zone"] = zone(g)
+    return out
 
 
-def three(q: list[float], eps: float) -> dict:
-    per = [round(x, 1) for x in q]
-    return {"pers": per, "prices": [round(x * eps, 4) for x in per]}
-
-
-def by_peers(out: dict[str, dict], kind: dict[str, tuple], others: dict[str, dict]) -> None:
-    """ふだんのPERが決められない会社（幅が広い・記録が短い）を、同じ市場・同じ分野の会社のいまのPERで計算する。"""
-    groups: dict[tuple, list] = {}
-    for cid, g in {**others, **out}.items():   # others は、今回は取り直していない会社
-        if g.get("per") and cid in kind:
-            groups.setdefault(kind[cid], []).append((cid, g["per"]))
-    for cid, g in out.items():
-        if g.get("why") not in ("wide", "short", "far") or not g.get("eps") or cid not in kind:
-            continue
-        pers = [x for i, x in groups[kind[cid]] if i != cid]
-        if len(pers) < MIN_PEERS:
-            continue
-        q = [quantile(pers, x) for x in (0.25, 0.5, 0.75)]
-        if q[2] / q[0] > MAX_SPREAD or not 1 / MAX_GAP <= q[1] * g["eps"] / g["price"] <= MAX_GAP:
-            continue
-        del g["why"]
-        g.update(three(q, g["eps"]), peers=len(pers))
-
-
-def zone(g: dict) -> str | None:
+def zone(g: dict) -> str:
     """いまの株価が3つの目安のどこにいるか。"""
-    if "prices" not in g:
-        return None
     lo, mid, hi = g["prices"]
     p = g["price"]
     return "under" if p < lo else "low" if p < mid else "high" if p <= hi else "over"
 
 
-def build(raws: dict[str, dict], today: date, companies: list[dict] = (), others: dict | None = None) -> dict:
-    raws = {cid: smooth(unsplit(raw, today)) for cid, raw in raws.items()}
-    out = {cid: price_guide(raw, today) for cid, raw in raws.items()}
-    by_peers(out, {c["id"]: (c["market"], c["category"]) for c in companies}, others or {})
-    for cid, raw in raws.items():
-        g = out[cid]
-        second(raw, g, today)
-        g.pop("year", None)
-        if zone(g):
-            g["zone"] = zone(g)
-        g.update(business(raw))
-        g.update(traits(raw))
-        if raw["info"].get("financialCurrency") not in (None, raw["info"].get("currency")):
-            g["fin"] = raw["info"]["financialCurrency"]   # 業績の通貨が株価と違う会社
-        g["day"] = raw.get("day") or (raw["px"][-1][0] if raw.get("px") else None)
-    return out
-
-
-def traits(raw: dict) -> dict:
-    """銘柄を探すときの条件に使う数字。"""
-    out = {}
-    ni = [v["ni"] for _, v in sorted(raw.get("year", {}).items()) if v.get("ni") is not None]
-    n = 0
-    for old, new in reversed(list(zip(ni, ni[1:]))):
-        if not 0 < old < new:
-            break
-        n += 1
-    out["streak"] = n   # 何年続けて純利益が増えたか（記録は4年度分まで）
-    info = raw["info"]
-    if info.get("trailingEps") and (info.get("bookValue") or 0) > 0 and info.get("financialCurrency") == info.get("currency"):
-        out["roe"] = round(info["trailingEps"] / info["bookValue"], 3)
-    t = raw.get("trend", {}).get("0y", {})
-    if t.get("current") is not None and (t.get("90daysAgo") or 0) > 0:
-        out["revised"] = round(t["current"] / t["90daysAgo"] - 1, 3)   # 3か月前と比べた、今の年度の1株利益の予想
-    year = [v for _, v in raw.get("px", [])[-52:]]
-    if len(year) >= 50:
-        out["top"] = max(year)   # 1年の高値（週の終値）
-    return out
-
-
-def reprice(g: dict, day: str, price: float) -> None:
-    """1株利益とふだんのPERはそのままで、いまの株価と、その位置だけを新しくする。"""
-    if not g.get("price") or day < (g.get("day") or ""):
-        return
-    if not 1 / 1.6 < price / g["price"] < 1.6 and "prices" in g:   # 分割かもしれない。次に業績を取り直すまで出さない
-        for k in ("pers", "prices", "zone", "peers", "weeks", "sales", "psr", "how"):
-            g.pop(k, None)
-        g["why"] = "split"
-        g.update(day=day, price=price)
-        return
-    g.update(day=day, price=price)
-    if g.get("top"):
-        g["top"] = max(g["top"], price)
-    if g.get("eps"):
-        g["per"] = round(price / g["eps"], 1)
-    if g.get("sales"):
-        g["psr"] = float(f"{price / g['sales']:.3g}")
-    if zone(g):
-        g["zone"] = zone(g)
-
-
-def closes(symbols: list[str]) -> dict[str, tuple[str, float]]:
-    """銘柄コード → (日付, いちばん新しい終値)。まとめて取る。"""
+def quotes(ids: list[str], old: dict[str, dict]) -> dict[str, dict]:
+    """会社のコード → いまの株価・その日付・この1年の分割。過去の株価は使わず、残しもしない。"""
     import yfinance as yf
     out = {}
-    for i in range(0, len(symbols), 200):
+    for i in range(0, len(ids), 200):
+        part = ids[i:i + 200]
         try:
-            df = yf.download(symbols[i:i + 200], period="7d", interval="1d", auto_adjust=False, progress=False, threads=4)["Close"]
+            df = yf.download([x + ".T" for x in part], period="1y", interval="1d", auto_adjust=False, actions=True, progress=False, threads=4)
         except Exception as e:   # 一部が取れなくても続ける
             print(f"  株価の取得に失敗: {str(e)[:100]}", file=sys.stderr)
             continue
-        for s in df.columns:
-            x = df[s].dropna()
-            if len(x):
-                out[s] = (x.index[-1].date().isoformat(), float(f"{x.iloc[-1]:.6g}"))
-    return out
+        for x in part:
+            if ("Close", x + ".T") not in df.columns or not len(c := df["Close"][x + ".T"].dropna()):
+                continue
+            sp = df["Stock Splits"][x + ".T"].dropna() if "Stock Splits" in df.columns.get_level_values(0) else []
+            out[x] = {"price": float(f"{c.iloc[-1]:.6g}"), "day": c.index[-1].date().isoformat(), "splits": {d.date().isoformat(): float(v) for d, v in sp.items() if v} if len(sp) else {}}
+    return merge(out, old)
 
 
-def daily() -> int:
-    """毎日の更新。全社の株価と、決算を発表したばかりの会社の業績・予想だけを新しくする。"""
-    from scraper.results import quote_symbol
-    from scraper.valuation_fetch import one
-    path = ROOT / "docs" / "data" / "valuation.json"
-    if not path.exists():
-        return 0
-    data = json.loads(path.read_text(encoding="utf-8"))
-    companies = json.loads((ROOT / "companies.json").read_text(encoding="utf-8"))["companies"]
-    symbol = {c["id"]: quote_symbol(c) for c in companies if quote_symbol(c)}
-    vals = {i: g for i, g in data["companies"].items() if i in symbol}
-    got = closes(sorted({symbol[i] for i in vals}))
-    for i, g in vals.items():
-        if symbol[i] in got:
-            reprice(g, *got[symbol[i]])
-    today = date.today()
-    events = json.loads((ROOT / "docs" / "data" / "earnings.json").read_text(encoding="utf-8"))["events"]
-    fresh = {e["company"] for e in events if 0 <= (today - date.fromisoformat(e["date"])).days <= 3} & set(symbol)
-    fresh |= {i for i in symbol if i not in vals or vals[i].get("why") == "split"}   # 足したばかりの会社と、分割されたばかりの会社
-    raws = {}
-    for i in sorted(fresh)[:DAILY_MAX]:
-        try:
-            raws[i] = one(symbol[i])
-        except Exception as e:
-            print(f"  {i}: {str(e)[:100]}", file=sys.stderr)
-    vals.update(build(raws, today, companies, vals))
-    save(path, vals, today)
-    print(f"株価を新しくした会社 {len(got)}、業績を取り直した会社 {len(raws)}")
-    return 0
+def merge(new: dict[str, dict], old: dict[str, dict]) -> dict[str, dict]:
+    """取れなかった会社は前の株価を使う。記録にない分割らしい動き（1日で半分など）は、数字を確かめるまで計算しない。"""
+    for i, g in old.items():
+        if not g.get("price"):
+            continue
+        if i not in new:
+            new[i] = {"price": g["price"], "day": g["day"], "splits": g.get("splits", {})}
+        elif not 1 / 1.6 < new[i]["price"] / g["price"] < 1.6 and new[i]["day"] > g["day"] and not any(d > g["day"] for d in new[i]["splits"]):
+            new[i]["odd"] = 1
+    return new
 
 
 def save(path: Path, vals: dict[str, dict], today: date) -> None:
@@ -516,19 +315,22 @@ def save(path: Path, vals: dict[str, dict], today: date) -> None:
 
 
 def main() -> int:
-    if sys.argv[1:] == ["--daily"]:
-        return daily()
-    src, dst = sys.argv[1:3]
-    raws = json.load(gzip.open(src))
-    companies = json.loads((ROOT / "companies.json").read_text(encoding="utf-8"))["companies"]
-    if len(raws) < len(companies) * 0.7:
-        print(f"取れた会社が少なすぎるので、前回のまま残します（{len(raws)}社）", file=sys.stderr)
-        return 1
-    path = Path(dst)
-    old = json.loads(path.read_text(encoding="utf-8"))["companies"] if path.exists() else {}
-    ids = {c["id"] for c in companies}
-    vals = {**{i: g for i, g in old.items() if i in ids}, **build(raws, date.today(), companies)}   # 取れなかった会社は前回のまま
-    save(path, vals, date.today())
+    read = lambda p: json.loads(p.read_text(encoding="utf-8"))["companies"] if p.exists() else {}
+    path = ROOT / "docs" / "data" / "valuation.json"
+    companies = [c for c in read(ROOT / "companies.json") if c["market"] == "JP"]
+    docs, old = read(ROOT / "edinet.json"), read(path)
+    today = date.today()
+    got = {i: q for i, q in quotes([c["id"] for c in companies], old).items() if (today - date.fromisoformat(q["day"])).days <= STALE}
+    vals = build(docs, got, companies, today)
+    for i, g in vals.items():
+        if got.get(i, {}).get("splits"):
+            g["splits"] = got[i]["splits"]
+    n, before = (sum("prices" in g for g in x.values()) for x in (vals, old))
+    if n < before * 0.7 and "--force" not in sys.argv:
+        print(f"計算できた会社が急に減ったので、前回のまま残します（{before}社から{n}社）", file=sys.stderr)
+        return 0
+    save(path, vals, today)
+    print(f"株価の目安: {n}社（全{len(companies)}社、書類のある会社 {len(docs)}）")
     return 0
 
 

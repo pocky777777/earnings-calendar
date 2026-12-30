@@ -1558,6 +1558,7 @@ h1, h2, h3 { text-wrap: balance; word-break: auto-phrase; }
 .nd-formula { margin: 0 0 8px; line-height: 1.8; }
 .nd-formula span { display: block; font-size: 14px; color: var(--muted); }
 .nd-biz { display: grid; grid-template-columns: 1fr 1fr; gap: 8px 32px; margin: 18px 0 12px; }
+.nd-biz.one { grid-template-columns: minmax(0, 620px); }
 .nd-biz h3 { margin: 0 0 4px; font-size: 16px; }
 .nd-biz h3 small { margin-left: 8px; font-size: 13px; font-weight: 400; color: var(--muted); }
 .nd-biz table { width: 100%; border-collapse: collapse; font-variant-numeric: tabular-nums; }

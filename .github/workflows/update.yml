@@ -53,7 +53,7 @@ jobs:
         run: python -m scraper.dividends
         continue-on-error: true
       - name: 株価の目安を新しい株価で計算し直す（失敗しても前回の結果で続ける）
-        run: python -m scraper.valuation --daily
+        run: python -m scraper.valuation
         continue-on-error: true
       - name: ページを作り直し、変わっていたらコミット（GitHub Pages が自動で更新される）
         run: bash scripts/push_data.sh "決算予定日を更新 $(date -u +%Y-%m-%d)"

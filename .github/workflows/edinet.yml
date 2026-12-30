@@ -3,6 +3,8 @@ name: 決算書類の数字（EDINET）
 # 有価証券報告書・半期報告書から、1株利益・PER・売上を集める（scraper/edinet.py）。株価の目安のもと。
 # キーは Settings → Secrets の EDINET_API_KEY。ないときは何もしない。
 on:
+  schedule:
+    - cron: "40 13 * * 1-5"   # 平日 22:40（日本時間）。その日に出た書類を読む
   workflow_dispatch:
     inputs:
       only: { description: "会社のコード（空なら全社）", default: "" }

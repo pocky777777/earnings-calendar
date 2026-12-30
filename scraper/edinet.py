@@ -219,7 +219,7 @@ def main() -> int:
                 print(f"  {cid}: {got if isinstance(got, str) else '数字が見つからない'} {f['docID']}", file=sys.stderr)
                 continue
             done += 1
-            have.setdefault(cid, {})[kind] = {"end": f["periodEnd"], "doc": f["docID"], **got}
+            have.setdefault(cid, {})[kind] = {"end": f["periodEnd"], "doc": f["docID"], "filed": (f.get("submitDateTime") or "")[:10], **got}
     for v in have.values():   # 新しい年度の有価証券報告書が出たら、前の半期は消す
         if "half" in v and v["half"]["end"] <= v.get("year", {}).get("end", ""):
             del v["half"]
