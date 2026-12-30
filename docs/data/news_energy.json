@@ -1,31 +1,9 @@
 {
  "cursor": {
-  "en": "2026-12-30T00:00:00Z",
-  "ja": "2026-12-29T23:45:00Z"
+  "en": "2026-12-30T00:30:00Z",
+  "ja": "2026-12-30T00:15:00Z"
  },
  "items": [
-  {
-   "title": "金融・不動産、インフラ投資拡大 続くＡＩ需要、ＤＣや蓄電池照準：時事ドットコム",
-   "url": "https://www.jiji.com/jc/article?k=2026122200844&g=eco",
-   "source": "時事通信",
-   "lang": "ja",
-   "topic": "再エネ・蓄電池",
-   "companies": [],
-   "seen": "2026-12-23T00:00:00Z",
-   "others": []
-  },
-  {
-   "title": "Oil prices jump 3% on escalating Middle East attacks",
-   "url": "https://www.koreatimes.co.kr/world/20261223/oil-prices-jump-3-on-escalating-middle-east-attacks",
-   "source": "The Korea Times",
-   "lang": "en",
-   "topic": "石油・ガス",
-   "companies": [],
-   "seen": "2026-12-23T00:15:00Z",
-   "others": [
-    "The Business Times"
-   ]
-  },
   {
    "title": "浜岡原発３基、停止長期化へ 審査見送り、再稼働一層不透明に―データ不正、追加検査決定・規制委：時事ドットコム",
    "url": "https://www.jiji.com/jc/article?k=2026122300153&g=eco",
@@ -825,7 +803,27 @@
    "companies": [],
    "seen": "2026-12-29T23:00:00Z",
    "others": []
+  },
+  {
+   "title": "キューバ攻撃に安保理で批判相次ぐ 米、原発などが「危険に」と主張",
+   "url": "https://www.asahi.com/articles/ASVDY755MVDYUHBI002M.html",
+   "source": "朝日新聞",
+   "lang": "ja",
+   "topic": "原子力・核融合",
+   "companies": [],
+   "seen": "2026-12-30T00:00:00Z",
+   "others": []
+  },
+  {
+   "title": "原発事故で上部が吹き飛んだ1号機、がれき撤去の現状を記者が見た 福島第1 カバーの覆いの中での難作業",
+   "url": "https://www.tokyo-np.co.jp:443/article/538178",
+   "source": "東京新聞",
+   "lang": "ja",
+   "topic": "原子力・核融合",
+   "companies": [],
+   "seen": "2026-12-30T00:15:00Z",
+   "others": []
   }
  ],
- "generated_at": "2026-12-29T23:54:48Z"
+ "generated_at": "2026-12-30T00:33:06Z"
 }

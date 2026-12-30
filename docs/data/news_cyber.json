@@ -1,7 +1,7 @@
 {
  "cursor": {
-  "en": "2026-12-30T00:00:00Z",
-  "ja": "2026-12-29T23:45:00Z"
+  "en": "2026-12-30T00:30:00Z",
+  "ja": "2026-12-30T00:15:00Z"
  },
  "items": [
   {
@@ -2376,7 +2376,19 @@
    ],
    "seen": "2026-12-29T23:30:00Z",
    "others": []
+  },
+  {
+   "title": "Starlinkのアンテナ端末、触れずに乗っ取れる脆弱性 報告当日に修正",
+   "url": "https://japan.cnet.com/article/35257133/",
+   "source": "CNET Japan",
+   "lang": "ja",
+   "topic": "弱点・対策",
+   "companies": [
+    "SPCX"
+   ],
+   "seen": "2026-12-30T00:00:00Z",
+   "others": []
   }
  ],
- "generated_at": "2026-12-29T23:54:40Z"
+ "generated_at": "2026-12-30T00:33:03Z"
 }
