@@ -311,6 +311,9 @@ def sales(raw: dict, today: date) -> tuple[float, bool, list[float]] | None:
     info, shares = raw["info"], raw["info"].get("sharesOutstanding")
     if info.get("currency") != info.get("financialCurrency") or not shares:
         return None
+    past = raw.get("year", {}).get(max(raw.get("year", {}), default=""), {}).get("sh")
+    if past and any(abs(math.log(shares / past / k)) < 0.04 for n in (2, 3, 4, 5, 10) for k in (n, 1 / n)):
+        shares = past   # 分割の記録がないのに、発行済みの株数だけが分割の前か後の数になっている
     each = {}
     for k, v in raw.get("year", {}).items():
         sh = v.get("sh") or (v["ni"] / v["eps"] if v.get("ni") and v.get("eps") else None)

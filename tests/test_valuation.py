@@ -197,3 +197,10 @@ def test_old_prices_left_before_a_split_are_fixed():
     assert {p for _, p in v.smooth(r)["px"]} == {1000.0}
     r["splits"] = {"2026-06-29": 10.0}   # 値動きが分割の割合と合わなければ触らない
     assert v.smooth(r)["px"][0][1] == 3000.0
+
+
+def test_share_count_from_another_side_of_a_split_is_not_mixed():
+    r = sales_raw()
+    r["info"]["sharesOutstanding"] = 50
+    r["quarter"] = {d: {"rev": 12500} for d in ("2025-12-31", "2026-03-31", "2026-06-30", "2026-09-30")}
+    assert v.build({"a": r}, TODAY)["a"]["sales"] == 500
