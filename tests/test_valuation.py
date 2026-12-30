@@ -181,12 +181,11 @@ def test_last_year_is_used_when_the_market_changed_its_view():
     assert g["how"] == "far" and 20 <= g["pers"][1] <= 21 and "見方が" in nedan.reason(g)
 
 
-def test_chart_labels_do_not_overlap():
-    for ys in ([50, 50, 50], [9, 9, 9], [91, 91, 91], [10, 50, 90]):
-        out = nedan.spread(ys, 19, 9, 91)
-        assert all(b - a > 18 for a, b in zip(out, out[1:])) and out[0] >= 8.9 and out[-1] <= 91.1, out
+def test_bar_shows_today_and_no_price_history():
     g = v.build({"a": raw()}, TODAY)["a"]
-    assert nedan.chart(g).count("nd-t") >= 3 and "いま" in nedan.chart({**g, "hist": [700, 800, 900]})
+    html = nedan.card(g)
+    assert all(f'class="nd-t{k}"' in html for k in "abc") and "いま 1,000円" in html and "<svg" not in html
+    assert not (nedan.p.ROOT / "docs" / "data" / "valuation_px.json").exists()
 
 
 def test_old_prices_left_before_a_split_are_fixed():

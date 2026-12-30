@@ -5,13 +5,12 @@
 from __future__ import annotations
 
 import json
-import math
 from collections import Counter
 from datetime import date
 from pathlib import Path
 
 from scraper import pages as p
-from scraper.valuation import HISTORY, WHY
+from scraper.valuation import WHY
 
 FILE = "nedan.html"
 DATA = "valuation.json"
@@ -26,10 +25,6 @@ MEAN = {"under": "過去のほとんどの時期より低いPERです。", "low"
 def load(docs: Path) -> dict[str, dict]:
     path = docs / "data" / DATA
     vals = json.loads(path.read_text(encoding="utf-8"))["companies"] if path.exists() else {}
-    past = docs / "data" / HISTORY
-    for i, xs in (json.loads(past.read_text(encoding="utf-8")) if past.exists() else {}).items():
-        if i in vals:
-            vals[i]["hist"] = xs
     return vals
 
 
@@ -90,70 +85,25 @@ def times(v: float, g: dict) -> str:
     return f"{v:g}倍" if g.get("sales") else f"{v:.1f}倍"
 
 
-def spread(ys: list[float], gap: float, lo: float, hi: float) -> list[float]:
-    """上から順の位置を、重ならないように gap 以上あける。"""
-    ys = [min(max(y, lo), hi) for y in ys]
-    for _ in range(40):
-        for k in range(len(ys) - 1):
-            lack = gap - (ys[k + 1] - ys[k])
-            if lack > 0.01:
-                ys[k], ys[k + 1] = ys[k] - lack / 2, ys[k + 1] + lack / 2
-        if ys[0] < lo:
-            ys = [y + lo - ys[0] if k == 0 else y for k, y in enumerate(ys)]
-        if ys[-1] > hi:
-            ys[-1] = hi
-    return ys
-
-
-def ticks(lo: float, hi: float) -> list[float]:
-    """目盛りにする、きりのよい株価（2〜4本）。"""
-    step = 10 ** math.floor(math.log10((hi - lo) / 2))
-    step = next(step * k for k in (5, 2, 1) if (hi - lo) / (step * k) >= 2)
-    return [k * step for k in range(math.ceil(lo / step), math.floor(hi / step) + 1) if k > 0]
-
-
-NOW_X = 70   # グラフの左から何%のところを「いま」にするか
-
-
-def chart(g: dict) -> str:
-    """直近1年の株価の線から、弱気・普通・強気の3つの目安へ扇のように広がる図。"""
-    past = [*g.get("hist", []), g["price"]]
+def bar(g: dict) -> str:
+    """弱気から強気までの横のグラフ。上に「いま」、下に3つの目安。株価の移り変わりは、データの利用条件のため出さない。"""
     marks = [rough(v) for v in g["prices"]]
-    lo, hi = min(past + marks), max(past + marks)
-    room = max(hi - lo, hi * 0.02) * 0.09
-    lo, hi = max(0, lo - room), hi + room
-    y = lambda v: round((hi - v) / (hi - lo) * 100, 2)
-    step = NOW_X / max(1, len(past) - 1)
-    line = " ".join(f"{round(k * step, 2)},{y(v)}" for k, v in enumerate(past))
-    now, (a, b, c) = y(g["price"]), map(y, marks)
-    lab = spread([c, b, a], 19, 9, 91)
-    fan = "".join(f'<polyline class="nd-l{k}" points="{NOW_X},{now} 93,{v}"/><polyline class="nd-j" points="93,{v} 100,{at}"/>' for k, v, at in zip("cba", (c, b, a), lab))
-    grid = "".join(f'<line x1="0" x2="93" y1="{y(t)}" y2="{y(t)}"/>' for t in ticks(lo, hi))
-    left = [y(v) for k, v in enumerate(past) if k * step <= 17]   # 目盛りの字を置く左端の、株価の線の高さ
-    free = lambda a, b: b < min(left) - 1 or a > max(left) + 1 or not any(min(u, v) - 1 < b and max(u, v) + 1 > a for u, v in zip(left, left[1:] or left))
-    nums = ""
-    for t in ticks(lo, hi):   # 線と重ならないほう（目盛りの上か下）に書く。どちらも重なるなら書かない
-        at = next((s for s, a, b in (("-105%", y(t) - 7, y(t)), ("8%", y(t), y(t) + 7)) if a > 0 and b < 100 and free(a, b)), None)
-        if at:
-            nums += f'<i style="top:{y(t)}%;transform:translateY({at})">{t:,.10g}</i>'
-    dots = "".join(f'<i class="nd-d{k}" style="top:{v}%"></i>' for k, v in zip("cba", (c, b, a)))
-    names = "".join(f'<li class="nd-t{k}" style="top:{at:.1f}%"><span>{n}</span><b>{about(v, g["cur"])}</b><small>{sign(gap)}</small></li>'
-                    for k, n, v, gap, at in zip("cba", NAMES[::-1], g["prices"][::-1], gaps(g)[::-1], lab))
-    alt = f"直近1年の株価と、弱気・普通・強気の目安。いま{money(g['price'], g['cur'])}、" + "、".join(f"{n}{about(v, g['cur'])}" for n, v in zip(NAMES, g["prices"]))
-    return f"""<div class="nd-chart"><div class="nd-plot" role="img" aria-label="{p.esc(alt)}">
-      <svg viewBox="0 0 100 100" preserveAspectRatio="none" aria-hidden="true"><g class="nd-grid">{grid}</g>
-      <polygon class="nd-area" points="0,100 {line} {NOW_X},100"/><polygon class="nd-up" points="{NOW_X},{now} 93,{c} 93,{b}"/><polygon class="nd-dn" points="{NOW_X},{now} 93,{b} 93,{a}"/>
-      <line class="nd-at" x1="{NOW_X}" x2="{NOW_X}" y1="0" y2="100"/>{fan}<polyline class="nd-line" points="{line}"/></svg>
-      <div class="nd-nums" aria-hidden="true">{nums}</div>{dots}<b class="nd-here" style="left:{NOW_X}%;top:{now}%"></b></div>
-      <ul class="nd-to">{names}</ul>
-      <p class="nd-x" aria-hidden="true"><span>{"1年前" if len(past) > 50 else "上場のころ"}</span><span style="left:{NOW_X}%">いま</span><span>目安</span></p></div>"""
+    lo, hi = min([g["price"], *marks]), max([g["price"], *marks])
+    room = max(hi - lo, hi * 0.02) * 0.1
+    at = lambda v: round((v - lo + room) / (hi - lo + 2 * room) * 100, 1)
+    now, (a, b, c) = at(g["price"]), map(at, marks)
+    dots = "".join(f'<i class="nd-d{k}" style="left:{x}%"></i>' for k, x in zip("abc", (a, b, c)))
+    names = "".join(f'<li class="nd-t{k}"><span>{n}</span><b>{about(v, g["cur"])}</b><small>{sign(gap)}</small></li>' for k, n, v, gap in zip("abc", NAMES, g["prices"], gaps(g)))
+    side = " l" if now < 16 else " r" if now > 84 else ""
+    return f"""<div class="nd-bar" aria-hidden="true"><b class="nd-pin{side}" style="left:{now}%">いま {money(g["price"], g["cur"])}</b>
+      <span class="nd-fill" style="left:{a}%;right:{round(100 - c, 1)}%"></span>{dots}<b class="nd-here" style="left:{now}%"></b></div><ul class="nd-to">{names}</ul>"""
 
 
 def card(g: dict) -> str:
-    """紺の枠。普通の目安を大きく出し、下にグラフを置く。"""
+    """紺の枠。普通の目安を大きく出し、下に横のグラフを置く。"""
     gap = gaps(g)[1]
     return f"""<div class="nd-card"><div class="nd-top"><p><span>普通の目安</span><strong>{about(g["prices"][1], g["cur"])}</strong></p>
-      <p><span>いまの株価 {money(g["price"], g["cur"])}</span><b>普通の目安まで {sign(gap)}</b></p><em>{ZONES[g["zone"]]}</em></div>{chart(g)}</div>"""
+      <p><span>いまの株価 {money(g["price"], g["cur"])}</span><b>普通の目安まで {sign(gap)}</b></p><em>{ZONES[g["zone"]]}</em></div>{bar(g)}</div>"""
 
 
 def ladder(g: dict) -> str:

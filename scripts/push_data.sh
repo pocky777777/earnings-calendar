@@ -12,7 +12,7 @@ valuation="docs/data/valuation.json"   # 株価の目安
 attention="attention.json"   # 会社ごとの注目度
 dividends="docs/data/dividend_stats.json docs/data/dividends_auto.json"   # 利回り・権利落ち日前後の値動きと、短信から読んだ配当
 cp $dividends "$keep/"
-cp $data $movers $attention $valuation docs/data/valuation_px.json "$keep/"
+cp $data $movers $attention $valuation "$keep/"
 git config user.name "github-actions[bot]"
 git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
 for i in 1 2 3 4 5; do
@@ -22,7 +22,6 @@ for i in 1 2 3 4 5; do
   cp "$keep/movers.json" $movers
   cp "$keep/attention.json" $attention
   cp "$keep/valuation.json" $valuation
-  cp "$keep/valuation_px.json" docs/data/valuation_px.json
   cp "$keep/dividend_stats.json" docs/data/dividend_stats.json
   python - "$keep/dividends_auto.json" <<'PY'   # 動いているあいだに main へ足された分も残し、会社ごとに新しい短信のほうを使う
 import json, sys
@@ -37,7 +36,7 @@ PY
   python -m scraper.update --offline > /dev/null   # 途中で足された会社と手入力の日付を反映する
   python -m scraper.pages
   # 業種を足しても直さなくてよいよう、まとめて指定する
-  git add $data $movers $attention $dividends $valuation docs/data/valuation_px.json docs/data/nedan.json docs/data/picks_log.json docs/data/flash.json docs/data/milestones.json docs/data/ipo_cal.json docs/data/drug_stages.json docs/data/my.json docs/data/search.json docs/data/cal.json docs/data/cal_results.json docs/data/famous.json docs/data/closed.json docs/c docs/ics docs/kessan docs/ipo docs/dividend docs/drug docs/flash docs/*.html docs/*.ics docs/sitemap.xml
+  git add $data $movers $attention $dividends $valuation docs/data/nedan.json docs/data/picks_log.json docs/data/flash.json docs/data/milestones.json docs/data/ipo_cal.json docs/data/drug_stages.json docs/data/my.json docs/data/search.json docs/data/cal.json docs/data/cal_results.json docs/data/famous.json docs/data/closed.json docs/c docs/ics docs/kessan docs/ipo docs/dividend docs/drug docs/flash docs/*.html docs/*.ics docs/sitemap.xml
   if git diff --cached --quiet; then echo "変わったところはありません"; exit 0; fi
   git commit -q -m "$1"
   if git push origin HEAD:main; then exit 0; fi

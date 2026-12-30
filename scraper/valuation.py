@@ -29,7 +29,6 @@ from datetime import date, timedelta
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parent.parent
-HISTORY = "valuation_px.json"
 MIN_WEEKS = 78        # ふだんのPERを決めるのに要る週の数（約1年半）
 MIN_SHARE = 0.6       # 調べた週のうち、黒字でPERが出せる週の割合
 MAX_SPREAD = 3.0      # 強気のPERが弱気のPERの何倍を超えたら「ふだん」が決まらないとみなすか
@@ -507,7 +506,6 @@ def daily() -> int:
             print(f"  {i}: {str(e)[:100]}", file=sys.stderr)
     vals.update(build(raws, today, companies, vals))
     save(path, vals, today)
-    save_history(raws, today, set(symbol))
     print(f"株価を新しくした会社 {len(got)}、業績を取り直した会社 {len(raws)}")
     return 0
 
@@ -515,15 +513,6 @@ def daily() -> int:
 def save(path: Path, vals: dict[str, dict], today: date) -> None:
     rows = ",\n".join(f"{json.dumps(i)}:{json.dumps(g, ensure_ascii=False, separators=(',', ':'))}" for i, g in vals.items())
     path.write_text(f'{{"generated_at":"{today.isoformat()}","companies":{{\n{rows}\n}}}}\n', encoding="utf-8")
-
-
-def save_history(raws: dict[str, dict], today: date, ids) -> None:
-    """グラフに使う、直近1年の週ごとの株価。取り直していない会社は前回のまま。"""
-    path = ROOT / "docs" / "data" / HISTORY
-    old = json.loads(path.read_text(encoding="utf-8")) if path.exists() else {}
-    new = {i: [float(f"{v:.4g}") for _, v in smooth(raw)["px"][-YEAR - 1:]] for i, raw in raws.items()}
-    rows = ",\n".join(f"{json.dumps(i)}:{json.dumps(v, separators=(',', ':'))}" for i, v in {**old, **new}.items() if i in ids)
-    path.write_text("{\n" + rows + "\n}\n", encoding="utf-8")
 
 
 def main() -> int:
@@ -540,7 +529,6 @@ def main() -> int:
     ids = {c["id"] for c in companies}
     vals = {**{i: g for i, g in old.items() if i in ids}, **build(raws, date.today(), companies)}   # 取れなかった会社は前回のまま
     save(path, vals, date.today())
-    save_history(raws, date.today(), ids)
     return 0
 
 
