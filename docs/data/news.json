@@ -1,43 +1,9 @@
 {
  "cursor": {
-  "en": "2026-12-30T22:00:00Z",
-  "ja": "2026-12-30T21:45:00Z"
+  "en": "2026-12-31T00:15:00Z",
+  "ja": "2026-12-31T00:00:00Z"
  },
  "items": [
-  {
-   "title": "US: Wall Street ends higher on Nvidia but trade choppy as inflation data spurs caution",
-   "url": "https://www.businesstimes.com.sg/companies-markets/us-wall-street-ends-higher-nvidia-trade-choppy-inflation-data-spurs-caution",
-   "source": "The Business Times",
-   "lang": "en",
-   "topic": "株価・決算",
-   "companies": [
-    "NVDA"
-   ],
-   "seen": "2026-12-23T22:30:00Z",
-   "others": []
-  },
-  {
-   "title": "米国株式市場＝反発、エヌビディアがけん引 インフレへの警戒で不安定な値動き",
-   "url": "https://www.newsweekjapan.jp/articles/-/344336",
-   "source": "ニューズウィーク日本版",
-   "lang": "ja",
-   "topic": "株価・決算",
-   "companies": [
-    "NVDA"
-   ],
-   "seen": "2026-12-23T23:15:00Z",
-   "others": []
-  },
-  {
-   "title": "Used GTX 1650 Found To Be Using Double-Sided Tape As Thermal Pads For VRAM During Repaste, Highlighting The Risks Of Buying Second-Hand GPUs",
-   "url": "https://wccftech.com/double-sided-tape-used-as-thermal-pads-msi-gtx-1650/",
-   "source": "Wccftech",
-   "lang": "en",
-   "topic": "製品・企業",
-   "companies": [],
-   "seen": "2026-12-23T23:45:00Z",
-   "others": []
-  },
   {
    "title": "【データセンターカフェ】Granite、デンマークのコペンハーゲンにコンテナ型データセンターを設置",
    "url": "https://cloud.watch.impress.co.jp/docs/dccafe/2167464.html",
@@ -3147,5 +3113,5 @@
    "others": []
   }
  ],
- "generated_at": "2026-12-30T22:01:42Z"
+ "generated_at": "2026-12-31T00:06:01Z"
 }
