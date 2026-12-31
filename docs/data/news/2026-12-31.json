@@ -2,6 +2,52 @@
  "date": "2026-12-31",
  "items": [
   {
+   "title": "Thailand seeks US talks as AI chip shipments stall",
+   "url": "https://www.digitimes.com/news/a20261231VL226/shipments-data-center-chips-investment-2026.html",
+   "source": "DIGITIMES",
+   "lang": "en",
+   "topic": "製品・企業",
+   "companies": [],
+   "seen": "2026-12-31T10:15:00Z",
+   "others": []
+  },
+  {
+   "title": "Nvidia employee was 'paid off', Supermicro shareholder suit alleges",
+   "url": "https://www.digitimes.com/news/a20261231VL224/nvidia-supermicro-data-sales-region.html",
+   "source": "DIGITIMES",
+   "lang": "en",
+   "topic": "製品・企業",
+   "companies": [
+    "NVDA",
+    "SMCI"
+   ],
+   "seen": "2026-12-31T10:15:00Z",
+   "others": []
+  },
+  {
+   "title": "AWS hikes Nvidia B200 reservation rates by 10%",
+   "url": "https://www.digitimes.com/news/a20261231VL220/aws-amazon-nvidia-2027-cost.html",
+   "source": "DIGITIMES",
+   "lang": "en",
+   "topic": "製品・企業",
+   "companies": [
+    "NVDA",
+    "AMZN"
+   ],
+   "seen": "2026-12-31T10:15:00Z",
+   "others": []
+  },
+  {
+   "title": "Korea courts foreign data center investment, appeal remains limited",
+   "url": "https://www.koreatimes.co.kr/business/tech-science/20261231/korea-courts-foreign-data-center-investment-appeal-remains-limited",
+   "source": "The Korea Times",
+   "lang": "en",
+   "topic": "データセンター・電力",
+   "companies": [],
+   "seen": "2026-12-31T09:15:00Z",
+   "others": []
+  },
+  {
    "title": "Samsung, SK Hynix could gain an edge in the 3D DRAM race",
    "url": "https://www.digitimes.com/news/a20261231VL219/dram-samsung-sk-hynix-3d-hbm.html",
    "source": "DIGITIMES",

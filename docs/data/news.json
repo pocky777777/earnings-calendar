@@ -1,118 +1,9 @@
 {
  "cursor": {
-  "en": "2026-12-31T09:00:00Z",
-  "ja": "2026-12-31T08:45:00Z"
+  "en": "2026-12-31T10:45:00Z",
+  "ja": "2026-12-31T10:30:00Z"
  },
  "items": [
-  {
-   "title": "米中貿易休戦6カ月再延長、「無用な混乱回避」 半導体巡り新たな摩擦も",
-   "url": "https://www.newsweekjapan.jp/articles/-/344392",
-   "source": "ニューズウィーク日本版",
-   "lang": "ja",
-   "topic": "製品・企業",
-   "companies": [],
-   "seen": "2026-12-24T09:00:00Z",
-   "others": []
-  },
-  {
-   "title": "Samsung plans 1.4nm pilot line in 2027 to challenge TSMC",
-   "url": "https://www.digitimes.com/news/a20261224VL223/samsung-2027-1.4nm-tsmc-production.html",
-   "source": "DIGITIMES",
-   "lang": "en",
-   "topic": "製造・装置",
-   "companies": [
-    "TSM",
-    "005930.KS"
-   ],
-   "seen": "2026-12-24T09:15:00Z",
-   "others": []
-  },
-  {
-   "title": "<sub></sub>AI data centers and EU rules drive new breaker investment",
-   "url": "https://www.digitimes.com/news/a20261224PD227/data-investment-equipment-abb-plant.html",
-   "source": "DIGITIMES",
-   "lang": "en",
-   "topic": "データセンター・電力",
-   "companies": [],
-   "seen": "2026-12-24T09:15:00Z",
-   "others": []
-  },
-  {
-   "title": "Injoinic's US$97mn bet on the optical chips China still lacks",
-   "url": "https://www.digitimes.com/news/a20261224VL215/chips-profit-management-revenue-lidar.html",
-   "source": "DIGITIMES",
-   "lang": "en",
-   "topic": "製品・企業",
-   "companies": [],
-   "seen": "2026-12-24T09:15:00Z",
-   "others": []
-  },
-  {
-   "title": "Kioxia takes NAND flash into orbit, space-based AI exposes a new hardware bottleneck",
-   "url": "https://www.digitimes.com/news/a20261224VL216/hardware-kioxia-nand-flash-data-technology.html",
-   "source": "DIGITIMES",
-   "lang": "en",
-   "topic": "メモリ",
-   "companies": [
-    "285A"
-   ],
-   "seen": "2026-12-24T09:15:00Z",
-   "others": []
-  },
-  {
-   "title": "Interview Part 1: Taiwan project for TSMC-donated chip tools delayed to 2031, says NIAR president",
-   "url": "https://www.digitimes.com/news/a20261224PD214/taiwan-equipment-2024-tsri-tsmc.html",
-   "source": "DIGITIMES",
-   "lang": "en",
-   "topic": "製造・装置",
-   "companies": [
-    "TSM"
-   ],
-   "seen": "2026-12-24T09:15:00Z",
-   "others": []
-  },
-  {
-   "title": "MCU lead times stretch out, price pressure persists as AI servers, EVs power 2027 growth",
-   "url": "https://www.digitimes.com/news/a20261224PD218/mcu-2027-price-growth-demand.html",
-   "source": "DIGITIMES",
-   "lang": "en",
-   "topic": "製品・企業",
-   "companies": [],
-   "seen": "2026-12-24T09:15:00Z",
-   "others": []
-  },
-  {
-   "title": "Taiwan foundry utilization tops 90%, TSMC and UMC raise prices",
-   "url": "https://www.digitimes.com/news/a20261224PD225/tsmc-expansion-capacity-umc-taiwan.html",
-   "source": "DIGITIMES",
-   "lang": "en",
-   "topic": "製造・装置",
-   "companies": [
-    "TSM"
-   ],
-   "seen": "2026-12-24T09:15:00Z",
-   "others": []
-  },
-  {
-   "title": "G-Tech targets military drones and semiconductor equipment for growth",
-   "url": "https://www.digitimes.com/news/a20261224PD216/military-g-tech-growth-equipment-2027.html",
-   "source": "DIGITIMES",
-   "lang": "en",
-   "topic": "製造・装置",
-   "companies": [],
-   "seen": "2026-12-24T09:15:00Z",
-   "others": []
-  },
-  {
-   "title": "アクリート、Forward Edge-AI Japan、ゲットワークスの3社、コンテナ型データセンターに耐量子暗号（PQC）ソリューション「Isidore Quantum(R)」を導入",
-   "url": "https://ascii.jp/elem/000/004/464/4464167/",
-   "source": "ASCII.jp",
-   "lang": "ja",
-   "topic": "データセンター・電力",
-   "companies": [],
-   "seen": "2026-12-24T09:30:00Z",
-   "others": []
-  },
   {
    "title": "Working Nvidia AI servers declared 'destroyed in a fire' smuggled to China as scrap — smugglers reportedly certify stripped hardware as e-waste scrap for a 50% markup",
    "url": "https://www.tomshardware.com/tech-industry/data-centers/nvidia-servers-that-were-destroyed-in-a-fire-reportedly-turn-up-in-china-in-great-condition-smugglers-may-have-found-a-way-to-bypass-export-controls",
@@ -3059,7 +2950,53 @@
    ],
    "seen": "2026-12-31T06:45:00Z",
    "others": []
+  },
+  {
+   "title": "Korea courts foreign data center investment, appeal remains limited",
+   "url": "https://www.koreatimes.co.kr/business/tech-science/20261231/korea-courts-foreign-data-center-investment-appeal-remains-limited",
+   "source": "The Korea Times",
+   "lang": "en",
+   "topic": "データセンター・電力",
+   "companies": [],
+   "seen": "2026-12-31T09:15:00Z",
+   "others": []
+  },
+  {
+   "title": "AWS hikes Nvidia B200 reservation rates by 10%",
+   "url": "https://www.digitimes.com/news/a20261231VL220/aws-amazon-nvidia-2027-cost.html",
+   "source": "DIGITIMES",
+   "lang": "en",
+   "topic": "製品・企業",
+   "companies": [
+    "NVDA",
+    "AMZN"
+   ],
+   "seen": "2026-12-31T10:15:00Z",
+   "others": []
+  },
+  {
+   "title": "Thailand seeks US talks as AI chip shipments stall",
+   "url": "https://www.digitimes.com/news/a20261231VL226/shipments-data-center-chips-investment-2026.html",
+   "source": "DIGITIMES",
+   "lang": "en",
+   "topic": "製品・企業",
+   "companies": [],
+   "seen": "2026-12-31T10:15:00Z",
+   "others": []
+  },
+  {
+   "title": "Nvidia employee was 'paid off', Supermicro shareholder suit alleges",
+   "url": "https://www.digitimes.com/news/a20261231VL224/nvidia-supermicro-data-sales-region.html",
+   "source": "DIGITIMES",
+   "lang": "en",
+   "topic": "製品・企業",
+   "companies": [
+    "NVDA",
+    "SMCI"
+   ],
+   "seen": "2026-12-31T10:15:00Z",
+   "others": []
   }
  ],
- "generated_at": "2026-12-31T08:59:23Z"
+ "generated_at": "2026-12-31T10:42:47Z"
 }
