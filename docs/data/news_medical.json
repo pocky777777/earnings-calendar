@@ -1,19 +1,9 @@
 {
  "cursor": {
-  "en": "2026-12-31T21:15:00Z",
-  "ja": "2026-12-31T21:00:00Z"
+  "en": "2026-12-31T23:15:00Z",
+  "ja": "2026-12-31T23:00:00Z"
  },
  "items": [
-  {
-   "title": "This Healthcare Stock Funds Are Buying Eyes Entry Amid 35% Rally",
-   "url": "https://www.investors.com:443/stock-lists/stock-spotlight/healthcare-stock-healthcare-services-group-funds-buying-eyes-entry-rally/",
-   "source": "Investor's Business Daily",
-   "lang": "en",
-   "topic": "株価・決算",
-   "companies": [],
-   "seen": "2026-12-24T22:00:00Z",
-   "others": []
-  },
   {
    "title": "NTTドコモビジネスの「docomo business SIGN」、富士フイルムメディカルの医療機器リモート保守基盤に採用",
    "url": "https://cloud.watch.impress.co.jp/docs/news/2167788.html",
@@ -133,7 +123,19 @@
    "companies": [],
    "seen": "2026-12-31T17:00:00Z",
    "others": []
+  },
+  {
+   "title": "Cardinal Health, Stock Of The Day, Offers Growth And Defensive Advantages",
+   "url": "https://www.investors.com/research/ibd-stock-of-the-day/cardinal-health-stock-defensive-stocks/",
+   "source": "Investor's Business Daily",
+   "lang": "en",
+   "topic": "株価・決算",
+   "companies": [
+    "CAH"
+   ],
+   "seen": "2026-12-31T22:15:00Z",
+   "others": []
   }
  ],
- "generated_at": "2026-12-31T21:17:08Z"
+ "generated_at": "2026-12-31T23:18:09Z"
 }

@@ -2,6 +2,48 @@
  "date": "2027-01-01",
  "items": [
   {
+   "title": "China's massive 34-gigawatt AI data center boom in Inner Mongolia is already hitting a wall — with only 2.3 gigawatts actually running while substations max out",
+   "url": "https://www.techradar.com/pro/chinas-largest-ever-ai-data-center-is-already-suffering-from-bottlenecks-despite-300-gigawatts-of-power-capacity",
+   "source": "TechRadar",
+   "lang": "en",
+   "topic": "データセンター・電力",
+   "companies": [],
+   "seen": "2026-12-31T23:15:00Z",
+   "others": []
+  },
+  {
+   "title": "Interview: Taiwan's chip research chief says international cooperation should prioritize results over rankings",
+   "url": "https://www.digitimes.com/news/a20261228PD229/taiwan-legal-development-nstc-talent.html",
+   "source": "DIGITIMES",
+   "lang": "en",
+   "topic": "製品・企業",
+   "companies": [],
+   "seen": "2026-12-31T22:15:00Z",
+   "others": []
+  },
+  {
+   "title": "SK Hynix looks beyond bandwidth to improve AI inference efficiency",
+   "url": "https://www.digitimes.com/news/a20261228PD212/ai-inference-efficiency-sk-hynix-bandwidth-market.html",
+   "source": "DIGITIMES",
+   "lang": "en",
+   "topic": "メモリ",
+   "companies": [
+    "SKHY"
+   ],
+   "seen": "2026-12-31T22:15:00Z",
+   "others": []
+  },
+  {
+   "title": "The FCC authorized 88,000 more data centers in space.",
+   "url": "https://www.theverge.com/science/1063893/the-fcc-authorized-88000-more-data-centers-in-space",
+   "source": "The Verge",
+   "lang": "en",
+   "topic": "データセンター・電力",
+   "companies": [],
+   "seen": "2026-12-31T21:45:00Z",
+   "others": []
+  },
+  {
    "title": "High-NA EUV unlocks curved chip interconnects that improve chip frequencies — early imec design study demonstrates 2.5% frequency gain on 1nm-class process",
    "url": "https://www.tomshardware.com/tech-industry/semiconductors/high-na-euv-unlocks-curved-chip-interconnects-that-improve-chip-frequencies-early-imec-design-study-demonstrates-2-5-percent-frequency-gain-on-1nm-class-process",
    "source": "Tom's Hardware",

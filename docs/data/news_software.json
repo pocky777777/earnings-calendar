@@ -1,21 +1,9 @@
 {
  "cursor": {
-  "en": "2026-12-31T21:15:00Z",
-  "ja": "2026-12-31T21:00:00Z"
+  "en": "2026-12-31T23:15:00Z",
+  "ja": "2026-12-31T23:00:00Z"
  },
  "items": [
-  {
-   "title": "Microsoft just moved up its quantum security deadline from 2029 to 2027 — warns that AI could uncover new ways to break encryption",
-   "url": "https://www.techradar.com/pro/security/this-new-ai-risk-solidifies-the-need-to-move-to-pqc-more-quickly-microsoft-says-stronger-cryptography-could-be-the-key-to-staying-safe-from-ai-boosted-cyberattacks",
-   "source": "TechRadar",
-   "lang": "en",
-   "topic": "AIとソフト",
-   "companies": [
-    "MSFT"
-   ],
-   "seen": "2026-12-24T21:45:00Z",
-   "others": []
-  },
   {
    "title": "富士通、分離環境で利用できる「Google Distributed Cloudエアギャップ」の提供でGoogle Cloudと提携",
    "url": "https://cloud.watch.impress.co.jp/docs/news/2167792.html",
@@ -1747,7 +1735,31 @@
    ],
    "seen": "2026-12-31T20:15:00Z",
    "others": []
+  },
+  {
+   "title": "Apple Stock Can Produce A Juicy Return With This Trade Setup",
+   "url": "https://www.investors.com/research/options/apple-stock-aapl-tech-markets-options-trading-profit-strategy/",
+   "source": "Investor's Business Daily",
+   "lang": "en",
+   "topic": "株価・決算",
+   "companies": [
+    "AAPL"
+   ],
+   "seen": "2026-12-31T22:15:00Z",
+   "others": []
+  },
+  {
+   "title": "星5つだから「おいしい」？ グーグルマップの評価は味だけじゃない",
+   "url": "https://www.asahi.com/articles/ASVDR1RP8VDRUTIL004M.html",
+   "source": "朝日新聞",
+   "lang": "ja",
+   "topic": "製品・企業",
+   "companies": [
+    "GOOGL"
+   ],
+   "seen": "2026-12-31T22:30:00Z",
+   "others": []
   }
  ],
- "generated_at": "2026-12-31T21:18:04Z"
+ "generated_at": "2026-12-31T23:18:53Z"
 }

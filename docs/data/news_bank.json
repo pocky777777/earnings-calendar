@@ -1,21 +1,9 @@
 {
  "cursor": {
-  "en": "2026-12-31T21:15:00Z",
-  "ja": "2026-12-31T21:00:00Z"
+  "en": "2026-12-31T23:15:00Z",
+  "ja": "2026-12-31T23:00:00Z"
  },
  "items": [
-  {
-   "title": "PayPay、「こどもNISA」の積み立てで10％還元 最大6カ月間、12歳から対象",
-   "url": "https://japan.cnet.com/article/35256965/",
-   "source": "CNET Japan",
-   "lang": "ja",
-   "topic": "カード・決済",
-   "companies": [
-    "PAYP"
-   ],
-   "seen": "2026-12-24T22:45:00Z",
-   "others": []
-  },
   {
    "title": "フラット35金利引き下げ 低金利の10年固定型も提供 住宅ローン対策パッケージ",
    "url": "https://www.sankei.com/article/20261225-FM5V7A26GZJSBFYRNM6KPFTMZE/",
@@ -818,7 +806,19 @@
    "companies": [],
    "seen": "2026-12-31T18:30:00Z",
    "others": []
+  },
+  {
+   "title": "新年に欠かせないお金のやり取りは「PayPay」で お賽銭やお年玉での活用広まる",
+   "url": "https://k-tai.watch.impress.co.jp/docs/news/2163818.html",
+   "source": "Impress Watch",
+   "lang": "ja",
+   "topic": "カード・決済",
+   "companies": [
+    "PAYP"
+   ],
+   "seen": "2026-12-31T21:45:00Z",
+   "others": []
   }
  ],
- "generated_at": "2026-12-31T21:17:46Z"
+ "generated_at": "2026-12-31T23:18:39Z"
 }

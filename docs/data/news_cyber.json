@@ -1,19 +1,9 @@
 {
  "cursor": {
-  "en": "2026-12-31T21:15:00Z",
-  "ja": "2026-12-31T21:00:00Z"
+  "en": "2026-12-31T23:15:00Z",
+  "ja": "2026-12-31T23:00:00Z"
  },
  "items": [
-  {
-   "title": "Supré apologises to 32,000 online shoppers after hackers stole credit card details over six weeks",
-   "url": "https://www.theguardian.com/australia-news/2026/dec/25/supre-apologises-to-32000-online-shoppers-after-hackers-stole-credit-card-details-over-six-weeks",
-   "source": "The Guardian",
-   "lang": "en",
-   "topic": "攻撃・被害",
-   "companies": [],
-   "seen": "2026-12-24T23:00:00Z",
-   "others": []
-  },
   {
    "title": "フジ「めざましテレビ」お花プレゼントを当面休止 「フラワーネット」に第三者による不正アクセス確認 - スポニチ Sponichi Annex 芸能",
    "url": "https://www.sponichi.co.jp/entertainment/news/2026/12/25/kiji/20261225s00041000066000c.html",
@@ -2145,7 +2135,17 @@
    "companies": [],
    "seen": "2026-12-31T19:00:00Z",
    "others": []
+  },
+  {
+   "title": "Commentary: Will keeping your savings under the mattress protect you from cyberattacks? Think again",
+   "url": "https://www.channelnewsasia.com/commentary/cyberattack-bank-money-safe-data-breach-scams-6744481",
+   "source": "CNA",
+   "lang": "en",
+   "topic": "攻撃・被害",
+   "companies": [],
+   "seen": "2026-12-31T23:00:00Z",
+   "others": []
   }
  ],
- "generated_at": "2026-12-31T21:17:34Z"
+ "generated_at": "2026-12-31T23:18:30Z"
 }

@@ -1,81 +1,9 @@
 {
  "cursor": {
-  "en": "2026-12-31T21:15:00Z",
-  "ja": "2026-12-31T21:00:00Z"
+  "en": "2026-12-31T23:15:00Z",
+  "ja": "2026-12-31T23:00:00Z"
  },
  "items": [
-  {
-   "title": "AI tech companies now seek up to 7-year long-term memory supply agreements, report says — customers from mobile, automotive industries also locking down multi-year contracts to secure memory chips",
-   "url": "https://www.tomshardware.com/tech-industry/semiconductors/ai-tech-companies-now-seek-up-to-7-year-long-term-memory-supply-agreements-report-says-customers-from-mobile-automotive-industries-also-locking-down-multi-year-contracts-to-secure-memory-chips",
-   "source": "Tom's Hardware",
-   "lang": "en",
-   "topic": "メモリ",
-   "companies": [],
-   "seen": "2026-12-24T21:30:00Z",
-   "others": []
-  },
-  {
-   "title": "Buyer opens used MSI GTX 1650 to find double-sided tape 'cooling' the VRAM chips — uneven strips sit atop leftover thermal pad material",
-   "url": "https://www.tomshardware.com/pc-components/gpus/used-msi-geforce-gtx-1650-teardown-uncovers-double-sided-tape-cooling-the-vram-uneven-strips-sit-atop-worn-thermal-pads",
-   "source": "Tom's Hardware",
-   "lang": "en",
-   "topic": "データセンター・電力",
-   "companies": [],
-   "seen": "2026-12-24T21:30:00Z",
-   "others": []
-  },
-  {
-   "title": "Trump says he will approve crackdown on Chinese access to advanced AI chips",
-   "url": "https://www.theguardian.com/us-news/2026/dec/24/trump-china-chip-crackdown-cuba-military",
-   "source": "The Guardian",
-   "lang": "en",
-   "topic": "規制・政策",
-   "companies": [],
-   "seen": "2026-12-24T22:15:00Z",
-   "others": []
-  },
-  {
-   "title": "China's supercomputer champion looks to break US AI hegemony with first 288GB GPU",
-   "url": "https://www.techradar.com/pro/chinas-supercomputer-champion-looks-to-break-us-ai-hegemony-with-first-288gb-gpu",
-   "source": "TechRadar",
-   "lang": "en",
-   "topic": "製品・企業",
-   "companies": [],
-   "seen": "2026-12-24T22:30:00Z",
-   "others": []
-  },
-  {
-   "title": "米中、首脳外交に限界も 半導体密輸など火種くすぶる：時事ドットコム",
-   "url": "https://www.jiji.com/jc/article?k=2026122401047&g=int",
-   "source": "時事通信",
-   "lang": "ja",
-   "topic": "規制・政策",
-   "companies": [],
-   "seen": "2026-12-24T22:30:00Z",
-   "others": []
-  },
-  {
-   "title": "Nvidia AI chips hit glut in the wake of fresh US government restrictions — used market shocked with fewer customers to buy servers",
-   "url": "https://www.tomshardware.com/pc-components/gpus/nvidia-ai-chips-hit-glut-in-the-wake-of-fresh-us-government-restrictions-used-market-shocked-with-fewer-customers-to-buy-servers",
-   "source": "Tom's Hardware",
-   "lang": "en",
-   "topic": "規制・政策",
-   "companies": [
-    "NVDA"
-   ],
-   "seen": "2026-12-24T22:45:00Z",
-   "others": []
-  },
-  {
-   "title": "トランプ氏が対中半導体規制法案に署名の意向 「休戦」延長したばかり…米中対立激化も",
-   "url": "https://www.sankei.com/article/20261225-U6JD6KJT5FIZRAUK7T7I2II5AI/",
-   "source": "産経新聞",
-   "lang": "ja",
-   "topic": "規制・政策",
-   "companies": [],
-   "seen": "2026-12-24T23:15:00Z",
-   "others": []
-  },
   {
    "title": "2026 review: US and China tighten controls in escalating chip rivalry",
    "url": "https://www.digitimes.com/news/a20261222VL228/2026-chips-design-manufacturing.html",
@@ -2909,7 +2837,49 @@
    "companies": [],
    "seen": "2026-12-31T20:15:00Z",
    "others": []
+  },
+  {
+   "title": "The FCC authorized 88,000 more data centers in space.",
+   "url": "https://www.theverge.com/science/1063893/the-fcc-authorized-88000-more-data-centers-in-space",
+   "source": "The Verge",
+   "lang": "en",
+   "topic": "データセンター・電力",
+   "companies": [],
+   "seen": "2026-12-31T21:45:00Z",
+   "others": []
+  },
+  {
+   "title": "Interview: Taiwan's chip research chief says international cooperation should prioritize results over rankings",
+   "url": "https://www.digitimes.com/news/a20261228PD229/taiwan-legal-development-nstc-talent.html",
+   "source": "DIGITIMES",
+   "lang": "en",
+   "topic": "製品・企業",
+   "companies": [],
+   "seen": "2026-12-31T22:15:00Z",
+   "others": []
+  },
+  {
+   "title": "SK Hynix looks beyond bandwidth to improve AI inference efficiency",
+   "url": "https://www.digitimes.com/news/a20261228PD212/ai-inference-efficiency-sk-hynix-bandwidth-market.html",
+   "source": "DIGITIMES",
+   "lang": "en",
+   "topic": "メモリ",
+   "companies": [
+    "SKHY"
+   ],
+   "seen": "2026-12-31T22:15:00Z",
+   "others": []
+  },
+  {
+   "title": "China's massive 34-gigawatt AI data center boom in Inner Mongolia is already hitting a wall — with only 2.3 gigawatts actually running while substations max out",
+   "url": "https://www.techradar.com/pro/chinas-largest-ever-ai-data-center-is-already-suffering-from-bottlenecks-despite-300-gigawatts-of-power-capacity",
+   "source": "TechRadar",
+   "lang": "en",
+   "topic": "データセンター・電力",
+   "companies": [],
+   "seen": "2026-12-31T23:15:00Z",
+   "others": []
   }
  ],
- "generated_at": "2026-12-31T21:17:01Z"
+ "generated_at": "2026-12-31T23:18:03Z"
 }
