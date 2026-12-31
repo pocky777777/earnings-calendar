@@ -1,51 +1,9 @@
 {
  "cursor": {
-  "en": "2026-12-31T15:15:00Z",
-  "ja": "2026-12-31T15:00:00Z"
+  "en": "2026-12-31T17:15:00Z",
+  "ja": "2026-12-31T17:00:00Z"
  },
  "items": [
-  {
-   "title": "２４日に予定していた全国すべての競輪中止に 不正アクセスに伴い",
-   "url": "https://iwaki-minpo.co.jp/news/2026/12/316198/",
-   "source": "iwaki-minpo.co.jp",
-   "lang": "ja",
-   "topic": "攻撃・被害",
-   "companies": [],
-   "seen": "2026-12-24T15:15:00Z",
-   "others": []
-  },
-  {
-   "title": "Taiwan Costco says 870 members' records accessed in data breach",
-   "url": "https://focustaiwan.tw/business/202612240017",
-   "source": "Focus Taiwan",
-   "lang": "en",
-   "topic": "攻撃・被害",
-   "companies": [
-    "COST"
-   ],
-   "seen": "2026-12-24T15:30:00Z",
-   "others": []
-  },
-  {
-   "title": "Hacker couple stole CEO's business phone number by sweet-talking the carrier's customer service agent",
-   "url": "https://www.theregister.com/security/2026/12/24/hacker-couple-stole-ceos-business-phone-number-by-sweet-talking-the-carriers-customer-service-agent/5318323",
-   "source": "The Register",
-   "lang": "en",
-   "topic": "攻撃・被害",
-   "companies": [],
-   "seen": "2026-12-24T16:00:00Z",
-   "others": []
-  },
-  {
-   "title": "DigiCert website hit in supply chain attack — hackers use credit card skimmer to plant malicious code which stole payment card data",
-   "url": "https://www.techradar.com/pro/security/digicert-website-hit-in-supply-chain-attack-hackers-use-credit-card-skimmer-to-plant-malicious-code-which-stole-payment-card-data",
-   "source": "TechRadar",
-   "lang": "en",
-   "topic": "攻撃・被害",
-   "companies": [],
-   "seen": "2026-12-24T17:00:00Z",
-   "others": []
-  },
   {
    "title": "AI that's weaponized makes cybersecurity 2027's top play: Heitzmann",
    "url": "https://www.cnbc.com/2026/12/24/ai-thats-weaponized-makes-cybersecurity-2027s-top-play-heitzmann-.html",
@@ -2110,7 +2068,72 @@
    "companies": [],
    "seen": "2026-12-31T14:15:00Z",
    "others": []
+  },
+  {
+   "title": "Singapore must brace for more frequent and sophisticated cyberattacks, says PM Wong",
+   "url": "https://www.channelnewsasia.com/watch/singapore-must-brace-more-frequent-and-sophisticated-cyberattacks-says-pm-wong-6744971",
+   "source": "CNA",
+   "lang": "en",
+   "topic": "攻撃・被害",
+   "companies": [],
+   "seen": "2026-12-31T15:30:00Z",
+   "others": []
+  },
+  {
+   "title": "Princess Cruises customers hit in phishing campaign using real reservation information and company emails to steal credit card data",
+   "url": "https://www.techradar.com/pro/security/princess-cruises-customers-hit-in-phishing-campaign-using-real-reservation-information-and-company-emails-to-steal-credit-card-data",
+   "source": "TechRadar",
+   "lang": "en",
+   "topic": "製品・企業",
+   "companies": [],
+   "seen": "2026-12-31T15:30:00Z",
+   "others": []
+  },
+  {
+   "title": "Apache Software Foundation reveals data breach, says attackers gained access to internal systems and backups",
+   "url": "https://www.techradar.com/pro/security/apache-software-foundation-reveals-data-breach-says-attackers-gained-access-to-internal-systems-and-backups",
+   "source": "TechRadar",
+   "lang": "en",
+   "topic": "攻撃・被害",
+   "companies": [],
+   "seen": "2026-12-31T16:30:00Z",
+   "others": []
+  },
+  {
+   "title": "Zoho says hackers stolen employee information to access its systems and steal customer data",
+   "url": "https://www.techradar.com/pro/security/zoho-says-hackers-stolen-employee-information-to-access-its-systems-and-steal-customer-data",
+   "source": "TechRadar",
+   "lang": "en",
+   "topic": "攻撃・被害",
+   "companies": [],
+   "seen": "2026-12-31T16:30:00Z",
+   "others": []
+  },
+  {
+   "title": "Microsoft is kicking antivirus software out of the Windows 11 kernel — and big names like CrowdStrike, Bitdefender, and ESET are already lining up for the shift",
+   "url": "https://www.techradar.com/pro/microsoft-wants-to-take-security-software-out-of-the-windows-kernel-but-will-that-just-raise-a-whole-new-world-of-problems",
+   "source": "TechRadar",
+   "lang": "en",
+   "topic": "製品・企業",
+   "companies": [
+    "MSFT",
+    "CRWD"
+   ],
+   "seen": "2026-12-31T16:30:00Z",
+   "others": []
+  },
+  {
+   "title": "Stock Market Falls To End 2026; Cybersecurity Surges On Google Gemini Hack, Oil Price Leap: Weekly Review",
+   "url": "https://www.investors.com/news/stock-market-falls-to-end-2026-cybersecurity-surges-google-gemini-hack/",
+   "source": "Investor's Business Daily",
+   "lang": "en",
+   "topic": "株価・決算",
+   "companies": [
+    "GOOGL"
+   ],
+   "seen": "2026-12-31T17:15:00Z",
+   "others": []
   }
  ],
- "generated_at": "2026-12-31T15:14:08Z"
+ "generated_at": "2026-12-31T17:15:24Z"
 }

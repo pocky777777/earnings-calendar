@@ -1,7 +1,7 @@
 {
  "cursor": {
-  "en": "2026-12-31T15:15:00Z",
-  "ja": "2026-12-31T15:00:00Z"
+  "en": "2026-12-31T17:15:00Z",
+  "ja": "2026-12-31T17:00:00Z"
  },
  "items": [
   {
@@ -344,7 +344,17 @@
    "companies": [],
    "seen": "2026-12-31T11:45:00Z",
    "others": []
+  },
+  {
+   "title": "2027 housing market forecast: Mortgage rates, home prices and AI",
+   "url": "https://www.cnbc.com/2026/12/31/2027-housing-market-forecast-mortgage-rates-home-prices-and-ai.html",
+   "source": "CNBC",
+   "lang": "en",
+   "topic": "金利・住宅ローン",
+   "companies": [],
+   "seen": "2026-12-31T16:15:00Z",
+   "others": []
   }
  ],
- "generated_at": "2026-12-31T15:14:22Z"
+ "generated_at": "2026-12-31T17:15:40Z"
 }

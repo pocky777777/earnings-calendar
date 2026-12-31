@@ -1,33 +1,9 @@
 {
  "cursor": {
-  "en": "2026-12-31T15:15:00Z",
-  "ja": "2026-12-31T15:00:00Z"
+  "en": "2026-12-31T17:15:00Z",
+  "ja": "2026-12-31T17:00:00Z"
  },
  "items": [
-  {
-   "title": "2027 toy stock picks: Mattel, Five Below and Spin Master",
-   "url": "https://www.cnbc.com/2026/12/24/toy-stocks-2027-mattel-five-below-spin-master.html",
-   "source": "CNBC",
-   "lang": "en",
-   "topic": "アニメ・キャラクター",
-   "companies": [
-    "MAT"
-   ],
-   "seen": "2026-12-24T16:30:00Z",
-   "others": []
-  },
-  {
-   "title": "Roblox to pay $75M to settle Texas child safety lawsuit",
-   "url": "https://techcrunch.com/2026/12/24/roblox-to-pay-75m-to-settle-texas-child-safety-lawsuit/",
-   "source": "TechCrunch",
-   "lang": "en",
-   "topic": "規制・権利",
-   "companies": [
-    "RBLX"
-   ],
-   "seen": "2026-12-24T17:00:00Z",
-   "others": []
-  },
   {
    "title": "GTA VI Mod Cuts VODKA PC Port Startup Time By A Staggering 68%, Getting Players Into Vice City In Just 13 Seconds Instead Of 40",
    "url": "https://wccftech.com/gta-vi-mod-cuts-vodka-pc-port-startup-time-by-a-staggering-68/",
@@ -97,7 +73,19 @@
    "companies": [],
    "seen": "2026-12-29T20:30:00Z",
    "others": []
+  },
+  {
+   "title": "Netflix Stock In A Slump. Could Acquisition Change Things?",
+   "url": "https://www.investors.com/news/technology/netflix-stock-slump-acquisition-targets-2027/",
+   "source": "Investor's Business Daily",
+   "lang": "en",
+   "topic": "買収・再編",
+   "companies": [
+    "NFLX"
+   ],
+   "seen": "2026-12-31T17:15:00Z",
+   "others": []
   }
  ],
- "generated_at": "2026-12-31T15:14:03Z"
+ "generated_at": "2026-12-31T17:15:18Z"
 }

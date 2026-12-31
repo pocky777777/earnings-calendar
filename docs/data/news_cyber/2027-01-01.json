@@ -1,0 +1,70 @@
+{
+ "date": "2027-01-01",
+ "items": [
+  {
+   "title": "Stock Market Falls To End 2026; Cybersecurity Surges On Google Gemini Hack, Oil Price Leap: Weekly Review",
+   "url": "https://www.investors.com/news/stock-market-falls-to-end-2026-cybersecurity-surges-google-gemini-hack/",
+   "source": "Investor's Business Daily",
+   "lang": "en",
+   "topic": "株価・決算",
+   "companies": [
+    "GOOGL"
+   ],
+   "seen": "2026-12-31T17:15:00Z",
+   "others": []
+  },
+  {
+   "title": "Zoho says hackers stolen employee information to access its systems and steal customer data",
+   "url": "https://www.techradar.com/pro/security/zoho-says-hackers-stolen-employee-information-to-access-its-systems-and-steal-customer-data",
+   "source": "TechRadar",
+   "lang": "en",
+   "topic": "攻撃・被害",
+   "companies": [],
+   "seen": "2026-12-31T16:30:00Z",
+   "others": []
+  },
+  {
+   "title": "Apache Software Foundation reveals data breach, says attackers gained access to internal systems and backups",
+   "url": "https://www.techradar.com/pro/security/apache-software-foundation-reveals-data-breach-says-attackers-gained-access-to-internal-systems-and-backups",
+   "source": "TechRadar",
+   "lang": "en",
+   "topic": "攻撃・被害",
+   "companies": [],
+   "seen": "2026-12-31T16:30:00Z",
+   "others": []
+  },
+  {
+   "title": "Microsoft is kicking antivirus software out of the Windows 11 kernel — and big names like CrowdStrike, Bitdefender, and ESET are already lining up for the shift",
+   "url": "https://www.techradar.com/pro/microsoft-wants-to-take-security-software-out-of-the-windows-kernel-but-will-that-just-raise-a-whole-new-world-of-problems",
+   "source": "TechRadar",
+   "lang": "en",
+   "topic": "製品・企業",
+   "companies": [
+    "MSFT",
+    "CRWD"
+   ],
+   "seen": "2026-12-31T16:30:00Z",
+   "others": []
+  },
+  {
+   "title": "Princess Cruises customers hit in phishing campaign using real reservation information and company emails to steal credit card data",
+   "url": "https://www.techradar.com/pro/security/princess-cruises-customers-hit-in-phishing-campaign-using-real-reservation-information-and-company-emails-to-steal-credit-card-data",
+   "source": "TechRadar",
+   "lang": "en",
+   "topic": "製品・企業",
+   "companies": [],
+   "seen": "2026-12-31T15:30:00Z",
+   "others": []
+  },
+  {
+   "title": "Singapore must brace for more frequent and sophisticated cyberattacks, says PM Wong",
+   "url": "https://www.channelnewsasia.com/watch/singapore-must-brace-more-frequent-and-sophisticated-cyberattacks-says-pm-wong-6744971",
+   "source": "CNA",
+   "lang": "en",
+   "topic": "攻撃・被害",
+   "companies": [],
+   "seen": "2026-12-31T15:30:00Z",
+   "others": []
+  }
+ ]
+}

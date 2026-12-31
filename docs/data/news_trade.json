@@ -1,19 +1,9 @@
 {
  "cursor": {
-  "en": "2026-12-31T15:15:00Z",
-  "ja": "2026-12-31T15:00:00Z"
+  "en": "2026-12-31T17:15:00Z",
+  "ja": "2026-12-31T17:00:00Z"
  },
  "items": [
-  {
-   "title": "Oil steadies as Trump eases Iran fears amid tanker attacks",
-   "url": "https://www.cnbc.com/2026/12/24/oil-price-today-wti-brent-hormuz.html",
-   "source": "CNBC",
-   "lang": "en",
-   "topic": "海の通り道・中東",
-   "companies": [],
-   "seen": "2026-12-24T15:45:00Z",
-   "others": []
-  },
   {
    "title": "Two tankers collide off South Korea's southwestern coast, causing oil spill",
    "url": "https://www.koreaherald.com/article/10980296",
@@ -396,7 +386,17 @@
    "companies": [],
    "seen": "2026-12-31T14:45:00Z",
    "others": []
+  },
+  {
+   "title": "Houthis deploy mines at Red Sea oil chokepoint, Saudi military says",
+   "url": "https://www.cnbc.com/2026/12/31/houthi-mine-red-sea-saudi-arabia-iran-war.html",
+   "source": "CNBC",
+   "lang": "en",
+   "topic": "海の通り道・中東",
+   "companies": [],
+   "seen": "2026-12-31T17:00:00Z",
+   "others": []
   }
  ],
- "generated_at": "2026-12-31T15:13:51Z"
+ "generated_at": "2026-12-31T17:15:05Z"
 }
