@@ -1,7 +1,7 @@
 {
  "cursor": {
-  "en": "2026-12-31T10:45:00Z",
-  "ja": "2026-12-31T10:30:00Z"
+  "en": "2026-12-31T13:15:00Z",
+  "ja": "2026-12-31T13:00:00Z"
  },
  "items": [
   {
@@ -1683,7 +1683,43 @@
    "others": [
     "毎日新聞"
    ]
+  },
+  {
+   "title": "'In 2027, everyone working in AI will have to do things that will feel very unnatural': Microsoft AI CEO Mustafa Suleyman says it's highly likely a major rogue AI event could happen in 2027",
+   "url": "https://www.techradar.com/pro/in-2027-everyone-working-in-ai-will-have-to-do-things-that-will-feel-very-unnatural-microsoft-ai-ceo-mustafa-suleyman-says-its-highly-likely-a-major-rogue-ai-event-could-happen-in-2027",
+   "source": "TechRadar",
+   "lang": "en",
+   "topic": "AIとソフト",
+   "companies": [
+    "MSFT"
+   ],
+   "seen": "2026-12-31T12:00:00Z",
+   "others": []
+  },
+  {
+   "title": "Google treated consent as a 'speed bump' in the AI race – a $1bn miscalculation",
+   "url": "https://www.theguardian.com/technology/2026/dec/31/google-ai-schools-consent",
+   "source": "The Guardian",
+   "lang": "en",
+   "topic": "AIとソフト",
+   "companies": [
+    "GOOGL"
+   ],
+   "seen": "2026-12-31T12:30:00Z",
+   "others": []
+  },
+  {
+   "title": "Certain Google Pixel phones are about to lose a big camera feature, and you've only got a month left to use it before it's gone for good",
+   "url": "https://www.techradar.com/phones/google-pixel-phones/certain-google-pixel-phones-are-about-to-lose-a-big-camera-feature-and-youve-only-got-a-month-left-to-use-it-before-its-gone-for-good",
+   "source": "TechRadar",
+   "lang": "en",
+   "topic": "AIとソフト",
+   "companies": [
+    "GOOGL"
+   ],
+   "seen": "2026-12-31T13:15:00Z",
+   "others": []
   }
  ],
- "generated_at": "2026-12-31T10:43:35Z"
+ "generated_at": "2026-12-31T13:13:55Z"
 }

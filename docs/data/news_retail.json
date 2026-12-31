@@ -1,42 +1,9 @@
 {
  "cursor": {
-  "en": "2026-12-31T10:45:00Z",
-  "ja": "2026-12-31T10:30:00Z"
+  "en": "2026-12-31T13:15:00Z",
+  "ja": "2026-12-31T13:00:00Z"
  },
  "items": [
-  {
-   "title": "'Collective independence': how one UK department store has bucked the trend to thrive",
-   "url": "https://www.theguardian.com/business/2026/dec/24/jarrolds-norwich-department-store-thriving",
-   "source": "The Guardian",
-   "lang": "en",
-   "topic": "ネット通販",
-   "companies": [],
-   "seen": "2026-12-24T10:45:00Z",
-   "others": []
-  },
-  {
-   "title": "メルカリ、格安スマホ「メルカリモバイル」終了へ 来年6月 IIJへの乗り換え優遇",
-   "url": "https://www.sankei.com/article/20261224-6EZNLBEQH5OL7A3GGU3I3EC4FM/",
-   "source": "産経新聞",
-   "lang": "ja",
-   "topic": "ネット通販",
-   "companies": [
-    "3774",
-    "4385"
-   ],
-   "seen": "2026-12-24T11:15:00Z",
-   "others": []
-  },
-  {
-   "title": "PS5 stock updates — the best retailers to follow and links to check over the Christmas period",
-   "url": "https://www.techradar.com/gaming/ps5/ps5-stock-updates-the-best-retailers-to-follow-and-links-to-check-over-the-christmas-period",
-   "source": "TechRadar",
-   "lang": "en",
-   "topic": "株価・決算",
-   "companies": [],
-   "seen": "2026-12-24T12:15:00Z",
-   "others": []
-  },
   {
    "title": "Taiwan Costco says 870 members' records accessed in data breach",
    "url": "https://focustaiwan.tw/business/202612240017",
@@ -774,7 +741,19 @@
    "companies": [],
    "seen": "2026-12-31T08:45:00Z",
    "others": []
+  },
+  {
+   "title": "From Gucci to Lululemon: How a boss's blunder can hurt a business",
+   "url": "https://www.bbc.co.uk/news/articles/cvj66889373do",
+   "source": "BBC",
+   "lang": "en",
+   "topic": "製品・企業",
+   "companies": [
+    "LULU"
+   ],
+   "seen": "2026-12-31T13:15:00Z",
+   "others": []
   }
  ],
- "generated_at": "2026-12-31T10:43:24Z"
+ "generated_at": "2026-12-31T13:13:37Z"
 }
