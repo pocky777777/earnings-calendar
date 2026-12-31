@@ -1,59 +1,9 @@
 {
  "cursor": {
-  "en": "2026-12-31T17:15:00Z",
-  "ja": "2026-12-31T17:00:00Z"
+  "en": "2026-12-31T18:45:00Z",
+  "ja": "2026-12-31T18:30:00Z"
  },
  "items": [
-  {
-   "title": "Stock Market: Micron, Advanced Micro Devices Among Top IBD 50 Performers In 2026",
-   "url": "https://www.investors.com:443/stock-lists/ibd-50/micron-mu-stock-advanced-micro-devices-amd/",
-   "source": "Investor's Business Daily",
-   "lang": "en",
-   "topic": "株価・決算",
-   "companies": [
-    "MU"
-   ],
-   "seen": "2026-12-24T17:30:00Z",
-   "others": []
-  },
-  {
-   "title": "SK hynix seeks to build new office in Seoul's Gangnam district",
-   "url": "https://www.koreatimes.co.kr/business/20261224/sk-hynix-seeks-to-build-new-office-in-seouls-gangnam-district",
-   "source": "The Korea Times",
-   "lang": "en",
-   "topic": "メモリ",
-   "companies": [
-    "SKHY"
-   ],
-   "seen": "2026-12-24T17:45:00Z",
-   "others": []
-  },
-  {
-   "title": "Intel Open Image Denoise 3.0 Alpha Brings AI-Powered Ray Reconstruction, With AMD and NVIDIA GPU Support Coming Soon",
-   "url": "https://wccftech.com/intel-open-image-denoise-3-0-alpha-brings-ai-powered-ray-reconstruction-with-amd-and-nvidia-gpu-support-coming-soon/",
-   "source": "Wccftech",
-   "lang": "en",
-   "topic": "製品・企業",
-   "companies": [
-    "NVDA",
-    "AMD",
-    "INTC"
-   ],
-   "seen": "2026-12-24T18:30:00Z",
-   "others": []
-  },
-  {
-   "title": "Interview: Faster chip iterations squeeze validation cycles; Keysight's David Lo says data transmission is AI's scaling bottleneck",
-   "url": "https://www.digitimes.com/news/a20261218PD225/data-keysight-chips-design-market.html",
-   "source": "DIGITIMES",
-   "lang": "en",
-   "topic": "製品・企業",
-   "companies": [
-    "KEYS"
-   ],
-   "seen": "2026-12-24T18:30:00Z",
-   "others": []
-  },
   {
    "title": "Data Centers Eye Fuel Cells, Batteries Over Generator Backlash",
    "url": "https://www.investors.com/news/data-center-dirty-generator-fights-msft-spcx-projects-batteries-fuel-cells/",
@@ -2911,7 +2861,29 @@
    ],
    "seen": "2026-12-31T15:15:00Z",
    "others": []
+  },
+  {
+   "title": "What keeps Taiwan's AI supply chain growing over 50% through Nvidia's transition?",
+   "url": "https://www.digitimes.com/news/a20261231VL209/taiwan-revenue-supply-chain-nvidia-growth.html",
+   "source": "DIGITIMES",
+   "lang": "en",
+   "topic": "製品・企業",
+   "companies": [
+    "NVDA"
+   ],
+   "seen": "2026-12-31T18:00:00Z",
+   "others": []
+  },
+  {
+   "title": "Trump aims to soothe China on US chips law, analysts say",
+   "url": "https://www.taipeitimes.com/News/taiwan/archives/2027/01/01/2003870439",
+   "source": "Taipei Times",
+   "lang": "en",
+   "topic": "規制・政策",
+   "companies": [],
+   "seen": "2026-12-31T18:00:00Z",
+   "others": []
   }
  ],
- "generated_at": "2026-12-31T17:14:55Z"
+ "generated_at": "2026-12-31T18:40:09Z"
 }

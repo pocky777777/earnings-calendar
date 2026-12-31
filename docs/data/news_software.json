@@ -1,21 +1,9 @@
 {
  "cursor": {
-  "en": "2026-12-31T17:15:00Z",
-  "ja": "2026-12-31T17:00:00Z"
+  "en": "2026-12-31T18:45:00Z",
+  "ja": "2026-12-31T18:30:00Z"
  },
  "items": [
-  {
-   "title": "Microsoft to bring native NVMe driver to Windows 11, dramatically improving SSD performance and reducing CPU usage — new driver ships alongside improvements for psuedo-SLC drives to Windows Insiders",
-   "url": "https://www.tomshardware.com/pc-components/ssds/microsoft-to-bring-native-nvme-driver-to-windows-11-dramatically-improving-ssd-performance-and-reducing-cpu-usage-new-driver-ships-alongside-improvements-for-slc-drives-to-windows-insiders",
-   "source": "Tom's Hardware",
-   "lang": "en",
-   "topic": "製品・企業",
-   "companies": [
-    "MSFT"
-   ],
-   "seen": "2026-12-24T17:45:00Z",
-   "others": []
-  },
   {
    "title": "Microsoft just moved up its quantum security deadline from 2029 to 2027 — warns that AI could uncover new ways to break encryption",
    "url": "https://www.techradar.com/pro/security/this-new-ai-risk-solidifies-the-need-to-move-to-pqc-more-quickly-microsoft-says-stronger-cryptography-could-be-the-key-to-staying-safe-from-ai-boosted-cyberattacks",
@@ -1725,7 +1713,29 @@
    ],
    "seen": "2026-12-31T17:15:00Z",
    "others": []
+  },
+  {
+   "title": "Levenshulme Waterfall Google Maps joke got 'a bit out of hand'",
+   "url": "https://www.bbc.co.uk/news/articles/c3j44n4r9v7jo",
+   "source": "BBC",
+   "lang": "en",
+   "topic": "製品・企業",
+   "companies": [
+    "GOOGL"
+   ],
+   "seen": "2026-12-31T17:30:00Z",
+   "others": []
+  },
+  {
+   "title": "What to know before giving personal AI agents access to your data or money",
+   "url": "https://www.cnbc.com/2026/12/31/personal-ai-agents-privacy-financial-risks.html",
+   "source": "CNBC",
+   "lang": "en",
+   "topic": "AIとソフト",
+   "companies": [],
+   "seen": "2026-12-31T18:45:00Z",
+   "others": []
   }
  ],
- "generated_at": "2026-12-31T17:15:50Z"
+ "generated_at": "2026-12-31T18:41:12Z"
 }

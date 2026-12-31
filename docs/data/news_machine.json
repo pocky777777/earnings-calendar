@@ -1,7 +1,7 @@
 {
  "cursor": {
-  "en": "2026-12-31T17:15:00Z",
-  "ja": "2026-12-31T17:00:00Z"
+  "en": "2026-12-31T18:45:00Z",
+  "ja": "2026-12-31T18:30:00Z"
  },
  "items": [
   {
@@ -90,7 +90,20 @@
    "companies": [],
    "seen": "2026-12-31T02:45:00Z",
    "others": []
+  },
+  {
+   "title": "GM stock: Demographic Squeeze Threatens Big Three Automakers",
+   "url": "https://www.investors.com/news/gm-stock-us-automakers-have-a-boomer-problem/",
+   "source": "Investor's Business Daily",
+   "lang": "en",
+   "topic": "株価・決算",
+   "companies": [
+    "GM",
+    "558A"
+   ],
+   "seen": "2026-12-31T17:45:00Z",
+   "others": []
   }
  ],
- "generated_at": "2026-12-31T17:16:00Z"
+ "generated_at": "2026-12-31T18:41:23Z"
 }

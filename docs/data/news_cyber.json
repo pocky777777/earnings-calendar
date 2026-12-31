@@ -1,19 +1,9 @@
 {
  "cursor": {
-  "en": "2026-12-31T17:15:00Z",
-  "ja": "2026-12-31T17:00:00Z"
+  "en": "2026-12-31T18:45:00Z",
+  "ja": "2026-12-31T18:30:00Z"
  },
  "items": [
-  {
-   "title": "AI that's weaponized makes cybersecurity 2027's top play: Heitzmann",
-   "url": "https://www.cnbc.com/2026/12/24/ai-thats-weaponized-makes-cybersecurity-2027s-top-play-heitzmann-.html",
-   "source": "CNBC",
-   "lang": "en",
-   "topic": "AI・量子",
-   "companies": [],
-   "seen": "2026-12-24T17:30:00Z",
-   "others": []
-  },
   {
    "title": "Canadian banks seek to ease cash shortage concerns after cyber-attack warning",
    "url": "https://www.bbc.co.uk/news/articles/cm5yyxqy7nrwo",
@@ -2133,7 +2123,29 @@
    ],
    "seen": "2026-12-31T17:15:00Z",
    "others": []
+  },
+  {
+   "title": "企業のサイバー攻撃対策を支援 東京海上HDが新事業開始へ",
+   "url": "https://mainichi.jp/articles/20261230/k00/00m/020/173000c",
+   "source": "毎日新聞",
+   "lang": "ja",
+   "topic": "攻撃・被害",
+   "companies": [
+    "8766"
+   ],
+   "seen": "2026-12-31T17:30:00Z",
+   "others": []
+  },
+  {
+   "title": "YOU Stock: How Hot Cybersecurity Play Vaulted Past Airport Security",
+   "url": "https://www.investors.com/research/the-new-america/you-stock-cybersecurity-play-clear-secure-airport-security/",
+   "source": "Investor's Business Daily",
+   "lang": "en",
+   "topic": "株価・決算",
+   "companies": [],
+   "seen": "2026-12-31T17:45:00Z",
+   "others": []
   }
  ],
- "generated_at": "2026-12-31T17:15:24Z"
+ "generated_at": "2026-12-31T18:40:42Z"
 }

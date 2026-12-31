@@ -1,22 +1,9 @@
 {
  "cursor": {
-  "en": "2026-12-31T17:15:00Z",
-  "ja": "2026-12-31T17:00:00Z"
+  "en": "2026-12-31T18:45:00Z",
+  "ja": "2026-12-31T18:30:00Z"
  },
  "items": [
-  {
-   "title": "Stock Market Rises Amid Inflation Data, China Trade News; Anthropic, SpaceX In Focus: Weekly Review",
-   "url": "https://www.investors.com:443/news/stock-market-rises-amid-inflation-data-china-trade-news-anthropic-spacex/",
-   "source": "Investor's Business Daily",
-   "lang": "en",
-   "topic": "株価・決算",
-   "companies": [
-    "ANT",
-    "SPCX"
-   ],
-   "seen": "2026-12-24T17:30:00Z",
-   "others": []
-  },
   {
    "title": "Belgium transfers 10 F-16 fighter jets to Ukraine",
    "url": "https://www.straitstimes.com/world/europe/belgium-transfers-10-f-16-fighter-jets-to-ukraine",
@@ -953,5 +940,5 @@
    "others": []
   }
  ],
- "generated_at": "2026-12-31T17:15:21Z"
+ "generated_at": "2026-12-31T18:40:39Z"
 }

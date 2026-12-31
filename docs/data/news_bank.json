@@ -1,19 +1,9 @@
 {
  "cursor": {
-  "en": "2026-12-31T17:15:00Z",
-  "ja": "2026-12-31T17:00:00Z"
+  "en": "2026-12-31T18:45:00Z",
+  "ja": "2026-12-31T18:30:00Z"
  },
  "items": [
-  {
-   "title": "Bank of Japan's Ueda sees AI as key factor for hikes",
-   "url": "https://www.taipeitimes.com/News/biz/archives/2026/12/25/2003870045",
-   "source": "Taipei Times",
-   "lang": "en",
-   "topic": "金利・中央銀行",
-   "companies": [],
-   "seen": "2026-12-24T17:30:00Z",
-   "others": []
-  },
   {
    "title": "PayPay、「こどもNISA」の積み立てで10％還元 最大6カ月間、12歳から対象",
    "url": "https://japan.cnet.com/article/35256965/",
@@ -806,7 +796,29 @@
    "companies": [],
    "seen": "2026-12-31T16:45:00Z",
    "others": []
+  },
+  {
+   "title": "企業のサイバー攻撃対策を支援 東京海上HDが新事業開始へ",
+   "url": "https://mainichi.jp/articles/20261230/k00/00m/020/173000c",
+   "source": "毎日新聞",
+   "lang": "ja",
+   "topic": "保険",
+   "companies": [
+    "8766"
+   ],
+   "seen": "2026-12-31T17:30:00Z",
+   "others": []
+  },
+  {
+   "title": "Wall St set for weakest year since 2022 as AI jitters, rate hikes weigh",
+   "url": "https://www.koreatimes.co.kr/world/20270101/wall-st-set-for-weakest-year-since-2022-as-ai-jitters-rate-hikes-weigh",
+   "source": "The Korea Times",
+   "lang": "en",
+   "topic": "金利・中央銀行",
+   "companies": [],
+   "seen": "2026-12-31T18:30:00Z",
+   "others": []
   }
  ],
- "generated_at": "2026-12-31T17:15:34Z"
+ "generated_at": "2026-12-31T18:40:54Z"
 }
