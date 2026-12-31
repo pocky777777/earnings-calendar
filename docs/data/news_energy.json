@@ -1,19 +1,9 @@
 {
  "cursor": {
-  "en": "2026-12-31T07:15:00Z",
-  "ja": "2026-12-31T07:00:00Z"
+  "en": "2026-12-31T09:00:00Z",
+  "ja": "2026-12-31T08:45:00Z"
  },
  "items": [
-  {
-   "title": "ミナト・フィナンシャル・パートナーズ 株式会社アポロと小規模太陽光発電所の流通事業で協業を開始",
-   "url": "https://ascii.jp/elem/000/004/464/4464085/",
-   "source": "ASCII.jp",
-   "lang": "ja",
-   "topic": "再エネ・蓄電池",
-   "companies": [],
-   "seen": "2026-12-24T07:45:00Z",
-   "others": []
-  },
   {
    "title": "United Utilities fined £600,000 after worker fell into tank",
    "url": "https://www.bbc.co.uk/news/articles/c6077n7k48djo",
@@ -620,7 +610,17 @@
    "companies": [],
    "seen": "2026-12-31T02:45:00Z",
    "others": []
+  },
+  {
+   "title": "Oil prices jump as Trump reportedly weighs Iran strikes",
+   "url": "https://www.cnbc.com/2026/12/31/oil-price-trump-iran-war-2026.html",
+   "source": "CNBC",
+   "lang": "en",
+   "topic": "石油・ガス",
+   "companies": [],
+   "seen": "2026-12-31T09:00:00Z",
+   "others": []
   }
  ],
- "generated_at": "2026-12-31T07:10:27Z"
+ "generated_at": "2026-12-31T08:52:17Z"
 }

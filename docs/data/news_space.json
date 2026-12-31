@@ -1,7 +1,7 @@
 {
  "cursor": {
-  "en": "2026-12-31T07:15:00Z",
-  "ja": "2026-12-31T07:00:00Z"
+  "en": "2026-12-31T09:00:00Z",
+  "ja": "2026-12-31T08:45:00Z"
  },
  "items": [
   {
@@ -991,7 +991,19 @@
    ],
    "seen": "2026-12-31T06:45:00Z",
    "others": []
+  },
+  {
+   "title": "「AIの蒸留」とは？ スペースXの報道で注目、規約で問題になる理由",
+   "url": "https://j-town.net/provider/biznews365/b14abacd4dd51b29dae96e0d2405532c/",
+   "source": "j-town.net",
+   "lang": "ja",
+   "topic": "無人機・防衛テック",
+   "companies": [
+    "SPCX"
+   ],
+   "seen": "2026-12-31T08:45:00Z",
+   "others": []
   }
  ],
- "generated_at": "2026-12-31T07:10:14Z"
+ "generated_at": "2026-12-31T08:52:10Z"
 }
