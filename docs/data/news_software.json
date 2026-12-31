@@ -1,43 +1,9 @@
 {
  "cursor": {
-  "en": "2026-12-31T13:15:00Z",
-  "ja": "2026-12-31T13:00:00Z"
+  "en": "2026-12-31T15:15:00Z",
+  "ja": "2026-12-31T15:00:00Z"
  },
  "items": [
-  {
-   "title": "Microsoft Is Now Vibe Coding Windows 11's Built-In Apps, Using Claude To Rebuild Photos As A Web App Instead Of Native WinUI",
-   "url": "https://wccftech.com/microsoft-is-now-vibe-coding-windows-11s-built-in-apps-using-claude-to-rebuild-photos-as-a-web-app-instead-of-native-winui/",
-   "source": "Wccftech",
-   "lang": "en",
-   "topic": "AIとソフト",
-   "companies": [
-    "MSFT"
-   ],
-   "seen": "2026-12-24T14:00:00Z",
-   "others": []
-  },
-  {
-   "title": "Microsoft Is Bringing Native NVMe Support to Windows 11, Promising Faster SSD Performance, Lower CPU Overhead, and Better SLC Caching",
-   "url": "https://wccftech.com/microsoft-is-bringing-native-nvme-support-to-windows-11-promising-faster-ssd-performance-lower-cpu-overhead-and-better-slc-caching/",
-   "source": "Wccftech",
-   "lang": "en",
-   "topic": "製品・企業",
-   "companies": [
-    "MSFT"
-   ],
-   "seen": "2026-12-24T14:00:00Z",
-   "others": []
-  },
-  {
-   "title": "Designed to 'hit every day iPhone users': Experts warn iPhone exploit kits used to hijack Instagram and Telegram accounts",
-   "url": "https://www.techradar.com/pro/security/designed-to-hit-every-day-iphone-users-experts-warn-iphone-exploit-kits-used-to-hijack-instagram-and-telegram-accounts",
-   "source": "TechRadar",
-   "lang": "en",
-   "topic": "スマホ・パソコン",
-   "companies": [],
-   "seen": "2026-12-24T15:00:00Z",
-   "others": []
-  },
   {
    "title": "Microsoft gives admins some festive cheer with a long-awaited Office sign-in fix",
    "url": "https://www.theregister.com/os-platforms/2026/12/24/microsoft-gives-admins-some-festive-cheer-with-a-long-awaited-office-sign-in-fix/5318379",
@@ -1719,7 +1685,46 @@
    ],
    "seen": "2026-12-31T13:15:00Z",
    "others": []
+  },
+  {
+   "title": "Google, Meta And TikTok Fail To Block California Social Media Law Intended To Protect Kids",
+   "url": "https://www.engadget.com/2360828/google-meta-and-tiktok-fail-to-block-california-social-media-law-intended-to-protect-kids/",
+   "source": "Engadget",
+   "lang": "en",
+   "topic": "AIとソフト",
+   "companies": [
+    "GOOGL",
+    "META"
+   ],
+   "seen": "2026-12-31T14:15:00Z",
+   "others": []
+  },
+  {
+   "title": "Microsoft Windows woefully behind the times at keeping time",
+   "url": "https://www.theregister.com/offbeat/2026/12/31/microsoft-windows-woefully-behind-the-times-at-keeping-time/5313847",
+   "source": "The Register",
+   "lang": "en",
+   "topic": "製品・企業",
+   "companies": [
+    "MSFT"
+   ],
+   "seen": "2026-12-31T14:30:00Z",
+   "others": []
+  },
+  {
+   "title": "I personally tested 13 different fitness trackers and watches in 2026 from Apple and Garmin to Coros, Google, and Huawei — here are the ones I still wear",
+   "url": "https://www.techradar.com/health-fitness/smartwatches/i-personally-tested-13-different-fitness-trackers-and-watches-in-2026-from-apple-and-garmin-to-coros-google-and-huawei-here-are-the-ones-i-still-wear",
+   "source": "TechRadar",
+   "lang": "en",
+   "topic": "スマホ・パソコン",
+   "companies": [
+    "AAPL",
+    "GRMN",
+    "GOOGL"
+   ],
+   "seen": "2026-12-31T15:00:00Z",
+   "others": []
   }
  ],
- "generated_at": "2026-12-31T13:13:55Z"
+ "generated_at": "2026-12-31T15:14:31Z"
 }

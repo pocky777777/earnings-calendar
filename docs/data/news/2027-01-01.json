@@ -1,0 +1,76 @@
+{
+ "date": "2027-01-01",
+ "items": [
+  {
+   "title": "Silver smuggling seizures surge 7X in Hong Kong — semiconductor and electronics industries drive demand for precious metal",
+   "url": "https://www.tomshardware.com/tech-industry/semiconductors/silver-smuggling-seizures-surge-7x-in-hong-kong-semiconductor-and-electronics-industries-drive-demand-for-precious-metal",
+   "source": "Tom's Hardware",
+   "lang": "en",
+   "topic": "規制・政策",
+   "companies": [],
+   "seen": "2026-12-31T15:15:00Z",
+   "others": []
+  },
+  {
+   "title": "Smuggling operation sets fire to data center as part of ploy to move Nvidia AI chips into China — chips allegedly sold at a 50% markup, fire erases paper trail",
+   "url": "https://www.tomshardware.com/tech-industry/data-centers/smuggling-operation-sets-fire-to-data-center-as-part-of-ploy-to-move-nvidia-ai-chips-into-china-chips-allegedly-sold-at-a-50-percent-markup-fire-erases-paper-trail",
+   "source": "Tom's Hardware",
+   "lang": "en",
+   "topic": "規制・政策",
+   "companies": [
+    "NVDA"
+   ],
+   "seen": "2026-12-31T15:15:00Z",
+   "others": []
+  },
+  {
+   "title": "Micron swaps eight-year-old 2TB SATA SSD for a 4TB PCIe 5.0 Crucial T710 worth $794 — customer endures 57-day RMA ordeal and contacts regulators to get warranty honored",
+   "url": "https://www.tomshardware.com/pc-components/storage/micron-swaps-eight-year-old-2tb-sata-ssd-for-a-4tb-pcie-5-0-crucial-t710-worth-usd794-customer-endures-57-day-rma-ordeal-and-contacts-regulators-to-get-warranty-honored",
+   "source": "Tom's Hardware",
+   "lang": "en",
+   "topic": "メモリ",
+   "companies": [
+    "MU"
+   ],
+   "seen": "2026-12-31T15:15:00Z",
+   "others": []
+  },
+  {
+   "title": "NVIDIA Taps Jensen Huang's Supply-Chain Playbook Again By Throwing $6.1 Billion At Samsung For Dedicated AI Chip FC-BGA Lines, Leaving AMD & Broadcom Searching For Scraps",
+   "url": "https://wccftech.com/nvidia-taps-jensen-huangs-supply-chain-playbook-again-by-throwing-6-1-billion-at-samsung-for-dedicated-ai-chip-fc-bga-lines-leaving-amd-broadcom-searching-for-scraps/",
+   "source": "Wccftech",
+   "lang": "en",
+   "topic": "製品・企業",
+   "companies": [
+    "NVDA",
+    "AMD",
+    "AVGO",
+    "005930.KS"
+   ],
+   "seen": "2026-12-31T15:00:00Z",
+   "others": []
+  },
+  {
+   "title": "DDR5 Contract Price Drops By 9.8%, The First-Ever Drop In Months While NAND Drops 20.8% In Two Months After 21 Months Of Consecutive Hikes",
+   "url": "https://wccftech.com/ddr5-contract-price-drops-by-9-8-the-first-ever-drop-in-months/",
+   "source": "Wccftech",
+   "lang": "en",
+   "topic": "メモリ",
+   "companies": [],
+   "seen": "2026-12-31T15:00:00Z",
+   "others": []
+  },
+  {
+   "title": "Early AMD RDNA 5 AlphaTrion2 Engineering Samples Are Reportedly Disguised As RX 9070 GPUs To Avoid Discovery And Capped At 1GHz; 3 Compute Unit Variants Tested",
+   "url": "https://wccftech.com/amd-rdna-5-alphatrion2-disguised-rx-9070-1ghz-3-cu-variants/",
+   "source": "Wccftech",
+   "lang": "en",
+   "topic": "製品・企業",
+   "companies": [
+    "AMD"
+   ],
+   "seen": "2026-12-31T15:00:00Z",
+   "others": []
+  }
+ ]
+}

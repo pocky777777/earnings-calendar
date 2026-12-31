@@ -1,7 +1,7 @@
 {
  "cursor": {
-  "en": "2026-12-31T13:15:00Z",
-  "ja": "2026-12-31T13:00:00Z"
+  "en": "2026-12-31T15:15:00Z",
+  "ja": "2026-12-31T15:00:00Z"
  },
  "items": [
   {
@@ -753,7 +753,19 @@
    ],
    "seen": "2026-12-31T13:15:00Z",
    "others": []
+  },
+  {
+   "title": "Nike: Just buy it — for less, says Mike Khouw",
+   "url": "https://www.cnbc.com/2026/12/31/nike-just-buy-it-for-less-says-mike-khouw.html",
+   "source": "CNBC",
+   "lang": "en",
+   "topic": "製品・企業",
+   "companies": [
+    "NKE"
+   ],
+   "seen": "2026-12-31T13:45:00Z",
+   "others": []
   }
  ],
- "generated_at": "2026-12-31T13:13:37Z"
+ "generated_at": "2026-12-31T15:14:20Z"
 }

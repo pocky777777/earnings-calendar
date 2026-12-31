@@ -1,79 +1,9 @@
 {
  "cursor": {
-  "en": "2026-12-31T13:15:00Z",
-  "ja": "2026-12-31T13:00:00Z"
+  "en": "2026-12-31T15:15:00Z",
+  "ja": "2026-12-31T15:00:00Z"
  },
  "items": [
-  {
-   "title": "SK Hynix seeks Korean probe card suppliers as HBM demand surges",
-   "url": "https://www.digitimes.com/news/a20261224VL225/sk-hynix-hbm-probe-card-demand-probe.html",
-   "source": "DIGITIMES",
-   "lang": "en",
-   "topic": "メモリ",
-   "companies": [
-    "SKHY"
-   ],
-   "seen": "2026-12-24T13:45:00Z",
-   "others": []
-  },
-  {
-   "title": "MediaTek's Rick Tsai named as one of 2026's top-performing CEOs",
-   "url": "https://www.digitimes.com/news/a20261224VL230/mediatek-rick-tsai-2026-performance-earnings.html",
-   "source": "DIGITIMES",
-   "lang": "en",
-   "topic": "製品・企業",
-   "companies": [
-    "2454.TW"
-   ],
-   "seen": "2026-12-24T13:45:00Z",
-   "others": []
-  },
-  {
-   "title": "Trump Calls NVIDIA's Blackwell \"Obsolete in 15 Minutes\" As His Lower-Tier Chip Pitch Collides With Maxed-Out Wafers, Silicon DRM, and China's Rare Earth Deadline",
-   "url": "https://wccftech.com/trump-nvidia-blackwell-obsolete-15-minutes-chip-export-controls-china/",
-   "source": "Wccftech",
-   "lang": "en",
-   "topic": "規制・政策",
-   "companies": [
-    "NVDA"
-   ],
-   "seen": "2026-12-24T14:00:00Z",
-   "others": []
-  },
-  {
-   "title": "TSMC Has Practically Zero Breathing Room For Its 2nm, 3nm & 5nm Nodes As AI Datacenter Customers Push Wafer Manufacturer's Foundry Utilization Rate To 97%",
-   "url": "https://wccftech.com/tsmc-2nm-3nm-5nm-nodes-hit-97-percent-utilization-ai-demand/",
-   "source": "Wccftech",
-   "lang": "en",
-   "topic": "製造・装置",
-   "companies": [
-    "TSM"
-   ],
-   "seen": "2026-12-24T14:00:00Z",
-   "others": []
-  },
-  {
-   "title": "米半導体輸出規制法案、トランプは署名か拒否権発動か...判断の行方は",
-   "url": "https://www.newsweekjapan.jp/articles/-/344428",
-   "source": "ニューズウィーク日本版",
-   "lang": "ja",
-   "topic": "規制・政策",
-   "companies": [],
-   "seen": "2026-12-24T14:00:00Z",
-   "others": []
-  },
-  {
-   "title": "ルネサス、ヒューマノイドロボ向け半導体開発へ...新興アトムとタッグ",
-   "url": "https://www.newsweekjapan.jp/articles/-/344431",
-   "source": "ニューズウィーク日本版",
-   "lang": "ja",
-   "topic": "製品・企業",
-   "companies": [
-    "6723"
-   ],
-   "seen": "2026-12-24T14:00:00Z",
-   "others": []
-  },
   {
    "title": "Michael Burry buys Broadcom, says it is 'natural winner as Nvidia's reign fades'",
    "url": "https://www.cnbc.com/2026/12/24/michael-burry-buys-broadcom-says-it-is-natural-winner-as-nvidias-reign-fades.html",
@@ -2961,7 +2891,88 @@
    ],
    "seen": "2026-12-31T10:15:00Z",
    "others": []
+  },
+  {
+   "title": "Sharon AI lands US$920 million GPU deal after US export curbs",
+   "url": "https://www.digitimes.com/news/a20261231VL230/gpu-capacity-stark.html",
+   "source": "DIGITIMES",
+   "lang": "en",
+   "topic": "規制・政策",
+   "companies": [],
+   "seen": "2026-12-31T14:00:00Z",
+   "others": []
+  },
+  {
+   "title": "NVIDIA Taps Jensen Huang's Supply-Chain Playbook Again By Throwing $6.1 Billion At Samsung For Dedicated AI Chip FC-BGA Lines, Leaving AMD & Broadcom Searching For Scraps",
+   "url": "https://wccftech.com/nvidia-taps-jensen-huangs-supply-chain-playbook-again-by-throwing-6-1-billion-at-samsung-for-dedicated-ai-chip-fc-bga-lines-leaving-amd-broadcom-searching-for-scraps/",
+   "source": "Wccftech",
+   "lang": "en",
+   "topic": "製品・企業",
+   "companies": [
+    "NVDA",
+    "AMD",
+    "AVGO",
+    "005930.KS"
+   ],
+   "seen": "2026-12-31T15:00:00Z",
+   "others": []
+  },
+  {
+   "title": "DDR5 Contract Price Drops By 9.8%, The First-Ever Drop In Months While NAND Drops 20.8% In Two Months After 21 Months Of Consecutive Hikes",
+   "url": "https://wccftech.com/ddr5-contract-price-drops-by-9-8-the-first-ever-drop-in-months/",
+   "source": "Wccftech",
+   "lang": "en",
+   "topic": "メモリ",
+   "companies": [],
+   "seen": "2026-12-31T15:00:00Z",
+   "others": []
+  },
+  {
+   "title": "Early AMD RDNA 5 AlphaTrion2 Engineering Samples Are Reportedly Disguised As RX 9070 GPUs To Avoid Discovery And Capped At 1GHz; 3 Compute Unit Variants Tested",
+   "url": "https://wccftech.com/amd-rdna-5-alphatrion2-disguised-rx-9070-1ghz-3-cu-variants/",
+   "source": "Wccftech",
+   "lang": "en",
+   "topic": "製品・企業",
+   "companies": [
+    "AMD"
+   ],
+   "seen": "2026-12-31T15:00:00Z",
+   "others": []
+  },
+  {
+   "title": "Silver smuggling seizures surge 7X in Hong Kong — semiconductor and electronics industries drive demand for precious metal",
+   "url": "https://www.tomshardware.com/tech-industry/semiconductors/silver-smuggling-seizures-surge-7x-in-hong-kong-semiconductor-and-electronics-industries-drive-demand-for-precious-metal",
+   "source": "Tom's Hardware",
+   "lang": "en",
+   "topic": "規制・政策",
+   "companies": [],
+   "seen": "2026-12-31T15:15:00Z",
+   "others": []
+  },
+  {
+   "title": "Micron swaps eight-year-old 2TB SATA SSD for a 4TB PCIe 5.0 Crucial T710 worth $794 — customer endures 57-day RMA ordeal and contacts regulators to get warranty honored",
+   "url": "https://www.tomshardware.com/pc-components/storage/micron-swaps-eight-year-old-2tb-sata-ssd-for-a-4tb-pcie-5-0-crucial-t710-worth-usd794-customer-endures-57-day-rma-ordeal-and-contacts-regulators-to-get-warranty-honored",
+   "source": "Tom's Hardware",
+   "lang": "en",
+   "topic": "メモリ",
+   "companies": [
+    "MU"
+   ],
+   "seen": "2026-12-31T15:15:00Z",
+   "others": []
+  },
+  {
+   "title": "Smuggling operation sets fire to data center as part of ploy to move Nvidia AI chips into China — chips allegedly sold at a 50% markup, fire erases paper trail",
+   "url": "https://www.tomshardware.com/tech-industry/data-centers/smuggling-operation-sets-fire-to-data-center-as-part-of-ploy-to-move-nvidia-ai-chips-into-china-chips-allegedly-sold-at-a-50-percent-markup-fire-erases-paper-trail",
+   "source": "Tom's Hardware",
+   "lang": "en",
+   "topic": "規制・政策",
+   "companies": [
+    "NVDA"
+   ],
+   "seen": "2026-12-31T15:15:00Z",
+   "others": []
   }
  ],
- "generated_at": "2026-12-31T13:12:39Z"
+ "generated_at": "2026-12-31T15:13:43Z"
 }

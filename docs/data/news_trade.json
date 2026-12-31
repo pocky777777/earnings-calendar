@@ -1,7 +1,7 @@
 {
  "cursor": {
-  "en": "2026-12-31T13:15:00Z",
-  "ja": "2026-12-31T13:00:00Z"
+  "en": "2026-12-31T15:15:00Z",
+  "ja": "2026-12-31T15:00:00Z"
  },
  "items": [
   {
@@ -376,7 +376,27 @@
    "companies": [],
    "seen": "2026-12-31T11:45:00Z",
    "others": []
+  },
+  {
+   "title": "Copper prices jump on Trump's 15% refined copper tariff",
+   "url": "https://www.cnbc.com/2026/12/31/copper-prices-trump-tariff.html",
+   "source": "CNBC",
+   "lang": "en",
+   "topic": "関税・政策",
+   "companies": [],
+   "seen": "2026-12-31T13:45:00Z",
+   "others": []
+  },
+  {
+   "title": "BWET oil tanker ETF and the 2026 Hormuz freight surge",
+   "url": "https://www.cnbc.com/2026/12/31/bwet-oil-tanker-etf-hormuz-freight-rates-2026.html",
+   "source": "CNBC",
+   "lang": "en",
+   "topic": "海の通り道・中東",
+   "companies": [],
+   "seen": "2026-12-31T14:45:00Z",
+   "others": []
   }
  ],
- "generated_at": "2026-12-31T13:12:52Z"
+ "generated_at": "2026-12-31T15:13:51Z"
 }

@@ -1,7 +1,7 @@
 {
  "cursor": {
-  "en": "2026-12-31T13:15:00Z",
-  "ja": "2026-12-31T13:00:00Z"
+  "en": "2026-12-31T15:15:00Z",
+  "ja": "2026-12-31T15:00:00Z"
  },
  "items": [
   {
@@ -78,7 +78,17 @@
    "companies": [],
    "seen": "2026-12-31T09:00:00Z",
    "others": []
+  },
+  {
+   "title": "Copper prices jump on Trump's 15% refined copper tariff",
+   "url": "https://www.cnbc.com/2026/12/31/copper-prices-trump-tariff.html",
+   "source": "CNBC",
+   "lang": "en",
+   "topic": "関税・政策",
+   "companies": [],
+   "seen": "2026-12-31T13:45:00Z",
+   "others": []
   }
  ],
- "generated_at": "2026-12-31T13:14:00Z"
+ "generated_at": "2026-12-31T15:14:34Z"
 }
