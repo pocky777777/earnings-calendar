@@ -1,32 +1,9 @@
 {
  "cursor": {
-  "en": "2026-12-31T18:45:00Z",
-  "ja": "2026-12-31T18:30:00Z"
+  "en": "2026-12-31T21:15:00Z",
+  "ja": "2026-12-31T21:00:00Z"
  },
  "items": [
-  {
-   "title": "Belgium transfers 10 F-16 fighter jets to Ukraine",
-   "url": "https://www.straitstimes.com/world/europe/belgium-transfers-10-f-16-fighter-jets-to-ukraine",
-   "source": "The Straits Times",
-   "lang": "en",
-   "topic": "装備・受注",
-   "companies": [],
-   "seen": "2026-12-24T19:15:00Z",
-   "others": []
-  },
-  {
-   "title": "Dow Jones Futures: Market Makes Bullish Move Into Christmas; Amazon, SpaceX, Visa Lead 10 Stocks Near Buy Points",
-   "url": "https://www.investors.com/market-trend/stock-market-today/dow-jones-futures-bullish-move-into-christmas-amazon-spacex-visa-near-buy-points/",
-   "source": "Investor's Business Daily",
-   "lang": "en",
-   "topic": "株価・決算",
-   "companies": [
-    "AMZN",
-    "SPCX"
-   ],
-   "seen": "2026-12-24T21:15:00Z",
-   "others": []
-  },
   {
    "title": "Christmas Eve spacewalk disrupted by 'finicky' connector on International Space Station",
    "url": "https://www.bbc.co.uk/news/articles/c6999rjzyrnlo",
@@ -938,7 +915,19 @@
    ],
    "seen": "2026-12-31T15:15:00Z",
    "others": []
+  },
+  {
+   "title": "SpaceX wants the US government to scrap its $42.5 billion broadband program and return the cash to taxpayers — claiming Starlink can do the job for free as senators cry foul",
+   "url": "https://www.techradar.com/pro/the-goalposts-have-been-moved-spacex-calls-for-major-broadband-program-to-be-scrapped-and-that-starlink-will-help-save-taxpayer-money-for-years-to-come",
+   "source": "TechRadar",
+   "lang": "en",
+   "topic": "衛星・月・宇宙開発",
+   "companies": [
+    "SPCX"
+   ],
+   "seen": "2026-12-31T20:30:00Z",
+   "others": []
   }
  ],
- "generated_at": "2026-12-31T18:40:39Z"
+ "generated_at": "2026-12-31T21:17:31Z"
 }

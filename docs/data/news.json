@@ -1,31 +1,9 @@
 {
  "cursor": {
-  "en": "2026-12-31T18:45:00Z",
-  "ja": "2026-12-31T18:30:00Z"
+  "en": "2026-12-31T21:15:00Z",
+  "ja": "2026-12-31T21:00:00Z"
  },
  "items": [
-  {
-   "title": "Data Centers Eye Fuel Cells, Batteries Over Generator Backlash",
-   "url": "https://www.investors.com/news/data-center-dirty-generator-fights-msft-spcx-projects-batteries-fuel-cells/",
-   "source": "Investor's Business Daily",
-   "lang": "en",
-   "topic": "データセンター・電力",
-   "companies": [],
-   "seen": "2026-12-24T19:15:00Z",
-   "others": []
-  },
-  {
-   "title": "South Korean memory giant SK Hynix earmarks $10B for AI expansion",
-   "url": "https://www.theregister.com/systems/2026/12/24/south-korean-memory-giant-sk-hynix-earmarks-10b-for-ai-expansion/5318424",
-   "source": "The Register",
-   "lang": "en",
-   "topic": "メモリ",
-   "companies": [
-    "SKHY"
-   ],
-   "seen": "2026-12-24T20:15:00Z",
-   "others": []
-  },
   {
    "title": "AI tech companies now seek up to 7-year long-term memory supply agreements, report says — customers from mobile, automotive industries also locking down multi-year contracts to secure memory chips",
    "url": "https://www.tomshardware.com/tech-industry/semiconductors/ai-tech-companies-now-seek-up-to-7-year-long-term-memory-supply-agreements-report-says-customers-from-mobile-automotive-industries-also-locking-down-multi-year-contracts-to-secure-memory-chips",
@@ -2634,7 +2612,9 @@
    "topic": "規制・政策",
    "companies": [],
    "seen": "2026-12-31T05:45:00Z",
-   "others": []
+   "others": [
+    "Taipei Times"
+   ]
   },
   {
    "title": "China's AI developers grow more dependent on Huawei chips as other supply routes narrow",
@@ -2883,7 +2863,53 @@
    "companies": [],
    "seen": "2026-12-31T18:00:00Z",
    "others": []
+  },
+  {
+   "title": "Samsung is handing chip workers another 100% base salary bonus as AI profits explode — but smartphone employees get a fraction of that payout, and tensions boil over",
+   "url": "https://www.techradar.com/pro/nice-work-if-you-can-get-it-samsung-semiconductor-employees-receive-a-100-bonus-on-their-base-salary-for-the-second-half-year-in-a-row",
+   "source": "TechRadar",
+   "lang": "en",
+   "topic": "株価・決算",
+   "companies": [
+    "005930.KS"
+   ],
+   "seen": "2026-12-31T19:45:00Z",
+   "others": []
+  },
+  {
+   "title": "Xiaomi President Lu Weibing Celebrates A Massive 2026, But Shares A Grim 2027 Outlook For Consumer DRAM & Memory Prices, Which Cost 400% More In Q3 Alone",
+   "url": "https://wccftech.com/xiaomi-lu-weibing-2026-review-2027-dram-memory-prices/",
+   "source": "Wccftech",
+   "lang": "en",
+   "topic": "株価・決算",
+   "companies": [
+    "1810.HK"
+   ],
+   "seen": "2026-12-31T20:00:00Z",
+   "others": []
+  },
+  {
+   "title": "Oracle's $43 billion Michigan data center has 12-year tax break halted — Judge orders freeze just two days before it would have taken effect",
+   "url": "https://www.tomshardware.com/tech-industry/data-centers/oracles-usd43-billion-michigan-data-center-has-12-year-tax-break-halted-judge-orders-freeze-just-two-days-before-it-would-have-taken-effect",
+   "source": "Tom's Hardware",
+   "lang": "en",
+   "topic": "データセンター・電力",
+   "companies": [
+    "ORCL"
+   ],
+   "seen": "2026-12-31T20:15:00Z",
+   "others": []
+  },
+  {
+   "title": "High-NA EUV unlocks curved chip interconnects that improve chip frequencies — early imec design study demonstrates 2.5% frequency gain on 1nm-class process",
+   "url": "https://www.tomshardware.com/tech-industry/semiconductors/high-na-euv-unlocks-curved-chip-interconnects-that-improve-chip-frequencies-early-imec-design-study-demonstrates-2-5-percent-frequency-gain-on-1nm-class-process",
+   "source": "Tom's Hardware",
+   "lang": "en",
+   "topic": "製品・企業",
+   "companies": [],
+   "seen": "2026-12-31T20:15:00Z",
+   "others": []
   }
  ],
- "generated_at": "2026-12-31T18:40:09Z"
+ "generated_at": "2026-12-31T21:17:01Z"
 }
