@@ -2,6 +2,47 @@
  "date": "2026-12-31",
  "items": [
   {
+   "title": "Judge rejects Google, Meta, TikTok bid to block California youth social media law",
+   "url": "https://www.cnbc.com/2026/12/31/judge-rejects-google-meta-tiktok-bid-to-block-california-youth-social-media-law.html",
+   "source": "CNBC",
+   "lang": "en",
+   "topic": "製品・企業",
+   "companies": [
+    "GOOGL",
+    "META"
+   ],
+   "seen": "2026-12-31T01:30:00Z",
+   "others": [
+    "The Guardian"
+   ]
+  },
+  {
+   "title": "Good news open source fans — nearly all Apple Silicon Macs can now run Linux in some form",
+   "url": "https://www.techradar.com/pro/good-news-open-source-fans-nearly-all-apple-silicon-macs-can-now-run-linux-in-some-form",
+   "source": "TechRadar",
+   "lang": "en",
+   "topic": "スマホ・パソコン",
+   "companies": [
+    "AAPL"
+   ],
+   "seen": "2026-12-31T00:30:00Z",
+   "others": []
+  },
+  {
+   "title": "Dow Jones Futures: Market Rally Undercuts Support; SpaceX Falls On Anthropic Report, Palantir Breaks Out",
+   "url": "https://www.investors.com/market-trend/stock-market-today/dow-jones-futures-market-critical-stage-spacex-falls-anthropic-palantir/",
+   "source": "Investor's Business Daily",
+   "lang": "en",
+   "topic": "株価・決算",
+   "companies": [
+    "ANT",
+    "SPCX",
+    "PLTR"
+   ],
+   "seen": "2026-12-31T00:30:00Z",
+   "others": []
+  },
+  {
    "title": "Hackers access Google AI models - Taipei Times",
    "url": "https://www.taipeitimes.com/News/biz/archives/2026/12/31/2003870355",
    "source": "Taipei Times",

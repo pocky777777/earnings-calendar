@@ -1,21 +1,9 @@
 {
  "cursor": {
-  "en": "2026-12-31T00:15:00Z",
-  "ja": "2026-12-31T00:00:00Z"
+  "en": "2026-12-31T02:15:00Z",
+  "ja": "2026-12-31T02:00:00Z"
  },
  "items": [
-  {
-   "title": "栃木県の足利銀行、ニラ栽培で農業参入 子会社が農地取得、新技術を推進 後継者不足など 地域課題の解決探る",
-   "url": "https://www.tokyo-np.co.jp:443/article/536966",
-   "source": "東京新聞",
-   "lang": "ja",
-   "topic": "製品・企業",
-   "companies": [
-    "7167"
-   ],
-   "seen": "2026-12-24T00:45:00Z",
-   "others": []
-  },
   {
    "title": "Japan moving to new phase in digital finance, BOJ executive says",
    "url": "https://www.businesstimes.com.sg/companies-markets/banking-finance/japan-moving-new-phase-digital-finance-boj-executive-says",
@@ -843,7 +831,29 @@
    "companies": [],
    "seen": "2026-12-30T23:15:00Z",
    "others": []
+  },
+  {
+   "title": "米ＦＲＢインフレ警戒鮮明／利上げ継続、ペース加速も",
+   "url": "http://www.shikoku-np.co.jp/national/economy/20261231000095",
+   "source": "shikoku-np.co.jp",
+   "lang": "ja",
+   "topic": "金利・中央銀行",
+   "companies": [],
+   "seen": "2026-12-31T00:30:00Z",
+   "others": [
+    "toonippo.co.jp"
+   ]
+  },
+  {
+   "title": "Can Singapore bank stocks regain momentum in 2027?",
+   "url": "https://www.businesstimes.com.sg/companies-markets/banking-finance/after-sharp-year-end-sell-can-singapore-bank-stocks-regain-momentum-2027",
+   "source": "The Business Times",
+   "lang": "en",
+   "topic": "株価・決算",
+   "companies": [],
+   "seen": "2026-12-31T02:15:00Z",
+   "others": []
   }
  ],
- "generated_at": "2026-12-31T00:07:07Z"
+ "generated_at": "2026-12-31T02:07:53Z"
 }

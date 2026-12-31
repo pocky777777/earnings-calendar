@@ -1,39 +1,9 @@
 {
  "cursor": {
-  "en": "2026-12-31T00:15:00Z",
-  "ja": "2026-12-31T00:00:00Z"
+  "en": "2026-12-31T02:15:00Z",
+  "ja": "2026-12-31T02:00:00Z"
  },
  "items": [
-  {
-   "title": "サイバー犯罪者の追跡における実際の捜査、ボランティアの専門知識、そしてAIの役割",
-   "url": "https://ascii.jp/elem/000/004/462/4462623/",
-   "source": "ASCII.jp",
-   "lang": "ja",
-   "topic": "AI・量子",
-   "companies": [],
-   "seen": "2026-12-24T00:30:00Z",
-   "others": []
-  },
-  {
-   "title": "SCS評価制度で「星」を取得した翌日から起こること--Continuous Auditとトラストセンター",
-   "url": "https://japan.zdnet.com/article/35256725/",
-   "source": "zdnet.com",
-   "lang": "ja",
-   "topic": "製品・企業",
-   "companies": [],
-   "seen": "2026-12-24T01:00:00Z",
-   "others": []
-  },
-  {
-   "title": "No new cyber defence laws needed for now, but authorities should make fuller use of existing powers: Experts",
-   "url": "https://www.channelnewsasia.com/singapore/pdpc-csa-cybersecurity-data-breach-experts-businesses-6734016",
-   "source": "CNA",
-   "lang": "en",
-   "topic": "国の対策・政策",
-   "companies": [],
-   "seen": "2026-12-24T01:30:00Z",
-   "others": []
-  },
   {
    "title": "1Password is ditching corporate Linux PCs after a fake LinkedIn job test let hackers breach its live systems for 24 minutes",
    "url": "https://www.techradar.com/pro/security/1password-drops-linux-computers-following-data-breach-caused-by-fake-job-interview-after-discovering-they-dont-have-the-necessary-security-tools",
@@ -2260,5 +2230,5 @@
    "others": []
   }
  ],
- "generated_at": "2026-12-31T00:06:51Z"
+ "generated_at": "2026-12-31T02:07:44Z"
 }
