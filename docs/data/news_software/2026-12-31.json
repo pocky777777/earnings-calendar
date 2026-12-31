@@ -11,7 +11,8 @@
     "9432"
    ],
    "seen": "2026-12-31T08:45:00Z",
-   "others": []
+   "others": [],
+   "imp": 1
   },
   {
    "title": "Naver's dream of a Korean financial platform giant collapses as regulator blocks Dunamu deal",
@@ -21,7 +22,9 @@
    "topic": "規制・裁判",
    "companies": [],
    "seen": "2026-12-31T06:45:00Z",
-   "others": []
+   "others": [],
+   "ja": "ネイバーの韓国金融プラットフォーム構想が頓挫、当局がドゥナムとの統合を認めず",
+   "imp": 3
   },
   {
    "title": "Anthropic saw unsuccessful hacking attempts around same time as Google AI breach: source",
@@ -34,7 +37,9 @@
     "ANT"
    ],
    "seen": "2026-12-31T05:45:00Z",
-   "others": []
+   "others": [],
+   "ja": "AnthropicにもグーグルのAIへの侵入と同じ時期に不正アクセスの試み、いずれも失敗＝関係者",
+   "imp": 2
   },
   {
    "title": "Starting a new year's fitness regimen? Save big on Fitbits right now, including the lowest-ever price on this year's trending Google Fitbit Air",
@@ -46,7 +51,8 @@
     "GOOGL"
    ],
    "seen": "2026-12-31T05:15:00Z",
-   "others": []
+   "others": [],
+   "imp": 1
   },
   {
    "title": "AIエージェントは「褒めて伸ばす」のが正解なのか？",
@@ -56,7 +62,8 @@
    "topic": "AIとソフト",
    "companies": [],
    "seen": "2026-12-31T03:30:00Z",
-   "others": []
+   "others": [],
+   "imp": 1
   },
   {
    "title": "AppLovin, Okta Among The Dozen Hot Stocks Joining IBD Watchlists",
@@ -69,7 +76,8 @@
     "OKTA"
    ],
    "seen": "2026-12-31T03:00:00Z",
-   "others": []
+   "others": [],
+   "imp": 1
   },
   {
    "title": "Nasdaq, S&P 500 Break Key Support; Palantir, Palo Alto Networks Hit New Highs",
@@ -82,7 +90,9 @@
     "PANW"
    ],
    "seen": "2026-12-31T03:00:00Z",
-   "others": []
+   "others": [],
+   "ja": "ナスダックとS&P500が重要な支持線を割り込む パランティアとパロアルトネットワークスは高値を更新",
+   "imp": 2
   },
   {
    "title": "Samsung rolls out in-house AI agent SPICA to automate office work",
@@ -94,7 +104,9 @@
     "005930.KS"
    ],
    "seen": "2026-12-31T02:45:00Z",
-   "others": []
+   "others": [],
+   "ja": "サムスン、事務作業を自動化する社内AIエージェント「SPICA」を導入",
+   "imp": 2
   },
   {
    "title": "Gemini code stolen from Google test environment as FBI reportedly investigates",
@@ -106,7 +118,9 @@
     "GOOGL"
    ],
    "seen": "2026-12-31T02:45:00Z",
-   "others": []
+   "others": [],
+   "ja": "Geminiのコードがグーグルのテスト環境から盗まれる FBIが捜査との報道",
+   "imp": 2
   },
   {
    "title": "\"日本一の天然アップルぱい\"葵りんご ヒツジ・コス姿披露に「かわええ」「とりこになってしまいました」（スポニチ）",
@@ -118,7 +132,8 @@
     "AAPL"
    ],
    "seen": "2026-12-31T02:15:00Z",
-   "others": []
+   "others": [],
+   "imp": 1
   },
   {
    "title": "Judge rejects Google, Meta, TikTok bid to block California youth social media law",
@@ -133,7 +148,9 @@
    "seen": "2026-12-31T01:30:00Z",
    "others": [
     "The Guardian"
-   ]
+   ],
+   "ja": "カリフォルニア州の若者向けSNS規制法、グーグル・メタ・TikTokの差し止め請求を裁判官が退ける",
+   "imp": 2
   },
   {
    "title": "Good news open source fans — nearly all Apple Silicon Macs can now run Linux in some form",
@@ -145,7 +162,8 @@
     "AAPL"
    ],
    "seen": "2026-12-31T00:30:00Z",
-   "others": []
+   "others": [],
+   "imp": 1
   },
   {
    "title": "Dow Jones Futures: Market Rally Undercuts Support; SpaceX Falls On Anthropic Report, Palantir Breaks Out",
@@ -159,7 +177,9 @@
     "PLTR"
    ],
    "seen": "2026-12-31T00:30:00Z",
-   "others": []
+   "others": [],
+   "ja": "ダウ先物：相場の上昇が支持線を割り込む スペースXはAnthropic関連の報道で下落、パランティアは上放れ",
+   "imp": 2
   },
   {
    "title": "Hackers access Google AI models - Taipei Times",
@@ -171,7 +191,9 @@
     "GOOGL"
    ],
    "seen": "2026-12-30T19:00:00Z",
-   "others": []
+   "others": [],
+   "ja": "ハッカーがグーグルのAIモデルに不正アクセス",
+   "imp": 2
   },
   {
    "title": "Google says the Gemini hack was material. It hasn't said why",
@@ -183,7 +205,9 @@
     "GOOGL"
    ],
    "seen": "2026-12-30T18:15:00Z",
-   "others": []
+   "others": [],
+   "ja": "グーグル、Geminiへの不正侵入は「重大」と説明 理由は明かさず",
+   "imp": 2
   },
   {
    "title": "Google's Gemini AI code breach is being investigated by the FBI",
@@ -195,7 +219,9 @@
     "GOOGL"
    ],
    "seen": "2026-12-30T17:00:00Z",
-   "others": []
+   "others": [],
+   "ja": "グーグルのGeminiのコード流出、FBIが捜査",
+   "imp": 2
   },
   {
    "title": "From Apple Watches to smart rings, wearables in 2027 are becoming AI voice recorders — and I'm not sure who's asking for this",
@@ -207,7 +233,8 @@
     "AAPL"
    ],
    "seen": "2026-12-30T15:45:00Z",
-   "others": []
+   "others": [],
+   "imp": 1
   },
   {
    "title": "'My jaw physically dropped': fake 5-star Google Maps reviews have been tricking UK tourists into visiting a Manchester 'puddle'",
@@ -219,7 +246,8 @@
     "GOOGL"
    ],
    "seen": "2026-12-30T15:00:00Z",
-   "others": []
+   "others": [],
+   "imp": 1
   }
  ]
 }

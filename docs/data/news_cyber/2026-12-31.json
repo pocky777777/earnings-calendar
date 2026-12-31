@@ -9,7 +9,8 @@
    "topic": "攻撃・被害",
    "companies": [],
    "seen": "2026-12-31T06:45:00Z",
-   "others": []
+   "others": [],
+   "imp": 1
   },
   {
    "title": "Thomson Medical hit by cybersecurity incident involving IT systems",
@@ -19,7 +20,9 @@
    "topic": "製品・企業",
    "companies": [],
    "seen": "2026-12-31T06:30:00Z",
-   "others": []
+   "others": [],
+   "ja": "トムソン・メディカル、ITシステムに関わるサイバー事案が発生",
+   "imp": 2
   },
   {
    "title": "Maybank reimburses customers whose funds were transferred without authorisation in cyberattack",
@@ -29,7 +32,9 @@
    "topic": "攻撃・被害",
    "companies": [],
    "seen": "2026-12-31T06:15:00Z",
-   "others": []
+   "others": [],
+   "ja": "メイバンク、サイバー攻撃で無断送金された顧客に返金",
+   "imp": 2
   },
   {
    "title": "Anthropic saw unsuccessful hacking attempts around same time as Google AI breach: source",
@@ -42,7 +47,9 @@
     "ANT"
    ],
    "seen": "2026-12-31T05:45:00Z",
-   "others": []
+   "others": [],
+   "ja": "AnthropicにもグーグルのAIへの侵入と同じ時期に不正アクセスの試み、いずれも失敗＝関係者",
+   "imp": 2
   },
   {
    "title": "Korea considers cybersecurity agency amid hacking wave",
@@ -52,7 +59,9 @@
    "topic": "攻撃・被害",
    "companies": [],
    "seen": "2026-12-31T05:15:00Z",
-   "others": []
+   "others": [],
+   "ja": "韓国、相次ぐハッキングを受けサイバーセキュリティ専門機関の設置を検討",
+   "imp": 2
   },
   {
    "title": "Australia's Woolworths loses US$647 million in sales to cyberattacks, recovery underway",
@@ -62,7 +71,9 @@
    "topic": "攻撃・被害",
    "companies": [],
    "seen": "2026-12-31T05:15:00Z",
-   "others": []
+   "others": [],
+   "ja": "豪ウールワース、サイバー攻撃で6億4,700万米ドルの売上を失う 復旧作業が進行中",
+   "imp": 2
   },
   {
    "title": "CNA Now: Maybank to open six branches on New Year's Day amid cyberattack fallout, plus other news as it happens",
@@ -72,7 +83,8 @@
    "topic": "攻撃・被害",
    "companies": [],
    "seen": "2026-12-31T03:45:00Z",
-   "others": []
+   "others": [],
+   "imp": 1
   },
   {
    "title": "Woolworths announces $1bn in lost sales from cyber-attacks",
@@ -82,7 +94,9 @@
    "topic": "攻撃・被害",
    "companies": [],
    "seen": "2026-12-31T03:15:00Z",
-   "others": []
+   "others": [],
+   "ja": "ウールワース、サイバー攻撃で10億ドルの売上を失ったと発表",
+   "imp": 2
   },
   {
    "title": "AppLovin, Okta Among The Dozen Hot Stocks Joining IBD Watchlists",
@@ -95,7 +109,8 @@
     "OKTA"
    ],
    "seen": "2026-12-31T03:00:00Z",
-   "others": []
+   "others": [],
+   "imp": 1
   },
   {
    "title": "Nasdaq, S&P 500 Break Key Support; Palantir, Palo Alto Networks Hit New Highs",
@@ -108,7 +123,9 @@
     "PANW"
    ],
    "seen": "2026-12-31T03:00:00Z",
-   "others": []
+   "others": [],
+   "ja": "ナスダックとS&P500が重要な支持線を割り込む パランティアとパロアルトネットワークスは高値を更新",
+   "imp": 2
   },
   {
    "title": "South Korea to deploy homegrown security AI early as cyberattacks spread",
@@ -118,7 +135,9 @@
    "topic": "AI・量子",
    "companies": [],
    "seen": "2026-12-31T02:45:00Z",
-   "others": []
+   "others": [],
+   "ja": "韓国、サイバー攻撃の広がりを受け国産のセキュリティAIを前倒しで導入へ",
+   "imp": 2
   },
   {
    "title": "IEI strengthens cybersecurity for global markets as EU CRA takes effect",
@@ -128,7 +147,9 @@
    "topic": "国の対策・政策",
    "companies": [],
    "seen": "2026-12-31T02:45:00Z",
-   "others": []
+   "others": [],
+   "ja": "IEI、EUサイバーレジリエンス法の施行に合わせ世界市場向けのセキュリティを強化",
+   "imp": 2
   },
   {
    "title": "Woolworths: Australian supermarket giant announces A$1bn losses after cyber-attack",
@@ -138,7 +159,9 @@
    "topic": "攻撃・被害",
    "companies": [],
    "seen": "2026-12-31T02:30:00Z",
-   "others": []
+   "others": [],
+   "ja": "豪スーパー大手ウールワース、サイバー攻撃で10億豪ドルの損失を公表",
+   "imp": 3
   },
   {
    "title": "サイバー攻撃の経済学「セキュリティ・エコノミクス」とは",
@@ -148,7 +171,8 @@
    "topic": "攻撃・被害",
    "companies": [],
    "seen": "2026-12-30T23:15:00Z",
-   "others": []
+   "others": [],
+   "imp": 1
   },
   {
    "title": "Fortinet Stock: This Setup Offers Exposure At A Cheaper Cost",
@@ -160,7 +184,8 @@
     "FTNT"
    ],
    "seen": "2026-12-30T22:15:00Z",
-   "others": []
+   "others": [],
+   "imp": 1
   },
   {
    "title": "個人情報流出の「見舞金」の金額、納得できる？ 免許証の漏えいでも企業により差も…救済の仕組みは未整備",
@@ -170,7 +195,8 @@
    "topic": "攻撃・被害",
    "companies": [],
    "seen": "2026-12-30T22:00:00Z",
-   "others": []
+   "others": [],
+   "imp": 1
   },
   {
    "title": "Italy reports surge in cyberattacks on banks, energy and IT firms",
@@ -180,7 +206,9 @@
    "topic": "攻撃・被害",
    "companies": [],
    "seen": "2026-12-30T21:00:00Z",
-   "others": []
+   "others": [],
+   "ja": "イタリア、銀行・エネルギー・IT企業へのサイバー攻撃が急増と報告",
+   "imp": 2
   },
   {
    "title": "Cybersecurity firms are turning away new clients as surge in AI-powered cyberattacks pushes them to capacity",
@@ -190,7 +218,9 @@
    "topic": "AI・量子",
    "companies": [],
    "seen": "2026-12-30T20:45:00Z",
-   "others": []
+   "others": [],
+   "ja": "AIを使ったサイバー攻撃の急増でセキュリティ企業が手いっぱい、新規顧客を断る動き",
+   "imp": 2
   },
   {
    "title": "The worst hacks, breaches, and cyberattacks of 2026",
@@ -200,7 +230,8 @@
    "topic": "攻撃・被害",
    "companies": [],
    "seen": "2026-12-30T19:45:00Z",
-   "others": []
+   "others": [],
+   "imp": 1
   },
   {
    "title": "Hackers access Google AI models - Taipei Times",
@@ -212,7 +243,9 @@
     "GOOGL"
    ],
    "seen": "2026-12-30T19:00:00Z",
-   "others": []
+   "others": [],
+   "ja": "ハッカーがグーグルのAIモデルに不正アクセス",
+   "imp": 2
   },
   {
    "title": "Security Stocks Up After Cyberattacks On Banks",
@@ -222,7 +255,9 @@
    "topic": "株価・決算",
    "companies": [],
    "seen": "2026-12-30T17:45:00Z",
-   "others": []
+   "others": [],
+   "ja": "銀行へのサイバー攻撃を受けセキュリティ株が上昇",
+   "imp": 2
   },
   {
    "title": "Thousands of iPhones infected with devious new malware able to hide server addresses in logo images",
@@ -232,7 +267,8 @@
    "topic": "攻撃・被害",
    "companies": [],
    "seen": "2026-12-30T17:00:00Z",
-   "others": []
+   "others": [],
+   "imp": 1
   },
   {
    "title": "Two SPF e-services hit by cybersecurity incident; personal information of more than 200 people accessed",
@@ -242,7 +278,9 @@
    "topic": "製品・企業",
    "companies": [],
    "seen": "2026-12-30T17:00:00Z",
-   "others": []
+   "others": [],
+   "ja": "シンガポール警察の2つの電子サービスでサイバー事案、200人超の個人情報に不正アクセス",
+   "imp": 2
   },
   {
    "title": "Bank cybersecurity: Banks may impose extra security checks, temporarily disrupt online services",
@@ -252,7 +290,9 @@
    "topic": "製品・企業",
    "companies": [],
    "seen": "2026-12-30T15:30:00Z",
-   "others": []
+   "others": [],
+   "ja": "銀行のサイバー対策：追加の本人確認やオンラインサービスの一時停止の可能性",
+   "imp": 2
   },
   {
    "title": "Maybank cyberattack arose from weaknesses specific to bank app's authentication process: MAS, CSA",
@@ -262,7 +302,33 @@
    "topic": "攻撃・被害",
    "companies": [],
    "seen": "2026-12-30T15:30:00Z",
-   "others": []
+   "others": [],
+   "ja": "メイバンクへのサイバー攻撃、同行アプリの認証手順の弱点が原因＝シンガポール当局",
+   "imp": 2
   }
- ]
+ ],
+ "digest": {
+  "updated_at": "2026-12-31T08:56:07Z",
+  "points": [
+   {
+    "title": "グーグル、Gemini 4の2つのモデルのコードの複製を盗まれる",
+    "body": "グーグルは29日、AI「Gemini 4」の2つのモデルのコードの複製が、テスト環境から持ち出されたと発表しました。12月24〜25日に、従業員の認証情報の弱点を突かれて侵入されました。モデルの改ざんや、利用者のデータへのアクセスは確認されていないとしています。30日の米国株では、AIを使った攻撃の増加を背景にクラウドストライクとパロアルトネットワークスが上げました。",
+    "companies": [
+     "GOOGL",
+     "CRWD",
+     "PANW"
+    ],
+    "links": [
+     {
+      "source": "ケータイ Watch",
+      "url": "https://k-tai.watch.impress.co.jp/docs/news/2168772.html"
+     },
+     {
+      "source": "ニューズウィーク日本版（ロイター）",
+      "url": "https://www.newsweekjapan.jp/articles/-/344798"
+     }
+    ]
+   }
+  ]
+ }
 }

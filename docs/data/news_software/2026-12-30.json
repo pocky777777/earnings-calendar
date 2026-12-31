@@ -11,7 +11,8 @@
    "seen": "2026-12-30T14:00:00Z",
    "others": [
     "agara.co.jp"
-   ]
+   ],
+   "imp": 1
   },
   {
    "title": "New York on the Potomac: Big Apple politicians will have outsize role in DC",
@@ -23,7 +24,8 @@
     "AAPL"
    ],
    "seen": "2026-12-30T13:00:00Z",
-   "others": []
+   "others": [],
+   "imp": 1
   },
   {
    "title": "I ditched ChatGPT and Google for Proton and Lumo AI in 2026 — here's why I won't be going back",
@@ -35,7 +37,8 @@
     "GOOGL"
    ],
    "seen": "2026-12-30T12:45:00Z",
-   "others": []
+   "others": [],
+   "imp": 1
   },
   {
    "title": "This Google Earth Alternative for the Mac Is Totally Free to Use",
@@ -47,7 +50,8 @@
     "GOOGL"
    ],
    "seen": "2026-12-30T12:30:00Z",
-   "others": []
+   "others": [],
+   "imp": 1
   },
   {
    "title": "AI Agents Are Destroying Online Privacy in Entirely New Ways",
@@ -57,7 +61,8 @@
    "topic": "AIとソフト",
    "companies": [],
    "seen": "2026-12-30T12:30:00Z",
-   "others": []
+   "others": [],
+   "imp": 1
   },
   {
    "title": "Google says hackers stole code from two key Gemini models over Christmas — but it says there is 'no signs of model tampering' and user and customer data remains safe",
@@ -69,7 +74,9 @@
     "GOOGL"
    ],
    "seen": "2026-12-30T12:15:00Z",
-   "others": []
+   "others": [],
+   "ja": "グーグル、主要なGeminiの2つのモデルのコードがクリスマス期間に盗まれたと公表 「モデル改ざんの兆候なし」、利用者データは安全と説明",
+   "imp": 2
   },
   {
    "title": "Google pulls yet another Pixel AI feature that it hyped at launch",
@@ -81,7 +88,8 @@
     "GOOGL"
    ],
    "seen": "2026-12-30T12:00:00Z",
-   "others": []
+   "others": [],
+   "imp": 1
   },
   {
    "title": "Hackers steal 'copies of code' for Google's Gemini 4 Hydrogen and Carbon models — company files SEC Form 8K warning of a 'material cybersecurity incident'",
@@ -93,7 +101,9 @@
     "GOOGL"
    ],
    "seen": "2026-12-30T11:30:00Z",
-   "others": []
+   "others": [],
+   "ja": "グーグルのGemini 4「Hydrogen」「Carbon」のコードの複製が盗まれる 「重大なサイバー事案」とSECに報告",
+   "imp": 3
   },
   {
    "title": "パナ３連覇か、富士通奪還か １月３日にライスボウル―アメフト：時事ドットコム",
@@ -105,7 +115,8 @@
     "6702"
    ],
    "seen": "2026-12-30T11:15:00Z",
-   "others": []
+   "others": [],
+   "imp": 1
   },
   {
    "title": "グーグルＡＩのコード盗難／従業員認証悪用で侵入",
@@ -121,7 +132,8 @@
     "福島民友新聞",
     "山形新聞",
     "北國新聞"
-   ]
+   ],
+   "imp": 2
   },
   {
    "title": "Antitrust blow to Naver-Dunamu deal sends chills through Korea's crypto industry",
@@ -131,7 +143,9 @@
    "topic": "規制・裁判",
    "companies": [],
    "seen": "2026-12-30T10:30:00Z",
-   "others": []
+   "others": [],
+   "ja": "ネイバーとドゥナムの統合に独占禁止の壁、韓国の暗号資産業界に動揺",
+   "imp": 2
   },
   {
    "title": "Samsung starts charging for external programs' smart home access amid rise of AI agents",
@@ -143,7 +157,9 @@
     "005930.KS"
    ],
    "seen": "2026-12-30T10:30:00Z",
-   "others": []
+   "others": [],
+   "ja": "サムスン、外部プログラムによるスマートホーム接続を有料化 AIエージェントの普及を背景に",
+   "imp": 2
   },
   {
    "title": "Google could match Nvidia's AI chip output in 2027",
@@ -156,7 +172,9 @@
     "GOOGL"
    ],
    "seen": "2026-12-30T10:15:00Z",
-   "others": []
+   "others": [],
+   "ja": "グーグル、2027年にAI半導体の生産量でエヌビディアに並ぶ可能性",
+   "imp": 2
   },
   {
    "title": "Smartphone market in deep freeze, but refurbished phones set to keep growing in 2027",
@@ -166,7 +184,9 @@
    "topic": "スマホ・パソコン",
    "companies": [],
    "seen": "2026-12-30T10:15:00Z",
-   "others": []
+   "others": [],
+   "ja": "スマホ市場は冷え込み、中古再生品は2027年も成長の見込み",
+   "imp": 2
   },
   {
    "title": "「Windows 11」の1年を振り返る--マイクロソフトが改善した点と残った不満",
@@ -178,7 +198,8 @@
     "MSFT"
    ],
    "seen": "2026-12-30T09:45:00Z",
-   "others": []
+   "others": [],
+   "imp": 1
   },
   {
    "title": "AI agents could be tasked with running disinformation drives, experts warn",

@@ -9,7 +9,9 @@
    "topic": "関税・政策",
    "companies": [],
    "seen": "2026-12-31T09:00:00Z",
-   "others": []
+   "others": [],
+   "ja": "英FTSE100、2026年は10%上昇で終える見通し トランプ氏は銅関税を発表",
+   "imp": 2
   },
   {
    "title": "Aluminum price carves out fresh lows after Middle East smelter returns",
@@ -19,7 +21,35 @@
    "topic": "鋼材の値段",
    "companies": [],
    "seen": "2026-12-30T17:15:00Z",
-   "others": []
+   "others": [],
+   "ja": "アルミ価格が安値を更新、中東の製錬所の再開で",
+   "imp": 2
   }
- ]
+ ],
+ "digest": {
+  "updated_at": "2026-12-31T08:56:07Z",
+  "points": [
+   {
+    "title": "米国、精製した銅に1月1日から15%の関税。銅の先物が急騰",
+    "body": "トランプ米大統領は30日、輸入する精製銅と一部の銅合金に、2027年1月1日から15%の関税をかけると決めました。2028年1月1日からは30%に上がります。米国と通商協定を結んだ国には、大統領が止めたり変えたりできます。ニューヨークの銅の先物は、一時18%上がりました。銅を掘る会社や精錬する会社に関わります。",
+    "companies": [
+     "5016",
+     "5713",
+     "5711",
+     "FCX",
+     "SCCO"
+    ],
+    "links": [
+     {
+      "source": "The Nation（タイ）",
+      "url": "https://www.nationthailand.com/news/world/40075276"
+     },
+     {
+      "source": "ソウル経済新聞",
+      "url": "https://en.sedaily.com/world/2026/12/31/copper-futures-surge-18-percent-as-trump-imposes-15-percent"
+     }
+    ]
+   }
+  ]
+ }
 }

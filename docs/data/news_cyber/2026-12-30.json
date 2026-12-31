@@ -9,7 +9,9 @@
    "topic": "製品・企業",
    "companies": [],
    "seen": "2026-12-30T14:30:00Z",
-   "others": []
+   "others": [],
+   "ja": "ベルギーとオランダの銀行、サイバー攻撃の脅威でサービス制限を継続",
+   "imp": 2
   },
   {
    "title": "The year AI hacked it all",
@@ -19,7 +21,8 @@
    "topic": "AI・量子",
    "companies": [],
    "seen": "2026-12-30T13:15:00Z",
-   "others": []
+   "others": [],
+   "imp": 1
   },
   {
    "title": "Ministry launches lookup service after MyData data breach",
@@ -29,7 +32,9 @@
    "topic": "攻撃・被害",
    "companies": [],
    "seen": "2026-12-30T12:45:00Z",
-   "others": []
+   "others": [],
+   "ja": "台湾の省庁、MyDataの情報流出を受け確認サービスを開始",
+   "imp": 2
   },
   {
    "title": "Google says hackers stole code from two key Gemini models over Christmas — but it says there is 'no signs of model tampering' and user and customer data remains safe",
@@ -41,7 +46,9 @@
     "GOOGL"
    ],
    "seen": "2026-12-30T12:15:00Z",
-   "others": []
+   "others": [],
+   "ja": "グーグル、主要なGeminiの2つのモデルのコードがクリスマス期間に盗まれたと公表 「モデル改ざんの兆候なし」、利用者データは安全と説明",
+   "imp": 2
   },
   {
    "title": "Google、テスト環境へのサイバー攻撃でGemini 4の一部コードが持ち出される",
@@ -53,7 +60,8 @@
     "GOOGL"
    ],
    "seen": "2026-12-30T12:15:00Z",
-   "others": []
+   "others": [],
+   "imp": 3
   },
   {
    "title": "Singapore banks may lower transaction limits, will compensate customers for cyberattack-related losses: ABS",
@@ -63,7 +71,9 @@
    "topic": "攻撃・被害",
    "companies": [],
    "seen": "2026-12-30T11:45:00Z",
-   "others": []
+   "others": [],
+   "ja": "シンガポールの銀行、取引限度額を引き下げる可能性 サイバー攻撃による顧客の損失は補償へ＝銀行協会",
+   "imp": 2
   },
   {
    "title": "Chinese banks tighten payment controls after AI-powered cyberattacks",
@@ -73,7 +83,9 @@
    "topic": "AI・量子",
    "companies": [],
    "seen": "2026-12-30T11:45:00Z",
-   "others": []
+   "others": [],
+   "ja": "中国の銀行、AIを使ったサイバー攻撃を受け決済の管理を強化",
+   "imp": 2
   },
   {
    "title": "Hackers steal 'copies of code' for Google's Gemini 4 Hydrogen and Carbon models — company files SEC Form 8K warning of a 'material cybersecurity incident'",
@@ -85,7 +97,9 @@
     "GOOGL"
    ],
    "seen": "2026-12-30T11:30:00Z",
-   "others": []
+   "others": [],
+   "ja": "グーグルのGemini 4「Hydrogen」「Carbon」のコードの複製が盗まれる 「重大なサイバー事案」とSECに報告",
+   "imp": 3
   },
   {
    "title": "Some Endowus customers wary of scams, rethink investments after data breach",
@@ -95,7 +109,8 @@
    "topic": "攻撃・被害",
    "companies": [],
    "seen": "2026-12-30T11:15:00Z",
-   "others": []
+   "others": [],
+   "imp": 1
   },
   {
    "title": "Justice Ministry to overhaul immigration websites after data breach",
@@ -105,7 +120,8 @@
    "topic": "攻撃・被害",
    "companies": [],
    "seen": "2026-12-30T11:00:00Z",
-   "others": []
+   "others": [],
+   "imp": 1
   },
   {
    "title": "NHG Health data breach: Healthier SG information of 246,000 people, including screening results, also accessed",
@@ -117,7 +133,9 @@
    "seen": "2026-12-30T10:45:00Z",
    "others": [
     "The Business Times"
-   ]
+   ],
+   "ja": "シンガポールNHG Healthの情報流出、24万6,000人分の「Healthier SG」情報や検診結果にも不正アクセス",
+   "imp": 2
   },
   {
    "title": "The AI encryption scare, explained: what post-quantum VPNs and AI-powered censors mean for your subscription in 2027",
@@ -127,7 +145,9 @@
    "topic": "AI・量子",
    "companies": [],
    "seen": "2026-12-30T10:30:00Z",
-   "others": []
+   "others": [],
+   "ja": "AIと暗号をめぐる不安を解説：耐量子VPNとAIによる検閲は2027年の契約にどう影響するか",
+   "imp": 1
   },
   {
    "title": "みらい安野党首 サイバー攻撃から資産を守る方法を解説 前田敦子「お金はどうしたらいいんですか？」 - スポニチ Sponichi Annex 芸能",
@@ -137,7 +157,8 @@
    "topic": "攻撃・被害",
    "companies": [],
    "seen": "2026-12-30T09:00:00Z",
-   "others": []
+   "others": [],
+   "imp": 1
   },
   {
    "title": "大林組で個人情報漏えい 工事発注者の氏名や施工場所の住所など",

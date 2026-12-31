@@ -9,7 +9,9 @@
    "topic": "関税・規制・税金",
    "companies": [],
    "seen": "2026-12-31T05:45:00Z",
-   "others": []
+   "others": [],
+   "ja": "トランプ氏、中国車の米国での販売を少なくとも2042年まで禁じる法案に署名",
+   "imp": 3
   },
   {
    "title": "Nissan's sales may fall below 3 million as HEV, EV battles spur alliance",
@@ -21,7 +23,9 @@
     "7201"
    ],
    "seen": "2026-12-31T02:45:00Z",
-   "others": []
+   "others": [],
+   "ja": "日産の販売、300万台を割る可能性 HEVとEVの競争で提携が進む",
+   "imp": 2
   },
   {
    "title": "Samsung SDI to buy out Stellantis in US battery venture for US$812 million",
@@ -35,7 +39,9 @@
     "STLA"
    ],
    "seen": "2026-12-31T02:45:00Z",
-   "others": []
+   "others": [],
+   "ja": "サムスンSDI、米電池合弁のステランティス持ち分を8億1,200万米ドルで買い取りへ",
+   "imp": 2
   },
   {
    "title": "Tesla Set To Snap Two-Year Delivery Slump; Shares Inch Up",
@@ -47,7 +53,30 @@
     "TSLA"
    ],
    "seen": "2026-12-30T15:15:00Z",
-   "others": []
+   "others": [],
+   "ja": "テスラ、2年続いた納車台数の減少に終止符の見込み 株価は小幅高",
+   "imp": 2
   }
- ]
+ ],
+ "digest": {
+  "updated_at": "2026-12-31T08:56:07Z",
+  "points": [
+   {
+    "title": "中国メーカーの車、米国での販売を少なくとも2042年まで禁止へ",
+    "body": "トランプ米大統領が、中国の自動車メーカーの車の輸入・販売・米国での製造を、少なくとも2042年まで禁じる法律に署名しました。車が運転する人のデータを集めるおそれがあるなど、安全保障が理由です。商務省は期限をさらに延ばせます。中国は法案に強く反対していました。BYDなど中国勢と、米国で車を売る各社の競争に関わります。",
+    "companies": [
+     "1211.HK",
+     "7203",
+     "7267",
+     "7201"
+    ],
+    "links": [
+     {
+      "source": "ABC News（豪）",
+      "url": "https://www.abc.net.au/news/2026-12-31/trump-signs-law-banning-chinese-cars-until-2042/107548260"
+     }
+    ]
+   }
+  ]
+ }
 }

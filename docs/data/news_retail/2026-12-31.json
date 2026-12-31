@@ -9,7 +9,8 @@
    "topic": "製品・企業",
    "companies": [],
    "seen": "2026-12-31T08:45:00Z",
-   "others": []
+   "others": [],
+   "imp": 1
   },
   {
    "title": "ワクワク遠足で日系スーパーマーケット",
@@ -19,7 +20,8 @@
    "topic": "製品・企業",
    "companies": [],
    "seen": "2026-12-31T07:15:00Z",
-   "others": []
+   "others": [],
+   "imp": 1
   },
   {
    "title": "Woolworths: Australian supermarket giant announces A$1bn losses after cyber-attack",
@@ -29,7 +31,9 @@
    "topic": "製品・企業",
    "companies": [],
    "seen": "2026-12-31T02:30:00Z",
-   "others": []
+   "others": [],
+   "ja": "豪スーパー大手ウールワース、サイバー攻撃で10億豪ドルの損失を公表",
+   "imp": 3
   },
   {
    "title": "コストコ2026冬 食費の過去最高額",
@@ -41,7 +45,8 @@
     "COST"
    ],
    "seen": "2026-12-31T00:15:00Z",
-   "others": []
+   "others": [],
+   "imp": 1
   },
   {
    "title": "Buy the cheapest mustard – except Dijon: my lessons from eating 237 supermarket products in 2026",
@@ -51,7 +56,24 @@
    "topic": "製品・企業",
    "companies": [],
    "seen": "2026-12-30T15:30:00Z",
-   "others": []
+   "others": [],
+   "imp": 1
   }
- ]
+ ],
+ "digest": {
+  "updated_at": "2026-12-31T08:56:07Z",
+  "points": [
+   {
+    "title": "豪スーパー大手のウールワース、サイバー攻撃で売上が約10億豪ドル減",
+    "body": "オーストラリアのスーパー大手ウールワースは、サイバー攻撃の影響で12月8日から30日までの売上が約10億豪ドル減ったと発表しました。クリスマス直前の週の影響が最も大きく、その後はやわらいでいます。ネット通販と店の主なシステムは、1月末までに動くようになる見込みです。",
+    "companies": [],
+    "links": [
+     {
+      "source": "ABC News（豪）",
+      "url": "https://www.abc.net.au/news/2026-12-31/impact-woolworths-cyber-attack-1-billion-dollars/107547270"
+     }
+    ]
+   }
+  ]
+ }
 }

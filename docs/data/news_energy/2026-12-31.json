@@ -9,7 +9,9 @@
    "topic": "石油・ガス",
    "companies": [],
    "seen": "2026-12-31T09:00:00Z",
-   "others": []
+   "others": [],
+   "ja": "原油価格が急伸、トランプ氏がイラン攻撃を検討との報道で",
+   "imp": 3
   },
   {
    "title": "Oil prices rise more than 2% after fresh Houthi strikes on Riyadh",
@@ -19,7 +21,9 @@
    "topic": "石油・ガス",
    "companies": [],
    "seen": "2026-12-31T02:45:00Z",
-   "others": []
+   "others": [],
+   "ja": "原油価格が2%超上昇、フーシ派によるリヤドへの新たな攻撃で",
+   "imp": 3
   },
   {
    "title": "Why Wind Power Isn't As Practical As Solar For Home Use",
@@ -29,7 +33,8 @@
    "topic": "再エネ・蓄電池",
    "companies": [],
    "seen": "2026-12-30T23:30:00Z",
-   "others": []
+   "others": [],
+   "imp": 1
   },
   {
    "title": "EU、1月から露産LNG全面禁輸 ガス代は年23万円に高騰の恐れ 試練の27年に",
@@ -39,7 +44,8 @@
    "topic": "石油・ガス",
    "companies": [],
    "seen": "2026-12-30T23:15:00Z",
-   "others": []
+   "others": [],
+   "imp": 3
   },
   {
    "title": "Geothermal promises to start reshaping the grid in 2027",
@@ -49,7 +55,8 @@
    "topic": "再エネ・蓄電池",
    "companies": [],
    "seen": "2026-12-30T19:45:00Z",
-   "others": []
+   "others": [],
+   "imp": 1
   },
   {
    "title": "Palo Alto hits a record, shrugs off a downgrade — plus, a big win for GE Vernova",
@@ -61,7 +68,9 @@
     "GEV"
    ],
    "seen": "2026-12-30T18:15:00Z",
-   "others": []
+   "others": [],
+   "ja": "パロアルト、格下げをものともせず最高値 GEベルノバにも大きな受注",
+   "imp": 2
   },
   {
    "title": "Residents sue Vantage Data Centers under federal racketeering laws over noisy onsite gas turbines — 59-page complaint alleges firm hid 40+ diesel generators and eight gas turbines",
@@ -71,7 +80,29 @@
    "topic": "データセンターと電力",
    "companies": [],
    "seen": "2026-12-30T15:15:00Z",
-   "others": []
+   "others": [],
+   "ja": "米データセンターのVantage、敷地内ガスタービンの騒音で住民が組織犯罪対策法に基づき提訴 ディーゼル発電機40台超とガスタービン8基を隠したと主張",
+   "imp": 2
   }
- ]
+ ],
+ "digest": {
+  "updated_at": "2026-12-31T08:56:07Z",
+  "points": [
+   {
+    "title": "原油が4%近く上昇。米国がイランへの新たな攻撃を検討との報道",
+    "body": "31日の原油価格は、国際的な目安のブレントが3.7%高い1バレル87.43ドル、米国のWTIが3.8%高い79.28ドルまで上がりました。トランプ米大統領がイランへの新たな攻撃を検討していると、ニューヨーク・タイムズが報じたためです。フーシ派によるサウジアラビアへの攻撃や、ホルムズ海峡の通行への不安も重なりました。",
+    "companies": [
+     "1605",
+     "1662",
+     "5020"
+    ],
+    "links": [
+     {
+      "source": "Business Recorder",
+      "url": "https://www.brecorder.com/news/40456135/oil-prices-up-nearly-4-following-report-that-us-is-weighing-new-iran-strikes"
+     }
+    ]
+   }
+  ]
+ }
 }

@@ -9,7 +9,8 @@
    "topic": "金利・中央銀行",
    "companies": [],
    "seen": "2026-12-31T05:45:00Z",
-   "others": []
+   "others": [],
+   "imp": 1
   },
   {
    "title": "Gold heads for worst year since 2013 as rate hikes dim its shine",
@@ -19,7 +20,9 @@
    "topic": "金利・中央銀行",
    "companies": [],
    "seen": "2026-12-31T05:45:00Z",
-   "others": []
+   "others": [],
+   "ja": "金、2013年以来で最悪の年へ 利上げで輝きに陰り",
+   "imp": 2
   },
   {
    "title": "Federal Reserve's December meeting minutes show strong lean to more rate hikes, heightened inflation concern",
@@ -29,7 +32,9 @@
    "topic": "金利・中央銀行",
    "companies": [],
    "seen": "2026-12-31T05:45:00Z",
-   "others": []
+   "others": [],
+   "ja": "FRBの12月会合の議事要旨、追加利上げに強く傾く インフレ懸念も高まる",
+   "imp": 2
   },
   {
    "title": "Fed minutes signal more rate hikes, heightened inflation concerns",
@@ -39,7 +44,9 @@
    "topic": "金利・中央銀行",
    "companies": [],
    "seen": "2026-12-31T05:00:00Z",
-   "others": []
+   "others": [],
+   "ja": "FRB議事要旨、追加利上げとインフレ懸念の強まりを示す",
+   "imp": 2
   },
   {
    "title": "【関西・年末特番】「関西駅伝No.1決定戦」全チーム分け＆出場者 阪神VSオリックスVS関西ジュニアVS吉本興業VS松竹芸能 舞台はひらパー",
@@ -57,7 +64,8 @@
     "toonippo.co.jp",
     "agara.co.jp",
     "千葉日報"
-   ]
+   ],
+   "imp": 1
   },
   {
    "title": "Can Singapore bank stocks regain momentum in 2027?",
@@ -67,7 +75,8 @@
    "topic": "株価・決算",
    "companies": [],
    "seen": "2026-12-31T02:15:00Z",
-   "others": []
+   "others": [],
+   "imp": 1
   },
   {
    "title": "米ＦＲＢインフレ警戒鮮明／利上げ継続、ペース加速も",
@@ -81,7 +90,8 @@
     "toonippo.co.jp",
     "福島民友新聞",
     "中日新聞"
-   ]
+   ],
+   "imp": 2
   },
   {
    "title": "米国株式市場＝続落、ＡＩ相場の持続性に疑念 ＦＯＭＣ議事要旨も消化",
@@ -91,7 +101,8 @@
    "topic": "金利・中央銀行",
    "companies": [],
    "seen": "2026-12-30T23:15:00Z",
-   "others": []
+   "others": [],
+   "imp": 3
   },
   {
    "title": "ＮＹ外為市場＝ドル堅調、ＦＯＭＣ議事要旨受け 円なお介入警戒水準",
@@ -101,7 +112,8 @@
    "topic": "金利・中央銀行",
    "companies": [],
    "seen": "2026-12-30T23:15:00Z",
-   "others": []
+   "others": [],
+   "imp": 2
   },
   {
    "title": "Fed officials see further rate hikes amid US inflation concern, minutes show",
@@ -111,7 +123,9 @@
    "topic": "金利・中央銀行",
    "companies": [],
    "seen": "2026-12-30T22:45:00Z",
-   "others": []
+   "others": [],
+   "ja": "FRB当局者、米国のインフレ懸念から追加利上げを予想＝議事要旨",
+   "imp": 2
   },
   {
    "title": "How BofA's Savita Subramanian got close on her 2026 S&P 500 call",
@@ -123,7 +137,8 @@
     "BAC"
    ],
    "seen": "2026-12-30T20:45:00Z",
-   "others": []
+   "others": [],
+   "imp": 1
   },
   {
    "title": "Fed officials see more rate hikes ahead, with some open to bigger moves, minutes show",
@@ -133,7 +148,29 @@
    "topic": "金利・中央銀行",
    "companies": [],
    "seen": "2026-12-30T19:30:00Z",
-   "others": []
+   "others": [],
+   "ja": "FRB当局者、追加利上げを見込む 一部はより大幅な利上げも容認＝議事要旨",
+   "imp": 3
   }
- ]
+ ],
+ "digest": {
+  "updated_at": "2026-12-31T08:56:07Z",
+  "points": [
+   {
+    "title": "米国の議事要旨、ほぼ全員が追加の利上げを想定。米国株は続落",
+    "body": "30日に公表された12月8〜9日の米国の金融政策の会合（FOMC）の議事要旨で、ほぼ全員の参加者が、さらに利上げするのが適切になりそうだと考えていたことが分かりました。2人ほどは、0.25ポイントより大きい利上げもありうるとしました。30日の米国株は、ダウ平均が0.98%安、S&P500が0.84%安でした。",
+    "companies": [
+     "8306",
+     "8316",
+     "8411"
+    ],
+    "links": [
+     {
+      "source": "ニューズウィーク日本版（ロイター）",
+      "url": "https://www.newsweekjapan.jp/articles/-/344798"
+     }
+    ]
+   }
+  ]
+ }
 }

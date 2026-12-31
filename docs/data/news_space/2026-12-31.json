@@ -11,7 +11,8 @@
     "SPCX"
    ],
    "seen": "2026-12-31T08:45:00Z",
-   "others": []
+   "others": [],
+   "imp": 1
   },
   {
    "title": "SpaceX-Anthropic rift over Grok puts US$120.5 billion Nvidia GPU deal in focus",
@@ -25,7 +26,9 @@
     "SPCX"
    ],
    "seen": "2026-12-31T06:45:00Z",
-   "others": []
+   "others": [],
+   "ja": "GrokをめぐるスペースXとAnthropicの対立、1,205億米ドルのエヌビディアGPU契約に注目集まる",
+   "imp": 2
   },
   {
    "title": "Nasdaq, S&P 500 Break Key Support; Palantir, Palo Alto Networks Hit New Highs",
@@ -38,7 +41,9 @@
     "PANW"
    ],
    "seen": "2026-12-31T03:00:00Z",
-   "others": []
+   "others": [],
+   "ja": "ナスダックとS&P500が重要な支持線を割り込む パランティアとパロアルトネットワークスは高値を更新",
+   "imp": 2
   },
   {
    "title": "Dow Jones Futures: Market Rally Undercuts Support; SpaceX Falls On Anthropic Report, Palantir Breaks Out",
@@ -52,7 +57,9 @@
     "PLTR"
    ],
    "seen": "2026-12-31T00:30:00Z",
-   "others": []
+   "others": [],
+   "ja": "ダウ先物：相場の上昇が支持線を割り込む スペースXはAnthropic関連の報道で下落、パランティアは上放れ",
+   "imp": 2
   },
   {
    "title": "宇宙時代70年の節目、2027年の宇宙開発は「初」づくし",
@@ -62,7 +69,8 @@
    "topic": "衛星・月・宇宙開発",
    "companies": [],
    "seen": "2026-12-31T00:15:00Z",
-   "others": []
+   "others": [],
+   "imp": 1
   },
   {
    "title": "SpaceX、スターリンクを月でも展開 月面通信網「ルナーリンク」発表",
@@ -74,7 +82,8 @@
     "SPCX"
    ],
    "seen": "2026-12-30T22:45:00Z",
-   "others": []
+   "others": [],
+   "imp": 2
   },
   {
    "title": "SpaceX Used Anthropic Models To Train Grok, NYT. Stock Tumbles.",
@@ -87,7 +96,9 @@
     "SPCX"
    ],
    "seen": "2026-12-30T22:15:00Z",
-   "others": []
+   "others": [],
+   "ja": "スペースXがGrokの学習にAnthropicのモデルを使用とNYT報道 株価は急落",
+   "imp": 2
   },
   {
    "title": "Starlink rival Eutelsat has sold Ukraine all of its available OneWeb capacity — but its CEO admits 'we are not Starshield'",
@@ -100,7 +111,9 @@
     "ETL.PA"
    ],
    "seen": "2026-12-30T21:30:00Z",
-   "others": []
+   "others": [],
+   "ja": "スターリンクの競合ユーテルサット、OneWebの空き容量をすべてウクライナに販売 CEOは「当社はスターシールドではない」",
+   "imp": 2
   },
   {
    "title": "Elon Musk disputes a New York Times article that's pressuring SpaceX stock",
@@ -112,7 +125,9 @@
     "SPCX"
    ],
    "seen": "2026-12-30T20:45:00Z",
-   "others": []
+   "others": [],
+   "ja": "マスク氏、スペースX株を押し下げているニューヨーク・タイムズの記事に反論",
+   "imp": 2
   },
   {
    "title": "SpaceX Reportedly Used Anthropic's AI Models To Train Grok",
@@ -125,7 +140,9 @@
     "SPCX"
    ],
    "seen": "2026-12-30T19:45:00Z",
-   "others": []
+   "others": [],
+   "ja": "スペースX、Grokの学習にAnthropicのAIモデルを使用との報道",
+   "imp": 2
   },
   {
    "title": "SpaceX unveils plans to sling satellites at the the Moon",
@@ -137,7 +154,9 @@
     "SPCX"
    ],
    "seen": "2026-12-30T19:15:00Z",
-   "others": []
+   "others": [],
+   "ja": "スペースX、衛星を月へ送り出す計画を公表",
+   "imp": 2
   },
   {
    "title": "T‑Mobile opened its satellite service to customers affected by winter storm outages.",
@@ -147,7 +166,9 @@
    "topic": "衛星・月・宇宙開発",
    "companies": [],
    "seen": "2026-12-30T17:00:00Z",
-   "others": []
+   "others": [],
+   "ja": "Tモバイル、冬の嵐による通信障害の影響を受けた利用者に衛星サービスを開放",
+   "imp": 2
   },
   {
    "title": "International Space Station chills out during the holidays",
@@ -157,7 +178,8 @@
    "topic": "衛星・月・宇宙開発",
    "companies": [],
    "seen": "2026-12-30T15:15:00Z",
-   "others": []
+   "others": [],
+   "imp": 1
   },
   {
    "title": "Stock Market Today: Dow Wavers Ahead Of Fed Minutes; Amazon, Meta, SpaceX Near Buy Points",
@@ -171,7 +193,9 @@
     "SPCX"
    ],
    "seen": "2026-12-30T15:00:00Z",
-   "others": []
+   "others": [],
+   "ja": "米国株：FRBの議事要旨を前にダウは方向感なし アマゾン、メタ、スペースXは買い場に接近",
+   "imp": 2
   }
  ]
 }
