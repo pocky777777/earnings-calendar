@@ -1,29 +1,9 @@
 {
  "cursor": {
-  "en": "2026-12-31T05:15:00Z",
-  "ja": "2026-12-31T05:00:00Z"
+  "en": "2026-12-31T07:15:00Z",
+  "ja": "2026-12-31T07:00:00Z"
  },
  "items": [
-  {
-   "title": "今年度の第2次補正予算案は14.1兆円 防衛費拡充に3.7兆円",
-   "url": "https://mainichi.jp/articles/20261224/k00/00m/010/109000c",
-   "source": "毎日新聞",
-   "lang": "ja",
-   "topic": "防衛費・政策",
-   "companies": [],
-   "seen": "2026-12-24T05:15:00Z",
-   "others": []
-  },
-  {
-   "title": "「非常に物足りない」から「非常によかった」へ 維新・藤田氏、安保3文書改定を振り返る",
-   "url": "https://www.sankei.com/article/20261224-HZXZTAZBHJDC7IGCG2AVMUIWVA/",
-   "source": "産経新聞",
-   "lang": "ja",
-   "topic": "防衛費・政策",
-   "companies": [],
-   "seen": "2026-12-24T06:15:00Z",
-   "others": []
-  },
   {
    "title": "G-Tech targets military drones and semiconductor equipment for growth",
    "url": "https://www.digitimes.com/news/a20261224PD216/military-g-tech-growth-equipment-2027.html",
@@ -997,7 +977,21 @@
    ],
    "seen": "2026-12-31T03:00:00Z",
    "others": []
+  },
+  {
+   "title": "SpaceX-Anthropic rift over Grok puts US$120.5 billion Nvidia GPU deal in focus",
+   "url": "https://www.digitimes.com/news/a20261231VL203/anthropic-spacex-nvidia-capacity-tesla.html",
+   "source": "DIGITIMES",
+   "lang": "en",
+   "topic": "製品・企業",
+   "companies": [
+    "NVDA",
+    "ANT",
+    "SPCX"
+   ],
+   "seen": "2026-12-31T06:45:00Z",
+   "others": []
   }
  ],
- "generated_at": "2026-12-31T05:09:20Z"
+ "generated_at": "2026-12-31T07:10:14Z"
 }

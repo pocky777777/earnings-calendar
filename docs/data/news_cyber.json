@@ -1,68 +1,9 @@
 {
  "cursor": {
-  "en": "2026-12-31T05:15:00Z",
-  "ja": "2026-12-31T05:00:00Z"
+  "en": "2026-12-31T07:15:00Z",
+  "ja": "2026-12-31T07:00:00Z"
  },
  "items": [
-  {
-   "title": "フランスで記者情報１５万件流出 サイバー攻撃、１９歳男拘束",
-   "url": "https://www.chunichi.co.jp:443/article/1357494",
-   "source": "中日新聞",
-   "lang": "ja",
-   "topic": "攻撃・被害",
-   "companies": [],
-   "seen": "2026-12-24T05:15:00Z",
-   "others": []
-  },
-  {
-   "title": "フォーティネット、AWS環境全体におけるAI保護などの新機能を発表",
-   "url": "https://cloud.watch.impress.co.jp/docs/news/2167358.html",
-   "source": "Impress Watch",
-   "lang": "ja",
-   "topic": "AI・量子",
-   "companies": [
-    "AMZN",
-    "FTNT"
-   ],
-   "seen": "2026-12-24T05:30:00Z",
-   "others": []
-  },
-  {
-   "title": "Australian government services go dark on holiday cyberattack fears",
-   "url": "https://www.channelnewsasia.com/world/australia-government-services-down-holiday-cyberattack-fears-6735031",
-   "source": "CNA",
-   "lang": "en",
-   "topic": "国の対策・政策",
-   "companies": [],
-   "seen": "2026-12-24T05:45:00Z",
-   "others": []
-  },
-  {
-   "title": "ジャックスの業務委託先に不正アクセス 免許証画像など漏えい",
-   "url": "https://ascii.jp/elem/000/004/464/4464050/",
-   "source": "ASCII.jp",
-   "lang": "ja",
-   "topic": "攻撃・被害",
-   "companies": [],
-   "seen": "2026-12-24T06:15:00Z",
-   "others": []
-  },
-  {
-   "title": "サイバー攻撃被害、前年比２倍超 ２６年企業、ＡＩ悪用が本格化",
-   "url": "https://www.minyu-net.com/newspack/detail/2026122401001000",
-   "source": "福島民友新聞",
-   "lang": "ja",
-   "topic": "攻撃・被害",
-   "companies": [],
-   "seen": "2026-12-24T07:00:00Z",
-   "others": [
-    "toonippo.co.jp",
-    "北國新聞",
-    "山形新聞",
-    "shikoku-np.co.jp",
-    "中日新聞"
-   ]
-  },
   {
    "title": "'Sixty litres of custard': Woolworths' 'weird' Christmas Eve bargains after weeks of cyber-attack drama",
    "url": "https://www.theguardian.com/business/2026/dec/24/sixty-litres-of-custard-woolworths-weird-christmas-eve-bargains-after-weeks-of-cyber-attack-drama",
@@ -2198,7 +2139,50 @@
    "companies": [],
    "seen": "2026-12-31T05:15:00Z",
    "others": []
+  },
+  {
+   "title": "Anthropic saw unsuccessful hacking attempts around same time as Google AI breach: source",
+   "url": "https://www.businesstimes.com.sg/companies-markets/telcos-media-tech/anthropic-saw-unsuccessful-hacking-attempts-around-same-time-google-ai-breach-source",
+   "source": "The Business Times",
+   "lang": "en",
+   "topic": "AI・量子",
+   "companies": [
+    "GOOGL",
+    "ANT"
+   ],
+   "seen": "2026-12-31T05:45:00Z",
+   "others": []
+  },
+  {
+   "title": "Maybank reimburses customers whose funds were transferred without authorisation in cyberattack",
+   "url": "https://www.businesstimes.com.sg/singapore/maybank-reimburses-customers-whose-funds-were-transferred-without-authorisation-cyberattack",
+   "source": "The Business Times",
+   "lang": "en",
+   "topic": "攻撃・被害",
+   "companies": [],
+   "seen": "2026-12-31T06:15:00Z",
+   "others": []
+  },
+  {
+   "title": "Thomson Medical hit by cybersecurity incident involving IT systems",
+   "url": "https://www.channelnewsasia.com/singapore/thomson-medical-cybersecurity-incident-it-systems-6744071",
+   "source": "CNA",
+   "lang": "en",
+   "topic": "製品・企業",
+   "companies": [],
+   "seen": "2026-12-31T06:30:00Z",
+   "others": []
+  },
+  {
+   "title": "Singapore's core healthcare IT systems unaffected by recent cyberattacks: Ong Ye Kung",
+   "url": "https://www.channelnewsasia.com/singapore/cyber-attack-incidents-ong-ye-kung-healthcare-6744271",
+   "source": "CNA",
+   "lang": "en",
+   "topic": "攻撃・被害",
+   "companies": [],
+   "seen": "2026-12-31T06:45:00Z",
+   "others": []
   }
  ],
- "generated_at": "2026-12-31T05:09:23Z"
+ "generated_at": "2026-12-31T07:10:19Z"
 }

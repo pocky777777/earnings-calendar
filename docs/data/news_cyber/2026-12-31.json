@@ -2,6 +2,49 @@
  "date": "2026-12-31",
  "items": [
   {
+   "title": "Singapore's core healthcare IT systems unaffected by recent cyberattacks: Ong Ye Kung",
+   "url": "https://www.channelnewsasia.com/singapore/cyber-attack-incidents-ong-ye-kung-healthcare-6744271",
+   "source": "CNA",
+   "lang": "en",
+   "topic": "攻撃・被害",
+   "companies": [],
+   "seen": "2026-12-31T06:45:00Z",
+   "others": []
+  },
+  {
+   "title": "Thomson Medical hit by cybersecurity incident involving IT systems",
+   "url": "https://www.channelnewsasia.com/singapore/thomson-medical-cybersecurity-incident-it-systems-6744071",
+   "source": "CNA",
+   "lang": "en",
+   "topic": "製品・企業",
+   "companies": [],
+   "seen": "2026-12-31T06:30:00Z",
+   "others": []
+  },
+  {
+   "title": "Maybank reimburses customers whose funds were transferred without authorisation in cyberattack",
+   "url": "https://www.businesstimes.com.sg/singapore/maybank-reimburses-customers-whose-funds-were-transferred-without-authorisation-cyberattack",
+   "source": "The Business Times",
+   "lang": "en",
+   "topic": "攻撃・被害",
+   "companies": [],
+   "seen": "2026-12-31T06:15:00Z",
+   "others": []
+  },
+  {
+   "title": "Anthropic saw unsuccessful hacking attempts around same time as Google AI breach: source",
+   "url": "https://www.businesstimes.com.sg/companies-markets/telcos-media-tech/anthropic-saw-unsuccessful-hacking-attempts-around-same-time-google-ai-breach-source",
+   "source": "The Business Times",
+   "lang": "en",
+   "topic": "AI・量子",
+   "companies": [
+    "GOOGL",
+    "ANT"
+   ],
+   "seen": "2026-12-31T05:45:00Z",
+   "others": []
+  },
+  {
    "title": "Korea considers cybersecurity agency amid hacking wave",
    "url": "https://www.koreaherald.com/article/10985376",
    "source": "The Korea Herald",

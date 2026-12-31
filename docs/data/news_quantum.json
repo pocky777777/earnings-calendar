@@ -1,26 +1,9 @@
 {
  "cursor": {
-  "en": "2026-12-31T05:15:00Z",
-  "ja": "2026-12-31T05:00:00Z"
+  "en": "2026-12-31T07:15:00Z",
+  "ja": "2026-12-31T07:00:00Z"
  },
  "items": [
-  {
-   "title": "レアアースの安定確保を協議 日本とＥＵ、ＥＶ補助と包括で",
-   "url": "https://www.minyu-net.com/newspack/detail/2026122401001047",
-   "source": "福島民友新聞",
-   "lang": "ja",
-   "topic": "輸出規制・政策",
-   "companies": [],
-   "seen": "2026-12-24T07:00:00Z",
-   "others": [
-    "toonippo.co.jp",
-    "南日本新聞",
-    "北國新聞",
-    "山形新聞",
-    "shikoku-np.co.jp",
-    "中日新聞"
-   ]
-  },
   {
    "title": "ＭＩＧＡ、重要鉱物開発促進へ保証拡大 民間投資呼び込み―山本長官：時事ドットコム",
    "url": "https://www.jiji.com/jc/article?k=2026122400718&g=int",
@@ -286,7 +269,19 @@
    "companies": [],
    "seen": "2026-12-30T10:30:00Z",
    "others": []
+  },
+  {
+   "title": "Fujitsu plans JPY300 billion quantum computing investment, seeks government help to build demand",
+   "url": "https://www.digitimes.com/news/a20261231VL206/fujitsu-government-quantum-computing-investment-demand.html",
+   "source": "DIGITIMES",
+   "lang": "en",
+   "topic": "輸出規制・政策",
+   "companies": [
+    "6702"
+   ],
+   "seen": "2026-12-31T06:45:00Z",
+   "others": []
   }
  ],
- "generated_at": "2026-12-31T05:09:26Z"
+ "generated_at": "2026-12-31T07:10:23Z"
 }
