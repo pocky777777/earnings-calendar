@@ -2,6 +2,72 @@
  "date": "2026-12-31",
  "items": [
   {
+   "title": "Korea considers cybersecurity agency amid hacking wave",
+   "url": "https://www.koreaherald.com/article/10985376",
+   "source": "The Korea Herald",
+   "lang": "en",
+   "topic": "攻撃・被害",
+   "companies": [],
+   "seen": "2026-12-31T05:15:00Z",
+   "others": []
+  },
+  {
+   "title": "Australia's Woolworths loses US$647 million in sales to cyberattacks, recovery underway",
+   "url": "https://www.channelnewsasia.com/world/australia-woolworths-losses-sales-cyberattacks-millions-6743896",
+   "source": "CNA",
+   "lang": "en",
+   "topic": "攻撃・被害",
+   "companies": [],
+   "seen": "2026-12-31T05:15:00Z",
+   "others": []
+  },
+  {
+   "title": "CNA Now: Maybank to open six branches on New Year's Day amid cyberattack fallout, plus other news as it happens",
+   "url": "https://www.channelnewsasia.com/singapore/cna-now-dec-31-live-blog-6743041",
+   "source": "CNA",
+   "lang": "en",
+   "topic": "攻撃・被害",
+   "companies": [],
+   "seen": "2026-12-31T03:45:00Z",
+   "others": []
+  },
+  {
+   "title": "Woolworths announces $1bn in lost sales from cyber-attacks",
+   "url": "https://www.theguardian.com/technology/2026/dec/31/woolworths-announces-1bn-in-lost-sales-from-cyber-attacks",
+   "source": "The Guardian",
+   "lang": "en",
+   "topic": "攻撃・被害",
+   "companies": [],
+   "seen": "2026-12-31T03:15:00Z",
+   "others": []
+  },
+  {
+   "title": "AppLovin, Okta Among The Dozen Hot Stocks Joining IBD Watchlists",
+   "url": "https://www.investors.com/research/applovin-okta-broadcom-beone-medicines-palantir-ibd-stock-watchlists/",
+   "source": "Investor's Business Daily",
+   "lang": "en",
+   "topic": "株価・決算",
+   "companies": [
+    "APP",
+    "OKTA"
+   ],
+   "seen": "2026-12-31T03:00:00Z",
+   "others": []
+  },
+  {
+   "title": "Nasdaq, S&P 500 Break Key Support; Palantir, Palo Alto Networks Hit New Highs",
+   "url": "https://www.investors.com/market-trend/the-big-picture/dow-jones-sp500-nasdaq-fed-minutes-palantir-pltr-stock/",
+   "source": "Investor's Business Daily",
+   "lang": "en",
+   "topic": "製品・企業",
+   "companies": [
+    "PLTR",
+    "PANW"
+   ],
+   "seen": "2026-12-31T03:00:00Z",
+   "others": []
+  },
+  {
    "title": "South Korea to deploy homegrown security AI early as cyberattacks spread",
    "url": "https://www.digitimes.com/news/a20261231PD206/cybersecurity-government-infrastructure-manufacturing-2027.html",
    "source": "DIGITIMES",

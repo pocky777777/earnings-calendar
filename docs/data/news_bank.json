@@ -1,19 +1,9 @@
 {
  "cursor": {
-  "en": "2026-12-31T02:45:00Z",
-  "ja": "2026-12-31T02:30:00Z"
+  "en": "2026-12-31T05:15:00Z",
+  "ja": "2026-12-31T05:00:00Z"
  },
  "items": [
-  {
-   "title": "Japan moving to new phase in digital finance, BOJ executive says",
-   "url": "https://www.businesstimes.com.sg/companies-markets/banking-finance/japan-moving-new-phase-digital-finance-boj-executive-says",
-   "source": "The Business Times",
-   "lang": "en",
-   "topic": "金利・中央銀行",
-   "companies": [],
-   "seen": "2026-12-24T04:15:00Z",
-   "others": []
-  },
   {
    "title": "チューリッヒ保険会社、神奈川県と長崎県の「チューリッヒの森」活動で合計37名による森林ボランティアを実施：紀伊民報AGARA",
    "url": "https://www.agara.co.jp/article/731211",
@@ -842,7 +832,8 @@
    "seen": "2026-12-31T00:30:00Z",
    "others": [
     "toonippo.co.jp",
-    "福島民友新聞"
+    "福島民友新聞",
+    "中日新聞"
    ]
   },
   {
@@ -854,7 +845,34 @@
    "companies": [],
    "seen": "2026-12-31T02:15:00Z",
    "others": []
+  },
+  {
+   "title": "【関西・年末特番】「関西駅伝No.1決定戦」全チーム分け＆出場者 阪神VSオリックスVS関西ジュニアVS吉本興業VS松竹芸能 舞台はひらパー",
+   "url": "https://373news.com/news/national/oricon/detail/2503191/",
+   "source": "南日本新聞",
+   "lang": "ja",
+   "topic": "製品・企業",
+   "companies": [
+    "9601",
+    "8591"
+   ],
+   "seen": "2026-12-31T04:30:00Z",
+   "others": [
+    "the-miyanichi.co.jp",
+    "toonippo.co.jp",
+    "agara.co.jp"
+   ]
+  },
+  {
+   "title": "Fed minutes signal more rate hikes, heightened inflation concerns",
+   "url": "https://www.koreatimes.co.kr/world/20261231/fed-minutes-signal-more-rate-hikes-heightened-inflation-concerns",
+   "source": "The Korea Times",
+   "lang": "en",
+   "topic": "金利・中央銀行",
+   "companies": [],
+   "seen": "2026-12-31T05:00:00Z",
+   "others": []
   }
  ],
- "generated_at": "2026-12-31T02:36:49Z"
+ "generated_at": "2026-12-31T05:09:33Z"
 }

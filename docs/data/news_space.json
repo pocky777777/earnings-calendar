@@ -1,46 +1,9 @@
 {
  "cursor": {
-  "en": "2026-12-31T02:45:00Z",
-  "ja": "2026-12-31T02:30:00Z"
+  "en": "2026-12-31T05:15:00Z",
+  "ja": "2026-12-31T05:00:00Z"
  },
  "items": [
-  {
-   "title": "Palantir, Disney Among 9 On Best Stock Lists",
-   "url": "https://www.investors.com/research/palantir-disney-among-9-on-best-stock-lists/",
-   "source": "Investor's Business Daily",
-   "lang": "en",
-   "topic": "株価・決算",
-   "companies": [
-    "DIS",
-    "PLTR"
-   ],
-   "seen": "2026-12-24T02:45:00Z",
-   "others": []
-  },
-  {
-   "title": "SpaceX「我々ほどウクライナを支援してきた企業は他にない」--スターリンク制限の経緯を説明",
-   "url": "https://japan.cnet.com/article/35256910/",
-   "source": "CNET Japan",
-   "lang": "ja",
-   "topic": "衛星・月・宇宙開発",
-   "companies": [
-    "SPCX"
-   ],
-   "seen": "2026-12-24T03:00:00Z",
-   "others": []
-  },
-  {
-   "title": "SpaceX's Starship breakthrough rewrites the economics of space access, but its rivals face a growing infrastructure dilemma",
-   "url": "https://www.digitimes.com/news/a20261223VL213/spacex-infrastructure-launch-capacity-industrial.html",
-   "source": "DIGITIMES",
-   "lang": "en",
-   "topic": "ロケット・打ち上げ",
-   "companies": [
-    "SPCX"
-   ],
-   "seen": "2026-12-24T05:00:00Z",
-   "others": []
-  },
   {
    "title": "今年度の第2次補正予算案は14.1兆円 防衛費拡充に3.7兆円",
    "url": "https://mainichi.jp/articles/20261224/k00/00m/010/109000c",
@@ -1021,7 +984,20 @@
    ],
    "seen": "2026-12-31T00:30:00Z",
    "others": []
+  },
+  {
+   "title": "Nasdaq, S&P 500 Break Key Support; Palantir, Palo Alto Networks Hit New Highs",
+   "url": "https://www.investors.com/market-trend/the-big-picture/dow-jones-sp500-nasdaq-fed-minutes-palantir-pltr-stock/",
+   "source": "Investor's Business Daily",
+   "lang": "en",
+   "topic": "無人機・防衛テック",
+   "companies": [
+    "PLTR",
+    "PANW"
+   ],
+   "seen": "2026-12-31T03:00:00Z",
+   "others": []
   }
  ],
- "generated_at": "2026-12-31T02:36:42Z"
+ "generated_at": "2026-12-31T05:09:20Z"
 }
