@@ -1,7 +1,7 @@
 {
  "cursor": {
-  "en": "2026-12-31T02:15:00Z",
-  "ja": "2026-12-31T02:00:00Z"
+  "en": "2026-12-31T02:45:00Z",
+  "ja": "2026-12-31T02:30:00Z"
  },
  "items": [
   {
@@ -250,7 +250,33 @@
    ],
    "seen": "2026-12-30T15:15:00Z",
    "others": []
+  },
+  {
+   "title": "Nissan's sales may fall below 3 million as HEV, EV battles spur alliance",
+   "url": "https://www.digitimes.com/news/a20261231PD209/nissan-sales-alliance-2026-market-capitalization.html",
+   "source": "DIGITIMES",
+   "lang": "en",
+   "topic": "販売・生産の台数",
+   "companies": [
+    "7201"
+   ],
+   "seen": "2026-12-31T02:45:00Z",
+   "others": []
+  },
+  {
+   "title": "Samsung SDI to buy out Stellantis in US battery venture for US$812 million",
+   "url": "https://www.digitimes.com/news/a20261231PD201/samsung-sdi-stellantis-production-joint-venture-market.html",
+   "source": "DIGITIMES",
+   "lang": "en",
+   "topic": "買収・再編",
+   "companies": [
+    "005930.KS",
+    "006400.KS",
+    "STLA"
+   ],
+   "seen": "2026-12-31T02:45:00Z",
+   "others": []
   }
  ],
- "generated_at": "2026-12-31T02:08:24Z"
+ "generated_at": "2026-12-31T02:37:06Z"
 }

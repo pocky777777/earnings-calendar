@@ -1,7 +1,7 @@
 {
  "cursor": {
-  "en": "2026-12-31T02:15:00Z",
-  "ja": "2026-12-31T02:00:00Z"
+  "en": "2026-12-31T02:45:00Z",
+  "ja": "2026-12-31T02:30:00Z"
  },
  "items": [
   {
@@ -1550,7 +1550,43 @@
    "others": [
     "The Guardian"
    ]
+  },
+  {
+   "title": "\"日本一の天然アップルぱい\"葵りんご ヒツジ・コス姿披露に「かわええ」「とりこになってしまいました」（スポニチ）",
+   "url": "https://mainichi.jp/articles/20261231/spp/sp0/006/124000c",
+   "source": "毎日新聞",
+   "lang": "ja",
+   "topic": "スマホ・パソコン",
+   "companies": [
+    "AAPL"
+   ],
+   "seen": "2026-12-31T02:15:00Z",
+   "others": []
+  },
+  {
+   "title": "Samsung rolls out in-house AI agent SPICA to automate office work",
+   "url": "https://www.digitimes.com/news/a20261231PD205/samsung-security-genai-data-information-security.html",
+   "source": "DIGITIMES",
+   "lang": "en",
+   "topic": "AIとソフト",
+   "companies": [
+    "005930.KS"
+   ],
+   "seen": "2026-12-31T02:45:00Z",
+   "others": []
+  },
+  {
+   "title": "Gemini code stolen from Google test environment as FBI reportedly investigates",
+   "url": "https://www.digitimes.com/news/a20261230PD238/google-gemini-testing-cybersecurity-2026.html",
+   "source": "DIGITIMES",
+   "lang": "en",
+   "topic": "AIとソフト",
+   "companies": [
+    "GOOGL"
+   ],
+   "seen": "2026-12-31T02:45:00Z",
+   "others": []
   }
  ],
- "generated_at": "2026-12-31T02:08:07Z"
+ "generated_at": "2026-12-31T02:36:56Z"
 }
