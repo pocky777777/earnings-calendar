@@ -1,53 +1,30 @@
 {
- "updated_at": "2026-12-30T08:54:00Z",
+ "updated_at": "2026-12-31T08:56:07Z",
  "points": [
   {
-   "title": "日経平均は6万1,060円で年内の取引を終了。装置株は軟調",
-   "body": "30日の大納会で、日経平均は前の日より304円65銭高い6万1,060円46銭で終わりました。年末の終値としては過去最高で、1年間の上昇率は21.30%です。朝は米国株安を受けて東京エレクトロンなど半導体製造装置の株が売られ、その後は自動車や海運の株が買われて上昇に転じました。キオクシアも上げました。",
+   "title": "SKハイニックス、ASMLの露光装置に約70億ドル。2028年初めまでに導入",
+   "body": "SKハイニックスは30日、ASMLから約69億5,400万ドルの露光装置を買う計画を当局への書類で公表しました。露光装置は、半導体の回路を焼き付ける機械です。韓国の龍仁に建設中の新工場に2028年初めまでに入れ、AIデータセンター向けなどのメモリーを増産します。",
    "companies": [
-    "8035",
-    "285A"
+    "SKHY",
+    "ASML"
    ],
    "links": [
     {
-     "source": "財経新聞",
-     "url": "https://www.zaikei.co.jp/article/20261230/885077.html"
-    },
-    {
-     "source": "日本インタビュ新聞（Media-IR）",
-     "url": "https://www.media-ir.com/news/?p=193197"
+     "source": "SiliconANGLE",
+     "url": "https://siliconangle.com/2026/12/30/sk-hynix-to-procure-almost-7b-worth-of-advanced-chipmaking-equipment-from-asml/"
     }
    ]
   },
   {
-   "title": "ブロードコム、オラクルに最大157億ドルの融資か。OpenAIの半導体向け",
-   "body": "オラクルが、OpenAIが設計したAI半導体「Jalapeño」を買う資金として、ブロードコムから最大157億ドルを借りると米メディアが伝えました。オラクルが半導体を持ち、OpenAIに貸す形になる可能性があります。両社は12月に同じ額の融資を開示していましたが、買う相手や顧客の名前は示していませんでした。",
+   "title": "エヌビディアの台北のオフィス開発、台湾当局が15億台湾ドルの投資を承認",
+   "body": "台湾の経済部は30日、エヌビディアが台湾の子会社に15億台湾ドル（約4,539万米ドル）を出資する計画を認めたと発表しました。台北市の北投士林科技園区で土地を使う権利を取り、オフィスビルを建てるための資金です。同じ日に、ウィストロンが米国でAIサーバーを作るための1億5,000万米ドルの投資なども承認されました。",
    "companies": [
-    "AVGO",
-    "ORCL"
+    "NVDA"
    ],
    "links": [
     {
-     "source": "Benzinga",
-     "url": "https://www.benzinga.com/markets/tech/26/12/64496991/oracle-taps-broadcom-for-up-to-15-7-billion-financing-for-openais-jalapeno-chips-potentially-boosting-chatgpt-makers-ai-computing-power-report"
-    }
-   ]
-  },
-  {
-   "title": "韓国株は1.16%安。サムスンとSKハイニックスの中国工場の許可は31日が期限",
-   "body": "30日の韓国の株価指数KOSPIは1.16%安の5,177.8で、年内の取引を終えました。サムスン電子は2.76%安、SKハイニックスは2.85%安です。米議会が中国への半導体の輸出規制を強める法案を通したことなどが重荷になりました。両社が中国の工場に製造装置を入れるための米国の許可は、12月31日に期限を迎えます。",
-   "companies": [
-    "005930.KS",
-    "SKHY"
-   ],
-   "links": [
-    {
-     "source": "The Korea Herald",
-     "url": "https://www.koreaherald.com/article/10984416"
-    },
-    {
-     "source": "Korea JoongAng Daily",
-     "url": "https://www.koreajoongangdaily.com/business/us-chip-bill-clouds-license-renewals-for-samsung-sk-hynix-plants-in-chinanbsp/13034496"
+     "source": "Focus Taiwan",
+     "url": "https://focustaiwan.tw/business/202612300021"
     }
    ]
   }

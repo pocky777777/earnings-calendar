@@ -1,18 +1,24 @@
 {
- "updated_at": "2026-12-29T21:54:19Z",
+ "updated_at": "2026-12-31T08:56:07Z",
  "points": [
   {
-   "title": "アルミの国際価格が1年半ぶりの安値。品薄がやわらぐ",
-   "body": "ロンドン市場のアルミは29日、一時1トン2,523ドルと、2025年6月以来の安値をつけました。取引所が品薄への対策としてルールを引き締め、買っていた人の手じまいや在庫の持ち込みが進みました。中東の生産が戻り、供給が余るとの見方も出ています。アルミを作る会社や、材料に使う会社の費用に関わる動きです。",
+   "title": "米国、精製した銅に1月1日から15%の関税。銅の先物が急騰",
+   "body": "トランプ米大統領は30日、輸入する精製銅と一部の銅合金に、2027年1月1日から15%の関税をかけると決めました。2028年1月1日からは30%に上がります。米国と通商協定を結んだ国には、大統領が止めたり変えたりできます。ニューヨークの銅の先物は、一時18%上がりました。銅を掘る会社や精錬する会社に関わります。",
    "companies": [
-    "AA",
-    "5741",
-    "5703"
+    "5016",
+    "5713",
+    "5711",
+    "FCX",
+    "SCCO"
    ],
    "links": [
     {
-     "source": "Business Recorder（ロイター）",
-     "url": "https://www.brecorder.com/news/40455841/aluminium-hits-18-month-low-as-squeeze-fades-surplus-looms"
+     "source": "The Nation（タイ）",
+     "url": "https://www.nationthailand.com/news/world/40075276"
+    },
+    {
+     "source": "ソウル経済新聞",
+     "url": "https://en.sedaily.com/world/2026/12/31/copper-futures-surge-18-percent-as-trump-imposes-15-percent"
     }
    ]
   }
