@@ -1,9 +1,38 @@
 {
- "updated_at": "2026-12-31T09:45:41Z",
+ "updated_at": "2027-01-01T09:46:02Z",
  "days": [
   {
    "date": "2027-01-04",
    "stocks": [
+    {
+     "company": "7203",
+     "title": "米国、カナダ製の車の関税を35%へ",
+     "point": "ホンダと並び、影響がいちばん大きい会社の一つと報じられました。",
+     "num": {
+      "value": "53.5万台超",
+      "label": "2025年にカナダで作った車（輸出以外も含む）"
+     },
+     "body": "米国の大統領が31日、カナダから輸入する乗用車と主な部品の関税を25%から35%に上げると決めました。8月に予告していた50%よりは低い率です。トヨタ自動車とホンダは、カナダの工場で作ったSUVを米国へ輸出しています。ホンダは2025年にカナダで約40.1万台を作りました。",
+     "watch": "始まる日はまだ決まっておらず、米商務省の発表を待つ段階です。北米の貿易協定の条件を満たす車は、米国製の部品などを除いた分だけにかかります。会社の業績への影響額は確かめられていません。",
+     "related": [
+      "7267"
+     ],
+     "links": [
+      {
+       "source": "Business Recorder（ロイター）",
+       "url": "https://www.brecorder.com/news/40456314/us-raises-tariff-on-canadian-autos-intensifying-trade-war"
+      },
+      {
+       "source": "StockTitan（対象と生産台数）",
+       "url": "https://www.stocktitan.net/articles/trump-35-percent-tariff-canadian-cars-2026"
+      },
+      {
+       "source": "Washington Examiner",
+       "url": "https://www.washingtonexaminer.com/news/white-house/4849433/trump-raises-tariffs-canadian-vehicles-auto-parts/"
+      }
+     ],
+     "at": "2027-01-01T09:46:02Z"
+    },
     {
      "company": "FCX",
      "title": "米国、輸入する銅に1日から15%の関税",
@@ -34,50 +63,29 @@
      "at": "2026-12-31T09:45:41Z"
     },
     {
-     "company": "4475",
-     "title": "グーグルのAIのコード盗難で、守る会社に関心",
-     "point": "会社のクラウドを不正な侵入から守るサービスを売っています。",
-     "move": "+5.9%",
-     "when": "30日の株価",
-     "body": "グーグルは、クリスマスの不正侵入で「Gemini」の2つのAIモデルのコードが盗まれたと発表しました。従業員のログイン情報が突かれたとされ、サイバー防衛の会社に関心が集まりました。30日の株価は230円高い4,120円と伝えられました。今期の売上は19.2%増の152億円を見込んでいます。",
-     "watch": "侵入の手口や犯人など、グーグルの調査の続き。この事件でHENNGEの契約が増えるかどうかは、確かめられていません。",
-     "related": [
-      "GOOGL",
-      "4704",
-      "3692"
-     ],
-     "links": [
-      {
-       "source": "9to5Google（グーグルの発表）",
-       "url": "https://9to5google.com/2026/12/29/google-intrusion-gemini-copied/"
-      },
-      {
-       "source": "財経新聞（フィスコ、株価）",
-       "url": "https://www.zaikei.co.jp/article/20261230/885080.html"
-      },
-      {
-       "source": "HENNGE（決算短信）",
-       "url": "https://www2.jpx.co.jp/disc/44750/081220261102562428_tse-acedjpsm-44750-20261105344750-ixbrl.htm"
-      }
-     ],
-     "at": "2026-12-30T09:46:53Z"
-    },
-    {
      "company": "005930.KS",
-     "title": "中国工場に装置を入れる許可が31日で期限",
-     "point": "次の1年の許可が出たかは、31日夕方の時点で確かめられていません。",
+     "title": "中国工場に装置を入れる許可、更新されず期限",
+     "point": "2027年分の許可は、31日の時点で出ていないと報じられました。",
      "move": "−2.8%",
      "when": "30日の終値",
-     "body": "サムスン電子とSKハイニックスが中国の工場に半導体の装置を運び込むための、米国の許可が12月31日で切れます。去年は期限の前の日に承認されました。サムスンは、データを保存する半導体「NAND」の約40%を中国の西安で作っています。",
-     "watch": "米国が2027年分の許可を出すか。出なくても1件ずつ申請する方法はありますが、手続きが増えて生産や投資の計画に響くおそれがあります。",
+     "body": "サムスン電子とSKハイニックスが中国の工場に半導体の装置を運び込むための、米国の1年ごとの許可が12月31日で期限を迎えました。2027年分はまだ出ていないと韓国の新聞などが伝えています。一方、韓国の12月の半導体の輸出は744.5億ドルで、前の年の約3.6倍に増えました。",
+     "watch": "米国が2027年分の許可を出すか。出るまでは1件ずつの申請が必要とされます。今ある装置は動かせるため、すぐに生産が止まることはないとの見方が伝えられています。",
      "related": [
       "SKHY",
       "8035"
      ],
      "links": [
       {
-       "source": "Korea JoongAng Daily（許可の期限）",
-       "url": "https://www.koreajoongangdaily.com/business/us-chip-bill-clouds-license-renewals-for-samsung-sk-hynix-plants-in-chinanbsp/13034496"
+       "source": "XenoSpectrum（許可の状況）",
+       "url": "https://xenospectrum.com/en/samsung-sk-hynix-china-fab-license/"
+      },
+      {
+       "source": "Chip Dispatch（許可の状況）",
+       "url": "https://chipdispatch.com/articles/us-delays-permit-renewal-covering-samsung-and-sk-hynix-china-plants"
+      },
+      {
+       "source": "The Korea Times（12月の輸出）",
+       "url": "https://www.koreatimes.co.kr/economy/20270101/koreas-monthly-exports-hit-1413-bil-in-dec-on-record-chip-sales"
       },
       {
        "source": "The Korea Herald（株価）",
@@ -121,32 +129,22 @@
    ],
    "tonight": [
     {
-     "time": "22:30",
-     "text": "米国の失業保険の週ごとの申請件数。前の週は18.1万件で、少し増える予想です。",
-     "links": [
-      {
-       "source": "Thrive in Markets",
-       "url": "https://thriveinmarkets.com/calendar/2026-12-28/"
-      }
-     ]
-    },
-    {
-     "time": "1日 4:00",
-     "text": "大みそかで、米国の債券の市場は早く終わります。株式はいつもどおり朝6時までです。",
-     "links": [
-      {
-       "source": "Thrive in Markets",
-       "url": "https://thriveinmarkets.com/calendar/2026-12-28/"
-      }
-     ]
-    },
-    {
      "time": "1日",
      "text": "元日で、米国の株式と債券の市場は休みです。",
      "links": [
       {
        "source": "Thrive in Markets",
        "url": "https://thriveinmarkets.com/calendar/2026-12-28/"
+      }
+     ]
+    },
+    {
+     "time": "2日",
+     "text": "テスラが、10〜12月の納車台数を発表する見込みです。",
+     "links": [
+      {
+       "source": "Drive Tesla Canada（会社の集計）",
+       "url": "https://driveteslacanada.ca/news/tesla-q4-2026-delivery-consensus/"
       }
      ]
     }
@@ -798,12 +796,12 @@
   }
  ],
  "week": {
-  "checked": "2026-12-31",
+  "checked": "2027-01-01",
   "stocks": [
    {
     "company": "8035",
     "art": "fab",
-    "title": "米国の輸出規制の法案、1日が期限",
+    "title": "米国の輸出規制の法案、署名なしで成立へ",
     "point": "大統領は署名しませんが、成立は止めないと話しました。",
     "num": {
      "value": "36.4%",
@@ -863,33 +861,6 @@
     ]
    },
    {
-    "company": "MP",
-    "art": "factory",
-    "title": "米軍、中国産の磁石を1月1日から禁止",
-    "point": "米国でレアアースを掘り、磁石まで作る会社に関わる決まりです。",
-    "num": {
-     "value": "+176%",
-     "label": "7〜9月の売上（前の年比）"
-    },
-    "worry": "まだ赤字で、値動きも大きい",
-    "why": "1月1日から、米軍の装備に、中国などで掘ったり加工したりしたレアアースの磁石を使えなくなります。これまでの対象は、磁石を作る終わりのほうの工程だけでした。MPマテリアルズの7〜9月の売上は1億4,770万ドルで、GM向けの磁石の出荷は10〜12月に始まる予定です。",
-    "risk": "7〜9月は2,070万ドルの赤字でした。急ぎの場合などに例外が認められる可能性も報じられています。米国と中国の関係のニュースで、株価が大きく動きやすい会社です。",
-    "related": [
-     "USAR",
-     "LYC.AX"
-    ],
-    "links": [
-     {
-      "source": "IBTimes",
-      "url": "https://www.ibtimes.com.au/mp-materials-shares-jump-pentagon-rare-earth-ban-1881568"
-     },
-     {
-      "source": "MPマテリアルズの決算（Morningstar）",
-      "url": "https://www.morningstar.com/news/business-wire/20261105634092/mp-materials-reports-third-quarter-2026-results"
-     }
-    ]
-   },
-   {
     "company": "9983",
     "art": "market",
     "title": "国内ユニクロの12月の売上、5日に発表",
@@ -913,33 +884,6 @@
      {
       "source": "ファーストリテイリング（IRカレンダー）",
       "url": "https://www.fastretailing.com/jp/ir/calendar/"
-     }
-    ]
-   },
-   {
-    "company": "5401",
-    "art": "steel",
-    "title": "EUへの無関税の枠、1日から広がる",
-    "point": "日本から関税なしで輸出できる鉄鋼の量が増えます。",
-    "num": {
-     "value": "+11.7%",
-     "label": "日本の無関税枠（年に約89.1万トンへ）"
-    },
-    "worry": "枠を超えた分の関税は50%",
-    "why": "1月1日から、日本からEUへ関税なしで輸出できる鉄鋼の枠が、年に約79.8万トンから約89.1万トンに増えます。国内では、日本製鉄が店売りやパイプ向けなどの薄い鋼板を、1月から1トン5,000円値上げします。",
-    "risk": "増えた枠も、2022〜24年の輸入の平均（約150万トン）の6割ほどです。枠を超えた分の関税は、7月に25%から50%へ上がっています。日本全体の枠なので、この会社の輸出がどれだけ増えるかは分かりません。",
-    "related": [
-     "5411",
-     "5406"
-    ],
-    "links": [
-     {
-      "source": "MEDIA IR",
-      "url": "https://www.media-ir.com/news/?p=192099"
-     },
-     {
-      "source": "鉄鋼新聞（清鋼材）",
-      "url": "https://www.seiko-steel.co.jp/metal-news/11134"
      }
     ]
    },
@@ -971,6 +915,63 @@
      {
       "source": "Constellation Research（部門ごとの売上）",
       "url": "https://www.constellationr.com/insights/news/amd-q3-shines-data-center-revenue-nearly-doubles"
+     }
+    ]
+   },
+   {
+    "company": "3382",
+    "art": "food",
+    "title": "3〜11月の決算を7日に発表",
+    "point": "海外のコンビニの伸びと、国内の利益の戻りが焦点です。",
+    "num": {
+     "value": "+87.7%",
+     "label": "3〜8月の海外コンビニの営業利益（前の年比）"
+    },
+    "worry": "国内のコンビニは利益が減っている",
+    "why": "セブン‐イレブンの親会社が、3〜11月の決算を1月7日に発表する予定です。3〜8月の営業利益は11.5%増の約2,323億円でした。海外のコンビニは営業利益が87.7%増え、約1,504億円になりました。1年では4,250億円の営業利益を見込んでいます。",
+    "risk": "3〜8月の国内のコンビニは、営業利益が9.8%減りました。既存店の売上は1.1%増えましたが、客の数は1.7%減っています。会社は、1年の純利益が5.0%減ると見込んでいます。",
+    "related": [
+     "8267"
+    ],
+    "links": [
+     {
+      "source": "流通ニュース（3〜8月の決算）",
+      "url": "https://www.ryutsuu.biz/accounts/s100843.html"
+     },
+     {
+      "source": "セブン＆アイ（IRカレンダー）",
+      "url": "https://www.7andi.com/ir/stocks/calendar.html"
+     }
+    ]
+   },
+   {
+    "company": "6506",
+    "art": "robot",
+    "title": "機械株の先がけ、8日に決算を発表",
+    "point": "半導体やデータセンター向けの伸びが続くかが分かります。",
+    "num": {
+     "value": "6,000億円",
+     "label": "今期の売上の予想（10月に200億円上げた）"
+    },
+    "worry": "ロボットの利益が大きく減っている",
+    "why": "産業用ロボットと、機械を動かすモーターの大手が、3〜11月の決算を1月8日に発表する予定です。3〜8月の売上は9.8%増の約2,856億円でした。モーターなどの部門は、半導体とデータセンター向けが伸び、営業利益が32.8%増えています。",
+    "risk": "3〜8月の会社全体の営業利益は5.5%減り、ロボットの部門は43.3%減りました。社内システムの入れ替えで生産と出荷に影響が出たことや、欧州での改革の費用が響きました。1年の営業利益の予想も、600億円から575億円に下げています。",
+    "related": [
+     "6954",
+     "6324"
+    ],
+    "links": [
+     {
+      "source": "データ・マックス（3〜8月の決算）",
+      "url": "https://data-max.co.jp/article/87362"
+     },
+     {
+      "source": "電波新聞（1年の予想）",
+      "url": "https://dempa-digital.com/?p=727493"
+     },
+     {
+      "source": "安川電機（IRカレンダー）",
+      "url": "https://www.yaskawa.co.jp/ir/calendar"
      }
     ]
    }
