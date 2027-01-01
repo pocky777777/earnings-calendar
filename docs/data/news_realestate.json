@@ -1,19 +1,9 @@
 {
  "cursor": {
-  "en": "2027-01-01T06:30:00Z",
-  "ja": "2027-01-01T06:15:00Z"
+  "en": "2027-01-01T08:15:00Z",
+  "ja": "2027-01-01T08:00:00Z"
  },
  "items": [
-  {
-   "title": "「令和の千昌夫じゃん！」寿司職人になったはんにゃ．川島、不動産会社も始めていた 事務所は六本木ヒルズでスタジオ騒然/芸能/デイリースポーツ online",
-   "url": "https://www.daily.co.jp/gossip/2026/12/25/0021172212.shtml",
-   "source": "daily.co.jp",
-   "lang": "ja",
-   "topic": "製品・企業",
-   "companies": [],
-   "seen": "2026-12-25T07:45:00Z",
-   "others": []
-  },
   {
    "title": "鹿島が不動テトラにＴＯＢ、連結子会社化へ 買付価格は前日終値の2倍",
    "url": "https://www.newsweekjapan.jp/articles/-/344515",
@@ -342,7 +332,37 @@
    "companies": [],
    "seen": "2026-12-31T22:15:00Z",
    "others": []
+  },
+  {
+   "title": "Average US 30-year mortgage rate rises to 7.3%, the highest in six weeks",
+   "url": "https://www.businesstimes.com.sg/property/average-us-30-year-mortgage-rate-rises-7-3-highest-six-weeks",
+   "source": "The Business Times",
+   "lang": "en",
+   "topic": "金利・住宅ローン",
+   "companies": [],
+   "seen": "2027-01-01T08:00:00Z",
+   "others": []
+  },
+  {
+   "title": "China court declares Evergrande's main property unit bankrupt",
+   "url": "https://www.businesstimes.com.sg/property/china-court-declares-evergrandes-main-property-unit-bankrupt",
+   "source": "The Business Times",
+   "lang": "en",
+   "topic": "買収・再編",
+   "companies": [],
+   "seen": "2027-01-01T08:00:00Z",
+   "others": []
+  },
+  {
+   "title": "The Martin Lewis Podcast - Best of Question Time: £3,000 side hustle allowance? Pay off student loan or mortgage? Can AI improve my finances?",
+   "url": "https://www.bbc.co.uk/sounds/play/m00365xy",
+   "source": "BBC",
+   "lang": "en",
+   "topic": "金利・住宅ローン",
+   "companies": [],
+   "seen": "2027-01-01T08:15:00Z",
+   "others": []
   }
  ],
- "generated_at": "2027-01-01T06:21:59Z"
+ "generated_at": "2027-01-01T08:10:46Z"
 }

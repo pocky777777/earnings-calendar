@@ -1,22 +1,9 @@
 {
  "cursor": {
-  "en": "2027-01-01T06:30:00Z",
-  "ja": "2027-01-01T06:15:00Z"
+  "en": "2027-01-01T08:15:00Z",
+  "ja": "2027-01-01T08:00:00Z"
  },
  "items": [
-  {
-   "title": "アップル子会社とマイクロソフト、天気予報業務の許可を取得",
-   "url": "https://japan.cnet.com/article/35257004/",
-   "source": "CNET Japan",
-   "lang": "ja",
-   "topic": "買収・再編",
-   "companies": [
-    "AAPL",
-    "MSFT"
-   ],
-   "seen": "2026-12-25T07:15:00Z",
-   "others": []
-  },
   {
    "title": "Microsoft paywalls Notepad's seven AI tools and Paint's Image Creator — plans start at $9.99 per month while Generative Erase stays free",
    "url": "https://www.tomshardware.com/software/windows/microsoft-paywalls-notepads-seven-ai-tools-and-paints-image-creator-plans-start-at-usd9-99-per-month-while-generative-erase-stays-free",
@@ -1700,7 +1687,17 @@
    "companies": [],
    "seen": "2027-01-01T03:45:00Z",
    "others": []
+  },
+  {
+   "title": "patisserie AU POIVRE(北島町) 全国規模の洋菓子コンクールで銅賞を受賞 startt",
+   "url": "https://www.topics.or.jp/articles/-/1550903",
+   "source": "topics.or.jp",
+   "lang": "ja",
+   "topic": "製品・企業",
+   "companies": [],
+   "seen": "2027-01-01T07:30:00Z",
+   "others": []
   }
  ],
- "generated_at": "2027-01-01T06:22:08Z"
+ "generated_at": "2027-01-01T08:10:53Z"
 }

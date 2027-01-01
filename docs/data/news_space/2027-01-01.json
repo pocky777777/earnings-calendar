@@ -2,6 +2,16 @@
  "date": "2027-01-01",
  "items": [
   {
+   "title": "Presidential flag-raising ceremony showcases defense industry, young talent",
+   "url": "https://www.taipeitimes.com/News/taiwan/archives/2027/01/01/2003870459",
+   "source": "Taipei Times",
+   "lang": "en",
+   "topic": "製品・企業",
+   "companies": [],
+   "seen": "2027-01-01T06:45:00Z",
+   "others": []
+  },
+  {
    "title": "Trump signs NASA act into law; expands space cooperation with Taiwan",
    "url": "https://focustaiwan.tw/sci-tech/202701010009",
    "source": "Focus Taiwan",
@@ -9,7 +19,9 @@
    "topic": "衛星・月・宇宙開発",
    "companies": [],
    "seen": "2027-01-01T06:15:00Z",
-   "others": []
+   "others": [
+    "Taipei Times"
+   ]
   },
   {
    "title": "SpaceX launched Grok 5 in beta.",

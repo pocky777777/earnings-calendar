@@ -1,29 +1,9 @@
 {
  "cursor": {
-  "en": "2027-01-01T06:30:00Z",
-  "ja": "2027-01-01T06:15:00Z"
+  "en": "2027-01-01T08:15:00Z",
+  "ja": "2027-01-01T08:00:00Z"
  },
  "items": [
-  {
-   "title": "Why Korea is preparing to pull plug on leveraged chip ETFs",
-   "url": "https://www.koreaherald.com/article/10979832",
-   "source": "The Korea Herald",
-   "lang": "en",
-   "topic": "株価・決算",
-   "companies": [],
-   "seen": "2026-12-25T07:15:00Z",
-   "others": []
-  },
-  {
-   "title": "China stocks head for worst week in two months as tighter US chip curbs hit sentiment",
-   "url": "https://www.cnbc.com/2026/12/25/china-stocks-head-for-worst-week-in-two-months-as-tighter-us-chip-curbs-hit-sentiment-.html",
-   "source": "CNBC",
-   "lang": "en",
-   "topic": "規制・政策",
-   "companies": [],
-   "seen": "2026-12-25T07:30:00Z",
-   "others": []
-  },
   {
    "title": "Samsung aims to reclaim HBM crown, eyes foundry rebound in 2027",
    "url": "https://www.koreatimes.co.kr/business/companies/20261225/samsung-aims-to-reclaim-hbm-crown-eyes-foundry-rebound-in-2027",
@@ -2813,7 +2793,29 @@
    "companies": [],
    "seen": "2027-01-01T05:00:00Z",
    "others": []
+  },
+  {
+   "title": "TSMC's US investment proves Taiwan not part of China, Lai says",
+   "url": "https://www.taipeitimes.com/News/taiwan/archives/2027/01/01/2003870462",
+   "source": "Taipei Times",
+   "lang": "en",
+   "topic": "製造・装置",
+   "companies": [
+    "TSM"
+   ],
+   "seen": "2027-01-01T06:45:00Z",
+   "others": []
+  },
+  {
+   "title": "Carrington residents 'overwhelmed' by giant data centre plan",
+   "url": "https://www.bbc.co.uk/news/articles/cqevrknjen3no",
+   "source": "BBC",
+   "lang": "en",
+   "topic": "データセンター・電力",
+   "companies": [],
+   "seen": "2027-01-01T08:15:00Z",
+   "others": []
   }
  ],
- "generated_at": "2027-01-01T06:21:17Z"
+ "generated_at": "2027-01-01T08:10:12Z"
 }

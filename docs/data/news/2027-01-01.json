@@ -2,6 +2,28 @@
  "date": "2027-01-01",
  "items": [
   {
+   "title": "Carrington residents 'overwhelmed' by giant data centre plan",
+   "url": "https://www.bbc.co.uk/news/articles/cqevrknjen3no",
+   "source": "BBC",
+   "lang": "en",
+   "topic": "データセンター・電力",
+   "companies": [],
+   "seen": "2027-01-01T08:15:00Z",
+   "others": []
+  },
+  {
+   "title": "TSMC's US investment proves Taiwan not part of China, Lai says",
+   "url": "https://www.taipeitimes.com/News/taiwan/archives/2027/01/01/2003870462",
+   "source": "Taipei Times",
+   "lang": "en",
+   "topic": "製造・装置",
+   "companies": [
+    "TSM"
+   ],
+   "seen": "2027-01-01T06:45:00Z",
+   "others": []
+  },
+  {
    "title": "FCC Grants Second Approval For An Orbital AI Data Center",
    "url": "https://www.engadget.com/2361524/fcc-grants-second-approval-orbital-ai-data-center/",
    "source": "Engadget",
