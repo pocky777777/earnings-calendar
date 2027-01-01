@@ -33,7 +33,7 @@ YOUTUBE = "https://www.youtube.com/@hitokuchi_kessan"
 X_URL = "https://x.com/hitokuchikessan"
 ANALYSIS = DOCS / "data" / "analysis.json"   # 決算の解説（毎週月曜に更新。scraper/analysis.py が作る）
 MORE = DOCS / "data" / "analysis_more.json"   # 半導体以外の業種の決算の解説 {業種: {updated, items, sources}}。形は analysis.json と同じ
-ASSET_V = "20261230ask"   # style.css を変えたら上げる（ブラウザの古いキャッシュを使わせないため。docs/index.html も同じ値に）
+ASSET_V = "20270101learn"   # style.css を変えたら上げる（ブラウザの古いキャッシュを使わせないため。docs/index.html も同じ値に）
 # AdSense のコード。全ページの head に入れる（docs/index.html は手書きで同じもの、docs/ads.txt も同じIDに）。
 # my.html だけは入れない。共有リンク（my.html#c=7203,NVDA）に会社のコードが入り、外部に送らないと決めているため
 ADSENSE = '<script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-8999542425749563" crossorigin="anonymous"></script>'
@@ -337,7 +337,7 @@ INDUSTRY_NAV = {
 # メニュー。どのページ・どの業種でも同じ項目を同じ順に出す（docs/index.html も同じ並び。tests/test_industries.py が見る）。
 # 業種によってあったりなかったりするページ（決算以外の予定・薬の解説）と、カレンダーと重なる週のページは、ここに入れない
 MENU = [("kessan/today.html", "今日・明日の決算"), ("picks.html", "注目銘柄"), ("nedan.html", "株価の目安"), ("events.html", "注目の予定"), ("ipo.html", "上場予定"), ("my.html", "マイ銘柄"), ("news.html", "ニュース")]
-MENU_MORE = [("analysis.html", "決算の解説"), ("ranking.html", "株価の反応"), ("c/", "銘柄一覧"), ("#map", "業界マップ")]
+MENU_MORE = [("learn/", "決算の読み方"), ("analysis.html", "決算の解説"), ("ranking.html", "株価の反応"), ("c/", "銘柄一覧"), ("#map", "業界マップ")]
 SECTIONS = ("analysis.html", "news.html", "week.html", "ranking.html", "pipeline.html", "guide.html")
 
 
@@ -379,6 +379,8 @@ def menu_here(path: str, industry: str) -> str:
     here = section_of(path, industry) if industry else path
     if path.startswith("dividend/"):
         return "dividend.html"   # 会社ごとの配当・優待のページ
+    if path.startswith("learn/"):
+        return "learn/"   # 読み物
     if path in ("kessan/today.html", "kessan/tomorrow.html"):
         return "kessan/today.html"
     if here in ("week.html", "pipeline.html", "guide.html") or path.startswith("kessan/"):
@@ -416,7 +418,7 @@ def menu(path: str, industry: str, depth: str) -> str:
         if link.startswith("#"):
             url = INDUSTRY_NAV[ind]["home"] + link
         else:
-            url = link if link in ("kessan/today.html", "picks.html", "events.html", "ipo.html", "dividend.html", "my.html") else section_url(link, ind)
+            url = link if link in ("kessan/today.html", "picks.html", "events.html", "ipo.html", "dividend.html", "my.html", "learn/") else section_url(link, ind)
         cur = "" if here != link else ' aria-current="page"' if path == url else ' aria-current="true"'
         return f'<a href="{depth}{url}"{cur}>{name}</a>'
 
@@ -513,7 +515,7 @@ def page_shell(title: str, description: str, canonical: str, body: str, depth: s
     <div class="wrap">
       <p>日付は各社のIRページから毎日自動で取得しています。会社が日付を出しているか確かめられないときは、Yahoo Finance の決算予定日などをもとに「予想」として出します。<b>会社が発表日をホームページなどで公開していない場合や、公開を確かめられない場合、「予想」の日付は確実なものではなく、実際の発表日と違うことがあります。</b>報道の記事で確かめた日付は「報道」と表示します。正確な日付は、証券会社のアプリや、東京証券取引所の「決算発表予定日」の一覧でも確かめられます。確定した日付も会社の都合で変わることがあるので、最終確認は出典でお願いします。投資の助言ではありません。</p>
       <p><a href="{YOUTUBE}" target="_blank" rel="noopener">YouTube「ひとくち決算」</a>で、決算から見る値動きを短い動画で解説しています。<a href="{X_URL}" target="_blank" rel="noopener">X</a>でも発信しています。</p>
-      <p>決算の中身と日本株への影響は<a href="{depth}{section_url("analysis.html", industry)}">決算の解説ページ</a>にまとめています。</p>
+      <p>決算の中身と日本株への影響は<a href="{depth}{section_url("analysis.html", industry)}">決算の解説ページ</a>に、決算短信の読み方や言葉の意味は<a href="{depth}learn/">決算の読み方</a>にまとめています。</p>
 {f"      <p>{nav['name']}のページ：{own}</p>" + chr(10) if own else ""}      <p>全業種の決算予定：<a href="{depth}kessan/today.html">今日の決算</a> ・ <a href="{depth}kessan/tomorrow.html">明日の決算</a> ・ <a href="{depth}kessan/">今週の決算</a> ・ <a href="{depth}kessan/next-week.html">来週の決算</a> ・ <a href="{depth}kessan/{datetime.now(JST):%Y-%m}.html">今月の決算</a></p>
       <p class="footer-links"><a href="{depth}about.html">運営者情報・お問い合わせ</a> ・ <a href="{depth}privacy.html">プライバシーポリシー・免責事項</a></p>
     </div>
@@ -1817,8 +1819,18 @@ def about_page() -> str:
       </table>
       <h2>作った理由</h2>
       <p>証券会社などの決算カレンダーは、業種ごとに絞り込みにくく、海外の会社の発表が日本時間で何日の何時なのかも分かりにくいと感じていました。気になる分野の決算だけを、日本時間でまとめて見られるようにしたのがこのサイトです。</p>
-      <h2>データの出どころ</h2>
-      <p>決算発表日は各社のIR（投資家向け）ページを第一の出典にしています。「確定」は会社の発表で確かめた日付です。確かめられていないものは、Yahoo Finance の決算予定日や前年の同じ時期の発表日から出した「予想」で、何をもとにしたかを各ページに書いています。</p>
+      <h2>載せる前に確かめていること</h2>
+      <ul>
+        <li><b>決算発表日</b>：各社のIR（投資家向け）ページを第一の出典にしています。「確定」は会社の発表で確かめた日付です。確かめられていないものは、Yahoo Finance の決算予定日や前年の同じ時期の発表日から出した「予想」で、何をもとにしたかを各ページに書いています。</li>
+        <li><b>決算のまとめ・会社の解説</b>：会社の決算短信や説明資料の数字をもとに書き、読んだ資料へのリンクを付けています。株価が動いた理由は、会社の発表や報道にあるものと、当サイトの推測を分けて書いています。</li>
+        <li><b>配当と株主優待</b>：会社の発表で確かめたものは、確かめた日か出典をページに書いています。確かめられていない配当は、去年の実績などと分かるように書いています。</li>
+        <li><b>株価の反応</b>：Yahoo Finance の株価から計算しています。計算のしかたは各ページの「数字の見方」にあります。</li>
+        <li><b>株価の目安</b>：国に出された決算書類（EDINET）の数字から計算しています。過去のデータで試した結果、当たらなかった割合もそのまま載せています。</li>
+      </ul>
+      <h2>まちがいを直す決まり</h2>
+      <p>まちがいの知らせを受けたら、会社の発表などの出典で確かめてから直します。出典で確かめられないときは、日付を「確定」にはしません。</p>
+      <h2>載せないもの</h2>
+      <p>特定の株を買うこと・売ることのすすめは載せません。</p>
       <h2>お問い合わせ</h2>
       <p>決算日の誤りは、<a href="{REPORT_FORM.split("?")[0]}" target="_blank" rel="noopener">日付を知らせるフォーム</a>（お名前やメールアドレスは要りません）からお知らせください。会社の発表を確かめてから直します。載せてほしい会社、そのほかのご連絡は、メール（<a href="mailto:{CONTACT_MAIL}">{CONTACT_MAIL}</a>）でお願いします。<a href="{CONTACT_URL}" target="_blank" rel="noopener">GitHubのお問い合わせ欄（Issues）</a>や<a href="{YOUTUBE}" target="_blank" rel="noopener">YouTubeチャンネル</a>のコメントでも受け付けています。</p>
       <p class="small muted"><a href="privacy.html">プライバシーポリシー・免責事項</a></p>
@@ -2196,6 +2208,10 @@ def build(data: dict, today: date, out: Path = OUT, docs: Path = DOCS, results: 
     if nedan.build(data, vals, docs, nexts):   # 株価の目安で銘柄を探す
         pages.append(nedan.FILE)
         written.append(docs / nedan.FILE)
+    from scraper import learn   # 同じ理由で、ここで読む
+    made = learn.build(data, results or {}, today, docs)   # 決算と権利落ち日の読み物
+    pages += made
+    written += [docs / (x + "index.html" if x.endswith("/") else x) for x in made]
     from scraper import highlights, ipo   # 同じ理由で、ここで読む
     if data.get("industries"):
         pages.append(highlights.build(data, list(plans), today, docs))   # 注目の予定

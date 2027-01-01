@@ -1681,3 +1681,18 @@ h1, h2, h3 { text-wrap: balance; word-break: auto-phrase; }
   .dn-big h3 { font-size: 19px; }
   .news-page .dn-panel > * { margin-left: 16px; margin-right: 16px; }
 }
+
+/* 読み物（docs/learn/） */
+.learn { font-size: 16px; line-height: 1.9; }
+.learn ul, .learn ol { margin: 0 0 12px; padding-left: 1.4em; }
+.learn li { margin: 0 0 6px; }
+.learn .scroll-x { margin: 0 0 12px; }
+.learn .rank-table { width: auto; font-size: 15px; line-height: 1.5; }
+.learn .rank-table th, .learn .rank-table td { padding: 8px 14px 8px 0; border-bottom: 1px solid var(--line-2); text-align: left; white-space: nowrap; }
+.learn .rank-table.words td:last-child { white-space: normal; }
+.answer + .flat { margin-top: 24px; }
+.learn-list { list-style: none; margin: 0; padding: 0; }
+.learn-list li { padding: 14px 0; border-bottom: 1px solid var(--line-2); }
+.learn-list li:last-child { border-bottom: 0; }
+.learn-list a { font-size: 17px; font-weight: 700; }
+.learn-list p { margin: 4px 0 0; line-height: 1.7; }

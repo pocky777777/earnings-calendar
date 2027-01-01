@@ -23,12 +23,12 @@
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Zen+Kaku+Gothic+New:wght@400;700&amp;display=swap">
-  <link rel="stylesheet" href="./style.css?v=20261230ask">
+  <link rel="stylesheet" href="./style.css?v=20270101learn">
   <script src="./analytics.js" defer></script>
   <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-8999542425749563" crossorigin="anonymous"></script>
-  <script src="./fav.js?v=20261230ask" defer></script>
-  <script src="./site.js?v=20261230ask" defer></script>
-  <script src="./movers.js?v=20261230ask" defer></script>
+  <script src="./fav.js?v=20270101learn" defer></script>
+  <script src="./site.js?v=20270101learn" defer></script>
+  <script src="./movers.js?v=20270101learn" defer></script>
 </head>
 <body>
   <header class="site-header">
@@ -49,6 +49,7 @@
         <a href="./news.html">ニュース</a>
         <button type="button" class="more-btn" data-opens="more-list" aria-expanded="false" aria-controls="more-list">もっと見る</button>
         <div class="more-list" id="more-list">
+          <a href="./learn/">決算の読み方</a>
           <a href="./analysis.html">決算の解説</a>
           <a href="./ranking.html">株価の反応</a>
           <a href="./c/">銘柄一覧</a>
@@ -99,7 +100,7 @@
       </div>
       <div class="wrap" id="ind-panel" hidden></div>
     </nav>
-    <script src="./industries.js?v=20261230ask"></script>
+    <script src="./industries.js?v=20270101learn"></script>
   </header>
   <main class="wrap main company-page">
     <nav class="crumbs small" aria-label="現在地"><a href="./">トップ</a> › 運営者情報</nav>
@@ -116,8 +117,18 @@
       </table>
       <h2>作った理由</h2>
       <p>証券会社などの決算カレンダーは、業種ごとに絞り込みにくく、海外の会社の発表が日本時間で何日の何時なのかも分かりにくいと感じていました。気になる分野の決算だけを、日本時間でまとめて見られるようにしたのがこのサイトです。</p>
-      <h2>データの出どころ</h2>
-      <p>決算発表日は各社のIR（投資家向け）ページを第一の出典にしています。「確定」は会社の発表で確かめた日付です。確かめられていないものは、Yahoo Finance の決算予定日や前年の同じ時期の発表日から出した「予想」で、何をもとにしたかを各ページに書いています。</p>
+      <h2>載せる前に確かめていること</h2>
+      <ul>
+        <li><b>決算発表日</b>：各社のIR（投資家向け）ページを第一の出典にしています。「確定」は会社の発表で確かめた日付です。確かめられていないものは、Yahoo Finance の決算予定日や前年の同じ時期の発表日から出した「予想」で、何をもとにしたかを各ページに書いています。</li>
+        <li><b>決算のまとめ・会社の解説</b>：会社の決算短信や説明資料の数字をもとに書き、読んだ資料へのリンクを付けています。株価が動いた理由は、会社の発表や報道にあるものと、当サイトの推測を分けて書いています。</li>
+        <li><b>配当と株主優待</b>：会社の発表で確かめたものは、確かめた日か出典をページに書いています。確かめられていない配当は、去年の実績などと分かるように書いています。</li>
+        <li><b>株価の反応</b>：Yahoo Finance の株価から計算しています。計算のしかたは各ページの「数字の見方」にあります。</li>
+        <li><b>株価の目安</b>：国に出された決算書類（EDINET）の数字から計算しています。過去のデータで試した結果、当たらなかった割合もそのまま載せています。</li>
+      </ul>
+      <h2>まちがいを直す決まり</h2>
+      <p>まちがいの知らせを受けたら、会社の発表などの出典で確かめてから直します。出典で確かめられないときは、日付を「確定」にはしません。</p>
+      <h2>載せないもの</h2>
+      <p>特定の株を買うこと・売ることのすすめは載せません。</p>
       <h2>お問い合わせ</h2>
       <p>決算日の誤りは、<a href="https://docs.google.com/forms/d/e/1FAIpQLSee21_ZZMJakWIecpdhFNKC6D8EWU0NJPmXXCcba2Y6vFDRrw/viewform" target="_blank" rel="noopener">日付を知らせるフォーム</a>（お名前やメールアドレスは要りません）からお知らせください。会社の発表を確かめてから直します。載せてほしい会社、そのほかのご連絡は、メール（<a href="mailto:hitokuchi.kessan@gmail.com">hitokuchi.kessan@gmail.com</a>）でお願いします。<a href="https://github.com/pocky777777/earnings-calendar/issues" target="_blank" rel="noopener">GitHubのお問い合わせ欄（Issues）</a>や<a href="https://www.youtube.com/@hitokuchi_kessan" target="_blank" rel="noopener">YouTubeチャンネル</a>のコメントでも受け付けています。</p>
       <p class="small muted"><a href="privacy.html">プライバシーポリシー・免責事項</a></p>
@@ -127,7 +138,7 @@
     <div class="wrap">
       <p>日付は各社のIRページから毎日自動で取得しています。会社が日付を出しているか確かめられないときは、Yahoo Finance の決算予定日などをもとに「予想」として出します。<b>会社が発表日をホームページなどで公開していない場合や、公開を確かめられない場合、「予想」の日付は確実なものではなく、実際の発表日と違うことがあります。</b>報道の記事で確かめた日付は「報道」と表示します。正確な日付は、証券会社のアプリや、東京証券取引所の「決算発表予定日」の一覧でも確かめられます。確定した日付も会社の都合で変わることがあるので、最終確認は出典でお願いします。投資の助言ではありません。</p>
       <p><a href="https://www.youtube.com/@hitokuchi_kessan" target="_blank" rel="noopener">YouTube「ひとくち決算」</a>で、決算から見る値動きを短い動画で解説しています。<a href="https://x.com/hitokuchikessan" target="_blank" rel="noopener">X</a>でも発信しています。</p>
-      <p>決算の中身と日本株への影響は<a href="./analysis.html">決算の解説ページ</a>にまとめています。</p>
+      <p>決算の中身と日本株への影響は<a href="./analysis.html">決算の解説ページ</a>に、決算短信の読み方や言葉の意味は<a href="./learn/">決算の読み方</a>にまとめています。</p>
       <p>半導体・AIのページ：<a href="./week.html">今週の決算</a></p>
       <p>全業種の決算予定：<a href="./kessan/today.html">今日の決算</a> ・ <a href="./kessan/tomorrow.html">明日の決算</a> ・ <a href="./kessan/">今週の決算</a> ・ <a href="./kessan/next-week.html">来週の決算</a> ・ <a href="./kessan/2027-01.html">今月の決算</a></p>
       <p class="footer-links"><a href="./about.html">運営者情報・お問い合わせ</a> ・ <a href="./privacy.html">プライバシーポリシー・免責事項</a></p>

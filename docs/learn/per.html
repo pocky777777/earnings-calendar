@@ -1,0 +1,131 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>PERとは？株価の目安の計算のしかたと、どのくらい当たらないか｜ひとくち決算カレンダー</title>
+  <meta name="description" content="PERは、株価が1株利益の何年分にあたるかを表す数字です。過去や同じ業種の会社と比べるのに使えますが、これだけで1年後の株価を当てる力はほとんどありません。">
+  <link rel="canonical" href="https://hitokuchi-kessan.com/learn/per.html">
+  <link rel="icon" href="../favicon.png" type="image/png">
+  <link rel="apple-touch-icon" href="../img/icon-180.png">
+  <link rel="manifest" href="../manifest.webmanifest">
+  <meta name="theme-color" content="#12306e">
+  <meta property="og:type" content="article">
+  <meta property="og:site_name" content="ひとくち決算カレンダー">
+  <meta property="og:title" content="PERとは？株価の目安の計算のしかたと、どのくらい当たらないか｜ひとくち決算カレンダー">
+  <meta property="og:description" content="PERは、株価が1株利益の何年分にあたるかを表す数字です。過去や同じ業種の会社と比べるのに使えますが、これだけで1年後の株価を当てる力はほとんどありません。">
+  <meta property="og:url" content="https://hitokuchi-kessan.com/learn/per.html">
+  <meta property="og:image" content="https://hitokuchi-kessan.com/og.png?v=3">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:locale" content="ja_JP">
+  <meta name="twitter:card" content="summary_large_image">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Zen+Kaku+Gothic+New:wght@400;700&amp;display=swap">
+  <link rel="stylesheet" href="../style.css?v=20270101learn">
+  <script src="../analytics.js" defer></script>
+  <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-8999542425749563" crossorigin="anonymous"></script>
+  <script src="../fav.js?v=20270101learn" defer></script>
+  <script src="../site.js?v=20270101learn" defer></script>
+  <script src="../movers.js?v=20270101learn" defer></script>
+  <script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "トップ", "item": "https://hitokuchi-kessan.com/"}, {"@type": "ListItem", "position": 2, "name": "決算の読み方", "item": "https://hitokuchi-kessan.com/learn/"}, {"@type": "ListItem", "position": 3, "name": "PERと株価の目安", "item": "https://hitokuchi-kessan.com/learn/per.html"}]}</script>
+  <script type="application/ld+json">{"@context": "https://schema.org", "@type": "Article", "headline": "PERとは？株価の目安の計算のしかたと、どのくらい当たらないか", "description": "PERは、株価が1株利益の何年分にあたるかを表す数字です。過去や同じ業種の会社と比べるのに使えますが、これだけで1年後の株価を当てる力はほとんどありません。", "mainEntityOfPage": "https://hitokuchi-kessan.com/learn/per.html", "datePublished": "2027-01-01", "dateModified": "2027-01-01", "author": {"@type": "Organization", "name": "ひとくち決算", "url": "https://hitokuchi-kessan.com/about.html"}}</script>
+</head>
+<body>
+  <header class="site-header">
+    <div class="wrap header-row">
+      <a class="brand" href="../"><span class="brand-name">ひとくち決算</span></a>
+      <div class="head-btns">
+        <button type="button" data-opens="search" aria-expanded="false" aria-controls="search" class="find-btn">探す</button>
+        <a class="my-link" href="../my.html">マイ銘柄<span class="my-n" hidden></span></a>
+        <button type="button" data-opens="site-menu" aria-expanded="false" aria-controls="site-menu">メニュー</button>
+      </div>
+      <nav class="tabs" id="site-menu" aria-label="メニュー">
+        <a href="../kessan/today.html">今日・明日の決算</a>
+        <a href="../picks.html">注目銘柄</a>
+        <a href="../nedan.html">株価の目安</a>
+        <a href="../events.html">注目の予定</a>
+        <a href="../ipo.html">上場予定</a>
+        <a href="../my.html">マイ銘柄</a>
+        <a href="../news.html">ニュース</a>
+        <button type="button" class="more-btn" data-opens="more-list" aria-expanded="false" aria-controls="more-list">もっと見る</button>
+        <div class="more-list" id="more-list">
+          <a href="../learn/" aria-current="true">決算の読み方</a>
+          <a href="../analysis.html">決算の解説</a>
+          <a href="../ranking.html">株価の反応</a>
+          <a href="../c/">銘柄一覧</a>
+          <a href="../#map">業界マップ</a>
+          <a href="../my.html#home" class="home-link">ホーム画面に追加</a>
+          <a href="https://www.youtube.com/@hitokuchi_kessan" class="yt-link" target="_blank" rel="noopener">YouTube</a>
+          <a href="https://x.com/hitokuchikessan" target="_blank" rel="noopener">X（旧Twitter）</a>
+        </div>
+      </nav>
+      <form class="search" id="search" role="search">
+        <input type="search" id="search-input" placeholder="会社名・コードで探す…" aria-label="会社を探す" autocomplete="off">
+        <div class="search-panel" id="search-panel" hidden></div>
+      </form>
+    </div>
+    <nav class="wrap pillars" aria-label="カレンダーの切り替え">
+      <a href="../#month"><img src="../img/3d/tab-earnings.webp" alt="" width="84" height="56"><b>決算<i>カレンダー</i></b><small data-next="earnings">発表日がわかる</small></a>
+      <a href="../dividend.html"><img src="../img/3d/tab-rights.webp" alt="" width="84" height="56"><b>権利落ち日<i>カレンダー</i></b><small data-next="rights">権利の日がわかる</small></a>
+    </nav>
+    <nav class="industries" aria-label="業種の切り替え">
+      <div class="wrap ind-row">
+        <div class="ind-strip">
+          <a href="../" data-industry-link="chip"><img src="../img/icon/chip.webp" alt="" width="20" height="20">半導体・AI</a>
+          <a href="../car.html" data-industry-link="car"><img src="../img/icon/car.webp" alt="" width="20" height="20">自動運転</a>
+          <a href="../robot.html" data-industry-link="robot"><img src="../img/icon/robot.webp" alt="" width="20" height="20">フィジカルAI</a>
+          <a href="../bio.html" data-industry-link="bio"><img src="../img/icon/bio.webp" alt="" width="20" height="20">創薬</a>
+          <a href="../ent.html" data-industry-link="ent"><img src="../img/icon/ent.webp" alt="" width="20" height="20">エンタメ</a>
+          <a href="../space.html" data-industry-link="space"><img src="../img/icon/space.webp" alt="" width="20" height="20">宇宙・防衛</a>
+          <a href="../energy.html" data-industry-link="energy"><img src="../img/icon/energy.webp" alt="" width="20" height="20">電力・エネルギー</a>
+          <a href="../cyber.html" data-industry-link="cyber"><img src="../img/icon/cyber.webp" alt="" width="20" height="20">サイバーセキュリティ</a>
+          <a href="../bank.html" data-industry-link="bank"><img src="../img/icon/bank.webp" alt="" width="20" height="20">銀行・保険</a>
+          <a href="../quantum.html" data-industry-link="quantum"><img src="../img/icon/quantum.webp" alt="" width="20" height="20">量子・レアアース</a>
+          <a href="../retail.html" data-industry-link="retail"><img src="../img/icon/retail.webp" alt="" width="20" height="20">小売・外食</a>
+          <a href="../trade.html" data-industry-link="trade"><img src="../img/icon/trade.webp" alt="" width="20" height="20">商社・海運</a>
+          <a href="../food.html" data-industry-link="food"><img src="../img/icon/food.webp" alt="" width="20" height="20">食品・日用品</a>
+          <a href="../realestate.html" data-industry-link="realestate"><img src="../img/icon/realestate.webp" alt="" width="20" height="20">不動産・建設</a>
+          <a href="../rail.html" data-industry-link="rail"><img src="../img/icon/rail.webp" alt="" width="20" height="20">鉄道・航空</a>
+          <a href="../software.html" data-industry-link="software"><img src="../img/icon/software.webp" alt="" width="20" height="20">IT・ソフトウェア</a>
+          <a href="../chem.html" data-industry-link="chem"><img src="../img/icon/chem.webp" alt="" width="20" height="20">素材・化学</a>
+          <a href="../steel.html" data-industry-link="steel"><img src="../img/icon/steel.webp" alt="" width="20" height="20">鉄鋼・金属</a>
+          <a href="../medical.html" data-industry-link="medical"><img src="../img/icon/medical.webp" alt="" width="20" height="20">医療機器・医療サービス</a>
+          <a href="../water.html" data-industry-link="water"><img src="../img/icon/water.webp" alt="" width="20" height="20">水インフラ</a>
+          <a href="../machine.html" data-industry-link="machine"><img src="../img/icon/machine.webp" alt="" width="20" height="20">機械・ものづくり</a>
+          <a href="../service.html" data-industry-link="service"><img src="../img/icon/service.webp" alt="" width="20" height="20">サービス・教育</a>
+          <a href="../telecom.html" data-industry-link="telecom"><img src="../img/icon/telecom.webp" alt="" width="20" height="20">通信・放送</a>
+          <a href="../auto.html" data-industry-link="auto"><img src="../img/icon/auto.webp" alt="" width="20" height="20">自動車・バイク</a>
+        </div>
+        <button type="button" class="ind-all" aria-expanded="false" aria-controls="ind-panel">全業種</button>
+      </div>
+      <div class="wrap" id="ind-panel" hidden></div>
+    </nav>
+    <script src="../industries.js?v=20270101learn"></script>
+  </header>
+  <main class="wrap main company-page">
+    <nav class="crumbs small" aria-label="現在地"><a href="../">トップ</a> › <a href="./">決算の読み方</a> › PERと株価の目安</nav>
+    <h1>PERとは？株価の目安の計算のしかたと、どのくらい当たらないか</h1>
+    <p class="answer">PERは、株価が1株利益の何年分にあたるかを表す数字です。過去や同じ業種の会社と比べるのに使えますが、これだけで1年後の株価を当てる力はほとんどありません。</p>
+    <div class="company-grid flat">
+      <div class="company-main"><section class="panel" aria-labelledby="s1"><div class="panel-head"><h2 id="s1">計算のしかた</h2></div><div class="next-body learn"><p>PER ＝ 株価 ÷ 1株利益 です。株価が3,000円で、1年の1株利益が200円なら、PERは15倍です。いまの利益が続くとしたら、15年分の利益で株価と同じになるという意味です。</p><p>1株利益には、終わった1年の実績を使う方法と、今期の予想を使う方法があります。サイトによって違うので、数字を比べるときは同じ方法かどうかを確かめます。</p></div></section><section class="panel" aria-labelledby="s2"><div class="panel-head"><h2 id="s2">高い・低いは何と比べるか</h2></div><div class="next-body learn"><ul><li>その会社の過去のPER：ふだんより高く買われているかが分かります</li><li>同じ業種の会社のPER：成長が早い業種は高く、成熟した業種は低くなりやすいので、違う業種とは比べません</li><li>利益の伸び：これから利益が大きく増えると思われている会社は、PERが高くなります</li></ul></div></section><section class="panel" aria-labelledby="s3"><div class="panel-head"><h2 id="s3">PERが使えないとき</h2></div><div class="next-body learn"><ul><li>赤字の会社：1株利益がマイナスなので計算できません</li><li>資産を売るなど、一時的な利益があった年：PERが実際より低く見えます</li><li>景気で利益が大きく変わる会社：利益がいちばん多い年にPERが低く見え、そこから利益が減ることがあります</li></ul></div></section><section class="panel" aria-labelledby="s4"><div class="panel-head"><h2 id="s4">当サイトの「株価の目安」を試した結果</h2></div><div class="next-body learn"><p>当サイトでは、過去5年度のPERを今の1株利益に当てはめて、弱気・普通・強気の3つの株価を出しています。この方法がどれくらい当たるかを、過去のデータで確かめました。</p><p>2025年12月末の時点で日本株 約2,440社を同じ考え方で計算し、1年後の株価と比べました。弱気から強気の間に入ったのは36%です。「普通」と1年後の株価の差は、真ん中の会社で29%でした。「株価は変わらない」と考えた場合の14%より大きく、1年後の株価を当てる力はほとんどありません。この確認では、直近1年ではなく、その時点で発表されていた前の年度の1株利益と、それまでの4年度分のPERを使いました。</p><p>つまり、目安は「いまの株価が過去と比べて高いか低いか」を見る数字で、これからの株価の予想には使えません。当たらなかった結果も載せているのは、数字だけを見て判断してほしくないからです。</p></div></section><section class="panel" aria-labelledby="s5"><div class="panel-head"><h2 id="s5">次に見るもの</h2></div><div class="next-body learn"><p>会社ごとの目安は<a href="../nedan.html">株価の目安のページ</a>で探せます。PERが低い会社を見つけたら、利益が減る見込みではないかを、決算短信の会社の予想で確かめます。</p></div></section><section class="panel"><div class="panel-head"><h2>参考にした資料</h2></div><div class="next-body learn"><ul><li><a href="https://disclosure2.edinet-fsa.go.jp/" target="_blank" rel="noopener">金融庁「EDINET」（1株利益とPERのもとの書類）</a></li></ul><p class="small muted">制度の内容は2027年1月1日に確かめました。</p></div></section>
+        <p class="small muted">このページは情報をまとめたもので、売り買いをすすめるものではありません。投資の判断はご自身でお願いします。</p>
+      </div>
+      <aside class="company-side">
+        <section class="panel"><div class="panel-head"><h2>目次</h2></div><ul class="peer-list"><li><a href="#s1">計算のしかた</a></li><li><a href="#s2">高い・低いは何と比べるか</a></li><li><a href="#s3">PERが使えないとき</a></li><li><a href="#s4">当サイトの「株価の目安」を試した結果</a></li><li><a href="#s5">次に見るもの</a></li></ul></section>
+        <section class="panel"><div class="panel-head"><h2>あわせて読む</h2></div><ul class="peer-list"><li><a href="tanshin.html">決算短信の読み方</a></li><li><a href="forecast.html">上方修正・下方修正</a></li><li><a href="good-but-down.html">好決算でも株価が下がる理由</a></li><li><a href="./">読み物の一覧</a></li></ul></section>
+      </aside>
+    </div>
+  </main>
+  <footer class="site-footer">
+    <div class="wrap">
+      <p>日付は各社のIRページから毎日自動で取得しています。会社が日付を出しているか確かめられないときは、Yahoo Finance の決算予定日などをもとに「予想」として出します。<b>会社が発表日をホームページなどで公開していない場合や、公開を確かめられない場合、「予想」の日付は確実なものではなく、実際の発表日と違うことがあります。</b>報道の記事で確かめた日付は「報道」と表示します。正確な日付は、証券会社のアプリや、東京証券取引所の「決算発表予定日」の一覧でも確かめられます。確定した日付も会社の都合で変わることがあるので、最終確認は出典でお願いします。投資の助言ではありません。</p>
+      <p><a href="https://www.youtube.com/@hitokuchi_kessan" target="_blank" rel="noopener">YouTube「ひとくち決算」</a>で、決算から見る値動きを短い動画で解説しています。<a href="https://x.com/hitokuchikessan" target="_blank" rel="noopener">X</a>でも発信しています。</p>
+      <p>決算の中身と日本株への影響は<a href="../analysis.html">決算の解説ページ</a>に、決算短信の読み方や言葉の意味は<a href="../learn/">決算の読み方</a>にまとめています。</p>
+      <p>全業種の決算予定：<a href="../kessan/today.html">今日の決算</a> ・ <a href="../kessan/tomorrow.html">明日の決算</a> ・ <a href="../kessan/">今週の決算</a> ・ <a href="../kessan/next-week.html">来週の決算</a> ・ <a href="../kessan/2027-01.html">今月の決算</a></p>
+      <p class="footer-links"><a href="../about.html">運営者情報・お問い合わせ</a> ・ <a href="../privacy.html">プライバシーポリシー・免責事項</a></p>
+    </div>
+  </footer>
+</body>
+</html>
