@@ -14,7 +14,7 @@ from pathlib import Path
 
 from scraper import news_images
 from scraper.news import (INDUSTRY_NEWS, _t, digest_panel, filters_html, load_json, news_li, notes_html, on_page, topic_order)
-from scraper.pages import BRAND, DOCS, DOW, INDUSTRY_NAV, JST, SITE, esc, jp_date, news_urls, page_shell
+from scraper.pages import BRAND, DOCS, DOW, INDUSTRY_NAV, JST, SITE, esc, jp_date, news_urls, page_shell, quiet
 
 
 def _day(seen: str) -> date:
@@ -114,7 +114,7 @@ def day_page(day: dict, comp: dict[str, str], older: date | None, newer: date | 
       </div>
     </div>
     <script src="../news.js?v=5" defer></script>"""
-    return page_shell(title, desc, f"{SITE}{pre}news/{d}.html", body, industry=industry)
+    return quiet(page_shell(title, desc, f"{SITE}{pre}news/{d}.html", body, industry=industry))   # ほとんどが他の媒体の見出しなので、検索に出さない
 
 
 def index_page(days: list[dict], industry: str = "chip") -> str:
@@ -170,7 +170,7 @@ def update(store: dict, companies: list[dict], digest: dict, trans: dict, import
         (out / f"{x['date']}.html").write_text(html, encoding="utf-8")
     (out / "index.html").write_text(index_page(days, industry), encoding="utf-8")
     sm = docs / "sitemap.xml"
-    if sm.exists():   # 決算の更新を待たずに、新しい日のページを載せる
+    if sm.exists():   # 決算の更新を待たずに、一覧の更新日を直す
         s = re.sub(rf"  <url>\s*<loc>{re.escape(SITE)}(?:[a-z]+-)?news/.*?</url>\n", "", sm.read_text(encoding="utf-8"), flags=re.S)
         sm.write_text(s.replace("</urlset>", f"{news_urls(docs)}\n</urlset>"), encoding="utf-8")
     return dates

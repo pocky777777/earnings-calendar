@@ -39,10 +39,11 @@ def test_day_is_japan_time_and_today_has_no_page(tmp_path):
     assert "新しいAI半導体を発表" in h and "21日のポイント" in h and "重要なニュース" in h
     assert 'src="../img/news/' in h and 'href="../c/NVDA.html"' in h and 'src="../news.js' in h
     assert 'href="../news.html" aria-current="true"' in h
+    assert 'content="noindex"' in h and "adsbygoogle" not in h   # 日ごとのページは検索と広告の対象にしない
     for _ in range(2):   # 何度動かしても、サイトマップに重ねて載せない
         go(tmp_path, "2026-12-22T03:00:00Z", [a, b])
     sm = (tmp_path / "sitemap.xml").read_text(encoding="utf-8")
-    assert sm.count(f"{SITE}news/2026-12-21.html") == 1 and sm.count(f"<loc>{SITE}news/</loc>") == 1
+    assert f"{SITE}news/2026-12-21.html" not in sm and sm.count(f"<loc>{SITE}news/</loc>") == 1
 
 
 def test_old_days_survive_after_news_json_drops_them(tmp_path):

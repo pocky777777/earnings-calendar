@@ -1769,14 +1769,22 @@ def share_image(out: Path, name: str, spec: dict) -> str | None:
         return None
 
 
+# 中身が少なくても検索に出しておく会社（2026年12月に検索から開かれた・よく表示された会社）
+KEEP_SEARCH = {"676A", "5574", "CRML", "ANT", "1934", "2730"}
+
+
+def quiet(page: str) -> str:
+    """検索結果に出さず、広告のコードも入れないページにする（中身の少ないページ。サイトの中からは見られる）。"""
+    return page.replace("\n  " + ADSENSE, "", 1).replace("</title>", '</title>\n  <meta name="robots" content="noindex">', 1)
+
+
 def news_urls(docs: Path = DOCS) -> str:
-    """サイトマップに載せる、日ごとのニュースのページ（scraper/news_archive.py が作る）。"""
+    """サイトマップに載せる、日ごとのニュースの一覧（scraper/news_archive.py が作る）。日ごとのページは quiet なので載せない。"""
     out = []
     for nav in INDUSTRY_NAV.values():
         folder = f"{nav['pre']}news"
         if days := sorted(p.stem for p in (docs / folder).glob("????-??-??.html")):
-            out += [f"  <url>\n    <loc>{SITE}{folder}/{x}</loc>\n    <lastmod>{d}</lastmod>\n  </url>"
-                    for x, d in [("", days[-1])] + [(f"{d}.html", d) for d in days]]
+            out.append(f"  <url>\n    <loc>{SITE}{folder}/</loc>\n    <lastmod>{days[-1]}</lastmod>\n  </url>")
     return "\n".join(out)
 
 
@@ -2091,7 +2099,7 @@ def build(data: dict, today: date, out: Path = OUT, docs: Path = DOCS, results: 
     own_right = [r for r in rights if dividend_company.wanted(r, docs)]   # 配当・優待のページを作る会社
     right_ids = {r.c["id"] for r in own_right}
     right_of = {r.c["id"]: dividend_page.panel(r, r.c["id"] in right_ids) for r in rights}
-    ids = []
+    ids, hidden = [], []   # hidden は検索に出さない会社
     members = {i: only(data, i) for i in INDUSTRY_NAV}   # 業種ごとの会社（両方に載る会社は両方に入る）
     everything = all_analysis(analysis, more)
     guide_of = {g["id"]: g for g in guides}
@@ -2101,9 +2109,15 @@ def build(data: dict, today: date, out: Path = OUT, docs: Path = DOCS, results: 
         peers = [(p, nexts[p["id"]]) for p in members[c.get("industry", "chip")]["companies"] if p["category"] == c["category"] and p["id"] != c["id"]]
         peers.sort(key=lambda pe: place(pe[1]) if pe[1] else date.max)
         path = out / f"{c['id']}.html"
-        path.write_text(company_page(c, by_company.get(c["id"], []), peers, today, generated, results, everything,
-                                     share_image(out, c["id"], company_card(c, nexts[c["id"]])), latest_flash.get(c["id"]), plans, guide_of.get(c["id"]), (stages or {}).get(c["id"]), matome.section(c, summaries),
-                                     [recents[p["id"]] for p, _ in peers], right_of.get(c["id"], ""), note_of.get(c["id"]), nedan.section(c, vals.get(c["id"])), drug_news.company_panel(announced, c["id"], today)), encoding="utf-8")
+        # 次の決算日も過去の決算もなく、書いた解説もない会社は、検索と広告の対象から外す。日付か記録が入れば自動で戻る
+        summary, news = matome.section(c, summaries), drug_news.company_panel(announced, c["id"], today)
+        thin = not (nexts[c["id"]] or past_events(by_company.get(c["id"], []), today) or note_of.get(c["id"]) or guide_of.get(c["id"])
+                    or latest_flash.get(c["id"]) or summary or news or c["id"] in KEEP_SEARCH)
+        page = company_page(c, by_company.get(c["id"], []), peers, today, generated, results, everything,
+                                     share_image(out, c["id"], company_card(c, nexts[c["id"]])), latest_flash.get(c["id"]), plans, guide_of.get(c["id"]), (stages or {}).get(c["id"]), summary,
+                                     [recents[p["id"]] for p, _ in peers], right_of.get(c["id"], ""), note_of.get(c["id"]), nedan.section(c, vals.get(c["id"])), news)
+        path.write_text(quiet(page) if thin else page, encoding="utf-8")
+        hidden += [c["id"]] if thin else []
         written.append(path)
         ids.append(c["id"])
     (out / "index.html").write_text(index_page(members["chip"], nexts, generated), encoding="utf-8")
@@ -2202,7 +2216,7 @@ def build(data: dict, today: date, out: Path = OUT, docs: Path = DOCS, results: 
         made = gd.build(guides, {c["id"]: c["name"] for c in data["companies"]}, nexts, docs)
         pages += made
         written += [docs / p for p in made]
-    (docs / "sitemap.xml").write_text(sitemap(ids, today.isoformat(), tuple(pages) + (("analysis.html",) if analysis else ()) + tuple(f"flash/{f['company']}-{f['date']}.html" for f in flashes), news_urls(docs)), encoding="utf-8")
+    (docs / "sitemap.xml").write_text(sitemap([i for i in ids if i not in hidden], today.isoformat(), tuple(pages) + (("analysis.html",) if analysis else ()) + tuple(f"flash/{f['company']}-{f['date']}.html" for f in flashes), news_urls(docs)), encoding="utf-8")
     return written
 
 

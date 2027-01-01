@@ -49,6 +49,21 @@ def test_build_writes_company_pages_index_and_sitemap(tmp_path):
     assert "c/NVDA.html" in sm and "<lastmod>2026-11-24</lastmod>" in sm
 
 
+def test_company_without_dates_is_kept_out_of_search(tmp_path):
+    """次の決算日も過去の決算もない会社は、検索と広告の対象から外す。日付が入れば戻る。"""
+    new = {**DATA["companies"][0], "id": "9999", "name": "日付なし"}
+    keep = {**new, "id": "676A"}
+    build({**DATA, "companies": DATA["companies"] + [new, keep]}, TODAY, out=tmp_path / "c", docs=tmp_path)
+    page = lambda i: (tmp_path / "c" / f"{i}.html").read_text(encoding="utf-8")
+    sm = (tmp_path / "sitemap.xml").read_text(encoding="utf-8")
+    assert 'content="noindex"' in page("9999") and "adsbygoogle" not in page("9999") and "c/9999.html" not in sm
+    for i in ("6857", "676A"):
+        assert "noindex" not in page(i) and "adsbygoogle" in page(i) and f"c/{i}.html" in sm
+    dated = {**DATA["events"][1], "company": "9999"}
+    build({**DATA, "companies": DATA["companies"] + [new], "events": DATA["events"] + [dated]}, TODAY, out=tmp_path / "c", docs=tmp_path)
+    assert "noindex" not in page("9999") and "c/9999.html" in (tmp_path / "sitemap.xml").read_text(encoding="utf-8")
+
+
 def test_removed_company_page_is_deleted(tmp_path):
     out = tmp_path / "c"
     out.mkdir()
