@@ -1,7 +1,7 @@
 {
  "cursor": {
-  "en": "2027-01-01T18:30:00Z",
-  "ja": "2027-01-01T18:15:00Z"
+  "en": "2027-01-01T20:30:00Z",
+  "ja": "2027-01-01T20:15:00Z"
  },
  "items": [
   {
@@ -765,7 +765,17 @@
    "companies": [],
    "seen": "2027-01-01T15:30:00Z",
    "others": []
+  },
+  {
+   "title": "Inflation fears push up Treasury yields",
+   "url": "https://www.taipeitimes.com/News/biz/archives/2027/01/02/2003870473",
+   "source": "Taipei Times",
+   "lang": "en",
+   "topic": "金利・中央銀行",
+   "companies": [],
+   "seen": "2027-01-01T19:30:00Z",
+   "others": []
   }
  ],
- "generated_at": "2027-01-01T18:26:24Z"
+ "generated_at": "2027-01-01T20:26:58Z"
 }

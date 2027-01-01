@@ -1,7 +1,7 @@
 {
  "cursor": {
-  "en": "2027-01-01T18:30:00Z",
-  "ja": "2027-01-01T18:15:00Z"
+  "en": "2027-01-01T20:30:00Z",
+  "ja": "2027-01-01T20:15:00Z"
  },
  "items": [
   {
@@ -826,7 +826,20 @@
    "companies": [],
    "seen": "2027-01-01T08:45:00Z",
    "others": []
+  },
+  {
+   "title": "SpaceX Says Grok 5.0 Saturated Its Rocket Guidance Test Suite After Training On 220,000 NVIDIA GPUs In Just 11 Days",
+   "url": "https://wccftech.com/spacex-says-grok-5-0-saturated-its-rocket-guidance-test-suite-after-training-on-220000-nvidia-gpus-in-just-11-days/",
+   "source": "Wccftech",
+   "lang": "en",
+   "topic": "ロケット・打ち上げ",
+   "companies": [
+    "NVDA",
+    "SPCX"
+   ],
+   "seen": "2027-01-01T19:30:00Z",
+   "others": []
   }
  ],
- "generated_at": "2027-01-01T18:26:17Z"
+ "generated_at": "2027-01-01T20:26:47Z"
 }

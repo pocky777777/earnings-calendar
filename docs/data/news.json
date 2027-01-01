@@ -1,7 +1,7 @@
 {
  "cursor": {
-  "en": "2027-01-01T18:30:00Z",
-  "ja": "2027-01-01T18:15:00Z"
+  "en": "2027-01-01T20:30:00Z",
+  "ja": "2027-01-01T20:15:00Z"
  },
  "items": [
   {
@@ -2860,7 +2860,54 @@
    "companies": [],
    "seen": "2027-01-01T16:30:00Z",
    "others": []
+  },
+  {
+   "title": "Four NVIDIA GPUs From 2017 Run DeepSeek V4.1 Flash At Up To 284 Tokens Per Second Without CUDA, Support 10.5 Million-Token Context",
+   "url": "https://wccftech.com/four-nvidia-gpus-from-2017-run-deepseek-v4-1-flash-at-up-to-284-tokens-per-second-without-cuda-support-10-5-million-token-context/",
+   "source": "Wccftech",
+   "lang": "en",
+   "topic": "製品・企業",
+   "companies": [
+    "NVDA"
+   ],
+   "seen": "2027-01-01T19:30:00Z",
+   "others": []
+  },
+  {
+   "title": "Huawei's Ascend 960 AI Accelerator Progress Exceeds Expectations, With Multiple Versions Ready Three Quarters Ahead Of Schedule, With 2x The AI Performance",
+   "url": "https://wccftech.com/huawei-ascend-960-chip-three-quarters-ahead-of-schedule/",
+   "source": "Wccftech",
+   "lang": "en",
+   "topic": "製品・企業",
+   "companies": [],
+   "seen": "2027-01-01T19:30:00Z",
+   "others": []
+  },
+  {
+   "title": "SpaceX Says Grok 5.0 Saturated Its Rocket Guidance Test Suite After Training On 220,000 NVIDIA GPUs In Just 11 Days",
+   "url": "https://wccftech.com/spacex-says-grok-5-0-saturated-its-rocket-guidance-test-suite-after-training-on-220000-nvidia-gpus-in-just-11-days/",
+   "source": "Wccftech",
+   "lang": "en",
+   "topic": "製品・企業",
+   "companies": [
+    "NVDA",
+    "SPCX"
+   ],
+   "seen": "2027-01-01T19:30:00Z",
+   "others": []
+  },
+  {
+   "title": "AMD's next-gen RDNA 5 GPUs could pack 3X the compute units of the flagship RX 9070 XT — latest Adrenalin driver reportedly leaves room for up to 192",
+   "url": "https://www.tomshardware.com/pc-components/gpus/amds-next-gen-rdna-5-gpus-could-pack-3x-the-compute-units-of-the-flagship-rx-9070-xt-latest-adrenalin-driver-reportedly-leaves-room-for-up-to-192",
+   "source": "Tom's Hardware",
+   "lang": "en",
+   "topic": "製品・企業",
+   "companies": [
+    "AMD"
+   ],
+   "seen": "2027-01-01T19:45:00Z",
+   "others": []
   }
  ],
- "generated_at": "2027-01-01T18:26:02Z"
+ "generated_at": "2027-01-01T20:26:25Z"
 }

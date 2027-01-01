@@ -1,7 +1,7 @@
 {
  "cursor": {
-  "en": "2027-01-01T18:30:00Z",
-  "ja": "2027-01-01T18:15:00Z"
+  "en": "2027-01-01T20:30:00Z",
+  "ja": "2027-01-01T20:15:00Z"
  },
  "items": [
   {
@@ -1916,7 +1916,17 @@
    "companies": [],
    "seen": "2027-01-01T15:30:00Z",
    "others": []
+  },
+  {
+   "title": "Virginia governor declares state of emergency to tackle cyber threats",
+   "url": "https://www.theguardian.com/us-news/2027/jan/01/virginia-state-of-emergency-cyber-threats",
+   "source": "The Guardian",
+   "lang": "en",
+   "topic": "製品・企業",
+   "companies": [],
+   "seen": "2027-01-01T19:45:00Z",
+   "others": []
   }
  ],
- "generated_at": "2027-01-01T18:26:19Z"
+ "generated_at": "2027-01-01T20:26:50Z"
 }
