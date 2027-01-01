@@ -1,21 +1,9 @@
 {
  "cursor": {
-  "en": "2027-01-01T11:30:00Z",
-  "ja": "2027-01-01T11:15:00Z"
+  "en": "2027-01-01T13:30:00Z",
+  "ja": "2027-01-01T13:15:00Z"
  },
  "items": [
-  {
-   "title": "Microsoft paywalls Notepad's seven AI tools and Paint's Image Creator — plans start at $9.99 per month while Generative Erase stays free",
-   "url": "https://www.tomshardware.com/software/windows/microsoft-paywalls-notepads-seven-ai-tools-and-paints-image-creator-plans-start-at-usd9-99-per-month-while-generative-erase-stays-free",
-   "source": "Tom's Hardware",
-   "lang": "en",
-   "topic": "AIとソフト",
-   "companies": [
-    "MSFT"
-   ],
-   "seen": "2026-12-25T12:45:00Z",
-   "others": []
-  },
   {
    "title": "ラピダス「しっかり支える」 経済安保で期待―時田富士通社長：時事ドットコム",
    "url": "https://www.jiji.com/jc/article?k=2026122600050&g=eco",
@@ -1719,7 +1707,20 @@
    ],
    "seen": "2027-01-01T09:30:00Z",
    "others": []
+  },
+  {
+   "title": "Apple reportedly accepts Samsung memory price increase of about 30%, Sigmaintell says",
+   "url": "https://www.digitimes.com/news/a20261231VL221/apple-samsung-price-dram-mobile-dram.html",
+   "source": "DIGITIMES",
+   "lang": "en",
+   "topic": "AIとソフト",
+   "companies": [
+    "AAPL",
+    "005930.KS"
+   ],
+   "seen": "2027-01-01T12:30:00Z",
+   "others": []
   }
  ],
- "generated_at": "2027-01-01T11:24:07Z"
+ "generated_at": "2027-01-01T13:24:41Z"
 }
