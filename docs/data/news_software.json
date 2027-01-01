@@ -1,7 +1,7 @@
 {
  "cursor": {
-  "en": "2027-01-01T09:00:00Z",
-  "ja": "2027-01-01T08:45:00Z"
+  "en": "2027-01-01T11:30:00Z",
+  "ja": "2027-01-01T11:15:00Z"
  },
  "items": [
   {
@@ -1697,7 +1697,29 @@
    "companies": [],
    "seen": "2027-01-01T07:30:00Z",
    "others": []
+  },
+  {
+   "title": "The iPhone is turning 20: share your memories",
+   "url": "https://www.theguardian.com/technology/2027/jan/01/the-iphone-is-turning-20-share-your-memories",
+   "source": "The Guardian",
+   "lang": "en",
+   "topic": "株価・決算",
+   "companies": [],
+   "seen": "2027-01-01T09:30:00Z",
+   "others": []
+  },
+  {
+   "title": "アップル初売り、最大4万8000円分還元 日本限定のだるまAirTag&ケースも登場",
+   "url": "https://www.sankei.com/article/20270101-V3OB5XELTNLPZGK2ROV7SJLTTQ/",
+   "source": "産経新聞",
+   "lang": "ja",
+   "topic": "AIとソフト",
+   "companies": [
+    "AAPL"
+   ],
+   "seen": "2027-01-01T09:30:00Z",
+   "others": []
   }
  ],
- "generated_at": "2027-01-01T09:03:55Z"
+ "generated_at": "2027-01-01T11:24:07Z"
 }

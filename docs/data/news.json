@@ -1,31 +1,9 @@
 {
  "cursor": {
-  "en": "2027-01-01T09:00:00Z",
-  "ja": "2027-01-01T08:45:00Z"
+  "en": "2027-01-01T11:30:00Z",
+  "ja": "2027-01-01T11:15:00Z"
  },
  "items": [
-  {
-   "title": "【独自】中国軍、エヌビディア製半導体を「作戦立案」用に入手か...数百万件の入札記録から浮かぶ軍事利用の実態",
-   "url": "https://www.newsweekjapan.jp/articles/-/344516",
-   "source": "ニューズウィーク日本版",
-   "lang": "ja",
-   "topic": "製品・企業",
-   "companies": [
-    "NVDA"
-   ],
-   "seen": "2026-12-25T09:15:00Z",
-   "others": []
-  },
-  {
-   "title": "中国、米の対中半導体規制法案施行なら「断固対抗」 報復措置示唆 トランプ氏が署名意向",
-   "url": "https://www.sankei.com/article/20261225-TRNQJADYENOTZNB7E6CBPKISXA/",
-   "source": "産経新聞",
-   "lang": "ja",
-   "topic": "規制・政策",
-   "companies": [],
-   "seen": "2026-12-25T10:30:00Z",
-   "others": []
-  },
   {
    "title": "巨大データセンター差し止め提訴 東京・昭島の住民ら",
    "url": "https://www.toonippo.co.jp/articles/-/2432595",
@@ -2803,7 +2781,29 @@
    "companies": [],
    "seen": "2027-01-01T08:15:00Z",
    "others": []
+  },
+  {
+   "title": "TSMC contributes 48% of Taiex's 9,871-point gain in 2026",
+   "url": "https://focustaiwan.tw/business/202701010012",
+   "source": "Focus Taiwan",
+   "lang": "en",
+   "topic": "製造・装置",
+   "companies": [
+    "TSM"
+   ],
+   "seen": "2027-01-01T09:45:00Z",
+   "others": []
+  },
+  {
+   "title": "The rise of the alt AI accelerators",
+   "url": "https://www.theregister.com/hpc/2027/01/01/the-rise-of-the-alt-ai-accelerators/5313280",
+   "source": "The Register",
+   "lang": "en",
+   "topic": "製品・企業",
+   "companies": [],
+   "seen": "2027-01-01T10:00:00Z",
+   "others": []
   }
  ],
- "generated_at": "2027-01-01T09:03:41Z"
+ "generated_at": "2027-01-01T11:23:17Z"
 }

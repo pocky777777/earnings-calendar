@@ -1,7 +1,7 @@
 {
  "cursor": {
-  "en": "2027-01-01T09:00:00Z",
-  "ja": "2027-01-01T08:45:00Z"
+  "en": "2027-01-01T11:30:00Z",
+  "ja": "2027-01-01T11:15:00Z"
  },
  "items": [
   {
@@ -446,7 +446,19 @@
    ],
    "seen": "2027-01-01T08:45:00Z",
    "others": []
+  },
+  {
+   "title": "China's BYD weak sales growth as competition intensifies",
+   "url": "https://www.cnbc.com/2027/01/01/chinas-byd-weak-sales-growth-as-competition-intensifies.html",
+   "source": "CNBC",
+   "lang": "en",
+   "topic": "販売・生産の台数",
+   "companies": [
+    "1211.HK"
+   ],
+   "seen": "2027-01-01T11:30:00Z",
+   "others": []
   }
  ],
- "generated_at": "2027-01-01T09:03:59Z"
+ "generated_at": "2027-01-01T11:24:24Z"
 }
