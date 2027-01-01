@@ -723,7 +723,7 @@
    "kind_name": "発電所の稼働",
    "start": "2026-12-23",
    "end": "2027-01-01",
-   "state": "plan"
+   "state": "check"
   },
   {
    "id": "file-redasemtide",
@@ -1076,7 +1076,7 @@
    "start": "2027-01-01",
    "until": "2027-01-01",
    "end": "2027-01-01",
-   "state": "plan"
+   "state": "check"
   },
   {
    "id": "mk-onitsuka",
@@ -1098,7 +1098,7 @@
    "start": "2027-01-01",
    "until": "2027-01-01",
    "end": "2027-01-01",
-   "state": "plan"
+   "state": "check"
   },
   {
    "id": "qr-dfars",
@@ -1125,7 +1125,7 @@
    "start": "2027-01-01",
    "until": "2027-01-01",
    "end": "2027-01-01",
-   "state": "plan"
+   "state": "check"
   },
   {
    "id": "ra-fuel1",
@@ -1148,7 +1148,7 @@
    "start": "2027-01-01",
    "until": "2027-01-01",
    "end": "2027-01-01",
-   "state": "plan"
+   "state": "check"
   },
   {
    "id": "sp-tax27",
@@ -1168,7 +1168,7 @@
    "start": "2027-01-01",
    "until": "2027-01-01",
    "end": "2027-01-01",
-   "state": "plan"
+   "state": "check"
   },
   {
    "id": "st-eu-quota",
@@ -1192,7 +1192,7 @@
    "start": "2027-01-01",
    "until": "2027-01-01",
    "end": "2027-01-01",
-   "state": "plan"
+   "state": "check"
   },
   {
    "id": "tr-mol-split",
@@ -1214,7 +1214,7 @@
    "start": "2027-01-01",
    "until": "2027-01-01",
    "end": "2027-01-01",
-   "state": "plan"
+   "state": "check"
   },
   {
    "id": "appr-tegoprazan-us",
