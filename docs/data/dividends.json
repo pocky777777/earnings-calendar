@@ -196,7 +196,7 @@
  "4246": {"when": ["3", "9"], "end": "3", "fy": 2027, "pay": {"2027-03": 29.0}, "year": 58.0, "source": "https://contents.xj-storage.jp/xcontents/AS97483/bfa51415/e2d8/4076/9b09/d062612215db/140120261110572090.pdf", "checked": "2026-11-12", "note": "短信で確認"},
  "7820": {"when": ["3", "9"], "end": "3", "fy": 2027, "pay": {"2027-03": 18.0}, "year": 36.0, "source": "https://ssl4.eir-parts.net/doc/7820/tdnet/2912622/00.pdf", "checked": "2026-11-12", "note": "短信で確認"},
  "6625": {"when": ["3"], "end": "3", "fy": 2027, "pay": {"2027-03": 18.0}, "year": 18.0, "source": "https://contents.xj-storage.jp/xcontents/AS70961/abb031d0/c682/4dad/88ff/16e14e0460b4/140120261112577515.pdf", "checked": "2026-11-13", "note": "短信で確認"},
- "3538": {"when": ["6", "12"], "end": "6", "fy": 2027, "pay": {"2026-12": 22.0, "2027-06": 31.67}, "year": 53.67, "source": "https://contents.xj-storage.jp/xcontents/AS01236/1dfb3558/5cfa/4e4d/a6d5/e4c1cd330470/140120260813519195.pdf", "checked": "2026-08-13", "note": "短信で確認"},
+ "3538": {"when": ["6", "12"], "end": "6", "fy": 2027, "pay": {"2026-12": 22.0, "2027-06": 31.67}, "year": 53.67, "source": "https://www.willplus.co.jp/ir/stock/return/", "checked": "2027-01-01", "note": "会社の配当のページで確認"},
  "3486": {"when": ["12"], "end": "12", "fy": 2026, "pay": {"2026-12": 110.0}, "year": 110.0, "source": "https://ssl4.eir-parts.net/doc/3486/tdnet/2916596/00.pdf", "checked": "2026-11-13", "note": "短信で確認"},
  "287A": {"when": ["3", "9"], "end": "3", "fy": 2027, "pay": {"2027-03": 32.0}, "year": 63.0, "source": "https://ssl4.eir-parts.net/doc/287A/tdnet/2917697/00.pdf", "checked": "2026-11-13", "note": "短信で確認"},
  "2788": {"when": ["12"], "end": "12", "fy": 2026, "pay": {"2026-12": 15.0}, "year": 15.0, "source": "https://ssl4.eir-parts.net/doc/2788/tdnet/2915714/00.pdf", "checked": "2026-11-13", "note": "短信で確認"},
@@ -466,7 +466,7 @@
  "4676": {"when": ["3", "9"], "end": "3", "fy": 2027, "pay": {"2027-03": 100.0}, "year": 200.0, "source": "https://www.fujimediahd.co.jp/ir/s_dividend.html", "checked": "2026-12-30", "note": "会社の配当のページで確認"},
  "7561": {"when": ["3", "9"], "end": "3", "fy": 2027, "pay": {}, "year": 30.0, "source": "https://www.hurxley.co.jp/ir_information/policy/message/", "checked": "2026-12-30", "note": "会社の配当のページで確認"},
  "2337": {"when": ["2"], "end": "2", "fy": 2027, "pay": {"2027-02": 15.5}, "year": 15.5, "source": "https://www.ichigo.gr.jp/ir/stocks/dividend.html", "checked": "2026-12-30", "note": "会社の配当のページで確認"},
- "8244": {"when": ["2"], "end": "2", "fy": 2027, "pay": {"2027-02": 25.0}, "year": 25.0, "source": "https://www.d-kintetsu.co.jp/corporate/ir/upload_file/m006-m006_08/8244_20260831529101_P01_.pdf", "checked": "2026-08-31", "note": "短信で確認"},
+ "8244": {"when": ["2"], "end": "2", "fy": 2027, "pay": {"2027-02": 25.0}, "year": 25.0, "source": "https://www.d-kintetsu.co.jp/corporate/ir/upload_file/m006-m006_08/8244_20260831529101_P01_.pdf", "checked": "2026-10-09", "note": "短信で確認"},
  "9265": {"when": ["5"], "end": "5", "fy": 2027, "pay": {"2027-05": 65.0}, "year": 65.0, "source": "https://www.yhchd.co.jp/ir/kt-202705q1.pdf", "checked": "2026-09-30", "note": "短信で確認"},
  "3678": {"when": ["2"], "end": "2", "fy": 2027, "pay": {"2027-02": 100.0}, "year": 100.0, "source": "https://mediado.jp/ir/information/shareholderreturn/", "checked": "2026-12-30", "note": "会社の配当のページで確認。特別配当45円を含む"},
  "1333": {"when": ["3", "9"], "end": "3", "fy": 2027, "pay": {"2027-03": 23}, "year": 45, "source": "https://www.umios.com/jp/corporate/ir/library/pdf/20261109_2Q_jp_results.pdf", "checked": "2026-11-09", "note": "短信で確認"},
@@ -722,5 +722,9 @@
  "5410": {"when": ["3", "9"], "end": "3", "fy": 2027, "pay": {"2027-03": 60.0}, "year": 100.0, "source": "https://www.gyokaidigest.com/companies/godo-steel/report/2027-Q2", "checked": "2026-12-26", "note": "会社の中間決算を伝える記事で確認"},
  "5852": {"when": ["3", "9"], "end": "3", "fy": 2027, "pay": {"2027-03": 24}, "year": 34, "source": "https://www.ahresty.co.jp/uploads/20261111.pdf", "checked": "2026-11-11", "note": "短信で確認"},
  "8129": {"when": ["3", "9"], "end": "3", "fy": 2027, "pay": {"2027-03": 90}, "year": 180, "source": "https://ir.tohohd.co.jp/ja/stock/dividend.html", "checked": "2026-12-29", "note": "会社の配当のページで確認"},
- "8864": {"when": ["3", "9"], "end": "3", "fy": 2027, "pay": {"2027-03": 21}, "year": 42, "source": "https://www.afc.jp/wp/wp-content/uploads/media/2da312f84bf290ec3778e5cd57a49c8d.pdf", "checked": "2026-10-29", "note": "短信で確認"}
+ "8864": {"when": ["3", "9"], "end": "3", "fy": 2027, "pay": {"2027-03": 21}, "year": 42, "source": "https://www.afc.jp/wp/wp-content/uploads/media/2da312f84bf290ec3778e5cd57a49c8d.pdf", "checked": "2026-10-29", "note": "短信で確認"},
+ "5304": {"when": ["3", "9"], "end": "3", "fy": 2027, "pay": {"2027-03": 50.0}, "year": 100.0, "source": "https://sec-carbon.com/wp/wp-content/uploads/2026/11/ff8fb4a564a654fc760dcbe8e9b96cc9-1.pdf", "checked": "2026-11-13", "note": "短信で確認"},
+ "6419": {"when": ["3", "9"], "end": "3", "fy": 2027, "pay": {"2027-03": 75.0}, "year": 150.0, "source": "https://www.mars-ghd.co.jp/ir_pdf/6419_20261029_1f.pdf", "checked": "2026-10-29", "note": "短信で確認"},
+ "7823": {"when": ["3", "9"], "end": "3", "fy": 2027, "pay": {"2027-03": 14.0}, "year": 28.0, "source": "https://corp.artnature.co.jp/ja/ir/stock/dividend.html", "checked": "2027-01-01", "note": "会社の配当のページで確認"},
+ "9997": {"when": ["3", "9"], "end": "3", "fy": 2027, "pay": {"2027-03": 19.5}, "year": 39.0, "source": "https://www.belluna.co.jp/irinfo/stock/dividend_info/", "checked": "2027-01-01", "note": "会社の配当のページで確認"}
 }}
