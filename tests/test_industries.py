@@ -1,7 +1,7 @@
 """業種の切り替え（自動運転など）のテスト。"""
 import json
 
-from scraper.pages import DOCS, INDUSTRY_PAGE, SITE, ROOT, only
+from scraper.pages import DOCS, INDUSTRY_NAV, INDUSTRY_PAGE, SITE, ROOT, only
 
 CFG = json.loads((ROOT / "companies.json").read_text(encoding="utf-8"))
 
@@ -35,7 +35,7 @@ def test_industry_pages():
         assert f'data-industry="{ind["id"]}"' in html
         assert f'href="{SITE}{ind["page"]}">' in html      # canonical
         head = html.split("</header>")[0]
-        assert 'href="week.html"' not in head and "76社" not in html
+        assert 'href="week.html"' not in head and "76社" not in html.split("<!-- about:start")[0]   # 下の説明は会社の数を数えて書くので、たまたま76になる業種がある
 
 
 def test_every_section_can_switch_industry():
@@ -520,3 +520,13 @@ def test_menu_links_open_real_pages():
     for i in INDUSTRY_NAV:
         for url in re.findall(r'href="([^"#:]+)["#]', menu("x.html", i, "")):
             assert (DOCS / (url + "index.html" if url.endswith("/") else url)).exists(), (i, url)
+
+
+def test_industry_about_is_written_once_per_page():
+    from scraper.pages import put_about
+    page = "a<!-- about:start x --><p>old</p><!-- about:end -->b"
+    once = put_about(page, "<p>new</p>")
+    assert once == put_about(once, "<p>new</p>") and "old" not in once
+    for i, n in INDUSTRY_NAV.items():
+        h = (DOCS / (n["home"] or "index.html")).read_text(encoding="utf-8")
+        assert h.count('id="ind-about-h"') == 1 and f"{n['name']}株の決算の見どころ" in h, i

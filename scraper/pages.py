@@ -33,7 +33,7 @@ YOUTUBE = "https://www.youtube.com/@hitokuchi_kessan"
 X_URL = "https://x.com/hitokuchikessan"
 ANALYSIS = DOCS / "data" / "analysis.json"   # 決算の解説（毎週月曜に更新。scraper/analysis.py が作る）
 MORE = DOCS / "data" / "analysis_more.json"   # 半導体以外の業種の決算の解説 {業種: {updated, items, sources}}。形は analysis.json と同じ
-ASSET_V = "20270101learn"   # style.css を変えたら上げる（ブラウザの古いキャッシュを使わせないため。docs/index.html も同じ値に）
+ASSET_V = "20270101about"   # style.css を変えたら上げる（ブラウザの古いキャッシュを使わせないため。docs/index.html も同じ値に）
 # AdSense のコード。全ページの head に入れる（docs/index.html は手書きで同じもの、docs/ads.txt も同じIDに）。
 # my.html だけは入れない。共有リンク（my.html#c=7203,NVDA）に会社のコードが入り、外部に送らないと決めているため
 ADSENSE = '<script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-8999542425749563" crossorigin="anonymous"></script>'
@@ -2098,6 +2098,34 @@ INDUSTRY_PAGE = {
 }
 
 
+def industry_about(data: dict, results: dict, nexts: dict[str, dict | None], today: date, industry: str) -> str:
+    """業種のトップのカレンダーの下に出す説明。カレンダーは JavaScript で出すので、ここだけでもその業種のことが分かるようにする。"""
+    nav = INDUSTRY_NAV[industry]
+    name = esc(nav["name"])
+    by_cat = Counter(c["category"] for c in data["companies"])
+    near = sorted(((place(e), c) for c in data["companies"] if c.get("role") == "leader" and (e := nexts.get(c["id"])) and not e.get("approx") and place(e) >= today),
+                  key=lambda x: (x[0], x[1]["id"]))[:6]
+    cats = "".join(f"<dt>{esc(k)}（{by_cat[k]}社）</dt><dd>{esc(CAT_DESC.get(k, ''))}</dd>" for k in data["categories"] if by_cat[k])
+    rows = "".join(f'<li><a href="c/{esc(c["id"])}.html">{esc(c["name"])}</a><span class="muted small">{jp_date(d)}{"（予想）" if nexts[c["id"]]["status"] == "estimated" else ""}</span></li>' for d, c in near)
+    facts_text = reaction_facts(nav["name"], [r for r in results.values() if "change" in r])
+    return f"""
+    <section class="panel ind-about" aria-labelledby="ind-about-h">
+      <div class="panel-head"><h2 id="ind-about-h">{name}株の決算の見どころ</h2></div>
+      <div class="next-body">
+        <p>このページに載せている{len(data["companies"])}社の{esc(list_facts(data, nexts, today))}</p>{f"<p>{esc(facts_text)}</p>" if facts_text else ""}
+        <h3>分野ごとの見どころ</h3><dl class="faq">{cats}</dl>
+        {f'<h3>次に決算を発表する主な会社</h3><ul class="peer-list">{rows}</ul>' if rows else ""}
+        <p class="small"><a href="learn/tanshin.html">決算短信の読み方</a> ・ <a href="learn/good-but-down.html">好決算でも株価が下がる理由</a> ・ <a href="learn/numbers.html">数字の数え方</a></p>
+      </div>
+    </section>
+    """
+
+
+def put_about(page: str, html: str) -> str:
+    """docs/index.html の about:start と about:end のあいだを入れ替える。印がなければそのまま。"""
+    return re.sub(r"(<!-- about:start[^>]*-->).*?(<!-- about:end -->)", lambda m: m[1] + html + m[2], page, flags=re.S)
+
+
 def industry_page(index: str, ind: dict, n: int, image: str | None = None) -> str:
     """index.html から、ほかの業種のトップページを作る。"""
     t = {k: v.format(n=n) for k, v in INDUSTRY_PAGE[ind["id"]].items()}
@@ -2224,6 +2252,9 @@ def build(data: dict, today: date, out: Path = OUT, docs: Path = DOCS, results: 
     chip_results = {k: r for k, r in (results or {}).items() if r["company"] in {c["id"] for c in chip["companies"]}}
     (docs / "calendar.ics").write_text(calendar_ics(chip, today), encoding="utf-8", newline="")
     pages = []
+    if data.get("industries") and (docs / "index.html").exists():
+        top = (docs / "index.html").read_text(encoding="utf-8")
+        (docs / "index.html").write_text(put_about(top, industry_about(chip, chip_results, nexts, today, "chip")), encoding="utf-8")
 
     def own_analysis(i: str) -> str:
         """その業種の決算の解説のページ。"""
@@ -2237,13 +2268,14 @@ def build(data: dict, today: date, out: Path = OUT, docs: Path = DOCS, results: 
     for ind in data.get("industries") or []:
         if ind["id"] in INDUSTRY_PAGE and (docs / "index.html").exists():
             d = only(data, ind["id"])
-            (docs / ind["page"]).write_text(industry_page((docs / "index.html").read_text(encoding="utf-8"), ind, len(d["companies"]),
-                                                           share_image(out, f"{ind['id']}-home", home_card(d, ind["id"]))), encoding="utf-8")
+            res = {k: r for k, r in (results or {}).items() if r["company"] in {c["id"] for c in d["companies"]}}
+            top = industry_page((docs / "index.html").read_text(encoding="utf-8"), ind, len(d["companies"]), share_image(out, f"{ind['id']}-home", home_card(d, ind["id"])))
+            (docs / ind["page"]).write_text(put_about(top, industry_about(d, res, nexts, today, ind["id"])), encoding="utf-8")
             own = [x for x in plans if x["industry"] == ind["id"]]
             (docs / f"{ind['id']}.ics").write_text(calendar_ics(d, today, ind["name"], own), encoding="utf-8", newline="")
             pages.append(ind["page"])
             written.append(docs / ind["page"])
-            i, res = ind["id"], {k: r for k, r in (results or {}).items() if r["company"] in {c["id"] for c in d["companies"]}}
+            i = ind["id"]
             pre = INDUSTRY_NAV[i]["pre"]
             mine = {
                 INDUSTRY_NAV[i]["list"]: index_page(d, nexts, generated, i, stages),

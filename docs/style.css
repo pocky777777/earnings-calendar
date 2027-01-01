@@ -1698,3 +1698,11 @@ h1, h2, h3 { text-wrap: balance; word-break: auto-phrase; }
 .learn-list p { margin: 4px 0 0; line-height: 1.7; }
 .dc-table.grow th, .dc-table.grow td { white-space: nowrap; }
 @media (max-width: 640px) { .dc-table.grow .dc-bar { display: none; } .dc-table.grow thead th[colspan] { width: auto; } }
+
+/* 業種のトップの説明（カレンダーの下） */
+.ind-about { margin-top: 24px; }
+.ind-about .next-body { line-height: 1.8; }
+.ind-about h3 { margin: 20px 0 4px; font-size: 16px; }
+.ind-about .faq { padding: 0; }
+.ind-about .peer-list + p { margin-top: 16px; }
+.ind-about .peer-list li { padding: 8px 0; }
