@@ -1,7 +1,7 @@
 {
  "cursor": {
-  "en": "2027-01-01T00:30:00Z",
-  "ja": "2027-01-01T00:15:00Z"
+  "en": "2027-01-01T02:30:00Z",
+  "ja": "2027-01-01T02:15:00Z"
  },
  "items": [
   {
@@ -623,7 +623,19 @@
    "companies": [],
    "seen": "2026-12-31T19:30:00Z",
    "others": []
+  },
+  {
+   "title": "'What's been missing is software fast enough to decide': Google DeepMind unveils new AI models to tackle a $17 billion US power grid problem — without building new lines",
+   "url": "https://www.techradar.com/pro/google-deepmind-builds-new-machine-learning-models-it-says-could-help-grid-operators-relieve-power-congestion",
+   "source": "TechRadar",
+   "lang": "en",
+   "topic": "データセンターと電力",
+   "companies": [
+    "GOOGL"
+   ],
+   "seen": "2027-01-01T01:30:00Z",
+   "others": []
   }
  ],
- "generated_at": "2027-01-01T00:26:54Z"
+ "generated_at": "2027-01-01T02:20:02Z"
 }

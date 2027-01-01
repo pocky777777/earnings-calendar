@@ -1,58 +1,9 @@
 {
  "cursor": {
-  "en": "2027-01-01T00:30:00Z",
-  "ja": "2027-01-01T00:15:00Z"
+  "en": "2027-01-01T02:30:00Z",
+  "ja": "2027-01-01T02:15:00Z"
  },
  "items": [
-  {
-   "title": "富士通、分離環境で利用できる「Google Distributed Cloudエアギャップ」の提供でGoogle Cloudと提携",
-   "url": "https://cloud.watch.impress.co.jp/docs/news/2167792.html",
-   "source": "Impress Watch",
-   "lang": "ja",
-   "topic": "買収・再編",
-   "companies": [
-    "GOOGL",
-    "6702"
-   ],
-   "seen": "2026-12-25T00:45:00Z",
-   "others": []
-  },
-  {
-   "title": "NTTデータ、ソブリンクラウド「OpenCanvas Type-Oracle Alloy」を西日本でも提供",
-   "url": "https://cloud.watch.impress.co.jp/docs/news/2167698.html",
-   "source": "Impress Watch",
-   "lang": "ja",
-   "topic": "ソフト・クラウド",
-   "companies": [
-    "ORCL"
-   ],
-   "seen": "2026-12-25T00:45:00Z",
-   "others": [
-    "zdnet.com"
-   ]
-  },
-  {
-   "title": "Hitachi VantaraとHammerspace、企業向けAIデータソリューションの提携に向け戦略的パートナーシップを拡大",
-   "url": "https://cloud.watch.impress.co.jp/docs/news/2167679.html",
-   "source": "Impress Watch",
-   "lang": "ja",
-   "topic": "買収・再編",
-   "companies": [
-    "6501"
-   ],
-   "seen": "2026-12-25T00:45:00Z",
-   "others": []
-  },
-  {
-   "title": "GMO、不正アクセス受けたクラウドサービス終了 利用者の保存データは原則返却できず",
-   "url": "https://ascii.jp/elem/000/004/464/4464216/",
-   "source": "ASCII.jp",
-   "lang": "ja",
-   "topic": "ソフト・クラウド",
-   "companies": [],
-   "seen": "2026-12-25T01:45:00Z",
-   "others": []
-  },
   {
    "title": "ソフトバンク、スマホなど9機種のソフトウェア更新を一時停止 セキュリティ強化のため",
    "url": "https://japan.cnet.com/article/35256984/",
@@ -1769,7 +1720,19 @@
    "companies": [],
    "seen": "2026-12-31T23:45:00Z",
    "others": []
+  },
+  {
+   "title": "'What's been missing is software fast enough to decide': Google DeepMind unveils new AI models to tackle a $17 billion US power grid problem — without building new lines",
+   "url": "https://www.techradar.com/pro/google-deepmind-builds-new-machine-learning-models-it-says-could-help-grid-operators-relieve-power-congestion",
+   "source": "TechRadar",
+   "lang": "en",
+   "topic": "AIとソフト",
+   "companies": [
+    "GOOGL"
+   ],
+   "seen": "2027-01-01T01:30:00Z",
+   "others": []
   }
  ],
- "generated_at": "2027-01-01T00:27:09Z"
+ "generated_at": "2027-01-01T02:20:21Z"
 }

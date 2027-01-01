@@ -1,29 +1,9 @@
 {
  "cursor": {
-  "en": "2027-01-01T00:30:00Z",
-  "ja": "2027-01-01T00:15:00Z"
+  "en": "2027-01-01T02:30:00Z",
+  "ja": "2027-01-01T02:15:00Z"
  },
  "items": [
-  {
-   "title": "東海道新幹線の車窓に〈見るとうるっとくる〉と話題の巨大看板…誰が何のために設置したのか",
-   "url": "https://www.nikkan-gendai.com/articles/view/life/397286",
-   "source": "nikkan-gendai.com",
-   "lang": "ja",
-   "topic": "鉄道・再開発",
-   "companies": [],
-   "seen": "2026-12-25T00:45:00Z",
-   "others": []
-  },
-  {
-   "title": "Cost of flying in Asia-Pacific to stay high as airlines struggle to preserve margins",
-   "url": "https://www.businesstimes.com.sg/international/cost-flying-asia-pacific-stay-high-airlines-struggle-preserve-margins",
-   "source": "The Business Times",
-   "lang": "en",
-   "topic": "航空",
-   "companies": [],
-   "seen": "2026-12-25T01:30:00Z",
-   "others": []
-  },
   {
    "title": "訪日客増で4号館客室を新装 冬のアクティビティーも拡大 苗場プリンスホテル",
    "url": "https://www.kyodo.co.jp/news/2026-12-25_4059443/",
@@ -669,7 +649,31 @@
    "companies": [],
    "seen": "2026-12-31T23:15:00Z",
    "others": []
+  },
+  {
+   "title": "Korean Air Welcomes first passengers of 2027",
+   "url": "https://www.koreaherald.com/article/10985923",
+   "source": "The Korea Herald",
+   "lang": "en",
+   "topic": "航空",
+   "companies": [
+    "003490.KS"
+   ],
+   "seen": "2027-01-01T02:15:00Z",
+   "others": []
+  },
+  {
+   "title": "「ANAモバイル」担当者が語るイチオシポイントをチェック！ MVNOの中の人に聞く「ここがイチオシ！」2026→27",
+   "url": "https://k-tai.watch.impress.co.jp/docs/sim/2168788.html",
+   "source": "Impress Watch",
+   "lang": "ja",
+   "topic": "航空",
+   "companies": [
+    "9202"
+   ],
+   "seen": "2027-01-01T02:15:00Z",
+   "others": []
   }
  ],
- "generated_at": "2027-01-01T00:27:06Z"
+ "generated_at": "2027-01-01T02:20:18Z"
 }
