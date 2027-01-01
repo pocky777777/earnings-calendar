@@ -1,53 +1,9 @@
 {
  "cursor": {
-  "en": "2027-01-01T04:30:00Z",
-  "ja": "2027-01-01T04:15:00Z"
+  "en": "2027-01-01T06:30:00Z",
+  "ja": "2027-01-01T06:15:00Z"
  },
  "items": [
-  {
-   "title": "国内企業のIT投資意欲が過去最高に、AI・DXとセキュリティへの投資が加速─ITRアナリストが調査結果を解説",
-   "url": "https://it.impress.co.jp/articles/-/30155",
-   "source": "Impress Watch",
-   "lang": "ja",
-   "topic": "AIとソフト",
-   "companies": [],
-   "seen": "2026-12-25T05:00:00Z",
-   "others": []
-  },
-  {
-   "title": "レノボ、AI共創ハッカソンの受賞結果を発表--エッジAI活用で現場の課題解決に",
-   "url": "https://japan.zdnet.com/article/35257007/",
-   "source": "zdnet.com",
-   "lang": "ja",
-   "topic": "AIとソフト",
-   "companies": [
-    "0992.HK"
-   ],
-   "seen": "2026-12-25T05:30:00Z",
-   "others": []
-  },
-  {
-   "title": "AIエージェント普及で「誰が責任を負うのか」が問われる--2027年予測",
-   "url": "https://japan.zdnet.com/article/35257006/",
-   "source": "zdnet.com",
-   "lang": "ja",
-   "topic": "AIとソフト",
-   "companies": [],
-   "seen": "2026-12-25T05:30:00Z",
-   "others": []
-  },
-  {
-   "title": "富士通、耐量子暗号への移行ロードマップを発表",
-   "url": "https://japan.zdnet.com/article/35257012/",
-   "source": "zdnet.com",
-   "lang": "ja",
-   "topic": "システム開発・IT投資",
-   "companies": [
-    "6702"
-   ],
-   "seen": "2026-12-25T05:30:00Z",
-   "others": []
-  },
   {
    "title": "アップル子会社とマイクロソフト、天気予報業務の許可を取得",
    "url": "https://japan.cnet.com/article/35257004/",
@@ -1746,5 +1702,5 @@
    "others": []
   }
  ],
- "generated_at": "2027-01-01T04:21:19Z"
+ "generated_at": "2027-01-01T06:22:08Z"
 }

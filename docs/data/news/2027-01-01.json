@@ -2,6 +2,28 @@
  "date": "2027-01-01",
  "items": [
   {
+   "title": "FCC Grants Second Approval For An Orbital AI Data Center",
+   "url": "https://www.engadget.com/2361524/fcc-grants-second-approval-orbital-ai-data-center/",
+   "source": "Engadget",
+   "lang": "en",
+   "topic": "データセンター・電力",
+   "companies": [],
+   "seen": "2027-01-01T05:00:00Z",
+   "others": []
+  },
+  {
+   "title": "TSMC's U.S. investment shows Taiwan is distinct from China: Lai",
+   "url": "https://focustaiwan.tw:443/politics/202701010007",
+   "source": "Focus Taiwan",
+   "lang": "en",
+   "topic": "製造・装置",
+   "companies": [
+    "TSM"
+   ],
+   "seen": "2027-01-01T04:45:00Z",
+   "others": []
+  },
+  {
    "title": "Korea's monthly exports hit $141.3 bil. in Dec. on record chip sales",
    "url": "https://www.koreatimes.co.kr/economy/20270101/koreas-monthly-exports-hit-1413-bil-in-dec-on-record-chip-sales",
    "source": "The Korea Times",
@@ -9,7 +31,9 @@
    "topic": "製品・企業",
    "companies": [],
    "seen": "2027-01-01T04:15:00Z",
-   "others": []
+   "others": [
+    "The Korea Herald"
+   ]
   },
   {
    "title": "'Let's just kill them': How an Intel engineer helped make AMD's older Ryzen chips faster on Linux",

@@ -1,53 +1,9 @@
 {
  "cursor": {
-  "en": "2027-01-01T04:30:00Z",
-  "ja": "2027-01-01T04:15:00Z"
+  "en": "2027-01-01T06:30:00Z",
+  "ja": "2027-01-01T06:15:00Z"
  },
  "items": [
-  {
-   "title": "URL入力だけの弱点診断を無料で TWOSTONE&Sonsがセキュリティ対策支援",
-   "url": "https://ascii.jp/elem/000/004/464/4464344/",
-   "source": "ASCII.jp",
-   "lang": "ja",
-   "topic": "弱点・対策",
-   "companies": [],
-   "seen": "2026-12-25T04:45:00Z",
-   "others": []
-  },
-  {
-   "title": "SB OAI JapanとSB C＆S、脆弱性対策サービス「PaaS」の再販を推進 第1弾としてSB C＆Sの販売網で「侵入可否診断」を展開へ",
-   "url": "https://cloud.watch.impress.co.jp/docs/news/2167723.html",
-   "source": "Impress Watch",
-   "lang": "ja",
-   "topic": "弱点・対策",
-   "companies": [],
-   "seen": "2026-12-25T05:00:00Z",
-   "others": []
-  },
-  {
-   "title": "Formula 1, Comcast, Dish, Spectrum, and other services are experiencing issues after a payment processor was hacked.",
-   "url": "https://www.theverge.com/tech/1062711/formula-1-comcast-dish-spectrum-and-other-services-are-experiencing-issues-after-a-payment-processor-was-hacked",
-   "source": "The Verge",
-   "lang": "en",
-   "topic": "攻撃・被害",
-   "companies": [
-    "CMCSA"
-   ],
-   "seen": "2026-12-25T05:15:00Z",
-   "others": []
-  },
-  {
-   "title": "富士通、耐量子暗号への移行ロードマップを発表",
-   "url": "https://japan.zdnet.com/article/35257012/",
-   "source": "zdnet.com",
-   "lang": "ja",
-   "topic": "AI・量子",
-   "companies": [
-    "6702"
-   ],
-   "seen": "2026-12-25T05:30:00Z",
-   "others": []
-  },
   {
    "title": "Korea Customs Service says cyberattack may have exposed 860,000 users' data",
    "url": "https://www.koreaherald.com/article/10980360",
@@ -2061,7 +2017,17 @@
    "companies": [],
    "seen": "2026-12-31T23:00:00Z",
    "others": []
+  },
+  {
+   "title": "Chemist Warehouse says customer data stolen in cyber-attack as it shuts down website",
+   "url": "https://www.theguardian.com/technology/2027/jan/01/chemist-warehouse-says-customer-data-stolen-in-cyber-attack-as-it-shuts-down-website",
+   "source": "The Guardian",
+   "lang": "en",
+   "topic": "攻撃・被害",
+   "companies": [],
+   "seen": "2027-01-01T05:30:00Z",
+   "others": []
   }
  ],
- "generated_at": "2027-01-01T04:20:53Z"
+ "generated_at": "2027-01-01T06:21:44Z"
 }

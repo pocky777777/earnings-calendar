@@ -1,7 +1,7 @@
 {
  "cursor": {
-  "en": "2027-01-01T04:30:00Z",
-  "ja": "2027-01-01T04:15:00Z"
+  "en": "2027-01-01T06:30:00Z",
+  "ja": "2027-01-01T06:15:00Z"
  },
  "items": [
   {
@@ -167,7 +167,17 @@
    "companies": [],
    "seen": "2026-12-31T02:45:00Z",
    "others": []
+  },
+  {
+   "title": "El Niño could raise shipping costs and food prices in 2027",
+   "url": "https://www.cnbc.com/2027/01/01/el-nino-shipping-costs-food-prices-2027.html",
+   "source": "CNBC",
+   "lang": "en",
+   "topic": "値上げ・原料の値段",
+   "companies": [],
+   "seen": "2027-01-01T05:45:00Z",
+   "others": []
   }
  ],
- "generated_at": "2027-01-01T04:21:12Z"
+ "generated_at": "2027-01-01T06:22:02Z"
 }

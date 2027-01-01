@@ -1,19 +1,9 @@
 {
  "cursor": {
-  "en": "2027-01-01T04:30:00Z",
-  "ja": "2027-01-01T04:15:00Z"
+  "en": "2027-01-01T06:30:00Z",
+  "ja": "2027-01-01T06:15:00Z"
  },
  "items": [
-  {
-   "title": "東証午前終値、６万０３１６円 米半導体株安が波及",
-   "url": "https://www.chunichi.co.jp:443/article/1358139",
-   "source": "中日新聞",
-   "lang": "ja",
-   "topic": "株価・決算",
-   "companies": [],
-   "seen": "2026-12-25T04:45:00Z",
-   "others": []
-  },
   {
    "title": "Why Korea is preparing to pull plug on leveraged chip ETFs",
    "url": "https://www.koreaherald.com/article/10979832",
@@ -2798,8 +2788,32 @@
    "topic": "製品・企業",
    "companies": [],
    "seen": "2027-01-01T04:15:00Z",
+   "others": [
+    "The Korea Herald"
+   ]
+  },
+  {
+   "title": "TSMC's U.S. investment shows Taiwan is distinct from China: Lai",
+   "url": "https://focustaiwan.tw:443/politics/202701010007",
+   "source": "Focus Taiwan",
+   "lang": "en",
+   "topic": "製造・装置",
+   "companies": [
+    "TSM"
+   ],
+   "seen": "2027-01-01T04:45:00Z",
+   "others": []
+  },
+  {
+   "title": "FCC Grants Second Approval For An Orbital AI Data Center",
+   "url": "https://www.engadget.com/2361524/fcc-grants-second-approval-orbital-ai-data-center/",
+   "source": "Engadget",
+   "lang": "en",
+   "topic": "データセンター・電力",
+   "companies": [],
+   "seen": "2027-01-01T05:00:00Z",
    "others": []
   }
  ],
- "generated_at": "2027-01-01T04:20:23Z"
+ "generated_at": "2027-01-01T06:21:17Z"
 }
