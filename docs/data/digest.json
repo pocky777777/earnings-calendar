@@ -1,30 +1,48 @@
 {
- "updated_at": "2026-12-31T08:56:07Z",
+ "updated_at": "2027-01-01T08:53:47Z",
  "points": [
   {
-   "title": "SKハイニックス、ASMLの露光装置に約70億ドル。2028年初めまでに導入",
-   "body": "SKハイニックスは30日、ASMLから約69億5,400万ドルの露光装置を買う計画を当局への書類で公表しました。露光装置は、半導体の回路を焼き付ける機械です。韓国の龍仁に建設中の新工場に2028年初めまでに入れ、AIデータセンター向けなどのメモリーを増産します。",
+   "title": "韓国の12月の輸出、半導体は前の年の約3.6倍で過去最高",
+   "body": "韓国の12月の輸出額は約1,413億ドルで、前の年の同じ月のほぼ2倍になりました。このうち半導体は約745億ドルで、258%増えています。2026年の1年間では約1兆1,900億ドルと、初めて1兆ドルを超えました。メモリーを作るサムスン電子やSKハイニックスの売れ行きを映す数字です。",
    "companies": [
+    "005930.KS",
     "SKHY",
-    "ASML"
+    "285A"
    ],
    "links": [
     {
-     "source": "SiliconANGLE",
-     "url": "https://siliconangle.com/2026/12/30/sk-hynix-to-procure-almost-7b-worth-of-advanced-chipmaking-equipment-from-asml/"
+     "source": "The Korea Times",
+     "url": "https://www.koreatimes.co.kr/economy/20270101/koreas-monthly-exports-hit-1413-bil-in-dec-on-record-chip-sales"
     }
    ]
   },
   {
-   "title": "エヌビディアの台北のオフィス開発、台湾当局が15億台湾ドルの投資を承認",
-   "body": "台湾の経済部は30日、エヌビディアが台湾の子会社に15億台湾ドル（約4,539万米ドル）を出資する計画を認めたと発表しました。台北市の北投士林科技園区で土地を使う権利を取り、オフィスビルを建てるための資金です。同じ日に、ウィストロンが米国でAIサーバーを作るための1億5,000万米ドルの投資なども承認されました。",
+   "title": "メモリーの契約価格に下げの動き。DDR5は12月に9.8%安",
+   "body": "調査会社トレンドフォースの集計で、DDR5メモリー（16ギガビット）の12月の契約価格は46ドルと、11月の51ドルから9.8%下がりました。NANDは2カ月で20.8%の下落です。一方、DDR4や、パソコン向けのDDR5の部品の価格は横ばいでした。値上がりが続いてきたメモリー各社の売上に関わる動きです。",
    "companies": [
-    "NVDA"
+    "285A",
+    "005930.KS",
+    "SKHY",
+    "MU"
    ],
    "links": [
     {
-     "source": "Focus Taiwan",
-     "url": "https://focustaiwan.tw/business/202612300021"
+     "source": "Wccftech",
+     "url": "https://wccftech.com/ddr5-contract-price-drops-by-9-8-the-first-ever-drop-in-months/"
+    }
+   ]
+  },
+  {
+   "title": "エヌビディア、サムスン電機のAI向け基板に約9兆ウォンと韓国紙が報道",
+   "body": "エヌビディアが、サムスン電機のAI半導体用の基板（FC-BGA）の生産ラインに約9兆ウォンを投じると、韓国経済新聞が報じました。早ければ1月に正式に契約し、本格的な量産は2029年からの見通しとされています。両社の正式な発表は確かめられていません。同じ種類の基板を作るイビデンなどの競争にも関わる話です。",
+   "companies": [
+    "NVDA",
+    "4062"
+   ],
+   "links": [
+    {
+     "source": "Wccftech",
+     "url": "https://wccftech.com/nvidia-taps-jensen-huangs-supply-chain-playbook-again-by-throwing-6-1-billion-at-samsung-for-dedicated-ai-chip-fc-bga-lines-leaving-amd-broadcom-searching-for-scraps/"
     }
    ]
   }
