@@ -1,19 +1,9 @@
 {
  "cursor": {
-  "en": "2027-01-01T02:30:00Z",
-  "ja": "2027-01-01T02:15:00Z"
+  "en": "2027-01-01T04:30:00Z",
+  "ja": "2027-01-01T04:15:00Z"
  },
  "items": [
-  {
-   "title": "ソフトバンク、スマホなど9機種のソフトウェア更新を一時停止 セキュリティ強化のため",
-   "url": "https://japan.cnet.com/article/35256984/",
-   "source": "CNET Japan",
-   "lang": "ja",
-   "topic": "スマホ・パソコン",
-   "companies": [],
-   "seen": "2026-12-25T02:45:00Z",
-   "others": []
-  },
   {
    "title": "国内企業のIT投資意欲が過去最高に、AI・DXとセキュリティへの投資が加速─ITRアナリストが調査結果を解説",
    "url": "https://it.impress.co.jp/articles/-/30155",
@@ -1732,7 +1722,29 @@
    ],
    "seen": "2027-01-01T01:30:00Z",
    "others": []
+  },
+  {
+   "title": "MetaのAIエージェント「Muse」を使いこなす10のテク ～新画像・動画生成AI・アバター音声会話・専用メアド機能も登場～",
+   "url": "https://news.livedoor.com/article/detail/33193567/",
+   "source": "livedoor.com",
+   "lang": "ja",
+   "topic": "AIとソフト",
+   "companies": [
+    "META"
+   ],
+   "seen": "2027-01-01T03:30:00Z",
+   "others": []
+  },
+  {
+   "title": "オピ注目：生成AIに連勝中のなぞかけ芸人ねづっちさん 頭の中の秘密は？",
+   "url": "https://mainichi.jp/articles/20261224/k00/00m/200/110000c",
+   "source": "毎日新聞",
+   "lang": "ja",
+   "topic": "AIとソフト",
+   "companies": [],
+   "seen": "2027-01-01T03:45:00Z",
+   "others": []
   }
  ],
- "generated_at": "2027-01-01T02:20:21Z"
+ "generated_at": "2027-01-01T04:21:19Z"
 }

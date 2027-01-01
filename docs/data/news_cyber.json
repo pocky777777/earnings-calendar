@@ -1,51 +1,9 @@
 {
  "cursor": {
-  "en": "2027-01-01T02:30:00Z",
-  "ja": "2027-01-01T02:15:00Z"
+  "en": "2027-01-01T04:30:00Z",
+  "ja": "2027-01-01T04:15:00Z"
  },
  "items": [
-  {
-   "title": "GMO、不正アクセス受けた「お名前.com デスクトップクラウド」サービス終了",
-   "url": "https://japan.cnet.com/article/35256973/",
-   "source": "CNET Japan",
-   "lang": "ja",
-   "topic": "攻撃・被害",
-   "companies": [],
-   "seen": "2026-12-25T02:45:00Z",
-   "others": []
-  },
-  {
-   "title": "消防庁、不正アクセスで停止の「安否情報システム」を再開 個人情報の漏えいなしと確認",
-   "url": "https://japan.cnet.com/article/35256986/",
-   "source": "CNET Japan",
-   "lang": "ja",
-   "topic": "攻撃・被害",
-   "companies": [],
-   "seen": "2026-12-25T02:45:00Z",
-   "others": []
-  },
-  {
-   "title": "株式会社ハートビーツ、フラグアウト主催カンファレンス「セキュリティ対策の実践 ～AI時代の実例とノウハウから、来期の打ち手を考える～」に登壇",
-   "url": "https://ascii.jp/elem/000/004/464/4464317/",
-   "source": "ASCII.jp",
-   "lang": "ja",
-   "topic": "株価・決算",
-   "companies": [],
-   "seen": "2026-12-25T03:30:00Z",
-   "others": []
-  },
-  {
-   "title": "セカンドストリートで5万4059件の情報漏えい カード番号全桁やセキュリティコードがログに残存",
-   "url": "https://ascii.jp/elem/000/004/464/4464342/",
-   "source": "ASCII.jp",
-   "lang": "ja",
-   "topic": "攻撃・被害",
-   "companies": [
-    "2681"
-   ],
-   "seen": "2026-12-25T03:30:00Z",
-   "others": []
-  },
   {
    "title": "URL入力だけの弱点診断を無料で TWOSTONE&Sonsがセキュリティ対策支援",
    "url": "https://ascii.jp/elem/000/004/464/4464344/",
@@ -2105,5 +2063,5 @@
    "others": []
   }
  ],
- "generated_at": "2027-01-01T02:19:56Z"
+ "generated_at": "2027-01-01T04:20:53Z"
 }

@@ -1,7 +1,7 @@
 {
  "cursor": {
-  "en": "2027-01-01T02:30:00Z",
-  "ja": "2027-01-01T02:15:00Z"
+  "en": "2027-01-01T04:30:00Z",
+  "ja": "2027-01-01T04:15:00Z"
  },
  "items": [
   {
@@ -113,7 +113,27 @@
    "companies": [],
    "seen": "2026-12-31T23:45:00Z",
    "others": []
+  },
+  {
+   "title": "US says tariffs on Canadian vehicles and auto parts to rise to 35%",
+   "url": "https://www.businesstimes.com.sg/international/us-says-tariffs-canadian-vehicles-and-auto-parts-rise-35",
+   "source": "The Business Times",
+   "lang": "en",
+   "topic": "関税・政策",
+   "companies": [],
+   "seen": "2027-01-01T03:30:00Z",
+   "others": []
+  },
+  {
+   "title": "米、対カナダ自動車関税35%に引き上げへ 日本メーカーにも打撃",
+   "url": "https://mainichi.jp/articles/20270101/k00/00m/030/044000c",
+   "source": "毎日新聞",
+   "lang": "ja",
+   "topic": "関税・政策",
+   "companies": [],
+   "seen": "2027-01-01T03:45:00Z",
+   "others": []
   }
  ],
- "generated_at": "2027-01-01T02:20:31Z"
+ "generated_at": "2027-01-01T04:21:29Z"
 }

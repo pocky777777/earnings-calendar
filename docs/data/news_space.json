@@ -1,29 +1,9 @@
 {
  "cursor": {
-  "en": "2027-01-01T02:30:00Z",
-  "ja": "2027-01-01T02:15:00Z"
+  "en": "2027-01-01T04:30:00Z",
+  "ja": "2027-01-01T04:15:00Z"
  },
  "items": [
-  {
-   "title": "NASA、月面を跳んで移動するドローンの設計完了 1機当たり約5kmの移動目指す",
-   "url": "https://japan.cnet.com/article/35256982/",
-   "source": "CNET Japan",
-   "lang": "ja",
-   "topic": "衛星・月・宇宙開発",
-   "companies": [],
-   "seen": "2026-12-25T02:45:00Z",
-   "others": []
-  },
-  {
-   "title": "図面1枚から3Dモデルを作る 洋館、飛行機、月面車……Gemini 4 NeonとBlenderならイラストや動画にも応用できる",
-   "url": "https://ascii.jp/elem/000/004/462/4462106/",
-   "source": "ASCII.jp",
-   "lang": "ja",
-   "topic": "衛星・月・宇宙開発",
-   "companies": [],
-   "seen": "2026-12-25T03:30:00Z",
-   "others": []
-  },
   {
    "title": "迎撃ミサイル追加供与を明言 米大統領、不足のウクライナに",
    "url": "https://www.chunichi.co.jp:443/article/1358152",
@@ -895,7 +875,19 @@
    ],
    "seen": "2027-01-01T00:00:00Z",
    "others": []
+  },
+  {
+   "title": "SpaceX launched Grok 5 in beta.",
+   "url": "https://www.theverge.com/ai-artificial-intelligence/1063915/spacex-grok-5-beta-launch",
+   "source": "The Verge",
+   "lang": "en",
+   "topic": "ロケット・打ち上げ",
+   "companies": [
+    "SPCX"
+   ],
+   "seen": "2027-01-01T02:45:00Z",
+   "others": []
   }
  ],
- "generated_at": "2027-01-01T02:19:53Z"
+ "generated_at": "2027-01-01T04:20:50Z"
 }

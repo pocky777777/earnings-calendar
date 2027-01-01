@@ -2,6 +2,29 @@
  "date": "2027-01-01",
  "items": [
   {
+   "title": "Korea's monthly exports hit $141.3 bil. in Dec. on record chip sales",
+   "url": "https://www.koreatimes.co.kr/economy/20270101/koreas-monthly-exports-hit-1413-bil-in-dec-on-record-chip-sales",
+   "source": "The Korea Times",
+   "lang": "en",
+   "topic": "製品・企業",
+   "companies": [],
+   "seen": "2027-01-01T04:15:00Z",
+   "others": []
+  },
+  {
+   "title": "'Let's just kill them': How an Intel engineer helped make AMD's older Ryzen chips faster on Linux",
+   "url": "https://www.techradar.com/pro/lets-just-kill-them-how-an-intel-engineer-helped-make-amds-older-ryzen-chips-faster-on-linux",
+   "source": "TechRadar",
+   "lang": "en",
+   "topic": "製品・企業",
+   "companies": [
+    "AMD",
+    "INTC"
+   ],
+   "seen": "2027-01-01T02:45:00Z",
+   "others": []
+  },
+  {
    "title": "Nvidia app accused of rescanning and rewriting a single 5MB file 30,000 times — but why?",
    "url": "https://www.techradar.com/pro/nvidia-app-accused-of-rescanning-and-rewriting-a-single-5mb-file-30-000-times-but-why",
    "source": "TechRadar",
