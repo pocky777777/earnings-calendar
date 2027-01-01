@@ -1,7 +1,7 @@
 {
  "cursor": {
-  "en": "2027-01-01T15:30:00Z",
-  "ja": "2027-01-01T15:15:00Z"
+  "en": "2027-01-01T16:45:00Z",
+  "ja": "2027-01-01T16:30:00Z"
  },
  "items": [
   {
@@ -458,7 +458,19 @@
    ],
    "seen": "2027-01-01T11:30:00Z",
    "others": []
+  },
+  {
+   "title": "Nigel Farage marries partner Laure Ferrari with Reform ally George Cottrell as best man",
+   "url": "https://www.theguardian.com/politics/2027/jan/01/nigel-farage-marries-laure-ferrari-george-cottrell-best-man",
+   "source": "The Guardian",
+   "lang": "en",
+   "topic": "製品・企業",
+   "companies": [
+    "RACE"
+   ],
+   "seen": "2027-01-01T16:00:00Z",
+   "others": []
   }
  ],
- "generated_at": "2027-01-01T15:25:35Z"
+ "generated_at": "2027-01-01T16:41:18Z"
 }

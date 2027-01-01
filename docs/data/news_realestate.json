@@ -1,7 +1,7 @@
 {
  "cursor": {
-  "en": "2027-01-01T15:30:00Z",
-  "ja": "2027-01-01T15:15:00Z"
+  "en": "2027-01-01T16:45:00Z",
+  "ja": "2027-01-01T16:30:00Z"
  },
  "items": [
   {
@@ -340,7 +340,17 @@
    "companies": [],
    "seen": "2027-01-01T08:15:00Z",
    "others": []
+  },
+  {
+   "title": "Housing market subdued despite year-end buying",
+   "url": "https://www.taipeitimes.com/News/biz/archives/2027/01/02/2003870471",
+   "source": "Taipei Times",
+   "lang": "en",
+   "topic": "地価・住宅市場",
+   "companies": [],
+   "seen": "2027-01-01T16:30:00Z",
+   "others": []
   }
  ],
- "generated_at": "2027-01-01T15:25:15Z"
+ "generated_at": "2027-01-01T16:40:53Z"
 }
