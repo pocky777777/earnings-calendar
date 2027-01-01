@@ -1898,7 +1898,8 @@ def privacy_page() -> str:
       <h2>文字の書体について</h2>
       <p>当サイトの文字は、Googleの書体配信「Google Fonts」を使って表示しています。ページを開くと、書体を受け取るためにお使いのブラウザがGoogleのサーバーに接続し、IPアドレスなどが送られます。</p>
       <h2>広告について</h2>
-      <p>当サイトでは、第三者配信の広告サービス（Googleアドセンスなど）を利用することがあります。広告配信事業者は、利用者の興味に合わせた広告を表示するためにCookieを使うことがあります。パーソナライズ広告は<a href="https://adssettings.google.com/" target="_blank" rel="noopener">Googleの広告設定</a>で無効にできます。</p>
+      <p>当サイトでは、第三者配信の広告サービス（Googleアドセンスなど）を利用することがあります。Googleなどの第三者配信事業者はCookieを使い、当サイトやほかのサイトに過去にアクセスしたときの情報に基づいて広告を表示することがあります。</p>
+      <p>パーソナライズ広告は<a href="https://adssettings.google.com/" target="_blank" rel="noopener">Googleの広告設定</a>で無効にできます。Google以外の第三者配信事業者のCookieは、<a href="https://www.aboutads.info/" target="_blank" rel="noopener">aboutads.info</a>で無効にできます。Googleが情報をどう使うかは、<a href="https://policies.google.com/technologies/partner-sites?hl=ja" target="_blank" rel="noopener">Googleの説明ページ</a>をご覧ください。</p>
       <h2>マイ銘柄について</h2>
       <p>マイ銘柄に登録した会社の一覧は、お使いのブラウザの中（localStorage）だけに保存され、当サイトに送られることはありません。「マイ銘柄」のページで作るリンクには会社のコードが入りますが、リンクの「#」より後ろにあるため、開いても当サイトには送られません。</p>
       <h2>免責事項</h2>
