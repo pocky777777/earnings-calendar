@@ -24,4 +24,20 @@ def test_days_groups_same_season_across_years():
     assert [len(g) for g in facts.seasons(days)] == [2, 2, 2]
     h = facts.days_section("A社", "分野", days[:4], date(2027, 2, 9), True, 12, ["B社"])
     assert "いちばん大きくて2日" in h and "ほかに12社" in h and "B社も同じ日" in h
-    assert facts.days_section("A社", "分野", days[:2], None, False, 0, []) == ""
+    few = facts.days_section("A社", "分野", days[:2], None, False, 0, [])   # 記録が少ない会社は、確かめた日だけを書く
+    assert "確かめられたA社の決算の発表日は" in few and "曜日の発表でした" not in few and "決算の発表日の記録" in few
+    assert facts.days_section("A社", "分野", [], None, False, 0, []) == ""
+
+
+def test_short_history_says_how_many_terms():
+    g = {"fy": "2026-03-31", "rev": [100e8, 150e8], "ni": [5e8, 9e8]}
+    h = facts.growth_section("A社", "分野", g, [])
+    assert "2期分" in h and "1期前の100億円の1.50倍" in h and "前の期は5.0億円でした" in h and "4期前" not in h
+
+
+def test_peer_section_needs_enough_records():
+    rs = [{"change": x / 100, "react_date": "2026-11-10"} for x in (5, -3, 2)]
+    peers = [(f"{i}社", rs) for i in range(6)]
+    h = facts.peer_section("A社", "分野", 1, peers)
+    assert "まだ1回しか" in h and "ほか6社の直近の決算18回" in h and "67%" in h
+    assert facts.peer_section("A社", "分野", 1, peers[:4]) == ""

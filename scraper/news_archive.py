@@ -14,7 +14,7 @@ from pathlib import Path
 
 from scraper import news_images
 from scraper.news import (INDUSTRY_NEWS, _t, digest_panel, filters_html, load_json, news_li, notes_html, on_page, topic_order)
-from scraper.pages import BRAND, DOCS, DOW, INDUSTRY_NAV, JST, SITE, esc, jp_date, news_urls, page_shell, quiet
+from scraper.pages import BRAND, DOCS, DOW, INDUSTRY_NAV, JST, SITE, esc, jp_date, page_shell, quiet
 
 
 def _day(seen: str) -> date:
@@ -139,9 +139,9 @@ def index_page(days: list[dict], industry: str = "chip") -> str:
     <p class="lead">{about}のニュースを、日ごとに残しています。その日が終わると1ページ増えます。</p>
     <div class="news-page one">{html}
     </div>"""
-    return page_shell(f"{news}の過去の記録（日付の一覧）｜{BRAND}",
+    return quiet(page_shell(f"{news}の過去の記録（日付の一覧）｜{BRAND}",
                       f"{about}のニュースを日ごとにまとめた記録です。{examples}などの出来事を、日付からさかのぼって確認できます。",
-                      f"{SITE}{pre}news/", body, industry=industry)
+                      f"{SITE}{pre}news/", body, industry=industry))   # 並ぶのは日ごとのページ（検索に出さない）へのリンクだけなので、一覧も出さない
 
 
 def update(store: dict, companies: list[dict], digest: dict, trans: dict, importance: dict, keep: timedelta,
@@ -170,7 +170,7 @@ def update(store: dict, companies: list[dict], digest: dict, trans: dict, import
         (out / f"{x['date']}.html").write_text(html, encoding="utf-8")
     (out / "index.html").write_text(index_page(days, industry), encoding="utf-8")
     sm = docs / "sitemap.xml"
-    if sm.exists():   # 決算の更新を待たずに、一覧の更新日を直す
+    if sm.exists():   # 前に載せていたニュースの記録は、サイトマップに残さない
         s = re.sub(rf"  <url>\s*<loc>{re.escape(SITE)}(?:[a-z]+-)?news/.*?</url>\n", "", sm.read_text(encoding="utf-8"), flags=re.S)
-        sm.write_text(s.replace("</urlset>", f"{news_urls(docs)}\n</urlset>"), encoding="utf-8")
+        sm.write_text(s, encoding="utf-8")
     return dates

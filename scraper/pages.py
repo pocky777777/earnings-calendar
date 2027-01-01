@@ -1836,19 +1836,9 @@ def quiet(page: str) -> str:
     return page.replace("\n  " + ADSENSE, "", 1).replace("</title>", '</title>\n  <meta name="robots" content="noindex">', 1)
 
 
-def news_urls(docs: Path = DOCS) -> str:
-    """サイトマップに載せる、日ごとのニュースの一覧（scraper/news_archive.py が作る）。日ごとのページは quiet なので載せない。"""
-    out = []
-    for nav in INDUSTRY_NAV.values():
-        folder = f"{nav['pre']}news"
-        if days := sorted(p.stem for p in (docs / folder).glob("????-??-??.html")):
-            out.append(f"  <url>\n    <loc>{SITE}{folder}/</loc>\n    <lastmod>{days[-1]}</lastmod>\n  </url>")
-    return "\n".join(out)
-
-
-def sitemap(company_ids: list[str], lastmod: str, extra: tuple[str, ...] = (), news: str = "") -> str:
+def sitemap(company_ids: list[str], lastmod: str, extra: tuple[str, ...] = ()) -> str:
     urls = [SITE, f"{SITE}c/", f"{SITE}week.html", f"{SITE}ranking.html", f"{SITE}news.html"] + [f"{SITE}{x}" for x in extra] + [f"{SITE}c/{cid}.html" for cid in company_ids]
-    items = "\n".join(f"  <url>\n    <loc>{esc(u)}</loc>\n    <lastmod>{lastmod}</lastmod>\n  </url>" for u in urls) + (f"\n{news}" if news else "")
+    items = "\n".join(f"  <url>\n    <loc>{esc(u)}</loc>\n    <lastmod>{lastmod}</lastmod>\n  </url>" for u in urls)
     return f'<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n{items}\n</urlset>\n'
 
 
@@ -2216,8 +2206,10 @@ def build(data: dict, today: date, out: Path = OUT, docs: Path = DOCS, results: 
         nxt = nexts[c["id"]]
         day = place(nxt) if nxt and not nxt.get("approx") else None
         others = set(soon.get(day, [])) - {c["id"]}
+        n_own = sum("change" in x for x in recents[c["id"]])
         return (facts.growth_section(c["name"], c["category"], books.get(c["id"]), [books[x["id"]] for x in mates if x["id"] in books], c.get("industry") == "bank"),
-                facts.days_section(c["name"], c["category"], [place(e) for e in past_events(by_company.get(c["id"], []), today) if not e.get("approx")],
+                (facts.peer_section(c["name"], c["category"], n_own, [(x["name"], recents[x["id"]]) for x in mates]) if n_own < 4 else "")   # 4 は habit.MIN_TIMES
+                + facts.days_section(c["name"], c["category"], [place(e) for e in past_events(by_company.get(c["id"], []), today) if not e.get("approx")],
                                    day, bool(day) and nxt["status"] == "confirmed", len(others), [x["name"] for x in mates if x["id"] in others]))
 
     for c in data["companies"]:
@@ -2339,7 +2331,7 @@ def build(data: dict, today: date, out: Path = OUT, docs: Path = DOCS, results: 
         made = gd.build(guides, {c["id"]: c["name"] for c in data["companies"]}, nexts, docs)
         pages += made
         written += [docs / p for p in made]
-    (docs / "sitemap.xml").write_text(sitemap([i for i in ids if i not in hidden], today.isoformat(), tuple(pages) + (("analysis.html",) if analysis else ()) + tuple(f"flash/{f['company']}-{f['date']}.html" for f in flashes), news_urls(docs)), encoding="utf-8")
+    (docs / "sitemap.xml").write_text(sitemap([i for i in ids if i not in hidden], today.isoformat(), tuple(pages) + (("analysis.html",) if analysis else ()) + tuple(f"flash/{f['company']}-{f['date']}.html" for f in flashes)), encoding="utf-8")
     return written
 
 

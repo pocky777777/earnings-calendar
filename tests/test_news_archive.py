@@ -29,7 +29,7 @@ def go(docs, now, items, dig=None, trans=None, imp=None):
 
 def test_day_is_japan_time_and_today_has_no_page(tmp_path):
     (tmp_path / "data").mkdir()
-    (tmp_path / "sitemap.xml").write_text("<urlset>\n</urlset>\n", encoding="utf-8")
+    (tmp_path / "sitemap.xml").write_text(f"<urlset>\n  <url>\n    <loc>{SITE}news/</loc>\n  </url>\n</urlset>\n", encoding="utf-8")
     a, b = item(1, "2026-12-21T14:59:00Z"), item(2, "2026-12-21T15:00:00Z")   # 日本時間 21日 23:59 と 22日 0:00
     days = go(tmp_path, "2026-12-22T03:00:00Z", [a, b], digest("2026-12-21T08:43:00Z", "21日のポイント"),
               {"https://a/1": "新しいAI半導体を発表"}, {"https://a/1": 3})
@@ -40,10 +40,10 @@ def test_day_is_japan_time_and_today_has_no_page(tmp_path):
     assert 'src="../img/news/' in h and 'href="../c/NVDA.html"' in h and 'src="../news.js' in h
     assert 'href="../news.html" aria-current="true"' in h
     assert 'content="noindex"' in h and "adsbygoogle" not in h   # 日ごとのページは検索と広告の対象にしない
-    for _ in range(2):   # 何度動かしても、サイトマップに重ねて載せない
+    for _ in range(2):   # 前に載せていた行も消える
         go(tmp_path, "2026-12-22T03:00:00Z", [a, b])
     sm = (tmp_path / "sitemap.xml").read_text(encoding="utf-8")
-    assert f"{SITE}news/2026-12-21.html" not in sm and sm.count(f"<loc>{SITE}news/</loc>") == 1
+    assert f"{SITE}news/2026-12-21.html" not in sm and f"{SITE}news/<" not in sm   # 一覧も日ごとのページも載せない
 
 
 def test_old_days_survive_after_news_json_drops_them(tmp_path):
