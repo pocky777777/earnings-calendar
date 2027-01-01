@@ -9,7 +9,8 @@
    "topic": "データセンター・電力",
    "companies": [],
    "seen": "2027-01-01T08:15:00Z",
-   "others": []
+   "others": [],
+   "imp": 1
   },
   {
    "title": "TSMC's US investment proves Taiwan not part of China, Lai says",
@@ -21,7 +22,9 @@
     "TSM"
    ],
    "seen": "2027-01-01T06:45:00Z",
-   "others": []
+   "others": [],
+   "ja": "TSMCの米国投資は台湾が中国の一部でないことの証明、頼総統が発言",
+   "imp": 2
   },
   {
    "title": "FCC Grants Second Approval For An Orbital AI Data Center",
@@ -31,7 +34,9 @@
    "topic": "データセンター・電力",
    "companies": [],
    "seen": "2027-01-01T05:00:00Z",
-   "others": []
+   "others": [],
+   "ja": "米FCC、軌道上のAIデータセンターを認可。2件目",
+   "imp": 2
   },
   {
    "title": "TSMC's U.S. investment shows Taiwan is distinct from China: Lai",
@@ -43,7 +48,9 @@
     "TSM"
    ],
    "seen": "2027-01-01T04:45:00Z",
-   "others": []
+   "others": [],
+   "ja": "TSMCの米国投資は、台湾が中国と別であることを示す＝頼総統",
+   "imp": 2
   },
   {
    "title": "Korea's monthly exports hit $141.3 bil. in Dec. on record chip sales",
@@ -55,7 +62,9 @@
    "seen": "2027-01-01T04:15:00Z",
    "others": [
     "The Korea Herald"
-   ]
+   ],
+   "ja": "韓国の12月の輸出額、1,413億ドルに。半導体の販売が過去最高",
+   "imp": 3
   },
   {
    "title": "'Let's just kill them': How an Intel engineer helped make AMD's older Ryzen chips faster on Linux",
@@ -68,7 +77,8 @@
     "INTC"
    ],
    "seen": "2027-01-01T02:45:00Z",
-   "others": []
+   "others": [],
+   "imp": 1
   },
   {
    "title": "Nvidia app accused of rescanning and rewriting a single 5MB file 30,000 times — but why?",
@@ -80,7 +90,8 @@
     "NVDA"
    ],
    "seen": "2027-01-01T01:30:00Z",
-   "others": []
+   "others": [],
+   "imp": 1
   },
   {
    "title": "SK Hynix is pouring $10 billion into a mysterious new AI fund while beating Samsung to HBM4E mass production",
@@ -93,7 +104,9 @@
     "005930.KS"
    ],
    "seen": "2027-01-01T00:30:00Z",
-   "others": []
+   "others": [],
+   "ja": "SKハイニックス、新しいAIファンドに100億ドル。HBM4Eの量産ではサムスンに先行",
+   "imp": 2
   },
   {
    "title": "Sapphire Informs Customer That Using A PSU's Official 12V-2x6 Power Cable With His RX 9070 XT Instead Of The GPU's Bundled Adapter Will Void The Card's Warranty",
@@ -103,7 +116,8 @@
    "topic": "製品・企業",
    "companies": [],
    "seen": "2027-01-01T00:15:00Z",
-   "others": []
+   "others": [],
+   "imp": 1
   },
   {
    "title": "China's massive 34-gigawatt AI data center boom in Inner Mongolia is already hitting a wall — with only 2.3 gigawatts actually running while substations max out",
@@ -113,7 +127,9 @@
    "topic": "データセンター・電力",
    "companies": [],
    "seen": "2026-12-31T23:15:00Z",
-   "others": []
+   "others": [],
+   "ja": "中国・内モンゴルの34ギガワットのAIデータセンター建設ブームに早くも壁。稼働は2.3ギガワットのみで変電所は限界",
+   "imp": 2
   },
   {
    "title": "Interview: Taiwan's chip research chief says international cooperation should prioritize results over rankings",
@@ -123,7 +139,8 @@
    "topic": "製品・企業",
    "companies": [],
    "seen": "2026-12-31T22:15:00Z",
-   "others": []
+   "others": [],
+   "imp": 1
   },
   {
    "title": "SK Hynix looks beyond bandwidth to improve AI inference efficiency",
@@ -135,7 +152,9 @@
     "SKHY"
    ],
    "seen": "2026-12-31T22:15:00Z",
-   "others": []
+   "others": [],
+   "ja": "SKハイニックス、帯域幅以外の面からもAIの推論の効率改善を探る",
+   "imp": 2
   },
   {
    "title": "The FCC authorized 88,000 more data centers in space.",
@@ -145,7 +164,9 @@
    "topic": "データセンター・電力",
    "companies": [],
    "seen": "2026-12-31T21:45:00Z",
-   "others": []
+   "others": [],
+   "ja": "米FCC、宇宙のデータセンターをさらに8万8,000基認可",
+   "imp": 2
   },
   {
    "title": "High-NA EUV unlocks curved chip interconnects that improve chip frequencies — early imec design study demonstrates 2.5% frequency gain on 1nm-class process",
@@ -155,7 +176,9 @@
    "topic": "製品・企業",
    "companies": [],
    "seen": "2026-12-31T20:15:00Z",
-   "others": []
+   "others": [],
+   "ja": "高NA EUVで曲線の配線が可能に。imecの初期の設計研究で、1nm級の半導体の周波数が2.5%向上",
+   "imp": 2
   },
   {
    "title": "Oracle's $43 billion Michigan data center has 12-year tax break halted — Judge orders freeze just two days before it would have taken effect",
@@ -167,7 +190,9 @@
     "ORCL"
    ],
    "seen": "2026-12-31T20:15:00Z",
-   "others": []
+   "others": [],
+   "ja": "オラクルの430億ドルのミシガン州データセンター、12年間の減税が停止。発効の2日前に裁判官が命令",
+   "imp": 2
   },
   {
    "title": "Xiaomi President Lu Weibing Celebrates A Massive 2026, But Shares A Grim 2027 Outlook For Consumer DRAM & Memory Prices, Which Cost 400% More In Q3 Alone",
@@ -179,7 +204,9 @@
     "1810.HK"
    ],
    "seen": "2026-12-31T20:00:00Z",
-   "others": []
+   "others": [],
+   "ja": "シャオミの盧偉冰社長、2026年の好調を喜ぶ一方、2027年の消費者向けDRAM・メモリー価格に厳しい見通し。第3四半期だけで400%上昇",
+   "imp": 2
   },
   {
    "title": "Samsung is handing chip workers another 100% base salary bonus as AI profits explode — but smartphone employees get a fraction of that payout, and tensions boil over",
@@ -191,7 +218,9 @@
     "005930.KS"
    ],
    "seen": "2026-12-31T19:45:00Z",
-   "others": []
+   "others": [],
+   "ja": "サムスン、AIの利益急増で半導体の社員に基本給100%の賞与を追加。スマホ部門はごく一部で不満が高まる",
+   "imp": 2
   },
   {
    "title": "Trump aims to soothe China on US chips law, analysts say",
@@ -201,7 +230,9 @@
    "topic": "規制・政策",
    "companies": [],
    "seen": "2026-12-31T18:00:00Z",
-   "others": []
+   "others": [],
+   "ja": "トランプ氏、米国の半導体法をめぐり中国をなだめる狙いか。専門家の見方",
+   "imp": 2
   },
   {
    "title": "What keeps Taiwan's AI supply chain growing over 50% through Nvidia's transition?",
@@ -213,7 +244,9 @@
     "NVDA"
    ],
    "seen": "2026-12-31T18:00:00Z",
-   "others": []
+   "others": [],
+   "ja": "エヌビディアの世代交代のなか、台湾のAI供給網が50%超の成長を続ける理由",
+   "imp": 2
   },
   {
    "title": "Silver smuggling seizures surge 7X in Hong Kong — semiconductor and electronics industries drive demand for precious metal",
@@ -223,7 +256,8 @@
    "topic": "規制・政策",
    "companies": [],
    "seen": "2026-12-31T15:15:00Z",
-   "others": []
+   "others": [],
+   "imp": 1
   },
   {
    "title": "Smuggling operation sets fire to data center as part of ploy to move Nvidia AI chips into China — chips allegedly sold at a 50% markup, fire erases paper trail",
@@ -235,7 +269,9 @@
     "NVDA"
    ],
    "seen": "2026-12-31T15:15:00Z",
-   "others": []
+   "others": [],
+   "ja": "エヌビディアのAI半導体を中国へ運ぶ密輸の一味、データセンターに放火し証拠を隠滅か。半導体は5割増しで販売との主張",
+   "imp": 2
   },
   {
    "title": "Micron swaps eight-year-old 2TB SATA SSD for a 4TB PCIe 5.0 Crucial T710 worth $794 — customer endures 57-day RMA ordeal and contacts regulators to get warranty honored",
@@ -247,7 +283,8 @@
     "MU"
    ],
    "seen": "2026-12-31T15:15:00Z",
-   "others": []
+   "others": [],
+   "imp": 1
   },
   {
    "title": "NVIDIA Taps Jensen Huang's Supply-Chain Playbook Again By Throwing $6.1 Billion At Samsung For Dedicated AI Chip FC-BGA Lines, Leaving AMD & Broadcom Searching For Scraps",
@@ -262,7 +299,9 @@
     "005930.KS"
    ],
    "seen": "2026-12-31T15:00:00Z",
-   "others": []
+   "others": [],
+   "ja": "エヌビディア、AI半導体専用のFC-BGA基板ラインのためサムスンに61億ドルを投じると報道",
+   "imp": 3
   },
   {
    "title": "DDR5 Contract Price Drops By 9.8%, The First-Ever Drop In Months While NAND Drops 20.8% In Two Months After 21 Months Of Consecutive Hikes",
@@ -272,7 +311,9 @@
    "topic": "メモリ",
    "companies": [],
    "seen": "2026-12-31T15:00:00Z",
-   "others": []
+   "others": [],
+   "ja": "DDR5の契約価格が9.8%下落、ここ数カ月で初。NANDは21カ月の連続上昇のあと2カ月で20.8%下落",
+   "imp": 3
   },
   {
    "title": "Early AMD RDNA 5 AlphaTrion2 Engineering Samples Are Reportedly Disguised As RX 9070 GPUs To Avoid Discovery And Capped At 1GHz; 3 Compute Unit Variants Tested",
@@ -284,7 +325,58 @@
     "AMD"
    ],
    "seen": "2026-12-31T15:00:00Z",
-   "others": []
+   "others": [],
+   "imp": 1
   }
- ]
+ ],
+ "digest": {
+  "updated_at": "2027-01-01T08:53:47Z",
+  "points": [
+   {
+    "title": "韓国の12月の輸出、半導体は前の年の約3.6倍で過去最高",
+    "body": "韓国の12月の輸出額は約1,413億ドルで、前の年の同じ月のほぼ2倍になりました。このうち半導体は約745億ドルで、258%増えています。2026年の1年間では約1兆1,900億ドルと、初めて1兆ドルを超えました。メモリーを作るサムスン電子やSKハイニックスの売れ行きを映す数字です。",
+    "companies": [
+     "005930.KS",
+     "SKHY",
+     "285A"
+    ],
+    "links": [
+     {
+      "source": "The Korea Times",
+      "url": "https://www.koreatimes.co.kr/economy/20270101/koreas-monthly-exports-hit-1413-bil-in-dec-on-record-chip-sales"
+     }
+    ]
+   },
+   {
+    "title": "メモリーの契約価格に下げの動き。DDR5は12月に9.8%安",
+    "body": "調査会社トレンドフォースの集計で、DDR5メモリー（16ギガビット）の12月の契約価格は46ドルと、11月の51ドルから9.8%下がりました。NANDは2カ月で20.8%の下落です。一方、DDR4や、パソコン向けのDDR5の部品の価格は横ばいでした。値上がりが続いてきたメモリー各社の売上に関わる動きです。",
+    "companies": [
+     "285A",
+     "005930.KS",
+     "SKHY",
+     "MU"
+    ],
+    "links": [
+     {
+      "source": "Wccftech",
+      "url": "https://wccftech.com/ddr5-contract-price-drops-by-9-8-the-first-ever-drop-in-months/"
+     }
+    ]
+   },
+   {
+    "title": "エヌビディア、サムスン電機のAI向け基板に約9兆ウォンと韓国紙が報道",
+    "body": "エヌビディアが、サムスン電機のAI半導体用の基板（FC-BGA）の生産ラインに約9兆ウォンを投じると、韓国経済新聞が報じました。早ければ1月に正式に契約し、本格的な量産は2029年からの見通しとされています。両社の正式な発表は確かめられていません。同じ種類の基板を作るイビデンなどの競争にも関わる話です。",
+    "companies": [
+     "NVDA",
+     "4062"
+    ],
+    "links": [
+     {
+      "source": "Wccftech",
+      "url": "https://wccftech.com/nvidia-taps-jensen-huangs-supply-chain-playbook-again-by-throwing-6-1-billion-at-samsung-for-dedicated-ai-chip-fc-bga-lines-leaving-amd-broadcom-searching-for-scraps/"
+     }
+    ]
+   }
+  ]
+ }
 }

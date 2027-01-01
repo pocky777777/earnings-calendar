@@ -9,7 +9,8 @@
    "topic": "製品・企業",
    "companies": [],
    "seen": "2027-01-01T07:30:00Z",
-   "others": []
+   "others": [],
+   "imp": 1
   },
   {
    "title": "オピ注目：生成AIに連勝中のなぞかけ芸人ねづっちさん 頭の中の秘密は？",
@@ -19,7 +20,8 @@
    "topic": "AIとソフト",
    "companies": [],
    "seen": "2027-01-01T03:45:00Z",
-   "others": []
+   "others": [],
+   "imp": 1
   },
   {
    "title": "MetaのAIエージェント「Muse」を使いこなす10のテク ～新画像・動画生成AI・アバター音声会話・専用メアド機能も登場～",
@@ -31,7 +33,8 @@
     "META"
    ],
    "seen": "2027-01-01T03:30:00Z",
-   "others": []
+   "others": [],
+   "imp": 1
   },
   {
    "title": "'What's been missing is software fast enough to decide': Google DeepMind unveils new AI models to tackle a $17 billion US power grid problem — without building new lines",
@@ -43,7 +46,9 @@
     "GOOGL"
    ],
    "seen": "2027-01-01T01:30:00Z",
-   "others": []
+   "others": [],
+   "ja": "グーグル・ディープマインド、170億ドル規模の米送電網の問題に取り組む新しいAIモデルを発表。送電線の新設なしで対応",
+   "imp": 2
   },
   {
    "title": "No needle needed! Play your records with an iPhone camera and GPT instead",
@@ -53,7 +58,8 @@
    "topic": "スマホ・パソコン",
    "companies": [],
    "seen": "2026-12-31T23:45:00Z",
-   "others": []
+   "others": [],
+   "imp": 1
   },
   {
    "title": "星5つだから「おいしい」？ グーグルマップの評価は味だけじゃない",
@@ -65,7 +71,8 @@
     "GOOGL"
    ],
    "seen": "2026-12-31T22:30:00Z",
-   "others": []
+   "others": [],
+   "imp": 1
   },
   {
    "title": "Apple Stock Can Produce A Juicy Return With This Trade Setup",
@@ -77,7 +84,8 @@
     "AAPL"
    ],
    "seen": "2026-12-31T22:15:00Z",
-   "others": []
+   "others": [],
+   "imp": 1
   },
   {
    "title": "Oracle's $43 billion Michigan data center has 12-year tax break halted — Judge orders freeze just two days before it would have taken effect",
@@ -89,7 +97,9 @@
     "ORCL"
    ],
    "seen": "2026-12-31T20:15:00Z",
-   "others": []
+   "others": [],
+   "ja": "オラクルの430億ドルのミシガン州データセンター、12年間の減税が停止。発効の2日前に裁判官が命令",
+   "imp": 2
   },
   {
    "title": "What to know before giving personal AI agents access to your data or money",
@@ -99,7 +109,8 @@
    "topic": "AIとソフト",
    "companies": [],
    "seen": "2026-12-31T18:45:00Z",
-   "others": []
+   "others": [],
+   "imp": 1
   },
   {
    "title": "Levenshulme Waterfall Google Maps joke got 'a bit out of hand'",
@@ -111,7 +122,8 @@
     "GOOGL"
    ],
    "seen": "2026-12-31T17:30:00Z",
-   "others": []
+   "others": [],
+   "imp": 1
   },
   {
    "title": "Oracle Stock Nears Worst Yearly Decline Since 2001. What Analysts Expect In 2027.",
@@ -123,7 +135,9 @@
     "ORCL"
    ],
    "seen": "2026-12-31T17:15:00Z",
-   "others": []
+   "others": [],
+   "ja": "オラクル株、2001年以来の大幅な年間下落に迫る。アナリストの2027年の見方",
+   "imp": 2
   },
   {
    "title": "Microsoft is kicking antivirus software out of the Windows 11 kernel — and big names like CrowdStrike, Bitdefender, and ESET are already lining up for the shift",
@@ -136,7 +150,9 @@
     "CRWD"
    ],
    "seen": "2026-12-31T16:30:00Z",
-   "others": []
+   "others": [],
+   "ja": "マイクロソフト、ウイルス対策ソフトをWindows 11のカーネルの外へ。クラウドストライク、ビットディフェンダー、ESETなどが移行を準備",
+   "imp": 2
   },
   {
    "title": "I personally tested 13 different fitness trackers and watches in 2026 from Apple and Garmin to Coros, Google, and Huawei — here are the ones I still wear",
@@ -150,7 +166,26 @@
     "GOOGL"
    ],
    "seen": "2026-12-31T15:00:00Z",
-   "others": []
+   "others": [],
+   "imp": 1
   }
- ]
+ ],
+ "digest": {
+  "updated_at": "2027-01-01T08:53:47Z",
+  "points": [
+   {
+    "title": "オラクルの米ミシガン州のデータセンター、減税が一時停止に",
+    "body": "米ミシガン州の裁判官が12月29日、オラクルの430億ドルのデータセンターに対する12年間の減税を、一時的に止めました。土地の持ち主が、必要な公聴会が開かれていないと訴えたためです。減税の取り消しではなく、建設も止まりません。1月5日に、証拠を調べる審理が予定されています。",
+    "companies": [
+     "ORCL"
+    ],
+    "links": [
+     {
+      "source": "Tom's Hardware",
+      "url": "https://www.tomshardware.com/tech-industry/data-centers/oracles-usd43-billion-michigan-data-center-has-12-year-tax-break-halted-judge-orders-freeze-just-two-days-before-it-would-have-taken-effect"
+     }
+    ]
+   }
+  ]
+ }
 }

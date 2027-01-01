@@ -9,7 +9,8 @@
    "topic": "買収・統合",
    "companies": [],
    "seen": "2027-01-01T00:45:00Z",
-   "others": []
+   "others": [],
+   "imp": 3
   },
   {
    "title": "新年に欠かせないお金のやり取りは「PayPay」で お賽銭やお年玉での活用広まる",
@@ -21,7 +22,8 @@
     "PAYP"
    ],
    "seen": "2026-12-31T21:45:00Z",
-   "others": []
+   "others": [],
+   "imp": 1
   },
   {
    "title": "Wall St set for weakest year since 2022 as AI jitters, rate hikes weigh",
@@ -31,7 +33,9 @@
    "topic": "金利・中央銀行",
    "companies": [],
    "seen": "2026-12-31T18:30:00Z",
-   "others": []
+   "others": [],
+   "ja": "米国株、AIへの不安と利上げが重しとなり2022年以来の低調な年に",
+   "imp": 2
   },
   {
    "title": "企業のサイバー攻撃対策を支援 東京海上HDが新事業開始へ",
@@ -43,7 +47,8 @@
     "8766"
    ],
    "seen": "2026-12-31T17:30:00Z",
-   "others": []
+   "others": [],
+   "imp": 2
   },
   {
    "title": "FTSE 100 ends the year 10% up despite war and rising interest rates",
@@ -53,7 +58,9 @@
    "topic": "金利・中央銀行",
    "companies": [],
    "seen": "2026-12-31T16:45:00Z",
-   "others": []
+   "others": [],
+   "ja": "英FTSE100、戦争と利上げのなかでも年間10%高で終える",
+   "imp": 2
   },
   {
    "title": "'The most important job you've never heard of': the political outsider taking on California's powerful insurance industry",
@@ -63,7 +70,26 @@
    "topic": "保険",
    "companies": [],
    "seen": "2026-12-31T16:00:00Z",
-   "others": []
+   "others": [],
+   "imp": 1
   }
- ]
+ ],
+ "digest": {
+  "updated_at": "2027-01-01T08:53:47Z",
+  "points": [
+   {
+    "title": "荘内銀行と北都銀行が合併、フィデア銀行が1月1日に発足",
+    "body": "フィデアホールディングスの子会社の荘内銀行（山形）と北都銀行（秋田）が合併し、1月1日にフィデア銀行が発足しました。本店は山形市で、営業は1月4日に始まります。県をまたぐ広域の地方銀行は東北で初めてです。両行は2009年から同じ持ち株会社の下にありました。",
+    "companies": [
+     "8713"
+    ],
+    "links": [
+     {
+      "source": "nippon.com（時事）",
+      "url": "https://www.nippon.com/ja/articles/-/59713"
+     }
+    ]
+   }
+  ]
+ }
 }

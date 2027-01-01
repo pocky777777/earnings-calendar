@@ -11,7 +11,8 @@
     "TSLA"
    ],
    "seen": "2027-01-01T08:45:00Z",
-   "others": []
+   "others": [],
+   "imp": 2
   },
   {
    "title": "Beijing vows 'countermeasures' after US bans Chinese car sales",
@@ -21,7 +22,9 @@
    "topic": "販売・生産の台数",
    "companies": [],
    "seen": "2027-01-01T06:15:00Z",
-   "others": []
+   "others": [],
+   "ja": "中国、米国の中国車販売禁止に「対抗措置」を表明",
+   "imp": 3
   },
   {
    "title": "米、対カナダ自動車関税35%に引き上げへ 日本メーカーにも打撃",
@@ -31,7 +34,8 @@
    "topic": "関税・規制・税金",
    "companies": [],
    "seen": "2027-01-01T03:45:00Z",
-   "others": []
+   "others": [],
+   "imp": 3
   },
   {
    "title": "高級トヨタ車はご用心 自動車盗が悪用する「故障診断機」 不正接続でエンジン始動の早技",
@@ -43,7 +47,8 @@
     "7203"
    ],
    "seen": "2027-01-01T03:30:00Z",
-   "others": []
+   "others": [],
+   "imp": 1
   },
   {
    "title": "US says tariffs on Canadian vehicles and auto parts to rise to 35%",
@@ -53,7 +58,9 @@
    "topic": "関税・規制・税金",
    "companies": [],
    "seen": "2027-01-01T03:30:00Z",
-   "others": []
+   "others": [],
+   "ja": "米国、カナダ製の車と自動車部品への関税を35%に引き上げると発表",
+   "imp": 2
   },
   {
    "title": "SpaceXSI、最新AI「Grok 5」発表 テスラの開発試験でAstraやFable超え",
@@ -65,7 +72,8 @@
     "TSLA"
    ],
    "seen": "2027-01-01T02:30:00Z",
-   "others": []
+   "others": [],
+   "imp": 2
   },
   {
    "title": "1600馬力超で約1310万円から BYDの電動スーパーカー、予約時より大幅値下げ",
@@ -77,7 +85,8 @@
     "1211.HK"
    ],
    "seen": "2027-01-01T00:15:00Z",
-   "others": []
+   "others": [],
+   "imp": 2
   },
   {
    "title": "米、カナダ製乗用車関税35%に引き上げへ トヨタなどに影響",
@@ -89,7 +98,8 @@
     "7203"
    ],
    "seen": "2027-01-01T00:00:00Z",
-   "others": []
+   "others": [],
+   "imp": 2
   },
   {
    "title": "Dow Jones Futures: Stock Market Breaks Key Levels; Meta, SpaceX, Amazon, Tesla Near Buy Points To Start 2027",
@@ -104,7 +114,9 @@
     "SPCX"
    ],
    "seen": "2027-01-01T00:00:00Z",
-   "others": []
+   "others": [],
+   "ja": "ダウ先物：株式市場が重要な水準を割る。メタ、スペースX、アマゾン、テスラは買いの目安に近い水準で2027年へ",
+   "imp": 2
   },
   {
    "title": "Trump raises tariffs on Canadian cars and auto parts to 35%, reigniting trade war",
@@ -114,7 +126,9 @@
    "topic": "関税・規制・税金",
    "companies": [],
    "seen": "2026-12-31T23:45:00Z",
-   "others": []
+   "others": [],
+   "ja": "トランプ氏、カナダ製の車と自動車部品の関税を35%に引き上げ。貿易戦争が再燃",
+   "imp": 3
   },
   {
    "title": "Trump raises US auto tariffs on Canada in trade war escalation",
@@ -124,7 +138,9 @@
    "topic": "関税・規制・税金",
    "companies": [],
    "seen": "2026-12-31T23:45:00Z",
-   "others": []
+   "others": [],
+   "ja": "トランプ氏、カナダへの自動車関税を引き上げ。貿易戦争が激化",
+   "imp": 2
   },
   {
    "title": "Trump hikes Canada auto tariffs to 35%",
@@ -134,7 +150,9 @@
    "topic": "関税・規制・税金",
    "companies": [],
    "seen": "2026-12-31T23:30:00Z",
-   "others": []
+   "others": [],
+   "ja": "トランプ氏、カナダ製自動車への関税を35%に引き上げ",
+   "imp": 2
   },
   {
    "title": "インプレッサ、販売終了へ スバル、３５年の歴史に幕",
@@ -146,7 +164,8 @@
     "7270"
    ],
    "seen": "2026-12-31T18:30:00Z",
-   "others": []
+   "others": [],
+   "imp": 2
   },
   {
    "title": "GM stock: Demographic Squeeze Threatens Big Three Automakers",
@@ -159,7 +178,31 @@
     "558A"
    ],
    "seen": "2026-12-31T17:45:00Z",
-   "others": []
+   "others": [],
+   "imp": 1
   }
- ]
+ ],
+ "digest": {
+  "updated_at": "2027-01-01T08:53:47Z",
+  "points": [
+   {
+    "title": "米国、カナダ製の乗用車と主な部品の関税を25%から35%へ",
+    "body": "トランプ米大統領が、カナダ製の乗用車と主な自動車部品の関税を、25%から35%に上げると決めました。始まる日は、このあと商務省の告示で決まります。貿易協定の条件を満たす車は、米国産でない部分の価値だけにかかります。カナダから米国へSUVを輸出するトヨタとホンダへの影響が大きいと、ロイターは伝えています。",
+    "companies": [
+     "7203",
+     "7267"
+    ],
+    "links": [
+     {
+      "source": "Washington Examiner",
+      "url": "https://www.washingtonexaminer.com/news/white-house/4849433/trump-raises-tariffs-canadian-vehicles-auto-parts/"
+     },
+     {
+      "source": "Energy News Beat",
+      "url": "https://energynewsbeat.co/tariffs/trump-raises-tariff-on-canadian-passenger-vehicles-and-core-auto-parts-to-35/"
+     }
+    ]
+   }
+  ]
+ }
 }

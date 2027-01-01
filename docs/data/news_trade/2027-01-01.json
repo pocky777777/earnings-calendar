@@ -9,7 +9,8 @@
    "topic": "物流",
    "companies": [],
    "seen": "2027-01-01T07:00:00Z",
-   "others": []
+   "others": [],
+   "imp": 1
   },
   {
    "title": "Iran war outlook for 2027 and the Strait of Hormuz",
@@ -19,7 +20,9 @@
    "topic": "海の通り道・中東",
    "companies": [],
    "seen": "2027-01-01T05:45:00Z",
-   "others": []
+   "others": [],
+   "ja": "2027年のイラン戦争の見通しとホルムズ海峡",
+   "imp": 2
   },
   {
    "title": "El Niño could raise shipping costs and food prices in 2027",
@@ -29,7 +32,9 @@
    "topic": "運賃・海運",
    "companies": [],
    "seen": "2027-01-01T05:45:00Z",
-   "others": []
+   "others": [],
+   "ja": "エルニーニョ、2027年に海上運賃と食品価格を押し上げるおそれ",
+   "imp": 2
   },
   {
    "title": "紅海南部に機雷敷設か フーシ派、サウジ側主張",
@@ -39,7 +44,8 @@
    "topic": "海の通り道・中東",
    "companies": [],
    "seen": "2026-12-31T23:00:00Z",
-   "others": []
+   "others": [],
+   "imp": 2
   },
   {
    "title": "Oil Tanker Operator Among Top-Rated Stocks Near Buy Points",
@@ -49,7 +55,8 @@
    "topic": "運賃・海運",
    "companies": [],
    "seen": "2026-12-31T22:15:00Z",
-   "others": []
+   "others": [],
+   "imp": 1
   },
   {
    "title": "Houthis deploy mines at Red Sea oil chokepoint, Saudi military says",
@@ -59,7 +66,29 @@
    "topic": "海の通り道・中東",
    "companies": [],
    "seen": "2026-12-31T17:00:00Z",
-   "others": []
+   "others": [],
+   "ja": "フーシ派、紅海の石油輸送の要所に機雷を設置。サウジアラビア軍が発表",
+   "imp": 3
   }
- ]
+ ],
+ "digest": {
+  "updated_at": "2027-01-01T08:53:47Z",
+  "points": [
+   {
+    "title": "紅海の南部で機雷26個を除去、サウジ主導の連合軍が発表",
+    "body": "サウジアラビアが主導する連合軍は12月31日、紅海の南部で機雷26個を見つけて取り除いたと発表しました。イエメンの武装組織フーシ派が、国際的な船の航路に置いたと主張しています。報道の時点で、フーシ派からの反応はありませんでした。紅海を通る船の安全や、遠回りするかどうかの判断に関わります。",
+    "companies": [
+     "9101",
+     "9104",
+     "9107"
+    ],
+    "links": [
+     {
+      "source": "新華社",
+      "url": "https://english.news.cn/20270101/a1815251ee2a43148e19f91e1b87e0bb/c.html"
+     }
+    ]
+   }
+  ]
+ }
 }

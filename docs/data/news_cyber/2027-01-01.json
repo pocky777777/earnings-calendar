@@ -9,7 +9,9 @@
    "topic": "AI・量子",
    "companies": [],
    "seen": "2027-01-01T08:30:00Z",
-   "others": []
+   "others": [],
+   "ja": "AI議事録サービスの新興企業Plaud、シンガポールでサイバー被害",
+   "imp": 2
   },
   {
    "title": "AI note-taking firm Plaud hit by cybersecurity incident; user data including recordings and transcripts accessed",
@@ -19,7 +21,9 @@
    "topic": "AI・量子",
    "companies": [],
    "seen": "2027-01-01T08:15:00Z",
-   "others": []
+   "others": [],
+   "ja": "AI議事録のPlaudにサイバー攻撃、録音や文字起こしなど利用者のデータに不正アクセス",
+   "imp": 2
   },
   {
    "title": "Chemist Warehouse says customer data stolen in cyber-attack as it shuts down website",
@@ -29,7 +33,9 @@
    "topic": "攻撃・被害",
    "companies": [],
    "seen": "2027-01-01T05:30:00Z",
-   "others": []
+   "others": [],
+   "ja": "豪ケミスト・ウェアハウス、サイバー攻撃で顧客データが盗まれたと発表。サイトを停止",
+   "imp": 2
   },
   {
    "title": "Commentary: Will keeping your savings under the mattress protect you from cyberattacks? Think again",
@@ -39,7 +45,8 @@
    "topic": "攻撃・被害",
    "companies": [],
    "seen": "2026-12-31T23:00:00Z",
-   "others": []
+   "others": [],
+   "imp": 1
   },
   {
    "title": "米新規失業保険申請、6000件増の18.8万件 サイバー攻撃で実態把握困難",
@@ -49,7 +56,8 @@
    "topic": "攻撃・被害",
    "companies": [],
    "seen": "2026-12-31T19:00:00Z",
-   "others": []
+   "others": [],
+   "imp": 2
   },
   {
    "title": "YOU Stock: How Hot Cybersecurity Play Vaulted Past Airport Security",
@@ -59,7 +67,8 @@
    "topic": "株価・決算",
    "companies": [],
    "seen": "2026-12-31T17:45:00Z",
-   "others": []
+   "others": [],
+   "imp": 1
   },
   {
    "title": "企業のサイバー攻撃対策を支援 東京海上HDが新事業開始へ",
@@ -71,7 +80,8 @@
     "8766"
    ],
    "seen": "2026-12-31T17:30:00Z",
-   "others": []
+   "others": [],
+   "imp": 2
   },
   {
    "title": "Stock Market Falls To End 2026; Cybersecurity Surges On Google Gemini Hack, Oil Price Leap: Weekly Review",
@@ -83,7 +93,9 @@
     "GOOGL"
    ],
    "seen": "2026-12-31T17:15:00Z",
-   "others": []
+   "others": [],
+   "ja": "米国株は下落で2026年を終える。Geminiへの不正侵入でサイバー関連が急伸、原油も急騰：週間まとめ",
+   "imp": 2
   },
   {
    "title": "Zoho says hackers stolen employee information to access its systems and steal customer data",
@@ -93,7 +105,9 @@
    "topic": "攻撃・被害",
    "companies": [],
    "seen": "2026-12-31T16:30:00Z",
-   "others": []
+   "others": [],
+   "ja": "Zoho、ハッカーが社員の情報を盗んでシステムに侵入し、顧客データを盗んだと発表",
+   "imp": 2
   },
   {
    "title": "Apache Software Foundation reveals data breach, says attackers gained access to internal systems and backups",
@@ -103,7 +117,9 @@
    "topic": "攻撃・被害",
    "companies": [],
    "seen": "2026-12-31T16:30:00Z",
-   "others": []
+   "others": [],
+   "ja": "アパッチ・ソフトウェア財団、情報漏えいを公表。攻撃者が内部システムとバックアップに侵入",
+   "imp": 2
   },
   {
    "title": "Microsoft is kicking antivirus software out of the Windows 11 kernel — and big names like CrowdStrike, Bitdefender, and ESET are already lining up for the shift",
@@ -116,7 +132,9 @@
     "CRWD"
    ],
    "seen": "2026-12-31T16:30:00Z",
-   "others": []
+   "others": [],
+   "ja": "マイクロソフト、ウイルス対策ソフトをWindows 11のカーネルの外へ。クラウドストライク、ビットディフェンダー、ESETなどが移行を準備",
+   "imp": 2
   },
   {
    "title": "Princess Cruises customers hit in phishing campaign using real reservation information and company emails to steal credit card data",
@@ -126,7 +144,9 @@
    "topic": "製品・企業",
    "companies": [],
    "seen": "2026-12-31T15:30:00Z",
-   "others": []
+   "others": [],
+   "ja": "プリンセス・クルーズの客にフィッシング詐欺。本物の予約情報と会社のメールを悪用しカード情報を盗む",
+   "imp": 2
   },
   {
    "title": "Singapore must brace for more frequent and sophisticated cyberattacks, says PM Wong",
@@ -136,7 +156,8 @@
    "topic": "攻撃・被害",
    "companies": [],
    "seen": "2026-12-31T15:30:00Z",
-   "others": []
+   "others": [],
+   "imp": 1
   }
  ]
 }

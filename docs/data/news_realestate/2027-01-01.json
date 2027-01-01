@@ -9,7 +9,9 @@
    "topic": "金利・住宅ローン",
    "companies": [],
    "seen": "2027-01-01T08:15:00Z",
-   "others": []
+   "others": [],
+   "ja": "マーティン・ルイスのポッドキャスト質問特集：3,000ポンドの副業控除、学生ローンと住宅ローンはどちらを先に返すか、AIは家計に役立つか",
+   "imp": 1
   },
   {
    "title": "China court declares Evergrande's main property unit bankrupt",
@@ -19,7 +21,9 @@
    "topic": "買収・再編",
    "companies": [],
    "seen": "2027-01-01T08:00:00Z",
-   "others": []
+   "others": [],
+   "ja": "中国の裁判所、恒大集団の中核の不動産子会社に破産を宣告",
+   "imp": 3
   },
   {
    "title": "Average US 30-year mortgage rate rises to 7.3%, the highest in six weeks",
@@ -29,7 +33,9 @@
    "topic": "金利・住宅ローン",
    "companies": [],
    "seen": "2027-01-01T08:00:00Z",
-   "others": []
+   "others": [],
+   "ja": "米国の30年固定の住宅ローン金利、平均7.3%に上昇。6週間ぶりの高さ",
+   "imp": 2
   },
   {
    "title": "Best bests, worse odds: Where real estate investors are moving capital in Apac for 2027",
@@ -39,7 +45,8 @@
    "topic": "株価・決算",
    "companies": [],
    "seen": "2026-12-31T22:15:00Z",
-   "others": []
+   "others": [],
+   "imp": 1
   },
   {
    "title": "2027 housing market forecast: Mortgage rates, home prices and AI",
@@ -49,7 +56,24 @@
    "topic": "金利・住宅ローン",
    "companies": [],
    "seen": "2026-12-31T16:15:00Z",
-   "others": []
+   "others": [],
+   "imp": 1
   }
- ]
+ ],
+ "digest": {
+  "updated_at": "2027-01-01T08:53:47Z",
+  "points": [
+   {
+    "title": "中国の裁判所、恒大集団の中核子会社に破産を宣告",
+    "body": "中国・広州の裁判所が12月31日、不動産大手の恒大集団の中核子会社、恒大地産集団に破産を宣告しました。借金を返せず、資産も負債に足りないと判断しています。債権者が届け出た額は約1兆2,000億元で、手元の現金は3億8,000万元でした。中国の不動産不況を象徴する会社の整理が、次の段階に進みます。",
+    "companies": [],
+    "links": [
+     {
+      "source": "Business Recorder（ロイター）",
+      "url": "https://www.brecorder.com/news/40456316/china-court-declares-evergrandes-main-property-unit-bankrupt"
+     }
+    ]
+   }
+  ]
+ }
 }

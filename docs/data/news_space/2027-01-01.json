@@ -9,7 +9,8 @@
    "topic": "衛星・月・宇宙開発",
    "companies": [],
    "seen": "2027-01-01T08:45:00Z",
-   "others": []
+   "others": [],
+   "imp": 2
   },
   {
    "title": "Presidential flag-raising ceremony showcases defense industry, young talent",
@@ -19,7 +20,8 @@
    "topic": "製品・企業",
    "companies": [],
    "seen": "2027-01-01T06:45:00Z",
-   "others": []
+   "others": [],
+   "imp": 1
   },
   {
    "title": "Trump signs NASA act into law; expands space cooperation with Taiwan",
@@ -31,7 +33,9 @@
    "seen": "2027-01-01T06:15:00Z",
    "others": [
     "Taipei Times"
-   ]
+   ],
+   "ja": "トランプ氏、NASAの法案に署名し成立。台湾との宇宙協力を拡大",
+   "imp": 3
   },
   {
    "title": "SpaceX launched Grok 5 in beta.",
@@ -43,7 +47,9 @@
     "SPCX"
    ],
    "seen": "2027-01-01T02:45:00Z",
-   "others": []
+   "others": [],
+   "ja": "スペースX、「Grok 5」のベータ版を公開",
+   "imp": 2
   },
   {
    "title": "Dow Jones Futures: Stock Market Breaks Key Levels; Meta, SpaceX, Amazon, Tesla Near Buy Points To Start 2027",
@@ -58,7 +64,9 @@
     "SPCX"
    ],
    "seen": "2027-01-01T00:00:00Z",
-   "others": []
+   "others": [],
+   "ja": "ダウ先物：株式市場が重要な水準を割る。メタ、スペースX、アマゾン、テスラは買いの目安に近い水準で2027年へ",
+   "imp": 2
   },
   {
    "title": "SpaceX wants the US government to scrap its $42.5 billion broadband program and return the cash to taxpayers — claiming Starlink can do the job for free as senators cry foul",
@@ -70,7 +78,9 @@
     "SPCX"
    ],
    "seen": "2026-12-31T20:30:00Z",
-   "others": []
+   "others": [],
+   "ja": "スペースX、425億ドルの米ブロードバンド事業を廃止し納税者に返金するよう要望。スターリンクなら無料でできると主張、上院議員は反発",
+   "imp": 2
   },
   {
    "title": "Elon Musk's SpaceX reveals 605-satellite Lunarlink constellation to bring high-speed internet to the Moon — lunar satellite constellation would connect to Starlink using optical links",
@@ -82,7 +92,25 @@
     "SPCX"
    ],
    "seen": "2026-12-31T15:15:00Z",
-   "others": []
+   "others": [],
+   "ja": "スペースX、月に高速インターネットを届ける605基の衛星網「ルナリンク」を公表。光通信でスターリンクと接続へ",
+   "imp": 2
   }
- ]
+ ],
+ "digest": {
+  "updated_at": "2027-01-01T08:53:47Z",
+  "points": [
+   {
+    "title": "米国のNASA権限法が成立。台湾との宇宙協力を広げる内容も",
+    "body": "トランプ米大統領が12月30日、2026年のNASA権限法に署名し、成立しました。NASAなどに対し、90日以内に台湾との民間の宇宙協力を広げる取り組みを求める内容が入っています。大気の研究や人工衛星の計画などが候補です。輸出規制などの米国の法律を守ることが条件です。",
+    "companies": [],
+    "links": [
+     {
+      "source": "Focus Taiwan",
+      "url": "https://focustaiwan.tw/sci-tech/202701010009"
+     }
+    ]
+   }
+  ]
+ }
 }
