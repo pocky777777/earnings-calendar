@@ -211,7 +211,7 @@ def section(c: dict, g: dict | None) -> str:
     return f"""
       <section class="panel nd" aria-labelledby="nedan-h">
         <div class="panel-head"><h2 id="nedan-h">{p.esc(name)}の業績と株価の目安</h2></div>{main}{business(g)}
-        <details class="note"><summary>数字の見方と注意</summary><p>{HELP}</p><p>{TESTED}</p><p>{SOURCE}</p></details>
+        <p class="note">過去のPERに当てはめた数字で、株価の予想ではありません。過去のデータで試すと、1年後の株価を当てる力はほとんどありませんでした。<a href="../learn/numbers.html#nedan">計算のしかたと、試した結果</a>（業績とPERは<a href="https://disclosure2.edinet-fsa.go.jp/" rel="noopener">EDINET</a>の数字を加工、株価は Yahoo Finance）</p>
         <p class="small"><a href="../{FILE}">株価の目安で、ほかの会社を探す</a></p>
       </section>"""
 

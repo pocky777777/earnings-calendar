@@ -13,7 +13,7 @@ from pathlib import Path
 from statistics import median
 
 from scraper import pages as p
-from scraper.nedan import TESTED
+from scraper.nedan import HELP, SOURCE, TESTED
 
 FOLDER = "learn"
 CHECKED = "2027年1月1日"
@@ -372,22 +372,57 @@ def index_page(by_id: dict[str, dict]) -> str:
     <h1>決算の読み方と、権利落ち日のしくみ</h1>
     <p class="lead">決算や配当の言葉の意味と、当サイトの記録から計算した「実際はどうだったか」を、{len(by_id)}本にまとめています。</p>
     <div class="company-main flat">{groups}
+      <p class="small"><a href="numbers.html">当サイトの数字の数え方</a></p>
     </div>"""
     return p.page_shell(f"決算の読み方と権利落ち日のしくみ｜記録で調べた{len(by_id)}本の読み物｜{p.BRAND}",
                         "決算短信の読み方、好決算でも株価が下がる割合、決算またぎの値動き、権利落ち日の値下がりなどを、当サイトの記録から計算した数字つきで説明しています。",
                         f"{p.SITE}{FOLDER}/", html, industry="")
 
 
+NUMBERS = (
+    ("reaction", "好決算・予想未達と、発表後の株価", (
+        "「好決算」は、1株利益の実績が市場予想を上回った決算、「予想未達」は下回った決算です。予想のデータがない決算は判定していません。1株利益は現地の通貨で、一時的な損益を含むことがあります。",
+        "発表後の株価は、発表の直前の終値から、発表を織り込んだ最初の終値までの値動きです。たとえば15時30分より後に発表した会社は、その日の終値と次の営業日の終値を比べます。株価と市場予想は Yahoo Finance のデータによります。")),
+    ("habit", "決算後の値動きのくせ", (
+        "会社ごとに、直近8回までの決算から計算しています。値動きの大きさは、上げと下げの向きを除いて平均したものです。記録が4回に満たない会社は、比べる相手に入れていません。",
+        "過去の値動きの記録で、次の決算での動きを示すものではありません。")),
+    ("days", "決算はいつも何日ごろ", (
+        "過去の発表日を、1年のうちの同じ時期ごとに並べています。海外の会社は日本時間の日付です。「ずれ」は、同じ時期の発表日が年によって何日違ったかです。",
+        "同じ日に発表する会社の数には、まだ会社の発表で確かめていない「予想」の日付も入っています。")),
+    ("growth", "売上と利益の5期分", (
+        "各社が国に出した有価証券報告書にある、5期分の売上高と純利益です。「純利益の割合」は、純利益を売上高で割った数字です。会社によっては、売上高の代わりに営業収益や経常収益を使っています。",
+        "同じ分野の会社との比較は、5期分の数字がそろう日本の会社だけで計算しています。相手が5社に満たないときは比べません。")),
+    ("nedan", "株価の目安（弱気・普通・強気）", (HELP, TESTED, SOURCE)),
+    ("rights", "権利落ち日の株価の動き", (
+        "権利落ち日の終値を、前の営業日（権利付き最終日）の終値と比べています。配当のほか、その日の市場全体の動きも入っています。「元の株価に戻るまで」は、権利付き最終日の終値に終値で届くまでの営業日の数で、60営業日まで追っています。",
+        "過去の値動きは、これからの値動きを約束するものではありません。")),
+)
+
+
+def numbers_page() -> str:
+    """各ページの数字の数え方をまとめたページ。会社のページにはここへのリンクだけを置く。"""
+    body = "".join(f'<section class="panel" id="{i}"><div class="panel-head"><h2>{h}</h2></div><div class="next-body learn">{para(*v)}</div></section>' for i, h, v in NUMBERS)
+    html = f"""    <nav class="crumbs small" aria-label="現在地"><a href="../">トップ</a> › <a href="./">決算の読み方</a> › 数字の数え方</nav>
+    <h1>当サイトの数字の数え方</h1>
+    <p class="answer">会社のページや配当のページに載せている数字を、何から、どう計算しているかをまとめています。</p>
+    <div class="company-main flat">{body}
+      <p class="small"><a href="../about.html">日付や内容の確かめ方（運営者情報）</a></p>
+    </div>"""
+    return p.page_shell(f"当サイトの数字の数え方｜値動き・株価の目安・売上と利益・権利落ち日｜{p.BRAND}", "好決算の判定、決算後の値動き、株価の目安、5期分の売上と利益、権利落ち日の株価の数え方と、もとのデータの説明です。",
+                        f"{p.SITE}{FOLDER}/numbers.html", html, industry="")
+
+
 def build(data: dict, results: dict, today: date, docs: Path) -> list[str]:
-    """ページを書き出して、トップからの場所を返す。記録が足りないときは何も作らない。"""
+    """ページを書き出して、トップからの場所を返す。記録が足りないときは、数え方のページだけを作る。"""
     path = docs / "data" / "dividend_stats.json"
     dividends = json.loads(path.read_text(encoding="utf-8"))["companies"] if path.exists() else {}
     n = numbers(data, results, dividends, today)
+    (docs / FOLDER).mkdir(exist_ok=True)
+    (docs / FOLDER / "numbers.html").write_text(numbers_page(), encoding="utf-8")   # どのページからもリンクするので、いつも作る
     if not n:
-        return []
+        return [f"{FOLDER}/numbers.html"]
     by_id = {a["id"]: a for a in articles(n)}
     out = {url(a): article_page(a, by_id, today) for a in by_id.values()} | {f"{FOLDER}/": index_page(by_id)}
-    (docs / FOLDER).mkdir(exist_ok=True)
     for name, html in out.items():
         (docs / (name + "index.html" if name.endswith("/") else name)).write_text(html, encoding="utf-8")
-    return list(out)
+    return list(out) + [f"{FOLDER}/numbers.html"]

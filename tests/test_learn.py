@@ -26,4 +26,4 @@ def test_articles_do_not_recommend_trades():
 
 
 def test_small_data_makes_no_pages(tmp_path):
-    assert learn.build({"companies": [], "industries": [], "events": []}, {}, date(2027, 1, 1), tmp_path) == []
+    assert learn.build({"companies": [], "industries": [], "events": []}, {}, date(2027, 1, 1), tmp_path) == ["learn/numbers.html"]

@@ -418,7 +418,7 @@ def menu(path: str, industry: str, depth: str) -> str:
         if link.startswith("#"):
             url = INDUSTRY_NAV[ind]["home"] + link
         else:
-            url = link if link in ("kessan/today.html", "picks.html", "events.html", "ipo.html", "dividend.html", "my.html", "learn/") else section_url(link, ind)
+            url = link if link in ("kessan/today.html", "picks.html", "nedan.html", "events.html", "ipo.html", "dividend.html", "my.html", "learn/") else section_url(link, ind)
         cur = "" if here != link else ' aria-current="page"' if path == url else ' aria-current="true"'
         return f'<a href="{depth}{url}"{cur}>{name}</a>'
 
@@ -558,7 +558,8 @@ def recent_results(code: str, events: list[dict], results: dict, today: date) ->
 def company_page(c: dict, events: list[dict], peers: list[tuple[dict, dict | None]], today: date, generated: str,
                  results: dict | None = None, analysis: dict | None = None, image: str | None = None,
                  flash: dict | None = None, plans: list[dict] = (), guide: dict | None = None, stage: dict | None = None, matome_html: str = "", peer_results: list[list[dict]] = (), dividend_html: str = "",
-                 own_note: dict | None = None, nedan_html: str = "", drug_news_html: str = "") -> str:
+                 own_note: dict | None = None, nedan_html: str = "", drug_news_html: str = "", facts_html: tuple[str, str] = ("", "")) -> str:
+    """facts_html は（売上と利益の5期分, 発表日のくせ）。"""
     results = results or {}
     industry = c.get("industry", "chip")   # その会社が主に載っている業種
     home = "../" + INDUSTRY_NAV[industry]["home"]
@@ -670,7 +671,7 @@ def company_page(c: dict, events: list[dict], peers: list[tuple[dict, dict | Non
         <div class="panel-head"><h2 id="past-h">過去の決算と株価の反応</h2></div>{summary_html}
         <table class="past-table"><thead><tr><th>発表日</th><th>1株利益と市場予想</th><th colspan="2">発表後の株価</th><th><span class="sr-only">出典</span></th></tr></thead>
         <tbody>{"".join(map(past_row, shown)) or '<tr><td colspan="5">まだ記録がありません</td></tr>'}</tbody></table>
-        <details class="note"><summary>数字の見方</summary><p>「好決算」は1株利益の実績が市場予想を上回った決算、「予想未達」は下回った決算です。予想のデータがない決算は判定していません。1株利益は現地通貨で、一時的な損益を含むことがあります。発表後の株価は、発表の直前の終値から発表を織り込んだ最初の終値までの値動きです。株価と市場予想は Yahoo Finance のデータによります。</p></details>
+        <p class="note"><a href="../learn/numbers.html#reaction">「好決算」「予想未達」と値動きの数え方</a>（株価と市場予想は Yahoo Finance）</p>
       </section>"""
 
     # よくある質問（検索結果に出やすい「いつ？」「何時？」「株価は？」の形。構造化データにも同じ内容を入れる）
@@ -720,7 +721,7 @@ def company_page(c: dict, events: list[dict], peers: list[tuple[dict, dict | Non
     <p class="lead">{esc(c["name_en"])} ・ {market} ・ {esc(c["category"])}{"（業界をけん引する会社）" if c.get("role") == "leader" else ""}</p>
     {f'<div class="flat dn-top-of-page">{drug_news_html}</div>' if drug_news_html else ""}
     <div class="company-grid flat co">
-      <div class="company-main">{matome_html}{nedan_html}{note_html}{past_html}{habit.section(name, c["category"], recent, peer_results)}{company_plans(c, plans, industry, guide, stage)}
+      <div class="company-main">{matome_html}{nedan_html}{facts_html[0]}{note_html}{past_html}{habit.section(name, c["category"], recent, peer_results)}{facts_html[1]}{company_plans(c, plans, industry, guide, stage)}
 {company_analysis(c, analysis, flash)}
 {faq_block}
       </div>
@@ -1432,9 +1433,62 @@ def week_page(data: dict, results: dict, today: date, generated: str, image: str
     <h1>今週の{nav["name"]}株の決算予定</h1>
     <p class="answer">{esc(answer)}</p>
     <p class="lead">{nav["brand"]}の日米と海外{len(comp)}社のうち、{md(ws)}〜{md(this_end)}に決算を発表する会社です。日付と時刻は日本時間（{esc(generated)} 時点）。</p>
-    <div class="company-main">{"".join(sections[1:2] + sections[2:] + sections[:1])}
+    <div class="company-main">{"".join(sections[1:2] + sections[2:] + [weeks_ahead(data, today)] + sections[:1])}
     </div>"""
     return page_shell(title, desc, SITE + section_url("week.html", industry), page, depth="", image=image, industry=industry)
+
+
+def reaction_facts(name: str, rs: list[dict]) -> str:
+    """その業種の決算のあとの値動きを、記録から数えた文。rs は値動きの分かる結果。"""
+    if len(rs) < 30:
+        return ""
+    share = lambda v, f: f"{sum(map(f, v)) / len(v) * 100:.0f}%"
+    size = sorted(abs(r["change"]) for r in rs)
+    text = (f"{name}株の決算{len(rs):,}回の記録では、発表のあとに株価が上がったのは{share(rs, lambda r: r['change'] > 0)}でした。"
+            f"値動きの大きさは真ん中の値で{size[len(size) // 2] * 100:.1f}%、10%以上動いた決算は{share(rs, lambda r: abs(r['change']) >= .1)}です。")
+    beat, miss = ([r for r in rs if r.get("eps") == k] for k in ("beat", "miss"))
+    if len(beat) >= 20:
+        text += f"1株利益が市場予想を上回った決算（{len(beat):,}回）のあと上がったのは{share(beat, lambda r: r['change'] > 0)}"
+        text += f"、下回った決算（{len(miss):,}回）のあと上がったのは{share(miss, lambda r: r['change'] > 0)}でした。" if len(miss) >= 20 else "でした。"
+    return text
+
+
+def weeks_ahead(data: dict, today: date, n: int = 6) -> str:
+    """これから6週間の、週ごとの決算の数と主な会社。"""
+    comp = {c["id"]: c for c in data["companies"]}
+    ws = week_start(today)
+    weeks = []
+    for i in range(1, n + 1):
+        a, b = ws + timedelta(days=7 * i), ws + timedelta(days=7 * i + 6)
+        evs = sorted((e for e in data["events"] if e["company"] in comp and e["status"] != "done" and not e.get("approx") and a <= place(e) <= b),
+                     key=lambda e: (comp[e["company"]].get("role") != "leader", place(e), e["company"]))
+        weeks.append((a, b, evs))
+    if not any(v for _, _, v in weeks):
+        return ""
+    a, b, most = max(weeks, key=lambda w: len(w[2]))
+    first = min((e for _, _, v in weeks for e in v), key=lambda e: (place(e), e["company"]))
+    text = (f"来週から{n}週間では、{md(a)}〜{md(b)}の週がいちばん多く、{len(most)}社が発表する見込みです。"
+            f"いちばん早いのは{jp_date(place(first))}の{comp[first['company']]['name']}です{'（予想）' if first['status'] == 'estimated' else ''}。")
+    rows = "".join(f'<tr><td>{md(x)}〜{md(y)}</td><td>{len(v)}社</td><td>{"、".join(f"""<a href="c/{esc(e["company"])}.html">{esc(comp[e["company"]]["name"])}</a>""" for e in v[:5]) or "—"}{" ほか" if len(v) > 5 else ""}</td></tr>'
+                   for x, y, v in weeks)
+    return f"""
+      <section class="panel" aria-labelledby="ahead-h">
+        <div class="panel-head"><h2 id="ahead-h">これから{n}週間の決算の山</h2></div><p class="sec-lead">{esc(text)}</p>
+        <div class="scroll-x"><table class="status-table rank-table"><thead><tr><th>週</th><th>発表</th><th>主な会社</th></tr></thead><tbody>{rows}</tbody></table></div>
+      </section>"""
+
+
+def list_facts(data: dict, nexts: dict[str, dict | None], today: date) -> str:
+    """銘柄一覧の上に出す、その業種の顔ぶれと近い決算を数えた文。"""
+    n = Counter(MARKET_NAME.get(c["market"], "日本株") for c in data["companies"])
+    cats = Counter(c["category"] for c in data["companies"]).most_common(3)
+    days = {c["id"]: place(e) for c in data["companies"] if (e := nexts.get(c["id"])) and not e.get("approx")}
+    near = [d for d in days.values() if today <= d <= today + timedelta(days=45)]
+    text = f"内訳は{'、'.join(f'{k}{v}社' for k, v in n.most_common())}です。分野では{'、'.join(f'「{k}」{v}社' for k, v in cats)}が多くなっています。"
+    if near:
+        day, k = Counter(near).most_common(1)[0]
+        text += f"これから45日のあいだに決算を発表する見込みの会社は{len(near)}社で、{jp_date(day)}の{k}社がいちばん多い日です。"
+    return text
 
 
 def ranking_page(data: dict, results: dict, today: date, generated: str, industry: str = "chip") -> str:
@@ -1480,7 +1534,9 @@ def ranking_page(data: dict, results: dict, today: date, generated: str, industr
     page = f"""    <nav class="crumbs small"><a href="./{nav["home"]}">カレンダー</a> › 決算後の株価の反応</nav>
     <h1>{nav["name"]}株 決算後の株価の反応ランキング</h1>{f'{chr(10)}    <p class="answer">{esc(answer)}</p>' if answer else ""}
     <p class="lead">{nav["brand"]}の会社について、決算発表の直前の終値から、発表を織り込んだ最初の終値までの値動きです（{md(since)}以降の決算、{esc(generated)} 時点）。</p>
-    <div class="company-main">
+    <div class="company-main">{f"""
+      <section class="panel" aria-labelledby="fact-h"><div class="panel-head"><h2 id="fact-h">{nav["name"]}株は、決算でどのくらい動く？</h2></div><p class="sec-lead">{esc(facts_text)}</p>
+        <p class="note"><a href="learn/surprise.html">ほかの業種と比べる</a></p></section>""" if (facts_text := reaction_facts(nav["name"], rs)) else ""}
       <section class="panel" aria-labelledby="up-h">
         <div class="panel-head"><h2 id="up-h">決算のあと上がった銘柄</h2></div>
         {table(ups)}
@@ -1691,7 +1747,7 @@ def index_page(data: dict, nexts: dict[str, dict | None], generated: str, indust
       </section>""")
     body = f"""    <nav class="crumbs small"><a href="../{nav["home"]}">カレンダー</a> › 銘柄一覧</nav>
     <h1>{nav["name"]}株の決算発表日の一覧</h1>
-    <p class="lead">{nav["brand"]}の日米と海外{len(data["companies"])}社の、次回の決算発表日の一覧です（{esc(generated)} 時点）。</p>
+    <p class="lead">{nav["brand"]}の日米と海外{len(data["companies"])}社の、次回の決算発表日の一覧です（{esc(generated)} 時点）。{esc(list_facts(data, nexts, datetime.now(JST).date()))}</p>
     <div class="index-grid">{"".join(groups)}
     </div>"""
     n = len(data["companies"])
@@ -1824,7 +1880,7 @@ def about_page() -> str:
         <li><b>決算発表日</b>：各社のIR（投資家向け）ページを第一の出典にしています。「確定」は会社の発表で確かめた日付です。確かめられていないものは、Yahoo Finance の決算予定日や前年の同じ時期の発表日から出した「予想」で、何をもとにしたかを各ページに書いています。</li>
         <li><b>決算のまとめ・会社の解説</b>：会社の決算短信や説明資料の数字をもとに書き、読んだ資料へのリンクを付けています。株価が動いた理由は、会社の発表や報道にあるものと、当サイトの推測を分けて書いています。</li>
         <li><b>配当と株主優待</b>：会社の発表で確かめたものは、確かめた日か出典をページに書いています。確かめられていない配当は、去年の実績などと分かるように書いています。</li>
-        <li><b>株価の反応</b>：Yahoo Finance の株価から計算しています。計算のしかたは各ページの「数字の見方」にあります。</li>
+        <li><b>株価の反応</b>：Yahoo Finance の株価から計算しています。計算のしかたは<a href="learn/numbers.html">数字の数え方</a>にまとめています。</li>
         <li><b>株価の目安</b>：国に出された決算書類（EDINET）の数字から計算しています。過去のデータで試した結果、当たらなかった割合もそのまま載せています。</li>
       </ul>
       <h2>まちがいを直す決まり</h2>
@@ -2117,6 +2173,25 @@ def build(data: dict, today: date, out: Path = OUT, docs: Path = DOCS, results: 
     guide_of = {g["id"]: g for g in guides}
     note_of = {n["id"]: n for n in company_notes}
     recents = {c["id"]: recent_results(c["id"], by_company.get(c["id"], []), results or {}, today) for c in data["companies"]}
+    from scraper import facts
+    books = facts.load()   # 有価証券報告書の5期分の売上と純利益
+    cats: dict[tuple, list[dict]] = {}
+    for c in data["companies"]:
+        cats.setdefault((c.get("industry", "chip"), c["category"]), []).append(c)
+    soon: dict[date, list[str]] = {}   # 日付 → その日に発表する予定の会社
+    for cid, e in nexts.items():
+        if e and not e.get("approx"):
+            soon.setdefault(place(e), []).append(cid)
+
+    def facts_of(c: dict) -> tuple[str, str]:
+        mates = [x for x in cats[(c.get("industry", "chip"), c["category"])] if x is not c]
+        nxt = nexts[c["id"]]
+        day = place(nxt) if nxt and not nxt.get("approx") else None
+        others = set(soon.get(day, [])) - {c["id"]}
+        return (facts.growth_section(c["name"], c["category"], books.get(c["id"]), [books[x["id"]] for x in mates if x["id"] in books], c.get("industry") == "bank"),
+                facts.days_section(c["name"], c["category"], [place(e) for e in past_events(by_company.get(c["id"], []), today) if not e.get("approx")],
+                                   day, bool(day) and nxt["status"] == "confirmed", len(others), [x["name"] for x in mates if x["id"] in others]))
+
     for c in data["companies"]:
         peers = [(p, nexts[p["id"]]) for p in members[c.get("industry", "chip")]["companies"] if p["category"] == c["category"] and p["id"] != c["id"]]
         peers.sort(key=lambda pe: place(pe[1]) if pe[1] else date.max)
@@ -2127,7 +2202,7 @@ def build(data: dict, today: date, out: Path = OUT, docs: Path = DOCS, results: 
                     or latest_flash.get(c["id"]) or summary or news or c["id"] in KEEP_SEARCH)
         page = company_page(c, by_company.get(c["id"], []), peers, today, generated, results, everything,
                                      share_image(out, c["id"], company_card(c, nexts[c["id"]])), latest_flash.get(c["id"]), plans, guide_of.get(c["id"]), (stages or {}).get(c["id"]), summary,
-                                     [recents[p["id"]] for p, _ in peers], right_of.get(c["id"], ""), note_of.get(c["id"]), nedan.section(c, vals.get(c["id"])), news)
+                                     [recents[p["id"]] for p, _ in peers], right_of.get(c["id"], ""), note_of.get(c["id"]), nedan.section(c, vals.get(c["id"])), news, facts_of(c))
         path.write_text(quiet(page) if thin else page, encoding="utf-8")
         hidden += [c["id"]] if thin else []
         written.append(path)

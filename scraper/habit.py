@@ -84,5 +84,5 @@ def section(name: str, category: str, rs: list[dict], peers: list[list[dict]]) -
     return f"""
       <section class="panel" aria-labelledby="habit-h">
         <div class="panel-head"><h2 id="habit-h">{escape(name)}の決算後の値動きのくせ</h2></div>{inner}
-        <details class="note"><summary>数字の見方</summary><p>すぐ上の「過去の決算と株価の反応」に載せた、直近8回までの決算から計算しています。値動きの大きさは、上げと下げの向きを除いて平均したものです。記録が{MIN_TIMES}回に満たない会社は、比べる相手に入れていません。過去の値動きの記録で、次の決算での動きを示すものではありません。</p></details>
+        <p class="note">過去の記録で、次の決算での動きを示すものではありません。<a href="../learn/numbers.html#habit">数え方</a></p>
       </section>"""

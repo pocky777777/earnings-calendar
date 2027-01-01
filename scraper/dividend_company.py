@@ -8,6 +8,9 @@ from __future__ import annotations
 from datetime import date
 from pathlib import Path
 
+from statistics import median
+
+from scraper import facts
 from scraper import dividends as dv, pages as p
 from scraper.dividend_page import FILE, Row, md, percent, when_name, yen
 
@@ -147,7 +150,7 @@ def move_section(r: Row) -> str:
     return f"""
       <section class="panel" aria-labelledby="move-h"><div class="panel-head"><h2 id="move-h">権利落ち日に株価はどう動いた？</h2></div>
         {f'<p class="sec-lead">{text}</p>' if text else ""}<table class="dc-table"><thead><tr><th>権利落ち日</th><th>その日の株価</th><th>元の株価に戻るまで</th></tr></thead><tbody>{rows}</tbody></table>
-        <p class="note">前の営業日の終値と比べた値動きです。配当のほか、その日の市場全体の動きも入っています。過去の値動きは、これからの値動きを約束するものではありません。</p></section>"""
+        <p class="note">前の営業日の終値と比べた値動きです。<a href="../learn/numbers.html#rights">数え方</a></p></section>"""
 
 
 def faq(r: Row, days: list[dict]) -> list[tuple[str, str]]:
@@ -176,7 +179,7 @@ def head_text(r: Row, days: list[dict]) -> tuple[str, str]:
     return title, desc + "配当の推移と、権利落ち日の株価の動きもまとめています。毎日更新。"
 
 
-def page(r: Row, peers: list[Row], nxt: dict | None, today: date) -> str:
+def page(r: Row, peers: list[Row], nxt: dict | None, today: date, compare: str = "") -> str:
     c, name, code = r.c, r.c["name"], r.c["id"]
     days = upcoming(r, today)
     a = days[0]
@@ -203,7 +206,8 @@ def page(r: Row, peers: list[Row], nxt: dict | None, today: date) -> str:
     <p class="answer">{p.esc(answer_text(r, days))}</p>
     <div class="company-grid flat co">
       <div class="company-main">
-      <section class="panel" aria-labelledby="day-h"><div class="panel-head"><h2 id="day-h">いつまでに買う？これからの権利の日</h2></div>{day_table(days)}</section>{gift_section(r)}{cost_section(r)}{pay_section(r)}{move_section(r)}
+      <section class="panel" aria-labelledby="day-h"><div class="panel-head"><h2 id="day-h">いつまでに買う？これからの権利の日</h2></div>{day_table(days)}</section>{gift_section(r)}{cost_section(r)}{pay_section(r)}{move_section(r)}{f"""
+      <section class="panel" aria-labelledby="comp-h"><div class="panel-head"><h2 id="comp-h">ほかの会社と比べると</h2></div><p class="sec-lead">{p.esc(compare)}</p></section>""" if compare else ""}
       <section class="panel" aria-labelledby="faq-h"><div class="panel-head"><h2 id="faq-h">よくある質問</h2></div><dl class="faq">{qa_html}</dl></section>
       </div>
       <aside class="company-side">
@@ -231,8 +235,10 @@ def build(rs: list[Row], nexts: dict[str, dict | None], today: date, docs: Path)
     """作ったページ（docs からのパス）。"""
     (docs / DIR).mkdir(exist_ok=True)
     out = []
+    moves = [e[1] for r in rs for e in r.s.get("events", []) if e[1] is not None]
+    drops = median(moves) if moves else 0.0
     for r in rs:
-        (docs / DIR / f"{r.c['id']}.html").write_text(page(r, pick_peers(r, rs), nexts.get(r.c["id"]), today), encoding="utf-8")
+        (docs / DIR / f"{r.c['id']}.html").write_text(page(r, pick_peers(r, rs), nexts.get(r.c["id"]), today, facts.dividend_text(r, rs, drops)), encoding="utf-8")
         out.append(f"{DIR}/{r.c['id']}.html")
     for old in (docs / DIR).glob("*.html"):   # 配当がなくなった会社や、掲載をやめた会社
         if f"{DIR}/{old.name}" not in out:

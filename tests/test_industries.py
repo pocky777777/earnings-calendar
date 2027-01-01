@@ -511,3 +511,12 @@ def test_auto_news_rules():
     assert pick("トヨタ、F1の新チームと契約") is None
     assert pick("Ferrari wins Formula One Grand Prix", "en") is None
     assert pick("ニトリ、都心の小型店を2倍に") is None
+
+
+def test_menu_links_open_real_pages():
+    """どの業種のページのメニューからも、あるページへ移れること（2027-01-01 に「株価の目安」が業種ごとの無いページを指していた）。"""
+    import re
+    from scraper.pages import DOCS, INDUSTRY_NAV, menu
+    for i in INDUSTRY_NAV:
+        for url in re.findall(r'href="([^"#:]+)["#]', menu("x.html", i, "")):
+            assert (DOCS / (url + "index.html" if url.endswith("/") else url)).exists(), (i, url)
