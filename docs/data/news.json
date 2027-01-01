@@ -1,19 +1,9 @@
 {
  "cursor": {
-  "en": "2027-01-01T20:30:00Z",
-  "ja": "2027-01-01T20:15:00Z"
+  "en": "2027-01-01T22:30:00Z",
+  "ja": "2027-01-01T22:15:00Z"
  },
  "items": [
-  {
-   "title": "高市首相の肝いり「強く豊かな日本」投資枠に13兆円 AI、半導体、防衛産業…その分野で米中と戦える？",
-   "url": "https://www.tokyo-np.co.jp:443/article/537507",
-   "source": "東京新聞",
-   "lang": "ja",
-   "topic": "製品・企業",
-   "companies": [],
-   "seen": "2026-12-25T22:00:00Z",
-   "others": []
-  },
   {
    "title": "China's First 8-Inch Silicon Photonics Fab Trails TSMC and GlobalFoundries' 12-Inch Lines, But Its 90nm Process Needs No EUV Scanners to Scale AI",
    "url": "https://wccftech.com/china-first-8-inch-silicon-photonics-fab-90nm-no-euv-scanners/",
@@ -2907,7 +2897,29 @@
    ],
    "seen": "2027-01-01T19:45:00Z",
    "others": []
+  },
+  {
+   "title": "Huawei looks to swerve ASML tool restrictions with its own patented EUV technology",
+   "url": "https://www.techradar.com/pro/huawei-looks-to-swerve-asml-tool-restrictions-with-its-own-patented-euv-technology",
+   "source": "TechRadar",
+   "lang": "en",
+   "topic": "規制・政策",
+   "companies": [
+    "ASML"
+   ],
+   "seen": "2027-01-01T22:15:00Z",
+   "others": []
+  },
+  {
+   "title": "US chip curbs on China set to become law, risking renewed trade tensions",
+   "url": "https://www.channelnewsasia.com/world/us-chip-curbs-china-set-become-law-risking-renewed-trade-tensions-6745901",
+   "source": "CNA",
+   "lang": "en",
+   "topic": "規制・政策",
+   "companies": [],
+   "seen": "2027-01-01T22:30:00Z",
+   "others": []
   }
  ],
- "generated_at": "2027-01-01T20:26:25Z"
+ "generated_at": "2027-01-01T22:27:17Z"
 }

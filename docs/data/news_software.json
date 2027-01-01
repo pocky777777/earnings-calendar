@@ -1,7 +1,7 @@
 {
  "cursor": {
-  "en": "2027-01-01T20:30:00Z",
-  "ja": "2027-01-01T20:15:00Z"
+  "en": "2027-01-01T22:30:00Z",
+  "ja": "2027-01-01T22:15:00Z"
  },
  "items": [
   {
@@ -1752,7 +1752,43 @@
    ],
    "seen": "2027-01-01T16:00:00Z",
    "others": []
+  },
+  {
+   "title": "The Lenovo Legion Go Beam is looking weak with Snapdragon G2 Gen 1.",
+   "url": "https://www.theverge.com/tech/1064110/the-lenovo-legion-go-beam-is-looking-weak-with-snapdragon-g2-gen-1",
+   "source": "The Verge",
+   "lang": "en",
+   "topic": "スマホ・パソコン",
+   "companies": [
+    "0992.HK"
+   ],
+   "seen": "2027-01-01T21:15:00Z",
+   "others": []
+  },
+  {
+   "title": "Google raises Pixel 11 prices by up to $350",
+   "url": "https://www.theverge.com/tech/1063999/google-pixel-11-price-hike",
+   "source": "The Verge",
+   "lang": "en",
+   "topic": "AIとソフト",
+   "companies": [
+    "GOOGL"
+   ],
+   "seen": "2027-01-01T21:15:00Z",
+   "others": []
+  },
+  {
+   "title": "VROOOM, a Google engineer's CPU-only Vulkan driver, gets its first release — and a warning label",
+   "url": "https://www.techradar.com/pro/vrooom-a-google-engineers-cpu-only-vulkan-driver-gets-its-first-release-and-a-warning-label",
+   "source": "TechRadar",
+   "lang": "en",
+   "topic": "製品・企業",
+   "companies": [
+    "GOOGL"
+   ],
+   "seen": "2027-01-01T21:30:00Z",
+   "others": []
   }
  ],
- "generated_at": "2027-01-01T20:27:11Z"
+ "generated_at": "2027-01-01T22:27:58Z"
 }
