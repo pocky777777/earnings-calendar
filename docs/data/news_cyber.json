@@ -1,49 +1,9 @@
 {
  "cursor": {
-  "en": "2027-01-01T08:15:00Z",
-  "ja": "2027-01-01T08:00:00Z"
+  "en": "2027-01-01T09:00:00Z",
+  "ja": "2027-01-01T08:45:00Z"
  },
  "items": [
-  {
-   "title": "Ukrainian suspect extradited to South Korea over ransomware attacks on universities, companies",
-   "url": "https://www.koreaherald.com/article/10980382",
-   "source": "The Korea Herald",
-   "lang": "en",
-   "topic": "攻撃・被害",
-   "companies": [],
-   "seen": "2026-12-25T08:15:00Z",
-   "others": []
-  },
-  {
-   "title": "マクロン氏、イラン大統領に「敵対的行為」の停止要求 冷蔵庫への大規模サイバー攻撃めぐり：時事ドットコム",
-   "url": "https://www.jiji.com/jc/article?k=20261225049753a&g=afp",
-   "source": "時事通信",
-   "lang": "ja",
-   "topic": "攻撃・被害",
-   "companies": [],
-   "seen": "2026-12-25T08:15:00Z",
-   "others": []
-  },
-  {
-   "title": "マイナポータル、３０万人分の情報流出か 不正アクセス、マイナンバー９０００人分：時事ドットコム",
-   "url": "https://www.jiji.com/jc/article?k=2026122500572&g=eco",
-   "source": "時事通信",
-   "lang": "ja",
-   "topic": "攻撃・被害",
-   "companies": [],
-   "seen": "2026-12-25T08:15:00Z",
-   "others": []
-  },
-  {
-   "title": "Ukrainian money laundering suspect in ransomware case extradited to Korea",
-   "url": "https://www.koreatimes.co.kr/southkorea/law-crime/20261225/ukrainian-money-laundering-suspect-in-ransomware-case-extradited-to-korea",
-   "source": "The Korea Times",
-   "lang": "en",
-   "topic": "攻撃・被害",
-   "companies": [],
-   "seen": "2026-12-25T08:45:00Z",
-   "others": []
-  },
   {
    "title": "「マイナポータル」への不正アクセス、約30万人の個人情報漏えいの可能性",
    "url": "https://k-tai.watch.impress.co.jp/docs/news/2168134.html",
@@ -1997,7 +1957,17 @@
    "companies": [],
    "seen": "2027-01-01T08:15:00Z",
    "others": []
+  },
+  {
+   "title": "AI startup Plaud, which runs note-taking platform, hit by cybersecurity incident in Singapore",
+   "url": "https://www.businesstimes.com.sg/singapore/ai-startup-plaud-which-runs-note-taking-platform-hit-cybersecurity-incident-singapore",
+   "source": "The Business Times",
+   "lang": "en",
+   "topic": "AI・量子",
+   "companies": [],
+   "seen": "2027-01-01T08:30:00Z",
+   "others": []
   }
  ],
- "generated_at": "2027-01-01T08:10:34Z"
+ "generated_at": "2027-01-01T08:51:37Z"
 }
