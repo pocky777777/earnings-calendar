@@ -1,7 +1,7 @@
 {
  "cursor": {
-  "en": "2026-12-31T23:15:00Z",
-  "ja": "2026-12-31T23:00:00Z"
+  "en": "2027-01-01T00:30:00Z",
+  "ja": "2027-01-01T00:15:00Z"
  },
  "items": [
   {
@@ -103,7 +103,17 @@
    ],
    "seen": "2026-12-31T17:45:00Z",
    "others": []
+  },
+  {
+   "title": "Trump raises tariffs on Canadian cars and auto parts to 35%, reigniting trade war",
+   "url": "https://www.theguardian.com/world/2026/dec/31/trump-raises-tariffs-canadian-cars-auto-parts",
+   "source": "The Guardian",
+   "lang": "en",
+   "topic": "関税・政策",
+   "companies": [],
+   "seen": "2026-12-31T23:45:00Z",
+   "others": []
   }
  ],
- "generated_at": "2026-12-31T23:19:01Z"
+ "generated_at": "2027-01-01T00:27:16Z"
 }
