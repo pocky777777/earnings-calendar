@@ -1,19 +1,9 @@
 {
  "cursor": {
-  "en": "2027-01-01T13:30:00Z",
-  "ja": "2027-01-01T13:15:00Z"
+  "en": "2027-01-01T15:30:00Z",
+  "ja": "2027-01-01T15:15:00Z"
  },
  "items": [
-  {
-   "title": "歌で「反原発」訴え600回 国会前で毎週金曜「通過点。原発止まるまで歌い続ける」",
-   "url": "https://www.tokyo-np.co.jp:443/article/537566",
-   "source": "東京新聞",
-   "lang": "ja",
-   "topic": "原子力・核融合",
-   "companies": [],
-   "seen": "2026-12-25T13:30:00Z",
-   "others": []
-  },
   {
    "title": "ネクストエナジー・アンド・リソースがフィリピン経済区庁と再生可能エネルギー導入促進でMOUを締結",
    "url": "https://j-town.net/provider/atpress_town/661388/",
@@ -565,7 +555,17 @@
    ],
    "seen": "2027-01-01T01:30:00Z",
    "others": []
+  },
+  {
+   "title": "Nuclear plant could be built in south Wales without UK government signoff",
+   "url": "https://www.theguardian.com/environment/2027/jan/01/nuclear-plant-could-be-built-in-south-wales-without-uk-government-signoff",
+   "source": "The Guardian",
+   "lang": "en",
+   "topic": "原子力・核融合",
+   "companies": [],
+   "seen": "2027-01-01T13:45:00Z",
+   "others": []
   }
  ],
- "generated_at": "2027-01-01T13:24:22Z"
+ "generated_at": "2027-01-01T15:25:09Z"
 }

@@ -1,39 +1,9 @@
 {
  "cursor": {
-  "en": "2027-01-01T13:30:00Z",
-  "ja": "2027-01-01T13:15:00Z"
+  "en": "2027-01-01T15:30:00Z",
+  "ja": "2027-01-01T15:15:00Z"
  },
  "items": [
-  {
-   "title": "Japan says data of 300,000 people exposed after cyberattack",
-   "url": "https://www.channelnewsasia.com/east-asia/japan-cyberattack-data-exposed-government-6737026",
-   "source": "CNA",
-   "lang": "en",
-   "topic": "攻撃・被害",
-   "companies": [],
-   "seen": "2026-12-25T13:30:00Z",
-   "others": []
-  },
-  {
-   "title": "JKA不正アクセス、別府競輪が26日から通常業務 サテライト宇佐も車券発売再開へ",
-   "url": "https://www.oita-press.co.jp/1010000000/2026/12/25/JDC2026122502412",
-   "source": "大分合同新聞",
-   "lang": "ja",
-   "topic": "攻撃・被害",
-   "companies": [],
-   "seen": "2026-12-25T13:30:00Z",
-   "others": []
-  },
-  {
-   "title": "From world-first teen social media ban to AI-fuelled cyber-attacks, Australia faces 2027 in tech turmoil",
-   "url": "https://www.theguardian.com/australia-news/2026/dec/26/from-world-first-teen-social-media-ban-to-ai-fuelled-cyber-attacks-australia-faces-2027-in-tech-turmoil",
-   "source": "The Guardian",
-   "lang": "en",
-   "topic": "AI・量子",
-   "companies": [],
-   "seen": "2026-12-25T15:00:00Z",
-   "others": []
-  },
   {
    "title": "サイバーセキュリティ戦略本部",
    "url": "https://www.kantei.go.jp/jp/105/actions/202612/25security.html",
@@ -1934,7 +1904,29 @@
    "companies": [],
    "seen": "2027-01-01T12:15:00Z",
    "others": []
+  },
+  {
+   "title": "Volvo Car Korea says clients' personal data possibly leaked in cyberattack",
+   "url": "https://www.koreatimes.co.kr/southkorea/society/20270101/volvo-car-korea-says-clients-personal-data-possibly-leaked-in-cyberattack",
+   "source": "The Korea Times",
+   "lang": "en",
+   "topic": "攻撃・被害",
+   "companies": [
+    "VOLCAR-B.ST"
+   ],
+   "seen": "2027-01-01T14:15:00Z",
+   "others": []
+  },
+  {
+   "title": "US rate hikes, cyberattacks could test Singapore's stock market momentum in year ahead: Analysts",
+   "url": "https://www.channelnewsasia.com/watch/us-rate-hikes-cyberattacks-could-test-singapores-stock-market-momentum-in-year-ahead-analysts-6745911",
+   "source": "CNA",
+   "lang": "en",
+   "topic": "株価・決算",
+   "companies": [],
+   "seen": "2027-01-01T15:30:00Z",
+   "others": []
   }
  ],
- "generated_at": "2027-01-01T13:24:15Z"
+ "generated_at": "2027-01-01T15:25:04Z"
 }
