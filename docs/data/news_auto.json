@@ -1,7 +1,7 @@
 {
  "cursor": {
-  "en": "2027-01-02T18:15:00Z",
-  "ja": "2027-01-02T18:00:00Z"
+  "en": "2027-01-02T20:45:00Z",
+  "ja": "2027-01-02T20:30:00Z"
  },
  "items": [
   {
@@ -545,9 +545,24 @@
    "others": [
     "北國新聞",
     "南日本新聞",
-    "山形新聞"
+    "山形新聞",
+    "toonippo.co.jp",
+    "中日新聞",
+    "秋田魁新報"
    ]
+  },
+  {
+   "title": "Tesla says sold record number of vehicles worldwide in 2026",
+   "url": "https://www.channelnewsasia.com/world/tesla-sold-record-number-vehicle-2026-6746976",
+   "source": "CNA",
+   "lang": "en",
+   "topic": "電気自動車・ハイブリッド",
+   "companies": [
+    "TSLA"
+   ],
+   "seen": "2027-01-02T19:30:00Z",
+   "others": []
   }
  ],
- "generated_at": "2027-01-02T18:18:22Z"
+ "generated_at": "2027-01-02T20:38:28Z"
 }

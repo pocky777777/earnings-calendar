@@ -1,21 +1,9 @@
 {
  "cursor": {
-  "en": "2027-01-02T18:15:00Z",
-  "ja": "2027-01-02T18:00:00Z"
+  "en": "2027-01-02T20:45:00Z",
+  "ja": "2027-01-02T20:30:00Z"
  },
  "items": [
-  {
-   "title": "最初の就航地から最終フライトへ！大韓航空との統合で38年の歴史に幕を下ろす成田発仁川行き",
-   "url": "https://news.livedoor.com/article/detail/33163062/",
-   "source": "livedoor.com",
-   "lang": "ja",
-   "topic": "買収・再編",
-   "companies": [
-    "003490.KS"
-   ],
-   "seen": "2026-12-26T20:30:00Z",
-   "others": []
-  },
   {
    "title": "どうなるリニア？ カベは静岡県だけじゃなかった 談合に異音に工事費高騰…開業時期も不透明に",
    "url": "https://www.tokyo-np.co.jp:443/article/537727",
@@ -559,7 +547,17 @@
    "companies": [],
    "seen": "2027-01-02T14:00:00Z",
    "others": []
+  },
+  {
+   "title": "京都府に横たわる「重い課題」 北陸新幹線延伸、知事は「地元」としてどう判断？ 厳しい「台所事情」も",
+   "url": "https://www.kyoto-np.co.jp/articles/-/1847770",
+   "source": "kyoto-np.co.jp",
+   "lang": "ja",
+   "topic": "鉄道・再開発",
+   "companies": [],
+   "seen": "2027-01-02T20:30:00Z",
+   "others": []
   }
  ],
- "generated_at": "2027-01-02T18:18:15Z"
+ "generated_at": "2027-01-02T20:38:00Z"
 }
