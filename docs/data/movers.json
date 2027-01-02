@@ -1,5 +1,5 @@
 {
- "generated_at": "2027-01-02T01:50:34Z",
+ "generated_at": "2027-01-02T09:54:11Z",
  "last_day": {
   "jp": "2026-12-30",
   "us": "2026-12-31"
@@ -130,10 +130,10 @@
   {
    "id": "realestate",
    "name": "不動産・建設",
-   "companies": 298,
+   "companies": 299,
    "ret": 0.0196,
-   "diff": -0.0031,
-   "turnover": 0.9664,
+   "diff": -0.0033,
+   "turnover": 0.9649,
    "money": false
   },
   {
@@ -148,10 +148,10 @@
   {
    "id": "software",
    "name": "IT・ソフトウェア",
-   "companies": 442,
-   "ret": 0.0227,
-   "diff": 0.0073,
-   "turnover": 0.9019,
+   "companies": 444,
+   "ret": 0.023,
+   "diff": 0.0074,
+   "turnover": 0.906,
    "money": false
   },
   {
@@ -178,7 +178,7 @@
    "companies": 211,
    "ret": 0.0008,
    "diff": -0.0043,
-   "turnover": 0.6613,
+   "turnover": 0.6592,
    "money": false
   },
   {
@@ -187,7 +187,7 @@
    "companies": 159,
    "ret": 0.0091,
    "diff": -0.0053,
-   "turnover": 0.7563,
+   "turnover": 0.758,
    "money": false
   },
   {
@@ -212,8 +212,8 @@
    "id": "telecom",
    "name": "通信・放送",
    "companies": 155,
-   "ret": 0.0044,
-   "diff": -0.0036,
+   "ret": 0.0055,
+   "diff": -0.0033,
    "turnover": 0.7205,
    "money": false
   },
@@ -221,9 +221,9 @@
    "id": "auto",
    "name": "自動車・バイク",
    "companies": 231,
-   "ret": 0.0165,
-   "diff": 0.0012,
-   "turnover": 0.8615,
+   "ret": 0.017,
+   "diff": 0.001,
+   "turnover": 0.8644,
    "money": false
   }
  ],
