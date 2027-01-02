@@ -1,7 +1,7 @@
 {
  "cursor": {
-  "en": "2027-01-02T05:30:00Z",
-  "ja": "2027-01-02T05:15:00Z"
+  "en": "2027-01-02T07:30:00Z",
+  "ja": "2027-01-02T07:15:00Z"
  },
  "items": [
   {
@@ -541,7 +541,29 @@
    "companies": [],
    "seen": "2027-01-01T23:30:00Z",
    "others": []
+  },
+  {
+   "title": "米イスラエルのイラン大規模攻撃は「数日継続」か イランは反撃、原油価格に影響の公算",
+   "url": "https://www.sankei.com/article/20270102-SO4ZTBFHF5OYNK6DEYUSNVW4KQ/",
+   "source": "産経新聞",
+   "lang": "ja",
+   "topic": "石油・ガス",
+   "companies": [],
+   "seen": "2027-01-02T05:30:00Z",
+   "others": []
+  },
+  {
+   "title": "100年続く「電力王」主導の歴史 関電、脱炭素の水力事業強化",
+   "url": "https://mainichi.jp/articles/20261222/k00/00m/020/041000c",
+   "source": "毎日新聞",
+   "lang": "ja",
+   "topic": "製品・企業",
+   "companies": [
+    "9503"
+   ],
+   "seen": "2027-01-02T06:45:00Z",
+   "others": []
   }
  ],
- "generated_at": "2027-01-02T05:31:25Z"
+ "generated_at": "2027-01-02T07:32:18Z"
 }

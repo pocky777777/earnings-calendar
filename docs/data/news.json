@@ -1,57 +1,9 @@
 {
  "cursor": {
-  "en": "2027-01-02T05:30:00Z",
-  "ja": "2027-01-02T05:15:00Z"
+  "en": "2027-01-02T07:30:00Z",
+  "ja": "2027-01-02T07:15:00Z"
  },
  "items": [
-  {
-   "title": "ラピダス「しっかり支える」 経済安保で期待―時田富士通社長：時事ドットコム",
-   "url": "https://www.jiji.com/jc/article?k=2026122600050&g=eco",
-   "source": "時事通信",
-   "lang": "ja",
-   "topic": "製造・装置",
-   "companies": [
-    "6702"
-   ],
-   "seen": "2026-12-26T06:00:00Z",
-   "others": []
-  },
-  {
-   "title": "Analysis: Power, not chips, may be America's next AI bottleneck",
-   "url": "https://www.digitimes.com/news/a20261224VL221/infrastructure-industrial-electricity-expansion-demand.html",
-   "source": "DIGITIMES",
-   "lang": "en",
-   "topic": "製品・企業",
-   "companies": [],
-   "seen": "2026-12-26T07:30:00Z",
-   "others": []
-  },
-  {
-   "title": "Samsung, SK Hynix eye Southeast Asia to free up capacity for high-end memory",
-   "url": "https://www.digitimes.com/news/a20261224PD226/samsung-sk-hynix-asia-capacity-high-end.html",
-   "source": "DIGITIMES",
-   "lang": "en",
-   "topic": "メモリ",
-   "companies": [
-    "SKHY",
-    "005930.KS"
-   ],
-   "seen": "2026-12-26T07:30:00Z",
-   "others": []
-  },
-  {
-   "title": "2026 review: Samsung narrows gap with SK Hynix as HBM4E race heats up",
-   "url": "https://www.digitimes.com/news/a20261223VL221/samsung-sk-hynix-hbm-2026-hbm4.html",
-   "source": "DIGITIMES",
-   "lang": "en",
-   "topic": "メモリ",
-   "companies": [
-    "SKHY",
-    "005930.KS"
-   ],
-   "seen": "2026-12-26T07:30:00Z",
-   "others": []
-  },
   {
    "title": "エヌビディア、キオクシアの次に来るのは？ 2027年、AIインフラの\"影の主役\"5銘柄",
    "url": "https://www.newsweekjapan.jp/articles/-/344499",
@@ -2907,7 +2859,19 @@
    ],
    "seen": "2027-01-02T02:00:00Z",
    "others": []
+  },
+  {
+   "title": "'The TSMC of Korean real estate': How Taewon CI&D turns buyer doubt into sellouts",
+   "url": "https://www.koreaherald.com/article/10984365",
+   "source": "The Korea Herald",
+   "lang": "en",
+   "topic": "製造・装置",
+   "companies": [
+    "TSM"
+   ],
+   "seen": "2027-01-02T07:15:00Z",
+   "others": []
   }
  ],
- "generated_at": "2027-01-02T05:30:53Z"
+ "generated_at": "2027-01-02T07:31:55Z"
 }

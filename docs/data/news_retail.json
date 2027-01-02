@@ -1,21 +1,9 @@
 {
  "cursor": {
-  "en": "2027-01-02T05:30:00Z",
-  "ja": "2027-01-02T05:15:00Z"
+  "en": "2027-01-02T07:30:00Z",
+  "ja": "2027-01-02T07:15:00Z"
  },
  "items": [
-  {
-   "title": "【セブン】「セブンイレブン新年祭」12月26日から順次開催",
-   "url": "https://netaful.jp/neta-eat/0220620.html",
-   "source": "netaful.jp",
-   "lang": "ja",
-   "topic": "製品・企業",
-   "companies": [
-    "3382"
-   ],
-   "seen": "2026-12-26T06:45:00Z",
-   "others": []
-  },
   {
    "title": "ローソンで「INFOBAR」が買える時代に 人気カラーはやっぱり「NISHIKIGOI」",
    "url": "https://ascii.jp/elem/000/004/464/4464639/",
@@ -646,7 +634,19 @@
    ],
    "seen": "2027-01-01T11:15:00Z",
    "others": []
+  },
+  {
+   "title": "続く物価高、百貨店初売り 西武池袋3年ぶり本格商戦",
+   "url": "https://www.47news.jp/15462006.html",
+   "source": "47NEWS",
+   "lang": "ja",
+   "topic": "製品・企業",
+   "companies": [],
+   "seen": "2027-01-02T06:30:00Z",
+   "others": [
+    "南日本新聞"
+   ]
   }
  ],
- "generated_at": "2027-01-02T05:31:30Z"
+ "generated_at": "2027-01-02T07:32:22Z"
 }
