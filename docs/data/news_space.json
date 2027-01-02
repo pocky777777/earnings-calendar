@@ -1,7 +1,7 @@
 {
  "cursor": {
-  "en": "2027-01-02T00:30:00Z",
-  "ja": "2027-01-02T00:15:00Z"
+  "en": "2027-01-02T02:30:00Z",
+  "ja": "2027-01-02T02:15:00Z"
  },
  "items": [
   {
@@ -837,7 +837,22 @@
    "companies": [],
    "seen": "2027-01-01T23:30:00Z",
    "others": []
+  },
+  {
+   "title": "Dow Jones Futures: U.S., Israel Launch New Iran Attacks To Start 2027; Meta, SpaceX, Amazon, Tesla Near Buy Points",
+   "url": "https://www.investors.com/market-trend/stock-market-today/dow-jones-futures-us-israel-launch-iran-attacks-meta-spacex-amazon-tesla-buy-points-2027/",
+   "source": "Investor's Business Daily",
+   "lang": "en",
+   "topic": "ロケット・打ち上げ",
+   "companies": [
+    "META",
+    "AMZN",
+    "TSLA",
+    "SPCX"
+   ],
+   "seen": "2027-01-02T01:15:00Z",
+   "others": []
   }
  ],
- "generated_at": "2027-01-02T00:28:27Z"
+ "generated_at": "2027-01-02T02:29:57Z"
 }

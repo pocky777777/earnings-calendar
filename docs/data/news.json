@@ -1,7 +1,7 @@
 {
  "cursor": {
-  "en": "2027-01-02T00:30:00Z",
-  "ja": "2027-01-02T00:15:00Z"
+  "en": "2027-01-02T02:30:00Z",
+  "ja": "2027-01-02T02:15:00Z"
  },
  "items": [
   {
@@ -2917,7 +2917,19 @@
    "companies": [],
    "seen": "2027-01-01T23:30:00Z",
    "others": []
+  },
+  {
+   "title": "SK hynix CEO warns against complacency as AI memory race heats up",
+   "url": "https://www.koreaherald.com/article/10986186",
+   "source": "The Korea Herald",
+   "lang": "en",
+   "topic": "メモリ",
+   "companies": [
+    "SKHY"
+   ],
+   "seen": "2027-01-02T02:00:00Z",
+   "others": []
   }
  ],
- "generated_at": "2027-01-02T00:28:08Z"
+ "generated_at": "2027-01-02T02:29:33Z"
 }

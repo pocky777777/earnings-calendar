@@ -1,7 +1,7 @@
 {
  "cursor": {
-  "en": "2027-01-02T00:30:00Z",
-  "ja": "2027-01-02T00:15:00Z"
+  "en": "2027-01-02T02:30:00Z",
+  "ja": "2027-01-02T02:15:00Z"
  },
  "items": [
   {
@@ -1914,7 +1914,27 @@
    "companies": [],
    "seen": "2027-01-01T22:30:00Z",
    "others": []
+  },
+  {
+   "title": "AIボイスレコーダー「Plaud」、録音データや文字起こしに不正アクセスを確認",
+   "url": "https://japan.cnet.com/article/35257204/",
+   "source": "CNET Japan",
+   "lang": "ja",
+   "topic": "AI・量子",
+   "companies": [],
+   "seen": "2027-01-02T02:00:00Z",
+   "others": []
+  },
+  {
+   "title": "Emergency cyberattack response requests just exploded 3,000% in December as AI hackers swarm the web — and one overlooked mistake is handing them the keys",
+   "url": "https://www.techradar.com/pro/security/cloudflare-reveals-ai-hacking-surge-in-2026-saw-it-face-a-3-000-jump-in-cyberattack-response-calls",
+   "source": "TechRadar",
+   "lang": "en",
+   "topic": "AI・量子",
+   "companies": [],
+   "seen": "2027-01-02T02:15:00Z",
+   "others": []
   }
  ],
- "generated_at": "2027-01-02T00:28:30Z"
+ "generated_at": "2027-01-02T02:30:00Z"
 }
