@@ -1,7 +1,7 @@
 {
  "cursor": {
-  "en": "2027-01-02T02:30:00Z",
-  "ja": "2027-01-02T02:15:00Z"
+  "en": "2027-01-02T03:30:00Z",
+  "ja": "2027-01-02T03:15:00Z"
  },
  "items": [
   {
@@ -1934,7 +1934,17 @@
    "companies": [],
    "seen": "2027-01-02T02:15:00Z",
    "others": []
+  },
+  {
+   "title": "AIボイスレコーダー「Plaud」で不正アクセス",
+   "url": "https://netaful.jp/news/0221144.html",
+   "source": "netaful.jp",
+   "lang": "ja",
+   "topic": "AI・量子",
+   "companies": [],
+   "seen": "2027-01-02T02:45:00Z",
+   "others": []
   }
  ],
- "generated_at": "2027-01-02T02:30:00Z"
+ "generated_at": "2027-01-02T03:25:48Z"
 }

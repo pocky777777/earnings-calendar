@@ -1,7 +1,7 @@
 {
  "cursor": {
-  "en": "2027-01-02T02:30:00Z",
-  "ja": "2027-01-02T02:15:00Z"
+  "en": "2027-01-02T03:30:00Z",
+  "ja": "2027-01-02T03:15:00Z"
  },
  "items": [
   {
@@ -75,7 +75,19 @@
    "companies": [],
    "seen": "2026-12-31T16:45:00Z",
    "others": []
+  },
+  {
+   "title": "【雪】福井県内、1月2日鉄道情報まとめ JR越美北線",
+   "url": "https://www.fukuishimbun.co.jp/articles/-/2786071",
+   "source": "fukuishimbun.co.jp",
+   "lang": "ja",
+   "topic": "製品・企業",
+   "companies": [
+    "5401"
+   ],
+   "seen": "2027-01-02T02:45:00Z",
+   "others": []
   }
  ],
- "generated_at": "2027-01-02T02:30:26Z"
+ "generated_at": "2027-01-02T03:26:02Z"
 }
