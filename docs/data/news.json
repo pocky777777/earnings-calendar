@@ -1,21 +1,9 @@
 {
  "cursor": {
-  "en": "2027-01-01T22:45:00Z",
-  "ja": "2027-01-01T22:30:00Z"
+  "en": "2027-01-02T00:30:00Z",
+  "ja": "2027-01-02T00:15:00Z"
  },
  "items": [
-  {
-   "title": "China's First 8-Inch Silicon Photonics Fab Trails TSMC and GlobalFoundries' 12-Inch Lines, But Its 90nm Process Needs No EUV Scanners to Scale AI",
-   "url": "https://wccftech.com/china-first-8-inch-silicon-photonics-fab-90nm-no-euv-scanners/",
-   "source": "Wccftech",
-   "lang": "en",
-   "topic": "製造・装置",
-   "companies": [
-    "TSM"
-   ],
-   "seen": "2026-12-25T22:45:00Z",
-   "others": []
-  },
   {
    "title": "Trump says he will sign chip export control legislation",
    "url": "https://www.businesstimes.com.sg/international/trump-says-he-will-sign-chip-export-control-legislation",
@@ -2919,7 +2907,17 @@
    "companies": [],
    "seen": "2027-01-01T22:30:00Z",
    "others": []
+  },
+  {
+   "title": "アングル：地元に「すり寄る」米データセンター業界、住民反発受け外観変更や影響軽減",
+   "url": "https://www.newsweekjapan.jp/articles/-/344847",
+   "source": "ニューズウィーク日本版",
+   "lang": "ja",
+   "topic": "データセンター・電力",
+   "companies": [],
+   "seen": "2027-01-01T23:30:00Z",
+   "others": []
   }
  ],
- "generated_at": "2027-01-01T22:41:46Z"
+ "generated_at": "2027-01-02T00:28:08Z"
 }

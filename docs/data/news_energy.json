@@ -1,33 +1,9 @@
 {
  "cursor": {
-  "en": "2027-01-01T22:45:00Z",
-  "ja": "2027-01-01T22:30:00Z"
+  "en": "2027-01-02T00:30:00Z",
+  "ja": "2027-01-02T00:15:00Z"
  },
  "items": [
-  {
-   "title": "LNG運搬船の建造、伊万里で再開 6000億円の官民投資が閣議決定 名村造船所ドック検討、佐賀県は波及効果を期待",
-   "url": "https://www.saga-s.co.jp/articles/-/1858531",
-   "source": "saga-s.co.jp",
-   "lang": "ja",
-   "topic": "石油・ガス",
-   "companies": [
-    "7014"
-   ],
-   "seen": "2026-12-25T23:45:00Z",
-   "others": []
-  },
-  {
-   "title": "ドローンで変電所遠隔点検 JR東、来年度から活用 異常発生時の初動迅速化も 群馬県",
-   "url": "https://www.tokyo-np.co.jp:443/article/537644",
-   "source": "東京新聞",
-   "lang": "ja",
-   "topic": "送電網・設備",
-   "companies": [
-    "9020"
-   ],
-   "seen": "2026-12-26T00:00:00Z",
-   "others": []
-  },
   {
    "title": "River Brent in Ealing gets new river route with government funds",
    "url": "https://www.bbc.co.uk/news/articles/cqvggxd45rkeo",
@@ -555,7 +531,17 @@
    "companies": [],
    "seen": "2027-01-01T13:45:00Z",
    "others": []
+  },
+  {
+   "title": "漂う世界秩序：中露と米国が競う「月面原発」 月の南極で始まる陣取り合戦",
+   "url": "https://mainichi.jp/articles/20261230/k00/00m/030/277000c",
+   "source": "毎日新聞",
+   "lang": "ja",
+   "topic": "原子力・核融合",
+   "companies": [],
+   "seen": "2027-01-01T23:30:00Z",
+   "others": []
   }
  ],
- "generated_at": "2027-01-01T22:41:59Z"
+ "generated_at": "2027-01-02T00:28:34Z"
 }

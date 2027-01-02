@@ -1,19 +1,9 @@
 {
  "cursor": {
-  "en": "2027-01-01T22:45:00Z",
-  "ja": "2027-01-01T22:30:00Z"
+  "en": "2027-01-02T00:30:00Z",
+  "ja": "2027-01-02T00:15:00Z"
  },
  "items": [
-  {
-   "title": "韓国フィジカルAI、器用な手先にこだわり スタートアップ企業、人間の繊細作業目指す",
-   "url": "https://www.47news.jp/15437016.html",
-   "source": "47NEWS",
-   "lang": "ja",
-   "topic": "製品・企業",
-   "companies": [],
-   "seen": "2026-12-25T23:45:00Z",
-   "others": []
-  },
   {
    "title": "【フィジカルAI】【次世代ロボット】医療画像・産業検査・ロボットの「リアルタイムAI処理」を実現！ホストからセンサー入力まで一貫して支える製品群、「NVIDIA Holoscanエコシステム」",
    "url": "https://ascii.jp/elem/000/004/464/4464648/",
@@ -214,7 +204,17 @@
    "companies": [],
    "seen": "2027-01-01T18:30:00Z",
    "others": []
+  },
+  {
+   "title": "Quote of the day by Boston Dynamics founder Marc Raibert: 'As challenging as the woods were, working inside of a home or in an office is really harder' — a candid reality check on the difficulty of domestic robotics",
+   "url": "https://www.techradar.com/pro/quote-of-the-day-by-boston-dynamics-founder-marc-raibert-as-challenging-as-the-woods-were-working-inside-of-a-home-or-in-an-office-is-really-harder-a-candid-reality-check-on-the-difficulty-of-domestic-robotics",
+   "source": "TechRadar",
+   "lang": "en",
+   "topic": "製品・企業",
+   "companies": [],
+   "seen": "2027-01-02T00:00:00Z",
+   "others": []
   }
  ],
- "generated_at": "2027-01-01T22:41:52Z"
+ "generated_at": "2027-01-02T00:28:20Z"
 }

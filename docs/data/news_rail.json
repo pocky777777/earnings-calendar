@@ -1,21 +1,9 @@
 {
  "cursor": {
-  "en": "2027-01-01T22:45:00Z",
-  "ja": "2027-01-01T22:30:00Z"
+  "en": "2027-01-02T00:30:00Z",
+  "ja": "2027-01-02T00:15:00Z"
  },
  "items": [
-  {
-   "title": "ドローンで変電所遠隔点検 JR東、来年度から活用 異常発生時の初動迅速化も 群馬県",
-   "url": "https://www.tokyo-np.co.jp:443/article/537644",
-   "source": "東京新聞",
-   "lang": "ja",
-   "topic": "鉄道・再開発",
-   "companies": [
-    "9020"
-   ],
-   "seen": "2026-12-26T00:00:00Z",
-   "others": []
-  },
   {
    "title": "「倒しすぎ」有働由美子が蹴られたと告白…新幹線「リクライニング論争」JRの見解は？識者は「あえて普通車」意外な理由",
    "url": "https://news.livedoor.com/article/detail/33161191/",
@@ -516,7 +504,43 @@
    "companies": [],
    "seen": "2027-01-01T09:30:00Z",
    "others": []
+  },
+  {
+   "title": "【JR東日本】対象エリア内の新幹線・在来線が平日乗り放題の「キュンパス」ラインナップ拡充で今年も発売",
+   "url": "https://www.toonippo.co.jp/articles/-/2435935",
+   "source": "toonippo.co.jp",
+   "lang": "ja",
+   "topic": "鉄道・再開発",
+   "companies": [
+    "9020"
+   ],
+   "seen": "2027-01-01T22:45:00Z",
+   "others": [
+    "the-miyanichi.co.jp"
+   ]
+  },
+  {
+   "title": "Korea seeks to turn K-culture boom into growth for regional tourism",
+   "url": "https://www.koreatimes.co.kr/lifestyle/travel-food/20270102/korea-seeks-to-turn-k-culture-boom-into-growth-for-regional-tourism",
+   "source": "The Korea Times",
+   "lang": "en",
+   "topic": "訪日客・旅行",
+   "companies": [],
+   "seen": "2027-01-02T00:00:00Z",
+   "others": []
+  },
+  {
+   "title": "JetBlue flight lands in Florida with nose gear up",
+   "url": "https://www.cnbc.com/2027/01/01/jetblue-flight-lands-in-florida-with-nose-gear-up-us-faa-says.html",
+   "source": "CNBC",
+   "lang": "en",
+   "topic": "航空",
+   "companies": [
+    "JBLU"
+   ],
+   "seen": "2027-01-02T00:30:00Z",
+   "others": []
   }
  ],
- "generated_at": "2027-01-01T22:42:05Z"
+ "generated_at": "2027-01-02T00:28:47Z"
 }

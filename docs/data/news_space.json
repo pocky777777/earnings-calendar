@@ -1,21 +1,9 @@
 {
  "cursor": {
-  "en": "2027-01-01T22:45:00Z",
-  "ja": "2027-01-01T22:30:00Z"
+  "en": "2027-01-02T00:30:00Z",
+  "ja": "2027-01-02T00:15:00Z"
  },
  "items": [
-  {
-   "title": "名村造船所・新ドックの隣、地元「平和公園整備を」 戦時中は軍需工場「川南造船所」 伊万里市",
-   "url": "https://www.saga-s.co.jp/articles/-/1858547",
-   "source": "saga-s.co.jp",
-   "lang": "ja",
-   "topic": "製品・企業",
-   "companies": [
-    "7014"
-   ],
-   "seen": "2026-12-25T23:45:00Z",
-   "others": []
-  },
   {
    "title": "NASA astronauts to replace ISS cooling pump in spacewalk",
    "url": "https://www.straitstimes.com/world/astronauts-to-take-second-spacewalk-to-replace-iss-cooling-pump",
@@ -819,7 +807,37 @@
    ],
    "seen": "2027-01-01T19:30:00Z",
    "others": []
+  },
+  {
+   "title": "漂う世界秩序：中露と米国が競う「月面原発」 月の南極で始まる陣取り合戦",
+   "url": "https://mainichi.jp/articles/20261230/k00/00m/030/277000c",
+   "source": "毎日新聞",
+   "lang": "ja",
+   "topic": "衛星・月・宇宙開発",
+   "companies": [],
+   "seen": "2027-01-01T23:30:00Z",
+   "others": []
+  },
+  {
+   "title": "焦点：中国の衛星兵器実験、米国に「スプートニク・ショック」 宇宙軍拡競争が激化",
+   "url": "https://www.newsweekjapan.jp/articles/-/344845",
+   "source": "ニューズウィーク日本版",
+   "lang": "ja",
+   "topic": "衛星・月・宇宙開発",
+   "companies": [],
+   "seen": "2027-01-01T23:30:00Z",
+   "others": []
+  },
+  {
+   "title": "漂う世界秩序：宇宙に原子炉、過去には事故で放射性物質飛散 月面ルールは？",
+   "url": "https://mainichi.jp/articles/20261230/k00/00m/030/223000c",
+   "source": "毎日新聞",
+   "lang": "ja",
+   "topic": "衛星・月・宇宙開発",
+   "companies": [],
+   "seen": "2027-01-01T23:30:00Z",
+   "others": []
   }
  ],
- "generated_at": "2027-01-01T22:41:56Z"
+ "generated_at": "2027-01-02T00:28:27Z"
 }
