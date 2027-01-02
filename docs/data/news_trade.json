@@ -1,19 +1,9 @@
 {
  "cursor": {
-  "en": "2027-01-02T11:30:00Z",
-  "ja": "2027-01-02T11:15:00Z"
+  "en": "2027-01-02T13:30:00Z",
+  "ja": "2027-01-02T13:15:00Z"
  },
  "items": [
-  {
-   "title": "Fifty years on the Clyde: The shipbuilder who refused to give up",
-   "url": "https://www.bbc.co.uk/news/articles/cq5y1n2vlm49o",
-   "source": "BBC",
-   "lang": "en",
-   "topic": "造船",
-   "companies": [],
-   "seen": "2026-12-26T12:00:00Z",
-   "others": []
-  },
   {
    "title": "Korean shipbuilders' high-value orders to offset risks in 2027: KIS",
    "url": "https://www.koreatimes.co.kr/economy/marketinsight/20261227/korean-shipbuilders-high-value-orders-to-offset-risks-in-2027-kis",
@@ -378,7 +368,27 @@
    ],
    "seen": "2027-01-01T11:15:00Z",
    "others": []
+  },
+  {
+   "title": "イラン、態度硬化必至 徹底抗戦、ホルムズで緊張も：時事ドットコム",
+   "url": "https://www.jiji.com/jc/article?k=2027010200481&g=int",
+   "source": "時事通信",
+   "lang": "ja",
+   "topic": "海の通り道・中東",
+   "companies": [],
+   "seen": "2027-01-02T11:45:00Z",
+   "others": []
+  },
+  {
+   "title": "中東の主要港が船舶に退避指示、イランがタンカー攻撃を警告",
+   "url": "https://www.newsweekjapan.jp/articles/-/344872",
+   "source": "ニューズウィーク日本版",
+   "lang": "ja",
+   "topic": "海の通り道・中東",
+   "companies": [],
+   "seen": "2027-01-02T13:15:00Z",
+   "others": []
   }
  ],
- "generated_at": "2027-01-02T11:24:29Z"
+ "generated_at": "2027-01-02T13:34:21Z"
 }
