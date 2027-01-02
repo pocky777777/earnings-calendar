@@ -1,7 +1,7 @@
 {
  "cursor": {
-  "en": "2027-01-02T13:30:00Z",
-  "ja": "2027-01-02T13:15:00Z"
+  "en": "2027-01-02T15:45:00Z",
+  "ja": "2027-01-02T15:30:00Z"
  },
  "items": [
   {
@@ -113,7 +113,20 @@
    "companies": [],
    "seen": "2027-01-01T14:30:00Z",
    "others": []
+  },
+  {
+   "title": "How leaders at Labcorp, Autodesk and more gatekeep AI's power",
+   "url": "https://www.cnbc.com/2027/01/02/ai-decision-making-human-oversight.html",
+   "source": "CNBC",
+   "lang": "en",
+   "topic": "検査・医療IT",
+   "companies": [
+    "ADSK",
+    "LH"
+   ],
+   "seen": "2027-01-02T15:45:00Z",
+   "others": []
   }
  ],
- "generated_at": "2027-01-02T13:34:18Z"
+ "generated_at": "2027-01-02T15:35:04Z"
 }

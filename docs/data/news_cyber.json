@@ -1,39 +1,9 @@
 {
  "cursor": {
-  "en": "2027-01-02T13:30:00Z",
-  "ja": "2027-01-02T13:30:00Z"
+  "en": "2027-01-02T15:45:00Z",
+  "ja": "2027-01-02T15:30:00Z"
  },
  "items": [
-  {
-   "title": "CNA Explains: After a spate of data breaches, what could be next?",
-   "url": "https://www.channelnewsasia.com/watch/st9-cna-explains-ai-doomsday-2-6737646",
-   "source": "CNA",
-   "lang": "en",
-   "topic": "攻撃・被害",
-   "companies": [],
-   "seen": "2026-12-26T15:00:00Z",
-   "others": []
-  },
-  {
-   "title": "Cybersecurity teams clocking longer hours amid wave of data breaches",
-   "url": "https://www.channelnewsasia.com/watch/cybersecurity-teams-clocking-longer-hours-amid-wave-data-breaches-6737651",
-   "source": "CNA",
-   "lang": "en",
-   "topic": "攻撃・被害",
-   "companies": [],
-   "seen": "2026-12-26T15:00:00Z",
-   "others": []
-  },
-  {
-   "title": "ベネッセに不正アクセス、進研ゼミなど停止続く 学校向けの一部は1月5日ごろまで",
-   "url": "https://japan.cnet.com/article/35257058/",
-   "source": "CNET Japan",
-   "lang": "ja",
-   "topic": "攻撃・被害",
-   "companies": [],
-   "seen": "2026-12-26T15:30:00Z",
-   "others": []
-  },
   {
    "title": "Xerox just soared 42% in a single day after the WSJ reported that companies are printing critical records to survive cyberattacks",
    "url": "https://www.techradar.com/pro/after-20-years-of-decline-xerox-stock-ripped-42-in-one-session-because-old-school-paper-is-suddenly-a-defense-against-hackers",
@@ -1912,7 +1882,17 @@
    "companies": [],
    "seen": "2027-01-02T02:45:00Z",
    "others": []
+  },
+  {
+   "title": "Source code for first malware that broke the internet finally uncovered —1988 Morris bug archive reveals six versions, a 23-minute self-destruct bug, and no internet-mapping code",
+   "url": "https://www.tomshardware.com/tech-industry/cyber-security/source-code-for-first-malware-that-broke-the-internet-finally-uncovered-1988-morris-bug-archive-reveals-six-versions-a-23-minute-self-destruct-bug-and-no-internet-mapping-code",
+   "source": "Tom's Hardware",
+   "lang": "en",
+   "topic": "攻撃・被害",
+   "companies": [],
+   "seen": "2027-01-02T14:15:00Z",
+   "others": []
   }
  ],
- "generated_at": "2027-01-02T13:34:42Z"
+ "generated_at": "2027-01-02T15:35:31Z"
 }

@@ -1,31 +1,9 @@
 {
  "cursor": {
-  "en": "2027-01-02T13:45:00Z",
-  "ja": "2027-01-02T13:30:00Z"
+  "en": "2027-01-02T15:45:00Z",
+  "ja": "2027-01-02T15:30:00Z"
  },
  "items": [
-  {
-   "title": "Snow disrupts Japan air travel, over 200 flights scrapped",
-   "url": "https://www.channelnewsasia.com/east-asia/japan-snow-airlines-flights-cancelled-6737491",
-   "source": "CNA",
-   "lang": "en",
-   "topic": "訪日客・旅行",
-   "companies": [],
-   "seen": "2026-12-26T15:00:00Z",
-   "others": []
-  },
-  {
-   "title": "京急横浜駅と川崎大師駅に映画「劇場版 薬屋のひとりごと 亡妃の秘宝」デザインの駅名看板",
-   "url": "https://railf.jp/news/2026/12/26/231000.html",
-   "source": "railf.jp",
-   "lang": "ja",
-   "topic": "鉄道・再開発",
-   "companies": [
-    "9006"
-   ],
-   "seen": "2026-12-26T15:15:00Z",
-   "others": []
-  },
   {
    "title": "最初の就航地から最終フライトへ！大韓航空との統合で38年の歴史に幕を下ろす成田発仁川行き",
    "url": "https://news.livedoor.com/article/detail/33163062/",
@@ -571,7 +549,17 @@
    "companies": [],
    "seen": "2027-01-02T12:45:00Z",
    "others": []
+  },
+  {
+   "title": "US-Israel strikes on Iran spark global concern; air travel across Middle East disrupted",
+   "url": "https://www.channelnewsasia.com/watch/us-israel-strikes-iran-spark-global-concern-air-travel-across-middle-east-disrupted-6746791",
+   "source": "CNA",
+   "lang": "en",
+   "topic": "訪日客・旅行",
+   "companies": [],
+   "seen": "2027-01-02T14:00:00Z",
+   "others": []
   }
  ],
- "generated_at": "2027-01-02T13:35:09Z"
+ "generated_at": "2027-01-02T15:35:56Z"
 }

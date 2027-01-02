@@ -1,7 +1,7 @@
 {
  "cursor": {
-  "en": "2027-01-02T13:30:00Z",
-  "ja": "2027-01-02T13:30:00Z"
+  "en": "2027-01-02T15:45:00Z",
+  "ja": "2027-01-02T15:30:00Z"
  },
  "items": [
   {
@@ -603,7 +603,37 @@
    "companies": [],
    "seen": "2027-01-02T13:15:00Z",
    "others": []
+  },
+  {
+   "title": "Oil prices could top $100, analysts say, amid new U.S. strikes on Iran",
+   "url": "https://www.cnbc.com/2027/01/02/oil-prices-could-top-100-analysts-say-amid-new-us-strikes-on-iran.html",
+   "source": "CNBC",
+   "lang": "en",
+   "topic": "石油・ガス",
+   "companies": [],
+   "seen": "2027-01-02T13:45:00Z",
+   "others": []
+  },
+  {
+   "title": "Oil price seen surging towards US$100 after US attacks on Iran",
+   "url": "https://www.channelnewsasia.com/world/us-attacks-iran-oil-prices-pressure-6746456",
+   "source": "CNA",
+   "lang": "en",
+   "topic": "石油・ガス",
+   "companies": [],
+   "seen": "2027-01-02T14:30:00Z",
+   "others": []
+  },
+  {
+   "title": "Surge in Northern Ireland heating oil prices after strikes on Iran",
+   "url": "https://www.bbc.co.uk/news/articles/cmqll2xvedgno",
+   "source": "BBC",
+   "lang": "en",
+   "topic": "石油・ガス",
+   "companies": [],
+   "seen": "2027-01-02T15:30:00Z",
+   "others": []
   }
  ],
- "generated_at": "2027-01-02T13:34:49Z"
+ "generated_at": "2027-01-02T15:35:39Z"
 }

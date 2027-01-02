@@ -1,7 +1,7 @@
 {
  "cursor": {
-  "en": "2027-01-02T13:30:00Z",
-  "ja": "2027-01-02T13:15:00Z"
+  "en": "2027-01-02T15:45:00Z",
+  "ja": "2027-01-02T15:30:00Z"
  },
  "items": [
   {
@@ -127,7 +127,20 @@
    ],
    "seen": "2027-01-01T03:00:00Z",
    "others": []
+  },
+  {
+   "title": "Amgen, AbbVie Lead Five Healthy Stocks Near Buy Points",
+   "url": "https://www.investors.com/news/health-stocks-buy-points-amgen-abbvie-cah-gh-thc/",
+   "source": "Investor's Business Daily",
+   "lang": "en",
+   "topic": "提携・買収",
+   "companies": [
+    "ABBV",
+    "AMGN"
+   ],
+   "seen": "2027-01-02T15:30:00Z",
+   "others": []
   }
  ],
- "generated_at": "2027-01-02T13:34:31Z"
+ "generated_at": "2027-01-02T15:35:20Z"
 }

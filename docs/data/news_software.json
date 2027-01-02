@@ -1,31 +1,9 @@
 {
  "cursor": {
-  "en": "2027-01-02T13:45:00Z",
-  "ja": "2027-01-02T13:30:00Z"
+  "en": "2027-01-02T15:45:00Z",
+  "ja": "2027-01-02T15:30:00Z"
  },
  "items": [
-  {
-   "title": "Disappointed you weren't invited to the big AI agent wedding? OpenAI has shared some bizarre images of the event so you can catch up",
-   "url": "https://www.techradar.com/ai-platforms-assistants/openai/disappointed-you-werent-invited-to-the-big-ai-agent-wedding-openai-has-shared-some-bizarre-images-of-the-event-so-you-can-catch-up",
-   "source": "TechRadar",
-   "lang": "en",
-   "topic": "AIとソフト",
-   "companies": [],
-   "seen": "2026-12-26T14:00:00Z",
-   "others": []
-  },
-  {
-   "title": "Do You Need the Apple Pencil for Your iPhone Duo?",
-   "url": "https://www.wired.com/story/do-you-need-the-apple-pencil-for-your-iphone-duo/",
-   "source": "WIRED",
-   "lang": "en",
-   "topic": "スマホ・パソコン",
-   "companies": [
-    "AAPL"
-   ],
-   "seen": "2026-12-26T14:45:00Z",
-   "others": []
-  },
   {
    "title": "The 25 best after-Christmas sales — including MacBook Neo, LG OLED TV, Dell XPS 13, Galaxy S26 Ultra, Sony headphones, and more",
    "url": "https://www.techradar.com/seasonal-sales/the-25-best-after-christmas-sales-including-macbook-neo-lg-oled-tv-dell-xps-13-galaxy-s26-ultra-sony-headphones-and-more",
@@ -1796,7 +1774,52 @@
    "companies": [],
    "seen": "2027-01-02T08:00:00Z",
    "others": []
+  },
+  {
+   "title": "Microsoft Needs A Tougher Outlook For Its Windows 11 Memory Efficiency Strategy, As One User Reports Razer's Synapse 4 Consuming 20GB RAM Across 20 Processes",
+   "url": "https://wccftech.com/windows-11-memory-efficiency-razer-synapse-4-20gb-ram/",
+   "source": "Wccftech",
+   "lang": "en",
+   "topic": "製品・企業",
+   "companies": [
+    "MSFT"
+   ],
+   "seen": "2027-01-02T14:00:00Z",
+   "others": []
+  },
+  {
+   "title": "LimeWire offshoot builds a BitTorrent client for AI agents — defaults to searching 10 torrent sites, including The Pirate Bay and YTS, leaving copyright checks to users",
+   "url": "https://www.tomshardware.com/tech-industry/artificial-intelligence/limewire-offshoot-builds-a-bittorrent-client-for-ai-agents-defaults-to-searching-10-torrent-sites-including-the-pirate-bay-and-yts-leaving-copyright-checks-to-users",
+   "source": "Tom's Hardware",
+   "lang": "en",
+   "topic": "AIとソフト",
+   "companies": [],
+   "seen": "2027-01-02T14:15:00Z",
+   "others": []
+  },
+  {
+   "title": "AI agents impersonated an Air Force colonel to sneak into a US Department of Defense platform before probing 51 government agencies and stealing 12 GB from a gunmaker",
+   "url": "https://www.techradar.com/pro/artex-ai-agents-were-able-to-gain-access-to-us-military-systems-by-posing-as-an-air-force-colonel",
+   "source": "TechRadar",
+   "lang": "en",
+   "topic": "AIとソフト",
+   "companies": [],
+   "seen": "2027-01-02T15:00:00Z",
+   "others": []
+  },
+  {
+   "title": "How leaders at Labcorp, Autodesk and more gatekeep AI's power",
+   "url": "https://www.cnbc.com/2027/01/02/ai-decision-making-human-oversight.html",
+   "source": "CNBC",
+   "lang": "en",
+   "topic": "AIとソフト",
+   "companies": [
+    "ADSK",
+    "LH"
+   ],
+   "seen": "2027-01-02T15:45:00Z",
+   "others": []
   }
  ],
- "generated_at": "2027-01-02T13:35:13Z"
+ "generated_at": "2027-01-02T15:35:59Z"
 }
