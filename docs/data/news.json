@@ -1,43 +1,9 @@
 {
  "cursor": {
-  "en": "2027-01-02T15:45:00Z",
-  "ja": "2027-01-02T15:30:00Z"
+  "en": "2027-01-02T17:45:00Z",
+  "ja": "2027-01-02T17:30:00Z"
  },
  "items": [
-  {
-   "title": "AI startup crams 26.4B reasoning model into 4.8GB file for fanless MacBook Air and 8GB Nvidia GPUs — Neutrino-2 hits 102 tokens per second, but early testers report endless loops",
-   "url": "https://www.tomshardware.com/tech-industry/artificial-intelligence/ai-startup-crams-26-4b-reasoning-model-into-4-8gb-file-for-fanless-macbook-air-and-8gb-nvidia-gpus-neutrino-2-hits-102-tokens-per-second-but-early-testers-report-endless-loops",
-   "source": "Tom's Hardware",
-   "lang": "en",
-   "topic": "製品・企業",
-   "companies": [
-    "NVDA"
-   ],
-   "seen": "2026-12-26T16:15:00Z",
-   "others": []
-  },
-  {
-   "title": "China threatens shutdowns and 10x fines for rare earth quota violators as it girds for retaliation against US chip curbs — MIIT standardizes penalties nationwide to curb off-channel supply",
-   "url": "https://www.tomshardware.com/tech-industry/semiconductors/china-threatens-shutdowns-and-10x-fines-for-rare-earth-quota-violators-as-it-girds-for-retaliation-against-us-chip-curbs-miit-standardizes-penalties-nationwide-to-curb-off-channel-supply",
-   "source": "Tom's Hardware",
-   "lang": "en",
-   "topic": "規制・政策",
-   "companies": [],
-   "seen": "2026-12-26T16:15:00Z",
-   "others": []
-  },
-  {
-   "title": "NVIDIA's GTX 1080 Ti Refuses to Die: AI-Assisted DOOM: The Dark Ages Mod Bypasses Mandatory Ray Tracing, Achieves 64 FPS at Native 1080p",
-   "url": "https://wccftech.com/nvidias-gtx-1080-ti-refuses-to-die-ai-assisted-doom-the-dark-ages-mod-bypasses-mandatory-ray-tracing-achieves-64-fps-at-native-1080p/",
-   "source": "Wccftech",
-   "lang": "en",
-   "topic": "製品・企業",
-   "companies": [
-    "NVDA"
-   ],
-   "seen": "2026-12-26T17:15:00Z",
-   "others": []
-  },
   {
    "title": "Thermalright's new GPU support bracket packs a 4.58-inch LCD — $60 anti-sag accessory shows system stats and GIFs while propping up your graphics card",
    "url": "https://www.tomshardware.com/pc-components/gpus/thermalrights-new-gpu-support-bracket-packs-a-4-58-inch-lcd-usd60-anti-sag-accessory-shows-system-stats-and-gifs-while-propping-up-your-graphics-card",
@@ -2901,7 +2867,29 @@
    ],
    "seen": "2027-01-02T14:15:00Z",
    "others": []
+  },
+  {
+   "title": "Classic GTA trilogy runs on a 3D printer's built-in screen with no PC streaming involved — Vice City hits 44.75 FPS on the Snapmaker U1's Arm GPU",
+   "url": "https://www.tomshardware.com/3d-printing/classic-gta-trilogy-runs-on-a-3d-printers-built-in-screen-with-no-pc-streaming-involved-vice-city-hits-44-75-fps-on-the-snapmaker-u1s-arm-gpu",
+   "source": "Tom's Hardware",
+   "lang": "en",
+   "topic": "製品・企業",
+   "companies": [],
+   "seen": "2027-01-02T16:00:00Z",
+   "others": []
+  },
+  {
+   "title": "Groq says its $20 billion Nvidia deal wasn't a sale, asks court to toss former engineers' lawsuit — case could help decide whether 'acquihires' need shareholder approval",
+   "url": "https://www.tomshardware.com/tech-industry/semiconductors/groq-says-its-usd20-billion-nvidia-deal-wasnt-a-sale-asks-court-to-toss-former-engineers-lawsuit-case-could-help-decide-whether-acquihires-need-shareholder-approval",
+   "source": "Tom's Hardware",
+   "lang": "en",
+   "topic": "製品・企業",
+   "companies": [
+    "NVDA"
+   ],
+   "seen": "2027-01-02T16:00:00Z",
+   "others": []
   }
  ],
- "generated_at": "2027-01-02T15:34:55Z"
+ "generated_at": "2027-01-02T17:35:37Z"
 }

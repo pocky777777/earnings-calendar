@@ -1,22 +1,9 @@
 {
  "cursor": {
-  "en": "2027-01-02T15:45:00Z",
-  "ja": "2027-01-02T15:30:00Z"
+  "en": "2027-01-02T17:45:00Z",
+  "ja": "2027-01-02T17:30:00Z"
  },
  "items": [
-  {
-   "title": "Elon Musk's 2026 report card — SpaceX and Starlink take off, but Tesla gets a 'C' amid an uncertain future",
-   "url": "https://www.techradar.com/tech/elon-musks-2026-report-card-spacex-and-starlink-take-off-but-tesla-gets-a-c-amid-an-uncertain-future",
-   "source": "TechRadar",
-   "lang": "en",
-   "topic": "電気自動車・ハイブリッド",
-   "companies": [
-    "TSLA",
-    "SPCX"
-   ],
-   "seen": "2026-12-26T17:15:00Z",
-   "others": []
-  },
   {
    "title": "デマンド交通にAI活用へ 芳賀町とホンダ、来年１月から実証実験",
    "url": "https://www.shimotsuke.co.jp/articles/-/1485629",
@@ -544,7 +531,21 @@
    ],
    "seen": "2027-01-02T15:45:00Z",
    "others": []
+  },
+  {
+   "title": "米テスラ、２６年販売は過去最高 ＢＹＤが２年連続世界首位",
+   "url": "https://www.minyu-net.com/newspack/detail/2027010201001124",
+   "source": "福島民友新聞",
+   "lang": "ja",
+   "topic": "製品・企業",
+   "companies": [
+    "TSLA"
+   ],
+   "seen": "2027-01-02T16:30:00Z",
+   "others": [
+    "北國新聞"
+   ]
   }
  ],
- "generated_at": "2027-01-02T15:36:19Z"
+ "generated_at": "2027-01-02T17:36:53Z"
 }
