@@ -315,7 +315,9 @@ def estimate(events: list[dict], company: dict, today: date) -> list[dict]:
     if not history or company.get("estimate") is False:   # 上場したばかりなどで、目安を出せない会社は「未定」のままにする
         return events
     target = history[-1] + timedelta(days=91)
-    while target < today:
+    # 3か月後の目安が先に過ぎても、前年同期の日がこれからなら、次の四半期へは進めない（年始に発表するハイデイ日高など）
+    while target < today and not any(abs((d + timedelta(days=364) - target).days) <= 25 and d + timedelta(days=364) >= today
+                                     for d in history):
         target += timedelta(days=91)
     basis = "前回の決算から約3か月ごとと推定"
     for d in history:

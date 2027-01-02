@@ -229,3 +229,9 @@ def test_a_date_removed_from_manual_dates_does_not_stay_confirmed():
     assert drop_unwritten([ev], "A", []) == []
     assert drop_unwritten([ev], "A", [Candidate(date=date(2027, 2, 12))]) == [ev]
     assert drop_unwritten([{**ev, "status": "done"}], "A", []) != []
+
+
+def test_estimate_does_not_skip_a_quarter_whose_last_year_date_is_still_ahead():
+    """10/2 から3か月後の 1/1 が過ぎても、前年の 1/6 と同じころの決算がこれから出る。4月へは進めない。"""
+    events = [ev("2026-01-06"), ev("2026-10-02")]
+    assert nexts(estimate(events, CO, date(2027, 1, 2))) == [("2027-01-05", "estimated", None)]

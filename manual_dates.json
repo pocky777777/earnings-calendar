@@ -5467,7 +5467,7 @@
     {"company": "DOW", "date": "2026-10-22", "source": "https://investors.dow.com/"},
     {"company": "4631", "date": "2027-02-15", "approx": "2月中旬", "source": "https://www.dic-global.com/en/ir/calendar.html"},
     {"company": "3864", "date": "2027-02-10", "approx": "2月上中旬", "source": "https://www.mpm.co.jp/ir/calendar.html"},
-    {"company": "7970", "date": "2027-01-27", "approx": "1月下旬", "source": "https://www.shinpoly.co.jp/ja/ir/event.html"},
+    {"company": "7970", "date": "2027-01-26", "label": "2027年3月期 第3四半期", "source": "https://www.shinpoly.co.jp/ja/ir.html"},
     {"company": "5344", "date": "2027-01-27", "approx": "1月下旬", "source": "https://www.maruwa-g.com/ir/calendar.html"},
     {"company": "5384", "date": "2027-02-05", "approx": "2月上旬", "source": "https://www.fujimiinc.co.jp/ir/event/calendar.html"},
     {"company": "3401", "date": "2027-02-05", "approx": "2月", "source": "https://www.teijin.com/ir/"},
@@ -7309,6 +7309,15 @@
     {"company": "9041", "date": "2026-02-13", "label": "2026年3月期 第3四半期", "source": "https://www.kintetsu-g-hd.co.jp/ir/zaimuinfo/data/2026/r0803ki3q20260213.pdf"},
     {"company": "9041", "date": "2026-05-15", "label": "2026年3月期", "source": "https://www.kintetsu-g-hd.co.jp/ir/zaimuinfo/data/2026/kessantanshin20260515.pdf"},
     {"company": "9041", "date": "2026-08-10", "label": "2027年3月期 第1四半期", "source": "https://www.kintetsu-g-hd.co.jp/ir/zaimuinfo/data/2027/r0903ki1q20260810.pdf"},
-    {"company": "9041", "date": "2026-11-13", "label": "2027年3月期 第2四半期", "source": "https://www.kintetsu-g-hd.co.jp/ir/zaimuinfo/data/2027/r0903ki_chukanki_20261113.pdf"}
+    {"company": "9041", "date": "2026-11-13", "label": "2027年3月期 第2四半期", "source": "https://www.kintetsu-g-hd.co.jp/ir/zaimuinfo/data/2027/r0903ki_chukanki_20261113.pdf"},
+    {"company": "4549", "date": "2027-01-28", "label": "2027年3月期 第3四半期", "source": "https://www.eiken.co.jp/ir/calendar.html"},
+    {"company": "6419", "date": "2027-01-29", "label": "2027年3月期 第3四半期", "source": "https://www.mars-ghd.co.jp/ir-schedule.html"},
+    {"company": "2127", "date": "2027-01-29", "label": "2027年3月期 第3四半期", "source": "https://www.nihon-ma.co.jp/groups/ir/"},
+    {"company": "6771", "date": "2027-01-14", "label": "2027年3月期 第2四半期", "source": "https://www.ikegami.co.jp/ir/calendar.html"},
+    {"company": "PCYO", "date": "2027-01-07", "label": "Q1 FY2027", "source": "https://globenewswire.com/news-release/2026/12/30/3428517/10772/en/pure-cycle-corporation-announces-dates-for-first-quarter-fiscal-2027-earnings-release-and-presentation.html"},
+    {"company": "135A", "date": "2027-01-14", "approx": "1月中旬", "label": "2027年2月期 第3四半期", "source": "https://vrain.co.jp/ir/calendar/"},
+    {"company": "3922", "date": "2027-01-13", "approx": "1月中旬", "label": "2027年2月期 第3四半期", "source": "https://www.prtimes.co.jp/ir/"},
+    {"company": "9083", "date": "2027-02-05", "approx": "2月上旬", "label": "2027年3月期 第3四半期", "source": "https://www.shinkibus.co.jp/ir/faq/"},
+    {"company": "7611", "date": "2026-01-06", "label": "2026年2月期 第3四半期", "press": "ログミーFinance", "source": "https://finance.logmi.jp/companies/498"}
   ]
 }
